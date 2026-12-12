@@ -1,10 +1,65 @@
-<!doctype html><html lang=fr><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'"><title>Le carnet du renard • CM2</title>
+<!doctype html><html lang=fr><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; media-src data:; img-src 'self' data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'"><title>Le carnet du renard • CM2</title>
 <style>
 *{box-sizing:border-box}body{margin:auto;max-width:1020px;padding:0 min(4%,40px) 60px;background:#fffbf1;color:#233556;font:17px/1.55 system-ui}header,nav,.row{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px}header{padding:20px 0}button,input,select,.btn{font:inherit;font-weight:650;color:inherit;padding:12px 16px;border:1px solid #dedbe2;border-radius:16px;background:white;cursor:pointer;max-width:100%}button:hover,.btn:hover{border-color:#6851bd;transform:translateY(-2px)}.go{background:#5339a5;color:white;border:0}header button{background:transparent;border:0;padding:7px}h1,h2{line-height:1.15;letter-spacing:-.03em}h1{font-size:clamp(32px,5vw,49px);margin:14px 0}h2{margin-top:32px}.hero,section,dialog{background:white;border:1px solid #eae2d4;border-radius:26px;padding:clamp(18px,4vw,36px);box-shadow:0 5px #31215a08}.hero{background:#ece7ff;display:grid;grid-template-columns:55% 45%;overflow:hidden;padding:0}.hero>div:first-child{padding:8%}.art{background-image:url(stories.webp);background-size:200% 200%;aspect-ratio:1}.hero .art{align-self:center;border-radius:50% 0 0 50%}small{font-size:14px;color:#564a77;font-weight:650}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(215px,100%),1fr));gap:14px}.tile{text-align:left;padding:20px;border:0;box-shadow:0 4px #27244513}.tile b{display:block;font-size:21px}.tile i{font:34px system-ui}progress{accent-color:#6747bb;width:100%}.card{padding:8px;border:3px solid #d5ab52;background:linear-gradient(130deg,#fff1ad,#fffbec,#f7d88e);text-align:center}.animal{background-image:url(cards.webp);background-size:400% 400%;aspect-ratio:1;border-radius:10px}.album{grid-template-columns:repeat(auto-fit,minmax(130px,1fr))}.hidden{background:#e8e4f6;border:2px dashed #b5aacd;display:grid;place-items:center;aspect-ratio:1;border-radius:12px;font-size:32px}dialog{max-width:min(90%,370px);text-align:center;color:inherit}dialog::backdrop{background:#162340aa}article{font:22px/1.85 Georgia;white-space:pre-line}article span{cursor:pointer}article span:hover,mark,.sel{background:#ffe9a1}aside{background:#e2f5ee;padding:16px;border-radius:15px;margin:14px 0}#clock{position:sticky;top:0;background:#fffbf1;padding:10px}input{width:190px}button{margin:3px 0} @media(max-width:600px){.hero{display:flex;flex-direction:column-reverse}.hero .art{width:100%;aspect-ratio:1.85;border-radius:0;background-size:200% auto;background-position:0 14%}.grid{grid-template-columns:1fr 1fr;gap:9px}.tile{padding:12px}.tile b{font-size:16px;overflow-wrap:anywhere}header{justify-content:center}header button{font-size:15px}}
-body[data-theme="1"]{background:linear-gradient(#c9f3ee,#fff4d9);min-height:100vh;color:#12444c}body[data-theme="1"] .hero{background:#ffdfce}body[data-theme="1"] .go{background:#00706b}body[data-theme="2"]{background:linear-gradient(145deg,#241246,#592a82 60%,#222258);min-height:100vh}body[data-theme="2"] header button,body[data-theme="2"] main>h1,body[data-theme="2"] main>h2,body[data-theme="2"] main>p,body[data-theme="2"] main>p>small{color:white}body[data-theme="2"] main>p button{color:#36215d}body[data-theme="2"] .hero{background:linear-gradient(125deg,#ffc6ec,#d0d0ff)}body[data-theme="2"] .go{background:#912574}.scene{font-size:clamp(38px,6vw,65px);text-align:center;display:grid;place-content:center;aspect-ratio:1;border-radius:50%;margin:6%;background:radial-gradient(circle,#fff6ec,#ffa897 70%)}body[data-theme="2"] .scene{background:radial-gradient(circle,#fa80dc,#431388 70%);box-shadow:0 0 15px #fd87e5}select{font-size:15px;width:100%}.scene span{font-size:1.75em}@media(max-width:600px){.scene{margin:8px auto;width:46%}} </style><header><button onclick="home()">🦊 Le carnet du renard</button><nav><button id=profile onclick="profiles()">Profils</button><button onclick="books()">Lecture</button><button onclick="album()">Mes cartes</button><button onclick="stats()">Progrès</button></nav></header><main></main><dialog></dialog>
+body[data-theme="1"]{background:linear-gradient(#c9f3ee,#fff4d9);min-height:100vh;color:#12444c}body[data-theme="1"] .hero{background:#ffdfce}body[data-theme="1"] .go{background:#00706b}body[data-theme="2"]{background:linear-gradient(145deg,#241246,#592a82 60%,#222258);min-height:100vh}body[data-theme="2"] header button,body[data-theme="2"] main>h1,body[data-theme="2"] main>h2,body[data-theme="2"] main>p,body[data-theme="2"] main>p>small{color:white}body[data-theme="2"] main>p button{color:#36215d}body[data-theme="2"] .hero{background:linear-gradient(125deg,#ffc6ec,#d0d0ff)}body[data-theme="2"] .go{background:#912574}.scene{font-size:clamp(38px,6vw,65px);text-align:center;display:grid;place-content:center;aspect-ratio:1;border-radius:50%;margin:6%;background:radial-gradient(circle,#fff6ec,#ffa897 70%)}body[data-theme="2"] .scene{background:radial-gradient(circle,#fa80dc,#431388 70%);box-shadow:0 0 15px #fd87e5}select{font-size:15px;width:100%}.scene span{font-size:1.75em}@media(max-width:600px){.scene{margin:8px auto;width:46%}} </style><header><button onclick="home();playClip(3)">🦊 Le carnet du renard</button><nav><button id=audioMenu onclick="audioSettings()">🎙 Voix</button><button id=profile onclick="profiles()">Profils</button><button onclick="books()">Lecture</button><button onclick="album()">Mes cartes</button><button onclick="stats()">Progrès</button></nav></header><main></main><dialog></dialog>
 <script>
 const $=s=>document.querySelector(s),main=$('main'),pop=$('dialog'),rand=n=>Math.floor(Math.random()*n),pick=a=>a[rand(a.length)],shuffle=a=>{a=[...a];for(let i=a.length-1;i;i--){let j=rand(i+1);[a[i],a[j]]=[a[j],a[i]]}return a},btn=(label,fn,c='')=>'<button class="'+c+'" onclick="'+fn+'">'+label+'</button>'
 let d={stars:0,log:{},read:[],retry:[],seen:{}},timer,voice=true
+const player=new Audio(), voiceKey='voixCM2v1'
+let clips=null, muted=false, lastClip=0, streak=0, errors=0
+function silence(){player.pause();window.speechSynthesis?.cancel()}
+function playClip(n){
+ if(!n||!clips||muted)return
+ silence()
+ player.src='data:audio/mpeg;base64,'+clips[n-1]
+ lastClip=n
+ player.play().catch(e=>{if(e.name!=='AbortError')$('#audioMenu').textContent='Voix • Réessayer'})
+}
+function varied(...ids){return pick(ids.filter(n=>n!==lastClip))}
+function audioLabel(){$('#audioMenu').textContent=!clips?'🎙 Voix':muted?'🔇 Voix':'🔊 Voix'}
+function toggleSound(){muted=!muted;writeKey('voixMute',muted?'1':'0');audioLabel();audioSettings()}
+function audioSettings(){
+ if($('#sec'))return alert('Termine ou annule la minute de lecture avant de modifier le son.')
+ silence()
+ pop.innerHTML='<h2>Voix du carnet</h2><p>'+(!clips?'Choisis le fichier Voix-CM2.json une seule fois sur cet appareil.':'40 messages installés sur cet appareil.')+'</p>'+(clips?btn(muted?'Réactiver le son':'Couper le son','toggleSound()','go')+(muted?'':' '+btn('Tester','playClip(5)')+' '+btn('Arrêter','silence()')):'<label class="btn go">Importer les voix<input type=file hidden accept=".json,application/json" onchange="installVoices(this.files[0])"></label>')+'<p id=audioStatus role=status></p><small>Les messages accompagnent les exercices. Le bouton Écouter utilise la voix de l’appareil pour les textes variables.</small><p>'+btn('Fermer','silence();pop.close()')+'</p>'
+ pop.showModal()
+}
+async function installVoices(file){
+ if(!file)return
+ const status=$('#audioStatus')
+ status.textContent='Vérification des 40 messages…'
+ try{
+  if(file.size!==7956925)throw Error()
+  const data=await file.arrayBuffer()
+  const digest=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',data)),b=>b.toString(16).padStart(2,'0')).join('')
+  if(digest!=='bac191d6a900a312bef3232c0946e84d12d5b68812faa7ac5336b53106050181')throw Error()
+  clips=JSON.parse(new TextDecoder().decode(data))
+ }catch{status.textContent='Choisis le fichier original Voix-CM2.json, différent de la sauvegarde des progrès.';return}
+ muted=false;audioLabel()
+ let stored=false
+ if(database)try{
+  await new Promise((ok,fail)=>{const tx=database.transaction('carnets','readwrite');tx.oncomplete=ok;tx.onabort=fail;tx.objectStore('carnets').put(clips,voiceKey)})
+  stored=true
+ }catch{}
+ await writeKey('voixMute','0')
+ if(pop.open&&status.isConnected){audioSettings();$('#audioStatus').innerHTML=(stored?'Enregistrement confirmé.':'Stockage indisponible. Les voix fonctionneront uniquement dans cet onglet.')+'<p>'+btn('Écouter la bienvenue','playClip(1)','go')+'</p>'}
+}
+function prepareRead(){
+ if(!clips||muted)return timed()
+ $('#clock').innerHTML=btn('Démarrer la minute','timed()','go')+' '+btn('Réécouter','playClip(36)')+' '+btn('Annuler','readBook(bookId)')
+ playClip(36)
+}
+function feedback(i,s,ok,tries,up,old){
+ streak=ok&&!tries&&!used?streak+1:0
+ errors=ok?0:errors+1
+ if(count()>old)return playClip(count()===64?39:38)
+ if(!ok)return playClip(errors>1&&queue.length&&i!==5&&level>0?18:17)
+ if(tries)return playClip(19)
+ if(up)return playClip(12)
+ if(streak>=3&&streak%3===0)return playClip(11)
+ playClip(i===0&&s.startsWith('Problèmes')?9:varied(5,6,7,8,10))
+}
+
 const cache=new Map()
 let database
 function readKey(k){
@@ -46,7 +101,7 @@ function openStorage(){
 }
 const avatars=['🦊 Renard','🐼 Panda','🐬 Dauphin','🦉 Chouette'],sessions=new Map()
 let active=0,storageKey='carnetCM2'
-function choose(i){
+function choose(i,greet=true){
  if(!avatars[i])i=0
  active=i
  storageKey='carnetCM2'+(i||'')
@@ -57,6 +112,7 @@ function choose(i){
  queue=[];cur=null;bookId=null
  avatarHeader()
  home()
+ if(greet){playClip(readKey("hello"+i)?2:1);if(clips&&!muted)writeKey("hello"+i,"1")}
 }
 const themes=['Forêt','Île tropicale','K-pop • Chasseuses','Nuit étoilée']
 function theme(i){try{return Number(readKey('themeCM'+i)??[1,2,0,3][i])}catch{return 0}}
@@ -108,15 +164,15 @@ function resetAvatar(i){writeKey('cm2Image'+i,'');avatarHeader();profiles()}
 function profiles(){show('<h1>Qui joue ?</h1><p>Choisis ton ambiance puis touche un portrait pour jouer. Pour le personnaliser, choisis une image dans ta galerie. Elle reste sur cet appareil et ne figure pas dans la sauvegarde.</p><div class=grid>'+avatars.map((a,i)=>'<div style="text-align:center">'+btn('<div style="max-width:145px;margin:0 auto 12px">'+portrait(i)+'</div>'+a.split(' ')[1]+(active===i?' ✓':''),'choose('+i+')','tile" style="width:100%;text-align:center')+'<p><select aria-label="Ambiance du profil '+a+'" onchange="setTheme('+i+',this.value)">'+themes.map((t,j)=>'<option value="'+j+'" '+(theme(i)===j?'selected':'')+'>'+t+'</option>').join('')+'</select></p><p><label class=btn style="display:block;font-size:14px">Choisir une image<input hidden type=file accept="image/png,image/jpeg,image/webp,.webp,.jpg,.jpeg,.png" onchange="customAvatar('+i+',this.files[0]);this.value=null"></label></p>'+btn('Image d’origine','resetAvatar('+i+')')+'</div>').join('')+'</div><p>Chaque animal garde ses cartes et ses progrès dans ce navigateur. Tous les profils sont accessibles sur cet appareil, sans mot de passe.</p>')}
 
 function save(){sessions.set(active,d);return writeKey(storageKey,JSON.stringify(d))}
-function show(h){clearInterval(timer);window.speechSynthesis?.cancel();main.innerHTML=h;scrollTo(0,0)}
-window.speechSynthesis?.getVoices();function say(t){let s=window.speechSynthesis,v=s?.getVoices().find(v=>v.localService&&v.lang.startsWith('fr'));if(!v)return alert('Aucune voix française locale disponible. Tu peux lire le texte à l’écran.');s.cancel();let u=new SpeechSynthesisUtterance(t);u.voice=v;u.rate=.88;s.speak(u)}
+function show(h){player.pause();clearInterval(timer);window.speechSynthesis?.cancel();main.innerHTML=h;scrollTo(0,0)}
+window.speechSynthesis?.getVoices();function say(t){if(muted)return audioSettings();silence();let s=window.speechSynthesis,v=s?.getVoices().find(v=>v.localService&&v.lang.startsWith('fr'));if(!v)return alert('Aucune voix française locale disponible. Tu peux lire le texte à l’écran.');s.cancel();let u=new SpeechSynthesisUtterance(t);u.voice=v;u.rate=.88;s.speak(u)}
 const animals='Renard,Chouette,Faon,Hérisson,Dauphin,Phoque,Hippocampe,Tortue,Tigre,Panda,Toucan,Caméléon,Licorne,Dragon,Phénix,Chat ailé'.split(','),worlds=['Bois dorés','Océan de lune','Jungle secrète','Ciel magique'],editions=['Aube','Soleil','Crépuscule','Nuit étoilée'],count=()=>Math.min(64,Math.floor((d.stars+2)/3))
 function card(i){let j=i%16;return '<div class=animal style="background-position:'+j%4*100/3+'% '+Math.floor(j/4)*100/3+'%;filter:hue-rotate('+Math.floor(i/16)*62+'deg)"></div>'+animals[j]+'<br><small>N° '+(i+1)+' · '+editions[Math.floor(i/16)]+'</small>'}
-function reveal(i,newly=false){pop.innerHTML='<h2>'+(newly?'Carte gagnée !':worlds[Math.floor(i%16/4)])+'</h2><div class=card>'+card(i)+'</div><p>'+btn('Fermer','pop.close()','go')+'</p>';pop.showModal()}
+function reveal(i,newly=false){pop.innerHTML='<h2>'+(newly?'Carte gagnée !':worlds[Math.floor(i%16/4)])+'</h2><div class=card>'+card(i)+'</div><p>'+btn('Fermer','silence();pop.close()','go')+'</p>';pop.showModal()}
 function album(){show('<h1>Mon album</h1><p>'+meter()+'</p>'+editions.map((e,k)=>'<h2>'+e+'</h2><div class="grid album">'+animals.map((a,j)=>{let i=k*16+j;return i<count()?btn(card(i),'reveal('+i+')','card'):'<div class=hidden>✧<small>N° '+(i+1)+'</small></div>'}).join('')+'</div>').join(''))}
 function meter(){return count()+' / 64 cartes · '+(count()===64?'Album complet !':(count()*3+1-d.stars)+' ★ avant la prochaine carte')}
 const names=['Mathématiques','Français','Histoire','Géographie','Sciences','Lecture','Anglais','Citoyenneté','Arts et EPS'],desc=['Calcul, problèmes, logique','Grammaire, conjugaison','De la République à l’Europe','Voyages, villes, Internet','Matière, vivant, Terre','Histoires et fluence','Mots et dialogues','Droits et respect','Arts, musique, sport']
-function home(){show('<div class=hero><div><small>'+themes[theme(active)].toUpperCase()+' • CM2</small><h1>Bonjour !</h1><p>Prête pour une aventure en cinq questions ?</p>'+btn('Lancer le défi →','mix()','go')+'<p><small>'+meter()+'</small></p></div>'+scene()+'</div>'+(d.retry.length?'<p>'+btn('Relever mes défis à nouveau · '+d.retry.length,'retry()')+'</p>':'')+'<h2>Mes coins de révision</h2><div class=grid>'+names.map((n,i)=>btn('<i>'+['🧮','✍️','🏛️','🌍','🔬','📚','💬','🤝','🎨'][i]+'</i><b>'+n+'</b><small>'+desc[i]+'</small>','openTopic('+i+')','tile" style="background:'+['#ffebc7','#e7e1ff','#ffdfd8','#daf1fc','#daf2df','#fbe1ed'][i%6])).join('')+'</div>')}
+function home(){show('<div class=hero><div><small>'+themes[theme(active)].toUpperCase()+' • CM2</small><h1>Bonjour !</h1><p>On part pour une aventure en cinq questions ?</p>'+btn('Lancer le défi →','mix()','go')+'<p><small>'+meter()+'</small></p></div>'+scene()+'</div>'+(d.retry.length?'<p>'+btn('Relever mes défis à nouveau · '+d.retry.length,'retry()')+'</p>':'')+'<h2>Mes coins de révision</h2><div class=grid>'+names.map((n,i)=>btn('<i>'+['🧮','✍️','🏛️','🌍','🔬','📚','💬','🤝','🎨'][i]+'</i><b>'+n+'</b><small>'+desc[i]+'</small>','openTopic('+i+')','tile" style="background:'+['#ffebc7','#e7e1ff','#ffdfd8','#daf1fc','#daf2df','#fbe1ed'][i%6])).join('')+'</div>')}
 const math=['Addition','Soustraction','Multiplication','Division','Problèmes CE2','Problèmes CM1','Problèmes CM2','Fractions','Décimaux','Géométrie','Mesures','Proportionnalité','Logique','Probabilités','Durées']
 function calc(k,t){let a=12+rand(77),b=2+rand(8),c=2+rand(9),m=t||b,n=1+rand(10),r=rand(b-1)+1,f=x=>x.toFixed(1).replace('.',','),v=a*b
 let [q,x,h]=[
@@ -176,12 +232,12 @@ rows(6,'English','How old are you?|I am ten.|I am fine.|It is ten.|Old renvoie i
 rows(7,'Vivre ensemble','Un élève est régulièrement mis à l’écart. Que faire ?|alerter un adulte|rire|partager la vidéo|Une personne de confiance peut agir.;Avant de partager la photo d’une amie, tu dois…|demander son accord et celui de ses parents|la publier directement|ajouter son adresse|Respecte sa vie privée.;Quelle devise est celle de la République française ?|Liberté, Égalité, Fraternité|Force et Fortune|Ordre et Silence|Trois valeurs figurent sur les mairies.;Quel principe protège la liberté de croire ou de ne pas croire ?|laïcité|majorité|compétition|L’État reste neutre à l’égard des religions.;Comment vérifier une rumeur ?|croiser des sources fiables|compter les partages|la recopier|La popularité ne prouve rien.')
 rows(8,'Arts et mouvement','En peinture, que donnent généralement bleu et jaune mélangés ?|vert|orange|violet|Pense aux feuilles des arbres.;Comment appelle-t-on la vitesse de la musique ?|tempo|volume|timbre|Il peut être lent ou rapide.;En dessin, quel plan paraît le plus proche ?|premier plan|arrière-plan|horizon|Imagine les objets devant toi.;En relais, que transmet-on au suivant en athlétisme ?|témoin|sifflet|chronomètre|Ce petit bâton passe de main en main.;Sur une carte de course d’orientation, où lire les symboles ?|légende|titre|date|Elle explique les figurés.;En danse, comment faire un mouvement à l’unisson ?|ensemble au même moment|à tour de rôle|en décalage|Imagine un groupe parfaitement synchronisé.')
 let queue=[],cur,used,tries,done,total,win,level,options,again,bookId
-function openTopic(i){if(i===5)return books();show('<h1>'+names[i]+'</h1><p>Choisis un atelier. Chaque compétence avance à son rythme.</p><div class=grid>'+skills[i].map((s,k)=>btn(s+'<br><small>Étape '+(record(s).l+1)+' / 3</small>','start('+i+','+k+')','tile')).join('')+'</div>'+(i?'':'<h2>Mes tables</h2>'+Array.from({length:10},(_,k)=>btn(k+1,'start(0,2,'+(k+1)+')')).join(' ')))}
+function openTopic(i){if(i===5)return books();show('<h1>'+names[i]+'</h1><p>Choisis un atelier. Chaque compétence avance à son rythme.</p><div class=grid>'+skills[i].map((s,k)=>btn(s+'<br><small>Étape '+(record(s).l+1)+' / 3</small>','start('+i+','+k+')','tile')).join('')+'</div>'+(i?'':'<h2>Mes tables</h2>'+Array.from({length:10},(_,k)=>btn(k+1,'start(0,2,'+(k+1)+')')).join(' ')));playClip([21,26,31,32,33,0,34][i])}
 function record(s){return d.log[s]??={l:0,n:0,ok:0,run:0}}
-function start(i,k,t){bookId=null;again=()=>start(i,k,t);begin(Array.from({length:5},()=>({i,k,t})))}
-function mix(){bookId=null;again=mix;let list=shuffle([0,1,0,1,pick([2,3,4,6,7,8])]).map(i=>({i,k:rand(skills[i].length)}));let due=d.retry.filter(q=>q[4]!==5);if(due.length)list[1]={q:due[0]};begin(list)}
+function start(i,k,t){bookId=null;again=()=>start(i,k,t);begin(Array.from({length:5},()=>({i,k,t})));playClip(i===0?(k===2?22:k>=4&&k<=6?23:k<4?24:0):i===1?(k<4?28:k<7?27:k<9?29:0):0)}
+function mix(){bookId=null;again=mix;let list=shuffle([0,1,0,1,pick([2,3,4,6,7,8])]).map(i=>({i,k:rand(skills[i].length)}));let due=d.retry.filter(q=>q[4]!==5);if(due.length)list[1]={q:due[0]};begin(list);playClip(4)}
 function retry(){bookId=null;again=()=>d.retry.length?retry():home();begin(d.retry.slice(0,5).map(q=>({q})))}
-function begin(list){queue=list;total=list.length;win=0;next()}
+function begin(list){streak=errors=0;queue=list;total=list.length;win=0;next()}
 function generate({i,k,t,q}){
 if(q){if(q[4]===5)bookId=stories.findIndex(a=>a[0]===q[5]);return q}
 let s=t?'Table de '+t:skills[i][k],l=record(s).l
@@ -199,18 +255,18 @@ a[5]=s;return a}
 function kDecimal(x){return x.includes(",")?1:0}
 function statFirst(s){return !record(s).n}
 function next(){
-if(!queue.length)return show('<section><h1>Défi terminé !</h1><p>'+win+' réussites sur '+total+'. '+meter()+'</p>'+btn('Accueil','home()')+' '+btn('Autre série','again()','go')+' '+btn('Mes cartes','album()')+(d.retry.length?' '+btn('Je réessaie','retry()'):'')+'</section>')
+if(!queue.length)return show('<section><h1>Défi terminé !</h1><p>'+win+' réussites sur '+total+'. '+meter()+'</p>'+btn('Accueil','home()')+' '+btn('Fin de séance','home();playClip(40)')+' '+btn('Autre série','again()','go')+' '+btn('Mes cartes','album()')+(d.retry.length?' '+btn('Je réessaie','retry()'):'')+'</section>')
 cur=generate(queue.shift());let [q,x,h,w,i,s]=cur;level=record(s).l;tries=0;used=done=false
 let num=i===0,free=(num&&(level>0||statFirst(s)))||(i===1&&level===2||level===2&&/^\d+$/.test(x))
 
 let z=Number(x.replace(',','.'));options=free?[]:shuffle([x,...shuffle(num?[(z+1).toFixed(kDecimal(x)).replace('.',','),(z+2).toFixed(kDecimal(x)).replace('.',','),Math.abs(z-1).toFixed(kDecimal(x)).replace('.',',')]:w).filter(a=>a!==x).slice(0,level===0?1:2)])
 show('<section><div class=row><b>'+s+' · Étape '+(level+1)+'</b><small>'+(total-queue.length)+' / '+total+'</small></div><progress value="'+(total-queue.length-1)+'" max="'+total+'"></progress><h2 id=q>'+q+'</h2><div id=answers>'+(free?'<form onsubmit="checkAnswer(this.elements[0].value);return false"><input required aria-label="Ta réponse" autocomplete=off '+(num?'inputmode=decimal':'')+'> <button class=go>Vérifier</button></form>':options.map((a,j)=>btn(a,'checkAnswer(options['+j+'],this)')).join(' '))+'</div><div id=feed aria-live=polite></div><p>'+btn('🦊 Un indice','hint()')+' '+btn('Écouter','say(cur[0])')+'</p><div id=hint></div>'+(i===5?'<details><summary>Relire le texte</summary><article>'+stories[bookId][1]+'</article></details>':'')+'</section>')}
-function hint(){used=true;$('#hint').innerHTML='<aside>'+cur[2]+' '+btn('Écouter','say(cur[2])')+'</aside>'}
+function hint(){if(!done&&!tries)playClip(cur[4]===0?25:20);used=true;$('#hint').innerHTML='<aside>'+cur[2]+' '+btn('Écouter','say(cur[2])')+'</aside>'}
 const norm=v=>v.trim().toLowerCase().replace(/’/g,"'").replace(/\s+/g,' ').replace(/[.!?]$/,'')
 function checkAnswer(v,el){
 if(done||!v.trim())return
 let [q,x,h,w,i,s]=cur,stat=record(s),ok=i===0?/^\d+([.,]\d+)?$/.test(v.trim())&&Number(v.replace(',','.'))===Number(x.replace(',','.')):norm(v)===norm(x)
-if(!ok&&!tries++){if(el)el.disabled=true;$('#feed').innerHTML='<aside>Essaie encore. '+(i===0?(Number(v.replace(',','.'))>Number(x.replace(',','.'))?'Ton résultat est trop grand.':'Vérifie chaque étape.'):(i===1&&norm(v).slice(0,-1)===norm(x).slice(0,-1)?'Regarde la dernière lettre.':'Relis la consigne.'))+'</aside>';hint();return}
+if(!ok&&!tries++){if(el)el.disabled=true;$('#feed').innerHTML='<aside>Essaie encore. '+(i===0?(Number(v.replace(',','.'))>Number(x.replace(',','.'))?'Ton résultat est trop grand.':'Vérifie chaque étape.'):(i===1&&norm(v).slice(0,-1)===norm(x).slice(0,-1)?'Regarde la dernière lettre.':'Relis la consigne.'))+'</aside>';hint();playClip(varied(13,14,15,16));return}
 done=true;$('#answers').querySelectorAll('input,button').forEach(e=>e.disabled=true)
 let old=count();stat.n++;d.seen[q]=Date.now();d.retry=d.retry.filter(a=>a[0]!==q)
 if(ok){win++;d.stars++;stat.ok++}
@@ -218,7 +274,7 @@ if(tries||!ok){stat.l=Math.max(0,level-1);stat.run=0;d.retry.push(cur);if(i!==5&
 else if(!used&&++stat.run>=3){stat.l=Math.min(2,level+1);stat.run=0}else if(used)stat.run=0
 save();let msg=(ok?(tries?'Tu as trouvé ton erreur ! ★':'Bravo ! ★'):'On reprend ensemble.')+' Réponse : '+x+'. '+h
 $('#feed').innerHTML='<aside><b>'+(ok?(tries?'Tu as trouvé ton erreur ! ★':'Bravo ! ★'):'On reprend ensemble.')+'</b><p>'+q+' → <b>'+x+'</b></p>'+h+'<p>'+(stat.l>level?'Nouvelle étape débloquée !':tries?'Tu retrouveras ce défi dans tes révisions.':meter())+'</p>'+btn('Écouter la correction','say(document.querySelector(\'aside\').innerText)')+' '+btn(queue.length?'Continuer →':'Bilan','next()','go')+'</aside>'
-if(count()>old)reveal(old,true)}
+feedback(i,s,ok,tries,stat.l>level,old);if(count()>old)reveal(old,true)}
 const stories=[
 ['Le courrier du mistral',`Le premier oiseau en papier tomba dans le panier du vélo de Nora au moment précis où elle éternuait. Le deuxième se posa sur son nez. Le troisième, beaucoup moins adroit, termina sa course dans la soupe froide du voisin.
 
@@ -260,10 +316,10 @@ Après une minute de réflexion, elle inscrivit en grandes lettres : « Le jardi
 const tokenize=a=>a.match(/[\p{L}\p{N}]+(?:[’'-][\p{L}\p{N}]+)*/gu)
 function books(){show('<h1>Ma bibliothèque</h1><p>Lis à ton rythme ou essaie une minute à voix haute avec un adulte.</p><div class=grid>'+stories.map(([t,a],j)=>btn('<div class=art style="border-radius:14px;background-position:'+((j+1)%2*100)+'% '+(j?100:0)+'%"></div><b>'+t+'</b><small>'+tokenize(a).length+' mots</small>','readBook('+j+')','tile')).join('')+'</div>')}
 let words,elapsed,started
-function readBook(j){bookId=j;let [t,a]=stories[j];words=tokenize(a);show('<section><h1>'+t+'</h1><div id=clock>'+btn('⏱ Une minute','timed()','go')+' '+btn('Écouter','say(stories[bookId][1])')+' '+btn('Arrêter la voix','window.speechSynthesis?.cancel()')+'</div><article>'+a+'</article><p>'+btn('Questions sur le texte','quiz(bookId)','go')+'</p></section>')}
-function quiz(j){bookId=j;again=()=>quiz(j);let s=stories[j][0];begin(stories[j][2].split(';').map(l=>{let [q,x,b,c,h]=l.split('|');return {q:[s+' • '+q,x,h,[b,c],5,s]}}))}
-function timed(){window.speechSynthesis?.cancel();let n=0;$('article').innerHTML=stories[bookId][1].replace(/[\p{L}\p{N}]+(?:[’'-][\p{L}\p{N}]+)*/gu,w=>'<span onclick="lastWord(this,'+(++n)+')">'+w+'</span>');$('article').nextElementSibling.hidden=true;started=performance.now();elapsed=0;$('#clock').innerHTML='<b id=sec>60</b> s '+btn('Texte terminé','stopRead(true)')+' '+btn('Annuler','readBook(bookId)');timer=setInterval(()=>{let r=60-(performance.now()-started)/1000;if(r<=0)stopRead(false);else $('#sec').textContent=Math.ceil(r)},100)}
-function stopRead(full){clearInterval(timer);elapsed=full?Math.max(.1,Math.min(60,(performance.now()-started)/1000)):60;$('#clock').innerHTML='Touche le dernier mot lu.';if(full)lastWord($('article span:last-child'),words.length);else window.scrollTo(0,0)}
+function readBook(j){bookId=j;let [t,a]=stories[j];words=tokenize(a);show('<section><h1>'+t+'</h1><div id=clock>'+btn('⏱ Une minute','prepareRead()','go')+' '+btn('Écouter','say(stories[bookId][1])')+' '+btn('Arrêter la voix','silence()')+'</div><article>'+a+'</article><p>'+btn('Questions sur le texte','quiz(bookId)','go')+'</p></section>');playClip(35)}
+function quiz(j){bookId=j;again=()=>quiz(j);let s=stories[j][0];begin(stories[j][2].split(';').map(l=>{let [q,x,b,c,h]=l.split('|');return {q:[s+' • '+q,x,h,[b,c],5,s]}}));playClip(30)}
+function timed(){silence();let n=0;$('article').innerHTML=stories[bookId][1].replace(/[\p{L}\p{N}]+(?:[’'-][\p{L}\p{N}]+)*/gu,w=>'<span onclick="lastWord(this,'+(++n)+')">'+w+'</span>');$('article').nextElementSibling.hidden=true;started=performance.now();elapsed=0;$('#clock').innerHTML='<b id=sec>60</b> s '+btn('Texte terminé','stopRead(true)')+' '+btn('Annuler','readBook(bookId)');timer=setInterval(()=>{let r=60-(performance.now()-started)/1000;if(r<=0)stopRead(false);else $('#sec').textContent=Math.ceil(r)},100)}
+function stopRead(full){clearInterval(timer);elapsed=full?Math.max(.1,Math.min(60,(performance.now()-started)/1000)):60;$('#clock').innerHTML='Touche le dernier mot lu.';if(full)lastWord($('article span:last-child'),words.length);else {window.scrollTo(0,0);playClip(37)}}
 function lastWord(el,n){if(!elapsed)return;$('.sel')?.classList.remove('sel');el.classList.add('sel');$('#clock').innerHTML=n+' mots en '+elapsed.toFixed(1)+' s. <label>Erreurs <input style="width:82px" id=err type=number min=0 max='+n+' value=0></label>'+btn('Bilan','finishRead('+n+')','go')+' '+btn('Refaire','readBook(bookId)')}
 function finishRead(n){let e=$('#err').valueAsNumber;if(!Number.isInteger(e)||e<0||e>n)return alert('Vérifie le nombre d’erreurs.');let score=Math.round((n-e)*60/elapsed);d.read.unshift([bookId,n,e,Math.round(elapsed*10)/10,score,new Date().toLocaleDateString('fr')]);save();show('<section><h1>'+score+' mots corrects par minute</h1><p>'+n+' mots lus, '+e+' erreur(s). '+(elapsed<60?'Estimation sur un texte terminé en moins d’une minute.':'')+' Pense aussi à respirer aux virgules et à faire vivre les dialogues.</p>'+btn('Comprendre le récit','quiz(bookId)','go')+' '+btn('Relire','readBook(bookId)')+'</section>')}
 function stats(){show('<h1>Mes progrès</h1><section><b>'+d.stars+' ★ · '+meter()+'</b><p>Une carte à la première étoile, puis toutes les trois étoiles. Trois bonnes réponses de suite sans indice font avancer d’une étape. Une erreur permet de reprendre avec plus d’aide.</p>'+Object.entries(d.log).filter(([s,r])=>r.n).map(([s,r])=>'<p>'+s+' · étape '+(r.l+1)+' · '+r.ok+' / '+r.n+' réussis, aide comprise</p>').join('')+'<h2>Lectures</h2>'+d.read.map(([j,n,e,t,v,date])=>'<p>'+date+' · '+stories[j][0]+' · '+n+' mots en '+t+' s · '+e+' erreur(s) · '+v+' mots corrects/min</p>').join('')+'<h2>En famille</h2><p>Cette page est publique. Les portraits et les progrès restent sur cet appareil. Utilise seulement une sauvegarde créée par ta famille. Pour changer d’appareil, exporte le fichier puis importe-le sur l’autre appareil. Garde une copie récente.</p>'+btn('Exporter','backup()')+' <label class=btn>Importer<input hidden type=file accept=".json" onchange="restore(this.files[0])"></label></section>')}
@@ -275,7 +331,8 @@ async function initCarnet(){
  try{await openStorage()}catch{}
  document.querySelector('header').inert=false
  let initial=0,first=true;try{first=readKey('cm2Avatar')===null&&!readKey('carnetCM2');initial=Number(readKey('cm2Avatar'))}catch{}
-choose(initial);if(first)profiles()
+clips=cache.get(voiceKey)||null;muted=readKey('voixMute')==='1';audioLabel()
+choose(initial,false);if(first)profiles()
 }
 initCarnet()
 </script></html>
