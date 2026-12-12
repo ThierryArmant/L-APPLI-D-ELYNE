@@ -15,10 +15,33 @@ function choose(i){
  try{localStorage.setItem('cm2Avatar',String(i));if(!sessions.has(i))Object.assign(d,JSON.parse(localStorage.getItem(storageKey)||'{}'))}catch{}
  sessions.set(i,d)
  queue=[];cur=null;bookId=null
- $('#profile').textContent=avatars[i]+' ▾'
+ avatarHeader()
  home()
 }
-function profiles(){show('<h1>Qui joue ?</h1><p>Choisis ton animal et retrouve-le à chaque visite sur cet appareil.</p><div class=grid>'+avatars.map((a,i)=>btn('<div class=animal style="border-radius:50%;max-width:145px;margin:0 auto 12px;background-position:'+([0,9,4,1][i]%4*100/3)+'% '+Math.floor([0,9,4,1][i]/4)*100/3+'%"></div>'+a.split(' ')[1]+(active===i?' ✓':''),'choose('+i+')','tile')).join('')+'</div><p>Chaque animal garde ses cartes et ses progrès dans ce navigateur. Tous les profils sont accessibles sur cet appareil, sans mot de passe.</p>')}
+function portrait(i){
+ let src=''
+ try{src=localStorage.getItem('cm2Image'+i)||''}catch{}
+ if(/^data:image\/webp;base64,[a-zA-Z0-9+/=]+$/.test(src))return '<img alt="" style="width:100%;aspect-ratio:1;border-radius:50%;object-fit:cover;display:block" src="'+src+'">'
+ let a=[0,9,4,1][i]
+ return '<div class=animal style="border-radius:50%;background-position:'+a%4*100/3+'% '+Math.floor(a/4)*100/3+'%"></div>'
+}
+function avatarHeader(){$('#profile').innerHTML='<span style="display:inline-block;width:34px;vertical-align:middle">'+portrait(active)+'</span> '+avatars[active].split(' ')[1]+' ▾'}
+async function customAvatar(i,f){
+ if(!f)return
+ try{
+ if(!/^image\/(jpeg|png|webp)$/.test(f.type)||f.size>15000000)throw Error()
+ let pic=await createImageBitmap(f),size=Math.min(pic.width,pic.height),canvas=document.createElement('canvas')
+ canvas.width=canvas.height=256
+ canvas.getContext('2d').drawImage(pic,(pic.width-size)/2,(pic.height-size)/2,size,size,0,0,256,256)
+ pic.close()
+ let data=canvas.toDataURL('image/webp',.88)
+ if(!data.startsWith('data:image/webp;'))throw Error()
+ localStorage.setItem('cm2Image'+i,data)
+ avatarHeader();profiles()
+ }catch{alert('Choisis une image JPG, PNG ou WebP de moins de 15 Mo et vérifie le stockage du navigateur.')}
+}
+function resetAvatar(i){localStorage.removeItem('cm2Image'+i);avatarHeader();profiles()}
+function profiles(){show('<h1>Qui joue ?</h1><p>Touche un portrait pour jouer. Pour le personnaliser, choisis une image dans ta galerie. Elle reste sur cet appareil et ne figure pas dans la sauvegarde.</p><div class=grid>'+avatars.map((a,i)=>'<div style="text-align:center">'+btn('<div style="max-width:145px;margin:0 auto 12px">'+portrait(i)+'</div>'+a.split(' ')[1]+(active===i?' ✓':''),'choose('+i+')','tile" style="width:100%;text-align:center')+'<p><label class=btn style="display:block;font-size:14px">Choisir une image<input hidden type=file accept="image/png,image/jpeg,image/webp" onchange="customAvatar('+i+',this.files[0])"></label></p>'+btn('Image d’origine','resetAvatar('+i+')')+'</div>').join('')+'</div><p>Chaque animal garde ses cartes et ses progrès dans ce navigateur. Tous les profils sont accessibles sur cet appareil, sans mot de passe.</p>')}
 
 function save(){try{sessions.set(active,d);localStorage.setItem(storageKey,JSON.stringify(d))}catch{if(!$('#warn'))document.body.insertAdjacentHTML('afterbegin','<aside id=warn>Enregistrement local indisponible. Exporte tes progrès avant de fermer.</aside>')}}
 function show(h){clearInterval(timer);window.speechSynthesis?.cancel();main.innerHTML=h;scrollTo(0,0)}
