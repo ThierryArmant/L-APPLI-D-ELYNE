@@ -1,7 +1,7 @@
-<!doctype html><html lang=fr><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; media-src 'self'; img-src 'self' data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'"><title>Le carnet du renard • CM2</title>
+<!doctype html><html lang=fr><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; media-src 'self'; img-src 'self' data:; style-src 'unsafe-inline'; script-src 'self' 'unsafe-inline'"><title>Le carnet du renard • CM2</title>
 <style>
 *{box-sizing:border-box}body{margin:auto;max-width:1020px;padding:0 min(4%,40px) 60px;background:#fffbf1;color:#233556;font:17px/1.55 system-ui}header,nav,.row{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px}header{padding:20px 0}button,input,select,.btn{font:inherit;font-weight:650;color:inherit;padding:12px 16px;border:1px solid #dedbe2;border-radius:16px;background:white;cursor:pointer;max-width:100%}button:hover,.btn:hover{border-color:#6851bd;transform:translateY(-2px)}.go{background:#5339a5;color:white;border:0}header button{background:transparent;border:0;padding:7px}h1,h2{line-height:1.15;letter-spacing:-.03em}h1{font-size:clamp(32px,5vw,49px);margin:14px 0}h2{margin-top:32px}.hero,section,dialog{background:white;border:1px solid #eae2d4;border-radius:26px;padding:clamp(18px,4vw,36px);box-shadow:0 5px #31215a08}.hero{background:#ece7ff;display:grid;grid-template-columns:55% 45%;overflow:hidden;padding:0}.hero>div:first-child{padding:8%}.art{background-image:url(stories.webp);background-size:200% 200%;aspect-ratio:1}.hero .art{align-self:center;border-radius:50% 0 0 50%}small{font-size:14px;color:#564a77;font-weight:650}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(215px,100%),1fr));gap:14px}.tile{text-align:left;padding:20px;border:0;box-shadow:0 4px #27244513}.tile b{display:block;font-size:21px}.tile i{font:34px system-ui}progress{accent-color:#6747bb;width:100%}.card{padding:8px;border:3px solid #d5ab52;background:linear-gradient(130deg,#fff1ad,#fffbec,#f7d88e);text-align:center}.animal{background-image:url(cards.webp);background-size:400% 400%;aspect-ratio:1;border-radius:10px}.album{grid-template-columns:repeat(auto-fit,minmax(130px,1fr))}.hidden{background:#e8e4f6;border:2px dashed #b5aacd;display:grid;place-items:center;aspect-ratio:1;border-radius:12px;font-size:32px}dialog{max-width:min(90%,370px);text-align:center;color:inherit}dialog::backdrop{background:#162340aa}article{font:22px/1.85 Georgia;white-space:pre-line}article span{cursor:pointer}article span:hover,mark,.sel{background:#ffe9a1}aside{background:#e2f5ee;padding:16px;border-radius:15px;margin:14px 0}#clock{position:sticky;top:0;background:#fffbf1;padding:10px}input{width:190px}button{margin:3px 0} @media(max-width:600px){.hero{display:flex;flex-direction:column-reverse}.hero .art{width:100%;aspect-ratio:1.85;border-radius:0;background-size:200% auto;background-position:0 14%}.grid{grid-template-columns:1fr 1fr;gap:9px}.tile{padding:12px}.tile b{font-size:16px;overflow-wrap:anywhere}header{justify-content:center}header button{font-size:15px}}
-body[data-theme="1"]{background:linear-gradient(#c9f3ee,#fff4d9);min-height:100vh;color:#12444c}body[data-theme="1"] .hero{background:#ffdfce}body[data-theme="1"] .go{background:#00706b}body[data-theme="2"]{background:linear-gradient(145deg,#241246,#592a82 60%,#222258);min-height:100vh}body[data-theme="2"] header button,body[data-theme="2"] main>h1,body[data-theme="2"] main>h2,body[data-theme="2"] main>p,body[data-theme="2"] main>p>small{color:white}body[data-theme="2"] main>p button{color:#36215d}body[data-theme="2"] .hero{background:linear-gradient(125deg,#ffc6ec,#d0d0ff)}body[data-theme="2"] .go{background:#912574}.scene{font-size:clamp(38px,6vw,65px);text-align:center;display:grid;place-content:center;aspect-ratio:1;border-radius:50%;margin:6%;background:radial-gradient(circle,#fff6ec,#ffa897 70%)}body[data-theme="2"] .scene{background:radial-gradient(circle,#fa80dc,#431388 70%);box-shadow:0 0 15px #fd87e5}select{font-size:15px;width:100%}.scene span{font-size:1.75em}@media(max-width:600px){.scene{margin:8px auto;width:46%}} </style><header><button onclick="home();playClip(3)">🦊 Le carnet du renard</button><nav><button id=audioMenu onclick="audioSettings()">🎙 Voix</button><button id=profile onclick="profiles()">Profils</button><button onclick="books()">Lecture</button><button onclick="album()">Mes cartes</button><button onclick="stats()">Progrès</button></nav></header><main></main><dialog></dialog>
+body[data-theme="1"]{background:linear-gradient(#c9f3ee,#fff4d9);min-height:100vh;color:#12444c}body[data-theme="1"] .hero{background:#ffdfce}body[data-theme="1"] .go{background:#00706b}body[data-theme="2"]{background:linear-gradient(145deg,#241246,#592a82 60%,#222258);min-height:100vh}body[data-theme="2"] header button,body[data-theme="2"] main>h1,body[data-theme="2"] main>h2,body[data-theme="2"] main>p,body[data-theme="2"] main>p>small{color:white}body[data-theme="2"] main>p button{color:#36215d}body[data-theme="2"] .hero{background:linear-gradient(125deg,#ffc6ec,#d0d0ff)}body[data-theme="2"] .go{background:#912574}.scene{font-size:clamp(38px,6vw,65px);text-align:center;display:grid;place-content:center;aspect-ratio:1;border-radius:50%;margin:6%;background:radial-gradient(circle,#fff6ec,#ffa897 70%)}body[data-theme="2"] .scene{background:radial-gradient(circle,#fa80dc,#431388 70%);box-shadow:0 0 15px #fd87e5}select{font-size:15px;width:100%}.scene span{font-size:1.75em}@media(max-width:600px){.scene{margin:8px auto;width:46%}} dialog.lesson{width:580px;max-width:95vw;max-height:88dvh;text-align:left}body[data-theme] dialog button{color:#233556}body[data-theme] dialog .go{color:white}.steps,.bars,.rail{display:flex;align-items:center;gap:4px;margin:15px 0}.steps b,.bars b{flex:1;background:#e6e2fc;text-align:center;padding:12px 3px;border-radius:10px;font-size:clamp(13px,2vw,17px);overflow-wrap:anywhere}.steps b:nth-of-type(2){background:#ffe5bd}.steps b:last-child{background:#c9f1e7}.rail{overflow:auto;position:relative;background:#fff8e9;padding:10px;border-radius:15px}.rail button{flex:none}.epoch{background:url(epoques.webp);background-size:300% 300%;aspect-ratio:1;border-radius:18px}.spread{display:grid;grid-template-columns:1fr 1.3fr;gap:18px}summary{cursor:pointer;font-weight:bold}body[data-theme="2"] main>details{background:white;padding:10px;border-radius:10px}body[data-theme="2"] main>p .go{color:white}.tile{overflow-wrap:anywhere}dialog aside{font-size:16px}@media(max-width:620px){.spread{display:block}.epoch{max-width:300px;margin:auto}.grid section{grid-column:1/-1}section{padding:14px}.tile{font-size:15px}} </style><header><button onclick="home();playClip(3)">🦊 Le carnet du renard</button><nav><button onclick="notebook()">Leçons</button><button id=audioMenu onclick="audioSettings()">🎙 Voix</button><button id=profile onclick="profiles()">Profils</button><button onclick="books()">Lecture</button><button onclick="album()">Mes cartes</button><button onclick="stats()">Progrès</button></nav></header><main></main><dialog></dialog>
 <script>
 const $=s=>document.querySelector(s),main=$('main'),pop=$('dialog'),rand=n=>Math.floor(Math.random()*n),pick=a=>a[rand(a.length)],shuffle=a=>{a=[...a];for(let i=a.length-1;i;i--){let j=rand(i+1);[a[i],a[j]]=[a[j],a[i]]}return a},btn=(label,fn,c='')=>'<button class="'+c+'" onclick="'+fn+'">'+label+'</button>'
 let d={stars:0,log:{},read:[],retry:[],seen:{}},timer,voice=true
@@ -25,7 +25,7 @@ function audioSettings(){
  pop.innerHTML='<h2>Voix de Mémo</h2><p>40 messages pour les exercices, les réussites et la lecture.</p>'+btn(muted?'Réactiver le son':'Couper le son','toggleSound()','go')+(muted?'':' '+btn('Bienvenue','playClip(1)')+' '+btn('Réécouter','playClip(lastClip||1)')+' '+btn('Arrêter','silence()'))+'<p><small>Mémo te donne des conseils à voix haute. Lis les indices précis, les corrections et les histoires à l’écran.</small></p>'+btn('Fermer','silence();pop.close()')
  if(!pop.open)pop.showModal()
 }
-function tip(correction=false){
+function tip(correction=false){if(!correction&&!done&&!muted)used=true;
  if(muted)return audioSettings()
  const [,,,,i,s]=cur
  if(i===0){
@@ -34,7 +34,7 @@ function tip(correction=false){
  }
  if(i===1){
   const k=skills[1].indexOf(s)
-  return playClip(k<4?28:k<7?27:k<9?29:15)
+  return playClip(k<4||k===11||k===12?28:k<7||k===9?27:k===10?15:29)
  }
  playClip(i===5?30:correction?20:15)
 }
@@ -47,7 +47,7 @@ function feedback(i,s,ok,tries,up,old){
  streak=ok&&!tries&&!used?streak+1:0
  errors=ok?0:errors+1
  if(count()>old)return playClip(count()===64?39:38)
- if(!ok)return playClip(errors>1&&queue.length&&i!==5&&level>0?18:17)
+ if(!ok)return playClip(17)
  if(tries)return playClip(19)
  if(up)return playClip(12)
  if(streak>=3&&streak%3===0)return playClip(11)
@@ -165,7 +165,7 @@ function reveal(i,newly=false){pop.innerHTML='<h2>'+(newly?'Carte gagnée !':wor
 function album(){show('<h1>Mon album</h1><p>'+meter()+'</p>'+editions.map((e,k)=>'<h2>'+e+'</h2><div class="grid album">'+animals.map((a,j)=>{let i=k*16+j;return i<count()?btn(card(i),'reveal('+i+')','card'):'<div class=hidden>✧<small>N° '+(i+1)+'</small></div>'}).join('')+'</div>').join(''))}
 function meter(){return count()+' / 64 cartes · '+(count()===64?'Album complet !':(count()*3+1-d.stars)+' ★ avant la prochaine carte')}
 const names=['Mathématiques','Français','Histoire','Géographie','Sciences','Lecture','Anglais','Citoyenneté','Arts et EPS'],desc=['Calcul, problèmes, logique','Grammaire, conjugaison','De la République à l’Europe','Voyages, villes, Internet','Matière, vivant, Terre','Histoires et fluence','Mots et dialogues','Droits et respect','Arts, musique, sport']
-function home(){show('<div class=hero><div><small>'+themes[theme(active)].toUpperCase()+' • CM2</small><h1>Bonjour !</h1><p>On part pour une aventure en cinq questions ?</p>'+btn('Lancer le défi →','mix()','go')+'<p><small>'+meter()+'</small></p></div>'+scene()+'</div>'+(d.retry.length?'<p>'+btn('Relever mes défis à nouveau · '+d.retry.length,'retry()')+'</p>':'')+'<h2>Mes coins de révision</h2><div class=grid>'+names.map((n,i)=>btn('<i>'+['🧮','✍️','🏛️','🌍','🔬','📚','💬','🤝','🎨'][i]+'</i><b>'+n+'</b><small>'+desc[i]+'</small>','openTopic('+i+')','tile" style="background:'+['#ffebc7','#e7e1ff','#ffdfd8','#daf1fc','#daf2df','#fbe1ed'][i%6])).join('')+'</div>')}
+function home(){show('<div class=hero><div><small>'+themes[theme(active)].toUpperCase()+' • CM2</small><h1>Bonjour !</h1><p>On part pour une aventure en cinq questions ?</p>'+btn('Lancer le défi →','mix()','go')+'<p><small>'+meter()+'</small></p></div>'+scene()+'</div>'+(d.retry.length?'<p>'+btn('Relever mes défis à nouveau · '+d.retry.length,'retry()')+'</p>':'')+'<div class=row>'+btn('📖 Mes leçons','notebook()')+btn('Frise illustrée','timeline()')+btn('🔬 Expériences','lab()')+'</div><h2>Mes coins de révision</h2><div class=grid>'+names.map((n,i)=>btn('<i>'+['🧮','✍️','🏛️','🌍','🔬','📚','💬','🤝','🎨'][i]+'</i><b>'+n+'</b><small>'+desc[i]+'</small>','openTopic('+i+')','tile" style="background:'+['#ffebc7','#e7e1ff','#ffdfd8','#daf1fc','#daf2df','#fbe1ed'][i%6])).join('')+'</div>')}
 const math=['Addition','Soustraction','Multiplication','Division','Problèmes CE2','Problèmes CM1','Problèmes CM2','Fractions','Décimaux','Géométrie','Mesures','Proportionnalité','Logique','Probabilités','Durées']
 function calc(k,t){let a=12+rand(77),b=2+rand(8),c=2+rand(9),m=t||b,n=1+rand(10),r=rand(b-1)+1,f=x=>x.toFixed(1).replace('.',','),v=a*b
 let [q,x,h]=[
@@ -224,47 +224,62 @@ rows(4,'Terre et espace','Pourquoi y a-t-il des jours et des nuits ?|rotation de
 rows(6,'English','How old are you?|I am ten.|I am fine.|It is ten.|Old renvoie ici à l’âge.;Which day comes after Tuesday?|Wednesday|Monday|Friday|Tuesday veut dire mardi.;Comment dire « Je sais nager » ?|I can swim.|I like swimming.|I run.|Can exprime une capacité.;Where is the cat? It is under the bed.|sous le lit|sur le lit|près du lit|Under indique une position plus basse.;Quel mot veut dire bibliothèque ?|library|bookshop|school|On y emprunte des livres.;Complete: She … a bike.|has|have|having|She est à la troisième personne du singulier.')
 rows(7,'Vivre ensemble','Un élève est régulièrement mis à l’écart. Que faire ?|alerter un adulte|rire|partager la vidéo|Une personne de confiance peut agir.;Avant de partager la photo d’une amie, tu dois…|demander son accord et celui de ses parents|la publier directement|ajouter son adresse|Respecte sa vie privée.;Quelle devise est celle de la République française ?|Liberté, Égalité, Fraternité|Force et Fortune|Ordre et Silence|Trois valeurs figurent sur les mairies.;Quel principe protège la liberté de croire ou de ne pas croire ?|laïcité|majorité|compétition|L’État reste neutre à l’égard des religions.;Comment vérifier une rumeur ?|croiser des sources fiables|compter les partages|la recopier|La popularité ne prouve rien.')
 rows(8,'Arts et mouvement','En peinture, que donnent généralement bleu et jaune mélangés ?|vert|orange|violet|Pense aux feuilles des arbres.;Comment appelle-t-on la vitesse de la musique ?|tempo|volume|timbre|Il peut être lent ou rapide.;En dessin, quel plan paraît le plus proche ?|premier plan|arrière-plan|horizon|Imagine les objets devant toi.;En relais, que transmet-on au suivant en athlétisme ?|témoin|sifflet|chronomètre|Ce petit bâton passe de main en main.;Sur une carte de course d’orientation, où lire les symboles ?|légende|titre|date|Elle explique les figurés.;En danse, comment faire un mouvement à l’unisson ?|ensemble au même moment|à tour de rôle|en décalage|Imagine un groupe parfaitement synchronisé.')
-let queue=[],cur,used,tries,done,total,win,level,options,again,bookId
-function openTopic(i){if(i===5)return books();show('<h1>'+names[i]+'</h1><p>Choisis un atelier. Chaque compétence avance à son rythme.</p><div class=grid>'+skills[i].map((s,k)=>btn(s+'<br><small>Étape '+(record(s).l+1)+' / 3</small>','start('+i+','+k+')','tile')).join('')+'</div>'+(i?'':'<h2>Mes tables</h2>'+Array.from({length:10},(_,k)=>btn(k+1,'start(0,2,'+(k+1)+')')).join(' ')));playClip([21,26,31,32,33,0,34][i])}
-function record(s){return d.log[s]??={l:0,n:0,ok:0,run:0}}
+let baseReview=false,queue=[],cur,used,tries,done,total,win,level,options,again,bookId
+function openTopic(i){if(i===5)return books();show('<h1>'+names[i]+'</h1>'+btn('Reprise CM1','reviewCM1('+i+')')+' '+btn('Voir les leçons','notebook('+i+')')+special(i)+(i===0&&mayOpen()?btn('Grand défi de fin d’année','challenge()'):'')+'<p>Choisis un atelier. Chaque compétence avance à son rythme.</p><div class=grid>'+skills[i].map((s,k)=>btn(s+'<br><small>'+skillName(s)+'</small>','start('+i+','+k+')','tile')).join('')+'</div>'+(i?'':'<h2>Mes tables</h2>'+Array.from({length:10},(_,k)=>btn(k+1,'start(0,2,'+(k+1)+')')).join(' ')));playClip([21,26,31,32,33,0,34][i])}
+function record(s){return d.log[s]??={l:1,n:0,ok:0,run:0}}
 function start(i,k,t){bookId=null;again=()=>start(i,k,t);begin(Array.from({length:5},()=>({i,k,t})));playClip(i===0?(k===2?22:k>=4&&k<=6?23:k<4?24:0):i===1?(k<4?28:k<7?27:k<9?29:0):0)}
-function mix(){bookId=null;again=mix;let list=shuffle([0,1,0,1,pick([2,3,4,6,7,8])]).map(i=>({i,k:rand(skills[i].length)}));let due=d.retry.filter(q=>q[4]!==5);if(due.length)list[1]={q:due[0]};begin(list);playClip(4)}
+function mix(){bookId=null;again=mix;begin(plan());playClip(4)}
 function retry(){bookId=null;again=()=>d.retry.length?retry():home();begin(d.retry.slice(0,5).map(q=>({q})))}
 function begin(list){streak=errors=0;queue=list;total=list.length;win=0;next()}
-function generate({i,k,t,q}){
+function generate({i,k,t,q,base}){
 if(q){if(q[4]===5)bookId=stories.findIndex(a=>a[0]===q[5]);return q}
 let s=t?'Table de '+t:skills[i][k],l=record(s).l
-if(i)return shuffle(bank.filter(a=>a[5]===s)).sort((a,b)=>(d.seen[a[0]]||0)-(d.seen[b[0]]||0))[0]
+if(base)l=0;else if(record(s).support)l=Math.max(0,l-1)
+if(base&&i===1&&k===15)return selectItem(1,s,0);if(i)return selectItem(i,s,l)
 let a
-for(let j=0;j<40;j++){a=calc(k,t);let b=2+rand([4,8,11][l]),c=1+rand(t?10:[5,10,12][l]),x=1+rand([19,99,999][l]),y=1+rand([18,98,998][l])
+for(let j=0;j<40;j++){a=k>=4&&(l===0||k===6&&l===1)?bridge(k,l):calc(k,t);let b=2+rand([4,8,11][l]),c=1+rand(t?[5,10,10][l]:[5,10,12][l]),x=1+rand([19,99,999][l]),y=1+rand([18,98,998][l])
 if(k<4)a=[
 [x+' + '+y,String(x+y),'Décompose '+y+' en '+(y-y%10)+' et '+y%10+'. Ajoute les deux parties à '+x+'.'],
 [(x+y)+' − '+x,String(y),'Pars de '+x+' et cherche combien il manque pour arriver à '+(x+y)+'.'],
 [(t||b)+' × '+c,String((t||b)*c),'Calcule '+(t||b)+' × '+(c-1)+' puis ajoute '+(t||b)+'.'],
 [b*c+' ÷ '+b,String(c),'Complète '+b+' × … = '+b*c+'.']] [k].concat([[],0])
 if(l===2&&[7,8,12].includes(k)){let extra=2+rand(8);a[0]+=' Puis ajoute '+extra+' au nombre trouvé. Quel est le résultat final ?';a[1]=String(Math.round((Number(a[1].replace(',','.'))+extra)*10)/10).replace('.',',');a[2]+=' Garde ton premier résultat et ajoute '+extra+'.'}
-if(!d.seen[a[0]])break}
+if(a[0]!==cur?.[0]&&(!d.seen[a[0]]||j>20))break}
 a[5]=s;return a}
 function kDecimal(x){return x.includes(",")?1:0}
 function statFirst(s){return !record(s).n}
 function next(){
 if(!queue.length)return show('<section><h1>Défi terminé !</h1><p>'+win+' réussites sur '+total+'. '+meter()+'</p>'+btn('Accueil','home()')+' '+btn('Fin de séance','home();playClip(40)')+' '+btn('Autre série','again()','go')+' '+btn('Mes cartes','album()')+(d.retry.length?' '+btn('Je réessaie','retry()'):'')+'</section>')
-cur=generate(queue.shift());let [q,x,h,w,i,s]=cur;level=record(s).l;tries=0;used=done=false
-let num=i===0,free=(num&&(level>0||statFirst(s)))||(i===1&&level===2||level===2&&/^\d+$/.test(x))
-
-let z=Number(x.replace(',','.'));options=free?[]:shuffle([x,...shuffle(num?[(z+1).toFixed(kDecimal(x)).replace('.',','),(z+2).toFixed(kDecimal(x)).replace('.',','),Math.abs(z-1).toFixed(kDecimal(x)).replace('.',',')]:w).filter(a=>a!==x).slice(0,level===0?1:2)])
-show('<section><div class=row><b>'+s+' · Étape '+(level+1)+'</b><small>'+(total-queue.length)+' / '+total+'</small></div><progress value="'+(total-queue.length-1)+'" max="'+total+'"></progress><h2 id=q>'+q+'</h2><div id=answers>'+(free?'<form onsubmit="checkAnswer(this.elements[0].value);return false"><input required aria-label="Ta réponse" autocomplete=off '+(num?'inputmode=decimal':'')+'> <button class=go>Vérifier</button></form>':options.map((a,j)=>btn(a,'checkAnswer(options['+j+'],this)')).join(' '))+'</div><div id=feed aria-live=polite></div><p>'+btn('🦊 Un indice','hint()')+' '+btn('Conseil de Mémo','tip()')+'</p><div id=hint></div>'+(i===5?'<details><summary>Relire le texte</summary><article>'+stories[bookId][1]+'</article></details>':'')+'</section>')}
-function hint(){if(!tries&&!muted)tip();used=true;$('#hint').innerHTML='<aside>'+cur[2]+' '+btn('Conseil vocal','tip()')+'</aside>'}
+let task=queue.shift();baseReview=!!task.base;cur=generate(task);let [q,x,h,w,i,s]=cur;level=record(s).l;support=baseReview||!!record(s).support;choosing=false;tries=0;used=done=false
+let num=i===0,free=!num&&!w.length||!support&&(num&&level>0||i===1&&(level===2||s==='Dictées à trous'&&level>0)||level===2&&/^\d+$/.test(x))
+let z=Number(x.replace(',','.'));options=free?[]:shuffle([x,...shuffle(num?[(z+1).toFixed(kDecimal(x)).replace('.',','),(z+2).toFixed(kDecimal(x)).replace('.',','),Math.abs(z-1).toFixed(kDecimal(x)).replace('.',',')]:w).filter(a=>a!==x).slice(0,level===0||support?1:2)])
+show('<section><div class=row><b>'+s+' · '+(baseReview?'Reprise CM1':support?'Avec appui':skillName(s))+'</b><small>'+(total-queue.length)+' / '+total+'</small></div><progress value="'+(total-queue.length-1)+'" max="'+total+'"></progress><h2 id=q>'+q+'</h2><div id=answers>'+(free?'<form onsubmit="checkAnswer(this.elements[0].value);return false"><input required aria-label="Ta réponse" autocomplete=off '+(num?'inputmode=decimal':'')+'> <button class=go>Vérifier</button></form>':options.map((a,j)=>btn(a,'checkAnswer(options['+j+'],this)')).join(' '))+'</div><div id=feed aria-live=polite></div><p>'+btn('📖 Aide · Ma leçon','lesson()','go')+' '+btn('Un indice','hint()')+' '+btn('Conseil de Mémo','tip()')+'</p><div id=hint></div>'+(i===5?'<details><summary>Relire le texte</summary><article>'+stories[bookId][1]+'</article></details>':'')+'</section>')}
+function hint(){if(!muted)tip();used=true;$('#hint').innerHTML='<aside>'+cur[2]+' '+btn('Conseil vocal','tip()')+'</aside>'}
 const norm=v=>v.trim().toLowerCase().replace(/’/g,"'").replace(/\s+/g,' ').replace(/[.!?]$/,'')
 function checkAnswer(v,el){
-if(done||!v.trim())return
+if(done||choosing||!v.trim())return
 let [q,x,h,w,i,s]=cur,stat=record(s),ok=i===0?/^\d+([.,]\d+)?$/.test(v.trim())&&Number(v.replace(',','.'))===Number(x.replace(',','.')):norm(v)===norm(x)
-if(!ok&&!tries++){if(el)el.disabled=true;$('#feed').innerHTML='<aside>Essaie encore. '+(i===0?(Number(v.replace(',','.'))>Number(x.replace(',','.'))?'Ton résultat est trop grand.':'Vérifie chaque étape.'):(i===1&&norm(v).slice(0,-1)===norm(x).slice(0,-1)?'Regarde la dernière lettre.':'Relis la consigne.'))+'</aside>';hint();playClip(varied(13,14,15,16));return}
+if(!ok){
+ tries++
+ if(tries>=2){silence();correctionChoice();return}
+ $('#feed').innerHTML='<aside>Essaie encore. '+(i===0?'Vérifie ton calcul et l’unité.':i===1?'Relis la phrase et cherche les accords.':'Relis la question et cherche les mots importants.')+'</aside>'
+ playClip(varied(13,15,16));return
+}
+finishAnswer(true)}
+function finishAnswer(ok){
+if(done||!ok&&!choosing)return
+choosing=false
+let [q,x,h,w,i,s]=cur,stat=record(s)
 done=true;$('#answers').querySelectorAll('input,button').forEach(e=>e.disabled=true)
 let old=count();stat.n++;d.seen[q]=Date.now();d.retry=d.retry.filter(a=>a[0]!==q)
 if(ok){win++;d.stars++;stat.ok++}
-if(tries||!ok){stat.l=Math.max(0,level-1);stat.run=0;d.retry.push(cur);if(i!==5&&queue.length){let k=skills[i].indexOf(s);queue[0]=k>=0?{i,k}:{i:0,k:2,t:Number(s.split(' ').pop())}}}
-else if(!used&&++stat.run>=3){stat.l=Math.min(2,level+1);stat.run=0}else if(used)stat.run=0
+if(!baseReview||level===0)updateSkill(stat,q,ok);else if(ok&&!used&&!tries)stat.solo=(stat.solo||0)+1
+if(tries||!ok||used){
+ d.retry.push(cur)
+ if(!baseReview&&i!==5&&queue.length&&!queue[0].q){
+ let k=skills[i].indexOf(s)
+ if(k>=0||s.startsWith('Table de '))queue[0]=k>=0?{i,k}:{i:0,k:2,t:Number(s.split(' ').pop())}
+ }}
 save();let msg=(ok?(tries?'Tu as trouvé ton erreur ! ★':'Bravo ! ★'):'On reprend ensemble.')+' Réponse : '+x+'. '+h
 $('#feed').innerHTML='<aside><b>'+(ok?(tries?'Tu as trouvé ton erreur ! ★':'Bravo ! ★'):'On reprend ensemble.')+'</b><p>'+q+' → <b>'+x+'</b></p>'+h+'<p>'+(stat.l>level?'Nouvelle étape débloquée !':tries?'Tu retrouveras ce défi dans tes révisions.':meter())+'</p>'+btn('Conseil de Mémo','tip(true)')+' '+btn(queue.length?'Continuer →':'Bilan','next()','go')+'</aside>'
 feedback(i,s,ok,tries,stat.l>level,old);if(count()>old)reveal(old,true)}
@@ -315,7 +330,7 @@ function timed(){silence();let n=0;$('article').innerHTML=stories[bookId][1].rep
 function stopRead(full){clearInterval(timer);elapsed=full?Math.max(.1,Math.min(60,(performance.now()-started)/1000)):60;$('#clock').innerHTML='Touche le dernier mot lu.';if(full)lastWord($('article span:last-child'),words.length);else {window.scrollTo(0,0);playClip(37)}}
 function lastWord(el,n){if(!elapsed)return;$('.sel')?.classList.remove('sel');el.classList.add('sel');$('#clock').innerHTML=n+' mots en '+elapsed.toFixed(1)+' s. <label>Erreurs <input style="width:82px" id=err type=number min=0 max='+n+' value=0></label>'+btn('Bilan','finishRead('+n+')','go')+' '+btn('Refaire','readBook(bookId)')}
 function finishRead(n){let e=$('#err').valueAsNumber;if(!Number.isInteger(e)||e<0||e>n)return alert('Vérifie le nombre d’erreurs.');let score=Math.round((n-e)*60/elapsed);d.read.unshift([bookId,n,e,Math.round(elapsed*10)/10,score,new Date().toLocaleDateString('fr')]);save();show('<section><h1>'+score+' mots corrects par minute</h1><p>'+n+' mots lus, '+e+' erreur(s). '+(elapsed<60?'Estimation sur un texte terminé en moins d’une minute.':'')+' Pense aussi à respirer aux virgules et à faire vivre les dialogues.</p>'+btn('Comprendre le récit','quiz(bookId)','go')+' '+btn('Relire','readBook(bookId)')+'</section>')}
-function stats(){show('<h1>Mes progrès</h1><section><b>'+d.stars+' ★ · '+meter()+'</b><p>Une carte à la première étoile, puis toutes les trois étoiles. Trois bonnes réponses de suite sans indice font avancer d’une étape. Une erreur permet de reprendre avec plus d’aide.</p>'+Object.entries(d.log).filter(([s,r])=>r.n).map(([s,r])=>'<p>'+s+' · étape '+(r.l+1)+' · '+r.ok+' / '+r.n+' réussis, aide comprise</p>').join('')+'<h2>Lectures</h2>'+d.read.map(([j,n,e,t,v,date])=>'<p>'+date+' · '+stories[j][0]+' · '+n+' mots en '+t+' s · '+e+' erreur(s) · '+v+' mots corrects/min</p>').join('')+'<h2>En famille</h2><p>Cette page est publique. Les portraits et les progrès restent sur cet appareil. Utilise seulement une sauvegarde créée par ta famille. Pour changer d’appareil, exporte le fichier puis importe-le sur l’autre appareil. Garde une copie récente.</p>'+btn('Exporter','backup()')+' <label class=btn>Importer<input hidden type=file accept=".json" onchange="restore(this.files[0])"></label></section>')}
+function stats(){show('<h1>Mes progrès</h1><section><b>'+d.stars+' ★ · '+meter()+'</b><p>Une carte à la première étoile, puis toutes les trois étoiles. Trois exercices différents réussis de suite sans aide font avancer. Deux difficultés sur trois proposent une reprise plus simple. Après une aide, une révision est prévue dès le lendemain.</p>'+Object.entries(d.log).filter(([s,r])=>r.n).map(([s,r])=>'<p>'+s+' · étape '+(r.l+1)+' · '+r.ok+' / '+r.n+' réussis, aide comprise</p>').join('')+'<h2>Lectures</h2>'+d.read.map(([j,n,e,t,v,date])=>'<p>'+date+' · '+stories[j][0]+' · '+n+' mots en '+t+' s · '+e+' erreur(s) · '+v+' mots corrects/min</p>').join('')+'<h2>En famille</h2><p>Cette page est publique. Les portraits et les progrès restent sur cet appareil. Utilise seulement une sauvegarde créée par ta famille. Pour changer d’appareil, exporte le fichier puis importe-le sur l’autre appareil. Garde une copie récente.</p>'+btn('Exporter','backup()')+' <label class=btn>Importer<input hidden type=file accept=".json" onchange="restore(this.files[0])"></label></section>')}
 function backup(){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(d)],{type:'application/json'}));a.download='Carnet-'+avatars[active].split(' ')[1]+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)}
 async function restore(f){if(!f)return;try{let data=JSON.parse(await f.text()),raw=JSON.stringify(data);if(/[<>]|__proto__|constructor|prototype/i.test(raw)||!Number.isSafeInteger(data.stars)||data.stars<0||!data.log||!data.seen||!Array.isArray(data.read)||!Array.isArray(data.retry)||data.retry.some(a=>!Array.isArray(a)||!Array.isArray(a[3])||typeof a[1]!=='string'||!names[a[4]])||data.read.some(a=>!Array.isArray(a)||!stories[a[0]])||Object.values(data.log).some(a=>![0,1,2].includes(a.l)))throw Error();if(confirm('Remplacer les progrès du profil '+avatars[active]+' par la sauvegarde de '+data.stars+' étoiles ?')){d=data;save();home()}}catch{alert('Sauvegarde non reconnue.')}}
 async function initCarnet(){
@@ -327,5 +342,5 @@ async function initCarnet(){
 muted=readKey('voixMute')==='1';audioLabel()
 choose(initial,false);if(first)profiles()
 }
-initCarnet()
-</script></html>
+</script>
+<script src="french.js"></script><script src="history.js"></script><script src="lessons.js"></script><script src="lab.js"></script><script src="adapt.js"></script><script>initCarnet()</script></html>
