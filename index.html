@@ -5,6 +5,45 @@ body[data-theme="1"]{background:linear-gradient(#c9f3ee,#fff4d9);min-height:100v
 <script>
 const $=s=>document.querySelector(s),main=$('main'),pop=$('dialog'),rand=n=>Math.floor(Math.random()*n),pick=a=>a[rand(a.length)],shuffle=a=>{a=[...a];for(let i=a.length-1;i;i--){let j=rand(i+1);[a[i],a[j]]=[a[j],a[i]]}return a},btn=(label,fn,c='')=>'<button class="'+c+'" onclick="'+fn+'">'+label+'</button>'
 let d={stars:0,log:{},read:[],retry:[],seen:{}},timer,voice=true
+const cache=new Map()
+let database
+function readKey(k){
+ if(cache.has(k))return cache.get(k)
+ try{return localStorage.getItem(k)}catch{return null}
+}
+function warnStorage(){
+ if(!$('#warn'))document.body.insertAdjacentHTML('afterbegin','<aside id=warn>Enregistrement indisponible. Les changements restent dans cet onglet. Exporte tes progrès avant de fermer.</aside>')
+}
+function writeKey(k,value){
+ cache.set(k,value)
+ if(!database){
+  try{localStorage.setItem(k,value)}catch{warnStorage()}
+  return Promise.resolve()
+ }
+ return new Promise(resolve=>{
+  try{
+   const tx=database.transaction('carnets','readwrite')
+   tx.oncomplete=()=>resolve()
+   tx.onabort=()=>{warnStorage();resolve()}
+   tx.objectStore('carnets').put(value,k)
+  }catch{warnStorage();resolve()}
+ })
+}
+function openStorage(){
+ return new Promise(resolve=>{
+  const request=indexedDB.open('carnet-renard-cm2',1)
+  request.onupgradeneeded=()=>request.result.createObjectStore('carnets')
+  request.onerror=()=>resolve()
+  request.onsuccess=()=>{
+   const db=request.result
+   const tx=db.transaction('carnets')
+   const cursor=tx.objectStore('carnets').openCursor()
+   cursor.onsuccess=()=>{const c=cursor.result;if(c){cache.set(c.key,c.value);c.continue()}}
+   tx.oncomplete=()=>{database=db;resolve()}
+   tx.onabort=()=>{db.close();resolve()}
+  }
+ })
+}
 const avatars=['🦊 Renard','🐼 Panda','🐬 Dauphin','🦉 Chouette'],sessions=new Map()
 let active=0,storageKey='carnetCM2'
 function choose(i){
@@ -12,19 +51,20 @@ function choose(i){
  active=i
  storageKey='carnetCM2'+(i||'')
  d=sessions.get(i)||{stars:0,log:{},read:[],retry:[],seen:{}}
- try{localStorage.setItem('cm2Avatar',String(i));if(!sessions.has(i))Object.assign(d,JSON.parse(localStorage.getItem(storageKey)||'{}'))}catch{}
+ if(!sessions.has(i)){try{Object.assign(d,JSON.parse(readKey(storageKey)||'{}'))}catch{warnStorage()}}
+ writeKey('cm2Avatar',String(i))
  sessions.set(i,d)
  queue=[];cur=null;bookId=null
  avatarHeader()
  home()
 }
 const themes=['Forêt','Île tropicale','K-pop • Chasseuses','Nuit étoilée']
-function theme(i){try{return Number(localStorage.getItem('themeCM'+i)??[1,2,0,3][i])}catch{return 0}}
-function setTheme(i,v){try{localStorage.setItem('themeCM'+i,v)}catch{alert('Stockage local indisponible.')}document.body.dataset.theme=theme(active)}
+function theme(i){try{return Number(readKey('themeCM'+i)??[1,2,0,3][i])}catch{return 0}}
+function setTheme(i,v){try{writeKey('themeCM'+i,v)}catch{alert('Stockage local indisponible.')}document.body.dataset.theme=theme(active)}
 function scene(){return ['<div class=art></div>','<div class=scene><span>🏝️</span>🌺 🌊 🐚</div>','<div class=scene><span>🎤</span>⚡ 🎧 🌙</div>','<div class=scene><span>🌙</span>⭐ 🪐 ✨</div>'][theme(active)]}
 function portrait(i){
  let src=''
- try{src=localStorage.getItem('cm2Image'+i)||''}catch{}
+ try{src=readKey('cm2Image'+i)||''}catch{}
  if(/^data:image\/(?:webp|jpeg|png);base64,[a-zA-Z0-9+/=]+$/.test(src))return '<img alt="" style="width:100%;aspect-ratio:1;border-radius:50%;object-fit:cover;display:block" src="'+src+'">'
  let a=[0,9,4,1][i]
  return '<div class=animal style="border-radius:50%;background-position:'+a%4*100/3+'% '+Math.floor(a/4)*100/3+'%"></div>'
@@ -61,14 +101,13 @@ async function customAvatar(i,f){
    if(!data.startsWith('data:image/'))throw Error()
   }
  }catch{return alert('Lecture impossible dans ce navigateur. Essaie une copie en JPG ou PNG.')}
- try{localStorage.setItem('cm2Image'+i,data)}
- catch(e){return alert(e.name==='QuotaExceededError'?'Le stockage du navigateur est plein. Exporte tes progrès avant de libérer de la place.':'Le navigateur bloque la sauvegarde. Autorise le stockage du site.')}
+ await writeKey('cm2Image'+i,data)
  avatarHeader();profiles()
 }
-function resetAvatar(i){localStorage.removeItem('cm2Image'+i);avatarHeader();profiles()}
+function resetAvatar(i){writeKey('cm2Image'+i,'');avatarHeader();profiles()}
 function profiles(){show('<h1>Qui joue ?</h1><p>Choisis ton ambiance puis touche un portrait pour jouer. Pour le personnaliser, choisis une image dans ta galerie. Elle reste sur cet appareil et ne figure pas dans la sauvegarde.</p><div class=grid>'+avatars.map((a,i)=>'<div style="text-align:center">'+btn('<div style="max-width:145px;margin:0 auto 12px">'+portrait(i)+'</div>'+a.split(' ')[1]+(active===i?' ✓':''),'choose('+i+')','tile" style="width:100%;text-align:center')+'<p><select aria-label="Ambiance du profil '+a+'" onchange="setTheme('+i+',this.value)">'+themes.map((t,j)=>'<option value="'+j+'" '+(theme(i)===j?'selected':'')+'>'+t+'</option>').join('')+'</select></p><p><label class=btn style="display:block;font-size:14px">Choisir une image<input hidden type=file accept="image/png,image/jpeg,image/webp,.webp,.jpg,.jpeg,.png" onchange="customAvatar('+i+',this.files[0]);this.value=null"></label></p>'+btn('Image d’origine','resetAvatar('+i+')')+'</div>').join('')+'</div><p>Chaque animal garde ses cartes et ses progrès dans ce navigateur. Tous les profils sont accessibles sur cet appareil, sans mot de passe.</p>')}
 
-function save(){try{sessions.set(active,d);localStorage.setItem(storageKey,JSON.stringify(d))}catch{if(!$('#warn'))document.body.insertAdjacentHTML('afterbegin','<aside id=warn>Enregistrement local indisponible. Exporte tes progrès avant de fermer.</aside>')}}
+function save(){sessions.set(active,d);return writeKey(storageKey,JSON.stringify(d))}
 function show(h){clearInterval(timer);window.speechSynthesis?.cancel();main.innerHTML=h;scrollTo(0,0)}
 window.speechSynthesis?.getVoices();function say(t){let s=window.speechSynthesis,v=s?.getVoices().find(v=>v.localService&&v.lang.startsWith('fr'));if(!v)return alert('Aucune voix française locale disponible. Tu peux lire le texte à l’écran.');s.cancel();let u=new SpeechSynthesisUtterance(t);u.voice=v;u.rate=.88;s.speak(u)}
 const animals='Renard,Chouette,Faon,Hérisson,Dauphin,Phoque,Hippocampe,Tortue,Tigre,Panda,Toucan,Caméléon,Licorne,Dragon,Phénix,Chat ailé'.split(','),worlds=['Bois dorés','Océan de lune','Jungle secrète','Ciel magique'],editions=['Aube','Soleil','Crépuscule','Nuit étoilée'],count=()=>Math.min(64,Math.floor((d.stars+2)/3))
@@ -227,9 +266,16 @@ function timed(){window.speechSynthesis?.cancel();let n=0;$('article').innerHTML
 function stopRead(full){clearInterval(timer);elapsed=full?Math.max(.1,Math.min(60,(performance.now()-started)/1000)):60;$('#clock').innerHTML='Touche le dernier mot lu.';if(full)lastWord($('article span:last-child'),words.length);else window.scrollTo(0,0)}
 function lastWord(el,n){if(!elapsed)return;$('.sel')?.classList.remove('sel');el.classList.add('sel');$('#clock').innerHTML=n+' mots en '+elapsed.toFixed(1)+' s. <label>Erreurs <input style="width:82px" id=err type=number min=0 max='+n+' value=0></label>'+btn('Bilan','finishRead('+n+')','go')+' '+btn('Refaire','readBook(bookId)')}
 function finishRead(n){let e=$('#err').valueAsNumber;if(!Number.isInteger(e)||e<0||e>n)return alert('Vérifie le nombre d’erreurs.');let score=Math.round((n-e)*60/elapsed);d.read.unshift([bookId,n,e,Math.round(elapsed*10)/10,score,new Date().toLocaleDateString('fr')]);save();show('<section><h1>'+score+' mots corrects par minute</h1><p>'+n+' mots lus, '+e+' erreur(s). '+(elapsed<60?'Estimation sur un texte terminé en moins d’une minute.':'')+' Pense aussi à respirer aux virgules et à faire vivre les dialogues.</p>'+btn('Comprendre le récit','quiz(bookId)','go')+' '+btn('Relire','readBook(bookId)')+'</section>')}
-function stats(){show('<h1>Mes progrès</h1><section><b>'+d.stars+' ★ · '+meter()+'</b><p>Une carte à la première étoile, puis toutes les trois étoiles. Trois bonnes réponses de suite sans indice font avancer d’une étape. Une erreur permet de reprendre avec plus d’aide.</p>'+Object.entries(d.log).filter(([s,r])=>r.n).map(([s,r])=>'<p>'+s+' · étape '+(r.l+1)+' · '+r.ok+' / '+r.n+' réussis, aide comprise</p>').join('')+'<h2>Lectures</h2>'+d.read.map(([j,n,e,t,v,date])=>'<p>'+date+' · '+stories[j][0]+' · '+n+' mots en '+t+' s · '+e+' erreur(s) · '+v+' mots corrects/min</p>').join('')+'<h2>En famille</h2><p>Cette page est publique. Tes résultats restent dans ce navigateur. Utilise seulement une sauvegarde créée par ta famille. Pour changer d’appareil, exporte le fichier puis importe-le sur l’autre appareil. Garde une copie récente.</p>'+btn('Exporter','backup()')+' <label class=btn>Importer<input hidden type=file accept=".json" onchange="restore(this.files[0])"></label></section>')}
+function stats(){show('<h1>Mes progrès</h1><section><b>'+d.stars+' ★ · '+meter()+'</b><p>Une carte à la première étoile, puis toutes les trois étoiles. Trois bonnes réponses de suite sans indice font avancer d’une étape. Une erreur permet de reprendre avec plus d’aide.</p>'+Object.entries(d.log).filter(([s,r])=>r.n).map(([s,r])=>'<p>'+s+' · étape '+(r.l+1)+' · '+r.ok+' / '+r.n+' réussis, aide comprise</p>').join('')+'<h2>Lectures</h2>'+d.read.map(([j,n,e,t,v,date])=>'<p>'+date+' · '+stories[j][0]+' · '+n+' mots en '+t+' s · '+e+' erreur(s) · '+v+' mots corrects/min</p>').join('')+'<h2>En famille</h2><p>Cette page est publique. Les portraits et les progrès restent sur cet appareil. Utilise seulement une sauvegarde créée par ta famille. Pour changer d’appareil, exporte le fichier puis importe-le sur l’autre appareil. Garde une copie récente.</p>'+btn('Exporter','backup()')+' <label class=btn>Importer<input hidden type=file accept=".json" onchange="restore(this.files[0])"></label></section>')}
 function backup(){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(d)],{type:'application/json'}));a.download='Carnet-'+avatars[active].split(' ')[1]+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)}
 async function restore(f){if(!f)return;try{let data=JSON.parse(await f.text()),raw=JSON.stringify(data);if(/[<>]|__proto__|constructor|prototype/i.test(raw)||!Number.isSafeInteger(data.stars)||data.stars<0||!data.log||!data.seen||!Array.isArray(data.read)||!Array.isArray(data.retry)||data.retry.some(a=>!Array.isArray(a)||!Array.isArray(a[3])||typeof a[1]!=='string'||!names[a[4]])||data.read.some(a=>!Array.isArray(a)||!stories[a[0]])||Object.values(data.log).some(a=>![0,1,2].includes(a.l)))throw Error();if(confirm('Remplacer les progrès du profil '+avatars[active]+' par la sauvegarde de '+data.stars+' étoiles ?')){d=data;save();home()}}catch{alert('Sauvegarde non reconnue.')}}
-let initial=0,first=true;try{first=localStorage.getItem('cm2Avatar')===null&&!localStorage.getItem('carnetCM2');initial=Number(localStorage.getItem('cm2Avatar'))}catch{}
+async function initCarnet(){
+ document.querySelector('header').inert=true
+ main.textContent='Ouverture du carnet…'
+ try{await openStorage()}catch{}
+ document.querySelector('header').inert=false
+ let initial=0,first=true;try{first=readKey('cm2Avatar')===null&&!readKey('carnetCM2');initial=Number(readKey('cm2Avatar'))}catch{}
 choose(initial);if(first)profiles()
+}
+initCarnet()
 </script></html>
