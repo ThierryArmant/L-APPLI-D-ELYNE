@@ -25,27 +25,48 @@ function scene(){return ['<div class=art></div>','<div class=scene><span>🏝️
 function portrait(i){
  let src=''
  try{src=localStorage.getItem('cm2Image'+i)||''}catch{}
- if(/^data:image\/webp;base64,[a-zA-Z0-9+/=]+$/.test(src))return '<img alt="" style="width:100%;aspect-ratio:1;border-radius:50%;object-fit:cover;display:block" src="'+src+'">'
+ if(/^data:image\/(?:webp|jpeg|png);base64,[a-zA-Z0-9+/=]+$/.test(src))return '<img alt="" style="width:100%;aspect-ratio:1;border-radius:50%;object-fit:cover;display:block" src="'+src+'">'
  let a=[0,9,4,1][i]
  return '<div class=animal style="border-radius:50%;background-position:'+a%4*100/3+'% '+Math.floor(a/4)*100/3+'%"></div>'
 }
 function avatarHeader(){document.body.dataset.theme=theme(active);$('#profile').innerHTML='<span style="display:inline-block;width:34px;vertical-align:middle">'+portrait(active)+'</span> '+avatars[active].split(' ')[1]+' ▾'}
 async function customAvatar(i,f){
  if(!f)return
+ if(f.size>15000000)return alert('Cette image dépasse 15 Mo. Choisis une image plus légère.')
+ if(!f.size)return alert('Le fichier est vide.')
+ let data
  try{
- if(!/^image\/(jpeg|png|webp)$/.test(f.type)||f.size>15000000)throw Error()
- let pic=await createImageBitmap(f),size=Math.min(pic.width,pic.height),canvas=document.createElement('canvas')
- canvas.width=canvas.height=256
- canvas.getContext('2d').drawImage(pic,(pic.width-size)/2,(pic.height-size)/2,size,size,0,0,256,256)
- pic.close()
- let data=canvas.toDataURL('image/webp',.88)
- if(!data.startsWith('data:image/webp;'))throw Error()
- localStorage.setItem('cm2Image'+i,data)
+  const bytes=await new Promise((ok,fail)=>{
+   const reader=new FileReader()
+   reader.onload=()=>ok(reader.result)
+   reader.onerror=reader.onabort=fail
+   reader.readAsDataURL(f)
+  })
+  const raw=bytes.slice(bytes.indexOf(',')+1)
+  const head=atob(raw.slice(0,16))
+  const mime=head.startsWith('RIFF')&&head.slice(8)==='WEBP'?'webp':head.startsWith('\x89PNG')?'png':head.startsWith('\xff\xd8\xff')?'jpeg':''
+  if(!mime)return alert('Format non reconnu. Choisis un fichier JPG, PNG ou WebP.')
+  const pic=new Image()
+  await new Promise((ok,fail)=>{pic.onload=ok;pic.onerror=fail;pic.src='data:image/'+mime+';base64,'+raw})
+  const size=Math.min(pic.naturalWidth,pic.naturalHeight)
+  if(!size)throw Error()
+  if(size<=512&&f.size<=80000&&Math.max(pic.naturalWidth,pic.naturalHeight)<=640)data=pic.src
+  else{
+   const canvas=document.createElement('canvas')
+   canvas.width=canvas.height=256
+   const ctx=canvas.getContext('2d')
+   ctx.fillStyle='#fff';ctx.fillRect(0,0,256,256)
+   ctx.drawImage(pic,(pic.naturalWidth-size)/2,(pic.naturalHeight-size)/2,size,size,0,0,256,256)
+   data=canvas.toDataURL('image/jpeg',.88)
+   if(!data.startsWith('data:image/'))throw Error()
+  }
+ }catch{return alert('Lecture impossible dans ce navigateur. Essaie une copie en JPG ou PNG.')}
+ try{localStorage.setItem('cm2Image'+i,data)}
+ catch(e){return alert(e.name==='QuotaExceededError'?'Le stockage du navigateur est plein. Exporte tes progrès avant de libérer de la place.':'Le navigateur bloque la sauvegarde. Autorise le stockage du site.')}
  avatarHeader();profiles()
- }catch{alert('Choisis une image JPG, PNG ou WebP de moins de 15 Mo et vérifie le stockage du navigateur.')}
 }
 function resetAvatar(i){localStorage.removeItem('cm2Image'+i);avatarHeader();profiles()}
-function profiles(){show('<h1>Qui joue ?</h1><p>Choisis ton ambiance puis touche un portrait pour jouer. Pour le personnaliser, choisis une image dans ta galerie. Elle reste sur cet appareil et ne figure pas dans la sauvegarde.</p><div class=grid>'+avatars.map((a,i)=>'<div style="text-align:center">'+btn('<div style="max-width:145px;margin:0 auto 12px">'+portrait(i)+'</div>'+a.split(' ')[1]+(active===i?' ✓':''),'choose('+i+')','tile" style="width:100%;text-align:center')+'<p><select aria-label="Ambiance du profil '+a+'" onchange="setTheme('+i+',this.value)">'+themes.map((t,j)=>'<option value="'+j+'" '+(theme(i)===j?'selected':'')+'>'+t+'</option>').join('')+'</select></p><p><label class=btn style="display:block;font-size:14px">Choisir une image<input hidden type=file accept="image/png,image/jpeg,image/webp" onchange="customAvatar('+i+',this.files[0])"></label></p>'+btn('Image d’origine','resetAvatar('+i+')')+'</div>').join('')+'</div><p>Chaque animal garde ses cartes et ses progrès dans ce navigateur. Tous les profils sont accessibles sur cet appareil, sans mot de passe.</p>')}
+function profiles(){show('<h1>Qui joue ?</h1><p>Choisis ton ambiance puis touche un portrait pour jouer. Pour le personnaliser, choisis une image dans ta galerie. Elle reste sur cet appareil et ne figure pas dans la sauvegarde.</p><div class=grid>'+avatars.map((a,i)=>'<div style="text-align:center">'+btn('<div style="max-width:145px;margin:0 auto 12px">'+portrait(i)+'</div>'+a.split(' ')[1]+(active===i?' ✓':''),'choose('+i+')','tile" style="width:100%;text-align:center')+'<p><select aria-label="Ambiance du profil '+a+'" onchange="setTheme('+i+',this.value)">'+themes.map((t,j)=>'<option value="'+j+'" '+(theme(i)===j?'selected':'')+'>'+t+'</option>').join('')+'</select></p><p><label class=btn style="display:block;font-size:14px">Choisir une image<input hidden type=file accept="image/png,image/jpeg,image/webp,.webp,.jpg,.jpeg,.png" onchange="customAvatar('+i+',this.files[0]);this.value=null"></label></p>'+btn('Image d’origine','resetAvatar('+i+')')+'</div>').join('')+'</div><p>Chaque animal garde ses cartes et ses progrès dans ce navigateur. Tous les profils sont accessibles sur cet appareil, sans mot de passe.</p>')}
 
 function save(){try{sessions.set(active,d);localStorage.setItem(storageKey,JSON.stringify(d))}catch{if(!$('#warn'))document.body.insertAdjacentHTML('afterbegin','<aside id=warn>Enregistrement local indisponible. Exporte tes progrès avant de fermer.</aside>')}}
 function show(h){clearInterval(timer);window.speechSynthesis?.cancel();main.innerHTML=h;scrollTo(0,0)}
