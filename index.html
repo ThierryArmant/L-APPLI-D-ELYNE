@@ -74,7 +74,17 @@ body .routes button:first-child,body[data-theme] dialog .routes button:first-chi
 body .routes button:last-child,body[data-theme] dialog .routes button:last-child{background:#00645e;color:white;border:2px solid #00645e}
 .replay{display:inline-flex;align-items:center;justify-content:center;gap:6px;color:#392364;background:white;border:1px solid #b6a7d8;font-size:15px;padding:8px 12px}
 .guide .replay{display:flex;margin:10px 0 0}
-body:has(main>.hero) #offlinePanel{display:block}#offlinePanel{display:none}#offlinePanel details{font-size:16px}</style><header><button onclick="home();playClip(3)">🦊 Le carnet du renard</button><button id=menu aria-expanded="false" aria-controls=links onclick="this.setAttribute('aria-expanded',this.getAttribute('aria-expanded')!=='true')">☰ Menu</button><nav id=links><button onclick="notebook()">Leçons</button><button id=audioMenu onclick="audioSettings()">🔊 Voix</button><button id=profile onclick="profiles()">Profils</button><button onclick="books()">Lecture</button><button onclick="album()">Mes cartes</button><button onclick="leisure.open()">♫ Loisirs</button><button onclick="stats()">Progrès</button></nav></header><main></main><dialog></dialog>
+body:has(main>.hero) #offlinePanel{display:block}#offlinePanel{display:none}#offlinePanel details{font-size:16px}.paper{margin:12px 0;border-radius:16px;background:var(--tint);padding:0 12px;color:var(--accent)}
+.paper summary{padding:12px 0}
+.pens,.paperFoot{display:flex;flex-wrap:wrap;gap:5px;align-items:center}
+.paper button,.paper select{font-size:15px;flex:auto;width:auto;padding:8px;color:#243859;border-radius:12px}
+.paper button[aria-pressed=true]{background:var(--accent);color:white}
+.paper button:disabled{opacity:.55}
+.paper canvas{display:block;width:100%;height:auto;background-color:white;touch-action:none;user-select:none;cursor:crosshair;margin:8px 0;border-radius:8px}
+.paper canvas[data-paper="0"]{background-image:linear-gradient(#cbddeb 1px,transparent 1px),linear-gradient(90deg,#cbddeb 1px,transparent 1px);background-size:5.55556% 8.33333%}
+.paper canvas[data-paper="1"]{background-image:linear-gradient(#cbddeb 1px,transparent 1px);background-size:100% 12.5%}
+.paper small{display:block;padding:6px 0 12px}
+</style><header><button onclick="home();playClip(3)">🦊 Le carnet du renard</button><button id=menu aria-expanded="false" aria-controls=links onclick="this.setAttribute('aria-expanded',this.getAttribute('aria-expanded')!=='true')">☰ Menu</button><nav id=links><button onclick="notebook()">Leçons</button><button id=audioMenu onclick="audioSettings()">🔊 Voix</button><button id=profile onclick="profiles()">Profils</button><button onclick="books()">Lecture</button><button onclick="album()">Mes cartes</button><button onclick="leisure.open()">♫ Loisirs</button><button onclick="stats()">Progrès</button></nav></header><main></main><dialog></dialog>
 <script>
 const $=s=>document.querySelector(s),main=$('main'),pop=$('dialog'),rand=n=>Math.floor(Math.random()*n),pick=a=>a[rand(a.length)],shuffle=a=>{a=[...a];for(let i=a.length-1;i;i--){let j=rand(i+1);[a[i],a[j]]=[a[j],a[i]]}return a},btn=(label,fn,c='')=>'<button class="'+c+'" onclick="'+fn+'">'+label+'</button>'
 let d={stars:0,log:{},read:[],retry:[],seen:{}},timer,voice=true
@@ -345,6 +355,61 @@ function revisitText(){
  pop.onclose=()=>{pop.onclose=null;if(!choosing&&!done)$('#answers input, #answers textarea')?.focus()}
  pop.showModal()
 }
+function scratchPaper(i){
+ return '<details class="paper" ontoggle="if(this.open) setupPaper(this)"><summary>✎ Mon brouillon</summary><div class="pens"><button aria-pressed="true">Stylo</button><button aria-pressed="false">Gomme</button><button disabled>Annuler</button><button disabled>Refaire</button><button disabled>Effacer</button></div><canvas width="1440" height="960" aria-label="Brouillon au doigt ou au stylet"></canvas><div class="paperFoot"><select aria-label="Papier"><option>Carreaux</option><option>Lignes</option><option>Uni</option></select><button onclick="this.closest(\'details\').open=false">Replier</button></div><small>Ce brouillon reste ici jusqu’à la question suivante. Donne ta réponse en dessous.</small></details>'
+}
+function setupPaper(el){
+ if(el.dataset.ready)return
+ el.dataset.ready='1'
+ const canvas=el.querySelector('canvas'),ctx=canvas.getContext('2d'),paper=el.querySelector('select')
+ const [pen,rubber,undo,redo,clear]=el.querySelectorAll('.pens button')
+ const paths=[],future=[]
+ let erase=false,stroke=null,pid=null
+ function mode(v){
+  erase=v;pen.setAttribute('aria-pressed',String(!v));rubber.setAttribute('aria-pressed',String(v))
+ }
+ pen.onclick=()=>mode(false);rubber.onclick=()=>mode(true)
+ paper.selectedIndex=cur[4]===0?0:1
+ paper.onchange=()=>canvas.dataset.paper=paper.selectedIndex
+ paper.onchange()
+ function line(s,a,b){
+  ctx.globalCompositeOperation=s.erase?'destination-out':'source-over'
+  ctx.strokeStyle='#1b3871';ctx.lineCap='round';ctx.lineWidth=s.width
+  ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x+.01,b.y);ctx.stroke()
+ }
+ function paint(){
+  ctx.clearRect(0,0,canvas.width,canvas.height)
+  for(const s of paths){
+   if(s.clear){ctx.clearRect(0,0,canvas.width,canvas.height);continue}
+   s.points.forEach((p,j)=>line(s,s.points[j-1]||p,p))
+  }
+  buttons()
+ }
+ function buttons(){
+  undo.disabled=!paths.length;redo.disabled=!future.length;clear.disabled=!paths.length||!!paths[paths.length-1].clear
+ }
+ undo.onclick=()=>{if(!stroke&&paths.length){future.push(paths.pop());paint()}}
+ redo.onclick=()=>{if(!stroke&&future.length){paths.push(future.pop());paint()}}
+ clear.onclick=()=>{if(!stroke){paths.push({clear:true});future.length=0;paint()}}
+ function point(e){
+  const r=canvas.getBoundingClientRect()
+  return {x:(e.clientX-r.left)*canvas.width/r.width,y:(e.clientY-r.top)*canvas.height/r.height}
+ }
+ canvas.onpointerdown=e=>{
+  if(pid!==null||e.button!==0)return
+  canvas.setPointerCapture(e.pointerId);pid=e.pointerId
+  let p=point(e)
+  stroke={erase,width:(erase?24:2.6)*canvas.width/canvas.getBoundingClientRect().width,points:[p]}
+  paths.push(stroke);future.length=0;line(stroke,p,p);buttons()
+ }
+ canvas.onpointermove=e=>{
+  if(pid!==e.pointerId)return
+  const p=point(e),a=stroke.points;line(stroke,a[a.length-1],p);a.push(p)
+ }
+ canvas.onpointerup=canvas.onpointercancel=canvas.onlostpointercapture=e=>{
+  if(pid===e.pointerId){stroke=null;pid=null}
+ }
+}
 function promptBlocks(q,i,s,free){
  let action=free?'Écris ta réponse, puis appuie sur « Vérifier ».':'Choisis la bonne réponse.'
  let text=q
@@ -365,7 +430,7 @@ if(!queue.length)return show('<section><h1>Défi terminé !</h1><p>'+win+' réus
 if(queue.length<total)openingClip=0;let task=queue.shift();baseReview=!!task.base;cur=generate(task);let [q,x,h,w,i,s]=cur;level=record(s).l;support=baseReview||!!record(s).support;choosing=false;tries=0;used=done=false
 let num=i===0,free=!num&&!w.length||!support&&(num&&level>0||i===1&&(level===2||s==='Dictées à trous'&&level>0)||level===2&&/^\d+$/.test(x))
 let z=Number(x.replace(',','.'));options=free?[]:shuffle([x,...shuffle(num?[(z+1).toFixed(kDecimal(x)).replace('.',','),(z+2).toFixed(kDecimal(x)).replace('.',','),Math.abs(z-1).toFixed(kDecimal(x)).replace('.',',')]:w).filter(a=>a!==x).slice(0,level===0||support?1:2)])
-show('<section class=exercise><div class=row><b>'+s+' · '+(baseReview?'Reprise CM1':support?'Avec appui':skillName(s))+'</b><small>'+(total-queue.length)+' / '+total+'</small></div><progress value="'+(total-queue.length-1)+'" max="'+total+'"></progress>'+promptBlocks(q,i,s,free)+(s==='Dictée mémoire'?'<p id=reread>'+btn('Revoir le texte','revisitText()')+'</p>':'')+'<div class=caption>'+(free?'Ta réponse':'Tes choix')+'</div><div id=answers class="'+(!free&&options.every(v=>String(v).length<5)?'short':'')+'">'+(free?'<form onsubmit="checkAnswer(this.elements[0].value);return false">'+(s==='Dictée mémoire'?'<textarea rows=3 required aria-label="Ta réponse" autocomplete=off autocorrect=off spellcheck=false></textarea>':'<input required aria-label="Ta réponse" autocomplete=off '+(num?'inputmode=decimal':'')+'>')+' <button class=go>Vérifier</button></form>':options.map((a,j)=>btn(a,'checkAnswer(options['+j+'],this)')).join(' '))+'</div><div id=feed aria-live=polite></div><p class=tools>'+btn('📖 Aide · Ma leçon','lesson()','go')+' '+btn('Un indice','hint()')+' '+btn(i===1?'Conseil de français':'Conseil de Mémo','tip()')+'</p><div id=hint></div>'+lessonLinks(i)+(i===5?'<details><summary>Relire le texte</summary><article>'+stories[bookId][1]+'</article></details>':'')+'</section>')}
+show('<section class=exercise><div class=row><b>'+s+' · '+(baseReview?'Reprise CM1':support?'Avec appui':skillName(s))+'</b><small>'+(total-queue.length)+' / '+total+'</small></div><progress value="'+(total-queue.length-1)+'" max="'+total+'"></progress>'+promptBlocks(q,i,s,free)+(s==='Dictée mémoire'?'<p id=reread>'+btn('Revoir le texte','revisitText()')+'</p>':'')+scratchPaper(i)+'<div class=caption>'+(free?'Ta réponse':'Tes choix')+'</div><div id=answers class="'+(!free&&options.every(v=>String(v).length<5)?'short':'')+'">'+(free?'<form onsubmit="checkAnswer(this.elements[0].value);return false">'+(s==='Dictée mémoire'?'<textarea rows=3 required aria-label="Ta réponse" autocomplete=off autocorrect=off spellcheck=false></textarea>':'<input required aria-label="Ta réponse" autocomplete=off '+(num?'inputmode=decimal':'')+'>')+' <button class=go>Vérifier</button></form>':options.map((a,j)=>btn(a,'checkAnswer(options['+j+'],this)')).join(' '))+'</div><div id=feed aria-live=polite></div><p class=tools>'+btn('📖 Aide · Ma leçon','lesson()','go')+' '+btn('Un indice','hint()')+' '+btn(i===1?'Conseil de français':'Conseil de Mémo','tip()')+'</p><div id=hint></div>'+lessonLinks(i)+(i===5?'<details><summary>Relire le texte</summary><article>'+stories[bookId][1]+'</article></details>':'')+'</section>')}
 function hint(){if(!muted)tip();used=true;$('#hint').innerHTML='<aside>'+cur[2]+' '+btn('Conseil vocal','tip()')+'</aside>'}
 const norm=v=>v.trim().toLowerCase().replace(/’/g,"'").replace(/\s+/g,' ').replace(/[.!?]$/,'')
 function checkAnswer(v,el){
