@@ -50,7 +50,7 @@ function bridge(k,l){
  if(k===6&&l===1)return ['Un club reçoit '+b+' lots de '+a+' raquettes. Il en prête '+c+'. Combien en reste-t-il ?',String(x-c),'Calcule le total avant de retirer les prêts.',[],0]
  return [task[0],String(task[1]),task[2],[],0]
 }
-function closeSupport(){choosing=false;$('#answers').hidden=false;$('#feed').innerHTML='<aside>Prends le temps de vérifier ta réponse.</aside>';let f=$('#answers input');if(f)f.select()}
+function closeSupport(){choosing=false;$('#answers').hidden=false;$('#feed').innerHTML='<aside>Prends le temps de vérifier ta réponse.</aside>';let f=$('#answers input, #answers textarea');if(f)f.select()}
 function correctionChoice(){
  choosing=true;$('#answers').hidden=true
  $('#feed').innerHTML='<aside><b>Tu veux essayer encore ?</b><p>'+btn('Tenter une autre réponse','closeSupport()','go')+' '+btn('Voir le corrigé','finishAnswer(false)')+'</p>'+btn('Revoir la leçon','lesson()')+'</aside>'
