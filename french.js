@@ -80,9 +80,9 @@ for(let row of [
 'Les fleurs du jardin … bon.|sentent|sent|sente|Cherche le nom principal du sujet.'
 ]){let [q,a,b,c,h]=row.split('|');add(1,'Dictées à trous',q,a,h,b,c)}
 function flash(){
- let a=pick(bank.filter(a=>a[5]==='Dictées à trous')),full=a[0].split(' (')[0].replace('…',a[1])
+ let a=shuffle(bank.filter(a=>a[5]==='Dictées à trous')).sort((a,b)=>(d.seen['mémoire '+a[0]]||0)-(d.seen['mémoire '+b[0]]||0))[0],full=a[0].split(' (')[0].replace('…',a[1])
  show('<section class=exercise><small>DICTÉE MÉMOIRE · Lecture</small><div class=guide><b>Consigne</b>Lis la phrase à voix basse. Observe les accords, puis cache la phrase.</div><div class=caption>Phrase à mémoriser</div><div class=phrase>'+full+'</div>'+btn('Cacher la phrase','hideFlash()','go')+'<p>Tu pourras la relire pendant que tu écris.</p></section>')
- window.hideFlash=()=>{again=flash;bookId=null;begin([{q:['Réécris la phrase de mémoire.',full,a[2],[],1,'Dictée mémoire']}])}
+ window.hideFlash=()=>{d.seen['mémoire '+a[0]]=Date.now();again=flash;bookId=null;begin([{q:['Réécris la phrase de mémoire.',full,a[2],[],1,'Dictée mémoire']}])}
 }
 for(const [v,o] of Object.entries(verbs)){
  if(o.aux){
