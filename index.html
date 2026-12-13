@@ -289,7 +289,7 @@ function resumeTask(){
  bookId=pausedTask.bookId;again=pausedTask.again
  main.replaceChildren(pausedTask.page);pausedTask=null;scrollTo(0,0)
 }
-function home(){show('<div class=hero><div><small>'+themes[theme(active)].toUpperCase()+' • CM2</small><h1>Bonjour !</h1><p>On part pour une aventure en cinq questions ?</p>'+btn('Lancer le défi →','mix()','go')+'<p><small>'+meter()+'</small></p></div>'+scene()+'</div>'+(d.retry.length?'<p>'+btn('Relever mes défis à nouveau · '+d.retry.length,'retry()')+'</p>':'')+'<div class=row>'+btn('♫ Loisirs','leisure.open()','go')+btn('📖 Mes leçons','notebook()')+btn('Frise illustrée','timeline()')+btn('🔬 Expériences','lab()')+'</div><h2 id=subjects>Mes coins de révision</h2><div class=grid>'+names.map((n,i)=>btn('<i>'+['🧮','✍️','🏛️','🌍','🔬','📚','💬','🤝','🎨'][i]+'</i><b>'+n+'</b><small>'+desc[i]+'</small>','openTopic('+i+')','tile" style="background:'+['#ffebc7','#e7e1ff','#ffdfd8','#daf1fc','#daf2df','#fbe1ed'][i%6])).join('')+'</div>')}
+function home(){show('<div class=hero><div><small>'+themes[theme(active)].toUpperCase()+' • CM2</small><h1>Bonjour !</h1><p>On part pour une aventure en cinq questions ?</p>'+btn('Lancer le défi →','mix()','go')+'<p><small>'+meter()+'</small></p></div>'+scene()+'</div>'+(d.retry.length?'<p>'+btn('Relever mes défis à nouveau · '+d.retry.length,'retry()')+'</p>':'')+'<div class=row>'+btn('♫ Loisirs','leisure.open()','go')+btn('📖 Mes leçons','notebook()')+btn('Frise illustrée','timeline()')+btn('🔬 Expériences','lab()')+'</div><section style="margin-top:14px;padding:18px"><b>Mes défis sur mesure</b><p>Cinq questions de maths et de français adaptées à tes réponses.</p>'+btn('Commencer','personalStart(2)','go')+'</section><h2 id=subjects>Mes coins de révision</h2><div class=grid>'+names.map((n,i)=>btn('<i>'+['🧮','✍️','🏛️','🌍','🔬','📚','💬','🤝','🎨'][i]+'</i><b>'+n+'</b><small>'+desc[i]+'</small>','openTopic('+i+')','tile" style="background:'+['#ffebc7','#e7e1ff','#ffdfd8','#daf1fc','#daf2df','#fbe1ed'][i%6])).join('')+'</div>')}
 const math=['Addition','Soustraction','Multiplication','Division','Problèmes CE2','Problèmes CM1','Problèmes CM2','Fractions','Décimaux','Géométrie','Mesures','Proportionnalité','Logique','Probabilités','Durées']
 function calc(k,t){let a=12+rand(77),b=2+rand(8),c=2+rand(9),m=t||b,n=1+rand(10),r=rand(b-1)+1,f=x=>x.toFixed(1).replace('.',','),v=a*b
 let [q,x,h]=[
@@ -349,7 +349,7 @@ rows(6,'English','How old are you?|I am ten.|I am fine.|It is ten.|Old renvoie i
 rows(7,'Vivre ensemble','Un élève est régulièrement mis à l’écart. Que faire ?|alerter un adulte|rire|partager la vidéo|Une personne de confiance peut agir.;Avant de partager la photo d’une amie, tu dois…|demander son accord et celui de ses parents|la publier directement|ajouter son adresse|Respecte sa vie privée.;Quelle devise est celle de la République française ?|Liberté, Égalité, Fraternité|Force et Fortune|Ordre et Silence|Trois valeurs figurent sur les mairies.;Quel principe protège la liberté de croire ou de ne pas croire ?|laïcité|majorité|compétition|L’État reste neutre à l’égard des religions.;Comment vérifier une rumeur ?|croiser des sources fiables|compter les partages|la recopier|La popularité ne prouve rien.')
 rows(8,'Arts et mouvement','En peinture, que donnent généralement bleu et jaune mélangés ?|vert|orange|violet|Pense aux feuilles des arbres.;Comment appelle-t-on la vitesse de la musique ?|tempo|volume|timbre|Il peut être lent ou rapide.;En dessin, quel plan paraît le plus proche ?|premier plan|arrière-plan|horizon|Imagine les objets devant toi.;En relais, que transmet-on au suivant en athlétisme ?|témoin|sifflet|chronomètre|Ce petit bâton passe de main en main.;Sur une carte de course d’orientation, où lire les symboles ?|légende|titre|date|Elle explique les figurés.;En danse, comment faire un mouvement à l’unisson ?|ensemble au même moment|à tour de rôle|en décalage|Imagine un groupe parfaitement synchronisé.')
 let baseReview=false,queue=[],cur,used,tries,done,total,win,level,options,again,bookId
-function openTopic(i){if(i===5)return books();show(btn('← Toutes les matières','returnChoices()')+'<h1>'+names[i]+'</h1>'+replayButton(topicIntro(i),i===1)+' '+btn('Reprise CM1','reviewCM1('+i+')')+' '+btn('Voir les leçons','notebook('+i+')')+special(i)+(i===0?'<section><h2 style="margin:0">Je pose mes opérations</h2><p>Une case par chiffre, en commençant par les unités.</p>'+math.slice(0,3).map((v,k)=>btn(v,'startColumns('+k+')','go')).join(' ')+'</section>':'')+(i===0&&mayOpen()?btn('Grand défi de fin d’année','challenge()'):'')+'<p>Choisis un atelier. Chaque compétence avance à son rythme.</p><div class=grid>'+skills[i].map((s,k)=>btn(s+'<br><small>'+skillName(s)+'</small>','start('+i+','+k+')','tile')).join('')+'</div>'+(i?'':'<h2>Mes tables</h2>'+Array.from({length:10},(_,k)=>btn(k+1,'start(0,2,'+(k+1)+')')).join(' ')));playClip(topicIntro(i))}
+function openTopic(i){if(i===5)return books();show(btn('← Toutes les matières','returnChoices()')+'<h1>'+names[i]+'</h1>'+replayButton(topicIntro(i),i===1)+' '+btn('Reprise CM1','reviewCM1('+i+')')+' '+btn('Voir les leçons','notebook('+i+')')+special(i)+(i<2?'<p>'+btn('Mes défis sur mesure','personalStart('+i+')','go')+'</p>':'')+(i===0?'<section><h2 style="margin:0">Je pose mes opérations</h2><p>Une case par chiffre, en commençant par les unités.</p>'+math.slice(0,3).map((v,k)=>btn(v,'startColumns('+k+')','go')).join(' ')+'</section>':'')+(i===0&&mayOpen()?btn('Grand défi de fin d’année','challenge()'):'')+'<p>Choisis un atelier. Chaque compétence avance à son rythme.</p><div class=grid>'+skills[i].map((s,k)=>btn(s+'<br><small>'+skillName(s)+'</small>','start('+i+','+k+')','tile')).join('')+'</div>'+(i?'':'<h2>Mes tables</h2>'+Array.from({length:10},(_,k)=>btn(k+1,'start(0,2,'+(k+1)+')')).join(' ')));playClip(topicIntro(i))}
 function record(s){
  const r=d.log[s]??={l:1,n:0,ok:0,run:0}
  if(!r.rateVersion){
@@ -362,7 +362,9 @@ function start(i,k,t){bookId=null;again=()=>start(i,k,t);begin(Array.from({lengt
 function mix(){bookId=null;again=mix;begin(plan(),4);playClip(4)}
 function retry(){bookId=null;again=()=>d.retry.length?retry():home();begin(d.retry.slice(0,5).map(q=>({q})))}
 function begin(list,intro=0){pausedTask=null;openingClip=intro;streak=errors=0;queue=list;total=list.length;win=0;next()}
-function generate({i,k,t,q,base,columns}){
+function generate(task){
+if(task.personal)return personalItem(task)
+const {i,k,t,q,base,columns}=task
 if(q){if(q[4]===5)bookId=stories.findIndex(a=>a[0]===q[5]);return q}
 let s=t?'Table de '+t:skills[i][k],l=record(s).l
 if(base)l=0;else if(record(s).support)l=Math.max(0,l-1)
@@ -463,6 +465,12 @@ function promptBlocks(q,i,s,free){
  }
  else if(q.includes('…')&&i===1)action=free?'Complète la phrase. Écris seulement ce qui manque.':'Choisis le mot ou le groupe de mots qui complète la phrase.'
  else if(i===0&&/^\d+ [×÷+−] \d+$/.test(q))action=free?'Calcule et écris le résultat.':'Calcule et choisis le résultat.'
+ if(cur?.[6]?.personal&&i===1&&['Sujet','Verbe'].includes(s)){
+  const cut=q.indexOf('?')+1
+  action=q.slice(0,cut)
+  text=q.slice(cut).trim()
+ }
+ if(cur?.[6]?.personal&&i===1&&times.includes(s))action=free?'Écris uniquement le verbe conjugué, avec son auxiliaire si nécessaire.':'Choisis la forme du verbe qui convient.'
  if(cur?.[6]?.op)action='Commence à droite, dans la colonne des unités. Écris un chiffre par case. Laisse vides les cases inutiles à gauche.'
  return '<div class=guide><b>Consigne</b>'+action+replayButton(openingClip||exerciseIntro(i,s),i===1)+'</div>'+(text?'<h2 id=q>'+text+'</h2>':'')
 }
@@ -546,10 +554,10 @@ function columnLesson(){
 }
 function next(){
 if(!queue.length)return show('<section><h1>Défi terminé !</h1><p>'+win+' réussites sur '+total+'. '+meter()+'</p>'+btn('Accueil','home()')+' '+btn('Fin de séance','home();playClip(40)')+' '+btn(total===5?'Encore 5 exercices':'Autre série','again()','go')+' '+btn('Mes cartes','album()')+(d.retry.length?' '+btn('Je réessaie','retry()'):'')+'</section>')
-if(queue.length<total)openingClip=0;let task=queue.shift();baseReview=!!task.base;cur=generate(task);let [q,x,h,w,i,s]=cur;level=record(s).l;support=baseReview||!!record(s).support;choosing=false;tries=0;used=done=false
+if(queue.length<total)openingClip=0;let task=queue.shift();baseReview=!!task.base;cur=generate(task);let [q,x,h,w,i,s]=cur;level=record(s).l;support=baseReview||!!record(s).support||cur[6]?.tier===0;choosing=false;tries=0;used=done=false
 let num=i===0,free=!!cur[6]?.op||!num&&!w.length||!support&&(num&&level>0||i===1&&(level===2||s==='Dictées à trous'&&level>0)||level===2&&/^\d+$/.test(x))
 let z=Number(x.replace(',','.'));options=free?[]:shuffle([x,...shuffle(num?[(z+1).toFixed(kDecimal(x)).replace('.',','),(z+2).toFixed(kDecimal(x)).replace('.',','),Math.abs(z-1).toFixed(kDecimal(x)).replace('.',',')]:w).filter(a=>a!==x).slice(0,level===0||support?1:2)])
-show('<section class=exercise><div class=row><b>'+s+' · '+(baseReview?'Reprise CM1':support?'Avec appui':skillName(s))+'</b><small>'+(total-queue.length)+' / '+total+'</small></div><progress value="'+(total-queue.length-1)+'" max="'+total+'"></progress>'+promptBlocks(q,i,s,free)+(s==='Dictée mémoire'?'<p id=reread>'+btn('Revoir le texte','revisitText()')+'</p>':'')+scratchPaper(i)+'<div class=caption>'+(free?'Ta réponse':'Tes choix')+'</div><div id=answers class="'+(!free&&options.every(v=>String(v).length<5)?'short':'')+'">'+(cur[6]?.op?board(cur):free?'<form onsubmit="checkAnswer(this.elements[0].value);return false">'+(s==='Dictée mémoire'?'<textarea rows=3 required aria-label="Ta réponse" autocomplete=off autocorrect=off spellcheck=false></textarea>':'<input required aria-label="Ta réponse" autocomplete=off '+(num?'inputmode=decimal':'')+'>')+' <button class=go>Vérifier</button></form>':options.map((a,j)=>btn(a,'checkAnswer(options['+j+'],this)')).join(' '))+'</div><div id=feed aria-live=polite></div><p class=tools>'+btn('📖 Aide · Ma leçon',cur[6]?.op?'columnLesson()':'lesson()','go')+' '+btn('Un indice','hint()')+' '+btn(i===1?'Conseil de français':'Conseil de Mémo','tip()')+'</p><div id=hint></div>'+choiceLinks(i)+(i===5?'<details><summary>Relire le texte</summary><article>'+stories[bookId][1]+'</article></details>':'')+'</section>')}
+show('<section class=exercise><div class=row><b>'+s+' · '+(baseReview?'Reprise CM1':support?'Avec appui':skillName(s))+'</b><small>'+(total-queue.length)+' / '+total+'</small></div><progress value="'+(total-queue.length-1)+'" max="'+total+'"></progress>'+(cur[6]?.repeat?'<p><b>Essaie la même méthode avec un nouvel exemple.</b></p>':'')+promptBlocks(q,i,s,free)+(s==='Dictée mémoire'?'<p id=reread>'+btn('Revoir le texte','revisitText()')+'</p>':'')+scratchPaper(i)+'<div class=caption>'+(free?'Ta réponse':'Tes choix')+'</div><div id=answers class="'+(!free&&options.every(v=>String(v).length<5)?'short':'')+'">'+(cur[6]?.op?board(cur):free?'<form onsubmit="checkAnswer(this.elements[0].value);return false">'+(s==='Dictée mémoire'?'<textarea rows=3 required aria-label="Ta réponse" autocomplete=off autocorrect=off spellcheck=false></textarea>':'<input required aria-label="Ta réponse" autocomplete=off '+(num?'inputmode=decimal':'')+'>')+' <button class=go>Vérifier</button></form>':options.map((a,j)=>btn(a,'checkAnswer(options['+j+'],this)')).join(' '))+'</div><div id=feed aria-live=polite></div><p class=tools>'+btn('📖 Aide · Ma leçon',cur[6]?.op?'columnLesson()':'lesson()','go')+' '+btn('Un indice','hint()')+' '+btn(i===1?'Conseil de français':'Conseil de Mémo','tip()')+'</p><div id=hint></div>'+choiceLinks(i)+(i===5?'<details><summary>Relire le texte</summary><article>'+stories[bookId][1]+'</article></details>':'')+'</section>')}
 function hint(){if(!muted)tip();used=true;$('#hint').innerHTML='<aside>'+cur[2]+' '+btn('Conseil vocal','tip()')+'</aside>'}
 const norm=v=>v.trim().toLowerCase().replace(/’/g,"'").replace(/\s+/g,' ').replace(/[.!?]$/,'')
 function checkAnswer(v,el){
@@ -570,15 +578,22 @@ if(s==='Dictée mémoire')$('#reread').hidden=true
 done=true;$('#answers').querySelectorAll('input,textarea,button').forEach(e=>e.disabled=true)
 let old=count();stat.n++;d.seen[q]=Date.now();d.retry=d.retry.filter(a=>a[0]!==q)
 if(ok){win++;d.stars++;stat.ok++}
+learn(stat,cur,ok&&!tries&&!used)
+if(cur[6]?.personal){
+ for(const task of queue)if(task.personal&&task.i===i)task.excluded=[...(task.excluded||[]),s]
+ if((tries||!ok||used)&&!cur[6].repeat&&queue[0]?.personal){
+  queue[0]={personal:true,i,focus:s,previous:cur[6].tier,variant:cur[6].variant}
+ }
+}
 if(!baseReview)updateSkill(stat,q,ok);else if(ok&&!used&&!tries)stat.solo=(stat.solo||0)+1
 if(tries||!ok||used){
  d.retry.push(cur)
- if(!baseReview&&i!==5&&queue.length&&!queue[0].q){
+ if(!baseReview&&i!==5&&queue.length&&!queue[0].q&&!queue[0].personal){
  let k=skills[i].indexOf(s)
  if(!queue[0].columns&&(k>=0||s.startsWith('Table de ')))queue[0]=k>=0?{i,k}:{i:0,k:2,t:Number(s.split(' ').pop())}
  }}
 save();let msg=(ok?(tries?'Tu as trouvé ton erreur ! ★':'Bravo ! ★'):'On reprend ensemble.')+' Réponse : '+x+'. '+h
-$('#feed').innerHTML='<aside><b>'+(ok?(tries?'Tu as trouvé ton erreur ! ★':'Bravo ! ★'):'On reprend ensemble.')+'</b><p>'+q+' → <b>'+x+'</b></p>'+(cur[6]?.op?steps(cur):h)+'<p>'+(stat.l>level?'Nouvelle étape débloquée !':tries?'Tu retrouveras ce défi dans tes révisions.':meter())+'</p>'+btn(i===1?'Conseil de français':'Conseil de Mémo','tip(true)')+' '+btn(queue.length?'Continuer →':'Bilan','next()','go')+'</aside>'
+$('#feed').innerHTML='<aside><b>'+(ok?(tries?'Tu as trouvé ton erreur ! ★':'Bravo ! ★'):'On reprend ensemble.')+'</b><p>'+q+' → <b>'+x+'</b></p>'+(cur[6]?.op?steps(cur):cur[7]||h)+'<p>'+(stat.l>level?'Nouvelle étape débloquée !':tries?'Tu retrouveras ce défi dans tes révisions.':meter())+'</p>'+btn(i===1?'Conseil de français':'Conseil de Mémo','tip(true)')+' '+btn(queue.length?'Continuer →':'Bilan','next()','go')+'</aside>'
 feedback(i,s,ok,tries,stat.l>level,old);if(count()>old)reveal(old,true)}
 const stories=[
 ['Le courrier du mistral',`Le premier oiseau en papier tomba dans le panier du vélo de Nora au moment précis où elle éternuait. Le deuxième se posa sur son nez. Le troisième, beaucoup moins adroit, termina sa course dans la soupe froide du voisin.
@@ -640,7 +655,7 @@ muted=readKey('voixMute')==='1';audioLabel()
 choose(initial,false);if(first)profiles()
 }
 </script>
-<script src="french.js?v=rates5"></script><script src="history.js"></script><script src="lessons.js?v=choices3"></script><script src="lab.js"></script><script src="adapt.js?v=rates5"></script><style>
+<script src="french.js?v=rates5"></script><script src="history.js"></script><script src="lessons.js?v=choices3"></script><script src="lab.js"></script><script src="adapt.js?v=tutor6"></script><style>
 #fun{width:660px;max-width:96vw;max-height:94dvh;text-align:left;padding:clamp(14px,3vw,26px)}
 #fun h2{margin:6px 0}
 #fun .deck{background:linear-gradient(130deg,#241955,#63369a);color:white;padding:16px;border-radius:20px;margin:12px 0}
