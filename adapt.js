@@ -58,18 +58,15 @@ function foundation(s,i){
  return [a[4],a[5],a[0],[a[6]],i,s]
 }
 function selectItem(i,s,l){
- let pool=bank.filter(a=>a[5]===s)
- if(i===1&&times.includes(s)){
- const k=times.indexOf(s),vs=Object.keys(verbs).filter(v=>l===0?['être','avoir','chanter','finir','jouer','aller'].includes(v):l===1?verbs[v].g!==3||['prendre','faire','dire','voir','venir','aller','vouloir','pouvoir'].includes(v):true)
- pool=vs.flatMap(v=>(k===3?[2,5]:[0,1,2,3,4,5]).map(j=>verbTask(v,k,j)))
+ let pool=gradedPool(i,s,l)
+ if(workshops[s]&&l===2){
+  const fresh=pool.filter(a=>![...roundPrompts].some(q=>q.endsWith(a[0])||a[0].endsWith(q)))
+  if(fresh.length)pool=fresh
  }
- if(l===0&&i===1&&s==='Accord avec avoir')pool=pool.filter(x=>x[0].startsWith('Léa'))
- if(l===0&&i===1&&s==='Dictées à trous')pool=pool.slice(0,9)
- if(l===0&&i!==1)pool.push(foundation(s,i))
- return shuffle(pool).sort((a,b)=>(d.seen[a[0]]||0)-(d.seen[b[0]]||0))[0]
+ return shuffle(pool.filter(a=>!roundPrompts.has(a[0]))).sort((a,b)=>(d.seen[a[0]]||0)-(d.seen[b[0]]||0))[0]
 }
 function bridge(k,l){
- let a=3+rand(l?10:5),b=2+rand(4),c=1+rand(4),x=a*b
+ let a=3+rand(l?10:9),b=2+rand(9),c=1+rand(4),x=a*b
  const task=[
  ['Une boîte contient '+a+' perles. On ajoute '+b+' perles. Combien maintenant ?',a+b,'Réunis les deux quantités.'],
  ['Il y a '+b+' équipes de '+a+' enfants. Combien d’enfants ?',x,'Chaque équipe compte autant d’enfants.'],
@@ -248,7 +245,7 @@ function wordStory(s,l,v){
    why=subject+' → '+form+' (verbe '+verb+').'
   }else{
    q=prefix+subject+' … '+rest+'. ('+verb+' au '+s.toLowerCase()+')'
-   x=form;wrong=[verbs[verb].forms[k][plural?2:5],verbs[verb].forms[k===0?1:0][j],verb]
+   x=form;wrong=verbs[verb].forms[k].filter(y=>y!==form)
    h='Remplace le sujet par un pronom, puis repère le temps demandé.'
    why=subject+' → '+(plural?'3ᵉ personne du pluriel':'3ᵉ personne du singulier')+'. '+prefix+subject+' '+x+' '+rest+'.'
   }

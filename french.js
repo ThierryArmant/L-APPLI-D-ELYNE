@@ -6,7 +6,7 @@ function verb(v,g,p,imp,fut,ps,pp,aux=false){
  for(let a of (aux?['suis es est sommes êtes sont','étais étais était étions étiez étaient']:['ai as a avons avez ont','avais avais avait avions aviez avaient']))forms.push(a.split(' ').map((x,j)=>x+' '+pp+(aux?(j===5?'es':j>=3?'s':''):'')))
  verbs[v]={g,forms,pp,aux}
 }
-for(let v of 'chanter aimer regarder jouer parler marcher dessiner sauter écouter travailler tomber arriver aider préparer observer'.split(' ')){
+for(let v of 'crier étudier chanter aimer regarder jouer parler marcher dessiner sauter écouter travailler tomber arriver aider préparer observer'.split(' ')){
  let r=v.slice(0,-2),f=t=>t.split(' ').map(e=>r+e).join(' ')
  verb(v,1,f('e es e ons ez ent'),r,v,f('ai as a âmes âtes èrent'),r+'é',['tomber','arriver'].includes(v))
 }
@@ -31,6 +31,11 @@ for(let line of [
 'mettre|mets mets met mettons mettez mettent|mett|mettr|mis mis mit mîmes mîtes mirent|mis',
 'devoir|dois dois doit devons devez doivent|dev|devr|dus dus dut dûmes dûtes durent|dû'
 ]){let [v,...a]=line.split('|');verb(v,['être','avoir'].includes(v)?0:3,...a)}
+for(const v of ['manger','nager','placer','commencer']){
+ const r=v.slice(0,-2),soft=r.endsWith('g')?r+'e':r.slice(0,-1)+'ç'
+ verb(v,1,[r+'e',r+'es',r+'e',soft+'ons',r+'ez',r+'ent'].join(' '),soft,v,['ai','as','a','âmes','âtes','èrent'].map(e=>(e==='èrent'?r:soft)+e).join(' '),r+'é')
+ verbs[v].forms[1].splice(3,2,r+'ions',r+'iez')
+}
 const groups=['Être et avoir','1er groupe','2e groupe','3e groupe']
 function conjugate(v,k,j){
  const {forms,aux}=verbs[v],x=forms[k][j]
@@ -40,11 +45,11 @@ function lex(v='chanter',g=verbs[v].g){
  const list=Object.keys(verbs).filter(x=>verbs[x].g===g)
  if(!list.includes(v))v=list[0]
  const {forms,pp,aux}=verbs[v]
- show(btn('← Français','openTopic(1)')+'<h1>Mon carnet des verbes</h1><p>'+groups.map((x,j)=>btn(x,'lex(undefined,'+j+')',j===g?'go':'')).join(' ')+'</p><label>Verbe <select style="width:auto" onchange="lex(this.value)">'+list.map(x=>'<option '+(x===v?'selected':'')+'>'+x+'</option>').join('')+'</select></label><p>'+['Être et avoir peuvent aider à former un temps composé.','Les verbes en -er, sauf aller.','Ces verbes en -ir font -issons avec nous au présent.','Attention aux changements de radical. Aller appartient à ce groupe.'][g]+'</p><aside>Participe passé • <b>'+pp+'</b> · Auxiliaire <b>'+(aux?'être':'avoir')+'</b>'+(aux?' <br>Ici, je et tu désignent un garçon, nous et vous plusieurs garçons. Pour une fille, écris « je suis '+pp+'e ».':'')+'</aside><div class=grid>'+times.map((s,k)=>'<section><b>'+s+'</b><p>'+persons.map((p,j)=>conjugate(v,k,j)).join('<br>')+'</p>'+btn('M’entraîner',"drill(\'"+v+"\',"+k+")")+'</section>').join('')+'</div>')
+ show(btn('← Français','openTopic(1)')+'<h1>Mon carnet des verbes</h1><p>'+groups.map((x,j)=>btn(x,'lex(undefined,'+j+')',j===g?'go':'')).join(' ')+'</p><label>Verbe <select style="width:auto" onchange="lex(this.value)">'+list.map(x=>'<option '+(x===v?'selected':'')+'>'+x+'</option>').join('')+'</select></label><p>'+['Être et avoir peuvent aider à former un temps composé.','Les verbes en -er, sauf aller.','Ces verbes en -ir font -issons avec nous au présent.','Attention aux changements de radical. Aller appartient à ce groupe.'][g]+'</p><aside>Participe passé • <b>'+pp+'</b> · Auxiliaire <b>'+(aux?'être':'avoir')+'</b>'+(aux?' <br>Ici, je et tu désignent un garçon, nous et vous plusieurs garçons. Pour une fille, écris « je suis '+pp+'e ».':'')+'</aside><div class=grid>'+times.map((s,k)=>'<section><b>'+s+'</b><p>'+persons.map((p,j)=>conjugate(v,k,j)).join('<br>')+'</p>'+btn('M’entraîner',"levelsFor(1,"+k+",0,'verb','"+v+"')")+'</section>').join('')+'</div>')
 }
-function drill(v,k){
- again=()=>drill(v,k);bookId=null
- begin(shuffle([0,1,2,3,4,5]).slice(0,5).map(j=>({q:verbTask(v,k,j)})))
+function drill(v,k,manual=null){
+ again=()=>drill(v,k,manual);bookId=null
+ begin(shuffle([0,1,2,3,4,5]).slice(0,5).map(j=>({q:tenseItem(v,k,j,manual??record(times[k]).l),manual})))
 }
 function verbTask(v,k,j){
  let {g,forms,aux}=verbs[v],x=forms[k][j]
@@ -79,10 +84,11 @@ for(let row of [
 'Autrefois, vous … ici. (vivre)|viviez|vivais|vivez|À l’imparfait avec vous, la terminaison est -iez.',
 'Les fleurs du jardin … bon.|sentent|sent|sente|Cherche le nom principal du sujet.'
 ]){let [q,a,b,c,h]=row.split('|');add(1,'Dictées à trous',q,a,h,b,c)}
-function flash(){
- let a=shuffle(bank.filter(a=>a[5]==='Dictées à trous')).sort((a,b)=>(d.seen['mémoire '+a[0]]||0)-(d.seen['mémoire '+b[0]]||0))[0],full=a[0].split(' (')[0].replace('…',a[1])
+function flash(manual=null){
+ const l=manual??record('Dictée mémoire').l
+ let a=shuffle(bank.filter(a=>a[5]==='Dictées à trous').sort((a,b)=>a[0].length-b[0].length).slice(l*10,l===2?undefined:l*10+10)).sort((a,b)=>(d.seen['mémoire '+a[0]]||0)-(d.seen['mémoire '+b[0]]||0))[0],full=a[0].split(' (')[0].replace('…',a[1])
  show('<section class=exercise><small>DICTÉE MÉMOIRE · Lecture</small><div class=guide><b>Consigne</b>Lis la phrase à voix basse. Observe les accords, puis cache la phrase.</div><div class=caption>Phrase à mémoriser</div><div class=phrase>'+full+'</div>'+btn('Cacher la phrase','hideFlash()','go')+'<p>Tu pourras la relire pendant que tu écris.</p></section>')
- window.hideFlash=()=>{d.seen['mémoire '+a[0]]=Date.now();again=flash;bookId=null;begin([{q:['Réécris la phrase de mémoire.',full,a[2],[],1,'Dictée mémoire']}])}
+ window.hideFlash=()=>{d.seen['mémoire '+a[0]]=Date.now();again=()=>flash(manual);bookId=null;begin([{manual,q:['Réécris la phrase de mémoire.',full,a[2],[],1,'Dictée mémoire']}])}
 }
 for(const [v,o] of Object.entries(verbs)){
  if(o.aux){
