@@ -141,3 +141,117 @@ for(const [subject,other,verb,place] of [
  add(1,'Accords','Quel sujet convient ? … '+verb+' '+place+'.',subject,'Observe si le verbe est au singulier ou au pluriel.',other)
  add(1,'Dictées à trous',subject+' … '+place+'. ('+infinitive+' au présent)',verb,'Accorde le verbe avec le sujet.',verb==='courent'?'court':verb.endsWith('ent')?verb.slice(0,-2):verb==='dort'?'dorment':verb+'nt',infinitive)
 }
+
+// Modèle logistique en ligne, propre à chaque profil et à chaque notion.
+const tutorSkills=[['Addition','Soustraction','Multiplication','Division','Fractions','Durées','Problèmes CM2'],['Sujet','Verbe','Présent','Imparfait','Futur','Passé composé','Participes passés','Accord avec être']]
+function predict(r,tier,variant){
+ const w=r.model||{}
+ const z=.85+(w.bias||0)-.86*(tier-1)+(w['v'+variant]||0)+(w['l'+tier]||0)
+ return 1/(1+Math.exp(-z))
+}
+function learn(r,item,solo){
+ const meta=item[6]
+ if(!meta?.personal)return
+ const delta=Number(solo)-predict(r,meta.tier,meta.variant)
+ const w=r.model??={}
+ for(const [k,rate] of [['bias',.48],['v'+meta.variant,.32],['l'+meta.tier,.18]])w[k]=Math.max(-3,Math.min(3,(w[k]||0)*.98+rate*delta))
+ r.personalCount=(r.personalCount||0)+1
+}
+function personalStart(i){
+ again=()=>personalStart(i);bookId=null
+ begin(Array.from({length:5},(_,j)=>({personal:true,i:i===2?j%2:i})))
+ playClip(4)
+}
+function personalItem(task){
+ const i=task.i
+ const priority=s=>{
+  const r=d.log[s]||{},recent=rates(r.recent)
+  return (r.due&&r.due<=Date.now()?3:0)+(recent.n?1-recent.independent:.45)+1/Math.sqrt(1+(r.personalCount||0))
+ }
+ const choices=shuffle(tutorSkills[i].filter(s=>!task.excluded?.includes(s)))
+ const s=task.focus||choices.sort((a,b)=>priority(b)-priority(a))[0]
+ const r=record(s),limit=r.l===2?2:1
+ let best,score=Infinity
+ for(let j=0;j<36;j++){
+  const variant=task.focus?task.variant:j%3
+  const tier=task.focus?Math.max(0,task.previous-1):r.support||r.l===0?0:Math.floor(j/3)%(limit+1)
+  const item=i===0?mathStory(s,tier,variant):wordStory(s,tier,variant)
+  const value=Math.abs(predict(r,tier,variant)-.72)+Math.random()*.04+(d.seen[item[0]]?2:0)+(item[0]===cur?.[0]?10:0)
+  if(value<score){score=value;best=item;best[6]={personal:true,tier,variant,repeat:!!task.focus}}
+ }
+ return best
+}
+function mathStory(s,l,v){
+ const who=pick(['Lina','Malo','Jade','Noé','Lou','Sacha','Nora','Éva'])
+ const obj=['cartes','perles','images'][v],a=10+rand([10,70,380][l]),b=2+rand([4,8,8][l]),c=1+rand(b-1),n=2+rand([6,9,18][l])
+ let q,x,h,why
+ if(s==='Addition'){
+  const y=l===0?b:l===1?10+rand(80):100+rand(800)
+  q=who+' a '+a+' '+obj+' et en reçoit '+y+'. Combien en a-t-on au total ?'
+  x=a+y;h='La collection grandit. Réunis les deux quantités.';why=a+' + '+y+' = '+x
+ }else if(s==='Soustraction'){
+  const y=l===0?b:l===1?10+rand(35):50+rand(240)
+  x=a;q=who+' avait '+(a+y)+' '+obj+' et en a donné '+y+'. Combien en reste-t-il ?'
+  h='Pars du nombre de départ et retire ce qui a été donné.';why=(a+y)+' − '+y+' = '+x
+ }else if(s==='Multiplication'){
+  q=who+' prépare '+b+' pochettes de '+n+' '+obj+' chacune. Combien de '+obj+' faut-il ?'
+  x=b*n;h='Chaque pochette contient la même quantité.';why=b+' × '+n+' = '+x
+ }else if(s==='Division'){
+  q=who+' partage '+(b*n)+' '+obj+' entre '+b+' enfants à parts égales. Combien chacun reçoit-il ?'
+  x=n;h='Cherche le nombre qui, multiplié par le nombre d’enfants, donne le total.';why=b*n+' ÷ '+b+' = '+x
+ }else if(s==='Fractions'){
+  const parts=l?c:1
+  q=who+' colorie '+parts+'/'+b+' des '+b*n+' cases du dessin '+['du renard','du phare','de la fusée'][v]+'. Combien de cases '+(l===2?'restent à colorier':'sont coloriées')+' ?'
+  x=(l===2?b-parts:parts)*n;h='Divise par le nombre du bas, puis compte les parts demandées.'
+  why=b*n+' ÷ '+b+' = '+n+' par part. '+parts+' × '+n+' = '+parts*n+' cases coloriées'+(l===2?'. Il en reste '+(b*n)+' − '+parts*n+' = '+x:'')
+ }else if(s==='Durées'){
+  const start=(8+b)*60+(l?45:5),end=start+(l===0?n*5:l===1?15+n:75+n)
+  const time=t=>Math.floor(t/60)+' h '+String(t%60).padStart(2,'0')
+  q=['Le cours de dessin','Le spectacle','Le trajet'][v]+' commence à '+time(start)+' et finit à '+time(end)+'. Combien de minutes dure-t-il ?'
+  x=end-start;h='Compte les minutes jusqu’à la prochaine heure si tu changes d’heure.';why=l?'15 minutes pour atteindre l’heure suivante, puis '+(x-15)+' minutes, soit '+x+' minutes.':(5+x)+' − 5 = '+x
+ }else{
+  const left=l===0?0:c
+  q=who+' a '+b+' boîtes de '+n+' '+obj+'. '+(left?'Après avoir donné '+left+' '+(left===1?obj.slice(0,-1):obj)+', combien en reste-t-il ?':'Combien y en a-t-il en tout ?')
+  x=b*n-left;h='Calcule le total des boîtes avant de retirer les éventuels dons.';why=b+' × '+n+' = '+b*n+(left?'. Puis '+b*n+' − '+left+' = '+x:'')
+ }
+ return [q,String(x),h,[],0,s,null,why]
+}
+const scenarios=[
+ [['jouer','dans la cour'],['chanter','sur scène'],['dessiner','dans un carnet'],['marcher','en forêt']],
+ [['finir','le parcours'],['choisir','un livre'],['remplir','un panier'],['réussir','le défi']],
+ [['prendre','le train'],['faire','une pause'],['voir','un écureuil'],['dire','bonjour']]
+]
+function wordStory(s,l,v){
+ const lead=pick(['Au village','Dans cette histoire','Pendant les vacances','Le samedi','À midi','Après le repas'])
+ const plural=rand(2),group=plural?pick(['les enfants','mes amies','les élèves','les voisins']):pick(['le garçon','la fille','mon amie','le voisin'])
+ let [verb,rest]=pick(scenarios[v]),j=plural?5:2,t=times.indexOf(s),q,x,h,wrong,why
+ if(s==='Accord avec être'){
+  const f=rand(2),subject=plural?(f?'les filles':'les garçons'):(f?'ma sœur':'mon frère')
+  const pp=['parti','arrivé','venu'][v]
+  x=pp+(f?'e':'')+(plural?'s':'')
+  q=lead+', '+subject+' '+(plural?'sont':'est')+' … (participe passé de '+['partir','arriver','venir'][v]+').'
+  wrong=[pp,pp+'e',pp+'s',pp+'es'].filter(a=>a!==x)
+  h='Avec être, cherche le genre et le nombre du sujet.';why=subject+' → '+(f?'féminin':'masculin')+' '+(plural?'pluriel':'singulier')+' → '+x
+ }else if(s==='Participes passés'){
+  q='Donne le participe passé de « '+verb+' » au masculin singulier.'
+  x=verbs[verb].pp;wrong=[verb,verbs[verb].forms[0][2],x+'s'];h='Essaie avec « il a… ».';why='Il a '+x+' '+rest+'.'
+ }else{
+  const k=t<0?0:t
+  const form=verbs[verb].forms[k][j]
+  const prefix=l===0?'':lead+', '
+  const subject=prefix?group:group[0].toUpperCase()+group.slice(1)
+  if(t<0){
+   const sentence=prefix+subject+' '+form+' '+rest+'.'
+   q=(s==='Sujet'?'Quel est le sujet du verbe « '+form+' » ? ':'Quel mot est le verbe conjugué ? ')+sentence
+   x=s==='Sujet'?subject:form;wrong=[subject,form,rest].filter(a=>a!==x)
+   h=s==='Sujet'?'Cherche qui fait l’action.':'Change le temps de la phrase. Quel mot change ?'
+   why=subject+' → '+form+' (verbe '+verb+').'
+  }else{
+   q=prefix+subject+' … '+rest+'. ('+verb+' au '+s.toLowerCase()+')'
+   x=form;wrong=[verbs[verb].forms[k][plural?2:5],verbs[verb].forms[k===0?1:0][j],verb]
+   h='Remplace le sujet par un pronom, puis repère le temps demandé.'
+   why=subject+' → '+(plural?'3ᵉ personne du pluriel':'3ᵉ personne du singulier')+'. '+prefix+subject+' '+x+' '+rest+'.'
+  }
+ }
+ return [q,x,h,[...new Set(wrong.filter(a=>a!==x))],1,s,null,why]
+}
