@@ -1,12 +1,12 @@
-const root=self.registration.scope,prefix='renard:'+root+':',version='5',name=prefix+version
+const root=self.registration.scope,prefix='renard:'+root+':',version='6',name=prefix+version
 const files=['index.html','app.webmanifest','fox192.png','fox512.png','stories.webp','cards.webp','epoques.webp','french.js','history.js','lab.js','adapt.js','lessons.js',...Array.from({length:40},(_,i)=>'audio/'+String(i+1).padStart(2,'0')+'.mp3')]
 const url=f=>new URL(f,root).href
 async function download(cache,f){
  const r=await fetch(url(f),{cache:'reload'})
  if(!r.ok||r.redirected||r.status!==200)throw Error(f)
- if(f==='index.html'){if(!(await r.clone().text()).includes('adapt.js?v=rates5'))throw Error('version')}
+ if(f==='index.html'){if(!(await r.clone().text()).includes('adapt.js?v=tutor6'))throw Error('version')}
  else if((r.headers.get('content-type')||'').includes('text/html'))throw Error(f)
- if(f==='adapt.js'&&!(await r.clone().text()).includes('function rates('))throw Error('version')
+ if(f==='adapt.js'&&!(await r.clone().text()).includes('function personalItem('))throw Error('version')
  await cache.put(url(f),r)
 }
 async function prepare(full){
