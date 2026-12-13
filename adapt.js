@@ -1,21 +1,57 @@
 let support=false,choosing=false
-const skillName=s=>['Appui CM1','CM2 guidé','CM2 autonome'][record(s).l]
+function skillName(s){
+ const r=record(s)
+ if(!r.n)return 'Départ CM2'
+ return ['Bases à revoir','CM2 guidé','CM2 autonome'][r.l]
+}
+function rates(results=[]){
+ const n=results.length, count=c=>results.filter(x=>x===c).length
+ const solo=count('S'),help=count('A'),retry=count('R'),miss=count('X')
+ return {n,solo,help,retry,miss,success:n?(n-miss)/n:0,independent:n?solo/n:0,errors:n?(retry+miss)/n:0}
+}
+function report(s,r){
+ const v=rates(r.recent),pct=n=>Math.round(100*n)+' %'
+ return '<section style="margin:12px 0;padding:16px"><b>'+s+' · '+skillName(s)+'</b><br><small>Depuis le début · '+r.ok+' sur '+r.n+' réussis</small>'+(v.n?
+ '<p>Sur les '+v.n+' derniers exercices évalués</p><progress aria-label="Réussite autonome" max="1" value="'+v.independent+'"></progress><b>'+pct(v.independent)+' sans aide au premier essai</b><br>'+pct(v.success)+' réussis au total · '+pct(v.errors)+' avec au moins une erreur<p>'+v.solo+' sans aide · '+v.help+' avec aide dès le premier essai · '+v.retry+' après erreur · '+v.miss+' avec corrigé</p>'+(r.support?'Un exercice plus simple est prévu.':r.ready?'Prêt pour les défis de cette notion.':'La prochaine série poursuit cet entraînement.'):'Les prochains exercices préciseront ton niveau.')+'</section>'
+}
 function updateSkill(r,q,ok){
- let solo=ok&&!tries&&!used
+ const solo=ok&&!tries&&!used
  if(solo)r.solo=(r.solo||0)+1
  if(used)r.help=(r.help||0)+1
- r.history=[...(r.history||[]),solo?'✓':ok?'a':'×'].slice(-4)
- r.good=solo?[...new Set([...(r.good||[]),q])]:[]
- r.run=r.good.length
- r.support=!solo
- if(!solo)r.due=Date.now()+86400000
+ const result=!ok?'X':tries?'R':used?'A':'S'
+ r.recent=[...(r.recent||[]),result].slice(-10)
+ r.window=[...(r.window||[]),result].slice(-10)
+ r.good=solo?[...new Set([...(r.good||[]),q])].slice(-10):r.good||[]
+ const v=rates(r.window)
+ r.support=!ok||tries>=2||(!solo&&v.n>=3&&v.errors>=.5)
+ if(!solo){r.due=Date.now()+86400000;r.ready=false}
  else if(r.due&&Date.now()>=r.due)r.due=0
- if(r.history.slice(-3).filter(x=>x!=='✓').length>=2&&!solo){
- r.l=Math.max(0,r.l-1);r.history=[];r.good=[];r.run=0
- }else if(r.run>=3){
- if(r.l===2)r.ready=true
- r.l=Math.min(2,r.l+1);r.run=0;r.good=[];r.history=[]
+ if(v.n<5)return
+ const up=v.independent>=.8&&r.good.length>=3
+ const down=v.errors>.5&&result!=='A'
+ if(up||down){
+  r.ready=up&&r.l===2
+  r.l=Math.max(0,Math.min(2,r.l+(up?1:-1)))
+  r.window=[];r.good=[];r.support=false
  }
+}
+function extraMath(k,l){
+ let a=3+rand(l===2?24:9),b=2+rand(7),c=1+rand(b-1),m=a*b
+ let [q,x,h]=[
+ ['Il y a '+a+' albums avec '+b+' photos chacun. Combien de photos en tout ?',m,'Chaque album contient autant de photos.'],
+ ['Une équipe a '+m+' points et en gagne '+b+'. Elle partage le total entre '+b+' joueurs. Combien de points chacun ?',a+1,'Ajoute les points avant de partager.'],
+ ['La classe prépare '+a+' sachets de '+b+' biscuits. Elle veut en offrir '+(m+c)+' en tout. Combien de biscuits manque-t-il ?',c,'Compare le nombre préparé et le nombre souhaité.'],
+ ['Sur '+m+' pages, Léa a lu '+c+'/'+b+' du livre. Combien de pages lui reste-t-il à lire ?',m-a*c,'Cherche la valeur d’une part puis compte les parts restantes.'],
+ ['Une corde mesure '+a+',8 m. On coupe '+c+',9 m. Quelle longueur reste en mètres ?',a-c-.1,'Compte en dixièmes, puis remets la virgule.'],
+ ['Un rectangle mesure '+a+' cm sur '+b+' cm. Quel est son périmètre en cm ?',2*(a+b),'Additionne les longueurs des quatre côtés.'],
+ [a+' kg et '+b+' g font combien de grammes ?',1000*a+b,'Un kilogramme vaut mille grammes.'],
+ ['Pour '+b+' personnes, il faut '+m+' g de farine. Combien de grammes pour '+c+' personnes ?',a*c,'Calcule la quantité pour une personne.'],
+ ['Quel nombre manque dans la suite régulière '+(a+3*b)+', '+(a+2*b)+', …, '+a+' ?',a+b,'De combien diminue-t-on à chaque pas ?'],
+ ['Une roue a '+(b+c)+' secteurs égaux dont '+c+' verts. Combien de chances sur '+(b+c)+' de ne pas tomber sur le vert ?',b,'Compte les secteurs qui ne sont pas verts.'],
+ ['Un train part à '+b+' h 45 et arrive à '+(b+1)+' h '+String(a).padStart(2,'0')+'. Combien de minutes dure le trajet ?',15+a,'Combien de minutes avant l’heure suivante ? Ajoute celles qui restent.']
+ ][k-4]
+ if(k===8){const whole=a+c;q='Une corde mesure '+whole+',8 m. On coupe '+c+',9 m. Quelle longueur reste en mètres ?';x=(a-.1).toFixed(1).replace('.',',')}
+ return [q,String(x),h,[],0]
 }
 function foundation(s,i){
  let a=sheets[keyFor(s)],b=a.slice(1,4)
@@ -66,6 +102,8 @@ function plan(){
  let pool=[0,1,2,3,4,6,7,8].flatMap(i=>skills[i].map((s,k)=>({s,i,k})))
  let due=shuffle(pool).filter(x=>d.log[x.s]?.due<=Date.now()&&d.log[x.s].due>0)
  let chosen=due.slice(0,2)
+ const weak=shuffle(pool).filter(x=>!chosen.includes(x)&&(d.log[x.s]?.recent?.length||0)>=3&&rates(d.log[x.s].recent).independent<.6).sort((a,b)=>rates(d.log[a.s].recent).independent-rates(d.log[b.s].recent).independent)
+ if(weak.length)chosen.push(weak[0])
  for(let i of [0,1,pick([2,3,4,6,7,8]),0,1]){
  if(chosen.length>=5)break
  const options=shuffle(pool.filter(x=>x.i===i&&!chosen.includes(x)&&!(i===0&&x.k===4)))
@@ -79,4 +117,27 @@ function reviewCM1(i){
  let ks=shuffle(allowed)
  again=()=>reviewCM1(i);bookId=null
  begin(Array.from({length:5},(_,j)=>({i,k:ks[j%ks.length],base:true})))
+}
+
+// Les phrases varient tout en gardant un seul sujet et un seul verbe conjugué.
+for(const [subject,other,verb,place] of [
+ ['Les enfants','L’enfant','jouent','dans le jardin'],
+ ['Le renard','Les renards','avance','entre les arbres'],
+ ['Les hirondelles','Une hirondelle','volent','au-dessus du lac'],
+ ['La chorale','Les chorales','chante','dans la cour'],
+ ['Mes cousins','Mon cousin','arrivent','à la gare'],
+ ['Le chat','Les chats','dort','sur le fauteuil'],
+ ['Les sportives','La sportive','courent','sur la piste'],
+ ['La tortue','Les tortues','marche','vers la mer'],
+ ['Les abeilles','Une abeille','butinent','dans le pré'],
+ ['Notre équipe','Nos équipes','gagne','à domicile'],
+ ['Les musiciens','Le musicien','répètent','dans la salle'],
+ ['Mon amie','Mes amies','dessine','sous le préau']
+]){
+ const infinitive={jouent:'jouer',avance:'avancer',volent:'voler',chante:'chanter',arrivent:'arriver',dort:'dormir',courent:'courir',marche:'marcher',butinent:'butiner',gagne:'gagner',répètent:'répéter',dessine:'dessiner'}[verb]
+ const sentence=subject+' '+verb+' '+place+'.'
+ add(1,'Sujet','Quel est le sujet du verbe « '+verb+' » ? '+sentence,subject,'Demande-toi « Qui est-ce qui '+verb+' ? »',place,verb)
+ add(1,'Verbe','Quel mot est le verbe conjugué ? '+sentence,verb,'Mets cette phrase au futur et observe quel mot change.',subject,place)
+ add(1,'Accords','Quel sujet convient ? … '+verb+' '+place+'.',subject,'Observe si le verbe est au singulier ou au pluriel.',other)
+ add(1,'Dictées à trous',subject+' … '+place+'. ('+infinitive+' au présent)',verb,'Accorde le verbe avec le sujet.',verb==='courent'?'court':verb.endsWith('ent')?verb.slice(0,-2):verb==='dort'?'dorment':verb+'nt',infinitive)
 }
