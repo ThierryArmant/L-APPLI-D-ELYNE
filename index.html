@@ -84,6 +84,14 @@ body:has(main>.hero) #offlinePanel{display:block}#offlinePanel{display:none}#off
 .paper canvas[data-paper="0"]{background-image:linear-gradient(#cbddeb 1px,transparent 1px),linear-gradient(90deg,#cbddeb 1px,transparent 1px);background-size:5.55556% 8.33333%}
 .paper canvas[data-paper="1"]{background-image:linear-gradient(#cbddeb 1px,transparent 1px);background-size:100% 12.5%}
 .paper small{display:block;padding:6px 0 12px}
+.columns{display:block!important;text-align:center;width:100%}
+.operation{display:grid;grid-template-columns:24px repeat(var(--cols),minmax(0,1fr));align-items:center;gap:4px;max-width:350px;margin:auto;font: bold 25px/1.35 monospace}
+.operation small{color:var(--accent)}
+#answers .operation input{min-width:0;text-align:center;font:bold 22px monospace;padding:3px;border-radius:9px}
+#answers .operation .carry{color:#912574;background:#fff3dc;font-size:18px}
+.operation.result{border-top:2px solid;padding:7px 0;margin:6px auto}
+.columns button{width:min(100%,350px)}
+.workSteps{text-align:left;padding-left:22px}.workSteps li{margin:8px 0}
 </style><header><button onclick="home();playClip(3)">🦊 Le carnet du renard</button><button id=menu aria-expanded="false" aria-controls=links onclick="this.setAttribute('aria-expanded',this.getAttribute('aria-expanded')!=='true')">☰ Menu</button><nav id=links><button onclick="notebook()">Leçons</button><button id=audioMenu onclick="audioSettings()">🔊 Voix</button><button id=profile onclick="profiles()">Profils</button><button onclick="books()">Lecture</button><button onclick="album()">Mes cartes</button><button onclick="leisure.open()">♫ Loisirs</button><button onclick="stats()">Progrès</button></nav></header><main></main><dialog></dialog>
 <script>
 const $=s=>document.querySelector(s),main=$('main'),pop=$('dialog'),rand=n=>Math.floor(Math.random()*n),pick=a=>a[rand(a.length)],shuffle=a=>{a=[...a];for(let i=a.length-1;i;i--){let j=rand(i+1);[a[i],a[j]]=[a[j],a[i]]}return a},btn=(label,fn,c='')=>'<button class="'+c+'" onclick="'+fn+'">'+label+'</button>'
@@ -341,16 +349,17 @@ rows(6,'English','How old are you?|I am ten.|I am fine.|It is ten.|Old renvoie i
 rows(7,'Vivre ensemble','Un élève est régulièrement mis à l’écart. Que faire ?|alerter un adulte|rire|partager la vidéo|Une personne de confiance peut agir.;Avant de partager la photo d’une amie, tu dois…|demander son accord et celui de ses parents|la publier directement|ajouter son adresse|Respecte sa vie privée.;Quelle devise est celle de la République française ?|Liberté, Égalité, Fraternité|Force et Fortune|Ordre et Silence|Trois valeurs figurent sur les mairies.;Quel principe protège la liberté de croire ou de ne pas croire ?|laïcité|majorité|compétition|L’État reste neutre à l’égard des religions.;Comment vérifier une rumeur ?|croiser des sources fiables|compter les partages|la recopier|La popularité ne prouve rien.')
 rows(8,'Arts et mouvement','En peinture, que donnent généralement bleu et jaune mélangés ?|vert|orange|violet|Pense aux feuilles des arbres.;Comment appelle-t-on la vitesse de la musique ?|tempo|volume|timbre|Il peut être lent ou rapide.;En dessin, quel plan paraît le plus proche ?|premier plan|arrière-plan|horizon|Imagine les objets devant toi.;En relais, que transmet-on au suivant en athlétisme ?|témoin|sifflet|chronomètre|Ce petit bâton passe de main en main.;Sur une carte de course d’orientation, où lire les symboles ?|légende|titre|date|Elle explique les figurés.;En danse, comment faire un mouvement à l’unisson ?|ensemble au même moment|à tour de rôle|en décalage|Imagine un groupe parfaitement synchronisé.')
 let baseReview=false,queue=[],cur,used,tries,done,total,win,level,options,again,bookId
-function openTopic(i){if(i===5)return books();show(btn('← Toutes les matières','returnChoices()')+'<h1>'+names[i]+'</h1>'+replayButton(topicIntro(i),i===1)+' '+btn('Reprise CM1','reviewCM1('+i+')')+' '+btn('Voir les leçons','notebook('+i+')')+special(i)+(i===0&&mayOpen()?btn('Grand défi de fin d’année','challenge()'):'')+'<p>Choisis un atelier. Chaque compétence avance à son rythme.</p><div class=grid>'+skills[i].map((s,k)=>btn(s+'<br><small>'+skillName(s)+'</small>','start('+i+','+k+')','tile')).join('')+'</div>'+(i?'':'<h2>Mes tables</h2>'+Array.from({length:10},(_,k)=>btn(k+1,'start(0,2,'+(k+1)+')')).join(' ')));playClip(topicIntro(i))}
+function openTopic(i){if(i===5)return books();show(btn('← Toutes les matières','returnChoices()')+'<h1>'+names[i]+'</h1>'+replayButton(topicIntro(i),i===1)+' '+btn('Reprise CM1','reviewCM1('+i+')')+' '+btn('Voir les leçons','notebook('+i+')')+special(i)+(i===0?'<section><h2 style="margin:0">Je pose mes opérations</h2><p>Une case par chiffre, en commençant par les unités.</p>'+math.slice(0,3).map((v,k)=>btn(v,'startColumns('+k+')','go')).join(' ')+'</section>':'')+(i===0&&mayOpen()?btn('Grand défi de fin d’année','challenge()'):'')+'<p>Choisis un atelier. Chaque compétence avance à son rythme.</p><div class=grid>'+skills[i].map((s,k)=>btn(s+'<br><small>'+skillName(s)+'</small>','start('+i+','+k+')','tile')).join('')+'</div>'+(i?'':'<h2>Mes tables</h2>'+Array.from({length:10},(_,k)=>btn(k+1,'start(0,2,'+(k+1)+')')).join(' ')));playClip(topicIntro(i))}
 function record(s){return d.log[s]??={l:1,n:0,ok:0,run:0}}
 function start(i,k,t){bookId=null;again=()=>start(i,k,t);begin(Array.from({length:5},()=>({i,k,t})));playClip(exerciseIntro(cur[4],cur[5]))}
 function mix(){bookId=null;again=mix;begin(plan(),4);playClip(4)}
 function retry(){bookId=null;again=()=>d.retry.length?retry():home();begin(d.retry.slice(0,5).map(q=>({q})))}
 function begin(list,intro=0){pausedTask=null;openingClip=intro;streak=errors=0;queue=list;total=list.length;win=0;next()}
-function generate({i,k,t,q,base}){
+function generate({i,k,t,q,base,columns}){
 if(q){if(q[4]===5)bookId=stories.findIndex(a=>a[0]===q[5]);return q}
 let s=t?'Table de '+t:skills[i][k],l=record(s).l
 if(base)l=0;else if(record(s).support)l=Math.max(0,l-1)
+if(columns)return columnTask(k,l)
 if(base&&i===1&&k===15)return selectItem(1,s,0);if(i)return selectItem(i,s,l)
 let a
 for(let j=0;j<40;j++){a=k>=4&&(l===0||k===6&&l===1)?bridge(k,l):calc(k,t);let b=2+rand([4,8,11][l]),c=1+rand(t?[5,10,10][l]:[5,10,12][l]),x=1+rand([19,99,999][l]),y=1+rand([18,98,998][l])
@@ -440,14 +449,93 @@ function promptBlocks(q,i,s,free){
  }
  else if(q.includes('…')&&i===1)action=free?'Complète la phrase. Écris seulement ce qui manque.':'Choisis le mot ou le groupe de mots qui complète la phrase.'
  else if(i===0&&/^\d+ [×÷+−] \d+$/.test(q))action=free?'Calcule et écris le résultat.':'Calcule et choisis le résultat.'
+ if(cur?.[6]?.op)action='Commence à droite, dans la colonne des unités. Écris un chiffre par case. Laisse vides les cases inutiles à gauche.'
  return '<div class=guide><b>Consigne</b>'+action+replayButton(openingClip||exerciseIntro(i,s),i===1)+'</div>'+(text?'<h2 id=q>'+text+'</h2>':'')
+}
+const places=['unités','dizaines','centaines','milliers','dizaines de milliers']
+function startColumns(k){
+ bookId=null;again=()=>startColumns(k)
+ begin(Array.from({length:5},()=>({i:0,k,columns:true})))
+ playClip(exerciseIntro(0,math[k]))
+}
+function operation(k,a,b){
+ const op=['+','−','×'][k],answer=[a+b,a-b,a*b][k]
+ const tip=['Commence à droite. Si tu obtiens 10 ou plus, garde les unités et reporte une dizaine à gauche.','Si le chiffre du haut est trop petit, échange une unité de la colonne de gauche contre dix de la colonne actuelle.','Multiplie chaque chiffre par le nombre du bas. Ajoute la retenue après la multiplication.'][k]
+ return [a+' '+op+' '+b,String(answer),tip,[],0,math[k],{a,b,k,op}]
+}
+function columnTask(k,l){
+ let item
+ for(let j=0;j<20;j++){
+  const m=10**(l+1)
+  let a=m+rand(9*m),b=k===2?2+rand(l?8:4):1+rand(l?9*m:9)
+  if(k===1&&b>a)[a,b]=[b,a]
+  item=operation(k,a,b)
+  if(a!==b&&cur?.[0]!==item[0]&&!d.seen[item[0]])break
+ }
+ return item
+}
+function steps(item){
+ const {a,b,k}=item[6],out=[]
+ let carry=0
+ for(let j=0;j<String(a).length;j++){
+  const x=Math.floor(a/10**j)%10,y=k===2?b:Math.floor(b/10**j)%10
+  const head='<b>'+places[j]+'</b> · '
+  if(k===1){
+   const take=x-carry<y
+   const r=x-carry+(take?10:0)-y
+   const note=take?(Math.floor(a/10**(j+1))%10===0?'La colonne de gauche contient 0. Je remonte jusqu’au premier chiffre non nul pour faire les échanges. ':'J’échange 1 '+['dizaine','centaine','millier','dizaine de milliers'][j]+' contre 10 '+places[j]+'. '):''
+   out.push(head+note+x+(take?' + 10':'')+(carry?' − 1':'')+' − '+y+' = '+r+'.')
+   carry=Number(take)
+  }else{
+   const n=(k===2?x*y:x+y)+carry
+   const expr=x+(k===2?' × ':' + ')+y+(carry?' + '+carry:'')
+   carry=Math.floor(n/10)
+   out.push(head+expr+' = '+n+'. J’écris '+n%10+(carry?' et je retiens '+carry:'')+'.')
+  }
+ }
+ if(carry)out.push('Je place la dernière retenue à gauche, soit '+carry+'.')
+ return '<ol class=workSteps>'+out.map(t=>'<li>'+t+'</li>').join('')+'</ol>'
+}
+function board(item){
+ const {a,b,op,k}=item[6],n=String(a).length+(k===1?0:1)
+ const row=(fn)=>Array.from({length:n},(_,i)=>fn(n-1-i)).join('')
+ const digits=v=>row(j=>'<b>'+ (String(v).at(-1-j)||'')+'</b>')
+ const box=(j,c)=>'<input class="'+c+'" inputmode=numeric autocomplete=off maxlength=1 pattern="[0-9]?" aria-label="'+(c==='digit'?'Résultat':'Retenue')+' des '+places[j]+'" onfocus="this.select()" oninput="moveDigit(this)">'
+ return '<form class=columns onsubmit="readColumns(this);return false"><small>Retenues facultatives</small><div class=operation style="--cols:'+n+'"><span></span>'+row(j=>'<small>'+['U','D','C','M','DM'][j]+'</small>')+'<span></span>'+row(j=>j?box(j,'carry'):'<span></span>')+'<span></span>'+digits(a)+'<b>'+op+'</b>'+digits(b)+'</div><div class="operation result" style="--cols:'+n+'"><b>=</b>'+row(j=>box(j,'digit'))+'</div><button class=go>Vérifier</button></form>'
+}
+function moveDigit(el){
+ el.value=el.value.replace(/[^0-9]/g,'')
+ if(el.value&&el.previousElementSibling?.matches('input'))el.previousElementSibling.focus()
+}
+function readColumns(form){
+ const fields=[...form.querySelectorAll('.digit')],v=fields.map(f=>f.value||' ').join('').trimStart()
+ if(!v||v.includes(' ')){
+  $('#feed').textContent='Complète les cases à partir des unités, sans laisser de trou.'
+  return
+ }
+ checkAnswer(v)
+ if(!done&&!choosing){
+  const wanted=cur[1].padStart(fields.length,'0')
+  for(let j=0;j<fields.length;j++){
+   const f=fields[fields.length-1-j]
+   if((f.value||'0')!==wanted.at(-1-j)){
+    $('#feed').innerHTML='<aside>Vérifie la colonne des '+places[j]+'. '+cur[2]+'</aside>'
+    f.focus();break
+   }
+  }
+ }
+}
+function columnLesson(){
+ lesson()
+ const k=cur[6].k,ex=[operation(0,48,27),operation(1,302,158),operation(2,46,3)][k]
+ $('#rule').insertAdjacentHTML('afterbegin','<h3>Un exemple pas à pas</h3><b>'+ex[0]+' = '+ex[1]+'</b>'+steps(ex))
 }
 function next(){
 if(!queue.length)return show('<section><h1>Défi terminé !</h1><p>'+win+' réussites sur '+total+'. '+meter()+'</p>'+btn('Accueil','home()')+' '+btn('Fin de séance','home();playClip(40)')+' '+btn('Autre série','again()','go')+' '+btn('Mes cartes','album()')+(d.retry.length?' '+btn('Je réessaie','retry()'):'')+'</section>')
 if(queue.length<total)openingClip=0;let task=queue.shift();baseReview=!!task.base;cur=generate(task);let [q,x,h,w,i,s]=cur;level=record(s).l;support=baseReview||!!record(s).support;choosing=false;tries=0;used=done=false
-let num=i===0,free=!num&&!w.length||!support&&(num&&level>0||i===1&&(level===2||s==='Dictées à trous'&&level>0)||level===2&&/^\d+$/.test(x))
+let num=i===0,free=!!cur[6]?.op||!num&&!w.length||!support&&(num&&level>0||i===1&&(level===2||s==='Dictées à trous'&&level>0)||level===2&&/^\d+$/.test(x))
 let z=Number(x.replace(',','.'));options=free?[]:shuffle([x,...shuffle(num?[(z+1).toFixed(kDecimal(x)).replace('.',','),(z+2).toFixed(kDecimal(x)).replace('.',','),Math.abs(z-1).toFixed(kDecimal(x)).replace('.',',')]:w).filter(a=>a!==x).slice(0,level===0||support?1:2)])
-show('<section class=exercise><div class=row><b>'+s+' · '+(baseReview?'Reprise CM1':support?'Avec appui':skillName(s))+'</b><small>'+(total-queue.length)+' / '+total+'</small></div><progress value="'+(total-queue.length-1)+'" max="'+total+'"></progress>'+promptBlocks(q,i,s,free)+(s==='Dictée mémoire'?'<p id=reread>'+btn('Revoir le texte','revisitText()')+'</p>':'')+scratchPaper(i)+'<div class=caption>'+(free?'Ta réponse':'Tes choix')+'</div><div id=answers class="'+(!free&&options.every(v=>String(v).length<5)?'short':'')+'">'+(free?'<form onsubmit="checkAnswer(this.elements[0].value);return false">'+(s==='Dictée mémoire'?'<textarea rows=3 required aria-label="Ta réponse" autocomplete=off autocorrect=off spellcheck=false></textarea>':'<input required aria-label="Ta réponse" autocomplete=off '+(num?'inputmode=decimal':'')+'>')+' <button class=go>Vérifier</button></form>':options.map((a,j)=>btn(a,'checkAnswer(options['+j+'],this)')).join(' '))+'</div><div id=feed aria-live=polite></div><p class=tools>'+btn('📖 Aide · Ma leçon','lesson()','go')+' '+btn('Un indice','hint()')+' '+btn(i===1?'Conseil de français':'Conseil de Mémo','tip()')+'</p><div id=hint></div>'+choiceLinks(i)+(i===5?'<details><summary>Relire le texte</summary><article>'+stories[bookId][1]+'</article></details>':'')+'</section>')}
+show('<section class=exercise><div class=row><b>'+s+' · '+(baseReview?'Reprise CM1':support?'Avec appui':skillName(s))+'</b><small>'+(total-queue.length)+' / '+total+'</small></div><progress value="'+(total-queue.length-1)+'" max="'+total+'"></progress>'+promptBlocks(q,i,s,free)+(s==='Dictée mémoire'?'<p id=reread>'+btn('Revoir le texte','revisitText()')+'</p>':'')+scratchPaper(i)+'<div class=caption>'+(free?'Ta réponse':'Tes choix')+'</div><div id=answers class="'+(!free&&options.every(v=>String(v).length<5)?'short':'')+'">'+(cur[6]?.op?board(cur):free?'<form onsubmit="checkAnswer(this.elements[0].value);return false">'+(s==='Dictée mémoire'?'<textarea rows=3 required aria-label="Ta réponse" autocomplete=off autocorrect=off spellcheck=false></textarea>':'<input required aria-label="Ta réponse" autocomplete=off '+(num?'inputmode=decimal':'')+'>')+' <button class=go>Vérifier</button></form>':options.map((a,j)=>btn(a,'checkAnswer(options['+j+'],this)')).join(' '))+'</div><div id=feed aria-live=polite></div><p class=tools>'+btn('📖 Aide · Ma leçon',cur[6]?.op?'columnLesson()':'lesson()','go')+' '+btn('Un indice','hint()')+' '+btn(i===1?'Conseil de français':'Conseil de Mémo','tip()')+'</p><div id=hint></div>'+choiceLinks(i)+(i===5?'<details><summary>Relire le texte</summary><article>'+stories[bookId][1]+'</article></details>':'')+'</section>')}
 function hint(){if(!muted)tip();used=true;$('#hint').innerHTML='<aside>'+cur[2]+' '+btn('Conseil vocal','tip()')+'</aside>'}
 const norm=v=>v.trim().toLowerCase().replace(/’/g,"'").replace(/\s+/g,' ').replace(/[.!?]$/,'')
 function checkAnswer(v,el){
@@ -473,10 +561,10 @@ if(tries||!ok||used){
  d.retry.push(cur)
  if(!baseReview&&i!==5&&queue.length&&!queue[0].q){
  let k=skills[i].indexOf(s)
- if(k>=0||s.startsWith('Table de '))queue[0]=k>=0?{i,k}:{i:0,k:2,t:Number(s.split(' ').pop())}
+ if(!queue[0].columns&&(k>=0||s.startsWith('Table de ')))queue[0]=k>=0?{i,k}:{i:0,k:2,t:Number(s.split(' ').pop())}
  }}
 save();let msg=(ok?(tries?'Tu as trouvé ton erreur ! ★':'Bravo ! ★'):'On reprend ensemble.')+' Réponse : '+x+'. '+h
-$('#feed').innerHTML='<aside><b>'+(ok?(tries?'Tu as trouvé ton erreur ! ★':'Bravo ! ★'):'On reprend ensemble.')+'</b><p>'+q+' → <b>'+x+'</b></p>'+h+'<p>'+(stat.l>level?'Nouvelle étape débloquée !':tries?'Tu retrouveras ce défi dans tes révisions.':meter())+'</p>'+btn(i===1?'Conseil de français':'Conseil de Mémo','tip(true)')+' '+btn(queue.length?'Continuer →':'Bilan','next()','go')+'</aside>'
+$('#feed').innerHTML='<aside><b>'+(ok?(tries?'Tu as trouvé ton erreur ! ★':'Bravo ! ★'):'On reprend ensemble.')+'</b><p>'+q+' → <b>'+x+'</b></p>'+(cur[6]?.op?steps(cur):h)+'<p>'+(stat.l>level?'Nouvelle étape débloquée !':tries?'Tu retrouveras ce défi dans tes révisions.':meter())+'</p>'+btn(i===1?'Conseil de français':'Conseil de Mémo','tip(true)')+' '+btn(queue.length?'Continuer →':'Bilan','next()','go')+'</aside>'
 feedback(i,s,ok,tries,stat.l>level,old);if(count()>old)reveal(old,true)}
 const stories=[
 ['Le courrier du mistral',`Le premier oiseau en papier tomba dans le panier du vélo de Nora au moment précis où elle éternuait. Le deuxième se posa sur son nez. Le troisième, beaucoup moins adroit, termina sa course dans la soupe froide du voisin.
