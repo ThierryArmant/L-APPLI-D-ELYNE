@@ -248,12 +248,20 @@ if(a[0]!==cur?.[0]&&(!d.seen[a[0]]||j>20))break}
 a[5]=s;return a}
 function kDecimal(x){return x.includes(",")?1:0}
 function statFirst(s){return !record(s).n}
+function revisitText(){
+ if(!cur||cur[5]!=='Dictée mémoire'||done)return
+ silence()
+ pop.innerHTML='<h2>Relis la phrase</h2><p></p>'+btn('Cacher et continuer','pop.close()','go')
+ pop.querySelector('p').textContent=cur[1]
+ pop.onclose=()=>{pop.onclose=null;if(!choosing&&!done)$('#answers input')?.focus()}
+ pop.showModal()
+}
 function next(){
 if(!queue.length)return show('<section><h1>Défi terminé !</h1><p>'+win+' réussites sur '+total+'. '+meter()+'</p>'+btn('Accueil','home()')+' '+btn('Fin de séance','home();playClip(40)')+' '+btn('Autre série','again()','go')+' '+btn('Mes cartes','album()')+(d.retry.length?' '+btn('Je réessaie','retry()'):'')+'</section>')
 let task=queue.shift();baseReview=!!task.base;cur=generate(task);let [q,x,h,w,i,s]=cur;level=record(s).l;support=baseReview||!!record(s).support;choosing=false;tries=0;used=done=false
 let num=i===0,free=!num&&!w.length||!support&&(num&&level>0||i===1&&(level===2||s==='Dictées à trous'&&level>0)||level===2&&/^\d+$/.test(x))
 let z=Number(x.replace(',','.'));options=free?[]:shuffle([x,...shuffle(num?[(z+1).toFixed(kDecimal(x)).replace('.',','),(z+2).toFixed(kDecimal(x)).replace('.',','),Math.abs(z-1).toFixed(kDecimal(x)).replace('.',',')]:w).filter(a=>a!==x).slice(0,level===0||support?1:2)])
-show('<section><div class=row><b>'+s+' · '+(baseReview?'Reprise CM1':support?'Avec appui':skillName(s))+'</b><small>'+(total-queue.length)+' / '+total+'</small></div><progress value="'+(total-queue.length-1)+'" max="'+total+'"></progress><h2 id=q>'+q+'</h2><div id=answers>'+(free?'<form onsubmit="checkAnswer(this.elements[0].value);return false"><input required aria-label="Ta réponse" autocomplete=off '+(num?'inputmode=decimal':'')+'> <button class=go>Vérifier</button></form>':options.map((a,j)=>btn(a,'checkAnswer(options['+j+'],this)')).join(' '))+'</div><div id=feed aria-live=polite></div><p>'+btn('📖 Aide · Ma leçon','lesson()','go')+' '+btn('Un indice','hint()')+' '+btn('Conseil de Mémo','tip()')+'</p><div id=hint></div>'+(i===5?'<details><summary>Relire le texte</summary><article>'+stories[bookId][1]+'</article></details>':'')+'</section>')}
+show('<section><div class=row><b>'+s+' · '+(baseReview?'Reprise CM1':support?'Avec appui':skillName(s))+'</b><small>'+(total-queue.length)+' / '+total+'</small></div><progress value="'+(total-queue.length-1)+'" max="'+total+'"></progress><h2 id=q>'+q+'</h2>'+(s==='Dictée mémoire'?'<p id=reread>'+btn('Revoir le texte','revisitText()')+'</p>':'')+'<div id=answers>'+(free?'<form onsubmit="checkAnswer(this.elements[0].value);return false"><input required aria-label="Ta réponse" autocomplete=off '+(num?'inputmode=decimal':'')+'> <button class=go>Vérifier</button></form>':options.map((a,j)=>btn(a,'checkAnswer(options['+j+'],this)')).join(' '))+'</div><div id=feed aria-live=polite></div><p>'+btn('📖 Aide · Ma leçon','lesson()','go')+' '+btn('Un indice','hint()')+' '+btn('Conseil de Mémo','tip()')+'</p><div id=hint></div>'+(i===5?'<details><summary>Relire le texte</summary><article>'+stories[bookId][1]+'</article></details>':'')+'</section>')}
 function hint(){if(!muted)tip();used=true;$('#hint').innerHTML='<aside>'+cur[2]+' '+btn('Conseil vocal','tip()')+'</aside>'}
 const norm=v=>v.trim().toLowerCase().replace(/’/g,"'").replace(/\s+/g,' ').replace(/[.!?]$/,'')
 function checkAnswer(v,el){
@@ -270,6 +278,7 @@ function finishAnswer(ok){
 if(done||!ok&&!choosing)return
 choosing=false
 let [q,x,h,w,i,s]=cur,stat=record(s)
+if(s==='Dictée mémoire')$('#reread').hidden=true
 done=true;$('#answers').querySelectorAll('input,button').forEach(e=>e.disabled=true)
 let old=count();stat.n++;d.seen[q]=Date.now();d.retry=d.retry.filter(a=>a[0]!==q)
 if(ok){win++;d.stars++;stat.ok++}
