@@ -78,7 +78,7 @@ function lesson(s=cur[5],i=cur[4],inGame=true,browse=false){
  let memory=btn('Je vérifie ma mémoire','recall()','go')
  let text='<h2>'+s+'</h2><div id=rule><b>Je retiens</b><p>'+rule+'</p>'+diagram(key,[a,b,c])+detail+more+'<p>'+memory+'</p></div><div id=remember hidden><p>'+q+'</p>'+shuffle([right,wrong]).map(x=>btn(x,'verifyRecall('+(x===right)+')')).join(' ')+'<aside id=recallResult hidden></aside></div>'
  let back=inGame?btn('Revenir à mon exercice','pop.close()'):''
- if(inGame){pop.innerHTML=back+lessonLinks(i,true)+text+back;pop.classList.add('lesson');pop.onclose=()=>{pop.classList.remove('lesson');pop.onclose=null};if(!pop.open)pop.showModal();pop.scrollTop=0}
+ if(inGame){pop.innerHTML=back+choiceLinks(cur[4])+text+lessonLinks(i,true)+back;pop.classList.add('lesson');pop.onclose=()=>{pop.classList.remove('lesson');pop.onclose=null};if(!pop.open)pop.showModal();pop.scrollTop=0}
  else show('<section>'+lessonLinks(i,false)+text+lessonLinks(i,false)+' '+(i===2?btn('Sur la frise','timeline('+epochFor(s)+')'):i===4?btn('Expérimenter','lab()'):i===1?btn('Les verbes','lex()'):'')+'</section>')
  window.recall=()=>{$('#rule').hidden=true;$('#remember').hidden=false}
  window.verifyRecall=ok=>{let e=$('#recallResult');e.hidden=false;e.innerHTML=(ok?'Oui ! '+right+'.':'Relis la règle puis essaie encore.')+' '+btn('Revoir la leçon','reviewRule()')}
@@ -93,10 +93,9 @@ function subjects(i){return i===5?['Lecture']:i===1?[...skills[i],'Dictée mémo
 function catalogue(i,inside){
  const all=i==null
  let result=all?'<h2>Toutes les leçons</h2>':btn('← Toutes les leçons',inside?'browseLessons()':'notebook()')+'<h2>'+names[i]+'</h2>'
- if(all)result+='<div class=grid>'+names.map((n,j)=>btn(n,(inside?'browseLessons':'notebook')+'('+j+')','tile')).join('')+'</div>'
+ if(all)return result+'<div class=grid>'+names.map((n,j)=>btn(n,(inside?'browseLessons':'notebook')+'('+j+')','tile')).join('')+'</div>'
  for(let j=0;j<names.length;j++){
   if(!all&&i!==j)continue
-  if(all)result+='<h2>'+names[j]+'</h2>'
   result+='<div class=grid>'+subjects(j).map((s,k)=>btn(s,'readTopic('+j+','+k+','+inside+')','tile')).join('')+'</div>'
  }
  return result
@@ -104,7 +103,7 @@ function catalogue(i,inside){
 function readTopic(i,k,inside){lesson(subjects(i)[k],i,inside,inside)}
 function browseLessons(i){
  silence()
- pop.innerHTML=btn('Revenir à mon exercice','pop.close()','go')+catalogue(i,true)+btn('Revenir à mon exercice','pop.close()','go')
+ pop.innerHTML=btn('Revenir à mon exercice','pop.close()','go')+choiceLinks(cur[4])+catalogue(i,true)+btn('Revenir à mon exercice','pop.close()','go')
  pop.classList.add('lesson')
  pop.onclose=()=>{pop.classList.remove('lesson');pop.onclose=null}
  if(!pop.open)pop.showModal()
