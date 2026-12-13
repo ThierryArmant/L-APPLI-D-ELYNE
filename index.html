@@ -202,7 +202,7 @@ function choose(i,greet=true){
  if(!sessions.has(i)){try{Object.assign(d,JSON.parse(readKey(storageKey)||'{}'))}catch{warnStorage()}}
  writeKey('cm2Avatar',String(i))
  sessions.set(i,d)
- queue=[];cur=null;bookId=null
+ pausedTask=null;queue=[];cur=null;bookId=null
  avatarHeader()
  home()
  if(greet){playClip(readKey("hello"+i)?2:1);if(!muted)writeKey("hello"+i,"1")}
@@ -257,14 +257,31 @@ function resetAvatar(i){writeKey('cm2Image'+i,'');avatarHeader();profiles()}
 function profiles(){show('<h1>Qui joue ?</h1><p>Choisis ton ambiance puis touche un portrait pour jouer. Pour le personnaliser, choisis une image dans ta galerie. Elle reste sur cet appareil et ne figure pas dans la sauvegarde.</p><div class=grid>'+avatars.map((a,i)=>'<div style="text-align:center">'+btn('<div style="max-width:145px;margin:0 auto 12px">'+portrait(i)+'</div>'+a.split(' ')[1]+(active===i?' ✓':''),'choose('+i+')','tile" style="width:100%;text-align:center')+'<p><select aria-label="Ambiance du profil '+a+'" onchange="setTheme('+i+',this.value)">'+themes.map((t,j)=>'<option value="'+j+'" '+(theme(i)===j?'selected':'')+'>'+t+'</option>').join('')+'</select></p><p><label class=btn style="display:block;font-size:14px">Choisir une image<input hidden type=file accept="image/png,image/jpeg,image/webp,.webp,.jpg,.jpeg,.png" onchange="customAvatar('+i+',this.files[0]);this.value=null"></label></p>'+btn('Image d’origine','resetAvatar('+i+')')+'</div>').join('')+'</div><p>Chaque animal garde ses cartes et ses progrès dans ce navigateur. Tous les profils sont accessibles sur cet appareil, sans mot de passe.</p>')}
 
 function save(){sessions.set(active,d);return writeKey(storageKey,JSON.stringify(d))}
-function show(h){$('#menu')?.setAttribute?.('aria-expanded','false');player.pause();clearInterval(timer);main.innerHTML=h;scrollTo(0,0)}
+function show(h){$('#menu')?.setAttribute?.('aria-expanded','false');player.pause();clearInterval(timer);main.innerHTML=h;if(pausedTask){const anchor=main.querySelector('#subjects')||main.querySelector('h1');if(anchor)anchor.insertAdjacentHTML('afterend',btn('Reprendre mon exercice','resumeTask()','go'))}scrollTo(0,0)}
 const animals='Renard,Chouette,Faon,Hérisson,Dauphin,Phoque,Hippocampe,Tortue,Tigre,Panda,Toucan,Caméléon,Licorne,Dragon,Phénix,Chat ailé'.split(','),worlds=['Bois dorés','Océan de lune','Jungle secrète','Ciel magique'],editions=['Aube','Soleil','Crépuscule','Nuit étoilée'],count=()=>Math.min(64,Math.floor((d.stars+2)/3))
 function card(i){let j=i%16;return '<div class=animal style="background-position:'+j%4*100/3+'% '+Math.floor(j/4)*100/3+'%;filter:hue-rotate('+Math.floor(i/16)*62+'deg)"></div>'+animals[j]+'<br><small>N° '+(i+1)+' · '+editions[Math.floor(i/16)]+'</small>'}
 function reveal(i,newly=false){pop.innerHTML='<h2>'+(newly?'Carte gagnée !':worlds[Math.floor(i%16/4)])+'</h2><div class=card>'+card(i)+'</div><p>'+btn('Fermer','silence();pop.close()','go')+'</p>';pop.showModal()}
 function album(){show('<h1>Mon album</h1><p>'+meter()+'</p>'+editions.map((e,k)=>'<h2>'+e+'</h2><div class="grid album">'+animals.map((a,j)=>{let i=k*16+j;return i<count()?btn(card(i),'reveal('+i+')','card'):'<div class=hidden>✧<small>N° '+(i+1)+'</small></div>'}).join('')+'</div>').join(''))}
 function meter(){return count()+' / 64 cartes · '+(count()===64?'Album complet !':(count()*3+1-d.stars)+' ★ avant la prochaine carte')}
 const names=['Mathématiques','Français','Histoire','Géographie','Sciences','Lecture','Anglais','Citoyenneté','Arts et EPS'],desc=['Calcul, problèmes, logique','Grammaire, conjugaison','De la République à l’Europe','Voyages, villes, Internet','Matière, vivant, Terre','Histoires et fluence','Mots et dialogues','Droits et respect','Arts, musique, sport']
-function home(){show('<div class=hero><div><small>'+themes[theme(active)].toUpperCase()+' • CM2</small><h1>Bonjour !</h1><p>On part pour une aventure en cinq questions ?</p>'+btn('Lancer le défi →','mix()','go')+'<p><small>'+meter()+'</small></p></div>'+scene()+'</div>'+(d.retry.length?'<p>'+btn('Relever mes défis à nouveau · '+d.retry.length,'retry()')+'</p>':'')+'<div class=row>'+btn('♫ Loisirs','leisure.open()','go')+btn('📖 Mes leçons','notebook()')+btn('Frise illustrée','timeline()')+btn('🔬 Expériences','lab()')+'</div><h2>Mes coins de révision</h2><div class=grid>'+names.map((n,i)=>btn('<i>'+['🧮','✍️','🏛️','🌍','🔬','📚','💬','🤝','🎨'][i]+'</i><b>'+n+'</b><small>'+desc[i]+'</small>','openTopic('+i+')','tile" style="background:'+['#ffebc7','#e7e1ff','#ffdfd8','#daf1fc','#daf2df','#fbe1ed'][i%6])).join('')+'</div>')}
+let pausedTask=null
+function choiceLinks(i){
+ return '<div class=routes>'+btn('← '+names[i]+' · Choisir un atelier','returnChoices('+i+')')+btn('Toutes les matières','returnChoices()')+'</div>'
+}
+function returnChoices(i){
+ if(pop.open)pop.close()
+ const page=main.querySelector('.exercise')
+ if(page?.querySelector('#answers'))pausedTask={page,bookId,again}
+ if(i==null){home();$('#subjects').scrollIntoView()}
+ else openTopic(i)
+}
+function resumeTask(){
+ if(!pausedTask)return
+ silence();clearInterval(timer)
+ bookId=pausedTask.bookId;again=pausedTask.again
+ main.replaceChildren(pausedTask.page);pausedTask=null;scrollTo(0,0)
+}
+function home(){show('<div class=hero><div><small>'+themes[theme(active)].toUpperCase()+' • CM2</small><h1>Bonjour !</h1><p>On part pour une aventure en cinq questions ?</p>'+btn('Lancer le défi →','mix()','go')+'<p><small>'+meter()+'</small></p></div>'+scene()+'</div>'+(d.retry.length?'<p>'+btn('Relever mes défis à nouveau · '+d.retry.length,'retry()')+'</p>':'')+'<div class=row>'+btn('♫ Loisirs','leisure.open()','go')+btn('📖 Mes leçons','notebook()')+btn('Frise illustrée','timeline()')+btn('🔬 Expériences','lab()')+'</div><h2 id=subjects>Mes coins de révision</h2><div class=grid>'+names.map((n,i)=>btn('<i>'+['🧮','✍️','🏛️','🌍','🔬','📚','💬','🤝','🎨'][i]+'</i><b>'+n+'</b><small>'+desc[i]+'</small>','openTopic('+i+')','tile" style="background:'+['#ffebc7','#e7e1ff','#ffdfd8','#daf1fc','#daf2df','#fbe1ed'][i%6])).join('')+'</div>')}
 const math=['Addition','Soustraction','Multiplication','Division','Problèmes CE2','Problèmes CM1','Problèmes CM2','Fractions','Décimaux','Géométrie','Mesures','Proportionnalité','Logique','Probabilités','Durées']
 function calc(k,t){let a=12+rand(77),b=2+rand(8),c=2+rand(9),m=t||b,n=1+rand(10),r=rand(b-1)+1,f=x=>x.toFixed(1).replace('.',','),v=a*b
 let [q,x,h]=[
@@ -324,12 +341,12 @@ rows(6,'English','How old are you?|I am ten.|I am fine.|It is ten.|Old renvoie i
 rows(7,'Vivre ensemble','Un élève est régulièrement mis à l’écart. Que faire ?|alerter un adulte|rire|partager la vidéo|Une personne de confiance peut agir.;Avant de partager la photo d’une amie, tu dois…|demander son accord et celui de ses parents|la publier directement|ajouter son adresse|Respecte sa vie privée.;Quelle devise est celle de la République française ?|Liberté, Égalité, Fraternité|Force et Fortune|Ordre et Silence|Trois valeurs figurent sur les mairies.;Quel principe protège la liberté de croire ou de ne pas croire ?|laïcité|majorité|compétition|L’État reste neutre à l’égard des religions.;Comment vérifier une rumeur ?|croiser des sources fiables|compter les partages|la recopier|La popularité ne prouve rien.')
 rows(8,'Arts et mouvement','En peinture, que donnent généralement bleu et jaune mélangés ?|vert|orange|violet|Pense aux feuilles des arbres.;Comment appelle-t-on la vitesse de la musique ?|tempo|volume|timbre|Il peut être lent ou rapide.;En dessin, quel plan paraît le plus proche ?|premier plan|arrière-plan|horizon|Imagine les objets devant toi.;En relais, que transmet-on au suivant en athlétisme ?|témoin|sifflet|chronomètre|Ce petit bâton passe de main en main.;Sur une carte de course d’orientation, où lire les symboles ?|légende|titre|date|Elle explique les figurés.;En danse, comment faire un mouvement à l’unisson ?|ensemble au même moment|à tour de rôle|en décalage|Imagine un groupe parfaitement synchronisé.')
 let baseReview=false,queue=[],cur,used,tries,done,total,win,level,options,again,bookId
-function openTopic(i){if(i===5)return books();show('<h1>'+names[i]+'</h1>'+replayButton(topicIntro(i),i===1)+' '+btn('Reprise CM1','reviewCM1('+i+')')+' '+btn('Voir les leçons','notebook('+i+')')+special(i)+(i===0&&mayOpen()?btn('Grand défi de fin d’année','challenge()'):'')+'<p>Choisis un atelier. Chaque compétence avance à son rythme.</p><div class=grid>'+skills[i].map((s,k)=>btn(s+'<br><small>'+skillName(s)+'</small>','start('+i+','+k+')','tile')).join('')+'</div>'+(i?'':'<h2>Mes tables</h2>'+Array.from({length:10},(_,k)=>btn(k+1,'start(0,2,'+(k+1)+')')).join(' ')));playClip(topicIntro(i))}
+function openTopic(i){if(i===5)return books();show(btn('← Toutes les matières','returnChoices()')+'<h1>'+names[i]+'</h1>'+replayButton(topicIntro(i),i===1)+' '+btn('Reprise CM1','reviewCM1('+i+')')+' '+btn('Voir les leçons','notebook('+i+')')+special(i)+(i===0&&mayOpen()?btn('Grand défi de fin d’année','challenge()'):'')+'<p>Choisis un atelier. Chaque compétence avance à son rythme.</p><div class=grid>'+skills[i].map((s,k)=>btn(s+'<br><small>'+skillName(s)+'</small>','start('+i+','+k+')','tile')).join('')+'</div>'+(i?'':'<h2>Mes tables</h2>'+Array.from({length:10},(_,k)=>btn(k+1,'start(0,2,'+(k+1)+')')).join(' ')));playClip(topicIntro(i))}
 function record(s){return d.log[s]??={l:1,n:0,ok:0,run:0}}
 function start(i,k,t){bookId=null;again=()=>start(i,k,t);begin(Array.from({length:5},()=>({i,k,t})));playClip(exerciseIntro(cur[4],cur[5]))}
 function mix(){bookId=null;again=mix;begin(plan(),4);playClip(4)}
 function retry(){bookId=null;again=()=>d.retry.length?retry():home();begin(d.retry.slice(0,5).map(q=>({q})))}
-function begin(list,intro=0){openingClip=intro;streak=errors=0;queue=list;total=list.length;win=0;next()}
+function begin(list,intro=0){pausedTask=null;openingClip=intro;streak=errors=0;queue=list;total=list.length;win=0;next()}
 function generate({i,k,t,q,base}){
 if(q){if(q[4]===5)bookId=stories.findIndex(a=>a[0]===q[5]);return q}
 let s=t?'Table de '+t:skills[i][k],l=record(s).l
@@ -430,7 +447,7 @@ if(!queue.length)return show('<section><h1>Défi terminé !</h1><p>'+win+' réus
 if(queue.length<total)openingClip=0;let task=queue.shift();baseReview=!!task.base;cur=generate(task);let [q,x,h,w,i,s]=cur;level=record(s).l;support=baseReview||!!record(s).support;choosing=false;tries=0;used=done=false
 let num=i===0,free=!num&&!w.length||!support&&(num&&level>0||i===1&&(level===2||s==='Dictées à trous'&&level>0)||level===2&&/^\d+$/.test(x))
 let z=Number(x.replace(',','.'));options=free?[]:shuffle([x,...shuffle(num?[(z+1).toFixed(kDecimal(x)).replace('.',','),(z+2).toFixed(kDecimal(x)).replace('.',','),Math.abs(z-1).toFixed(kDecimal(x)).replace('.',',')]:w).filter(a=>a!==x).slice(0,level===0||support?1:2)])
-show('<section class=exercise><div class=row><b>'+s+' · '+(baseReview?'Reprise CM1':support?'Avec appui':skillName(s))+'</b><small>'+(total-queue.length)+' / '+total+'</small></div><progress value="'+(total-queue.length-1)+'" max="'+total+'"></progress>'+promptBlocks(q,i,s,free)+(s==='Dictée mémoire'?'<p id=reread>'+btn('Revoir le texte','revisitText()')+'</p>':'')+scratchPaper(i)+'<div class=caption>'+(free?'Ta réponse':'Tes choix')+'</div><div id=answers class="'+(!free&&options.every(v=>String(v).length<5)?'short':'')+'">'+(free?'<form onsubmit="checkAnswer(this.elements[0].value);return false">'+(s==='Dictée mémoire'?'<textarea rows=3 required aria-label="Ta réponse" autocomplete=off autocorrect=off spellcheck=false></textarea>':'<input required aria-label="Ta réponse" autocomplete=off '+(num?'inputmode=decimal':'')+'>')+' <button class=go>Vérifier</button></form>':options.map((a,j)=>btn(a,'checkAnswer(options['+j+'],this)')).join(' '))+'</div><div id=feed aria-live=polite></div><p class=tools>'+btn('📖 Aide · Ma leçon','lesson()','go')+' '+btn('Un indice','hint()')+' '+btn(i===1?'Conseil de français':'Conseil de Mémo','tip()')+'</p><div id=hint></div>'+lessonLinks(i)+(i===5?'<details><summary>Relire le texte</summary><article>'+stories[bookId][1]+'</article></details>':'')+'</section>')}
+show('<section class=exercise><div class=row><b>'+s+' · '+(baseReview?'Reprise CM1':support?'Avec appui':skillName(s))+'</b><small>'+(total-queue.length)+' / '+total+'</small></div><progress value="'+(total-queue.length-1)+'" max="'+total+'"></progress>'+promptBlocks(q,i,s,free)+(s==='Dictée mémoire'?'<p id=reread>'+btn('Revoir le texte','revisitText()')+'</p>':'')+scratchPaper(i)+'<div class=caption>'+(free?'Ta réponse':'Tes choix')+'</div><div id=answers class="'+(!free&&options.every(v=>String(v).length<5)?'short':'')+'">'+(free?'<form onsubmit="checkAnswer(this.elements[0].value);return false">'+(s==='Dictée mémoire'?'<textarea rows=3 required aria-label="Ta réponse" autocomplete=off autocorrect=off spellcheck=false></textarea>':'<input required aria-label="Ta réponse" autocomplete=off '+(num?'inputmode=decimal':'')+'>')+' <button class=go>Vérifier</button></form>':options.map((a,j)=>btn(a,'checkAnswer(options['+j+'],this)')).join(' '))+'</div><div id=feed aria-live=polite></div><p class=tools>'+btn('📖 Aide · Ma leçon','lesson()','go')+' '+btn('Un indice','hint()')+' '+btn(i===1?'Conseil de français':'Conseil de Mémo','tip()')+'</p><div id=hint></div>'+choiceLinks(i)+(i===5?'<details><summary>Relire le texte</summary><article>'+stories[bookId][1]+'</article></details>':'')+'</section>')}
 function hint(){if(!muted)tip();used=true;$('#hint').innerHTML='<aside>'+cur[2]+' '+btn('Conseil vocal','tip()')+'</aside>'}
 const norm=v=>v.trim().toLowerCase().replace(/’/g,"'").replace(/\s+/g,' ').replace(/[.!?]$/,'')
 function checkAnswer(v,el){
@@ -500,7 +517,7 @@ Elle glissa les pépins dans l’enveloppe. Mais quelle destination écrire ? El
 
 Après une minute de réflexion, elle inscrivit en grandes lettres : « Le jardin de Mamie, à quatre cent douze pas d’ici. »`,'Combien de jeunes arbres compte Salomé ?|sept|trois|deux|Ne compte pas les bancs.;Que dépose-t-elle ?|des pépins|une ficelle|un ticket|Pense à son goûter.;Que suggère la fin ?|on peut explorer près de chez soi|il faut prendre le train|elle part à Lille|Observe la distance indiquée.']]
 const tokenize=a=>a.match(/[\p{L}\p{N}]+(?:[’'-][\p{L}\p{N}]+)*/gu)
-function books(){show('<h1>Ma bibliothèque</h1>'+replayButton(35)+'<p>Lis à ton rythme ou essaie une minute à voix haute avec un adulte.</p><div class=grid>'+stories.map(([t,a],j)=>btn('<div class=art style="border-radius:14px;background-position:'+((j+1)%2*100)+'% '+(j?100:0)+'%"></div><b>'+t+'</b><small>'+tokenize(a).length+' mots</small>','readBook('+j+')','tile')).join('')+'</div>')}
+function books(){show(btn('← Toutes les matières','returnChoices()')+'<h1>Ma bibliothèque</h1>'+replayButton(35)+'<p>Lis à ton rythme ou essaie une minute à voix haute avec un adulte.</p><div class=grid>'+stories.map(([t,a],j)=>btn('<div class=art style="border-radius:14px;background-position:'+((j+1)%2*100)+'% '+(j?100:0)+'%"></div><b>'+t+'</b><small>'+tokenize(a).length+' mots</small>','readBook('+j+')','tile')).join('')+'</div>')}
 let words,elapsed,started
 function readBook(j){bookId=j;let [t,a]=stories[j];words=tokenize(a);show('<section><h1>'+t+'</h1><div id=clock>'+btn('⏱ Une minute','prepareRead()','go')+' '+btn('Conseil de lecture','playClip(35)')+' '+btn('Arrêter la voix','silence()')+'</div><article>'+a+'</article><p>'+btn('Questions sur le texte','quiz(bookId)','go')+'</p></section>');playClip(35)}
 function quiz(j){bookId=j;again=()=>quiz(j);let s=stories[j][0];begin(stories[j][2].split(';').map(l=>{let [q,x,b,c,h]=l.split('|');return {q:[s+' • '+q,x,h,[b,c],5,s]}}));playClip(30)}
@@ -521,7 +538,7 @@ muted=readKey('voixMute')==='1';audioLabel()
 choose(initial,false);if(first)profiles()
 }
 </script>
-<script src="french.js?v=mobile2"></script><script src="history.js"></script><script src="lessons.js?v=mobile2"></script><script src="lab.js"></script><script src="adapt.js?v=mobile2"></script><style>
+<script src="french.js?v=mobile2"></script><script src="history.js"></script><script src="lessons.js?v=choices3"></script><script src="lab.js"></script><script src="adapt.js?v=mobile2"></script><style>
 #fun{width:660px;max-width:96vw;max-height:94dvh;text-align:left;padding:clamp(14px,3vw,26px)}
 #fun h2{margin:6px 0}
 #fun .deck{background:linear-gradient(130deg,#241955,#63369a);color:white;padding:16px;border-radius:20px;margin:12px 0}
