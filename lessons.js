@@ -69,25 +69,50 @@ function diagram(s,ex){
  return visual(ex)
 }
 function keyFor(s){return s.startsWith('Table de ')?'Multiplication':sheets[s]?s:'Lecture'}
-function lesson(s=cur[5],i=cur[4],inGame=true){
+function lesson(s=cur[5],i=cur[4],inGame=true,browse=false){
  if(inGame&&!done)used=true
  silence()
  let key=keyFor(s),[rule,a,b,c,q,right,wrong]=sheets[key]
- let detail=inGame?'<aside><b>Pour ton exercice</b><br>'+cur[2]+'</aside>':''
+ let detail=inGame&&!browse?'<aside><b>Pour ton exercice</b><br>'+cur[2]+'</aside>':''
  let more=i===2?'<details><summary>Repère historique</summary>'+eras[epochFor(s)][3]+'</details>':''
  let memory=btn('Je vérifie ma mémoire','recall()','go')
  let text='<h2>'+s+'</h2><div id=rule><b>Je retiens</b><p>'+rule+'</p>'+diagram(key,[a,b,c])+detail+more+'<p>'+memory+'</p></div><div id=remember hidden><p>'+q+'</p>'+shuffle([right,wrong]).map(x=>btn(x,'verifyRecall('+(x===right)+')')).join(' ')+'<aside id=recallResult hidden></aside></div>'
- let back=inGame?btn('Revenir à mon exercice','pop.close()'):btn('← Cahier','notebook('+i+')')
- if(inGame){pop.innerHTML=back+text+back;pop.classList.add('lesson');pop.onclose=()=>{pop.classList.remove('lesson');pop.onclose=null};pop.showModal();pop.scrollTop=0}
- else show('<section>'+back+text+back+' '+(i===2?btn('Sur la frise','timeline('+epochFor(s)+')'):i===4?btn('Expérimenter','lab()'):i===1?btn('Les verbes','lex()'):'')+'</section>')
+ let back=inGame?btn('Revenir à mon exercice','pop.close()'):''
+ if(inGame){pop.innerHTML=back+lessonLinks(i,true)+text+back;pop.classList.add('lesson');pop.onclose=()=>{pop.classList.remove('lesson');pop.onclose=null};if(!pop.open)pop.showModal();pop.scrollTop=0}
+ else show('<section>'+lessonLinks(i,false)+text+lessonLinks(i,false)+' '+(i===2?btn('Sur la frise','timeline('+epochFor(s)+')'):i===4?btn('Expérimenter','lab()'):i===1?btn('Les verbes','lex()'):'')+'</section>')
  window.recall=()=>{$('#rule').hidden=true;$('#remember').hidden=false}
  window.verifyRecall=ok=>{let e=$('#recallResult');e.hidden=false;e.innerHTML=(ok?'Oui ! '+right+'.':'Relis la règle puis essaie encore.')+' '+btn('Revoir la leçon','reviewRule()')}
  window.reviewRule=()=>{$('#rule').hidden=false;$('#remember').hidden=true;$('#recallResult').hidden=true}
 }
-function notebook(i=0){
- const list=i===5?['Lecture']:i===1?[...skills[i],'Dictée mémoire']:skills[i]
- window.readSheet=k=>lesson(list[k],i,false)
- show('<h1>Mon cahier de leçons</h1><p>'+names.map((n,j)=>btn(n,'notebook('+j+')',j===i?'go':'')).join(' ')+'</p><h2>'+names[i]+'</h2>'+special(i)+'<div class=grid>'+list.map((s,k)=>btn(s+' ↗','readSheet('+k+')','tile')).join('')+'</div><p><small>Cycle 3 · CM1 et CM2 · 2026–2027</small></p><details><summary>Pour les adultes · Ressources</summary>Fiches originales inspirées des ressources Éduscol du cycle 3, des guides sur la résolution de problèmes et la grammaire, des fiches de La main à la pâte et du guide IES sur la mémorisation. Sélection de notions à réviser, à compléter avec les cours de la classe.</details>')
+function lessonLinks(i,inside=true){
+ const name=names[i].toLowerCase()
+ const open=inside?'browseLessons':'notebook'
+ return '<div class=routes>'+btn('← Leçons '+(/^[aeiou]/.test(name)?'d’':'de ')+name,open+'('+i+')')+btn('Toutes les leçons',open+'()')+'</div>'
+}
+function subjects(i){return i===5?['Lecture']:i===1?[...skills[i],'Dictée mémoire']:skills[i]}
+function catalogue(i,inside){
+ const all=i==null
+ let result=all?'<h2>Toutes les leçons</h2>':btn('← Toutes les leçons',inside?'browseLessons()':'notebook()')+'<h2>'+names[i]+'</h2>'
+ if(all)result+='<div class=grid>'+names.map((n,j)=>btn(n,(inside?'browseLessons':'notebook')+'('+j+')','tile')).join('')+'</div>'
+ for(let j=0;j<names.length;j++){
+  if(!all&&i!==j)continue
+  if(all)result+='<h2>'+names[j]+'</h2>'
+  result+='<div class=grid>'+subjects(j).map((s,k)=>btn(s,'readTopic('+j+','+k+','+inside+')','tile')).join('')+'</div>'
+ }
+ return result
+}
+function readTopic(i,k,inside){lesson(subjects(i)[k],i,inside,inside)}
+function browseLessons(i){
+ silence()
+ pop.innerHTML=btn('Revenir à mon exercice','pop.close()','go')+catalogue(i,true)+btn('Revenir à mon exercice','pop.close()','go')
+ pop.classList.add('lesson')
+ pop.onclose=()=>{pop.classList.remove('lesson');pop.onclose=null}
+ if(!pop.open)pop.showModal()
+ pop.scrollTop=0
+}
+function notebook(i){
+ if(document.querySelector('main .exercise #answers')&&!done)return browseLessons(i)
+ show('<section>'+catalogue(i,false)+(i==null?'':special(i))+'<p><small>Cycle 3 · CM1 et CM2 · 2026–2027</small></p><details><summary>Pour les adultes · Ressources</summary>Fiches originales inspirées des ressources Éduscol du cycle 3, des guides sur la résolution de problèmes et la grammaire, des fiches de La main à la pâte et du guide IES sur la mémorisation. Sélection de notions à réviser, à compléter avec les cours de la classe.</details></section>')
 }
 function special(i){return '<p>'+({1:btn('Les trois groupes · 42 verbes','lex()','go')+' '+btn('Dictée mémoire','flash()')+' '+btn('Dictées à trous','start(1,'+skills[1].indexOf('Dictées à trous')+')'),2:btn('Frise illustrée','timeline()','go'),4:btn('Expériences commentées','lab()','go')}[i]||'')+'</p>'}
 function unit(i,s,lessonText,items){sheet(s,lessonText);rows(i,s,items)}
