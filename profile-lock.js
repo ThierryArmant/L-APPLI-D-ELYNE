@@ -96,6 +96,16 @@ const profileLock=(()=>{
  function manage(i){
   if(!ready||locked)return
   const parent=i===-1,first=!config
+  if(parent&&first){
+   panel('Créer le code parent','<p>Choisis un code à 6 chiffres, puis saisis-le une deuxième fois. Conserve-le en lieu sûr : il n’y a pas de récupération en ligne.</p>'+field('Code parent (6 chiffres)','parent',6)+field('Confirmer le code parent','repeat',6)+'<small>Ce code permet de gérer les profils et les vidéos. La protection est locale, sans chiffrement des données.</small>','Enregistrer',async(get,report,turn)=>{
+    const pin=get('parent')
+    if(!/^\d{6}$/.test(pin)||pin!==get('repeat'))return report('Les deux saisies du code doivent correspondre.')
+    const cfg={parent:await verifier(pin),children:{}}
+    if(turn!==epoch)return
+    persist(cfg)
+   })
+   return
+  }
   const title=parent?'Modifier le code parent':'Profil '+(i+1)+' · '+nameMarkup(i)
   const info=first?'<p>Crée un code parent commun à cet appareil. Conserve-le en lieu sûr. Il n’y a pas de récupération en ligne.</p>':''
   const fields=field(first?'Créer le code parent (6 chiffres)':'Code parent actuel (6 chiffres)','parent',6)+(first?field('Confirmer le code parent','repeat',6):'')
@@ -136,4 +146,5 @@ const profileLock=(()=>{
  }
  return {install,enter,lock,has,manage,remove,tile,controls,configured:()=>!!config,canEdit:i=>!has(i)||opened&&active===i&&!locked}
 })()
+
 
