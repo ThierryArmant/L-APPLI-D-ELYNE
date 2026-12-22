@@ -1,11 +1,13 @@
-const root=self.registration.scope,prefix='renard:'+root+':',version='14',name=prefix+version
-const files=['index.html','app.webmanifest','fox192.png','fox512.png','stories.webp','cards.webp','epoques.webp','french.js','history.js','lab.js','adapt.js','levels.js','lessons.js','dico.js',...Array.from({length:40},(_,i)=>'audio/'+String(i+1).padStart(2,'0')+'.mp3')]
+const root=self.registration.scope,prefix='renard:'+root+':',version='15',name=prefix+version
+const files=['index.html','app.webmanifest','fox192.png','fox512.png','stories.webp','cards.webp','epoques.webp','french.js','history.js','lab.js','adapt.js','levels.js','lessons.js','dico.js','videos.js',...Array.from({length:40},(_,i)=>'audio/'+String(i+1).padStart(2,'0')+'.mp3')]
 const url=f=>new URL(f,root).href
 async function download(cache,f,signal){
  const r=await fetch(url(f),{cache:'reload',signal})
  if(!r.ok||r.redirected||r.status!==200)throw Error(f)
- if(f==='index.html'){if(!(await r.clone().text()).includes('dico.js?v=14'))throw Error('version')}
+ if(f==='index.html'){if(!(await r.clone().text()).includes('videos.js?v=15'))throw Error('version')}
  else if((r.headers.get('content-type')||'').includes('text/html'))throw Error(f)
+ if(['history.js','lab.js','lessons.js','french.js','videos.js'].includes(f)&&!(await r.clone().text()).includes('typeof video')&&f!=='videos.js')throw Error('version')
+ if(f==='videos.js'&&!(await r.clone().text()).includes('function videoHelp('))throw Error('version')
  if(f==='dico.js'&&!(await r.clone().text()).includes('function addWord('))throw Error('version')
  if(f==='lessons.js'&&!(await r.clone().text()).includes('function smallSteps('))throw Error('version')
  if(f==='adapt.js'&&!(await r.clone().text()).includes('function personalItem('))throw Error('version')
