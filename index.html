@@ -312,7 +312,7 @@ function openCarnet(i,greet=true){
  avatarHeader()
  home()
  const route=new URLSearchParams(location.search),work=route.get('atelier'),g=route.get('classe')
- if((work==='dictee'||work==='anglais')&&['6e','5e','4e','3e','CM2'].includes(g)){history.replaceState(null,'',location.pathname);if(work==='dictee')dictations(g);else englishPage(g);return}
+ if((['dictee','anglais','loisirs'].includes(work))&&['6e','5e','4e','3e','CM2'].includes(g)){history.replaceState(null,'',location.pathname);if(work==='dictee')dictations(g);else if(work==='anglais')englishPage(g);else leisure.open();return}
  if(greet){playClip(readKey("hello"+i)?2:1);if(!muted)writeKey("hello"+i,"1")}
 }
 const themes=['Forêt','Île tropicale','K-pop • Chasseuses','Nuit étoilée']
@@ -827,7 +827,11 @@ Elle glissa les pépins dans l’enveloppe. Mais quelle destination écrire ? El
 
 Après une minute de réflexion, elle inscrivit en grandes lettres : « Le jardin de Mamie, à quatre cent douze pas d’ici. »`,'Combien de jeunes arbres compte Salomé ?|sept|trois|deux|Ne compte pas les bancs.;Que dépose-t-elle ?|des pépins|une ficelle|un ticket|Pense à son goûter.;Que suggère la fin ?|on peut explorer près de chez soi|il faut prendre le train|elle part à Lille|Observe la distance indiquée.']]
 const tokenize=a=>a.match(/[\p{L}\p{N}]+(?:[’'-][\p{L}\p{N}]+)*/gu)
-function books(){show(btn('← Toutes les matières','returnChoices()')+'<h1>Ma bibliothèque</h1>'+btn('Mon parcours de lecture','takeRoute(recommend(5))','go')+' '+replayButton(35)+'<p>Lis à ton rythme ou essaie une minute à voix haute avec un adulte.</p><div class=grid>'+stories.map(([t,a],j)=>btn('<div class=art style="border-radius:14px;background-position:'+((j+1)%2*100)+'% '+(j?100:0)+'%"></div><b>'+t+'</b><small>'+tokenize(a).length+' mots</small>','readBook('+j+')','tile')).join('')+'</div>')}
+function comicsShelf(){
+ const items=[['🧙','Pepper & Carrot','BD complète · 39 épisodes gratuits','https://www.peppercarrot.com/fr/webcomics/peppercarrot.html'],['👭','Les Sisters','BD · Feuilleter des extraits de l’éditeur','https://www.lessistersbd.com/bd'],['🌺','Stitch · Amis pour la vie','Manga Disney · extrait gratuit','https://bdmanga.liseuse-hachette.fr/nobinobi/stitchamispourlavieextraittome1/index.html'],['🌸','Stitch et le samouraï','Manga Disney · extrait gratuit','https://www.nobi-nobi.fr/actualite/decouvrez-un-extrait-de-stitch-et-le-samourai/'],['🐱','Chi, une vie de chat','Manga jeunesse · extrait gratuit','https://www.glenat.com/glenat-manga/chi-une-vie-de-chat-tome-01-9782723478380/']];
+ show(btn('← Loisirs','leisure.open()')+'<h1>BD et mangas</h1><p>Choisis une aventure illustrée à lire sur Internet.</p><div class=grid>'+items.map(([ico,title,detail,href])=>'<a class=tile style="display:block;color:inherit;text-decoration:none;text-align:left;background:var(--tint)" target="_blank" rel="noopener noreferrer" href="'+href+'"><i style="font-size:44px">'+ico+'</i><b>'+title+'</b><small>'+detail+'</small><small>Lire ↗</small></a>').join('')+'</div><p><small>Les albums complets de certaines séries sont payants. Les liens gratuits ouvrent les sites des auteurs ou éditeurs. Les sites externes nécessitent le Wi-Fi.</small></p>')
+}
+function books(){show(btn('← Toutes les matières','returnChoices()')+'<h1>Ma bibliothèque</h1>'+btn('📚 BD et mangas','comicsShelf()','go')+' '+btn('Mon parcours de lecture','takeRoute(recommend(5))','go')+' '+replayButton(35)+'<p>Lis à ton rythme ou essaie une minute à voix haute avec un adulte.</p><div class=grid>'+stories.map(([t,a],j)=>btn('<div class=art style="border-radius:14px;background-position:'+((j+1)%2*100)+'% '+(j?100:0)+'%"></div><b>'+t+'</b><small>'+tokenize(a).length+' mots</small>','readBook('+j+')','tile')).join('')+'</div>')}
 let words,elapsed,started
 function readBook(j){bookId=j;let [t,a]=stories[j];words=tokenize(a);show('<section><h1>'+t+'</h1>'+videoHelp('Lecture',5,'fluence')+'<div id=clock>'+btn('⏱ Une minute','prepareRead()','go')+' '+btn('Conseil de lecture','playClip(35)')+' '+btn('Arrêter la voix','silence()')+'</div><article>'+a+'</article><p>'+btn('Questions adaptées','quiz(bookId)','go')+' '+btn('Choisir le niveau',"levelsFor(5,bookId,0,'book')")+'</p></section>');playClip(35)}
 function quiz(j,manual=null){bookId=j;again=()=>quiz(j,manual);begin([0,1,2].map(position=>({story:j,position,manual})));playClip(30)}
@@ -932,7 +936,7 @@ if(profileLock.configured()){document.querySelector('header').style.display='non
 const requested=new URLSearchParams(location.search).get('profil');if(requested!==null&&/^[0-3]$/.test(requested))initial=Number(requested);choose(initial,false);if(first&&requested===null)profiles()
 }
 </script>
-<script src="profile-lock.js?v=19"></script><script src="dictation.js?v=18"></script><script src="english-voices.js?v=18"></script><script src="homework.js?v=16"></script><script src="family.js?v=16"></script><script src="videos.js?v=16"></script><script src="french.js?v=16"></script><script src="history.js?v=16"></script><script src="lessons.js?v=16"></script><script src="lab.js?v=16"></script><script src="adapt.js?v=atelier7"></script><script src="levels.js?v=16"></script><style>
+<script src="profile-lock.js?v=20"></script><script src="dictation.js?v=18"></script><script src="english-voices.js?v=18"></script><script src="homework.js?v=16"></script><script src="family.js?v=16"></script><script src="videos.js?v=16"></script><script src="french.js?v=16"></script><script src="history.js?v=16"></script><script src="lessons.js?v=16"></script><script src="lab.js?v=16"></script><script src="adapt.js?v=atelier7"></script><script src="levels.js?v=16"></script><style>
 #fun{width:660px;max-width:96vw;max-height:94dvh;text-align:left;padding:clamp(14px,3vw,26px)}
 #fun h2{margin:6px 0}
 #fun .deck{background:linear-gradient(130deg,#241955,#63369a);color:white;padding:16px;border-radius:20px;margin:12px 0}
@@ -942,7 +946,7 @@ const requested=new URLSearchParams(location.search).get('profil');if(requested!
 #fun .transport button{font-size:14px;padding:7px 1px}
 #fun .transport span{display:block;font:22px system-ui}
 #fun input[type=range]{width:100%;margin:0;padding:0;accent-color:#83eddc}
-#fun .song{display:grid;grid-template-columns:minmax(0,1fr) auto auto auto;gap:4px;align-items:center}
+#fun .song{display:grid;grid-template-columns:minmax(0,1fr) auto auto auto auto;gap:4px;align-items:center}
 #fun .song button{padding:7px;min-width:42px}
 #fun .song button:first-child{text-align:left}
 #fun .song.current button:first-child{background:var(--tint);color:var(--accent)}
@@ -963,9 +967,9 @@ const requested=new URLSearchParams(location.search).get('profil');if(requested!
 <button id=funBar hidden onclick="leisure.open()">♫ Loisirs · Lecteur</button>
 <dialog id=fun aria-label="Loisirs">
 <div class=row><h2>Loisirs</h2><button onclick="leisure.close()">Fermer ✕</button></div>
-<div class=other><button class=go onclick="document.getElementById('lists').focus()">♫ Musique</button><button onclick="leisure.close();books()">Lecture plaisir</button><button onclick="leisure.close();album()">Mes cartes</button></div>
+<div class=other><button class=go onclick="document.getElementById('lists').focus()">♫ Musique</button><button onclick="leisure.close();books()">Lecture plaisir</button><button onclick="leisure.close();comicsShelf()">BD et mangas</button><button onclick="leisure.close();album()">Mes cartes</button></div>
 <h2>Ma musique</h2>
-<label>Mes playlists<select id=lists></select></label>
+<div class="row"><button id=allSongs>🎵 Bibliothèque</button><button id=likedSongs>♥ Titres aimés</button></div><label>Mes playlists<select id=lists></select></label>
 <div class=row><button id=createList>＋ Nouvelle playlist</button><button id=delList>Supprimer la liste</button></div>
 <form hidden id=newList><input required maxlength=40 id=playlistName aria-label="Nom de la playlist" placeholder="Nom de ta playlist"><button class=go>Créer</button> <button type=button onclick="this.form.hidden=true">Annuler</button></form>
 <div class=deck>
@@ -975,8 +979,8 @@ const requested=new URLSearchParams(location.search).get('profil');if(requested!
 <div class=transport>
 <button id=prevSong><span>⏮</span>Préc.</button><button id=toggleSong><span>▶</span>Lecture</button><button id=stopSong><span>■</span>Stop</button><button id=nextSong><span>⏭</span>Suiv.</button>
 </div>
-<div class=modes><button aria-pressed=false id=randomSong>Aléatoire</button><button aria-pressed=false id=repeatSong>Répéter la liste</button></div>
-</div>
+<div class=modes><button aria-pressed=false id=randomSong>Aléatoire</button><button aria-pressed=false id=repeatSong>Répéter la liste</button><button aria-pressed=false id=repeatTrack>Répéter ce titre</button></div>
+<label>Volume <input type=range id=songVolume min=0 max=1 step=.05 value=1 aria-label="Volume de la musique"></label></div>
 <label class=import>＋ Ajouter des chansons<input type=file id=musicFiles multiple accept="audio/mpeg,audio/mp4,audio/wav,audio/ogg,audio/flac,audio/aac,audio/webm,.mp3,.m4a,.wav,.ogg,.flac,.aac,.opus"></label>
 <div role=status id=notice></div>
 <div id=songs></div>
@@ -987,6 +991,21 @@ const leisure=(()=>{
  const ui=id=>document.getElementById(id),box=ui('fun'),audio=new Audio()
  let db,owner=-1,lists=[],list=0,track=-1,url='',busy=false,history=[],bag=[]
  const current=()=>lists[list]?.songs||[],notice=t=>ui('notice').textContent=t
+ const same=(a,b)=>a.name===b.name&&a.size===b.size
+ const unique=items=>items.filter((f,i)=>items.findIndex(x=>same(x,f))===i)
+ function special(kind){return lists.findIndex(x=>x.kind===kind)}
+ function normalizeLists(items){
+  let next=items.map(x=>({...x,songs:x.songs.slice()}));
+  if(!next.some(x=>x.kind==='library'))next.push({name:'Tous mes titres',kind:'library',songs:[]});
+  if(!next.some(x=>x.kind==='liked'))next.push({name:'Titres aimés ♥',kind:'liked',songs:[]});
+  next.find(x=>x.kind==='library').songs=unique(next.flatMap(x=>x.songs));return next
+ }
+ function liked(f){return (lists[special('liked')]?.songs||[]).some(x=>same(f,x))}
+ function toggleLike(f){let j=special('liked'),a=lists.slice(),songs=a[j].songs; a[j]={...a[j],songs:liked(f)?songs.filter(x=>!same(x,f)):[...songs,f]};save(a,list,track)}
+ function selectKind(kind){let j=special(kind);if(j<0||busy)return;reset();list=j;draw()}
+ function removeSong(f,i){const isLib=lists[list].kind==='library';if(!confirm(isLib?'Retirer « '+f.name+' » de toute ta bibliothèque et de tes playlists ?':'Retirer « '+f.name+' » de cette playlist ?'))return;
+  if(isLib){save(lists.map(x=>({...x,songs:x.songs.filter(v=>!same(v,f))})),list,track===i?-1:track>i?track-1:track)}else update(current().filter((_,j)=>j!==i),track===i?-1:track>i?track-1:track)
+ }
  function database(){
   if(!db)db=new Promise((res,rej)=>{
    const r=indexedDB.open('loisirs-musique-v1',1)
@@ -1018,7 +1037,7 @@ const leisure=(()=>{
   busy=true;notice('Ouverture…');draw()
   try{
    let saved=await storeMusic(id)
-   if(active===id){lists=saved||[{name:'Mes favoris',songs:[]}];owner=id;notice('')}
+   if(active===id){lists=normalizeLists(saved||[{name:'Mes playlists',songs:[]}]);owner=id;notice('')}
   }catch{db=null;notice('Stockage indisponible. Réessaie hors navigation privée.')}
   finally{busy=false;draw();if(box.open&&active!==id)open()}
  }
@@ -1026,7 +1045,7 @@ const leisure=(()=>{
   if(busy||owner!==active)return
   const id=owner;busy=true;notice('Enregistrement…');draw()
   try{
-   await storeMusic(id,next)
+   next=normalizeLists(next);await storeMusic(id,next)
    if(owner!==id)return
    if(index!==list||pos<0)reset()
    lists=next;list=index;track=pos;history=[];bag=[];notice('')
@@ -1048,7 +1067,7 @@ const leisure=(()=>{
  function draw(){
   const songs=current(),locked=busy||owner!==active
   ui('lists').replaceChildren(...lists.map((l,i)=>new Option(l.name+' ('+l.songs.length+')',i,false,i===list)))
-  for(const id of ['lists','createList','musicFiles','delList'])ui(id).disabled=locked||(id==='delList'&&lists.length<2)
+  for(const id of ['lists','createList','musicFiles','delList','allSongs','likedSongs'])ui(id).disabled=locked||(id==='delList'&&(lists.length<2||!!lists[list]?.kind))
   for(const id of ['prevSong','toggleSong','nextSong','stopSong'])ui(id).disabled=locked||!songs.length
   ui('now').textContent=songs[track]?.name||songs[0]?.name||'Ajoute ta première chanson'
   ui('songs').replaceChildren()
@@ -1059,8 +1078,8 @@ const leisure=(()=>{
     b.setAttribute('aria-label',title+' '+f.name);line.append(b)
    }
    control((i+1)+'. '+f.name,()=>play(i),'Écouter')
-   control('↑',()=>move(i,i-1),'Monter',i===0);control('↓',()=>move(i,i+1),'Descendre',i===songs.length-1)
-   control('×',()=>{if(confirm('Retirer « '+f.name+' » de cette playlist ?'))update(songs.filter((_,j)=>j!==i),track===i?-1:track>i?track-1:track)},'Retirer')
+   control(liked(f)?'♥':'♡',()=>toggleLike(f),liked(f)?'Retirer des titres aimés':'Ajouter aux titres aimés');control('↑',()=>move(i,i-1),'Monter',i===0);control('↓',()=>move(i,i+1),'Descendre',i===songs.length-1)
+   control('×',()=>removeSong(f,i),'Retirer')
    ui('songs').append(line)
   })
   status()
@@ -1090,14 +1109,14 @@ const leisure=(()=>{
   if(i>=n&&auto&&!on('repeatSong')){reset();draw();return}
   play(i%n)
  }
- ui('lists').onchange=e=>{reset();list=Number(e.target.value);notice('');draw()}
+ ui('allSongs').onclick=()=>selectKind('library');ui('likedSongs').onclick=()=>selectKind('liked');ui('lists').onchange=e=>{reset();list=Number(e.target.value);notice('');draw()}
  ui('createList').onclick=()=>{ui('newList').hidden=false;ui('playlistName').focus()}
  ui('newList').onsubmit=e=>{
   e.preventDefault();let name=ui('playlistName').value.trim()
   if(!name||lists.some(l=>l.name.toLowerCase()===name.toLowerCase()))return notice('Choisis un autre nom.')
   e.target.reset();e.target.hidden=true;save([...lists,{name,songs:[]}],lists.length,-1)
  }
- ui('delList').onclick=()=>{if(lists.length>1&&confirm('Supprimer la playlist « '+lists[list].name+' » et ses copies locales ?'))save(lists.filter((_,j)=>j!==list),0,-1)}
+ ui('delList').onclick=()=>{if(lists.length>1&&!lists[list]?.kind&&confirm('Supprimer la playlist « '+lists[list].name+' » et ses copies locales ?'))save(lists.filter((_,j)=>j!==list),0,-1)}
  ui('musicFiles').onchange=e=>{
   const a=current().slice()
   for(const f of e.target.files)if(f.size&&/\.(mp3|wav|ogg|flac|aac|m4a|opus|webm)$/i.test(f.name)&&!a.some(x=>x.name===f.name&&x.size===f.size))a.push(f)
@@ -1111,7 +1130,7 @@ const leisure=(()=>{
  ui('prevSong').onclick=()=>play(history.pop()??(track<=0?current().length-1:track-1),true)
  ui('scrub').oninput=e=>audio.currentTime=Number(e.target.value)
  for(const id of ['randomSong','repeatSong'])ui(id).onclick=()=>{ui(id).setAttribute('aria-pressed',String(!on(id)));if(id==='randomSong'){bag=[];history=[]}}
- audio.ontimeupdate=audio.ondurationchange=clock;audio.onplay=audio.onpause=status;audio.onended=()=>next(true)
+ ui('repeatTrack').onclick=()=>{audio.loop=!audio.loop;ui('repeatTrack').setAttribute('aria-pressed',String(audio.loop))};ui('songVolume').oninput=e=>audio.volume=Number(e.target.value);audio.ontimeupdate=audio.ondurationchange=clock;audio.onplay=audio.onpause=status;audio.onended=()=>next(true)
  return {open,close:()=>box.close(),switchUser,pause:()=>audio.pause()}
 })()
 </script>

@@ -1,11 +1,11 @@
-const root=self.registration.scope,prefix='renard:'+root+':',version='19',name=prefix+version
+const root=self.registration.scope,prefix='renard:'+root+':',version='20',name=prefix+version
 const files=['index.html','college.html','app.webmanifest','fox192.png','fox512.png','stories.webp','cards.webp','epoques.webp','french.js','history.js','lab.js','adapt.js','levels.js','lessons.js','dico.js','videos.js','family.js','dictation.js','homework.js','profile-lock.js','english-voices.js',...Array.from({length:40},(_,i)=>'audio/'+String(i+1).padStart(2,'0')+'.mp3')]
 const url=f=>new URL(f,root).href
 async function download(cache,f,signal){
  const r=await fetch(url(f),{cache:'reload',signal})
  if(!r.ok||r.redirected||r.status!==200)throw Error(f)
- if(f==='index.html'){if(!(await r.clone().text()).includes('profile-lock.js?v=19'))throw Error('version')}
- else if(f==='college.html'){if(!(await r.clone().text()).includes('COLLEGE_RELEASE_19'))throw Error('version collège')}
+ if(f==='index.html'){if(!(await r.clone().text()).includes('profile-lock.js?v=20'))throw Error('version')}
+ else if(f==='college.html'){if(!(await r.clone().text()).includes('COLLEGE_RELEASE_20'))throw Error('version collège')}
  else if((r.headers.get('content-type')||'').includes('text/html'))throw Error(f)
  if(['history.js','lab.js','lessons.js','french.js','videos.js'].includes(f)&&!(await r.clone().text()).includes('typeof video')&&f!=='videos.js')throw Error('version')
  if(f==='videos.js'&&!(await r.clone().text()).includes('function videoHelp('))throw Error('version')
