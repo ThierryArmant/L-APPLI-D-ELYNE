@@ -1,11 +1,11 @@
-const root=self.registration.scope,prefix='renard:'+root+':',version='20',name=prefix+version
-const files=['index.html','college.html','app.webmanifest','fox192.png','fox512.png','stories.webp','cards.webp','epoques.webp','french.js','history.js','lab.js','adapt.js','levels.js','lessons.js','dico.js','videos.js','family.js','dictation.js','homework.js','profile-lock.js','english-voices.js',...Array.from({length:40},(_,i)=>'audio/'+String(i+1).padStart(2,'0')+'.mp3')]
+const root=self.registration.scope,prefix='renard:'+root+':',version='21',name=prefix+version
+const files=['index.html','college.html','app.webmanifest','fox192.png','fox512.png','stories.webp','cards.webp','epoques.webp','french.js','history.js','lab.js','adapt.js','levels.js','lessons.js','dico.js','videos.js','family.js','dictation.js','homework.js','profile-lock.js','english-voices.js','bd/ep01-00.webp','bd/ep01-01.webp','bd/ep01-02.webp','bd/ep01-03.webp','bd/ep01-04.webp','bd/ep02-00.webp','bd/ep02-01.webp','bd/ep02-02.webp','bd/ep02-03.webp','bd/ep02-04.webp','bd/ep02-05.webp','bd/ep02-06.webp','bd/ep03-00.webp','bd/ep03-01.webp','bd/ep03-02.webp','bd/ep03-03.webp','bd/ep03-04.webp','bd/ep03-05.webp','bd/ep03-06.webp','bd/ep03-07.webp','bd/ep03-08.webp','bd/ep04-00.webp','bd/ep04-01.webp','bd/ep04-02.webp','bd/ep04-03.webp','bd/ep04-04.webp','bd/ep04-05.webp','bd/ep04-06.webp','bd/ep04-07.webp','bd/ep05-00.webp','bd/ep05-01.webp','bd/ep05-02.webp','bd/ep05-03.webp','bd/ep05-04.webp','bd/ep05-05.webp','bd/ep06-00.webp','bd/ep06-01.webp','bd/ep06-02.webp','bd/ep06-03.webp','bd/ep06-04.webp','bd/ep06-05.webp','bd/ep06-06.webp','bd/ep06-07.webp','bd/ep06-08.webp','bd/ep06-09.webp','bd/ep06-10.webp',...Array.from({length:40},(_,i)=>'audio/'+String(i+1).padStart(2,'0')+'.mp3')]
 const url=f=>new URL(f,root).href
 async function download(cache,f,signal){
  const r=await fetch(url(f),{cache:'reload',signal})
  if(!r.ok||r.redirected||r.status!==200)throw Error(f)
- if(f==='index.html'){if(!(await r.clone().text()).includes('profile-lock.js?v=20'))throw Error('version')}
- else if(f==='college.html'){if(!(await r.clone().text()).includes('COLLEGE_RELEASE_20'))throw Error('version collège')}
+ if(f==='index.html'){if(!(await r.clone().text()).includes('profile-lock.js?v=21'))throw Error('version')}
+ else if(f==='college.html'){if(!(await r.clone().text()).includes('COLLEGE_RELEASE_21'))throw Error('version collège')}
  else if((r.headers.get('content-type')||'').includes('text/html'))throw Error(f)
  if(['history.js','lab.js','lessons.js','french.js','videos.js'].includes(f)&&!(await r.clone().text()).includes('typeof video')&&f!=='videos.js')throw Error('version')
  if(f==='videos.js'&&!(await r.clone().text()).includes('function videoHelp('))throw Error('version')

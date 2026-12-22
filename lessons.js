@@ -70,7 +70,7 @@ function lesson(s=cur[5],i=cur[4],inGame=true,browse=false){
  }
  const chart=examples[key]?visual(examples[key]):['Géométrie','Multiplication','Fractions','Terre et espace','Problèmes CM2'].includes(key)?diagram(key,sheets[key].slice(1,4)):''
  const top=inGame?go:btn('← '+names[i],'notebook('+i+')')
- const tools=i===2?btn('Frise','timeline('+epochFor(key)+')'):i===4?btn('Expérience','lab('+({'Matière et énergie':3,'Le vivant':2,'Terre et espace':5,'Objets et signaux':1,'Mouvement':4}[key]||0)+')'):i===1?btn('Les verbes','lex()'):''
+ const tools=i===2?btn('Frise','historyTimeline('+epochFor(key)+')'):i===4?btn('Expérience','lab('+({'Matière et énergie':3,'Le vivant':2,'Terre et espace':5,'Objets et signaux':1,'Mouvement':4}[key]||0)+')'):i===1?btn('Les verbes','lex()'):''
  const help=i===2?'<details><summary>Repère historique</summary><p>'+eras[epochFor(key)][3]+'</p></details>':''
  const title=key==='Imparfait'?'L’imparfait':key==='English'?'Poser une question en anglais':key==='Lecture'?'Trouver les indices du texte':s
  let text='<div class="guidePage"><div class="guideNav">'+top+spaceControl()+(typeof videoHelp==='function'?videoHelp(s,i,inGame&&!browse?cur[0]:'',inGame,inGame&&!browse&&cur[6]?.op):'')+'</div><h2>'+title+'</h2><div id=rule><div class="observation">'+scene+'</div><h3>Comment faire ?</h3><p>'+method+'</p>'+chart+grammarBox(key)+'<div class="rememberBox"><b>Je retiens</b><br>'+rule+'</div>'+extraHelp(key)+help+
@@ -180,7 +180,7 @@ function notebook(i){
  if(document.querySelector('main .exercise #answers')&&!done)return browseLessons(i)
  show('<section>'+catalogue(i,false)+(i==null?'':special(i))+'<p><small>Cycle 3 · CM1 et CM2 · 2026–2027</small></p><details><summary>Pour les adultes · Ressources</summary>Fiches originales inspirées des ressources Éduscol du cycle 3, des guides sur la résolution de problèmes et la grammaire, des fiches de La main à la pâte et du guide IES sur la mémorisation. Sélection de notions à réviser, à compléter avec les cours de la classe.</details></section>')
 }
-function special(i){return '<p>'+({1:btn('✎ Dictées au stylet','dictations()')+' '+btn('Les trois groupes · 48 verbes','lex()','go')+' '+btn('Dictée mémoire',"levelsFor(1,0,0,'memory')")+' '+btn('Dictées à trous','levelsFor(1,'+skills[1].indexOf('Dictées à trous')+')'),2:btn('Frise illustrée','timeline()','go'),4:btn('Expériences commentées','lab()','go')}[i]||'')+'</p>'}
+function special(i){return '<p>'+({1:btn('✎ Dictées au stylet','dictations()')+' '+btn('Les trois groupes · 48 verbes','lex()','go')+' '+btn('Dictée mémoire',"levelsFor(1,0,0,'memory')")+' '+btn('Dictées à trous','levelsFor(1,'+skills[1].indexOf('Dictées à trous')+')'),2:btn('Frise illustrée','historyTimeline()','go'),4:btn('Expériences commentées','lab()','go')}[i]||'')+'</p>'}
 rows(3,'Se nourrir','D’où vient la farine de blé ?|des céréales|du lait|de la viande|Le blé est une plante cultivée.;Pourquoi irriguer une culture ?|apporter de l’eau|accélérer le transport|récolter le grain|Les racines absorbent de l’eau.;Quel est le circuit le plus direct ?|vente à la ferme|vente après trois grossistes|vente après deux centrales|Compte les intermédiaires.;Que fait le meunier ?|il moud les grains|il pêche|il trait les vaches|Son outil est le moulin.')
 rows(3,'Inégalités dans le monde','Qui passe le plus de temps en chemin ?|Lina, 50 minutes|Sam, 15 minutes|Noé, 25 minutes|Compare les durées.;Quel équipement facilite l’accès aux soins ?|dispensaire|stade|cinéma|On y consulte un soignant.;Que rend possible une conduite d’eau potable ?|un accès à l’eau chez soi|un train plus rapide|un meilleur signal mobile|Elle transporte de l’eau.;Quel indice mesure un accès difficile à l’école ?|deux heures de trajet|la couleur des murs|la taille du tableau|Observe la durée.')
 rows(4,'Objets et signaux','Un réveil sonne. Quel signal reçoit-on ?|sonore|lumineux|thermique|Quel sens utilises-tu ?;Quel dispositif détecte une présence ?|un capteur|une roue|un levier|Détecter est sa fonction.;Quel besoin satisfait un vélo ?|se déplacer|réfrigérer|mesurer la pluie|Pense à son usage principal.;Une porte automatique détecte une personne. Quelle action suit ?|elle s’ouvre|elle mesure le vent|elle chauffe|Cherche le mouvement.')
@@ -1203,3 +1203,4 @@ const guides={
 for(const [key,g] of Object.entries(guides)){
  sheets[key]=[g[2],g[0],g[1],g[6],...g.slice(3,6)]
 }
+

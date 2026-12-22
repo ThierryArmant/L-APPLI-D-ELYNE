@@ -31,8 +31,9 @@ function historicArt(n){
  if(n>=0)return '<div role=img aria-label="'+eras.find(a=>a[1]===n)[2]+'" class=epoch style="background-position:'+n%3*50+'% '+Math.floor(n/3)*50+'%"></div>'
  return visual([null,['🌾 Champ','⚙ Moulin','🥖 Four'],['Europe','⛵ Atlantique','Antilles'],['✍ Écrire','📰 Imprimer','Diffuser']][-n])
 }
-function timeline(j=2){
+function historyTimeline(j=2){
  let [date,n,title,story,q,a]=eras[j]
- show(btn('← Histoire','openTopic(2)')+'<h1>Voyager dans le temps</h1><small>Repères dans l’ordre du temps · intervalles non proportionnels</small><div class=rail>'+eras.map(([t],i)=>btn(t,'timeline('+i+')',i===j?'go':'')).join('')+'</div><section><small>'+date+' · '+(j+1)+' / '+eras.length+'</small><h2>'+title+'</h2>'+(typeof videoButton==='function'?videoButton([eraVideos[j]]):'')+'<div class=spread><div>'+historicArt(n)+'<small>'+(n<0?'Schéma explicatif':'Illustration reconstituée, créée pour la leçon')+'</small></div><div>'+story+'<aside><b>'+q+'</b><details><summary>Vérifier mon idée</summary>'+a+'</details></aside></div></div><div class=row>'+(j?btn('← Avant','timeline('+(j-1)+')'):'')+(j<eras.length-1?btn('Après →','timeline('+(j+1)+')','go'):'')+'</div></section>')
+ show(btn('← Histoire','openTopic(2)')+'<h1>Voyager dans le temps</h1><small>Repères dans l’ordre du temps · intervalles non proportionnels</small><div class=rail>'+eras.map(([t],i)=>btn(t,'historyTimeline('+i+')',i===j?'go':'')).join('')+'</div><section><small>'+date+' · '+(j+1)+' / '+eras.length+'</small><h2>'+title+'</h2>'+(typeof videoButton==='function'?videoButton([eraVideos[j]]):'')+'<div class=spread><div>'+historicArt(n)+'<small>'+(n<0?'Schéma explicatif':'Illustration reconstituée, créée pour la leçon')+'</small></div><div>'+story+'<aside><b>'+q+'</b><details><summary>Vérifier mon idée</summary>'+a+'</details></aside></div></div><div class=row>'+(j?btn('← Avant','historyTimeline('+(j-1)+')'):'')+(j<eras.length-1?btn('Après →','historyTimeline('+(j+1)+')','go'):'')+'</div></section>')
  let rail=$('.rail');rail.scrollLeft=rail.querySelector('.go').offsetLeft-rail.clientWidth/3
 }
+

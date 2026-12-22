@@ -129,10 +129,11 @@ const profileLock=(()=>{
   main.querySelector('h1').insertAdjacentHTML('afterend','<p role=status>Protection enregistrée sur cet appareil.</p>')
  }
  function tile(i){
-  return '<div class="tile" style="text-align:center"><p>🔒 Profil '+(i+1)+'</p>'+btn('Ouvrir','choose('+i+')','go')+'<p>'+controls(i)+'</p></div>'
+  return '<div class="tile" style="text-align:center"><div style="max-width:145px;margin:0 auto 12px">'+portrait(i)+'</div><p>🔒 '+nameMarkup(i)+'</p>'+btn('Ouvrir','choose('+i+')','go')+'<p>'+controls(i)+'</p></div>'
  }
  function controls(i){
   return btn(has(i)?'Changer le code':'Protéger ce profil','profileLock.manage('+i+')')+(has(i)?' '+btn('Retirer le verrou','profileLock.remove('+i+')'):'')
  }
  return {install,enter,lock,has,manage,remove,tile,controls,configured:()=>!!config,canEdit:i=>!has(i)||opened&&active===i&&!locked}
 })()
+
