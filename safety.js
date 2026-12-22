@@ -96,17 +96,29 @@ const localFilms=(()=>{
  async function manage(entries){
   entries=[...new Map([...allVideoEntries,...entries]).entries()];
   try{if(!await authorize())return}catch{alert('Vérification parentale impossible.');return}
-  const panel=document.createElement('dialog');panel.innerHTML='<h2>Vidéos pédagogiques locales</h2><p>Toutes les classes du CM au collège sont accessibles ici. Choisis la leçon et ajoute une vidéo MP4 ou WebM dont tu disposes légalement. Elle reste sur cet appareil.</p><label>Leçon <select></select></label><p><input type="file" accept="video/mp4,video/webm,.mp4,.webm"></p><p role="status"></p><button type="button" data-do="save">Ajouter la vidéo</button> <button type="button" data-do="delete">Retirer toutes les vidéos de cette leçon</button> <button type="button" data-do="close">Fermer</button><hr><h3>Installer un lot entier</h3><p>Choisis un ou plusieurs ZIP préparés. Les vidéos sont associées automatiquement aux leçons, sans ouvrir de site Internet.</p><input type="file" data-pack accept=".zip,application/zip" multiple aria-label="Lots de vidéos"><p><button type="button" class="go" data-do="batch">Installer les lots</button></p><p role="status" data-batch></p>';
-  const select=panel.querySelector('select'),input=panel.querySelector('input'),status=panel.querySelector('[role=status]');
+  const panel=document.createElement('dialog');panel.innerHTML='<h2>Installer les vidéos</h2><p>Choisis les fichiers ZIP dans <strong>Téléchargements</strong>. L’installation démarre automatiquement.</p><input type="file" data-pack accept=".zip,application/zip,application/x-zip-compressed" multiple hidden aria-label="Lots de vidéos"><button type="button" class="go" data-do="batch" style="width:100%;padding:16px;font-size:1.15rem">📂 Choisir les fichiers ZIP</button><p role="status" aria-live="polite" data-batch></p><button type="button" data-do="close">Terminer</button><details style="margin-top:16px"><summary>Gestion avancée (une leçon)</summary><label>Leçon <select></select></label><p><input data-single type="file" accept="video/mp4,video/webm,.mp4,.webm"></p><p data-single-status role="status"></p><button type="button" data-do="save">Ajouter la vidéo</button> <button type="button" data-do="delete">Retirer toutes les vidéos de cette leçon</button></details>';
+  const select=panel.querySelector('select'),input=panel.querySelector('[data-single]'),status=panel.querySelector('[data-single-status]');
   for(const [key,title] of entries){const opt=document.createElement('option');opt.value=key;opt.textContent=title;select.append(opt)}
   async function refresh(){let k=select.value;let r=await read(k);if(k===select.value)status.textContent=clips(r).length?clips(r).length+' vidéo(s) : '+clips(r).map(v=>v.title||v.file.name).join(' · '):'Aucune vidéo installée.'}
   select.onchange=()=>{input.value='';refresh().catch(()=>status.textContent='Stockage indisponible.')};
   panel.querySelector('[data-do=save]').onclick=async()=>{let f=input.files[0],k=select.value;if(!f||!(/\.(mp4|webm)$/i.test(f.name))||!['video/mp4','video/webm',''].includes(f.type)){status.textContent='Choisis une vidéo MP4 ou WebM.';return}try{await save(k,merge(await read(k),[{file:f}]));input.value='';await refresh()}catch{status.textContent='Impossible de stocker cette vidéo (espace disponible ?).'}};
   panel.querySelector('[data-do=delete]').onclick=async()=>{if(confirm('Retirer toutes les vidéos de cette leçon ?'))try{await save(select.value,null);await refresh()}catch{status.textContent='Suppression impossible.'}};
-  const batch=panel.querySelector('[data-pack]'),batchStatus=panel.querySelector('[data-batch]'),batchButton=panel.querySelector('[data-do=batch]')
-  batchButton.onclick=async()=>{if(!batch.files.length){batchStatus.textContent='Choisis le ou les fichiers ZIP.';return}batchButton.disabled=true;batch.disabled=true;try{const r=await importPacks([...batch.files],entries,msg=>batchStatus.textContent=msg);batchStatus.textContent=r.count+' vidéos installées !'+(r.skip?' '+r.skip+' leçons d’un autre niveau ignorées.':'');batch.value='';await refresh()}catch(e){batchStatus.textContent='Installation impossible : '+(e?.message||'espace de stockage insuffisant.')}finally{batchButton.disabled=false;batch.disabled=false}}
-  panel.querySelector('[data-do=close]').onclick=()=>panel.close();panel.onclose=()=>panel.remove();document.body.append(panel);panel.showModal();refresh().catch(()=>status.textContent='Stockage indisponible.');
-  const lock=()=>{if(document.hidden&&panel.open)panel.close()};document.addEventListener('visibilitychange',lock);panel.addEventListener('close',()=>document.removeEventListener('visibilitychange',lock),{once:true})
+  const batch=panel.querySelector('[data-pack]'),batchStatus=panel.querySelector('[data-batch]'),batchButton=panel.querySelector('[data-do=batch]'),closeButton=panel.querySelector('[data-do=close]');
+  let picking=false,busy=false;
+  batchButton.onclick=()=>{if(busy)return;picking=true;batch.value='';batch.click()};
+  batch.addEventListener('cancel',()=>{picking=false;batchStatus.textContent='Aucun fichier choisi. Tu peux réessayer.'});
+  input.addEventListener('click',()=>{picking=true});input.addEventListener('cancel',()=>{picking=false});input.addEventListener('change',()=>{picking=false});
+  batch.onchange=async()=>{
+   picking=false;if(!batch.files.length||busy)return;
+   busy=true;batchButton.disabled=true;closeButton.disabled=true;batchStatus.textContent='Installation en cours… Garde cette page ouverte.';
+   const files=[...batch.files];let total=0,skips=0,failed=[];
+   try{for(let i=0;i<files.length;i++){try{const r=await importPacks([files[i]],entries,msg=>batchStatus.textContent='Lot '+(i+1)+'/'+files.length+' · '+msg);total+=r.count;skips+=r.skip}catch(e){failed.push(files[i].name+' : '+(e?.message||'erreur de stockage'))}}
+   batchStatus.textContent=(total?'✓ '+total+' vidéos installées ! ':'')+(skips?skips+' leçons ignorées. ':'')+(failed.length?'Échec : '+failed.join(' ; '):'Tu peux choisir un autre lot ou terminer.');await refresh()
+   }finally{busy=false;batchButton.disabled=false;closeButton.disabled=false;batch.value=''}
+  };
+  closeButton.onclick=()=>{if(!busy)panel.close()};panel.addEventListener('cancel',e=>{if(busy)e.preventDefault()});panel.onclose=()=>panel.remove();document.body.append(panel);panel.showModal();refresh().catch(()=>status.textContent='Stockage indisponible.');
+  const lock=()=>{if(document.hidden&&panel.open&&!picking&&!busy)panel.close()};document.addEventListener('visibilitychange',lock);panel.addEventListener('close',()=>document.removeEventListener('visibilitychange',lock),{once:true});
+
  }
  return {player,manage}
 })();
