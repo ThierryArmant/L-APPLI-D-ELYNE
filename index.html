@@ -295,6 +295,7 @@ function openStorage(){
 const avatars=['🦊 Renard','🐼 Panda','🐬 Dauphin','🦉 Chouette'],sessions=new Map()
 let active=0,storageKey='carnetCM2'
 function choose(i,greet=true){profileLock.enter(i,greet)}
+function openCollege(g){if(![6,5,4,3].includes(g)||!profileLock.canEdit(active))return;location.href='college.html?profil='+active+'&classe='+g}
 function openCarnet(i,greet=true){
  document.querySelector('header').inert=false
  document.querySelector('header').style.display='' 
@@ -310,6 +311,8 @@ function openCarnet(i,greet=true){
  pausedTask=null;queue=[];cur=null;bookId=null;roundAnswers=[];nextRoute=null
  avatarHeader()
  home()
+ const route=new URLSearchParams(location.search),work=route.get('atelier'),g=route.get('classe')
+ if((work==='dictee'||work==='anglais')&&['6e','5e','4e','3e','CM2'].includes(g)){history.replaceState(null,'',location.pathname);if(work==='dictee')dictations(g);else englishPage(g);return}
  if(greet){playClip(readKey("hello"+i)?2:1);if(!muted)writeKey("hello"+i,"1")}
 }
 const themes=['Forêt','Île tropicale','K-pop • Chasseuses','Nuit étoilée']
@@ -404,7 +407,7 @@ function resumeTask(){
  bookId=pausedTask.bookId;again=pausedTask.again
  main.replaceChildren(pausedTask.page);pausedTask=null;scrollTo(0,0)
 }
-function home(){show('<div class=hero><div><small>'+themes[theme(active)].toUpperCase()+' • CM2</small><h1>Bonjour'+(readKey('cm2Name'+active)?' '+nameMarkup(active):'')+' !</h1><p>On part pour une aventure en cinq questions ?</p>'+btn('Lancer le défi →','mix()','go')+'<p><small>'+meter()+'</small></p></div>'+scene()+'</div>'+(d.retry.length?'<p>'+btn('Relever mes défis à nouveau · '+d.retry.length,'retry()')+'</p>':'')+'<div class=row>'+btn('♫ Loisirs','leisure.open()','go')+btn('📖 Mes leçons','notebook()')+btn('Mes devoirs · ONE','homework()')+btn('✎ Dictées au stylet','dictations()')+btn('Frise illustrée','timeline()')+btn('🔬 Expériences','lab()')+'</div><section style="margin-top:14px;padding:18px"><b>Mes défis sur mesure</b><p>Choisis une matière ou laisse-moi te proposer un atelier.</p>'+btn('Mon parcours adapté','takeRoute(recommend())','go')+' '+btn('Maths et français','personalStart(2)')+'</section><h2 id=subjects>Mes coins de révision</h2><div class=grid>'+names.map((n,i)=>btn('<i>'+['🧮','✍️','🏛️','🌍','🔬','📚','💬','🤝','🎨'][i]+'</i><b>'+n+'</b><small>'+desc[i]+'</small>','openTopic('+i+')','tile" style="background:'+['#ffebc7','#e7e1ff','#ffdfd8','#daf1fc','#daf2df','#fbe1ed'][i%6])).join('')+'</div>')}
+function home(){show('<div class=hero><div><small>'+themes[theme(active)].toUpperCase()+' • CM2</small><h1>Bonjour'+(readKey('cm2Name'+active)?' '+nameMarkup(active):'')+' !</h1><p>On part pour une aventure en cinq questions ?</p>'+btn('Lancer le défi →','mix()','go')+'<p><small>'+meter()+'</small></p></div>'+scene()+'</div>'+(d.retry.length?'<p>'+btn('Relever mes défis à nouveau · '+d.retry.length,'retry()')+'</p>':'')+'<div class=row>'+btn('♫ Loisirs','leisure.open()','go')+btn('📖 Mes leçons','notebook()')+btn('Mes devoirs · ONE','homework()')+btn('✎ Dictées au stylet','dictations()')+btn('Frise illustrée','timeline()')+btn('🔬 Expériences','lab()')+'</div><section style="margin-top:14px;padding:18px"><b>Mes défis sur mesure</b><p>Choisis une matière ou laisse-moi te proposer un atelier.</p>'+btn('Mon parcours adapté','takeRoute(recommend())','go')+' '+btn('Maths et français','personalStart(2)')+'</section><section style="margin-top:14px;padding:18px"><h2>Choisir ma classe</h2><div class=row><b>CM1 / CM2 ✓</b> '+[6,5,4,3].map(g=>btn(g+'e','openCollege('+g+')')).join('')+'</div></section><h2 id=subjects>Mes coins de révision</h2><div class=grid>'+names.map((n,i)=>btn('<i>'+['🧮','✍️','🏛️','🌍','🔬','📚','💬','🤝','🎨'][i]+'</i><b>'+n+'</b><small>'+desc[i]+'</small>','openTopic('+i+')','tile" style="background:'+['#ffebc7','#e7e1ff','#ffdfd8','#daf1fc','#daf2df','#fbe1ed'][i%6])).join('')+'</div>')}
 const math=['Addition','Soustraction','Multiplication','Division','Problèmes CE2','Problèmes CM1','Problèmes CM2','Fractions','Décimaux','Géométrie','Mesures','Proportionnalité','Logique','Probabilités','Durées']
 function calc(k,t){let a=12+rand(77),b=2+rand(8),c=2+rand(9),m=t||b,n=1+rand(10),r=rand(b-1)+1,f=x=>x.toFixed(1).replace('.',','),v=a*b
 let [q,x,h]=[
@@ -926,10 +929,10 @@ async function initCarnet(){
  let initial=0,first=true;try{first=readKey('cm2Avatar')===null&&!readKey('carnetCM2');initial=Number(readKey('cm2Avatar'))}catch{}
 muted=readKey('voixMute')==='1';audioLabel()
 if(profileLock.configured()){document.querySelector('header').style.display='none';profiles();return}
-choose(initial,false);if(first)profiles()
+const requested=new URLSearchParams(location.search).get('profil');if(requested!==null&&/^[0-3]$/.test(requested))initial=Number(requested);choose(initial,false);if(first&&requested===null)profiles()
 }
 </script>
-<script src="profile-lock.js?v=18"></script><script src="dictation.js?v=18"></script><script src="english-voices.js?v=18"></script><script src="homework.js?v=16"></script><script src="family.js?v=16"></script><script src="videos.js?v=16"></script><script src="french.js?v=16"></script><script src="history.js?v=16"></script><script src="lessons.js?v=16"></script><script src="lab.js?v=16"></script><script src="adapt.js?v=atelier7"></script><script src="levels.js?v=16"></script><style>
+<script src="profile-lock.js?v=19"></script><script src="dictation.js?v=18"></script><script src="english-voices.js?v=18"></script><script src="homework.js?v=16"></script><script src="family.js?v=16"></script><script src="videos.js?v=16"></script><script src="french.js?v=16"></script><script src="history.js?v=16"></script><script src="lessons.js?v=16"></script><script src="lab.js?v=16"></script><script src="adapt.js?v=atelier7"></script><script src="levels.js?v=16"></script><style>
 #fun{width:660px;max-width:96vw;max-height:94dvh;text-align:left;padding:clamp(14px,3vw,26px)}
 #fun h2{margin:6px 0}
 #fun .deck{background:linear-gradient(130deg,#241955,#63369a);color:white;padding:16px;border-radius:20px;margin:12px 0}
