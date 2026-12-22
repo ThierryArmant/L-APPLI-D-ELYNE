@@ -566,7 +566,7 @@ function revisitText(){
  pop.showModal()
 }
 function scratchPaper(i){
- return '<details class="paper" ontoggle="if(this.open) setupPaper(this)"><summary>✎ Mon brouillon</summary><div class="pens"><button aria-pressed="true">Stylo</button><button aria-pressed="false">Gomme</button><button disabled>Annuler</button><button disabled>Refaire</button><button disabled>Effacer</button></div><canvas width="1440" height="960" aria-label="Brouillon au doigt ou au stylet"></canvas><div class="paperFoot"><select aria-label="Papier"><option>Carreaux</option><option>Lignes</option><option>Uni</option></select><button onclick="this.closest(\'details\').open=false">Replier</button></div><small>Ce brouillon reste ici jusqu’à la question suivante. Donne ta réponse juste au-dessus.</small></details>'
+ return '<details class="paper" ontoggle="if(this.open) setupPaper(this)"><summary>✎ Mon cahier de brouillon</summary><div class="pens"><button aria-pressed="true">Stylo</button><button aria-pressed="false">Gomme</button><button disabled>Annuler</button><button disabled>Refaire</button><button disabled>Effacer</button></div><canvas width="1440" height="960" aria-label="Brouillon au doigt ou au stylet"></canvas><div class="paperFoot"><select aria-label="Papier"><option>Carreaux</option><option>Lignes</option><option>Uni</option></select><button onclick="this.closest(\'details\').open=false">Replier</button></div><small>Ce brouillon reste ici jusqu’à la question suivante. Donne ta réponse juste au-dessus.</small></details>'
 }
 function setupPaper(el){
  if(el.dataset.ready)return
@@ -1010,7 +1010,7 @@ if(profileLock.configured()||requested===null){document.querySelector('header').
 if(requested!==null&&/^[0-3]$/.test(requested))initial=Number(requested);choose(initial,false);if(first&&requested===null)profiles()
 }
 </script>
-<script src="safety.js?v=29"></script><script src="profile-lock.js?v=29"></script><script src="dictation.js?v=18"></script><script src="english-voices.js?v=18"></script><script src="homework.js?v=16"></script><script src="family.js?v=16"></script><script src="videos.js?v=29"></script><script src="french.js?v=16"></script><script src="history.js?v=21"></script><script src="lessons.js?v=29"></script><script src="lab.js?v=16"></script><script src="adapt.js?v=atelier7"></script><script src="levels.js?v=16"></script><style>
+<script src="safety.js?v=30"></script><script src="profile-lock.js?v=30"></script><script src="dictation.js?v=18"></script><script src="english-voices.js?v=18"></script><script src="homework.js?v=16"></script><script src="family.js?v=16"></script><script src="videos.js?v=30"></script><script src="french.js?v=16"></script><script src="history.js?v=21"></script><script src="lessons.js?v=30"></script><script src="lab.js?v=16"></script><script src="adapt.js?v=atelier7"></script><script src="levels.js?v=16"></script><style>
 #fun{width:660px;max-width:96vw;max-height:94dvh;text-align:left;padding:clamp(14px,3vw,26px)}
 #fun h2{margin:6px 0}
 #fun .deck{background:linear-gradient(130deg,#241955,#63369a);color:white;padding:16px;border-radius:20px;margin:12px 0}
@@ -1209,7 +1209,7 @@ const leisure=(()=>{
 })()
 </script>
 <section id="offlinePanel" style="margin-top:24px;padding:16px">
-<details><summary>📲 Installer sur la tablette · version 29</summary>
+<details><summary>📲 Installer sur la tablette · version 30</summary>
 <p id="offlineState" role=status>Préparation du mode hors connexion…</p>
 <progress id="offlineProgress" aria-label="Fichiers disponibles" style="width:100%;accent-color:var(--accent);height:18px"></progress>
 <p id="offlineFiles" hidden></p>
