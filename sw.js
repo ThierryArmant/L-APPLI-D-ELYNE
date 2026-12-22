@@ -1,11 +1,12 @@
-const root=self.registration.scope,prefix='renard:'+root+':',version='11',name=prefix+version
+const root=self.registration.scope,prefix='renard:'+root+':',version='12',name=prefix+version
 const files=['index.html','app.webmanifest','fox192.png','fox512.png','stories.webp','cards.webp','epoques.webp','french.js','history.js','lab.js','adapt.js','levels.js','lessons.js',...Array.from({length:40},(_,i)=>'audio/'+String(i+1).padStart(2,'0')+'.mp3')]
 const url=f=>new URL(f,root).href
 async function download(cache,f,signal){
  const r=await fetch(url(f),{cache:'reload',signal})
  if(!r.ok||r.redirected||r.status!==200)throw Error(f)
- if(f==='index.html'){if(!(await r.clone().text()).includes('function stepPicture('))throw Error('version')}
+ if(f==='index.html'){if(!(await r.clone().text()).includes('function roundEnd('))throw Error('version')}
  else if((r.headers.get('content-type')||'').includes('text/html'))throw Error(f)
+ if(f==='lessons.js'&&!(await r.clone().text()).includes('lucas(s)'))throw Error('version')
  if(f==='adapt.js'&&!(await r.clone().text()).includes('function personalItem('))throw Error('version')
  await cache.put(url(f),r)
 }
