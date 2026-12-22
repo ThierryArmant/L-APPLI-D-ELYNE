@@ -95,10 +95,15 @@ body:has(main>.hero) #offlinePanel{display:block}#offlinePanel{display:none}#off
 .heroPortrait{width:min(74%,285px);justify-self:center;align-self:center;margin:24px auto;aspect-ratio:1;border:6px solid #fff9ee;border-radius:50%;box-shadow:0 0 0 2px #dbb573,0 10px 24px #30204c26}
 .hero h1,#profile,.tile{overflow-wrap:anywhere}
 @media(max-width:600px){.heroPortrait{width:min(42%,165px);margin:18px auto 0}}
+.resetAction{color:#93223e;border-color:#b86577;background:#fff6f5}
+.resetAction:disabled{opacity:.5}
+#resetBox{width:min(440px,92vw);box-sizing:border-box}
+#resetBox input{display:block;width:100%;box-sizing:border-box;margin:10px 0}
 </style><header><button onclick="home();playClip(3)">Mon carnet</button><button id=menu aria-expanded="false" aria-controls=links onclick="this.setAttribute('aria-expanded',this.getAttribute('aria-expanded')!=='true')">☰ Menu</button><nav id=links><button onclick="notebook()">Leçons</button><button id=audioMenu onclick="audioSettings()">🔊 Voix</button><button id=profile onclick="profiles()">Profils</button><button onclick="books()">Lecture</button><button onclick="album()">Mes cartes</button><button onclick="leisure.open()">♫ Loisirs</button><button onclick="stats()">Progrès</button></nav></header><main></main><dialog></dialog>
 <script>
 const $=s=>document.querySelector(s),main=$('main'),pop=$('dialog'),rand=n=>Math.floor(Math.random()*n),pick=a=>a[rand(a.length)],shuffle=a=>{a=[...a];for(let i=a.length-1;i;i--){let j=rand(i+1);[a[i],a[j]]=[a[j],a[i]]}return a},btn=(label,fn,c='')=>'<button class="'+c+'" onclick="'+fn+'">'+label+'</button>'
-let d={stars:0,log:{},read:[],retry:[],seen:{}},timer,voice=true
+function emptyProgress(){return {stars:0,log:{},read:[],retry:[],seen:{}}}
+let d=emptyProgress(),timer,voice=true
 const player=new Audio()
 let muted=false,lastClip=0,streak=0,errors=0
 function silence(){player.pause()}
@@ -208,7 +213,7 @@ function choose(i,greet=true){
  if(active!==i)leisure.switchUser()
  active=i
  storageKey='carnetCM2'+(i||'')
- d=sessions.get(i)||{stars:0,log:{},read:[],retry:[],seen:{}}
+ d=sessions.get(i)||emptyProgress()
  if(!sessions.has(i)){try{Object.assign(d,JSON.parse(readKey(storageKey)||'{}'))}catch{warnStorage()}}
  writeKey('cm2Avatar',String(i))
  sessions.set(i,d)
@@ -666,7 +671,50 @@ function timed(){silence();let n=0;$('article').innerHTML=stories[bookId][1].rep
 function stopRead(full){clearInterval(timer);elapsed=full?Math.max(.1,Math.min(60,(performance.now()-started)/1000)):60;$('#clock').innerHTML='Touche le dernier mot lu.';if(full)lastWord($('article span:last-child'),words.length);else {window.scrollTo(0,0);playClip(37)}}
 function lastWord(el,n){if(!elapsed)return;$('.sel')?.classList.remove('sel');el.classList.add('sel');$('#clock').innerHTML=n+' mots en '+elapsed.toFixed(1)+' s. <label>Erreurs <input style="width:82px" id=err type=number min=0 max='+n+' value=0></label>'+btn('Bilan','finishRead('+n+')','go')+' '+btn('Refaire','readBook(bookId)')}
 function finishRead(n){let e=$('#err').valueAsNumber;if(!Number.isInteger(e)||e<0||e>n)return alert('Vérifie le nombre d’erreurs.');let score=Math.round((n-e)*60/elapsed);d.read.unshift([bookId,n,e,Math.round(elapsed*10)/10,score,new Date().toLocaleDateString('fr')]);save();show('<section><h1>'+score+' mots corrects par minute</h1><p>'+n+' mots lus, '+e+' erreur(s). '+(elapsed<60?'Estimation sur un texte terminé en moins d’une minute.':'')+' Pense aussi à respirer aux virgules et à faire vivre les dialogues.</p>'+btn('Comprendre le récit',"levelsFor(5,bookId,0,'book')",'go')+' '+btn('Relire','readBook(bookId)')+'</section>')}
-function stats(){show('<h1>Mes progrès</h1><section><b>'+d.stars+' ★ · '+meter()+'</b><p>Une carte à la première étoile, puis toutes les trois étoiles. Chaque notion commence au CM2. Après au moins cinq exercices, 80 % de réussites autonomes sur plusieurs questions différentes permettent de progresser. Si plus de la moitié des exercices comportent une erreur, la difficulté peut baisser. La leçon seule ne fait pas baisser ton niveau.</p><p>Le bilan utilise les dix derniers exercices de chaque notion. Les reprises CM1 choisies à la main ne modifient pas le niveau.</p>'+Object.entries(d.log).filter(([s,r])=>r.n).map(([s])=>report(s,record(s))).join('')+'<h2>Lectures</h2>'+d.read.map(([j,n,e,t,v,date])=>'<p>'+date+' · '+stories[j][0]+' · '+n+' mots en '+t+' s · '+e+' erreur(s) · '+v+' mots corrects/min</p>').join('')+'<h2>En famille</h2><p>Cette page est publique. Les portraits et les progrès restent sur cet appareil. Utilise seulement une sauvegarde créée par ta famille. Pour changer d’appareil, exporte le fichier puis importe-le sur l’autre appareil. Garde une copie récente.</p>'+btn('Exporter','backup()')+' <label class=btn>Importer<input hidden type=file accept=".json" onchange="restore(this.files[0])"></label></section>')}
+function askReset(){
+ const id=active,key=storageKey
+ const box=document.createElement('dialog')
+ box.id='resetBox'
+ box.setAttribute('aria-labelledby','resetTitle')
+ box.innerHTML='<h2 id="resetTitle">Remettre à zéro le profil '+nameMarkup(id)+' ?</h2><p>Les étoiles ('+d.stars+'), les cartes, les exercices et les résultats de lecture seront effacés sur cet appareil.</p><p>Le prénom, le portrait, l’ambiance et les autres profils seront conservés.</p><label>Recopie <b>EFFACER</b> pour continuer<input autocomplete="off" autocapitalize="characters" spellcheck="false"></label><div class="row"><button autofocus>Annuler</button><button class="resetAction" disabled>Confirmer la remise à zéro</button></div><p role="alert"></p>'
+ const input=box.querySelector('input'),[cancel,apply]=box.querySelectorAll('button')
+ const matches=()=>input.value.trim().toUpperCase()==='EFFACER'
+ input.oninput=()=>{apply.disabled=!matches()}
+ cancel.onclick=()=>box.close()
+ box.onclose=()=>box.remove()
+ apply.onclick=async()=>{
+  if(apply.disabled||!matches()||active!==id||storageKey!==key)return
+  const fresh=emptyProgress(),value=JSON.stringify(fresh)
+  input.disabled=cancel.disabled=apply.disabled=true
+  box.oncancel=e=>e.preventDefault()
+  try{
+   if(database)await new Promise((resolve,reject)=>{
+    const tx=database.transaction('carnets','readwrite')
+    tx.oncomplete=()=>resolve()
+    tx.onabort=()=>reject(tx.error)
+    tx.objectStore('carnets').put(value,key)
+   })
+   else localStorage.setItem(key,value)
+  }catch{
+   box.querySelector('[role=alert]').textContent='Enregistrement impossible. Les progrès sont conservés.'
+   box.oncancel=null
+   cancel.disabled=false
+   return
+  }
+  cache.set(key,value)
+  sessions.set(id,fresh)
+  box.close()
+  if(active===id){
+   streak=errors=0
+   choose(id,false)
+   stats()
+   main.querySelector('h1').insertAdjacentHTML('afterend','<p role="status">Remise à zéro terminée pour '+nameMarkup(id)+' · 0 étoile.</p>')
+  }
+ }
+ document.body.append(box)
+ box.showModal()
+}
+function stats(){show('<h1>Mes progrès</h1><section><b>'+d.stars+' ★ · '+meter()+'</b><p>Une carte à la première étoile, puis toutes les trois étoiles. Chaque notion commence au CM2. Après au moins cinq exercices, 80 % de réussites autonomes sur plusieurs questions différentes permettent de progresser. Si plus de la moitié des exercices comportent une erreur, la difficulté peut baisser. La leçon seule ne fait pas baisser ton niveau.</p><p>Le bilan utilise les dix derniers exercices de chaque notion. Les reprises CM1 choisies à la main ne modifient pas le niveau.</p>'+Object.entries(d.log).filter(([s,r])=>r.n).map(([s])=>report(s,record(s))).join('')+'<h2>Lectures</h2>'+d.read.map(([j,n,e,t,v,date])=>'<p>'+date+' · '+stories[j][0]+' · '+n+' mots en '+t+' s · '+e+' erreur(s) · '+v+' mots corrects/min</p>').join('')+'<h2>En famille</h2><p>Cette page est publique. Les portraits et les progrès restent sur cet appareil. Utilise seulement une sauvegarde créée par ta famille. Pour changer d’appareil, exporte le fichier puis importe-le sur l’autre appareil. Garde une copie récente.</p>'+btn('Exporter','backup()')+' <label class=btn>Importer<input hidden type=file accept=".json" onchange="restore(this.files[0])"></label><hr><h3>Remise à zéro</h3><p>Pour garder une copie des résultats de '+nameMarkup(active)+', utilise « Exporter » avant de continuer.</p>'+btn('Remettre à zéro','askReset()','resetAction')+'</section>')}
 function backup(){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(d)],{type:'application/json'}));a.download='Carnet-'+profileName(active).replace(/[^\p{L}\p{N}_-]/gu,'-')+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)}
 async function restore(f){if(!f)return;try{let data=JSON.parse(await f.text()),raw=JSON.stringify(data);if(/[<>]|__proto__|constructor|prototype/i.test(raw)||!Number.isSafeInteger(data.stars)||data.stars<0||!data.log||!data.seen||!Array.isArray(data.read)||!Array.isArray(data.retry)||data.retry.some(a=>!Array.isArray(a)||!Array.isArray(a[3])||typeof a[1]!=='string'||!names[a[4]])||data.read.some(a=>!Array.isArray(a)||!stories[a[0]])||Object.values(data.log).some(a=>![0,1,2].includes(a.l)))throw Error();if(confirm('Remplacer les progrès du profil '+profileName(active)+' par la sauvegarde de '+data.stars+' étoiles ?')){d=data;save();home()}}catch{alert('Sauvegarde non reconnue.')}}
 async function initCarnet(){
