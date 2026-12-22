@@ -34,7 +34,7 @@ casesFor('Arts et mouvement','L’unisson|Tous font le même geste en même temp
 casesFor('Arts visuels','Le premier plan|Partie qui paraît la plus proche.|Un grand arbre devant les maisons cache une partie du village. Sur quel plan est cet arbre ?;L’arrière-plan|Partie la plus éloignée.|Derrière le port et la ville, on devine les montagnes au loin. Où sont-elles dans l’image ?;Le portrait|Représentation d’une personne dont on montre les traits.|Une artiste peint le visage de sa sœur. Quel genre choisit-elle ?;La nature morte|Composition d’objets immobiles.|Une toile représente seulement une tasse et trois fruits. Quel est son genre ?;La perspective|Technique donnant une impression de profondeur.|Les deux rails dessinés semblent se rejoindre à l’horizon. Quelle technique crée cette illusion ?')
 casesFor('Musique','La pulsation|Battement régulier.|Tu frappes du pied à intervalles réguliers pour accompagner une chanson. Que marques-tu ?;Le tempo|Vitesse de la pulsation.|Le chef passe de 60 à 90 battements par minute. Que modifie-t-il ?;Le timbre|Couleur sonore propre à une voix ou un instrument.|Tu reconnais la flûte et le piano qui jouent la même note aussi fort. Grâce à quoi ?;La hauteur|Caractère grave ou aigu du son.|Tu chantes la même mélodie plus aigu sans chanter plus fort. Que changes-tu ?;L’intensité|Force du son.|L’orchestre joue de plus en plus fort sans accélérer. Quel paramètre varie ?')
 casesFor('EPS et coopération','Le témoin|Objet transmis lors du relais.|Que se passent les coureurs de main en main pour poursuivre le relais ?;La zone de transmission|Espace prévu pour échanger le témoin.|Entre quelles limites tracées sur la piste les deux partenaires doivent-ils faire l’échange ?;Le chronométreur|Personne qui mesure la durée de la course.|Qui déclenche la montre au départ et l’arrête à l’arrivée ?;L’observateur|Personne chargée de relever des indices sur une action.|Qui note sur une fiche si la transmission a eu lieu sans ralentir ?;Le receveur|Coureur qui prend le témoin du partenaire.|Au moment de la transmission, quel coureur tend la main pour recevoir l’objet ?')
-const tierNames=['1 · Les bases','2 · CM2 guidé','3 · CM2 autonome']
+const tierNames=['1 · Je découvre','2 · Je m’entraîne','3 · Je relève un défi']
 function levelsFor(i,k,t=0,mode='skill',v=''){
  const s=t?'Table de '+t:mode==='book'?stories[k][0]:mode==='memory'?'Dictée mémoire':mode==='verb'?times[k]:skills[i][k]
  const focus=times.includes(s)
@@ -46,7 +46,7 @@ function levelsFor(i,k,t=0,mode='skill',v=''){
  workshops[s]?['Reconnaître un mot avec un indice','Retrouver sa définition','Résoudre une situation']:
  ['Reconnaître avec deux choix','Comparer et appliquer la règle','Analyser une phrase ou écrire la réponse']
  const startAt=n=>"launchLevel("+[i,k,t,"'"+mode+"'","'"+v+"'",n].join(',')+")"
- show(btn('← '+names[i],'openTopic('+i+')')+'<h1>'+s+(v?' · '+v:'')+'</h1>'+videoHelp(s,i,'',false,mode==='columns')+'<section><h2>Choisis ton entraînement</h2>'+btn('Automatique · '+skillName(s),startAt(-1),'go')+'<p>Le mode automatique suit tes résultats. Tu peux aussi garder le même niveau pour toute la série.</p>'+tierNames.map((x,n)=>'<p>'+btn('<b>'+x+'</b><br><small>'+details[n]+'</small>',startAt(n),'tile')+'</p>').join('')+btn('📖 Ma leçon',"lesson('"+s+"',"+i+",false)")+'</section>')
+ show(btn('← '+names[i],'openTopic('+i+')')+'<h1>'+s+(v?' · '+v:'')+'</h1>'+videoHelp(s,i,'',false,mode==='columns')+'<section><h2>Choisis ton entraînement</h2>'+btn('Automatique · '+skillName(s),startAt(-1),'go')+'<p>Le mode automatique suit tes résultats. Tu peux aussi garder le même niveau pour toute la série.</p>'+tierNames.map((x,n)=>'<p>'+btn('<b>'+x+' · '+difficultyWords[n]+'</b><br><small>'+details[n]+'</small>',startAt(n),'tile')+'</p>').join('')+btn('📖 Ma leçon',"lesson('"+s+"',"+i+",false)")+'</section>')
 }
 function launchLevel(i,k,t,mode,v,n){
  const manual=n<0?null:n
@@ -147,3 +147,4 @@ for(const [s,rows] of Object.entries(workshops)){
  const words=rows.filter((r,j)=>j%3===0).map(r=>[r[1],r[0].split('? ')[1]])
  sheets[s][0]+='<br><br><b>Les repères de cet atelier</b>'+words.map(([x,y])=>'<br><b>'+x+'</b> · '+y).join('')
 }
+

@@ -1,8 +1,7 @@
 let support=false,choosing=false
 function skillName(s){
  const r=record(s)
- if(!r.n)return 'Départ CM2'
- return ['Bases à revoir','CM2 guidé','CM2 autonome'][r.l]
+ return difficultyNames[r.l]
 }
 function rates(results=[]){
  const n=results.length, count=c=>results.filter(x=>x===c).length
@@ -252,3 +251,4 @@ function wordStory(s,l,v){
  }
  return [q,x,h,[...new Set(wrong.filter(a=>a!==x))],1,s,null,why]
 }
+
