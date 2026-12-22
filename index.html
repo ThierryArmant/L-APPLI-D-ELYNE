@@ -269,6 +269,14 @@ body .videoHelp{background:#ffefd2;color:#65370b;border:2px solid #cf8b36;min-he
 .levelPicker button.levelChoice:hover,.levelPicker button.levelChoice:focus-visible{border-color:var(--stepInk);background:#f8fafc;transform:none}
 .levelPicker button.levelChoice[aria-current="true"] .stepBlock{outline:2px solid var(--stepInk);outline-offset:2px}
 @media(max-width:480px){.levelPicker{gap:4px}.levelPicker button.levelChoice{padding:3px 3px 7px}.levelPicker .stepSpace{height:108px}.levelPicker .stepBlock{height:49px;font-size:23px}.levelPicker .levelChoice:nth-child(2) .stepBlock{height:77px}.levelPicker .levelChoice:nth-child(3) .stepBlock{height:108px}.levelPicker .levelTitle{font-size:14px}.levelPicker .levelWord,.levelPicker .levelDetail{font-size:12px}.levelPicker .currentLabel{font-size:10px!important}}
+
+/* Consigne et données distinctes de la question. */
+.exerciseInstruction,.exerciseContext{margin:0 0 12px;padding:12px 15px;border-radius:12px;background:#f4f6fa;color:#34465b;border:1px solid #d5dfe8}
+.exerciseInstruction span,.exerciseContext span{display:block;color:#52677b;text-transform:uppercase;font-size:12px;font-weight:800;letter-spacing:.045em;margin-bottom:3px}
+.exerciseInstruction strong{display:block;font-size:clamp(16px,2.4vw,19px);font-weight:650;line-height:1.4}
+.exerciseContext p,.questionContext{margin:3px 0 0;font-size:clamp(17px,2.6vw,21px);line-height:1.45;font-weight:500;overflow-wrap:break-word}
+.focusedExercise .questionCard h2,.focusedQuiz .questionCard h2{margin-bottom:0}
+.questionContext{margin-top:12px;padding-top:10px;border-top:1px solid #a8c9e0}
 </style><header><button hidden id=lockNow onclick="profileLock.lock()">🔒 Verrouiller</button><button onclick="home();playClip(3)">Mon carnet</button><button onclick="returnProfiles()">Changer de profil</button><button id=menu aria-expanded="false" aria-controls=links onclick="this.setAttribute('aria-expanded',this.getAttribute('aria-expanded')!=='true')">☰ Menu</button><nav id=links><button onclick="notebook()">Leçons</button><button id=audioMenu onclick="audioSettings()">🔊 Voix</button><button id=profile onclick="profiles()">Personnaliser mon profil</button><button onclick="books()">Lecture</button><button onclick="album()">Mes cartes</button><button onclick="leisure.open()">♫ Loisirs</button><button onclick="stats()">Progrès</button></nav></header><main></main><dialog></dialog>
 <script>
 const $=s=>document.querySelector(s),main=$('main'),pop=$('dialog'),rand=n=>Math.floor(Math.random()*n),pick=a=>a[rand(a.length)],shuffle=a=>{a=[...a];for(let i=a.length-1;i;i--){let j=rand(i+1);[a[i],a[j]]=[a[j],a[i]]}return a},btn=(label,fn,c='')=>'<button class="'+c+'" onclick="'+fn+'">'+label+'</button>'
@@ -683,10 +691,25 @@ function promptBlocks(q,i,s,free){
  }
  if(cur?.[6]?.personal&&i===1&&times.includes(s))action=free?'Écris uniquement le verbe conjugué, avec son auxiliaire si nécessaire.':'Choisis la forme du verbe qui convient.'
  if(cur?.[6]?.op)action='Commence à droite, dans la colonne des unités. Écris un chiffre par case. Laisse vides les cases inutiles à gauche.'
- if(s==='English'&&text.startsWith('Quel mot ou repère correspond à cet indice ? '))text='Comment dit-on en anglais « '+text.split(' ? ')[1]+' » ?'
+ // Séparer la consigne de la question, sans modifier la réponse attendue.
+ let detail='',context='',exchange=''
+ const transfer='Trouve la réponse dans ta tête, puis choisis son sens ou le repère associé. '
+ const complete='Complète la question pour obtenir cette réponse. '
+ const isTransfer=text.startsWith(transfer)
+ if(isTransfer){text=text.slice(transfer.length);detail=s==='English'?'Trouve le mot manquant, puis choisis sa traduction en français.':'Trouve la réponse, puis choisis sa définition ou le repère associé.'}
+ if(s==='English'&&text.startsWith(complete)){text=text.slice(complete.length);if(!isTransfer)detail='Choisis le mot anglais qui complète la question.'}
+ if(s==='English'&&text.includes(' — ')&&text.includes('…')){
+  const parts=text.split(' — ');text=parts.shift();exchange='<p class="questionContext"><b>Réponse donnée :</b> '+parts.join(' — ')+'</p>'
+  if(!detail)detail='Choisis le mot anglais qui complète la question.'
+ }
+ if(s==='English'&&text.startsWith('Quel mot ou repère correspond à cet indice ? ')){detail='Trouve la traduction en anglais.';text='Comment dit-on en anglais « '+text.split(' ? ')[1]+' » ?'}
  else if(s==='English'&&text.startsWith('Quelle explication correspond à « '))text=text.replace('Quelle explication correspond à','Que signifie en français')
- else if(text.startsWith('Quel mot ou repère correspond à cet indice ? '))text='Quel mot ou repère correspond à cet indice ?<span class="question-context">'+text.slice('Quel mot ou repère correspond à cet indice ? '.length)+'</span>'
- return '<div class="questionCard"><span class="questionLabel">Ta question</span><h2 id=q>'+ (text||action)+'</h2>'+(text?'<p class="instruction">'+action+'</p>':'')+'</div>'
+ else if(text.startsWith('Quel mot ou repère correspond à cet indice ? ')){detail='Retrouve le mot qui correspond à cet indice.';text=text.slice('Quel mot ou repère correspond à cet indice ? '.length)}
+ if(!exchange&&!text.includes('<')&&text.endsWith('?')){
+  const split=text.match(/^(.*[.!]\s+)([^.!?]+\?)$/s)
+  if(split){context=split[1].trim();text=split[2].trim()}
+ }
+ return (text?'<div class="exerciseInstruction"><span>Consigne</span><strong>'+(detail||action)+'</strong></div>':'')+(context?'<div class="exerciseContext"><span>Situation</span><p>'+context+'</p></div>':'')+'<div class="questionCard"><span class="questionLabel">Ta question</span><h2 id=q>'+(text||action)+'</h2>'+exchange+'</div>' 
 }
 const places=['unités','dizaines','centaines','milliers','dizaines de milliers']
 function startColumns(k,manual=null){
@@ -1059,7 +1082,7 @@ if(profileLock.configured()||requested===null){document.querySelector('header').
 if(requested!==null&&/^[0-3]$/.test(requested))initial=Number(requested);choose(initial,false);if(first&&requested===null)profiles()
 }
 </script>
-<script src="safety.js?v=33"></script><script src="profile-lock.js?v=33"></script><script src="dictation.js?v=33"></script><script src="english-voices.js?v=18"></script><script src="homework.js?v=16"></script><script src="family.js?v=16"></script><script src="videos.js?v=33"></script><script src="french.js?v=16"></script><script src="history.js?v=21"></script><script src="lessons.js?v=33"></script><script src="lab.js?v=16"></script><script src="adapt.js?v=33"></script><script src="levels.js?v=33"></script><style>
+<script src="safety.js?v=34"></script><script src="profile-lock.js?v=34"></script><script src="dictation.js?v=34"></script><script src="english-voices.js?v=18"></script><script src="homework.js?v=16"></script><script src="family.js?v=16"></script><script src="videos.js?v=34"></script><script src="french.js?v=16"></script><script src="history.js?v=21"></script><script src="lessons.js?v=34"></script><script src="lab.js?v=16"></script><script src="adapt.js?v=34"></script><script src="levels.js?v=34"></script><style>
 #fun{width:660px;max-width:96vw;max-height:94dvh;text-align:left;padding:clamp(14px,3vw,26px)}
 #fun h2{margin:6px 0}
 #fun .deck{background:linear-gradient(130deg,#241955,#63369a);color:white;padding:16px;border-radius:20px;margin:12px 0}
@@ -1258,7 +1281,7 @@ const leisure=(()=>{
 })()
 </script>
 <section id="offlinePanel" style="margin-top:24px;padding:16px">
-<details><summary>📲 Installer sur la tablette · version 33</summary>
+<details><summary>📲 Installer sur la tablette · version 34</summary>
 <p id="offlineState" role=status>Préparation du mode hors connexion…</p>
 <progress id="offlineProgress" aria-label="Fichiers disponibles" style="width:100%;accent-color:var(--accent);height:18px"></progress>
 <p id="offlineFiles" hidden></p>
