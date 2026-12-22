@@ -157,6 +157,27 @@ body:has(main>.hero) #offlinePanel{display:block}#offlinePanel{display:none}#off
 .airyReading .exercise,.airyReading .guidePage,.airyReading article,.airyReading #hint,.airyReading #answers button{font-size:20px;line-height:1.85;word-spacing:.1em;letter-spacing:.025em;text-align:left}
 .airyReading .spaceControl{background:#224876;color:white}
 @media(max-width:440px){.verbGrid{grid-template-columns:1fr}.guideNav button{font-size:15px}.guidePage ol{padding-left:22px}}
+.wordNote{display:block;color:#12695d;margin:9px 0 0}.guidePage details button{margin:4px}
+body button.termTip,body[data-theme] dialog button.termTip,body[data-theme] .exercise button.termTip{
+ display:inline!important;min-height:0!important;min-width:0!important;width:auto!important;max-width:none!important;padding:0!important;margin:0!important;
+ background:none!important;color:inherit!important;font:inherit!important;text-align:inherit;letter-spacing:inherit;line-height:inherit!important;vertical-align:baseline;
+ border:0!important;border-radius:0!important;box-shadow:none!important;text-decoration:underline dotted #087674 2px;text-underline-offset:4px;cursor:help;white-space:normal}
+body button.termTip:focus-visible,body button.termTip:hover{outline:2px solid #148078;outline-offset:2px}
+body .openWords{background:#e3f6f1;color:#075b54;border-color:#72b9ad}
+#wordBook{box-sizing:border-box;width:min(490px,94vw);max-width:94vw;max-height:85dvh;color:#192f4c;background:white;text-align:left;padding:0 18px 18px;border:0;border-radius:24px;overscroll-behavior:contain}
+#wordBook::backdrop{background:#12143077}
+#wordBook .wordHead{position:sticky;top:0;background:white;display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:1px solid #dee5ec;gap:6px;z-index:1}
+#wordBook button{font-size:16px;min-height:44px;margin:3px;padding:8px 12px;max-width:100%;overflow-wrap:anywhere;white-space:normal}
+#entryPanel{padding-top:12px;font-size:18px;line-height:1.55}
+#entryPanel h2{color:#15476c;margin:5px 0;font-size:26px}
+#entryPanel blockquote{margin:12px 0;padding:12px 14px;border-radius:10px;background:#fff2cf;border-left:4px solid #d59a21}
+#entryPanel>div{background:#e5f5f2;padding:7px 10px;margin-bottom:5px;border-radius:9px}
+#entryPanel summary{padding:10px 0;cursor:pointer;font-weight:bold}
+#entryPanel>button:last-child{background:#006b62;color:white}
+#bookList input,#bookList select{display:block;width:100%;margin:12px 0}
+#foundWords{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(170px,100%),1fr))}
+#foundWords button{text-align:left}
+.airyReading #entryPanel{font-size:20px;line-height:1.8}
 </style><header><button onclick="home();playClip(3)">Mon carnet</button><button id=menu aria-expanded="false" aria-controls=links onclick="this.setAttribute('aria-expanded',this.getAttribute('aria-expanded')!=='true')">☰ Menu</button><nav id=links><button onclick="notebook()">Leçons</button><button id=audioMenu onclick="audioSettings()">🔊 Voix</button><button id=profile onclick="profiles()">Profils</button><button onclick="books()">Lecture</button><button onclick="album()">Mes cartes</button><button onclick="leisure.open()">♫ Loisirs</button><button onclick="stats()">Progrès</button></nav></header><main></main><dialog></dialog>
 <script>
 const $=s=>document.querySelector(s),main=$('main'),pop=$('dialog'),rand=n=>Math.floor(Math.random()*n),pick=a=>a[rand(a.length)],shuffle=a=>{a=[...a];for(let i=a.length-1;i;i--){let j=rand(i+1);[a[i],a[j]]=[a[j],a[i]]}return a},btn=(label,fn,c='')=>'<button class="'+c+'" onclick="'+fn+'">'+label+'</button>'
@@ -1181,4 +1202,4 @@ const leisure=(()=>{
  check()
 })()
 </script>
-<script>initCarnet()</script></html>
+<script src="dico.js?v=14"></script><script>initCarnet()</script></html>
