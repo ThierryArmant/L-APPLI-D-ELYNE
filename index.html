@@ -248,6 +248,27 @@ body .videoHelp{background:#ffefd2;color:#65370b;border:2px solid #cf8b36;min-he
 .skillStairs>div{grid-template-rows:1fr auto minmax(40px,auto)}
 .skillStairs small,.stepbar>div{overflow-wrap:normal;word-break:normal;line-height:1.25}
 @media(max-width:480px){.skillStairs small,.stepbar>div{font-size:12px}.difficultyMini{font-size:13px}}
+
+/* Trois marches cliquables : un seul aperçu visuel de la difficulté. */
+.levelSelectArea{margin:18px 0 16px}
+.levelSelectArea .autoChoice{display:block;width:100%;margin:0;min-height:52px;font-weight:750}
+.levelSelectArea .autoHint{font-size:15px;margin:9px 0 18px;color:#40576a}
+.levelSelectArea h3{margin:0 0 12px;font-size:17px;color:#294358}
+.levelPicker{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;align-items:stretch;width:100%;margin:12px 0 20px}
+.levelPicker button.levelChoice{--step:#d9efe3;--stepInk:#216342;display:flex;flex-direction:column;justify-content:flex-start;align-items:stretch;text-align:center;min-width:0;width:100%;padding:5px 5px 10px;margin:0;border:1px solid transparent;border-radius:12px;background:#fff;box-shadow:none;color:#243b50;line-height:1.35;overflow-wrap:anywhere;transform:none}
+.levelPicker button.levelChoice:nth-child(2){--step:#ffe9bf;--stepInk:#805000}
+.levelPicker button.levelChoice:nth-child(3){--step:#dfd7fa;--stepInk:#51398a}
+.levelPicker .stepSpace{display:flex;align-items:flex-end;justify-content:stretch;height:132px;width:100%}
+.levelPicker .stepBlock{height:56px;background:var(--step);color:var(--stepInk);display:flex;align-items:center;justify-content:center;flex-direction:column;border-radius:9px;width:100%;font-size:27px;font-weight:800;line-height:1;gap:3px}
+.levelPicker .levelChoice:nth-child(2) .stepBlock{height:94px}
+.levelPicker .levelChoice:nth-child(3) .stepBlock{height:132px}
+.levelPicker .stepBlock .currentLabel{font-size:12px;font-weight:800}
+.levelPicker .levelTitle{font-size:clamp(15px,2.4vw,19px);font-weight:800;display:block;margin:11px 0 4px;line-height:1.25;color:#253b50}
+.levelPicker .levelWord{font-weight:650;font-size:14px;color:var(--stepInk);display:block}
+.levelPicker .levelDetail{display:block;font-weight:500;line-height:1.4;font-size:13px;color:#475a6d;margin-top:8px}
+.levelPicker button.levelChoice:hover,.levelPicker button.levelChoice:focus-visible{border-color:var(--stepInk);background:#f8fafc;transform:none}
+.levelPicker button.levelChoice[aria-current="true"] .stepBlock{outline:2px solid var(--stepInk);outline-offset:2px}
+@media(max-width:480px){.levelPicker{gap:4px}.levelPicker button.levelChoice{padding:3px 3px 7px}.levelPicker .stepSpace{height:108px}.levelPicker .stepBlock{height:49px;font-size:23px}.levelPicker .levelChoice:nth-child(2) .stepBlock{height:77px}.levelPicker .levelChoice:nth-child(3) .stepBlock{height:108px}.levelPicker .levelTitle{font-size:14px}.levelPicker .levelWord,.levelPicker .levelDetail{font-size:12px}.levelPicker .currentLabel{font-size:10px!important}}
 </style><header><button hidden id=lockNow onclick="profileLock.lock()">🔒 Verrouiller</button><button onclick="home();playClip(3)">Mon carnet</button><button onclick="returnProfiles()">Changer de profil</button><button id=menu aria-expanded="false" aria-controls=links onclick="this.setAttribute('aria-expanded',this.getAttribute('aria-expanded')!=='true')">☰ Menu</button><nav id=links><button onclick="notebook()">Leçons</button><button id=audioMenu onclick="audioSettings()">🔊 Voix</button><button id=profile onclick="profiles()">Personnaliser mon profil</button><button onclick="books()">Lecture</button><button onclick="album()">Mes cartes</button><button onclick="leisure.open()">♫ Loisirs</button><button onclick="stats()">Progrès</button></nav></header><main></main><dialog></dialog>
 <script>
 const $=s=>document.querySelector(s),main=$('main'),pop=$('dialog'),rand=n=>Math.floor(Math.random()*n),pick=a=>a[rand(a.length)],shuffle=a=>{a=[...a];for(let i=a.length-1;i;i--){let j=rand(i+1);[a[i],a[j]]=[a[j],a[i]]}return a},btn=(label,fn,c='')=>'<button class="'+c+'" onclick="'+fn+'">'+label+'</button>'
@@ -803,6 +824,9 @@ function seeCorrection(){
 }
 
 const difficultyNames=['Je découvre','Je m’entraîne','Je relève un défi'],difficultyWords=['Facile','Intermédiaire','Difficile'];
+function levelChoiceCards(current,startAt,descriptions=[]){
+ return '<div class="levelPicker" role="group" aria-label="Choisir le niveau de difficulté">'+difficultyNames.map((name,i)=>'<button type="button" class="levelChoice" '+(current===i?'aria-current="true" ':'')+'onclick="'+startAt(i)+'"><span class="stepSpace"><span class="stepBlock">'+(i+1)+(current===i?'<span class="currentLabel">Ton niveau</span>':'')+'</span></span><span class="levelTitle">'+name+'</span><span class="levelWord">'+difficultyWords[i]+'</span>'+(descriptions[i]?'<span class="levelDetail">'+descriptions[i]+'</span>':'')+'</button>').join('')+'</div>'
+}
 function difficultyMini(l){return '<div class="difficultyMini"><div class="difficultyBars" aria-hidden="true">'+difficultyNames.map((_,i)=>'<span class="'+(i===l?'here':'')+'">'+(i+1)+'</span>').join('')+'</div><div><strong>Niveau '+(l+1)+' · '+difficultyNames[l]+'</strong><br><small>'+difficultyWords[l]+'</small></div></div>'}
 function difficultyNotice(delta){return delta>0?'<div class="difficultyNotice rise" role="status"><strong>↗ Bravo, tu progresses !</strong>Tu passes au niveau suivant.</div>':delta<0?'<div class="difficultyNotice" role="status"><strong>↘ On reprend plus doucement</strong>Un exercice plus simple va t’aider à comprendre.</div>':''}
 function next(){
@@ -1035,7 +1059,7 @@ if(profileLock.configured()||requested===null){document.querySelector('header').
 if(requested!==null&&/^[0-3]$/.test(requested))initial=Number(requested);choose(initial,false);if(first&&requested===null)profiles()
 }
 </script>
-<script src="safety.js?v=32"></script><script src="profile-lock.js?v=32"></script><script src="dictation.js?v=32"></script><script src="english-voices.js?v=18"></script><script src="homework.js?v=16"></script><script src="family.js?v=16"></script><script src="videos.js?v=32"></script><script src="french.js?v=16"></script><script src="history.js?v=21"></script><script src="lessons.js?v=32"></script><script src="lab.js?v=16"></script><script src="adapt.js?v=32"></script><script src="levels.js?v=32"></script><style>
+<script src="safety.js?v=33"></script><script src="profile-lock.js?v=33"></script><script src="dictation.js?v=33"></script><script src="english-voices.js?v=18"></script><script src="homework.js?v=16"></script><script src="family.js?v=16"></script><script src="videos.js?v=33"></script><script src="french.js?v=16"></script><script src="history.js?v=21"></script><script src="lessons.js?v=33"></script><script src="lab.js?v=16"></script><script src="adapt.js?v=33"></script><script src="levels.js?v=33"></script><style>
 #fun{width:660px;max-width:96vw;max-height:94dvh;text-align:left;padding:clamp(14px,3vw,26px)}
 #fun h2{margin:6px 0}
 #fun .deck{background:linear-gradient(130deg,#241955,#63369a);color:white;padding:16px;border-radius:20px;margin:12px 0}
@@ -1234,7 +1258,7 @@ const leisure=(()=>{
 })()
 </script>
 <section id="offlinePanel" style="margin-top:24px;padding:16px">
-<details><summary>📲 Installer sur la tablette · version 32</summary>
+<details><summary>📲 Installer sur la tablette · version 33</summary>
 <p id="offlineState" role=status>Préparation du mode hors connexion…</p>
 <progress id="offlineProgress" aria-label="Fichiers disponibles" style="width:100%;accent-color:var(--accent);height:18px"></progress>
 <p id="offlineFiles" hidden></p>
@@ -1328,6 +1352,7 @@ const leisure=(()=>{
 })()
 </script>
 <script src="dico.js?v=14"></script><script>initCarnet()</script></html>
+
 
 
 
