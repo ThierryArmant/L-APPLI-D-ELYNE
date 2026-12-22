@@ -27,6 +27,8 @@ const localFilms=(()=>{
  function open(){return db||(db=new Promise((resolve,reject)=>{let r=indexedDB.open('carnet-videos-locales-v1',1);r.onupgradeneeded=()=>r.result.createObjectStore('films');r.onsuccess=()=>resolve(r.result);r.onerror=()=>reject(r.error)}))}
  async function read(key){let d=await open();return new Promise((ok,no)=>{let r=d.transaction('films').objectStore('films').get(key);r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error)})}
  async function save(key,value){let d=await open();return new Promise((ok,no)=>{let t=d.transaction('films','readwrite');if(value)t.objectStore('films').put(value,key);else t.objectStore('films').delete(key);t.oncomplete=ok;t.onerror=()=>no(t.error)})}
+ function clips(record){return Array.isArray(record?.clips)?record.clips:record?.file?[record]:[]}
+ function merge(old,added){const all=new Map(clips(old).map(v=>[v.file.name,v]));for(const v of added)all.set(v.file.name,v);return {clips:[...all.values()]}}
  // Les lots ZIP ne contiennent que des MP4/WebM non compressés et un manifeste.
  // Lecture par tranches : pas de décodage base64 ni d'extraction sur le disque.
  async function importPacks(files,entries,report){
@@ -50,25 +52,29 @@ const localFilms=(()=>{
    for(const e of manifest.videos){
     if(!permitted.has(e.key)){skip.push(String(e.key));continue}
     const part=parts.get(e.file);const mime=/\.mp4$/i.test(e.file)?'video/mp4':/\.webm$/i.test(e.file)?'video/webm':''
-    if(!part||!mime||part.size<16||records.has(e.key)||typeof e.title!=='string')throw Error('Vidéo manquante ou doublon dans le lot.')
+    if(!part||!mime||part.size<16||typeof e.title!=='string')throw Error('Vidéo manquante ou doublon dans le lot.')
     const bytes=new Uint8Array(await part.slice(0,12).arrayBuffer())
     if(mime==='video/mp4'&&String.fromCharCode(...bytes.slice(4,8))!=='ftyp'||mime==='video/webm'&&!(bytes[0]===0x1a&&bytes[1]===0x45&&bytes[2]===0xdf&&bytes[3]===0xa3))throw Error('Le fichier '+e.file+' n’est pas une vidéo reconnue.')
-    records.set(e.key,{file:new File([part],e.file,{type:mime}),title:e.title.slice(0,160),source:String(e.source||'').slice(0,160)})
+    const list=records.get(e.key)||[];if(list.some(v=>v.file.name===e.file))continue;list.push({file:new File([part],e.file,{type:mime}),title:e.title.slice(0,160),source:String(e.source||'').slice(0,160)});records.set(e.key,list)
    }
   }
   if(!records.size)throw Error('Aucune leçon de ce niveau dans ce lot.')
-  report('Installation de '+records.size+' vidéos… Ne ferme pas le carnet.')
+  const count=[...records.values()].reduce((n,list)=>n+list.length,0);report('Installation de '+count+' vidéos… Ne ferme pas le carnet.')
   const d=await open()
-  await new Promise((ok,no)=>{const t=d.transaction('films','readwrite'),os=t.objectStore('films');for(const [k,v] of records)os.put(v,k);t.oncomplete=ok;t.onabort=()=>no(t.error||Error('Stockage interrompu.'));t.onerror=()=>no(t.error)})
-  return {count:records.size,skip:skip.length}
+  await new Promise((ok,no)=>{const t=d.transaction('films','readwrite'),os=t.objectStore('films');for(const [k,v] of records){const r=os.get(k);r.onsuccess=()=>os.put(merge(r.result,v),k)};t.oncomplete=ok;t.onabort=()=>no(t.error||Error('Stockage interrompu.'));t.onerror=()=>no(t.error)})
+  return {count,skip:skip.length}
  }
+ const cycle3Fallback={'college:m0':['Décimaux'],'college:m1':['Addition','Soustraction','Multiplication'],'college:m2':['Division','Durées'],'college:m3':['Fractions'],'college:m4':['Proportionnalité'],'college:m6':['Géométrie'],'college:m8':['Mesures'],'college:c9':['Matière et énergie'],'college:c10':['Le vivant','Terre et espace'],'college:c11':['Objets et signaux']};
  function player(host,key){
   const area=document.createElement('div');host.append(area);
-  read(key).then(record=>{if(!area.isConnected)return;if(!record){area.textContent='Pas encore de vidéo installée pour cette leçon. Les aides du carnet restent disponibles.';return}
-   if(record.title){const h=document.createElement('h3');h.textContent=record.title;area.append(h)}
-   if(record.source){const source=document.createElement('small');source.textContent=record.source;area.append(source)}
-   const v=document.createElement('video');v.controls=true;v.playsInline=true;v.preload='metadata';v.disablePictureInPicture=true;v.disableRemotePlayback=true;v.controlsList='nodownload noremoteplayback';v.style.cssText='display:block;width:100%;max-height:58vh;background:#111;border-radius:12px';let url=URL.createObjectURL(record.file);v.src=url;area.append(v)
-   const observer=new MutationObserver(()=>{if(!area.isConnected){v.pause();v.removeAttribute('src');v.load();URL.revokeObjectURL(url);observer.disconnect()}});observer.observe(document.body,{childList:true,subtree:true});
+  Promise.all([read(key),...(cycle3Fallback[key]||[]).map(k=>read('primary:'+k))]).then(([record,...fallback])=>{if(!area.isConnected)return;const list=[...new Map([...clips(record),...fallback.flatMap(r=>clips(r).map(v=>({...v,title:'Rappel cycle 3 · '+(v.title||v.file.name)})))].map(v=>[v.file.name,v])).values()];if(!list.length){area.textContent='Pas encore de vidéo installée pour cette leçon. Les aides du carnet restent disponibles.';return}
+   const select=document.createElement('select');select.setAttribute('aria-label','Choisir une vidéo');select.style.cssText='max-width:100%;margin:8px 0';list.forEach((clip,i)=>{const o=document.createElement('option');o.value=i;o.textContent=(i+1)+' · '+(clip.title||clip.file.name);select.append(o)});if(list.length>1)area.append(select);
+   const h=document.createElement('h3'),source=document.createElement('small');area.append(h,source);
+   const v=document.createElement('video');v.controls=true;v.playsInline=true;v.preload='metadata';v.disablePictureInPicture=true;v.disableRemotePlayback=true;v.controlsList='nodownload noremoteplayback';v.style.cssText='display:block;width:100%;max-height:58vh;background:#111;border-radius:12px';area.append(v);let url=null;
+   function choose(i){const clip=list[i];v.pause();v.removeAttribute('src');v.load();if(url)URL.revokeObjectURL(url);url=URL.createObjectURL(clip.file);v.src=url;h.textContent=clip.title||clip.file.name;source.textContent=clip.source||'';select.value=String(i)}
+   select.onchange=()=>choose(Number(select.value));choose(0);
+   if(list.length>1){const next=document.createElement('button');next.type='button';next.textContent='Vidéo suivante →';next.onclick=()=>choose((Number(select.value)+1)%list.length);area.append(next)}
+   const observer=new MutationObserver(()=>{if(!area.isConnected){v.pause();v.removeAttribute('src');v.load();if(url)URL.revokeObjectURL(url);observer.disconnect()}});observer.observe(document.body,{childList:true,subtree:true});
    const dialog=host.closest('dialog');if(dialog)dialog.addEventListener('close',()=>v.pause(),{once:true});
   }).catch(()=>{area.textContent='Bibliothèque vidéo locale indisponible.'})
  }
@@ -88,13 +94,13 @@ const localFilms=(()=>{
  }
  async function manage(entries){
   try{if(!await authorize())return}catch{alert('Vérification parentale impossible.');return}
-  const panel=document.createElement('dialog');panel.innerHTML='<h2>Vidéos pédagogiques locales</h2><p>Choisis la leçon et importe une vidéo MP4 ou WebM dont tu disposes légalement. Elle reste sur cet appareil.</p><label>Leçon <select></select></label><p><input type="file" accept="video/mp4,video/webm,.mp4,.webm"></p><p role="status"></p><button type="button" data-do="save">Installer la vidéo</button> <button type="button" data-do="delete">Retirer la vidéo</button> <button type="button" data-do="close">Fermer</button><hr><h3>Installer un lot entier</h3><p>Choisis un ou plusieurs ZIP préparés. Les vidéos sont associées automatiquement aux leçons, sans ouvrir de site Internet.</p><input type="file" data-pack accept=".zip,application/zip" multiple aria-label="Lots de vidéos"><p><button type="button" class="go" data-do="batch">Installer les lots</button></p><p role="status" data-batch></p>';
+  const panel=document.createElement('dialog');panel.innerHTML='<h2>Vidéos pédagogiques locales</h2><p>Choisis la leçon et importe une vidéo MP4 ou WebM dont tu disposes légalement. Elle reste sur cet appareil.</p><label>Leçon <select></select></label><p><input type="file" accept="video/mp4,video/webm,.mp4,.webm"></p><p role="status"></p><button type="button" data-do="save">Ajouter la vidéo</button> <button type="button" data-do="delete">Retirer toutes les vidéos de cette leçon</button> <button type="button" data-do="close">Fermer</button><hr><h3>Installer un lot entier</h3><p>Choisis un ou plusieurs ZIP préparés. Les vidéos sont associées automatiquement aux leçons, sans ouvrir de site Internet.</p><input type="file" data-pack accept=".zip,application/zip" multiple aria-label="Lots de vidéos"><p><button type="button" class="go" data-do="batch">Installer les lots</button></p><p role="status" data-batch></p>';
   const select=panel.querySelector('select'),input=panel.querySelector('input'),status=panel.querySelector('[role=status]');
   for(const [key,title] of entries){const opt=document.createElement('option');opt.value=key;opt.textContent=title;select.append(opt)}
-  async function refresh(){let k=select.value;let r=await read(k);if(k===select.value)status.textContent=r?'Vidéo installée : '+r.file.name:'Aucune vidéo installée.'}
+  async function refresh(){let k=select.value;let r=await read(k);if(k===select.value)status.textContent=clips(r).length?clips(r).length+' vidéo(s) : '+clips(r).map(v=>v.title||v.file.name).join(' · '):'Aucune vidéo installée.'}
   select.onchange=()=>{input.value='';refresh().catch(()=>status.textContent='Stockage indisponible.')};
-  panel.querySelector('[data-do=save]').onclick=async()=>{let f=input.files[0],k=select.value;if(!f||!(/\.(mp4|webm)$/i.test(f.name))||!['video/mp4','video/webm',''].includes(f.type)){status.textContent='Choisis une vidéo MP4 ou WebM.';return}try{await save(k,{file:f});input.value='';await refresh()}catch{status.textContent='Impossible de stocker cette vidéo (espace disponible ?).'}};
-  panel.querySelector('[data-do=delete]').onclick=async()=>{if(confirm('Retirer la vidéo de cette leçon ?'))try{await save(select.value,null);await refresh()}catch{status.textContent='Suppression impossible.'}};
+  panel.querySelector('[data-do=save]').onclick=async()=>{let f=input.files[0],k=select.value;if(!f||!(/\.(mp4|webm)$/i.test(f.name))||!['video/mp4','video/webm',''].includes(f.type)){status.textContent='Choisis une vidéo MP4 ou WebM.';return}try{await save(k,merge(await read(k),[{file:f}]));input.value='';await refresh()}catch{status.textContent='Impossible de stocker cette vidéo (espace disponible ?).'}};
+  panel.querySelector('[data-do=delete]').onclick=async()=>{if(confirm('Retirer toutes les vidéos de cette leçon ?'))try{await save(select.value,null);await refresh()}catch{status.textContent='Suppression impossible.'}};
   const batch=panel.querySelector('[data-pack]'),batchStatus=panel.querySelector('[data-batch]'),batchButton=panel.querySelector('[data-do=batch]')
   batchButton.onclick=async()=>{if(!batch.files.length){batchStatus.textContent='Choisis le ou les fichiers ZIP.';return}batchButton.disabled=true;batch.disabled=true;try{const r=await importPacks([...batch.files],entries,msg=>batchStatus.textContent=msg);batchStatus.textContent=r.count+' vidéos installées !'+(r.skip?' '+r.skip+' leçons d’un autre niveau ignorées.':'');batch.value='';await refresh()}catch(e){batchStatus.textContent='Installation impossible : '+(e?.message||'espace de stockage insuffisant.')}finally{batchButton.disabled=false;batch.disabled=false}}
   panel.querySelector('[data-do=close]').onclick=()=>panel.close();panel.onclose=()=>panel.remove();document.body.append(panel);panel.showModal();refresh().catch(()=>status.textContent='Stockage indisponible.');
