@@ -1,4 +1,4 @@
-// Liens publics fixes. Aucun chargement externe avant le choix de l’enfant.
+// Références pédagogiques uniquement. Aucun accès aux plateformes vidéo.
 const videoTopics={
  "Addition": "968",
  "Soustraction": "967",
@@ -170,23 +170,23 @@ const videoLibrary={
  3565:["La pollinisation","Lumni · 2 min 52 s","https://www.lumni.fr/video/la-pollinisation"],
  4344:["C’est quoi la Révolution française ?","Lumni · 1 min 42 s","https://www.lumni.fr/video/c-est-quoi-la-revolution-francaise"],
  5251:["Les transports en commun","Lumni · 3 min 18 s","https://www.lumni.fr/video/les-transports-en-commun"],
- y125:["Les suites logiques · bases","Maître Lucas · YouTube","https://www.youtube.com/watch?v=7kdCpfjRfPM"],
- y126:["Les mouvements","Maître Lucas · YouTube","https://www.youtube.com/watch?v=xix4FpbbCIM"],
- y127:["Les signaux","Maître Lucas · YouTube","https://www.youtube.com/watch?v=gARvaSsUT0g"],
- y128:["Les probabilités","Maître Lucas · YouTube","https://www.youtube.com/watch?v=OmyITspw9XQ"],
- y129:["Les mouvements de la Terre","Maître Lucas · YouTube","https://www.youtube.com/watch?v=f_aEjBo6ndA"],
- y130:["La pulsation · extrait","Tout Est Musique · YouTube","https://www.youtube.com/watch?v=M7KFCHAO6Ik&t=107s"],
- y131:["Le tempo · extrait","Tout Est Musique · YouTube","https://www.youtube.com/watch?v=M7KFCHAO6Ik&t=515s"],
- y133:["Où est l’objet ? Les positions en anglais","English Tree TV · YouTube","https://www.youtube.com/watch?v=EFXGJ34qyP8"],
- y134:["Dictée · accorder le verbe avec le sujet","Maître Lucas · YouTube","https://www.youtube.com/watch?v=HK79ka4Ezbw"],
- y138:["La germination","Maître Lucas · YouTube","https://www.youtube.com/watch?v=MO-T-XOWci8"],
- y142:["Dictée · les accords dans le groupe nominal","Maître Lucas · YouTube","https://www.youtube.com/watch?v=BrL4fUePwuY"],
- y145:["Les mots pour poser une question en anglais","Teacher Ham · YouTube","https://www.youtube.com/watch?v=Ww4C71AWDWk"],
- y147:["Calculer une durée","Maître Lucas · YouTube","https://www.youtube.com/watch?v=oRxu7M1g4qM"],
- y149:["Résoudre un problème","Maître Lucas · YouTube","https://www.youtube.com/watch?v=p39NsvRlHEU"],
- y150:["La lumière et les ombres","Laila NAJMI · YouTube","https://www.youtube.com/watch?v=4oJJDhgf_Ig"],
- y151:["Les mélanges","Maître Lucas · YouTube","https://www.youtube.com/watch?v=UKKOzSIZLSo"],
- y152:["Les états de l’eau","L’École Magique de Nadia et Aria · YouTube","https://www.youtube.com/watch?v=PT3qTbZHaGU"]
+ y125:["Les suites logiques · bases","Maître Lucas · YouTube",""],
+ y126:["Les mouvements","Maître Lucas · YouTube",""],
+ y127:["Les signaux","Maître Lucas · YouTube",""],
+ y128:["Les probabilités","Maître Lucas · YouTube",""],
+ y129:["Les mouvements de la Terre","Maître Lucas · YouTube",""],
+ y130:["La pulsation · extrait","Tout Est Musique · YouTube",""],
+ y131:["Le tempo · extrait","Tout Est Musique · YouTube",""],
+ y133:["Où est l’objet ? Les positions en anglais","English Tree TV · YouTube",""],
+ y134:["Dictée · accorder le verbe avec le sujet","Maître Lucas · YouTube",""],
+ y138:["La germination","Maître Lucas · YouTube",""],
+ y142:["Dictée · les accords dans le groupe nominal","Maître Lucas · YouTube",""],
+ y145:["Les mots pour poser une question en anglais","Teacher Ham · YouTube",""],
+ y147:["Calculer une durée","Maître Lucas · YouTube",""],
+ y149:["Résoudre un problème","Maître Lucas · YouTube",""],
+ y150:["La lumière et les ombres","Laila NAJMI · YouTube",""],
+ y151:["Les mélanges","Maître Lucas · YouTube",""],
+ y152:["Les états de l’eau","L’École Magique de Nadia et Aria · YouTube",""]
 }
 
 // Aucun appel réseau tant que l’enfant ne choisit pas de lien.
@@ -314,7 +314,8 @@ function videoButton(ids,exercise=false,key='',memo=null){
  if(!ids.length)return ''
  const topic=Object.keys(guides).indexOf(key)
  const page=memo?memo[0]:0
- const label=ids[0]?.toString().startsWith('ml')?'▶ Vidéo · Maître Lucas':page?'▶ Vidéo et fiche':videoLibrary[ids[0]][1].startsWith('Lumni')?'▶ Vidéo · Lumni':'▶ Aide vidéo'
+ const label='💡 Aide et vidéo locale'
+ if(topic<0&&!exercise)return ''
  return '<button type="button" class="videoHelp" data-videos="'+ids.join(',')+'" data-exercise="'+Number(exercise)+'" data-topic="'+topic+'" data-page="'+page+'" data-memo="'+(memo?.[1]||'')+'" onclick="openVideoHelp(this)">'+label+'</button>'
 }
 function openVideoHelp(button){
@@ -329,26 +330,9 @@ function openVideoHelp(button){
  back.textContent=button.closest('dialog,.guidePage')?'← Retour à la leçon':exercise?'← Retour à ma question':'← Retour à mon activité'
  back.onclick=()=>panel.close()
  panel.onclose=()=>panel.remove()
- const offline=navigator.onLine===false
- panel.querySelector('p').textContent=offline?'Les vidéos et les fiches externes nécessitent Internet. Tu peux continuer ici.':'Le cours s’ouvre sur un autre site. Reviens ici pour t’entraîner.'
+ panel.querySelector('p').textContent='Tu restes dans le carnet : les vidéos installées et les aides fonctionnent sans ouvrir de site extérieur.'
  function markHelp(){if(exercise&&!done)used=true;silence()}
- function resource(title,source,url){
-  const link=document.createElement('a'),label=document.createElement('small')
-  link.href=url
-  link.target='_blank'
-  link.rel='noopener noreferrer'
-  label.textContent=source+' ↗'
-  link.append(label,document.createTextNode(title))
-  link.onclick=markHelp
-  panel.append(link)
- }
- if(!offline){
-  const films=button.dataset.videos.split(',').map(id=>videoLibrary[id])
-  resource(...films[0])
-  const page=Number(button.dataset.page)
-  if(page)resource(button.dataset.memo,'La Classe de Mallory · Mémo CM2 · PDF p. '+page,'https://laclassedemallory.net/wp-content/uploads/2025/07/lecons-francais-cm2-2-2.pdf#page='+page)
-  for(const film of films.slice(1))resource(...film)
- }
+ if(key){const video=document.createElement('div');panel.append(video);localFilms.player(video,'primary:'+key)}
  if(key){
   const drill=document.createElement('button'),area=document.createElement('div')
   drill.textContent='Je vérifie si j’ai compris · sans note'
@@ -362,7 +346,7 @@ function openVideoHelp(button){
   }
   panel.append(drill,area)
  }
- if(offline&&exercise&&!button.closest('dialog')&&!done){
+ if(exercise&&!button.closest('dialog')&&!done){
   const help=document.createElement('button')
   help.textContent='Afficher un indice'
   help.onclick=()=>{panel.close();hint()}
@@ -371,3 +355,4 @@ function openVideoHelp(button){
  document.body.append(panel)
  panel.showModal()
 }
+
