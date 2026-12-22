@@ -307,16 +307,16 @@ function videoHelp(s,i,q='',exercise=false,op=false){
  if(i===0&&key==='Fractions'&&!q)primary.push('ml16')
  if(i===0&&key==='Problèmes CM2'&&!q)primary.push('ml18')
  if(i===0&&key==='Multiplication'&&!q&&!op&&!s.startsWith('Table de '))primary.push('ml15')
- const ids=[...new Set([...primary,...(i===0?lumni:films)])].filter(id=>videoLibrary[id])
+ const ids=[...new Set([...primary,...lumni,...films])].filter(id=>videoLibrary[id]&&institutionalLinks.allows(videoLibrary[id][2]))
  return videoButton(ids.slice(0,3),exercise,key,i===1?memoFor(s,q):null)
 }
 function videoButton(ids,exercise=false,key='',memo=null){
- if(!ids.length)return ''
  const topic=Object.keys(guides).indexOf(key)
+ const institutional=ids.filter(id=>videoLibrary[id]&&institutionalLinks.allows(videoLibrary[id][2]))
+ if(!institutional.length&&topic<0&&!exercise)return ''
  const page=memo?memo[0]:0
- const label='💡 Aide et vidéo locale'
- if(topic<0&&!exercise)return ''
- return '<button type="button" class="videoHelp" data-videos="'+ids.join(',')+'" data-exercise="'+Number(exercise)+'" data-topic="'+topic+'" data-page="'+page+'" data-memo="'+(memo?.[1]||'')+'" onclick="openVideoHelp(this)">'+label+'</button>'
+ const label=topic<0&&!exercise?'▶ Vidéos Lumni':'💡 Aide et vidéos'
+ return '<button type="button" class="videoHelp" data-videos="'+institutional.join(',')+'" data-exercise="'+Number(exercise)+'" data-topic="'+topic+'" data-page="'+page+'" data-memo="'+(memo?.[1]||'')+'" onclick="openVideoHelp(this)">'+label+'</button>'
 }
 function openVideoHelp(button){
  const exercise=button.dataset.exercise==='1'
@@ -330,9 +330,23 @@ function openVideoHelp(button){
  back.textContent=button.closest('dialog,.guidePage')?'← Retour à la leçon':exercise?'← Retour à ma question':'← Retour à mon activité'
  back.onclick=()=>panel.close()
  panel.onclose=()=>panel.remove()
- panel.querySelector('p').textContent='Tu restes dans le carnet : les vidéos installées et les aides fonctionnent sans ouvrir de site extérieur.'
+ panel.querySelector('p').textContent='Les vidéos installées fonctionnent hors connexion. Les ressources en ligne s’ouvrent uniquement sur les sites institutionnels sélectionnés.'
  function markHelp(){if(exercise&&!done)used=true;silence()}
  if(key){const video=document.createElement('div');panel.append(video);localFilms.player(video,'primary:'+key)}
+ if(navigator.onLine!==false){
+  const films=button.dataset.videos.split(',').map(id=>videoLibrary[id]).filter(f=>f&&institutionalLinks.allows(f[2]))
+  const online=document.createElement('section'),heading=document.createElement('h3')
+  heading.textContent='Découvrir aussi en ligne';online.append(heading)
+  const add=(title,source,url)=>{
+   if(!institutionalLinks.allows(url))return
+   const a=document.createElement('a'),caption=document.createElement('small');a.href=url;a.target='_blank';a.rel='noopener noreferrer';caption.textContent=source+' · site extérieur ↗';a.append(caption,document.createTextNode(title));a.onclick=markHelp;online.append(a)
+  }
+  films.forEach(f=>add(...f))
+  if(key)add('Les films d’animation pour apprendre','Canopé · choisir une notion','https://lesfondamentaux.reseau-canope.fr/')
+  if(!films.length&&key)add('Les cours et vidéos du CM2','Lumni · choisir une notion','https://www.lumni.fr/primaire/cm2')
+  if(online.querySelector('a'))panel.append(online)
+ }
+
  if(key){
   const drill=document.createElement('button'),area=document.createElement('div')
   drill.textContent='Je vérifie si j’ai compris · sans note'

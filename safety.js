@@ -1,20 +1,27 @@
-// Navigation limitée au carnet et à l'ENT demandé par les parents.
+// Liste volontairement fermée des sites pédagogiques institutionnels.
+const institutionalLinks=(()=>{
+ const hosts=new Set(['www.lumni.fr','lumni.fr','lesfondamentaux.reseau-canope.fr','www.reseau-canope.fr','cdn.reseau-canope.fr','eduscol.education.fr','www.education.gouv.fr','pedagogie-nord.ac-lille.fr'])
+ function allows(raw){try{const u=new URL(raw);return u.protocol==='https:'&&!u.port&&!u.username&&!u.password&&hosts.has(u.hostname)}catch{return false}}
+ return Object.freeze({allows})
+})();
+// Le carnet contrôle ses propres liens, pas la navigation après ouverture d'un site externe.
 (function(){
  const base=new URL('./',location.href)
  function allowed(raw,download=false){
   try{const u=new URL(raw,location.href);
    return (u.origin===base.origin&&u.pathname.startsWith(base.pathname)&&['http:','https:'].includes(u.protocol))
     || (u.origin==='https://oneconnect.edifice.io'&&['/','/timeline/timeline'].includes(u.pathname))
+    || institutionalLinks.allows(u.href)
     || (download&&u.protocol==='blob:'&&u.origin===location.origin)
   }catch{return false}
  }
- function check(a){if(a.hasAttribute('href')&&!allowed(a.getAttribute('href'),a.hasAttribute('download'))){a.removeAttribute('href');a.removeAttribute('target');a.setAttribute('aria-disabled','true')}}
+ function check(a){if(!a.hasAttribute('href'))return;const href=a.getAttribute('href');if(!allowed(href,a.hasAttribute('download'))){a.removeAttribute('href');a.removeAttribute('target');a.setAttribute('aria-disabled','true')}else if(institutionalLinks.allows(href)){a.target='_blank';a.rel='noopener noreferrer'}}
  function scan(root){if(root.nodeType!==1)return;if(root.matches('a[href]'))check(root);root.querySelectorAll('a[href]').forEach(check)}
  document.addEventListener('click',e=>{const a=e.target.closest?.('a[href]');if(a&&!allowed(a.getAttribute('href'),a.hasAttribute('download'))){e.preventDefault();e.stopImmediatePropagation();check(a)}},true)
  const observer=new MutationObserver(records=>{for(const r of records){if(r.type==='attributes')scan(r.target);else r.addedNodes.forEach(scan)}})
  function init(){scan(document.documentElement);observer.observe(document.documentElement,{subtree:true,childList:true,attributes:true,attributeFilter:['href']})}
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init()
-})()
+})();
 const localFilms=(()=>{
  let db
  function open(){return db||(db=new Promise((resolve,reject)=>{let r=indexedDB.open('carnet-videos-locales-v1',1);r.onupgradeneeded=()=>r.result.createObjectStore('films');r.onsuccess=()=>resolve(r.result);r.onerror=()=>reject(r.error)}))}
@@ -94,4 +101,4 @@ const localFilms=(()=>{
   const lock=()=>{if(document.hidden&&panel.open)panel.close()};document.addEventListener('visibilitychange',lock);panel.addEventListener('close',()=>document.removeEventListener('visibilitychange',lock),{once:true})
  }
  return {player,manage}
-})()
+})();

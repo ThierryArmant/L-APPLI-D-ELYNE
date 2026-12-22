@@ -11,7 +11,7 @@ function diagram(s,ex){
 }
 function keyFor(s){return s.startsWith('Table de ')?'Multiplication':sheets[s]?s:'Lecture'}
 function sourceLink(url,label){
- return '<span>'+label+'</span>'
+ return institutionalLinks.allows(url)?'<a href="'+url+'" target="_blank" rel="noopener noreferrer">'+label+' ↗</a>':'<span>'+label+'</span>'
 }
 function lessonSources(key,i){
  const [url,memo]=guides[key].slice(8)
@@ -22,7 +22,7 @@ function lessonSources(key,i){
  if(key==='Internet')links.push(sourceLink('https://laclassebleue.fr/wp-content/uploads/2020/02/Le-reseau-Internet-CM-Geographie.pdf#page=1','La Classe Bleue · Le réseau Internet'))
  if(times.includes(key))links.push(sourceLink('https://www.charivarialecole.fr/archives/23','Charivari · Ceintures de conjugaison'))
  if(i<2)links.push(sourceLink('https://www.education.gouv.fr/bo/2025/Hebdo16/MENE2504620A','Programme de cycle 3'))
- return '<details><summary>Références pédagogiques (sans lien externe)</summary><p>Exemples et activités du carnet rédigés pour un travail autonome. Supports de référence et compléments.</p>'+links.join('<br>')+'<p>'+sourceLink('https://www.reseau-canope.fr/fileadmin/user_upload/Projets/Cap_ecole_inclusive/Fiches/TSLA_Decomposer_une_tache_corrFF.pdf#page=1','Canopé · Décomposer une tâche')+' · '+sourceLink('https://www.cartablefantastique.fr/outils-pour-compenser/le-kit-fantastiques-exercices/','Cartable Fantastique')+' · '+sourceLink('https://www.dys-positif.fr/exercices-dyslexie/','Dys-Positif')+'</p></details>'
+ return '<details><summary>Références pédagogiques</summary><p>Exemples et activités du carnet rédigés pour un travail autonome. Supports de référence et compléments.</p>'+links.join('<br>')+'<p>'+sourceLink('https://www.reseau-canope.fr/fileadmin/user_upload/Projets/Cap_ecole_inclusive/Fiches/TSLA_Decomposer_une_tache_corrFF.pdf#page=1','Canopé · Décomposer une tâche')+' · '+sourceLink('https://www.cartablefantastique.fr/outils-pour-compenser/le-kit-fantastiques-exercices/','Cartable Fantastique')+' · '+sourceLink('https://www.dys-positif.fr/exercices-dyslexie/','Dys-Positif')+'</p></details>'
 }
 function conjugationChart(v,k){
  return '<div class="verbGrid">'+[0,3,1,4,2,5].map(j=>{
