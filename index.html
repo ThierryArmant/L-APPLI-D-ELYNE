@@ -99,6 +99,34 @@ body:has(main>.hero) #offlinePanel{display:block}#offlinePanel{display:none}#off
 .resetAction:disabled{opacity:.5}
 #resetBox{width:min(440px,92vw);box-sizing:border-box}
 #resetBox input{display:block;width:100%;box-sizing:border-box;margin:10px 0}
+.myProgress,.attemptKey,.skillTile,.familyPanel,.readingChart{padding:16px;color:#243452;overflow-wrap:anywhere}
+.myProgress,.attemptKey,.readingChart,.familyPanel{margin:14px 0}
+.myProgress{display:flex;align-items:center;gap:16px;font-size:21px;background:#fff2ce}
+.myProgress>div:first-child{width:66px;flex-shrink:0}
+.attemptKey>div,.skillTiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:14px}
+.attemptKey>div{grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:5px;font-size:15px}
+.skillTile h3,.readingChart h2{margin:0 0 10px;line-height:1.2}
+.stepView{--ink:#463385;--wash:#ede9ff;margin:8px 0;color:#233556}
+.stepView.rise{--ink:#086249;--wash:#d5f8e9}
+.stepView.ease{--ink:#154f99;--wash:#e0efff}
+.stepLabel{display:flex;align-items:center;gap:10px;padding:8px 10px;background:var(--wash);color:var(--ink);border-radius:14px;line-height:1.2}
+.stepLabel strong{background:var(--ink);color:white;padding:6px 9px;border-radius:10px;white-space:nowrap;font-size:20px}
+.skillStairs{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;text-align:center;margin:10px 0}
+.skillStairs>div{display:grid;grid-template-rows:1fr auto 34px;align-items:end}
+.skillStairs span{color:var(--ink);font-weight:800;font-size:15px}
+.skillStairs b{display:grid;place-items:center;background:#e8eaf2;border-radius:10px 10px 0 0}
+.skillStairs .here b{background:var(--ink);color:white}
+.skillStairs small{align-self:start;padding-top:4px;line-height:1.1;font-size:13px}
+.skillStairs .here small{color:var(--ink);font-weight:850}
+.attempts{display:grid;grid-template-columns:repeat(10,1fr);gap:3px;margin:6px 0}
+.attempts b{border-radius:7px;display:grid;place-items:center;background:#e5e9f4;line-height:28px}
+.attempts .tryS{background:#ccf6de;color:#005638}
+.attempts .tryA{background:#e2ecff;color:#154f99}
+.attempts .tryR,.boost{background:#fff1c9;color:#704609}
+.boost{border-radius:10px;padding:6px;font-size:15px}
+.familyPanel summary{padding:10px 0;font-weight:750;cursor:pointer}
+.readingChart span{display:grid;grid-template-columns:1fr 50px;gap:10px;align-items:center}
+.readingChart i{display:block;background:#147566;height:15px;border-radius:12px}
 </style><header><button onclick="home();playClip(3)">Mon carnet</button><button id=menu aria-expanded="false" aria-controls=links onclick="this.setAttribute('aria-expanded',this.getAttribute('aria-expanded')!=='true')">☰ Menu</button><nav id=links><button onclick="notebook()">Leçons</button><button id=audioMenu onclick="audioSettings()">🔊 Voix</button><button id=profile onclick="profiles()">Profils</button><button onclick="books()">Lecture</button><button onclick="album()">Mes cartes</button><button onclick="leisure.open()">♫ Loisirs</button><button onclick="stats()">Progrès</button></nav></header><main></main><dialog></dialog>
 <script>
 const $=s=>document.querySelector(s),main=$('main'),pop=$('dialog'),rand=n=>Math.floor(Math.random()*n),pick=a=>a[rand(a.length)],shuffle=a=>{a=[...a];for(let i=a.length-1;i;i--){let j=rand(i+1);[a[i],a[j]]=[a[j],a[i]]}return a},btn=(label,fn,c='')=>'<button class="'+c+'" onclick="'+fn+'">'+label+'</button>'
@@ -614,7 +642,7 @@ if(cur[6]?.personal){
   queue[0]={personal:true,i,focus:s,previous:cur[6].tier,variant:cur[6].variant}
  }
 }
-if(!baseReview&&(!cur[6]?.fixed||level===stat.l))updateSkill(stat,q,ok);else if(ok&&!used&&!tries)stat.solo=(stat.solo||0)+1
+if(!baseReview&&(!cur[6]?.fixed||level===stat.l))trackStep(stat,q,ok);else if(ok&&!used&&!tries)stat.solo=(stat.solo||0)+1
 if(tries||!ok||used){
  d.retry.push(cur)
  if(!baseReview&&i!==5&&queue.length&&!queue[0].q&&!queue[0].personal){
@@ -622,7 +650,7 @@ if(tries||!ok||used){
  if(!queue[0].pinned&&!queue[0].columns&&(k>=0||s.startsWith('Table de ')))queue[0]=k>=0?{i,k}:{i:0,k:2,t:Number(s.split(' ').pop())}
  }}
 save();let msg=(ok?(tries?'Tu as trouvé ton erreur ! ★':'Bravo ! ★'):'On reprend ensemble.')+' Réponse : '+x+'. '+h
-$('#feed').innerHTML='<aside><b>'+(ok?(tries?'Tu as trouvé ton erreur ! ★':'Bravo ! ★'):'On reprend ensemble.')+'</b><p>'+q+' → <b>'+x+'</b></p>'+(cur[6]?.op?steps(cur):cur[7]||h)+'<p>'+(stat.l>previousLevel?'Nouvelle étape débloquée !':tries?'Tu retrouveras ce défi dans tes révisions.':meter())+'</p>'+btn(i===1?'Conseil de français':'Conseil de Mémo','tip(true)')+' '+btn(queue.length?'Continuer →':'Bilan','next()','go')+'</aside>'
+$('#feed').innerHTML='<aside><b>'+(ok?(tries?'Tu as trouvé ton erreur ! ★':'Bravo ! ★'):'On reprend ensemble.')+'</b><p>'+q+' → <b>'+x+'</b></p>'+(cur[6]?.op?steps(cur):cur[7]||h)+'<p>'+(stat.l!==previousLevel?'':tries?'Tu retrouveras ce défi dans tes révisions.':meter())+'</p>'+(stat.l!==previousLevel?stepPicture(stat):'')+btn(i===1?'Conseil de français':'Conseil de Mémo','tip(true)')+' '+btn(queue.length?'Continuer →':'Bilan','next()','go')+'</aside>'
 feedback(i,s,ok,tries,stat.l>previousLevel,old);if(count()>old)reveal(old,true)}
 const stories=[
 ['Le courrier du mistral',`Le premier oiseau en papier tomba dans le panier du vélo de Nora au moment précis où elle éternuait. Le deuxième se posa sur son nez. Le troisième, beaucoup moins adroit, termina sa course dans la soupe froide du voisin.
@@ -714,7 +742,45 @@ function askReset(){
  document.body.append(box)
  box.showModal()
 }
-function stats(){show('<h1>Mes progrès</h1><section><b>'+d.stars+' ★ · '+meter()+'</b><p>Une carte à la première étoile, puis toutes les trois étoiles. Chaque notion commence au CM2. Après au moins cinq exercices, 80 % de réussites autonomes sur plusieurs questions différentes permettent de progresser. Si plus de la moitié des exercices comportent une erreur, la difficulté peut baisser. La leçon seule ne fait pas baisser ton niveau.</p><p>Le bilan utilise les dix derniers exercices de chaque notion. Les reprises CM1 choisies à la main ne modifient pas le niveau.</p>'+Object.entries(d.log).filter(([s,r])=>r.n).map(([s])=>report(s,record(s))).join('')+'<h2>Lectures</h2>'+d.read.map(([j,n,e,t,v,date])=>'<p>'+date+' · '+stories[j][0]+' · '+n+' mots en '+t+' s · '+e+' erreur(s) · '+v+' mots corrects/min</p>').join('')+'<h2>En famille</h2><p>Cette page est publique. Les portraits et les progrès restent sur cet appareil. Utilise seulement une sauvegarde créée par ta famille. Pour changer d’appareil, exporte le fichier puis importe-le sur l’autre appareil. Garde une copie récente.</p>'+btn('Exporter','backup()')+' <label class=btn>Importer<input hidden type=file accept=".json" onchange="restore(this.files[0])"></label><hr><h3>Remise à zéro</h3><p>Pour garder une copie des résultats de '+nameMarkup(active)+', utilise « Exporter » avant de continuer.</p>'+btn('Remettre à zéro','askReset()','resetAction')+'</section>')}
+function progressText(value){
+ const el=document.createElement('span')
+ el.textContent=String(value)
+ return el.innerHTML
+}
+function trackStep(r,q,ok){
+ const from=r.l
+ updateSkill(r,q,ok)
+ r.playedAt=Date.now()
+ if(!r.window.length)r.lastStep={from,to:r.l}
+}
+function stepPicture(r){
+ const names=['Les bases','Avec aide','En autonomie']
+ const prev=r.lastStep?.to===r.l&&[0,1,2].includes(r.lastStep.from)?r.lastStep.from:null
+ const delta=prev===null?0:r.l-prev
+ const tone=delta>0?'rise':delta<0?'ease':'stay'
+ const label=delta>0?'Tu as progressé !':delta<0?'Le niveau a baissé':prev===null?names[r.l]:'Même niveau'
+ const arrow=delta>0?'↗':delta<0?'↘':'→'
+ return '<div class="stepView '+tone+'"><div class="stepLabel"><strong>'+(prev===null?'Niveau '+(r.l+1):(prev+1)+' '+arrow+' '+(r.l+1))+'</strong><b>'+label+'</b></div>'+
+ '<div class="skillStairs" aria-label="Niveau '+(r.l+1)+' sur 3">'+names.map((n,i)=>'<div class="'+(i===r.l?'here':'')+'"><span>'+(i===r.l?'▼ Toi':i===prev?'Avant':'')+'</span><b style="height:'+(28+14*i)+'px">'+(i+1)+'</b><small>'+n+'</small></div>').join('')+'</div></div>'
+}
+function progressTile(s,r){
+ const v=rates(r.recent),symbols={S:'✓',A:'?',R:'↻',X:'…'}
+ return '<section class="skillTile"><h3>'+progressText(s)+'</h3>'+stepPicture(r)+
+ (r.support?'<p class="boost">💡 Un exercice plus facile pour t’aider</p>':'')+
+ (v.n?'<div class="attempts" aria-label="Du plus ancien au plus récent">'+r.recent.map(x=>'<b class="try'+x+'">'+symbols[x]+'</b>').join('')+'</div><small>'+v.solo+' sur '+v.n+' sans aide du premier coup</small>':'')+'</section>'
+}
+function readingChart(){
+ if(!d.read.length)return ''
+ const entries=d.read.slice(0,5).reverse(),max=Math.max(1,...entries.map(a=>a[4]))
+ return '<section class="readingChart"><h2>Ma lecture</h2><b>Mots corrects par minute</b>'+entries.map(([j,n,e,t,v,date])=>'<p><small>'+progressText(stories[j][0])+' · '+progressText(date)+'</small><span><i style="width:'+Math.round(100*v/max)+'%"></i><b>'+progressText(v)+'</b></span></p>').join('')+'</section>'
+}
+function stats(){
+ const rows=Object.entries(d.log).filter(([,r])=>r.n).sort((a,b)=>(b[1].playedAt||0)-(a[1].playedAt||0))
+ show('<h1>Mes progrès</h1><section class="myProgress"><div>'+portrait(active)+'</div><div><b>'+nameMarkup(active)+'</b><br>⭐ '+d.stars+' &nbsp; 🃏 '+count()+' / 64</div></section>'+
+ (rows.length?'<section class="attemptKey"><b>Mes derniers essais</b><div><span>✓ Sans aide</span><span>? Avec aide</span><span>↻ Après une erreur</span><span>… Avec le corrigé</span></div></section><div class="skillTiles">'+rows.map(([s])=>progressTile(s,record(s))).join('')+'</div>':'<section>Fais un défi pour voir ta première marche ! '+btn('Commencer','mix()','go')+'</section>')+
+ readingChart()+'<section class="familyPanel"><details><summary>En famille</summary><details><summary>Comprendre les résultats</summary><p>Les flèches indiquent la dernière décision de niveau enregistrée pour chaque notion. Les symboles montrent les dix derniers essais évalués, du plus ancien au plus récent.</p><p>Après cinq essais au minimum, 80 % de réussites autonomes sur au moins trois questions différentes permettent de monter. Plus de la moitié des essais avec erreur peuvent faire baisser la difficulté. Une aide ponctuelle ne change pas forcément la marche.</p>'+
+ rows.map(([s,r])=>report(s,r).replace('<b>'+s+' · ','<b>'+progressText(s)+' · ')).join('')+d.read.map(([j,n,e,t,v,date])=>'<p>'+progressText(date)+' · '+progressText(stories[j][0])+' · '+progressText(n)+' mots en '+progressText(t)+' s · '+progressText(e)+' erreur(s) · '+progressText(v)+' mots corrects/min</p>').join('')+'</details><p>Cette page est publique. Les portraits et les progrès restent sur cet appareil. Utilise seulement une sauvegarde créée par ta famille. Pour changer d’appareil, exporte le fichier puis importe-le sur l’autre appareil. Garde une copie récente.</p>'+btn('Exporter','backup()')+' <label class=btn>Importer<input hidden type=file accept=".json" onchange="restore(this.files[0])"></label><hr><h3>Remise à zéro</h3><p>Pour garder une copie des résultats de '+nameMarkup(active)+', utilise « Exporter » avant de continuer.</p>'+btn('Remettre à zéro','askReset()','resetAction')+'</details></section>')
+}
 function backup(){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(d)],{type:'application/json'}));a.download='Carnet-'+profileName(active).replace(/[^\p{L}\p{N}_-]/gu,'-')+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)}
 async function restore(f){if(!f)return;try{let data=JSON.parse(await f.text()),raw=JSON.stringify(data);if(/[<>]|__proto__|constructor|prototype/i.test(raw)||!Number.isSafeInteger(data.stars)||data.stars<0||!data.log||!data.seen||!Array.isArray(data.read)||!Array.isArray(data.retry)||data.retry.some(a=>!Array.isArray(a)||!Array.isArray(a[3])||typeof a[1]!=='string'||!names[a[4]])||data.read.some(a=>!Array.isArray(a)||!stories[a[0]])||Object.values(data.log).some(a=>![0,1,2].includes(a.l)))throw Error();if(confirm('Remplacer les progrès du profil '+profileName(active)+' par la sauvegarde de '+data.stars+' étoiles ?')){d=data;save();home()}}catch{alert('Sauvegarde non reconnue.')}}
 async function initCarnet(){
