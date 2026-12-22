@@ -73,7 +73,7 @@ function lesson(s=cur[5],i=cur[4],inGame=true,browse=false){
  const tools=i===2?btn('Frise','timeline('+epochFor(key)+')'):i===4?btn('Expérience','lab('+({'Matière et énergie':3,'Le vivant':2,'Terre et espace':5,'Objets et signaux':1,'Mouvement':4}[key]||0)+')'):i===1?btn('Les verbes','lex()'):''
  const help=i===2?'<details><summary>Repère historique</summary><p>'+eras[epochFor(key)][3]+'</p></details>':''
  const title=key==='Imparfait'?'L’imparfait':key==='English'?'Poser une question en anglais':key==='Lecture'?'Trouver les indices du texte':s
- let text='<div class="guidePage"><div class="guideNav">'+top+spaceControl()+'</div><h2>'+title+'</h2><div id=rule><div class="observation">'+scene+'</div><h3>Comment faire ?</h3><p>'+method+'</p>'+chart+grammarBox(key)+'<div class="rememberBox"><b>Je retiens</b><br>'+rule+'</div>'+extraHelp(key)+help+
+ let text='<div class="guidePage"><div class="guideNav">'+top+spaceControl()+(typeof videoHelp==='function'?videoHelp(s,i,inGame&&!browse?cur[0]:'',inGame):'')+'</div><h2>'+title+'</h2><div id=rule><div class="observation">'+scene+'</div><h3>Comment faire ?</h3><p>'+method+'</p>'+chart+grammarBox(key)+'<div class="rememberBox"><b>Je retiens</b><br>'+rule+'</div>'+extraHelp(key)+help+
  (inGame&&!browse?'<details><summary>Un indice pour ma question</summary><p>'+cur[2]+'</p></details>':'')+
  '<p>'+btn('Je vérifie si j’ai compris','recall()','go')+'</p></div><div id=remember hidden></div><div class="guideNav">'+go+(inGame?'':tools)+'</div>'+lessonLinks(i,inGame)+(i===0?lucas(s):'')+lessonSources(key,i)+'</div>'
  const host=inGame?pop:main
