@@ -189,6 +189,43 @@ body .videoHelp{background:#ffefd2;color:#65370b;border:2px solid #cf8b36;min-he
 #videoPanel a{display:block;color:#193661;background:#edf5ff;border:2px solid #a8c9ed;padding:14px;border-radius:14px;margin:12px 0;font-weight:bold;text-decoration:none;overflow-wrap:anywhere}
 #videoPanel a small{display:block;color:#235678;margin-bottom:5px}
 #pinPanel{width:min(440px,92vw);max-height:88dvh}#pinPanel::backdrop{background:#242043;opacity:1}#pinPanel input{display:block;width:100%;margin:4px 0 12px;letter-spacing:.35em}#pinPanel [role=alert]{color:#a12739}
+
+/* Écran de travail : question et réponses distinctes, aides au second plan. */
+.focusedExercise{--qink:#163853;--qbg:#e8f3fc;--qborder:#8eb8d9;--answerbg:#faf8f3;max-width:820px}
+.focusedExercise .exerciseTop{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;color:#34465b;font-size:14px}
+.focusedExercise .exerciseTop small{white-space:nowrap;color:#34465b}
+.focusedExercise progress{height:6px;margin:9px 0 16px;accent-color:#3479a6}
+.focusedExercise .questionCard{background:var(--qbg);border:1px solid var(--qborder);border-left:6px solid #3479a6;border-radius:16px;padding:clamp(16px,3vw,24px);color:var(--qink);margin:0 0 14px}
+.focusedExercise .questionLabel{display:block;color:#245a82;font-size:14px;font-weight:800;letter-spacing:.045em;text-transform:uppercase;margin-bottom:8px}
+.focusedExercise .questionCard h2{color:var(--qink);font-size:clamp(23px,3.8vw,32px);font-weight:770;line-height:1.35;letter-spacing:0;margin:0 0 9px;overflow-wrap:break-word}
+.focusedExercise .questionCard .instruction{font-size:clamp(15px,2.4vw,18px);line-height:1.45;margin:0;color:#31526b}
+.focusedExercise .questionCard .question-context{display:block;margin-top:8px}
+.focusedExercise .questionCard .termTip{font-size:inherit;color:inherit}
+.focusedExercise .answerCard{background:var(--answerbg);border:1px solid #e1dcd0;border-radius:16px;padding:clamp(13px,2.5vw,19px);margin:0 0 10px}
+.focusedExercise .answerLabel{display:block;font-size:16px;color:#294358;font-weight:800;margin:0 0 10px}
+.focusedExercise #answers:not([hidden]){display:grid;grid-template-columns:1fr;gap:10px}
+.focusedExercise #answers.short:not([hidden]){grid-template-columns:repeat(auto-fit,minmax(min(150px,100%),1fr))}
+.focusedExercise #answers button.answerChoice{display:flex;justify-content:center;align-items:center;text-align:center;background:#fff;color:#173b57;border:2px solid #7197b2;box-shadow:0 2px 0 #c6d4df;border-radius:12px;padding:14px 16px;font-size:clamp(19px,3vw,23px);line-height:1.35;min-height:60px;font-weight:700;overflow-wrap:break-word}
+.focusedExercise #answers button.answerChoice:hover,.focusedExercise #answers button.answerChoice:focus-visible{background:#e8f3fc;border-color:#245a82;transform:none}
+.focusedExercise #answers button.answerChoice:disabled{opacity:.6;box-shadow:none}
+.focusedExercise #answers form:has(.operation){display:block}
+.focusedExercise #feed:empty,.focusedExercise #hint:empty{display:none}
+.focusedExercise #feed:not(:empty){margin:12px 0}
+.focusedExercise .paper{margin:10px 0;background:#f4f6f8;border:1px solid #d5dfe6;color:#41596c}
+.focusedExercise .paper summary{font-size:15px;min-height:44px;padding:10px 0;font-weight:650}
+.focusedExercise .practiceHelp{border-top:1px solid #e0e5e9;margin-top:18px;padding-top:12px}
+.focusedExercise .helpTitle{font-size:15px;color:#40576a;font-weight:750;margin:0 0 9px}
+.focusedExercise .quickHelp{display:flex;flex-wrap:wrap;gap:8px}
+.focusedExercise .quickHelp button{flex:1;min-width:110px;margin:0;border:1px solid #b5c5d0;background:#fff;color:#294358;border-radius:10px;font-size:15px;padding:10px 12px;min-height:45px}
+.focusedExercise .moreHelp{margin:6px 0;color:#40576a;font-size:15px}
+.focusedExercise .moreHelp summary,.focusedExercise .exerciseExit summary{cursor:pointer;min-height:42px}
+.focusedExercise .tools{border:0;padding:0;margin:0 0 8px;grid-template-columns:repeat(auto-fit,minmax(min(135px,100%),1fr));gap:7px}
+.focusedExercise .tools>*{margin:0;min-height:44px;font-size:14px}
+.focusedExercise .tools button:first-child{grid-column:auto}
+.focusedExercise .exerciseExit{border-top:1px solid #e0e5e9;margin-top:14px;color:#536778;font-size:14px}
+.focusedExercise .exerciseExit .routes{margin:3px 0}
+.airyReading .focusedExercise .questionCard h2,.airyReading .focusedExercise #answers button{line-height:1.85;letter-spacing:.03em;word-spacing:.12em}
+@media(max-width:480px){.focusedExercise .quickHelp button{min-width:100px}.focusedExercise #answers.short:not([hidden]){grid-template-columns:repeat(auto-fit,minmax(min(120px,100%),1fr))}}
 </style><header><button hidden id=lockNow onclick="profileLock.lock()">🔒 Verrouiller</button><button onclick="home();playClip(3)">Mon carnet</button><button onclick="returnProfiles()">Changer de profil</button><button id=menu aria-expanded="false" aria-controls=links onclick="this.setAttribute('aria-expanded',this.getAttribute('aria-expanded')!=='true')">☰ Menu</button><nav id=links><button onclick="notebook()">Leçons</button><button id=audioMenu onclick="audioSettings()">🔊 Voix</button><button id=profile onclick="profiles()">Personnaliser mon profil</button><button onclick="books()">Lecture</button><button onclick="album()">Mes cartes</button><button onclick="leisure.open()">♫ Loisirs</button><button onclick="stats()">Progrès</button></nav></header><main></main><dialog></dialog>
 <script>
 const $=s=>document.querySelector(s),main=$('main'),pop=$('dialog'),rand=n=>Math.floor(Math.random()*n),pick=a=>a[rand(a.length)],shuffle=a=>{a=[...a];for(let i=a.length-1;i;i--){let j=rand(i+1);[a[i],a[j]]=[a[j],a[i]]}return a},btn=(label,fn,c='')=>'<button class="'+c+'" onclick="'+fn+'">'+label+'</button>'
@@ -529,7 +566,7 @@ function revisitText(){
  pop.showModal()
 }
 function scratchPaper(i){
- return '<details class="paper" ontoggle="if(this.open) setupPaper(this)"><summary>✎ Mon brouillon</summary><div class="pens"><button aria-pressed="true">Stylo</button><button aria-pressed="false">Gomme</button><button disabled>Annuler</button><button disabled>Refaire</button><button disabled>Effacer</button></div><canvas width="1440" height="960" aria-label="Brouillon au doigt ou au stylet"></canvas><div class="paperFoot"><select aria-label="Papier"><option>Carreaux</option><option>Lignes</option><option>Uni</option></select><button onclick="this.closest(\'details\').open=false">Replier</button></div><small>Ce brouillon reste ici jusqu’à la question suivante. Donne ta réponse en dessous.</small></details>'
+ return '<details class="paper" ontoggle="if(this.open) setupPaper(this)"><summary>✎ Mon brouillon</summary><div class="pens"><button aria-pressed="true">Stylo</button><button aria-pressed="false">Gomme</button><button disabled>Annuler</button><button disabled>Refaire</button><button disabled>Effacer</button></div><canvas width="1440" height="960" aria-label="Brouillon au doigt ou au stylet"></canvas><div class="paperFoot"><select aria-label="Papier"><option>Carreaux</option><option>Lignes</option><option>Uni</option></select><button onclick="this.closest(\'details\').open=false">Replier</button></div><small>Ce brouillon reste ici jusqu’à la question suivante. Donne ta réponse juste au-dessus.</small></details>'
 }
 function setupPaper(el){
  if(el.dataset.ready)return
@@ -603,7 +640,10 @@ function promptBlocks(q,i,s,free){
  }
  if(cur?.[6]?.personal&&i===1&&times.includes(s))action=free?'Écris uniquement le verbe conjugué, avec son auxiliaire si nécessaire.':'Choisis la forme du verbe qui convient.'
  if(cur?.[6]?.op)action='Commence à droite, dans la colonne des unités. Écris un chiffre par case. Laisse vides les cases inutiles à gauche.'
- return '<div class=guide><b>Consigne</b>'+action+replayButton(openingClip||exerciseIntro(i,s),i===1)+'</div>'+(text?'<h2 id=q>'+text+'</h2>':'')
+ if(s==='English'&&text.startsWith('Quel mot ou repère correspond à cet indice ? '))text='Comment dit-on en anglais « '+text.split(' ? ')[1]+' » ?'
+ else if(s==='English'&&text.startsWith('Quelle explication correspond à « '))text=text.replace('Quelle explication correspond à','Que signifie en français')
+ else if(text.startsWith('Quel mot ou repère correspond à cet indice ? '))text='Quel mot ou repère correspond à cet indice ?<span class="question-context">'+text.slice('Quel mot ou repère correspond à cet indice ? '.length)+'</span>'
+ return '<div class="questionCard"><span class="questionLabel">Ta question</span><h2 id=q>'+ (text||action)+'</h2>'+(text?'<p class="instruction">'+action+'</p>':'')+'</div>'
 }
 const places=['unités','dizaines','centaines','milliers','dizaines de milliers']
 function startColumns(k,manual=null){
@@ -745,7 +785,9 @@ if(!queue.length)return roundEnd()
 if(queue.length<total)openingClip=0;let task=queue.shift();baseReview=!!task.base;cur=generate(task);roundPrompts.add(cur[0]);if(task.manual!=null)cur=[...cur.slice(0,6),{...cur[6],fixed:true,tier:task.manual},cur[7]];let [q,x,h,w,i,s]=cur;level=task.manual??task.actual??cur[6]?.tier??record(s).l;support=baseReview||level===0;choosing=false;tries=0;used=done=false
 let num=i===0,free=!!cur[6]?.op||!num&&!w.length||!support&&(num&&level>0||i===1&&level===2&&!['Groupes','Vocabulaire','Nature des mots'].includes(s)||!cur[6]?.choice&&level===2&&/^\d+$/.test(x))
 let z=Number(x.replace(',','.'));options=free?[]:shuffle([x,...shuffle(num?[(z+1).toFixed(kDecimal(x)).replace('.',','),(z+2).toFixed(kDecimal(x)).replace('.',','),Math.abs(z-1).toFixed(kDecimal(x)).replace('.',',')]:w).filter(a=>a!==x).slice(0,level===0||support?1:2)])
-show('<section class=exercise><div class=row><b>'+s+' · '+(baseReview?'Reprise CM1':tierNames[level])+'</b>'+videoHelp(s,i,q,true,cur[6]?.op)+'<small>'+(total-queue.length)+' / '+total+'</small></div><progress value="'+(total-queue.length-1)+'" max="'+total+'"></progress>'+(cur[6]?.repeat?'<p><b>Essaie la même méthode avec un nouvel exemple.</b></p>':'')+promptBlocks(q,i,s,free)+(s==='Dictée mémoire'?'<p id=reread>'+btn('Revoir le texte','revisitText()')+'</p>':'')+scratchPaper(i)+'<div class=caption>'+(free?'Ta réponse':'Tes choix')+'</div><div id=answers class="'+(!free&&options.every(v=>String(v).length<5)?'short':'')+'">'+(cur[6]?.op?board(cur):free?'<form onsubmit="checkAnswer(this.elements[0].value);return false">'+(s==='Dictée mémoire'?'<textarea rows=3 required aria-label="Ta réponse" autocomplete=off autocorrect=off spellcheck=false></textarea>':'<input required aria-label="Ta réponse" autocomplete=off '+(num?'inputmode=decimal':'')+'>')+' <button class=go>Vérifier</button></form>':options.map((a,j)=>btn(a,'checkAnswer(options['+j+'],this)')).join(' '))+'</div><div id=feed aria-live=polite></div><p class=tools>'+btn('📖 Aide · Ma leçon',cur[6]?.op?'columnLesson()':'lesson()','go')+' '+btn('Un indice','hint()')+' '+btn('Pas à pas','smallSteps()')+' '+spaceControl()+' '+btn(i===1?'Conseil de français':'Conseil de Mémo','tip()')+'</p><div id=hint></div>'+choiceLinks(i)+(i===5?'<details><summary>Relire le texte</summary><article>'+stories[bookId][1]+'</article></details>':'')+'</section>')}
+const shortChoices=!free&&options.every(v=>String(v).length<=25)
+show('<section class="exercise focusedExercise"><div class="exerciseTop"><b>'+(s==='English'?'Anglais':s)+' · '+(baseReview?'Reprise CM1':tierNames[level])+'</b><small>Question '+(total-queue.length)+' / '+total+'</small></div><progress aria-label="Progression de la série" value="'+(total-queue.length-1)+'" max="'+total+'"></progress>'+(cur[6]?.repeat?'<p><b>Essaie la même méthode avec un nouvel exemple.</b></p>':'')+promptBlocks(q,i,s,free)+(s==='Dictée mémoire'?'<p id=reread>'+btn('Revoir le texte','revisitText()')+'</p>':'')+'<div class="answerCard"><div class="answerLabel" id="answerLabel">'+(free?'Ta réponse':'Réponses possibles')+'</div><div id=answers role=group aria-labelledby="answerLabel" class="'+(shortChoices?'short':'')+'">'+(cur[6]?.op?board(cur):free?'<form onsubmit="checkAnswer(this.elements[0].value);return false">'+(s==='Dictée mémoire'?'<textarea rows=3 required aria-label="Ta réponse" autocomplete=off autocorrect=off spellcheck=false></textarea>':'<input required aria-label="Ta réponse" autocomplete=off '+(num?'inputmode=decimal':'')+'>')+' <button class=go>Vérifier</button></form>':options.map((a,j)=>btn(a,'checkAnswer(options['+j+'],this)','answerChoice')).join(' '))+'</div></div><div id=feed aria-live=polite></div><div id=hint></div>'+(i===5?'<details><summary>Relire le texte</summary><article>'+stories[bookId][1]+'</article></details>':'')+scratchPaper(i)+'<div class="practiceHelp"><p class="helpTitle">Besoin d’aide ?</p><div class="quickHelp">'+btn('📖 Ma leçon',cur[6]?.op?'columnLesson()':'lesson()')+' '+btn('💡 Un indice','hint()')+' '+videoHelp(s,i,q,true,cur[6]?.op).replace('💡 Aide et vidéo locale','▶ Vidéo')+'</div><details class="moreHelp"><summary>Autres aides</summary><div class=tools>'+replayButton(openingClip||exerciseIntro(i,s),i===1)+' '+btn('Pas à pas','smallSteps()')+' '+spaceControl()+' '+btn(i===1?'Conseil de français':'Conseil de Mémo','tip()')+'</div></details></div><details class="exerciseExit"><summary>Changer d’atelier ou de matière</summary>'+choiceLinks(i)+'</details></section>')}
+
 function hint(){
  if(done)return
  used=true
@@ -968,7 +1010,7 @@ if(profileLock.configured()||requested===null){document.querySelector('header').
 if(requested!==null&&/^[0-3]$/.test(requested))initial=Number(requested);choose(initial,false);if(first&&requested===null)profiles()
 }
 </script>
-<script src="safety.js?v=28"></script><script src="profile-lock.js?v=28"></script><script src="dictation.js?v=18"></script><script src="english-voices.js?v=18"></script><script src="homework.js?v=16"></script><script src="family.js?v=16"></script><script src="videos.js?v=28"></script><script src="french.js?v=16"></script><script src="history.js?v=21"></script><script src="lessons.js?v=28"></script><script src="lab.js?v=16"></script><script src="adapt.js?v=atelier7"></script><script src="levels.js?v=16"></script><style>
+<script src="safety.js?v=29"></script><script src="profile-lock.js?v=29"></script><script src="dictation.js?v=18"></script><script src="english-voices.js?v=18"></script><script src="homework.js?v=16"></script><script src="family.js?v=16"></script><script src="videos.js?v=29"></script><script src="french.js?v=16"></script><script src="history.js?v=21"></script><script src="lessons.js?v=29"></script><script src="lab.js?v=16"></script><script src="adapt.js?v=atelier7"></script><script src="levels.js?v=16"></script><style>
 #fun{width:660px;max-width:96vw;max-height:94dvh;text-align:left;padding:clamp(14px,3vw,26px)}
 #fun h2{margin:6px 0}
 #fun .deck{background:linear-gradient(130deg,#241955,#63369a);color:white;padding:16px;border-radius:20px;margin:12px 0}
@@ -1167,7 +1209,7 @@ const leisure=(()=>{
 })()
 </script>
 <section id="offlinePanel" style="margin-top:24px;padding:16px">
-<details><summary>📲 Installer sur la tablette · version 28</summary>
+<details><summary>📲 Installer sur la tablette · version 29</summary>
 <p id="offlineState" role=status>Préparation du mode hors connexion…</p>
 <progress id="offlineProgress" aria-label="Fichiers disponibles" style="width:100%;accent-color:var(--accent);height:18px"></progress>
 <p id="offlineFiles" hidden></p>
@@ -1261,4 +1303,5 @@ const leisure=(()=>{
 })()
 </script>
 <script src="dico.js?v=14"></script><script>initCarnet()</script></html>
+
 
