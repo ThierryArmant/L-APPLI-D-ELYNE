@@ -844,6 +844,8 @@ const leisure=(()=>{
 <section id="offlinePanel" style="margin-top:24px;padding:16px">
 <details><summary>📲 Installer sur la tablette</summary>
 <p id="offlineState" role=status>Préparation du mode hors connexion…</p>
+<progress id="offlineProgress" aria-label="Fichiers disponibles" style="width:100%;accent-color:var(--accent);height:18px"></progress>
+<p id="offlineFiles" hidden></p>
 <button id="installApp" hidden class=go>Installer l’application</button>
 <button id="checkApp">Vérifier le mode hors connexion</button>
 <button id="updateApp" hidden>Appliquer la mise à jour</button>
@@ -862,24 +864,72 @@ const leisure=(()=>{
   navigator.serviceWorker.addEventListener('controllerchange',()=>location.reload(),{once:true})
   reg.waiting.postMessage('apply')
  }}
+ const bar=$('#offlineProgress'),details=$('#offlineFiles')
  async function check(){
-  if(!('serviceWorker' in navigator)){state.textContent='Ce navigateur ne permet pas la préparation hors connexion.';return}
+  if(verify.disabled)return
+  if(!('serviceWorker' in navigator)){state.textContent='Ce navigateur ne permet pas la préparation hors connexion.';bar.hidden=true;return}
   verify.disabled=true;ready=false;controls()
-  state.textContent='Vérification des fichiers et des 40 messages audio…'
-  let timer
-  try{
-   reg=await navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'})
+  const sw=navigator.serviceWorker
+  let timer,port,closed=false,phase='Démarrage du mode hors connexion',last='',installing=true
+  function display(){state.textContent=phase+'… '+last}
+  bar.removeAttribute('value');details.hidden=true;details.textContent=''
+  verify.textContent='Vérification en cours…';display()
+  function progress(data){
+   if(closed||data?.type!=='offline-v8')return
+   bar.max=data.total;bar.value=data.done
+   last=data.done+' / '+data.total+' fichiers disponibles, dont '+data.audio+' / 40 messages audio.'
+   details.hidden=!data.missing.length
+   details.textContent=data.missing.length?'Fichiers manquants : '+data.missing.join(', '):''
+   display()
+  }
+  let fail
+  const stop=new Promise((_,reject)=>{
+   fail=reject
+   timer=setTimeout(()=>reject(Error('Délai de 60 s atteint pendant la phase « '+phase+' ».')),60000)
+  })
+  function onInstall(e){
+   if(!installing||e.data?.type!=='offline-v8'||e.source?.scriptURL!==new URL('./sw.js',location.href).href)return
+   phase='Téléchargement';progress(e.data)
+   if(e.data.final&&e.data.missing.length)fail(Error('Téléchargement incomplet.'))
+  }
+  sw.addEventListener('message',onInstall)
+  async function run(){
+   const registration=await sw.register('./sw.js',{updateViaCache:'none'})
+   if(closed)return
+   reg=registration
    function watch(){reg.installing?.addEventListener('statechange',()=>setTimeout(controls,100))}
-   reg.onupdatefound=watch;watch()
-   const count=await Promise.race([navigator.serviceWorker.ready.then(r=>new Promise(resolve=>{
+   reg.onupdatefound=watch;watch();controls()
+   phase='Préparation des fichiers';display()
+   const r=await sw.ready
+   if(closed)return
+   installing=false
+   if(reg.waiting)throw Error('Applique la mise à jour pour vérifier cette version.')
+   phase='Vérification des fichiers';display()
+   return new Promise((resolve,reject)=>{
     const ch=new MessageChannel()
-    ch.port1.onmessage=e=>resolve(e.data)
-    r.active.postMessage('check',[ch.port2])
-   })),new Promise(resolve=>timer=setTimeout(()=>resolve(0),60000))])
-   if(!count)throw Error()
+    port=ch.port1
+    port.onmessage=e=>{
+     const data=e.data
+     if(!data||data.type!=='offline-v8')return reject(Error('Stockage hors connexion indisponible.'))
+     progress(data)
+     if(data.final){
+      if(data.missing.length||data.done!==data.total||data.audio!==40)reject(Error('Préparation incomplète.'))
+      else resolve(data.done)
+     }
+    }
+    r.active.postMessage('check-v8',[ch.port2])
+   })
+  }
+  try{
+   const count=await Promise.race([run(),stop])
    ready=true;state.textContent='✓ Prêt hors connexion · '+count+' fichiers disponibles, dont les 40 messages audio.'
-  }catch{state.textContent='Préparation incomplète. Vérifie le Wi-Fi et l’espace disponible, puis réessaie.'}
-  finally{clearTimeout(timer);verify.disabled=false;controls()}
+  }catch(err){
+   state.textContent=(reg?.waiting?'Applique la mise à jour.':err.message||'Préparation incomplète.')+' '+last+' Vérifie le Wi-Fi et l’espace disponible, puis réessaie.'
+   if(!last)bar.value=0
+  }finally{
+   closed=true;clearTimeout(timer);port?.close();sw.removeEventListener('message',onInstall)
+   verify.disabled=false;verify.textContent=ready?'Vérifier le mode hors connexion':'Réessayer';controls()
+  }
  }
  verify.onclick=()=>{navigator.storage?.persist?.().catch(()=>{});check()}
  check()
