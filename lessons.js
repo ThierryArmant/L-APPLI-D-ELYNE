@@ -108,7 +108,7 @@ function guidedChoices(host,steps,n,back){
  host.innerHTML='<small>Étape '+(n+1)+' sur '+steps.length+' · Sans note</small><p><b>'+question+'</b></p>'+choices+'<div role=status></div><p>'+back+'</p>'
  const result=host.querySelector('[role=status]')
  function verify(ok){
-  result.innerHTML='<p>'+(ok?'✓ Bravo ! ':'Regarde la réponse. ')+'<b>'+yes+'</b></p>'+why+'<p><button class="go">'+(!ok?'Je réessaie':n+1<steps.length?'Étape suivante':'Terminé !')+'</button></p>'
+  result.className=ok?'answerSuccess':'answerRetry';result.innerHTML='<p><strong>'+(ok?'✓ Bonne réponse ! ':'↻ Regarde la réponse. ')+'</strong>'+'<b>'+yes+'</b></p>'+why+'<p><button class="go">'+(!ok?'Je réessaie':n+1<steps.length?'Étape suivante':'Terminé !')+'</button></p>'
   host.querySelectorAll('.guideOption,form input,form button').forEach(el=>el.disabled=true)
   const b=result.querySelector('button')
   if(ok&&n+1===steps.length)b.remove()
@@ -1203,4 +1203,5 @@ const guides={
 for(const [key,g] of Object.entries(guides)){
  sheets[key]=[g[2],g[0],g[1],g[6],...g.slice(3,6)]
 }
+
 

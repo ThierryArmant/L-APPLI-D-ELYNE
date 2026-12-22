@@ -65,9 +65,11 @@ const localFilms=(()=>{
   return {count,skip:skip.length}
  }
  const cycle3Fallback={"college:m0":["Décimaux"],"college:m1":["Addition","Soustraction","Multiplication"],"college:m2":["Division","Durées"],"college:m3":["Fractions"],"college:m4":["Proportionnalité"],"college:m6":["Géométrie"],"college:m7":["Géométrie"],"college:m9":["Mesures"],"college:c0":["Sujet","Verbe","Nature des mots","Compléments"],"college:c1":["Présent","Imparfait","Futur","Passé composé","Accords"],"college:c9":["Matière et énergie"],"college:c10":["Le vivant","Terre et espace"],"college:c11":["Objets et signaux"],"college:c12":["English"],"college:c14":["Imparfait","Passé simple","Plus-que-parfait","Accords"],"college:c29":["Participes passés","Accord avec être","Accord avec avoir"],"college:c32":["Révolution"],"college:c43":["Nature des mots","Compléments","Accords"]};
- function player(host,key){
+ function player(host,key,options={}){
   const area=document.createElement('div');host.append(area);
-  Promise.all([read(key),...(cycle3Fallback[key]||[]).map(k=>read('primary:'+k))]).then(([record,...fallback])=>{if(!area.isConnected)return;const list=[...new Map([...clips(record),...fallback.flatMap(r=>clips(r).map(v=>({...v,title:'Rappel cycle 3 · '+(v.title||v.file.name)})))].map(v=>[v.file.name,v])).values()];if(!list.length){area.textContent='Pas encore de vidéo installée pour cette leçon. Les aides du carnet restent disponibles.';return}
+  Promise.all([read(key),...(options.strict?[]:(cycle3Fallback[key]||[])).map(k=>read('primary:'+k))]).then(([record,...fallback])=>{if(!area.isConnected)return;const list=[...new Map([...clips(record),...fallback.flatMap(r=>clips(r).map(v=>({...v,title:'Rappel cycle 3 · '+(v.title||v.file.name)})))].map(v=>[v.file.name,v])).values()];if(!list.length){area.textContent='Aucun film ciblé n’est installé pour cette leçon. La leçon et les indices restent disponibles.';return}
+   const clean=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
+   const targets=(options.titles||[]).map(clean).filter(Boolean);if(targets.length){const rank=v=>{const title=clean(v.title);return targets.findIndex(t=>title===t||title.includes(t)||t.includes(title))};list.sort((a,b)=>(rank(a)<0?999:rank(a))-(rank(b)<0?999:rank(b)));if(rank(list[0])<0){const note=document.createElement('p');note.textContent='Le film précis n’est pas installé. Voici les autres films disponibles pour cet atelier.';area.append(note)}}
    const select=document.createElement('select');select.setAttribute('aria-label','Choisir une vidéo');select.style.cssText='max-width:100%;margin:8px 0';list.forEach((clip,i)=>{const o=document.createElement('option');o.value=i;o.textContent=(i+1)+' · '+(clip.title||clip.file.name);select.append(o)});if(list.length>1)area.append(select);
    const h=document.createElement('h3'),source=document.createElement('small');area.append(h,source);
    const v=document.createElement('video');v.controls=true;v.playsInline=true;v.preload='metadata';v.disablePictureInPicture=true;v.disableRemotePlayback=true;v.controlsList='nodownload noremoteplayback';v.style.cssText='display:block;width:100%;max-height:58vh;background:#111;border-radius:12px';area.append(v);let url=null;
@@ -122,3 +124,4 @@ const localFilms=(()=>{
  }
  return {player,manage}
 })();
+
