@@ -189,9 +189,82 @@ const videoLibrary={
  y152:["Les états de l’eau","L’École Magique de Nadia et Aria · YouTube","https://www.youtube.com/watch?v=PT3qTbZHaGU"]
 }
 
-const labVideos=['y150',2204,'y138','y151',743,'y129']
+// Aucun appel réseau tant que l’enfant ne choisit pas de lien.
+const mathFilms=[
+ ["Poser une addition","revoir-les-additions-posees"],
+ ["Poser une soustraction","revoir-les-soustractions-posees"],
+ ["Apprendre les tables","tables-de-multiplication"],
+ ["Diviser en ligne","diviser-en-ligne-cm1-cm2"],
+ ["Comprendre les étapes d’un problème","les-etapes-pour-resoudre-des-problemes"],
+ ["Résoudre un problème","resoudre-des-problemes-ce2-cm1-cm2"],
+ ["Organiser les calculs d’un problème","resoudre-des-problemes-ce2-cm1-cm2"],
+ ["Comprendre les fractions","les-fractions-cm1-cm2"],
+ ["Comparer des nombres décimaux","comparer-et-ranger-des-nombres-decimaux"],
+ ["Décrire une figure","decrire-une-figure"],
+ ["Convertir les longueurs","unites-de-mesure-de-longueur-cm1-cm2"],
+ ["Reconnaître la proportionnalité","proportionnalite-cm2-cm1"],
+ ["Revoir les suites de nombres · bases CP et CE1","suite-de-nombres-cp-ce1"],
+ ["Découvrir les probabilités","experiences-aleatoires"],
+ ["Calculer une durée","calcul-de-duree-cm1-cm2"],
+ ["Poser une multiplication","les-multiplications-posees-a-plusieurs-chiffres-cm1-cm2"],
+ ["Calculer la fraction d’un nombre","calculer-la-fraction-dun-nombre"],
+ ["Calculer un périmètre","perimetre-cm1-cm2"],
+ ["Résoudre un problème avec une inconnue","resoudre-des-problemes-algebriques"],
+ ["Convertir les masses","connaitre-les-unites-de-masse-et-leurs-relations"],
+ ["Convertir les contenances","les-contenances-litre-cl-cm1-cm2"],
+ ["Calculer une aire","aire-cm1-cm2"],
+ ["Additionner et soustraire des décimaux","additionner-et-soustraire-des-nombres-decimaux-cm1-cm2"],
+ ["Convertir les durées","calcul-de-duree-cm1-cm2"]
+]
+mathFilms.forEach(([title,slug],n)=>{
+ videoLibrary['ml'+n]=[title,'Maître Lucas · Cours vidéo','https://maitrelucas.fr/lecons/'+slug+'/']
+})
+const memoPages={
+ 'Présent':[14,'C2 · Le présent'],'Imparfait':[16,'C4 · L’imparfait'],'Futur':[15,'C3 · Le futur'],
+ 'Passé composé':[17,'C5 · Le passé composé'],'Passé simple':[18,'C6 et C7 · Le passé simple'],
+ 'Plus-que-parfait':[20,'C8 · Le plus-que-parfait'],'Groupes':[13,'C1 · Les régularités des verbes'],
+ 'Sujet':[9,'G7 · Le sujet et le verbe'],'Verbe':[9,'G7 · Le sujet et le verbe'],
+ 'Compléments':[10,'G8 à G10 · Les compléments'],'Accords':[21,'O1 · Les accords'],
+ 'Homophones':[28,'L4 · Les homonymes'],'Nature des mots':[5,'G3 à G5 · La nature des mots'],
+ 'Vocabulaire':[28,'L4 · Synonymes et antonymes'],'Participes passés':[17,'C5 · Le participe passé'],
+ 'Accord avec être':[17,'C5 · Les accords avec être'],'Accord avec avoir':[17,'C5 · Les accords avec avoir'],
+ 'É ou ER':[17,'C5 · Reconnaître le participe passé'],'Dictées à trous':[21,'O1 · Vérifier les accords'],
+ 'Dictée mémoire':[21,'O1 · Relire sa dictée']
+}
+function memoFor(s,q){
+ if(s==='Vocabulaire'&&/suffixe|préfixe/i.test(q))return [27,'L3 · Préfixes et suffixes']
+ if(s==='Nature des mots'&&/pronom/i.test(q))return [6,'G4 · Les pronoms']
+ if(s==='Nature des mots'&&/préposition|adverbe|invariable/i.test(q))return [7,'G5 · Les mots invariables']
+ if(s==='Compléments'&&/circonstanciel/i.test(q))return [12,'G10 · Les compléments circonstanciels']
+ return memoPages[s]
+}
+function mathFilm(s,q,op){
+ if(s.startsWith('Table de '))return 'ml2'
+ if(s==='Multiplication'&&op)return 'ml15'
+ if(s==='Fractions'&&/ de |reste|pages/i.test(q))return 'ml16'
+ if(s==='Géométrie'&&/périmètre/i.test(q))return 'ml17'
+ if(s==='Géométrie'&&/aire|cm²|m²/i.test(q))return 'ml21'
+ if(s==='Mesures'&&/\b(kg|g|mg)\b|gramme/i.test(q))return 'ml19'
+ if(s==='Mesures'&&/litre|\b([cmd]?l)\b/i.test(q))return 'ml20'
+ if(s==='Décimaux'&&/\+|−|somme|coupe|reste|différence/i.test(q))return 'ml22'
+ if(s==='Durées'&&/convert|combien de secondes/i.test(q))return 'ml23'
+ return 'ml'+math.indexOf(s)
+}
+Object.assign(videoLibrary,{
+ water:['Les états de l’eau','Lumni','https://www.lumni.fr/video/les-etats-de-l-eau-sid-le-petit-scientifique'],
+ mixScience:['Mélanges et corps purs','Lumni','https://www.lumni.fr/video/melanges-et-corps-purs-15-mai'],
+ day:['La nuit et le jour','Lumni','https://www.lumni.fr/video/la-nuit-et-le-jour-dis-moi-dimitri'],
+ sounds:['Les sons et la musique','Lumni','https://www.lumni.fr/video/la-musique-sid-le-petit-scientifique']
+})
+const lessonVideos={
+ 'Matière et énergie':'water,mixScience','Terre et espace':'day,1918','Objets et signaux':'2204,y127',
+ Mouvement:'743,y126',English:'52,y145,y133',Musique:'sounds,613','La République':'1101,815',
+ 'Dictée mémoire':'1024,676','Dictées à trous':'676,1024'
+}
+const labVideos=[['y150',2023],[2204],['y138',2200],['mixScience'],[743],['day','y129']]
+
 const eraVideos=[1292,2038,3325,1913,2569,4344,810,815,787,763,821,745]
-function videoHelp(s,i,q='',exercise=false){
+function videoHelp(s,i,q='',exercise=false,op=false){
  let list=i===5?'886,885':s.startsWith('Table de ')?'1010,1013':videoTopics[s]
  if(!list)return ''
  const rules={
@@ -213,7 +286,7 @@ function videoHelp(s,i,q='',exercise=false){
  'Se nourrir':[[/famille|équilibr/,2197]],
  'Inégalités dans le monde':[[/médecin|soin/,948],[/pauv/,520]],
  'Mieux habiter':[[/eau potable/,1793],[/vélo/,1282],[/transport/,5251]],
- 'Matière et énergie':[[/circuit|conducteur|isolant|pile/,2204],[/mélange|dissou|filtr/,'y151'],[/cycle|pluie/,3543]],
+ 'Matière et énergie':[[/circuit|conducteur|isolant|pile/,2204],[/mélange|dissou|filtr/,'mixScience'],[/cycle|pluie/,3543]],
  'Le vivant':[[/germ|graine/,'y138'],[/pollen|pollin/,3565]],
  'Terre et espace':[[/lune/,1918],[/étoile/,2023]],
  'Objets et signaux':[[/danger/,2203],[/circuit|pile|ampoule/,2204]],
@@ -224,34 +297,70 @@ function videoHelp(s,i,q='',exercise=false){
  'Musique':[[/instrument/,613],[/tempo/,'y131']]
  }
  const match=rules[i===5?'Lecture':s]?.find(([r])=>r.test(String(q).toLowerCase()))
- const ids=[...new Set([...(match?[String(match[1])]:[]),...list.split(',')])]
- return videoButton(ids.slice(0,2),exercise)
+ const key=i===5?'Lecture':s.startsWith('Table de ')?'Multiplication':s
+ const candidates=[...new Set([...(match?[String(match[1])]:[]),...(lessonVideos[key]||list).split(',')])]
+ const films=candidates.filter(id=>videoLibrary[id])
+ const lumni=films.filter(id=>videoLibrary[id][2].startsWith('https://www.lumni.fr/'))
+ const primary=i===0?[mathFilm(s,q,op)]:lumni.slice(0,1)
+ if(i===0&&key==='Géométrie'&&!q)primary.push('ml17','ml21')
+ if(i===0&&key==='Mesures'&&!q)primary.push('ml19','ml20')
+ if(i===0&&key==='Fractions'&&!q)primary.push('ml16')
+ if(i===0&&key==='Problèmes CM2'&&!q)primary.push('ml18')
+ if(i===0&&key==='Multiplication'&&!q&&!op&&!s.startsWith('Table de '))primary.push('ml15')
+ const ids=[...new Set([...primary,...(i===0?lumni:films)])].filter(id=>videoLibrary[id])
+ return videoButton(ids.slice(0,3),exercise,key,i===1?memoFor(s,q):null)
 }
-function videoButton(ids,exercise=false){
- return '<button type="button" class="videoHelp" data-videos="'+ids.join(',')+'" data-exercise="'+Number(exercise)+'" onclick="openVideoHelp(this)">▶ Aide vidéo</button>'
+function videoButton(ids,exercise=false,key='',memo=null){
+ if(!ids.length)return ''
+ const topic=Object.keys(guides).indexOf(key)
+ const page=memo?memo[0]:0
+ const label=ids[0]?.toString().startsWith('ml')?'▶ Vidéo · Maître Lucas':page?'▶ Vidéo et fiche':videoLibrary[ids[0]][1].startsWith('Lumni')?'▶ Vidéo · Lumni':'▶ Aide vidéo'
+ return '<button type="button" class="videoHelp" data-videos="'+ids.join(',')+'" data-exercise="'+Number(exercise)+'" data-topic="'+topic+'" data-page="'+page+'" data-memo="'+(memo?.[1]||'')+'" onclick="openVideoHelp(this)">'+label+'</button>'
 }
 function openVideoHelp(button){
  const exercise=button.dataset.exercise==='1'
+ const key=Object.keys(guides)[Number(button.dataset.topic)]
  const panel=document.createElement('dialog')
  panel.id='videoPanel'
  panel.setAttribute('aria-labelledby','videoTitle')
- panel.innerHTML='<button autofocus type="button">← Retour</button><h2 id="videoTitle">Aide vidéo</h2><p></p>'
+ panel.innerHTML='<button autofocus type="button">← Retour</button><h2 id="videoTitle"></h2><p></p>'
+ panel.querySelector('h2').textContent=key||'Aide vidéo'
  const back=panel.querySelector('button')
  back.textContent=button.closest('dialog,.guidePage')?'← Retour à la leçon':exercise?'← Retour à ma question':'← Retour à mon activité'
  back.onclick=()=>panel.close()
  panel.onclose=()=>panel.remove()
  const offline=navigator.onLine===false
- panel.querySelector('p').textContent=offline?'Il faut Internet pour voir une vidéo. '+(exercise?'Tu peux toujours utiliser la leçon ou un indice.':'Tu peux continuer ton activité ici.'):'Choisis une vidéo. Elle s’ouvre sur un autre site. Pour revenir, ferme l’onglet ou reviens au carnet.'
- if(!offline)for(const id of button.dataset.videos.split(',')){
-  const [title,source,url]=videoLibrary[id]
+ panel.querySelector('p').textContent=offline?'Les vidéos et les fiches externes nécessitent Internet. Tu peux continuer ici.':'Le cours s’ouvre sur un autre site. Reviens ici pour t’entraîner.'
+ function markHelp(){if(exercise&&!done)used=true;silence()}
+ function resource(title,source,url){
   const link=document.createElement('a'),label=document.createElement('small')
   link.href=url
   link.target='_blank'
   link.rel='noopener noreferrer'
   label.textContent=source+' ↗'
   link.append(label,document.createTextNode(title))
-  link.onclick=()=>{if(exercise&&!done)used=true;silence();panel.close()}
+  link.onclick=markHelp
   panel.append(link)
+ }
+ if(!offline){
+  const films=button.dataset.videos.split(',').map(id=>videoLibrary[id])
+  resource(...films[0])
+  const page=Number(button.dataset.page)
+  if(page)resource(button.dataset.memo,'La Classe de Mallory · Mémo CM2 · PDF p. '+page,'https://laclassedemallory.net/wp-content/uploads/2025/07/lecons-francais-cm2-2-2.pdf#page='+page)
+  for(const film of films.slice(1))resource(...film)
+ }
+ if(key){
+  const drill=document.createElement('button'),area=document.createElement('div')
+  drill.textContent='Je vérifie si j’ai compris · sans note'
+  drill.className='go'
+  drill.onclick=()=>{
+   markHelp()
+   drill.hidden=true
+   guidedChoices(area,practiceSteps(key),0,'')
+   area.scrollIntoView({block:'nearest'})
+   area.querySelector('button,input')?.focus({preventScroll:true})
+  }
+  panel.append(drill,area)
  }
  if(offline&&exercise&&!button.closest('dialog')&&!done){
   const help=document.createElement('button')

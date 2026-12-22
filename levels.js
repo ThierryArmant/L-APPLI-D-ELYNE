@@ -46,7 +46,7 @@ function levelsFor(i,k,t=0,mode='skill',v=''){
  workshops[s]?['Reconnaître un mot avec un indice','Retrouver sa définition','Résoudre une situation']:
  ['Reconnaître avec deux choix','Comparer et appliquer la règle','Analyser une phrase ou écrire la réponse']
  const startAt=n=>"launchLevel("+[i,k,t,"'"+mode+"'","'"+v+"'",n].join(',')+")"
- show(btn('← '+names[i],'openTopic('+i+')')+'<h1>'+s+(v?' · '+v:'')+'</h1><section><h2>Choisis ton entraînement</h2>'+btn('Automatique · '+skillName(s),startAt(-1),'go')+'<p>Le mode automatique suit tes résultats. Tu peux aussi garder le même niveau pour toute la série.</p>'+tierNames.map((x,n)=>'<p>'+btn('<b>'+x+'</b><br><small>'+details[n]+'</small>',startAt(n),'tile')+'</p>').join('')+btn('📖 Ma leçon',"lesson('"+s+"',"+i+",false)")+'</section>')
+ show(btn('← '+names[i],'openTopic('+i+')')+'<h1>'+s+(v?' · '+v:'')+'</h1>'+videoHelp(s,i,'',false,mode==='columns')+'<section><h2>Choisis ton entraînement</h2>'+btn('Automatique · '+skillName(s),startAt(-1),'go')+'<p>Le mode automatique suit tes résultats. Tu peux aussi garder le même niveau pour toute la série.</p>'+tierNames.map((x,n)=>'<p>'+btn('<b>'+x+'</b><br><small>'+details[n]+'</small>',startAt(n),'tile')+'</p>').join('')+btn('📖 Ma leçon',"lesson('"+s+"',"+i+",false)")+'</section>')
 }
 function launchLevel(i,k,t,mode,v,n){
  const manual=n<0?null:n
