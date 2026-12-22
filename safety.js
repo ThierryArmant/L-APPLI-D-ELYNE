@@ -20,9 +20,46 @@ const localFilms=(()=>{
  function open(){return db||(db=new Promise((resolve,reject)=>{let r=indexedDB.open('carnet-videos-locales-v1',1);r.onupgradeneeded=()=>r.result.createObjectStore('films');r.onsuccess=()=>resolve(r.result);r.onerror=()=>reject(r.error)}))}
  async function read(key){let d=await open();return new Promise((ok,no)=>{let r=d.transaction('films').objectStore('films').get(key);r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error)})}
  async function save(key,value){let d=await open();return new Promise((ok,no)=>{let t=d.transaction('films','readwrite');if(value)t.objectStore('films').put(value,key);else t.objectStore('films').delete(key);t.oncomplete=ok;t.onerror=()=>no(t.error)})}
+ // Les lots ZIP ne contiennent que des MP4/WebM non compressés et un manifeste.
+ // Lecture par tranches : pas de décodage base64 ni d'extraction sur le disque.
+ async function importPacks(files,entries,report){
+  const permitted=new Set(entries.map(e=>e[0])),records=new Map(),skip=[]
+  for(const pack of files){
+   if(!/\.zip$/i.test(pack.name))throw Error('Choisis un lot ZIP.')
+   const parts=new Map();let at=0
+   while(at+4<=pack.size){
+    const head=new DataView(await pack.slice(at,at+30).arrayBuffer()),sig=head.getUint32(0,true)
+    if(sig===0x02014b50||sig===0x06054b50)break
+    if(sig!==0x04034b50||head.byteLength<30)throw Error('Lot ZIP non reconnu.')
+    const flags=head.getUint16(6,true),method=head.getUint16(8,true),length=head.getUint32(18,true),plain=head.getUint32(22,true),nl=head.getUint16(26,true),extra=head.getUint16(28,true)
+    if((flags&~0x800)||method!==0||length!==plain||!nl||parts.size>=512)throw Error('Utilise le lot ZIP préparé pour le carnet, sans le recompresser.')
+    const name=await pack.slice(at+30,at+30+nl).text(),start=at+30+nl+extra
+    if(!/^[a-zA-Z0-9._-]+$/.test(name)||parts.has(name)||start+length>pack.size)throw Error('Fichier invalide dans le lot.')
+    parts.set(name,pack.slice(start,start+length));at=start+length
+   }
+   const mf=parts.get('manifest.json');if(!mf||mf.size>1000000)throw Error('Manifeste absent ou invalide.')
+   const manifest=JSON.parse(await mf.text())
+   if(manifest.format!=='elyne-videos-1'||!Array.isArray(manifest.videos)||manifest.videos.length>500)throw Error('Format de lot incompatible.')
+   for(const e of manifest.videos){
+    if(!permitted.has(e.key)){skip.push(String(e.key));continue}
+    const part=parts.get(e.file);const mime=/\.mp4$/i.test(e.file)?'video/mp4':/\.webm$/i.test(e.file)?'video/webm':''
+    if(!part||!mime||part.size<16||records.has(e.key)||typeof e.title!=='string')throw Error('Vidéo manquante ou doublon dans le lot.')
+    const bytes=new Uint8Array(await part.slice(0,12).arrayBuffer())
+    if(mime==='video/mp4'&&String.fromCharCode(...bytes.slice(4,8))!=='ftyp'||mime==='video/webm'&&!(bytes[0]===0x1a&&bytes[1]===0x45&&bytes[2]===0xdf&&bytes[3]===0xa3))throw Error('Le fichier '+e.file+' n’est pas une vidéo reconnue.')
+    records.set(e.key,{file:new File([part],e.file,{type:mime}),title:e.title.slice(0,160),source:String(e.source||'').slice(0,160)})
+   }
+  }
+  if(!records.size)throw Error('Aucune leçon de ce niveau dans ce lot.')
+  report('Installation de '+records.size+' vidéos… Ne ferme pas le carnet.')
+  const d=await open()
+  await new Promise((ok,no)=>{const t=d.transaction('films','readwrite'),os=t.objectStore('films');for(const [k,v] of records)os.put(v,k);t.oncomplete=ok;t.onabort=()=>no(t.error||Error('Stockage interrompu.'));t.onerror=()=>no(t.error)})
+  return {count:records.size,skip:skip.length}
+ }
  function player(host,key){
   const area=document.createElement('div');host.append(area);
   read(key).then(record=>{if(!area.isConnected)return;if(!record){area.textContent='Pas encore de vidéo installée pour cette leçon. Les aides du carnet restent disponibles.';return}
+   if(record.title){const h=document.createElement('h3');h.textContent=record.title;area.append(h)}
+   if(record.source){const source=document.createElement('small');source.textContent=record.source;area.append(source)}
    const v=document.createElement('video');v.controls=true;v.playsInline=true;v.preload='metadata';v.disablePictureInPicture=true;v.disableRemotePlayback=true;v.controlsList='nodownload noremoteplayback';v.style.cssText='display:block;width:100%;max-height:58vh;background:#111;border-radius:12px';let url=URL.createObjectURL(record.file);v.src=url;area.append(v)
    const observer=new MutationObserver(()=>{if(!area.isConnected){v.pause();v.removeAttribute('src');v.load();URL.revokeObjectURL(url);observer.disconnect()}});observer.observe(document.body,{childList:true,subtree:true});
    const dialog=host.closest('dialog');if(dialog)dialog.addEventListener('close',()=>v.pause(),{once:true});
@@ -44,13 +81,15 @@ const localFilms=(()=>{
  }
  async function manage(entries){
   try{if(!await authorize())return}catch{alert('Vérification parentale impossible.');return}
-  const panel=document.createElement('dialog');panel.innerHTML='<h2>Vidéos pédagogiques locales</h2><p>Choisis la leçon et importe une vidéo MP4 ou WebM dont tu disposes légalement. Elle reste sur cet appareil.</p><label>Leçon <select></select></label><p><input type="file" accept="video/mp4,video/webm,.mp4,.webm"></p><p role="status"></p><button type="button" data-do="save">Installer la vidéo</button> <button type="button" data-do="delete">Retirer la vidéo</button> <button type="button" data-do="close">Fermer</button>';
+  const panel=document.createElement('dialog');panel.innerHTML='<h2>Vidéos pédagogiques locales</h2><p>Choisis la leçon et importe une vidéo MP4 ou WebM dont tu disposes légalement. Elle reste sur cet appareil.</p><label>Leçon <select></select></label><p><input type="file" accept="video/mp4,video/webm,.mp4,.webm"></p><p role="status"></p><button type="button" data-do="save">Installer la vidéo</button> <button type="button" data-do="delete">Retirer la vidéo</button> <button type="button" data-do="close">Fermer</button><hr><h3>Installer un lot entier</h3><p>Choisis un ou plusieurs ZIP préparés. Les vidéos sont associées automatiquement aux leçons, sans ouvrir de site Internet.</p><input type="file" data-pack accept=".zip,application/zip" multiple aria-label="Lots de vidéos"><p><button type="button" class="go" data-do="batch">Installer les lots</button></p><p role="status" data-batch></p>';
   const select=panel.querySelector('select'),input=panel.querySelector('input'),status=panel.querySelector('[role=status]');
   for(const [key,title] of entries){const opt=document.createElement('option');opt.value=key;opt.textContent=title;select.append(opt)}
   async function refresh(){let k=select.value;let r=await read(k);if(k===select.value)status.textContent=r?'Vidéo installée : '+r.file.name:'Aucune vidéo installée.'}
   select.onchange=()=>{input.value='';refresh().catch(()=>status.textContent='Stockage indisponible.')};
   panel.querySelector('[data-do=save]').onclick=async()=>{let f=input.files[0],k=select.value;if(!f||!(/\.(mp4|webm)$/i.test(f.name))||!['video/mp4','video/webm',''].includes(f.type)){status.textContent='Choisis une vidéo MP4 ou WebM.';return}try{await save(k,{file:f});input.value='';await refresh()}catch{status.textContent='Impossible de stocker cette vidéo (espace disponible ?).'}};
   panel.querySelector('[data-do=delete]').onclick=async()=>{if(confirm('Retirer la vidéo de cette leçon ?'))try{await save(select.value,null);await refresh()}catch{status.textContent='Suppression impossible.'}};
+  const batch=panel.querySelector('[data-pack]'),batchStatus=panel.querySelector('[data-batch]'),batchButton=panel.querySelector('[data-do=batch]')
+  batchButton.onclick=async()=>{if(!batch.files.length){batchStatus.textContent='Choisis le ou les fichiers ZIP.';return}batchButton.disabled=true;batch.disabled=true;try{const r=await importPacks([...batch.files],entries,msg=>batchStatus.textContent=msg);batchStatus.textContent=r.count+' vidéos installées !'+(r.skip?' '+r.skip+' leçons d’un autre niveau ignorées.':'');batch.value='';await refresh()}catch(e){batchStatus.textContent='Installation impossible : '+(e?.message||'espace de stockage insuffisant.')}finally{batchButton.disabled=false;batch.disabled=false}}
   panel.querySelector('[data-do=close]').onclick=()=>panel.close();panel.onclose=()=>panel.remove();document.body.append(panel);panel.showModal();refresh().catch(()=>status.textContent='Stockage indisponible.');
   const lock=()=>{if(document.hidden&&panel.open)panel.close()};document.addEventListener('visibilitychange',lock);panel.addEventListener('close',()=>document.removeEventListener('visibilitychange',lock),{once:true})
  }

@@ -104,7 +104,11 @@ body:has(main>.hero) #offlinePanel{display:block}#offlinePanel{display:none}#off
 .myProgress{display:flex;align-items:center;gap:16px;font-size:21px;background:#fff2ce}
 .myProgress>div:first-child{width:66px;flex-shrink:0}
 .attemptKey>div,.skillTiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:14px}
-.attemptKey>div{grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:5px;font-size:15px}
+.attemptKey>div{grid-template-columns:repeat(auto-fit,minmax(185px,1fr));gap:10px;font-size:15px;margin-top:12px}
+.attemptKey .attemptLegend{padding:10px 11px;border-radius:12px;display:flex;align-items:center;gap:8px;font-weight:700;line-height:1.25}
+.attemptLegend b{display:grid;place-items:center;min-width:32px;height:32px;border-radius:50%;background:#fff;font-size:22px}
+.attemptLegend.tryS{background:#ccf6de;color:#005638}.attemptLegend.tryA{background:#e2ecff;color:#154f99}.attemptLegend.tryR{background:#fff1c9;color:#704609}.attemptLegend.tryX{background:#eee7fa;color:#57337a}
+.attempts .tryX{background:#eee7fa;color:#57337a}
 .skillTile h3,.readingChart h2{margin:0 0 10px;line-height:1.2}
 .stepView{--ink:#463385;--wash:#ede9ff;margin:8px 0;color:#233556}
 .stepView.rise{--ink:#086249;--wash:#d5f8e9}
@@ -927,16 +931,16 @@ function stepPicture(r){
  const prev=r.lastStep?.to===r.l&&[0,1,2].includes(r.lastStep.from)?r.lastStep.from:null
  const delta=prev===null?0:r.l-prev
  const tone=delta>0?'rise':delta<0?'ease':'stay'
- const label=delta>0?'Tu as progressé !':delta<0?'Le niveau a baissé':prev===null?names[r.l]:'Même niveau'
+ const label=delta>0?'Tu as progressé !':delta<0?'Je consolide mes bases':prev===null?names[r.l]:'Même niveau'
  const arrow=delta>0?'↗':delta<0?'↘':'→'
  return '<div class="stepView '+tone+'"><div class="stepLabel"><strong>'+(prev===null?'Niveau '+(r.l+1):(prev+1)+' '+arrow+' '+(r.l+1))+'</strong><b>'+label+'</b></div>'+
  '<div class="skillStairs" aria-label="Niveau '+(r.l+1)+' sur 3">'+names.map((n,i)=>'<div class="'+(i===r.l?'here':'')+'"><span>'+(i===r.l?'▼ Toi':i===prev?'Avant':'')+'</span><b style="height:'+(28+14*i)+'px">'+(i+1)+'</b><small>'+n+'</small></div>').join('')+'</div></div>'
 }
 function progressTile(s,r){
- const v=rates(r.recent),symbols={S:'✓',A:'?',R:'↻',X:'…'}
+ const v=rates(r.recent),symbols={S:'✓',A:'?',R:'↻',X:'…'},meaning={S:'Réussi sans aide',A:'Réussi avec une aide',R:'Réussi après une erreur',X:'Corrigé consulté'}
  return '<section class="skillTile"><h3>'+progressText(s)+'</h3>'+stepPicture(r)+
  (r.support?'<p class="boost">💡 Un exercice plus facile pour t’aider</p>':'')+
- (v.n?'<div class="attempts" aria-label="Du plus ancien au plus récent">'+r.recent.map(x=>'<b class="try'+x+'">'+symbols[x]+'</b>').join('')+'</div><small>'+v.solo+' sur '+v.n+' sans aide du premier coup</small>':'')+'</section>'
+ (v.n?'<div class="attempts" aria-label="Du plus ancien au plus récent">'+r.recent.map(x=>'<b class="try'+x+'" title="'+meaning[x]+'" aria-label="'+meaning[x]+'">'+symbols[x]+'</b>').join('')+'</div><small>'+v.solo+' sur '+v.n+' sans aide du premier coup</small>':'')+'</section>'
 }
 function readingChart(){
  if(!d.read.length)return ''
@@ -946,7 +950,7 @@ function readingChart(){
 function stats(){
  const rows=Object.entries(d.log).filter(([,r])=>r.n).sort((a,b)=>(b[1].playedAt||0)-(a[1].playedAt||0))
  show('<h1>Mes progrès</h1>'+familyDashboard(rows)+'<section class="myProgress"><div>'+portrait(active)+'</div><div><b>'+nameMarkup(active)+'</b><br>⭐ '+d.stars+' &nbsp; 🃏 '+count()+' / 64</div></section>'+
- (rows.length?'<section class="attemptKey"><b>Mes derniers essais</b><div><span>✓ Sans aide</span><span>? Avec aide</span><span>↻ Après une erreur</span><span>… Avec le corrigé</span></div></section><div class="skillTiles">'+rows.map(([s])=>progressTile(s,record(s))).join('')+'</div>':'<section>Fais un défi pour voir ta première marche ! '+btn('Commencer','mix()','go')+'</section>')+
+ (rows.length?'<section class="attemptKey"><b>Mes derniers essais</b><div><span class="attemptLegend tryS"><b>✓</b> J’ai réussi seule</span><span class="attemptLegend tryA"><b>?</b> J’ai réussi avec une aide</span><span class="attemptLegend tryR"><b>↻</b> J’ai appris de mon erreur</span><span class="attemptLegend tryX"><b>…</b> J’ai regardé le corrigé</span></div></section><div class="skillTiles">'+rows.map(([s])=>progressTile(s,record(s))).join('')+'</div>':'<section>Fais un défi pour voir ta première marche ! '+btn('Commencer','mix()','go')+'</section>')+
  readingChart()+'<section class="familyPanel"><details><summary>En famille</summary><details><summary>Comprendre les résultats</summary><p>Les flèches indiquent la dernière décision de niveau enregistrée pour chaque notion. Les symboles montrent les dix derniers essais évalués, du plus ancien au plus récent.</p><p>Après cinq essais au minimum, 80 % de réussites autonomes sur au moins trois questions différentes permettent de monter. Plus de la moitié des essais avec erreur peuvent faire baisser la difficulté. Une aide ponctuelle ne change pas forcément la marche.</p>'+
  rows.map(([s,r])=>report(s,r).replace('<b>'+s+' · ','<b>'+progressText(s)+' · ')).join('')+d.read.map(([j,n,e,t,v,date])=>'<p>'+progressText(date)+' · '+progressText(stories[j][0])+' · '+progressText(n)+' mots en '+progressText(t)+' s · '+progressText(e)+' erreur(s) · '+progressText(v)+' mots corrects/min</p>').join('')+'</details><p>Cette page est publique. Les portraits et les progrès restent sur cet appareil. Utilise seulement une sauvegarde créée par ta famille. Pour changer d’appareil, exporte le fichier puis importe-le sur l’autre appareil. Garde une copie récente.</p>'+btn('Exporter','backup()')+' <label class=btn>Importer<input hidden type=file accept=".json" onchange="restore(this.files[0])"></label><hr><h3>Remise à zéro</h3><p>Pour garder une copie des résultats de '+nameMarkup(active)+', utilise « Exporter » avant de continuer.</p>'+btn('Remettre à zéro','askReset()','resetAction')+'</details></section>')
 }
@@ -964,7 +968,7 @@ if(profileLock.configured()||requested===null){document.querySelector('header').
 if(requested!==null&&/^[0-3]$/.test(requested))initial=Number(requested);choose(initial,false);if(first&&requested===null)profiles()
 }
 </script>
-<script src="safety.js?v=23"></script><script src="profile-lock.js?v=23"></script><script src="dictation.js?v=18"></script><script src="english-voices.js?v=18"></script><script src="homework.js?v=16"></script><script src="family.js?v=16"></script><script src="videos.js?v=23"></script><script src="french.js?v=16"></script><script src="history.js?v=21"></script><script src="lessons.js?v=23"></script><script src="lab.js?v=16"></script><script src="adapt.js?v=atelier7"></script><script src="levels.js?v=16"></script><style>
+<script src="safety.js?v=24"></script><script src="profile-lock.js?v=24"></script><script src="dictation.js?v=18"></script><script src="english-voices.js?v=18"></script><script src="homework.js?v=16"></script><script src="family.js?v=16"></script><script src="videos.js?v=23"></script><script src="french.js?v=16"></script><script src="history.js?v=21"></script><script src="lessons.js?v=23"></script><script src="lab.js?v=16"></script><script src="adapt.js?v=atelier7"></script><script src="levels.js?v=16"></script><style>
 #fun{width:660px;max-width:96vw;max-height:94dvh;text-align:left;padding:clamp(14px,3vw,26px)}
 #fun h2{margin:6px 0}
 #fun .deck{background:linear-gradient(130deg,#241955,#63369a);color:white;padding:16px;border-radius:20px;margin:12px 0}
@@ -1163,7 +1167,7 @@ const leisure=(()=>{
 })()
 </script>
 <section id="offlinePanel" style="margin-top:24px;padding:16px">
-<details><summary>📲 Installer sur la tablette · version 23</summary>
+<details><summary>📲 Installer sur la tablette · version 24</summary>
 <p id="offlineState" role=status>Préparation du mode hors connexion…</p>
 <progress id="offlineProgress" aria-label="Fichiers disponibles" style="width:100%;accent-color:var(--accent);height:18px"></progress>
 <p id="offlineFiles" hidden></p>
