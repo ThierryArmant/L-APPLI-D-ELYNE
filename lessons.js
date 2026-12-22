@@ -76,7 +76,7 @@ function lesson(s=cur[5],i=cur[4],inGame=true,browse=false){
  let detail=inGame&&!browse?'<aside><b>Pour ton exercice</b><br>'+cur[2]+'</aside>':''
  let more=i===2?'<details><summary>Repère historique</summary>'+eras[epochFor(s)][3]+'</details>':''
  let memory=btn('Je vérifie ma mémoire','recall()','go')
- let text='<h2>'+s+'</h2><div id=rule><b>Je retiens</b><p>'+rule+'</p>'+diagram(key,[a,b,c])+detail+more+'<p>'+memory+'</p></div><div id=remember hidden><p>'+q+'</p>'+shuffle([right,wrong]).map(x=>btn(x,'verifyRecall('+(x===right)+')')).join(' ')+'<aside id=recallResult hidden></aside></div>'
+ let text='<h2>'+s+'</h2>'+(i===0&&typeof lucas==='function'?lucas(s):'')+'<div id=rule><b>Je retiens</b><p>'+rule+'</p>'+diagram(key,[a,b,c])+detail+more+'<p>'+memory+'</p></div><div id=remember hidden><p>'+q+'</p>'+shuffle([right,wrong]).map(x=>btn(x,'verifyRecall('+(x===right)+')')).join(' ')+'<aside id=recallResult hidden></aside></div>'
  let back=inGame?btn('Revenir à mon exercice','pop.close()'):''
  if(inGame){pop.innerHTML=back+choiceLinks(cur[4])+text+lessonLinks(i,true)+back;pop.classList.add('lesson');pop.onclose=()=>{pop.classList.remove('lesson');pop.onclose=null};if(!pop.open)pop.showModal();pop.scrollTop=0}
  else show('<section>'+lessonLinks(i,false)+btn('M’entraîner',i===5?'books()':s==='Dictée mémoire'?"levelsFor(1,0,0,'memory')":'levelsFor('+i+','+skills[i].indexOf(key)+')','go')+text+lessonLinks(i,false)+' '+(i===2?btn('Sur la frise','timeline('+epochFor(s)+')'):i===4?btn('Expérimenter','lab()'):i===1?btn('Les verbes','lex()'):'')+'</section>')
