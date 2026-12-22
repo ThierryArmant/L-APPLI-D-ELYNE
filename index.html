@@ -184,7 +184,8 @@ body .videoHelp{background:#ffefd2;color:#65370b;border:2px solid #cf8b36;min-he
 #videoPanel::backdrop{background:#17113299}
 #videoPanel a{display:block;color:#193661;background:#edf5ff;border:2px solid #a8c9ed;padding:14px;border-radius:14px;margin:12px 0;font-weight:bold;text-decoration:none;overflow-wrap:anywhere}
 #videoPanel a small{display:block;color:#235678;margin-bottom:5px}
-</style><header><button onclick="home();playClip(3)">Mon carnet</button><button id=menu aria-expanded="false" aria-controls=links onclick="this.setAttribute('aria-expanded',this.getAttribute('aria-expanded')!=='true')">☰ Menu</button><nav id=links><button onclick="notebook()">Leçons</button><button id=audioMenu onclick="audioSettings()">🔊 Voix</button><button id=profile onclick="profiles()">Profils</button><button onclick="books()">Lecture</button><button onclick="album()">Mes cartes</button><button onclick="leisure.open()">♫ Loisirs</button><button onclick="stats()">Progrès</button></nav></header><main></main><dialog></dialog>
+#pinPanel{width:min(440px,92vw);max-height:88dvh}#pinPanel::backdrop{background:#242043;opacity:1}#pinPanel input{display:block;width:100%;margin:4px 0 12px;letter-spacing:.35em}#pinPanel [role=alert]{color:#a12739}
+</style><header><button hidden id=lockNow onclick="profileLock.lock()">🔒 Verrouiller</button><button onclick="home();playClip(3)">Mon carnet</button><button id=menu aria-expanded="false" aria-controls=links onclick="this.setAttribute('aria-expanded',this.getAttribute('aria-expanded')!=='true')">☰ Menu</button><nav id=links><button onclick="notebook()">Leçons</button><button id=audioMenu onclick="audioSettings()">🔊 Voix</button><button id=profile onclick="profiles()">Profils</button><button onclick="books()">Lecture</button><button onclick="album()">Mes cartes</button><button onclick="leisure.open()">♫ Loisirs</button><button onclick="stats()">Progrès</button></nav></header><main></main><dialog></dialog>
 <script>
 const $=s=>document.querySelector(s),main=$('main'),pop=$('dialog'),rand=n=>Math.floor(Math.random()*n),pick=a=>a[rand(a.length)],shuffle=a=>{a=[...a];for(let i=a.length-1;i;i--){let j=rand(i+1);[a[i],a[j]]=[a[j],a[i]]}return a},btn=(label,fn,c='')=>'<button class="'+c+'" onclick="'+fn+'">'+label+'</button>'
 function emptyProgress(){return {stars:0,log:{},read:[],retry:[],seen:{}}}
@@ -293,7 +294,10 @@ function openStorage(){
 }
 const avatars=['🦊 Renard','🐼 Panda','🐬 Dauphin','🦉 Chouette'],sessions=new Map()
 let active=0,storageKey='carnetCM2'
-function choose(i,greet=true){
+function choose(i,greet=true){profileLock.enter(i,greet)}
+function openCarnet(i,greet=true){
+ document.querySelector('header').inert=false
+ document.querySelector('header').style.display='' 
  if(!avatars[i])i=0
  if(active!==i)leisure.switchUser()
  active=i
@@ -310,7 +314,7 @@ function choose(i,greet=true){
 }
 const themes=['Forêt','Île tropicale','K-pop • Chasseuses','Nuit étoilée']
 function theme(i){try{return Number(readKey('themeCM'+i)??[1,2,0,3][i])}catch{return 0}}
-function setTheme(i,v){try{writeKey('themeCM'+i,v)}catch{alert('Stockage local indisponible.')}document.body.dataset.theme=theme(active)}
+function setTheme(i,v){if(!profileLock.canEdit(i))return;try{writeKey('themeCM'+i,v)}catch{alert('Stockage local indisponible.')}document.body.dataset.theme=theme(active)}
 function scene(){return '<div class="heroPortrait">'+portrait(active)+'</div>'}
 function profileName(i){
  return readKey('cm2Name'+i)||(readKey('cm2Image'+i)?'Profil '+(i+1):avatars[i].split(' ')[1])
@@ -320,7 +324,7 @@ function nameMarkup(i){
  el.textContent=profileName(i)
  return el.innerHTML
 }
-async function renameProfile(i){
+async function renameProfile(i){if(!profileLock.canEdit(i))return;
  const raw=prompt('Choisis ton prénom ou ton surnom (20 caractères maximum). Laisse vide pour retrouver le nom par défaut.',profileName(i))
  if(raw===null)return
  const name=raw.trim().replace(/\s+/gu,' ')
@@ -338,7 +342,7 @@ function portrait(i){
  return '<div class=animal style="border-radius:50%;background-position:'+a%4*100/3+'% '+Math.floor(a/4)*100/3+'%"></div>'
 }
 function avatarHeader(){document.body.dataset.theme=theme(active);$('#profile').innerHTML='<span style="display:inline-block;width:34px;vertical-align:middle">'+portrait(active)+'</span> '+nameMarkup(active)+' ▾'}
-async function customAvatar(i,f){
+async function customAvatar(i,f){if(!profileLock.canEdit(i))return;
  if(!f)return
  if(f.size>15000000)return alert('Cette image dépasse 15 Mo. Choisis une image plus légère.')
  if(!f.size)return alert('Le fichier est vide.')
@@ -372,8 +376,8 @@ async function customAvatar(i,f){
  await writeKey('cm2Image'+i,data)
  avatarHeader();profiles()
 }
-function resetAvatar(i){writeKey('cm2Image'+i,'');avatarHeader();profiles()}
-function profiles(){show('<h1>Qui joue ?</h1><p>Choisis ton ambiance puis touche un portrait pour jouer. Utilise « Renommer » pour choisir ton prénom ou ton surnom. Le nom et le portrait restent sur cet appareil, en dehors de la sauvegarde.</p><div class=grid>'+avatars.map((a,i)=>'<div style="text-align:center">'+btn('<div style="max-width:145px;margin:0 auto 12px">'+portrait(i)+'</div>'+nameMarkup(i)+(active===i?' ✓':''),'choose('+i+')','tile" style="width:100%;text-align:center')+'<p>'+btn('Renommer','renameProfile('+i+')','renameProfile')+'</p><p><select aria-label="Ambiance du profil '+(i+1)+'" onchange="setTheme('+i+',this.value)">'+themes.map((t,j)=>'<option value="'+j+'" '+(theme(i)===j?'selected':'')+'>'+t+'</option>').join('')+'</select></p><p><label class=btn style="display:block;font-size:14px">Choisir une image<input hidden type=file accept="image/png,image/jpeg,image/webp,.webp,.jpg,.jpeg,.png" onchange="customAvatar('+i+',this.files[0]);this.value=null"></label></p>'+btn('Image d’origine','resetAvatar('+i+')')+'</div>').join('')+'</div><p>Chaque profil garde ses cartes et ses progrès dans ce navigateur. Tous les profils sont accessibles sur cet appareil, sans mot de passe.</p>')}
+function resetAvatar(i){if(!profileLock.canEdit(i))return;writeKey('cm2Image'+i,'');avatarHeader();profiles()}
+function profiles(){show('<h1>Qui joue ?</h1><p>Choisis ton ambiance puis touche un portrait pour jouer. Utilise « Renommer » pour choisir ton prénom ou ton surnom. Le nom et le portrait restent sur cet appareil, en dehors de la sauvegarde.</p><div class=grid>'+avatars.map((a,i)=>!profileLock.canEdit(i)?profileLock.tile(i):'<div style="text-align:center">'+btn('<div style="max-width:145px;margin:0 auto 12px">'+portrait(i)+'</div>'+nameMarkup(i)+(active===i?' ✓':''),'choose('+i+')','tile" style="width:100%;text-align:center')+'<p>'+btn('Renommer','renameProfile('+i+')','renameProfile')+'</p><p><select aria-label="Ambiance du profil '+(i+1)+'" onchange="setTheme('+i+',this.value)">'+themes.map((t,j)=>'<option value="'+j+'" '+(theme(i)===j?'selected':'')+'>'+t+'</option>').join('')+'</select></p><p><label class=btn style="display:block;font-size:14px">Choisir une image<input hidden type=file accept="image/png,image/jpeg,image/webp,.webp,.jpg,.jpeg,.png" onchange="customAvatar('+i+',this.files[0]);this.value=null"></label></p>'+btn('Image d’origine','resetAvatar('+i+')')+'<p>'+profileLock.controls(i)+'</p></div>').join('')+'</div><p>Chaque profil garde ses cartes et ses progrès dans ce navigateur. Les verrous sont propres à ce navigateur.</p>'+(profileLock.configured()?btn('Modifier le code parent','profileLock.manage(-1)'):'') )}
 
 function save(){sessions.set(active,d);return writeKey(storageKey,JSON.stringify(d))}
 function show(h){window.stopPen?.();$('#menu')?.setAttribute?.('aria-expanded','false');player.pause();clearInterval(timer);main.innerHTML=h;if(pausedTask){const anchor=main.querySelector('#subjects')||main.querySelector('h1');if(anchor)anchor.insertAdjacentHTML('afterend',btn('Reprendre mon exercice','resumeTask()','go'))}scrollTo(0,0)}
@@ -918,13 +922,14 @@ async function initCarnet(){
  document.querySelector('header').inert=true
  main.textContent='Ouverture du carnet…'
  try{await openStorage()}catch{}
- document.querySelector('header').inert=false
+ try{profileLock.install()}catch{main.textContent='Impossible de vérifier les verrous. Autorise le stockage de ce site puis recharge le carnet.';return}
  let initial=0,first=true;try{first=readKey('cm2Avatar')===null&&!readKey('carnetCM2');initial=Number(readKey('cm2Avatar'))}catch{}
 muted=readKey('voixMute')==='1';audioLabel()
+if(profileLock.configured()){document.querySelector('header').style.display='none';profiles();return}
 choose(initial,false);if(first)profiles()
 }
 </script>
-<script src="dictation.js?v=16"></script><script src="homework.js?v=16"></script><script src="family.js?v=16"></script><script src="videos.js?v=16"></script><script src="french.js?v=16"></script><script src="history.js?v=16"></script><script src="lessons.js?v=16"></script><script src="lab.js?v=16"></script><script src="adapt.js?v=atelier7"></script><script src="levels.js?v=16"></script><style>
+<script src="profile-lock.js?v=17"></script><script src="dictation.js?v=16"></script><script src="homework.js?v=16"></script><script src="family.js?v=16"></script><script src="videos.js?v=16"></script><script src="french.js?v=16"></script><script src="history.js?v=16"></script><script src="lessons.js?v=16"></script><script src="lab.js?v=16"></script><script src="adapt.js?v=atelier7"></script><script src="levels.js?v=16"></script><style>
 #fun{width:660px;max-width:96vw;max-height:94dvh;text-align:left;padding:clamp(14px,3vw,26px)}
 #fun h2{margin:6px 0}
 #fun .deck{background:linear-gradient(130deg,#241955,#63369a);color:white;padding:16px;border-radius:20px;margin:12px 0}
