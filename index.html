@@ -464,7 +464,7 @@ rows(6,'English','How old are you?|I am ten.|I am fine.|It is ten.|Old renvoie i
 rows(7,'Vivre ensemble','Un élève est régulièrement mis à l’écart. Que faire ?|alerter un adulte|rire|partager la vidéo|Une personne de confiance peut agir.;Avant de partager la photo d’une amie, tu dois…|demander son accord et celui de ses parents|la publier directement|ajouter son adresse|Respecte sa vie privée.;Quelle devise est celle de la République française ?|Liberté, Égalité, Fraternité|Force et Fortune|Ordre et Silence|Trois valeurs figurent sur les mairies.;Quel principe protège la liberté de croire ou de ne pas croire ?|laïcité|majorité|compétition|L’État reste neutre à l’égard des religions.;Comment vérifier une rumeur ?|croiser des sources fiables|compter les partages|la recopier|La popularité ne prouve rien.')
 rows(8,'Arts et mouvement','En peinture, que donnent généralement bleu et jaune mélangés ?|vert|orange|violet|Pense aux feuilles des arbres.;Comment appelle-t-on la vitesse de la musique ?|tempo|volume|timbre|Il peut être lent ou rapide.;En dessin, quel plan paraît le plus proche ?|premier plan|arrière-plan|horizon|Imagine les objets devant toi.;En relais, que transmet-on au suivant en athlétisme ?|témoin|sifflet|chronomètre|Ce petit bâton passe de main en main.;Sur une carte de course d’orientation, où lire les symboles ?|légende|titre|date|Elle explique les figurés.;En danse, comment faire un mouvement à l’unisson ?|ensemble au même moment|à tour de rôle|en décalage|Imagine un groupe parfaitement synchronisé.')
 let baseReview=false,queue=[],cur,used,tries,done,total,win,level,options,again,bookId
-function openTopic(i){if(i===5)return books();show(btn('← Toutes les matières','returnChoices()')+'<h1>'+names[i]+'</h1>'+replayButton(topicIntro(i),i===1)+' '+btn('Reprise CM1','reviewCM1('+i+')')+' '+btn('Voir les leçons','notebook('+i+')')+special(i)+'<p>'+btn('Mon parcours adapté','takeRoute(recommend('+i+'))','go')+(i===0?' <a class="lucasLink" target="_blank" rel="noopener noreferrer" href="https://maitrelucas.fr/cm2/maths-cm2/">Maître Lucas ↗</a>':'')+(i<2?' '+btn('Défis sur mesure','personalStart('+i+')'):'')+'</p>'+(i===0?'<section><h2 style="margin:0">Je pose mes opérations</h2><p>Une case par chiffre, en commençant par les unités.</p>'+math.slice(0,3).map((v,k)=>btn(v,"levelsFor(0,"+k+",0,'columns')",'go')).join(' ')+'</section>':'')+(i===0&&mayOpen()?btn('Grand défi de fin d’année','challenge()'):'')+'<p>Choisis un atelier. Chaque compétence avance à son rythme.</p><div class=grid>'+skills[i].map((s,k)=>btn(s+'<br><small>'+skillName(s)+'</small>','levelsFor('+i+','+k+')','tile')).join('')+'</div>'+(i?'':'<h2>Mes tables</h2>'+Array.from({length:10},(_,k)=>btn(k+1,'levelsFor(0,2,'+(k+1)+')')).join(' ')));playClip(topicIntro(i))}
+function openTopic(i){if(i===5)return books();show(btn('← Toutes les matières','returnChoices()')+'<h1>'+names[i]+'</h1>'+replayButton(topicIntro(i),i===1)+' '+btn('Reprise CM1','reviewCM1('+i+')')+' '+btn('Voir les leçons','notebook('+i+')')+special(i)+(i===6?btn('🔊 Écouter et répéter','englishPage()','go'):'')+'<p>'+btn('Mon parcours adapté','takeRoute(recommend('+i+'))','go')+(i===0?' <a class="lucasLink" target="_blank" rel="noopener noreferrer" href="https://maitrelucas.fr/cm2/maths-cm2/">Maître Lucas ↗</a>':'')+(i<2?' '+btn('Défis sur mesure','personalStart('+i+')'):'')+'</p>'+(i===0?'<section><h2 style="margin:0">Je pose mes opérations</h2><p>Une case par chiffre, en commençant par les unités.</p>'+math.slice(0,3).map((v,k)=>btn(v,"levelsFor(0,"+k+",0,'columns')",'go')).join(' ')+'</section>':'')+(i===0&&mayOpen()?btn('Grand défi de fin d’année','challenge()'):'')+'<p>Choisis un atelier. Chaque compétence avance à son rythme.</p><div class=grid>'+skills[i].map((s,k)=>btn(s+'<br><small>'+skillName(s)+'</small>','levelsFor('+i+','+k+')','tile')).join('')+'</div>'+(i?'':'<h2>Mes tables</h2>'+Array.from({length:10},(_,k)=>btn(k+1,'levelsFor(0,2,'+(k+1)+')')).join(' ')));playClip(topicIntro(i))}
 function record(s){
  const r=d.log[s]??={l:1,n:0,ok:0,run:0}
  if(!r.rateVersion){
@@ -929,7 +929,7 @@ if(profileLock.configured()){document.querySelector('header').style.display='non
 choose(initial,false);if(first)profiles()
 }
 </script>
-<script src="profile-lock.js?v=17"></script><script src="dictation.js?v=16"></script><script src="homework.js?v=16"></script><script src="family.js?v=16"></script><script src="videos.js?v=16"></script><script src="french.js?v=16"></script><script src="history.js?v=16"></script><script src="lessons.js?v=16"></script><script src="lab.js?v=16"></script><script src="adapt.js?v=atelier7"></script><script src="levels.js?v=16"></script><style>
+<script src="profile-lock.js?v=18"></script><script src="dictation.js?v=18"></script><script src="english-voices.js?v=18"></script><script src="homework.js?v=16"></script><script src="family.js?v=16"></script><script src="videos.js?v=16"></script><script src="french.js?v=16"></script><script src="history.js?v=16"></script><script src="lessons.js?v=16"></script><script src="lab.js?v=16"></script><script src="adapt.js?v=atelier7"></script><script src="levels.js?v=16"></script><style>
 #fun{width:660px;max-width:96vw;max-height:94dvh;text-align:left;padding:clamp(14px,3vw,26px)}
 #fun h2{margin:6px 0}
 #fun .deck{background:linear-gradient(130deg,#241955,#63369a);color:white;padding:16px;border-radius:20px;margin:12px 0}
@@ -1146,7 +1146,7 @@ const leisure=(()=>{
   bar.removeAttribute('value');details.hidden=true;details.textContent=''
   verify.textContent='Vérification en cours…';display()
   function progress(data){
-   if(closed||data?.type!=='offline-v8')return
+   if(closed||data?.type!=='offline-v9')return
    bar.max=data.total;bar.value=data.done
    last=data.done+' / '+data.total+' fichiers disponibles, dont '+data.audio+' / 40 messages audio.'
    details.hidden=!data.missing.length
@@ -1156,10 +1156,10 @@ const leisure=(()=>{
   let fail
   const stop=new Promise((_,reject)=>{
    fail=reject
-   timer=setTimeout(()=>reject(Error('Délai de 60 s atteint pendant la phase « '+phase+' ».')),60000)
+   timer=setTimeout(()=>reject(Error('Délai de 120 s atteint pendant la phase « '+phase+' ».')),120000)
   })
   function onInstall(e){
-   if(!installing||e.data?.type!=='offline-v8'||e.source?.scriptURL!==new URL('./sw.js',location.href).href)return
+   if(!installing||e.data?.type!=='offline-v9'||e.source?.scriptURL!==new URL('./sw.js',location.href).href)return
    phase='Téléchargement';progress(e.data)
    if(e.data.final&&e.data.missing.length)fail(Error('Téléchargement incomplet.'))
   }
@@ -1181,14 +1181,14 @@ const leisure=(()=>{
     port=ch.port1
     port.onmessage=e=>{
      const data=e.data
-     if(!data||data.type!=='offline-v8')return reject(Error('Stockage hors connexion indisponible.'))
+     if(!data||data.type!=='offline-v9')return reject(Error('Stockage hors connexion indisponible.'))
      progress(data)
      if(data.final){
       if(data.missing.length||data.done!==data.total||data.audio!==40)reject(Error('Préparation incomplète.'))
       else resolve(data.done)
      }
     }
-    r.active.postMessage('check-v8',[ch.port2])
+    r.active.postMessage('check-v9',[ch.port2])
    })
   }
   try{
@@ -1207,3 +1207,4 @@ const leisure=(()=>{
 })()
 </script>
 <script src="dico.js?v=14"></script><script>initCarnet()</script></html>
+

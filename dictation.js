@@ -18,30 +18,56 @@ const penTexts=[
  ['Le retour','Lorsque nous sommes rentrées à cheval,|les dernières lueurs du jour|éclairaient encore les collines.'],
  ['Échec et mat','Si tu avais observé la diagonale,|tu aurais vu le fou|qui menaçait ta reine.']
 ]
-let penSession
-function stopPen(){if(penSession&&window.speechSynthesis)speechSynthesis.cancel()}
+const penSchool=[{"g": "CM2", "l": 0, "title": "Les accords du groupe nominal", "parts": "Les petites souris|se cachent sous les feuilles.|Les chats noirs|observent le jardin."}, {"g": "CM2", "l": 0, "title": "Le présent", "parts": "Chaque matin,|Lina prépare son cartable.|Ses amis arrivent|et ils partent ensemble."}, {"g": "CM2", "l": 1, "title": "L’imparfait", "parts": "Autrefois,|nous jouions près de la rivière.|Les oiseaux chantaient|et le vent soufflait doucement."}, {"g": "CM2", "l": 1, "title": "a / à et on / ont", "parts": "On a trouvé|un petit livre à la maison.|Les enfants ont décidé|de le lire à tour de rôle."}, {"g": "CM2", "l": 2, "title": "Le passé composé", "parts": "Hier,|les enfants ont préparé une surprise.|Ils ont décoré la salle|et leurs amies sont arrivées|avant le goûter."}, {"g": "CM2", "l": 2, "title": "Le futur", "parts": "Demain,|nous partirons en promenade.|Tu emporteras une gourde|et les adultes prépareront|les affaires nécessaires."}, {"g": "6e", "l": 0, "title": "Les pluriels", "parts": "Des chevaux blancs|traversent les champs.|Deux petits oiseaux|se posent sur les branches."}, {"g": "6e", "l": 0, "title": "Le sujet et le verbe", "parts": "Les élèves ouvrent leurs cahiers.|La maîtresse explique la consigne|et chacun prépare son travail."}, {"g": "6e", "l": 1, "title": "L’imparfait et la description", "parts": "Le jardin semblait immense.|Des roses rouges bordaient les allées|et les branches se balançaient|au rythme du vent."}, {"g": "6e", "l": 1, "title": "Les homophones", "parts": "Ils sont partis|sans leurs manteaux.|On a retrouvé les affaires|à côté du banc|où ils s’étaient assis."}, {"g": "6e", "l": 2, "title": "Les accords au passé composé", "parts": "Les voyageuses sont descendues du train.|Elles ont traversé la gare|et leurs amis les ont rejointes|près de la sortie."}, {"g": "6e", "l": 2, "title": "Raconter au passé", "parts": "Lorsque la pluie cessa,|les promeneurs reprirent leur chemin.|Les routes étaient encore humides,|mais le soleil éclairait|les collines lointaines."}, {"g": "5e", "l": 0, "title": "Accords et adjectifs", "parts": "Des maisons anciennes|dominent le village.|Leurs petites fenêtres bleues|donnent sur des jardins fleuris."}, {"g": "5e", "l": 0, "title": "Homophones usuels", "parts": "Ces deux enfants|se sont perdus dans le parc.|Leurs parents ont appelé un gardien|qui les a aidés."}, {"g": "5e", "l": 1, "title": "Le récit au passé", "parts": "Le navire avançait lentement|sur une mer calme.|Soudain, une vague jaillit|et les marins saisirent les cordages."}, {"g": "5e", "l": 1, "title": "Les verbes pronominaux", "parts": "Les randonneuses se sont levées tôt.|Elles se sont préparées|puis elles ont quitté le refuge|avant le lever du soleil."}, {"g": "5e", "l": 2, "title": "Participe passé avec avoir", "parts": "Les affiches que nous avons préparées|sont accrochées au mur.|Nous avons ajouté des dessins|pour illustrer les idées|que les élèves ont proposées."}, {"g": "5e", "l": 2, "title": "Les relatives", "parts": "Le chemin que nous suivions|traversait un bois silencieux.|Les personnes qui nous accompagnaient|avaient apporté des cartes|dont nous avions besoin."}, {"g": "4e", "l": 0, "title": "Terminaisons des verbes", "parts": "Les élèves révisaient leurs leçons|quand le professeur entra.|Ils fermèrent leurs cahiers|et écoutèrent attentivement."}, {"g": "4e", "l": 0, "title": "Homophones et accords", "parts": "Ces histoires sont passionnantes.|On les raconte souvent|aux enfants qui les écoutent|avec beaucoup de curiosité."}, {"g": "4e", "l": 1, "title": "Infinitif ou participe passé", "parts": "Pour préparer leur exposition,|les élèves ont recherché des documents.|Ils ont ensuite décidé de présenter|les objets qu’ils avaient sélectionnés."}, {"g": "4e", "l": 1, "title": "Plus-que-parfait", "parts": "Les feuilles que nous avions ramassées|étaient devenues dorées.|Notre guide avait expliqué|comment les arbres se préparaient|à affronter le froid."}, {"g": "4e", "l": 2, "title": "Conditionnel et subjonctif", "parts": "Si chacun prenait soin du jardin,|les fleurs pousseraient mieux.|Il faudrait que nous arrosions|les plantes les plus fragiles|et que nous protégions leurs racines."}, {"g": "4e", "l": 2, "title": "Les accords complexes", "parts": "Les lettres qu’elle avait écrites|avaient été soigneusement conservées.|Les personnes qui les avaient lues|en avaient apprécié la sincérité|et avaient répondu avec bienveillance."}, {"g": "3e", "l": 0, "title": "Les accords essentiels", "parts": "Plusieurs élèves participent au projet.|Les idées qu’ils proposent|sont originales et intéressantes.|Les adultes les encouragent."}, {"g": "3e", "l": 0, "title": "Infinitif, participe ou imparfait", "parts": "Ils voulaient améliorer leur travail.|Le professeur leur a conseillé|de relire les textes préparés|et de corriger les erreurs."}, {"g": "3e", "l": 1, "title": "Les temps du récit", "parts": "Les difficultés qu’ils avaient rencontrées|ne les découragèrent pas.|Ils reprirent leur travail|avec une patience nouvelle|et s’entraidèrent jusqu’à la fin."}, {"g": "3e", "l": 1, "title": "La voix passive", "parts": "Les décisions sont débattues et expliquées.|Les propositions qui ont été retenues|seront présentées aux élèves.|Chacun pourra comprendre|les choix qui auront été faits."}, {"g": "3e", "l": 2, "title": "Accords et verbes pronominaux", "parts": "Les deux chercheuses se sont rencontrées|au cours d’une conférence.|Elles se sont ensuite écrit des lettres|dans lesquelles elles décrivaient|les expériences qu’elles avaient réalisées."}, {"g": "3e", "l": 2, "title": "Vers le brevet", "parts": "Lorsque les derniers visiteurs eurent quitté la salle,|les organisatrices se regardèrent avec satisfaction.|Les témoignages qu’elles avaient recueillis|avaient nourri une réflexion commune.|Elles souhaitaient que ces récits soient transmis|aux générations qui suivraient."}];
+penSchool.forEach(x=>penTexts.push([x.title,x.parts]));
+
+let penSession,penAudio=null,penURL=null,penTicket=0,penGrade='CM2';
+let voiceInstalled=null;
+function voiceDB(){return new Promise((ok,no)=>{const r=indexedDB.open('elyne-audio-v1',1);r.onupgradeneeded=()=>r.result.createObjectStore('packs');r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error)})}
+async function voiceLoad(){if(voiceInstalled)return voiceInstalled;try{const db=await voiceDB();return await new Promise((ok,no)=>{const t=db.transaction('packs','readonly'),r=t.objectStore('packs').get('voiceB');r.onsuccess=()=>{voiceInstalled=r.result||null;ok(voiceInstalled)};r.onerror=()=>no(r.error);t.oncomplete=()=>db.close()})}catch{return null}}
+async function voiceStatus(){const p=await voiceLoad(),e=$('#voiceInstallStatus');if(e)e.textContent=p?'✓ Voix B installée sur cet appareil · 48 dictées.':'Voix B non installée : importe le fichier audio une seule fois.'}
+async function voiceImport(file){if(!file)return;const e=$('#voiceInstallStatus');try{
+ if(file.size>30000000)throw Error('Fichier trop volumineux');
+ const p=JSON.parse(await file.text());if(p.format!=='elyne-voices-v1'||!p.dictations||!p.english)throw Error('Format non reconnu');
+ for(let i=0;i<penTexts.length;i++){const id=i<18?'t'+i:'d'+(i-18);const x=p.dictations[id];const n=penTexts[i][1].split('|').length;if(!x||!['full',...Array.from({length:n},(_,k)=>String(k))].every(k=>typeof x[k]==='string'&&x[k].length>100&&x[k].length<2000000))throw Error('Dictée incomplète : '+id)}
+ const db=await voiceDB();await new Promise((ok,no)=>{const t=db.transaction('packs','readwrite');t.objectStore('packs').put(p,'voiceB');t.oncomplete=()=>{db.close();ok()};t.onerror=()=>{db.close();no(t.error)}});
+ voiceInstalled=p;voiceStatus();
+ }catch(err){if(e)e.textContent='Import impossible : '+err.message}
+}
+function voiceImportPanel(){return '<details><summary>Installer la voix B (parents)</summary><p>Le fichier reste sur cette tablette. Les résultats et les profils ne sont pas modifiés.</p><label><input type="file" accept=".json,application/json" onchange="voiceImport(this.files[0])"></label><p id=voiceInstallStatus role=status>Vérification…</p></details>'}
+const penCache=new Map();
+function stopPen(){penTicket++;if(penAudio){penAudio.pause();penAudio=null}if(penURL){URL.revokeObjectURL(penURL);penURL=null}if(window.speechSynthesis)speechSynthesis.cancel();window.stopEnglish?.()}
 window.addEventListener?.('pagehide',stopPen)
-function dictations(){
- show(btn('← Accueil','home()')+'<h1>Mes dictées au stylet</h1><p>Écoute, écris, puis relis ta phrase. Choisis une dictée.</p>'+['Accords simples','Verbes et homophones','Accords et temps composés'].map((name,k)=>'<section class="familyPanel"><h2>Niveau '+(k+1)+' · '+name+'</h2><div class=row>'+penTexts.slice(k*6,k*6+6).map(([title],j)=>btn(title,'penStart('+(k*6+j)+')')).join('')+'</div></section>').join(''))
+function dictations(g=penGrade){
+ penGrade=g;
+ const grades=['CM2','6e','5e','4e','3e'];
+ const thematic=g==='CM2'?['Accords simples','Verbes et homophones','Accords et temps composés'].map((name,k)=>'<section class="familyPanel"><h2>Dictées thématiques · '+name+'</h2><div class=row>'+penTexts.slice(k*6,k*6+6).map(([title],j)=>btn(title,'penStart('+(k*6+j)+')')).join('')+'</div></section>').join(''):'';
+ const levels=['Bases','Avec méthode','En autonomie'].map((name,k)=>'<section class="familyPanel"><h2>'+name+'</h2><div class=row>'+penSchool.map((d,i)=>d.g===g&&d.l===k?btn(d.title,'penStart('+(i+18)+')'):'').join('')+'</div></section>').join('');
+ show(btn('← Accueil','home()')+'<h1>Mes dictées au stylet</h1><p>Voix B · Écoute, écris, puis relis ta phrase.</p><div class=row>'+grades.map(x=>btn(x+(x===g?' ✓':''),'dictations('+JSON.stringify(x).replace(/"/g,'&quot;')+')',x===g?'go':'')).join('')+'</div>'+voiceImportPanel()+levels+thematic);voiceStatus();
  penSession=null
 }
 function penStart(j){
  const [title,line]=penTexts[j]
  show('<section class=dictation>'+btn('← Dictées','dictations()')+'<h1>'+title+'</h1><div class=row>'+btn('▶ Toute la phrase','penSpeak(true)','go')+btn('◀ Avant','penSpeak(false,-1)')+btn('Écouter le groupe','penSpeak(false)')+btn('Suite ▶','penSpeak(false,1)')+btn('Stop','stopPen()')+'<label><input id=slowPen type=checkbox checked> Lentement</label></div><p role=status id=penStatus>Commence par écouter toute la phrase.</p><h2>Mon cahier</h2><p>Écris sur les lignes et compare avec le modèle. Ton tracé disparaît en quittant la page.</p>'+scratchPaper(1).replace('<details ','<details open ').replace('Mon brouillon','Mon écriture libre').replace(/<small>.*?<\/small>/,'')+btn('Comparer mon tracé au modèle','penModel()')+'<div id=inkModel></div><details><summary>Correction automatique avec le clavier manuscrit</summary><p>Écris dans le panneau manuscrit de ton clavier ou tape ta phrase. Vérifie les mots reconnus avant de valider. Les accents comptent, les majuscules et la ponctuation sont à relire sur le modèle.</p><textarea id=penInput rows=4 style="width:100%;font:inherit" aria-label="Ma phrase" spellcheck=false autocapitalize=off autocomplete=off autocorrect=off></textarea>'+btn('Corriger mon texte','penCheck()','go')+'<div id=penFeedback role=status></div></details><div id=penEnd role=status></div>'+videoHelp('Dictée mémoire',1)+'</section>')
- penSession={title,parts:line.split('|'),k:0,tries:0,done:false}
+ penSession={title,audioId:j<18?'t'+j:'d'+(j-18),parts:line.split('|'),k:0,tries:0,done:false}
 }
-function penSpeak(all,step=0){
- const p=penSession,label=$('#penStatus')
- stopPen()
- if(!window.speechSynthesis||!window.SpeechSynthesisUtterance){label.textContent='Voix indisponible sur cet appareil.';return}
- p.k=Math.max(0,Math.min(p.parts.length-1,p.k+step))
- const u=new SpeechSynthesisUtterance(all?p.parts.join(' '):p.parts[p.k])
- u.lang='fr-FR';u.rate=$('#slowPen').checked?.75:1
- const local=speechSynthesis.getVoices().find(v=>v.localService&&/^fr/i.test(v.lang))
- if(local)u.voice=local
- label.textContent=all?'Phrase complète':'Groupe '+(p.k+1)+' sur '+p.parts.length
- u.onerror=e=>{if(!['interrupted','canceled'].includes(e.error))label.textContent='Lecture impossible. Vérifie la voix française de la tablette.'}
- speechSynthesis.speak(u)
+async function penSpeak(all,step=0){
+ const p=penSession,label=$('#penStatus');if(!p||!label)return;
+ stopPen();try{player.pause()}catch{}
+ const ticket=penTicket;
+ p.k=Math.max(0,Math.min(p.parts.length-1,p.k+step));
+ const key=all?'full':String(p.k),caption=all?'Texte complet':'Groupe '+(p.k+1)+' sur '+p.parts.length;
+ label.textContent=caption+' · chargement…';
+ try{
+  let local=await voiceLoad(),pack=local?.dictations?.[p.audioId];if(!pack){if(ticket!==penTicket||p!==penSession)return;const voice=window.speechSynthesis?.getVoices().find(v=>v.localService&&/^fr/i.test(v.lang));if(!voice)throw Error('audio');const u=new SpeechSynthesisUtterance(all?p.parts.join(' '):p.parts[p.k]);u.lang='fr-FR';u.voice=voice;u.rate=$('#slowPen').checked?.75:1;label.textContent=caption+' · voix de secours (importe la voix B)';speechSynthesis.speak(u);return;}
+  if(ticket!==penTicket||p!==penSession)return;
+  if(!pack[key])throw Error('audio');
+  const bytes=Uint8Array.from(atob(pack[key]),c=>c.charCodeAt(0));
+  penURL=URL.createObjectURL(new Blob([bytes],{type:'audio/mpeg'}));
+  penAudio=new Audio(penURL);penAudio.playbackRate=$('#slowPen').checked?.80:1;
+  label.textContent=caption+' · voix B';
+  await penAudio.play();
+ }catch(e){if(ticket!==penTicket)return;label.textContent='Voix B non disponible : reviens aux dictées et importe le pack audio.'}
 }
 function penFinish(result){
  const p=penSession
@@ -66,3 +92,4 @@ function penCheck(){
  out.innerHTML='<p>'+(good?'Bravo pour les mots !':'Vérifie les mots, les accords et les accents.')+'</p><b>Modèle</b><p>'+model+'</p>'
  penFinish(p.revealed?'Avec modèle':good?p.tries?'Réussie au second essai':'Réussie au premier essai':'À reprendre')
 }
+

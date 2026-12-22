@@ -1,14 +1,14 @@
-const root=self.registration.scope,prefix='renard:'+root+':',version='17',name=prefix+version
-const files=['index.html','app.webmanifest','fox192.png','fox512.png','stories.webp','cards.webp','epoques.webp','french.js','history.js','lab.js','adapt.js','levels.js','lessons.js','dico.js','videos.js','family.js','dictation.js','homework.js','profile-lock.js',...Array.from({length:40},(_,i)=>'audio/'+String(i+1).padStart(2,'0')+'.mp3')]
+const root=self.registration.scope,prefix='renard:'+root+':',version='18',name=prefix+version
+const files=['index.html','app.webmanifest','fox192.png','fox512.png','stories.webp','cards.webp','epoques.webp','french.js','history.js','lab.js','adapt.js','levels.js','lessons.js','dico.js','videos.js','family.js','dictation.js','homework.js','profile-lock.js','english-voices.js',...Array.from({length:40},(_,i)=>'audio/'+String(i+1).padStart(2,'0')+'.mp3')]
 const url=f=>new URL(f,root).href
 async function download(cache,f,signal){
  const r=await fetch(url(f),{cache:'reload',signal})
  if(!r.ok||r.redirected||r.status!==200)throw Error(f)
- if(f==='index.html'){if(!(await r.clone().text()).includes('profile-lock.js?v=17'))throw Error('version')}
+ if(f==='index.html'){if(!(await r.clone().text()).includes('profile-lock.js?v=18'))throw Error('version')}
  else if((r.headers.get('content-type')||'').includes('text/html'))throw Error(f)
  if(['history.js','lab.js','lessons.js','french.js','videos.js'].includes(f)&&!(await r.clone().text()).includes('typeof video')&&f!=='videos.js')throw Error('version')
  if(f==='videos.js'&&!(await r.clone().text()).includes('function videoHelp('))throw Error('version')
- const stamp={'profile-lock.js':'const profileLock=' ,'dictation.js':'function penStart(','homework.js':'function homework(','videos.js':'function mathFilm(','family.js':'function familyDashboard(','levels.js':"videoHelp(s,i,'',false",'lessons.js':'inGame,inGame&&!browse','lab.js':'videoButton(labVideos[j])','french.js':"videoHelp('Groupes',1)"}
+ const stamp={'profile-lock.js':'const profileLock=' ,'dictation.js':'async function penSpeak(','english-voices.js':'function englishPage(','homework.js':'function homework(','videos.js':'function mathFilm(','family.js':'function familyDashboard(','levels.js':"videoHelp(s,i,'',false",'lessons.js':'inGame,inGame&&!browse','lab.js':'videoButton(labVideos[j])','french.js':"videoHelp('Groupes',1)"}
  if(stamp[f]&&!(await r.clone().text()).includes(stamp[f]))throw Error('version '+f)
  if(f==='dico.js'&&!(await r.clone().text()).includes('function addWord('))throw Error('version')
  if(f==='lessons.js'&&!(await r.clone().text()).includes('function smallSteps('))throw Error('version')
@@ -19,7 +19,7 @@ async function prepare(report){
  const cache=await caches.open(name),pending=files.slice(),missing=[]
  let done=0,audio=0
  function status(final=false){
-  return {type:'offline-v8',total:files.length,done,audio,missing:missing.slice(),final}
+  return {type:'offline-v9',total:files.length,done,audio,missing:missing.slice(),final}
  }
  async function work(){
   while(pending.length){
@@ -50,7 +50,7 @@ self.addEventListener('activate',e=>e.waitUntil((async()=>{
 })()))
 self.addEventListener('message',e=>{
  if(e.data==='apply')e.waitUntil(self.skipWaiting())
- if(e.data==='check'||e.data==='check-v8'){
+ if(e.data==='check'||e.data==='check-v9'){
   const port=e.ports[0],legacy=e.data==='check'
   const send=data=>port.postMessage(data)
   e.waitUntil(prepare(legacy?()=>{}:send)
@@ -76,3 +76,4 @@ self.addEventListener('fetch',e=>{
  const f=req.url.slice(root.length).split('?')[0]||'index.html'
  if(files.includes(f))e.respondWith(serve(req,f))
 })
+
