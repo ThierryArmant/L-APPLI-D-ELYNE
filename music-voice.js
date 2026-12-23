@@ -80,7 +80,7 @@ const musicVoice=(()=>{
   const suggests=/\b(propose|conseille|que me conseilles|tu me conseilles)\b/.test(q);
   return {type:suggests?'moodSuggest':'moodPlay',mood};
  }
- // MICRO_RELEASE_52 : écoute continue, validation volontaire, pauses tolérées.
+ // MICRO_RELEASE_55 : écoute continue, validation volontaire, pauses tolérées.
  function create({button,setup,status,onCommand,allowed,onListening=()=>{}}){
   let recognition=null,timer=null,limit=null,retry=null,idle=null,generation=0,preparing=false,disposed=false,listening=false,availableState=null,checkSerial=0;
   let session=null;
@@ -109,10 +109,10 @@ const musicVoice=(()=>{
   }
   const combine=parts=>parts.map(x=>String(x||'').trim()).filter(Boolean).join(' ').trim();
   function transcript(s){return combine([...s.parts,...s.segment])}
-  function listeningText(s){const text=transcript(s);say('🔴 Je t’écoute. Prends ton temps. Appuie sur « J’ai terminé de parler » ou attends 2 secondes de silence.'+(text?'\nTu as dit : « '+text+' »':''))}
+  function listeningText(s){const text=transcript(s);say('🔴 Je t’écoute. Prends ton temps. Appuie sur « J’ai terminé de parler » ou attends 1 seconde de silence.'+(text?'\nTu as dit : « '+text+' »':''))}
   function armIdle(s){
    if(session!==s||s.finishing||s.speaking||!transcript(s)||s.idleArmed)return;
-   s.idleArmed=true;idle=setTimeout(()=>{s.idleArmed=false;if(session===s&&!s.finishing&&!s.speaking)finish(s)},2000);
+   s.idleArmed=true;idle=setTimeout(()=>{s.idleArmed=false;if(session===s&&!s.finishing&&!s.speaking)finish(s)},1000);
   }
   function resetIdle(s){clearTimeout(idle);s.idleArmed=false}
   function deliver(s){
