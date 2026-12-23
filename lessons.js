@@ -75,7 +75,7 @@ function lesson(s=cur[5],i=cur[4],inGame=true,browse=false){
  const title=key==='Imparfait'?'L’imparfait':key==='English'?'Poser une question en anglais':key==='Lecture'?'Trouver les indices du texte':s
  let text='<div class="guidePage"><div class="guideNav">'+top+spaceControl()+(typeof videoHelp==='function'?videoHelp(s,i,inGame&&!browse?cur[0]:'',inGame,inGame&&!browse&&cur[6]?.op):'')+'</div><h2>'+title+'</h2><div id=rule><div class="observation">'+scene+'</div><h3>Comment faire ?</h3><p>'+method+'</p>'+chart+grammarBox(key)+'<div class="rememberBox"><b>Je retiens</b><br>'+rule+'</div>'+extraHelp(key)+help+
  (inGame&&!browse?'<details><summary>Un indice pour ma question</summary><p>'+cur[2]+'</p></details>':'')+
- '<p>'+btn('Je vérifie si j’ai compris','recall()','go')+'</p></div><div id=remember hidden></div><div class="guideNav">'+go+(inGame?'':tools)+'</div>'+lessonLinks(i,inGame)+lessonSources(key,i)+'</div>'
+ '<p>'+btn('Je vérifie si j’ai compris','recall()','go')+'</p></div><div id=remember hidden></div><div class="guideNav">'+go+(inGame?'':tools)+(inGame||key!=='Multiplication'?'':btn('📚 Apprendre mes tables de 2 à 12','leisure.tablesPage()'))+'</div>'+lessonLinks(i,inGame)+lessonSources(key,i)+'</div>'
  const host=inGame?pop:main
  if(inGame){
   pop.innerHTML=text;pop.classList.add('lesson')
@@ -1203,5 +1203,6 @@ const guides={
 for(const [key,g] of Object.entries(guides)){
  sheets[key]=[g[2],g[0],g[1],g[6],...g.slice(3,6)]
 }
+
 
 

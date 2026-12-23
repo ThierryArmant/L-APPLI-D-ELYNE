@@ -11,6 +11,11 @@ const tessTutor=(()=>{
  ];
  const methods={
   fractions:['Imagine une unité ou un ensemble partagé en parts de même taille. Dessine-le si cela t’aide.','Repère le nombre total de parts et le nombre de parts qui t’intéressent.','Pour une quantité, cherche d’abord la valeur d’une seule part. Puis demande-toi combien de parts sont nécessaires.'],
+  addition:['Une addition rassemble des quantités. Repère les dizaines et les unités de chaque nombre.','Additionne les unités entre elles. Si tu obtiens dix unités ou davantage, échange dix unités contre une dizaine.','Additionne ensuite les dizaines, sans oublier la retenue. Vérifie ton calcul avec une estimation.'],
+  soustraction:['La soustraction cherche ce qui reste ou l’écart entre deux quantités. Aligne les chiffres de même rang.','Commence par les unités. Si tu n’en as pas assez, transforme une dizaine en dix unités.','Continue vers les dizaines, puis vérifie en additionnant ce qui reste et ce que tu as enlevé.'],
+  multiplication:['Pense à plusieurs groupes qui contiennent le même nombre d’objets. Tu peux faire un dessin ou utiliser une addition répétée.','Décompose un des facteurs en dizaines et unités si nécessaire. Calcule chaque partie séparément.','Rassemble les produits obtenus. Vérifie que le résultat correspond au nombre de groupes.'],
+  table:['Repère le nombre de groupes et le nombre dans chaque groupe. Un dessin de points peut t’aider.','Récite la table en ajoutant toujours le même nombre. Pars d’un résultat que tu connais déjà.','Si tu connais cinq fois ce nombre, ajoute ou retire un groupe pour avancer vers le calcul demandé.'],
+  division:['Repère le total à partager et le nombre de groupes égaux. Dessine les groupes.','Distribue autant d’objets que possible dans chaque groupe, sans favoriser un groupe.','Vérifie avec la multiplication : le nombre de groupes fois la quantité par groupe, puis le reste, redonnent le total.'],
   calcul:['Repère le signe de calcul et les nombres. Quelle action dois-tu faire sur ces nombres ?','Écris ton calcul sur le brouillon. Travaille une étape à la fois, puis vérifie la position des chiffres.','Fais une estimation pour vérifier que ton résultat est plausible.'],
   probleme:['Raconte la situation avec tes propres mots. Qu’est-ce que tu connais déjà ?','Dessine la situation ou note les données utiles. Repère ce que tu cherches.','Choisis une opération adaptée à la situation. Puis vérifie si le résultat répond vraiment à la question.'],
   proportion:['Fais un petit tableau pour mettre en face les quantités correspondantes.','Cherche le lien entre les quantités. Essaie de passer par une seule unité.','Vérifie si la même relation fonctionne dans tout le tableau.'],
@@ -40,7 +45,12 @@ const tessTutor=(()=>{
   if(/mesure|duree|heure|perimetre|aire|volume|conversion/.test(k))return 'mesure';
   if(/equation|fonction|calcul litteral|expression litterale|developp|factoris/.test(k))return 'algebra';
   if(/probabil|statist|moyenne|mediane/.test(k))return 'stats';
-  if(/addition|soustraction|multiplication|division|decimal|calcul|nombre|table de|arithmet/.test(k))return 'calcul';
+  if(/table de/.test(k))return 'table';
+  if(/addition/.test(k)||/math/.test(k)&&/\d\s*\+\s*\d/.test(question))return 'addition';
+  if(/soustraction/.test(k)||/math/.test(k)&&/\d\s*[−-]\s*\d/.test(question))return 'soustraction';
+  if(/multiplication/.test(k)||/math/.test(k)&&/\d\s*[×*]\s*\d/.test(question))return 'multiplication';
+  if(/division/.test(k)||/math/.test(k)&&/\d\s*÷\s*\d/.test(question))return 'division';
+  if(/decimal|calcul|nombre|arithmet/.test(k))return 'calcul';
   if(/conjug|imparfait|present|futur|passe compose|passe simple|conditionnel|subjonctif|participe/.test(k))return 'conjugaison';
   if(/orthograph|homophon|accord|dictee/.test(k))return 'orthographe';
   if(/grammair|nature des mots|sujet|verbe|complement|pronom|adjectif|groupe|phrase/.test(k))return 'grammaire';
@@ -81,7 +91,7 @@ const tessTutor=(()=>{
   tessSound.speak(text,error=>{if(state===st&&epoch===token){st.speaking=false;notify();if(error)st.b3Info.textContent=error}},message=>{if(state===st)st.b3Info.textContent=message});
  }
  function unmount(){stopSpeech();if(state){state.micro.dispose();state=null;notify()}}
- function mount({host,topic,subject,question,markHelp,isDone,safe,beforeSpeak=()=>{},soundAllowed=()=>true,daily=()=>null}){
+ function mount({host,topic,subject,question,markHelp,isDone,safe,beforeSpeak=()=>{},soundAllowed=()=>true,daily=()=>null,guide=null}){
   unmount();if(!host)return;
   const section=document.createElement('section');section.className='tessTutor';section.setAttribute('aria-label','Tess, aide pédagogique');
   section.innerHTML='<div class="tessTutorHead"><strong>🎧 Tess</strong><small>Je t’aide à trouver par toi-même.</small></div><div class="tessActions"><button type="button" class="tessListen" aria-pressed="false">🎙 Parler à Tess</button><button type="button" class="tessRead">🔊 Relire</button><button type="button" class="tessHint">💡 Un indice</button></div><p class="tessStatus" role="status" aria-live="polite">Dis-moi où tu bloques.</p><form class="tessForm"><input maxlength="180" aria-label="Écris à Tess" placeholder="Je ne comprends pas…"><button type="submit">Envoyer</button></form><div class="tessFoot"><label><input class="tessSpeak" type="checkbox" checked> Réponse vocale</label><button class="tessSetup" type="button" hidden>Installer le français hors connexion</button></div><button type="button" class="tessVoiceInstall">Installer la voix B3</button><small class="tessB3Info"></small><small class="tessVoiceInfo" role="status" aria-live="polite"></small><small class="tessDailyInfo"></small>';
@@ -101,7 +111,9 @@ const tessTutor=(()=>{
    if(type==='try'){st.phase='attempt';say('Très bien ! Essaie dans la zone de réponse, puis appuie sur Vérifier.');return}
    if(type==='attempt'){st.phase='attempt';say('Explique-toi pourquoi tu as choisi cette proposition. Je ne la valide pas à ta place : utilise le bouton Vérifier quand tu es prête.');return}
    if(type==='refuse'){markHelp();say('Je ne te donnerai pas la réponse. On va chercher ensemble. '+nextHint(st.kind,st.hint++));return}
-   if(type==='hint'||type==='method'){markHelp();const n=st.hint++;st.phase='guided';say(nextHint(st.kind,n)+(n<1?' Dis-moi si tu veux un autre indice.':' Essaie cette étape sur ton brouillon.'));return}
+   if(type==='hint'||type==='method'){markHelp();const n=st.hint++;st.phase='guided';
+    if(type==='method'&&typeof guide==='function'){try{guide();say('Je t’ai ouvert une étape guidée. Essaie-la, puis reviens à ta question.');return}catch{}}
+    say(nextHint(st.kind,n)+(n<1?' Dis-moi si tu veux un autre indice.':' Essaie cette étape sur ton brouillon.'));return}
    say('Je peux relire la question, t’aider à trouver une méthode ou te donner un indice. Dis-moi ce que tu préfères.');
   }
   st.command=command;

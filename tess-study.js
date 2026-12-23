@@ -15,10 +15,27 @@ const tessStudy=(()=>{
   let explicit=/\b(exercices?|ateliers?|lecons?|cours|reviser|revision[s]?|travailler|entrainement|entrainer|etudier|apprendre|explique|expliquer|comprendre|dictee[s]?|fluence|interro|controle)\b/.test(q);
   const wants=/\b(veux|voudrais|aimerais|fais|faire|ouvre|montre|lance|propose|donne|aide|on fait|on travaille|commence|passer)\b/.test(q);
   const grade=gradeOf(q,current||'CM2'),specifiedGrade=gradeOf(q,null);
-  let mode=/\b(lecons?|cours|explique|explication|comprendre)\b/.test(q)?'lesson':'exercise';
+  let mode=/\b(lecons?|cours|explique|expliquer|explication|comprendre|aide|bloque|difficultes?|apprendre|methode)\b/.test(q)&&!/\b(exercices?|entrainement|entrainer)\b/.test(q)?'lesson':'exercise';
   let level=/\b(faciles?|debutant|je decouvre|niveau 1|premiere marche)\b/.test(q)?0:/\b(intermediaires?|je m entraine|niveau 2|deuxieme marche)\b/.test(q)?1:/\b(difficiles?|avance|expert|defi|niveau 3|troisieme marche)\b/.test(q)?2:null;
   let pool=grade.startsWith('CM')?primary.filter(x=>x.g===grade):tessCollegeCatalog.filter(x=>x.g===grade);
   const subjects=[...new Set(pool.map(x=>x.s))];
+  if(!explicit&&/\b(musique|chanson|artiste|titre|ecoute|ecouter|joue|mets|met)\b/.test(q))return null;
+  const spokenNumbers={'un':1,'une':1,'deux':2,'trois':3,'quatre':4,'cinq':5,'six':6,'sept':7,'huit':8,'neuf':9,'dix':10,'onze':11,'douze':12};
+  const table=/\btables? (?:de multiplication )?(?:de |du |des |d )?(1[012]|[1-9]|un|une|deux|trois|quatre|cinq|six|sept|huit|neuf|dix|onze|douze)\b/.exec(q);
+  if(table&&grade.startsWith('CM')){
+   const t=pool.find(x=>x.id==='table:'+(spokenNumbers[table[1]]||Number(table[1])));
+   if(t)return {grade,mode:/\b(interroge|interroger|questionne|questionner|oral|oralement|reciter|recite)\b/.test(q)?'oral':mode,level,s:t.s,id:t.id,title:t.title};
+  }
+  // Les formes plurielles et les formulations orales usuelles sont rattachées
+  // au véritable atelier, et non à une liste approximative de matières.
+  if(grade.startsWith('CM')){
+   const op=[['Addition',/\b(ad{1,2}itions?|ad{1,2}itionner|ad{1,2}itionne|ad{1,2}itionnes)\b/],['Soustraction',/\b(soustractions?|soustraire|soustrais|soustrait)\b/],['Multiplication',/\b(multiplications?|multiplier|multiplie)\b/],['Division',/\b(divisions?|diviser|divise)\b/]].filter(x=>x[1].test(q));
+   if(op.length===1&&!/\b(problemes?|tables?)\b/.test(q)){
+    const title=op[0][0]+(/\bposee?s?\b/.test(q)&&op[0][0]!=='Division'?' posée':'');
+    const t=pool.find(x=>x.title===title);if(t)return {grade,mode,level,s:t.s,id:t.id,title:t.title}
+   }
+  }
+
   if(grade.startsWith('CM')&&/\btables? (?:des? |d )?additions?\b/.test(q)){const t=pool.find(x=>x.title==='Addition');if(t)return {grade,mode,level,s:t.s,id:t.id,title:t.title}}
   const bare=q.replace(/^(?:le |la |les |l |un |une |des )/,'').trim();
   const bareKnown=pool.some(t=>norm(t.title)===bare||words(t.title).join(' ')===words(bare).join(' '))||subjects.some(s=>[norm(s),...(Object.entries(subjectWords).find(([name])=>norm(name)===norm(s))?.[1]||[])].map(norm).includes(bare));
@@ -34,16 +51,32 @@ const tessStudy=(()=>{
    const title=norm(t.title),ww=words(title);
    let score=has(q,title)?100+title.length:0;
    const overlap=ww.filter(w=>qw.has(w)).length;
+   if(!score&&ww.length&&overlap===ww.length)score=80+ww.length;
    if(!score&&overlap)score=overlap*10+overlap/Math.max(1,ww.length);
    return {...t,score}
   }).filter(x=>x.score>0).sort((a,b)=>b.score-a.score);
   // Les mots d'intention et la classe ne doivent pas créer un faux chapitre.
   const top=hits[0],second=hits[1],t=top&&(!second||top.score>second.score+1)?top:null;
-  if(!explicit&&!subject&&!specifiedGrade&&!bareKnown&&(!top||top.score<100))return null;
+  if(!explicit&&!subject&&!specifiedGrade&&!bareKnown&&(!top||top.score<80))return null;
   if(t)return {grade,mode,level,s:t.s,id:t.id,title:t.title};
   if(hits.length>1)return {grade,mode,level,choices:hits.filter(x=>x.score>=top.score-1).slice(0,12),s:subject};
   if(subject||specifiedGrade)return {grade,mode,level,s:subject};
   return {grade,mode,level,ask:true};
  }
- return {resolve};
+ function numberAnswer(input){
+  let q=norm(input).replace(/^(?:(?:je pense que |je dirais |c est |ca fait |la reponse est |le resultat est |egale |cela fait |je dis )+)?/,'').replace(/ (?:je pense|je crois)$/,'').trim();
+  if(/^\d{1,3}$/.test(q))return Number(q);
+  const units=['zero','un','deux','trois','quatre','cinq','six','sept','huit','neuf','dix','onze','douze','treize','quatorze','quinze','seize','dix sept','dix huit','dix neuf'];
+  const names=new Map(units.map((v,i)=>[v,i]));names.set('une',1);
+  for(let n=20;n<100;n++){
+   const tens=Math.floor(n/10),u=n%10,base=['','','vingt','trente','quarante','cinquante','soixante','soixante','quatre vingt','quatre vingt'][tens];
+   const k=tens===7||tens===9?10+u:u;
+   const label=k===0?base+(tens===8?'s':''):base+((u===1&&tens!==8&&tens!==9)?' et ':' ')+units[k];names.set(label,n);
+   if(tens===8&&u===0)names.set(base,n);
+  }
+  names.set('cent',100);names.set('un cent',100);
+  for(const [w,n] of [...names])if(n>0&&n<100){names.set('cent '+w,n+100);names.set('un cent '+w,n+100)}
+  return names.has(q)?names.get(q):null;
+ }
+ return {resolve,numberAnswer};
 })();

@@ -1,9 +1,15 @@
-/* WAKE_RELEASE_54 — veille locale, opt-in, sans historique de parole. */
+/* WAKE_RELEASE_57 — veille locale, opt-in, sans historique de parole. */
 const tessWake=(()=>{
  const match=value=>{
   const q=String(value||'').trim();
   const hit=/^(?:[\s\p{P}]*)(?:coucou[\s,!.?]+)?(?:tess|tesse)\b[\s\p{P}]*/iu.exec(q);
-  if(!hit)return /^coucou[\s,!.?]+(?:tes|test)[\s\p{P}]*$/iu.test(q)?'':null;return q.slice(hit[0].length).trim();
+  if(!hit){
+   // La reconnaissance française transcrit souvent le prénom isolé « test » ou « t'es ».
+   // Ces variantes ne valent qu'en appel isolé, jamais au milieu d'une conversation.
+   if(/^(?:coucou[\s,!.?]+)?(?:test|tes|t[’']es|tès|tesss)[\s\p{P}]*$/iu.test(q))return '';
+   const spoken=/^(?:coucou[\s,!.?]+)?(?:test|tes|t[’']es)[\s,!.?]+((?:joue|mets|met|lance|ouvre|aide|explique|reste|fais|donne|je veux|je voudrais|bonne nuit)\b.*)$/iu.exec(q);
+   return spoken?spoken[1].trim():null;
+  }return q.slice(hit[0].length).trim();
  };
  // Les commandes de veille sont volontairement précises : une chanson
  // « pour dormir » ne doit jamais couper le microphone.
@@ -25,15 +31,16 @@ const tessWake=(()=>{
    if(!enabled||id!==epoch)return;if(!allowed()){suspend();return}
    try{
     const R=engine(),r=new R();r.processLocally=true;if(r.processLocally!==true)throw Error('local');
-    r.lang='fr-FR';r.continuous=true;r.interimResults=false;r.maxAlternatives=1;rec=r;started=Date.now();
+    r.lang='fr-FR';r.continuous=true;r.interimResults=false;r.maxAlternatives=3;rec=r;started=Date.now();
     r.onstart=()=>{if(rec===r){clearTimeout(watchdog);show('on','🎙 Veille locale active · dis « Tess ».')}};
     r.onresult=e=>{
      if(rec!==r||!enabled||!allowed())return;
      // Ne conserve ni n’affiche les mots ambiants ; seul un appel exact déclenche Tess.
      for(let i=e.resultIndex||0;i<e.results.length;i++){
       const part=e.results[i];if(part.isFinal===false)continue;
-      const tail=match(part[0]?.transcript);if(tail===null)continue;
-      suspend();onWake(tail);return;
+      let tail=null;for(let j=0;j<Math.min(3,part.length||1);j++){const candidate=match(part[j]?.transcript);if(candidate!==null){tail=candidate;break}}
+      if(tail===null)continue;
+      show('paused','Tess a entendu son nom.');suspend();onWake(tail);return;
      }
     };
     function again(){if(rec!==r)return;clearTimeout(watchdog);rec=null;try{r.abort()}catch{}if(!enabled||!allowed()){suspend();return}fastFailures=Date.now()-started<1200?fastFailures+1:0;if(fastFailures>=4){fail('La veille ne peut pas rester ouverte. Réactive-la si nécessaire.');return}retry=setTimeout(()=>launch(id),400)}

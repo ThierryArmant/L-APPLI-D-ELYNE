@@ -26,14 +26,29 @@ const musicVoice=(()=>{
   if(exact('je suis triste','je ne vais pas bien','je suis en colere','je suis inquiete','j ai peur'))return {type:'talk',reply:'Ce n’est pas toujours facile. Tu peux en parler à un adulte en qui tu as confiance. Si tu veux, je peux aussi t’aider à choisir une musique.'};
   if(exact('je m ennuie','je veux danser','j ai envie de danser','je veux chanter','conseille moi une chanson','que me conseilles tu','tu me conseilles quoi'))return {type:'suggest'};
   if(exact('quelle est cette chanson','c est quoi cette chanson','qui chante','qu est ce que j ecoute','quel est ce titre'))return {type:'now'};
-  if(exact('quelles musiques j ai','quelles chansons j ai','quels artistes j ai','qui est dans ma bibliotheque','qu est ce que je peux ecouter'))return {type:'catalog'};
+  if(exact('quelles musiques j ai','quels artistes j ai','qui est dans ma bibliotheque','qu est ce que je peux ecouter'))return {type:'catalog'};
   if(exact('oui','oui je veux bien','oui vas y','oui merci','vas y','d accord','non','non merci','pas maintenant'))return {type:'answer',yes:!q.startsWith('non')&&q!=='pas maintenant'};
   if(exact('musique aleatoire','lecture aleatoire','mets de la musique','joue une chanson','surprends moi','mets une chanson','joue au hasard'))return {type:'random'};
   const target=q.replace(/^(?:(?:est ce que tu peux|peux tu|tu peux) )?(?:mets moi|met moi|met mio|mets mio|mets|met|joue moi|joue|lance moi|lance|je veux ecouter|je voudrais ecouter|j aimerais ecouter|fais moi ecouter|ecoute|cherche moi|cherche|trouve moi|trouve|choisis moi|choisis|propose moi|conseille moi)\b\s*/,'').replace(/^(?:une chanson de |un morceau de |des chansons de |les chansons de |une musique de |des musiques de |la musique de |une chanson d |un morceau d |la chanson |le titre |l artiste |artiste |l album |de la musique de |du |de la |de l |de |d )/,'').trim();
   if(!target||target.length<2)return {type:'unknown'};
   if(/\b(youtube|internet|spotify|tiktok|deezer|google|telecharge)\b/.test(q))return {type:'unknown'};
   const has=(v,k)=>!!k&&(' '+v+' ').includes(' '+k+' ');
-  const candidates=tracks.map((m,i)=>({i,titles:[m.title,m.guessedTitle].map(normalize).filter(Boolean),artist:normalize(m.artist),album:normalize(m.album),artists:[m.artist,m.albumArtist,m.guessedArtist].map(normalize).filter(Boolean),filename:normalize(String(m.filename||'').replace(/\.[^.]+$/,''))}));
+  // Un fichier peut porter l'artiste, le numéro de piste, le titre et des
+  // annotations dans son nom. Indexer tous ces champs, sans modifier les MP3.
+  const variants=(value,artists)=>{
+   const raw=String(value||'').replace(/\.(?:mp3|m4a|wav|ogg|flac|aac)$/i,'').replace(/\([^)]*\b(?:official|video|audio|lyrics|paroles|clip|remaster|album complet)\b[^)]*\)/gi,'').replace(/\[[^\]]*\]/g,'');
+   const n=normalize(raw),out=new Set([n,n.replace(/^\d{1,3} +/,'')]);
+   for(const v of [...out])for(const a of artists){if(a&&v.startsWith(a+' '))out.add(v.slice(a.length+1));if(a&&v.endsWith(' '+a))out.add(v.slice(0,-a.length-1))}
+   for(const v of [...out]){const trimmed=v.replace(/^(?:album|titre|track|piste) +/,'').replace(/ +(?:official (?:video|audio)|lyrics|paroles|clip officiel|album complet)$/,'').trim();if(trimmed)out.add(trimmed)}
+   return [...out].filter(Boolean)
+  };
+  const candidates=tracks.map((m,i)=>{
+   const artists=[...new Set([m.artist,m.albumArtist,m.guessedArtist].map(normalize).filter(Boolean))];
+   const filename=normalize(String(m.filename||'').replace(/\.[^.]+$/,''));
+   const known=[...new Set([m.title,m.guessedTitle].flatMap(v=>variants(v,artists)))];
+   const files=variants(m.filename,artists);
+   return {i,titles:[...new Set([...known,...files])],known,artist:normalize(m.artist),album:normalize(m.album),artists,filename}
+  });
   const explicitArtist=/\b(?:artiste|chanteuse|chanteur|une chanson de|des chansons de|un morceau de|du)\b/.test(q);
   const wants=/\b(?:joue|jouer|mets|met|mettre|lance|lancer|ecouter|ecoute|musique|chanson|titre|entendre|cherche|chercher|trouve|trouver|voudrais|aimerais|veux|propose|proposer|choisis|choisir)\b/.test(q);
   const artistNames=[...new Set(candidates.flatMap(m=>m.artists))];
@@ -41,26 +56,46 @@ const musicVoice=(()=>{
   const artistMatches=(name,key)=>name===key||name.startsWith(key+' ')||name.endsWith(' '+key);
   function group(key){return candidates.filter(m=>m.artists.some(a=>artistMatches(a,key))||(key.length>=3&&(m.filename===key||m.filename.startsWith(key+' '))))}
   const groupResult=(g,field='artist')=>({type:'group',field,index:g[0].i,indices:g.map(m=>m.i)});
-  const trackResult=g=>g.length===1?{type:'play',index:g[0].i}:{type:'ambiguous'};
-  // Un titre exact ou titre + artiste l'emporte sur une mention de l'artiste.
-  let found=explicitArtist?[]:candidates.filter(m=>m.titles.includes(target));
+  const trackResult=g=>g.length===1?{type:'play',index:g[0].i}:{type:'ambiguous',indices:g.map(m=>m.i)};
+  const cleaned=target.replace(/^(?:(?:est ce que |est ce qu |tu |je veux que tu |j aimerais que tu |je voudrais que tu )?(?:tu )?(?:pourrais|pourrait|peux|peut) )?(?:(?:me )?(?:mettre|mettes|jouer|joues|lancer|lances|faire ecouter|fasses ecouter|ecouter|entendre) )+/,'').replace(/^(?:la chanson |le morceau |le titre |une chanson |le son )/,'').replace(/ +(?:s il te plait|maintenant|merci|pour moi)$/,'').trim();
+  if(/\b(?:quels titres|quelles chansons|quels morceaux|liste (?:des |de mes |de )?(?:titres|chansons|morceaux)|montre (?:moi )?(?:les |mes )?(?:titres|chansons|morceaux))\b/.test(q)){
+   const names=[...new Set([...artistNames,...Object.keys(aliases)])].filter(k=>[k,...(aliases[k]||[])].some(a=>has(q,a))&&group(k).length).sort((a,b)=>b.length-a.length);
+   const chosen=names.length?group(names[0]):candidates;
+   return {type:'titleCatalog',indices:chosen.map(m=>m.i)}
+  }
+  // Le titre complet est prioritaire, sauf demande explicite d'un artiste.
+  let found=explicitArtist?[]:candidates.filter(m=>m.known.includes(cleaned)&&!m.artists.includes(cleaned));
   if(found.length)return trackResult(found);
-  found=candidates.filter(m=>m.titles.some(t=>t.length>=2&&m.artists.some(a=>target===t+' de '+a||target===t+' '+a||target===a+' '+t)));
+  found=candidates.filter(m=>m.titles.some(t=>t.length>=2&&m.artists.some(a=>cleaned===t+' de '+a||cleaned===t+' '+a||cleaned===a+' '+t)));
   if(found.length)return trackResult(found);
-  let g=group(canonical(target));
+  let g=group(canonical(cleaned));
   if(g.length)return groupResult(g);
-  g=candidates.filter(m=>m.album===target);
+  found=explicitArtist?[]:candidates.filter(m=>m.titles.includes(cleaned));
+  if(found.length)return trackResult(found);
+  g=candidates.filter(m=>m.album===cleaned);
   if(g.length&&new Set(g.map(m=>m.artist)).size===1)return groupResult(g,'album');
-  // Recherche d'une mention complète du titre dans une phrase libre.
   if(wants&&!/\b(?:pas|arrete|stop)\b/.test(q)){
    let hits=candidates.map(m=>({m,score:Math.max(0,...m.titles.filter(t=>t.length>=3&&has(q,t)&&!artistNames.includes(t)&&!/^(?:musique|chanson|titre|album|cool|sympa|bien)$/.test(t)).map(t=>t.length+100*(m.artists.some(a=>has(q,a)))))})).filter(x=>x.score).sort((a,b)=>b.score-a.score);
    if(hits.length&&(!explicitArtist||hits[0].score>=100))return trackResult(hits.filter(x=>x.score===hits[0].score).map(x=>x.m));
+   // Un titre seul peut être inclus dans « artiste - titre », ou dans un nom
+   // sans séparateur. N'accepter ce rapprochement que s'il est unique.
+   if(!explicitArtist&&cleaned.length>=3){
+    const partial=candidates.filter(m=>m.titles.some(t=>has(t,cleaned))&&!m.artists.includes(cleaned));
+    if(partial.length)return trackResult(partial);
+   }
    const keys=[...new Set([...artistNames,...Object.keys(aliases)])].filter(k=>k.length>=3).sort((a,b)=>b.length-a.length);
    const names=keys.filter(k=>[k,...(aliases[k]||[])].some(a=>has(q,a))).filter(k=>group(k).length);
    if(names.length){const distinct=names.filter((k,i)=>!names.slice(0,i).some(a=>has(a,k)));if(distinct.length>1)return {type:'ambiguous'};return groupResult(group(distinct[0]))}
   }
-  found=candidates.filter(m=>m.titles.some(t=>t.startsWith(target+' ')));
-  if(found.length)return trackResult(found);
+  // Saisie du titre sans verbe : suffixe de fichier ou faute de transcription limitée.
+  if(!explicitArtist&&cleaned.length>=3){
+   found=candidates.filter(m=>m.titles.some(t=>has(t,cleaned))&&!m.artists.includes(cleaned));if(found.length)return trackResult(found);
+   const distance=(a,b)=>{let r=Array.from({length:b.length+1},(_,i)=>i);for(let i=1;i<=a.length;i++){const n=[i];for(let j=1;j<=b.length;j++)n[j]=Math.min(n[j-1]+1,r[j]+1,r[j-1]+(a[i-1]===b[j-1]?0:1));r=n}return r[b.length]};
+   const key=cleaned.replace(/ /g,'');
+   if(key.length>=5&&key.length<=80){let near=candidates.map(m=>({m,n:Math.min(...m.titles.filter(t=>t.length<=100).map(t=>distance(key,t.replace(/ /g,''))))})).filter(x=>x.n<=Math.min(2,Math.floor(key.length/5))).sort((a,b)=>a.n-b.n);
+    if(near.length&&(!near[1]||near[0].n<near[1].n))return trackResult([near[0].m]);if(near.length>1)return {type:'ambiguous',indices:near.filter(x=>x.n===near[0].n).map(x=>x.m.i)}
+   }
+  }
   // Intention naturelle : une ambiance ou une chanson à choisir, pas un titre inventé.
   const selection=naturalSelection(q);
   if(selection)return selection;
@@ -80,7 +115,7 @@ const musicVoice=(()=>{
   const suggests=/\b(propose|conseille|que me conseilles|tu me conseilles)\b/.test(q);
   return {type:suggests?'moodSuggest':'moodPlay',mood};
  }
- // MICRO_RELEASE_56 : écoute continue, validation volontaire, pauses tolérées.
+ // MICRO_RELEASE_57 : écoute continue, validation volontaire, pauses tolérées.
  function create({button,setup,status,onCommand,allowed,onListening=()=>{},silenceMs=1000}){
   let recognition=null,timer=null,limit=null,retry=null,idle=null,generation=0,preparing=false,disposed=false,listening=false,availableState=null,checkSerial=0;
   let session=null;

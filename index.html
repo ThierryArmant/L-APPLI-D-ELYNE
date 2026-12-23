@@ -317,7 +317,7 @@ button.subjectCard:hover{filter:brightness(.98);border-color:#715ea9}
 .tessTutor .tessStatus{font-size:17px;line-height:1.55;margin:9px 0;white-space:pre-wrap}
 .tessTutor .tessForm{display:flex;gap:7px;align-items:center;margin:0}.tessTutor .tessForm input{flex:1;min-width:0;width:auto;font-size:16px;padding:9px;margin:0}.tessTutor .tessForm button{flex:none;margin:0}
 .tessTutor .tessVoiceInfo{display:block;background:#fff;border-radius:9px;padding:9px;margin:8px 0;font-size:14px;line-height:1.4;white-space:pre-line;color:#17474a}.tessTutor .tessFoot{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:8px;font-size:14px}.tessTutor .tessFoot label{display:flex;align-items:center;gap:5px}.tessTutor .tessFoot input{width:auto;margin:0}.tessTutor .tessSetup[hidden]{display:none!important}.tessTutor .tessVoiceInfo{display:block;font-size:12px}
-</style><header><button hidden id=lockNow onclick="profileLock.lock()">🔒 Verrouiller</button><button onclick="home()">Mon carnet</button><button onclick="returnProfiles()">Changer de profil</button><button type="button" class="go" onclick="leisure.openAssistant()">🎧 Tess</button><button id="tessWakeButton" type="button" onclick="leisure.toggleWake()">🎙 Activer « Tess »</button><small id="tessWakeStatus" role="status" aria-live="polite">Micro coupé.</small><button id=menu aria-expanded="false" aria-controls=links onclick="this.setAttribute('aria-expanded',this.getAttribute('aria-expanded')!=='true')">☰ Menu</button><nav id=links><button onclick="notebook()">Leçons</button><button id=audioMenu onclick="audioSettings()">🔊 Voix</button><button id=profile onclick="profiles()">Personnaliser mon profil</button><button onclick="books()">Lecture</button><button onclick="album()">Mes cartes</button><button onclick="leisure.open()">♫ Ma musique</button><button onclick="readingLibrary()">📚 Mes lectures plaisir</button><button onclick="stats()">Progrès</button></nav></header><main></main><dialog></dialog>
+#tessWakeStatus{color:#fff;background:#59405e;padding:5px 10px;border-radius:10px;font-weight:700}#tessWakeStatus[data-phase="on"]{background:#087646;color:white}#tessWakeStatus[data-phase="off"]{background:#922d48;color:white}#tessWakeButton[aria-pressed="true"]{background:#09754a!important;color:white!important}</style><header><button hidden id=lockNow onclick="profileLock.lock()">🔒 Verrouiller</button><button onclick="home()">Mon carnet</button><button onclick="returnProfiles()">Changer de profil</button><button type="button" class="go" onclick="leisure.openAssistant()">🎧 Tess</button><button id="tessWakeButton" type="button" onclick="leisure.toggleWake()">🎙 Activer « Tess »</button><small id="tessWakeStatus" role="status" aria-live="polite">Micro coupé.</small><button id=menu aria-expanded="false" aria-controls=links onclick="this.setAttribute('aria-expanded',this.getAttribute('aria-expanded')!=='true')">☰ Menu</button><nav id=links><button onclick="notebook()">Leçons</button><button id=audioMenu onclick="audioSettings()">🔊 Voix</button><button id=profile onclick="profiles()">Personnaliser mon profil</button><button onclick="books()">Lecture</button><button onclick="album()">Mes cartes</button><button onclick="leisure.open()">♫ Ma musique</button><button onclick="readingLibrary()">📚 Mes lectures plaisir</button><button onclick="stats()">Progrès</button></nav></header><main></main><dialog></dialog>
 <script>
 const $=s=>document.querySelector(s),main=$('main'),pop=$('dialog'),rand=n=>Math.floor(Math.random()*n),pick=a=>a[rand(a.length)],shuffle=a=>{a=[...a];for(let i=a.length-1;i;i--){let j=rand(i+1);[a[i],a[j]]=[a[j],a[i]]}return a},btn=(label,fn,c='')=>'<button class="'+c+'" onclick="'+fn+'">'+label+'</button>'
 function emptyProgress(){return {stars:0,log:{},read:[],retry:[],seen:{},fluence:[]}}
@@ -609,7 +609,7 @@ rows(6,'English','How old are you?|I am ten.|I am fine.|It is ten.|Old renvoie i
 rows(7,'Vivre ensemble','Un élève est régulièrement mis à l’écart. Que faire ?|alerter un adulte|rire|partager la vidéo|Une personne de confiance peut agir.;Avant de partager la photo d’une amie, tu dois…|demander son accord et celui de ses parents|la publier directement|ajouter son adresse|Respecte sa vie privée.;Quelle devise est celle de la République française ?|Liberté, Égalité, Fraternité|Force et Fortune|Ordre et Silence|Trois valeurs figurent sur les mairies.;Quel principe protège la liberté de croire ou de ne pas croire ?|laïcité|majorité|compétition|L’État reste neutre à l’égard des religions.;Comment vérifier une rumeur ?|croiser des sources fiables|compter les partages|la recopier|La popularité ne prouve rien.')
 rows(8,'Arts et mouvement','En peinture, que donnent généralement bleu et jaune mélangés ?|vert|orange|violet|Pense aux feuilles des arbres.;Comment appelle-t-on la vitesse de la musique ?|tempo|volume|timbre|Il peut être lent ou rapide.;En dessin, quel plan paraît le plus proche ?|premier plan|arrière-plan|horizon|Imagine les objets devant toi.;En relais, que transmet-on au suivant en athlétisme ?|témoin|sifflet|chronomètre|Ce petit bâton passe de main en main.;Sur une carte de course d’orientation, où lire les symboles ?|légende|titre|date|Elle explique les figurés.;En danse, comment faire un mouvement à l’unisson ?|ensemble au même moment|à tour de rôle|en décalage|Imagine un groupe parfaitement synchronisé.')
 let baseReview=false,queue=[],cur,used,tries,done,total,win,level,options,again,bookId
-function openTopic(i){if(i===5)return books();show(btn('← Toutes les matières','returnChoices()')+'<h1>'+names[i]+'</h1>'+replayButton(topicIntro(i),i===1)+' '+btn('Reprise CM1','reviewCM1('+i+')')+' '+btn('Voir les leçons','notebook('+i+')')+special(i)+(i===6?btn('🔊 Banque audio historique','englishPage()'):'')+'<p>'+btn('Mon parcours adapté','takeRoute(recommend('+i+'))','go')+(i<2?' '+btn('Défis sur mesure','personalStart('+i+')'):'')+'</p>'+(i===0?'<section><h2 style="margin:0">Je pose mes opérations</h2><p>Une case par chiffre, en commençant par les unités.</p>'+math.slice(0,3).map((v,k)=>btn(v,"levelsFor(0,"+k+",0,'columns')",'go')).join(' ')+'</section>':'')+(i===0&&mayOpen()?btn('Grand défi de fin d’année','challenge()'):'')+'<p>Choisis un atelier. Chaque compétence avance à son rythme.</p><div class=grid>'+skills[i].map((s,k)=>btn((s==='English'?'Mots interrogatifs · révision':s)+'<br><small>'+skillName(s)+'</small>','levelsFor('+i+','+k+')','tile')).join('')+'</div>'+(i?'':'<h2>Mes tables</h2>'+Array.from({length:10},(_,k)=>btn(k+1,'levelsFor(0,2,'+(k+1)+')')).join(' ')));playClip(topicIntro(i))}
+function openTopic(i){if(i===5)return books();show(btn('← Toutes les matières','returnChoices()')+'<h1>'+names[i]+'</h1>'+replayButton(topicIntro(i),i===1)+' '+btn('Reprise CM1','reviewCM1('+i+')')+' '+btn('Voir les leçons','notebook('+i+')')+special(i)+(i===6?btn('🔊 Banque audio historique','englishPage()'):'')+'<p>'+btn('Mon parcours adapté','takeRoute(recommend('+i+'))','go')+(i<2?' '+btn('Défis sur mesure','personalStart('+i+')'):'')+'</p>'+(i===0?'<section><h2 style="margin:0">Je pose mes opérations</h2><p>Une case par chiffre, en commençant par les unités.</p>'+math.slice(0,3).map((v,k)=>btn(v,"levelsFor(0,"+k+",0,'columns')",'go')).join(' ')+'</section>':'')+(i===0&&mayOpen()?btn('Grand défi de fin d’année','challenge()'):'')+'<p>Choisis un atelier. Chaque compétence avance à son rythme.</p><div class=grid>'+skills[i].map((s,k)=>btn((s==='English'?'Mots interrogatifs · révision':s)+'<br><small>'+skillName(s)+'</small>','levelsFor('+i+','+k+')','tile')).join('')+'</div>'+(i?'':'<h2>Mes tables</h2>'+btn('📚 Apprendre les tables de 2 à 12','leisure.tablesPage()','go')));playClip(topicIntro(i))}
 function record(s){
  const r=d.log[s]??={l:0,n:0,ok:0,run:0}
  if(!r.rateVersion){r.good=[];r.rateVersion=1}
@@ -638,7 +638,7 @@ if(task.manual!=null)l=task.manual;else if(base)l=0;else if(record(s).support)l=
 task.actual=l
 if(columns)return columnTask(k,l)
 if(t){
- const candidates=Array.from({length:l===0?5:10},(_,i)=>i+1)
+ const candidates=Array.from({length:l===0?5:12},(_,i)=>i+1)
  const key=n=>l===2?t+' × … = '+t*n:t+' × '+n
  const n=shuffle(candidates.filter(n=>!roundPrompts.has(key(n)))).sort((a,b)=>(d.seen[key(a)]||0)-(d.seen[key(b)]||0))[0]
  if(l===2)return [key(n),String(n),'Cherche combien de fois '+t+' dans '+t*n+'.',[],0,s]
@@ -918,7 +918,7 @@ let num=i===0&&!cur[6]?.choice,free=!!cur[6]?.op||!num&&!w.length||!support&&(nu
 if(cur[6]?.choice&&w.length)free=false;let z=Number(x.replace(',','.'));options=free?[]:shuffle([x,...shuffle(num?[(z+1).toFixed(kDecimal(x)).replace('.',','),(z+2).toFixed(kDecimal(x)).replace('.',','),Math.abs(z-1).toFixed(kDecimal(x)).replace('.',',')]:w).filter(a=>a!==x).slice(0,level===0||support?1:2)])
 const shortChoices=!free&&options.every(v=>String(v).length<=25)
 show('<section class="exercise focusedExercise"><div class="exerciseTop"><b>'+(s==='English'?'Anglais':s)+(baseReview?' · Reprise CM1':'')+'</b><small>Question '+(total-queue.length)+' / '+total+'</small></div><progress aria-label="Progression de la série" value="'+(total-queue.length-1)+'" max="'+total+'"></progress>'+difficultyMini(level)+difficultyNotice(prior?.s===s&&!baseReview&&task.manual==null?level-prior.level:0)+(cur[6]?.repeat?'<p><b>Essaie la même méthode avec un nouvel exemple.</b></p>':'')+promptBlocks(q,i,s,free)+fractionGraphic(cur[6]?.visual)+enQuizAudio(cur[6])+(s==='Dictée mémoire'?'<p id=reread>'+btn('Revoir le texte','revisitText()')+'</p>':'')+'<div class="answerCard"><div class="answerLabel" id="answerLabel">'+(free?'Ta réponse':'Réponses possibles')+'</div><div id=answers role=group aria-labelledby="answerLabel" class="'+(shortChoices?'short':'')+'">'+(cur[6]?.op?board(cur):free?'<form onsubmit="checkAnswer(this.elements[0].value);return false">'+(s==='Dictée mémoire'?'<textarea rows=3 required aria-label="Ta réponse" autocomplete=off autocorrect=off spellcheck=false></textarea>':'<input required aria-label="Ta réponse" autocomplete=off '+(num?'inputmode=decimal':'')+'>')+' <button class=go>Vérifier</button></form>':options.map((a,j)=>btn(a,'checkAnswer(options['+j+'],this)','answerChoice')).join(' '))+'</div></div><div id=feed aria-live=polite></div><div id=hint></div>'+(i===5?'<details><summary>Relire le texte</summary><article>'+stories[bookId][1]+'</article></details>':'')+scratchPaper(i)+'<div class="practiceHelp"><p class="helpTitle">Besoin d’aide ?</p><div class="quickHelp">'+btn('📖 Ma leçon',cur[6]?.op?'columnLesson()':'lesson()')+' '+btn('💡 Un indice','hint()')+' '+(i===6&&enPrimary(s)?btn('🔊 Écouter la leçon','lesson()'):videoHelp(s,i,q,true,cur[6]?.op).replace('💡 Aide et vidéo locale','▶ Vidéo'))+'</div><details class="moreHelp"><summary>Autres aides</summary><div class=tools>'+replayButton(openingClip||exerciseIntro(i,s),i===1)+' '+btn('Pas à pas','smallSteps()')+' '+spaceControl()+' '+btn(i===1?'Conseil de français':'Conseil de Mémo','tip()')+'</div></details></div><details class="exerciseExit"><summary>Changer d’atelier ou de matière</summary>'+choiceLinks(i)+'</details></section>');
- tessTutor.mount({host:main.querySelector('.quickHelp'),topic:s,subject:['Mathématiques','Français','Histoire','Géographie','Sciences','Lecture','Anglais','Citoyenneté','Arts et EPS'][i]||'',question:()=>[...main.querySelectorAll('.exerciseInstruction strong,.exerciseContext p,.questionCard h2,.questionCard .questionContext')].map(e=>e.textContent).join('. '),markHelp:()=>{if(!done)used=true},isDone:()=>done,safe:tessTutor.guard(x),beforeSpeak:()=>{silence();leisure.pauseMusic()},soundAllowed:()=>!muted,daily:()=>tessLocalDay('CM2')});}
+ tessTutor.mount({host:main.querySelector('.quickHelp'),topic:s,subject:['Mathématiques','Français','Histoire','Géographie','Sciences','Lecture','Anglais','Citoyenneté','Arts et EPS'][i]||'',question:()=>[...main.querySelectorAll('.exerciseInstruction strong,.exerciseContext p,.questionCard h2,.questionCard .questionContext')].map(e=>e.textContent).join('. '),markHelp:()=>{if(!done)used=true},guide:()=>smallSteps(),isDone:()=>done,safe:tessTutor.guard(x),beforeSpeak:()=>{silence();leisure.pauseMusic()},soundAllowed:()=>!muted,daily:()=>tessLocalDay('CM2')});}
 
 function hint(){
  if(done)return
@@ -1164,7 +1164,7 @@ if(profileLock.configured()||requested===null){document.querySelector('header').
 if(requested!==null&&/^[0-3]$/.test(requested))initial=Number(requested);choose(initial,false);if(first&&requested===null)profiles()
 }
 </script>
-<script src="safety.js?v=43"></script><script src="profile-lock.js?v=56"></script><script src="dictation.js?v=43"></script><script src="english-voices.js?v=18"></script><script src="homework.js?v=45"></script><script src="family.js?v=16"></script><script src="videos.js?v=43"></script><script src="french.js?v=16"></script><script src="history.js?v=21"></script><script src="lessons.js?v=43"></script><script src="lab.js?v=16"></script><script src="adapt.js?v=43"></script><script src="levels.js?v=43"></script><script src="english-course.js?v=43"></script><script src="foundation-math.js?v=43"></script><script src="fluence.js?v=43"></script><script>
+<script src="safety.js?v=43"></script><script src="profile-lock.js?v=57"></script><script src="dictation.js?v=43"></script><script src="english-voices.js?v=18"></script><script src="homework.js?v=45"></script><script src="family.js?v=16"></script><script src="videos.js?v=43"></script><script src="french.js?v=16"></script><script src="history.js?v=21"></script><script src="lessons.js?v=57"></script><script src="lab.js?v=16"></script><script src="adapt.js?v=43"></script><script src="levels.js?v=57"></script><script src="english-course.js?v=43"></script><script src="foundation-math.js?v=43"></script><script src="fluence.js?v=43"></script><script>
 
 for(const t of EN_COURSE.filter(t=>t.g==='CM')){
  if(!skills[6].includes(t.title))skills[6].push(t.title)
@@ -1227,7 +1227,7 @@ const originalSmallSteps=smallSteps;smallSteps=function(){if(cur[5]==='Fractions
 #fun .voiceBox #voiceListen{background:#146b69;color:white;font-size:18px;min-height:48px;width:100%;margin:0}
 #fun .voiceBox #voiceListen[aria-pressed=true]{background:#9e3441}
 #fun .voiceBox form{display:flex;gap:7px;align-items:center;margin-top:8px}#fun .voiceBox input{min-width:0;flex:1;font-size:16px;padding:9px}
-#fun .voiceBox p{margin:8px 0}#fun .voiceBox #voiceStatus{min-height:1.4em;font-weight:600}#fun #voiceMicInfo{background:#fff;border-radius:9px;padding:10px;font-size:15px;line-height:1.45;white-space:pre-line;color:#17474a;min-height:42px}
+#fun #voiceChoices[hidden]{display:none!important}#fun .voiceBox p{margin:8px 0}#fun .voiceBox #voiceStatus{min-height:1.4em;font-weight:600}#fun #voiceMicInfo{background:#fff;border-radius:9px;padding:10px;font-size:15px;line-height:1.45;white-space:pre-line;color:#17474a;min-height:42px}
 #funBar{position:sticky;bottom:6px;z-index:5;width:100%;background:#342367;color:white;box-shadow:0 2px 9px #25185840}
 </style>
 <button id=funBar hidden onclick="leisure.open()">♫ Ma musique · Lecteur</button>
@@ -1237,7 +1237,7 @@ const originalSmallSteps=smallSteps;smallSteps=function(){if(cur[5]==='Fractions
 <section class="voiceBox" aria-label="Assistante musicale">
 <h3>🎧 Tess · Mon assistante</h3><div class="tessDayLine" id="tessDayLine" aria-live="polite"></div><div class="row"><button id="tessHomework" type="button">📝 Mes devoirs</button><button id="tessReading" type="button">📚 Une lecture</button></div>
 <button id="voiceListen" type="button" aria-pressed="false">🎙 Parler</button>
-<p id="voiceStatus" role="status" aria-live="polite">Dis-moi ce que tu veux écouter.</p><p id="voiceMicInfo" role="status" aria-live="polite"></p><p id="tessWakePanelStatus" role="status" aria-live="polite" hidden></p><small>« Tess, reste en veille » · « Tess, fais dodo » (micro coupé).</small><button id="tessWakePanelStop" type="button" hidden>■ Couper la veille Tess</button><label><input id="voiceSpoken" type="checkbox" checked> Tess me répond à voix haute (B3)</label><button id="tessVoiceInstall" type="button">Installer la voix B3</button><small id="tessVoiceInfo" role="status"></small>
+<p id="voiceStatus" role="status" aria-live="polite">Dis-moi ce que tu veux écouter.</p><div id="voiceChoices" class="grid" hidden></div><p id="voiceMicInfo" role="status" aria-live="polite"></p><p id="tessWakePanelStatus" role="status" aria-live="polite" hidden></p><small>« Tess, reste en veille » · « Tess, fais dodo » (micro coupé).</small><button id="tessWakePanelStop" type="button" hidden>■ Couper la veille Tess</button><label><input id="voiceSpoken" type="checkbox" checked> Tess me répond à voix haute (B3)</label><button id="tessVoiceInstall" type="button">Installer la voix B3</button><small id="tessVoiceInfo" role="status"></small>
 <button id="voiceSetup" type="button" hidden>Installer le français hors connexion</button>
 <form id="voiceForm"><input type="text" id="voiceText" maxlength="160" placeholder="Mets du Santa" aria-label="Écris ta commande musicale" autocomplete="off"><button type="submit">OK</button></form>
 <details><summary>Que puis-je lui demander ?</summary><p>« Bonjour Tess » · « Quels sont mes devoirs ? » · « Pourquoi faire mes devoirs ? » · « Je veux lire » · « Je veux danser » · « Je suis triste » · « Qui es-tu ? » · « Trouve-moi une musique cool » · « Mets-moi une chanson douce » · « Conseille-moi une chanson » · « Mets du Santa » · « Joue Briller » · « Chanson suivante » · « Pause » · « Plus fort » · « Mes favoris » · « Ajoute à mes favoris ».</p><p><small>Micro activé uniquement sur demande. Aucune voix ni demande envoyée à un service externe. Tess consulte seulement ton agenda, tes lectures et tes musiques locales.</small></p></details>
@@ -1262,7 +1262,7 @@ const originalSmallSteps=smallSteps;smallSteps=function(){if(cur[5]==='Fractions
 <div id=songs></div>
 <p><small>Choisis des fichiers audio de cet appareil. Ils restent dans ce navigateur pour ton profil. Garde les originaux. Effacer les données du site efface aussi les playlists.</small></p>
 </dialog>
-<script src="music-library.js?v=43"></script><script src="music-voice.js?v=56"></script><script src="tess-study.js?v=54"></script><script src="tess-wake.js?v=54"></script><script src="tess-day.js?v=49"></script><script src="tess-sound.js?v=52"></script><script src="tess-tutor.js?v=56"></script><script>
+<script src="music-library.js?v=43"></script><script src="music-voice.js?v=57"></script><script src="tess-study.js?v=57"></script><script src="tess-wake.js?v=57"></script><script src="tess-day.js?v=49"></script><script src="tess-sound.js?v=52"></script><script src="tess-tutor.js?v=57"></script><script>
 const leisure=(()=>{
  const ui=id=>document.getElementById(id),box=ui('fun'),audio=new Audio()
  let db,owner=-1,lists=[],list=0,track=-1,url='',busy=false,history=[],bag=[],view='artists',artist=null,album=null,voiceSelection=null,editFile=null,imageURLs=[]
@@ -1303,7 +1303,7 @@ const leisure=(()=>{
   if(url)URL.revokeObjectURL(url)
   url='';track=-1;history=[];bag=[];ui('funBar').hidden=true
  }
- function switchUser(){disableWake();voice.cancel();stopTess();suggested=null;lastChoice=null;lastMood='any';choiceEpoch++;dailyGrade='CM2';reset();owner=-1;lists=[];list=0;view='artists';artist=null;album=null;voiceSelection=null;cancelEdit();ui('newList').hidden=true;ui('playlistName').value='';draw()}
+ function switchUser(){stopTableQuiz();disableWake();voice.cancel();stopTess();clearVoiceChoices();suggested=null;lastChoice=null;lastMood='any';choiceEpoch++;dailyGrade='CM2';reset();owner=-1;lists=[];list=0;view='artists';artist=null;album=null;voiceSelection=null;cancelEdit();ui('newList').hidden=true;ui('playlistName').value='';draw()}
  async function open(g){
   if(!profileLock.canEdit(active))return;
   suspendWake();
@@ -1460,7 +1460,7 @@ const leisure=(()=>{
  ui('scrub').oninput=e=>audio.currentTime=Number(e.target.value)
  for(const id of ['randomSong','repeatSong'])ui(id).onclick=()=>{ui(id).setAttribute('aria-pressed',String(!on(id)));if(id==='randomSong'){bag=[];history=[]}}
  ui('repeatTrack').onclick=()=>{audio.loop=!audio.loop;ui('repeatTrack').setAttribute('aria-pressed',String(audio.loop))};ui('songVolume').oninput=e=>audio.volume=Number(e.target.value);audio.ontimeupdate=audio.ondurationchange=clock;audio.onplay=audio.onpause=status;audio.onended=()=>next(true)
- let suggested=null,voiceVolume=null,dailyGrade='CM2',lastChoice=null,lastMood='any',choiceEpoch=0;
+ let pendingTitleFiles=[],suggested=null,voiceVolume=null,dailyGrade='CM2',lastChoice=null,lastMood='any',choiceEpoch=0;
  let wakeTimer=null,handoffTimer=null,micActive=false,replyActive=false,commandActive=false,handoff=false,replyToken=0;
  function refreshDaily(){const info=tessLocalDay(dailyGrade);ui('tessDayLine').textContent=tessDay.summary(info);return info}
  function goHomework(){voice.cancel();stopTess();suggested=null;box.close();if(dailyGrade==='CM2')homework();else {tessWake.transfer(active,wake.enabled());location.href='college.html?profil='+active+'&classe='+parseInt(dailyGrade,10)+'&atelier=devoirs'}}
@@ -1491,16 +1491,16 @@ const leisure=(()=>{
   else tessReply('J’ai choisi '+meta(f).title+'. Appuie sur Lecture pour démarrer la musique.');
  }
  function stopTess(){replyToken++;replyActive=false;tessSound.stop();if(voiceVolume!==null){audio.volume=voiceVolume;voiceVolume=null}}
- function tessReply(text){
+ function tessReply(text,after){
   ui('voiceStatus').textContent=text;stopTess();commandActive=false;suspendWake();
-  if(!ui('voiceSpoken').checked){scheduleWake();return}
+  if(!ui('voiceSpoken').checked){scheduleWake();after?.();return}
   const token=++replyToken;replyActive=true;
   tessSound.speak(text,error=>{
    if(token!==replyToken)return;replyActive=false;
    if(voiceVolume!==null){audio.volume=voiceVolume;voiceVolume=null}
    if(error)ui('tessVoiceInfo').textContent=error;
    // Une fois la réponse réellement terminée, réarmer le mot de réveil.
-   scheduleWake();
+   scheduleWake();after?.();
   },message=>{if(token!==replyToken)return;ui('tessVoiceInfo').textContent=message;if(message==='Voix B3 · hors connexion'&&voiceVolume===null){voiceVolume=audio.volume;audio.volume=Math.min(audio.volume,.18)}});
  }
  tessSound.setup(ui('tessVoiceInstall'),ui('tessVoiceInfo'));
@@ -1515,10 +1515,80 @@ const leisure=(()=>{
     }
    }
    for(let k=0;k<stories.length;k++)out.push({g,s:'Lecture',title:stories[k][0],id:'book:'+k});
-   for(let t=1;t<=10;t++)out.push({g,s:'Mathématiques',title:'Table de '+t,id:'table:'+t});
+   for(let t=1;t<=12;t++)out.push({g,s:'Mathématiques',title:'Table de '+t,id:'table:'+t});
    for(let k=0;k<3;k++)out.push({g,s:'Mathématiques',title:math[k]+' posée',id:'columns:'+k});
    out.push({g,s:'Français',title:'Dictée au stylet',id:'dictation'},{g,s:'Français',title:'Dictée mémoire',id:'memory'},{g,s:'Français',title:'Fluence',id:'fluence'});
   }return out;
+ }
+ function studySpoken(text){
+  const first=main.firstElementChild,profile=active;
+  setTimeout(()=>{if(active===profile&&main.firstElementChild===first&&!box.open&&!document.hidden&&profileLock.canEdit(active))tessReply(text)},150)
+ }
+ let tableQuizState=null;
+ function tablesPage(){
+  show('<section><h1>Mes tables de multiplication</h1><p>Choisis une table pour l’apprendre, l’écouter ou t’entraîner avec Tess.</p><div class="grid">'+Array.from({length:11},(_,i)=>btn('Table de '+(i+2),'leisure.openTable('+(i+2)+')','tile')).join('')+'</div><p>'+btn('← Mathématiques','openTopic(0)')+'</p></section>');
+ }
+ function tableStudy(t,spoken=false){
+  if(!Number.isInteger(t)||t<1||t>12)return;
+  const lessonText='Pour apprendre la table de '+t+', ajoute '+t+' à chaque fois. '+t+' fois deux, c’est '+t+' plus '+t+'. Continue en ajoutant encore '+t+'.';
+  show('<section>'+btn('← Toutes les tables','leisure.tablesPage()')+'<h1>Table de '+t+'</h1><h2>Comment faire ?</h2><p>'+lessonText+'</p><div class="rememberBox"><b>Des groupes de '+t+'</b><p>'+t+' + '+t+' + '+t+' = '+(3*t)+'</p><p>'+t+' × 3 = '+(3*t)+'</p></div><div class="grid">'+Array.from({length:12},(_,i)=>'<div class="tile">'+t+' × '+(i+1)+' = <b>'+t*(i+1)+'</b></div>').join('')+'</div><p>'+btn('🔊 Écouter la table','leisure.readTable('+t+')')+' '+btn('🎙 Tess, interroge-moi','leisure.tableQuiz('+t+')','go')+' '+btn('M’entraîner à l’écrit','levelsFor(0,2,'+t+')')+'</p></section>');
+  if(spoken)studySpoken(lessonText)
+ }
+ function readTable(t){if(Number.isInteger(t)&&t>=1&&t<=12)tessReply('Pour la table de '+t+', ajoute '+t+' à chaque étape. '+Array.from({length:12},(_,i)=>t+' fois '+(i+1)+' égale '+t*(i+1)).join('. ')+'.')}
+ function stopTableQuiz(){const st=tableQuizState;tableQuizState=null;if(st){st.micro?.dispose();stopTess();scheduleWake()}}
+ function tableQuiz(t){
+  if(!Number.isInteger(t)||t<1||t>12||!profileLock.canEdit(active))return;
+  stopTableQuiz();voice.cancel();stopTess();audio.pause();if(box.open)box.close();
+  show('<section id="tableOralQuiz">'+btn('← Table de '+t,'leisure.openTable('+t+')')+'<h1>Tess · Table de '+t+'</h1><p>Réponds à voix haute ou écris le résultat. Tu peux demander un indice.</p><p id="tableQuizProgress" aria-live="polite"></p><div class="rememberBox" style="text-align:center"><small>TA QUESTION</small><h2 id="tableQuizQuestion" style="font-size:2rem;margin:.5em 0"></h2></div><p id="tableQuizFeedback" role="status" aria-live="polite"></p><form id="tableQuizForm"><label for="tableQuizAnswer">Ta réponse</label><input id="tableQuizAnswer" inputmode="numeric" autocomplete="off" placeholder="Écris le nombre"><button type="submit" class="go">Vérifier</button></form><p><button id="tableQuizVoice" type="button">🎙 Répondre à Tess</button> <button id="tableQuizSpeak" type="button">🔊 Réécouter</button> <button id="tableQuizHint" type="button">💡 Un indice</button></p><p><label><input type="checkbox" id="tableQuizAuto"> Dialogue oral : Tess écoute après chaque question</label></p><small id="tableQuizMic" role="status"></small><button id="tableQuizSetup" type="button" hidden>Installer le français hors connexion</button><div id="tableQuizFinish" hidden></div></section>');
+  const host=ui('tableOralQuiz'),st={profile:active,host,micro:null,queue:shuffle(Array.from({length:12},(_,i)=>i+1)),count:0,correct:0,missed:new Set(),retry:false,attempt:0,assisted:false,n:0,finished:false};
+  tableQuizState=st;
+  const valid=()=>tableQuizState===st&&st.host.isConnected&&st.profile===active&&!document.hidden&&!document.querySelector('header').inert&&!document.querySelector('#pinPanel')&&profileLock.canEdit(active);
+  const el=id=>ui('tableQuiz'+id);
+  function speakQuiz(message,listen=true){
+   if(!valid())return;st.micro?.cancel();suspendWake();tessReply(message,()=>{if(valid()&&!st.finished&&listen&&el('Auto').checked)st.micro.start()});
+  }
+  function ask(prefix=''){
+   if(!valid())return;
+   if(!st.queue.length&&!st.retry&&st.missed.size){st.queue=[...st.missed];st.retry=true;}
+   if(!st.queue.length){
+    st.finished=true;el('Progress').textContent='Interrogation terminée';el('Question').textContent=st.correct+' / 12';el('Feedback').textContent=st.correct===12?'Bravo ! Tu as répondu correctement aux douze calculs sans indice.':'Bravo pour tes efforts ! '+st.correct+' réponses justes du premier coup. Les calculs à revoir ont été repris.';
+    for(const id of ['Form','Voice','Speak','Hint','Auto','Setup'])el(id).hidden=true;el('Auto').closest('label').hidden=true;
+    el('Finish').hidden=false;el('Finish').innerHTML=btn('Recommencer','leisure.tableQuiz('+t+')','go')+' '+btn('Relire la table','leisure.openTable('+t+')');
+    speakQuiz(prefix+' '+el('Feedback').textContent,false);return;
+   }
+   st.n=st.queue.shift();st.attempt=0;st.assisted=false;if(!st.retry)st.count++;
+   el('Progress').textContent=st.retry?'Révision des calculs difficiles':'Question '+st.count+' / 12 · '+st.correct+' réussies sans aide';
+   el('Question').textContent=t+' × '+st.n+' = ?';el('Answer').value='';
+   speakQuiz(prefix+' Combien font '+t+' fois '+st.n+' ?');
+  }
+  function hint(){
+   if(!valid()||st.finished)return;st.assisted=true;if(!st.retry)st.missed.add(st.n);
+   const h=st.n===1?'Un seul groupe de '+t+'.':'Pense à '+(st.n-1)+' groupes de '+t+', puis ajoute encore '+t+'.';
+   el('Feedback').textContent=h;speakQuiz(h+' Essaie encore.');
+  }
+  function answer(raw){
+   if(!valid()||st.finished)return;
+   const control=tessWake.control(raw);if(control==='sleep'){el('Auto').checked=false;st.micro.cancel();applyWakeControl(control);return}
+   if(/\b(indice|aide|je ne sais pas|je sais pas)\b/i.test(raw)){hint();return}
+   if(/\b(repete|répète|relis)\b/i.test(raw)){speakQuiz('Combien font '+t+' fois '+st.n+' ?');return}
+   const value=tessStudy.numberAnswer(raw);
+   if(value===null){el('Feedback').textContent='Je n’ai pas reconnu un nombre. Réessaie ou écris ta réponse.';speakQuiz(el('Feedback').textContent);return}
+   st.attempt++;
+   if(value===t*st.n){if(!st.retry&&st.attempt===1&&!st.assisted)st.correct++;el('Feedback').textContent='✓ Bravo ! '+t+' × '+st.n+' = '+value;ask('Bravo !');return}
+   if(!st.retry)st.missed.add(st.n);
+   if(st.attempt===1){const h='Pas encore. '+(st.n===1?'Il y a un seul groupe de '+t+'.':'Compte '+st.n+' groupes de '+t+', ou ajoute '+t+' au résultat précédent.');el('Feedback').textContent=h;speakQuiz(h+' Réessaie.');return}
+   const result=t*st.n,ex='On reprend : '+Array.from({length:st.n},()=>t).join(' + ')+' = '+result+'.';el('Feedback').textContent=ex;ask('On additionne '+st.n+' groupes de '+t+' : cela fait '+result+'.');
+  }
+  st.micro=musicVoice.create({button:el('Voice'),setup:el('Setup'),status:el('Mic'),silenceMs:1500,allowed:()=>valid()&&!st.finished&&!replyActive,onCommand:answer,onListening:v=>{if(v)suspendWake();else scheduleWake()}});
+  el('Form').onsubmit=e=>{e.preventDefault();st.micro.cancel();stopTess();answer(el('Answer').value)};
+  el('Speak').onclick=()=>speakQuiz('Combien font '+t+' fois '+st.n+' ?');el('Hint').onclick=hint;
+  el('Auto').onchange=()=>{if(el('Auto').checked&&!replyActive)st.micro.start();else if(!el('Auto').checked)st.micro.cancel()};
+  st.micro.check();setTimeout(()=>{if(valid())ask()},180);
+ }
+ function studyLesson(s,i){
+  lesson(s,i,false);
+  const guide=typeof guides!=='undefined'&&typeof keyFor==='function'?guides[keyFor(s)]:null;
+  if(guide?.[1])studySpoken(String(guide[1]).replace(/<[^>]*>/g,''));
  }
  function chooseStudy(req){
   if(!profileLock.canEdit(active))return;
@@ -1541,19 +1611,35 @@ const leisure=(()=>{
    return openCollege(route.grade);
   }
   const [kind,a,b]=target.id.split(':'),i=Number(a),k=Number(b),n=req.level??-1;
-  if(kind==='columns')return req.mode==='lesson'?lesson(skills[0][i],0,false):startColumns(i,req.level);
+  if(kind==='columns')return req.mode==='lesson'?studyLesson(skills[0][i],0):startColumns(i,req.level);
   if(kind==='memory')return req.mode==='lesson'?lesson('Dictée mémoire',1,false):n<0?levelsFor(1,0,0,'memory'):launchLevel(1,0,0,'memory','',n);
   if(kind==='book')return req.mode==='lesson'?readBook(i):n<0?levelsFor(5,i,0,'book'):quiz(i,n);
-  if(kind==='table')return req.mode==='lesson'?lesson('Table de '+i,0,false):start(0,2,i,req.level??(req.grade==='CM1'?0:null));
+  if(kind==='table'){if(req.mode==='oral')return tableQuiz(i);return req.mode==='lesson'?tableStudy(i,true):start(0,2,i,req.level??(req.grade==='CM1'?0:null))}
   if(kind==='skill'){
-   if(req.mode==='lesson')return lesson(skills[i][k],i,false);
+   if(req.mode==='lesson')return studyLesson(skills[i][k],i);
    if(req.grade==='CM1'&&n<0){again=()=>chooseStudy(req);bookId=null;return begin(Array.from({length:5},()=>({i,k,base:true})))}
    return start(i,k,0,req.level);
   }
  }
+ function clearVoiceChoices(){pendingTitleFiles=[];const host=ui('voiceChoices');host.hidden=true;host.replaceChildren()}
+ function playVoiceFile(f){
+  if(owner!==active||busy||!box.open)return;
+  clearVoiceChoices();choiceEpoch++;const epoch=choiceEpoch,id=owner;selectKind('library');nav('tracks');const i=current().findIndex(x=>same(x,f));if(i<0){tessReply('Ce titre n’est plus dans ta bibliothèque.');return}
+  ui('voiceStatus').textContent='♫ '+meta(f).title+' · '+artistName(f);play(i).then(ok=>{if(owner===id&&owner===active&&epoch===choiceEpoch&&box.open)tessReply(ok?'Je lance '+meta(f).title+'.':'Appuie sur Lecture pour démarrer.')})
+ }
+ function listVoiceTitles(indices,files,ambiguous=false){
+  clearVoiceChoices();const host=ui('voiceChoices');pendingTitleFiles=indices.map(i=>files[i]).filter(Boolean);
+  if(!pendingTitleFiles.length){tessReply('Tu n’as pas encore de titre correspondant.');return}
+  for(const [i,f] of pendingTitleFiles.entries()){const b=document.createElement('button');b.type='button';b.className='tile';b.textContent=(i+1)+'. '+meta(f).title+' · '+artistName(f);b.onclick=()=>playVoiceFile(f);host.append(b)}
+  host.hidden=false;const preview=pendingTitleFiles.slice(0,4).map(f=>meta(f).title).join(', ');
+  tessReply((ambiguous?'Plusieurs titres correspondent : ':'Voici tes titres : ')+preview+(pendingTitleFiles.length>4?' et d’autres.':'.')+' Dis le numéro ou touche le morceau que tu veux.');
+ }
  function voiceCommand(text){choiceEpoch++;stopTess();commandActive=true;suspendWake();
   if(!box.open||busy||owner!==active){ui('voiceStatus').textContent='La bibliothèque n’est pas encore prête. Réessaie dans un instant.';commandActive=false;scheduleWake();return;}
   const control=tessWake.control(text);if(control){applyWakeControl(control);return}
+  const choice=String(text).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim().match(/^(?:(?:le|la|numero|titre) +)?([1-9][0-9]?|premier|premiere|deuxieme|second|seconde|troisieme|quatrieme|cinquieme|un|deux|trois|quatre|cinq)$/);
+  if(choice&&pendingTitleFiles.length){const words={premier:1,premiere:1,deuxieme:2,second:2,seconde:2,troisieme:3,quatrieme:4,cinquieme:5,un:1,deux:2,trois:3,quatre:4,cinq:5};const f=pendingTitleFiles[(words[choice[1]]||Number(choice[1]))-1];if(f){playVoiceFile(f);return}}
+  clearVoiceChoices();
   const info=refreshDaily(),files=library()?.songs||[],reply=tessReply,request=tessDay.intent(text);let cmd=musicVoice.parse(text,files.map(voiceMeta));const tail=String(text).match(/\b(?:et|mais)\s+((?:mets|met|joue|lance|je veux ecouter|je veux écouter|je voudrais écouter).*)$/i);if(tail){const explicit=musicVoice.parse(tail[1],files.map(voiceMeta));if(['play','group'].includes(explicit.type))cmd=explicit}
   const currentFile=current()[track];
   const study=tessStudy.resolve(text,dailyGrade,primaryStudyCatalog());
@@ -1571,11 +1657,13 @@ const leisure=(()=>{
   if(cmd.type==='moodSuggest'){moodProposal(cmd.mood);return}
   if(request?.type==='mood'&&!['play','group','pause','stop','volume','next','prev','repeat','like','favorites','resume'].includes(cmd.type)){moodProposal(request.mood,request.support);return}
   if(cmd.type==='talk'){suggested=null;reply(/bonjour|coucou|salut|bonsoir/i.test(text)?'Bonjour ! '+tessDay.summary(info)+' Que veux-tu faire ?':cmd.reply);return}
+  if(cmd.type==='titleCatalog'){listVoiceTitles(cmd.indices,files);return}
   if(cmd.type==='catalog'){suggested=null;const artists=[...new Set(files.map(artistName))];reply(artists.length?'Dans ta bibliothèque, tu as '+artists.slice(0,8).join(', ')+(artists.length>8?' et d’autres artistes.':'.')+' Lequel veux-tu écouter ?':'Tu n’as pas encore de chansons.');return}
   if(cmd.type==='now'){reply(currentFile?'Tu écoutes '+meta(currentFile).title+' de '+artistName(currentFile)+'.':'Tu n’écoutes pas de chanson pour le moment.');return}
   if(cmd.type==='suggest'){if(!files.length){reply('Ajoute tes chansons pour commencer.');return}const f=files[Math.floor(Math.random()*files.length)];suggested={owner,file:f};reply('Et si on écoutait '+meta(f).title+' de '+artistName(f)+' ? Dis oui ou non.');return}
   if(cmd.type==='answer'){const proposal=suggested;suggested=null;if(cmd.yes&&proposal?.owner===owner&&proposal.reading){goReading(proposal.reading);return}if(!cmd.yes&&proposal?.owner===owner&&proposal.mood){moodProposal(proposal.mood,false,proposal.index);return}if(cmd.yes&&proposal?.owner===owner&&proposal.file){selectKind('library');const i=current().findIndex(f=>same(f,proposal.file));if(i>=0){play(i);reply('C’est parti !');return}}reply(cmd.yes?'Dis-moi le titre ou l’artiste que tu veux écouter.':'D’accord. Tu peux choisir un autre titre.');return}
   suggested=null;
+  if(cmd.type==='ambiguous'&&cmd.indices?.length){listVoiceTitles(cmd.indices,files,true);return}
   if(cmd.type==='unknown'||cmd.type==='ambiguous'){if(!files.length){reply('Ta bibliothèque est vide. Demande à un adulte d’ajouter tes musiques.');return}reply(cmd.type==='ambiguous'?'Plusieurs titres correspondent. Précise le titre ou l’artiste.':'Je ne trouve pas cette demande dans tes musiques. Essaie un titre ou un artiste.');return}
   if(cmd.type==='pause'){audio.pause();reply('Musique en pause.');return}
   if(cmd.type==='stop'){reset();draw();reply('Musique arrêtée.');return}
@@ -1595,21 +1683,21 @@ const leisure=(()=>{
   }
  }
  // WAKE_CYCLE_51 : veille réarmée après chaque échange, y compris fenêtre Tess ouverte.
- function wakeAllowed(){return !document.hidden&&!document.querySelector('header').inert&&!document.querySelector('#pinPanel')&&!!ui('tessWakeButton')&&profileLock.canEdit(active)&&!tessTutor.busy()&&!micActive&&!replyActive&&!commandActive&&!handoff&&(!box.open||(!busy&&owner===active))}
+ function wakeAllowed(){return (!tableQuizState||tableQuizState.finished)&&!document.hidden&&!document.querySelector('header').inert&&!document.querySelector('#pinPanel')&&!!ui('tessWakeButton')&&profileLock.canEdit(active)&&!tessTutor.busy()&&!micActive&&!replyActive&&!commandActive&&!handoff&&(!box.open||(!busy&&owner===active))}
  function suspendWake(){clearTimeout(wakeTimer);wake.suspend()}
  function scheduleWake(){clearTimeout(wakeTimer);if(wake.enabled())wakeTimer=setTimeout(()=>{if(wakeAllowed())wake.resume()},300)}
  function disableWake(){clearTimeout(wakeTimer);clearTimeout(handoffTimer);handoff=false;commandActive=false;wake.disable()}
  function applyWakeControl(action){
   commandActive=false;handoff=false;
-  if(action==='sleep'){disableWake();voice.cancel();stopTess();tessTutor.cancel();ui('voiceStatus').textContent='Bonne nuit ! Le micro est coupé.';return}
+  if(action==='sleep'){if(tableQuizState){ui('tableQuizAuto').checked=false;tableQuizState.micro.cancel()}disableWake();voice.cancel();stopTess();tessTutor.cancel();ui('voiceStatus').textContent='Bonne nuit ! Le micro est coupé.';return}
   if(document.hidden||document.querySelector('header').inert||document.querySelector('#pinPanel')||!profileLock.canEdit(active))return;
   ui('voiceStatus').textContent='Je reste en veille. Dis « Tess » quand tu as besoin de moi.';
   if(!wake.enabled())wake.enable();scheduleWake();
  }
- function openAssistant(){if(!profileLock.canEdit(active))return;if(tessTutor.available()&&!box.open){suspendWake();tessTutor.startVoice();scheduleWake()}else open()}
- const wake=tessWake.create({allowed:wakeAllowed,onState:({enabled,text})=>{
+ function openAssistant(){if(!profileLock.canEdit(active))return;if(tableQuizState&&!tableQuizState.finished){if(!replyActive)tableQuizState.micro.start();return}if(tessTutor.available()&&!box.open){suspendWake();tessTutor.startVoice();scheduleWake()}else open()}
+ const wake=tessWake.create({allowed:wakeAllowed,onState:({enabled,phase,text})=>{
   const b=ui('tessWakeButton'),s=ui('tessWakeStatus'),panel=ui('tessWakePanelStatus'),stop=ui('tessWakePanelStop');
-  if(b)b.textContent=enabled?'■ Couper la veille Tess':'🎙 Activer « Tess »';if(s)s.textContent=text;
+  if(b){b.textContent=enabled?'■ Couper la veille Tess':'🎙 Activer « Tess »';b.setAttribute('aria-pressed',String(enabled))}if(s){s.textContent=text;s.dataset.phase=phase}
   if(panel){panel.hidden=false;panel.textContent=text}if(stop)stop.hidden=!enabled;
  },onWake:async tail=>{
   if(document.hidden||!profileLock.canEdit(active))return;
@@ -1644,19 +1732,19 @@ const leisure=(()=>{
  ui('tessWakePanelStop').onclick=disableWake;
  ui('voiceSpoken').onchange=e=>{if(!e.target.checked){stopTess();scheduleWake()}};
  ui('voiceForm').onsubmit=e=>{e.preventDefault();voice.cancel();const text=ui('voiceText').value.trim();ui('voiceText').value='';if(text)routeCommand(text)};
- box.addEventListener('close',()=>{clearTimeout(handoffTimer);handoff=false;commandActive=false;voice.cancel();stopTess();suggested=null;if(ui('tessWakeButton')&&!document.hidden)scheduleWake();else disableWake()});
- document.addEventListener('visibilitychange',()=>{if(document.hidden){disableWake();voice.cancel();stopTess();suggested=null}});
+ box.addEventListener('close',()=>{clearVoiceChoices();clearTimeout(handoffTimer);handoff=false;commandActive=false;voice.cancel();stopTess();suggested=null;if(ui('tessWakeButton')&&!document.hidden)scheduleWake();else disableWake()});
+ document.addEventListener('visibilitychange',()=>{if(document.hidden){if(tableQuizState){ui('tableQuizAuto').checked=false;tableQuizState.micro.cancel()}disableWake();voice.cancel();stopTess();suggested=null}});
  document.addEventListener('pagehide',disableWake);
- new MutationObserver(()=>{if(wake.enabled())scheduleWake()}).observe(main,{childList:true,subtree:false});
+ new MutationObserver(()=>{if(tableQuizState&&!tableQuizState.host.isConnected)stopTableQuiz();if(wake.enabled())scheduleWake()}).observe(main,{childList:true,subtree:false});
  document.addEventListener('tessTutorState',()=>{if(tessTutor.busy())suspendWake();else scheduleWake()});
  document.addEventListener('tessWakeControl',e=>applyWakeControl(e.detail));
- new MutationObserver(()=>{if(wake.enabled()&&(document.querySelector('header').inert||document.querySelector('header').style.display==='none'))disableWake()}).observe(document.querySelector('header'),{attributes:true,attributeFilter:['inert','style']});
- new MutationObserver(()=>{if(document.querySelector('#pinPanel')){disableWake();voice.cancel();tessTutor.cancel()}}).observe(document.body,{childList:true});
- return {open,openAssistant,toggleWake,studyClass:g=>chooseStudy({grade:g,mode:'exercise',level:null}),transferWake:()=>tessWake.transfer(active,wake.enabled()),restoreWake:()=>{if(tessWake.takeTransfer(active)&&wakeAllowed())wake.enable()},pauseMusic:()=>audio.pause(),close:()=>{voice.cancel();stopTess();box.close()},switchUser,pause:()=>{disableWake();voice.cancel();stopTess();audio.pause()}}
+ new MutationObserver(()=>{if(document.querySelector('header').inert||document.querySelector('header').style.display==='none'){stopTableQuiz();if(wake.enabled())disableWake()}}).observe(document.querySelector('header'),{attributes:true,attributeFilter:['inert','style']});
+ new MutationObserver(()=>{if(document.querySelector('#pinPanel')){stopTableQuiz();disableWake();voice.cancel();tessTutor.cancel()}}).observe(document.body,{childList:true});
+ return {open,openAssistant,toggleWake,readTable,tablesPage,openTable:tableStudy,tableQuiz,studyClass:g=>chooseStudy({grade:g,mode:'exercise',level:null}),transferWake:()=>tessWake.transfer(active,wake.enabled()),restoreWake:()=>{if(tessWake.takeTransfer(active)&&wakeAllowed())wake.enable()},pauseMusic:()=>audio.pause(),close:()=>{voice.cancel();stopTess();box.close()},switchUser,pause:()=>{stopTableQuiz();disableWake();voice.cancel();stopTess();audio.pause()}}
 })()
 </script>
 <section id="offlinePanel" style="margin-top:24px;padding:16px">
-<details><summary>📲 Installer sur la tablette · version 56</summary>
+<details><summary>📲 Installer sur la tablette · version 57</summary>
 <p id="offlineState" role=status>Préparation du mode hors connexion…</p>
 <progress id="offlineProgress" aria-label="Fichiers disponibles" style="width:100%;accent-color:var(--accent);height:18px"></progress>
 <p id="offlineFiles" hidden></p>
