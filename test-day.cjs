@@ -1,0 +1,7 @@
+const fs=require('fs'),vm=require('vm'),assert=require('assert');const c={};vm.createContext(c);vm.runInContext(fs.readFileSync(__dirname+'/tess-day.js','utf8')+';globalThis.d=tessDay',c);const d=c.d;
+const today='2026-12-23',tasks=[{date:'2026-12-24',task:'Lire',done:false},{date:'2026-12-22',task:'Calcul',done:false},{date:'2026-12-23',task:'Français',done:true}];
+const i=d.notes(tasks,today);assert.equal(i.pending.length,2);assert.equal(i.urgent,1);assert.equal(i.pending[0].task,'Calcul');assert(!d.notes([],today).complete);assert(d.notes(tasks.map(x=>({...x,done:true})),today).complete);assert(d.summary(d.notes([],today)).includes('noté ici'));
+for(const [q,type] of [['Pourquoi faire mes devoirs','why'],['J’ai fini mes devoirs','done'],['Quels sont mes devoirs','homework'],['Je veux lire une BD','reading'],['Je suis triste','mood'],['Je veux danser','mood']])assert.equal(d.intent(q).type,type);
+assert.equal(d.intent('je suis triste').mood,'calm');assert.equal(d.intent('je veux danser').mood,'energy');
+const songs=[{title:'Briller (version française de Golden)'},{title:'Paradis'},{title:'Sélection – titres à identifier'}];assert.equal(d.nextSong(songs,'energy'),0);assert.equal(d.nextSong(songs,'calm'),1);assert.equal(d.nextSong(songs,'calm',1),-1);assert.equal(d.nextSong([{title:'Autre'}],'calm'),-1);
+console.log('Tests agenda, lecture, humeur et choix exclusivement locaux OK.');

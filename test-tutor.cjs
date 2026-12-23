@@ -1,0 +1,10 @@
+const fs=require('fs'),vm=require('vm'),assert=require('assert');
+const ctx={setTimeout,clearTimeout,console};vm.createContext(ctx);
+vm.runInContext(fs.readFileSync(__dirname+'/tess-tutor.js','utf8')+';globalThis.t=tessTutor;',ctx);
+const t=ctx.t;
+for(const [topic,subject,q,k] of [['Fractions','Mathématiques','Sur 77 pages, Léa a lu 6/7. Combien reste-t-il ?','fractions'],['Imparfait','Français','Nous (jouer) …','conjugaison'],['Pythagore','Mathématiques','Calcule la longueur.','geometrie'],['Histoire','Histoire','En quelle année ?','generic'],['Anglais','Anglais','Complète la phrase','anglais'],['Fonctions affines','Mathématiques','Calcule l’image','algebra'],['Sciences','Sciences','Que signifie ce mot ?','generic']])assert.equal(t.category(topic,subject,q),k);
+for(const [q,type] of [['Tess, je ne comprends pas','hint'],['Donne-moi la réponse','refuse'],['Relis la question','read'],['Comment je fais','method'],['Je pense que c’est 11','attempt'],['Je suis triste','support'],['Je veux la réponse','refuse'],['Encore un indice','hint']])assert.equal(t.intent(q),type,q);
+assert(!t.guard('11')('La réponse est 11.'));assert(t.guard('11')('Dessine les parts.'));
+assert(!t.guard('dénominateur')('Regarde le dénominateur.'));
+assert.notEqual(t.nextHint('fractions',0),t.nextHint('fractions',1));
+console.log('Tests pédagogiques validés : matières, intentions, progression, filtre anti-divulgation.');
