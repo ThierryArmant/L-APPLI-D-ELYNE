@@ -299,7 +299,7 @@ body .videoHelp{background:#ffefd2;color:#65370b;border:2px solid #cf8b36;min-he
 .workedCorrection h3{margin:0 0 10px;font-size:19px;color:#243b50}
 .workedCorrection ol{padding-left:24px;margin:6px 0;line-height:1.55}.workedCorrection li{padding:5px 0;overflow-wrap:anywhere}
 .workedCorrection .finalResult{font-size:20px;margin-top:8px;color:#135b37;font-weight:750;border-top:1px solid #d5e0e8;padding-top:9px}
-</style><header><button hidden id=lockNow onclick="profileLock.lock()">🔒 Verrouiller</button><button onclick="home();playClip(3)">Mon carnet</button><button onclick="returnProfiles()">Changer de profil</button><button id=menu aria-expanded="false" aria-controls=links onclick="this.setAttribute('aria-expanded',this.getAttribute('aria-expanded')!=='true')">☰ Menu</button><nav id=links><button onclick="notebook()">Leçons</button><button id=audioMenu onclick="audioSettings()">🔊 Voix</button><button id=profile onclick="profiles()">Personnaliser mon profil</button><button onclick="books()">Lecture</button><button onclick="album()">Mes cartes</button><button onclick="leisure.open()">♫ Loisirs</button><button onclick="stats()">Progrès</button></nav></header><main></main><dialog></dialog>
+</style><header><button hidden id=lockNow onclick="profileLock.lock()">🔒 Verrouiller</button><button onclick="home()">Mon carnet</button><button onclick="returnProfiles()">Changer de profil</button><button id=menu aria-expanded="false" aria-controls=links onclick="this.setAttribute('aria-expanded',this.getAttribute('aria-expanded')!=='true')">☰ Menu</button><nav id=links><button onclick="notebook()">Leçons</button><button id=audioMenu onclick="audioSettings()">🔊 Voix</button><button id=profile onclick="profiles()">Personnaliser mon profil</button><button onclick="books()">Lecture</button><button onclick="album()">Mes cartes</button><button onclick="leisure.open()">♫ Loisirs</button><button onclick="stats()">Progrès</button></nav></header><main></main><dialog></dialog>
 <script>
 const $=s=>document.querySelector(s),main=$('main'),pop=$('dialog'),rand=n=>Math.floor(Math.random()*n),pick=a=>a[rand(a.length)],shuffle=a=>{a=[...a];for(let i=a.length-1;i;i--){let j=rand(i+1);[a[i],a[j]]=[a[j],a[i]]}return a},btn=(label,fn,c='')=>'<button class="'+c+'" onclick="'+fn+'">'+label+'</button>'
 function emptyProgress(){return {stars:0,log:{},read:[],retry:[],seen:{}}}
@@ -323,7 +323,7 @@ function exerciseIntro(i,s){
 }
 let openingClip=0
 function playClip(n){
- if(!n||muted)return
+ if(!n||muted||n===2)return
  leisure.pause()
  silence()
  lastClip=n
@@ -336,7 +336,7 @@ function toggleSound(){muted=!muted;writeKey('voixMute',muted?'1':'0');audioLabe
 function audioSettings(){
  if($('#sec'))return alert('Termine ou annule la minute de lecture avant de modifier le son.')
  silence()
- pop.innerHTML='<h2>Voix de Mémo</h2><p>40 messages pour les exercices, les réussites et la lecture.</p>'+btn(muted?'Réactiver le son':'Couper le son','toggleSound()','go')+(muted?'':' '+btn('Bienvenue','playClip(1)')+' '+btn('Réécouter','playClip(lastClip||1)')+' '+btn('Arrêter','silence()'))+'<p><small>Mémo te donne des conseils à voix haute. Lis les indices précis, les corrections et les histoires à l’écran.</small></p>'+btn('Fermer','silence();pop.close()')
+ pop.innerHTML='<h2>Voix de Mémo</h2><p>40 messages pour les exercices, les réussites et la lecture.</p>'+btn(muted?'Réactiver le son':'Couper le son','toggleSound()','go')+(muted?'':' '+btn('Réécouter le dernier conseil','playClip(lastClip||15)')+' '+btn('Arrêter','silence()'))+'<p><small>Mémo te donne des conseils à voix haute. Lis les indices précis, les corrections et les histoires à l’écran.</small></p>'+btn('Fermer','silence();pop.close()')
  if(!pop.open)pop.showModal()
 }
 function tip(correction=false){if(!correction&&!done&&!muted)used=true;
@@ -428,7 +428,7 @@ function openCarnet(i,greet=true){
  home()
  const route=new URLSearchParams(location.search),work=route.get('atelier'),g=route.get('classe')
  if((['dictee','anglais','loisirs'].includes(work))&&['6e','5e','4e','3e','CM2'].includes(g)){history.replaceState(null,'',location.pathname);if(work==='dictee')dictations(g);else if(work==='anglais')englishPage(g);else leisure.open();return}
- if(greet){playClip(readKey("hello"+i)?2:1);if(!muted)writeKey("hello"+i,"1")}
+ // Accueil silencieux, aucun message automatique à l’ouverture du profil.
 }
 const themes=['Forêt','Île tropicale','K-pop • Chasseuses','Nuit étoilée']
 function theme(i){try{return Number(readKey('themeCM'+i)??[1,2,0,3][i])}catch{return 0}}
@@ -1136,7 +1136,7 @@ if(profileLock.configured()||requested===null){document.querySelector('header').
 if(requested!==null&&/^[0-3]$/.test(requested))initial=Number(requested);choose(initial,false);if(first&&requested===null)profiles()
 }
 </script>
-<script src="safety.js?v=36"></script><script src="profile-lock.js?v=36"></script><script src="dictation.js?v=36"></script><script src="english-voices.js?v=18"></script><script src="homework.js?v=16"></script><script src="family.js?v=16"></script><script src="videos.js?v=36"></script><script src="french.js?v=16"></script><script src="history.js?v=21"></script><script src="lessons.js?v=36"></script><script src="lab.js?v=16"></script><script src="adapt.js?v=36"></script><script src="levels.js?v=36"></script><script src="english-course.js?v=36"></script><script src="foundation-math.js?v=36"></script><script>
+<script src="safety.js?v=37"></script><script src="profile-lock.js?v=37"></script><script src="dictation.js?v=37"></script><script src="english-voices.js?v=18"></script><script src="homework.js?v=16"></script><script src="family.js?v=16"></script><script src="videos.js?v=37"></script><script src="french.js?v=16"></script><script src="history.js?v=21"></script><script src="lessons.js?v=37"></script><script src="lab.js?v=16"></script><script src="adapt.js?v=37"></script><script src="levels.js?v=37"></script><script src="english-course.js?v=37"></script><script src="foundation-math.js?v=37"></script><script>
 
 for(const t of EN_COURSE.filter(t=>t.g==='CM')){
  if(!skills[6].includes(t.title))skills[6].push(t.title)
@@ -1356,7 +1356,7 @@ const leisure=(()=>{
 })()
 </script>
 <section id="offlinePanel" style="margin-top:24px;padding:16px">
-<details><summary>📲 Installer sur la tablette · version 36</summary>
+<details><summary>📲 Installer sur la tablette · version 37</summary>
 <p id="offlineState" role=status>Préparation du mode hors connexion…</p>
 <progress id="offlineProgress" aria-label="Fichiers disponibles" style="width:100%;accent-color:var(--accent);height:18px"></progress>
 <p id="offlineFiles" hidden></p>
