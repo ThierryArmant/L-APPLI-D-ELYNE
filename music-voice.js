@@ -4,7 +4,7 @@ const musicVoice=(()=>{
  const clean=v=>normalize(v).replace(/^(?:hey |salut |dis |coucou )?(?:tess)\b\s*/,'').replace(/\s*(?:s il te plait|merci)$/,'').trim();
  const aliases={'huntr x':['kpop demon hunters','k pop demon hunters','golden en francais','les chasseuses de demons'],'tous en scene 2':['sing 2','sing deux','tous en scene deux'],'vaeb':['vaeb','vaib'],'twice':['twice','twais'],'avicii':['avici','avitchi'],'nathan evans':['nathan evans'],'santa':['senta','la chanteuse santa','santa la chanteuse','centa']};
  function parse(text,tracks){
-  const q=(clean(text)||normalize(text)).replace(/^(?:bonjour |coucou |salut )?tess +/,'').replace(/^(?:alors |dis moi |s il te plait )+/,'');
+  const q=(clean(text)||normalize(text)).replace(/^(?:bonjour |coucou |salut )?(?:tess|tesse|test|tes) +/,'').replace(/^(?:alors |dis moi |s il te plait |ensuite )+/,'');
   if(!q)return {type:'unknown'};
   const exact=(...items)=>items.includes(q);
   if(exact('pause','mets en pause','met en pause','fais pause','pause la musique'))return {type:'pause'};
@@ -29,22 +29,38 @@ const musicVoice=(()=>{
   if(exact('quelles musiques j ai','quelles chansons j ai','quels artistes j ai','qui est dans ma bibliotheque','qu est ce que je peux ecouter'))return {type:'catalog'};
   if(exact('oui','oui je veux bien','oui vas y','oui merci','vas y','d accord','non','non merci','pas maintenant'))return {type:'answer',yes:!q.startsWith('non')&&q!=='pas maintenant'};
   if(exact('musique aleatoire','lecture aleatoire','mets de la musique','joue une chanson','surprends moi','mets une chanson','joue au hasard'))return {type:'random'};
-  const target=q.replace(/^(?:(?:est ce que tu peux|peux tu|tu peux) )?(?:mets moi|met moi|mets|met|joue moi|joue|lance moi|lance|je veux ecouter|je voudrais ecouter|j aimerais ecouter|fais moi ecouter|ecoute|cherche moi|cherche|trouve moi|trouve|choisis moi|choisis|propose moi|conseille moi)\b\s*/,'').replace(/^(?:une chanson de |un morceau de |des chansons de |la chanson |le titre |l album |de la musique de |du |de la |de l |de |d )/,'').trim();
+  const target=q.replace(/^(?:(?:est ce que tu peux|peux tu|tu peux) )?(?:mets moi|met moi|met mio|mets mio|mets|met|joue moi|joue|lance moi|lance|je veux ecouter|je voudrais ecouter|j aimerais ecouter|fais moi ecouter|ecoute|cherche moi|cherche|trouve moi|trouve|choisis moi|choisis|propose moi|conseille moi)\b\s*/,'').replace(/^(?:une chanson de |un morceau de |des chansons de |les chansons de |une musique de |des musiques de |la musique de |une chanson d |un morceau d |la chanson |le titre |l artiste |artiste |l album |de la musique de |du |de la |de l |de |d )/,'').trim();
   if(!target||target.length<2)return {type:'unknown'};
-  const candidates=tracks.map((m,i)=>({i,title:normalize(m.title),artist:normalize(m.artist),album:normalize(m.album)}));
-  // Une correspondance exacte de titre prévaut. Les artistes/albums ne sélectionnent
-  // que des pistes issues de la bibliothèque du profil courant.
-  let found=candidates.filter(m=>m.title===target);
-  if(found.length===1)return {type:'play',index:found[0].i};
-  if(found.length>1)return {type:'ambiguous'};
-  let group=candidates.filter(m=>m.artist===target||(aliases[m.artist]||[]).includes(target));
-  if(group.length)return {type:'group',field:'artist',index:group[0].i};
-  group=candidates.filter(m=>m.album===target);
-  if(group.length&&new Set(group.map(m=>m.artist)).size===1)return {type:'group',field:'album',index:group[0].i};
-  // Préfixe de mots, pas de rapprochement flou ni de recherche externe.
-  found=candidates.filter(m=>m.title.startsWith(target+' ')||target===m.title+' de '+m.artist||target===m.title+' '+m.artist);
-  if(found.length===1)return {type:'play',index:found[0].i};
-  if(found.length>1)return {type:'ambiguous'};
+  if(/\b(youtube|internet|spotify|tiktok|deezer|google|telecharge)\b/.test(q))return {type:'unknown'};
+  const has=(v,k)=>!!k&&(' '+v+' ').includes(' '+k+' ');
+  const candidates=tracks.map((m,i)=>({i,titles:[m.title,m.guessedTitle].map(normalize).filter(Boolean),artist:normalize(m.artist),album:normalize(m.album),artists:[m.artist,m.albumArtist,m.guessedArtist].map(normalize).filter(Boolean),filename:normalize(String(m.filename||'').replace(/\.[^.]+$/,''))}));
+  const explicitArtist=/\b(?:artiste|chanteuse|chanteur|une chanson de|des chansons de|un morceau de|du)\b/.test(q);
+  const wants=/\b(?:joue|jouer|mets|met|mettre|lance|lancer|ecouter|ecoute|musique|chanson|titre|entendre|cherche|chercher|trouve|trouver|voudrais|aimerais|veux|propose|proposer|choisis|choisir)\b/.test(q);
+  const artistNames=[...new Set(candidates.flatMap(m=>m.artists))];
+  const canonical=key=>Object.keys(aliases).find(a=>a===key||aliases[a].includes(key))||key;
+  const artistMatches=(name,key)=>name===key||name.startsWith(key+' ')||name.endsWith(' '+key);
+  function group(key){return candidates.filter(m=>m.artists.some(a=>artistMatches(a,key))||(key.length>=3&&(m.filename===key||m.filename.startsWith(key+' '))))}
+  const groupResult=(g,field='artist')=>({type:'group',field,index:g[0].i,indices:g.map(m=>m.i)});
+  const trackResult=g=>g.length===1?{type:'play',index:g[0].i}:{type:'ambiguous'};
+  // Un titre exact ou titre + artiste l'emporte sur une mention de l'artiste.
+  let found=explicitArtist?[]:candidates.filter(m=>m.titles.includes(target));
+  if(found.length)return trackResult(found);
+  found=candidates.filter(m=>m.titles.some(t=>t.length>=2&&m.artists.some(a=>target===t+' de '+a||target===t+' '+a||target===a+' '+t)));
+  if(found.length)return trackResult(found);
+  let g=group(canonical(target));
+  if(g.length)return groupResult(g);
+  g=candidates.filter(m=>m.album===target);
+  if(g.length&&new Set(g.map(m=>m.artist)).size===1)return groupResult(g,'album');
+  // Recherche d'une mention complète du titre dans une phrase libre.
+  if(wants&&!/\b(?:pas|arrete|stop)\b/.test(q)){
+   let hits=candidates.map(m=>({m,score:Math.max(0,...m.titles.filter(t=>t.length>=3&&has(q,t)&&!artistNames.includes(t)&&!/^(?:musique|chanson|titre|album|cool|sympa|bien)$/.test(t)).map(t=>t.length+100*(m.artists.some(a=>has(q,a)))))})).filter(x=>x.score).sort((a,b)=>b.score-a.score);
+   if(hits.length&&(!explicitArtist||hits[0].score>=100))return trackResult(hits.filter(x=>x.score===hits[0].score).map(x=>x.m));
+   const keys=[...new Set([...artistNames,...Object.keys(aliases)])].filter(k=>k.length>=3).sort((a,b)=>b.length-a.length);
+   const names=keys.filter(k=>[k,...(aliases[k]||[])].some(a=>has(q,a))).filter(k=>group(k).length);
+   if(names.length){const distinct=names.filter((k,i)=>!names.slice(0,i).some(a=>has(a,k)));if(distinct.length>1)return {type:'ambiguous'};return groupResult(group(distinct[0]))}
+  }
+  found=candidates.filter(m=>m.titles.some(t=>t.startsWith(target+' ')));
+  if(found.length)return trackResult(found);
   // Intention naturelle : une ambiance ou une chanson à choisir, pas un titre inventé.
   const selection=naturalSelection(q);
   if(selection)return selection;
@@ -64,7 +80,7 @@ const musicVoice=(()=>{
   const suggests=/\b(propose|conseille|que me conseilles|tu me conseilles)\b/.test(q);
   return {type:suggests?'moodSuggest':'moodPlay',mood};
  }
- // MICRO_RELEASE_50 : écoute continue, validation volontaire, pauses tolérées.
+ // MICRO_RELEASE_52 : écoute continue, validation volontaire, pauses tolérées.
  function create({button,setup,status,onCommand,allowed,onListening=()=>{}}){
   let recognition=null,timer=null,limit=null,retry=null,idle=null,generation=0,preparing=false,disposed=false,listening=false,availableState=null,checkSerial=0;
   let session=null;
@@ -93,10 +109,10 @@ const musicVoice=(()=>{
   }
   const combine=parts=>parts.map(x=>String(x||'').trim()).filter(Boolean).join(' ').trim();
   function transcript(s){return combine([...s.parts,...s.segment])}
-  function listeningText(s){const text=transcript(s);say('🔴 Je t’écoute. Prends ton temps. Appuie sur « J’ai terminé de parler » ou attends 8 secondes de silence.'+(text?'\nTu as dit : « '+text+' »':''))}
+  function listeningText(s){const text=transcript(s);say('🔴 Je t’écoute. Prends ton temps. Appuie sur « J’ai terminé de parler » ou attends 2 secondes de silence.'+(text?'\nTu as dit : « '+text+' »':''))}
   function armIdle(s){
    if(session!==s||s.finishing||s.speaking||!transcript(s)||s.idleArmed)return;
-   s.idleArmed=true;idle=setTimeout(()=>{s.idleArmed=false;if(session===s&&!s.finishing&&!s.speaking)finish(s)},8000);
+   s.idleArmed=true;idle=setTimeout(()=>{s.idleArmed=false;if(session===s&&!s.finishing&&!s.speaking)finish(s)},2000);
   }
   function resetIdle(s){clearTimeout(idle);s.idleArmed=false}
   function deliver(s){
@@ -110,7 +126,7 @@ const musicVoice=(()=>{
    say('Tess termine l’écoute…');const r=recognition;
    if(!r){deliver(s);return}
    // stop() laisse le moteur renvoyer les derniers mots, contrairement à abort().
-   timer=setTimeout(()=>deliver(s),3000);
+   timer=setTimeout(()=>deliver(s),s.lastFinal?350:900);
    try{r.stop()}catch{deliver(s)}
   }
   function resume(s,r){
@@ -135,8 +151,8 @@ const musicVoice=(()=>{
      if(recognition!==r||session!==s)return;
      // SpeechRecognition fournit les résultats cumulatifs de cette session.
      // Remplacer les hypothèses provisoires au lieu de dupliquer les mots.
-     const results=e.results||[];s.segment=Array.from(results,result=>result?.[0]?.transcript||'');
-     resetIdle(s);if(results.length&&Array.from(results).every(result=>result.isFinal===true)){s.speaking=false;armIdle(s)}
+     const results=e.results||[];s.segment=Array.from(results,result=>result?.[0]?.transcript||'');s.lastFinal=results.length>0&&Array.from(results).every(result=>result.isFinal===true);
+     resetIdle(s);if(s.lastFinal){s.speaking=false;armIdle(s)}
      
      if(!s.finishing)listeningText(s);
     };
@@ -157,7 +173,7 @@ const musicVoice=(()=>{
   }
   function begin(epoch,seed=""){
    if(epoch!==generation||!allowed()||disposed){if(epoch===generation){cancel();say('Tess n’est pas prête. Réessaie dans un instant.')}return}
-   const s=session={parts:seed?[seed]:[],segment:[],finishing:false,speaking:false,idleArmed:false,failures:0,began:Date.now()};
+   const s=session={parts:seed?[seed]:[],segment:[],lastFinal:!!seed,finishing:false,speaking:false,idleArmed:false,failures:0,began:Date.now()};
    // Limite de sécurité : aucune écoute perpétuelle, même en cas d’oubli.
    limit=setTimeout(()=>finish(s),90000);launch(s);
   }

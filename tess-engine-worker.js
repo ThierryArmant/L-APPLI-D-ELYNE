@@ -47,4 +47,4 @@ async function speak(text){
  return {sampleRate:sr,pcm:out.buffer};
 }
 let queue=Promise.resolve();
-self.onmessage=e=>{const {id,text}=e.data;queue=queue.then(async()=>{try{const wav=await speak(text);self.postMessage({id,...wav},[wav.pcm])}catch(e){self.postMessage({id,error:String(e.message||e)})}})};
+self.onmessage=e=>{const {id,text,type}=e.data;queue=queue.then(async()=>{if(type==='warmup'){try{await init();self.postMessage({type:'warmup'})}catch(e){self.postMessage({type:'warmup',error:String(e.message||e)})}return}try{const wav=await speak(text);self.postMessage({id,...wav},[wav.pcm])}catch(e){self.postMessage({id,error:String(e.message||e)})}})};

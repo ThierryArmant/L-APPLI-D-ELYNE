@@ -1162,7 +1162,7 @@ if(profileLock.configured()||requested===null){document.querySelector('header').
 if(requested!==null&&/^[0-3]$/.test(requested))initial=Number(requested);choose(initial,false);if(first&&requested===null)profiles()
 }
 </script>
-<script src="safety.js?v=43"></script><script src="profile-lock.js?v=51"></script><script src="dictation.js?v=43"></script><script src="english-voices.js?v=18"></script><script src="homework.js?v=45"></script><script src="family.js?v=16"></script><script src="videos.js?v=43"></script><script src="french.js?v=16"></script><script src="history.js?v=21"></script><script src="lessons.js?v=43"></script><script src="lab.js?v=16"></script><script src="adapt.js?v=43"></script><script src="levels.js?v=43"></script><script src="english-course.js?v=43"></script><script src="foundation-math.js?v=43"></script><script src="fluence.js?v=43"></script><script>
+<script src="safety.js?v=43"></script><script src="profile-lock.js?v=52"></script><script src="dictation.js?v=43"></script><script src="english-voices.js?v=18"></script><script src="homework.js?v=45"></script><script src="family.js?v=16"></script><script src="videos.js?v=43"></script><script src="french.js?v=16"></script><script src="history.js?v=21"></script><script src="lessons.js?v=43"></script><script src="lab.js?v=16"></script><script src="adapt.js?v=43"></script><script src="levels.js?v=43"></script><script src="english-course.js?v=43"></script><script src="foundation-math.js?v=43"></script><script src="fluence.js?v=43"></script><script>
 
 for(const t of EN_COURSE.filter(t=>t.g==='CM')){
  if(!skills[6].includes(t.title))skills[6].push(t.title)
@@ -1260,10 +1260,10 @@ const originalSmallSteps=smallSteps;smallSteps=function(){if(cur[5]==='Fractions
 <div id=songs></div>
 <p><small>Choisis des fichiers audio de cet appareil. Ils restent dans ce navigateur pour ton profil. Garde les originaux. Effacer les données du site efface aussi les playlists.</small></p>
 </dialog>
-<script src="music-library.js?v=43"></script><script src="music-voice.js?v=50"></script><script src="tess-wake.js?v=51"></script><script src="tess-day.js?v=49"></script><script src="tess-sound.js?v=46"></script><script src="tess-tutor.js?v=47"></script><script>
+<script src="music-library.js?v=43"></script><script src="music-voice.js?v=52"></script><script src="tess-study.js?v=52"></script><script src="tess-wake.js?v=52"></script><script src="tess-day.js?v=49"></script><script src="tess-sound.js?v=52"></script><script src="tess-tutor.js?v=47"></script><script>
 const leisure=(()=>{
  const ui=id=>document.getElementById(id),box=ui('fun'),audio=new Audio()
- let db,owner=-1,lists=[],list=0,track=-1,url='',busy=false,history=[],bag=[],view='artists',artist=null,album=null,editFile=null,imageURLs=[]
+ let db,owner=-1,lists=[],list=0,track=-1,url='',busy=false,history=[],bag=[],view='artists',artist=null,album=null,voiceSelection=null,editFile=null,imageURLs=[]
  const current=()=>lists[list]?.songs||[],notice=t=>ui('notice').textContent=t
  const same=(a,b)=>a.name===b.name&&a.size===b.size
  const unique=items=>items.filter((f,i)=>items.findIndex(x=>same(x,f))===i)
@@ -1276,7 +1276,7 @@ const leisure=(()=>{
  }
  function liked(f){return (lists[special('liked')]?.songs||[]).some(x=>same(f,x))}
  function toggleLike(f){let j=special('liked'),a=lists.slice(),songs=a[j].songs; a[j]={...a[j],songs:liked(f)?songs.filter(x=>!same(x,f)):[...songs,f]};save(a,list,track)}
- function selectKind(kind){let j=special(kind);if(j<0||busy)return;reset();list=j;view='artists';artist=null;album=null;cancelEdit();draw()}
+ function selectKind(kind){let j=special(kind);if(j<0||busy)return;reset();list=j;view='artists';artist=null;album=null;voiceSelection=null;cancelEdit();draw()}
  function removeSong(f,i){const isLib=lists[list].kind==='library';if(!confirm(isLib?'Retirer « '+f.name+' » de toute ta bibliothèque et de tes playlists ?':'Retirer « '+f.name+' » de cette playlist ?'))return;
   if(isLib){save(lists.map(x=>({...x,songs:x.songs.filter(v=>!same(v,f))})),list,track===i?-1:track>i?track-1:track)}else update(current().filter((_,j)=>j!==i),track===i?-1:track>i?track-1:track)
  }
@@ -1301,10 +1301,11 @@ const leisure=(()=>{
   if(url)URL.revokeObjectURL(url)
   url='';track=-1;history=[];bag=[];ui('funBar').hidden=true
  }
- function switchUser(){disableWake();voice.cancel();stopTess();suggested=null;lastChoice=null;lastMood='any';choiceEpoch++;dailyGrade='CM2';reset();owner=-1;lists=[];list=0;view='artists';artist=null;album=null;cancelEdit();ui('newList').hidden=true;ui('playlistName').value='';draw()}
+ function switchUser(){disableWake();voice.cancel();stopTess();suggested=null;lastChoice=null;lastMood='any';choiceEpoch++;dailyGrade='CM2';reset();owner=-1;lists=[];list=0;view='artists';artist=null;album=null;voiceSelection=null;cancelEdit();ui('newList').hidden=true;ui('playlistName').value='';draw()}
  async function open(g){
   if(!profileLock.canEdit(active))return;
   suspendWake();
+  if(ui('voiceSpoken').checked)tessSound.prepare();
   if(['CM2','6e','5e','4e','3e'].includes(g))dailyGrade=g;
   silence();tessTutor.cancel();ui('menu').setAttribute('aria-expanded','false')
   if(!box.open)box.showModal()
@@ -1314,7 +1315,7 @@ const leisure=(()=>{
   busy=true;notice('Ouverture…');draw()
   try{
    let saved=await storeMusic(id)
-   if(active===id){let next=normalizeLists(saved||[{name:'Mes playlists',songs:[]}]);let lib=next.find(x=>x.kind==='library');let dirty=false;for(const f of lib.songs){if(!Object.hasOwn(lib.meta,musicKey(f))){lib.meta[musicKey(f)]=await musicReadTags(f);dirty=true;}}if(active===id){if(dirty)await storeMusic(id,next);if(active===id){lists=next;owner=id;list=special('library');view='artists';artist=null;album=null;notice('')}}}
+   if(active===id){let next=normalizeLists(saved||[{name:'Mes playlists',songs:[]}]);let lib=next.find(x=>x.kind==='library');let dirty=false;for(const f of lib.songs){if(!Object.hasOwn(lib.meta,musicKey(f))){lib.meta[musicKey(f)]=await musicReadTags(f);dirty=true;}}if(active===id){if(dirty)await storeMusic(id,next);if(active===id){lists=next;owner=id;list=special('library');view='artists';artist=null;album=null;voiceSelection=null;notice('')}}}
   }catch{db=null;notice('Stockage indisponible. Réessaie hors navigation privée.')}
   finally{busy=false;draw();if(box.open&&active!==id)open();else if(box.open){voice.check();if(g)tessReply('Bonjour ! '+tessDay.summary(refreshDaily())+' Que veux-tu faire ?');else scheduleWake()}}
  }
@@ -1343,18 +1344,19 @@ const leisure=(()=>{
  }
  const library=()=>lists[special('library')];
  const meta=f=>library()?.meta?.[musicKey(f)]||musicGuess(f);
+ const voiceMeta=f=>({...meta(f),filename:f.name,guessedArtist:musicGuess(f).artist,guessedTitle:musicGuess(f).title});
  const artistName=f=>meta(f).artist||'Artiste inconnu';
  const artistKey=f=>artistName(f).toLocaleLowerCase('fr');
  const albumName=f=>meta(f).album||'Singles et autres titres';
  const albumKey=f=>artistKey(f)+'|'+albumName(f).toLocaleLowerCase('fr');
  const isLibrary=()=>lists[list]?.kind==='library';
- const selected=()=>{let entries=current().map((f,i)=>({f,i})).filter(({f})=>!isLibrary()||(!artist||artistKey(f)===artist)&&(!album||albumKey(f)===album));if(isLibrary()&&album)entries.sort((a,b)=>(meta(a.f).track||999)-(meta(b.f).track||999)||meta(a.f).title.localeCompare(meta(b.f).title,'fr'));return entries};
+ const selected=()=>{let entries=current().map((f,i)=>({f,i})).filter(({f})=>!isLibrary()||(voiceSelection?voiceSelection.has(musicKey(f)):(!artist||artistKey(f)===artist)&&(!album||albumKey(f)===album)));if(isLibrary()&&album)entries.sort((a,b)=>(meta(a.f).track||999)-(meta(b.f).track||999)||meta(a.f).title.localeCompare(meta(b.f).title,'fr'));return entries};
  function photoFor(f,portrait=false){return (portrait?library()?.portraits?.[artistKey(f)]:null)||meta(f).cover||library()?.portraits?.[artistKey(f)]}
  function art(host,image,fallback,round=false){
   host.className='musicArt'+(round?' musicArtistArt':'');host.replaceChildren();
   if(image instanceof Blob&&image.size){let src=URL.createObjectURL(image);imageURLs.push(src);let im=document.createElement('img');im.alt='';im.src=src;im.onerror=()=>{host.textContent=fallback};host.append(im)}else host.textContent=fallback;
  }
- function nav(v,a=null,b=null){if(busy)return;view=v;artist=a;album=b;bag=[];history=[];cancelEdit();draw()}
+ function nav(v,a=null,b=null){if(busy)return;view=v;artist=a;album=b;voiceSelection=null;bag=[];history=[];cancelEdit();draw()}
  function cancelEdit(){editFile=null;ui('musicEdit').hidden=true;ui('musicEdit').reset()}
  function edit(f){if(busy)return;editFile=f;let m=meta(f);ui('musicEdit').hidden=false;ui('editArtist').value=m.artist||'';ui('editAlbum').value=m.album||'';ui('editTitle').value=m.title||f.name;ui('editPortrait').value='';ui('editCover').value='';ui('musicEdit').scrollIntoView({block:'nearest'});}
  ui('editCancel').onclick=cancelEdit;
@@ -1368,7 +1370,7 @@ const leisure=(()=>{
    let next=lists.map(x=>({...x})),lib=next[special('library')];lib.meta={...lib.meta,[musicKey(f)]:{...old,artist:artistValue,album:albumValue,title:titleValue,cover:cover||old.cover}};lib.portraits={...lib.portraits};
    if(portrait)lib.portraits[(artistValue||'Artiste inconnu').toLocaleLowerCase('fr')]=portrait;
    if(cover&&albumValue)for(const x of lib.songs){let m=lib.meta[musicKey(x)];if(m&&m.artist?.toLowerCase()===artistValue.toLowerCase()&&m.album?.toLowerCase()===albumValue.toLowerCase())lib.meta[musicKey(x)]={...m,cover}}
-   cancelEdit();artist=null;album=null;if(isLibrary())view='artists';await save(next,list,track);
+   cancelEdit();artist=null;album=null;voiceSelection=null;if(isLibrary())view='artists';await save(next,list,track);
   }catch(err){notice(err.message||'Photo impossible à enregistrer.')}
  }
  for(const [id,v] of [['musicArtists','artists'],['musicAlbums','albums'],['musicTracks','tracks']])ui(id).onclick=()=>nav(v);
@@ -1434,7 +1436,7 @@ const leisure=(()=>{
   if(i>=n&&auto&&!on('repeatSong')){reset();draw();return}
   play(ids[i%n])
  }
- ui('allSongs').onclick=()=>selectKind('library');ui('likedSongs').onclick=()=>selectKind('liked');ui('lists').onchange=e=>{reset();list=Number(e.target.value);view='artists';artist=null;album=null;cancelEdit();notice('');draw()}
+ ui('allSongs').onclick=()=>selectKind('library');ui('likedSongs').onclick=()=>selectKind('liked');ui('lists').onchange=e=>{reset();list=Number(e.target.value);view='artists';artist=null;album=null;voiceSelection=null;cancelEdit();notice('');draw()}
  ui('createList').onclick=()=>{ui('newList').hidden=false;ui('playlistName').focus()}
  ui('newList').onsubmit=e=>{
   e.preventDefault();let name=ui('playlistName').value.trim()
@@ -1483,7 +1485,7 @@ const leisure=(()=>{
   ui('voiceStatus').textContent='♫ '+meta(f).title+' · '+artistName(f);
   const ok=await play(j);
   if(epoch!==choiceEpoch||!box.open||owner!==id||owner!==active)return;
-  if(ok)tessReply((fallback?'Je ne connais pas encore cette ambiance, je te lance plutôt ':'Je te lance ')+meta(f).title+' de '+artistName(f)+'.');
+  if(ok)tessReply(fallback?'Je te propose ce titre.':'C’est parti !');
   else tessReply('J’ai choisi '+meta(f).title+'. Appuie sur Lecture pour démarrer la musique.');
  }
  function stopTess(){replyToken++;replyActive=false;tessSound.stop();if(voiceVolume!==null){audio.volume=voiceVolume;voiceVolume=null}}
@@ -1500,10 +1502,60 @@ const leisure=(()=>{
   },message=>{if(token!==replyToken)return;ui('tessVoiceInfo').textContent=message;if(message==='Voix B3 · hors connexion'&&voiceVolume===null){voiceVolume=audio.volume;audio.volume=Math.min(audio.volume,.18)}});
  }
  tessSound.setup(ui('tessVoiceInstall'),ui('tessVoiceInfo'));
+
+ function primaryStudyCatalog(){
+  const out=[];
+  for(const g of ['CM1','CM2']){
+   for(let i=0;i<names.length;i++){
+    for(let k=0;k<skills[i].length;k++){
+     if(g==='CM1'&&!(i===2?k>=3:i===0?k!==4:i!==1||![11,12,17].includes(k)))continue;
+     out.push({g,s:names[i],title:skills[i][k],id:'skill:'+i+':'+k});
+    }
+   }
+   for(let k=0;k<stories.length;k++)out.push({g,s:'Lecture',title:stories[k][0],id:'book:'+k});
+   for(let t=1;t<=10;t++)out.push({g,s:'Mathématiques',title:'Table de '+t,id:'table:'+t});
+   for(let k=0;k<3;k++)out.push({g,s:'Mathématiques',title:math[k]+' posée',id:'columns:'+k});
+   out.push({g,s:'Français',title:'Dictée au stylet',id:'dictation'},{g,s:'Français',title:'Dictée mémoire',id:'memory'},{g,s:'Français',title:'Fluence',id:'fluence'});
+  }return out;
+ }
+ function chooseStudy(req){
+  if(!profileLock.canEdit(active))return;
+  voice.cancel();stopTess();suggested=null;box.close();audio.pause();
+  const pool=req.grade.startsWith('CM')?primaryStudyCatalog().filter(x=>x.g===req.grade):tessCollegeCatalog.filter(x=>x.g===req.grade);
+  const target=req.id&&pool.find(x=>x.id===req.id);
+  if(!target){
+   const filtered=req.choices||pool.filter(x=>!req.s||x.s===req.s);
+   show('<section><h1>Tess · '+req.grade+'</h1><p>Choisis '+(req.mode==='lesson'?'ta leçon':'ton atelier')+(req.level!==null?' · '+difficultyNames[req.level]:'')+'.</p><div id="tessStudyChoices" class="grid"></div>'+btn('Toutes les matières','home()')+'</section>');
+   const host=ui('tessStudyChoices');
+   if(!req.s&&!req.choices){for(const subject of new Set(filtered.map(x=>x.s))){const b=document.createElement('button');b.className='tile';b.textContent=subject;b.onclick=()=>chooseStudy({...req,s:subject});host.append(b)}}
+   else for(const item of filtered){const b=document.createElement('button');b.className='tile';b.textContent=item.title;b.onclick=()=>chooseStudy({...req,id:item.id});host.append(b)}
+   return;
+  }
+  if(target.id==='dictation')return dictations(req.grade==='CM1'?'CM2':req.grade);
+  if(target.id==='fluence')return fluencePage(req.grade);
+  if(!req.grade.startsWith('CM')){
+   const route={profile:active,grade:parseInt(req.grade,10),id:target.id,mode:req.mode,level:req.level};
+   try{sessionStorage.setItem('tessStudyRoute',JSON.stringify(route))}catch{return openCollege(route.grade)}
+   return openCollege(route.grade);
+  }
+  const [kind,a,b]=target.id.split(':'),i=Number(a),k=Number(b),n=req.level??-1;
+  if(kind==='columns')return req.mode==='lesson'?lesson(skills[0][i],0,false):startColumns(i,req.level);
+  if(kind==='memory')return req.mode==='lesson'?lesson('Dictée mémoire',1,false):n<0?levelsFor(1,0,0,'memory'):launchLevel(1,0,0,'memory','',n);
+  if(kind==='book')return req.mode==='lesson'?readBook(i):n<0?levelsFor(5,i,0,'book'):quiz(i,n);
+  if(kind==='table')return req.mode==='lesson'?lesson('Table de '+i,0,false):start(0,2,i,req.level??(req.grade==='CM1'?0:null));
+  if(kind==='skill'){
+   if(req.mode==='lesson')return lesson(skills[i][k],i,false);
+   if(req.grade==='CM1'&&n<0){again=()=>chooseStudy(req);bookId=null;return begin(Array.from({length:5},()=>({i,k,base:true})))}
+   return start(i,k,0,req.level);
+  }
+ }
  function voiceCommand(text){choiceEpoch++;stopTess();commandActive=true;suspendWake();
   if(!box.open||busy||owner!==active){ui('voiceStatus').textContent='La bibliothèque n’est pas encore prête. Réessaie dans un instant.';commandActive=false;scheduleWake();return;}
-  const info=refreshDaily(),files=library()?.songs||[],reply=tessReply,request=tessDay.intent(text);let cmd=musicVoice.parse(text,files.map(meta));const tail=String(text).match(/\b(?:et|mais)\s+((?:mets|met|joue|lance|je veux ecouter|je veux écouter|je voudrais écouter).*)$/i);if(tail){const explicit=musicVoice.parse(tail[1],files.map(meta));if(['play','group'].includes(explicit.type))cmd=explicit}
+  const info=refreshDaily(),files=library()?.songs||[],reply=tessReply,request=tessDay.intent(text);let cmd=musicVoice.parse(text,files.map(voiceMeta));const tail=String(text).match(/\b(?:et|mais)\s+((?:mets|met|joue|lance|je veux ecouter|je veux écouter|je voudrais écouter).*)$/i);if(tail){const explicit=musicVoice.parse(tail[1],files.map(voiceMeta));if(['play','group'].includes(explicit.type))cmd=explicit}
   const currentFile=current()[track];
+  const study=tessStudy.resolve(text,dailyGrade,primaryStudyCatalog());
+  if(study){chooseStudy(study);return}
+
   if(request&&request.type==='why'){suggested=null;reply(tessDay.why);return}
   if(request&&(request.type==='homework'||request.type==='done')){
    suggested=null;if(request.type==='homework'&&/ouvre|montre|affiche/i.test(text)){goHomework();return}
@@ -1534,15 +1586,15 @@ const leisure=(()=>{
   if(cmd.type==='random'){selectKind('library');ui('randomSong').setAttribute('aria-pressed','true');play(Math.floor(Math.random()*files.length));reply('Je choisis une chanson.');return}
   if(cmd.type==='play'||cmd.type==='group'){
    selectKind('library');const f=files[cmd.index];if(!f){reply('Ce titre n’est pas disponible dans ta bibliothèque.');return}
-   if(cmd.type==='group')nav('tracks',artistKey(f),cmd.field==='album'?albumKey(f):null);else nav('tracks');
+   if(cmd.type==='group'){nav('tracks',artistKey(f),cmd.field==='album'?albumKey(f):null);if(cmd.indices){voiceSelection=new Set(cmd.indices.map(i=>files[i]).filter(Boolean).map(musicKey));draw()}}else nav('tracks');
    audio.loop=false;ui('repeatTrack').setAttribute('aria-pressed','false');
-   const i=current().findIndex(x=>same(x,f));if(i<0){reply('Ce titre n’est pas dans ta bibliothèque.');return}const id=owner,epoch=choiceEpoch;ui('voiceStatus').textContent='♫ '+meta(f).title+' · '+artistName(f);play(i).then(ok=>{if(epoch!==choiceEpoch||owner!==id||owner!==active||!box.open)return;reply(ok?'Je lance '+meta(f).title+' · '+artistName(f)+'.':'J’ai choisi '+meta(f).title+'. Appuie sur Lecture pour démarrer la musique.')});
+   const i=current().findIndex(x=>same(x,f));if(i<0){reply('Ce titre n’est pas dans ta bibliothèque.');return}const id=owner,epoch=choiceEpoch;ui('voiceStatus').textContent='♫ '+meta(f).title+' · '+artistName(f);play(i).then(ok=>{if(epoch!==choiceEpoch||owner!==id||owner!==active||!box.open)return;reply(ok?(cmd.type==='group'?'C’est parti !':'Je lance '+meta(f).title+'.'):'Appuie sur Lecture pour démarrer la musique.')});
   }
  }
  // WAKE_CYCLE_51 : veille réarmée après chaque échange, y compris fenêtre Tess ouverte.
  function wakeAllowed(){return !document.hidden&&!document.querySelector('header').inert&&!!ui('tessWakeButton')&&profileLock.canEdit(active)&&!micActive&&!replyActive&&!commandActive&&!handoff&&(!box.open||(!busy&&owner===active))}
  function suspendWake(){clearTimeout(wakeTimer);wake.suspend()}
- function scheduleWake(){clearTimeout(wakeTimer);if(wake.enabled())wakeTimer=setTimeout(()=>{if(wakeAllowed())wake.resume()},700)}
+ function scheduleWake(){clearTimeout(wakeTimer);if(wake.enabled())wakeTimer=setTimeout(()=>{if(wakeAllowed())wake.resume()},300)}
  function disableWake(){clearTimeout(wakeTimer);clearTimeout(handoffTimer);handoff=false;commandActive=false;wake.disable()}
  const wake=tessWake.create({allowed:wakeAllowed,onState:({enabled,text})=>{
   const b=ui('tessWakeButton'),s=ui('tessWakeStatus'),panel=ui('tessWakePanelStatus'),stop=ui('tessWakePanelStop');
@@ -1558,13 +1610,13 @@ const leisure=(()=>{
    handoff=false;
    if(box.open&&owner===active&&!document.hidden&&wake.enabled())voice.start(tail);
    else scheduleWake();
-  },400);
+  },180);
  }});
  function toggleWake(){
   if(wake.enabled()){disableWake();return}
   if(!wakeAllowed())return;
   if(!confirm('Activer la veille « Coucou Tess » ? Le micro sera actif uniquement sur l’accueil visible du Carnet et dans la fenêtre Tess ouverte depuis celui-ci. La parole est traitée sur cet appareil, sans enregistrement ni transmission. Tu peux couper la veille à tout moment.'))return;
-  wake.enable()
+  if(ui('voiceSpoken').checked)tessSound.prepare();wake.enable()
  }
  function routeCommand(text){try{voiceCommand(text)}catch(e){commandActive=false;stopTess();ui('voiceStatus').textContent='Tess n’a pas pu traiter la demande. Réessaie.';scheduleWake();}}
  const voice=musicVoice.create({button:ui('voiceListen'),setup:ui('voiceSetup'),status:ui('voiceMicInfo'),allowed:()=>box.open&&!busy&&owner===active,onCommand:routeCommand,onListening:state=>{
@@ -1585,7 +1637,7 @@ const leisure=(()=>{
 })()
 </script>
 <section id="offlinePanel" style="margin-top:24px;padding:16px">
-<details><summary>📲 Installer sur la tablette · version 51</summary>
+<details><summary>📲 Installer sur la tablette · version 52</summary>
 <p id="offlineState" role=status>Préparation du mode hors connexion…</p>
 <progress id="offlineProgress" aria-label="Fichiers disponibles" style="width:100%;accent-color:var(--accent);height:18px"></progress>
 <p id="offlineFiles" hidden></p>

@@ -1,4 +1,4 @@
-/* WAKE_RELEASE_51 — veille locale, opt-in, sans historique de parole. */
+/* WAKE_RELEASE_52 — veille locale, opt-in, sans historique de parole. */
 const tessWake=(()=>{
  const match=value=>{
   const q=String(value||'').trim();
@@ -14,7 +14,7 @@ const tessWake=(()=>{
   function suspend(){if(!enabled)return;epoch++;checking=false;stopRec();show('paused','Veille suspendue pendant l’échange.')}
   function fail(text){disable(text)}
   function launch(id){
-   if(!enabled||id!==epoch||!allowed()){if(enabled)suspend();return}
+   if(!enabled||id!==epoch)return;if(!allowed()){suspend();return}
    try{
     const R=engine(),r=new R();r.processLocally=true;if(r.processLocally!==true)throw Error('local');
     r.lang='fr-FR';r.continuous=true;r.interimResults=false;r.maxAlternatives=1;rec=r;started=Date.now();
@@ -35,7 +35,7 @@ const tessWake=(()=>{
   }
   async function resume(){
    if(!enabled||checking||rec||!allowed())return;
-   const id=++epoch;checking=true;show('starting','Vérification du micro local…');watchdog=setTimeout(()=>{if(id===epoch)fail('Le micro ne répond pas. Veille désactivée.')},8000);
+   clearTimeout(retry);const id=++epoch;checking=true;show('starting','Vérification du micro local…');watchdog=setTimeout(()=>{if(id===epoch)fail('Le micro ne répond pas. Veille désactivée.')},8000);
    try{
     const R=engine();if(!R||typeof R.available!=='function'||!('processLocally' in new R()))throw Error('local');
     const available=await R.available({langs:['fr-FR'],processLocally:true});
