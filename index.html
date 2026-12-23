@@ -547,7 +547,7 @@ const subjectColorsCM=['#ffebc7','#e7e1ff','#ffdfd8','#daf1fc','#daf2df','#fbe1e
 function subjectCard(i,action){
  return btn('<i aria-hidden="true">'+subjectIconsCM[i]+'</i><b>'+names[i]+'</b><small>'+desc[i]+'</small>',action,'tile subjectCard" style="background:'+subjectColorsCM[i])
 }
-function home(){show('<div class=hero><div><small>'+themes[theme(active)].toUpperCase()+' • CM2</small><h1>Bonjour'+(readKey('cm2Name'+active)?' '+nameMarkup(active):'')+' !</h1><p><small>'+meter()+'</small></p></div>'+scene()+'</div>'+'<div class=row>'+btn('♫ Ma musique','leisure.open()','go')+btn('📚 Mes lectures plaisir','readingLibrary()') +btn('Mes devoirs · ONE','homework()')+btn('🎧 Parler à Tess','leisure.open(\'CM2\')','go')+'</div><section style="margin-top:14px;padding:18px"><h2>Choisir ma classe</h2><div class=row><b>CM1 / CM2 ✓</b> '+[6,5,4,3].map(g=>btn(g+'e','openCollege('+g+')')).join('')+'</div></section><h2 id=subjects>Mes matières</h2><div class=grid>'+names.map((n,i)=>subjectCard(i,'openTopic('+i+')')).join('')+'</div>')}
+function home(){show('<div class=hero><div><small>'+themes[theme(active)].toUpperCase()+' • CM2</small><h1>Bonjour'+(readKey('cm2Name'+active)?' '+nameMarkup(active):'')+' !</h1><p><small>'+meter()+'</small></p></div>'+scene()+'</div>'+'<div class=row>'+btn('♫ Ma musique','leisure.open()','go')+btn('📚 Mes lectures plaisir','readingLibrary()') +btn('Mes devoirs · ONE','homework()')+btn('🎧 Parler à Tess','leisure.open(\'CM2\')','go')+'<button id="tessWakeButton" type="button" onclick="leisure.toggleWake()">🎙 Activer « Coucou Tess »</button></div><p id="tessWakeStatus" role="status" aria-live="polite">Veille désactivée. Micro coupé.</p><section style="margin-top:14px;padding:18px"><h2>Choisir ma classe</h2><div class=row><b>CM1 / CM2 ✓</b> '+[6,5,4,3].map(g=>btn(g+'e','openCollege('+g+')')).join('')+'</div></section><h2 id=subjects>Mes matières</h2><div class=grid>'+names.map((n,i)=>subjectCard(i,'openTopic('+i+')')).join('')+'</div>')}
 const math=['Addition','Soustraction','Multiplication','Division','Problèmes CE2','Problèmes CM1','Problèmes CM2','Fractions','Décimaux','Géométrie','Mesures','Proportionnalité','Logique','Probabilités','Durées']
 function calc(k,t){let a=12+rand(77),b=2+rand(8),c=2+rand(9),m=t||b,n=1+rand(10),r=rand(b-1)+1,f=x=>x.toFixed(1).replace('.',','),v=a*b
 let [q,x,h]=[
@@ -1162,7 +1162,7 @@ if(profileLock.configured()||requested===null){document.querySelector('header').
 if(requested!==null&&/^[0-3]$/.test(requested))initial=Number(requested);choose(initial,false);if(first&&requested===null)profiles()
 }
 </script>
-<script src="safety.js?v=43"></script><script src="profile-lock.js?v=49"></script><script src="dictation.js?v=43"></script><script src="english-voices.js?v=18"></script><script src="homework.js?v=45"></script><script src="family.js?v=16"></script><script src="videos.js?v=43"></script><script src="french.js?v=16"></script><script src="history.js?v=21"></script><script src="lessons.js?v=43"></script><script src="lab.js?v=16"></script><script src="adapt.js?v=43"></script><script src="levels.js?v=43"></script><script src="english-course.js?v=43"></script><script src="foundation-math.js?v=43"></script><script src="fluence.js?v=43"></script><script>
+<script src="safety.js?v=43"></script><script src="profile-lock.js?v=50"></script><script src="dictation.js?v=43"></script><script src="english-voices.js?v=18"></script><script src="homework.js?v=45"></script><script src="family.js?v=16"></script><script src="videos.js?v=43"></script><script src="french.js?v=16"></script><script src="history.js?v=21"></script><script src="lessons.js?v=43"></script><script src="lab.js?v=16"></script><script src="adapt.js?v=43"></script><script src="levels.js?v=43"></script><script src="english-course.js?v=43"></script><script src="foundation-math.js?v=43"></script><script src="fluence.js?v=43"></script><script>
 
 for(const t of EN_COURSE.filter(t=>t.g==='CM')){
  if(!skills[6].includes(t.title))skills[6].push(t.title)
@@ -1260,7 +1260,7 @@ const originalSmallSteps=smallSteps;smallSteps=function(){if(cur[5]==='Fractions
 <div id=songs></div>
 <p><small>Choisis des fichiers audio de cet appareil. Ils restent dans ce navigateur pour ton profil. Garde les originaux. Effacer les données du site efface aussi les playlists.</small></p>
 </dialog>
-<script src="music-library.js?v=43"></script><script src="music-voice.js?v=49"></script><script src="tess-day.js?v=49"></script><script src="tess-sound.js?v=46"></script><script src="tess-tutor.js?v=47"></script><script>
+<script src="music-library.js?v=43"></script><script src="music-voice.js?v=50"></script><script src="tess-wake.js?v=50"></script><script src="tess-day.js?v=49"></script><script src="tess-sound.js?v=46"></script><script src="tess-tutor.js?v=47"></script><script>
 const leisure=(()=>{
  const ui=id=>document.getElementById(id),box=ui('fun'),audio=new Audio()
  let db,owner=-1,lists=[],list=0,track=-1,url='',busy=false,history=[],bag=[],view='artists',artist=null,album=null,editFile=null,imageURLs=[]
@@ -1301,9 +1301,10 @@ const leisure=(()=>{
   if(url)URL.revokeObjectURL(url)
   url='';track=-1;history=[];bag=[];ui('funBar').hidden=true
  }
- function switchUser(){voice.cancel();stopTess();suggested=null;lastChoice=null;lastMood='any';choiceEpoch++;dailyGrade='CM2';reset();owner=-1;lists=[];list=0;view='artists';artist=null;album=null;cancelEdit();ui('newList').hidden=true;ui('playlistName').value='';draw()}
+ function switchUser(){wake.disable();voice.cancel();stopTess();suggested=null;lastChoice=null;lastMood='any';choiceEpoch++;dailyGrade='CM2';reset();owner=-1;lists=[];list=0;view='artists';artist=null;album=null;cancelEdit();ui('newList').hidden=true;ui('playlistName').value='';draw()}
  async function open(g){
   if(!profileLock.canEdit(active))return;
+  wake.suspend();
   if(['CM2','6e','5e','4e','3e'].includes(g))dailyGrade=g;
   silence();tessTutor.cancel();ui('menu').setAttribute('aria-expanded','false')
   if(!box.open)box.showModal()
@@ -1530,16 +1531,35 @@ const leisure=(()=>{
    const i=current().findIndex(x=>same(x,f));if(i<0){reply('Ce titre n’est pas dans ta bibliothèque.');return}const id=owner,epoch=choiceEpoch;ui('voiceStatus').textContent='♫ '+meta(f).title+' · '+artistName(f);play(i).then(ok=>{if(epoch!==choiceEpoch||owner!==id||owner!==active||!box.open)return;reply(ok?'Je lance '+meta(f).title+' · '+artistName(f)+'.':'J’ai choisi '+meta(f).title+'. Appuie sur Lecture pour démarrer la musique.')});
   }
  }
+ function wakeAllowed(){return !document.hidden&&!box.open&&!document.querySelector('header').inert&&!!document.getElementById('tessWakeButton')&&profileLock.canEdit(active)}
+ const wake=tessWake.create({allowed:wakeAllowed,onState:({enabled,text})=>{
+  const b=ui('tessWakeButton'),s=ui('tessWakeStatus');if(b)b.textContent=enabled?'■ Couper la veille Tess':'🎙 Activer « Coucou Tess »';if(s)s.textContent=text;
+ },onWake:async tail=>{
+  if(document.hidden||!profileLock.canEdit(active))return;
+  await open();if(!box.open||owner!==active||busy||document.hidden)return;
+  ui('voiceStatus').textContent='Coucou ! Je t’écoute. Prends ton temps.';
+  // Ne pas faire parler Tess pendant la mise en écoute (évite l’écho).
+  setTimeout(()=>{if(box.open&&owner===active&&!document.hidden)voice.start(tail)},350);
+ }});
+ function toggleWake(){
+  if(wake.enabled()){wake.disable();return}
+  if(!wakeAllowed())return;
+  if(!confirm('Activer la veille « Coucou Tess » ? Le micro sera actif uniquement sur l’accueil visible du Carnet. La parole est traitée sur cet appareil, sans enregistrement ni transmission. Tu peux couper la veille à tout moment.'))return;
+  wake.enable()
+ }
  const voice=musicVoice.create({button:ui('voiceListen'),setup:ui('voiceSetup'),status:ui('voiceMicInfo'),allowed:()=>box.open&&!busy&&owner===active,onCommand:voiceCommand,onListening:state=>{if(state){stopTess();refreshDaily()}audio.muted=state}});
  ui('voiceSpoken').onchange=e=>{if(!e.target.checked)stopTess()};
  ui('voiceForm').onsubmit=e=>{e.preventDefault();voice.cancel();const text=ui('voiceText').value.trim();ui('voiceText').value='';if(text)voiceCommand(text)};
- box.addEventListener('close',()=>{voice.cancel();stopTess();suggested=null});
- document.addEventListener('visibilitychange',()=>{if(document.hidden){voice.cancel();stopTess();suggested=null}});
- return {open,close:()=>{voice.cancel();stopTess();box.close()},switchUser,pause:()=>{voice.cancel();stopTess();audio.pause()}}
+ box.addEventListener('close',()=>{voice.cancel();stopTess();suggested=null;if(wakeAllowed())wake.resume();else wake.disable()});
+ document.addEventListener('visibilitychange',()=>{if(document.hidden){wake.disable();voice.cancel();stopTess();suggested=null}});
+ document.addEventListener('pagehide',()=>wake.disable());
+ new MutationObserver(()=>{if(wake.enabled()&&!box.open)wake.disable()}).observe(main,{childList:true,subtree:false});
+ new MutationObserver(()=>{if(wake.enabled()&&document.querySelector('header').inert)wake.disable()}).observe(document.querySelector('header'),{attributes:true,attributeFilter:['inert','style']});
+ return {open,toggleWake,close:()=>{voice.cancel();stopTess();box.close()},switchUser,pause:()=>{wake.disable();voice.cancel();stopTess();audio.pause()}}
 })()
 </script>
 <section id="offlinePanel" style="margin-top:24px;padding:16px">
-<details><summary>📲 Installer sur la tablette · version 49</summary>
+<details><summary>📲 Installer sur la tablette · version 50</summary>
 <p id="offlineState" role=status>Préparation du mode hors connexion…</p>
 <progress id="offlineProgress" aria-label="Fichiers disponibles" style="width:100%;accent-color:var(--accent);height:18px"></progress>
 <p id="offlineFiles" hidden></p>
