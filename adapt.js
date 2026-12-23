@@ -21,17 +21,17 @@ function updateSkill(r,q,ok){
  r.recent=[...(r.recent||[]),result].slice(-10)
  r.window=[...(r.window||[]),result].slice(-10)
  r.good=solo?[...new Set([...(r.good||[]),q])].slice(-10):r.good||[]
- const v=rates(r.window)
+ const v=rates(r.window.slice(-5))
  r.support=!ok||tries>=2||(!solo&&v.n>=3&&v.errors>=.5)
  if(!solo){r.due=Date.now()+86400000;r.ready=false}
  else if(r.due&&Date.now()>=r.due)r.due=0
  if(v.n<5)return
- const up=v.independent>=.8&&r.good.length>=3
+ const up=v.independent>=.8&&r.good.length>=3&&(!r.needFractionBasics||r.l!==0||r.fractionBasics?.length===5)
  const down=v.errors>.5&&result!=='A'
  if(up||down){
   r.ready=up&&r.l===2
   r.l=Math.max(0,Math.min(2,r.l+(up?1:-1)))
-  r.window=[];r.good=[];r.support=false
+  r.window=[];r.good=[];r.windowLevel=r.l;r.support=false
  }
 }
 function extraMath(k,l){
@@ -170,7 +170,7 @@ function personalItem(task){
  let best,score=Infinity
  for(let j=0;j<36;j++){
   const variant=task.focus?task.variant:j%3
-  const tier=task.focus?Math.max(0,task.previous-1):r.support||r.l===0?0:Math.floor(j/3)%(limit+1)
+  const tier=task.focus?Math.max(0,Math.min(r.l,task.previous-1)):r.support?Math.max(0,r.l-1):r.l
   const item=i===0?mathStory(s,tier,variant):wordStory(s,tier,variant)
   const value=Math.abs(predict(r,tier,variant)-.72)+Math.random()*.04+(d.seen[item[0]]?2:0)+(item[0]===cur?.[0]?10:0)
   if(value<score){score=value;best=item;best[6]={personal:true,tier,variant,repeat:!!task.focus}}
@@ -197,6 +197,7 @@ function mathStory(s,l,v){
   x=n;h='Cherche le nombre qui, multiplié par le nombre d’enfants, donne le total.';why=b*n+' ÷ '+b+' = '+x
  }else if(s==='Fractions'){
   const parts=l?c:1
+  if(l===0){const den=2+v%3,one=2+rand(3),total=den*one;return ['Combien font 1/'+den+' de '+total+' '+obj+' ?',String(one),'Partage en '+den+' groupes égaux.',[],0,s,null,total+' ÷ '+den+' = '+one+'.']}
   q=who+' colorie '+parts+'/'+b+' des '+b*n+' cases du dessin '+['du renard','du phare','de la fusée'][v]+'. Combien de cases '+(l===2?'restent à colorier':'sont coloriées')+' ?'
   x=(l===2?b-parts:parts)*n;h='Divise par le nombre du bas, puis compte les parts demandées.'
   why=b*n+' ÷ '+b+' = '+n+' par part. '+parts+' × '+n+' = '+parts*n+' cases coloriées'+(l===2?'. Il en reste '+(b*n)+' − '+parts*n+' = '+x:'')

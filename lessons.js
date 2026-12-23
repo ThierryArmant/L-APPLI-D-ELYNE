@@ -316,8 +316,8 @@ const guides={
   ""
  ],
  "Fractions": [
-  "Tu veux les trois quarts de 20 cartes.",
-  "Partage 20 en 4 paquets égaux de 5 cartes. Prends 3 paquets. Tu as 15 cartes et il en reste 5.",
+  "Une bande partagée en quatre parts égales : chaque part représente un quart. Puis imagine 8 cartes à partager en quatre groupes.",
+  "1. Partage 8 cartes en 4 groupes : 8 ÷ 4 = 2 cartes par groupe.<br>2. Un quart de 8 vaut 2 cartes.<br>3. Trois quarts de 8 valent 3 × 2 = 6 cartes.<br>4. Il reste 8 − 6 = 2 cartes.<br>Ensuite, tu peux utiliser la même méthode avec de plus grandes quantités.",
   "Dans 3/4, le dénominateur 4 dit en combien de parts égales partager. Le numérateur 3 dit combien de parts prendre.",
   "Combien vaut la moitié de 18 ?",
   "9",

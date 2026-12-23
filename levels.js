@@ -42,7 +42,8 @@ function levelsFor(i,k,t=0,mode='skill',v=''){
  mode==='memory'?['Phrase courte','Accords dans la phrase','Phrase longue ou accord difficile']:
  mode==='book'?['Retrouver les détails','Comprendre le récit','Interpréter les indices']:
  t?['Facteurs de 1 à 5','Toute la table','Facteur manquant']:
- i===0?['Petits nombres et repères','Calculs sans choix','Calculs plus complexes']:
+ s==='Fractions'?['Partager, colorier et lire','Fractions simples et équivalentes','Problèmes à plusieurs étapes']:
+ i===0?['Petits nombres et une étape','Appliquer la méthode','Calculs plus complexes']:
  workshops[s]?['Reconnaître un mot avec un indice','Retrouver sa définition','Résoudre une situation']:
  ['Reconnaître avec deux choix','Comparer et appliquer la règle','Analyser une phrase ou écrire la réponse']
  const startAt=n=>"launchLevel("+[i,k,t,"'"+mode+"'","'"+v+"'",n].join(',')+")"
@@ -118,17 +119,17 @@ function gradedPool(i,s,l){
 function advancedMath(k){
  const a=12+rand(39),b=3+rand(7),c=1+rand(b-1),m=a*b
  const [q,x,h,why]=[
- ['Lina a '+a+' billes. Elle en gagne '+b+' puis en donne '+c+'. Combien lui en reste-t-il ?',a+b-c,'Suis les deux changements dans l’ordre.',a+' + '+b+' − '+c],
- [b+' équipes reçoivent chacune '+a+' cartes et en rendent chacune '+c+'. Combien en gardent-elles en tout ?',b*(a-c),'Commence par une seule équipe.',b+' × ('+a+' − '+c+')'],
+ ['Lina a '+a+' billes. Elle en gagne '+b+' puis en donne '+c+'. Combien lui en reste-t-il ?',a+b-c,'Suis les deux changements dans l’ordre.','Je réunis les billes : '+a+' + '+b+' = '+(a+b)+'. Puis je retire '+c+' : '+(a+b)+' − '+c+' = '+(a+b-c)+'.'],
+ [b+' équipes reçoivent chacune '+a+' cartes et en rendent chacune '+c+'. Combien en gardent-elles en tout ?',b*(a-c),'Commence par une seule équipe.','Une équipe conserve '+a+' − '+c+' = '+(a-c)+' cartes. Pour '+b+' équipes : '+b+' × '+(a-c)+' = '+b*(a-c)+'.'],
  ['Pour '+(m+c)+' élèves, il faut des cars de '+a+' places à 120 € chacun. Coût minimal en euros ?',120*(b+1),'Un car même incomplet doit être payé.',b+' cars transportent '+m+' élèves. Il en reste '+c+'. Il faut donc '+(b+1)+' cars à 120 €.'],
  ['Sur '+m+' pages, tu lis '+c+'/'+b+' du livre. Combien de pages restent à lire ?',m-a*c,'Compte les parts non lues.',m+' ÷ '+b+' × '+(b-c)],
  ['Une corde mesure '+a+',25 m. On coupe '+b+',8 m. Combien reste-t-il en mètres ?',(a-b-.55).toFixed(2).replace('.',','),'Aligne les virgules. Écris les deux longueurs en centièmes.',a+',25 − '+b+',80'],
  ['Un rectangle de '+a+' cm de long a un périmètre de '+2*(a+b)+' cm. Quelle est son aire en cm² ?',m,'Le demi-périmètre donne la somme des deux dimensions.','Largeur : '+(a+b)+' − '+a+' = '+b+' cm. Aire : '+a+' × '+b],
- ['Un sac de '+b+' kg contient '+a+' g de noix et le reste en riz. Masse de riz en grammes ?',1000*b-a,'Convertis les kilogrammes avant de retirer les noix.',b+' × 1 000 − '+a],
- [b+' livres coûtent '+m+' €. Au même tarif, combien coûtent '+(b+c)+' livres avec 5 € de réduction sur le total ?',a*(b+c)-5,'Cherche le prix d’un livre. Applique la réduction une seule fois.',m+' ÷ '+b+' × '+(b+c)+' − 5'],
+ ['Un sac de '+b+' kg contient '+a+' g de noix et le reste en riz. Masse de riz en grammes ?',1000*b-a,'Convertis les kilogrammes avant de retirer les noix.','Je convertis '+b+' kg en grammes : '+b+' × 1 000 = '+b*1000+' g. Je retire les noix : '+b*1000+' − '+a+' = '+(1000*b-a)+' g.'],
+ [b+' livres coûtent '+m+' €. Au même tarif, combien coûtent '+(b+c)+' livres avec 5 € de réduction sur le total ?',a*(b+c)-5,'Cherche le prix d’un livre. Applique la réduction une seule fois.','Un livre coûte '+m+' ÷ '+b+' = '+a+' €. '+(b+c)+' livres coûtent '+a+' × '+(b+c)+' = '+a*(b+c)+' €. Je retire la remise : '+a*(b+c)+' − 5 = '+(a*(b+c)-5)+' €.'],
  ['On répète alternativement deux additions. Continue : '+[a,a+b,a+b+c,a+2*b+c,a+2*b+2*c].join(', ')+', …',a+3*b+2*c,'Compare le premier écart au troisième.','Les écarts alternent entre +'+b+' et +'+c+'.'],
- ['Un sac contient '+a+' billes rouges, '+b+' bleues et '+c+' vertes. On retire deux bleues. Combien de chances sur '+(a+b+c-2)+' de tirer au hasard une bille non rouge ?',b+c-2,'Quelles couleurs conviennent encore ?',b+' − 2 + '+c],
- ['Départ à 8 h 45 et arrivée à 10 h '+a+'. Il y a eu une pause de '+b+' minutes. Durée en mouvement en minutes ?',75+a-b,'Compte jusqu’à 9 h puis jusqu’à 10 h. Retire la pause.', '15 + 60 + '+a+' − '+b]
+ ['Un sac contient '+a+' billes rouges, '+b+' bleues et '+c+' vertes. On retire deux bleues. Combien de chances sur '+(a+b+c-2)+' de tirer au hasard une bille non rouge ?',b+c-2,'Quelles couleurs conviennent encore ?','Il reste '+b+' − 2 = '+(b-2)+' billes bleues. Les billes non rouges sont les bleues et les vertes : '+(b-2)+' + '+c+' = '+(b+c-2)+'.'],
+ ['Départ à 8 h 45 et arrivée à 10 h '+a+'. Il y a eu une pause de '+b+' minutes. Durée en mouvement en minutes ?',75+a-b,'Compte jusqu’à 9 h puis jusqu’à 10 h. Retire la pause.', 'De 8 h 45 à 9 h : 15 min. De 9 h à 10 h : 60 min. Puis '+a+' min. Total : '+(75+a)+' min. Je retire la pause : '+(75+a)+' − '+b+' = '+(75+a-b)+' min.']
  ][k-4]
  return [q,String(x),h,[],0,math[k],null,why+' → '+x]
 }
