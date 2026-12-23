@@ -69,29 +69,24 @@ const tessTutor=(()=>{
  }
  const fallback=['Relis attentivement. Puis fais une tentative.','Prends ton temps. À toi de chercher.','Essaie de justifier ton choix.'];
  let state=null,utterance=null,epoch=0;
- function stopSpeech(){epoch++;if(utterance){utterance=null;try{speechSynthesis.cancel()}catch{}}}
+ function stopSpeech(){epoch++;if(typeof tessSound!=='undefined')tessSound.stop()}
  function say(text,read=false,spoken=true){
   if(!state)return;
   if(!read&&!state.safe(text))text=fallback.find(state.safe)||'…';
   state.status.textContent=text;stopSpeech();
-  if(!spoken||!state.speak.checked||!state.soundAllowed()||!('speechSynthesis'in window)||!window.SpeechSynthesisUtterance)return;
-  const voices=speechSynthesis.getVoices().filter(v=>v.localService===true&&/^fr([-_]|$)/i.test(v.lang));
-  // Priorité aux voix féminines locales connues, sans présumer leur disponibilité.
-  const v=voices.find(v=>/hortense|julie|am[eé]lie|audrey|virginie|sylvie|marie|female|femme/i.test(v.name))||voices.find(v=>v.lang==='fr-FR')||voices[0];
-  if(!v){state.voiceInfo.textContent='Voix française locale indisponible : lis le message de Tess.';return}
-  state.beforeSpeak();const u=new SpeechSynthesisUtterance(text);u.voice=v;u.lang=v.lang;u.rate=.88;u.pitch=1.06;u.volume=.8;utterance=u;
-  u.onend=u.onerror=()=>{if(utterance===u)utterance=null};
-  try{speechSynthesis.speak(u)}catch{utterance=null}
+  if(!spoken||!state.speak.checked||!state.soundAllowed()||typeof tessSound==='undefined')return;
+  state.beforeSpeak();const st=state;
+  tessSound.speak(text,error=>{if(error&&state===st)st.b3Info.textContent=error},message=>{if(state===st)st.b3Info.textContent=message});
  }
  function unmount(){stopSpeech();if(state){state.micro.dispose();state=null}}
  function mount({host,topic,subject,question,markHelp,isDone,safe,beforeSpeak=()=>{},soundAllowed=()=>true,daily=()=>null}){
   unmount();if(!host)return;
   const section=document.createElement('section');section.className='tessTutor';section.setAttribute('aria-label','Tess, aide pédagogique');
-  section.innerHTML='<div class="tessTutorHead"><strong>🎧 Tess</strong><small>Je t’aide à trouver par toi-même.</small></div><div class="tessActions"><button type="button" class="tessListen" aria-pressed="false">🎙 Parler à Tess</button><button type="button" class="tessRead">🔊 Relire</button><button type="button" class="tessHint">💡 Un indice</button></div><p class="tessStatus" role="status" aria-live="polite">Dis-moi où tu bloques.</p><form class="tessForm"><input maxlength="180" aria-label="Écris à Tess" placeholder="Je ne comprends pas…"><button type="submit">Envoyer</button></form><div class="tessFoot"><label><input class="tessSpeak" type="checkbox" checked> Réponse vocale</label><button class="tessSetup" type="button" hidden>Installer le français hors connexion</button></div><small class="tessVoiceInfo"></small><small class="tessDailyInfo"></small>';
+  section.innerHTML='<div class="tessTutorHead"><strong>🎧 Tess</strong><small>Je t’aide à trouver par toi-même.</small></div><div class="tessActions"><button type="button" class="tessListen" aria-pressed="false">🎙 Parler à Tess</button><button type="button" class="tessRead">🔊 Relire</button><button type="button" class="tessHint">💡 Un indice</button></div><p class="tessStatus" role="status" aria-live="polite">Dis-moi où tu bloques.</p><form class="tessForm"><input maxlength="180" aria-label="Écris à Tess" placeholder="Je ne comprends pas…"><button type="submit">Envoyer</button></form><div class="tessFoot"><label><input class="tessSpeak" type="checkbox" checked> Réponse vocale</label><button class="tessSetup" type="button" hidden>Installer le français hors connexion</button></div><button type="button" class="tessVoiceInstall">Installer la voix B3</button><small class="tessB3Info"></small><small class="tessVoiceInfo"></small><small class="tessDailyInfo"></small>';
   host.insertAdjacentElement('afterend',section);
   const el=x=>section.querySelector(x),status=el('.tessStatus'),listen=el('.tessListen'),setup=el('.tessSetup');
   const st={section,status,speak:el('.tessSpeak'),voiceInfo:el('.tessVoiceInfo'),safe,markHelp,isDone,beforeSpeak,soundAllowed,kind:category(topic,subject,question()),question,hint:0,engaged:false,phase:'start'};
-  state=st;
+  st.b3Info=el('.tessB3Info');state=st;
   function refreshDaily(){const info=daily();if(info)el('.tessDailyInfo').textContent=tessDay.summary(info)}
   function command(text){
    if(state!==st||isDone())return;
@@ -111,7 +106,7 @@ const tessTutor=(()=>{
   el('.tessHint').onclick=()=>command('un indice');
   el('.tessForm').onsubmit=e=>{e.preventDefault();st.micro.cancel();const input=e.target.querySelector('input'),value=input.value;input.value='';if(value.trim())command(value)};
   st.speak.onchange=()=>{if(!st.speak.checked)stopSpeech()};
-  refreshDaily();st.micro.check();
+  if(typeof tessSound!=='undefined')tessSound.setup(el('.tessVoiceInstall'),el('.tessB3Info'));refreshDaily();st.micro.check();
  }
  function feedback(ok,finished){
   if(!state)return false;

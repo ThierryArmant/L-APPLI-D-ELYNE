@@ -1162,7 +1162,7 @@ if(profileLock.configured()||requested===null){document.querySelector('header').
 if(requested!==null&&/^[0-3]$/.test(requested))initial=Number(requested);choose(initial,false);if(first&&requested===null)profiles()
 }
 </script>
-<script src="safety.js?v=43"></script><script src="profile-lock.js?v=45"></script><script src="dictation.js?v=43"></script><script src="english-voices.js?v=18"></script><script src="homework.js?v=45"></script><script src="family.js?v=16"></script><script src="videos.js?v=43"></script><script src="french.js?v=16"></script><script src="history.js?v=21"></script><script src="lessons.js?v=43"></script><script src="lab.js?v=16"></script><script src="adapt.js?v=43"></script><script src="levels.js?v=43"></script><script src="english-course.js?v=43"></script><script src="foundation-math.js?v=43"></script><script src="fluence.js?v=43"></script><script>
+<script src="safety.js?v=43"></script><script src="profile-lock.js?v=46"></script><script src="dictation.js?v=43"></script><script src="english-voices.js?v=18"></script><script src="homework.js?v=45"></script><script src="family.js?v=16"></script><script src="videos.js?v=43"></script><script src="french.js?v=16"></script><script src="history.js?v=21"></script><script src="lessons.js?v=43"></script><script src="lab.js?v=16"></script><script src="adapt.js?v=43"></script><script src="levels.js?v=43"></script><script src="english-course.js?v=43"></script><script src="foundation-math.js?v=43"></script><script src="fluence.js?v=43"></script><script>
 
 for(const t of EN_COURSE.filter(t=>t.g==='CM')){
  if(!skills[6].includes(t.title))skills[6].push(t.title)
@@ -1235,7 +1235,7 @@ const originalSmallSteps=smallSteps;smallSteps=function(){if(cur[5]==='Fractions
 <section class="voiceBox" aria-label="Assistante musicale">
 <h3>🎧 Tess · Mon assistante</h3><div class="tessDayLine" id="tessDayLine" aria-live="polite"></div><div class="row"><button id="tessHomework" type="button">📝 Mes devoirs</button><button id="tessReading" type="button">📚 Une lecture</button></div>
 <button id="voiceListen" type="button" aria-pressed="false">🎙 Parler</button>
-<p id="voiceStatus" role="status" aria-live="polite">Dis-moi ce que tu veux écouter.</p><small id="voiceMicInfo" role="status"></small><label><input id="voiceSpoken" type="checkbox" checked> Tess me répond à voix haute (voix locale)</label>
+<p id="voiceStatus" role="status" aria-live="polite">Dis-moi ce que tu veux écouter.</p><small id="voiceMicInfo" role="status"></small><label><input id="voiceSpoken" type="checkbox" checked> Tess me répond à voix haute (B3)</label><button id="tessVoiceInstall" type="button">Installer la voix B3</button><small id="tessVoiceInfo" role="status"></small>
 <button id="voiceSetup" type="button" hidden>Installer le français hors connexion</button>
 <form id="voiceForm"><input type="text" id="voiceText" maxlength="160" placeholder="Mets du Santa" aria-label="Écris ta commande musicale" autocomplete="off"><button type="submit">OK</button></form>
 <details><summary>Que puis-je lui demander ?</summary><p>« Bonjour Tess » · « Quels sont mes devoirs ? » · « Pourquoi faire mes devoirs ? » · « Je veux lire » · « Je veux danser » · « Je suis triste » · « Qui es-tu ? » · « Conseille-moi une chanson » · « Mets du Santa » · « Joue Briller » · « Chanson suivante » · « Pause » · « Plus fort » · « Mes favoris » · « Ajoute à mes favoris ».</p><p><small>Micro activé uniquement sur demande. Aucune voix ni demande envoyée à un service externe. Tess consulte seulement ton agenda, tes lectures et tes musiques locales.</small></p></details>
@@ -1260,7 +1260,7 @@ const originalSmallSteps=smallSteps;smallSteps=function(){if(cur[5]==='Fractions
 <div id=songs></div>
 <p><small>Choisis des fichiers audio de cet appareil. Ils restent dans ce navigateur pour ton profil. Garde les originaux. Effacer les données du site efface aussi les playlists.</small></p>
 </dialog>
-<script src="music-library.js?v=43"></script><script src="music-voice.js?v=45"></script><script src="tess-day.js?v=45"></script><script src="tess-tutor.js?v=45"></script><script>
+<script src="music-library.js?v=43"></script><script src="music-voice.js?v=45"></script><script src="tess-day.js?v=45"></script><script src="tess-sound.js?v=46"></script><script src="tess-tutor.js?v=46"></script><script>
 const leisure=(()=>{
  const ui=id=>document.getElementById(id),box=ui('fun'),audio=new Audio()
  let db,owner=-1,lists=[],list=0,track=-1,url='',busy=false,history=[],bag=[],view='artists',artist=null,album=null,editFile=null,imageURLs=[]
@@ -1455,7 +1455,7 @@ const leisure=(()=>{
  ui('scrub').oninput=e=>audio.currentTime=Number(e.target.value)
  for(const id of ['randomSong','repeatSong'])ui(id).onclick=()=>{ui(id).setAttribute('aria-pressed',String(!on(id)));if(id==='randomSong'){bag=[];history=[]}}
  ui('repeatTrack').onclick=()=>{audio.loop=!audio.loop;ui('repeatTrack').setAttribute('aria-pressed',String(audio.loop))};ui('songVolume').oninput=e=>audio.volume=Number(e.target.value);audio.ontimeupdate=audio.ondurationchange=clock;audio.onplay=audio.onpause=status;audio.onended=()=>next(true)
- let suggested=null,tessUtterance=null,tessTimer=null,voiceVolume=null,dailyGrade='CM2';
+ let suggested=null,voiceVolume=null,dailyGrade='CM2';
  function refreshDaily(){const info=tessLocalDay(dailyGrade);ui('tessDayLine').textContent=tessDay.summary(info);return info}
  function goHomework(){voice.cancel();stopTess();suggested=null;box.close();if(dailyGrade==='CM2')homework();else location.href='college.html?profil='+active+'&classe='+parseInt(dailyGrade,10)+'&atelier=devoirs'}
  function goReading(kind='all'){voice.cancel();stopTess();suggested=null;box.close();if(kind==='bd')comicsShelf();else if(['perrault','fables','nuits'].includes(kind))classicCollection(kind);else readingLibrary()}
@@ -1467,19 +1467,14 @@ const leisure=(()=>{
   tessReply((support?'Si tu en as envie, tu peux aussi en parler à un adulte de confiance. ':'')+(mood==='calm'?'Je te propose une écoute tranquille : ':'Envie de bouger ? Je te propose : ')+meta(f).title+' de '+artistName(f)+'. Tu veux l’écouter ?');
  }
 
- function stopTess(){clearTimeout(tessTimer);const u=tessUtterance;tessUtterance=null;if(u&&window.speechSynthesis)window.speechSynthesis.cancel();if(voiceVolume!==null){audio.volume=voiceVolume;voiceVolume=null}}
+ function stopTess(){tessSound.stop();if(voiceVolume!==null){audio.volume=voiceVolume;voiceVolume=null}}
  function tessReply(text){
   ui('voiceStatus').textContent=text;stopTess();
-  if(!ui('voiceSpoken').checked||!window.speechSynthesis||!window.SpeechSynthesisUtterance)return;
-  // Aucun repli sur une voix réseau.
-  const voices=window.speechSynthesis.getVoices().filter(v=>v.localService===true&&/^fr([-_]|$)/i.test(v.lang));const v=voices.find(v=>/hortense|julie|am[eé]lie|audrey|virginie|sylvie|marie|female|femme/i.test(v.name))||voices.find(v=>v.lang==='fr-FR')||voices[0];
-  if(!v){ui('voiceMicInfo').textContent='Voix française locale indisponible : lis la réponse de Tess.';return}
-  const u=new SpeechSynthesisUtterance(text);u.voice=v;u.lang=v.lang;u.rate=.88;u.pitch=1.06;u.volume=.8;tessUtterance=u;
+  if(!ui('voiceSpoken').checked)return;
   voiceVolume=audio.volume;audio.volume=Math.min(audio.volume,.18);
-  u.onend=u.onerror=()=>{if(tessUtterance===u){tessUtterance=null;clearTimeout(tessTimer);if(voiceVolume!==null){audio.volume=voiceVolume;voiceVolume=null}}};
-  tessTimer=setTimeout(stopTess,22000);
-  try{window.speechSynthesis.speak(u)}catch{stopTess()}
+  tessSound.speak(text,error=>{if(voiceVolume!==null){audio.volume=voiceVolume;voiceVolume=null}if(error)ui('tessVoiceInfo').textContent=error},message=>ui('tessVoiceInfo').textContent=message);
  }
+ tessSound.setup(ui('tessVoiceInstall'),ui('tessVoiceInfo'));
  function voiceCommand(text){stopTess();
   if(!box.open||busy||owner!==active)return;
   const info=refreshDaily(),files=library()?.songs||[],reply=tessReply,request=tessDay.intent(text);let cmd=musicVoice.parse(text,files.map(meta));const tail=String(text).match(/\b(?:et|mais)\s+((?:mets|met|joue|lance|je veux ecouter|je veux écouter|je voudrais écouter).*)$/i);if(tail){const explicit=musicVoice.parse(tail[1],files.map(meta));if(['play','group'].includes(explicit.type))cmd=explicit}
@@ -1526,7 +1521,7 @@ const leisure=(()=>{
 })()
 </script>
 <section id="offlinePanel" style="margin-top:24px;padding:16px">
-<details><summary>📲 Installer sur la tablette · version 45</summary>
+<details><summary>📲 Installer sur la tablette · version 46</summary>
 <p id="offlineState" role=status>Préparation du mode hors connexion…</p>
 <progress id="offlineProgress" aria-label="Fichiers disponibles" style="width:100%;accent-color:var(--accent);height:18px"></progress>
 <p id="offlineFiles" hidden></p>
