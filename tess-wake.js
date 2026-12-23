@@ -1,4 +1,4 @@
-/* WAKE_RELEASE_50 — veille locale, opt-in, sans historique de parole. */
+/* WAKE_RELEASE_51 — veille locale, opt-in, sans historique de parole. */
 const tessWake=(()=>{
  const match=value=>{
   const q=String(value||'').trim();
@@ -29,7 +29,7 @@ const tessWake=(()=>{
      }
     };
     function again(){if(rec!==r)return;clearTimeout(watchdog);rec=null;try{r.abort()}catch{}if(!enabled||!allowed()){suspend();return}fastFailures=Date.now()-started<1200?fastFailures+1:0;if(fastFailures>=4){fail('La veille ne peut pas rester ouverte. Réactive-la si nécessaire.');return}retry=setTimeout(()=>launch(id),400)}
-    r.onend=again;r.onerror=e=>{if(rec!==r)return;if(e.error==='no-speech'){again();return}fail(e.error==='not-allowed'||e.error==='service-not-allowed'?'Micro refusé : veille désactivée.':'Veille locale indisponible : micro coupé.')};
+    r.onend=again;r.onerror=e=>{if(rec!==r)return;if(['no-speech','aborted','audio-capture'].includes(e.error)){again();return}fail(e.error==='not-allowed'||e.error==='service-not-allowed'?'Micro refusé : veille désactivée.':'Veille locale indisponible : micro coupé.')};
     show('starting','Préparation de la veille locale…');watchdog=setTimeout(()=>{if(rec===r)fail('Le micro ne s’ouvre pas. Veille désactivée.')},12000);r.start();
    }catch{fail('La veille locale ne peut pas démarrer.')}
   }
