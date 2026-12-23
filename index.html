@@ -1164,7 +1164,7 @@ if(profileLock.configured()||requested===null){document.querySelector('header').
 if(requested!==null&&/^[0-3]$/.test(requested))initial=Number(requested);choose(initial,false);if(first&&requested===null)profiles()
 }
 </script>
-<script src="safety.js?v=43"></script><script src="profile-lock.js?v=55"></script><script src="dictation.js?v=43"></script><script src="english-voices.js?v=18"></script><script src="homework.js?v=45"></script><script src="family.js?v=16"></script><script src="videos.js?v=43"></script><script src="french.js?v=16"></script><script src="history.js?v=21"></script><script src="lessons.js?v=43"></script><script src="lab.js?v=16"></script><script src="adapt.js?v=43"></script><script src="levels.js?v=43"></script><script src="english-course.js?v=43"></script><script src="foundation-math.js?v=43"></script><script src="fluence.js?v=43"></script><script>
+<script src="safety.js?v=43"></script><script src="profile-lock.js?v=56"></script><script src="dictation.js?v=43"></script><script src="english-voices.js?v=18"></script><script src="homework.js?v=45"></script><script src="family.js?v=16"></script><script src="videos.js?v=43"></script><script src="french.js?v=16"></script><script src="history.js?v=21"></script><script src="lessons.js?v=43"></script><script src="lab.js?v=16"></script><script src="adapt.js?v=43"></script><script src="levels.js?v=43"></script><script src="english-course.js?v=43"></script><script src="foundation-math.js?v=43"></script><script src="fluence.js?v=43"></script><script>
 
 for(const t of EN_COURSE.filter(t=>t.g==='CM')){
  if(!skills[6].includes(t.title))skills[6].push(t.title)
@@ -1262,7 +1262,7 @@ const originalSmallSteps=smallSteps;smallSteps=function(){if(cur[5]==='Fractions
 <div id=songs></div>
 <p><small>Choisis des fichiers audio de cet appareil. Ils restent dans ce navigateur pour ton profil. Garde les originaux. Effacer les données du site efface aussi les playlists.</small></p>
 </dialog>
-<script src="music-library.js?v=43"></script><script src="music-voice.js?v=55"></script><script src="tess-study.js?v=54"></script><script src="tess-wake.js?v=54"></script><script src="tess-day.js?v=49"></script><script src="tess-sound.js?v=52"></script><script src="tess-tutor.js?v=54"></script><script>
+<script src="music-library.js?v=43"></script><script src="music-voice.js?v=56"></script><script src="tess-study.js?v=54"></script><script src="tess-wake.js?v=54"></script><script src="tess-day.js?v=49"></script><script src="tess-sound.js?v=52"></script><script src="tess-tutor.js?v=56"></script><script>
 const leisure=(()=>{
  const ui=id=>document.getElementById(id),box=ui('fun'),audio=new Audio()
  let db,owner=-1,lists=[],list=0,track=-1,url='',busy=false,history=[],bag=[],view='artists',artist=null,album=null,voiceSelection=null,editFile=null,imageURLs=[]
@@ -1635,7 +1635,7 @@ const leisure=(()=>{
   if(ui('voiceSpoken').checked)tessSound.prepare();wake.enable()
  }
  function routeCommand(text){try{voiceCommand(text)}catch(e){commandActive=false;stopTess();ui('voiceStatus').textContent='Tess n’a pas pu traiter la demande. Réessaie.';scheduleWake();}}
- const voice=musicVoice.create({button:ui('voiceListen'),setup:ui('voiceSetup'),status:ui('voiceMicInfo'),allowed:()=>box.open&&!busy&&owner===active,onCommand:routeCommand,onListening:state=>{
+ const voice=musicVoice.create({silenceMs:text=>{if(tessWake.control(text))return 1000;return tessStudy.resolve(text,dailyGrade,primaryStudyCatalog())?1500:1000},button:ui('voiceListen'),setup:ui('voiceSetup'),status:ui('voiceMicInfo'),allowed:()=>box.open&&!busy&&owner===active,onCommand:routeCommand,onListening:state=>{
   micActive=state;
   if(state){choiceEpoch++;commandActive=false;suspendWake();stopTess();refreshDaily()}
   else scheduleWake();
@@ -1656,7 +1656,7 @@ const leisure=(()=>{
 })()
 </script>
 <section id="offlinePanel" style="margin-top:24px;padding:16px">
-<details><summary>📲 Installer sur la tablette · version 55</summary>
+<details><summary>📲 Installer sur la tablette · version 56</summary>
 <p id="offlineState" role=status>Préparation du mode hors connexion…</p>
 <progress id="offlineProgress" aria-label="Fichiers disponibles" style="width:100%;accent-color:var(--accent);height:18px"></progress>
 <p id="offlineFiles" hidden></p>

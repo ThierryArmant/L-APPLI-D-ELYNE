@@ -105,7 +105,7 @@ const tessTutor=(()=>{
    say('Je peux relire la question, t’aider à trouver une méthode ou te donner un indice. Dis-moi ce que tu préfères.');
   }
   st.command=command;
-  st.micro=musicVoice.create({button:listen,setup,status:st.voiceInfo,onCommand:command,allowed:()=>state===st&&!isDone()&&section.isConnected,onListening:v=>{st.listening=v;notify();if(v){stopSpeech();beforeSpeak();st.engaged=true;refreshDaily();status.textContent='Préparation du micro…'}else if(status.textContent==='Préparation du micro…')status.textContent='Écoute terminée.'}});
+  st.micro=musicVoice.create({silenceMs:1500,button:listen,setup,status:st.voiceInfo,onCommand:command,allowed:()=>state===st&&!isDone()&&section.isConnected,onListening:v=>{st.listening=v;notify();if(v){stopSpeech();beforeSpeak();st.engaged=true;refreshDaily();status.textContent='Préparation du micro…'}else if(status.textContent==='Préparation du micro…')status.textContent='Écoute terminée.'}});
   el('.tessRead').onclick=()=>command('relis la question');
   el('.tessHint').onclick=()=>command('un indice');
   el('.tessForm').onsubmit=e=>{e.preventDefault();st.micro.cancel();const input=e.target.querySelector('input'),value=input.value;input.value='';if(value.trim())command(value)};
@@ -122,7 +122,7 @@ const tessTutor=(()=>{
  }
  function cancel(){stopSpeech();state?.micro.cancel()}
  function available(){return !!(state&&state.section.isConnected&&!state.isDone())}
- function startVoice(tail=''){if(!available()||busy())return false;const st=state;st.section.scrollIntoView({block:'nearest'});if(tail.trim())st.command(tail);else st.micro.start();return true}
+ function startVoice(tail=''){if(!available()||busy())return false;const st=state;st.section.scrollIntoView({block:'nearest'});st.micro.start(tail);return true}
  if(typeof document!=='undefined'){document.addEventListener('visibilitychange',()=>{if(document.hidden)cancel()});document.addEventListener('pointerdown',e=>{if(state&&!state.section.contains(e.target))cancel()})}
  return {mount,unmount,cancel,feedback,category,intent,nextHint,guard,available,busy,startVoice};
 })();
