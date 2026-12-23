@@ -2,15 +2,15 @@
 const musicVoice=(()=>{
  const normalize=v=>String(v||'').toLowerCase().replace(/æ/g,'ae').replace(/œ/g,'oe').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
  const clean=v=>normalize(v).replace(/^(?:hey |salut |dis |coucou )?(?:tess)\b\s*/,'').replace(/\s*(?:s il te plait|merci)$/,'').trim();
- const aliases={'huntr x':['kpop demon hunters','k pop demon hunters','golden en francais','les chasseuses de demons'],'tous en scene 2':['sing 2','sing deux','tous en scene deux'],'vaeb':['vaeb','vaib'],'twice':['twice','twais'],'avicii':['avici','avitchi'],'nathan evans':['nathan evans']};
+ const aliases={'huntr x':['kpop demon hunters','k pop demon hunters','golden en francais','les chasseuses de demons'],'tous en scene 2':['sing 2','sing deux','tous en scene deux'],'vaeb':['vaeb','vaib'],'twice':['twice','twais'],'avicii':['avici','avitchi'],'nathan evans':['nathan evans'],'santa':['senta','la chanteuse santa','santa la chanteuse','centa']};
  function parse(text,tracks){
-  const q=clean(text)||normalize(text);
+  const q=(clean(text)||normalize(text)).replace(/^(?:bonjour |coucou |salut )?tess +/,'').replace(/^(?:alors |dis moi |s il te plait )+/,'');
   if(!q)return {type:'unknown'};
   const exact=(...items)=>items.includes(q);
   if(exact('pause','mets en pause','met en pause','fais pause','pause la musique'))return {type:'pause'};
   if(exact('stop','arrete','arrete la musique','stoppe la musique','coupe la musique','arrete de jouer'))return {type:'stop'};
   if(exact('reprends','reprends la musique','continue','lecture','joue','relance la musique'))return {type:'resume'};
-  if(exact('suivant','suivante','chanson suivante','morceau suivant','titre suivant','passe','passe a la suivante','change de chanson'))return {type:'next'};
+  if(exact('pas ca','pas celle la','une autre','un autre','une autre chanson','une autre musique','non une autre','choisis en une autre','change de musique','suivant','suivante','chanson suivante','morceau suivant','titre suivant','passe','passe a la suivante','change de chanson'))return {type:'next'};
   if(exact('precedent','precedente','chanson precedente','morceau precedent','titre precedent'))return {type:'prev'};
   if(exact('plus fort','monte le son','augmente le volume','augmente le son'))return {type:'volume',delta:.1};
   if(exact('moins fort','baisse le son','baisse le volume','moins de volume'))return {type:'volume',delta:-.1};
@@ -27,9 +27,9 @@ const musicVoice=(()=>{
   if(exact('je m ennuie','je veux danser','j ai envie de danser','je veux chanter','conseille moi une chanson','que me conseilles tu','tu me conseilles quoi'))return {type:'suggest'};
   if(exact('quelle est cette chanson','c est quoi cette chanson','qui chante','qu est ce que j ecoute','quel est ce titre'))return {type:'now'};
   if(exact('quelles musiques j ai','quelles chansons j ai','quels artistes j ai','qui est dans ma bibliotheque','qu est ce que je peux ecouter'))return {type:'catalog'};
-  if(exact('oui','oui je veux bien','vas y','d accord','non','non merci','pas maintenant'))return {type:'answer',yes:!q.startsWith('non')&&q!=='pas maintenant'};
+  if(exact('oui','oui je veux bien','oui vas y','oui merci','vas y','d accord','non','non merci','pas maintenant'))return {type:'answer',yes:!q.startsWith('non')&&q!=='pas maintenant'};
   if(exact('musique aleatoire','lecture aleatoire','mets de la musique','joue une chanson','surprends moi','mets une chanson','joue au hasard'))return {type:'random'};
-  const target=q.replace(/^(?:(?:est ce que tu peux|peux tu|tu peux) )?(?:mets moi|met moi|mets|met|joue moi|joue|lance moi|lance|je veux ecouter|je voudrais ecouter|fais moi ecouter|ecoute|cherche|trouve)\b\s*/,'').replace(/^(?:une chanson de |un morceau de |des chansons de |la chanson |le titre |l album |de la musique de |du |de la |de l |de |d )/,'').trim();
+  const target=q.replace(/^(?:(?:est ce que tu peux|peux tu|tu peux) )?(?:mets moi|met moi|mets|met|joue moi|joue|lance moi|lance|je veux ecouter|je voudrais ecouter|j aimerais ecouter|fais moi ecouter|ecoute|cherche moi|cherche|trouve moi|trouve|choisis moi|choisis|propose moi|conseille moi)\b\s*/,'').replace(/^(?:une chanson de |un morceau de |des chansons de |la chanson |le titre |l album |de la musique de |du |de la |de l |de |d )/,'').trim();
   if(!target||target.length<2)return {type:'unknown'};
   const candidates=tracks.map((m,i)=>({i,title:normalize(m.title),artist:normalize(m.artist),album:normalize(m.album)}));
   // Une correspondance exacte de titre prévaut. Les artistes/albums ne sélectionnent
@@ -45,11 +45,28 @@ const musicVoice=(()=>{
   found=candidates.filter(m=>m.title.startsWith(target+' ')||target===m.title+' de '+m.artist||target===m.title+' '+m.artist);
   if(found.length===1)return {type:'play',index:found[0].i};
   if(found.length>1)return {type:'ambiguous'};
+  // Intention naturelle : une ambiance ou une chanson à choisir, pas un titre inventé.
+  const selection=naturalSelection(q);
+  if(selection)return selection;
   return {type:'unknown'};
  }
- // MICRO_RELEASE_48 : écoute continue, validation volontaire, pauses tolérées.
+ // MUSIC_RELEASE_49
+ function naturalSelection(q){
+  if(/\b(youtube|tiktok|spotify|internet|google|deezer|telecharge|site|video)\b/.test(q))return null;
+  const music=/\b(musiques?|chansons?|morceaux?|titres?|sons?|quelque chose|un truc)\b/.test(q);
+  const wants=/\b(mets|met|joue|lance|trouve|cherche|choisis|propose|conseille|ecouter|ecoute|entendre|envie|voudrais|aimerais|donne|surprends)\b/.test(q);
+  if(!music||(!wants&&!/^(?:une|un|de la|des) /.test(q)))return null;
+  const calm=/\b(calme|douce|doux|tranquille|paisible|relax|relaxante|reposante|apaisante|detendre|reposer|dormir|chill|reconfortante)\b/.test(q);
+  const energy=/\b(danse|danser|bouge|bouger|dynamique|rythmee|rythme|energi[eq][a-z]*|joyeuse|joyeux|entrainante|ambianc[eé]|peche|motiver|motivation|festive|sport)\b/.test(q);
+  const broad=/\b(cool|sympa|sympathique|bien|bonne|jolie|beau|belle|geniale|top|super|preferee|plait|plaisir|au hasard|n importe|un truc|quelque chose)\b/.test(q)||/\b(?:une|un|de la|des) (?:musique|chanson|morceau|titre|son)\s*$/.test(q);
+  if(!calm&&!energy&&!broad)return null;
+  const mood=calm?'calm':energy?'energy':'any';
+  const suggests=/\b(propose|conseille|que me conseilles|tu me conseilles)\b/.test(q);
+  return {type:suggests?'moodSuggest':'moodPlay',mood};
+ }
+ // MICRO_RELEASE_49 : écoute continue, validation volontaire, pauses tolérées.
  function create({button,setup,status,onCommand,allowed,onListening=()=>{}}){
-  let recognition=null,timer=null,limit=null,retry=null,generation=0,preparing=false,disposed=false,listening=false,availableState=null,checkSerial=0;
+  let recognition=null,timer=null,limit=null,retry=null,idle=null,generation=0,preparing=false,disposed=false,listening=false,availableState=null,checkSerial=0;
   let session=null;
   const engine=()=>globalThis.SpeechRecognition||globalThis.webkitSpeechRecognition;
   const opts={langs:['fr-FR'],processLocally:true};
@@ -62,7 +79,7 @@ const musicVoice=(()=>{
    button.disabled=!!session?.finishing;
   }
   function cancel(){
-   generation++;preparing=false;clearTimeout(timer);clearTimeout(limit);clearTimeout(retry);
+   generation++;preparing=false;clearTimeout(timer);clearTimeout(limit);clearTimeout(retry);clearTimeout(idle);
    const r=recognition;recognition=null;session=null;if(r)try{r.abort()}catch{}
    setListening(false);buttons();
   }
@@ -76,7 +93,12 @@ const musicVoice=(()=>{
   }
   const combine=parts=>parts.map(x=>String(x||'').trim()).filter(Boolean).join(' ').trim();
   function transcript(s){return combine([...s.parts,...s.segment])}
-  function listeningText(s){const text=transcript(s);say('🔴 Je t’écoute. Prends ton temps. Appuie sur « J’ai terminé de parler » quand tu as fini.'+(text?'\nTu as dit : « '+text+' »':''))}
+  function listeningText(s){const text=transcript(s);say('🔴 Je t’écoute. Prends ton temps. Appuie sur « J’ai terminé de parler » ou attends 8 secondes de silence.'+(text?'\nTu as dit : « '+text+' »':''))}
+  function armIdle(s){
+   if(session!==s||s.finishing||s.speaking||!transcript(s)||s.idleArmed)return;
+   s.idleArmed=true;idle=setTimeout(()=>{s.idleArmed=false;if(session===s&&!s.finishing&&!s.speaking)finish(s)},8000);
+  }
+  function resetIdle(s){clearTimeout(idle);s.idleArmed=false}
   function deliver(s){
    if(session!==s)return;const text=transcript(s).slice(0,2000);cancel();
    if(!allowed()||disposed)return;
@@ -84,7 +106,7 @@ const musicVoice=(()=>{
    say('J’ai entendu : « '+text+' »');try{onCommand(text)}catch{say('Tess n’a pas pu traiter la demande. Réessaie ou écris-la.')}
   }
   function finish(s){
-   if(session!==s||s.finishing)return;s.finishing=true;buttons();clearTimeout(limit);clearTimeout(retry);clearTimeout(timer);
+   if(session!==s||s.finishing)return;s.finishing=true;buttons();clearTimeout(limit);clearTimeout(retry);clearTimeout(timer);clearTimeout(idle);
    say('Tess termine l’écoute…');const r=recognition;
    if(!r){deliver(s);return}
    // stop() laisse le moteur renvoyer les derniers mots, contrairement à abort().
@@ -97,8 +119,8 @@ const musicVoice=(()=>{
    if(s.finishing){deliver(s);return}
    if(!allowed()||disposed){cancel();return}
    // Garder les mots déjà reconnus, même si Chrome ferme une session entre deux phrases.
-   s.parts.push(...s.segment);s.segment=[];s.failures=Date.now()-s.began<1200?s.failures+1:0;
-   if(s.failures>=4){if(transcript(s))deliver(s);else{cancel();say('Le micro ne parvient pas à rester ouvert. Écris ta demande ou réessaie.')}return}
+   s.parts.push(...s.segment);s.segment=[];s.speaking=false;armIdle(s);s.failures=Date.now()-s.began<1200?s.failures+1:0;
+   if(s.failures>=4){if(transcript(s)){armIdle(s);say('Micro en pause. Tess répond dans quelques secondes ou quand tu appuies sur « J’ai terminé de parler ».')}else{cancel();say('Le micro ne parvient pas à rester ouvert. Écris ta demande ou réessaie.')}return}
    listeningText(s);retry=setTimeout(()=>{if(session===s&&!s.finishing)launch(s)},220);
   }
   function launch(s){
@@ -107,11 +129,14 @@ const musicVoice=(()=>{
     const R=engine(),r=new R();r.processLocally=true;if(r.processLocally!==true)throw Error('local');
     r.lang='fr-FR';r.continuous=true;r.interimResults=true;r.maxAlternatives=1;recognition=r;preparing=false;s.began=Date.now();buttons();
     r.onstart=()=>{if(recognition!==r||s.finishing)return;clearTimeout(timer);listeningText(s)};
+    r.onspeechstart=()=>{if(recognition===r&&session===s){s.speaking=true;resetIdle(s)}};
+    r.onspeechend=()=>{if(recognition===r&&session===s){s.speaking=false;armIdle(s)}};
     r.onresult=e=>{
      if(recognition!==r||session!==s)return;
      // SpeechRecognition fournit les résultats cumulatifs de cette session.
      // Remplacer les hypothèses provisoires au lieu de dupliquer les mots.
      const results=e.results||[];s.segment=Array.from(results,result=>result?.[0]?.transcript||'');
+     resetIdle(s);if(results.length&&Array.from(results).every(result=>result.isFinal===true)){s.speaking=false;armIdle(s)}
      
      if(!s.finishing)listeningText(s);
     };
@@ -132,7 +157,7 @@ const musicVoice=(()=>{
   }
   function begin(epoch){
    if(epoch!==generation||!allowed()||disposed){if(epoch===generation){cancel();say('Tess n’est pas prête. Réessaie dans un instant.')}return}
-   const s=session={parts:[],segment:[],finishing:false,failures:0,began:Date.now()};
+   const s=session={parts:[],segment:[],finishing:false,speaking:false,idleArmed:false,failures:0,began:Date.now()};
    // Limite de sécurité : aucune écoute perpétuelle, même en cas d’oubli.
    limit=setTimeout(()=>finish(s),90000);launch(s);
   }
@@ -157,5 +182,5 @@ const musicVoice=(()=>{
   button.onclick=start;
   return {cancel,check,dispose:()=>{disposed=true;cancel()}};
  }
- return {parse,create};
+ return {parse,create,naturalSelection};
 })();

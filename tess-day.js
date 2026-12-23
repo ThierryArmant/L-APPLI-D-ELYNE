@@ -25,7 +25,14 @@ const tessDay=(()=>{
  }
  const moodTitles={calm:['paradis','chanter le monde','generique de fin','i say a little prayer','your song saved my life'],energy:['briller','likey','roa','wellerman','recommence moi','the neverending story','the never ending story','let s go crazy','a sky full of stars','could have been me','break free','thunder']};
  function choices(tracks,mood){const terms=moodTitles[mood]||[];return tracks.map((t,i)=>({i,title:norm(t.title)})).filter(t=>terms.some(s=>t.title===s||t.title.startsWith(s+' '))).map(t=>t.i)}
+ function chooseSong(tracks,mood,excluded=[],favorite=[],random=Math.random){
+  const ids=tracks.map((_,i)=>i),matches=mood==='any'?ids:choices(tracks,mood);
+  if(!matches.length)return -1;
+  let candidates=matches.filter(i=>!excluded.includes(i));if(!candidates.length)candidates=matches;
+  const liked=candidates.filter(i=>favorite.includes(i));if(liked.length)candidates=liked;
+  return candidates[Math.min(candidates.length-1,Math.floor(random()*candidates.length))];
+ }
  function nextSong(tracks,mood,exclude=-1){let candidates=choices(tracks,mood).filter(i=>i!==exclude);return candidates.length?candidates[Math.floor(Math.random()*candidates.length)]:-1}
  const why='Les devoirs t’aident à revoir ce que tu as appris, à mémoriser et à comprendre ce qui est encore difficile. Petit à petit, tu deviens plus autonome et tu auras davantage de choix pour tes études et tes projets. L’important, c’est d’essayer et de progresser, pas d’être parfaite.';
- return {notes,summary,intent,nextSong,why};
+ return {notes,summary,intent,nextSong,chooseSong,why};
 })();
