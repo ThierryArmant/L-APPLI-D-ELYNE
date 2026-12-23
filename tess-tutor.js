@@ -31,6 +31,8 @@ const tessTutor=(()=>{
   repere:['Repère le lieu, l’époque ou les personnes dont parle la question.','Reviens à la frise, la carte ou au document de la leçon. Cherche un indice utile.','Compare tes hypothèses avec les informations vérifiées dans la leçon.'],
   science:['Repère ce que tu dois expliquer ou observer.','Imagine un schéma ou une situation semblable à celle de la leçon.','Choisis une explication qui correspond aux observations, puis vérifie dans la leçon.']
  };
+ // TUTOR_RELEASE_60 : une seconde pour les mathématiques, 1,5 pour les autres matières.
+ const delayForSubject=subject=>/\bmath(?:s|ematique|ematiques)?\b/.test(norm(subject))?1000:1500;
  function category(topic,subject,question){
   const k=norm(topic+' '+subject),q=norm(question);
   // Les questions de définition ou d'identification sont trop susceptibles
@@ -117,7 +119,7 @@ const tessTutor=(()=>{
    say('Je peux relire la question, t’aider à trouver une méthode ou te donner un indice. Dis-moi ce que tu préfères.');
   }
   st.command=command;
-  st.micro=musicVoice.create({silenceMs:1500,button:listen,setup,status:st.voiceInfo,onCommand:command,allowed:()=>state===st&&!isDone()&&section.isConnected,onListening:v=>{st.listening=v;notify();if(v){stopSpeech();beforeSpeak();st.engaged=true;refreshDaily();status.textContent='Préparation du micro…'}else if(status.textContent==='Préparation du micro…')status.textContent='Écoute terminée.'}});
+  st.micro=musicVoice.create({silenceMs:delayForSubject(subject),button:listen,setup,status:st.voiceInfo,onCommand:command,allowed:()=>state===st&&!isDone()&&section.isConnected,onListening:v=>{st.listening=v;notify();if(v){stopSpeech();beforeSpeak();st.engaged=true;refreshDaily();status.textContent='Préparation du micro…'}else if(status.textContent==='Préparation du micro…')status.textContent='Écoute terminée.'}});
   el('.tessRead').onclick=()=>command('relis la question');
   el('.tessHint').onclick=()=>command('un indice');
   el('.tessForm').onsubmit=e=>{e.preventDefault();st.micro.cancel();const input=e.target.querySelector('input'),value=input.value;input.value='';if(value.trim())command(value)};
@@ -136,5 +138,5 @@ const tessTutor=(()=>{
  function available(){return !!(state&&state.section.isConnected&&!state.isDone())}
  function startVoice(tail=''){if(!available()||busy())return false;const st=state;st.section.scrollIntoView({block:'nearest'});st.micro.start(tail);return true}
  if(typeof document!=='undefined'){document.addEventListener('visibilitychange',()=>{if(document.hidden)cancel()});document.addEventListener('pointerdown',e=>{if(state&&!state.section.contains(e.target))cancel()})}
- return {mount,unmount,cancel,feedback,category,intent,nextHint,guard,available,busy,startVoice};
+ return {mount,unmount,cancel,feedback,delayForSubject,category,intent,nextHint,guard,available,busy,startVoice};
 })();
