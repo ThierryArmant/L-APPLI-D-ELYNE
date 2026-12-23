@@ -47,16 +47,25 @@ const musicVoice=(()=>{
   if(found.length>1)return {type:'ambiguous'};
   return {type:'unknown'};
  }
- // MICRO_RELEASE_47 : état explicite et délai maximal de préparation.
+ // MICRO_RELEASE_48 : écoute continue, validation volontaire, pauses tolérées.
  function create({button,setup,status,onCommand,allowed,onListening=()=>{}}){
-  let recognition=null,timer=null,generation=0,preparing=false,disposed=false,listening=false,availableState=null,checkSerial=0;
+  let recognition=null,timer=null,limit=null,retry=null,generation=0,preparing=false,disposed=false,listening=false,availableState=null,checkSerial=0;
+  let session=null;
   const engine=()=>globalThis.SpeechRecognition||globalThis.webkitSpeechRecognition;
   const opts={langs:['fr-FR'],processLocally:true};
   const say=t=>status.textContent=t;
   const supported=()=>{try{const R=engine();return !!R&&typeof R.available==='function'&&'processLocally' in new R()}catch{return false}};
   const setListening=value=>{if(listening!==value){listening=value;onListening(value)}};
-  function buttons(){button.textContent=preparing?'⏳ Préparation du micro…':recognition?'■ Arrêter l’écoute':'🎙 Parler';button.setAttribute('aria-pressed',String(!!recognition||preparing))}
-  function cancel(){generation++;preparing=false;clearTimeout(timer);const r=recognition;recognition=null;if(r)try{r.abort()}catch{}setListening(false);buttons()}
+  function buttons(){
+   button.textContent=preparing?'⏳ Préparation du micro…':session?.finishing?'⏳ Tess termine l’écoute…':session?'✓ J’ai terminé de parler':'🎙 Parler';
+   button.setAttribute('aria-pressed',String(!!session||preparing));
+   button.disabled=!!session?.finishing;
+  }
+  function cancel(){
+   generation++;preparing=false;clearTimeout(timer);clearTimeout(limit);clearTimeout(retry);
+   const r=recognition;recognition=null;session=null;if(r)try{r.abort()}catch{}
+   setListening(false);buttons();
+  }
   function blocked(r){setup.hidden=!(r==='downloadable'||r==='downloading');say(r==='downloadable'||r==='downloading'?'Appuie sur « Installer le français hors connexion », puis sur Parler.':'Ce navigateur ne propose pas le micro français hors connexion. Écris ta demande juste en dessous.')}
   async function check(){
    const serial=++checkSerial,epoch=generation;
@@ -65,45 +74,83 @@ const musicVoice=(()=>{
     availableState=r;if(r==='available'){setup.hidden=true;say('Micro prêt. Appuie sur Parler.');return true}blocked(r);return false
    }catch{if(epoch===generation&&!disposed)say('Le micro local n’est pas accessible. Écris ta demande.');return false}
   }
-  function launch(epoch){
-   if(epoch!==generation||!allowed()||disposed){if(epoch===generation){cancel();say('Tess n’est pas prête. Réessaie dans un instant.')}return}
+  const combine=parts=>parts.map(x=>String(x||'').trim()).filter(Boolean).join(' ').trim();
+  function transcript(s){return combine([...s.parts,...s.segment])}
+  function listeningText(s){const text=transcript(s);say('🔴 Je t’écoute. Prends ton temps. Appuie sur « J’ai terminé de parler » quand tu as fini.'+(text?'\nTu as dit : « '+text+' »':''))}
+  function deliver(s){
+   if(session!==s)return;const text=transcript(s).slice(0,2000);cancel();
+   if(!allowed()||disposed)return;
+   if(!text){say('Je n’ai entendu aucun mot. Tu peux reprendre en appuyant sur Parler.');return}
+   say('J’ai entendu : « '+text+' »');try{onCommand(text)}catch{say('Tess n’a pas pu traiter la demande. Réessaie ou écris-la.')}
+  }
+  function finish(s){
+   if(session!==s||s.finishing)return;s.finishing=true;buttons();clearTimeout(limit);clearTimeout(retry);clearTimeout(timer);
+   say('Tess termine l’écoute…');const r=recognition;
+   if(!r){deliver(s);return}
+   // stop() laisse le moteur renvoyer les derniers mots, contrairement à abort().
+   timer=setTimeout(()=>deliver(s),3000);
+   try{r.stop()}catch{deliver(s)}
+  }
+  function resume(s,r){
+   if(session!==s||recognition!==r)return;
+   clearTimeout(timer);recognition=null;
+   if(s.finishing){deliver(s);return}
+   if(!allowed()||disposed){cancel();return}
+   // Garder les mots déjà reconnus, même si Chrome ferme une session entre deux phrases.
+   s.parts.push(...s.segment);s.segment=[];s.failures=Date.now()-s.began<1200?s.failures+1:0;
+   if(s.failures>=4){if(transcript(s))deliver(s);else{cancel();say('Le micro ne parvient pas à rester ouvert. Écris ta demande ou réessaie.')}return}
+   listeningText(s);retry=setTimeout(()=>{if(session===s&&!s.finishing)launch(s)},220);
+  }
+  function launch(s){
+   if(session!==s||!allowed()||disposed){if(session===s)cancel();return}
    try{
     const R=engine(),r=new R();r.processLocally=true;if(r.processLocally!==true)throw Error('local');
-    r.lang='fr-FR';r.continuous=false;r.interimResults=false;r.maxAlternatives=1;recognition=r;preparing=false;buttons();say('Ouverture du micro… Autorise-le si Chrome te le demande.');
-    r.onstart=()=>{if(recognition!==r)return;clearTimeout(timer);say('🔴 Je t’écoute… Parle maintenant.');timer=setTimeout(()=>{if(recognition===r){cancel();say('Temps d’écoute terminé. Appuie sur Parler pour réessayer.')}},15000)};
+    r.lang='fr-FR';r.continuous=true;r.interimResults=true;r.maxAlternatives=1;recognition=r;preparing=false;s.began=Date.now();buttons();
+    r.onstart=()=>{if(recognition!==r||s.finishing)return;clearTimeout(timer);listeningText(s)};
     r.onresult=e=>{
-     if(recognition!==r)return;const text=(e.results?.[0]?.[0]?.transcript||'').trim();
-     cancel();if(!allowed()||disposed)return;if(!text){say('Je n’ai entendu aucun mot. Réessaie.');return}
-     say('J’ai entendu : « '+text+' »');try{onCommand(text)}catch{say('Tess n’a pas pu traiter la demande. Réessaie ou écris-la.')}
+     if(recognition!==r||session!==s)return;
+     // SpeechRecognition fournit les résultats cumulatifs de cette session.
+     // Remplacer les hypothèses provisoires au lieu de dupliquer les mots.
+     const results=e.results||[];s.segment=Array.from(results,result=>result?.[0]?.transcript||'');
+     
+     if(!s.finishing)listeningText(s);
     };
-    r.onerror=e=>{if(recognition!==r)return;cancel();const err=e?.error;
+    r.onerror=e=>{
+     if(recognition!==r||session!==s)return;const err=e?.error;
+     if(s.finishing){deliver(s);return}
+     if(err==='no-speech'){resume(s,r);try{r.abort()}catch{}return}
+     cancel();
      if(err==='not-allowed'||err==='service-not-allowed')say('Micro refusé. Autorise le micro pour le Carnet dans les paramètres de Chrome et de l’appareil.');
      else if(err==='audio-capture')say('Aucun micro détecté. Vérifie le micro de l’appareil.');
      else if(err==='language-not-supported'){availableState=null;check()}
-     else if(err==='no-speech')say('Je n’ai pas entendu de parole. Réessaie.');
      else say('Reconnaissance locale indisponible. Écris ta demande ou réessaie.');
     };
-    r.onend=()=>{if(recognition!==r)return;cancel();say('Aucune phrase reconnue. Réessaie ou écris ta demande.')};
+    r.onend=()=>resume(s,r);
     clearTimeout(timer);timer=setTimeout(()=>{if(recognition===r){cancel();say('Le micro ne s’ouvre pas. Vérifie son autorisation dans Chrome.')}},12000);
-    r.start()
-   }catch{if(epoch===generation){cancel();say('Impossible d’ouvrir le micro local. Vérifie son autorisation ou écris ta demande.')}}
+    say('Ouverture du micro… Autorise-le si Chrome te le demande.');r.start()
+   }catch{if(session===s){cancel();say('Impossible d’ouvrir le micro local. Vérifie son autorisation ou écris ta demande.')}}
+  }
+  function begin(epoch){
+   if(epoch!==generation||!allowed()||disposed){if(epoch===generation){cancel();say('Tess n’est pas prête. Réessaie dans un instant.')}return}
+   const s=session={parts:[],segment:[],finishing:false,failures:0,began:Date.now()};
+   // Limite de sécurité : aucune écoute perpétuelle, même en cas d’oubli.
+   limit=setTimeout(()=>finish(s),90000);launch(s);
   }
   async function start(){
-   if(recognition||preparing){cancel();say('Micro arrêté.');return}
+   if(session){finish(session);return}
+   if(preparing){cancel();say('Micro arrêté.');return}
    if(disposed)return;if(!allowed()){say('Tess est en cours de chargement. Réessaie dans un instant.');return}
    const epoch=++generation;preparing=true;buttons();say('Préparation du micro hors connexion…');
    if(!supported()){cancel();blocked('unavailable');return}
-   // Stopper la voix et la musique avant l’écoute, jamais après le premier mot.
    setListening(true);
-   // Si le pack est déjà confirmé, conserver le geste utilisateur pour start().
-   if(availableState==='available'){launch(epoch);return}
+   if(availableState==='available'){begin(epoch);return}
    timer=setTimeout(()=>{if(epoch===generation){cancel();say('Le micro ne répond pas. Écris ta demande ou réessaie.')}},8000);
    try{
     const r=await engine().available(opts);
     if(epoch!==generation||disposed)return;
     if(!allowed()){cancel();say('Tess n’est pas prête. Réessaie.');return}
     availableState=r;if(r!=='available'){cancel();blocked(r);return}
-    launch(epoch)
+    begin(epoch)
    }catch{if(epoch===generation){cancel();say('Impossible de vérifier le micro hors connexion. Écris ta demande.')}}
   }
   setup.onclick=async()=>{if(!allowed()||!supported()||typeof engine().install!=='function'){say('Installation du français indisponible sur cet appareil.');return}cancel();setup.disabled=true;say('Installation du français hors connexion…');try{const ok=await engine().install(opts);if(allowed()){availableState=null;if(ok)await check();else say('Installation incomplète. Vérifie la connexion et réessaie.')}}catch{if(allowed())say('Impossible d’installer le français.')}finally{setup.disabled=false}};
