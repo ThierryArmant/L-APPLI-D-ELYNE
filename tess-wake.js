@@ -1,8 +1,8 @@
-/* WAKE_RELEASE_52 — veille locale, opt-in, sans historique de parole. */
+/* WAKE_RELEASE_53 — veille locale, opt-in, sans historique de parole. */
 const tessWake=(()=>{
  const match=value=>{
   const q=String(value||'').trim();
-  const hit=/^(?:[\s\p{P}]*)(?:coucou)[\s,!.?]+(?:tess|tesse)\b[\s\p{P}]*/iu.exec(q);
+  const hit=/^(?:[\s\p{P}]*)(?:coucou[\s,!.?]+)?(?:tess|tesse)\b[\s\p{P}]*/iu.exec(q);
   if(!hit)return /^coucou[\s,!.?]+(?:tes|test)[\s\p{P}]*$/iu.test(q)?'':null;return q.slice(hit[0].length).trim();
  };
  function create({allowed,onWake,onState}){
@@ -18,7 +18,7 @@ const tessWake=(()=>{
    try{
     const R=engine(),r=new R();r.processLocally=true;if(r.processLocally!==true)throw Error('local');
     r.lang='fr-FR';r.continuous=true;r.interimResults=false;r.maxAlternatives=1;rec=r;started=Date.now();
-    r.onstart=()=>{if(rec===r){clearTimeout(watchdog);show('on','🎙 Veille locale active · dis « Coucou Tess ».')}};
+    r.onstart=()=>{if(rec===r){clearTimeout(watchdog);show('on','🎙 Veille locale active · dis « Tess ».')}};
     r.onresult=e=>{
      if(rec!==r||!enabled||!allowed())return;
      // Ne conserve ni n’affiche les mots ambiants ; seul un appel exact déclenche Tess.
