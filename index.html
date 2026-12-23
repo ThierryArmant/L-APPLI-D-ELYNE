@@ -299,6 +299,15 @@ body .videoHelp{background:#ffefd2;color:#65370b;border:2px solid #cf8b36;min-he
 .workedCorrection h3{margin:0 0 10px;font-size:19px;color:#243b50}
 .workedCorrection ol{padding-left:24px;margin:6px 0;line-height:1.55}.workedCorrection li{padding:5px 0;overflow-wrap:anywhere}
 .workedCorrection .finalResult{font-size:20px;margin-top:8px;color:#135b37;font-weight:750;border-top:1px solid #d5e0e8;padding-top:9px}
+
+button.subjectCard{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:4px;min-height:110px;text-align:left;color:#233556!important;padding:16px;border:1px solid #ffffff80}
+button.subjectCard i{font-style:normal;font-size:30px;line-height:1.15}
+button.subjectCard b{font-size:clamp(16px,2.1vw,20px);line-height:1.2}
+button.subjectCard small{font-size:13px;font-weight:600;line-height:1.3;color:#46536d}
+button.subjectCard:hover{filter:brightness(.98);border-color:#715ea9}
+.lessonSubjectTitle{display:flex;align-items:center;gap:10px}
+.lessonSubjectTitle span{font-size:27px}
+@media(max-width:600px){button.subjectCard{padding:12px;min-height:102px}button.subjectCard i{font-size:25px}button.subjectCard small{font-size:12px}}
 </style><header><button hidden id=lockNow onclick="profileLock.lock()">🔒 Verrouiller</button><button onclick="home()">Mon carnet</button><button onclick="returnProfiles()">Changer de profil</button><button id=menu aria-expanded="false" aria-controls=links onclick="this.setAttribute('aria-expanded',this.getAttribute('aria-expanded')!=='true')">☰ Menu</button><nav id=links><button onclick="notebook()">Leçons</button><button id=audioMenu onclick="audioSettings()">🔊 Voix</button><button id=profile onclick="profiles()">Personnaliser mon profil</button><button onclick="books()">Lecture</button><button onclick="album()">Mes cartes</button><button onclick="leisure.open()">♫ Loisirs</button><button onclick="stats()">Progrès</button></nav></header><main></main><dialog></dialog>
 <script>
 const $=s=>document.querySelector(s),main=$('main'),pop=$('dialog'),rand=n=>Math.floor(Math.random()*n),pick=a=>a[rand(a.length)],shuffle=a=>{a=[...a];for(let i=a.length-1;i;i--){let j=rand(i+1);[a[i],a[j]]=[a[j],a[i]]}return a},btn=(label,fn,c='')=>'<button class="'+c+'" onclick="'+fn+'">'+label+'</button>'
@@ -522,7 +531,12 @@ function resumeTask(){
  bookId=pausedTask.bookId;again=pausedTask.again
  main.replaceChildren(pausedTask.page);pausedTask=null;scrollTo(0,0)
 }
-function home(){show('<div class=hero><div><small>'+themes[theme(active)].toUpperCase()+' • CM2</small><h1>Bonjour'+(readKey('cm2Name'+active)?' '+nameMarkup(active):'')+' !</h1><p><small>'+meter()+'</small></p></div>'+scene()+'</div>'+'<div class=row>'+btn('♫ Loisirs','leisure.open()','go')+btn('Mes devoirs · ONE','homework()')+btn('✎ Dictées au stylet','dictations()')+'</div><section style="margin-top:14px;padding:18px"><h2>Choisir ma classe</h2><div class=row><b>CM1 / CM2 ✓</b> '+[6,5,4,3].map(g=>btn(g+'e','openCollege('+g+')')).join('')+'</div></section><h2 id=subjects>Mes matières</h2><div class=grid>'+names.map((n,i)=>btn('<i>'+['🧮','✍️','🏛️','🌍','🔬','📚','💬','🤝','🎨'][i]+'</i><b>'+n+'</b><small>'+desc[i]+'</small>','openTopic('+i+')','tile" style="background:'+['#ffebc7','#e7e1ff','#ffdfd8','#daf1fc','#daf2df','#fbe1ed'][i%6])).join('')+'</div>')}
+const subjectIconsCM=['🧮','✍️','🏛️','🌍','🔬','📚','💬','🤝','🎨']
+const subjectColorsCM=['#ffebc7','#e7e1ff','#ffdfd8','#daf1fc','#daf2df','#fbe1ed','#fff0d3','#e5ebff','#fce0d4']
+function subjectCard(i,action){
+ return btn('<i aria-hidden="true">'+subjectIconsCM[i]+'</i><b>'+names[i]+'</b><small>'+desc[i]+'</small>',action,'tile subjectCard" style="background:'+subjectColorsCM[i])
+}
+function home(){show('<div class=hero><div><small>'+themes[theme(active)].toUpperCase()+' • CM2</small><h1>Bonjour'+(readKey('cm2Name'+active)?' '+nameMarkup(active):'')+' !</h1><p><small>'+meter()+'</small></p></div>'+scene()+'</div>'+'<div class=row>'+btn('♫ Loisirs','leisure.open()','go')+btn('Mes devoirs · ONE','homework()')+btn('✎ Dictées au stylet','dictations()')+'</div><section style="margin-top:14px;padding:18px"><h2>Choisir ma classe</h2><div class=row><b>CM1 / CM2 ✓</b> '+[6,5,4,3].map(g=>btn(g+'e','openCollege('+g+')')).join('')+'</div></section><h2 id=subjects>Mes matières</h2><div class=grid>'+names.map((n,i)=>subjectCard(i,'openTopic('+i+')')).join('')+'</div>')}
 const math=['Addition','Soustraction','Multiplication','Division','Problèmes CE2','Problèmes CM1','Problèmes CM2','Fractions','Décimaux','Géométrie','Mesures','Proportionnalité','Logique','Probabilités','Durées']
 function calc(k,t){let a=12+rand(77),b=2+rand(8),c=2+rand(9),m=t||b,n=1+rand(10),r=rand(b-1)+1,f=x=>x.toFixed(1).replace('.',','),v=a*b
 let [q,x,h]=[
@@ -1136,7 +1150,7 @@ if(profileLock.configured()||requested===null){document.querySelector('header').
 if(requested!==null&&/^[0-3]$/.test(requested))initial=Number(requested);choose(initial,false);if(first&&requested===null)profiles()
 }
 </script>
-<script src="safety.js?v=38"></script><script src="profile-lock.js?v=38"></script><script src="dictation.js?v=38"></script><script src="english-voices.js?v=18"></script><script src="homework.js?v=16"></script><script src="family.js?v=16"></script><script src="videos.js?v=38"></script><script src="french.js?v=16"></script><script src="history.js?v=21"></script><script src="lessons.js?v=38"></script><script src="lab.js?v=16"></script><script src="adapt.js?v=38"></script><script src="levels.js?v=38"></script><script src="english-course.js?v=38"></script><script src="foundation-math.js?v=38"></script><script>
+<script src="safety.js?v=39"></script><script src="profile-lock.js?v=39"></script><script src="dictation.js?v=39"></script><script src="english-voices.js?v=18"></script><script src="homework.js?v=16"></script><script src="family.js?v=16"></script><script src="videos.js?v=39"></script><script src="french.js?v=16"></script><script src="history.js?v=21"></script><script src="lessons.js?v=39"></script><script src="lab.js?v=16"></script><script src="adapt.js?v=39"></script><script src="levels.js?v=39"></script><script src="english-course.js?v=39"></script><script src="foundation-math.js?v=39"></script><script>
 
 for(const t of EN_COURSE.filter(t=>t.g==='CM')){
  if(!skills[6].includes(t.title))skills[6].push(t.title)
@@ -1356,7 +1370,7 @@ const leisure=(()=>{
 })()
 </script>
 <section id="offlinePanel" style="margin-top:24px;padding:16px">
-<details><summary>📲 Installer sur la tablette · version 38</summary>
+<details><summary>📲 Installer sur la tablette · version 39</summary>
 <p id="offlineState" role=status>Préparation du mode hors connexion…</p>
 <progress id="offlineProgress" aria-label="Fichiers disponibles" style="width:100%;accent-color:var(--accent);height:18px"></progress>
 <p id="offlineFiles" hidden></p>

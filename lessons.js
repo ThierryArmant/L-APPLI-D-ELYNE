@@ -159,8 +159,8 @@ function lessonLinks(i,inside=true){
 function subjects(i){return i===5?['Lecture']:i===1?[...skills[i],'Dictée mémoire']:skills[i]}
 function catalogue(i,inside){
  const all=i==null
- let result=all?'<h2>Toutes les leçons</h2>':btn('← Toutes les leçons',inside?'browseLessons()':'notebook()')+'<h2>'+names[i]+'</h2>'
- if(all)return result+'<div class=grid>'+names.map((n,j)=>btn(n,(inside?'browseLessons':'notebook')+'('+j+')','tile')).join('')+'</div>'
+ let result=all?'<h2>Toutes les leçons</h2>':btn('← Toutes les leçons',inside?'browseLessons()':'notebook()')+'<h2 class="lessonSubjectTitle"><span aria-hidden="true">'+subjectIconsCM[i]+'</span>'+names[i]+'</h2>'
+ if(all)return result+'<div class=grid>'+names.map((n,j)=>subjectCard(j,(inside?'browseLessons':'notebook')+'('+j+')')).join('')+'</div>'
  for(let j=0;j<names.length;j++){
   if(!all&&i!==j)continue
   result+='<div class=grid>'+subjects(j).map((s,k)=>btn(s,'readTopic('+j+','+k+','+inside+')','tile')).join('')+'</div>'
