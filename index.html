@@ -308,10 +308,10 @@ button.subjectCard:hover{filter:brightness(.98);border-color:#715ea9}
 .lessonSubjectTitle{display:flex;align-items:center;gap:10px}
 .lessonSubjectTitle span{font-size:27px}
 @media(max-width:600px){button.subjectCard{padding:12px;min-height:102px}button.subjectCard i{font-size:25px}button.subjectCard small{font-size:12px}}
-</style><header><button hidden id=lockNow onclick="profileLock.lock()">🔒 Verrouiller</button><button onclick="home()">Mon carnet</button><button onclick="returnProfiles()">Changer de profil</button><button id=menu aria-expanded="false" aria-controls=links onclick="this.setAttribute('aria-expanded',this.getAttribute('aria-expanded')!=='true')">☰ Menu</button><nav id=links><button onclick="notebook()">Leçons</button><button id=audioMenu onclick="audioSettings()">🔊 Voix</button><button id=profile onclick="profiles()">Personnaliser mon profil</button><button onclick="books()">Lecture</button><button onclick="album()">Mes cartes</button><button onclick="leisure.open()">♫ Loisirs</button><button onclick="stats()">Progrès</button></nav></header><main></main><dialog></dialog>
+</style><header><button hidden id=lockNow onclick="profileLock.lock()">🔒 Verrouiller</button><button onclick="home()">Mon carnet</button><button onclick="returnProfiles()">Changer de profil</button><button id=menu aria-expanded="false" aria-controls=links onclick="this.setAttribute('aria-expanded',this.getAttribute('aria-expanded')!=='true')">☰ Menu</button><nav id=links><button onclick="notebook()">Leçons</button><button id=audioMenu onclick="audioSettings()">🔊 Voix</button><button id=profile onclick="profiles()">Personnaliser mon profil</button><button onclick="books()">Lecture</button><button onclick="album()">Mes cartes</button><button onclick="leisure.open()">♫ Ma musique</button><button onclick="readingLibrary()">📚 Mes lectures plaisir</button><button onclick="stats()">Progrès</button></nav></header><main></main><dialog></dialog>
 <script>
 const $=s=>document.querySelector(s),main=$('main'),pop=$('dialog'),rand=n=>Math.floor(Math.random()*n),pick=a=>a[rand(a.length)],shuffle=a=>{a=[...a];for(let i=a.length-1;i;i--){let j=rand(i+1);[a[i],a[j]]=[a[j],a[i]]}return a},btn=(label,fn,c='')=>'<button class="'+c+'" onclick="'+fn+'">'+label+'</button>'
-function emptyProgress(){return {stars:0,log:{},read:[],retry:[],seen:{}}}
+function emptyProgress(){return {stars:0,log:{},read:[],retry:[],seen:{},fluence:[]}}
 let d=emptyProgress(),timer,voice=true
 const player=new Audio()
 let muted=false,lastClip=0,streak=0,errors=0
@@ -436,7 +436,7 @@ function openCarnet(i,greet=true){
  avatarHeader()
  home()
  const route=new URLSearchParams(location.search),work=route.get('atelier'),g=route.get('classe')
- if((['dictee','anglais','loisirs'].includes(work))&&['6e','5e','4e','3e','CM2'].includes(g)){history.replaceState(null,'',location.pathname);if(work==='dictee')dictations(g);else if(work==='anglais')englishPage(g);else leisure.open();return}
+ if((['dictee','anglais','loisirs','musique','lectures'].includes(work))&&['6e','5e','4e','3e','CM2'].includes(g)){history.replaceState(null,'',location.pathname);if(work==='dictee')dictations(g);else if(work==='anglais')englishPage(g);else if(work==='lectures')readingLibrary();else leisure.open();return}
  // Accueil silencieux, aucun message automatique à l’ouverture du profil.
 }
 const themes=['Forêt','Île tropicale','K-pop • Chasseuses','Nuit étoilée']
@@ -507,7 +507,7 @@ function resetAvatar(i){if(!profileLock.canEdit(i))return;writeKey('cm2Image'+i,
 function profiles(){show('<h1>Qui joue ?</h1><p>Choisis ton ambiance puis touche un portrait pour jouer. Utilise « Renommer » pour choisir ton prénom ou ton surnom. Le nom et le portrait restent sur cet appareil, en dehors de la sauvegarde.</p><div class=grid>'+avatars.map((a,i)=>!profileLock.canEdit(i)?profileLock.tile(i):'<div style="text-align:center">'+btn('<div style="max-width:145px;margin:0 auto 12px">'+portrait(i)+'</div>'+nameMarkup(i)+(active===i?' ✓':''),'choose('+i+')','tile" style="width:100%;text-align:center')+'<p>'+btn('Renommer','renameProfile('+i+')','renameProfile')+'</p><p><select aria-label="Ambiance du profil '+(i+1)+'" onchange="setTheme('+i+',this.value)">'+themes.map((t,j)=>'<option value="'+j+'" '+(theme(i)===j?'selected':'')+'>'+t+'</option>').join('')+'</select></p><p><label class=btn style="display:block;font-size:14px">Choisir une image<input hidden type=file accept="image/png,image/jpeg,image/webp,.webp,.jpg,.jpeg,.png" onchange="customAvatar('+i+',this.files[0]);this.value=null"></label></p>'+btn('Image d’origine','resetAvatar('+i+')')+'<p>'+profileLock.controls(i)+'</p></div>').join('')+'</div><p>Chaque profil garde ses cartes et ses progrès dans ce navigateur. Les verrous sont propres à ce navigateur.</p>'+(profileLock.configured()?btn('Modifier le code parent','profileLock.manage(-1)')+' '+btn('Installer les vidéos · Parents','localFilms.manage(Object.keys(guides).sort().map(k=>[\'primary:\'+k,k]))') :btn('Créer le code parent','profileLock.manage(-1)')) )}
 
 function save(){sessions.set(active,d);return writeKey(storageKey,JSON.stringify(d))}
-function show(h){if(typeof enStop==='function')enStop();window.stopPen?.();$('#menu')?.setAttribute?.('aria-expanded','false');player.pause();clearInterval(timer);main.innerHTML=h;if(pausedTask){const anchor=main.querySelector('#subjects')||main.querySelector('h1');if(anchor)anchor.insertAdjacentHTML('afterend',btn('Reprendre mon exercice','resumeTask()','go'))}scrollTo(0,0)}
+function show(h){if(typeof fluenceCancel==="function")fluenceCancel();if(typeof enStop==='function')enStop();window.stopPen?.();$('#menu')?.setAttribute?.('aria-expanded','false');player.pause();clearInterval(timer);main.innerHTML=h;if(pausedTask){const anchor=main.querySelector('#subjects')||main.querySelector('h1');if(anchor)anchor.insertAdjacentHTML('afterend',btn('Reprendre mon exercice','resumeTask()','go'))}scrollTo(0,0)}
 const animals='Renard,Chouette,Faon,Hérisson,Dauphin,Phoque,Hippocampe,Tortue,Tigre,Panda,Toucan,Caméléon,Licorne,Dragon,Phénix,Chat ailé'.split(','),worlds=['Bois dorés','Océan de lune','Jungle secrète','Ciel magique'],editions=['Aube','Soleil','Crépuscule','Nuit étoilée'],count=()=>Math.min(64,Math.floor((d.stars+2)/3))
 function card(i){let j=i%16;return '<div class=animal style="background-position:'+j%4*100/3+'% '+Math.floor(j/4)*100/3+'%;filter:hue-rotate('+Math.floor(i/16)*62+'deg)"></div>'+animals[j]+'<br><small>N° '+(i+1)+' · '+editions[Math.floor(i/16)]+'</small>'}
 function reveal(i,newly=false){pop.innerHTML='<h2>'+(newly?'Carte gagnée !':worlds[Math.floor(i%16/4)])+'</h2><div class=card>'+card(i)+'</div><p>'+btn('Fermer','silence();pop.close()','go')+'</p>';pop.showModal()}
@@ -536,7 +536,7 @@ const subjectColorsCM=['#ffebc7','#e7e1ff','#ffdfd8','#daf1fc','#daf2df','#fbe1e
 function subjectCard(i,action){
  return btn('<i aria-hidden="true">'+subjectIconsCM[i]+'</i><b>'+names[i]+'</b><small>'+desc[i]+'</small>',action,'tile subjectCard" style="background:'+subjectColorsCM[i])
 }
-function home(){show('<div class=hero><div><small>'+themes[theme(active)].toUpperCase()+' • CM2</small><h1>Bonjour'+(readKey('cm2Name'+active)?' '+nameMarkup(active):'')+' !</h1><p><small>'+meter()+'</small></p></div>'+scene()+'</div>'+'<div class=row>'+btn('♫ Loisirs','leisure.open()','go')+btn('Mes devoirs · ONE','homework()')+'</div><section style="margin-top:14px;padding:18px"><h2>Choisir ma classe</h2><div class=row><b>CM1 / CM2 ✓</b> '+[6,5,4,3].map(g=>btn(g+'e','openCollege('+g+')')).join('')+'</div></section><h2 id=subjects>Mes matières</h2><div class=grid>'+names.map((n,i)=>subjectCard(i,'openTopic('+i+')')).join('')+'</div>')}
+function home(){show('<div class=hero><div><small>'+themes[theme(active)].toUpperCase()+' • CM2</small><h1>Bonjour'+(readKey('cm2Name'+active)?' '+nameMarkup(active):'')+' !</h1><p><small>'+meter()+'</small></p></div>'+scene()+'</div>'+'<div class=row>'+btn('♫ Ma musique','leisure.open()','go')+btn('📚 Mes lectures plaisir','readingLibrary()')+btn('Mes devoirs · ONE','homework()')+'</div><section style="margin-top:14px;padding:18px"><h2>Choisir ma classe</h2><div class=row><b>CM1 / CM2 ✓</b> '+[6,5,4,3].map(g=>btn(g+'e','openCollege('+g+')')).join('')+'</div></section><h2 id=subjects>Mes matières</h2><div class=grid>'+names.map((n,i)=>subjectCard(i,'openTopic('+i+')')).join('')+'</div>')}
 const math=['Addition','Soustraction','Multiplication','Division','Problèmes CE2','Problèmes CM1','Problèmes CM2','Fractions','Décimaux','Géométrie','Mesures','Proportionnalité','Logique','Probabilités','Durées']
 function calc(k,t){let a=12+rand(77),b=2+rand(8),c=2+rand(9),m=t||b,n=1+rand(10),r=rand(b-1)+1,f=x=>x.toFixed(1).replace('.',','),v=a*b
 let [q,x,h]=[
@@ -1013,7 +1013,7 @@ const classicsCatalog=[{"id":"perrault-0","title":"Le petit Chaperon rouge","typ
 const classicsNames={perrault:'Contes de Perrault',fables:'Fables de La Fontaine',nuits:'Les Mille et Une Nuits'};
 const classicCache=new Map();let classicSize=19;try{classicSize=Number(localStorage.getItem('classicSize')||19)}catch{}if(![17,19,21,24,27].includes(classicSize))classicSize=19;
 const classicEscape=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-function readingLibrary(){show(btn('← Loisirs','leisure.open()')+'<h1>Ma bibliothèque</h1><p>Choisis une lecture. Tous les récits sont complets et disponibles sans Internet après la préparation hors connexion.</p><div class=grid>'+[['🧙','BD · Pepper &amp; Carrot','6 épisodes illustrés','comicsShelf()'],['👑','Les contes de Perrault','10 contes illustrés','classicCollection(\'perrault\')'],['🦊','Fables de La Fontaine','12 livres · 246 textes illustrés','classicCollection(\'fables\')'],['🪔','Les Mille et Une Nuits','3 contes illustrés','classicCollection(\'nuits\')']].map(([icon,title,sub,action])=>btn('<i style="font-size:38px">'+icon+'</i><b>'+title+'</b><small>'+sub+'</small>',action,'tile')).join('')+'</div>')}
+function readingLibrary(){show(btn('← Accueil','home()')+'<h1>Mes lectures plaisir</h1><p>Choisis une lecture. Tous les récits sont complets et disponibles sans Internet après la préparation hors connexion.</p><div class=grid>'+[['🧙','BD · Pepper &amp; Carrot','6 épisodes illustrés','comicsShelf()'],['👑','Les contes de Perrault','10 contes illustrés','classicCollection(\'perrault\')'],['🦊','Fables de La Fontaine','12 livres · 246 textes illustrés','classicCollection(\'fables\')'],['🪔','Les Mille et Une Nuits','3 contes illustrés','classicCollection(\'nuits\')']].map(([icon,title,sub,action])=>btn('<i style="font-size:38px">'+icon+'</i><b>'+title+'</b><small>'+sub+'</small>',action,'tile')).join('')+'</div>')}
 function classicGet(file){if(!classicCache.has(file)){const pending=fetch(file).then(r=>{if(!r.ok)throw Error('Fichier indisponible');return r.json()}).catch(e=>{classicCache.delete(file);throw e});classicCache.set(file,pending)}return classicCache.get(file)}
 function classicImg(r){return r.image||r.illustrations?.[0]?.data||''}
 async function classicCollection(type,book=1){
@@ -1039,7 +1039,7 @@ function openComic(i,page){
  show(btn('← Mes BD','comicsShelf()')+'<h1>'+c.title+'</h1><section><div class=row>'+btn('← Précédente','openComic('+i+','+(n-1)+')')+'<b>Page '+(n+1)+' / '+c.pages.length+'</b>'+btn(n===c.pages.length-1?'Terminé ✓':'Suivante →',n===c.pages.length-1?'comicsShelf()':'openComic('+i+','+(n+1)+')','go')+'</div><div style="overflow:auto;max-width:100%;background:#fff;text-align:center;margin:10px 0"><img alt="'+c.title+', page '+(n+1)+'" src="'+c.pages[n]+'" style="width:'+(comicWide?'1200px':'100%')+';max-width:'+(comicWide?'none':'820px')+';height:auto;display:inline-block"></div><div class=row>'+btn(comicWide?'Adapter à l’écran':'🔍 Agrandir','comicZoom('+i+','+n+')')+btn(n===c.pages.length-1?'Retour à ma bibliothèque':'Page suivante →',n===c.pages.length-1?'comicsShelf()':'openComic('+i+','+(n+1)+')','go')+'</div><details><summary>Crédits et licence</summary><p>David Revoy · scénario et illustrations. '+c.credits+'</p><p>Univers Héréva : David Revoy (création), Craig Maloney (gestion principale), Craig Maloney, Nicolas Artance, Scribblemaniac, Valvin (rédaction). Licence Creative Commons Attribution 4.0 International. Source : '+c.source+' · creativecommons.org/licenses/by/4.0/</p></details></section>')
 }
 function comicZoom(i,n){comicWide=!comicWide;openComic(i,n)}
-function books(){show(btn('← Toutes les matières','returnChoices()')+'<h1>Ma bibliothèque</h1>'+btn('Mon parcours de lecture','takeRoute(recommend(5))','go')+' '+replayButton(35)+'<p>Lis à ton rythme ou essaie une minute à voix haute avec un adulte.</p><div class=grid>'+stories.map(([t,a],j)=>btn('<div class=art style="border-radius:14px;background-position:'+((j+1)%2*100)+'% '+(j?100:0)+'%"></div><b>'+t+'</b><small>'+tokenize(a).length+' mots</small>','readBook('+j+')','tile')).join('')+'</div>')}
+function books(){show(btn('← Toutes les matières','returnChoices()')+'<h1>Lecture</h1>'+btn('⏱ Ma fluence',"fluencePage('CM2')")+' '+btn('Mon parcours de lecture','takeRoute(recommend(5))','go')+' '+replayButton(35)+'<p>Lis à ton rythme ou essaie une minute à voix haute avec un adulte.</p><div class=grid>'+stories.map(([t,a],j)=>btn('<div class=art style="border-radius:14px;background-position:'+((j+1)%2*100)+'% '+(j?100:0)+'%"></div><b>'+t+'</b><small>'+tokenize(a).length+' mots</small>','readBook('+j+')','tile')).join('')+'</div>')}
 let words,elapsed,started
 function readBook(j){bookId=j;let [t,a]=stories[j];words=tokenize(a);show('<section><h1>'+t+'</h1>'+videoHelp('Lecture',5,'fluence')+'<div id=clock>'+btn('⏱ Une minute','prepareRead()','go')+' '+btn('Conseil de lecture','playClip(35)')+' '+btn('Arrêter la voix','silence()')+'</div><article>'+a+'</article><p>'+btn('Questions adaptées','quiz(bookId)','go')+' '+btn('Choisir le niveau',"levelsFor(5,bookId,0,'book')")+'</p></section>');playClip(35)}
 function quiz(j,manual=null){bookId=j;again=()=>quiz(j,manual);begin([0,1,2].map(position=>({story:j,position,manual})));playClip(30)}
@@ -1150,7 +1150,7 @@ if(profileLock.configured()||requested===null){document.querySelector('header').
 if(requested!==null&&/^[0-3]$/.test(requested))initial=Number(requested);choose(initial,false);if(first&&requested===null)profiles()
 }
 </script>
-<script src="safety.js?v=40"></script><script src="profile-lock.js?v=40"></script><script src="dictation.js?v=40"></script><script src="english-voices.js?v=18"></script><script src="homework.js?v=16"></script><script src="family.js?v=16"></script><script src="videos.js?v=40"></script><script src="french.js?v=16"></script><script src="history.js?v=21"></script><script src="lessons.js?v=40"></script><script src="lab.js?v=16"></script><script src="adapt.js?v=40"></script><script src="levels.js?v=40"></script><script src="english-course.js?v=40"></script><script src="foundation-math.js?v=40"></script><script>
+<script src="safety.js?v=41"></script><script src="profile-lock.js?v=41"></script><script src="dictation.js?v=41"></script><script src="english-voices.js?v=18"></script><script src="homework.js?v=16"></script><script src="family.js?v=16"></script><script src="videos.js?v=41"></script><script src="french.js?v=16"></script><script src="history.js?v=21"></script><script src="lessons.js?v=41"></script><script src="lab.js?v=16"></script><script src="adapt.js?v=41"></script><script src="levels.js?v=41"></script><script src="english-course.js?v=41"></script><script src="foundation-math.js?v=41"></script><script src="fluence.js?v=41"></script><script>
 
 for(const t of EN_COURSE.filter(t=>t.g==='CM')){
  if(!skills[6].includes(t.title))skills[6].push(t.title)
@@ -1199,11 +1199,10 @@ const originalSmallSteps=smallSteps;smallSteps=function(){if(cur[5]==='Fractions
 #fun .other{display:flex;flex-wrap:wrap;gap:6px}
 #funBar{position:sticky;bottom:6px;z-index:5;width:100%;background:#342367;color:white;box-shadow:0 2px 9px #25185840}
 </style>
-<button id=funBar hidden onclick="leisure.open()">♫ Loisirs · Lecteur</button>
-<dialog id=fun aria-label="Loisirs">
-<div class=row><h2>Loisirs</h2><button onclick="leisure.close()">Fermer ✕</button></div>
-<div class=other><button class=go onclick="document.getElementById('lists').focus()">♫ Musique</button><button onclick="leisure.close();readingLibrary()">📚 Ma bibliothèque</button><button onclick="leisure.close();album()">Mes cartes</button></div>
-<h2>Ma musique</h2>
+<button id=funBar hidden onclick="leisure.open()">♫ Ma musique · Lecteur</button>
+<dialog id=fun aria-label="Ma musique">
+<div class=row><h2>Ma musique</h2><button onclick="leisure.close()">Fermer ✕</button></div>
+
 <div class="row"><button id=allSongs>🎵 Bibliothèque</button><button id=likedSongs>♥ Titres aimés</button></div><label>Mes playlists<select id=lists></select></label>
 <div class=row><button id=createList>＋ Nouvelle playlist</button><button id=delList>Supprimer la liste</button></div>
 <form hidden id=newList><input required maxlength=40 id=playlistName aria-label="Nom de la playlist" placeholder="Nom de ta playlist"><button class=go>Créer</button> <button type=button onclick="this.form.hidden=true">Annuler</button></form>
@@ -1370,7 +1369,7 @@ const leisure=(()=>{
 })()
 </script>
 <section id="offlinePanel" style="margin-top:24px;padding:16px">
-<details><summary>📲 Installer sur la tablette · version 40</summary>
+<details><summary>📲 Installer sur la tablette · version 41</summary>
 <p id="offlineState" role=status>Préparation du mode hors connexion…</p>
 <progress id="offlineProgress" aria-label="Fichiers disponibles" style="width:100%;accent-color:var(--accent);height:18px"></progress>
 <p id="offlineFiles" hidden></p>
