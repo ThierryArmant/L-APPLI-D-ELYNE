@@ -1150,7 +1150,7 @@ if(profileLock.configured()||requested===null){document.querySelector('header').
 if(requested!==null&&/^[0-3]$/.test(requested))initial=Number(requested);choose(initial,false);if(first&&requested===null)profiles()
 }
 </script>
-<script src="safety.js?v=43"></script><script src="profile-lock.js?v=43"></script><script src="dictation.js?v=43"></script><script src="english-voices.js?v=18"></script><script src="homework.js?v=16"></script><script src="family.js?v=16"></script><script src="videos.js?v=43"></script><script src="french.js?v=16"></script><script src="history.js?v=21"></script><script src="lessons.js?v=43"></script><script src="lab.js?v=16"></script><script src="adapt.js?v=43"></script><script src="levels.js?v=43"></script><script src="english-course.js?v=43"></script><script src="foundation-math.js?v=43"></script><script src="fluence.js?v=43"></script><script>
+<script src="safety.js?v=43"></script><script src="profile-lock.js?v=44"></script><script src="dictation.js?v=43"></script><script src="english-voices.js?v=18"></script><script src="homework.js?v=16"></script><script src="family.js?v=16"></script><script src="videos.js?v=43"></script><script src="french.js?v=16"></script><script src="history.js?v=21"></script><script src="lessons.js?v=43"></script><script src="lab.js?v=16"></script><script src="adapt.js?v=43"></script><script src="levels.js?v=43"></script><script src="english-course.js?v=43"></script><script src="foundation-math.js?v=43"></script><script src="fluence.js?v=43"></script><script>
 
 for(const t of EN_COURSE.filter(t=>t.g==='CM')){
  if(!skills[6].includes(t.title))skills[6].push(t.title)
@@ -1208,12 +1208,26 @@ const originalSmallSteps=smallSteps;smallSteps=function(){if(cur[5]==='Fractions
 #fun .songActions{display:flex;gap:4px}#fun #musicEdit{background:#f4f1fb;border:1px solid #c9b9e5;border-radius:16px;padding:14px;margin:12px 0}#fun #musicEdit label{display:block;margin:10px 0}#fun #musicEdit input[type=text]{width:100%;padding:10px}#fun #musicEdit input[type=file]{width:100%;font-size:13px}
 #fun #musicNowArt{width:58px;min-width:58px;font-size:24px}#fun .musicNow{display:flex;align-items:center;gap:12px}#fun #nowSub{font-size:13px;color:#e5dcfa;display:block;margin-top:3px}
 @media(max-width:450px){#fun .musicGrid{grid-template-columns:repeat(2,minmax(0,1fr))}#fun .song{grid-template-columns:minmax(0,1fr) auto auto}#fun .song .songActions{grid-column:1/-1;justify-content:flex-end}#fun .song button{min-width:32px}}
+#fun .voiceBox{background:#e8f4f3;color:#193e49;border:1px solid #badbd5;border-radius:16px;padding:13px;margin:12px 0}
+#fun .voiceBox h3{margin:0 0 8px;font-size:19px;color:#193e49}
+#fun .voiceBox #voiceListen{background:#146b69;color:white;font-size:18px;min-height:48px;width:100%;margin:0}
+#fun .voiceBox #voiceListen[aria-pressed=true]{background:#9e3441}
+#fun .voiceBox form{display:flex;gap:7px;align-items:center;margin-top:8px}#fun .voiceBox input{min-width:0;flex:1;font-size:16px;padding:9px}
+#fun .voiceBox p{margin:8px 0}#fun .voiceBox #voiceStatus{min-height:1.4em;font-weight:600}
 #funBar{position:sticky;bottom:6px;z-index:5;width:100%;background:#342367;color:white;box-shadow:0 2px 9px #25185840}
 </style>
 <button id=funBar hidden onclick="leisure.open()">♫ Ma musique · Lecteur</button>
 <dialog id=fun aria-label="Ma musique">
 <div class=row><h2>Ma musique</h2><button onclick="leisure.close()">Fermer ✕</button></div>
 
+<section class="voiceBox" aria-label="Assistante musicale">
+<h3>🎧 Tess · Mon assistante musicale</h3>
+<button id="voiceListen" type="button" aria-pressed="false">🎙 Parler</button>
+<p id="voiceStatus" role="status" aria-live="polite">Dis-moi ce que tu veux écouter.</p><label><input id="voiceSpoken" type="checkbox" checked> Tess me répond à voix haute (voix locale)</label>
+<button id="voiceSetup" type="button" hidden>Installer le français hors connexion</button>
+<form id="voiceForm"><input type="text" id="voiceText" maxlength="160" placeholder="Mets du Santa" aria-label="Écris ta commande musicale" autocomplete="off"><button type="submit">OK</button></form>
+<details><summary>Que puis-je lui demander ?</summary><p>« Bonjour Tess » · « Qui es-tu ? » · « Conseille-moi une chanson » · « Mets du Santa » · « Joue Briller » · « Chanson suivante » · « Pause » · « Plus fort » · « Mes favoris » · « Ajoute à mes favoris ».</p><p><small>Micro activé uniquement sur demande. Aucune voix ni demande envoyée à un service externe. Tess utilise seulement tes musiques.</small></p></details>
+</section>
 <div class="row"><button id=allSongs>🎵 Bibliothèque</button><button id=likedSongs>♥ Titres aimés</button></div><label>Mes playlists<select id=lists></select></label>
 <div class=row><button id=createList>＋ Nouvelle playlist</button><button id=delList>Supprimer la liste</button></div>
 <form hidden id=newList><input required maxlength=40 id=playlistName aria-label="Nom de la playlist" placeholder="Nom de ta playlist"><button class=go>Créer</button> <button type=button onclick="this.form.hidden=true">Annuler</button></form>
@@ -1234,7 +1248,7 @@ const originalSmallSteps=smallSteps;smallSteps=function(){if(cur[5]==='Fractions
 <div id=songs></div>
 <p><small>Choisis des fichiers audio de cet appareil. Ils restent dans ce navigateur pour ton profil. Garde les originaux. Effacer les données du site efface aussi les playlists.</small></p>
 </dialog>
-<script src="music-library.js?v=43"></script><script>
+<script src="music-library.js?v=43"></script><script src="music-voice.js?v=44"></script><script>
 const leisure=(()=>{
  const ui=id=>document.getElementById(id),box=ui('fun'),audio=new Audio()
  let db,owner=-1,lists=[],list=0,track=-1,url='',busy=false,history=[],bag=[],view='artists',artist=null,album=null,editFile=null,imageURLs=[]
@@ -1275,19 +1289,19 @@ const leisure=(()=>{
   if(url)URL.revokeObjectURL(url)
   url='';track=-1;history=[];bag=[];ui('funBar').hidden=true
  }
- function switchUser(){reset();owner=-1;lists=[];list=0;view='artists';artist=null;album=null;cancelEdit();ui('newList').hidden=true;ui('playlistName').value='';draw()}
+ function switchUser(){voice.cancel();stopTess();suggested=null;reset();owner=-1;lists=[];list=0;view='artists';artist=null;album=null;cancelEdit();ui('newList').hidden=true;ui('playlistName').value='';draw()}
  async function open(){
   silence();ui('menu').setAttribute('aria-expanded','false')
   if(!box.open)box.showModal()
   box.scrollTop=0
-  if(owner===active||busy)return
+  if(owner===active){voice.check();return}if(busy)return
   const id=active
   busy=true;notice('Ouverture…');draw()
   try{
    let saved=await storeMusic(id)
    if(active===id){let next=normalizeLists(saved||[{name:'Mes playlists',songs:[]}]);let lib=next.find(x=>x.kind==='library');let dirty=false;for(const f of lib.songs){if(!Object.hasOwn(lib.meta,musicKey(f))){lib.meta[musicKey(f)]=await musicReadTags(f);dirty=true;}}if(active===id){if(dirty)await storeMusic(id,next);if(active===id){lists=next;owner=id;list=special('library');view='artists';artist=null;album=null;notice('')}}}
   }catch{db=null;notice('Stockage indisponible. Réessaie hors navigation privée.')}
-  finally{busy=false;draw();if(box.open&&active!==id)open()}
+  finally{busy=false;draw();if(box.open&&active!==id)open();else if(box.open)voice.check()}
  }
  async function save(next,index=list,pos=track){
   if(busy||owner!==active)return
@@ -1427,11 +1441,58 @@ const leisure=(()=>{
  ui('scrub').oninput=e=>audio.currentTime=Number(e.target.value)
  for(const id of ['randomSong','repeatSong'])ui(id).onclick=()=>{ui(id).setAttribute('aria-pressed',String(!on(id)));if(id==='randomSong'){bag=[];history=[]}}
  ui('repeatTrack').onclick=()=>{audio.loop=!audio.loop;ui('repeatTrack').setAttribute('aria-pressed',String(audio.loop))};ui('songVolume').oninput=e=>audio.volume=Number(e.target.value);audio.ontimeupdate=audio.ondurationchange=clock;audio.onplay=audio.onpause=status;audio.onended=()=>next(true)
- return {open,close:()=>box.close(),switchUser,pause:()=>audio.pause()}
+ let suggested=null,tessUtterance=null,tessTimer=null,voiceVolume=null;
+ function stopTess(){clearTimeout(tessTimer);const u=tessUtterance;tessUtterance=null;if(u&&window.speechSynthesis)window.speechSynthesis.cancel();if(voiceVolume!==null){audio.volume=voiceVolume;voiceVolume=null}}
+ function tessReply(text){
+  ui('voiceStatus').textContent=text;stopTess();
+  if(!ui('voiceSpoken').checked||!window.speechSynthesis||!window.SpeechSynthesisUtterance)return;
+  // Aucun repli sur une voix réseau.
+  const v=window.speechSynthesis.getVoices().find(v=>v.localService===true&&/^fr([-_]|$)/i.test(v.lang));
+  if(!v)return;
+  const u=new SpeechSynthesisUtterance(text);u.voice=v;u.lang=v.lang;u.rate=.95;tessUtterance=u;
+  voiceVolume=audio.volume;audio.volume=Math.min(audio.volume,.18);
+  u.onend=u.onerror=()=>{if(tessUtterance===u){tessUtterance=null;clearTimeout(tessTimer);if(voiceVolume!==null){audio.volume=voiceVolume;voiceVolume=null}}};
+  tessTimer=setTimeout(stopTess,22000);
+  try{window.speechSynthesis.speak(u)}catch{stopTess()}
+ }
+ function voiceCommand(text){stopTess();
+  if(!box.open||busy||owner!==active)return;
+  const files=library()?.songs||[],cmd=musicVoice.parse(text,files.map(meta)),reply=tessReply;
+  const currentFile=current()[track];
+  if(cmd.type==='talk'){suggested=null;reply(cmd.reply);return}
+  if(cmd.type==='catalog'){suggested=null;const artists=[...new Set(files.map(artistName))];reply(artists.length?'Dans ta bibliothèque, tu as '+artists.slice(0,8).join(', ')+(artists.length>8?' et d’autres artistes.':'.')+' Lequel veux-tu écouter ?':'Tu n’as pas encore de chansons.');return}
+  if(cmd.type==='now'){reply(currentFile?'Tu écoutes '+meta(currentFile).title+' de '+artistName(currentFile)+'.':'Tu n’écoutes pas de chanson pour le moment.');return}
+  if(cmd.type==='suggest'){if(!files.length){reply('Ajoute tes chansons pour commencer.');return}const f=files[Math.floor(Math.random()*files.length)];suggested={owner,file:f};reply('Et si on écoutait '+meta(f).title+' de '+artistName(f)+' ? Dis oui ou non.');return}
+  if(cmd.type==='answer'){const proposal=suggested;suggested=null;if(cmd.yes&&proposal?.owner===owner){selectKind('library');const i=current().findIndex(f=>same(f,proposal.file));if(i>=0){play(i);reply('C’est parti !');return}}reply(cmd.yes?'Dis-moi le titre ou l’artiste que tu veux écouter.':'D’accord. Tu peux choisir un autre titre.');return}
+  suggested=null;
+  if(cmd.type==='unknown'||cmd.type==='ambiguous'){reply(cmd.type==='ambiguous'?'Plusieurs titres correspondent. Précise le titre ou l’artiste.':'Je ne trouve pas cette demande dans tes musiques. Essaie un titre ou un artiste.');return}
+  if(cmd.type==='pause'){audio.pause();reply('Musique en pause.');return}
+  if(cmd.type==='stop'){reset();draw();reply('Musique arrêtée.');return}
+  if(cmd.type==='volume'){audio.volume=Math.max(0,Math.min(1,audio.volume+cmd.delta));ui('songVolume').value=audio.volume;reply('Volume : '+Math.round(audio.volume*100)+' %.');return}
+  if(!files.length){reply('Ajoute tes chansons pour commencer.');return}
+  if(cmd.type==='resume'){if(audio.paused)play(track>=0?track:selected()[0]?.i??0);reply('Je reprends la musique.');return}
+  if(cmd.type==='next'||cmd.type==='prev'){ui(cmd.type==='next'?'nextSong':'prevSong').click();reply('D’accord !');return}
+  if(cmd.type==='repeat'){if(!currentFile){reply('Choisis d’abord une chanson.');return}audio.loop=true;ui('repeatTrack').setAttribute('aria-pressed','true');audio.currentTime=0;play(track);reply('Je rejoue ce titre.');return}
+  if(cmd.type==='like'){if(!currentFile){reply('Choisis d’abord une chanson.');return}if(!liked(currentFile))toggleLike(currentFile);reply('Ce titre est dans tes favoris.');return}
+  if(cmd.type==='favorites'){if(!lists[special('liked')]?.songs.length){reply('Tu n’as pas encore de favoris.');return}selectKind('liked');play(0);reply('Voici tes favoris.');return}
+  if(cmd.type==='random'){selectKind('library');ui('randomSong').setAttribute('aria-pressed','true');play(Math.floor(Math.random()*files.length));reply('Je choisis une chanson.');return}
+  if(cmd.type==='play'||cmd.type==='group'){
+   selectKind('library');const f=files[cmd.index];if(!f)return;
+   if(cmd.type==='group')nav('tracks',artistKey(f),cmd.field==='album'?albumKey(f):null);else nav('tracks');
+   audio.loop=false;ui('repeatTrack').setAttribute('aria-pressed','false');
+   const i=current().findIndex(x=>same(x,f));if(i<0){reply('Ce titre n’est pas dans ta bibliothèque.');return}play(i);reply('Je lance '+meta(f).title+' · '+artistName(f)+'.');
+  }
+ }
+ const voice=musicVoice.create({button:ui('voiceListen'),setup:ui('voiceSetup'),status:ui('voiceStatus'),allowed:()=>box.open&&!busy&&owner===active,onCommand:voiceCommand,onListening:state=>{if(state)stopTess();audio.muted=state}});
+ ui('voiceSpoken').onchange=e=>{if(!e.target.checked)stopTess()};
+ ui('voiceForm').onsubmit=e=>{e.preventDefault();voice.cancel();const text=ui('voiceText').value.trim();ui('voiceText').value='';if(text)voiceCommand(text)};
+ box.addEventListener('close',()=>{voice.cancel();stopTess();suggested=null});
+ document.addEventListener('visibilitychange',()=>{if(document.hidden){voice.cancel();stopTess();suggested=null}});
+ return {open,close:()=>{voice.cancel();stopTess();box.close()},switchUser,pause:()=>{voice.cancel();stopTess();audio.pause()}}
 })()
 </script>
 <section id="offlinePanel" style="margin-top:24px;padding:16px">
-<details><summary>📲 Installer sur la tablette · version 43</summary>
+<details><summary>📲 Installer sur la tablette · version 44</summary>
 <p id="offlineState" role=status>Préparation du mode hors connexion…</p>
 <progress id="offlineProgress" aria-label="Fichiers disponibles" style="width:100%;accent-color:var(--accent);height:18px"></progress>
 <p id="offlineFiles" hidden></p>
