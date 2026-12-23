@@ -24,7 +24,12 @@ const tessStudy=(()=>{
   const table=/\btables? (?:de multiplication )?(?:de |du |des |d )?(1[012]|[1-9]|un|une|deux|trois|quatre|cinq|six|sept|huit|neuf|dix|onze|douze)\b/.exec(q);
   if(table&&grade.startsWith('CM')){
    const t=pool.find(x=>x.id==='table:'+(spokenNumbers[table[1]]||Number(table[1])));
-   if(t)return {grade,mode:/\b(interroge|interroger|questionne|questionner|oral|oralement|reciter|recite)\b/.test(q)?'oral':mode,level,s:t.s,id:t.id,title:t.title};
+   if(t)return {grade,mode:mode==='lesson'&&!/\b(interroge|interroger|questionne|questionner|oral|oralement|reciter|recite)\b/.test(q)?'lesson':'oral',level,s:t.s,id:t.id,title:t.title};
+  }
+  // Une demande orale de travail sur les tables ouvre un véritable dialogue,
+  // et non une série écrite qui impose de rappeler Tess à chaque question.
+  if(grade.startsWith('CM')&&/\btables?\b/.test(q)&&!(/\b(additions?|soustractions?|divisions?)\b/.test(q))&&(/\b(mes tables|les tables|tables? de multiplication|tables? en maths)\b/.test(q)||/^tables?$/.test(q))){
+   return {grade,mode:mode==='lesson'?'lesson':'oral',level,s:'Mathématiques',id:'tables',title:'Tables de multiplication'};
   }
   // Les formes plurielles et les formulations orales usuelles sont rattachées
   // au véritable atelier, et non à une liste approximative de matières.
@@ -64,7 +69,7 @@ const tessStudy=(()=>{
   return {grade,mode,level,ask:true};
  }
  function numberAnswer(input){
-  let q=norm(input).replace(/^(?:(?:je pense que |je dirais |c est |ca fait |la reponse est |le resultat est |egale |cela fait |je dis )+)?/,'').replace(/ (?:je pense|je crois)$/,'').trim();
+  let q=norm(input).replace(/^(?:coucou )?(?:tess|tesse|test|tes) +/,'').replace(/^(?:(?:je pense que |je dirais |c est |ca fait |la reponse est |le resultat est |egale |cela fait |je dis )+)?/,'').replace(/ (?:je pense|je crois)$/,'').trim();
   if(/^\d{1,3}$/.test(q))return Number(q);
   const units=['zero','un','deux','trois','quatre','cinq','six','sept','huit','neuf','dix','onze','douze','treize','quatorze','quinze','seize','dix sept','dix huit','dix neuf'];
   const names=new Map(units.map((v,i)=>[v,i]));names.set('une',1);

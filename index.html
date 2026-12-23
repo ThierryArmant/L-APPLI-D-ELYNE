@@ -1164,7 +1164,7 @@ if(profileLock.configured()||requested===null){document.querySelector('header').
 if(requested!==null&&/^[0-3]$/.test(requested))initial=Number(requested);choose(initial,false);if(first&&requested===null)profiles()
 }
 </script>
-<script src="safety.js?v=43"></script><script src="profile-lock.js?v=58"></script><script src="dictation.js?v=43"></script><script src="english-voices.js?v=18"></script><script src="homework.js?v=45"></script><script src="family.js?v=16"></script><script src="videos.js?v=43"></script><script src="french.js?v=16"></script><script src="history.js?v=21"></script><script src="lessons.js?v=57"></script><script src="lab.js?v=16"></script><script src="adapt.js?v=43"></script><script src="levels.js?v=57"></script><script src="english-course.js?v=43"></script><script src="foundation-math.js?v=43"></script><script src="fluence.js?v=43"></script><script>
+<script src="safety.js?v=43"></script><script src="profile-lock.js?v=59"></script><script src="dictation.js?v=43"></script><script src="english-voices.js?v=18"></script><script src="homework.js?v=45"></script><script src="family.js?v=16"></script><script src="videos.js?v=43"></script><script src="french.js?v=16"></script><script src="history.js?v=21"></script><script src="lessons.js?v=57"></script><script src="lab.js?v=16"></script><script src="adapt.js?v=43"></script><script src="levels.js?v=57"></script><script src="english-course.js?v=43"></script><script src="foundation-math.js?v=43"></script><script src="fluence.js?v=43"></script><script>
 
 for(const t of EN_COURSE.filter(t=>t.g==='CM')){
  if(!skills[6].includes(t.title))skills[6].push(t.title)
@@ -1262,7 +1262,7 @@ const originalSmallSteps=smallSteps;smallSteps=function(){if(cur[5]==='Fractions
 <div id=songs></div>
 <p><small>Choisis des fichiers audio de cet appareil. Ils restent dans ce navigateur pour ton profil. Garde les originaux. Effacer les données du site efface aussi les playlists.</small></p>
 </dialog>
-<script src="music-library.js?v=43"></script><script src="music-voice.js?v=57"></script><script src="tess-study.js?v=57"></script><script src="tess-wake.js?v=58"></script><script src="tess-day.js?v=49"></script><script src="tess-sound.js?v=52"></script><script src="tess-tutor.js?v=57"></script><script>
+<script src="music-library.js?v=43"></script><script src="music-voice.js?v=57"></script><script src="tess-study.js?v=59"></script><script src="tess-wake.js?v=58"></script><script src="tess-day.js?v=49"></script><script src="tess-sound.js?v=52"></script><script src="tess-tutor.js?v=57"></script><script>
 const leisure=(()=>{
  const ui=id=>document.getElementById(id),box=ui('fun'),audio=new Audio()
  let db,owner=-1,lists=[],list=0,track=-1,url='',busy=false,history=[],bag=[],view='artists',artist=null,album=null,voiceSelection=null,editFile=null,imageURLs=[]
@@ -1306,6 +1306,7 @@ const leisure=(()=>{
  function switchUser(){stopTableQuiz();disableWake();voice.cancel();stopTess();clearVoiceChoices();suggested=null;lastChoice=null;lastMood='any';choiceEpoch++;dailyGrade='CM2';reset();owner=-1;lists=[];list=0;view='artists';artist=null;album=null;voiceSelection=null;cancelEdit();ui('newList').hidden=true;ui('playlistName').value='';draw()}
  async function open(g){
   if(!profileLock.canEdit(active))return;
+  if(tableQuizState&&!tableQuizState.finished){ui('tableQuizAuto').checked=false;tableQuizState.micro?.cancel();stopTess()}
   suspendWake();
   if(ui('voiceSpoken').checked)tessSound.prepare();
   if(['CM2','6e','5e','4e','3e'].includes(g))dailyGrade=g;
@@ -1526,7 +1527,7 @@ const leisure=(()=>{
  }
  let tableQuizState=null;
  function tablesPage(){
-  show('<section><h1>Mes tables de multiplication</h1><p>Choisis une table pour l’apprendre, l’écouter ou t’entraîner avec Tess.</p><div class="grid">'+Array.from({length:11},(_,i)=>btn('Table de '+(i+2),'leisure.openTable('+(i+2)+')','tile')).join('')+'</div><p>'+btn('← Mathématiques','openTopic(0)')+'</p></section>');
+  show('<section><h1>Mes tables de multiplication</h1><p>Choisis une table pour l’apprendre, l’écouter ou t’entraîner avec Tess.</p><div class="grid">'+Array.from({length:11},(_,i)=>btn('Table de '+(i+2),'leisure.openTable('+(i+2)+')','tile')).join('')+'</div><p>'+btn('🎙 Tess, interroge-moi sur plusieurs tables','leisure.tableQuiz(0)','go')+' '+btn('← Mathématiques','openTopic(0)')+'</p></section>');
  }
  function tableStudy(t,spoken=false){
   if(!Number.isInteger(t)||t<1||t>12)return;
@@ -1536,54 +1537,55 @@ const leisure=(()=>{
  }
  function readTable(t){if(Number.isInteger(t)&&t>=1&&t<=12)tessReply('Pour la table de '+t+', ajoute '+t+' à chaque étape. '+Array.from({length:12},(_,i)=>t+' fois '+(i+1)+' égale '+t*(i+1)).join('. ')+'.')}
  function stopTableQuiz(){const st=tableQuizState;tableQuizState=null;if(st){st.micro?.dispose();stopTess();scheduleWake()}}
- function tableQuiz(t){
-  if(!Number.isInteger(t)||t<1||t>12||!profileLock.canEdit(active))return;
-  stopTableQuiz();voice.cancel();stopTess();audio.pause();if(box.open)box.close();
-  show('<section id="tableOralQuiz">'+btn('← Table de '+t,'leisure.openTable('+t+')')+'<h1>Tess · Table de '+t+'</h1><p>Réponds à voix haute ou écris le résultat. Tu peux demander un indice.</p><p id="tableQuizProgress" aria-live="polite"></p><div class="rememberBox" style="text-align:center"><small>TA QUESTION</small><h2 id="tableQuizQuestion" style="font-size:2rem;margin:.5em 0"></h2></div><p id="tableQuizFeedback" role="status" aria-live="polite"></p><form id="tableQuizForm"><label for="tableQuizAnswer">Ta réponse</label><input id="tableQuizAnswer" inputmode="numeric" autocomplete="off" placeholder="Écris le nombre"><button type="submit" class="go">Vérifier</button></form><p><button id="tableQuizVoice" type="button">🎙 Répondre à Tess</button> <button id="tableQuizSpeak" type="button">🔊 Réécouter</button> <button id="tableQuizHint" type="button">💡 Un indice</button></p><p><label><input type="checkbox" id="tableQuizAuto"> Dialogue oral : Tess écoute après chaque question</label></p><small id="tableQuizMic" role="status"></small><button id="tableQuizSetup" type="button" hidden>Installer le français hors connexion</button><div id="tableQuizFinish" hidden></div></section>');
-  const host=ui('tableOralQuiz'),st={profile:active,host,micro:null,queue:shuffle(Array.from({length:12},(_,i)=>i+1)),count:0,correct:0,missed:new Set(),retry:false,attempt:0,assisted:false,n:0,finished:false};
+ function tableQuiz(t,auto=true){
+  if(!Number.isInteger(t)||t<0||t>12||!profileLock.canEdit(active))return;
+  stopTableQuiz();voice.cancel();stopTess();audio.pause();if(box.open)box.close();if(ui('voiceSpoken').checked)tessSound.prepare();
+  show('<section id="tableOralQuiz">'+btn(t?'← Table de '+t:'← Toutes les tables',t?'leisure.openTable('+t+')':'leisure.tablesPage()')+'<h1>Tess · '+(t?'Table de '+t:'Tables mélangées')+'</h1><p>Réponds à voix haute ou écris le résultat. Tu peux demander un indice.</p><p id="tableQuizProgress" aria-live="polite"></p><div class="rememberBox" style="text-align:center"><small>TA QUESTION</small><h2 id="tableQuizQuestion" style="font-size:2rem;margin:.5em 0"></h2></div><p id="tableQuizFeedback" role="status" aria-live="polite"></p><form id="tableQuizForm"><label for="tableQuizAnswer">Ta réponse</label><input id="tableQuizAnswer" inputmode="numeric" autocomplete="off" placeholder="Écris le nombre"><button type="submit" class="go">Vérifier</button></form><p><button id="tableQuizVoice" type="button">🎙 Répondre à Tess</button> <button id="tableQuizSpeak" type="button">🔊 Réécouter</button> <button id="tableQuizHint" type="button">💡 Un indice</button></p><p><label><input type="checkbox" id="tableQuizAuto"> Dialogue oral : Tess écoute après chaque question, sans que tu aies à l’appeler</label></p><small id="tableQuizMic" role="status"></small><button id="tableQuizSetup" type="button" hidden>Installer le français hors connexion</button><div id="tableQuizFinish" hidden></div></section>');
+  const host=ui('tableOralQuiz'),st={profile:active,host,micro:null,queue:shuffle(t?Array.from({length:12},(_,i)=>({t,n:i+1})):[...Array.from({length:11},(_,i)=>({t:i+2,n:rand(12)+1})),{t:rand(11)+2,n:rand(12)+1}]),count:0,correct:0,missed:new Map(),retry:false,attempt:0,assisted:false,t,n:0,finished:false};
   tableQuizState=st;
-  const valid=()=>tableQuizState===st&&st.host.isConnected&&st.profile===active&&!document.hidden&&!document.querySelector('header').inert&&!document.querySelector('#pinPanel')&&profileLock.canEdit(active);
-  const el=id=>ui('tableQuiz'+id);
+  const valid=()=>tableQuizState===st&&st.host.isConnected&&st.profile===active&&!box.open&&!document.hidden&&!document.querySelector('header').inert&&!document.querySelector('#pinPanel')&&profileLock.canEdit(active);
+  const el=id=>ui('tableQuiz'+id);el('Auto').checked=!!auto;
+  function markMiss(){if(!st.retry)st.missed.set(st.t+':'+st.n,{t:st.t,n:st.n})}
   function speakQuiz(message,listen=true){
    if(!valid())return;st.micro?.cancel();suspendWake();tessReply(message,()=>{if(valid()&&!st.finished&&listen&&el('Auto').checked)st.micro.start()});
   }
   function ask(prefix=''){
    if(!valid())return;
-   if(!st.queue.length&&!st.retry&&st.missed.size){st.queue=[...st.missed];st.retry=true;}
+   if(!st.queue.length&&!st.retry&&st.missed.size){st.queue=[...st.missed.values()];st.retry=true;}
    if(!st.queue.length){
     st.finished=true;el('Progress').textContent='Interrogation terminée';el('Question').textContent=st.correct+' / 12';el('Feedback').textContent=st.correct===12?'Bravo ! Tu as répondu correctement aux douze calculs sans indice.':'Bravo pour tes efforts ! '+st.correct+' réponses justes du premier coup. Les calculs à revoir ont été repris.';
     for(const id of ['Form','Voice','Speak','Hint','Auto','Setup'])el(id).hidden=true;el('Auto').closest('label').hidden=true;
-    el('Finish').hidden=false;el('Finish').innerHTML=btn('Recommencer','leisure.tableQuiz('+t+')','go')+' '+btn('Relire la table','leisure.openTable('+t+')');
+    el('Finish').hidden=false;el('Finish').innerHTML=btn('Recommencer','leisure.tableQuiz('+t+')','go')+' '+btn(t?'Relire la table':'Revoir mes tables',t?'leisure.openTable('+t+')':'leisure.tablesPage()');
     speakQuiz(prefix+' '+el('Feedback').textContent,false);return;
    }
-   st.n=st.queue.shift();st.attempt=0;st.assisted=false;if(!st.retry)st.count++;
+   const item=st.queue.shift();st.t=item.t;st.n=item.n;st.attempt=0;st.assisted=false;if(!st.retry)st.count++;
    el('Progress').textContent=st.retry?'Révision des calculs difficiles':'Question '+st.count+' / 12 · '+st.correct+' réussies sans aide';
-   el('Question').textContent=t+' × '+st.n+' = ?';el('Answer').value='';
-   speakQuiz(prefix+' Combien font '+t+' fois '+st.n+' ?');
+   el('Question').textContent=st.t+' × '+st.n+' = ?';el('Answer').value='';
+   speakQuiz(prefix+' Combien font '+st.t+' fois '+st.n+' ?');
   }
   function hint(){
-   if(!valid()||st.finished)return;st.assisted=true;if(!st.retry)st.missed.add(st.n);
-   const h=st.n===1?'Un seul groupe de '+t+'.':'Pense à '+(st.n-1)+' groupes de '+t+', puis ajoute encore '+t+'.';
+   if(!valid()||st.finished)return;st.assisted=true;markMiss();
+   const h=st.n===1?'Un seul groupe de '+st.t+'.':'Pense à '+(st.n-1)+' groupes de '+st.t+', puis ajoute encore '+st.t+'.';
    el('Feedback').textContent=h;speakQuiz(h+' Essaie encore.');
   }
   function answer(raw){
    if(!valid()||st.finished)return;
    const control=tessWake.control(raw);if(control==='sleep'){el('Auto').checked=false;st.micro.cancel();applyWakeControl(control);return}
    if(/\b(indice|aide|je ne sais pas|je sais pas)\b/i.test(raw)){hint();return}
-   if(/\b(repete|répète|relis)\b/i.test(raw)){speakQuiz('Combien font '+t+' fois '+st.n+' ?');return}
+   if(/\b(repete|répète|relis)\b/i.test(raw)){speakQuiz('Combien font '+st.t+' fois '+st.n+' ?');return}
    const value=tessStudy.numberAnswer(raw);
    if(value===null){el('Feedback').textContent='Je n’ai pas reconnu un nombre. Réessaie ou écris ta réponse.';speakQuiz(el('Feedback').textContent);return}
    st.attempt++;
-   if(value===t*st.n){if(!st.retry&&st.attempt===1&&!st.assisted)st.correct++;el('Feedback').textContent='✓ Bravo ! '+t+' × '+st.n+' = '+value;ask('Bravo !');return}
-   if(!st.retry)st.missed.add(st.n);
-   if(st.attempt===1){const h='Pas encore. '+(st.n===1?'Il y a un seul groupe de '+t+'.':'Compte '+st.n+' groupes de '+t+', ou ajoute '+t+' au résultat précédent.');el('Feedback').textContent=h;speakQuiz(h+' Réessaie.');return}
-   const result=t*st.n,ex='On reprend : '+Array.from({length:st.n},()=>t).join(' + ')+' = '+result+'.';el('Feedback').textContent=ex;ask('On additionne '+st.n+' groupes de '+t+' : cela fait '+result+'.');
+   if(value===st.t*st.n){if(!st.retry&&st.attempt===1&&!st.assisted)st.correct++;el('Feedback').textContent='✓ Bravo ! '+st.t+' × '+st.n+' = '+value;ask('Bravo !');return}
+   markMiss();
+   if(st.attempt===1){const h='Pas encore. '+(st.n===1?'Il y a un seul groupe de '+st.t+'.':'Compte '+st.n+' groupes de '+st.t+', ou ajoute '+st.t+' au résultat précédent.');el('Feedback').textContent=h;speakQuiz(h+' Réessaie.');return}
+   const result=st.t*st.n,ex='On reprend : '+Array.from({length:st.n},()=>st.t).join(' + ')+' = '+result+'.';el('Feedback').textContent=ex;ask('On additionne '+st.n+' groupes de '+st.t+' : cela fait '+result+'.');
   }
   st.micro=musicVoice.create({button:el('Voice'),setup:el('Setup'),status:el('Mic'),silenceMs:1500,allowed:()=>valid()&&!st.finished&&!replyActive,onCommand:answer,onListening:v=>{if(v)suspendWake();else scheduleWake()}});
   el('Form').onsubmit=e=>{e.preventDefault();st.micro.cancel();stopTess();answer(el('Answer').value)};
-  el('Speak').onclick=()=>speakQuiz('Combien font '+t+' fois '+st.n+' ?');el('Hint').onclick=hint;
+  el('Speak').onclick=()=>speakQuiz('Combien font '+st.t+' fois '+st.n+' ?');el('Hint').onclick=hint;
   el('Auto').onchange=()=>{if(el('Auto').checked&&!replyActive)st.micro.start();else if(!el('Auto').checked)st.micro.cancel()};
-  st.micro.check();setTimeout(()=>{if(valid())ask()},180);
+  st.micro.check();setTimeout(()=>{if(valid())ask(auto?'On travaille ensemble. Réponds directement après ma question.':'')},180);
  }
  function studyLesson(s,i){
   lesson(s,i,false);
@@ -1594,6 +1596,7 @@ const leisure=(()=>{
   if(!profileLock.canEdit(active))return;
   voice.cancel();stopTess();suggested=null;box.close();audio.pause();
   const pool=req.grade.startsWith('CM')?primaryStudyCatalog().filter(x=>x.g===req.grade):tessCollegeCatalog.filter(x=>x.g===req.grade);
+  if(req.id==='tables')return req.mode==='lesson'?tablesPage():tableQuiz(0,true);
   const target=req.id&&pool.find(x=>x.id===req.id);
   if(!target){
    const filtered=req.choices||pool.filter(x=>!req.s||x.s===req.s);
@@ -1614,7 +1617,7 @@ const leisure=(()=>{
   if(kind==='columns')return req.mode==='lesson'?studyLesson(skills[0][i],0):startColumns(i,req.level);
   if(kind==='memory')return req.mode==='lesson'?lesson('Dictée mémoire',1,false):n<0?levelsFor(1,0,0,'memory'):launchLevel(1,0,0,'memory','',n);
   if(kind==='book')return req.mode==='lesson'?readBook(i):n<0?levelsFor(5,i,0,'book'):quiz(i,n);
-  if(kind==='table'){if(req.mode==='oral')return tableQuiz(i);return req.mode==='lesson'?tableStudy(i,true):start(0,2,i,req.level??(req.grade==='CM1'?0:null))}
+  if(kind==='table'){if(req.mode==='oral')return tableQuiz(i,true);return req.mode==='lesson'?tableStudy(i,true):start(0,2,i,req.level??(req.grade==='CM1'?0:null))}
   if(kind==='skill'){
    if(req.mode==='lesson')return studyLesson(skills[i][k],i);
    if(req.grade==='CM1'&&n<0){again=()=>chooseStudy(req);bookId=null;return begin(Array.from({length:5},()=>({i,k,base:true})))}
@@ -1744,7 +1747,7 @@ const leisure=(()=>{
 })()
 </script>
 <section id="offlinePanel" style="margin-top:24px;padding:16px">
-<details><summary>📲 Installer sur la tablette · version 58</summary>
+<details><summary>📲 Installer sur la tablette · version 59</summary>
 <p id="offlineState" role=status>Préparation du mode hors connexion…</p>
 <progress id="offlineProgress" aria-label="Fichiers disponibles" style="width:100%;accent-color:var(--accent);height:18px"></progress>
 <p id="offlineFiles" hidden></p>
