@@ -1,10 +1,18 @@
-/* WAKE_RELEASE_53 — veille locale, opt-in, sans historique de parole. */
+/* WAKE_RELEASE_54 — veille locale, opt-in, sans historique de parole. */
 const tessWake=(()=>{
  const match=value=>{
   const q=String(value||'').trim();
   const hit=/^(?:[\s\p{P}]*)(?:coucou[\s,!.?]+)?(?:tess|tesse)\b[\s\p{P}]*/iu.exec(q);
   if(!hit)return /^coucou[\s,!.?]+(?:tes|test)[\s\p{P}]*$/iu.test(q)?'':null;return q.slice(hit[0].length).trim();
  };
+ // Les commandes de veille sont volontairement précises : une chanson
+ // « pour dormir » ne doit jamais couper le microphone.
+ function control(value){
+  const q=String(value||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim().replace(/^(?:coucou )?(?:tess|tesse)\b\s*/,'').replace(/\s+(?:s il te plait|merci)$/,'');
+  if(/^(?:dodo|fais dodo|va dormir|endors toi|bonne nuit|coupe (?:la veille|le micro)|arrete (?:la veille|le micro))$/.test(q))return 'sleep';
+  if(/^(?:veille|reste en veille|mets toi en veille|active la veille|reste a l ecoute|reste eveillee|reveille toi|ecoute moi)$/.test(q))return 'standby';
+  return null;
+ }
  function create({allowed,onWake,onState}){
   let enabled=false,rec=null,retry=null,watchdog=null,epoch=0,checking=false,fastFailures=0,started=0;
   const engine=()=>globalThis.SpeechRecognition||globalThis.webkitSpeechRecognition;
@@ -47,5 +55,7 @@ const tessWake=(()=>{
   function enable(){if(enabled)return;enabled=true;resume()}
   return {enable,disable,suspend,resume,enabled:()=>enabled};
  }
- return {create,match};
+ function transfer(profile,enabled){try{if(enabled)sessionStorage.setItem('tessWakeTransfer',JSON.stringify({profile,until:Date.now()+300000}));else sessionStorage.removeItem('tessWakeTransfer')}catch{}}
+ function takeTransfer(profile){try{const v=JSON.parse(sessionStorage.getItem('tessWakeTransfer')||'null');sessionStorage.removeItem('tessWakeTransfer');return !!(v&&v.profile===profile&&v.until>Date.now())}catch{return false}}
+ return {create,match,control,transfer,takeTransfer};
 })();

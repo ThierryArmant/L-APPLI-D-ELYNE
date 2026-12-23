@@ -19,10 +19,13 @@ const tessStudy=(()=>{
   let level=/\b(faciles?|debutant|je decouvre|niveau 1|premiere marche)\b/.test(q)?0:/\b(intermediaires?|je m entraine|niveau 2|deuxieme marche)\b/.test(q)?1:/\b(difficiles?|avance|expert|defi|niveau 3|troisieme marche)\b/.test(q)?2:null;
   let pool=grade.startsWith('CM')?primary.filter(x=>x.g===grade):tessCollegeCatalog.filter(x=>x.g===grade);
   const subjects=[...new Set(pool.map(x=>x.s))];
+  if(grade.startsWith('CM')&&/\btables? (?:des? |d )?additions?\b/.test(q)){const t=pool.find(x=>x.title==='Addition');if(t)return {grade,mode,level,s:t.s,id:t.id,title:t.title}}
+  const bare=q.replace(/^(?:le |la |les |l |un |une |des )/,'').trim();
+  const bareKnown=pool.some(t=>norm(t.title)===bare||words(t.title).join(' ')===words(bare).join(' '))||subjects.some(s=>[norm(s),...(Object.entries(subjectWords).find(([name])=>norm(name)===norm(s))?.[1]||[])].map(norm).includes(bare));
   const subjectHits=subjects.map(s=>({s,score:[norm(s),...(Object.entries(subjectWords).find(([name])=>norm(name)===norm(s))?.[1]||[])].map(norm).filter(v=>has(q,v)).reduce((a,v)=>Math.max(a,v.length),0)})).filter(x=>x.score).sort((a,b)=>b.score-a.score);
   // « musique » seule reste une commande musicale, jamais une matière imposée.
   const subject=subjectHits.length&&(!subjectHits[1]||subjectHits[0].score>subjectHits[1].score)?subjectHits[0].s:null;
-  if(!explicit&&(/\b(musique|chanson|artiste|titre|ecoute|ecouter|joue|mets|met)\b/.test(q)||!wants))return null;
+  if(!explicit&&(/\b(musique|chanson|artiste|titre|ecoute|ecouter|joue|mets|met)\b/.test(q)||(!wants&&!bareKnown&&!specifiedGrade)))return null;
   
   if(/\b(devoirs)\b/.test(q)&&!(/\b(exercice|exercices|lecon|lecons|cours)\b/.test(q)))return null;
   if(subject)pool=pool.filter(x=>x.s===subject);
@@ -36,7 +39,7 @@ const tessStudy=(()=>{
   }).filter(x=>x.score>0).sort((a,b)=>b.score-a.score);
   // Les mots d'intention et la classe ne doivent pas créer un faux chapitre.
   const top=hits[0],second=hits[1],t=top&&(!second||top.score>second.score+1)?top:null;
-  if(!explicit&&!subject&&!specifiedGrade&&(!top||top.score<100))return null;
+  if(!explicit&&!subject&&!specifiedGrade&&!bareKnown&&(!top||top.score<100))return null;
   if(t)return {grade,mode,level,s:t.s,id:t.id,title:t.title};
   if(hits.length>1)return {grade,mode,level,choices:hits.filter(x=>x.score>=top.score-1).slice(0,12),s:subject};
   if(subject||specifiedGrade)return {grade,mode,level,s:subject};

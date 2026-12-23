@@ -69,16 +69,18 @@ const tessTutor=(()=>{
  }
  const fallback=['Relis attentivement. Puis fais une tentative.','Prends ton temps. À toi de chercher.','Essaie de justifier ton choix.'];
  let state=null,utterance=null,epoch=0;
- function stopSpeech(){epoch++;if(typeof tessSound!=='undefined')tessSound.stop()}
+ const notify=()=>document.dispatchEvent(new Event("tessTutorState"));
+ const busy=()=>!!(state&&(state.listening||state.speaking));
+ function stopSpeech(){epoch++;if(state?.speaking){state.speaking=false;notify()}if(typeof tessSound!=='undefined')tessSound.stop()}
  function say(text,read=false,spoken=true){
   if(!state)return;
   if(!read&&!state.safe(text))text=fallback.find(state.safe)||'…';
   state.status.textContent=text;stopSpeech();
   if(!spoken||!state.speak.checked||!state.soundAllowed()||typeof tessSound==='undefined')return;
-  state.beforeSpeak();const st=state;
-  tessSound.speak(text,error=>{if(error&&state===st)st.b3Info.textContent=error},message=>{if(state===st)st.b3Info.textContent=message});
+  state.beforeSpeak();const st=state,token=epoch;st.speaking=true;notify();
+  tessSound.speak(text,error=>{if(state===st&&epoch===token){st.speaking=false;notify();if(error)st.b3Info.textContent=error}},message=>{if(state===st)st.b3Info.textContent=message});
  }
- function unmount(){stopSpeech();if(state){state.micro.dispose();state=null}}
+ function unmount(){stopSpeech();if(state){state.micro.dispose();state=null;notify()}}
  function mount({host,topic,subject,question,markHelp,isDone,safe,beforeSpeak=()=>{},soundAllowed=()=>true,daily=()=>null}){
   unmount();if(!host)return;
   const section=document.createElement('section');section.className='tessTutor';section.setAttribute('aria-label','Tess, aide pédagogique');
@@ -86,10 +88,11 @@ const tessTutor=(()=>{
   host.insertAdjacentElement('afterend',section);
   const el=x=>section.querySelector(x),status=el('.tessStatus'),listen=el('.tessListen'),setup=el('.tessSetup');
   const st={section,status,speak:el('.tessSpeak'),voiceInfo:el('.tessVoiceInfo'),safe,markHelp,isDone,beforeSpeak,soundAllowed,kind:category(topic,subject,question()),question,hint:0,engaged:false,phase:'start'};
-  st.b3Info=el('.tessB3Info');state=st;
+  st.b3Info=el('.tessB3Info');state=st;st.listening=false;st.speaking=false;
   function refreshDaily(){const info=daily();if(info)el('.tessDailyInfo').textContent=tessDay.summary(info)}
   function command(text){
    if(state!==st||isDone())return;
+   const control=typeof tessWake!=='undefined'&&tessWake.control(text);if(control){document.dispatchEvent(new CustomEvent('tessWakeControl',{detail:control}));status.textContent=control==='sleep'?'Bonne nuit ! Le micro est coupé.':'Je reste en veille.';return}
    st.engaged=true;refreshDaily();const dailyIntent=typeof tessDay!=='undefined'?tessDay.intent(text):null;if(dailyIntent?.type==='why'){say(tessDay.why);return}if(dailyIntent?.type==='homework'||dailyIntent?.type==='done'){const info=daily();say((info?tessDay.summary(info):'Consulte ton agenda.')+' Nous pouvons terminer cette question, puis regarder ton agenda.');return}if(dailyIntent?.type==='reading'||dailyIntent?.type==='mood'){say('On pourra choisir une lecture ou une musique dans l’espace Tess après cet exercice.');return}const type=intent(text);
    if(type==='read'){say(question(),true);return}
    if(type==='hello'){say('Bonjour ! Qu’est-ce qui te pose problème dans cet exercice ?');return}
@@ -101,7 +104,8 @@ const tessTutor=(()=>{
    if(type==='hint'||type==='method'){markHelp();const n=st.hint++;st.phase='guided';say(nextHint(st.kind,n)+(n<1?' Dis-moi si tu veux un autre indice.':' Essaie cette étape sur ton brouillon.'));return}
    say('Je peux relire la question, t’aider à trouver une méthode ou te donner un indice. Dis-moi ce que tu préfères.');
   }
-  st.micro=musicVoice.create({button:listen,setup,status:st.voiceInfo,onCommand:command,allowed:()=>state===st&&!isDone()&&section.isConnected,onListening:v=>{if(v){stopSpeech();beforeSpeak();st.engaged=true;refreshDaily();status.textContent='Préparation du micro…'}else if(status.textContent==='Préparation du micro…')status.textContent='Écoute terminée.'}});
+  st.command=command;
+  st.micro=musicVoice.create({button:listen,setup,status:st.voiceInfo,onCommand:command,allowed:()=>state===st&&!isDone()&&section.isConnected,onListening:v=>{st.listening=v;notify();if(v){stopSpeech();beforeSpeak();st.engaged=true;refreshDaily();status.textContent='Préparation du micro…'}else if(status.textContent==='Préparation du micro…')status.textContent='Écoute terminée.'}});
   el('.tessRead').onclick=()=>command('relis la question');
   el('.tessHint').onclick=()=>command('un indice');
   el('.tessForm').onsubmit=e=>{e.preventDefault();st.micro.cancel();const input=e.target.querySelector('input'),value=input.value;input.value='';if(value.trim())command(value)};
@@ -117,6 +121,8 @@ const tessTutor=(()=>{
   return true;
  }
  function cancel(){stopSpeech();state?.micro.cancel()}
+ function available(){return !!(state&&state.section.isConnected&&!state.isDone())}
+ function startVoice(tail=''){if(!available()||busy())return false;const st=state;st.section.scrollIntoView({block:'nearest'});if(tail.trim())st.command(tail);else st.micro.start();return true}
  if(typeof document!=='undefined'){document.addEventListener('visibilitychange',()=>{if(document.hidden)cancel()});document.addEventListener('pointerdown',e=>{if(state&&!state.section.contains(e.target))cancel()})}
- return {mount,unmount,cancel,feedback,category,intent,nextHint,guard};
+ return {mount,unmount,cancel,feedback,category,intent,nextHint,guard,available,busy,startVoice};
 })();
