@@ -536,7 +536,7 @@ const subjectColorsCM=['#ffebc7','#e7e1ff','#ffdfd8','#daf1fc','#daf2df','#fbe1e
 function subjectCard(i,action){
  return btn('<i aria-hidden="true">'+subjectIconsCM[i]+'</i><b>'+names[i]+'</b><small>'+desc[i]+'</small>',action,'tile subjectCard" style="background:'+subjectColorsCM[i])
 }
-function home(){show('<div class=hero><div><small>'+themes[theme(active)].toUpperCase()+' • CM2</small><h1>Bonjour'+(readKey('cm2Name'+active)?' '+nameMarkup(active):'')+' !</h1><p><small>'+meter()+'</small></p></div>'+scene()+'</div>'+'<div class=row>'+btn('♫ Loisirs','leisure.open()','go')+btn('Mes devoirs · ONE','homework()')+btn('✎ Dictées au stylet','dictations()')+'</div><section style="margin-top:14px;padding:18px"><h2>Choisir ma classe</h2><div class=row><b>CM1 / CM2 ✓</b> '+[6,5,4,3].map(g=>btn(g+'e','openCollege('+g+')')).join('')+'</div></section><h2 id=subjects>Mes matières</h2><div class=grid>'+names.map((n,i)=>subjectCard(i,'openTopic('+i+')')).join('')+'</div>')}
+function home(){show('<div class=hero><div><small>'+themes[theme(active)].toUpperCase()+' • CM2</small><h1>Bonjour'+(readKey('cm2Name'+active)?' '+nameMarkup(active):'')+' !</h1><p><small>'+meter()+'</small></p></div>'+scene()+'</div>'+'<div class=row>'+btn('♫ Loisirs','leisure.open()','go')+btn('Mes devoirs · ONE','homework()')+'</div><section style="margin-top:14px;padding:18px"><h2>Choisir ma classe</h2><div class=row><b>CM1 / CM2 ✓</b> '+[6,5,4,3].map(g=>btn(g+'e','openCollege('+g+')')).join('')+'</div></section><h2 id=subjects>Mes matières</h2><div class=grid>'+names.map((n,i)=>subjectCard(i,'openTopic('+i+')')).join('')+'</div>')}
 const math=['Addition','Soustraction','Multiplication','Division','Problèmes CE2','Problèmes CM1','Problèmes CM2','Fractions','Décimaux','Géométrie','Mesures','Proportionnalité','Logique','Probabilités','Durées']
 function calc(k,t){let a=12+rand(77),b=2+rand(8),c=2+rand(9),m=t||b,n=1+rand(10),r=rand(b-1)+1,f=x=>x.toFixed(1).replace('.',','),v=a*b
 let [q,x,h]=[
@@ -1150,7 +1150,7 @@ if(profileLock.configured()||requested===null){document.querySelector('header').
 if(requested!==null&&/^[0-3]$/.test(requested))initial=Number(requested);choose(initial,false);if(first&&requested===null)profiles()
 }
 </script>
-<script src="safety.js?v=39"></script><script src="profile-lock.js?v=39"></script><script src="dictation.js?v=39"></script><script src="english-voices.js?v=18"></script><script src="homework.js?v=16"></script><script src="family.js?v=16"></script><script src="videos.js?v=39"></script><script src="french.js?v=16"></script><script src="history.js?v=21"></script><script src="lessons.js?v=39"></script><script src="lab.js?v=16"></script><script src="adapt.js?v=39"></script><script src="levels.js?v=39"></script><script src="english-course.js?v=39"></script><script src="foundation-math.js?v=39"></script><script>
+<script src="safety.js?v=40"></script><script src="profile-lock.js?v=40"></script><script src="dictation.js?v=40"></script><script src="english-voices.js?v=18"></script><script src="homework.js?v=16"></script><script src="family.js?v=16"></script><script src="videos.js?v=40"></script><script src="french.js?v=16"></script><script src="history.js?v=21"></script><script src="lessons.js?v=40"></script><script src="lab.js?v=16"></script><script src="adapt.js?v=40"></script><script src="levels.js?v=40"></script><script src="english-course.js?v=40"></script><script src="foundation-math.js?v=40"></script><script>
 
 for(const t of EN_COURSE.filter(t=>t.g==='CM')){
  if(!skills[6].includes(t.title))skills[6].push(t.title)
@@ -1370,7 +1370,7 @@ const leisure=(()=>{
 })()
 </script>
 <section id="offlinePanel" style="margin-top:24px;padding:16px">
-<details><summary>📲 Installer sur la tablette · version 39</summary>
+<details><summary>📲 Installer sur la tablette · version 40</summary>
 <p id="offlineState" role=status>Préparation du mode hors connexion…</p>
 <progress id="offlineProgress" aria-label="Fichiers disponibles" style="width:100%;accent-color:var(--accent);height:18px"></progress>
 <p id="offlineFiles" hidden></p>
