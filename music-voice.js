@@ -1,7 +1,7 @@
 /* Commandes musicales locales : aucun service externe, aucun stockage vocal. */
 const musicVoice=(()=>{
  const normalize=v=>String(v||'').toLowerCase().replace(/æ/g,'ae').replace(/œ/g,'oe').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
- const clean=v=>normalize(v).replace(/^(?:hey |salut |dis |coucou )?(?:stitch|stich|stitche|stiche|stick|stik|tess)\b\s*/,'').replace(/\s*(?:s il te plait|merci)$/,'').trim();
+ const clean=v=>normalize(v).replace(/^(?:hey |salut |dis |coucou )?(?:stitch|stich|stitche|stiche|stick|stik|tess)\b\s*/,'').replace(/\s*(?:s il te plait|merci)$/,'').replace(/\s+(?:en fond sonore|en musique de fond|en arriere plan|pendant que je travaille|pendant mes devoirs|pendant que je lis)(?:\s.*)?$/,'').replace(/^(mets|met|joue|lance) (?:moi )?(?:de la musique|la musique) (?!de |d )/,'$1 ').trim();
  const aliases={'huntr x':['kpop demon hunters','k pop demon hunters','golden en francais','les chasseuses de demons'],'tous en scene 2':['sing 2','sing deux','tous en scene deux'],'vaeb':['vaeb','vaib'],'twice':['twice','twais'],'avicii':['avici','avitchi'],'nathan evans':['nathan evans'],'santa':['senta','la chanteuse santa','santa la chanteuse','centa']};
  function parse(text,tracks){
   const q=(clean(text)||normalize(text)).replace(/^(?:bonjour |coucou |salut )?(?:stitch|stich|stitche|stiche|stick|stik|tess|tesse|test|tests|teste|testes|these|theses|tes|t es) +/,'').replace(/^(?:alors |dis moi |s il te plait |ensuite )+/,'');
@@ -126,7 +126,7 @@ const musicVoice=(()=>{
   const suggests=/\b(propose|conseille|que me conseilles|tu me conseilles)\b/.test(q);
   return {type:suggests?'moodSuggest':'moodPlay',mood};
  }
- // MICRO_RELEASE_69 : écoute continue, validation volontaire, pauses tolérées.
+ // MICRO_RELEASE_70 : écoute continue, validation volontaire, pauses tolérées.
  function create({button,setup,status,onCommand,allowed,onListening=()=>{},silenceMs=1000}){
   let recognition=null,timer=null,limit=null,retry=null,idle=null,noSpeech=null,generation=0,preparing=false,disposed=false,listening=false,availableState=null,checkSerial=0;
   let session=null;const indicatorKey={};const indicatorPhase=phase=>{if(typeof tessIndicator!=='undefined')tessIndicator.setMic(indicatorKey,phase)};
