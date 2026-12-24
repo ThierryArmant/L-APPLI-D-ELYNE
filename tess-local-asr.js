@@ -1,4 +1,4 @@
-/* TESS_ASR_RELEASE_64 — adaptateur de reconnaissance vocale locale.
+/* TESS_ASR_RELEASE_65 — adaptateur de reconnaissance vocale locale.
  * Pack Vosk navigateur 0.0.8 / vosk-model-small-fr-0.22, licences Apache 2.0.
  * Aucune donnée audio n'est écrite ni envoyée ; seule la bibliothèque et le modèle
  * sont stockés sur l'appareil après ARP d'intégrité SHA-256 du pack.

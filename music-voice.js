@@ -123,7 +123,7 @@ const musicVoice=(()=>{
   const suggests=/\b(propose|conseille|que me conseilles|tu me conseilles)\b/.test(q);
   return {type:suggests?'moodSuggest':'moodPlay',mood};
  }
- // MICRO_RELEASE_64 : écoute continue, validation volontaire, pauses tolérées.
+ // MICRO_RELEASE_65 : écoute continue, validation volontaire, pauses tolérées.
  function create({button,setup,status,onCommand,allowed,onListening=()=>{},silenceMs=1000}){
   let recognition=null,timer=null,limit=null,retry=null,idle=null,generation=0,preparing=false,disposed=false,listening=false,availableState=null,checkSerial=0;
   let session=null;
@@ -156,11 +156,16 @@ const musicVoice=(()=>{
   }
   const combine=parts=>parts.map(x=>String(x||'').trim()).filter(Boolean).join(' ').trim();
   function transcript(s){return combine([...s.parts,...s.segment])}
-  function idleDelay(s){try{return Number(typeof silenceMs==='function'?silenceMs(transcript(s)):silenceMs)===1500?1500:1000}catch{return 1000}}
+  function idleDelay(s){const text=transcript(s);if(s.delayText===text&&s.delayValue)return s.delayValue;
+   try{s.delayValue=Number(typeof silenceMs==='function'?silenceMs(text):silenceMs)===1500?1500:1000}catch{s.delayValue=1000} s.delayText=text;return s.delayValue;
+  }
   function listeningText(s){const text=transcript(s);say('🔴 Je t’écoute. Prends ton temps. Appuie sur « J’ai terminé de parler » ou attends '+(idleDelay(s)===1500?'1,5 seconde':'1 seconde')+' de silence.'+(text?'\nTu as dit : « '+text+' »':''))}
   function armIdle(s){
    if(session!==s||s.finishing||s.speaking||!transcript(s)||s.idleArmed)return;
-   s.idleArmed=true;idle=setTimeout(()=>{s.idleArmed=false;if(session===s&&!s.finishing&&!s.speaking)finish(s)},idleDelay(s));
+   // L'instant de silence est ancré sur la fin réelle de la parole.
+   // Une confirmation Vosk tardive ne fait pas repartir le chronomètre.
+   s.quietSince??=Date.now();const remaining=Math.max(0,idleDelay(s)-(Date.now()-s.quietSince));
+   s.idleArmed=true;idle=setTimeout(()=>{s.idleArmed=false;if(session===s&&!s.finishing&&!s.speaking)finish(s)},remaining);
   }
   function resetIdle(s){clearTimeout(idle);s.idleArmed=false}
   function deliver(s){
@@ -172,7 +177,7 @@ const musicVoice=(()=>{
   function finish(s){
    if(session!==s||s.finishing)return;s.finishing=true;buttons();clearTimeout(limit);clearTimeout(retry);clearTimeout(timer);clearTimeout(idle);
    say('Tess termine l’écoute…');const r=recognition;
-   if(!r){deliver(s);return}
+   if(!r||(tessRecognition.isVosk()&&s.lastFinal&&!s.speaking)){deliver(s);return}
    // stop() laisse le moteur renvoyer les derniers mots, contrairement à abort().
    timer=setTimeout(()=>deliver(s),s.lastFinal?350:900);
    try{r.stop()}catch{deliver(s)}
@@ -183,7 +188,7 @@ const musicVoice=(()=>{
    if(s.finishing){deliver(s);return}
    if(!allowed()||disposed){cancel();return}
    // Garder les mots déjà reconnus, même si Chrome ferme une session entre deux phrases.
-   s.parts.push(...s.segment);s.segment=[];s.speaking=false;armIdle(s);s.failures=Date.now()-s.began<1200?s.failures+1:0;
+   s.parts.push(...s.segment);s.segment=[];s.speaking=false;s.quietSince??=Date.now();armIdle(s);s.failures=Date.now()-s.began<1200?s.failures+1:0;
    if(s.failures>=4){if(transcript(s)){armIdle(s);say('Micro en pause. Tess répond dans quelques secondes ou quand tu appuies sur « J’ai terminé de parler ».')}else{cancel();say('Le micro ne parvient pas à rester ouvert. Écris ta demande ou réessaie.')}return}
    listeningText(s);retry=setTimeout(()=>{if(session===s&&!s.finishing)launch(s)},220);
   }
@@ -193,15 +198,22 @@ const musicVoice=(()=>{
     const R=engine(),r=new R();r.processLocally=true;if(r.processLocally!==true)throw Error('local');
     r.lang='fr-FR';r.continuous=true;r.interimResults=true;r.maxAlternatives=1;recognition=r;preparing=false;s.began=Date.now();buttons();
     r.onstart=()=>{if(recognition!==r||s.finishing)return;clearTimeout(timer);if(!s.opened){s.opened=true;limit=setTimeout(()=>finish(s),90000)}listeningText(s);armIdle(s)};
-    r.onspeechstart=()=>{if(recognition===r&&session===s){s.speaking=true;resetIdle(s)}};
-    r.onspeechend=()=>{if(recognition===r&&session===s){s.speaking=false;armIdle(s)}};
+    r.onspeechstart=()=>{if(recognition===r&&session===s){s.speaking=true;s.quietSince=null;s.lastFinal=false;resetIdle(s)}};
+    r.onspeechend=()=>{if(recognition===r&&session===s){s.speaking=false;s.quietSince??=Date.now();armIdle(s)}};
     r.onresult=e=>{
      if(recognition!==r||session!==s)return;
      // SpeechRecognition fournit les résultats cumulatifs de cette session.
      // Remplacer les hypothèses provisoires au lieu de dupliquer les mots.
      const results=e.results||[];s.segment=Array.from(results,result=>result?.[0]?.transcript||'');s.lastFinal=results.length>0&&Array.from(results).every(result=>result.isFinal===true);
-     resetIdle(s);if(s.lastFinal){s.speaking=false;armIdle(s)}
-     
+     if(!tessRecognition.isVosk()){
+      // Chrome natif ne fournit pas toujours un repère de silence fiable.
+      resetIdle(s);s.quietSince=null;if(s.lastFinal){s.speaking=false;armIdle(s)}
+     }else{
+      // Vosk fournit un repère de silence acoustique ; ne jamais traiter une
+      // question tant que la personne continue de parler.
+      if(s.lastFinal&&!s.speaking)s.quietSince??=Date.now();
+      if(!s.speaking){resetIdle(s);armIdle(s)}
+     }
      if(!s.finishing)listeningText(s);
     };
     r.onerror=e=>{
@@ -220,7 +232,7 @@ const musicVoice=(()=>{
   }
   function begin(epoch,seed=""){
    if(epoch!==generation||!allowed()||disposed){if(epoch===generation){cancel();say('Tess n’est pas prête. Réessaie dans un instant.')}return}
-   const s=session={parts:seed?[seed]:[],segment:[],lastFinal:!!seed,finishing:false,speaking:false,idleArmed:false,failures:0,began:Date.now()};
+   const s=session={parts:seed?[seed]:[],segment:[],lastFinal:!!seed,finishing:false,speaking:false,idleArmed:false,quietSince:null,failures:0,began:Date.now()};
    // Limite de sécurité : aucune écoute perpétuelle, même en cas d’oubli.
    launch(s);
   }

@@ -31,7 +31,7 @@ const tessTutor=(()=>{
   repere:['Repère le lieu, l’époque ou les personnes dont parle la question.','Reviens à la frise, la carte ou au document de la leçon. Cherche un indice utile.','Compare tes hypothèses avec les informations vérifiées dans la leçon.'],
   science:['Repère ce que tu dois expliquer ou observer.','Imagine un schéma ou une situation semblable à celle de la leçon.','Choisis une explication qui correspond aux observations, puis vérifie dans la leçon.']
  };
- // TUTOR_RELEASE_60 : une seconde pour les mathématiques, 1,5 pour les autres matières.
+ // TUTOR_RELEASE_65 : une seconde pour les mathématiques, 1,5 pour les autres matières.
  const delayForSubject=subject=>/\bmath(?:s|ematique|ematiques)?\b/.test(norm(subject))?1000:1500;
  function category(topic,subject,question){
   const k=norm(topic+' '+subject),q=norm(question);
@@ -136,7 +136,7 @@ const tessTutor=(()=>{
  }
  function cancel(){stopSpeech();state?.micro.cancel()}
  function available(){return !!(state&&state.section.isConnected&&!state.isDone())}
- function startVoice(tail=''){if(!available()||busy())return false;const st=state;st.section.scrollIntoView({block:'nearest'});st.micro.start(tail);return true}
+ function startVoice(tail=''){if(!available()||busy())return false;const st=state;st.section.scrollIntoView({block:'nearest'});if(String(tail).trim()){st.command(tail);return true}st.micro.start();return true}
  if(typeof document!=='undefined'){document.addEventListener('visibilitychange',()=>{if(document.hidden)cancel()});document.addEventListener('pointerdown',e=>{if(state&&!state.section.contains(e.target))cancel()})}
  return {mount,unmount,cancel,feedback,delayForSubject,category,intent,nextHint,guard,available,busy,startVoice};
 })();
