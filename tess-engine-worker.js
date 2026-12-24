@@ -36,7 +36,7 @@ async function speak(text){
  const config=await init(),sr=config.audio.sample_rate,blocks=[new Float32Array(Math.round(sr*.14))];let length=blocks[0].length;
  for(const sentence of sentences(text)){
   for(const ids of await phonemes(sentence,config)){
-   const result=await session.run({input:new ort.Tensor('int64',BigInt64Array.from(ids,BigInt),[1,ids.length]),input_lengths:new ort.Tensor('int64',BigInt64Array.of(BigInt(ids.length)),[1]),scales:new ort.Tensor('float32',Float32Array.of(.30,1.15,.18),[3]),sid:new ort.Tensor('int64',BigInt64Array.of(0n),[1])});
+   const result=await session.run({input:new ort.Tensor('int64',BigInt64Array.from(ids,BigInt),[1,ids.length]),input_lengths:new ort.Tensor('int64',BigInt64Array.of(BigInt(ids.length)),[1]),scales:new ort.Tensor('float32',Float32Array.of(.30,.96,.18),[3]),sid:new ort.Tensor('int64',BigInt64Array.of(0n),[1])});
    const pcm=result.output.data;blocks.push(pcm);length+=pcm.length;
   }
   const pause=new Float32Array(Math.round(sr*.32));blocks.push(pause);length+=pause.length;

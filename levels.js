@@ -48,7 +48,7 @@ function levelsFor(i,k,t=0,mode='skill',v=''){
  ['Reconnaître avec deux choix','Comparer et appliquer la règle','Analyser une phrase ou écrire la réponse']
  const startAt=n=>"launchLevel("+[i,k,t,"'"+mode+"'","'"+v+"'",n].join(',')+")"
  const r=record(s)
- show(btn('← '+names[i],'openTopic('+i+')')+'<h1>'+s+(v?' · '+v:'')+'</h1>'+videoHelp(s,i,'',false,mode==='columns')+'<section><h2>Choisis ton entraînement</h2><div class="levelSelectArea">'+btn('Parcours adapté',startAt(-1),'go autoChoice')+'<p class="autoHint">Le carnet adapte la difficulté à tes réponses.</p><h3>Ou choisis une marche</h3>'+levelChoiceCards(r.n?r.l:null,startAt,details)+'</div>'+((i===0&&k===2&&mode==='skill')?btn(t?'📚 Apprendre la table de '+t:'📚 Apprendre les tables de 2 à 12',t?'leisure.openTable('+t+')':'leisure.tablesPage()','go')+(t?' '+btn('🎙 Tess, interroge-moi','leisure.tableQuiz('+t+')'):'')+' ':'')+btn('📖 Ma leçon',"lesson('"+s+"',"+i+",false)")+ '</section>')
+ show(btn('← '+names[i],'openTopic('+i+')')+'<h1>'+s+(v?' · '+v:'')+'</h1>'+videoHelp(s,i,'',false,mode==='columns')+'<section><h2>Choisis ton entraînement</h2><div class="levelSelectArea">'+btn('Parcours adapté',startAt(-1),'go autoChoice')+'<p class="autoHint">Le carnet adapte la difficulté à tes réponses.</p><h3>Ou choisis une marche</h3>'+levelChoiceCards(r.n?r.l:null,startAt,details)+'</div>'+((i===0&&k===2&&mode==='skill')?btn(t?'📚 Apprendre la table de '+t:'📚 Apprendre les tables de 2 à 12',t?'leisure.openTable('+t+')':'leisure.tablesPage()','go')+(t?' '+btn('🎙 Stitch, interroge-moi','leisure.tableQuiz('+t+')'):'')+' ':'')+btn('📖 Ma leçon',"lesson('"+s+"',"+i+",false)")+ '</section>')
 
 }
 function launchLevel(i,k,t,mode,v,n){

@@ -1,10 +1,10 @@
 /* Commandes musicales locales : aucun service externe, aucun stockage vocal. */
 const musicVoice=(()=>{
  const normalize=v=>String(v||'').toLowerCase().replace(/æ/g,'ae').replace(/œ/g,'oe').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
- const clean=v=>normalize(v).replace(/^(?:hey |salut |dis |coucou )?(?:tess)\b\s*/,'').replace(/\s*(?:s il te plait|merci)$/,'').trim();
+ const clean=v=>normalize(v).replace(/^(?:hey |salut |dis |coucou )?(?:stitch|stich|stitche|stiche|stick|stik|tess)\b\s*/,'').replace(/\s*(?:s il te plait|merci)$/,'').trim();
  const aliases={'huntr x':['kpop demon hunters','k pop demon hunters','golden en francais','les chasseuses de demons'],'tous en scene 2':['sing 2','sing deux','tous en scene deux'],'vaeb':['vaeb','vaib'],'twice':['twice','twais'],'avicii':['avici','avitchi'],'nathan evans':['nathan evans'],'santa':['senta','la chanteuse santa','santa la chanteuse','centa']};
  function parse(text,tracks){
-  const q=(clean(text)||normalize(text)).replace(/^(?:bonjour |coucou |salut )?(?:tess|tesse|test|tests|teste|testes|these|theses|tes|t es) +/,'').replace(/^(?:alors |dis moi |s il te plait |ensuite )+/,'');
+  const q=(clean(text)||normalize(text)).replace(/^(?:bonjour |coucou |salut )?(?:stitch|stich|stitche|stiche|stick|stik|tess|tesse|test|tests|teste|testes|these|theses|tes|t es) +/,'').replace(/^(?:alors |dis moi |s il te plait |ensuite )+/,'');
   if(!q)return {type:'unknown'};
   const exact=(...items)=>items.includes(q);
   const action=q.replace(/^(?:(?:est ce que )?tu peux|peux tu|pourrais tu|tu pourrais|tu veux bien|je voudrais que tu|j aimerais que tu|je veux que tu|je voudrais|j aimerais|je veux) +/,'').replace(/^(?:un peu|s il te plait) +/,'').replace(/ +(un peu|stp|s il te plait|merci)$/,'');
@@ -28,10 +28,10 @@ const musicVoice=(()=>{
   if(exact('encore','repete','repete cette chanson','repete ce titre','rejoue ce morceau'))return {type:'repeat'};
   if(exact('ajoute a mes favoris','ajoute cette chanson a mes favoris','ajoute la a mes favoris','mets dans mes preferees','j aime cette chanson','j adore cette chanson','mets cette chanson dans mes preferees'))return {type:'like'};
   if(exact('mes favoris','mes chansons preferees','joue mes favoris','mets mes chansons preferees','ecoute mes favoris'))return {type:'favorites'};
-  if(exact('bonjour','salut','coucou','bonsoir','bonjour tess','coucou tess'))return {type:'talk',reply:'Bonjour ! Tu as envie de chanter, de danser ou d’écouter de la musique ?'};
-  if(exact('comment ca va','comment vas tu','ca va','tu vas bien'))return {type:'talk',reply:'Je suis prête à t’aider à choisir une musique. Et toi, comment te sens-tu ?'};
-  if(exact('qui es tu','tu es qui','comment tu t appelles','quel est ton nom','tu es une vraie personne'))return {type:'talk',reply:'Je m’appelle Tess. Je suis un programme de ton carnet, pas une vraie personne. Je peux t’aider à choisir et écouter tes chansons.'};
-  if(exact('merci','merci tess','merci beaucoup','c est gentil'))return {type:'talk',reply:'Avec plaisir !'};
+  if(exact('bonjour','salut','coucou','bonsoir','bonjour stitch','coucou stitch','bonjour tess','coucou tess'))return {type:'talk',reply:'Bonjour ! Tu as envie de chanter, de danser ou d’écouter de la musique ?'};
+  if(exact('comment ca va','comment vas tu','ca va','tu vas bien'))return {type:'talk',reply:'Je suis prêt à t’aider à choisir une musique. Et toi, comment te sens-tu ?'};
+  if(exact('qui es tu','tu es qui','comment tu t appelles','quel est ton nom','tu es une vraie personne'))return {type:'talk',reply:'Je m’appelle Stitch. Je suis un programme de ton carnet, pas une vraie personne. Je peux t’aider à choisir et écouter tes chansons.'};
+  if(exact('merci','merci stitch','merci tess','merci beaucoup','c est gentil'))return {type:'talk',reply:'Avec plaisir !'};
   if(exact('au revoir','a bientot','bonne nuit'))return {type:'talk',reply:'À bientôt !'};
   if(exact('je vais bien','je suis contente','je suis heureuse','je suis de bonne humeur'))return {type:'talk',reply:'Super ! Tu veux écouter une chanson que tu aimes ?'};
   if(exact('je suis triste','je ne vais pas bien','je suis en colere','je suis inquiete','j ai peur'))return {type:'talk',reply:'Ce n’est pas toujours facile. Tu peux en parler à un adulte en qui tu as confiance. Si tu veux, je peux aussi t’aider à choisir une musique.'};
@@ -126,17 +126,17 @@ const musicVoice=(()=>{
   const suggests=/\b(propose|conseille|que me conseilles|tu me conseilles)\b/.test(q);
   return {type:suggests?'moodSuggest':'moodPlay',mood};
  }
- // MICRO_RELEASE_66 : écoute continue, validation volontaire, pauses tolérées.
+ // MICRO_RELEASE_67 : écoute continue, validation volontaire, pauses tolérées.
  function create({button,setup,status,onCommand,allowed,onListening=()=>{},silenceMs=1000}){
   let recognition=null,timer=null,limit=null,retry=null,idle=null,generation=0,preparing=false,disposed=false,listening=false,availableState=null,checkSerial=0;
-  let session=null;
+  let session=null;const indicatorKey={};const indicatorPhase=phase=>{if(typeof tessIndicator!=='undefined')tessIndicator.setMic(indicatorKey,phase)};
   const engine=()=>tessRecognition.engine();
   const opts={langs:['fr-FR'],processLocally:true};
   const say=t=>status.textContent=t;
   const supported=()=>tessRecognition.supported();
-  const setListening=value=>{if(listening!==value){listening=value;onListening(value)}};
+  const setListening=value=>{if(listening!==value){listening=value;indicatorPhase(value?'starting':'off');onListening(value)}};
   function buttons(){
-   button.textContent=preparing?'⏳ Préparation du micro…':session?.finishing?'⏳ Tess termine l’écoute…':session?'✓ J’ai terminé de parler':'🎙 Parler';
+   button.textContent=preparing?'⏳ Préparation du micro…':session?.finishing?'⏳ Stitch termine l’écoute…':session?'✓ J’ai terminé de parler':'🎙 Parler';
    button.setAttribute('aria-pressed',String(!!session||preparing));
    button.disabled=!!session?.finishing;
   }
@@ -175,11 +175,11 @@ const musicVoice=(()=>{
    if(session!==s)return;const text=transcript(s).slice(0,2000);cancel();
    if(!allowed()||disposed)return;
    if(!text){say('Je n’ai entendu aucun mot. Tu peux reprendre en appuyant sur Parler.');return}
-   say('J’ai entendu : « '+text+' »');try{onCommand(text)}catch{say('Tess n’a pas pu traiter la demande. Réessaie ou écris-la.')}
+   say('J’ai entendu : « '+text+' »');try{onCommand(text)}catch{say('Stitch n’a pas pu traiter la demande. Réessaie ou écris-la.')}
   }
   function finish(s){
    if(session!==s||s.finishing)return;s.finishing=true;buttons();clearTimeout(limit);clearTimeout(retry);clearTimeout(timer);clearTimeout(idle);
-   say('Tess termine l’écoute…');const r=recognition;
+   indicatorPhase('thinking');say('Stitch termine l’écoute…');const r=recognition;
    if(!r||(tessRecognition.isVosk()&&s.lastFinal&&!s.speaking)){deliver(s);return}
    // stop() laisse le moteur renvoyer les derniers mots, contrairement à abort().
    timer=setTimeout(()=>deliver(s),s.lastFinal?350:900);
@@ -192,7 +192,7 @@ const musicVoice=(()=>{
    if(!allowed()||disposed){cancel();return}
    // Garder les mots déjà reconnus, même si Chrome ferme une session entre deux phrases.
    s.parts.push(...s.segment);s.segment=[];s.speaking=false;s.quietSince??=Date.now();armIdle(s);s.failures=Date.now()-s.began<1200?s.failures+1:0;
-   if(s.failures>=4){if(transcript(s)){armIdle(s);say('Micro en pause. Tess répond dans quelques secondes ou quand tu appuies sur « J’ai terminé de parler ».')}else{cancel();say('Le micro ne parvient pas à rester ouvert. Écris ta demande ou réessaie.')}return}
+   if(s.failures>=4){if(transcript(s)){armIdle(s);say('Micro en pause. Stitch répond dans quelques secondes ou quand tu appuies sur « J’ai terminé de parler ».')}else{cancel();say('Le micro ne parvient pas à rester ouvert. Écris ta demande ou réessaie.')}return}
    listeningText(s);retry=setTimeout(()=>{if(session===s&&!s.finishing)launch(s)},220);
   }
   function launch(s){
@@ -200,7 +200,7 @@ const musicVoice=(()=>{
    try{
     const R=engine(),r=new R();r.processLocally=true;if(r.processLocally!==true)throw Error('local');
     r.lang='fr-FR';r.continuous=true;r.interimResults=true;r.maxAlternatives=1;recognition=r;preparing=false;s.began=Date.now();buttons();
-    r.onstart=()=>{if(recognition!==r||s.finishing)return;clearTimeout(timer);if(!s.opened){s.opened=true;limit=setTimeout(()=>finish(s),90000)}listeningText(s);armIdle(s)};
+    r.onstart=()=>{if(recognition!==r||s.finishing)return;indicatorPhase('listening');clearTimeout(timer);if(!s.opened){s.opened=true;limit=setTimeout(()=>finish(s),90000)}listeningText(s);armIdle(s)};
     r.onspeechstart=()=>{if(recognition===r&&session===s){s.speaking=true;s.quietSince=null;s.lastFinal=false;resetIdle(s)}};
     r.onspeechend=()=>{if(recognition===r&&session===s){s.speaking=false;s.quietSince??=Date.now();armIdle(s)}};
     r.onresult=e=>{
@@ -234,7 +234,7 @@ const musicVoice=(()=>{
    }catch{if(session===s){cancel();say('Impossible d’ouvrir le micro local. Vérifie son autorisation ou écris ta demande.')}}
   }
   function begin(epoch,seed=""){
-   if(epoch!==generation||!allowed()||disposed){if(epoch===generation){cancel();say('Tess n’est pas prête. Réessaie dans un instant.')}return}
+   if(epoch!==generation||!allowed()||disposed){if(epoch===generation){cancel();say('Stitch n’est pas prêt. Réessaie dans un instant.')}return}
    const s=session={parts:seed?[seed]:[],segment:[],lastFinal:!!seed,finishing:false,speaking:false,idleArmed:false,quietSince:null,failures:0,began:Date.now()};
    // Limite de sécurité : aucune écoute perpétuelle, même en cas d’oubli.
    launch(s);
@@ -243,7 +243,7 @@ const musicVoice=(()=>{
    const seed=typeof initial==='string'?initial.trim():'';
    if(session){finish(session);return}
    if(preparing){cancel();say('Micro arrêté.');return}
-   if(disposed)return;if(!allowed()){say('Tess est en cours de chargement. Réessaie dans un instant.');return}
+   if(disposed)return;if(!allowed()){say('Stitch est en cours de chargement. Réessaie dans un instant.');return}
    const epoch=++generation;preparing=true;buttons();say('Préparation du micro hors connexion…');
    if(!supported()){cancel();blocked('unavailable');return}
    setListening(true);
@@ -252,7 +252,7 @@ const musicVoice=(()=>{
    try{
     const r=await tessRecognition.available(opts);
     if(epoch!==generation||disposed)return;
-    if(!allowed()){cancel();say('Tess n’est pas prête. Réessaie.');return}
+    if(!allowed()){cancel();say('Stitch n’est pas prêt. Réessaie.');return}
     availableState=r;if(r!=='available'){cancel();blocked(r);return}
     begin(epoch,seed)
    }catch{if(epoch===generation){cancel();say('Impossible de vérifier le micro hors connexion. Écris ta demande.')}}

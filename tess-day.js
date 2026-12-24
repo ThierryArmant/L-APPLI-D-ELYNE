@@ -1,4 +1,4 @@
-/* Tess : agenda, suggestions de loisirs et choix musicaux du profil local.
+/* Stitch : agenda, suggestions de loisirs et choix musicaux du profil local.
    Ne consulte jamais l'ENT ni aucun service extérieur. */
 const tessDay=(()=>{
  const norm=v=>String(v||'').toLowerCase().replace(/æ/g,'ae').replace(/œ/g,'oe').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
@@ -12,7 +12,7 @@ const tessDay=(()=>{
   return info.pending.length+' devoir'+(info.pending.length>1?'s':'')+' à faire'+(info.urgent?' · '+info.urgent+' pour aujourd’hui ou en retard':'')+'.';
  }
  function intent(value){
-  const q=norm(value).replace(/^tess\s*/,'').replace(/\s+tess$/,'');
+  const q=norm(value).replace(/^(?:stitch|stich|stitche|stiche|stick|stik|tess)\b\s*/,'').replace(/\s+(?:stitch|stich|stitche|stiche|tess)$/,'');
   if(/\b(devoirs?|agenda|cahier de textes|travail scolaire)\b/.test(q)){
    if(/\b(pourquoi|important|sert|utilite|avenir)\b/.test(q))return {type:'why'};
    if(/\b(fini|termine|fait|finis)\b/.test(q))return {type:'done'};

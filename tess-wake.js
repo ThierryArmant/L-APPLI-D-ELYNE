@@ -1,14 +1,14 @@
-/* WAKE_RELEASE_66 — veille locale, opt-in, sans historique de parole. */
+/* WAKE_RELEASE_67 — veille locale, opt-in, sans historique de parole. */
 const tessWake=(()=>{
  // Les variantes restent limitées au début de la phrase. Le français
- // confond parfois le prénom court Tess avec « test », « t'es » ou « tèse ».
- const name='(?:tess+e?|tesse|these|theses|tese|thess+e?|thes|tes|tests?|testes?|t[’\']es)';
+ // confond parfois le prénom court Stitch avec « test », « t'es » ou « tèse ».
+ const name='(?:stitch(?:e|s)?|stich(?:e|s)?|stik|stick|stitche|stits|stiche|tess+e?|tesse|these|theses|tese|thess+e?|thes|tes|tests?|testes?|t[’\']es)';
  const folded=v=>String(v||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim();
  const match=value=>{
   const q=folded(value);
   const exact=new RegExp('^[\\s\\p{P}]*(?:coucou[\\s,!.?]+)?'+name+'[\\s\\p{P}]*$','iu');
   if(exact.test(q))return '';
-  const classic=/^[\s\p{P}]*(?:coucou[\s,!.?]+)?(?:tess+e?|tesse|thess+e?)\b[\s\p{P}]*/iu.exec(q);
+  const classic=/^[\s\p{P}]*(?:coucou[\s,!.?]+)?(?:stitch(?:e|s)?|stich(?:e|s)?|tess+e?|tesse|thess+e?)\b[\s\p{P}]*/iu.exec(q);
   if(classic)return q.slice(classic[0].length).trim();
   const spoken=new RegExp('^[\\s\\p{P}]*(?:coucou[\\s,!.?]+)?'+name+'[\\s,!.?]+((?:joue|mets|met|lance|ouvre|aide|explique|reste|fais|faire|donne|je veux|je voudrais|bonne nuit|interroge|questionne|apprends|relis|baisse|baisser|diminue|diminuer|monte|monter|augmente|augmenter|moins fort|plus fort|arrete|arrêter|arreter|stop|stoppe|pause|coupe|reprends|continue|suivant|precedent|peux tu|tu peux|pourrais tu|on|retour|quitte|quitter|reviens|revenir|accueil|je|j|montre|affiche)\\b.*)$','iu').exec(q);
   return spoken?spoken[1].trim():null;
@@ -16,7 +16,7 @@ const tessWake=(()=>{
  // Les commandes de veille sont volontairement précises : une chanson
  // « pour dormir » ne doit jamais couper le microphone.
  function control(value){
-  const q=String(value||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim().replace(/^(?:coucou )?(?:tess|tesse)\b\s*/,'').replace(/\s+(?:s il te plait|merci)$/,'');
+  const q=String(value||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim().replace(/^(?:coucou )?(?:stitch|stich|stitche|stiche|stick|stik|tess|tesse)\b\s*/,'').replace(/\s+(?:s il te plait|merci)$/,'');
   if(/^(?:dodo|fais dodo|va dormir|endors toi|bonne nuit|coupe (?:la veille|le micro)|arrete (?:la veille|le micro))$/.test(q))return 'sleep';
   if(/^(?:veille|reste en veille|mets toi en veille|active la veille|reste a l ecoute|reste eveillee|reveille toi|ecoute moi)$/.test(q))return 'standby';
   return null;
@@ -25,7 +25,7 @@ const tessWake=(()=>{
  // ou la musique en dehors du contexte auquel l'enfant s'adresse.
  function exerciseControl(value){
   if(match(value)==='')return 'call';
-  const q=folded(value).toLowerCase().replace(/[^a-z0-9]+/g,' ').trim().replace(/^(?:coucou )?(?:tess|tesse|test|tests|teste|tes|these|theses|t es) +/,'').replace(/ (?:s il te plait|merci|stp)$/,'');
+  const q=folded(value).toLowerCase().replace(/[^a-z0-9]+/g,' ').trim().replace(/^(?:coucou )?(?:stitch|stich|stitche|stiche|stick|stik|tess|tesse|test|tests|teste|tes|these|theses|t es) +/,'').replace(/ (?:s il te plait|merci|stp)$/,'');
   if(/^(?:accueil|retour|retour (?:a l |a |au )?accueil|(?:reviens|revenir|retourne|retourner|va|aller) (?:a l |a |au )?accueil|(?:reviens|retourne|va) (?:au |a la )?(?:menu|page principale)|(?:je veux )?(?:sortir|quitter|revenir a l accueil)|toutes les matieres|je veux faire autre chose)$/.test(q))return 'home';
   if(/^(?:pause|une pause|fais (?:une )?pause|faire une pause|(?:je veux|j aimerais|on peut|est ce qu on peut) (?:faire|prendre) une pause|je suis fatiguee?)$/.test(q))return 'pause';
   if(/^(?:stop|arrete|arreter|on arrete|on s arrete|arrete moi|arrete (?:l |cet |les )?(?:interrogation|exercice|exercices)|arrete de (?:m interroger|me poser des questions)|ne m interroge plus|je veux arreter(?: l exercice| les exercices)?|j en ai assez|j en ai marre|je ne veux plus (?:repondre|faire (?:cet |l )exercice)|je ne veux plus travailler|ca suffit|quitte (?:l |cet )?exercice|sortir de (?:l |cet )?exercice|sors de la|fin de l exercice)$/.test(q))return 'exit';
@@ -35,7 +35,7 @@ const tessWake=(()=>{
  function create({allowed,onWake,onState}){
   let enabled=false,rec=null,retry=null,watchdog=null,shortTimer=null,epoch=0,checking=false,fastFailures=0,started=0,biasAllowed=true;
   const engine=()=>tessRecognition.engine();
-  const show=(phase,text)=>onState?.({enabled,phase,text});
+  const show=(phase,text)=>{if(typeof tessIndicator!=='undefined')tessIndicator.wake({enabled,phase,text});onState?.({enabled,phase,text})};
   function stopRec(){clearTimeout(retry);clearTimeout(watchdog);clearTimeout(shortTimer);const r=rec;rec=null;if(r)try{r.abort()}catch{}}
   function disable(message='Veille désactivée. Le micro est coupé.'){enabled=false;epoch++;checking=false;stopRec();show('off',message)}
   function suspend(){if(!enabled)return;epoch++;checking=false;stopRec();show('paused','Veille suspendue pendant l’échange.')}
@@ -47,14 +47,14 @@ const tessWake=(()=>{
     const R=engine(),r=new R();r.processLocally=true;if(r.processLocally!==true)throw Error('local');
     r.lang='fr-FR';r.continuous=true;r.interimResults=true;r.maxAlternatives=5;
     // Accentuer le prénom dans le moteur local si ce navigateur le permet.
-    try{if(biasAllowed&&'phrases' in r&&typeof globalThis.SpeechRecognitionPhrase==='function'){r.phrases=[new SpeechRecognitionPhrase('Tess',8),new SpeechRecognitionPhrase('Coucou Tess',5)];biased=true}}catch{}
+    try{if(biasAllowed&&'phrases' in r&&typeof globalThis.SpeechRecognitionPhrase==='function'){r.phrases=[new SpeechRecognitionPhrase('Stitch',8),new SpeechRecognitionPhrase('Coucou Stitch',5)];biased=true}}catch{}
     rec=r;started=Date.now();let pendingShort=false,speechActive=false;const local=tessRecognition.isVosk();
-    const wakeNow=tail=>{if(rec!==r||!enabled||!allowed())return false;pendingShort=false;clearTimeout(shortTimer);suspend();show('heard','✓ Tess t’a entendue. Je t’écoute.');onWake(tail);return true};
+    const wakeNow=tail=>{if(rec!==r||!enabled||!allowed())return false;pendingShort=false;clearTimeout(shortTimer);suspend();show('heard','✓ Stitch t’a entendu. Je t’écoute.');onWake(tail);return true};
     // Un appel très bref n'aboutit pas toujours à un résultat final.
     // Ne jamais lancer une commande provisoire : seule la forme du prénom
     // isolé peut déclencher l'écoute après un court silence.
     function armShort(ms=local?(speechActive?350:80):500){clearTimeout(shortTimer);shortTimer=setTimeout(()=>{if(pendingShort)wakeNow('')},ms)}
-    r.onstart=()=>{if(rec===r){clearTimeout(watchdog);show('on','🎙 Veille locale active · dis « Tess ».')}};
+    r.onstart=()=>{if(rec===r){clearTimeout(watchdog);show('on','🎙 Veille locale active · dis « Stitch ».')}};
     r.onresult=e=>{
      if(rec!==r||!enabled||!allowed())return;
      for(let i=e.resultIndex||0;i<e.results.length;i++){
@@ -79,7 +79,7 @@ const tessWake=(()=>{
     if(!tessRecognition.supported())throw Error('local');
     const available=await tessRecognition.available({langs:['fr-FR'],processLocally:true});
     if(id!==epoch||!enabled)return;checking=false;clearTimeout(watchdog);
-    if(available!=='available'){fail(available==='vosk-downloadable'?'Ouvre Tess et installe l’écoute française (Vosk).':'Installe d’abord le français hors connexion dans Tess.');return}
+    if(available!=='available'){fail(available==='vosk-downloadable'?'Ouvre Stitch et installe l’écoute française (Vosk).':'Installe d’abord le français hors connexion dans Stitch.');return}
     fastFailures=0;launch(id)
    }catch{if(id===epoch)fail('Ce navigateur ne permet pas la veille vocale hors connexion.')}
   }

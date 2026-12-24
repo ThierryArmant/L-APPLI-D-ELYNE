@@ -27,7 +27,7 @@ const tessStudy=(()=>{
    if(t)return {grade,mode:mode==='lesson'&&!/\b(interroge|interroger|questionne|questionner|oral|oralement|reciter|recite)\b/.test(q)?'lesson':'oral',level,s:t.s,id:t.id,title:t.title};
   }
   // Une demande orale de travail sur les tables ouvre un véritable dialogue,
-  // et non une série écrite qui impose de rappeler Tess à chaque question.
+  // et non une série écrite qui impose de rappeler Stitch à chaque question.
   if(grade.startsWith('CM')&&/\btables?\b/.test(q)&&!(/\b(additions?|soustractions?|divisions?)\b/.test(q))&&(/\b(mes tables|les tables|tables? de multiplication|tables? en maths)\b/.test(q)||/^tables?$/.test(q))){
    return {grade,mode:mode==='lesson'?'lesson':'oral',level,s:'Mathématiques',id:'tables',title:'Tables de multiplication'};
   }
@@ -69,7 +69,7 @@ const tessStudy=(()=>{
   return {grade,mode,level,ask:true};
  }
  function numberAnswer(input){
-  let q=norm(input).replace(/^(?:coucou )?(?:tess|tesse|test|tes) +/,'').replace(/^(?:(?:je pense que |je dirais |c est |ca fait |la reponse est |le resultat est |egale |cela fait |je dis )+)?/,'').replace(/ (?:je pense|je crois)$/,'').trim();
+  let q=norm(input).replace(/^(?:coucou )?(?:stitch|stich|stitche|stiche|stick|stik|tess|tesse|test|tes) +/,'').replace(/^(?:(?:je pense que |je dirais |c est |ca fait |la reponse est |le resultat est |egale |cela fait |je dis )+)?/,'').replace(/ (?:je pense|je crois)$/,'').trim();
   if(/^\d{1,3}$/.test(q))return Number(q);
   const units=['zero','un','deux','trois','quatre','cinq','six','sept','huit','neuf','dix','onze','douze','treize','quatorze','quinze','seize','dix sept','dix huit','dix neuf'];
   const names=new Map(units.map((v,i)=>[v,i]));names.set('une',1);
