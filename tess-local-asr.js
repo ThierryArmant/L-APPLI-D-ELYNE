@@ -1,4 +1,4 @@
-/* TESS_ASR_RELEASE_63 — adaptateur de reconnaissance vocale locale.
+/* TESS_ASR_RELEASE_64 — adaptateur de reconnaissance vocale locale.
  * Pack Vosk navigateur 0.0.8 / vosk-model-small-fr-0.22, licences Apache 2.0.
  * Aucune donnée audio n'est écrite ni envoyée ; seule la bibliothèque et le modèle
  * sont stockés sur l'appareil après ARP d'intégrité SHA-256 du pack.
@@ -121,9 +121,10 @@ const tessRecognition=(()=>{
     const AC=globalThis.AudioContext||globalThis.webkitAudioContext;let ctx;try{ctx=new AC({sampleRate:16000})}catch{ctx=new AC()}
     this._ctx=ctx;await ctx.resume();if(!this._valid(id)){this._closeMic();return}
     const r=new m.KaldiRecognizer(16000);this._rec=r;
+    r.on('error',e=>{if(this._valid(id))this._error('audio-init',detail(e?.error||e))});
     r.on('partialresult',e=>{if(!this._valid(id))return;const text=String(e.result?.partial||'').trim();if(text&&text!==this._partial){this._partial=text;this._emit(text,false)}});
     r.on('result',e=>{if(!this._valid(id))return;const text=String(e.result?.text||'').trim();const last=this._stopping?text||this._partial:text;this._partial='';if(last)this._emit(last,true);if(this._stopping)this._finish();else if(this._speech){this._speech=false;this.onspeechend?.()}});
-    const source=ctx.createMediaStreamSource(stream),node=ctx.createScriptProcessor(4096,1,1);this._source=source;this._node=node;
+    const source=ctx.createMediaStreamSource(stream),node=ctx.createScriptProcessor(2048,1,1);this._source=source;this._node=node;
     const muted=ctx.createGain();muted.gain.value=0;source.connect(node);node.connect(muted);muted.connect(ctx.destination);
     node.onaudioprocess=e=>{
      if(!this._valid(id)||this._stopping)return;
