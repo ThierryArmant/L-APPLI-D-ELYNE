@@ -126,8 +126,22 @@ const musicVoice=(()=>{
   const suggests=/\b(propose|conseille|que me conseilles|tu me conseilles)\b/.test(q);
   return {type:suggests?'moodSuggest':'moodPlay',mood};
  }
- // MICRO_RELEASE_70 : écoute continue, validation volontaire, pauses tolérées.
- function create({button,setup,status,onCommand,allowed,onListening=()=>{},silenceMs=1000}){
+ // MICRO_RELEASE_72 : écoute continue, validation volontaire, pauses tolérées.
+ // Le décodeur libre reste prioritaire. Vosk utilise en parallèle un petit
+ // vocabulaire de commandes réellement disponibles, sans accès réseau.
+ function commandVocabulary(tracks=[],topics=[]){
+  const words=['ouvre ma musique','montre ma bibliothèque musicale','ouvre ma bibliothèque','baisse le volume','baisse le son','monte le volume','augmente le son','arrête la musique','coupe la musique','pause la musique','chanson suivante','reprends la musique','ouvre mes devoirs','ouvre mes lectures','ouvre les contes de perrault','ouvre le conte de perrault','ouvre la lecture','ouvre les leçons','retour à l accueil','arrête l exercice','bonne nuit stitch','joue une chanson','mets de la musique'];
+  const numbers=['','un','deux','trois','quatre','cinq','six','sept','huit','neuf','dix','onze','douze'];
+  for(const n of numbers.slice(1))words.push('table de '+n,'travaille la table de '+n,'interroge moi sur la table de '+n,'je veux faire la table de '+n);
+  const phrase=v=>String(v||'').toLowerCase().normalize('NFC').replace(/œ/g,'oe').replace(/æ/g,'ae').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+  const names=new Set(tracks.flatMap(m=>[m.artist,m.albumArtist,m.guessedArtist]).map(phrase).filter(v=>v&&v.length<=60));
+  for(const n of names)for(const prefix of ['joue ','mets ','écoute ','joue moi ','mets moi ','joue du '])words.push(prefix+n);
+  const titles=new Set(tracks.flatMap(m=>[m.title,m.guessedTitle]).map(phrase).filter(v=>v&&v.length<=65&&!/titre[s]? à identifier|sélection/.test(v)));
+  for(const t of titles)for(const prefix of ['joue ','mets '])words.push(prefix+t);
+  for(const t of [...new Set(['additions','soustractions','multiplications','divisions','fractions','imparfait','présent','passé composé','dictée','mathématiques','français','anglais',...topics.map(x=>x.title||x)])].map(phrase).filter(v=>v&&v.length<=54&&!/\d/.test(v)))for(const prefix of ['travaille ','je veux faire '])words.push(prefix+t);
+  return [...new Set(words.map(phrase))].filter(v=>v.split(' ').length>=2).slice(0,480);
+ }
+ function create({button,setup,status,onCommand,allowed,onListening=()=>{},silenceMs=1000,commandPhrases=null,commandKnown=null}){
   let recognition=null,timer=null,limit=null,retry=null,idle=null,noSpeech=null,generation=0,preparing=false,disposed=false,listening=false,availableState=null,checkSerial=0;
   let session=null;const indicatorKey={};const indicatorPhase=phase=>{if(typeof tessIndicator!=='undefined')tessIndicator.setMic(indicatorKey,phase)};
   const engine=()=>tessRecognition.engine();
@@ -164,7 +178,7 @@ const musicVoice=(()=>{
   }
   function listeningText(s){const text=transcript(s);say('🔴 Je t’écoute. Prends ton temps. Appuie sur « J’ai terminé de parler » ou attends '+(idleDelay(s)===1500?'1,5 seconde':'1 seconde')+' de silence.'+(text?'\nTu as dit : « '+text+' »':''))}
   function armIdle(s){
-   if(session!==s||s.finishing||s.speaking||!transcript(s)||s.idleArmed)return;
+   if(session!==s||s.finishing||s.speaking||(!transcript(s)&&!s.contextCandidate)||s.idleArmed)return;
    // L'instant de silence est ancré sur la fin réelle de la parole.
    // Une confirmation Vosk tardive ne fait pas repartir le chronomètre.
    s.quietSince??=Date.now();const remaining=Math.max(0,idleDelay(s)-(Date.now()-s.quietSince));
@@ -172,7 +186,11 @@ const musicVoice=(()=>{
   }
   function resetIdle(s){clearTimeout(idle);s.idleArmed=false}
   function deliver(s){
-   if(session!==s)return;const text=transcript(s).slice(0,2000);cancel();
+   if(session!==s)return;let text=transcript(s).slice(0,2000);
+   // Pas de substitution d’une réponse libre reconnue ou d’une phrase en plusieurs segments.
+   if(s.contextCandidate&&!s.parts.length&&s.segment.length<=1&&commandKnown){
+    try{if((!text||!commandKnown(text))&&commandKnown(s.contextCandidate))text=s.contextCandidate}catch{}
+   }cancel();
    if(!allowed()||disposed)return;
    if(!text){say('Je n’ai entendu aucun mot. Tu peux reprendre en appuyant sur Parler.');return}
    say('J’ai entendu : « '+text+' »');try{onCommand(text)}catch{say('Stitch n’a pas pu traiter la demande. Réessaie ou écris-la.')}
@@ -180,9 +198,9 @@ const musicVoice=(()=>{
   function finish(s){
    if(session!==s||s.finishing)return;s.finishing=true;buttons();clearTimeout(limit);clearTimeout(retry);clearTimeout(timer);clearTimeout(idle);
    indicatorPhase('thinking');say('Stitch termine l’écoute…');const r=recognition;
-   if(!r||(tessRecognition.isVosk()&&s.lastFinal&&!s.speaking)){deliver(s);return}
+   if(!r||(tessRecognition.isVosk()&&s.lastFinal&&!s.speaking&&(!r.commandPhrases||s.contextCandidate||!commandKnown||commandKnown(transcript(s))))){deliver(s);return}
    // stop() laisse le moteur renvoyer les derniers mots, contrairement à abort().
-   timer=setTimeout(()=>deliver(s),s.lastFinal?350:900);
+   timer=setTimeout(()=>deliver(s),r.commandPhrases?850:s.lastFinal?350:900);
    try{r.stop()}catch{deliver(s)}
   }
   function resume(s,r){
@@ -199,9 +217,13 @@ const musicVoice=(()=>{
    if(session!==s||!allowed()||disposed){if(session===s)cancel();return}
    try{
     const R=engine(),r=new R();r.processLocally=true;if(r.processLocally!==true)throw Error('local');
-    r.lang='fr-FR';r.continuous=true;r.interimResults=true;r.maxAlternatives=1;recognition=r;preparing=false;s.began=Date.now();buttons();
+    r.lang='fr-FR';r.continuous=true;r.interimResults=true;r.maxAlternatives=1;
+    if(commandPhrases&&tessRecognition.isVosk()&&!s.parts.length&&!s.followup){
+     try{r.commandPhrases=commandPhrases();r.oncontextresult=text=>{if(recognition!==r||session!==s)return;s.contextCandidate=text;if(!s.speaking)armIdle(s)}}catch{}
+    }
+    recognition=r;preparing=false;s.began=Date.now();buttons();
     r.onstart=()=>{if(recognition!==r||s.finishing)return;indicatorPhase('listening');clearTimeout(timer);if(!s.opened){s.opened=true;limit=setTimeout(()=>finish(s),90000);if(s.followup){const expire=()=>{if(session!==s||transcript(s))return;if(s.speaking){noSpeech=setTimeout(expire,3000);return}cancel();say('Je reste disponible. Dis « Stitch » pour reprendre.')};noSpeech=setTimeout(expire,12000)}}listeningText(s);armIdle(s)};
-    r.onspeechstart=()=>{if(recognition===r&&session===s){s.speaking=true;s.quietSince=null;s.lastFinal=false;resetIdle(s)}};
+    r.onspeechstart=()=>{if(recognition===r&&session===s){s.speaking=true;s.quietSince=null;s.lastFinal=false;s.contextCandidate=null;resetIdle(s)}};
     r.onspeechend=()=>{if(recognition===r&&session===s){s.speaking=false;s.quietSince??=Date.now();armIdle(s)}};
     r.onresult=e=>{
      if(recognition!==r||session!==s)return;
@@ -262,5 +284,5 @@ const musicVoice=(()=>{
   button.onclick=start;
   return {cancel,check,start,dispose:()=>{disposed=true;cancel()}};
  }
- return {parse,create,naturalSelection};
+ return {parse,create,naturalSelection,commandVocabulary};
 })();

@@ -1,4 +1,4 @@
-/* TESS_ASR_RELEASE_68 — adaptateur de reconnaissance vocale locale.
+/* TESS_ASR_RELEASE_72 — adaptateur de reconnaissance vocale locale.
  * Pack Vosk navigateur 0.0.8 / vosk-model-small-fr-0.22, licences Apache 2.0.
  * Aucune donnée audio n'est écrite ni envoyée ; seule la bibliothèque et le modèle
  * sont stockés sur l'appareil après ARP d'intégrité SHA-256 du pack.
@@ -141,9 +141,24 @@ const tessRecognition=(()=>{
       });
      }catch{try{wake?.remove()}catch{}this._wakeRec=null;wake=null}
     }
+    else if(Array.isArray(this.commandPhrases)&&this.commandPhrases.length){
+     // Même modèle FR déjà chargé. Les commandes biaisées ne remplacent jamais
+     // une transcription libre exploitable. [unk] autorise un rejet explicite.
+     try{
+      const vocabulary=new Set(this.commandPhrases.slice(0,480));
+      wake=new m.KaldiRecognizer(16000,JSON.stringify([...vocabulary,'[unk]']));this._wakeRec=wake;wake.setWords(true);
+      wake.on('error',()=>{if(this._wakeRec===wake){try{wake.remove()}catch{}this._wakeRec=null;wake=null}});
+      wake.on('result',e=>{
+       if(!this._valid(id))return;
+       const text=String(e.result?.text||'').trim().toLowerCase(),words=e.result?.result;
+       if(!vocabulary.has(text)||!Array.isArray(words)||words.length!==text.split(' ').length||words.some(w=>!Number.isFinite(w.conf)||w.conf<.87))return;
+       this.oncontextresult?.(text);
+      });
+     }catch{try{wake?.remove()}catch{}this._wakeRec=null;wake=null}
+    }
     r.on('error',e=>{if(this._valid(id))this._error('audio-init',detail(e?.error||e))});
     r.on('partialresult',e=>{if(!this._valid(id))return;const text=String(e.result?.partial||'').trim();if(text&&text!==this._partial){this._partial=text;this._emit(text,false)}});
-    r.on('result',e=>{if(!this._valid(id))return;const text=String(e.result?.text||'').trim();const last=this._stopping?text||this._partial:text;this._partial='';if(last)this._emit(last,true);if(this._stopping)this._finish();else if(this._speech){this._speech=false;utteranceEnd=this._voiceAt;this.onspeechend?.()}});
+    r.on('result',e=>{if(!this._valid(id))return;const text=String(e.result?.text||'').trim();const last=this._stopping?text||this._partial:text;this._partial='';if(last)this._emit(last,true);if(this._stopping){if(this.commandPhrases&&this._wakeRec)setTimeout(()=>{if(this._valid(id))this._finish()},120);else this._finish()}else if(this._speech){this._speech=false;utteranceEnd=this._voiceAt;this.onspeechend?.()}});
     const source=ctx.createMediaStreamSource(stream),node=ctx.createScriptProcessor(2048,1,1);this._source=source;this._node=node;
     const muted=ctx.createGain();muted.gain.value=0;source.connect(node);node.connect(muted);muted.connect(ctx.destination);
     node.onaudioprocess=e=>{
@@ -158,7 +173,7 @@ const tessRecognition=(()=>{
     this.onstart?.()
    }catch(e){if(this._seq===id)this._error(stage==='model'?'vosk-load':stage==='audio'?'audio-init':e?.name==='NotAllowedError'||e?.name==='SecurityError'?'not-allowed':'audio-capture',detail(e))}
   }
-  stop(){if(!this._active||this._stopping)return;this._stopping=true;this._closeMic();if(!this._rec){this._finish();return}this._stopTimer=setTimeout(()=>{if(this._active){if(this._partial)this._emit(this._partial,true);this._finish()}},700);try{this._rec.retrieveFinalResult()}catch{this._finish()}}
+  stop(){if(!this._active||this._stopping)return;this._stopping=true;this._closeMic();if(!this._rec){this._finish();return}this._stopTimer=setTimeout(()=>{if(this._active){if(this._partial)this._emit(this._partial,true);this._finish()}},700);try{if(this.commandPhrases&&this._wakeRec)this._wakeRec.retrieveFinalResult();this._rec.retrieveFinalResult()}catch{this._finish()}}
   abort(){this._finish(false)}
  }
  return {available,engine,supported,install,isVosk,name,errorMessage};
