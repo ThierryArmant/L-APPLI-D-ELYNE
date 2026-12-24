@@ -1164,7 +1164,7 @@ if(profileLock.configured()||requested===null){document.querySelector('header').
 if(requested!==null&&/^[0-3]$/.test(requested))initial=Number(requested);choose(initial,false);if(first&&requested===null)profiles()
 }
 </script>
-<script src="safety.js?v=43"></script><script src="profile-lock.js?v=62"></script><script src="dictation.js?v=43"></script><script src="english-voices.js?v=18"></script><script src="homework.js?v=45"></script><script src="family.js?v=16"></script><script src="videos.js?v=43"></script><script src="french.js?v=16"></script><script src="history.js?v=21"></script><script src="lessons.js?v=57"></script><script src="lab.js?v=16"></script><script src="adapt.js?v=43"></script><script src="levels.js?v=57"></script><script src="english-course.js?v=43"></script><script src="foundation-math.js?v=43"></script><script src="fluence.js?v=43"></script><script>
+<script src="safety.js?v=43"></script><script src="profile-lock.js?v=63"></script><script src="dictation.js?v=43"></script><script src="english-voices.js?v=18"></script><script src="homework.js?v=45"></script><script src="family.js?v=16"></script><script src="videos.js?v=43"></script><script src="french.js?v=16"></script><script src="history.js?v=21"></script><script src="lessons.js?v=57"></script><script src="lab.js?v=16"></script><script src="adapt.js?v=43"></script><script src="levels.js?v=57"></script><script src="english-course.js?v=43"></script><script src="foundation-math.js?v=43"></script><script src="fluence.js?v=43"></script><script>
 
 for(const t of EN_COURSE.filter(t=>t.g==='CM')){
  if(!skills[6].includes(t.title))skills[6].push(t.title)
@@ -1262,7 +1262,7 @@ const originalSmallSteps=smallSteps;smallSteps=function(){if(cur[5]==='Fractions
 <div id=songs></div>
 <p><small>Choisis des fichiers audio de cet appareil. Ils restent dans ce navigateur pour ton profil. Garde les originaux. Effacer les données du site efface aussi les playlists.</small></p>
 </dialog>
-<script src="music-library.js?v=43"></script><script src="tess-local-asr.js?v=62"></script><script src="music-voice.js?v=62"></script><script src="tess-study.js?v=59"></script><script src="tess-wake.js?v=62"></script><script src="tess-day.js?v=49"></script><script src="tess-sound.js?v=52"></script><script src="tess-tutor.js?v=60"></script><script>
+<script src="music-library.js?v=43"></script><script src="tess-local-asr.js?v=63"></script><script src="music-voice.js?v=63"></script><script src="tess-study.js?v=59"></script><script src="tess-wake.js?v=63"></script><script src="tess-day.js?v=49"></script><script src="tess-sound.js?v=52"></script><script src="tess-tutor.js?v=60"></script><script>
 const leisure=(()=>{
  const ui=id=>document.getElementById(id),box=ui('fun'),audio=new Audio()
  let db,owner=-1,lists=[],list=0,track=-1,url='',busy=false,history=[],bag=[],view='artists',artist=null,album=null,voiceSelection=null,editFile=null,imageURLs=[]
@@ -1747,7 +1747,7 @@ const leisure=(()=>{
 })()
 </script>
 <section id="offlinePanel" style="margin-top:24px;padding:16px">
-<details><summary>📲 Installer sur la tablette · version 62</summary>
+<details><summary>📲 Installer sur la tablette · version 63</summary>
 <p id="offlineState" role=status>Préparation du mode hors connexion…</p>
 <progress id="offlineProgress" aria-label="Fichiers disponibles" style="width:100%;accent-color:var(--accent);height:18px"></progress>
 <p id="offlineFiles" hidden></p>

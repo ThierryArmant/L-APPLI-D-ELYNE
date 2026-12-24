@@ -115,7 +115,7 @@ const musicVoice=(()=>{
   const suggests=/\b(propose|conseille|que me conseilles|tu me conseilles)\b/.test(q);
   return {type:suggests?'moodSuggest':'moodPlay',mood};
  }
- // MICRO_RELEASE_62 : écoute continue, validation volontaire, pauses tolérées.
+ // MICRO_RELEASE_63 : écoute continue, validation volontaire, pauses tolérées.
  function create({button,setup,status,onCommand,allowed,onListening=()=>{},silenceMs=1000}){
   let recognition=null,timer=null,limit=null,retry=null,idle=null,generation=0,preparing=false,disposed=false,listening=false,availableState=null,checkSerial=0;
   let session=null;

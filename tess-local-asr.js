@@ -1,4 +1,4 @@
-/* TESS_ASR_RELEASE_62 — adaptateur de reconnaissance vocale locale.
+/* TESS_ASR_RELEASE_63 — adaptateur de reconnaissance vocale locale.
  * Pack Vosk navigateur 0.0.8 / vosk-model-small-fr-0.22, licences Apache 2.0.
  * Aucune donnée audio n'est écrite ni envoyée ; seule la bibliothèque et le modèle
  * sont stockés sur l'appareil après ARP d'intégrité SHA-256 du pack.
@@ -64,7 +64,7 @@ const tessRecognition=(()=>{
  function library(){
   if(globalThis.Vosk?.Model)return Promise.resolve(globalThis.Vosk);
   if(!libraryPromise)libraryPromise=new Promise((resolve,reject)=>{
-   const script=document.createElement('script');script.src=base+'vosk.js';
+   const script=document.createElement('script');script.src=base+'vosk-63.js';
    script.onload=()=>globalThis.Vosk?.Model?resolve(globalThis.Vosk):reject(Error('Moteur Vosk incomplet'));
    script.onerror=()=>{script.remove();reject(Error('Moteur Vosk inaccessible'))};
    document.head.append(script)
