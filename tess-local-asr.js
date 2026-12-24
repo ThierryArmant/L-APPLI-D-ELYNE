@@ -1,4 +1,4 @@
-/* TESS_ASR_RELEASE_67 — adaptateur de reconnaissance vocale locale.
+/* TESS_ASR_RELEASE_68 — adaptateur de reconnaissance vocale locale.
  * Pack Vosk navigateur 0.0.8 / vosk-model-small-fr-0.22, licences Apache 2.0.
  * Aucune donnée audio n'est écrite ni envoyée ; seule la bibliothèque et le modèle
  * sont stockés sur l'appareil après ARP d'intégrité SHA-256 du pack.
@@ -85,7 +85,7 @@ const tessRecognition=(()=>{
   return modelPromise
  }
  class LocalRecognition {
-  constructor(){this.processLocally=true;this.lang='fr-FR';this.continuous=true;this.interimResults=true;this.maxAlternatives=1;this._active=false;this._seq=0;this._stream=null;this._ctx=null;this._node=null;this._source=null;this._rec=null;this._finals=[];this._partial='';this._speech=false;this._stopTimer=null;this._voiceAt=0;this._stopping=false}
+  constructor(){this.processLocally=true;this.lang='fr-FR';this.continuous=true;this.interimResults=true;this.maxAlternatives=1;this._active=false;this._seq=0;this._stream=null;this._ctx=null;this._node=null;this._source=null;this._rec=null;this._wakeRec=null;this._wakeTimer=null;this._finals=[];this._partial='';this._speech=false;this._stopTimer=null;this._voiceAt=0;this._stopping=false}
   _valid(id){return this._active&&this._seq===id&&!document.hidden}
   _emit(text,final){
    if(!text)return;
@@ -96,7 +96,7 @@ const tessRecognition=(()=>{
    this.onresult?.({resultIndex:wake?0:Math.max(0,results.length-1),results});
   }
   _closeMic(){const s=this._stream;this._stream=null;if(s)for(const t of s.getTracks())t.stop();if(this._node){this._node.onaudioprocess=null;try{this._node.disconnect()}catch{}this._node=null}if(this._source){try{this._source.disconnect()}catch{}this._source=null}if(this._ctx){try{this._ctx.close().catch(()=>{})}catch{}this._ctx=null}}
-  _finish(notify=true){if(!this._active)return;this._active=false;this._seq++;clearTimeout(this._stopTimer);this._closeMic();try{this._rec?.remove()}catch{}this._rec=null;this._finals=[];this._partial='';this._speech=false;this._stopping=false;if(notify)this.onend?.()}
+  _finish(notify=true){if(!this._active)return;this._active=false;this._seq++;clearTimeout(this._stopTimer);clearTimeout(this._wakeTimer);this._closeMic();try{this._rec?.remove()}catch{}try{this._wakeRec?.remove()}catch{}this._rec=null;this._wakeRec=null;this._finals=[];this._partial='';this._speech=false;this._stopping=false;if(notify)this.onend?.()}
   _error(error,message=''){if(!this._active)return;this._finish(false);this.onerror?.({error,message})}
   async start(){
    if(this._active)throw Error('déjà en cours');this._active=true;const id=++this._seq;this._finals=[];this._partial='';this._speech=false;this._stopping=false;
@@ -121,9 +121,29 @@ const tessRecognition=(()=>{
     const AC=globalThis.AudioContext||globalThis.webkitAudioContext;let ctx;try{ctx=new AC({sampleRate:16000})}catch{ctx=new AC()}
     this._ctx=ctx;await ctx.resume();if(!this._valid(id)){this._closeMic();return}
     const r=new m.KaldiRecognizer(16000);this._rec=r;
+    // La veille seule possède un second décodeur à vocabulaire réduit. Le
+    // modèle FR contient « stitch » et « stick » (vérifié dans le moteur réel).
+    // Le décodeur libre conserve les phrases complètes, y compris les commandes.
+    // Le second décodeur ne propose qu'un appel isolé et final, pas une commande.
+    let wake=null,utteranceAt=0,utteranceEnd=0;
+    if(this.wakeKeyword===true){
+     try{
+      wake=new m.KaldiRecognizer(16000,JSON.stringify(['stitch','stick','coucou stitch','coucou stick','[unk]']));this._wakeRec=wake;wake.setWords(true);
+      wake.on('error',()=>{if(this._wakeRec===wake){clearTimeout(this._wakeTimer);try{wake.remove()}catch{}this._wakeRec=null;wake=null}});
+      wake.on('result',e=>{
+       if(!this._valid(id)||this._stopping||!utteranceAt)return;
+       const text=String(e.result?.text||'').trim().toLowerCase(),words=e.result?.result;
+       if(!/^(?:coucou )?(?:stitch|stick)$/.test(text)||!Array.isArray(words)||words.length!==text.split(' ').length||words.some(w=>!Number.isFinite(w.conf)||w.conf<.82))return;
+       const elapsed=(utteranceEnd||performance.now())-utteranceAt;
+       if(elapsed<120||elapsed>(text.startsWith('coucou ')?2500:1700))return;
+       // Laisser au décodeur libre le temps de transmettre la commande entière.
+       const start=utteranceAt;clearTimeout(this._wakeTimer);this._wakeTimer=setTimeout(()=>{if(this._valid(id)&&!this._stopping&&!this._speech&&utteranceAt===start)this._emit(text,true)},160);
+      });
+     }catch{try{wake?.remove()}catch{}this._wakeRec=null;wake=null}
+    }
     r.on('error',e=>{if(this._valid(id))this._error('audio-init',detail(e?.error||e))});
     r.on('partialresult',e=>{if(!this._valid(id))return;const text=String(e.result?.partial||'').trim();if(text&&text!==this._partial){this._partial=text;this._emit(text,false)}});
-    r.on('result',e=>{if(!this._valid(id))return;const text=String(e.result?.text||'').trim();const last=this._stopping?text||this._partial:text;this._partial='';if(last)this._emit(last,true);if(this._stopping)this._finish();else if(this._speech){this._speech=false;this.onspeechend?.()}});
+    r.on('result',e=>{if(!this._valid(id))return;const text=String(e.result?.text||'').trim();const last=this._stopping?text||this._partial:text;this._partial='';if(last)this._emit(last,true);if(this._stopping)this._finish();else if(this._speech){this._speech=false;utteranceEnd=this._voiceAt;this.onspeechend?.()}});
     const source=ctx.createMediaStreamSource(stream),node=ctx.createScriptProcessor(2048,1,1);this._source=source;this._node=node;
     const muted=ctx.createGain();muted.gain.value=0;source.connect(node);node.connect(muted);muted.connect(ctx.destination);
     node.onaudioprocess=e=>{
@@ -131,9 +151,9 @@ const tessRecognition=(()=>{
      const b=e.inputBuffer.getChannelData(0),rate=e.inputBuffer.sampleRate;
      let wave=b;if(rate!==16000){const n=Math.max(1,Math.floor(b.length*16000/rate));wave=new Float32Array(n);for(let i=0;i<n;i++){const j=i*rate/16000,k=Math.floor(j);wave[i]=b[k]*(1-(j-k))+(b[Math.min(k+1,b.length-1)]||0)*(j-k)}}
      let sum=0;for(let i=0;i<wave.length;i++)sum+=wave[i]*wave[i];const rms=Math.sqrt(sum/wave.length),now=performance.now();
-     if(rms>0.009){this._voiceAt=now;if(!this._speech){this._speech=true;this.onspeechstart?.()}}
-     else if(this._speech&&now-this._voiceAt>180){this._speech=false;this.onspeechend?.()}
-     try{r.acceptWaveformFloat(wave,16000)}catch{this._error('audio-capture')}
+     if(rms>0.009){this._voiceAt=now;if(!this._speech){clearTimeout(this._wakeTimer);if(!utteranceAt||!utteranceEnd||now-utteranceEnd>650)utteranceAt=now;utteranceEnd=0;this._speech=true;this.onspeechstart?.()}}
+     else if(this._speech&&now-this._voiceAt>180){this._speech=false;utteranceEnd=this._voiceAt;this.onspeechend?.()}
+     try{r.acceptWaveformFloat(wave,16000);wake?.acceptWaveformFloat(wave,16000)}catch{this._error('audio-capture')}
     };
     this.onstart?.()
    }catch(e){if(this._seq===id)this._error(stage==='model'?'vosk-load':stage==='audio'?'audio-init':e?.name==='NotAllowedError'||e?.name==='SecurityError'?'not-allowed':'audio-capture',detail(e))}

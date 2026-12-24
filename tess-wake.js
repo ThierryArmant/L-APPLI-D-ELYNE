@@ -1,4 +1,4 @@
-/* WAKE_RELEASE_67 — veille locale, opt-in, sans historique de parole. */
+/* WAKE_RELEASE_68 — veille locale, opt-in, sans historique de parole. */
 const tessWake=(()=>{
  // Les variantes restent limitées au début de la phrase. Le français
  // confond parfois le prénom court Stitch avec « test », « t'es » ou « tèse ».
@@ -45,7 +45,7 @@ const tessWake=(()=>{
    let biased=false;
    try{
     const R=engine(),r=new R();r.processLocally=true;if(r.processLocally!==true)throw Error('local');
-    r.lang='fr-FR';r.continuous=true;r.interimResults=true;r.maxAlternatives=5;
+    r.lang='fr-FR';r.continuous=true;r.interimResults=true;r.maxAlternatives=5;if(tessRecognition.isVosk())r.wakeKeyword=true;
     // Accentuer le prénom dans le moteur local si ce navigateur le permet.
     try{if(biasAllowed&&'phrases' in r&&typeof globalThis.SpeechRecognitionPhrase==='function'){r.phrases=[new SpeechRecognitionPhrase('Stitch',8),new SpeechRecognitionPhrase('Coucou Stitch',5)];biased=true}}catch{}
     rec=r;started=Date.now();let pendingShort=false,speechActive=false;const local=tessRecognition.isVosk();
