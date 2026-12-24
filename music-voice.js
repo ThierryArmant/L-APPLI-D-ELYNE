@@ -115,7 +115,7 @@ const musicVoice=(()=>{
   const suggests=/\b(propose|conseille|que me conseilles|tu me conseilles)\b/.test(q);
   return {type:suggests?'moodSuggest':'moodPlay',mood};
  }
- // MICRO_RELEASE_61 : écoute continue, validation volontaire, pauses tolérées.
+ // MICRO_RELEASE_62 : écoute continue, validation volontaire, pauses tolérées.
  function create({button,setup,status,onCommand,allowed,onListening=()=>{},silenceMs=1000}){
   let recognition=null,timer=null,limit=null,retry=null,idle=null,generation=0,preparing=false,disposed=false,listening=false,availableState=null,checkSerial=0;
   let session=null;
@@ -201,14 +201,13 @@ const musicVoice=(()=>{
      if(s.finishing){deliver(s);return}
      if(err==='no-speech'){resume(s,r);try{r.abort()}catch{}return}
      cancel();
-     if(err==='not-allowed'||err==='service-not-allowed')say('Micro refusé. Autorise le micro pour le Carnet dans les paramètres de Chrome et de l’appareil.');
-     else if(err==='audio-capture')say('Aucun micro détecté. Vérifie le micro de l’appareil.');
+     if(['not-allowed','service-not-allowed','audio-capture','vosk-load','audio-init'].includes(err))say(tessRecognition.errorMessage(e));
      else if(err==='language-not-supported'){availableState=null;check()}
      else say('Reconnaissance locale indisponible. Écris ta demande ou réessaie.');
     };
     r.onend=()=>resume(s,r);
-    clearTimeout(timer);timer=setTimeout(()=>{if(recognition===r){cancel();say('Le micro ne s’ouvre pas. Vérifie son autorisation dans Chrome.')}},tessRecognition.isVosk()?130000:12000);
-    say(tessRecognition.isVosk()?'Chargement de Vosk… La première ouverture peut prendre une minute.':'Ouverture du micro… Autorise-le si Chrome te le demande.');r.start()
+    clearTimeout(timer);timer=setTimeout(()=>{if(recognition===r){cancel();say('L’écoute locale ne s’ouvre pas. Vérifie l’autorisation du micro et le chargement du moteur.')}},tessRecognition.isVosk()?130000:12000);
+    say(tessRecognition.isVosk()?'Autorise le micro si Chrome le demande. Puis Vosk se prépare localement (première ouverture : une minute environ).':'Ouverture du micro… Autorise-le si Chrome te le demande.');r.start()
    }catch{if(session===s){cancel();say('Impossible d’ouvrir le micro local. Vérifie son autorisation ou écris ta demande.')}}
   }
   function begin(epoch,seed=""){

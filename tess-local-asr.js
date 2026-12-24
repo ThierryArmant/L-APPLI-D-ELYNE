@@ -1,4 +1,4 @@
-/* TESS_ASR_RELEASE_61 — adaptateur de reconnaissance vocale locale.
+/* TESS_ASR_RELEASE_62 — adaptateur de reconnaissance vocale locale.
  * Pack Vosk navigateur 0.0.8 / vosk-model-small-fr-0.22, licences Apache 2.0.
  * Aucune donnée audio n'est écrite ni envoyée ; seule la bibliothèque et le modèle
  * sont stockés sur l'appareil après ARP d'intégrité SHA-256 du pack.
@@ -30,6 +30,15 @@ const tessRecognition=(()=>{
  function supported(){return nativeSupported()||localSupported()}
  function isVosk(){return chosen===LocalRecognition}
  function name(){return isVosk()?'Vosk · hors connexion':'Chrome · hors connexion'}
+ const detail=e=>String(e?.message||e?.error||e||'Erreur inconnue').replace(/[\r\n]+/g,' ').slice(0,180);
+ function errorMessage(e){const code=e?.error;
+  if(code==='not-allowed')return 'Micro non autorisé par Chrome. Autorise le micro pour Mon carnet.';
+  if(code==='audio-capture')return 'Le micro est absent ou indisponible. Vérifie les réglages Android.';
+  if(code==='vosk-load')return 'Le micro est distinct du moteur vocal : Vosk ne démarre pas. '+(e.message||'')+' Écris ta demande en attendant.';
+  if(code==='audio-init')return 'Micro autorisé, mais la capture audio ne démarre pas. '+(e.message||'');
+  if(code==='service-not-allowed')return 'Le moteur de reconnaissance locale est indisponible.';
+  return 'Reconnaissance locale indisponible. '+(e?.message||'');
+ }
  function pickPack(){return new Promise(resolve=>{const input=document.createElement('input');input.type='file';input.accept='.bin';input.onchange=()=>resolve(input.files?.[0]||null);input.addEventListener('cancel',()=>resolve(null),{once:true});input.click()})}
  async function installPack(file,report){
   if(!navigator.serviceWorker.controller)throw Error('Ferme et rouvre le carnet après la mise à jour.');
@@ -69,8 +78,8 @@ const tessRecognition=(()=>{
    const V=await library();
    return new Promise((resolve,reject)=>{
     let m,done=false,timer;
-    function end(ok){if(done)return;done=true;clearTimeout(timer);if(ok){liveModel=m;resolve(m)}else{try{m?.terminate()}catch{}reject(Error('Chargement Vosk impossible'))}}
-    try{m=new V.Model(base+'model.tar.gz',-2);timer=setTimeout(()=>end(false),110000);m.on('load',e=>end(e.result===true));m.on('error',()=>end(false))}catch{end(false)}
+    function end(ok,why){if(done)return;done=true;clearTimeout(timer);if(ok){liveModel=m;resolve(m)}else{try{m?.worker?.terminate()}catch{}reject(Error(why||'Chargement Vosk impossible'))}}
+    try{m=new V.Model(base+'model.tar.gz',-2);timer=setTimeout(()=>end(false,'Délai de chargement Vosk dépassé'),110000);m.on('load',e=>end(e.result===true,'Modèle français non chargé'));m.on('error',e=>end(false,detail(e.error||e)));m.worker?.addEventListener('error',e=>end(false,detail(e.message||'Erreur du worker Vosk')));m.worker?.addEventListener('messageerror',()=>end(false,'Message du moteur illisible'))}catch(e){end(false,detail(e))}
    })
   })().catch(e=>{modelPromise=null;liveModel=null;throw e});
   return modelPromise
@@ -88,15 +97,27 @@ const tessRecognition=(()=>{
   }
   _closeMic(){const s=this._stream;this._stream=null;if(s)for(const t of s.getTracks())t.stop();if(this._node){this._node.onaudioprocess=null;try{this._node.disconnect()}catch{}this._node=null}if(this._source){try{this._source.disconnect()}catch{}this._source=null}if(this._ctx){try{this._ctx.close().catch(()=>{})}catch{}this._ctx=null}}
   _finish(notify=true){if(!this._active)return;this._active=false;this._seq++;clearTimeout(this._stopTimer);this._closeMic();try{this._rec?.remove()}catch{}this._rec=null;this._finals=[];this._partial='';this._speech=false;this._stopping=false;if(notify)this.onend?.()}
-  _error(error){if(!this._active)return;this._finish(false);this.onerror?.({error})}
+  _error(error,message=''){if(!this._active)return;this._finish(false);this.onerror?.({error,message})}
   async start(){
    if(this._active)throw Error('déjà en cours');this._active=true;const id=++this._seq;this._finals=[];this._partial='';this._speech=false;this._stopping=false;
+   let stage='permission';
    try{
     if(!this.processLocally||this.lang!=='fr-FR')throw Error('local');
+    // Réclamer l'autorisation avant le chargement du modèle, sans conserver le flux.
+    // Aucun échantillon n'est lu, enregistré ou envoyé pendant ce contrôle.
+    let permission='prompt';try{permission=(await navigator.permissions.query({name:'microphone'})).state}catch{}
+    if(!this._valid(id)){this._finish(false);return}
+    if(permission!=='granted'){
+     const probe=await navigator.mediaDevices.getUserMedia({video:false,audio:true});
+     for(const t of probe.getTracks())t.stop();
+     if(!this._valid(id)){this._finish(false);return}
+    }
+    stage='model';
     const m=await model();if(!this._valid(id)){this._finish(false);return}
+    stage='permission';
     const stream=await navigator.mediaDevices.getUserMedia({video:false,audio:{echoCancellation:true,noiseSuppression:true,autoGainControl:true,channelCount:1}});
     if(!this._valid(id)){for(const t of stream.getTracks())t.stop();return}
-    this._stream=stream;
+    this._stream=stream;stage='audio';
     const AC=globalThis.AudioContext||globalThis.webkitAudioContext;let ctx;try{ctx=new AC({sampleRate:16000})}catch{ctx=new AC()}
     this._ctx=ctx;await ctx.resume();if(!this._valid(id)){this._closeMic();return}
     const r=new m.KaldiRecognizer(16000);this._rec=r;
@@ -114,10 +135,10 @@ const tessRecognition=(()=>{
      try{r.acceptWaveformFloat(wave,16000)}catch{this._error('audio-capture')}
     };
     this.onstart?.()
-   }catch(e){if(this._seq===id)this._error(e?.name==='NotAllowedError'?'not-allowed':e?.name==='NotFoundError'?'audio-capture':'service-not-allowed')}
+   }catch(e){if(this._seq===id)this._error(stage==='model'?'vosk-load':stage==='audio'?'audio-init':e?.name==='NotAllowedError'||e?.name==='SecurityError'?'not-allowed':'audio-capture',detail(e))}
   }
   stop(){if(!this._active||this._stopping)return;this._stopping=true;this._closeMic();if(!this._rec){this._finish();return}this._stopTimer=setTimeout(()=>{if(this._active){if(this._partial)this._emit(this._partial,true);this._finish()}},700);try{this._rec.retrieveFinalResult()}catch{this._finish()}}
   abort(){this._finish(false)}
  }
- return {available,engine,supported,install,isVosk,name};
+ return {available,engine,supported,install,isVosk,name,errorMessage};
 })();
