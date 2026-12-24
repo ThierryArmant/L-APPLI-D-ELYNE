@@ -1,4 +1,4 @@
-/* STITCH_INDICATOR_RELEASE_67 — état du micro, sans parole ni historique. */
+/* STITCH_INDICATOR_RELEASE_75 — état du micro, sans parole ni historique. */
 const tessIndicator=(()=>{
  const sources=new Map();
  let wakeState={enabled:false,phase:'off'},speech='off',host=null,root=null,menu,button,label,micToggle,talk,portrait,openMenu=false,frame=0;
@@ -9,7 +9,7 @@ const tessIndicator=(()=>{
   if([...sources.values()].includes('listening'))return ['listening','Je t’écoute'];
   if([...sources.values()].includes('thinking'))return ['thinking','Je comprends ta demande'];
   if([...sources.values()].includes('starting'))return ['starting','Micro en préparation'];
-  if(wakeState.enabled&&wakeState.phase==='on')return ['standby','En veille · Dis Stitch'];
+  if(wakeState.enabled&&wakeState.phase==='on')return ['standby','En veille · Dis Tess'];
   if(wakeState.enabled&&wakeState.phase==='heard')return ['starting','J’ai entendu ta demande'];
   if(wakeState.enabled&&wakeState.phase==='starting')return ['starting','Préparation de la veille'];
   if(wakeState.enabled)return ['paused','Veille en pause'];
@@ -26,10 +26,10 @@ const tessIndicator=(()=>{
   const [phase,text]=getState();
   root.dataset.phase=phase;
   if(label.textContent!==text)label.textContent=text;
-  button.setAttribute('aria-label','Stitch · '+text+' · Menu');
+  button.setAttribute('aria-label','Tess · '+text+' · Menu');
   const micText=wakeState.enabled?'■ Couper la veille':'🎙 Activer la veille';
   if(micToggle.textContent!==micText)micToggle.textContent=micText;
-  const talkText=phase==='listening'?'✓ J’ai terminé de parler':'🎙 Parler à Stitch';
+  const talkText=phase==='listening'?'✓ J’ai terminé de parler':'🎙 Parler à Tess';
   if(talk.textContent!==talkText)talk.textContent=talkText;
   if(menu.hidden===openMenu)menu.hidden=!openMenu;button.setAttribute('aria-expanded',String(openMenu));
  }
@@ -61,7 +61,7 @@ const tessIndicator=(()=>{
    @media (prefers-reduced-motion:reduce){#stitchPortrait{animation:none!important}}
   `;document.head.append(style);
   root=document.createElement('div');root.id='stitchFloat';
-  root.innerHTML='<div id="stitchMenu" hidden><button type="button" id="stitchTalk">🎙 Parler à Stitch</button><button type="button" id="stitchToggle">🎙 Activer la veille</button><button type="button" id="stitchChooseImage">Choisir son image</button><input id="stitchImageInput" type="file" accept="image/*" hidden></div><button type="button" id="stitchBell" aria-expanded="false" aria-controls="stitchMenu"><span id="stitchPortrait" aria-hidden="true"><img src="stitch-avatar.webp" alt="" class="stitchDefaultPortrait"></span><span><strong>Stitch</strong><small id="stitchPhase" role="status" aria-live="polite">Micro coupé</small></span></button>';
+  root.innerHTML='<div id="stitchMenu" hidden><button type="button" id="stitchTalk">🎙 Parler à Tess</button><button type="button" id="stitchToggle">🎙 Activer la veille</button><button type="button" id="stitchChooseImage">Choisir son image</button><input id="stitchImageInput" type="file" accept="image/*" hidden></div><button type="button" id="stitchBell" aria-expanded="false" aria-controls="stitchMenu"><span id="stitchPortrait" aria-hidden="true"><img src="stitch-avatar.webp" alt="" class="stitchDefaultPortrait"></span><span><strong>Tess</strong><small id="stitchPhase" role="status" aria-live="polite">Micro coupé</small></span></button>';
   document.body.append(root);button=root.querySelector('#stitchBell');portrait=root.querySelector('#stitchPortrait');label=root.querySelector('#stitchPhase');menu=root.querySelector('#stitchMenu');micToggle=root.querySelector('#stitchToggle');talk=root.querySelector('#stitchTalk');
   const input=root.querySelector('#stitchImageInput');
   function setPortrait(data){

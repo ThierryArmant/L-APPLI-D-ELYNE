@@ -1,4 +1,4 @@
-/* Stitch, tutorat pédagogique local. Les conseils sont des méthodes écrites,
+/* Tess, tutorat pédagogique local. Les conseils sont des méthodes écrites,
    jamais le corrigé de la question. Le seul accès à la réponse attendue
    est le filtre anti-divulgation effectué par l'appelant. */
 const tessTutor=(()=>{
@@ -31,7 +31,7 @@ const tessTutor=(()=>{
   repere:['Repère le lieu, l’époque ou les personnes dont parle la question.','Reviens à la frise, la carte ou au document de la leçon. Cherche un indice utile.','Compare tes hypothèses avec les informations vérifiées dans la leçon.'],
   science:['Repère ce que tu dois expliquer ou observer.','Imagine un schéma ou une situation semblable à celle de la leçon.','Choisis une explication qui correspond aux observations, puis vérifie dans la leçon.']
  };
- // TUTOR_RELEASE_70 : une seconde pour les mathématiques, 1,5 pour les autres matières.
+ // TUTOR_RELEASE_75 : une seconde pour les mathématiques, 1,5 pour les autres matières.
  const delayForSubject=subject=>/\bmath(?:s|ematique|ematiques)?\b/.test(norm(subject))?1000:1500;
  function category(topic,subject,question){
   const k=norm(topic+' '+subject),q=norm(question);
@@ -95,8 +95,8 @@ const tessTutor=(()=>{
  function unmount(){stopSpeech();if(state){state.micro.dispose();state=null;notify()}}
  function mount({host,topic,subject,question,markHelp,isDone,safe,beforeSpeak=()=>{},soundAllowed=()=>true,daily=()=>null,guide=null,onExit=null}){
   unmount();if(!host)return;
-  const section=document.createElement('section');section.className='tessTutor';section.setAttribute('aria-label','Stitch, aide pédagogique');
-  section.innerHTML='<div class="tessTutorHead"><strong>🎧 Stitch</strong><small>Je t’aide à trouver par toi-même.</small></div><div class="tessActions"><button type="button" class="tessListen" aria-pressed="false">🎙 Parler à Stitch</button><button type="button" class="tessRead">🔊 Relire</button><button type="button" class="tessHint">💡 Un indice</button><button type="button" class="tessExit">■ Quitter l’exercice</button></div><p class="tessStatus" role="status" aria-live="polite">Dis-moi où tu bloques.</p><form class="tessForm"><input maxlength="180" aria-label="Écris à Stitch" placeholder="Je ne comprends pas…"><button type="submit">Envoyer</button></form><div class="tessFoot"><label><input class="tessSpeak" type="checkbox" checked> Réponse vocale</label><button class="tessSetup" type="button" hidden>Installer le français hors connexion</button></div><button type="button" class="tessVoiceInstall">Installer la voix B3</button><small class="tessB3Info"></small><small class="tessVoiceInfo" role="status" aria-live="polite"></small><small class="tessDailyInfo"></small>';
+  const section=document.createElement('section');section.className='tessTutor';section.setAttribute('aria-label','Tess, aide pédagogique');
+  section.innerHTML='<div class="tessTutorHead"><strong>🎧 Tess</strong><small>Je t’aide à trouver par toi-même.</small></div><div class="tessActions"><button type="button" class="tessListen" aria-pressed="false">🎙 Parler à Tess</button><button type="button" class="tessRead">🔊 Relire</button><button type="button" class="tessHint">💡 Un indice</button><button type="button" class="tessExit">■ Quitter l’exercice</button></div><p class="tessStatus" role="status" aria-live="polite">Dis-moi où tu bloques.</p><form class="tessForm"><input maxlength="180" aria-label="Écris à Tess" placeholder="Je ne comprends pas…"><button type="submit">Envoyer</button></form><div class="tessFoot"><label><input class="tessSpeak" type="checkbox" checked> Réponse vocale</label><button class="tessSetup" type="button" hidden>Installer le français hors connexion</button></div><button type="button" class="tessVoiceInstall">Installer la voix B3</button><small class="tessB3Info"></small><small class="tessVoiceInfo" role="status" aria-live="polite"></small><small class="tessDailyInfo"></small>';
   host.insertAdjacentElement('afterend',section);
   const el=x=>section.querySelector(x),status=el('.tessStatus'),listen=el('.tessListen'),setup=el('.tessSetup');
   const st={section,status,speak:el('.tessSpeak'),voiceInfo:el('.tessVoiceInfo'),safe,markHelp,isDone,beforeSpeak,soundAllowed,kind:category(topic,subject,question()),question,hint:0,engaged:false,phase:'start'};
@@ -106,11 +106,11 @@ const tessTutor=(()=>{
    if(state!==st||isDone())return;
    const exerciseAction=typeof tessWake!=='undefined'&&tessWake.exerciseControl(text);
    if(exerciseAction==='home'||exerciseAction==='exit'){st.micro.cancel();stopSpeech();if(onExit)onExit(exerciseAction);else status.textContent='Exercice arrêté. Tu peux revenir aux matières.';return}
-   if(exerciseAction==='pause'){st.micro.cancel();stopSpeech();status.textContent='On fait une pause. Tu peux reprendre quand tu veux ou dire « Stitch, retour accueil ».';return}
+   if(exerciseAction==='pause'){st.micro.cancel();stopSpeech();status.textContent='On fait une pause. Tu peux reprendre quand tu veux ou dire « Tess, retour accueil ».';return}
    if(exerciseAction==='call'||exerciseAction==='resume'){status.textContent='Je t’écoute. Tu peux demander de l’aide ou dire « arrête l’exercice ».';setTimeout(()=>{if(state===st&&!isDone()&&!st.listening&&!st.speaking)st.micro.start()},80);return}
    const control=typeof tessWake!=='undefined'&&tessWake.control(text);if(control){document.dispatchEvent(new CustomEvent('tessWakeControl',{detail:control}));status.textContent=control==='sleep'?'Bonne nuit ! Le micro est coupé.':'Je reste en veille.';return}
    if(!document.dispatchEvent(new CustomEvent('tessGlobalCommand',{detail:text,cancelable:true})))return;
-   st.engaged=true;refreshDaily();const dailyIntent=typeof tessDay!=='undefined'?tessDay.intent(text):null;if(dailyIntent?.type==='why'){say(tessDay.why);return}if(dailyIntent?.type==='homework'||dailyIntent?.type==='done'){const info=daily();say((info?tessDay.summary(info):'Consulte ton agenda.')+' Nous pouvons terminer cette question, puis regarder ton agenda.');return}if(dailyIntent?.type==='reading'||dailyIntent?.type==='mood'){say('On pourra choisir une lecture ou une musique dans l’espace Stitch après cet exercice.');return}const type=intent(text);
+   st.engaged=true;refreshDaily();const dailyIntent=typeof tessDay!=='undefined'?tessDay.intent(text):null;if(dailyIntent?.type==='why'){say(tessDay.why);return}if(dailyIntent?.type==='homework'||dailyIntent?.type==='done'){const info=daily();say((info?tessDay.summary(info):'Consulte ton agenda.')+' Nous pouvons terminer cette question, puis regarder ton agenda.');return}if(dailyIntent?.type==='reading'||dailyIntent?.type==='mood'){say('On pourra choisir une lecture ou une musique dans l’espace Tess après cet exercice.');return}const type=intent(text);
    if(type==='read'){say(question(),true);return}
    if(type==='hello'){say('Bonjour ! Qu’est-ce qui te pose problème dans cet exercice ?');return}
    if(type==='thanks'){say('Avec plaisir. Tu peux essayer à ton rythme.');return}

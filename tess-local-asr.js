@@ -1,4 +1,4 @@
-/* TESS_ASR_RELEASE_74 — adaptateur de reconnaissance vocale locale.
+/* TESS_ASR_RELEASE_75 — adaptateur de reconnaissance vocale locale.
  * Pack Vosk navigateur 0.0.8 / vosk-model-small-fr-0.22, licences Apache 2.0.
  * Aucune donnée audio n'est écrite ni envoyée ; seule la bibliothèque et le modèle
  * sont stockés sur l'appareil après ARP d'intégrité SHA-256 du pack.
@@ -126,14 +126,14 @@ const tessRecognition=(()=>{
     // Le décodeur libre conserve les phrases complètes, y compris les commandes.
     // Le second décodeur ne propose qu'un appel isolé et final, pas une commande.
     let wake=null,utteranceAt=0,utteranceEnd=0,keywordPartial='',keywordCount=0;
-    const isolated=/^(?:coucou )?(?:stitch|stick|tess|test)$/;
+    const isolated=/^(?:coucou )?(?:tess|test)$/;
     const armKeyword=(text,ms)=>{
      const start=utteranceAt;clearTimeout(this._wakeTimer);
      this._wakeTimer=setTimeout(()=>{if(this._valid(id)&&!this._stopping&&!this._speech&&utteranceAt===start)this._emit(text,true)},ms);
     };
     if(this.wakeKeyword===true){
      try{
-      wake=new m.KaldiRecognizer(16000,JSON.stringify(['stitch','stick','tess','test','coucou stitch','coucou stick','coucou tess','coucou test','[unk]']));this._wakeRec=wake;wake.setWords(true);
+      wake=new m.KaldiRecognizer(16000,JSON.stringify(['tess','test','coucou tess','coucou test','[unk]']));this._wakeRec=wake;wake.setWords(true);
       wake.on('error',()=>{if(this._wakeRec===wake){clearTimeout(this._wakeTimer);try{wake.remove()}catch{}this._wakeRec=null;wake=null}});
       wake.on('partialresult',e=>{
        if(!this._valid(id)||this._stopping)return;

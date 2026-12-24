@@ -1,14 +1,14 @@
-/* WAKE_RELEASE_74 — veille locale, opt-in, sans historique de parole. */
+/* WAKE_RELEASE_75 — veille locale, opt-in, sans historique de parole. */
 const tessWake=(()=>{
  // Les variantes restent limitées au début de la phrase. Le français
- // confond parfois le prénom court Stitch avec « test », « t'es » ou « tèse ».
- const name='(?:stitch(?:e|s)?|stich(?:e|s)?|stik|stick|stitche|stits|stiche|tess+e?|tesse|these|theses|tese|thess+e?|thes|tes|tests?|testes?|t[’\']es)';
+ // confond parfois le prénom court Tess avec « test », « t'es » ou « tèse ».
+ const name='(?:tess+e?|tesse|these|theses|tese|thess+e?|thes|tes|tests?|testes?|t[’\']es)';
  const folded=v=>String(v||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim();
  const match=value=>{
   const q=folded(value);
   const exact=new RegExp('^[\\s\\p{P}]*(?:coucou[\\s,!.?]+)?'+name+'[\\s\\p{P}]*$','iu');
   if(exact.test(q))return '';
-  const classic=/^[\s\p{P}]*(?:coucou[\s,!.?]+)?(?:stitch(?:e|s)?|stich(?:e|s)?|tess+e?|tesse|thess+e?)\b[\s\p{P}]*/iu.exec(q);
+  const classic=/^[\s\p{P}]*(?:coucou[\s,!.?]+)?(?:tess+e?|tesse|thess+e?)\b[\s\p{P}]*/iu.exec(q);
   if(classic)return q.slice(classic[0].length).trim();
   const spoken=new RegExp('^[\\s\\p{P}]*(?:coucou[\\s,!.?]+)?'+name+'[\\s,!.?]+((?:joue|mets|met|lance|ouvre|aide|explique|reste|fais|faire|donne|je veux|je voudrais|bonne nuit|interroge|questionne|apprends|relis|baisse|baisser|diminue|diminuer|monte|monter|augmente|augmenter|moins fort|plus fort|arrete|arrêter|arreter|stop|stoppe|pause|coupe|reprends|continue|suivant|precedent|peux tu|tu peux|pourrais tu|on|retour|quitte|quitter|reviens|revenir|accueil|je|j|montre|affiche)\\b.*)$','iu').exec(q);
   return spoken?spoken[1].trim():null;
@@ -47,14 +47,14 @@ const tessWake=(()=>{
     const R=engine(),r=new R();r.processLocally=true;if(r.processLocally!==true)throw Error('local');
     r.lang='fr-FR';r.continuous=true;r.interimResults=true;r.maxAlternatives=5;if(tessRecognition.isVosk())r.wakeKeyword=true;
     // Accentuer le prénom dans le moteur local si ce navigateur le permet.
-    try{if(biasAllowed&&'phrases' in r&&typeof globalThis.SpeechRecognitionPhrase==='function'){r.phrases=[new SpeechRecognitionPhrase('Stitch',8),new SpeechRecognitionPhrase('Coucou Stitch',5)];biased=true}}catch{}
+    try{if(biasAllowed&&'phrases' in r&&typeof globalThis.SpeechRecognitionPhrase==='function'){r.phrases=[new SpeechRecognitionPhrase('Tess',8),new SpeechRecognitionPhrase('Coucou Tess',5)];biased=true}}catch{}
     rec=r;started=Date.now();let pendingShort=false,speechActive=false;const local=tessRecognition.isVosk();
-    const wakeNow=tail=>{if(rec!==r||!enabled||!allowed())return false;pendingShort=false;clearTimeout(shortTimer);suspend();show('heard','✓ Stitch t’a entendu. Je t’écoute.');onWake(tail);return true};
+    const wakeNow=tail=>{if(rec!==r||!enabled||!allowed())return false;pendingShort=false;clearTimeout(shortTimer);suspend();show('heard','✓ Tess t’a entendu. Je t’écoute.');onWake(tail);return true};
     // Un appel très bref n'aboutit pas toujours à un résultat final.
     // Ne jamais lancer une commande provisoire : seule la forme du prénom
     // isolé peut déclencher l'écoute après un court silence.
     function armShort(ms=local?200:500){clearTimeout(shortTimer);if(speechActive)return;shortTimer=setTimeout(()=>{if(pendingShort&&!speechActive)wakeNow('')},ms)}
-    r.onstart=()=>{if(rec===r){clearTimeout(watchdog);show('on','🎙 Veille locale active · dis « Stitch ».')}};
+    r.onstart=()=>{if(rec===r){clearTimeout(watchdog);show('on','🎙 Veille locale active · dis « Tess ».')}};
     r.onresult=e=>{
      if(rec!==r||!enabled||!allowed())return;
      for(let i=e.resultIndex||0;i<e.results.length;i++){
@@ -79,7 +79,7 @@ const tessWake=(()=>{
     if(!tessRecognition.supported())throw Error('local');
     const available=await tessRecognition.available({langs:['fr-FR'],processLocally:true});
     if(id!==epoch||!enabled)return;checking=false;clearTimeout(watchdog);
-    if(available!=='available'){fail(available==='vosk-downloadable'?'Ouvre Stitch et installe l’écoute française (Vosk).':'Installe d’abord le français hors connexion dans Stitch.');return}
+    if(available!=='available'){fail(available==='vosk-downloadable'?'Ouvre Tess et installe l’écoute française (Vosk).':'Installe d’abord le français hors connexion dans Tess.');return}
     fastFailures=0;launch(id)
    }catch{if(id===epoch)fail('Ce navigateur ne permet pas la veille vocale hors connexion.')}
   }
