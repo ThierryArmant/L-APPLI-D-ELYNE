@@ -126,9 +126,9 @@ const musicVoice=(()=>{
   const suggests=/\b(propose|conseille|que me conseilles|tu me conseilles)\b/.test(q);
   return {type:suggests?'moodSuggest':'moodPlay',mood};
  }
- // MICRO_RELEASE_67 : écoute continue, validation volontaire, pauses tolérées.
+ // MICRO_RELEASE_69 : écoute continue, validation volontaire, pauses tolérées.
  function create({button,setup,status,onCommand,allowed,onListening=()=>{},silenceMs=1000}){
-  let recognition=null,timer=null,limit=null,retry=null,idle=null,generation=0,preparing=false,disposed=false,listening=false,availableState=null,checkSerial=0;
+  let recognition=null,timer=null,limit=null,retry=null,idle=null,noSpeech=null,generation=0,preparing=false,disposed=false,listening=false,availableState=null,checkSerial=0;
   let session=null;const indicatorKey={};const indicatorPhase=phase=>{if(typeof tessIndicator!=='undefined')tessIndicator.setMic(indicatorKey,phase)};
   const engine=()=>tessRecognition.engine();
   const opts={langs:['fr-FR'],processLocally:true};
@@ -141,7 +141,7 @@ const musicVoice=(()=>{
    button.disabled=!!session?.finishing;
   }
   function cancel(){
-   generation++;preparing=false;clearTimeout(timer);clearTimeout(limit);clearTimeout(retry);clearTimeout(idle);
+   generation++;preparing=false;clearTimeout(timer);clearTimeout(limit);clearTimeout(retry);clearTimeout(idle);clearTimeout(noSpeech);
    const r=recognition;recognition=null;session=null;if(r)try{r.abort()}catch{}
    setListening(false);buttons();
   }
@@ -200,7 +200,7 @@ const musicVoice=(()=>{
    try{
     const R=engine(),r=new R();r.processLocally=true;if(r.processLocally!==true)throw Error('local');
     r.lang='fr-FR';r.continuous=true;r.interimResults=true;r.maxAlternatives=1;recognition=r;preparing=false;s.began=Date.now();buttons();
-    r.onstart=()=>{if(recognition!==r||s.finishing)return;indicatorPhase('listening');clearTimeout(timer);if(!s.opened){s.opened=true;limit=setTimeout(()=>finish(s),90000)}listeningText(s);armIdle(s)};
+    r.onstart=()=>{if(recognition!==r||s.finishing)return;indicatorPhase('listening');clearTimeout(timer);if(!s.opened){s.opened=true;limit=setTimeout(()=>finish(s),90000);if(s.followup){const expire=()=>{if(session!==s||transcript(s))return;if(s.speaking){noSpeech=setTimeout(expire,3000);return}cancel();say('Je reste disponible. Dis « Stitch » pour reprendre.')};noSpeech=setTimeout(expire,12000)}}listeningText(s);armIdle(s)};
     r.onspeechstart=()=>{if(recognition===r&&session===s){s.speaking=true;s.quietSince=null;s.lastFinal=false;resetIdle(s)}};
     r.onspeechend=()=>{if(recognition===r&&session===s){s.speaking=false;s.quietSince??=Date.now();armIdle(s)}};
     r.onresult=e=>{
@@ -233,13 +233,14 @@ const musicVoice=(()=>{
     say(tessRecognition.isVosk()?'Autorise le micro si Chrome le demande. Puis Vosk se prépare localement (première ouverture : une minute environ).':'Ouverture du micro… Autorise-le si Chrome te le demande.');r.start()
    }catch{if(session===s){cancel();say('Impossible d’ouvrir le micro local. Vérifie son autorisation ou écris ta demande.')}}
   }
-  function begin(epoch,seed=""){
+  function begin(epoch,seed="",followup=false){
    if(epoch!==generation||!allowed()||disposed){if(epoch===generation){cancel();say('Stitch n’est pas prêt. Réessaie dans un instant.')}return}
-   const s=session={parts:seed?[seed]:[],segment:[],lastFinal:!!seed,finishing:false,speaking:false,idleArmed:false,quietSince:null,failures:0,began:Date.now()};
+   const s=session={followup,parts:seed?[seed]:[],segment:[],lastFinal:!!seed,finishing:false,speaking:false,idleArmed:false,quietSince:null,failures:0,began:Date.now()};
    // Limite de sécurité : aucune écoute perpétuelle, même en cas d’oubli.
    launch(s);
   }
-  async function start(initial){
+  async function start(initial,options){
+   const followup=options?.followup===true;
    const seed=typeof initial==='string'?initial.trim():'';
    if(session){finish(session);return}
    if(preparing){cancel();say('Micro arrêté.');return}
@@ -247,14 +248,14 @@ const musicVoice=(()=>{
    const epoch=++generation;preparing=true;buttons();say('Préparation du micro hors connexion…');
    if(!supported()){cancel();blocked('unavailable');return}
    setListening(true);
-   if(availableState==='available'){begin(epoch,seed);return}
+   if(availableState==='available'){begin(epoch,seed,followup);return}
    timer=setTimeout(()=>{if(epoch===generation){cancel();say('Le micro ne répond pas. Écris ta demande ou réessaie.')}},8000);
    try{
     const r=await tessRecognition.available(opts);
     if(epoch!==generation||disposed)return;
     if(!allowed()){cancel();say('Stitch n’est pas prêt. Réessaie.');return}
     availableState=r;if(r!=='available'){cancel();blocked(r);return}
-    begin(epoch,seed)
+    begin(epoch,seed,followup)
    }catch{if(epoch===generation){cancel();say('Impossible de vérifier le micro hors connexion. Écris ta demande.')}}
   }
   setup.onclick=async()=>{if(!allowed()||!supported()){say('Installation du français indisponible sur cet appareil.');return}cancel();setup.disabled=true;say('Sélection du pack français…');try{const ok=await tessRecognition.install(opts,say,availableState);if(allowed()){availableState=null;if(ok)await check();else say('Installation non terminée. Choisis le pack ou réessaie.')}}catch(e){if(allowed())say(e?.message||'Impossible d’installer le français.')}finally{setup.disabled=false}};
