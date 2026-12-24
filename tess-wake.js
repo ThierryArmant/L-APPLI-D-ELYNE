@@ -1,4 +1,4 @@
-/* WAKE_RELEASE_65 — veille locale, opt-in, sans historique de parole. */
+/* WAKE_RELEASE_66 — veille locale, opt-in, sans historique de parole. */
 const tessWake=(()=>{
  // Les variantes restent limitées au début de la phrase. Le français
  // confond parfois le prénom court Tess avec « test », « t'es » ou « tèse ».
@@ -10,7 +10,7 @@ const tessWake=(()=>{
   if(exact.test(q))return '';
   const classic=/^[\s\p{P}]*(?:coucou[\s,!.?]+)?(?:tess+e?|tesse|thess+e?)\b[\s\p{P}]*/iu.exec(q);
   if(classic)return q.slice(classic[0].length).trim();
-  const spoken=new RegExp('^[\\s\\p{P}]*(?:coucou[\\s,!.?]+)?'+name+'[\\s,!.?]+((?:joue|mets|met|lance|ouvre|aide|explique|reste|fais|faire|donne|je veux|je voudrais|bonne nuit|interroge|questionne|apprends|relis|baisse|baisser|diminue|diminuer|monte|monter|augmente|augmenter|moins fort|plus fort|arrete|arrêter|arreter|stop|stoppe|pause|coupe|reprends|continue|suivant|precedent|peux tu|tu peux|pourrais tu)\\b.*)$','iu').exec(q);
+  const spoken=new RegExp('^[\\s\\p{P}]*(?:coucou[\\s,!.?]+)?'+name+'[\\s,!.?]+((?:joue|mets|met|lance|ouvre|aide|explique|reste|fais|faire|donne|je veux|je voudrais|bonne nuit|interroge|questionne|apprends|relis|baisse|baisser|diminue|diminuer|monte|monter|augmente|augmenter|moins fort|plus fort|arrete|arrêter|arreter|stop|stoppe|pause|coupe|reprends|continue|suivant|precedent|peux tu|tu peux|pourrais tu|on|retour|quitte|quitter|reviens|revenir|accueil|je|j|montre|affiche)\\b.*)$','iu').exec(q);
   return spoken?spoken[1].trim():null;
  };
  // Les commandes de veille sont volontairement précises : une chanson
@@ -19,6 +19,17 @@ const tessWake=(()=>{
   const q=String(value||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim().replace(/^(?:coucou )?(?:tess|tesse)\b\s*/,'').replace(/\s+(?:s il te plait|merci)$/,'');
   if(/^(?:dodo|fais dodo|va dormir|endors toi|bonne nuit|coupe (?:la veille|le micro)|arrete (?:la veille|le micro))$/.test(q))return 'sleep';
   if(/^(?:veille|reste en veille|mets toi en veille|active la veille|reste a l ecoute|reste eveillee|reveille toi|ecoute moi)$/.test(q))return 'standby';
+  return null;
+ }
+ // Limité aux exercices : « stop » ne doit pas arrêter les exercices
+ // ou la musique en dehors du contexte auquel l'enfant s'adresse.
+ function exerciseControl(value){
+  if(match(value)==='')return 'call';
+  const q=folded(value).toLowerCase().replace(/[^a-z0-9]+/g,' ').trim().replace(/^(?:coucou )?(?:tess|tesse|test|tests|teste|tes|these|theses|t es) +/,'').replace(/ (?:s il te plait|merci|stp)$/,'');
+  if(/^(?:accueil|retour|retour (?:a l |a |au )?accueil|(?:reviens|revenir|retourne|retourner|va|aller) (?:a l |a |au )?accueil|(?:reviens|retourne|va) (?:au |a la )?(?:menu|page principale)|(?:je veux )?(?:sortir|quitter|revenir a l accueil)|toutes les matieres|je veux faire autre chose)$/.test(q))return 'home';
+  if(/^(?:pause|une pause|fais (?:une )?pause|faire une pause|(?:je veux|j aimerais|on peut|est ce qu on peut) (?:faire|prendre) une pause|je suis fatiguee?)$/.test(q))return 'pause';
+  if(/^(?:stop|arrete|arreter|on arrete|on s arrete|arrete moi|arrete (?:l |cet |les )?(?:interrogation|exercice|exercices)|arrete de (?:m interroger|me poser des questions)|ne m interroge plus|je veux arreter(?: l exercice| les exercices)?|j en ai assez|j en ai marre|je ne veux plus (?:repondre|faire (?:cet |l )exercice)|je ne veux plus travailler|ca suffit|quitte (?:l |cet )?exercice|sortir de (?:l |cet )?exercice|sors de la|fin de l exercice)$/.test(q))return 'exit';
+  if(/^(?:reprends|reprendre|continue|continuer|on reprend|on continue|reprends l exercice|reprendre l exercice|reprends l interrogation)$/.test(q))return 'resume';
   return null;
  }
  function create({allowed,onWake,onState}){
@@ -77,5 +88,5 @@ const tessWake=(()=>{
  }
  function transfer(profile,enabled){try{if(enabled)sessionStorage.setItem('tessWakeTransfer',JSON.stringify({profile,until:Date.now()+300000}));else sessionStorage.removeItem('tessWakeTransfer')}catch{}}
  function takeTransfer(profile){try{const v=JSON.parse(sessionStorage.getItem('tessWakeTransfer')||'null');sessionStorage.removeItem('tessWakeTransfer');return !!(v&&v.profile===profile&&v.until>Date.now())}catch{return false}}
- return {create,match,control,transfer,takeTransfer};
+ return {create,match,control,exerciseControl,transfer,takeTransfer};
 })();

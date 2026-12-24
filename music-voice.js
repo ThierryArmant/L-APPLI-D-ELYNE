@@ -9,6 +9,9 @@ const musicVoice=(()=>{
   const exact=(...items)=>items.includes(q);
   const action=q.replace(/^(?:(?:est ce que )?tu peux|peux tu|pourrais tu|tu pourrais|tu veux bien|je voudrais que tu|j aimerais que tu|je veux que tu|je voudrais|j aimerais|je veux) +/,'').replace(/^(?:un peu|s il te plait) +/,'').replace(/ +(un peu|stp|s il te plait|merci)$/,'');
   const control=(...items)=>items.includes(action);
+  if(control('ma musique','ma bibliotheque','ma bibliotheque musicale','mes chansons','mes musiques','mes albums','mes artistes')||
+     /^(?:ouvre|ouvrir|montre|montrer|affiche|afficher|presente|voir|regarder|va dans|aller dans)(?: moi)? (?:ma bibliotheque(?: musicale| de musique)?|ma musique(?: dans ma bibliotheque(?: musicale)?)?|mes musiques|mes chansons|mes albums|mes artistes|la bibliotheque musicale|la bibliotheque de musique)$/.test(action))
+   return {type:'libraryView'};
   const volumeSubject='(?:le |du |ce |la |de la )?(?:son|volume|musique)';
   if(new RegExp('^(?:baisse|baisser|baisses|diminue|diminuer|reduis|reduire) (?:un peu )?'+volumeSubject+'$').test(action)||control('baisse','baisser','moins fort','moins de volume','moins de son','mets moins fort','volume plus bas','le son moins fort','c est trop fort'))return {type:'volume',delta:-.1};
   if(new RegExp('^(?:monte|monter|montes|augmente|augmenter|augmentes) (?:un peu )?'+volumeSubject+'$').test(action)||control('monte','monter','plus fort','plus de son','plus de volume','mets plus fort','volume plus haut','le son plus fort','c est trop bas'))return {type:'volume',delta:.1};
@@ -123,7 +126,7 @@ const musicVoice=(()=>{
   const suggests=/\b(propose|conseille|que me conseilles|tu me conseilles)\b/.test(q);
   return {type:suggests?'moodSuggest':'moodPlay',mood};
  }
- // MICRO_RELEASE_65 : écoute continue, validation volontaire, pauses tolérées.
+ // MICRO_RELEASE_66 : écoute continue, validation volontaire, pauses tolérées.
  function create({button,setup,status,onCommand,allowed,onListening=()=>{},silenceMs=1000}){
   let recognition=null,timer=null,limit=null,retry=null,idle=null,generation=0,preparing=false,disposed=false,listening=false,availableState=null,checkSerial=0;
   let session=null;

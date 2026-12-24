@@ -520,7 +520,7 @@ function resetAvatar(i){if(!profileLock.canEdit(i))return;writeKey('cm2Image'+i,
 function profiles(){leisure.pause();show('<h1>Qui joue ?</h1><p>Choisis ton ambiance puis touche un portrait pour jouer. Utilise « Renommer » pour choisir ton prénom ou ton surnom. Le nom et le portrait restent sur cet appareil, en dehors de la sauvegarde.</p><div class=grid>'+avatars.map((a,i)=>!profileLock.canEdit(i)?profileLock.tile(i):'<div style="text-align:center">'+btn('<div style="max-width:145px;margin:0 auto 12px">'+portrait(i)+'</div>'+nameMarkup(i)+(active===i?' ✓':''),'choose('+i+')','tile" style="width:100%;text-align:center')+'<p>'+btn('Renommer','renameProfile('+i+')','renameProfile')+'</p><p><select aria-label="Ambiance du profil '+(i+1)+'" onchange="setTheme('+i+',this.value)">'+themes.map((t,j)=>'<option value="'+j+'" '+(theme(i)===j?'selected':'')+'>'+t+'</option>').join('')+'</select></p><p><label class=btn style="display:block;font-size:14px">Choisir une image<input hidden type=file accept="image/png,image/jpeg,image/webp,.webp,.jpg,.jpeg,.png" onchange="customAvatar('+i+',this.files[0]);this.value=null"></label></p>'+btn('Image d’origine','resetAvatar('+i+')')+'<p>'+profileLock.controls(i)+'</p></div>').join('')+'</div><p>Chaque profil garde ses cartes et ses progrès dans ce navigateur. Les verrous sont propres à ce navigateur.</p>'+(profileLock.configured()?btn('Modifier le code parent','profileLock.manage(-1)')+' '+btn('Installer les vidéos · Parents','localFilms.manage(Object.keys(guides).sort().map(k=>[\'primary:\'+k,k]))') :btn('Créer le code parent','profileLock.manage(-1)')) )}
 
 function save(){sessions.set(active,d);return writeKey(storageKey,JSON.stringify(d))}
-function show(h){if(typeof tessTutor!=="undefined")tessTutor.unmount();if(typeof fluenceCancel==="function")fluenceCancel();if(typeof enStop==='function')enStop();window.stopPen?.();$('#menu')?.setAttribute?.('aria-expanded','false');player.pause();clearInterval(timer);main.innerHTML=h;if(pausedTask){const anchor=main.querySelector('#subjects')||main.querySelector('h1');if(anchor)anchor.insertAdjacentHTML('afterend',btn('Reprendre mon exercice','resumeTask()','go'))}scrollTo(0,0)}
+function show(h){try{if(typeof leisure!=='undefined')leisure.stopTableQuiz?.()}catch{}if(typeof tessTutor!=="undefined")tessTutor.unmount();if(typeof fluenceCancel==="function")fluenceCancel();if(typeof enStop==='function')enStop();window.stopPen?.();$('#menu')?.setAttribute?.('aria-expanded','false');player.pause();clearInterval(timer);main.innerHTML=h;if(pausedTask){const anchor=main.querySelector('#subjects')||main.querySelector('h1');if(anchor)anchor.insertAdjacentHTML('afterend',btn('Reprendre mon exercice','resumeTask()','go'))}scrollTo(0,0)}
 const animals='Renard,Chouette,Faon,Hérisson,Dauphin,Phoque,Hippocampe,Tortue,Tigre,Panda,Toucan,Caméléon,Licorne,Dragon,Phénix,Chat ailé'.split(','),worlds=['Bois dorés','Océan de lune','Jungle secrète','Ciel magique'],editions=['Aube','Soleil','Crépuscule','Nuit étoilée'],count=()=>Math.min(64,Math.floor((d.stars+2)/3))
 function card(i){let j=i%16;return '<div class=animal style="background-position:'+j%4*100/3+'% '+Math.floor(j/4)*100/3+'%;filter:hue-rotate('+Math.floor(i/16)*62+'deg)"></div>'+animals[j]+'<br><small>N° '+(i+1)+' · '+editions[Math.floor(i/16)]+'</small>'}
 function reveal(i,newly=false){pop.innerHTML='<h2>'+(newly?'Carte gagnée !':worlds[Math.floor(i%16/4)])+'</h2><div class=card>'+card(i)+'</div><p>'+btn('Fermer','silence();pop.close()','go')+'</p>';pop.showModal()}
@@ -918,7 +918,7 @@ let num=i===0&&!cur[6]?.choice,free=!!cur[6]?.op||!num&&!w.length||!support&&(nu
 if(cur[6]?.choice&&w.length)free=false;let z=Number(x.replace(',','.'));options=free?[]:shuffle([x,...shuffle(num?[(z+1).toFixed(kDecimal(x)).replace('.',','),(z+2).toFixed(kDecimal(x)).replace('.',','),Math.abs(z-1).toFixed(kDecimal(x)).replace('.',',')]:w).filter(a=>a!==x).slice(0,level===0||support?1:2)])
 const shortChoices=!free&&options.every(v=>String(v).length<=25)
 show('<section class="exercise focusedExercise"><div class="exerciseTop"><b>'+(s==='English'?'Anglais':s)+(baseReview?' · Reprise CM1':'')+'</b><small>Question '+(total-queue.length)+' / '+total+'</small></div><progress aria-label="Progression de la série" value="'+(total-queue.length-1)+'" max="'+total+'"></progress>'+difficultyMini(level)+difficultyNotice(prior?.s===s&&!baseReview&&task.manual==null?level-prior.level:0)+(cur[6]?.repeat?'<p><b>Essaie la même méthode avec un nouvel exemple.</b></p>':'')+promptBlocks(q,i,s,free)+fractionGraphic(cur[6]?.visual)+enQuizAudio(cur[6])+(s==='Dictée mémoire'?'<p id=reread>'+btn('Revoir le texte','revisitText()')+'</p>':'')+'<div class="answerCard"><div class="answerLabel" id="answerLabel">'+(free?'Ta réponse':'Réponses possibles')+'</div><div id=answers role=group aria-labelledby="answerLabel" class="'+(shortChoices?'short':'')+'">'+(cur[6]?.op?board(cur):free?'<form onsubmit="checkAnswer(this.elements[0].value);return false">'+(s==='Dictée mémoire'?'<textarea rows=3 required aria-label="Ta réponse" autocomplete=off autocorrect=off spellcheck=false></textarea>':'<input required aria-label="Ta réponse" autocomplete=off '+(num?'inputmode=decimal':'')+'>')+' <button class=go>Vérifier</button></form>':options.map((a,j)=>btn(a,'checkAnswer(options['+j+'],this)','answerChoice')).join(' '))+'</div></div><div id=feed aria-live=polite></div><div id=hint></div>'+(i===5?'<details><summary>Relire le texte</summary><article>'+stories[bookId][1]+'</article></details>':'')+scratchPaper(i)+'<div class="practiceHelp"><p class="helpTitle">Besoin d’aide ?</p><div class="quickHelp">'+btn('📖 Ma leçon',cur[6]?.op?'columnLesson()':'lesson()')+' '+btn('💡 Un indice','hint()')+' '+(i===6&&enPrimary(s)?btn('🔊 Écouter la leçon','lesson()'):videoHelp(s,i,q,true,cur[6]?.op).replace('💡 Aide et vidéo locale','▶ Vidéo'))+'</div><details class="moreHelp"><summary>Autres aides</summary><div class=tools>'+replayButton(openingClip||exerciseIntro(i,s),i===1)+' '+btn('Pas à pas','smallSteps()')+' '+spaceControl()+' '+btn(i===1?'Conseil de français':'Conseil de Mémo','tip()')+'</div></details></div><details class="exerciseExit"><summary>Changer d’atelier ou de matière</summary>'+choiceLinks(i)+'</details></section>');
- tessTutor.mount({host:main.querySelector('.quickHelp'),topic:s,subject:['Mathématiques','Français','Histoire','Géographie','Sciences','Lecture','Anglais','Citoyenneté','Arts et EPS'][i]||'',question:()=>[...main.querySelectorAll('.exerciseInstruction strong,.exerciseContext p,.questionCard h2,.questionCard .questionContext')].map(e=>e.textContent).join('. '),markHelp:()=>{if(!done)used=true},guide:()=>smallSteps(),isDone:()=>done,safe:tessTutor.guard(x),beforeSpeak:()=>{silence();leisure.pauseMusic()},soundAllowed:()=>!muted,daily:()=>tessLocalDay('CM2')});}
+ tessTutor.mount({host:main.querySelector('.quickHelp'),topic:s,subject:['Mathématiques','Français','Histoire','Géographie','Sciences','Lecture','Anglais','Citoyenneté','Arts et EPS'][i]||'',question:()=>[...main.querySelectorAll('.exerciseInstruction strong,.exerciseContext p,.questionCard h2,.questionCard .questionContext')].map(e=>e.textContent).join('. '),markHelp:()=>{if(!done)used=true},guide:()=>smallSteps(),isDone:()=>done,safe:tessTutor.guard(x),beforeSpeak:()=>{silence();leisure.pauseMusic()},soundAllowed:()=>!muted,onExit:action=>returnChoices(action==='home'?undefined:i),daily:()=>tessLocalDay('CM2')});}
 
 function hint(){
  if(done)return
@@ -1164,7 +1164,7 @@ if(profileLock.configured()||requested===null){document.querySelector('header').
 if(requested!==null&&/^[0-3]$/.test(requested))initial=Number(requested);choose(initial,false);if(first&&requested===null)profiles()
 }
 </script>
-<script src="safety.js?v=43"></script><script src="profile-lock.js?v=65"></script><script src="dictation.js?v=43"></script><script src="english-voices.js?v=18"></script><script src="homework.js?v=45"></script><script src="family.js?v=16"></script><script src="videos.js?v=43"></script><script src="french.js?v=16"></script><script src="history.js?v=21"></script><script src="lessons.js?v=57"></script><script src="lab.js?v=16"></script><script src="adapt.js?v=43"></script><script src="levels.js?v=57"></script><script src="english-course.js?v=43"></script><script src="foundation-math.js?v=43"></script><script src="fluence.js?v=43"></script><script>
+<script src="safety.js?v=43"></script><script src="profile-lock.js?v=66"></script><script src="dictation.js?v=43"></script><script src="english-voices.js?v=18"></script><script src="homework.js?v=45"></script><script src="family.js?v=16"></script><script src="videos.js?v=43"></script><script src="french.js?v=16"></script><script src="history.js?v=21"></script><script src="lessons.js?v=57"></script><script src="lab.js?v=16"></script><script src="adapt.js?v=43"></script><script src="levels.js?v=57"></script><script src="english-course.js?v=43"></script><script src="foundation-math.js?v=43"></script><script src="fluence.js?v=43"></script><script>
 
 for(const t of EN_COURSE.filter(t=>t.g==='CM')){
  if(!skills[6].includes(t.title))skills[6].push(t.title)
@@ -1262,7 +1262,7 @@ const originalSmallSteps=smallSteps;smallSteps=function(){if(cur[5]==='Fractions
 <div id=songs></div>
 <p><small>Choisis des fichiers audio de cet appareil. Ils restent dans ce navigateur pour ton profil. Garde les originaux. Effacer les données du site efface aussi les playlists.</small></p>
 </dialog>
-<script src="music-library.js?v=43"></script><script src="tess-local-asr.js?v=65"></script><script src="music-voice.js?v=65"></script><script src="tess-study.js?v=59"></script><script src="tess-wake.js?v=65"></script><script src="tess-day.js?v=49"></script><script src="tess-sound.js?v=52"></script><script src="tess-tutor.js?v=65"></script><script>
+<script src="music-library.js?v=43"></script><script src="tess-local-asr.js?v=66"></script><script src="music-voice.js?v=66"></script><script src="tess-study.js?v=59"></script><script src="tess-wake.js?v=66"></script><script src="tess-day.js?v=49"></script><script src="tess-sound.js?v=52"></script><script src="tess-tutor.js?v=66"></script><script>
 const leisure=(()=>{
  const ui=id=>document.getElementById(id),box=ui('fun'),audio=new Audio()
  let db,owner=-1,lists=[],list=0,track=-1,url='',busy=false,history=[],bag=[],view='artists',artist=null,album=null,voiceSelection=null,editFile=null,imageURLs=[]
@@ -1542,8 +1542,8 @@ const leisure=(()=>{
  function tableQuiz(t,auto=true){
   if(!Number.isInteger(t)||t<0||t>12||!profileLock.canEdit(active))return;
   stopTableQuiz();voice.cancel();stopTess();audio.pause();if(box.open)box.close();if(ui('voiceSpoken').checked)tessSound.prepare();
-  show('<section id="tableOralQuiz">'+btn(t?'← Table de '+t:'← Toutes les tables',t?'leisure.openTable('+t+')':'leisure.tablesPage()')+'<h1>Tess · '+(t?'Table de '+t:'Tables mélangées')+'</h1><p>Réponds à voix haute ou écris le résultat. Tu peux demander un indice.</p><p id="tableQuizProgress" aria-live="polite"></p><div class="rememberBox" style="text-align:center"><small>TA QUESTION</small><h2 id="tableQuizQuestion" style="font-size:2rem;margin:.5em 0"></h2></div><p id="tableQuizFeedback" role="status" aria-live="polite"></p><form id="tableQuizForm"><label for="tableQuizAnswer">Ta réponse</label><input id="tableQuizAnswer" inputmode="numeric" autocomplete="off" placeholder="Écris le nombre"><button type="submit" class="go">Vérifier</button></form><p><button id="tableQuizVoice" type="button">🎙 Répondre à Tess</button> <button id="tableQuizSpeak" type="button">🔊 Réécouter</button> <button id="tableQuizHint" type="button">💡 Un indice</button></p><p><label><input type="checkbox" id="tableQuizAuto"> Dialogue oral : Tess écoute après chaque question, sans que tu aies à l’appeler</label></p><small id="tableQuizMic" role="status"></small><button id="tableQuizSetup" type="button" hidden>Installer le français hors connexion</button><div id="tableQuizFinish" hidden></div></section>');
-  const host=ui('tableOralQuiz'),st={profile:active,host,micro:null,queue:shuffle(t?Array.from({length:12},(_,i)=>({t,n:i+1})):[...Array.from({length:11},(_,i)=>({t:i+2,n:rand(12)+1})),{t:rand(11)+2,n:rand(12)+1}]),count:0,correct:0,missed:new Map(),retry:false,attempt:0,assisted:false,t,n:0,finished:false};
+  show('<section id="tableOralQuiz">'+btn(t?'← Table de '+t:'← Toutes les tables',t?'leisure.openTable('+t+')':'leisure.tablesPage()')+'<h1>Tess · '+(t?'Table de '+t:'Tables mélangées')+'</h1><p>Réponds à voix haute ou écris le résultat. Tu peux demander un indice.</p><p id="tableQuizProgress" aria-live="polite"></p><div class="rememberBox" style="text-align:center"><small>TA QUESTION</small><h2 id="tableQuizQuestion" style="font-size:2rem;margin:.5em 0"></h2></div><p id="tableQuizFeedback" role="status" aria-live="polite"></p><form id="tableQuizForm"><label for="tableQuizAnswer">Ta réponse</label><input id="tableQuizAnswer" inputmode="numeric" autocomplete="off" placeholder="Écris le nombre"><button type="submit" class="go">Vérifier</button></form><p><button id="tableQuizVoice" type="button">🎙 Répondre à Tess</button> <button id="tableQuizSpeak" type="button">🔊 Réécouter</button> <button id="tableQuizHint" type="button">💡 Un indice</button> <button id="tableQuizStop" type="button">■ Arrêter l’interrogation</button></p><p><label><input type="checkbox" id="tableQuizAuto"> Dialogue oral : Tess écoute après chaque question, sans que tu aies à l’appeler</label></p><small id="tableQuizMic" role="status"></small><button id="tableQuizSetup" type="button" hidden>Installer le français hors connexion</button><div id="tableQuizFinish" hidden></div></section>');
+  const host=ui('tableOralQuiz'),st={profile:active,host,micro:null,queue:shuffle(t?Array.from({length:12},(_,i)=>({t,n:i+1})):[...Array.from({length:11},(_,i)=>({t:i+2,n:rand(12)+1})),{t:rand(11)+2,n:rand(12)+1}]),count:0,correct:0,missed:new Map(),retry:false,attempt:0,assisted:false,t,n:0,finished:false,paused:false};
   tableQuizState=st;
   const valid=()=>tableQuizState===st&&st.host.isConnected&&st.profile===active&&!box.open&&!document.hidden&&!document.querySelector('header').inert&&!document.querySelector('#pinPanel')&&profileLock.canEdit(active);
   const el=id=>ui('tableQuiz'+id);el('Auto').checked=!!auto;
@@ -1556,7 +1556,7 @@ const leisure=(()=>{
    if(!st.queue.length&&!st.retry&&st.missed.size){st.queue=[...st.missed.values()];st.retry=true;}
    if(!st.queue.length){
     st.finished=true;el('Progress').textContent='Interrogation terminée';el('Question').textContent=st.correct+' / 12';el('Feedback').textContent=st.correct===12?'Bravo ! Tu as répondu correctement aux douze calculs sans indice.':'Bravo pour tes efforts ! '+st.correct+' réponses justes du premier coup. Les calculs à revoir ont été repris.';
-    for(const id of ['Form','Voice','Speak','Hint','Auto','Setup'])el(id).hidden=true;el('Auto').closest('label').hidden=true;
+    for(const id of ['Form','Voice','Speak','Hint','Auto','Setup','Stop'])el(id).hidden=true;el('Auto').closest('label').hidden=true;
     el('Finish').hidden=false;el('Finish').innerHTML=btn('Recommencer','leisure.tableQuiz('+t+')','go')+' '+btn(t?'Relire la table':'Revoir mes tables',t?'leisure.openTable('+t+')':'leisure.tablesPage()');
     speakQuiz(prefix+' '+el('Feedback').textContent,false);return;
    }
@@ -1570,8 +1570,18 @@ const leisure=(()=>{
    const h=st.n===1?'Un seul groupe de '+st.t+'.':'Pense à '+(st.n-1)+' groupes de '+st.t+', puis ajoute encore '+st.t+'.';
    el('Feedback').textContent=h;speakQuiz(h+' Essaie encore.');
   }
+  function pauseQuiz(){if(!valid()||st.finished)return;st.paused=true;el('Auto').checked=false;st.micro.cancel();stopTess();el('Feedback').textContent='Interrogation en pause. Dis « Tess, reprends » ou coche Dialogue oral pour continuer.';scheduleWake()}
+  function resumeQuiz(){if(!valid()||st.finished)return;st.paused=false;el('Auto').checked=true;speakQuiz('Combien font '+st.t+' fois '+st.n+' ?')}
+  function exitQuiz(action){if(!valid())return;stopTableQuiz();if(action==='home')home();else if(t)tableStudy(t);else tablesPage();scheduleWake()}
+  st.resume=resumeQuiz;st.exit=exitQuiz;
+  el('Stop').onclick=()=>exitQuiz('exit');
   function answer(raw){
    if(!valid()||st.finished)return;
+   const exerciseAction=tessWake.exerciseControl(raw);
+   if(exerciseAction==='home'||exerciseAction==='exit'){exitQuiz(exerciseAction);return}
+   if(exerciseAction==='pause'){pauseQuiz();return}
+   if(exerciseAction==='resume'){resumeQuiz();return}
+   if(exerciseAction==='call'){el('Feedback').textContent='Je t’écoute. Réponds ou dis « arrête l’interrogation ».';setTimeout(()=>{if(valid()&&!st.paused&&!replyActive)st.micro.start()},80);return}
    const control=tessWake.control(raw);if(control==='sleep'){el('Auto').checked=false;st.micro.cancel();applyWakeControl(control);return}
    if(/\b(indice|aide|je ne sais pas|je sais pas)\b/i.test(raw)){hint();return}
    if(/\b(repete|répète|relis)\b/i.test(raw)){speakQuiz('Combien font '+st.t+' fois '+st.n+' ?');return}
@@ -1586,7 +1596,7 @@ const leisure=(()=>{
   st.micro=musicVoice.create({button:el('Voice'),setup:el('Setup'),status:el('Mic'),silenceMs:1000,allowed:()=>valid()&&!st.finished&&!replyActive,onCommand:answer,onListening:v=>{if(v)suspendWake();else scheduleWake()}});
   el('Form').onsubmit=e=>{e.preventDefault();st.micro.cancel();stopTess();answer(el('Answer').value)};
   el('Speak').onclick=()=>speakQuiz('Combien font '+st.t+' fois '+st.n+' ?');el('Hint').onclick=hint;
-  el('Auto').onchange=()=>{if(el('Auto').checked&&!replyActive)st.micro.start();else if(!el('Auto').checked)st.micro.cancel()};
+  el('Auto').onchange=()=>{if(el('Auto').checked){st.paused=false;if(!replyActive)st.micro.start()}else{st.paused=true;st.micro.cancel();scheduleWake()}};
   st.micro.check();setTimeout(()=>{if(valid())ask(auto?'On travaille ensemble. Réponds directement après ma question.':'')},180);
  }
  function studyLesson(s,i){
@@ -1647,6 +1657,7 @@ const leisure=(()=>{
   clearVoiceChoices();
   const info=refreshDaily(),files=library()?.songs||[],reply=tessReply,request=tessDay.intent(text);let cmd=musicVoice.parse(text,files.map(voiceMeta));const tail=String(text).match(/\b(?:et|mais)\s+((?:mets|met|joue|lance|je veux ecouter|je veux écouter|je voudrais écouter).*)$/i);if(tail){const explicit=musicVoice.parse(tail[1],files.map(voiceMeta));if(['play','group'].includes(explicit.type))cmd=explicit}
   const currentFile=current()[track];
+  if(cmd.type==='libraryView'){selectKind('library');nav('artists');suggested=null;reply(files.length?'Voici ta bibliothèque musicale. Choisis un artiste ou demande-moi une chanson.':'Ta bibliothèque musicale est vide. Demande à un adulte d’ajouter des chansons.');return}
   const study=tessStudy.resolve(text,dailyGrade,primaryStudyCatalog());
   if(study){chooseStudy(study);return}
 
@@ -1688,7 +1699,7 @@ const leisure=(()=>{
   }
  }
  // WAKE_CYCLE_51 : veille réarmée après chaque échange, y compris fenêtre Tess ouverte.
- function wakeAllowed(){return (!tableQuizState||tableQuizState.finished)&&!document.hidden&&!document.querySelector('header').inert&&!document.querySelector('#pinPanel')&&!!ui('tessWakeButton')&&profileLock.canEdit(active)&&!tessTutor.busy()&&!micActive&&!replyActive&&!commandActive&&!handoff&&(!box.open||(!busy&&owner===active))}
+ function wakeAllowed(){return (!tableQuizState||tableQuizState.finished||tableQuizState.paused||!tableQuizState.host.isConnected)&&!document.hidden&&!document.querySelector('header').inert&&!document.querySelector('#pinPanel')&&!!ui('tessWakeButton')&&profileLock.canEdit(active)&&!tessTutor.busy()&&!micActive&&!replyActive&&!commandActive&&!handoff&&(!box.open||(!busy&&owner===active))}
  function suspendWake(){clearTimeout(wakeTimer);wake.suspend()}
  function scheduleWake(){clearTimeout(wakeTimer);if(wake.enabled())wakeTimer=setTimeout(()=>{if(wakeAllowed())wake.resume()},100)}
  function disableWake(){clearTimeout(wakeTimer);clearTimeout(handoffTimer);handoff=false;commandActive=false;wake.disable()}
@@ -1699,7 +1710,7 @@ const leisure=(()=>{
   ui('voiceStatus').textContent='Je reste en veille. Dis « Tess » quand tu as besoin de moi.';
   if(!wake.enabled())wake.enable();scheduleWake();
  }
- function openAssistant(){if(!profileLock.canEdit(active))return;if(tableQuizState&&!tableQuizState.finished){if(!replyActive)tableQuizState.micro.start();return}if(tessTutor.available()&&!box.open){suspendWake();tessTutor.startVoice();scheduleWake()}else open()}
+ function openAssistant(){if(!profileLock.canEdit(active))return;if(tableQuizState&&!tableQuizState.finished&&tableQuizState.host.isConnected){if(!replyActive){tableQuizState.paused=false;suspendWake();tableQuizState.micro.start()}return}if(tessTutor.available()&&!box.open){suspendWake();tessTutor.startVoice();scheduleWake()}else open()}
  const wake=tessWake.create({allowed:wakeAllowed,onState:({enabled,phase,text})=>{
   const b=ui('tessWakeButton'),s=ui('tessWakeStatus'),panel=ui('tessWakePanelStatus'),stop=ui('tessWakePanelStop');
   if(b){b.textContent=enabled?'■ Couper la veille Tess':'🎙 Activer « Tess »';b.setAttribute('aria-pressed',String(enabled))}if(s){s.textContent=text;s.dataset.phase=phase}
@@ -1707,6 +1718,7 @@ const leisure=(()=>{
  },onWake:async tail=>{
   if(document.hidden||!profileLock.canEdit(active))return;
   const control=tessWake.control(tail);if(control){applyWakeControl(control);return}
+  if(tableQuizState?.paused&&tableQuizState.host.isConnected){const act=tessWake.exerciseControl(tail);if(act==='resume'){tableQuizState.resume();return}if(act==='home'||act==='exit'){tableQuizState.exit(act);return}if(!tail){tableQuizState.paused=false;tableQuizState.micro.start();return}}
   handoff=true;suspendWake();
   // Dans un exercice, Tess utilise le tuteur de la question sans quitter la page.
   if(!box.open&&tessTutor.available()){
@@ -1714,7 +1726,7 @@ const leisure=(()=>{
   }
   // Une phrase complète après le prénom est déjà reconnue définitivement.
   // Chercher directement un exercice, sans rouvrir le micro ni lire les MP3.
-  if(tail){const study=tessStudy.resolve(tail,dailyGrade,primaryStudyCatalog());if(study){handoff=false;chooseStudy(study);scheduleWake();return}}
+  if(tail&&musicVoice.parse(tail,[]).type!=='libraryView'){const study=tessStudy.resolve(tail,dailyGrade,primaryStudyCatalog());if(study){handoff=false;chooseStudy(study);scheduleWake();return}}
   if(!box.open)await open();
   if(!box.open||owner!==active||busy||document.hidden){handoff=false;scheduleWake();return}
   if(tail){handoff=false;routeCommand(tail);return}
@@ -1749,11 +1761,11 @@ const leisure=(()=>{
  document.addEventListener('tessWakeControl',e=>applyWakeControl(e.detail));
  new MutationObserver(()=>{if(document.querySelector('header').inert||document.querySelector('header').style.display==='none'){stopTableQuiz();if(wake.enabled())disableWake()}}).observe(document.querySelector('header'),{attributes:true,attributeFilter:['inert','style']});
  new MutationObserver(()=>{if(document.querySelector('#pinPanel')){stopTableQuiz();disableWake();voice.cancel();tessTutor.cancel()}}).observe(document.body,{childList:true});
- return {open,openAssistant,toggleWake,readTable,tablesPage,openTable:tableStudy,tableQuiz,studyClass:g=>chooseStudy({grade:g,mode:'exercise',level:null}),transferWake:()=>tessWake.transfer(active,wake.enabled()),restoreWake:()=>{if(tessWake.takeTransfer(active)&&wakeAllowed())wake.enable()},pauseMusic:()=>audio.pause(),close:()=>{voice.cancel();stopTess();box.close()},switchUser,pause:()=>{stopTableQuiz();disableWake();voice.cancel();stopTess();audio.pause()}}
+ return {open,openAssistant,toggleWake,stopTableQuiz,readTable,tablesPage,openTable:tableStudy,tableQuiz,studyClass:g=>chooseStudy({grade:g,mode:'exercise',level:null}),transferWake:()=>tessWake.transfer(active,wake.enabled()),restoreWake:()=>{if(tessWake.takeTransfer(active)&&wakeAllowed())wake.enable()},pauseMusic:()=>audio.pause(),close:()=>{voice.cancel();stopTess();box.close()},switchUser,pause:()=>{stopTableQuiz();disableWake();voice.cancel();stopTess();audio.pause()}}
 })()
 </script>
 <section id="offlinePanel" style="margin-top:24px;padding:16px">
-<details><summary>📲 Installer sur la tablette · version 65</summary>
+<details><summary>📲 Installer sur la tablette · version 66</summary>
 <p id="offlineState" role=status>Préparation du mode hors connexion…</p>
 <progress id="offlineProgress" aria-label="Fichiers disponibles" style="width:100%;accent-color:var(--accent);height:18px"></progress>
 <p id="offlineFiles" hidden></p>

@@ -31,7 +31,7 @@ const tessTutor=(()=>{
   repere:['Repère le lieu, l’époque ou les personnes dont parle la question.','Reviens à la frise, la carte ou au document de la leçon. Cherche un indice utile.','Compare tes hypothèses avec les informations vérifiées dans la leçon.'],
   science:['Repère ce que tu dois expliquer ou observer.','Imagine un schéma ou une situation semblable à celle de la leçon.','Choisis une explication qui correspond aux observations, puis vérifie dans la leçon.']
  };
- // TUTOR_RELEASE_65 : une seconde pour les mathématiques, 1,5 pour les autres matières.
+ // TUTOR_RELEASE_66 : une seconde pour les mathématiques, 1,5 pour les autres matières.
  const delayForSubject=subject=>/\bmath(?:s|ematique|ematiques)?\b/.test(norm(subject))?1000:1500;
  function category(topic,subject,question){
   const k=norm(topic+' '+subject),q=norm(question);
@@ -93,10 +93,10 @@ const tessTutor=(()=>{
   tessSound.speak(text,error=>{if(state===st&&epoch===token){st.speaking=false;notify();if(error)st.b3Info.textContent=error}},message=>{if(state===st)st.b3Info.textContent=message});
  }
  function unmount(){stopSpeech();if(state){state.micro.dispose();state=null;notify()}}
- function mount({host,topic,subject,question,markHelp,isDone,safe,beforeSpeak=()=>{},soundAllowed=()=>true,daily=()=>null,guide=null}){
+ function mount({host,topic,subject,question,markHelp,isDone,safe,beforeSpeak=()=>{},soundAllowed=()=>true,daily=()=>null,guide=null,onExit=null}){
   unmount();if(!host)return;
   const section=document.createElement('section');section.className='tessTutor';section.setAttribute('aria-label','Tess, aide pédagogique');
-  section.innerHTML='<div class="tessTutorHead"><strong>🎧 Tess</strong><small>Je t’aide à trouver par toi-même.</small></div><div class="tessActions"><button type="button" class="tessListen" aria-pressed="false">🎙 Parler à Tess</button><button type="button" class="tessRead">🔊 Relire</button><button type="button" class="tessHint">💡 Un indice</button></div><p class="tessStatus" role="status" aria-live="polite">Dis-moi où tu bloques.</p><form class="tessForm"><input maxlength="180" aria-label="Écris à Tess" placeholder="Je ne comprends pas…"><button type="submit">Envoyer</button></form><div class="tessFoot"><label><input class="tessSpeak" type="checkbox" checked> Réponse vocale</label><button class="tessSetup" type="button" hidden>Installer le français hors connexion</button></div><button type="button" class="tessVoiceInstall">Installer la voix B3</button><small class="tessB3Info"></small><small class="tessVoiceInfo" role="status" aria-live="polite"></small><small class="tessDailyInfo"></small>';
+  section.innerHTML='<div class="tessTutorHead"><strong>🎧 Tess</strong><small>Je t’aide à trouver par toi-même.</small></div><div class="tessActions"><button type="button" class="tessListen" aria-pressed="false">🎙 Parler à Tess</button><button type="button" class="tessRead">🔊 Relire</button><button type="button" class="tessHint">💡 Un indice</button><button type="button" class="tessExit">■ Quitter l’exercice</button></div><p class="tessStatus" role="status" aria-live="polite">Dis-moi où tu bloques.</p><form class="tessForm"><input maxlength="180" aria-label="Écris à Tess" placeholder="Je ne comprends pas…"><button type="submit">Envoyer</button></form><div class="tessFoot"><label><input class="tessSpeak" type="checkbox" checked> Réponse vocale</label><button class="tessSetup" type="button" hidden>Installer le français hors connexion</button></div><button type="button" class="tessVoiceInstall">Installer la voix B3</button><small class="tessB3Info"></small><small class="tessVoiceInfo" role="status" aria-live="polite"></small><small class="tessDailyInfo"></small>';
   host.insertAdjacentElement('afterend',section);
   const el=x=>section.querySelector(x),status=el('.tessStatus'),listen=el('.tessListen'),setup=el('.tessSetup');
   const st={section,status,speak:el('.tessSpeak'),voiceInfo:el('.tessVoiceInfo'),safe,markHelp,isDone,beforeSpeak,soundAllowed,kind:category(topic,subject,question()),question,hint:0,engaged:false,phase:'start'};
@@ -104,6 +104,10 @@ const tessTutor=(()=>{
   function refreshDaily(){const info=daily();if(info)el('.tessDailyInfo').textContent=tessDay.summary(info)}
   function command(text){
    if(state!==st||isDone())return;
+   const exerciseAction=typeof tessWake!=='undefined'&&tessWake.exerciseControl(text);
+   if(exerciseAction==='home'||exerciseAction==='exit'){st.micro.cancel();stopSpeech();if(onExit)onExit(exerciseAction);else status.textContent='Exercice arrêté. Tu peux revenir aux matières.';return}
+   if(exerciseAction==='pause'){st.micro.cancel();stopSpeech();status.textContent='On fait une pause. Tu peux reprendre quand tu veux ou dire « Tess, retour accueil ».';return}
+   if(exerciseAction==='call'||exerciseAction==='resume'){status.textContent='Je t’écoute. Tu peux demander de l’aide ou dire « arrête l’exercice ».';setTimeout(()=>{if(state===st&&!isDone()&&!st.listening&&!st.speaking)st.micro.start()},80);return}
    const control=typeof tessWake!=='undefined'&&tessWake.control(text);if(control){document.dispatchEvent(new CustomEvent('tessWakeControl',{detail:control}));status.textContent=control==='sleep'?'Bonne nuit ! Le micro est coupé.':'Je reste en veille.';return}
    st.engaged=true;refreshDaily();const dailyIntent=typeof tessDay!=='undefined'?tessDay.intent(text):null;if(dailyIntent?.type==='why'){say(tessDay.why);return}if(dailyIntent?.type==='homework'||dailyIntent?.type==='done'){const info=daily();say((info?tessDay.summary(info):'Consulte ton agenda.')+' Nous pouvons terminer cette question, puis regarder ton agenda.');return}if(dailyIntent?.type==='reading'||dailyIntent?.type==='mood'){say('On pourra choisir une lecture ou une musique dans l’espace Tess après cet exercice.');return}const type=intent(text);
    if(type==='read'){say(question(),true);return}
@@ -122,6 +126,7 @@ const tessTutor=(()=>{
   st.micro=musicVoice.create({silenceMs:delayForSubject(subject),button:listen,setup,status:st.voiceInfo,onCommand:command,allowed:()=>state===st&&!isDone()&&section.isConnected,onListening:v=>{st.listening=v;notify();if(v){stopSpeech();beforeSpeak();st.engaged=true;refreshDaily();status.textContent='Préparation du micro…'}else if(status.textContent==='Préparation du micro…')status.textContent='Écoute terminée.'}});
   el('.tessRead').onclick=()=>command('relis la question');
   el('.tessHint').onclick=()=>command('un indice');
+  el('.tessExit').onclick=()=>command('quitte cet exercice');
   el('.tessForm').onsubmit=e=>{e.preventDefault();st.micro.cancel();const input=e.target.querySelector('input'),value=input.value;input.value='';if(value.trim())command(value)};
   st.speak.onchange=()=>{if(!st.speak.checked)stopSpeech()};
   if(typeof tessSound!=='undefined')tessSound.setup(el('.tessVoiceInstall'),el('.tessB3Info'));refreshDaily();st.micro.check();
