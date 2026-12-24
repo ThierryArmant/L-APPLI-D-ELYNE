@@ -1,4 +1,4 @@
-/* WAKE_RELEASE_68 — veille locale, opt-in, sans historique de parole. */
+/* WAKE_RELEASE_74 — veille locale, opt-in, sans historique de parole. */
 const tessWake=(()=>{
  // Les variantes restent limitées au début de la phrase. Le français
  // confond parfois le prénom court Stitch avec « test », « t'es » ou « tèse ».
@@ -53,20 +53,20 @@ const tessWake=(()=>{
     // Un appel très bref n'aboutit pas toujours à un résultat final.
     // Ne jamais lancer une commande provisoire : seule la forme du prénom
     // isolé peut déclencher l'écoute après un court silence.
-    function armShort(ms=local?(speechActive?350:80):500){clearTimeout(shortTimer);shortTimer=setTimeout(()=>{if(pendingShort)wakeNow('')},ms)}
+    function armShort(ms=local?200:500){clearTimeout(shortTimer);if(speechActive)return;shortTimer=setTimeout(()=>{if(pendingShort&&!speechActive)wakeNow('')},ms)}
     r.onstart=()=>{if(rec===r){clearTimeout(watchdog);show('on','🎙 Veille locale active · dis « Stitch ».')}};
     r.onresult=e=>{
      if(rec!==r||!enabled||!allowed())return;
      for(let i=e.resultIndex||0;i<e.results.length;i++){
       const part=e.results[i];let tail=null;
       for(let j=0;j<Math.min(5,part.length||1);j++){const candidate=match(part[j]?.transcript);if(candidate!==null){tail=candidate;break}}
-      if(part.isFinal!==false){pendingShort=false;clearTimeout(shortTimer);if(tail!==null&&wakeNow(tail))return;continue}
+      if(part.isFinal!==false){pendingShort=false;clearTimeout(shortTimer);if(tail===''&&speechActive){pendingShort=true;continue}if(tail!==null&&wakeNow(tail))return;continue}
       // Ne retient qu'un booléen, jamais le contenu des paroles ambiantes.
       pendingShort=tail==='';if(pendingShort)armShort();else clearTimeout(shortTimer);
      }
     };
     r.onspeechstart=()=>{speechActive=true;pendingShort=false;clearTimeout(shortTimer)};
-    r.onspeechend=()=>{speechActive=false;if(rec===r&&pendingShort)armShort(local?60:150)};
+    r.onspeechend=()=>{speechActive=false;if(rec===r&&pendingShort)armShort(local?200:150)};
     function again(){if(rec!==r)return;if(pendingShort&&wakeNow(''))return;clearTimeout(shortTimer);clearTimeout(watchdog);rec=null;try{r.abort()}catch{}if(!enabled||!allowed()){suspend();return}fastFailures=Date.now()-started<1200?fastFailures+1:0;if(fastFailures>=4){fail('La veille ne peut pas rester ouverte. Réactive-la si nécessaire.');return}retry=setTimeout(()=>launch(id),200)}
     r.onend=again;r.onerror=e=>{if(rec!==r)return;if(e.error==='phrases-not-supported'&&biasAllowed){biasAllowed=false;again();return}if(['no-speech','aborted','audio-capture'].includes(e.error)){again();return}fail(tessRecognition.errorMessage(e)+' Veille désactivée, micro coupé.')};
     show('starting','Préparation de la veille locale…');watchdog=setTimeout(()=>{if(rec===r)fail('Le micro ne s’ouvre pas. Veille désactivée.')},tessRecognition.isVosk()?130000:12000);r.start();

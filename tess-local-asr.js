@@ -1,4 +1,4 @@
-/* TESS_ASR_RELEASE_72 — adaptateur de reconnaissance vocale locale.
+/* TESS_ASR_RELEASE_74 — adaptateur de reconnaissance vocale locale.
  * Pack Vosk navigateur 0.0.8 / vosk-model-small-fr-0.22, licences Apache 2.0.
  * Aucune donnée audio n'est écrite ni envoyée ; seule la bibliothèque et le modèle
  * sont stockés sur l'appareil après ARP d'intégrité SHA-256 du pack.
@@ -125,19 +125,32 @@ const tessRecognition=(()=>{
     // modèle FR contient « stitch » et « stick » (vérifié dans le moteur réel).
     // Le décodeur libre conserve les phrases complètes, y compris les commandes.
     // Le second décodeur ne propose qu'un appel isolé et final, pas une commande.
-    let wake=null,utteranceAt=0,utteranceEnd=0;
+    let wake=null,utteranceAt=0,utteranceEnd=0,keywordPartial='',keywordCount=0;
+    const isolated=/^(?:coucou )?(?:stitch|stick|tess|test)$/;
+    const armKeyword=(text,ms)=>{
+     const start=utteranceAt;clearTimeout(this._wakeTimer);
+     this._wakeTimer=setTimeout(()=>{if(this._valid(id)&&!this._stopping&&!this._speech&&utteranceAt===start)this._emit(text,true)},ms);
+    };
     if(this.wakeKeyword===true){
      try{
-      wake=new m.KaldiRecognizer(16000,JSON.stringify(['stitch','stick','coucou stitch','coucou stick','[unk]']));this._wakeRec=wake;wake.setWords(true);
+      wake=new m.KaldiRecognizer(16000,JSON.stringify(['stitch','stick','tess','test','coucou stitch','coucou stick','coucou tess','coucou test','[unk]']));this._wakeRec=wake;wake.setWords(true);
       wake.on('error',()=>{if(this._wakeRec===wake){clearTimeout(this._wakeTimer);try{wake.remove()}catch{}this._wakeRec=null;wake=null}});
+      wake.on('partialresult',e=>{
+       if(!this._valid(id)||this._stopping)return;
+       const t=String(e.result?.partial||'').trim().toLowerCase();
+       if(!isolated.test(t)){keywordPartial='';keywordCount=0;return}
+       keywordCount=t===keywordPartial?keywordCount+1:1;keywordPartial=t;
+       if(keywordCount>=2&&!this._speech&&utteranceAt)armKeyword(t,220);
+      });
       wake.on('result',e=>{
-       if(!this._valid(id)||this._stopping||!utteranceAt)return;
+       if(!this._valid(id)||this._stopping)return;
        const text=String(e.result?.text||'').trim().toLowerCase(),words=e.result?.result;
-       if(!/^(?:coucou )?(?:stitch|stick)$/.test(text)||!Array.isArray(words)||words.length!==text.split(' ').length||words.some(w=>!Number.isFinite(w.conf)||w.conf<.82))return;
-       const elapsed=(utteranceEnd||performance.now())-utteranceAt;
-       if(elapsed<120||elapsed>(text.startsWith('coucou ')?2500:1700))return;
-       // Laisser au décodeur libre le temps de transmettre la commande entière.
-       const start=utteranceAt;clearTimeout(this._wakeTimer);this._wakeTimer=setTimeout(()=>{if(this._valid(id)&&!this._stopping&&!this._speech&&utteranceAt===start)this._emit(text,true)},160);
+       if(!isolated.test(text)||!Array.isArray(words)||words.length!==text.split(' ').length||words.some(w=>!Number.isFinite(w.conf)||w.conf<.63))return;
+       const duration=Number(words.at(-1)?.end)-Number(words[0]?.start);
+       if(!Number.isFinite(duration)||duration<.12||duration>3)return;
+       // Le résultat final du petit décodeur est un appel, pas une commande.
+       // Si le décodeur libre poursuit une phrase, laisser sa fin arriver.
+       keywordPartial=text;keywordCount=2;if(!this._speech)armKeyword(text,100);
       });
      }catch{try{wake?.remove()}catch{}this._wakeRec=null;wake=null}
     }
@@ -151,14 +164,14 @@ const tessRecognition=(()=>{
       wake.on('result',e=>{
        if(!this._valid(id))return;
        const text=String(e.result?.text||'').trim().toLowerCase(),words=e.result?.result;
-       if(!vocabulary.has(text)||!Array.isArray(words)||words.length!==text.split(' ').length||words.some(w=>!Number.isFinite(w.conf)||w.conf<.87))return;
+       if(!vocabulary.has(text)||!Array.isArray(words)||words.length!==text.split(' ').length||words.some(w=>!Number.isFinite(w.conf)||w.conf<.58)||words.reduce((n,w)=>n+w.conf,0)/words.length<.76)return;
        this.oncontextresult?.(text);
       });
      }catch{try{wake?.remove()}catch{}this._wakeRec=null;wake=null}
     }
     r.on('error',e=>{if(this._valid(id))this._error('audio-init',detail(e?.error||e))});
     r.on('partialresult',e=>{if(!this._valid(id))return;const text=String(e.result?.partial||'').trim();if(text&&text!==this._partial){this._partial=text;this._emit(text,false)}});
-    r.on('result',e=>{if(!this._valid(id))return;const text=String(e.result?.text||'').trim();const last=this._stopping?text||this._partial:text;this._partial='';if(last)this._emit(last,true);if(this._stopping){if(this.commandPhrases&&this._wakeRec)setTimeout(()=>{if(this._valid(id))this._finish()},120);else this._finish()}else if(this._speech){this._speech=false;utteranceEnd=this._voiceAt;this.onspeechend?.()}});
+    r.on('result',e=>{if(!this._valid(id))return;const text=String(e.result?.text||'').trim();const last=this._stopping?text||this._partial:text;this._partial='';if(last)this._emit(last,true);if(this._stopping){if(this.commandPhrases&&this._wakeRec)setTimeout(()=>{if(this._valid(id))this._finish()},120);else this._finish()}else if(this._speech&&performance.now()-this._voiceAt>220){this._speech=false;utteranceEnd=this._voiceAt;this.onspeechend?.()}});
     const source=ctx.createMediaStreamSource(stream),node=ctx.createScriptProcessor(2048,1,1);this._source=source;this._node=node;
     const muted=ctx.createGain();muted.gain.value=0;source.connect(node);node.connect(muted);muted.connect(ctx.destination);
     node.onaudioprocess=e=>{
@@ -166,8 +179,8 @@ const tessRecognition=(()=>{
      const b=e.inputBuffer.getChannelData(0),rate=e.inputBuffer.sampleRate;
      let wave=b;if(rate!==16000){const n=Math.max(1,Math.floor(b.length*16000/rate));wave=new Float32Array(n);for(let i=0;i<n;i++){const j=i*rate/16000,k=Math.floor(j);wave[i]=b[k]*(1-(j-k))+(b[Math.min(k+1,b.length-1)]||0)*(j-k)}}
      let sum=0;for(let i=0;i<wave.length;i++)sum+=wave[i]*wave[i];const rms=Math.sqrt(sum/wave.length),now=performance.now();
-     if(rms>0.009){this._voiceAt=now;if(!this._speech){clearTimeout(this._wakeTimer);if(!utteranceAt||!utteranceEnd||now-utteranceEnd>650)utteranceAt=now;utteranceEnd=0;this._speech=true;this.onspeechstart?.()}}
-     else if(this._speech&&now-this._voiceAt>180){this._speech=false;utteranceEnd=this._voiceAt;this.onspeechend?.()}
+     if(rms>0.009){this._voiceAt=now;if(!this._speech){clearTimeout(this._wakeTimer);if(!utteranceAt||!utteranceEnd||now-utteranceEnd>650){utteranceAt=now;keywordPartial='';keywordCount=0}utteranceEnd=0;this._speech=true;this.onspeechstart?.()}}
+     else if(this._speech&&now-this._voiceAt>220){this._speech=false;utteranceEnd=this._voiceAt;this.onspeechend?.();if(this.wakeKeyword&&keywordCount>=2&&isolated.test(keywordPartial))armKeyword(keywordPartial,230)}
      try{r.acceptWaveformFloat(wave,16000);wake?.acceptWaveformFloat(wave,16000)}catch{this._error('audio-capture')}
     };
     this.onstart?.()

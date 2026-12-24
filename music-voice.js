@@ -4,8 +4,9 @@ const musicVoice=(()=>{
  const clean=v=>normalize(v).replace(/^(?:hey |salut |dis |coucou )?(?:stitch|stich|stitche|stiche|stick|stik|tess)\b\s*/,'').replace(/\s*(?:s il te plait|merci)$/,'').replace(/\s+(?:en fond sonore|en musique de fond|en arriere plan|pendant que je travaille|pendant mes devoirs|pendant que je lis)(?:\s.*)?$/,'').replace(/^(mets|met|joue|lance) (?:moi )?(?:de la musique|la musique) (?!de |d )/,'$1 ').trim();
  const aliases={'huntr x':['kpop demon hunters','k pop demon hunters','golden en francais','les chasseuses de demons'],'tous en scene 2':['sing 2','sing deux','tous en scene deux'],'vaeb':['vaeb','vaib'],'twice':['twice','twais'],'avicii':['avici','avitchi'],'nathan evans':['nathan evans'],'santa':['senta','la chanteuse santa','santa la chanteuse','centa']};
  function parse(text,tracks){
-  const q=(clean(text)||normalize(text)).replace(/^(?:bonjour |coucou |salut )?(?:stitch|stich|stitche|stiche|stick|stik|tess|tesse|test|tests|teste|testes|these|theses|tes|t es) +/,'').replace(/^(?:alors |dis moi |s il te plait |ensuite )+/,'');
+  const q=(clean(text)||normalize(text)).replace(/^(?:joe|jo|joie|jou) +/,'joue ').replace(/^(?:bonjour |coucou |salut )?(?:stitch|stich|stitche|stiche|stick|stik|tess|tesse|test|tests|teste|testes|these|theses|tes|t es) +/,'').replace(/^(?:alors |dis moi |s il te plait |ensuite )+/,'');
   if(!q)return {type:'unknown'};
+  if(/^(?:joe|jo|joie|jou)$/.test(q))return {type:'musicClarify'};
   const exact=(...items)=>items.includes(q);
   const action=q.replace(/^(?:(?:est ce que )?tu peux|peux tu|pourrais tu|tu pourrais|tu veux bien|je voudrais que tu|j aimerais que tu|je veux que tu|je voudrais|j aimerais|je veux) +/,'').replace(/^(?:un peu|s il te plait) +/,'').replace(/ +(un peu|stp|s il te plait|merci)$/,'');
   const control=(...items)=>items.includes(action);
@@ -126,7 +127,7 @@ const musicVoice=(()=>{
   const suggests=/\b(propose|conseille|que me conseilles|tu me conseilles)\b/.test(q);
   return {type:suggests?'moodSuggest':'moodPlay',mood};
  }
- // MICRO_RELEASE_72 : écoute continue, validation volontaire, pauses tolérées.
+ // MICRO_RELEASE_74 : écoute continue, validation volontaire, pauses tolérées.
  // Le décodeur libre reste prioritaire. Vosk utilise en parallèle un petit
  // vocabulaire de commandes réellement disponibles, sans accès réseau.
  function commandVocabulary(tracks=[],topics=[]){
@@ -135,7 +136,10 @@ const musicVoice=(()=>{
   for(const n of numbers.slice(1))words.push('table de '+n,'travaille la table de '+n,'interroge moi sur la table de '+n,'je veux faire la table de '+n);
   const phrase=v=>String(v||'').toLowerCase().normalize('NFC').replace(/œ/g,'oe').replace(/æ/g,'ae').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
   const names=new Set(tracks.flatMap(m=>[m.artist,m.albumArtist,m.guessedArtist]).map(phrase).filter(v=>v&&v.length<=60));
-  for(const n of names)for(const prefix of ['joue ','mets ','écoute ','joue moi ','mets moi ','joue du '])words.push(prefix+n);
+  for(const n of names){
+   const variants=[n,...(aliases[normalize(n)]||[]).map(phrase)];
+   for(const v of variants)for(const prefix of ['joue ','mets ','écoute ','joue moi ','mets moi ','joue du '])words.push(prefix+v);
+  }
   const titles=new Set(tracks.flatMap(m=>[m.title,m.guessedTitle]).map(phrase).filter(v=>v&&v.length<=65&&!/titre[s]? à identifier|sélection/.test(v)));
   for(const t of titles)for(const prefix of ['joue ','mets '])words.push(prefix+t);
   for(const t of [...new Set(['additions','soustractions','multiplications','divisions','fractions','imparfait','présent','passé composé','dictée','mathématiques','français','anglais',...topics.map(x=>x.title||x)])].map(phrase).filter(v=>v&&v.length<=54&&!/\d/.test(v)))for(const prefix of ['travaille ','je veux faire '])words.push(prefix+t);
@@ -189,7 +193,7 @@ const musicVoice=(()=>{
    if(session!==s)return;let text=transcript(s).slice(0,2000);
    // Pas de substitution d’une réponse libre reconnue ou d’une phrase en plusieurs segments.
    if(s.contextCandidate&&!s.parts.length&&s.segment.length<=1&&commandKnown){
-    try{if((!text||!commandKnown(text))&&commandKnown(s.contextCandidate))text=s.contextCandidate}catch{}
+    try{if((!text||!commandKnown(text)||/^(?:joue|mets|met|joe|jo|joie|jou|lance|écoute|ecoute)$/i.test(text.trim()))&&commandKnown(s.contextCandidate))text=s.contextCandidate}catch{}
    }cancel();
    if(!allowed()||disposed)return;
    if(!text){say('Je n’ai entendu aucun mot. Tu peux reprendre en appuyant sur Parler.');return}
@@ -198,7 +202,7 @@ const musicVoice=(()=>{
   function finish(s){
    if(session!==s||s.finishing)return;s.finishing=true;buttons();clearTimeout(limit);clearTimeout(retry);clearTimeout(timer);clearTimeout(idle);
    indicatorPhase('thinking');say('Stitch termine l’écoute…');const r=recognition;
-   if(!r||(tessRecognition.isVosk()&&s.lastFinal&&!s.speaking&&(!r.commandPhrases||s.contextCandidate||!commandKnown||commandKnown(transcript(s))))){deliver(s);return}
+   if(!r||(tessRecognition.isVosk()&&s.lastFinal&&!s.speaking&&(!r.commandPhrases||s.contextCandidate||!commandKnown||(commandKnown(transcript(s))&&!/^(?:joue|mets|met|joe|jo|joie|jou|lance|écoute|ecoute)$/i.test(transcript(s).trim()))))){deliver(s);return}
    // stop() laisse le moteur renvoyer les derniers mots, contrairement à abort().
    timer=setTimeout(()=>deliver(s),r.commandPhrases?850:s.lastFinal?350:900);
    try{r.stop()}catch{deliver(s)}
@@ -218,7 +222,7 @@ const musicVoice=(()=>{
    try{
     const R=engine(),r=new R();r.processLocally=true;if(r.processLocally!==true)throw Error('local');
     r.lang='fr-FR';r.continuous=true;r.interimResults=true;r.maxAlternatives=1;
-    if(commandPhrases&&tessRecognition.isVosk()&&!s.parts.length&&!s.followup){
+    if(commandPhrases&&tessRecognition.isVosk()&&!s.parts.length){
      try{r.commandPhrases=commandPhrases();r.oncontextresult=text=>{if(recognition!==r||session!==s)return;s.contextCandidate=text;if(!s.speaking)armIdle(s)}}catch{}
     }
     recognition=r;preparing=false;s.began=Date.now();buttons();
