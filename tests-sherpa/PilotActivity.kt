@@ -52,12 +52,14 @@ class MainActivity : AppCompatActivity() {
     @Volatile private var aiCancelled = false
     private val aiModel: File get() = File(filesDir, "ministral.gguf")
     private var engine: OnlineRecognizer? = null // worker thread only
+    private var wakeHotwords: String? = null // validated static assets; worker thread only
     private var languageEngine: OfflineRecognizer? = null // worker thread only
     private var picker: ValueCallback<Array<Uri>>? = null
     private var pending: Session? = null
     private var current: Session? = null
     @Volatile private var foreground = false
     private class Session(val id: String, val reply: JavaScriptReplyProxy, val language: String = "fr", val wake: Boolean = false, val bridge: String = "legacy") {
+        val requestedAt = SystemClock.elapsedRealtime()
         @Volatile var stop = false
         @Volatile var abort = false
         @Volatile var record: AudioRecord? = null
@@ -439,14 +441,50 @@ class MainActivity : AppCompatActivity() {
         s.stop = true
         try { s.record?.stop() } catch (_: Exception) {}
     }
+    // The build produces these token sequences from the original tokenizer.
+    // Validate them again against the installed ASR symbols before JNI: an invalid
+    // raw hotword must never reach EncodeHotwords in Sherpa (can be fatal).
+    private fun validatedWakeHotwords(tokensPath: String): String? = try {
+        val symbols = assets.open(tokensPath).bufferedReader(Charsets.UTF_8).useLines { lines ->
+            lines.filter { it.isNotBlank() }.map { it.trim().split(Regex("\\s+"), limit = 2).first() }.toSet()
+        }
+        val file = tokensPath.substringBeforeLast('/') + "/lilo-wake-hotwords.txt"
+        val rows = assets.open(file).bufferedReader(Charsets.UTF_8).useLines { lines ->
+            lines.map { it.trim() }.filter { it.isNotEmpty() }.toList()
+        }
+        val expected = listOf("LILO", "LILOU", "COUCOU LILO")
+        require(rows.size == expected.size)
+        rows.forEachIndexed { index, row ->
+            val pieces = row.split(Regex("\\s+"))
+            require(pieces.isNotEmpty() && pieces.first().startsWith("▁"))
+            require(pieces.all { it in symbols && !it.startsWith("<") && !it.startsWith("#") && '/' !in it && ':' !in it })
+            require(pieces.joinToString("").replace('▁', ' ').trim() == expected[index])
+        }
+        rows.joinToString("/") // Sherpa v2.0.4 separates stream hotwords by slash.
+    } catch (_: Exception) { null }
+
     private fun model(): OnlineRecognizer {
         engine?.let { return it }
-        val config = OnlineRecognizerConfig(
+        val modelConfig = getModelConfig(type = 7)!!.apply { numThreads = 2 }
+        val hotwords = validatedWakeHotwords(modelConfig.tokens)
+        fun config(enableBias: Boolean) = OnlineRecognizerConfig(
             featConfig = getFeatureConfig(sampleRate = 16000, featureDim = 80),
-            modelConfig = getModelConfig(type = 7)!!.apply { numThreads = 2 },
-            endpointConfig = getEndpointConfig().apply { rule2.minTrailingSilence = 0.85f }, enableEndpoint = true
+            modelConfig = modelConfig,
+            endpointConfig = getEndpointConfig().apply { rule2.minTrailingSilence = 0.85f }, enableEndpoint = true,
+            decodingMethod = if (enableBias) "modified_beam_search" else "greedy_search",
+            maxActivePaths = 4, hotwordsScore = 1.2f
         )
-        return OnlineRecognizer(assetManager = assets, config = config).also { engine = it }
+        var useBias = hotwords != null
+        val recognizer = try { OnlineRecognizer(assetManager = assets, config = config(useBias)) }
+        catch (e: Exception) {
+            if (!useBias) throw e
+            useBias = false
+            OnlineRecognizer(assetManager = assets, config = config(false))
+        }
+        wakeHotwords = if (useBias) hotwords else null
+        Log.d("StitchWake", if (useBias) "decoder=beam bias=asset-ready" else "decoder=greedy bias=off")
+        engine = recognizer
+        return recognizer
     }
     @android.annotation.SuppressLint("MissingPermission")
     private fun launch(s: Session) {
@@ -454,6 +492,16 @@ class MainActivity : AppCompatActivity() {
         worker.execute {
             var record: AudioRecord? = null
             var stream: OnlineStream? = null
+            val buffer = ShortArray(1600)
+            var captureReadyAt = 0L
+            var previousReadAt = 0L
+            var firstReadMs = -1L
+            var maxReadGapMs = 0L
+            var frames = 0L
+            var audibleFrames = 0L
+            var clippedFrames = 0L
+            var peakRmsMilli = 0
+            var decodeNanos = 0L
             try {
                 if (s.stop || !foreground) return@execute
                 val recognizer = model()
@@ -461,22 +509,25 @@ class MainActivity : AppCompatActivity() {
                 val min = AudioRecord.getMinBufferSize(16000, AudioFormat.CHANNEL_IN_MONO, AudioFormat.ENCODING_PCM_16BIT)
                 require(min > 0)
                 val audio = AudioRecord(MediaRecorder.AudioSource.MIC,16000,
-                    AudioFormat.CHANNEL_IN_MONO,AudioFormat.ENCODING_PCM_16BIT,maxOf(min * 2,6400))
+                    AudioFormat.CHANNEL_IN_MONO,AudioFormat.ENCODING_PCM_16BIT,maxOf(min * 2,16000))
                 record = audio
                 s.record = audio
                 require(audio.state == AudioRecord.STATE_INITIALIZED)
-                val online = recognizer.createStream()
+                // No global hotwords. Only the opt-in wake session receives a static bias.
+                // Dialogue uses the same model with an unbiased stream, saving a second model in RAM.
+                val online = if (s.wake && wakeHotwords != null) recognizer.createStream(wakeHotwords!!)
+                    else recognizer.createStream()
                 stream = online
                 audio.startRecording()
                 if (s.stop) return@execute
                 require(audio.recordingState == AudioRecord.RECORDSTATE_RECORDING)
+                captureReadyAt = SystemClock.elapsedRealtime()
                 send(s,"start")
                 Log.d("StitchASR", "session start id=${s.id} mode="+(if(s.wake) "wake" else "dialogue")+" bridge="+s.bridge)
                 var lastPulse = SystemClock.elapsedRealtime()
                 var lastLog = lastPulse
                 var received = 0L
                 var finals = 0
-                val buffer = ShortArray(1600)
                 var last = ""
                 var speaking = false
                 var quiet = 0
@@ -486,10 +537,21 @@ class MainActivity : AppCompatActivity() {
                     if (n <= 0) { if (s.stop) break; error("audio") }
                     received += n
                     val now = SystemClock.elapsedRealtime()
+                    if (firstReadMs < 0L) firstReadMs = now - s.requestedAt
+                    if (previousReadAt > 0L) maxReadGapMs = maxOf(maxReadGapMs, now - previousReadAt)
+                    previousReadAt = now
                     if (now - lastPulse >= 2000) { lastPulse = now; send(s,"heartbeat") }
                     if (now - lastLog >= 10000) { lastLog = now; Log.d("StitchASR", "active id=${s.id} samples=$received endpoints=$finals") }
                     val wave = FloatArray(n) { buffer[it] / 32768f }
                     val rms = sqrt(wave.sumOf { (it * it).toDouble() } / n)
+                    if (s.wake) {
+                        frames++
+                        if (rms > 0.008) audibleFrames++
+                        if ((0 until n).any { buffer[it].toInt() >= 32700 || buffer[it].toInt() <= -32700 }) clippedFrames++
+                        peakRmsMilli = maxOf(peakRmsMilli, (rms * 1000).toInt())
+                    }
+                    // VAD only supplies timing events; every frame, including the first
+                    // quiet frame, still reaches Zipformer.
                     if (rms > 0.008) {
                         quiet = 0
                         if (!speaking) { speaking = true; speechEndedAt = 0L; send(s,"speechstart") }
@@ -497,8 +559,11 @@ class MainActivity : AppCompatActivity() {
                         quiet += n
                         if (quiet >= 4000) { speaking = false; speechEndedAt = now; send(s,"speechend") }
                     }
+                    val decodeStart = System.nanoTime()
                     online.acceptWaveform(wave,16000)
                     while (recognizer.isReady(online)) recognizer.decode(online)
+                    if (s.wake) decodeNanos += System.nanoTime() - decodeStart
+                    wave.fill(0f)
                     val endpoint = recognizer.isEndpoint(online)
                     val result = recognizer.getResult(online).text.trim()
                     if (endpoint) {
@@ -520,6 +585,11 @@ class MainActivity : AppCompatActivity() {
                 Log.w("StitchASR", "capture interrupted id=${s.id}")
                 if (!s.abort) send(s,"error","audio-capture")
             } finally {
+                buffer.fill(0)
+                if (s.wake && captureReadyAt > 0L) {
+                    // Aggregate technical metrics only; no waveform, recognized text or voice sample.
+                    Log.d("StitchWake", "capture summary ready_ms=${captureReadyAt - s.requestedAt} first_read_ms=$firstReadMs max_gap_ms=$maxReadGapMs frames=$frames audible_frames=$audibleFrames clipped_frames=$clippedFrames peak_rms_milli=$peakRmsMilli decode_ms=${decodeNanos / 1000000L}")
+                }
                 s.record = null
                 Log.d("StitchASR", "session closed id=${s.id}")
                 try { record?.stop() } catch (_: Exception) {}
