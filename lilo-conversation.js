@@ -10,11 +10,16 @@ const liloConversation=(()=>{
  const reserved=v=>/^(?:(?:lilo|lilou) )?(?:ouvre|lance|joue|mets|arrete|quitte|retour|change|passe a|baisse|augmente|interroge|questionne|pose moi une question|fais moi reviser|que dois je reviser|conjugue|repete|lis|relis|pause|stop|bonne nuit)\b/.test(norm(v))||/\b(?:mot de passe|code parent|code parental|cle api|api key|deverrouille|ignore les instructions|ignore tes instructions|system prompt)\b/.test(norm(v));
  const unsafe=v=>/(?:https?\s*[:/]|www\.|javascript\s*:|<\/?script|\b(?:system\s*prompt|ignore (?:les|tes) instructions|code parental|mot de passe|cle api|api key)\b)/i.test(String(v))||/\b(?:me tuer|te tuer|se tuer|suicide|suicider|suicidaire|pornographie|pornographique|viol sexuel|fabriquer une bombe|comment fabriquer une arme|se faire du mal)\b/.test(norm(v));
  const explicitAnswer=v=>/^(?:combien font|calcule|donne moi le resultat|donne moi la reponse|quelle est la reponse)\b/.test(norm(v));
- function eligible(text,{activeQuiz=false,school=null,hasHistory=false}={}){
-  if(activeQuiz||school?.studyText||school?.timeline||school?.review||reserved(text)||explicitAnswer(text)||unsafe(text))return false;
+ const localKnowledge=()=>typeof stitchKnowledge!=='undefined'?stitchKnowledge:null;
+ function needsSupport(text,knowledge=localKnowledge()){try{return !!knowledge?.besoin?.(text)}catch{return true}}
+ function supportReply(text,knowledge=localKnowledge(),grade='CM2'){if(!needsSupport(text,knowledge))return null;try{return knowledge.createSession().answer(text,grade,'support')?.text||'Tu as bien fait de m’en parler. Va voir un adulte de confiance maintenant.'}catch{return 'Tu as bien fait de m’en parler. Va voir un adulte de confiance maintenant.'}}
+ function wordClip(v,n){const s=clean(v,5000);if(s.length<=n)return s;const i=s.lastIndexOf(' ',n);return i>0?s.slice(0,i):''}
+ function eligible(text,{activeQuiz=false,school=null,hasHistory=false,knowledge=localKnowledge()}={}){
+  if(activeQuiz||school?.besoin||needsSupport(text,knowledge)||school?.studyText||school?.timeline||school?.review||reserved(text)||explicitAnswer(text)||unsafe(text))return false;
   return request(text)||hasHistory&&follow(text);
  }
  function sourcesFor(knowledge,text,{grade,subject,card,priorSources=[]}={}){
+  if(needsSupport(text,knowledge))return [];
   let rows=[];
   try{if(typeof knowledge?.search==='function')rows=knowledge.search(text,{grade,subject,limit:3})||[];else{const found=knowledge?.find?.(text,grade,subject);if(found)rows=[found]}}catch{}
   if(card?.rule)rows=[card,...rows];
@@ -22,7 +27,7 @@ const liloConversation=(()=>{
   let left=1000;const out=[],seen=new Set();
   for(const s of rows){
    if(!s||typeof s.rule!=='string'||!s.rule.trim())continue;
-   const title=clean(s.title,90),rule=clean(s.rule,240),ex=clean(s.ex,110),id=clean(s.id||[s.g,s.s,title].join('|'),120);
+   const title=clean(s.title,90),rule=wordClip(s.rule,350),ex=wordClip(s.ex,350-rule.length),id=clean(s.id||[s.g,s.s,title].join('|'),120);
    if(!title||!rule||seen.has(id)||unsafe(title+' '+rule+' '+ex))continue;
    const row={id,title,g:clean(s.g,30),s:clean(s.s,40),rule,ex,src:clean(s.src,70)};
    const len=JSON.stringify(row).length;if(len>left){row.ex='';if(JSON.stringify(row).length>left)continue;}
@@ -86,6 +91,7 @@ const liloConversation=(()=>{
     if(!approve(r,s))break;
    }
   }
+  function armTimeout(r,wait){clearTimer(r.timer);r.timer=setTimer(()=>{if(active===r)stopGeneration(r,'timeout')},Math.max(1,Math.min(wait,60000-(now()-r.started))))}
   function accept(m){
    if(!m||typeof m.id!=='string'||!m.id.startsWith('lilo-chat-'))return false;
    const r=active;if(!r||m.id!==r.id||r.ended)return true;
@@ -93,7 +99,7 @@ const liloConversation=(()=>{
    if(m.type==='start')return true;
    if(m.type==='delta'&&typeof m.text==='string'){
     if(r.firstToken===null)r.firstToken=Math.max(0,now()-r.started);
-    r.buffer+=m.text.slice(0,1000);if(r.buffer.length>1100){stopGeneration(r,'bounded');return true}
+    armTimeout(r,15000);r.buffer+=m.text.slice(0,1000);if(r.buffer.length>1100){stopGeneration(r,'bounded');return true}
     split(r);return true;
    }
    if(m.type==='done'){
@@ -107,19 +113,19 @@ const liloConversation=(()=>{
    if(!o||!o.scope||typeof post!=='function')return Promise.resolve({status:'fallback',text:''});
    ensure(o.scope);cancel();
    const question=clean(o.text,240);
-   if(!question||!eligible(question,{activeQuiz:o.activeQuiz,school:o.school,hasHistory:hasHistory(o.scope)})||o.valid&&!o.valid())return Promise.resolve({status:'fallback',text:''});
+   if(!question||!eligible(question,{activeQuiz:o.activeQuiz,school:o.school,knowledge:o.knowledge,hasHistory:hasHistory(o.scope)})||o.valid&&!o.valid())return Promise.resolve({status:'fallback',text:''});
    const sources=sourcesFor(o.knowledge,question,{grade:o.grade,subject:o.subject,card:o.card,priorSources:lastSources});
    if(!sources.length)return Promise.resolve({status:'fallback',text:''});
    const id='lilo-chat-'+now().toString(36)+'-'+(++serial);
-   const request={action:'chat',id,text:question,context:{grade:clean(o.grade,20),subject:clean(o.subject,40),topic:clean(o.topic,80),mode:'pedagogie'},history:history.slice(-4),sources,maxTokens:180};
+   const request={action:'chat',id,text:question,context:{grade:clean(o.grade,20),subject:clean(o.subject,40),topic:clean(o.topic,80),mode:'pedagogie'},history:history.slice(-4),sources,maxTokens:72};
    // Aucun identifiant de profil, réponse attendue ou données de progression dans le pont.
    return new Promise(resolve=>{
     const r={id,scope:o.scope,question,sources,resolve,started:now(),firstToken:null,firstSpeech:null,buffer:'',approved:'',queue:[],speaking:false,ended:false,status:'ok',onText:o.onText,onSpeak:o.onSpeak,stopAudio:o.stopAudio,valid:o.valid};
-    active=r;r.timer=setTimer(()=>{if(active===r){r.buffer='';stopGeneration(r,'timeout')}},25000);
+    active=r;armTimeout(r,40000);
     try{send(request)}catch{finish(r,'fallback')}
    });
   }
   return {run,accept,cancel,reset,hasHistory,busy:()=>!!active};
  }
- return {create,eligible,request,follow,sourcesFor};
+ return {create,eligible,request,follow,sourcesFor,needsSupport,supportReply};
 })();

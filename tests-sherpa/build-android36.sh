@@ -74,6 +74,17 @@ p.write_text(s)
 main='app/src/main/java/com/k2fsa/sherpa/onnx/MainActivity.kt'
 replace(main,[('val type = 0','val type = 7'),('    private fun onclick() {','    override fun onPause() {\n        if (isRecording) onclick()\n        super.onPause()\n    }\n\n    private fun onclick() {'),('setContentView(R.layout.activity_main)','setContentView(R.layout.activity_main)\n        androidx.core.view.ViewCompat.setOnApplyWindowInsetsListener(findViewById(android.R.id.content)) { view, insets ->\n            val bars = insets.getInsets(androidx.core.view.WindowInsetsCompat.Type.systemBars())\n            view.setPadding(bars.left,bars.top,bars.right,bars.bottom)\n            insets\n        }')])
 PY
+# JNI wrapper compiled against the exact release used by the bundled libraries.
+git clone --depth 1 --branch b13709 https://github.com/ggml-org/llama.cpp.git /tmp/lilo-llama-source
+NDK="${ANDROID_HOME}/ndk/27.2.12479018"
+CXX="$NDK/toolchains/llvm/prebuilt/linux-x86_64/bin/aarch64-linux-android28-clang++"
+test -x "$CXX"
+LIBDIR="$(pwd)/app/src/main/jniLibs/arm64-v8a"
+"$CXX" -std=c++17 -O2 -fPIC -shared \
+  -I/tmp/lilo-llama-source/include -I/tmp/lilo-llama-source/ggml/include \
+  "$ROOT/tests-sherpa/lilo-resident.cpp" -L"$LIBDIR" -lllama -lggml -lggml-base \
+  -Wl,--no-undefined -Wl,-z,max-page-size=16384 -o "$LIBDIR/liblilo_resident.so"
+cp "$ROOT/tests-sherpa/LiloResident.kt" app/src/main/java/com/k2fsa/sherpa/onnx/
 # Le carnet et son moteur natif sont embarqués dans le même APK.
 export ROOT
 python3 - <<'PY'
@@ -111,7 +122,7 @@ p.write_text(s)
 # Le code HTML conserve ses ressources et contrôles locaux.
 # Interdiction réseau au niveau du manifeste et de la WebView.
 p=Path('app/build.gradle');s=p.read_text().replace('fr.carnet.test.sherpa','fr.carnet.elyne')
-s=s.replace('versionCode 20261209','versionCode 20261229').replace('versionName "2.0.4"','versionName "2.0.4-natif15"')
+s=s.replace('versionCode 20261209','versionCode 20261230').replace('versionName "2.0.4"','versionName "2.0.4-natif16"')
 s=s.replace('dependencies {',"dependencies {\n    implementation 'androidx.webkit:webkit:1.12.1'")
 s=s.replace('android {', "android {\n    packagingOptions { jniLibs { useLegacyPackaging = true; keepDebugSymbols += ['**/libstitch_llama_cli.so'] } }\n",1)
 p.write_text(s)
@@ -142,10 +153,14 @@ download_voice es-MX es/es_MX/ald/medium es_MX-ald-medium
 printf '%s\n' 'Piper voice models: https://huggingface.co/rhasspy/piper-voices (v1.0.0), model cards in each locale directory. SIWIS French candidate (dataset CC-BY 4.0, model card included); female speaker F selected for sharvard.' > "$VOICE_ROOT/NOTICE.txt"
 for file in app/src/main/assets/carnet/*.js; do node --check "$file"; done
 node "$ROOT/tests-sherpa/test-remediation.cjs" "$(pwd)/app/src/main/assets/carnet"
+node "$ROOT/tests-sherpa/test-savoirs.cjs" "$(pwd)/app/src/main/assets/carnet"
 node "$ROOT/tests-sherpa/test-dialogue.cjs" "$(pwd)/app/src/main/assets/carnet"
 node "$ROOT/tests-sherpa/test-lilo-guided.cjs" "$(pwd)/app/src/main/assets/carnet"
 node "$ROOT/tests-sherpa/test-native-update.cjs" "$(pwd)/app/src/main/assets/carnet"
 node "$ROOT/tests-sherpa/test-pilot.cjs" "$(pwd)/app/src/main/assets/carnet"
+if [[ -f "$ROOT/tests-sherpa/test-lilo-conversation.cjs" ]]; then
+  node "$ROOT/tests-sherpa/test-lilo-conversation.cjs" "$(pwd)/app/src/main/assets/carnet"
+fi
 chmod +x gradlew
 ./gradlew --no-daemon :app:assembleDebug
 mkdir -p "$ROOT/out"

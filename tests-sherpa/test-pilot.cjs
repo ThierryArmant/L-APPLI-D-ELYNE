@@ -75,7 +75,7 @@ console.log('Tests contexte scolaire, réponses orales et variantes artistes : O
  assert.ok(k.stats().verbs>=150);
  assert.equal(s.answer('ouvre les mathématiques','CM2',1),null);
  assert.equal(s.answer('joue Santa','CM2',1),null);
- assert.equal(s.answer("c’est quoi un trou noir",'CM2',1),null);
+ assert.match(s.answer("c’est quoi un trou noir",'CM2',1).text,/lumière/);
  assert.match(s.answer("qu’est-ce qu’un COD",'CM2',1).text,/complément d’objet direct/i);
  assert.match(s.answer('explique-moi les heures minutes secondes','CM2',1).text,/3 600 secondes/);
  assert.match(s.answer('interroge-moi sur les heures minutes secondes','CM2',1).text,/Combien de minutes/);

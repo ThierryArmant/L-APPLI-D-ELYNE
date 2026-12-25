@@ -146,7 +146,7 @@ const tessTutor=(()=>{
    const resume=()=>say('Reprenons notre exercice. '+question(),true);
    (async()=>{
     let result={status:'fallback',text:''};
-    if(await stitchAI.chatAvailable()&&valid()){
+    if(await stitchAI.chatAvailable({valid,onWait:()=>{if(valid())status.textContent='Je prépare Lilo…'}})&&valid()){
      result=await stitchAI.chat({text,scope:'exercise:'+profileScope+':'+grade+':'+topic,grade,subject:side.subject,topic:side.title,knowledge:stitchKnowledge,valid,
       onText:value=>{if(valid()){if(!st.safe(value))throw Error('réponse non validée');status.textContent=value}},
       onSpeak:part=>new Promise(resolve=>{if(!valid()||!st.safe(part)||!st.speak.checked||!st.soundAllowed()){resolve();return}st.beforeSpeak();tessSound.speak(part,resolve,message=>{if(valid())st.b3Info.textContent=message})}),
@@ -161,6 +161,7 @@ const tessTutor=(()=>{
   }
   function command(text){
    if(state!==st||!canListen(st))return;
+   const support=typeof liloConversation!=='undefined'?liloConversation.supportReply(text,typeof stitchKnowledge!=='undefined'?stitchKnowledge:null,grade):null;if(support){st.auto=false;clearTimeout(st.followTimer);st.micro.cancel();if(typeof stitchAI!=='undefined')stitchAI?.resetChat();say(support,true);return}
    const exerciseAction=typeof tessWake!=='undefined'&&tessWake.exerciseControl(text);
    if(exerciseAction==='home'||exerciseAction==='exit'){st.auto=false;clearTimeout(st.followTimer);st.micro.cancel();stopSpeech();if(onExit)onExit(exerciseAction);else status.textContent='Exercice arrêté. Tu peux revenir aux matières.';return}
    if(exerciseAction==='pause'){st.auto=false;clearTimeout(st.followTimer);st.micro.cancel();stopSpeech();status.textContent='On fait une pause. Tu peux reprendre quand tu veux ou dire « Lilo, retour accueil ».';return}

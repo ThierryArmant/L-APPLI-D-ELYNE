@@ -1,14 +1,23 @@
 /* Interprétation locale facultative : aucune commande n'est exécutée directement par le modèle. */
 const stitchAI=(()=>{
  const native=globalThis.StitchAI;if(!native)return null;
- let serial=0,ready=false,working=false,chatCapable=null;
+ let serial=0,ready=false,working=false,chatCapable=null,nativeState=null;
  const chatController=typeof liloConversation!=='undefined'?liloConversation.create({post:m=>native.postMessage(JSON.stringify(m))}):null;
- function observeStatus(m){ready=m.status==='ready';if(m.status==='timeout'||m.status==='error'){chatCapable=null;return false}chatCapable=m.chat===true||m.residentChat===true||Array.isArray(m.capabilities)&&m.capabilities.includes('chat');return ready}
- async function chatAvailable(){
+ function observeStatus(m){nativeState=m.status;ready=m.status==='ready';if(m.status==='timeout'||m.status==='error'){chatCapable=null;return false}if(m.status==='loading'||m.status==='busy'){chatCapable=true;return false}chatCapable=m.chat===true||m.residentChat===true||Array.isArray(m.capabilities)&&m.capabilities.includes('chat');return ready}
+ async function chatAvailable({valid=()=>true,onWait=()=>{}}={}){
   if(!chatController||working)return false;
-  if(chatCapable===null||chatCapable&& !ready){try{observeStatus(await ask('status',{},850))}catch{return false}}
-  return ready&&chatCapable===true;
+  const until=Date.now()+20000;
+  do{
+   if(!valid())return false;
+   try{observeStatus(await ask('status',{},1500))}catch{return false}
+   if(!valid())return false;
+   if(ready)return chatCapable===true;
+   if(!['loading','busy'].includes(nativeState))return false;
+   onWait();await new Promise(r=>setTimeout(r,400));
+  }while(Date.now()<until);
+  return false;
  }
+ const privateRequest=raw=>typeof liloConversation!=='undefined'&&liloConversation.needsSupport(raw);
  function chat(o){return chatController&&ready&&chatCapable===true?chatController.run(o):Promise.resolve({status:'fallback',text:''})}
  function chatHistory(scope){return !!chatController?.hasHistory(scope)}
  function cancelChat(){chatController?.cancel()}
@@ -19,17 +28,17 @@ const stitchAI=(()=>{
  const normalize=v=>String(v||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
  function distance(a,b){let row=Array.from({length:b.length+1},(_,i)=>i);for(let i=1;i<=a.length;i++){let next=[i];for(let j=1;j<=b.length;j++)next[j]=Math.min(next[j-1]+1,row[j]+1,row[j-1]+(a[i-1]===b[j-1]?0:1));row=next}return row[b.length]}
  function shortlist(raw,choices,known){const q=normalize(raw);if(!q||q.length>200)return [];const ranked=[...new Set(choices.filter(x=>typeof x==='string'&&x.length<=100&&!/\b(?:dodo|bonne nuit|verrou|efface|supprime|reset|code|parent|micro)\b/i.test(x)))].map(x=>{const n=normalize(x);return {x,score:distance(q,n)/Math.max(q.length,n.length,1)}}).filter(x=>x.score<=.72).sort((a,b)=>a.score-b.score);const result=[];for(const item of ranked){if(known(item.x))result.push(item.x);if(result.length>=12)break}return result}
- async function correct(raw,choices,known){if(working||chatCapable||chatController?.busy())return null;working=true;try{if(!ready){observeStatus(await ask('status'))}if(!ready||chatCapable)return null;const shortlistChoices=shortlist(raw,choices,known);if(!shortlistChoices.length)return null;const m=await ask('choose',{text:String(raw).slice(0,200),choices:shortlistChoices,budgetMs:3500},4000);const result=m.status==='ok'?shortlistChoices[m.choice]:null;return result&&known(result)?result:null}finally{working=false}}
- async function pedagogicalIntent(raw,context){if(working||chatCapable||chatController?.busy())return null;working=true;try{if(!ready){observeStatus(await ask('status'))}if(!ready||chatCapable)return null;const choices=['relis la question','un indice','explique la methode pas a pas'];const msg=await ask('choose',{text:('Exercice : '+context+' ; demande : '+raw).slice(0,200),choices},48000);return msg.status==='ok'?choices[msg.choice]||null:null}catch{return null}finally{working=false}}
+ async function correct(raw,choices,known){if(privateRequest(raw)||working||chatCapable||chatController?.busy())return null;working=true;try{if(!ready){observeStatus(await ask('status'))}if(!ready||chatCapable)return null;const shortlistChoices=shortlist(raw,choices,known);if(!shortlistChoices.length)return null;const m=await ask('choose',{text:String(raw).slice(0,200),choices:shortlistChoices,budgetMs:3500},4000);const result=m.status==='ok'?shortlistChoices[m.choice]:null;return result&&known(result)?result:null}finally{working=false}}
+ async function pedagogicalIntent(raw,context){if(privateRequest(raw)||working||chatCapable||chatController?.busy())return null;working=true;try{if(!ready){observeStatus(await ask('status'))}if(!ready||chatCapable)return null;const choices=['relis la question','un indice','explique la methode pas a pas'];const msg=await ask('choose',{text:('Exercice : '+context+' ; demande : '+raw).slice(0,200),choices},48000);return msg.status==='ok'?choices[msg.choice]||null:null}catch{return null}finally{working=false}}
  async function chooseRemediation(raw,context,options,deadline=4800){
-  if(working||chatCapable||chatController?.busy()||!Array.isArray(options)||!options.length)return null;working=true;
+  if(privateRequest(raw)||working||chatCapable||chatController?.busy()||!Array.isArray(options)||!options.length)return null;working=true;
   try{if(!ready){observeStatus(await ask('status',{},Math.min(800,deadline)))}if(!ready||chatCapable)return null;
    const choices=options.slice(0,8).map(x=>String(x.label).slice(0,100));
    const msg=await ask('choose',{mode:'pedagogy',text:('Niveau et notion : '+context+' ; difficulté exprimée : '+raw).slice(0,200),choices,budgetMs:Math.max(1000,Math.min(4500,deadline-200))},Math.max(1000,deadline));
    return msg.status==='ok'&&Number.isInteger(msg.choice)&&msg.choice>=0&&msg.choice<choices.length?options[msg.choice].text:null;
   }catch{return null}finally{working=false}
  }
- function mount(anchor){if(!anchor?.parentElement)return;const b=document.createElement('button');b.type='button';b.textContent='Installer l’IA locale';const st=document.createElement('small');anchor.parentElement.append(b,st);const update=()=>{b.hidden=ready;st.textContent=ready?'Ministral · hors connexion':'IA locale facultative'};ask('status').then(m=>{observeStatus(m);update()});b.onclick=async()=>{b.disabled=true;st.textContent='Choisis le fichier Ministral.gguf.';const m=await ask('import',{},300000);ready=m.status==='ready';chatCapable=null;update();if(!ready)st.textContent='Installation non terminée : sélectionne le fichier officiel de 2,15 Go.';b.disabled=false}}
+ function mount(anchor){if(!anchor?.parentElement)return;const b=document.createElement('button');b.type='button';b.textContent='Installer l’IA locale';const st=document.createElement('small');anchor.parentElement.append(b,st);const update=()=>{b.hidden=ready||nativeState==='loading'||nativeState==='busy';st.textContent=ready?'Ministral · hors connexion':b.hidden?'Préparation de Lilo…':'IA locale facultative'};ask('status').then(m=>{observeStatus(m);update()});b.onclick=async()=>{b.disabled=true;st.textContent='Choisis le fichier Ministral.gguf.';const m=await ask('import',{},300000);ready=m.status==='ready';chatCapable=null;update();if(!ready)st.textContent='Installation non terminée : sélectionne le fichier officiel de 2,15 Go.';b.disabled=false}}
  return {correct,mount,shortlist,pedagogicalIntent,chooseRemediation,chatAvailable,chat,chatHistory,cancelChat,resetChat};
 })();
 /* Commandes musicales locales : aucun service externe, aucun stockage vocal. */

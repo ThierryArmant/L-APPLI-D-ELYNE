@@ -9,6 +9,14 @@ const frac={id:'math-fractions-cm',g:'CM',s:'Mathématiques',title:'Fractions',r
 const knowledge={search:(q)=>/plan[eè]te/i.test(q)?[planet]:/fraction/i.test(q)?[frac]:[]};
 (async()=>{
  assert(!L.eligible('calcule 7 fois 4'));
+ const privateKnowledge={...knowledge,besoin:q=>q.includes('frappe'),createSession:()=>({answer:()=>({text:'Va voir un adulte de confiance.',besoin:true})})};
+ assert(!L.eligible('pourquoi il me frappe',{knowledge:privateKnowledge}));
+ assert(!L.eligible('explique-moi',{school:{besoin:true}}));
+ assert.equal(L.sourcesFor(privateKnowledge,'pourquoi il me frappe').length,0);
+ assert.match(L.supportReply('pourquoi il me frappe',privateKnowledge),/adulte/);
+ const protectedPosts=[];const protectedController=L.create({post:m=>protectedPosts.push(m)});
+ assert.equal((await protectedController.run({scope:'synthetic',text:'pourquoi il me frappe',knowledge:privateKnowledge})).status,'fallback');
+ assert.equal(protectedPosts.length,0);
  assert(!L.eligible('explique-moi la fraction',{activeQuiz:true}));
  assert(!L.eligible('ouvre les mathématiques'));
  assert(!L.eligible('explique-moi le code parental'));

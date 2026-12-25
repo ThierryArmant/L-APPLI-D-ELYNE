@@ -17,7 +17,7 @@ assert.match(s.answer('60','CM2',0).text,/Bravo/);
 assert.equal(s.accepts('oui','CM2',1),false);
 assert.equal(s.answer('oui','CM2',1),null);
 assert.equal(s.context(),null);
-assert.match(s.answer('c’est quoi un trou noir','CM2',1).text,/pas trouvé/);
+assert.match(s.answer('c’est quoi un zorglufon','CM2',1).text,/pas trouvé/);
 assert.match(s.answer('je voudrais comprendre les fractions','CM2',1).text,/dénominateur/);
 assert.match(s.answer('à quoi ça sert','CM2',1).text,/partager/);
 assert.equal(s.answer('ouvre les mathématiques','CM2',1),null);
