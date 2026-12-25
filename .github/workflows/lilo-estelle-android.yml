@@ -51,3 +51,5 @@ jobs:
           cat out/manifest.txt | head -n 8
 
 # Revalidate the Lilo display-name normalisation in assembled assets.
+
+# Revalidate uncompressed model assets and bounded Gradle workers.

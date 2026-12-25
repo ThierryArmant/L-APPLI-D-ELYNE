@@ -47,6 +47,15 @@ from pathlib import Path
 p=Path(sys.argv[1]);s=p.read_text();needle="keepDebugSymbols += ['**/libstitch_llama_cli.so']"
 assert s.count(needle)==1
 s=s.replace(needle,"keepDebugSymbols += ['**/libstitch_llama_cli.so', '**/liblilo_estelle.so']")
+s += "\nandroid { androidResources { noCompress += ['safetensors'] } }\n"
 p.write_text(s)
+# The model is already a binary tensor file: avoid the AGP compression worker
+# loading hundreds of megabytes into heap, and limit parallel tasks.
+props=p.parent.parent/'gradle.properties'
+data=props.read_text() if props.exists() else ''
+settings={'org.gradle.jvmargs':'-Xmx4g -Dfile.encoding=UTF-8','org.gradle.workers.max':'2','kotlin.daemon.jvmargs':'-Xmx1g'}
+lines=[line for line in data.splitlines() if not any(line.strip().startswith(k+'=') for k in settings)]
+lines.extend(k+'='+v for k,v in settings.items())
+props.write_text('\n'.join(lines)+'\n')
 PY
 node "$PORT/test-native-sound.cjs" "$APP/src/main/assets/carnet/tess-sound.js"
