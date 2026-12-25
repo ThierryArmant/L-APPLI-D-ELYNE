@@ -84,7 +84,7 @@ p=assets/'tess-wake.js';s=p.read_text()
 s=s.replace("const name='(?:tess+e?", "const name='(?:stitch|stich|stitche|stiche|stick|stik|tess+e?")
 s=s.replace('(?:tess+e?|tesse|thess+e?)','(?:stitch|stich|stitche|stiche|stick|stik|tess+e?|tesse|thess+e?)')
 s=s.replace('const local=tessRecognition.isVosk()','const local=tessRecognition.hasSpeechTiming()')
-assert "const name='(?:stitch|" in s
+assert 'lilou|lilo|stitch|stich|' in s, 'Les variantes de réveil Stitch et Lilou doivent rester présentes'
 p.write_text(s)
 p=assets/'music-voice.js';s=p.read_text()
 assert 'if(!tessRecognition.isVosk())' in s
@@ -96,7 +96,7 @@ p.write_text(s)
 # Le code HTML conserve ses ressources et contrôles locaux.
 # Interdiction réseau au niveau du manifeste et de la WebView.
 p=Path('app/build.gradle');s=p.read_text().replace('fr.carnet.test.sherpa','fr.carnet.elyne')
-s=s.replace('versionCode 20261209','versionCode 20261218').replace('versionName "2.0.4"','versionName "2.0.4-natif6"')
+s=s.replace('versionCode 20261209','versionCode 20261219').replace('versionName "2.0.4"','versionName "2.0.4-natif7"')
 s=s.replace('dependencies {',"dependencies {\n    implementation 'androidx.webkit:webkit:1.12.1'")
 s=s.replace('android {', "android {\n    packagingOptions { jniLibs { useLegacyPackaging = true; keepDebugSymbols += ['**/libstitch_llama_cli.so'] } }\n",1)
 p.write_text(s)

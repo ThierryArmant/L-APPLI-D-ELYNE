@@ -14,8 +14,20 @@ async function init(){
  })();
  return started;
 }
+// Le texte affiché reste inchangé : uniquement la lecture est adaptée.
+function spokenText(text){
+ return String(text).replace(/(?<=\d)\.(?=\d)/g,',')
+  .replace(/(\d)\s*×\s*(?=\d)/g,'$1 fois ')
+  .replace(/(\d)\s*÷\s*(?=\d)/g,'$1 divisé par ')
+  .replace(/(\d)\s*=\s*(?=\d)/g,'$1 égale ')
+  .replace(/\bCM1\b/g,'C M un').replace(/\bCM2\b/g,'C M deux')
+  .replace(/\bCOD\b/g,'C O D').replace(/\bCOI\b/g,'C O I')
+  .replace(/\bSVT\b/g,'S V T')
+  .replace(/\bcm²/g,'centimètres carrés').replace(/\bm²/g,'mètres carrés')
+  .replace(/\s+/g,' ').trim();
+}
 function sentences(text){
- return (String(text).replace(/\s+/g,' ').match(/[^.!?…]+[.!?…]*|[.!?…]+/g)||[]).flatMap(s=>{
+ return (spokenText(text).match(/[^.!?…]+[.!?…]*|[.!?…]+/g)||[]).flatMap(s=>{
   const parts=[];let current='';for(const word of s.trim().split(' ')){if(current.length+word.length>220&&current){parts.push(current);current=''}current+=(current?' ':'')+word}if(current)parts.push(current);return parts;
  });
 }
@@ -37,18 +49,30 @@ async function phonemes(text,config){
 const cancelled=new Set(),memo=new Map();let memoBytes=0;
 function cached(key){const v=memo.get(key);if(!v)return null;memo.delete(key);memo.set(key,v);return v}
 function remember(key,v){if(v.byteLength>1500000)return;memo.set(key,v);memoBytes+=v.byteLength;while(memoBytes>6000000||memo.size>20){const k=memo.keys().next().value;memoBytes-=memo.get(k).byteLength;memo.delete(k)}}
+// Le modèle est une locutrice française. Les variations sont pilotées
+// par les paramètres Piper recommandés, avec des bornes prudentes.
+function prosody(sentence,config){
+ const inf=config.inference||{};
+ const bounded=(n,f,min,max)=>Math.min(max,Math.max(min,Number.isFinite(n)?n:f));
+ const question=/\?\s*$/.test(sentence),emph=/!\s*$/.test(sentence);
+ return {noise:bounded(inf.noise_scale,.667,.55,.72),
+  length:bounded(inf.length_scale,1.0,.97,1.04)+(question ? .02 : emph ? -.015 : 0),
+  noiseW:bounded(inf.noise_w,.8,.60,.83),
+  pause:question?.18:emph?.14:/[.…]\s*$/.test(sentence)?.13:.08};
+}
 async function renderSentence(sentence,config,stopped){
  const sr=config.audio.sample_rate,hit=cached(sentence);if(hit)return hit.slice(0);
- const blocks=[new Float32Array(Math.round(sr*.04))];let length=blocks[0].length;
+ const style=prosody(sentence,config),blocks=[new Float32Array(Math.round(sr*.018))];let length=blocks[0].length;
  for(const ids of await phonemes(sentence,config)){
   if(stopped())return null;
-  const result=await session.run({input:new ort.Tensor('int64',BigInt64Array.from(ids,BigInt),[1,ids.length]),input_lengths:new ort.Tensor('int64',BigInt64Array.of(BigInt(ids.length)),[1]),scales:new ort.Tensor('float32',Float32Array.of(.30,.96,.18),[3]),sid:new ort.Tensor('int64',BigInt64Array.of(0n),[1])});
+  const result=await session.run({input:new ort.Tensor('int64',BigInt64Array.from(ids,BigInt),[1,ids.length]),input_lengths:new ort.Tensor('int64',BigInt64Array.of(BigInt(ids.length)),[1]),scales:new ort.Tensor('float32',Float32Array.of(style.noise,style.length,style.noiseW),[3]),sid:new ort.Tensor('int64',BigInt64Array.of(0n),[1])});
   if(stopped())return null;const pcm=result.output.data;blocks.push(pcm);length+=pcm.length;
  }
- const pause=new Float32Array(Math.round(sr*.22));blocks.push(pause);length+=pause.length;
+ const pause=new Float32Array(Math.round(sr*style.pause));blocks.push(pause);length+=pause.length;
  let peak=.01,offset=0,previous=0,filtered=0;const out=new Float32Array(length),alpha=Math.exp(-2*Math.PI*60/sr);
  for(const block of blocks){for(const x of block){filtered=alpha*(filtered+x-previous);previous=x;out[offset++]=filtered;peak=Math.max(peak,Math.abs(filtered))}}
- for(let i=0;i<out.length;i++)out[i]*=.86/peak;
+ const gain=Math.min(1.35,.86/peak);
+ for(let i=0;i<out.length;i++)out[i]*=gain;
  // En mémoire vive seulement : les réponses fréquentes sont réutilisables.
  remember(sentence,out.buffer.slice(0));return out.buffer;
 }

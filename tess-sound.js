@@ -43,7 +43,7 @@ const tessSound=(()=>{
    const buffer=context.createBuffer(1,input.length,data.sampleRate);buffer.copyToChannel(input,0);
    const node=context.createBufferSource();node.buffer=buffer;
    const gain=context.createGain();gain.gain.value=.8;node.connect(gain);gain.connect(context.destination);
-   node.playbackRate.value=.98;const at=Math.max(context.currentTime+.015,job.endAt||0);job.endAt=at+buffer.duration/.98;
+   node.playbackRate.value=1;const at=Math.max(context.currentTime+.012,job.endAt||0);job.endAt=at+buffer.duration;
    job.nodes.add(node);node.onended=()=>{job.nodes.delete(node);maybeEnd(job)};
    node.start(at);if(!job.started){job.started=true;console.info('StitchVoice: première phrase prête après '+Math.round(performance.now()-job.startTime)+' ms');indicator('replying');job.status?.('Voix B3 · hors connexion')}
   }catch{end(job,'La lecture audio a échoué.')}
@@ -51,7 +51,7 @@ const tessSound=(()=>{
  // Précharge uniquement les modèles locaux déjà installés, sans requête de parole.
  function ensureWorker(){
   if(worker)return;
-  worker=new Worker(root+'tess-engine-worker.js?v=76');warmed=false;
+  worker=new Worker(root+'tess-engine-worker.js?v=79');warmed=false;
   worker.onmessage=e=>{
    const d=e.data;
    if(d.type==='warmup'){if(d.error&&!active){worker?.terminate();worker=null;warmed=false}return}

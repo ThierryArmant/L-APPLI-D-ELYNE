@@ -147,3 +147,34 @@ console.log('Tests contexte scolaire, réponses orales et variantes artistes : O
 })().catch(e=>{console.error(e);process.exitCode=1});
 
 assert.equal(context.wake.match('Lilou'),'');assert.equal(context.wake.match('Lilou ouvre les maths'),'ouvre les maths');assert.equal(context.wake.match('Bonjour Lilou'),'');assert.equal(context.wake.control('Lilou fais dodo'),'sleep');
+
+;(()=>{
+ const env=vm.createContext({URL,self:{location:{href:'https://appassets.androidplatform.net/assets/carnet/tess-engine-worker.js'}}});
+ vm.runInContext(read('tess-engine-worker.js')+'\nglobalThis.voiceStyle={prosody,spokenText,sentences};',env);
+ const v=env.voiceStyle,p=v.prosody('Tu as compris ?', {inference:{noise_scale:.3,length_scale:1,noise_w:.18}});
+ assert.ok(p.noise>=.55&&p.noiseW>=.60);
+ assert.ok(p.length>=.97&&p.length<=1.06);
+ assert.ok(p.pause>v.prosody('Bravo !',{}).pause);
+ assert.equal(v.spokenText('7 × 8 = 56. 3.5'), '7 fois 8 égale 56. 3,5');
+ assert.equal(v.sentences('Le COD. Tu as compris ?').length,2);
+ console.log('Voix française : réglages expressifs, lecture des calculs et pauses adaptées : OK');
+})();
+
+;(()=>{
+ const prefs=new Map(),env=vm.createContext({document:{addEventListener(){}},window:{addEventListener(){}},localStorage:{getItem:k=>prefs.get(k),setItem:(k,v)=>prefs.set(k,v)}});
+ vm.runInContext(read('english-course.js')+'\n'+read('spanish-course.js')+'\nglobalThis.langTest={languageAccent,languageVoice,languageNormalize,enPool,enLesson,ES_COURSE};',env);
+ const t=env.langTest;
+ assert.equal(t.ES_COURSE.length,21);
+ assert.equal(t.ES_COURSE.reduce((n,x)=>n+x.rows.length,0),142);
+ assert.equal(t.languageAccent('en'),'en-GB');assert.equal(t.languageAccent('es'),'es-ES');
+ prefs.set('elyne-accent-es','es-MX');assert.equal(t.languageAccent('es'),'es-MX');
+ assert.equal(t.languageVoice([{lang:'es-MX',localService:false},{lang:'fr-FR',localService:true}],'es-MX'),undefined);
+ assert.equal(t.languageVoice([{lang:'es-MX',localService:true,name:'Mujer'}],'es-MX').name,'Mujer');
+ assert.equal(t.languageNormalize('¡Hola!','es'),'hola');
+ assert.notEqual(t.languageNormalize('año','es'),t.languageNormalize('ano','es'));
+ assert.ok(t.enPool(t.ES_COURSE[0],2).some(x=>x.lang==='es'&&x.listen));
+ assert.ok(t.enLesson(t.ES_COURSE[0]).includes('data-lang="es"'));
+ assert.ok(read('college.html').includes('spanish-course.js'));assert.ok(read('sw.js').includes("'spanish-course.js'"));
+ console.log('LV1/LV2 : voix locales, accents distincts, exercices espagnols et orthographe : OK');
+})();
+(async()=>{assert.equal(await context.asr.available({processLocally:true,langs:['en-GB']}),'unavailable');assert.equal(await context.asr.available({processLocally:true,langs:['es-ES']}),'unavailable');assert.equal(await context.asr.available({processLocally:true,langs:['fr-FR']}),'available')})().catch(e=>{console.error(e);process.exitCode=1});

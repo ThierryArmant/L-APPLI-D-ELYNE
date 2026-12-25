@@ -16,42 +16,50 @@ function enStop(){
  if(enRecordAudio){enRecordAudio.pause();enRecordAudio=null}if(enPlaybackURL){URL.revokeObjectURL(enPlaybackURL);enPlaybackURL=null}
  if(window.speechSynthesis)speechSynthesis.cancel()
 }
+const LANG_ACCENTS={en:[['en-GB','Royaume-Uni'],['en-US','États-Unis']],es:[['es-ES','Espagne'],['es-MX','Mexique'],['es-AR','Argentine'],['es-CO','Colombie']]};
+function languageNormalize(value,lang){return lang==='es'?String(value).normalize('NFC').toLowerCase().replace(/[¡!¿?.,;:]/g,'').trim().replace(/\s+/g,' '):enNormalize(value)}
+function languageAccent(lang){const choices=LANG_ACCENTS[lang]||LANG_ACCENTS.en;let saved;try{saved=localStorage.getItem('elyne-accent-'+lang)}catch{}return choices.some(v=>v[0]===saved)?saved:choices[0][0]}
+function languageVoice(voices,locale){const code=locale.toLowerCase();return voices.filter(v=>v.localService===true&&v.lang.replace('_','-').toLowerCase()===code).sort((a,b)=>Number(/female|woman|femme|mujer/i.test(b.name||''))-Number(/female|woman|femme|mujer/i.test(a.name||'')))[0]}
+function languageSetAccent(lang,value){if(!LANG_ACCENTS[lang]?.some(v=>v[0]===value))return;enStop();try{localStorage.setItem('elyne-accent-'+lang,value)}catch{}}
+function languageAccentSelect(lang){return '<label>Accent <select onchange="languageSetAccent(\''+lang+'\',this.value)">'+LANG_ACCENTS[lang].map(([value,label])=>'<option value="'+value+'"'+(languageAccent(lang)===value?' selected':'')+'>'+label+'</option>').join('')+'</select></label>'}
 async function enSay(txt,slow=false,host){
  const status=host?.querySelector('.enStatus');
  enStop();try{if(typeof player!=='undefined')player.pause()}catch{}
- const ticket=enSpeechTicket,idx=enLegacyPhrases.findIndex(v=>enNormalize(v)===enNormalize(txt));
- if(idx>=0){try{
+ const lang=host?.dataset.lang||'en',locale=languageAccent(lang),ticket=enSpeechTicket,idx=lang==='en'&&locale==='en-GB'?enLegacyPhrases.findIndex(v=>enNormalize(v)===enNormalize(txt)):-1;
+ if(idx>=0&&!languageVoice(window.speechSynthesis?.getVoices()||[],locale)){try{
  const pack=await new Promise((ok,no)=>{const r=indexedDB.open('elyne-audio-v1',1);r.onupgradeneeded=()=>r.result.createObjectStore('packs');r.onerror=()=>no(r.error);r.onsuccess=()=>{const db=r.result,tx=db.transaction('packs','readonly'),get=tx.objectStore('packs').get('voiceB');get.onsuccess=()=>ok(get.result);get.onerror=()=>no(get.error);tx.oncomplete=()=>db.close()}})
  if(ticket!==enSpeechTicket||!host?.isConnected)return;
- const data=pack?.english?.[String(idx)];if(data){enPrivateURL=URL.createObjectURL(new Blob([Uint8Array.from(atob(data),c=>c.charCodeAt(0))],{type:'audio/mpeg'}));enPrivateAudio=new Audio(enPrivateURL);enPrivateAudio.playbackRate=slow?.8:1;await enPrivateAudio.play();if(status)status.textContent='Écoute la voix installée.';return}
+ const data=pack?.english?.[String(idx)];if(data){enPrivateURL=URL.createObjectURL(new Blob([Uint8Array.from(atob(data),c=>c.charCodeAt(0))],{type:'audio/mpeg'}));enPrivateAudio=new Audio(enPrivateURL);enPrivateAudio.playbackRate=slow?.8:1;await enPrivateAudio.play();if(status)status.textContent='Écoute l’enregistrement installé (accent fixe).';return}
  }catch{}}
  if(ticket!==enSpeechTicket||!host?.isConnected)return;
 
  if(!window.speechSynthesis){if(status)status.textContent='Lecture vocale indisponible sur cet appareil.';return}
- const voice=speechSynthesis.getVoices().find(v=>v.localService&&/^en-GB/i.test(v.lang))||speechSynthesis.getVoices().find(v=>v.localService&&/^en[-_]/i.test(v.lang));
- if(!voice){host.dataset.noVoice='1';if(status)status.textContent='Aucune voix anglaise hors connexion détectée. Demande à un parent d’installer une voix English (United Kingdom) dans les réglages de synthèse vocale.';return}
- const u=new SpeechSynthesisUtterance(txt);u.voice=voice;u.lang=voice.lang;u.rate=slow?.73:.92;u.onstart=()=>{if(status)status.textContent='Écoute…'};u.onend=()=>{if(status)status.textContent='À toi !'};u.onerror=()=>{if(status)status.textContent='La lecture a été interrompue.'};speechSynthesis.speak(u)
+ const voice=languageVoice(speechSynthesis.getVoices(),locale);
+ if(!voice){host.dataset.noVoice='1';if(status)status.textContent='Aucune voix locale pour '+locale+'. Demande à un parent de télécharger cet accent dans les réglages de synthèse vocale Android, puis sélectionne une voix féminine si disponible.';return}
+ delete host.dataset.noVoice;const u=new SpeechSynthesisUtterance(txt);u.voice=voice;u.lang=voice.lang;u.rate=slow?.73:.92;u.onstart=()=>{if(status)status.textContent='Écoute…'};u.onend=()=>{if(status)status.textContent='À toi !'};u.onerror=()=>{if(status)status.textContent='La lecture a été interrompue.'};speechSynthesis.speak(u)
 }
-function enAudioBox(txt,oral=false,hidden=false){
- return '<div class="enAudio" data-en="'+enEscape(txt)+'"><div class="enControls"><button type="button" onclick="enSay(this.closest(\'.enAudio\').dataset.en,false,this.closest(\'.enAudio\'))">🔊 Écouter</button><button type="button" onclick="enSay(this.closest(\'.enAudio\').dataset.en,true,this.closest(\'.enAudio\'))">🐢 Lentement</button>'+(oral?'<button type="button" onclick="enRepeat(this.closest(\'.enAudio\'))">🎙 Je répète</button><button type="button" onclick="enRecord(this.closest(\'.enAudio\'))">M’enregistrer</button>':'')+(hidden?'<button type="button" onclick="enReveal(this.closest(\'.enAudio\'))">Voir le texte (aide)</button>':'')+'</div><p class="enStatus" role="status"></p><div class="enResult"></div></div>'
+function enAudioBox(txt,oral=false,hidden=false,lang='en'){
+ return '<div class="enAudio" data-en="'+enEscape(txt)+'" data-lang="'+lang+'"><div class="enControls"><button type="button" onclick="enSay(this.closest(\'.enAudio\').dataset.en,false,this.closest(\'.enAudio\'))">🔊 Écouter</button><button type="button" onclick="enSay(this.closest(\'.enAudio\').dataset.en,true,this.closest(\'.enAudio\'))">🐢 Lentement</button>'+(oral?'<button type="button" onclick="enRepeat(this.closest(\'.enAudio\'))">🎙 Je répète</button><button type="button" onclick="enRecord(this.closest(\'.enAudio\'))">M’enregistrer</button>':'')+(hidden?'<button type="button" onclick="enReveal(this.closest(\'.enAudio\'))">Voir le texte (aide)</button>':'')+'</div><p class="enStatus" role="status"></p><div class="enResult"></div></div>'
 }
 function enReveal(host){if(!host.dataset.noVoice){if(typeof used!=='undefined')used=true;if(typeof useHelp==='function')useHelp();}host.querySelector('.enResult').textContent=host.dataset.en}
 async function enRepeat(host){
  enStop();const status=host.querySelector('.enStatus'),out=host.querySelector('.enResult');out.textContent='';
+ const lang=host.dataset.lang||'en',locale=languageAccent(lang);
+ if(globalThis.StitchNative){status.textContent='La reconnaissance native actuelle est française. Pour cette langue, écoute et compare ta voix avec le modèle.';return}
  const R=window.SpeechRecognition||window.webkitSpeechRecognition;
  if(!R||!('processLocally' in R.prototype)||typeof R.available!=='function'){status.textContent='La correction automatique hors connexion n’est pas disponible ici. Utilise « M’enregistrer » pour comparer ta voix au modèle.';return}
  try{
- const state=await R.available({langs:['en-GB'],processLocally:true});
- if(state!=='available'){status.textContent='Le module de reconnaissance anglaise hors connexion n’est pas installé. Tu peux te réécouter avec « M’enregistrer ».';return}
+ const state=await R.available({langs:[locale],processLocally:true});
+ if(state!=='available'){status.textContent='Le module de reconnaissance de cette langue hors connexion n’est pas installé. Tu peux te réécouter avec « M’enregistrer ».';return}
  if(!host.isConnected)return;
- const r=new R();enRecognition=r;r.processLocally=true;r.lang='en-GB';r.interimResults=false;r.maxAlternatives=3;
- r.onstart=()=>status.textContent='Parle en anglais maintenant…';
+ const r=new R();enRecognition=r;r.processLocally=true;r.lang=locale;r.interimResults=false;r.maxAlternatives=3;
+ r.onstart=()=>status.textContent='Parle maintenant…';
  r.onerror=()=>{status.textContent='Impossible de reconnaître la phrase. Réessaie ou enregistre-toi.'};
  r.onresult=e=>{
- const heard=e.results[0][0].transcript,ok=Array.from(e.results[0]).some(x=>enNormalize(x.transcript)===enNormalize(host.dataset.en));
+ const heard=e.results[0][0].transcript,ok=Array.from(e.results[0]).some(x=>languageNormalize(x.transcript,lang)===languageNormalize(host.dataset.en,lang));
  out.className='enResult '+(ok?'answerSuccess':'answerRetry');
  out.innerHTML='<strong>'+(ok?'✓ Phrase reconnue !':'↻ Réécoute et réessaie')+'</strong><p>J’ai entendu : '+enEscape(heard)+'</p><p>Modèle : '+enEscape(host.dataset.en)+'</p><small>La reconnaissance compare les mots, pas la qualité de ton accent.</small>';status.textContent='';
- };r.onend=()=>{enRecognition=null;if(status.textContent==='Parle en anglais maintenant…')status.textContent='Aucune phrase reconnue. Réessaie.'};r.start()
+ };r.onend=()=>{enRecognition=null;if(status.textContent==='Parle maintenant…')status.textContent='Aucune phrase reconnue. Réessaie.'};r.start()
  }catch{status.textContent='Reconnaissance locale non disponible. Tu peux t’enregistrer et te réécouter.'}
 }
 async function enRecord(host){
@@ -67,19 +75,20 @@ async function enRecord(host){
  }catch{if(enStream)enStream.getTracks().forEach(t=>t.stop());enStream=null;status.textContent='Le microphone est indisponible ou son accès a été refusé.'}
 }
 function enLesson(t){
- return '<div class="enLesson"><h3>Je retiens</h3><div class="enRule">'+enEscape(t.rule)+'</div><h3>J’écoute, je lis et je répète</h3><p>Écoute la phrase, puis répète-la. Tu peux t’enregistrer ou essayer la reconnaissance locale si elle est disponible.</p>'+t.rows.map(([en,fr])=>'<section class="enPhrase"><strong lang="en">'+enEscape(en)+'</strong><p>'+enEscape(fr)+'</p>'+enAudioBox(en,true)+'</section>').join('')+'<details><summary>Pour les parents</summary><p>Activités originales pour pratiquer la compréhension, la lecture, l’expression et l’échange. La reconnaissance de mots ne mesure pas l’accent ni la fluidité. Rien n’est envoyé à un service vocal en ligne. L’enregistrement est temporaire.</p><p><a target="_blank" rel="noopener noreferrer" href="'+(t.g==='CM'?enRef:'https://eduscol.education.gouv.fr/media/127310/download')+'">Repères Éduscol ↗</a></p></details></div>'
+ const lang=t.lang||'en';
+ return '<div class="enLesson"><h3>Je retiens</h3><div class="enRule">'+enEscape(t.rule)+'</div><h3>J’écoute, je lis et je répète</h3>'+languageAccentSelect(lang)+'<p>Écoute la phrase, puis répète-la. Tu peux t’enregistrer ou essayer la reconnaissance locale si elle est disponible.</p>'+t.rows.map(([en,fr])=>'<section class="enPhrase"><strong lang="'+lang+'">'+enEscape(en)+'</strong><p>'+enEscape(fr)+'</p>'+enAudioBox(en,true,false,lang)+'</section>').join('')+'<details><summary>Pour les parents</summary><p>Activités originales pour pratiquer la compréhension, la lecture, l’expression et l’échange. La reconnaissance de mots ne mesure pas l’accent ni la fluidité. Rien n’est envoyé à un service vocal en ligne. L’enregistrement est temporaire.</p><p><a target="_blank" rel="noopener noreferrer" href="'+(lang==='es'?'https://eduscol.education.fr/2326/langues-vivantes':t.g==='CM'?enRef:'https://eduscol.education.gouv.fr/media/127310/download')+'">Repères Éduscol ↗</a></p></details></div>'
 }
 function enPool(t,l){
- const pairs=t.rows, result=[];
+ const lang=t.lang||'en',language=lang==='es'?'espagnol':'anglais',pairs=t.rows, result=[];
  for(let j=0;j<pairs.length;j++){
  const [en,fr]=pairs[j],other=pairs.filter(r=>r[0]!==en&&r[1]!==fr),wrongEn=other.map(r=>r[0]),wrongFr=other.map(r=>r[1]);
  const hint=t.rule,ex=en+' = '+fr+'.';
- if(l===0){result.push({p:'Que signifie « '+en+' » ?',x:fr,w:wrongFr,h:hint,e:ex,audio:en});result.push({p:'Écoute le message n° '+(j+1)+' : que signifie-t-il ?',x:fr,w:wrongFr,h:hint,e:ex,audio:en,listen:true})}
- if(l===1){result.push({p:'Comment dit-on en anglais « '+fr+' » ?',x:en,w:wrongEn,h:hint,e:ex});result.push({p:'Écoute le message n° '+(j+1)+' : que signifie-t-il ?',x:fr,w:wrongFr,h:hint,e:ex,audio:en,listen:true})}
- if(l===2){result.push({p:'Écris en anglais : « '+fr+' »',x:en,w:[],h:hint,e:ex});result.push({p:'Écoute le message n° '+(j+1)+' et écris ce que tu entends en anglais.',x:en,w:[],h:hint,e:ex,audio:en,listen:true})}
+ if(l===0){result.push({p:'Que signifie « '+en+' » ?',x:fr,w:wrongFr,h:hint,e:ex,audio:en,lang});result.push({p:'Écoute le message n° '+(j+1)+' : que signifie-t-il ?',x:fr,w:wrongFr,h:hint,e:ex,audio:en,lang,listen:true})}
+ if(l===1){result.push({p:'Comment dit-on en '+language+' « '+fr+' » ?',x:en,w:wrongEn,h:hint,e:ex});result.push({p:'Écoute le message n° '+(j+1)+' : que signifie-t-il ?',x:fr,w:wrongFr,h:hint,e:ex,audio:en,lang,listen:true})}
+ if(l===2){result.push({p:'Écris en '+language+' : « '+fr+' »',x:en,w:[],h:hint,e:ex});result.push({p:'Écoute le message n° '+(j+1)+' et écris ce que tu entends en '+language+'.',x:en,w:[],h:hint,e:ex,audio:en,lang,listen:true})}
  }
- return t.id==='alphabet'?result.filter(v=>v.listen||l===2&&v.p.includes('Écris en anglais')):result
+ return t.id==='alphabet'?result.filter(v=>v.listen||l===2&&v.p.includes('Écris en '+language)):result
 }
-function enQuizAudio(meta){return meta?.audio?enAudioBox(meta.audio,false,!!meta.listen):''}
+function enQuizAudio(meta){return meta?.audio?enAudioBox(meta.audio,false,!!meta.listen,meta.lang||'en'):''}
 
 document.addEventListener('close',()=>enStop(),true);window.addEventListener('pagehide',enStop);

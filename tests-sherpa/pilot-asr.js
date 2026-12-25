@@ -27,7 +27,7 @@ const tessRecognition=(()=>{
  }
  if(native)native.onmessage=e=>{try{const m=JSON.parse(e.data);if(active&&m.id===active._id)active._event(m)}catch{}};
  return {
-  supported:()=>!!native, available:async o=>native&&o?.processLocally===true?'available':'unavailable',
+  supported:()=>!!native, available:async o=>native&&o?.processLocally===true&&(!o.langs||o.langs.every(l=>/^fr(?:[-_]|$)/i.test(l)))?'available':'unavailable',
   engine:()=>Recognition, install:async()=>!!native,isVosk:()=>false,hasSpeechTiming:()=>true,
   name:()=> 'Sherpa · hors connexion',
   errorMessage:e=>e?.error==='not-allowed'?'Autorise le microphone de Mon carnet dans Android.':'Le moteur local ne répond pas. Réessaie ou écris ta demande.'
