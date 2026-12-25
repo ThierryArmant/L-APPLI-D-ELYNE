@@ -10,8 +10,16 @@ const stitchAI=(()=>{
  function shortlist(raw,choices,known){const q=normalize(raw);if(!q||q.length>200)return [];const ranked=[...new Set(choices.filter(x=>typeof x==='string'&&x.length<=100&&!/\b(?:dodo|bonne nuit|verrou|efface|supprime|reset|code|parent|micro)\b/i.test(x)))].map(x=>{const n=normalize(x);return {x,score:distance(q,n)/Math.max(q.length,n.length,1)}}).filter(x=>x.score<=.72).sort((a,b)=>a.score-b.score);const result=[];for(const item of ranked){if(known(item.x))result.push(item.x);if(result.length>=12)break}return result}
  async function correct(raw,choices,known){if(working)return null;working=true;try{if(!ready){const s=await ask('status');ready=s.status==='ready'}if(!ready)return null;const shortlistChoices=shortlist(raw,choices,known);if(!shortlistChoices.length)return null;const m=await ask('choose',{text:String(raw).slice(0,200),choices:shortlistChoices},48000);const result=m.status==='ok'?shortlistChoices[m.choice]:null;return result&&known(result)?result:null}finally{working=false}}
  async function pedagogicalIntent(raw,context){if(working)return null;working=true;try{if(!ready){const s=await ask('status');ready=s.status==='ready'}if(!ready)return null;const choices=['relis la question','un indice','explique la methode pas a pas'];const msg=await ask('choose',{text:('Exercice : '+context+' ; demande : '+raw).slice(0,200),choices},48000);return msg.status==='ok'?choices[msg.choice]||null:null}catch{return null}finally{working=false}}
+ async function chooseRemediation(raw,context,options){
+  if(working||!Array.isArray(options)||!options.length)return null;working=true;
+  try{if(!ready){const s=await ask('status');ready=s.status==='ready'}if(!ready)return null;
+   const choices=options.slice(0,8).map(x=>String(x.label).slice(0,100));
+   const msg=await ask('choose',{mode:'pedagogy',text:('Niveau et notion : '+context+' ; difficulté exprimée : '+raw).slice(0,200),choices},48000);
+   return msg.status==='ok'&&Number.isInteger(msg.choice)&&msg.choice>=0&&msg.choice<choices.length?options[msg.choice].text:null;
+  }catch{return null}finally{working=false}
+ }
  function mount(anchor){if(!anchor?.parentElement)return;const b=document.createElement('button');b.type='button';b.textContent='Installer l’IA locale';const st=document.createElement('small');anchor.parentElement.append(b,st);const update=()=>{b.hidden=ready;st.textContent=ready?'Ministral · hors connexion':'IA locale facultative'};ask('status').then(m=>{ready=m.status==='ready';update()});b.onclick=async()=>{b.disabled=true;st.textContent='Choisis le fichier Ministral.gguf.';const m=await ask('import',{},300000);ready=m.status==='ready';update();if(!ready)st.textContent='Installation non terminée : sélectionne le fichier officiel de 2,15 Go.';b.disabled=false}}
- return {correct,mount,shortlist,pedagogicalIntent};
+ return {correct,mount,shortlist,pedagogicalIntent,chooseRemediation};
 })();
 /* Commandes musicales locales : aucun service externe, aucun stockage vocal. */
 const musicVoice=(()=>{

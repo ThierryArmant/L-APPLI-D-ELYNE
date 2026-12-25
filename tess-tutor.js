@@ -61,7 +61,7 @@ const tessTutor=(()=>{
   return 'generic';
  }
  function intent(value){
-  const q=norm(value).replace(/^(?:stitch|stich|stitche|stiche|stick|stik|tess)\b\s*/,'');
+  const q=norm(value).replace(/^(?:stitch|stich|stitche|stiche|stick|stik|tess|lilou|lilo)\b\s*/,'');
   if(!q)return 'other';
   if(/\b(reponse|resultat|corrige|solution)\b/.test(q)&&/\b(donne|dis|veux|voudrais|c est quoi|quelle|quel|revele|montre|fais|trouve)\b/.test(q))return 'refuse';
   if(/\b(relis|lis|repete|reformule|consigne|question)\b/.test(q)&&!/\b(indice|aide|bloque|compris)\b/.test(q))return 'read';
@@ -77,7 +77,7 @@ const tessTutor=(()=>{
  /* Interprétation limitée au contexte de l'exercice. Une transcription ne
     permet pas de vérifier une orthographe ou des terminaisons homophones. */
  function oralCandidate(raw,{numeric=false,choices=[],semantic=false}={}){
-  const original=String(raw||'').trim(),q=norm(original).replace(/^(?:stitch|stich|stitche|stiche|stick|stik|tess)\b\s*/,'');
+  const original=String(raw||'').trim(),q=norm(original).replace(/^(?:stitch|stich|stitche|stiche|stick|stik|tess|lilou|lilo)\b\s*/,'');
   const ordinal=/^(?:je choisis (?:la )?|(?:ma |la )?reponse (?:est )?|(?:le |la )?choix )?(?:numero |option )([1-9]|un|une|deux|trois|quatre|cinq)$/.exec(q);
   if(ordinal){const n=tessStudy.numberAnswer(ordinal[1]);return choices[n-1]??null}
   if(numeric){
@@ -91,6 +91,7 @@ const tessTutor=(()=>{
   const value=q.replace(/^(?:(?:ma |la )?reponse est|je pense que|je choisis|je dirais|je reponds|c est)\s+/,'');
   const matches=choices.filter(x=>norm(x)===value);return matches.length===1?String(matches[0]):null;
  }
+ function remediationHint(st,n,raw=''){const r=typeof stitchRemediation!=='undefined'&&stitchRemediation.find(st.topic,st.subject);return r?stitchRemediation.response(st.topic,st.subject,raw,n,{practice:false}):nextHint(st.kind,n)}
  function nextHint(kind,n){const list=methods[kind]||generic;return list[Math.min(n,list.length-1)]}
  function guard(answer){
   const a=norm(answer);
@@ -137,17 +138,19 @@ const tessTutor=(()=>{
    if(type==='try'){st.phase='attempt';say('Très bien ! Tu peux dire ta réponse, choisir une option à l’écran ou l’écrire.');return}
    if(type==='attempt'){st.phase='attempt';say('Je n’ai pas identifié ta réponse avec certitude. Répète le résultat ou dis le numéro de ton choix. Pour vérifier l’orthographe, écris la réponse.');return}
    if(type==='refuse'){markHelp();say('Je ne te donnerai pas la réponse. On va chercher ensemble. '+nextHint(st.kind,st.hint++));return}
+   if(typeof stitchRemediation!=='undefined'&&stitchRemediation.isSupportRequest(text)){markHelp();say(stitchRemediation.response(st.topic,st.subject,text,0,{practice:false}));return}
    if(type==='hint'||type==='method'){markHelp();const n=st.hint++;st.phase='guided';
     if(type==='method'&&typeof guide==='function'){try{guide();say('Je t’ai ouvert une étape guidée. Essaie-la, puis reviens à ta question.');return}catch{}}
-    const specific=n===0?String(questionHint()||''):'';say((specific&&st.safe(specific)?specific:nextHint(st.kind,n))+(n<1?' Dis-moi si tu veux un autre indice.':' Essaie cette étape sur ton brouillon.'));return}
+    const specific=n===0?String(questionHint()||''):'';say((specific&&st.safe(specific)?specific:remediationHint(st,n,text))+(n<1?' Dis-moi si tu veux un autre indice.':' Essaie cette étape sur ton brouillon.'));return}
    // Une règle demandée pendant l'exercice doit rester une aide, jamais le corrigé.
    if(typeof stitchKnowledge!=='undefined'&&/^(?:stitch |stich |tess )?(?:qu est ce|c est quoi|que signifie|que veut dire|explique)\b/.test(norm(text))){
     const card=stitchKnowledge.find(text,st.grade,st.subject);
     if(card&&norm(card.s)===norm(st.subject)&&card.rule&&st.safe(card.rule)){markHelp();say(card.rule+' Essaie maintenant de l’appliquer à ta question.');return}
    }
-   if(typeof stitchAI!=='undefined'&&stitchAI?.pedagogicalIntent&&/\b(?:comment|pourquoi|explique|aide|comprendre|comprends|montre|bloque|difficile)\b/.test(norm(text))){
+   if(typeof stitchAI!=='undefined'&&stitchAI?.chooseRemediation&&/\b(?:comment|pourquoi|explique|aide|comprendre|comprends|montre|bloque|difficile)\b/.test(norm(text))){
     const token=++epoch;st.speaking=true;notify();status.textContent='Je cherche comment t’aider…';
-    stitchAI.pedagogicalIntent(text,subject+' · '+topic).then(action=>{if(state!==st||epoch!==token||isDone())return;st.speaking=false;notify();if(action){command(action);return}say('Je peux te montrer une méthode ou te donner un indice. Par quoi veux-tu commencer ?')});return;
+    const options=typeof stitchRemediation!=='undefined'?stitchRemediation.options(topic,subject,text,st.hint).filter(x=>st.safe(x.text)):[];
+    stitchAI.chooseRemediation(text,grade+' · '+subject+' · '+topic,options).then(action=>{if(state!==st||epoch!==token||isDone())return;st.speaking=false;notify();markHelp();st.hint++;say(action||remediationHint(st,st.hint-1,text))});return;
    }
    say('Je peux relire la question, t’aider à trouver une méthode ou te donner un indice. Dis-moi ce que tu préfères.');
   }
@@ -167,7 +170,7 @@ const tessTutor=(()=>{
   if(!engaged)return false;
   if(ok){say('Bravo, tu as réussi ! Tu peux expliquer comment tu as trouvé.',true)}
   else if(finished){const correction=String(state.correction()||'').trim();say('Tu as essayé, c’est important. '+(correction||'Regarde la correction de ton carnet et essaie de retenir la méthode.'),true)}
-  else {const specific=String(state.questionHint()||'').trim();const hint=state.hint===0&&specific&&state.safe(specific)?specific:nextHint(state.kind,state.hint);state.hint++;say('Pas encore, mais tu peux y arriver. '+hint+' Essaie encore.')}
+  else {const specific=String(state.questionHint()||'').trim();const hint=state.hint===0&&specific&&state.safe(specific)?specific:remediationHint(state,state.hint);state.hint++;say('Pas encore, mais tu peux y arriver. '+hint+' Essaie encore.')}
   return true;
  }
  function cancel(){if(state){state.auto=false;clearTimeout(state.followTimer)}stopSpeech();state?.micro.cancel()}
