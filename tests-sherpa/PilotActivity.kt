@@ -44,11 +44,12 @@ class MainActivity : AppCompatActivity() {
     @Volatile private var aiProcess: Process? = null
     private val aiModel: File get() = File(filesDir, "ministral.gguf")
     private var engine: OnlineRecognizer? = null // worker thread only
+    private var languageEngine: OfflineRecognizer? = null // worker thread only
     private var picker: ValueCallback<Array<Uri>>? = null
     private var pending: Session? = null
     private var current: Session? = null
     @Volatile private var foreground = false
-    private class Session(val id: String, val reply: JavaScriptReplyProxy) {
+    private class Session(val id: String, val reply: JavaScriptReplyProxy, val language: String = "fr") {
         @Volatile var stop = false
         @Volatile var abort = false
         @Volatile var record: AudioRecord? = null
@@ -126,7 +127,10 @@ class MainActivity : AppCompatActivity() {
                     val id = obj.getString("id")
                     if (!id.matches(Regex("[a-zA-Z0-9-]{1,80}"))) return@addWebMessageListener
                     when (obj.getString("action")) {
-                        "start" -> begin(Session(id, reply))
+                        "start" -> {
+                            val lang = obj.optString("lang", "fr").lowercase().substringBefore('-')
+                            if (lang in setOf("fr","en","es")) begin(Session(id, reply, lang))
+                        }
                         "wakeDiagnostic" -> {
                             val event = obj.optString("event")
                             if (event in setOf("candidate-partial", "candidate-short", "candidate-command", "no-match-final", "accepted", "gate-blocked")) Log.d("StitchWake", event)
@@ -293,7 +297,7 @@ class MainActivity : AppCompatActivity() {
     override fun onDestroy() {
         cancelAll()
         picker?.onReceiveValue(null)
-        worker.execute { engine?.release(); engine = null }
+        worker.execute { engine?.release(); engine = null; languageEngine?.release(); languageEngine = null }
         worker.shutdown()
         aiProcess?.destroyForcibly()
         aiWorker.shutdown()
@@ -326,6 +330,7 @@ class MainActivity : AppCompatActivity() {
     }
     @android.annotation.SuppressLint("MissingPermission")
     private fun launch(s: Session) {
+        if (s.language != "fr") { launchLanguage(s); return }
         worker.execute {
             var record: AudioRecord? = null
             var stream: OnlineStream? = null
@@ -403,4 +408,103 @@ class MainActivity : AppCompatActivity() {
             }
         }
     }
+    private fun languageModel(): OfflineRecognizer {
+        languageEngine?.let { return it }
+        val config = OfflineRecognizerConfig(
+            featConfig = getFeatureConfig(sampleRate = 16000, featureDim = 80),
+            modelConfig = getOfflineModelConfig(type = 32)!!.apply { numThreads = 4 }
+        )
+        return OfflineRecognizer(assetManager = assets, config = config).also { languageEngine = it }
+    }
+
+    // Exercices de langues : écoute volontaire et bornée, sans sauvegarde audio.
+    @android.annotation.SuppressLint("MissingPermission")
+    private fun launchLanguage(s: Session) {
+        worker.execute {
+            var record: AudioRecord? = null
+            var stream: OfflineStream? = null
+            val samples = FloatArray(12 * 16000)
+            val buffer = ShortArray(1600)
+            try {
+                if (s.stop || !foreground) return@execute
+                val recognizer = languageModel()
+                if (s.stop || !foreground) return@execute
+                val min = AudioRecord.getMinBufferSize(16000, AudioFormat.CHANNEL_IN_MONO, AudioFormat.ENCODING_PCM_16BIT)
+                require(min > 0)
+                val audio = AudioRecord(MediaRecorder.AudioSource.VOICE_RECOGNITION,16000,
+                    AudioFormat.CHANNEL_IN_MONO,AudioFormat.ENCODING_PCM_16BIT,maxOf(min * 2,6400))
+                record = audio
+                s.record = audio
+                require(audio.state == AudioRecord.STATE_INITIALIZED)
+                audio.startRecording()
+                if (s.abort || !foreground) return@execute
+                require(audio.recordingState == AudioRecord.RECORDSTATE_RECORDING)
+                send(s,"start")
+                var count = 0
+                var firstVoice = -1
+                var lastVoiceEnd = 0
+                var voiced = 0
+                var noise = 0.003
+                while (!s.stop && foreground && count < samples.size) {
+                    val n = audio.read(buffer,0,minOf(buffer.size,samples.size-count))
+                    if (n <= 0) { if (s.stop) break; error("audio") }
+                    var energy = 0.0
+                    for (i in 0 until n) {
+                        val value = buffer[i] / 32768f
+                        samples[count+i] = value
+                        energy += (value * value).toDouble()
+                    }
+                    val rms = sqrt(energy/n)
+                    val threshold = maxOf(0.008, minOf(0.035, noise * 2.8))
+                    if (rms > threshold) {
+                        if (firstVoice < 0) { firstVoice = count; send(s,"speechstart") }
+                        lastVoiceEnd = count+n
+                        voiced += n
+                    } else if (firstVoice < 0) {
+                        noise = noise * 0.94 + rms * 0.06
+                    }
+                    count += n
+                    if (firstVoice < 0 && count >= 8 * 16000) break
+                    if (voiced >= 2400 && count-lastVoiceEnd >= 17600) break
+                }
+                // Relâcher le microphone avant le décodage / toute réponse vocale.
+                try { audio.stop() } catch (_: Exception) {}
+                audio.release()
+                record = null
+                s.record = null
+                if (s.abort || !foreground) return@execute
+                if (voiced < 2400 || firstVoice < 0) {
+                    send(s,"error","no-speech"); return@execute
+                }
+                send(s,"speechend")
+                send(s,"processing")
+                val online = recognizer.createStream()
+                stream = online
+                online.setOption("src_lang", s.language)
+                online.setOption("tgt_lang", s.language)
+                val data = samples.copyOfRange(maxOf(0,firstVoice-3200),minOf(count,lastVoiceEnd+4000))
+                try {
+                    online.acceptWaveform(data,16000)
+                    recognizer.decode(online)
+                    if (!s.abort && foreground) {
+                        val result = recognizer.getResult(online).text.trim()
+                        if (result.isNotEmpty()) send(s,"final",result)
+                        else { send(s,"error","no-speech"); return@execute }
+                        send(s,"end")
+                    }
+                } finally { data.fill(0f) }
+                Log.d("StitchLanguage", "exercise completed lang=${s.language}")
+            } catch (_: Throwable) {
+                if (!s.abort) send(s,"error","audio-capture")
+                Log.w("StitchLanguage", "exercise interrupted lang=${s.language}")
+            } finally {
+                samples.fill(0f); buffer.fill(0)
+                s.record = null
+                try { record?.stop() } catch (_: Exception) {}
+                try { record?.release() } catch (_: Exception) {}
+                try { stream?.release() } catch (_: Exception) {}
+            }
+        }
+    }
+
 }

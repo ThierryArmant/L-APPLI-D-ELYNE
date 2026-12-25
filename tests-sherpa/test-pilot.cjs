@@ -177,7 +177,7 @@ assert.equal(context.wake.match('Lilou'),'');assert.equal(context.wake.match('Li
  assert.ok(read('college.html').includes('spanish-course.js'));assert.ok(read('sw.js').includes("'spanish-course.js'"));
  console.log('LV1/LV2 : voix locales, accents distincts, exercices espagnols et orthographe : OK');
 })();
-(async()=>{assert.equal(await context.asr.available({processLocally:true,langs:['en-GB']}),'unavailable');assert.equal(await context.asr.available({processLocally:true,langs:['es-ES']}),'unavailable');assert.equal(await context.asr.available({processLocally:true,langs:['fr-FR']}),'available')})().catch(e=>{console.error(e);process.exitCode=1});
+(async()=>{assert.equal(await context.asr.available({processLocally:true,langs:['en-GB']}),'available');assert.equal(await context.asr.available({processLocally:true,langs:['es-ES']}),'available');assert.equal(await context.asr.available({processLocally:true,langs:['fr-FR']}),'available')})().catch(e=>{console.error(e);process.exitCode=1});
 
 assert.ok(read('tess-engine-worker.js').includes("config.speaker_id_map?.F??1"));assert.ok(read('tess-sound.js').includes('locale:job.locale'));assert.ok(read('english-course.js').includes('bundledLanguageVoice(locale)'));console.log('Modèles de voix distincts : sélection de langue, vitesse et locutrice espagnole : OK');
 
@@ -189,4 +189,30 @@ assert.ok(read('english-course.js').includes("enAudioBox(t.rule,false,false,'fr'
  await env.teach({dataset:{lang:'es',en:'Hola',fr:'Bonjour'},isConnected:true,querySelector:()=>status});
  assert.deepEqual(calls.map(x=>x[0]),['fr-FR','es-ES']);assert.equal(calls[1][1],'Hola');
  console.log('Transition réellement sollicitée français → espagnol : OK');
+})().catch(e=>{console.error(e);process.exitCode=1});
+
+;(()=>{
+ const env=vm.createContext({document:{addEventListener(){}},window:{addEventListener(){}}});
+ vm.runInContext(read('english-course.js')+'\nglobalThis.compare=languageCompare;',env);
+ assert.equal(env.compare('I am nine','I\'m nine','en').ok,true);
+ assert.equal(env.compare('Hola me llamo Ana','¡Hola, me llamo Ana!','es').ok,true);
+ assert.equal(env.compare('I have a dog','I have a cat','en').ok,false);
+ assert.equal(Array.from(env.compare('I have a dog','I have a cat','en').missed).join(','),'cat');
+ const r=new (context.asr.engine())();r.lang='es-ES';r.start();assert.equal(sent.at(-1).lang,'es-ES');r.abort();
+ assert.ok(read('college.html').includes('!languagePracticeBusy()'));assert.ok(read('index.html').includes('!languagePracticeBusy()'));
+ console.log('Langues : comparaison des mots, routage explicite et suspension du réveil : OK');
+})();
+
+(async()=>{
+ let r;const calls=[],status={textContent:''},out={textContent:'',innerHTML:''};
+ class Fake {constructor(){r=this}start(){this.onstart?.()}abort(){}stop(){}}
+ const env=vm.createContext({document:{addEventListener(){}},window:{addEventListener(){}},localStorage:{getItem:()=>null},clearTimeout,StitchNative:{},tessRecognition:{engine:()=>Fake,available:async()=>'available'},tessSound:{stop(){},speak(text,done,report,options){calls.push([options.locale,text]);done(null)}}});
+ vm.runInContext(read('english-course.js')+'\nglobalThis.repeat=enRepeat;',env);
+ const host={dataset:{lang:'es',en:'Hola Ana'},isConnected:true,querySelector:s=>s==='.enStatus'?status:out};
+ await env.repeat(host);assert.equal(r.lang,'es-ES');
+ r.onresult({results:[Object.assign([{transcript:'Hola Ana'}],{isFinal:true})]});r.onend();
+ assert.ok(out.innerHTML.includes('Tous les mots sont reconnus'));assert.equal(calls.at(-1)[0],'fr-FR');assert.ok(calls.at(-1)[1].includes('Bravo'));
+ await env.repeat(host);r.onresult({results:[Object.assign([{transcript:'Hola'}],{isFinal:true})]});r.onend();
+ assert.ok(out.innerHTML.includes('À réécouter : ana'));assert.ok(calls.at(-1)[1].includes('Réécoute'));
+ console.log('Exercice oral simulé : retour français positif, mot à réécouter si écart : OK');
 })().catch(e=>{console.error(e);process.exitCode=1});

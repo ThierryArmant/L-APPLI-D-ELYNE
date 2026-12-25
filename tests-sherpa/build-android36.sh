@@ -6,6 +6,7 @@ cd /tmp/tess-sherpa-source/android/SherpaOnnx
 curl --fail --location --retry 3 https://github.com/k2-fsa/sherpa-onnx/releases/download/v2.0.4/sherpa-onnx-2.0.4.aar -o /tmp/sherpa.aar
 curl --fail --location --retry 3 https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-streaming-zipformer-fr-2023-04-14.tar.bz2 -o /tmp/sherpa-fr.tar.bz2
 curl --fail --location --retry 3 https://github.com/ggml-org/llama.cpp/releases/download/b13709/llama-b13709-bin-android-arm64.tar.gz -o /tmp/stitch-llama.tar.gz
+curl --fail --location --retry 3 https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-nemo-canary-180m-flash-en-es-de-fr-int8.tar.bz2 -o /tmp/canary.tar.bz2
 python3 - <<'PY'
 from pathlib import Path
 import zipfile, tarfile, shutil
@@ -40,6 +41,19 @@ with tarfile.open('/tmp/sherpa-fr.tar.bz2') as t:
         if m.isfile() and Path(m.name).name in wanted:
             with t.extractfile(m) as src, open(assets/Path(m.name).name,'wb') as dest: shutil.copyfileobj(src,dest)
 assert wanted=={p.name for p in assets.iterdir()}
+lang_dir=Path('app/src/main/assets/sherpa-onnx-nemo-canary-180m-flash-en-es-de-fr-int8')
+lang_dir.mkdir(parents=True,exist_ok=True)
+lang_wanted={'encoder.int8.onnx','decoder.int8.onnx','tokens.txt'}
+with tarfile.open('/tmp/canary.tar.bz2') as t:
+    for m in t:
+        if m.isfile() and Path(m.name).name in lang_wanted:
+            with t.extractfile(m) as src, open(lang_dir/Path(m.name).name,'wb') as dest: shutil.copyfileobj(src,dest)
+assert lang_wanted=={p.name for p in lang_dir.iterdir()}
+(lang_dir/'NOTICE.txt').write_text('NVIDIA Canary 180M Flash — CC BY 4.0, model: https://huggingface.co/nvidia/canary-180m-flash ; ONNX int8 conversion by sherpa-onnx, https://github.com/k2-fsa/sherpa-onnx ; https://creativecommons.org/licenses/by/4.0/')
+# L'application Android streaming d'origine n'embarque que les classes Online.
+kotlin_dir=Path('app/src/main/java/com/k2fsa/sherpa/onnx')
+for name in ['OfflineRecognizer.kt','OfflineStream.kt']:
+    shutil.copy2(Path('../../sherpa-onnx/kotlin-api')/name,kotlin_dir/name)
 def replace(path, changes):
     p=Path(path);s=p.read_text()
     for a,b in changes:
@@ -96,7 +110,7 @@ p.write_text(s)
 # Le code HTML conserve ses ressources et contrôles locaux.
 # Interdiction réseau au niveau du manifeste et de la WebView.
 p=Path('app/build.gradle');s=p.read_text().replace('fr.carnet.test.sherpa','fr.carnet.elyne')
-s=s.replace('versionCode 20261209','versionCode 20261221').replace('versionName "2.0.4"','versionName "2.0.4-natif9"')
+s=s.replace('versionCode 20261209','versionCode 20261222').replace('versionName "2.0.4"','versionName "2.0.4-natif10"')
 s=s.replace('dependencies {',"dependencies {\n    implementation 'androidx.webkit:webkit:1.12.1'")
 s=s.replace('android {', "android {\n    packagingOptions { jniLibs { useLegacyPackaging = true; keepDebugSymbols += ['**/libstitch_llama_cli.so'] } }\n",1)
 p.write_text(s)

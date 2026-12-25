@@ -2,14 +2,15 @@
 const tessRecognition=(()=>{
  let active=null,seq=0;
  const native=globalThis.StitchNative;
- const send=(action,id)=>native?.postMessage(JSON.stringify({action,id}));
+ const send=(action,id,lang)=>native?.postMessage(JSON.stringify({action,id,...(lang?{lang}: {})}));
  class Recognition {
   constructor(){this.processLocally=true;this.lang='fr-FR';this.continuous=true;this.interimResults=true;this.maxAlternatives=1;this.wakeKeyword=false;this._id='';this._finals=[];}
-  start(){if(active){active.abort()}this._id=Date.now().toString(36)+'-'+(++seq);this._finals=[];active=this;send('start',this._id)}
+  start(){if(active){active.abort()}this._id=Date.now().toString(36)+'-'+(++seq);this._finals=[];active=this;send('start',this._id,this.lang)}
   stop(){if(active===this)send('stop',this._id)}
   abort(){if(active!==this)return;active=null;send('abort',this._id);this._finals=[]}
   _event(m){
    if(m.type==='start'){this.onstart?.();return}
+   if(m.type==='processing'){this.onprocessing?.();return}
    if(m.type==='heartbeat'){this.onheartbeat?.();return}
    if(m.type==='speechstart'){this.onspeechstart?.();return}
    if(m.type==='speechend'){this.onspeechend?.();return}
@@ -27,7 +28,7 @@ const tessRecognition=(()=>{
  }
  if(native)native.onmessage=e=>{try{const m=JSON.parse(e.data);if(active&&m.id===active._id)active._event(m)}catch{}};
  return {
-  supported:()=>!!native, available:async o=>native&&o?.processLocally===true&&(!o.langs||o.langs.every(l=>/^fr(?:[-_]|$)/i.test(l)))?'available':'unavailable',
+  supported:()=>!!native, available:async o=>native&&o?.processLocally===true&&(!o.langs||o.langs.every(l=>/^(fr|en|es)(?:[-_]|$)/i.test(l)))?'available':'unavailable',
   engine:()=>Recognition, install:async()=>!!native,isVosk:()=>false,hasSpeechTiming:()=>true,
   name:()=> 'Sherpa · hors connexion',
   errorMessage:e=>e?.error==='not-allowed'?'Autorise le microphone de Mon carnet dans Android.':'Le moteur local ne répond pas. Réessaie ou écris ta demande.'
