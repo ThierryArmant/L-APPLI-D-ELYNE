@@ -53,6 +53,8 @@ class MainActivity : AppCompatActivity() {
     private val aiModel: File get() = File(filesDir, "ministral.gguf")
     private var engine: OnlineRecognizer? = null // worker thread only
     private var wakeHotwords: String? = null // validated static assets; worker thread only
+    private val audioLabProfile by lazy { LiloAudioProfile.read(filesDir) }
+    private var audioLabRouteReported = false // worker thread only
     private var languageEngine: OfflineRecognizer? = null // worker thread only
     private var picker: ValueCallback<Array<Uri>>? = null
     private var pending: Session? = null
@@ -470,7 +472,7 @@ class MainActivity : AppCompatActivity() {
         fun config(enableBias: Boolean) = OnlineRecognizerConfig(
             featConfig = getFeatureConfig(sampleRate = 16000, featureDim = 80),
             modelConfig = modelConfig,
-            endpointConfig = getEndpointConfig().apply { rule2.minTrailingSilence = 0.85f }, enableEndpoint = true,
+            endpointConfig = getEndpointConfig().apply { rule2.minTrailingSilence = audioLabProfile.endpointSilence }, enableEndpoint = true,
             decodingMethod = if (enableBias) "modified_beam_search" else "greedy_search",
             maxActivePaths = 4, hotwordsScore = 1.2f
         )
@@ -492,6 +494,7 @@ class MainActivity : AppCompatActivity() {
         worker.execute {
             var record: AudioRecord? = null
             var stream: OnlineStream? = null
+            var audioEffect: android.media.audiofx.AudioEffect? = null
             val buffer = ShortArray(1600)
             var captureReadyAt = 0L
             var previousReadAt = 0L
@@ -499,6 +502,12 @@ class MainActivity : AppCompatActivity() {
             var maxReadGapMs = 0L
             var frames = 0L
             var audibleFrames = 0L
+            var softFrames = 0L
+            var quietRmsMilliSum = 0.0
+            var quietFrames = 0L
+            var speechEnds = 0L
+            var finalDelayMsSum = 0L
+            var timedFinals = 0L
             var clippedFrames = 0L
             var peakRmsMilli = 0
             var decodeNanos = 0L
@@ -508,18 +517,21 @@ class MainActivity : AppCompatActivity() {
                 if (s.stop || !foreground) return@execute
                 val min = AudioRecord.getMinBufferSize(16000, AudioFormat.CHANNEL_IN_MONO, AudioFormat.ENCODING_PCM_16BIT)
                 require(min > 0)
-                val audio = AudioRecord(MediaRecorder.AudioSource.MIC,16000,
-                    AudioFormat.CHANNEL_IN_MONO,AudioFormat.ENCODING_PCM_16BIT,maxOf(min * 2,16000))
+                val profile = audioLabProfile
+                val capture = LiloAudioLab.open(profile, maxOf(min * 2,16000))
+                val audio = capture.record
                 record = audio
                 s.record = audio
-                require(audio.state == AudioRecord.STATE_INITIALIZED)
+                audioEffect = LiloAudioLab.attach(profile, audio.audioSessionId)
+                if (s.stop || !foreground) return@execute
                 // No global hotwords. Only the opt-in wake session receives a static bias.
                 // Dialogue uses the same model with an unbiased stream, saving a second model in RAM.
                 val online = if (s.wake && wakeHotwords != null) recognizer.createStream(wakeHotwords!!)
                     else recognizer.createStream()
                 stream = online
+                if (s.stop || !foreground) return@execute
                 audio.startRecording()
-                if (s.stop) return@execute
+                if (s.stop || !foreground) return@execute
                 require(audio.recordingState == AudioRecord.RECORDSTATE_RECORDING)
                 captureReadyAt = SystemClock.elapsedRealtime()
                 send(s,"start")
@@ -544,30 +556,34 @@ class MainActivity : AppCompatActivity() {
                     if (now - lastLog >= 10000) { lastLog = now; Log.d("StitchASR", "active id=${s.id} samples=$received endpoints=$finals") }
                     val wave = FloatArray(n) { buffer[it] / 32768f }
                     val rms = sqrt(wave.sumOf { (it * it).toDouble() } / n)
-                    if (s.wake) {
+                    run {
                         frames++
                         if (rms > 0.008) audibleFrames++
+                        if (rms > 0.004 && rms <= 0.008) softFrames++
+                        if (rms <= profile.timingThreshold) { quietFrames++; quietRmsMilliSum += rms * 1000 }
                         if ((0 until n).any { buffer[it].toInt() >= 32700 || buffer[it].toInt() <= -32700 }) clippedFrames++
                         peakRmsMilli = maxOf(peakRmsMilli, (rms * 1000).toInt())
                     }
                     // VAD only supplies timing events; every frame, including the first
                     // quiet frame, still reaches Zipformer.
-                    if (rms > 0.008) {
+                    if (rms > profile.timingThreshold) {
                         quiet = 0
                         if (!speaking) { speaking = true; speechEndedAt = 0L; send(s,"speechstart") }
                     } else if (speaking) {
                         quiet += n
-                        if (quiet >= 4000) { speaking = false; speechEndedAt = now; send(s,"speechend") }
+                        if (quiet >= 4000) { speaking = false; speechEndedAt = now; speechEnds++; send(s,"speechend") }
                     }
                     val decodeStart = System.nanoTime()
-                    online.acceptWaveform(wave,16000)
-                    while (recognizer.isReady(online)) recognizer.decode(online)
-                    if (s.wake) decodeNanos += System.nanoTime() - decodeStart
-                    wave.fill(0f)
+                    try {
+                        online.acceptWaveform(wave,16000)
+                        while (recognizer.isReady(online)) recognizer.decode(online)
+                        decodeNanos += System.nanoTime() - decodeStart
+                    } finally { wave.fill(0f) }
+                    if (!audioLabRouteReported) { audioLabRouteReported = true; LiloAudioLab.reportRoute(capture) }
                     val endpoint = recognizer.isEndpoint(online)
                     val result = recognizer.getResult(online).text.trim()
                     if (endpoint) {
-                        if (result.isNotEmpty()) { finals++; if(s.wake){ val folded=java.text.Normalizer.normalize(result.lowercase(),java.text.Normalizer.Form.NFD).replace(Regex("\\p{M}+"),"").replace(Regex("[^a-z0-9]+")," ").trim(); val candidate=Regex("^(?:(?:bonjour|salut|coucou|coco) )?(?:lilo|lilou|l ilot|lilot|stitch|stich)(?:$| (?:explique|aide|ouvre|donne|interroge|joue|mets|lance|fais|reste)\\b)").containsMatchIn(folded); Log.d("StitchWake","native-final "+(if(candidate) "candidate" else "other")) }; if (speechEndedAt > 0) Log.d("StitchASR", "final after silence ms=${SystemClock.elapsedRealtime() - speechEndedAt}"); send(s,"final",result) }
+                        if (result.isNotEmpty()) { finals++; if(s.wake){ val folded=java.text.Normalizer.normalize(result.lowercase(),java.text.Normalizer.Form.NFD).replace(Regex("\\p{M}+"),"").replace(Regex("[^a-z0-9]+")," ").trim(); val candidate=Regex("^(?:(?:bonjour|salut|coucou|coco) )?(?:lilo|lilou|l ilot|lilot|stitch|stich)(?:$| (?:explique|aide|ouvre|donne|interroge|joue|mets|lance|fais|reste)\\b)").containsMatchIn(folded); Log.d("StitchWake","native-final "+(if(candidate) "candidate" else "other")) }; if (speechEndedAt > 0) { val delay = SystemClock.elapsedRealtime() - speechEndedAt; finalDelayMsSum += delay; timedFinals++; speechEndedAt = 0L; Log.d("StitchASR", "final after silence ms=$delay") }; send(s,"final",result) }
                         recognizer.reset(online); last = ""
                     } else if (result != last && result.isNotEmpty()) {
                         last = result; send(s,"partial",result)
@@ -586,13 +602,14 @@ class MainActivity : AppCompatActivity() {
                 if (!s.abort) send(s,"error","audio-capture")
             } finally {
                 buffer.fill(0)
-                if (s.wake && captureReadyAt > 0L) {
+                if (captureReadyAt > 0L) {
                     // Aggregate technical metrics only; no waveform, recognized text or voice sample.
-                    Log.d("StitchWake", "capture summary ready_ms=${captureReadyAt - s.requestedAt} first_read_ms=$firstReadMs max_gap_ms=$maxReadGapMs frames=$frames audible_frames=$audibleFrames clipped_frames=$clippedFrames peak_rms_milli=$peakRmsMilli decode_ms=${decodeNanos / 1000000L}")
+                    Log.d("LiloAudioLab", "capture summary profile=${audioLabProfile.key} mode=${if(s.wake) "wake" else "dialogue"} soft_frames=$softFrames quiet_rms_milli=${if(quietFrames>0) quietRmsMilliSum/quietFrames else -1.0} speech_ends=$speechEnds timed_finals=$timedFinals avg_final_ms=${if(timedFinals>0) finalDelayMsSum/timedFinals else -1L} ready_ms=${captureReadyAt - s.requestedAt} first_read_ms=$firstReadMs max_gap_ms=$maxReadGapMs frames=$frames audible_frames=$audibleFrames clipped_frames=$clippedFrames peak_rms_milli=$peakRmsMilli decode_ms=${decodeNanos / 1000000L}")
                 }
                 s.record = null
                 Log.d("StitchASR", "session closed id=${s.id}")
                 try { record?.stop() } catch (_: Exception) {}
+                try { audioEffect?.release() } catch (_: Exception) {}
                 try { record?.release() } catch (_: Exception) {}
                 try { stream?.release() } catch (_: Exception) {}
             }
