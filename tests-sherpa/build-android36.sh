@@ -140,7 +140,7 @@ p.write_text(s)
 p=Path('app/build.gradle');s=p.read_text().replace('fr.carnet.test.sherpa','fr.carnet.elyne')
 s=s.replace('versionCode 20261209','versionCode 20261234').replace('versionName "2.0.4"','versionName "2.0.4-natif18"')
 s=s.replace('dependencies {',"dependencies {\n    implementation 'androidx.webkit:webkit:1.12.1'")
-s=s.replace('android {', "android {\n    packagingOptions { jniLibs { useLegacyPackaging = true; keepDebugSymbols += ['**/libstitch_llama_cli.so'] } }\n",1)
+s=s.replace('android {', "android {\n    androidResources { noCompress += ['safetensors'] }\n    packagingOptions { jniLibs { useLegacyPackaging = true; keepDebugSymbols += ['**/libstitch_llama_cli.so'] } }\n",1)
 p.write_text(s)
 p=Path('app/src/main/AndroidManifest.xml');s=p.read_text().replace('Tess - Essai Sherpa','Mon carnet - Lilo').replace('@mipmap/ic_launcher_round','@drawable/carnet_icon').replace('@mipmap/ic_launcher','@drawable/carnet_icon')
 p.write_text(s)
@@ -187,7 +187,9 @@ if [[ -f "$ROOT/tests-sherpa/test-lilo-conversation.cjs" ]]; then
   node "$ROOT/tests-sherpa/test-lilo-conversation.cjs" "$(pwd)/app/src/main/assets/carnet"
 fi
 chmod +x gradlew
-./gradlew --no-daemon :app:assembleDebug
+# Le modèle Estelle de 672 Mo ne doit pas être compressé en mémoire par AGP.
+# Limiter aussi la concurrence Gradle pour éviter les pics mémoire du runner.
+./gradlew --no-daemon --max-workers=2 '-Dorg.gradle.jvmargs=-Xmx4g -Dfile.encoding=UTF-8' :app:assembleDebug
 mkdir -p "$ROOT/out"
 APK="$ROOT/out/Mon-Carnet-Elyne-Natif.apk"
 cp app/build/outputs/apk/debug/app-debug.apk "$APK"
