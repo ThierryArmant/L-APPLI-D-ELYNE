@@ -7,7 +7,10 @@ const enNormalize=s=>String(s).toLowerCase().replace(/[’‘]/g,"'").replace(/[
 const enLegacyPhrases=["Hello!", "How are you?", "I am fine, thank you.", "How old are you?", "I am nine.", "I am ten.", "I can swim.", "Wednesday", "Tuesday", "library", "Where is the cat? It is under the bed.", "Where do you live?", "She has a bike.", "ship", "sheep", "think", "this", "three", "green", "red", "She likes tennis. Does she like tennis? Yes, she does.", "I am a pupil.", "She has a cat.", "Does she play chess?", "I go to school every day. Yesterday I went to school.", "went", "I did not go.", "I was reading when the phone rang. This book is longer than that one.", "faster", "They were running.", "I have visited London. If it rains, we will stay home.", "however", "therefore", "I have never visited London."];
 let enSpeechTicket=0,enPrivateAudio=null,enPrivateURL=null;
 let enRecognition=null,enRecorder=null,enStream=null,enRecordTimer=null,enPlaybackURL=null,enRecordAudio=null;
+let enLocalSpeaking=false;
+const bundledLanguageVoice=locale=>['en-GB','en-US','es-ES','es-MX'].includes(locale);
 function enStop(){
+ if(enLocalSpeaking&&typeof tessSound!=='undefined'){enLocalSpeaking=false;tessSound.stop()}
  enSpeechTicket++;if(enPrivateAudio){enPrivateAudio.pause();enPrivateAudio=null}if(enPrivateURL){URL.revokeObjectURL(enPrivateURL);enPrivateURL=null}
  if(enRecognition){try{enRecognition.abort()}catch{}enRecognition=null}
  clearTimeout(enRecordTimer);
@@ -25,7 +28,13 @@ function languageAccentSelect(lang){return '<label>Accent <select onchange="lang
 async function enSay(txt,slow=false,host){
  const status=host?.querySelector('.enStatus');
  enStop();try{if(typeof player!=='undefined')player.pause()}catch{}
- const lang=host?.dataset.lang||'en',locale=languageAccent(lang),ticket=enSpeechTicket,idx=lang==='en'&&locale==='en-GB'?enLegacyPhrases.findIndex(v=>enNormalize(v)===enNormalize(txt)):-1;
+ const lang=host?.dataset.lang||'en',locale=languageAccent(lang),ticket=enSpeechTicket;
+ if(globalThis.StitchNative&&typeof tessSound!=='undefined'&&bundledLanguageVoice(locale)){
+  if(!host?.isConnected)return;
+  enLocalSpeaking=true;delete host.dataset.noVoice;
+  tessSound.speak(txt,error=>{if(ticket!==enSpeechTicket)return;enLocalSpeaking=false;if(error)host.dataset.noVoice='1';if(status)status.textContent=error||'À toi !'},message=>{if(ticket===enSpeechTicket&&status)status.textContent=message},{locale,slow});return;
+ }
+ const idx=lang==='en'&&locale==='en-GB'?enLegacyPhrases.findIndex(v=>enNormalize(v)===enNormalize(txt)):-1;
  if(idx>=0&&!languageVoice(window.speechSynthesis?.getVoices()||[],locale)){try{
  const pack=await new Promise((ok,no)=>{const r=indexedDB.open('elyne-audio-v1',1);r.onupgradeneeded=()=>r.result.createObjectStore('packs');r.onerror=()=>no(r.error);r.onsuccess=()=>{const db=r.result,tx=db.transaction('packs','readonly'),get=tx.objectStore('packs').get('voiceB');get.onsuccess=()=>ok(get.result);get.onerror=()=>no(get.error);tx.oncomplete=()=>db.close()}})
  if(ticket!==enSpeechTicket||!host?.isConnected)return;

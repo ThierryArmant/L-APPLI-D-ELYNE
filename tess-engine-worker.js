@@ -2,17 +2,23 @@
  * Aucune donnée ni requête vers un service tiers. */
 'use strict';
 const base=new URL('./tess-local/',self.location.href).href;
-let session,phonemeData,started;
-async function init(){
- if(started)return started;
- started=(async()=>{
+let session,phonemeData,started,loaded,modelConfig;
+const supportedLocales=new Set(['fr-FR','en-GB','en-US','es-ES','es-MX']);
+async function init(locale='fr-FR'){
+ if(!supportedLocales.has(locale))throw Error('Langue non intégrée');
+ if(!started)started=(async()=>{
   importScripts(base+'ort.wasm.min.js',base+'piper_phonemize.js');
   ort.env.wasm.numThreads=1;ort.env.wasm.proxy=false;ort.env.wasm.wasmPaths=base;
-  const [model,config,data]=await Promise.all(['voice.onnx','voice.json','piper_phonemize.data'].map(async name=>{const r=await fetch(base+name);if(!r.ok)throw Error('Pack B3 incomplet : '+name);return name.endsWith('.json')?r.json():r.arrayBuffer()}));
-  phonemeData=data;session=await ort.InferenceSession.create(model,{executionProviders:['wasm']});
-  return config;
+  const r=await fetch(base+'piper_phonemize.data');if(!r.ok)throw Error('Moteur de phonèmes indisponible');phonemeData=await r.arrayBuffer();
  })();
- return started;
+ await started;
+ if(session&&loaded===locale)return modelConfig;
+ if(session){await session.release();session=null;loaded=null}
+ memo.clear();memoBytes=0;
+ const modelBase=locale==='fr-FR'?base:new URL('./language-voices/'+locale+'/',self.location.href).href;
+ const [model,config]=await Promise.all(['voice.onnx','voice.json'].map(async name=>{const r=await fetch(modelBase+name);if(!r.ok)throw Error('Voix locale absente : '+locale);return name.endsWith('.json')?r.json():r.arrayBuffer()}));
+ session=await ort.InferenceSession.create(model,{executionProviders:['wasm']});
+ loaded=locale;modelConfig=config;return config;
 }
 // Le texte affiché reste inchangé : uniquement la lecture est adaptée.
 function spokenText(text){
@@ -26,8 +32,8 @@ function spokenText(text){
   .replace(/\bcm²/g,'centimètres carrés').replace(/\bm²/g,'mètres carrés')
   .replace(/\s+/g,' ').trim();
 }
-function sentences(text){
- return (spokenText(text).match(/[^.!?…]+[.!?…]*|[.!?…]+/g)||[]).flatMap(s=>{
+function sentences(text,locale='fr-FR'){
+ return ((locale==='fr-FR'?spokenText(text):String(text)).match(/[^.!?…]+[.!?…]*|[.!?…]+/g)||[]).flatMap(s=>{
   const parts=[];let current='';for(const word of s.trim().split(' ')){if(current.length+word.length>220&&current){parts.push(current);current=''}current+=(current?' ':'')+word}if(current)parts.push(current);return parts;
  });
 }
@@ -60,12 +66,14 @@ function prosody(sentence,config){
   noiseW:bounded(inf.noise_w,.8,.60,.83),
   pause:question?.18:emph?.14:/[.…]\s*$/.test(sentence)?.13:.08};
 }
-async function renderSentence(sentence,config,stopped){
- const sr=config.audio.sample_rate,hit=cached(sentence);if(hit)return hit.slice(0);
+async function renderSentence(sentence,config,stopped,slow=false,locale='fr-FR'){
+ const key=locale+'|'+slow+'|'+sentence,sr=config.audio.sample_rate,hit=cached(key);if(hit)return hit.slice(0);
  const style=prosody(sentence,config),blocks=[new Float32Array(Math.round(sr*.018))];let length=blocks[0].length;
  for(const ids of await phonemes(sentence,config)){
   if(stopped())return null;
-  const result=await session.run({input:new ort.Tensor('int64',BigInt64Array.from(ids,BigInt),[1,ids.length]),input_lengths:new ort.Tensor('int64',BigInt64Array.of(BigInt(ids.length)),[1]),scales:new ort.Tensor('float32',Float32Array.of(style.noise,style.length,style.noiseW),[3]),sid:new ort.Tensor('int64',BigInt64Array.of(0n),[1])});
+  const feeds={input:new ort.Tensor('int64',BigInt64Array.from(ids,BigInt),[1,ids.length]),input_lengths:new ort.Tensor('int64',BigInt64Array.of(BigInt(ids.length)),[1]),scales:new ort.Tensor('float32',Float32Array.of(style.noise,style.length*(slow?1.24:1),style.noiseW),[3])};
+  if(session.inputNames.includes('sid'))feeds.sid=new ort.Tensor('int64',BigInt64Array.of(BigInt(locale==='es-ES'?(config.speaker_id_map?.F??1):0)),[1]);
+  const result=await session.run(feeds);
   if(stopped())return null;const pcm=result.output.data;blocks.push(pcm);length+=pcm.length;
  }
  const pause=new Float32Array(Math.round(sr*style.pause));blocks.push(pause);length+=pause.length;
@@ -74,25 +82,25 @@ async function renderSentence(sentence,config,stopped){
  const gain=Math.min(1.35,.86/peak);
  for(let i=0;i<out.length;i++)out[i]*=gain;
  // En mémoire vive seulement : les réponses fréquentes sont réutilisables.
- remember(sentence,out.buffer.slice(0));return out.buffer;
+ remember(key,out.buffer.slice(0));return out.buffer;
 }
-async function speak(text,id){
- const config=await init(),sr=config.audio.sample_rate,stopped=()=>cancelled.has(id);
- for(const sentence of sentences(text)){
+async function speak(text,id,locale='fr-FR',slow=false){
+ const config=await init(locale),sr=config.audio.sample_rate,stopped=()=>cancelled.has(id);
+ for(const sentence of sentences(text,locale)){
   if(stopped())break;
-  const pcm=await renderSentence(sentence,config,stopped);
+  const pcm=await renderSentence(sentence,config,stopped,slow,locale);
   if(stopped()||!pcm)break;
   self.postMessage({type:'chunk',id,sampleRate:sr,pcm},[pcm]);
  }
 }
 let queue=Promise.resolve(),current=null;const queued=new Set();
-self.onmessage=e=>{const {id,text,type}=e.data;
+self.onmessage=e=>{const {id,text,type,locale='fr-FR',slow=false}=e.data;
  if(type==='cancel'){if(current===id||queued.has(id))cancelled.add(id);return}
  if(type!=='warmup')queued.add(id);
  queue=queue.then(async()=>{
   if(type==='warmup'){try{await init();self.postMessage({type:'warmup'})}catch(e){self.postMessage({type:'warmup',error:String(e.message||e)})}return}
   queued.delete(id);current=id;
-  try{if(!cancelled.has(id))await speak(text,id);self.postMessage({type:'done',id,cancelled:cancelled.has(id)})}
+  try{if(!cancelled.has(id))await speak(text,id,locale,slow);self.postMessage({type:'done',id,cancelled:cancelled.has(id)})}
   catch(e){self.postMessage({type:'done',id,error:String(e.message||e)})}
   finally{cancelled.delete(id);current=null}
  });

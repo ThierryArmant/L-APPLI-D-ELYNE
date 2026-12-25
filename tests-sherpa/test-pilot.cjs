@@ -178,3 +178,5 @@ assert.equal(context.wake.match('Lilou'),'');assert.equal(context.wake.match('Li
  console.log('LV1/LV2 : voix locales, accents distincts, exercices espagnols et orthographe : OK');
 })();
 (async()=>{assert.equal(await context.asr.available({processLocally:true,langs:['en-GB']}),'unavailable');assert.equal(await context.asr.available({processLocally:true,langs:['es-ES']}),'unavailable');assert.equal(await context.asr.available({processLocally:true,langs:['fr-FR']}),'available')})().catch(e=>{console.error(e);process.exitCode=1});
+
+assert.ok(read('tess-engine-worker.js').includes("config.speaker_id_map?.F??1"));assert.ok(read('tess-sound.js').includes('locale:job.locale'));assert.ok(read('english-course.js').includes('bundledLanguageVoice(locale)'));console.log('Modèles de voix distincts : sélection de langue, vitesse et locutrice espagnole : OK');

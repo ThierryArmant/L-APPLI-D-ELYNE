@@ -45,13 +45,13 @@ const tessSound=(()=>{
    const gain=context.createGain();gain.gain.value=.8;node.connect(gain);gain.connect(context.destination);
    node.playbackRate.value=1;const at=Math.max(context.currentTime+.012,job.endAt||0);job.endAt=at+buffer.duration;
    job.nodes.add(node);node.onended=()=>{job.nodes.delete(node);maybeEnd(job)};
-   node.start(at);if(!job.started){job.started=true;console.info('StitchVoice: première phrase prête après '+Math.round(performance.now()-job.startTime)+' ms');indicator('replying');job.status?.('Voix B3 · hors connexion')}
+   node.start(at);if(!job.started){job.started=true;console.info('StitchVoice: première phrase prête après '+Math.round(performance.now()-job.startTime)+' ms');indicator('replying');job.status?.('Voix locale · hors connexion')}
   }catch{end(job,'La lecture audio a échoué.')}
  }
  // Précharge uniquement les modèles locaux déjà installés, sans requête de parole.
  function ensureWorker(){
   if(worker)return;
-  worker=new Worker(root+'tess-engine-worker.js?v=79');warmed=false;
+  worker=new Worker(root+'tess-engine-worker.js?v=81');warmed=false;
   worker.onmessage=e=>{
    const d=e.data;
    if(d.type==='warmup'){if(d.error&&!active){worker?.terminate();worker=null;warmed=false}return}
@@ -69,11 +69,11 @@ const tessSound=(()=>{
  function dispatch(){
   if(inFlight!==null||!pending)return;
   const job=pending;pending=null;if(active!==job)return;
-  try{ensureWorker();inFlight=job.id;warmed=true;worker.postMessage({id:job.id,text:job.text})}
+  try{ensureWorker();inFlight=job.id;warmed=true;worker.postMessage({id:job.id,text:job.text,locale:job.locale,slow:job.slow})}
   catch{inFlight=null;end(job,'Moteur B3 indisponible.')}
  }
- function speak(text,done,status){
-  stop();unlock();const job={id:++sequence,text:String(text||'').trim().slice(0,2000),done,status,nodes:new Set(),rendered:false,started:false,endAt:0,startTime:performance.now()};active=job;indicator('thinking');
+ function speak(text,done,status,options={}){
+  stop();unlock();const job={id:++sequence,locale:options.locale||'fr-FR',slow:!!options.slow,text:String(text||'').trim().slice(0,2000),done,status,nodes:new Set(),rendered:false,started:false,endAt:0,startTime:performance.now()};active=job;indicator('thinking');
   installed().then(ok=>{
    if(active!==job)return;if(!ok){end(job,'Installe la voix B3 pour écouter Tess.');return}
    if(!context){end(job,'Audio local indisponible.');return}

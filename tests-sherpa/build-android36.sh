@@ -96,7 +96,7 @@ p.write_text(s)
 # Le code HTML conserve ses ressources et contrôles locaux.
 # Interdiction réseau au niveau du manifeste et de la WebView.
 p=Path('app/build.gradle');s=p.read_text().replace('fr.carnet.test.sherpa','fr.carnet.elyne')
-s=s.replace('versionCode 20261209','versionCode 20261219').replace('versionName "2.0.4"','versionName "2.0.4-natif7"')
+s=s.replace('versionCode 20261209','versionCode 20261220').replace('versionName "2.0.4"','versionName "2.0.4-natif8"')
 s=s.replace('dependencies {',"dependencies {\n    implementation 'androidx.webkit:webkit:1.12.1'")
 s=s.replace('android {', "android {\n    packagingOptions { jniLibs { useLegacyPackaging = true; keepDebugSymbols += ['**/libstitch_llama_cli.so'] } }\n",1)
 p.write_text(s)
@@ -107,6 +107,23 @@ icon.mkdir(parents=True,exist_ok=True)
 shutil.copy2(root/'carnet192.png',icon/'carnet_icon.png')
 shutil.copy2(root/'tests-sherpa/PilotActivity.kt',Path('app/src/main/java/com/k2fsa/sherpa/onnx/MainActivity.kt'))
 PY
+# Voix pédagogiques intégrées : modèles Piper publics, version stable et fiches de licence.
+VOICE_ROOT=app/src/main/assets/carnet/language-voices
+download_voice() {
+  local locale="$1" model="$2" tag="$3"
+  local dest="$VOICE_ROOT/$locale" base="https://huggingface.co/rhasspy/piper-voices/resolve/v1.0.0/$model"
+  mkdir -p "$dest"
+  curl --fail --location --retry 3 "$base/$tag.onnx" -o "$dest/voice.onnx"
+  curl --fail --location --retry 3 "$base/$tag.onnx.json" -o "$dest/voice.json"
+  curl --fail --location --retry 3 "$base/MODEL_CARD" -o "$dest/MODEL_CARD"
+  test "$(wc -c < "$dest/voice.onnx")" -gt 10000000
+  python -m json.tool "$dest/voice.json" >/dev/null
+}
+download_voice en-GB en/en_GB/alba/medium en_GB-alba-medium
+download_voice en-US en/en_US/amy/medium en_US-amy-medium
+download_voice es-ES es/es_ES/sharvard/medium es_ES-sharvard-medium
+download_voice es-MX es/es_MX/ald/medium es_MX-ald-medium
+printf '%s\n' 'Piper voice models: https://huggingface.co/rhasspy/piper-voices (v1.0.0), model cards in each locale directory. Female speaker F selected for sharvard.' > "$VOICE_ROOT/NOTICE.txt"
 for file in app/src/main/assets/carnet/*.js; do node --check "$file"; done
 node "$ROOT/tests-sherpa/test-pilot.cjs" "$(pwd)/app/src/main/assets/carnet"
 chmod +x gradlew
