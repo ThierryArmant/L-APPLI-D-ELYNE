@@ -2,7 +2,7 @@
 const tessRecognition=(()=>{
  let active=null,seq=0;
  const native=globalThis.StitchNative;
- const send=(action,id,lang,wake=false)=>native?.postMessage(JSON.stringify({action,id,...(lang?{lang,wake}: {})}));
+ const send=(action,id,lang,wake=false)=>native?.postMessage(JSON.stringify({action,id,...(lang?{lang,wake,bridge:'14'}: {})}));
  class Recognition {
   constructor(){this.processLocally=true;this.lang='fr-FR';this.continuous=true;this.interimResults=true;this.maxAlternatives=1;this.wakeKeyword=false;this._id='';this._finals=[];}
   start(){if(active){active.abort()}this._id=Date.now().toString(36)+'-'+(++seq);this._finals=[];active=this;send('start',this._id,this.lang,this.wakeKeyword)}

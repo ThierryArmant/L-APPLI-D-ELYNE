@@ -1,0 +1,28 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Lilo V14</title><style>body{font:18px system-ui;margin:3rem;max-width:40rem;color:#203449}button{padding:.8rem 1.2rem;font:inherit}</style></head><body><h1>Lilo · V14</h1><p id="status" role="status">Vérification des fichiers de cette version…</p><button id="retry" hidden>Réessayer</button><script>
+(async()=>{
+ const status=document.getElementById('status'),retry=document.getElementById('retry');
+ const root=new URL('/assets/carnet/',location.origin).href,expected=new URL('sw.js?native=14',root).href;
+ retry.onclick=()=>location.reload();
+ try {
+  if(!navigator.serviceWorker)throw Error('Moteur hors connexion indisponible');
+  // La page de démarrage est volontairement hors de la portée de l'ancien worker.
+  // Les progrès, devoirs, IndexedDB et packs de voix ne sont jamais effacés.
+  let reg=await navigator.serviceWorker.getRegistration(root);
+  if(reg&&reg.scope===root&&reg.active?.scriptURL===expected&&reg.active.state==='activated'&&!reg.installing&&!reg.waiting){
+   location.replace(root+'index.html');return;
+  }
+  if(reg&&reg.scope===root)await reg.unregister();
+  status.textContent='Préparation de la nouvelle version. Tes données restent conservées…';
+  reg=await navigator.serviceWorker.register(expected,{scope:root,updateViaCache:'none'});
+  await new Promise((resolve,reject)=>{
+   const start=Date.now();
+   const poll=()=>{
+    if(reg.active?.scriptURL===expected&&reg.active.state==='activated'){resolve();return}
+    if(Date.now()-start>120000){reject(Error('Préparation trop longue'));return}
+    setTimeout(poll,250);
+   };poll();
+  });
+  location.replace(root+'index.html');
+ }catch(e){status.textContent='Impossible de préparer la V14. '+String(e.message||e)+'. Tes données sont conservées.';retry.hidden=false}
+})();
+</script></body></html>

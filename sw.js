@@ -1,4 +1,4 @@
-const root=self.registration.scope,prefix='renard:'+root+':',version='86-natif13',name=prefix+version
+const root=self.registration.scope,prefix='renard:'+root+':',version='87-natif14',name=prefix+version
 const files=['index.html','college.html','app.webmanifest','carnet192.png','carnet512.png','carnet64.png','stories.webp','cards.webp','epoques.webp','french.js','history.js','lab.js','adapt.js','levels.js','lessons.js','dico.js','videos.js','family.js','dictation.js','homework.js','profile-lock.js','safety.js','english-voices.js','english-course.js','spanish-course.js','foundation-math.js','fluence.js','cycle4-maths.js','music-library.js','stitch-avatar.webp','tess-indicator.js','tess-local-asr.js','music-voice.js','tess-study.js','stitch-knowledge.js','stitch-remediation.js','stitch-dialogue.js','tess-tutor.js','tess-sound.js','tess-wake.js','tess-engine-worker.js','tess-day.js','classics/perrault-0.json','classics/perrault-1.json','classics/perrault-2.json','classics/perrault-3.json','classics/perrault-4.json','classics/fables-0.json','classics/fables-1.json','classics/fables-2.json','classics/fables-3.json','classics/fables-4.json','classics/fables-5.json','classics/fables-6.json','classics/fables-7.json','classics/fables-8.json','classics/fables-9.json','classics/fables-10.json','classics/fables-11.json','classics/fables-12.json','classics/fables-13.json','classics/fables-14.json','classics/fables-15.json','classics/fables-16.json','classics/fables-17.json','classics/fables-18.json','classics/fables-19.json','classics/fables-20.json','classics/fables-21.json','classics/fables-22.json','classics/fables-23.json','classics/fables-24.json','classics/fables-25.json','classics/fables-26.json','classics/fables-27.json','classics/nuits-0.json','classics/nuits-1.json','classics/nuits-2.json','bd/ep01-00.webp','bd/ep01-01.webp','bd/ep01-02.webp','bd/ep01-03.webp','bd/ep01-04.webp','bd/ep02-00.webp','bd/ep02-01.webp','bd/ep02-02.webp','bd/ep02-03.webp','bd/ep02-04.webp','bd/ep02-05.webp','bd/ep02-06.webp','bd/ep03-00.webp','bd/ep03-01.webp','bd/ep03-02.webp','bd/ep03-03.webp','bd/ep03-04.webp','bd/ep03-05.webp','bd/ep03-06.webp','bd/ep03-07.webp','bd/ep03-08.webp','bd/ep04-00.webp','bd/ep04-01.webp','bd/ep04-02.webp','bd/ep04-03.webp','bd/ep04-04.webp','bd/ep04-05.webp','bd/ep04-06.webp','bd/ep04-07.webp','bd/ep05-00.webp','bd/ep05-01.webp','bd/ep05-02.webp','bd/ep05-03.webp','bd/ep05-04.webp','bd/ep05-05.webp','bd/ep06-00.webp','bd/ep06-01.webp','bd/ep06-02.webp','bd/ep06-03.webp','bd/ep06-04.webp','bd/ep06-05.webp','bd/ep06-06.webp','bd/ep06-07.webp','bd/ep06-08.webp','bd/ep06-09.webp','bd/ep06-10.webp',...Array.from({length:40},(_,i)=>'audio/'+String(i+1).padStart(2,'0')+'.mp3')]
 const url=f=>new URL(f,root).href
 async function download(cache,f,signal){
@@ -39,7 +39,11 @@ async function prepare(report){
  await Promise.all(Array.from({length:5},work))
  return status(true)
 }
+const nativeAPK=new URL(root).hostname==='appassets.androidplatform.net';
 self.addEventListener('install',e=>e.waitUntil((async()=>{
+ // Android fournit déjà tous les fichiers statiques de l’APK sur disque.
+ // Le worker ne met en cache que les packs vocaux explicitement installés.
+ if(nativeAPK){await self.skipWaiting();return}
  const pages=await self.clients.matchAll({type:'window',includeUncontrolled:true})
  const notify=data=>{for(const p of pages)if(p.url.startsWith(root))p.postMessage(data)}
  const result=await prepare(notify)
@@ -63,6 +67,7 @@ self.addEventListener('message',e=>{
  }
 })
 async function serve(req,f){
+ if(nativeAPK)return fetch(req,{cache:'no-store'});
  const cache=await caches.open(name)
  const r=await cache.match(url(f))
  if(!r)return fetch(req)
@@ -146,7 +151,7 @@ self.addEventListener('fetch',e=>{
  if(f==='tess-engine-worker.js'){
   e.respondWith((async()=>{const response=await serve(req,f),headers=new Headers(response.headers);headers.set('Content-Security-Policy',"default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; connect-src 'self'; worker-src 'none'");return new Response(response.body,{status:response.status,headers})})());return
  }
- if(files.includes(f))e.respondWith(serve(req,f))
+ if(files.includes(f)&&!nativeAPK)e.respondWith(serve(req,f))
 })
 
 

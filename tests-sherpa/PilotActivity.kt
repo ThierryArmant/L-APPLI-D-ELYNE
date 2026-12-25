@@ -29,7 +29,7 @@ import java.util.concurrent.Executors
 import kotlin.math.sqrt
 
 private const val HOST = "appassets.androidplatform.net"
-private const val HOME = "https://appassets.androidplatform.net/assets/carnet/index.html"
+private const val HOME = "https://appassets.androidplatform.net/assets/lilo-start-v14.html"
 private const val MIC = 200
 private const val PICK = 201
 private const val AI_PICK = 202
@@ -51,14 +51,14 @@ class MainActivity : AppCompatActivity() {
     private var pending: Session? = null
     private var current: Session? = null
     @Volatile private var foreground = false
-    private class Session(val id: String, val reply: JavaScriptReplyProxy, val language: String = "fr", val wake: Boolean = false) {
+    private class Session(val id: String, val reply: JavaScriptReplyProxy, val language: String = "fr", val wake: Boolean = false, val bridge: String = "legacy") {
         @Volatile var stop = false
         @Volatile var abort = false
         @Volatile var record: AudioRecord? = null
     }
     private fun local(uri: Uri): Boolean =
         uri.scheme == "https" && uri.host == HOST && uri.port == -1 &&
-            uri.path?.startsWith("/assets/carnet/") == true
+            (uri.path?.startsWith("/assets/carnet/") == true || uri.path == "/assets/lilo-start-v14.html")
     private fun denied() = WebResourceResponse("text/plain", "UTF-8", 404, "Not Found",
         emptyMap(), ByteArrayInputStream(byteArrayOf()))
     override fun onCreate(state: Bundle?) {
@@ -85,6 +85,7 @@ class MainActivity : AppCompatActivity() {
         web.settings.apply {
             javaScriptEnabled = true
             domStorageEnabled = true
+            cacheMode = WebSettings.LOAD_NO_CACHE
             allowFileAccess = false
             allowContentAccess = true
             mixedContentMode = WebSettings.MIXED_CONTENT_NEVER_ALLOW
@@ -131,7 +132,7 @@ class MainActivity : AppCompatActivity() {
                     when (obj.getString("action")) {
                         "start" -> {
                             val lang = obj.optString("lang", "fr").lowercase().substringBefore('-')
-                            if (lang in setOf("fr","en","es")) begin(Session(id, reply, lang,obj.optBoolean("wake",false)))
+                            if (lang in setOf("fr","en","es")) begin(Session(id, reply, lang,obj.optBoolean("wake",false),obj.optString("bridge","legacy").take(12)))
                         }
                         "wakeDiagnostic" -> {
                             val event = obj.optString("event")
@@ -356,7 +357,7 @@ class MainActivity : AppCompatActivity() {
                 if (s.stop) return@execute
                 require(audio.recordingState == AudioRecord.RECORDSTATE_RECORDING)
                 send(s,"start")
-                Log.d("StitchASR", "session start id=${s.id} mode="+(if(s.wake) "wake" else "dialogue"))
+                Log.d("StitchASR", "session start id=${s.id} mode="+(if(s.wake) "wake" else "dialogue")+" bridge="+s.bridge)
                 var lastPulse = SystemClock.elapsedRealtime()
                 var lastLog = lastPulse
                 var received = 0L

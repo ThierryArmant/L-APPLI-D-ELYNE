@@ -1265,7 +1265,7 @@ const originalSmallSteps=smallSteps;smallSteps=function(){if(cur[5]==='Fractions
 <div id=songs></div>
 <p><small>Choisis des fichiers audio de cet appareil. Ils restent dans ce navigateur pour ton profil. Garde les originaux. Effacer les données du site efface aussi les playlists.</small></p>
 </dialog>
-<script src="music-library.js?v=43"></script><script src="tess-indicator.js?v=75"></script><script src="tess-local-asr.js?v=83"></script><script src="music-voice.js?v=78"></script><script src="tess-study.js?v=67"></script><script src="stitch-knowledge.js?v=4"></script><script src="tess-wake.js?v=78"></script><script src="tess-day.js?v=70"></script><script src="tess-sound.js?v=81"></script><script src="stitch-remediation.js?v=1"></script><script src="stitch-dialogue.js?v=1"></script><script src="tess-tutor.js?v=78"></script><script>
+<script src="music-library.js?v=43"></script><script src="tess-indicator.js?v=75"></script><script src="tess-local-asr.js?v=84"></script><script src="music-voice.js?v=78"></script><script src="tess-study.js?v=67"></script><script src="stitch-knowledge.js?v=4"></script><script src="tess-wake.js?v=79"></script><script src="tess-day.js?v=70"></script><script src="tess-sound.js?v=81"></script><script src="stitch-remediation.js?v=1"></script><script src="stitch-dialogue.js?v=1"></script><script src="tess-tutor.js?v=78"></script><script>
 const leisure=(()=>{
  const ui=id=>document.getElementById(id),box=ui('fun'),audio=new Audio();
  const schoolSession=stitchKnowledge.createSession()
@@ -1874,9 +1874,11 @@ const leisure=(()=>{
  const bar=$('#offlineProgress'),details=$('#offlineFiles')
  async function check(){
   if(verify.disabled)return
+  if(typeof globalThis.StitchNative!=='undefined'){state.textContent='Version Android V14 · fichiers fournis par l’APK, hors connexion.';bar.hidden=true;install.hidden=true;update.hidden=true;return}
   if(!('serviceWorker' in navigator)){state.textContent='Ce navigateur ne permet pas la préparation hors connexion.';bar.hidden=true;return}
   verify.disabled=true;ready=false;controls()
   const sw=navigator.serviceWorker
+  const swScript=typeof globalThis.StitchNative!=='undefined'?'./sw.js?native=14':'./sw.js';
   let timer,port,closed=false,phase='Démarrage du mode hors connexion',last='',installing=true
   function display(){state.textContent=phase+'… '+last}
   bar.removeAttribute('value');details.hidden=true;details.textContent=''
@@ -1895,13 +1897,13 @@ const leisure=(()=>{
    timer=setTimeout(()=>reject(Error('Délai de 120 s atteint pendant la phase « '+phase+' ».')),120000)
   })
   function onInstall(e){
-   if(!installing||e.data?.type!=='offline-v9'||e.source?.scriptURL!==new URL('./sw.js',location.href).href)return
+   if(!installing||e.data?.type!=='offline-v9'||e.source?.scriptURL!==new URL(swScript,location.href).href)return
    phase='Téléchargement';progress(e.data)
    if(e.data.final&&e.data.missing.length)fail(Error('Téléchargement incomplet.'))
   }
   sw.addEventListener('message',onInstall)
   async function run(){
-   const registration=await sw.register('./sw.js',{updateViaCache:'none'})
+   const registration=await sw.register(swScript,{updateViaCache:'none'})
    if(closed)return
    reg=registration
    function watch(){reg.installing?.addEventListener('statechange',()=>setTimeout(controls,100))}
