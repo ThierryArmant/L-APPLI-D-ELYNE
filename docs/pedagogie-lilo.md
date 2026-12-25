@@ -30,6 +30,20 @@ Les textes sont originaux. Aucun manuel, dictionnaire ou encyclopédie n'a été
 - Quiz : une réponse juste est acceptée avec ou sans article, en lettres ou en chiffres.
 - Les commandes (musique, leçons, retour) ne sont pas interceptées.
 
+## Récits explicites
+72 fiches ont un champ `recit` : une histoire complète, en phrases simples, lue en entier par la réponse directe. `search` le renvoie aussi (900 caractères au plus). Pour ces questions, préférer le récit à un résumé trop court.
+
+## Dessins
+Les 1 309 fiches ont une illustration, dessinée en SVG sur la tablette. Aucune image téléchargée, aucun appel réseau, aucun texte du modèle dans les dessins.
+- `liloDessins.draw(card)` renvoie le SVG ; `liloDessins.render(host, card)` l'insère. `stitchKnowledge.show` l'appelle déjà.
+- 64 scènes avec personnages, reprises par d'autres fiches de la même période ; planètes, constellations, cartes simplifiées, frises, corps humain, schémas de maths, phrases en couleurs.
+- `liloLoupe.ouvrir(card)` : plein écran, zoom au doigt, boutons, clavier. Pour Saturne : plongée animée jusqu'aux grains de glace. C'est une image de synthèse.
+- Si `liloVisuals` (photos de la NASA) est présent, la photo passe en premier pour Saturne et le voyage reste proposé.
+- Pendant un quiz, l'image est masquée (`quiz:true`), car elle pourrait donner la réponse.
+- `prefers-reduced-motion` coupe les animations.
+- Les scènes sont imaginées : costumes et décors sont simplifiés, les visages ne sont pas des portraits. Les cartes ne sont pas à l'échelle.
+- Les émojis dépendent de la police de la tablette : à vérifier sur l'appareil.
+
 ## Étiquettes trompeuses
 Les fiches du collège et d'anglais de la V15 portent des étiquettes internes (« Mesurer l'espace occupé », « culture », « questions »). « C'est quoi l'espace » ouvrait donc « Aires et volumes », et cette fiche partait au modèle comme source. Une étiquette seule ne suffit plus : le titre doit aussi correspondre.
 Les rois se comprennent sous toutes leurs formes : « Louis XIV », « Louis 14 », « Louis quatorze ».
@@ -43,7 +57,7 @@ Cette détection repose sur des tournures précises : elle peut en manquer. **Le
 
 - 233 formulations d'enfants, 19 commandes, 10 questions sans réponse, 8 confidences.
 - Chaque fiche se retrouve par son titre, et chaque réponse de référence est acceptée dans son quiz.
-- Comparaison avec la V15 sur 7 940 demandes : aucune réponse existante modifiée ; 4 questions sans réponse en ont désormais une.
+- Comparaison avec la V15 sur 7 940 demandes : les seules réponses modifiées sont celles de 3 anciennes fiches qui racontent désormais un récit complet ; 4 questions sans réponse en ont désormais une.
 - Deux essais de 40 questions non préparées : environ 6 sur 10, puis 7 sur 10 avec une source utile. Les trous repérés ont ensuite été comblés. Il en reste forcément d'autres.
 
 Ces tests sont logiciels. Ils ne mesurent ni la reconnaissance vocale, ni les réponses réelles de Ministral, ni la vitesse sur la tablette.
