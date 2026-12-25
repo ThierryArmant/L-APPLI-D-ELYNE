@@ -153,6 +153,7 @@ download_voice es-MX es/es_MX/ald/medium es_MX-ald-medium
 printf '%s\n' 'Piper voice models: https://huggingface.co/rhasspy/piper-voices (v1.0.0), model cards in each locale directory. SIWIS French candidate (dataset CC-BY 4.0, model card included); female speaker F selected for sharvard.' > "$VOICE_ROOT/NOTICE.txt"
 for file in app/src/main/assets/carnet/*.js; do node --check "$file"; done
 node "$ROOT/tests-sherpa/test-remediation.cjs" "$(pwd)/app/src/main/assets/carnet"
+node "$ROOT/tests-sherpa/test-lilo-visuals.cjs" "$(pwd)/app/src/main/assets/carnet"
 node "$ROOT/tests-sherpa/test-savoirs.cjs" "$(pwd)/app/src/main/assets/carnet"
 node "$ROOT/tests-sherpa/test-dialogue.cjs" "$(pwd)/app/src/main/assets/carnet"
 node "$ROOT/tests-sherpa/test-lilo-guided.cjs" "$(pwd)/app/src/main/assets/carnet"

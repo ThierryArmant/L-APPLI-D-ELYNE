@@ -115,7 +115,7 @@ const tessTutor=(()=>{
   const q=norm(raw).replace(/^(?:lilo|lilou|stitch|tess)\b\s*/,'');
   if(!/^(?:c est quoi|qu est ce|que signifie|que veut dire|explique|pourquoi|comment|qui est|combien)\b/.test(q)||typeof stitchKnowledge==='undefined')return null;
   const c=stitchKnowledge.find(q,grade);
-  return c?.rule?{text:c.rule,subject:c.s,title:c.title}:null;
+  return c?.rule?{text:c.rule,subject:c.s,title:c.title,card:c}:null;
  }
  const notify=()=>document.dispatchEvent(new Event("tessTutorState"));
  const busy=()=>!!(state&&(state.listening||state.speaking));
@@ -133,7 +133,7 @@ const tessTutor=(()=>{
  function mount({host,topic,subject,grade='CM2',question,markHelp,isDone,safe,beforeSpeak=()=>{},soundAllowed=()=>true,daily=()=>null,guide=null,onExit=null,oralAnswer=null,questionHint=()=>'',correction=()=>'',onNext=null,profileScope=null}){
   const guided=pendingGuide;pendingGuide=false;unmount();if(!host)return;
   const section=document.createElement('section');section.className='tessTutor';section.setAttribute('aria-label','Lilo, aide pédagogique');
-  section.innerHTML='<div class="tessTutorHead"><strong>🎧 Lilo</strong><small>Je t’aide à trouver par toi-même.</small></div><div class="tessActions"><button type="button" class="tessListen" aria-pressed="false">🎙 Parler à Lilo</button><button type="button" class="tessRead">🔊 Relire</button><button type="button" class="tessHint">💡 Un indice</button><button type="button" class="tessExit">■ Quitter l’exercice</button></div><p class="tessStatus" role="status" aria-live="polite">Dis-moi où tu bloques.</p><form class="tessForm"><input maxlength="180" aria-label="Écris à Lilo" placeholder="Je ne comprends pas…"><button type="submit">Envoyer</button></form><div class="tessFoot"><label><input class="tessSpeak" type="checkbox" checked> Réponse vocale</label><button class="tessSetup" type="button" hidden>Installer le français hors connexion</button></div><button type="button" class="tessVoiceInstall">Installer la voix B3</button><small class="tessB3Info"></small><small class="tessVoiceInfo" role="status" aria-live="polite"></small><small class="tessDailyInfo"></small>';
+  section.innerHTML='<div class="tessTutorHead"><strong>🎧 Lilo</strong><small>Je t’aide à trouver par toi-même.</small></div><div class="tessActions"><button type="button" class="tessListen" aria-pressed="false">🎙 Parler à Lilo</button><button type="button" class="tessRead">🔊 Relire</button><button type="button" class="tessHint">💡 Un indice</button><button type="button" class="tessExit">■ Quitter l’exercice</button></div><p class="tessStatus" role="status" aria-live="polite">Dis-moi où tu bloques.</p><div class="tessSideVisual" hidden></div><form class="tessForm"><input maxlength="180" aria-label="Écris à Lilo" placeholder="Je ne comprends pas…"><button type="submit">Envoyer</button></form><div class="tessFoot"><label><input class="tessSpeak" type="checkbox" checked> Réponse vocale</label><button class="tessSetup" type="button" hidden>Installer le français hors connexion</button></div><button type="button" class="tessVoiceInstall">Installer la voix B3</button><small class="tessB3Info"></small><small class="tessVoiceInfo" role="status" aria-live="polite"></small><small class="tessDailyInfo"></small>';
   host.insertAdjacentElement('afterend',section);
   const el=x=>section.querySelector(x),status=el('.tessStatus'),listen=el('.tessListen'),setup=el('.tessSetup');
   const st={section,status,speak:el('.tessSpeak'),voiceInfo:el('.tessVoiceInfo'),safe,markHelp,isDone,beforeSpeak,soundAllowed,kind:category(topic,subject,question()),topic,subject,grade,question,questionHint,correction,onNext,guided,profileScope,hint:0,engaged:guided,phase:'start',confirmHelp:false};
@@ -178,6 +178,7 @@ const tessTutor=(()=>{
    if(isDone()){const side=sideQuestion(text,grade);if(side){say(side.text+' Dis « question suivante » quand tu es prête.',true);return}say('Tu peux dire « question suivante » ou me poser une question.',true);return}
    const side=sideQuestion(text,grade);
    if(side&&norm(side.subject)!==norm(st.subject)&&st.safe(side.text)){
+    const visual=el('.tessSideVisual');if(visual?.replaceChildren)stitchKnowledge.show(visual,{card:side.card});
     if(trySideChat(text,side))return;say(side.text+' Reprenons notre exercice. '+question(),true);return;
    }
    if(type==='read'){say(question(),true);return}
@@ -215,7 +216,7 @@ const tessTutor=(()=>{
  }
  function feedback(ok,finished){
   if(!state)return false;
-  const engaged=state.engaged;state.micro.cancel();
+  const engaged=state.engaged;state.micro.cancel();const visual=state.section.querySelector('.tessSideVisual');if(visual?.replaceChildren&&typeof stitchKnowledge!=='undefined')stitchKnowledge.show(visual,null);
   if(finished&&!state.guided){for(const b of state.section.querySelectorAll('button,input'))b.disabled=true;}
   if(!engaged)return false;
   if(ok){say('Bravo, tu as réussi ! '+(state.guided?'Dis « question suivante » quand tu es prête.':'Tu peux expliquer comment tu as trouvé.'),true)}
