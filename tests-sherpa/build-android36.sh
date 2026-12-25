@@ -161,6 +161,7 @@ node "$ROOT/tests-sherpa/test-lilo-guided.cjs" "$(pwd)/app/src/main/assets/carne
 node "$ROOT/tests-sherpa/test-native-update.cjs" "$(pwd)/app/src/main/assets/carnet"
 node "$ROOT/tests-sherpa/test-lilo-persistence.cjs" "$(pwd)/app/src/main/assets/carnet"
 node "$ROOT/tests-sherpa/test-lilo-learning.cjs" "$(pwd)/app/src/main/assets/carnet"
+node "$ROOT/tests-sherpa/test-lilo-classroom.cjs" "$(pwd)/app/src/main/assets/carnet"
 node "$ROOT/tests-sherpa/test-pilot.cjs" "$(pwd)/app/src/main/assets/carnet"
 if [[ -f "$ROOT/tests-sherpa/test-lilo-conversation.cjs" ]]; then
   node "$ROOT/tests-sherpa/test-lilo-conversation.cjs" "$(pwd)/app/src/main/assets/carnet"

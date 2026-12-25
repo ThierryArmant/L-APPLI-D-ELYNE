@@ -9,3 +9,9 @@ Base : intégration V17 3f791eb. Ne modifie pas les connaissances de Claude ni l
 - Assistant illustré : écran large, support à gauche, explication à droite ; en portrait, une colonne. En présence d'un support, le lecteur musical est masqué, sans supprimer son DOM ni sa bibliothèque. Les contrôles d'écoute/arrêt sont conservés.
 - Tests Node : toutes les suites V17 et nouvelle suite test-lilo-learning. Pas de compilation Android ni de test visuel réel sur cette branche. Chromium local indisponible. Vérifier la lisibilité, zoom, arrêt, accès musique, sauvegarde vers fichier et maintien du profil sur Lenovo.
 - Pour intégration : conserver les modifications de GPT Pro dans PilotActivity.kt ; changements de ce lot limités à EXPORT_PICK, variable exportRequest, traitement exportJson et résultat de sélection. Conserver LiloStore/whitelist, scripts et tests, choisir le cache/version définitifs V18. Ne pas déclencher un nouvel APK intermédiaire.
+
+## Pages d'exercices (retour photo tablette)
+- Sur CM2 et collège, largeur utile augmentée en paysage; deux zones réelles, question/consigne/réponses/correction à gauche, tuteur existant et outils à droite. En portrait une colonne. Les identifiants, callbacks et données pédagogiques restent inchangés.
+- Niveau compact dans la barre de question, progression de la série juste après; trois choix de difficulté de hauteur égale et texte lisible, une colonne sur petit écran. Corrections ordonnées en étapes numérotées. L'indice écrit est distinct de l'indice de Lilo.
+- Aucun indice visuel n'est ajouté automatiquement à une question si cela risque d'en révéler la réponse. Les illustrations pédagogiques restent disponibles dans Lilo et les leçons.
+- test-lilo-classroom simule les sorties HTML des deux fonctions d'exercice et vérifie structure, emplacement des aides et syntaxe. Toutes les suites Node passent. Aspect réel à valider sur Lenovo, notamment petits écrans et opérations posées.
