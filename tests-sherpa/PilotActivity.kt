@@ -48,13 +48,21 @@ class MainActivity : AppCompatActivity() {
         emptyMap(), ByteArrayInputStream(byteArrayOf()))
     override fun onCreate(state: Bundle?) {
         super.onCreate(state)
+        supportActionBar?.hide()
+        androidx.core.view.WindowCompat.setDecorFitsSystemWindows(window, false)
+        val frame = android.widget.FrameLayout(this)
         web = WebView(this)
-        setContentView(web)
-        ViewCompat.setOnApplyWindowInsetsListener(web) { v, insets ->
-            val bars = insets.getInsets(WindowInsetsCompat.Type.systemBars())
+        frame.addView(web, android.widget.FrameLayout.LayoutParams(
+            android.view.ViewGroup.LayoutParams.MATCH_PARENT,
+            android.view.ViewGroup.LayoutParams.MATCH_PARENT))
+        setContentView(frame)
+        ViewCompat.setOnApplyWindowInsetsListener(frame) { v, insets ->
+            val bars = insets.getInsets(WindowInsetsCompat.Type.systemBars() or
+                WindowInsetsCompat.Type.displayCutout() or WindowInsetsCompat.Type.ime())
             v.setPadding(bars.left,bars.top,bars.right,bars.bottom)
             insets
         }
+        ViewCompat.requestApplyInsets(frame)
         val assetsLoader = WebViewAssetLoader.Builder()
             .addPathHandler("/assets/", WebViewAssetLoader.AssetsPathHandler(this)).build()
         fun response(uri: Uri): WebResourceResponse =

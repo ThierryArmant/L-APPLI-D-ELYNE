@@ -74,9 +74,13 @@ p=assets/'music-voice.js';s=p.read_text()
 assert 'if(!tessRecognition.isVosk())' in s
 s=s.replace('if(!tessRecognition.isVosk())','if(!tessRecognition.hasSpeechTiming())')
 p.write_text(s)
+p=assets/'tess-indicator.js';s=p.read_text()
+s=s.replace('@keyframes stitchPulse',"   /* Pilot Android: petit contrôle latéral, sans recouvrir les boutons. */\n   #stitchFloat{right:6px;top:50%;bottom:auto;transform:translateY(-50%);width:68px;max-width:68px}\n   #stitchBell{display:grid;justify-items:center;gap:4px;width:68px;padding:5px;border-radius:20px;text-align:center}\n   #stitchPortrait{width:44px;height:44px}\n   #stitchBell strong{font-size:11px}\n   #stitchPhase{font-size:10px;overflow-wrap:anywhere;line-height:1.15}\n   #stitchMenu{position:absolute;right:76px;top:50%;transform:translateY(-50%);margin:0;max-width:calc(100vw - 90px)}\n   @media (max-width:1100px){body{padding-right:82px!important}}\n"+'@keyframes stitchPulse')
+p.write_text(s)
 # Le code HTML conserve ses ressources et contrôles locaux.
 # Interdiction réseau au niveau du manifeste et de la WebView.
 p=Path('app/build.gradle');s=p.read_text().replace('fr.carnet.test.sherpa','fr.carnet.test.stitch')
+s=s.replace('versionCode 20261209','versionCode 20261210').replace('versionName "2.0.4"','versionName "2.0.4-pilote2"')
 s=s.replace('dependencies {',"dependencies {\n    implementation 'androidx.webkit:webkit:1.12.1'")
 p.write_text(s)
 p=Path('app/src/main/AndroidManifest.xml');s=p.read_text().replace('Tess - Essai Sherpa','Mon carnet - Stitch (pilote)').replace('@mipmap/ic_launcher_round','@drawable/carnet_icon').replace('@mipmap/ic_launcher','@drawable/carnet_icon')
@@ -91,7 +95,7 @@ node "$ROOT/tests-sherpa/test-pilot.cjs" "$(pwd)/app/src/main/assets/carnet"
 chmod +x gradlew
 ./gradlew --no-daemon :app:assembleDebug
 mkdir -p "$ROOT/out"
-APK="$ROOT/out/Mon-Carnet-Stitch-Pilote.apk"
+APK="$ROOT/out/Mon-Carnet-Stitch-Pilote-2.apk"
 cp app/build/outputs/apk/debug/app-debug.apk "$APK"
 AAPT="$ANDROID_HOME/build-tools/35.0.0/aapt"
 "$AAPT" dump permissions "$APK" | tee "$ROOT/out/permissions.txt"
@@ -100,4 +104,4 @@ if grep -q 'android.permission.INTERNET' "$ROOT/out/permissions.txt"; then echo 
 grep -q "targetSdkVersion:'36'" "$ROOT/out/manifest.txt"
 "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --verbose "$APK"
 cd "$ROOT/out"
-sha256sum Mon-Carnet-Stitch-Pilote.apk > SHA256.txt
+sha256sum Mon-Carnet-Stitch-Pilote-2.apk > SHA256.txt
