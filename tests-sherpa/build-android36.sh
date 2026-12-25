@@ -44,10 +44,54 @@ p.write_text(s)
 main='app/src/main/java/com/k2fsa/sherpa/onnx/MainActivity.kt'
 replace(main,[('val type = 0','val type = 7'),('    private fun onclick() {','    override fun onPause() {\n        if (isRecording) onclick()\n        super.onPause()\n    }\n\n    private fun onclick() {'),('setContentView(R.layout.activity_main)','setContentView(R.layout.activity_main)\n        androidx.core.view.ViewCompat.setOnApplyWindowInsetsListener(findViewById(android.R.id.content)) { view, insets ->\n            val bars = insets.getInsets(androidx.core.view.WindowInsetsCompat.Type.systemBars())\n            view.setPadding(bars.left,bars.top,bars.right,bars.bottom)\n            insets\n        }')])
 PY
+# Le carnet et son moteur natif sont embarqués dans le même APK.
+export ROOT
+python3 - <<'PY'
+from pathlib import Path
+import os, re, shutil
+root=Path(os.environ['ROOT'])
+assets=Path('app/src/main/assets/carnet')
+assets.mkdir(parents=True,exist_ok=True)
+for p in root.iterdir():
+    if p.is_file() and p.suffix in ('.html','.js','.webp','.png','.webmanifest'):
+        shutil.copy2(p,assets/p.name)
+for folder in ('audio','bd','classics'):
+    shutil.copytree(root/folder,assets/folder,dirs_exist_ok=True)
+# Le nom visible change, mais pas les identifiants de données ni les noms de packs.
+for p in assets.iterdir():
+    if p.suffix in ('.js','.html') and p.name!='sw.js':
+        s=p.read_text()
+        s=re.sub(r'\bTess\b(?![-\w])','Stitch',s)
+        p.write_text(s)
+shutil.copy2(root/'tests-sherpa/pilot-asr.js',assets/'tess-local-asr.js')
+p=assets/'tess-wake.js';s=p.read_text()
+s=s.replace("const name='(?:tess+e?", "const name='(?:stitch|stich|stitche|stiche|stick|stik|tess+e?")
+s=s.replace('(?:tess+e?|tesse|thess+e?)','(?:stitch|stich|stitche|stiche|stick|stik|tess+e?|tesse|thess+e?)')
+s=s.replace('const local=tessRecognition.isVosk()','const local=tessRecognition.hasSpeechTiming()')
+assert "const name='(?:stitch|" in s
+p.write_text(s)
+p=assets/'music-voice.js';s=p.read_text()
+assert 'if(!tessRecognition.isVosk())' in s
+s=s.replace('if(!tessRecognition.isVosk())','if(!tessRecognition.hasSpeechTiming())')
+p.write_text(s)
+# Le code HTML conserve ses ressources et contrôles locaux.
+# Interdiction réseau au niveau du manifeste et de la WebView.
+p=Path('app/build.gradle');s=p.read_text().replace('fr.carnet.test.sherpa','fr.carnet.test.stitch')
+s=s.replace('dependencies {',"dependencies {\n    implementation 'androidx.webkit:webkit:1.12.1'")
+p.write_text(s)
+p=Path('app/src/main/AndroidManifest.xml');s=p.read_text().replace('Tess - Essai Sherpa','Mon carnet - Stitch (pilote)').replace('@mipmap/ic_launcher_round','@drawable/carnet_icon').replace('@mipmap/ic_launcher','@drawable/carnet_icon')
+p.write_text(s)
+icon=Path('app/src/main/res/drawable-nodpi')
+icon.mkdir(parents=True,exist_ok=True)
+shutil.copy2(root/'carnet192.png',icon/'carnet_icon.png')
+shutil.copy2(root/'tests-sherpa/PilotActivity.kt',Path('app/src/main/java/com/k2fsa/sherpa/onnx/MainActivity.kt'))
+PY
+for file in app/src/main/assets/carnet/*.js; do node --check "$file"; done
+node "$ROOT/tests-sherpa/test-pilot.cjs" "$(pwd)/app/src/main/assets/carnet"
 chmod +x gradlew
 ./gradlew --no-daemon :app:assembleDebug
 mkdir -p "$ROOT/out"
-APK="$ROOT/out/Tess-Sherpa-Test-Android36.apk"
+APK="$ROOT/out/Mon-Carnet-Stitch-Pilote.apk"
 cp app/build/outputs/apk/debug/app-debug.apk "$APK"
 AAPT="$ANDROID_HOME/build-tools/35.0.0/aapt"
 "$AAPT" dump permissions "$APK" | tee "$ROOT/out/permissions.txt"
@@ -56,4 +100,4 @@ if grep -q 'android.permission.INTERNET' "$ROOT/out/permissions.txt"; then echo 
 grep -q "targetSdkVersion:'36'" "$ROOT/out/manifest.txt"
 "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --verbose "$APK"
 cd "$ROOT/out"
-sha256sum Tess-Sherpa-Test-Android36.apk > SHA256.txt
+sha256sum Mon-Carnet-Stitch-Pilote.apk > SHA256.txt

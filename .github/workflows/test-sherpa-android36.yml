@@ -1,4 +1,4 @@
-name: Test Sherpa français Android 16
+name: Mon carnet - Stitch pilote natif
 on:
   push:
     branches: [test-sherpa-android36]
@@ -26,7 +26,7 @@ jobs:
           bash tests-sherpa/build-android36.sh
       - uses: actions/upload-artifact@v4
         with:
-          name: Tess-Sherpa-Test-Android36
+          name: Mon-Carnet-Stitch-Pilote
           path: out/*
           if-no-files-found: error
           retention-days: 7

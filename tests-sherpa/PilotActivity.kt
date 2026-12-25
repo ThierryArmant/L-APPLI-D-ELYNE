@@ -1,0 +1,274 @@
+package com.k2fsa.sherpa.onnx
+
+import android.Manifest
+import android.app.Activity
+import android.content.Intent
+import android.content.pm.PackageManager
+import android.media.AudioFormat
+import android.media.AudioRecord
+import android.media.MediaRecorder
+import android.net.Uri
+import android.os.Bundle
+import android.webkit.*
+import androidx.appcompat.app.AppCompatActivity
+import androidx.core.app.ActivityCompat
+import androidx.core.view.ViewCompat
+import androidx.core.view.WindowInsetsCompat
+import androidx.webkit.WebViewAssetLoader
+import androidx.webkit.WebViewCompat
+import androidx.webkit.WebViewFeature
+import androidx.webkit.JavaScriptReplyProxy
+import org.json.JSONObject
+import java.io.ByteArrayInputStream
+import java.util.concurrent.Executors
+import kotlin.math.sqrt
+
+private const val HOST = "appassets.androidplatform.net"
+private const val HOME = "https://appassets.androidplatform.net/assets/carnet/index.html"
+private const val MIC = 200
+private const val PICK = 201
+
+class MainActivity : AppCompatActivity() {
+    private lateinit var web: WebView
+    private val worker = Executors.newSingleThreadExecutor()
+    private var engine: OnlineRecognizer? = null // worker thread only
+    private var picker: ValueCallback<Array<Uri>>? = null
+    private var pending: Session? = null
+    private var current: Session? = null
+    @Volatile private var foreground = false
+    private class Session(val id: String, val reply: JavaScriptReplyProxy) {
+        @Volatile var stop = false
+        @Volatile var abort = false
+        @Volatile var record: AudioRecord? = null
+    }
+    private fun local(uri: Uri): Boolean =
+        uri.scheme == "https" && uri.host == HOST && uri.port == -1 &&
+            uri.path?.startsWith("/assets/carnet/") == true
+    private fun denied() = WebResourceResponse("text/plain", "UTF-8", 404, "Not Found",
+        emptyMap(), ByteArrayInputStream(byteArrayOf()))
+    override fun onCreate(state: Bundle?) {
+        super.onCreate(state)
+        web = WebView(this)
+        setContentView(web)
+        ViewCompat.setOnApplyWindowInsetsListener(web) { v, insets ->
+            val bars = insets.getInsets(WindowInsetsCompat.Type.systemBars())
+            v.setPadding(bars.left,bars.top,bars.right,bars.bottom)
+            insets
+        }
+        val assetsLoader = WebViewAssetLoader.Builder()
+            .addPathHandler("/assets/", WebViewAssetLoader.AssetsPathHandler(this)).build()
+        fun response(uri: Uri): WebResourceResponse =
+            if (local(uri)) assetsLoader.shouldInterceptRequest(uri) ?: denied() else denied()
+        web.settings.apply {
+            javaScriptEnabled = true
+            domStorageEnabled = true
+            allowFileAccess = false
+            allowContentAccess = true
+            mixedContentMode = WebSettings.MIXED_CONTENT_NEVER_ALLOW
+            javaScriptCanOpenWindowsAutomatically = false
+            setSupportMultipleWindows(false)
+            mediaPlaybackRequiresUserGesture = false
+        }
+        if (android.os.Build.VERSION.SDK_INT >= 24) {
+            ServiceWorkerController.getInstance().setServiceWorkerClient(object : ServiceWorkerClient() {
+                override fun shouldInterceptRequest(request: WebResourceRequest) = response(request.url)
+            })
+        }
+        web.webViewClient = object : WebViewClient() {
+            override fun shouldInterceptRequest(view: WebView, request: WebResourceRequest) = response(request.url)
+            override fun shouldOverrideUrlLoading(view: WebView, request: WebResourceRequest): Boolean =
+                !local(request.url)
+            override fun onPageStarted(view: WebView, url: String, favicon: android.graphics.Bitmap?) {
+                cancelAll()
+            }
+        }
+        web.webChromeClient = object : WebChromeClient() {
+            override fun onPermissionRequest(request: PermissionRequest) { request.deny() }
+            override fun onShowFileChooser(view: WebView, callback: ValueCallback<Array<Uri>>,
+                params: WebChromeClient.FileChooserParams): Boolean {
+                picker?.onReceiveValue(null)
+                picker = callback
+                return try {
+                    // Android's system picker grants access only to files the user selects.
+                    startActivityForResult(params.createIntent(), PICK)
+                    true
+                } catch (_: Exception) { picker = null; callback.onReceiveValue(null); true }
+            }
+        }
+        if (WebViewFeature.isFeatureSupported(WebViewFeature.WEB_MESSAGE_LISTENER)) {
+            WebViewCompat.addWebMessageListener(web, "StitchNative", setOf("https://$HOST")) {
+                    _, message, origin, main, reply ->
+                if (!main || origin.host != HOST) return@addWebMessageListener
+                val raw = message.data ?: return@addWebMessageListener
+                if (raw.length > 200) return@addWebMessageListener
+                try {
+                    val obj = JSONObject(raw)
+                    val id = obj.getString("id")
+                    if (!id.matches(Regex("[a-zA-Z0-9-]{1,80}"))) return@addWebMessageListener
+                    when (obj.getString("action")) {
+                        "start" -> begin(Session(id, reply))
+                        "stop" -> if (current?.id == id) halt(current, false)
+                        "abort" -> {
+                            if (pending?.id == id) pending = null
+                            if (current?.id == id) { halt(current, true); current = null }
+                        }
+                    }
+                } catch (_: Exception) {}
+            }
+        }
+        web.loadUrl(HOME)
+        worker.execute { try { model() } catch (_: Throwable) {} }
+    }
+    @Deprecated("Compatibility with the file picker")
+    override fun onActivityResult(requestCode: Int, resultCode: Int, data: Intent?) {
+        super.onActivityResult(requestCode, resultCode, data)
+        if (requestCode == PICK) {
+            picker?.onReceiveValue(WebChromeClient.FileChooserParams.parseResult(resultCode, data))
+            picker = null
+        }
+    }
+    private fun send(s: Session, type: String, text: String = "") {
+        if (s.abort) return
+        val msg = JSONObject().put("id", s.id).put("type", type).put("text", text).toString()
+        runOnUiThread { if (!s.abort && current === s) {
+            try { s.reply.postMessage(msg) } catch (_: Exception) {}
+            if (type == "end" || type == "error") current = null
+        } }
+    }
+    private fun begin(s: Session) {
+        cancelAll()
+        current = s
+        if (!foreground) { send(s,"error","aborted"); return }
+        if (ActivityCompat.checkSelfPermission(this, Manifest.permission.RECORD_AUDIO) != PackageManager.PERMISSION_GRANTED) {
+            pending = s
+            ActivityCompat.requestPermissions(this,arrayOf(Manifest.permission.RECORD_AUDIO),MIC)
+            return
+        }
+        launch(s)
+    }
+    override fun onRequestPermissionsResult(requestCode: Int, permissions: Array<String>, results: IntArray) {
+        super.onRequestPermissionsResult(requestCode, permissions, results)
+        if (requestCode == MIC) {
+            val s = pending ?: return
+            if (results.firstOrNull() != PackageManager.PERMISSION_GRANTED) {
+                pending = null; send(s,"error","not-allowed")
+            } else if (foreground) { pending = null; launch(s) }
+        }
+    }
+    override fun onResume() {
+        super.onResume()
+        foreground = true
+        val s = pending
+        if (s != null && ActivityCompat.checkSelfPermission(this,Manifest.permission.RECORD_AUDIO) == PackageManager.PERMISSION_GRANTED) {
+            pending = null; launch(s)
+        }
+    }
+    override fun onPause() {
+        foreground = false
+        if (pending == null) cancelAll()
+        super.onPause()
+    }
+    override fun onStop() {
+        cancelAll()
+        super.onStop()
+    }
+    override fun onDestroy() {
+        cancelAll()
+        picker?.onReceiveValue(null)
+        worker.execute { engine?.release(); engine = null }
+        worker.shutdown()
+        web.destroy()
+        super.onDestroy()
+    }
+    @Deprecated("Android back navigation")
+    override fun onBackPressed() {
+        if (web.canGoBack()) web.goBack() else super.onBackPressed()
+    }
+    private fun cancelAll() {
+        pending = null
+        halt(current,true)
+        current = null
+    }
+    private fun halt(s: Session?, abort: Boolean) {
+        if (s == null) return
+        if (abort) s.abort = true
+        s.stop = true
+        try { s.record?.stop() } catch (_: Exception) {}
+    }
+    private fun model(): OnlineRecognizer {
+        engine?.let { return it }
+        val config = OnlineRecognizerConfig(
+            featConfig = getFeatureConfig(sampleRate = 16000, featureDim = 80),
+            modelConfig = getModelConfig(type = 7)!!.apply { numThreads = 2 },
+            endpointConfig = getEndpointConfig(), enableEndpoint = true
+        )
+        return OnlineRecognizer(assetManager = assets, config = config).also { engine = it }
+    }
+    @android.annotation.SuppressLint("MissingPermission")
+    private fun launch(s: Session) {
+        worker.execute {
+            var record: AudioRecord? = null
+            var stream: OnlineStream? = null
+            try {
+                if (s.stop || !foreground) return@execute
+                val recognizer = model()
+                if (s.stop || !foreground) return@execute
+                val min = AudioRecord.getMinBufferSize(16000, AudioFormat.CHANNEL_IN_MONO, AudioFormat.ENCODING_PCM_16BIT)
+                require(min > 0)
+                val audio = AudioRecord(MediaRecorder.AudioSource.VOICE_RECOGNITION,16000,
+                    AudioFormat.CHANNEL_IN_MONO,AudioFormat.ENCODING_PCM_16BIT,maxOf(min * 2,6400))
+                record = audio
+                s.record = audio
+                require(audio.state == AudioRecord.STATE_INITIALIZED)
+                val online = recognizer.createStream()
+                stream = online
+                audio.startRecording()
+                if (s.stop) return@execute
+                require(audio.recordingState == AudioRecord.RECORDSTATE_RECORDING)
+                send(s,"start")
+                val buffer = ShortArray(1600)
+                var last = ""
+                var speaking = false
+                var quiet = 0
+                while (!s.stop && foreground) {
+                    val n = audio.read(buffer,0,buffer.size)
+                    if (n <= 0) { if (s.stop) break; error("audio") }
+                    val wave = FloatArray(n) { buffer[it] / 32768f }
+                    val rms = sqrt(wave.sumOf { (it * it).toDouble() } / n)
+                    if (rms > 0.008) {
+                        quiet = 0
+                        if (!speaking) { speaking = true; send(s,"speechstart") }
+                    } else if (speaking) {
+                        quiet += n
+                        if (quiet >= 4000) { speaking = false; send(s,"speechend") }
+                    }
+                    online.acceptWaveform(wave,16000)
+                    while (recognizer.isReady(online)) recognizer.decode(online)
+                    val endpoint = recognizer.isEndpoint(online)
+                    val result = recognizer.getResult(online).text.trim()
+                    if (endpoint) {
+                        if (result.isNotEmpty()) send(s,"final",result)
+                        recognizer.reset(online); last = ""
+                    } else if (result != last && result.isNotEmpty()) {
+                        last = result; send(s,"partial",result)
+                    }
+                }
+                if (!s.abort && foreground) {
+                    online.acceptWaveform(FloatArray(8000),16000)
+                    online.inputFinished()
+                    while (recognizer.isReady(online)) recognizer.decode(online)
+                    val result = recognizer.getResult(online).text.trim().ifEmpty { last }
+                    if (result.isNotEmpty()) send(s,"final",result)
+                }
+                send(s,"end")
+            } catch (_: Throwable) {
+                if (!s.abort) send(s,"error","audio-capture")
+            } finally {
+                s.record = null
+                try { record?.stop() } catch (_: Exception) {}
+                try { record?.release() } catch (_: Exception) {}
+                try { stream?.release() } catch (_: Exception) {}
+            }
+        }
+    }
+}

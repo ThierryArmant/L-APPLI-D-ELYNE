@@ -1,0 +1,15 @@
+const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm'),path=require('node:path');
+const root=process.argv[2]; const read=n=>fs.readFileSync(path.join(root,n),'utf8');
+const sent=[];const bridge={postMessage:s=>sent.push(JSON.parse(s))};
+const context=vm.createContext({StitchNative:bridge,Date,JSON});
+vm.runInContext(read('tess-local-asr.js')+'\nglobalThis.asr=tessRecognition;',context);
+vm.runInContext(read('tess-wake.js')+'\nglobalThis.wake=tessWake;',context);
+assert.equal(context.wake.match('Stitch'),'');assert.equal(context.wake.match('Coucou Stich'),'');assert.equal(context.wake.match('Stitch joue Santa'),'joue Santa');assert.equal(context.wake.match('Tess'),'');assert.equal(context.wake.match('je mange un sandwich'),null);
+assert.equal(context.wake.control('Stitch fais dodo'),'sleep');
+const r=new (context.asr.engine())();let started=0,ended=0,result='';
+r.onstart=()=>started++;r.onend=()=>ended++;r.onresult=e=>result=Array.from(e.results,x=>x[0].transcript).join(' ');
+r.start();const id=sent.at(-1).id;
+const evt=(type,text='')=>bridge.onmessage({data:JSON.stringify({id,type,text})});
+evt('start');evt('partial','joue');evt('final','joue Santa');r.stop();evt('end');
+assert.equal(started,1);assert.equal(ended,1);assert.equal(result,'joue Santa');assert.equal(sent.at(-1).action,'stop');
+console.log('Tests pont natif, dialogues et réveil Stitch : OK');
