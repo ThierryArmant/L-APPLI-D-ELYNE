@@ -1239,7 +1239,7 @@ const originalSmallSteps=smallSteps;smallSteps=function(){if(cur[5]==='Fractions
 <section class="voiceBox" aria-label="Assistante musicale">
 <h3>🎧 Tess · Mon assistant</h3><div class="tessDayLine" id="tessDayLine" aria-live="polite"></div><div class="row"><button id="tessHomework" type="button">📝 Mes devoirs</button><button id="tessReading" type="button">📚 Une lecture</button></div>
 <button id="voiceListen" type="button" aria-pressed="false">🎙 Parler</button>
-<p id="voiceStatus" role="status" aria-live="polite">Dis-moi ce que tu veux écouter.</p><div id="voiceChoices" class="grid" hidden></div><p id="voiceMicInfo" role="status" aria-live="polite"></p><p id="tessWakePanelStatus" role="status" aria-live="polite" hidden></p><small>« Tess, reste en veille » · « Tess, fais dodo » (micro coupé).</small><button id="tessWakePanelStop" type="button" hidden>■ Couper la veille Tess</button><label><input id="voiceSpoken" type="checkbox" checked> Tess me répond à voix haute (B3)</label><button id="tessVoiceInstall" type="button">Installer la voix B3</button><small id="tessVoiceInfo" role="status"></small>
+<p id="voiceStatus" role="status" aria-live="polite">Dis-moi ce que tu veux apprendre ou écouter.</p><div id="stitchSchoolVisual" hidden></div><div id="voiceChoices" class="grid" hidden></div><p id="voiceMicInfo" role="status" aria-live="polite"></p><p id="tessWakePanelStatus" role="status" aria-live="polite" hidden></p><small>« Tess, reste en veille » · « Tess, fais dodo » (micro coupé).</small><button id="tessWakePanelStop" type="button" hidden>■ Couper la veille Tess</button><label><input id="voiceSpoken" type="checkbox" checked> Tess me répond à voix haute (B3)</label><button id="tessVoiceInstall" type="button">Installer la voix B3</button><small id="tessVoiceInfo" role="status"></small>
 <button id="voiceSetup" type="button" hidden>Installer le français hors connexion</button>
 <form id="voiceForm"><input type="text" id="voiceText" maxlength="160" placeholder="Mets du Santa" aria-label="Écris ta commande musicale" autocomplete="off"><button type="submit">OK</button></form>
 <details><summary>Que puis-je lui demander ?</summary><p>« Bonjour Tess » · « Quels sont mes devoirs ? » · « Pourquoi faire mes devoirs ? » · « Je veux lire » · « Je veux danser » · « Je suis triste » · « Qui es-tu ? » · « Trouve-moi une musique cool » · « Mets-moi une chanson douce » · « Conseille-moi une chanson » · « Mets du Santa » · « Joue Briller » · « Chanson suivante » · « Pause » · « Plus fort » · « Mes favoris » · « Ajoute à mes favoris ».</p><p><small>Micro activé uniquement sur demande. Aucune voix ni demande envoyée à un service externe. Tess consulte seulement ton agenda, tes lectures et tes musiques locales.</small></p></details>
@@ -1264,9 +1264,10 @@ const originalSmallSteps=smallSteps;smallSteps=function(){if(cur[5]==='Fractions
 <div id=songs></div>
 <p><small>Choisis des fichiers audio de cet appareil. Ils restent dans ce navigateur pour ton profil. Garde les originaux. Effacer les données du site efface aussi les playlists.</small></p>
 </dialog>
-<script src="music-library.js?v=43"></script><script src="tess-indicator.js?v=75"></script><script src="tess-local-asr.js?v=75"></script><script src="music-voice.js?v=76"></script><script src="tess-study.js?v=67"></script><script src="tess-wake.js?v=75"></script><script src="tess-day.js?v=70"></script><script src="tess-sound.js?v=76"></script><script src="tess-tutor.js?v=75"></script><script>
+<script src="music-library.js?v=43"></script><script src="tess-indicator.js?v=75"></script><script src="tess-local-asr.js?v=75"></script><script src="music-voice.js?v=76"></script><script src="tess-study.js?v=67"></script><script src="stitch-knowledge.js?v=1"></script><script src="tess-wake.js?v=75"></script><script src="tess-day.js?v=70"></script><script src="tess-sound.js?v=76"></script><script src="tess-tutor.js?v=75"></script><script>
 const leisure=(()=>{
- const ui=id=>document.getElementById(id),box=ui('fun'),audio=new Audio()
+ const ui=id=>document.getElementById(id),box=ui('fun'),audio=new Audio();
+ const schoolSession=stitchKnowledge.createSession()
  let db,owner=-1,lists=[],list=0,track=-1,url='',busy=false,history=[],bag=[],view='artists',artist=null,album=null,voiceSelection=null,editFile=null,imageURLs=[]
  const current=()=>lists[list]?.songs||[],notice=t=>ui('notice').textContent=t
  const same=(a,b)=>a.name===b.name&&a.size===b.size
@@ -1305,7 +1306,7 @@ const leisure=(()=>{
   if(url)URL.revokeObjectURL(url)
   url='';track=-1;history=[];bag=[];ui('funBar').hidden=true
  }
- function switchUser(){stopTableQuiz();disableWake();voice.cancel();stopTess();clearVoiceChoices();suggested=null;lastChoice=null;lastMood='any';choiceEpoch++;dailyGrade='CM2';reset();owner=-1;lists=[];list=0;view='artists';artist=null;album=null;voiceSelection=null;cancelEdit();ui('newList').hidden=true;ui('playlistName').value='';draw()}
+ function switchUser(){schoolSession.reset();stitchKnowledge.show(ui('stitchSchoolVisual'),null);stopTableQuiz();disableWake();voice.cancel();stopTess();clearVoiceChoices();suggested=null;lastChoice=null;lastMood='any';choiceEpoch++;dailyGrade='CM2';reset();owner=-1;lists=[];list=0;view='artists';artist=null;album=null;voiceSelection=null;cancelEdit();ui('newList').hidden=true;ui('playlistName').value='';draw()}
  async function open(g){
   if(!profileLock.canEdit(active))return;
   if(tableQuizState&&!tableQuizState.finished){ui('tableQuizAuto').checked=false;tableQuizState.micro?.cancel();stopTess()}
@@ -1494,6 +1495,7 @@ const leisure=(()=>{
  }
  function globalCommand(text){
   if(!profileLock.canEdit(active)||document.hidden)return false;
+  if(stitchKnowledge.isRequest(text))return false;
   if(directReading(text)||navigateLocal(text))return true;
   const q=String(text).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase(),study=tessStudy.resolve(text,dailyGrade,primaryStudyCatalog());
   const change=/\b(?:ouvre|lance|passe|passer|basculer|change|changer|faire|fais|travailler|travaille|entrainer|reviser|je veux|je voudrais|j aimerais|interroge)\b/.test(q)||/^(?:les? |la |l |des? )?(?:additions?|soustractions?|multiplications?|divisions?|imparfait|present|futur|fractions?|tables?(?: de [0-9]+)?)$/.test(q.replace(/['’]/g,' '));
@@ -1722,6 +1724,9 @@ const leisure=(()=>{
   const currentFile=current()[track];
   if(cmd.type==='musicClarify'){reply('Quel artiste ou quel titre veux-tu écouter ?');return}
   if(cmd.type==='libraryView'){selectKind('library');nav('artists');suggested=null;reply(files.length?'Voici ta bibliothèque musicale. Choisis un artiste ou demande-moi une chanson.':'Ta bibliothèque musicale est vide. Demande à un adulte d’ajouter des chansons.');return}
+  const school=stitchKnowledge.isRequest(text)||schoolSession.activeQuiz(active)?schoolSession.answer(text,dailyGrade,active):null;
+  if(school){stitchKnowledge.show(ui('stitchSchoolVisual'),school);reply(school.text);return}
+  schoolSession.reset();stitchKnowledge.show(ui('stitchSchoolVisual'),null);
   const study=tessStudy.resolve(text,dailyGrade,primaryStudyCatalog());
   if(study){chooseStudy(study);return}
 
@@ -1792,7 +1797,7 @@ const leisure=(()=>{
   }
   // Une phrase complète après le prénom est déjà reconnue définitivement.
   // Chercher directement un exercice, sans rouvrir le micro ni lire les MP3.
-  if(tail&&!tessDay.reading(tail)&&musicVoice.parse(tail,[]).type!=='libraryView'){const study=tessStudy.resolve(tail,dailyGrade,primaryStudyCatalog());if(study){handoff=false;chooseStudy(study);scheduleWake();return}}
+  if(tail&&!stitchKnowledge.isRequest(tail)&&!schoolSession.activeQuiz(active)&&!tessDay.reading(tail)&&musicVoice.parse(tail,[]).type!=='libraryView'){const study=tessStudy.resolve(tail,dailyGrade,primaryStudyCatalog());if(study){handoff=false;chooseStudy(study);scheduleWake();return}}
   if(!box.open)await open();
   if(!box.open||owner!==active||busy||document.hidden){handoff=false;scheduleWake();return}
   if(tail){handoff=false;routeCommand(tail,true);return}
@@ -1810,10 +1815,11 @@ const leisure=(()=>{
   if(ui('voiceSpoken').checked)tessSound.prepare();tessWake.remember(active,true);wake.enable()
  }
  async function routeCommand(text,spoken=false){conversationSpoken=spoken;if(spoken&&!tessWake.control(text))wake.continueDialogue();try{
-   if(spoken&&typeof stitchAI!=='undefined'&&stitchAI&&box.open){const id=owner;commandActive=true;suspendWake();text=await voice.resolveCommand(text);if(!box.open||owner!==id||active!==id||document.hidden){commandActive=false;scheduleWake();return}}
+   if(spoken&&!stitchKnowledge.isRequest(text)&&!schoolSession.activeQuiz(active)&&typeof stitchAI!=='undefined'&&stitchAI&&box.open){const id=owner;commandActive=true;suspendWake();text=await voice.resolveCommand(text);if(!box.open||owner!==id||active!==id||document.hidden){commandActive=false;scheduleWake();return}}
    voiceCommand(text)
   }catch(e){commandActive=false;stopTess();ui('voiceStatus').textContent='Tess n’a pas pu traiter la demande. Réessaie.';scheduleWake();}}
  const voice=musicVoice.create({commandPhrases:()=>musicVoice.commandVocabulary((library()?.songs||[]).map(voiceMeta),primaryStudyCatalog().filter(x=>x.g===dailyGrade)),commandKnown:text=>{
+  if(stitchKnowledge.isRequest(text)||schoolSession.activeQuiz(active))return true;
   const parsed=musicVoice.parse(text,(library()?.songs||[]).map(voiceMeta)),study=tessStudy.resolve(text,dailyGrade,primaryStudyCatalog());
   return parsed.type!=='unknown'||!!(study&&(study.id||study.s||study.choices?.length))||!!tessWake.control(text)||!!tessDay.navigation(text)||!!tessDay.reading(text)||!!tessDay.intent(text)
  },silenceMs:text=>{if(tessWake.control(text))return 1000;const study=tessStudy.resolve(text,dailyGrade,primaryStudyCatalog());return study?tessTutor.delayForSubject(study.s):1000},button:ui('voiceListen'),setup:ui('voiceSetup'),status:ui('voiceMicInfo'),allowed:()=>box.open&&!busy&&owner===active,onCommand:text=>routeCommand(text,true),onListening:state=>{
@@ -1825,7 +1831,7 @@ const leisure=(()=>{
  ui('tessWakePanelStop').onclick=()=>{tessWake.remember(active,false);disableWake()};
  ui('voiceSpoken').onchange=e=>{if(!e.target.checked){stopTess();scheduleWake()}};
  ui('voiceForm').onsubmit=e=>{e.preventDefault();voice.cancel();const text=ui('voiceText').value.trim();ui('voiceText').value='';if(text)routeCommand(text)};
- box.addEventListener('close',()=>{backgroundPlan=null;conversationSpoken=false;clearVoiceChoices();clearTimeout(handoffTimer);handoff=false;commandActive=false;voice.cancel();stopTess();suggested=null;if(ui('tessWakeButton')&&!document.hidden)scheduleWake();else disableWake()});
+ box.addEventListener('close',()=>{schoolSession.reset();stitchKnowledge.show(ui('stitchSchoolVisual'),null);backgroundPlan=null;conversationSpoken=false;clearVoiceChoices();clearTimeout(handoffTimer);handoff=false;commandActive=false;voice.cancel();stopTess();suggested=null;if(ui('tessWakeButton')&&!document.hidden)scheduleWake();else disableWake()});
  document.addEventListener('visibilitychange',()=>{if(document.hidden){if(tableQuizState){ui('tableQuizAuto').checked=false;tableQuizState.micro.cancel()}disableWake();voice.cancel();stopTess();suggested=null}else if(tessWake.preference(active)&&wakeAllowed())wake.enable()});
  document.addEventListener('pagehide',disableWake);
  new MutationObserver(()=>{if(tableQuizState&&!tableQuizState.host.isConnected)stopTableQuiz();if(wake.enabled())scheduleWake()}).observe(main,{childList:true,subtree:false});

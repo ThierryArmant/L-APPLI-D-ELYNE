@@ -66,3 +66,35 @@ console.log('Tests contexte scolaire, réponses orales et variantes artistes : O
  w.emit({type:'chunk',id:next,sampleRate:24,pcm:pcm()});w.emit({type:'done',id:next});nodes.at(-1).onended();assert.equal(finished.length,3);
  console.log('Voix progressive, annulation et reprise du dialogue : OK');
 })().catch(e=>{console.error(e);process.exitCode=1});
+
+;(()=>{
+ const school=vm.createContext({});
+ vm.runInContext(read('tess-study.js')+'\n'+read('stitch-knowledge.js')+'\nglobalThis.knowledge=stitchKnowledge;',school);
+ const k=school.knowledge,s=k.createSession();
+ assert.ok(k.stats().cards>=500);
+ assert.ok(k.stats().verbs>=150);
+ assert.equal(s.answer('ouvre les mathématiques','CM2',1),null);
+ assert.equal(s.answer('joue Santa','CM2',1),null);
+ assert.equal(s.answer("c’est quoi un trou noir",'CM2',1),null);
+ assert.match(s.answer("qu’est-ce qu’un COD",'CM2',1).text,/complément d’objet direct/i);
+ assert.match(s.answer('explique-moi les heures minutes secondes','CM2',1).text,/3 600 secondes/);
+ assert.match(s.answer('interroge-moi sur les heures minutes secondes','CM2',1).text,/Combien de minutes/);
+ assert.match(s.answer('60','CM2',1).text,/Bravo/);
+ assert.match(s.answer('soixante','CM2',1).text,/deux heures/);
+ assert.match(s.answer('20','CM2',1).text,/Pas tout à fait/);
+ assert.match(s.answer('120','CM2',1).text,/Bravo/);
+ assert.equal(s.answer('120','CM2',2),null); // profils isolés
+ assert.match(s.answer('conjugue être au présent','CM2',2).text,/nous sommes/);
+ assert.match(s.answer('conjugue parler au futur','CM2',2).text,/je parlerai/);
+ assert.match(s.answer('explique les dinosaures','CM2',2).text,/66 millions/);
+ assert.equal(s.answer('montre une frise chronologique','CM2',2).timeline,true);
+ assert.match(s.answer('qui était Louis XIV','CM2',2).text,/1682/);
+ assert.match(s.answer('explique la photosynthèse','6e',2).text,/dioxygène/);
+ assert.match(s.answer('explique le théorème de Pythagore','4e',2).text,/hypoténuse/);
+ assert.match(s.answer('explique la mondialisation','4e',2).text,/échanges/);
+ assert.match(s.answer('explique la loi d Ohm','3e',2).text,/tension/);
+ assert.ok(read('index.html').includes('stitch-knowledge.js'));
+ assert.ok(read('college.html').includes('stitch-knowledge.js'));
+ assert.ok(read('sw.js').includes("'stitch-knowledge.js'"));
+ console.log('Tests mémoire scolaire, conjugaison, quiz adaptatif, profils et frise : OK');
+})();
