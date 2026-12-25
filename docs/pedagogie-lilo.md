@@ -1,0 +1,52 @@
+# Savoirs pédagogiques et culturels de Lilo (V16)
+
+Branche `claude-pedagogie-lilo`, issue de la V15 `7b7d6b0`.
+Fichiers modifiés : `stitch-knowledge.js`, `stitch-remediation.js`, tests et cette page.
+Aucun changement au réveil vocal, au moteur Android, à la synthèse vocale, à `index.html`, `college.html` ou `sw.js`.
+
+## Comment Ministral utilise ces savoirs
+Les fiches ne modifient pas le modèle. Pour chaque question, `search` retrouve les fiches utiles, et le routeur les transmet au modèle comme sources. Tout reste sur la tablette.
+
+    stitchKnowledge.search(question, {grade:'CM2', subject:'', limit:3})
+    // → [{id, g, s, title, rule, ex, src, score}]
+
+- `rule` et `ex` tiennent ensemble en 350 caractères.
+- Tableau vide : aucune source fiable. Le modèle doit le dire et ne rien inventer.
+- `id` est stable tant que le niveau, la matière et le titre ne changent pas. Les nouvelles fiches commencent par `savoir-`.
+- `score` sert à classer. Ce n'est pas une probabilité.
+
+`find` reste compatible : les 530 fiches de la V15 gardent la priorité sur leurs notions.
+
+## Contenu
+- 573 fiches nouvelles, soit 1 103 au total : culture générale, capitales, toutes les matières du CM1 à la 3e, méthodes de travail.
+- 22 remédiations nouvelles (53 au total) : prérequis, trois étapes, entraînement, correction.
+- 7 aides nouvelles (15 au total) : confusion b/d, gauche et droite, tables, instruments de géométrie, copie, peur de se tromper, longues consignes. Elles répondent à un besoin exprimé, jamais à un diagnostic.
+
+Les textes sont originaux. Aucun manuel, dictionnaire ou encyclopédie n'a été recopié. La liste des notions de 5e, 4e et 3e a été comparée aux programmes de français et de mathématiques du BO n° 10 du 5 mars 2026, applicables en 5e à la rentrée 2026, en 4e en 2027 et en 3e en 2028.
+
+## Compréhension des enfants
+- Hésitations retirées : « euh », « dis Lilo », « tu sais pourquoi… ».
+- Relances : « j'ai rien compris », « je pige pas », « c'est trop dur », « nan », « encore un ».
+- Quiz : une réponse juste est acceptée avec ou sans article, en lettres ou en chiffres.
+- Les commandes (musique, leçons, retour) ne sont pas interceptées.
+
+## Confidences
+Si l'enfant dit vouloir mourir, se faire du mal, être frappé, touché ou harcelé, Lilo l'oriente vers un adulte et donne le 3114, le 119, le 3018, le 17, le 15 ou le 112 selon le cas. Cette réponse passe avant un quiz ou une leçon. `search` renvoie alors un tableau vide. Rien n'est enregistré ni transmis.
+Cette détection repose sur des tournures précises : elle peut en manquer. **Le routeur ne doit jamais confier ces phrases au modèle** : tester `stitchKnowledge.besoin(texte)` ou le champ `besoin:true` de la réponse avant tout envoi. Au commit `2d72dd7`, `liloConversation.eligible` laisse encore passer « pourquoi il me frappe ».
+
+## Tests
+    node tests-sherpa/test-savoirs.cjs
+
+- 105 formulations d'enfants, 19 commandes, 10 questions sans réponse, 8 confidences.
+- Chaque fiche se retrouve par son titre, et chaque réponse de référence est acceptée dans son quiz.
+- Comparaison avec la V15 sur 7 940 demandes : aucune réponse existante modifiée ; 4 questions sans réponse en ont désormais une.
+- Deux essais de 40 questions non préparées : environ 6 sur 10, puis 7 sur 10 avec une source utile. Les trous repérés ont ensuite été comblés. Il en reste forcément d'autres.
+
+Ces tests sont logiciels. Ils ne mesurent ni la reconnaissance vocale, ni les réponses réelles de Ministral, ni la vitesse sur la tablette.
+
+## À faire à l'intégration
+- Changer le numéro de version de `stitch-knowledge.js` et `stitch-remediation.js` dans `index.html`, `college.html` et `sw.js`, sinon l'ancienne version peut rester en cache.
+- Faire relire les fiches par un enseignant. Faits susceptibles de changer : pays de l'Union européenne et de la zone euro, régions, numéros d'aide, brevet.
+
+## Ajouter une fiche
+Dans `stitch-knowledge.js`, ajouter une ligne au tableau `savoirs` : `id` unique, `g`, `s`, `title`, `rule` (420 caractères au plus), `ex`, `qa`, `src`, `alias` (formulations séparées par `|`). Puis lancer le test.

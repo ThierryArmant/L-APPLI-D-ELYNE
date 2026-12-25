@@ -3,7 +3,7 @@ const root=process.argv[2]||'.',read=n=>fs.readFileSync(path.join(root,n),'utf8'
 const env=vm.createContext({});
 vm.runInContext(read('tess-study.js')+'\n'+read('stitch-remediation.js')+'\n'+read('stitch-knowledge.js')+'\nglobalThis.r=stitchRemediation;globalThis.k=stitchKnowledge;',env);
 const {r,k}=env,s=k.createSession();
-assert.ok(r.stats().topics>=30);assert.equal(r.stats().supports,8);
+assert.ok(r.stats().topics>=30);assert.ok(r.stats().supports>=8);
 for(const [raw,kind] of [['je suis dyslexique','lecture'],['je suis dyscalculique','numération'],['j’ai du mal à écrire','orthographe'],['je perds le fil','mémoire de travail'],['je suis distraite','attention']])assert.equal(r.support(raw)?.title,kind,raw);
 assert.equal(r.find('COD','Français').title,'COD et COI');
 assert.equal(r.find('Pythagore','Mathématiques').title,'Pythagore');
