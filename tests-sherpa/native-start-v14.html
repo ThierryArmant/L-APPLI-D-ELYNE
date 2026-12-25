@@ -1,7 +1,7 @@
 <!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Lilo V14</title><style>body{font:18px system-ui;margin:3rem;max-width:40rem;color:#203449}button{padding:.8rem 1.2rem;font:inherit}</style></head><body><h1>Lilo · V14</h1><p id="status" role="status">Vérification des fichiers de cette version…</p><button id="retry" hidden>Réessayer</button><script>
 (async()=>{
  const status=document.getElementById('status'),retry=document.getElementById('retry');
- const root=new URL('/assets/carnet/',location.origin).href,expected=new URL('sw.js?native=14',root).href;
+ const root=new URL('/assets/carnet/',location.origin).href,expected=new URL('sw.js?native=15',root).href;
  retry.onclick=()=>location.reload();
  try {
   if(!navigator.serviceWorker)throw Error('Moteur hors connexion indisponible');

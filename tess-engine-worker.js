@@ -1,4 +1,4 @@
-/* Synthèse vocale locale Tess B3 : Piper UPMC, locutrice 0.
+/* Synthèse vocale locale Lilo B3 : Piper UPMC, locutrice 0.
  * Aucune donnée ni requête vers un service tiers. */
 'use strict';
 const base=new URL('./tess-local/',self.location.href).href;
@@ -15,9 +15,13 @@ async function init(locale='fr-FR'){
  if(session&&loaded===locale)return modelConfig;
  if(session){await session.release();session=null;loaded=null}
  memo.clear();memoBytes=0;
- const modelBase=locale==='fr-FR'?base:new URL('./language-voices/'+locale+'/',self.location.href).href;
- const [model,config]=await Promise.all(['voice.onnx','voice.json'].map(async name=>{const r=await fetch(modelBase+name);if(!r.ok)throw Error('Voix locale absente : '+locale);return name.endsWith('.json')?r.json():r.arrayBuffer()}));
- session=await ort.InferenceSession.create(model,{executionProviders:['wasm']});
+ const nativeBase=new URL('./language-voices/'+locale+'/',self.location.href).href;
+ async function loadVoice(modelBase){
+  const [model,config]=await Promise.all(['voice.onnx','voice.json'].map(async name=>{const r=await fetch(modelBase+name);if(!r.ok)throw Error('Voix locale absente : '+locale);return name.endsWith('.json')?r.json():r.arrayBuffer()}));
+  session=await ort.InferenceSession.create(model,{executionProviders:['wasm']});return config;
+ }
+ let config;
+ if(locale==='fr-FR'){if(new URL(self.location.href).hostname==='appassets.androidplatform.net'){try{config=await loadVoice(nativeBase)}catch{config=await loadVoice(base)}}else config=await loadVoice(base)}else config=await loadVoice(nativeBase);
  loaded=locale;modelConfig=config;return config;
 }
 // Le texte affiché reste inchangé : uniquement la lecture est adaptée.
@@ -62,7 +66,7 @@ function prosody(sentence,config){
  const bounded=(n,f,min,max)=>Math.min(max,Math.max(min,Number.isFinite(n)?n:f));
  const question=/\?\s*$/.test(sentence),emph=/!\s*$/.test(sentence);
  return {noise:bounded(inf.noise_scale,.667,.55,.72),
-  length:bounded(inf.length_scale,1.0,.97,1.04)+(question ? .02 : emph ? -.015 : 0),
+  length:bounded(inf.length_scale,1.0,.97,1.10)+(question ? .025 : emph ? -.025 : 0),
   noiseW:bounded(inf.noise_w,.8,.60,.83),
   pause:question?.18:emph?.14:/[.…]\s*$/.test(sentence)?.13:.08};
 }

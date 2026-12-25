@@ -111,7 +111,7 @@ p.write_text(s)
 # Le code HTML conserve ses ressources et contrôles locaux.
 # Interdiction réseau au niveau du manifeste et de la WebView.
 p=Path('app/build.gradle');s=p.read_text().replace('fr.carnet.test.sherpa','fr.carnet.elyne')
-s=s.replace('versionCode 20261209','versionCode 20261228').replace('versionName "2.0.4"','versionName "2.0.4-natif14"')
+s=s.replace('versionCode 20261209','versionCode 20261229').replace('versionName "2.0.4"','versionName "2.0.4-natif15"')
 s=s.replace('dependencies {',"dependencies {\n    implementation 'androidx.webkit:webkit:1.12.1'")
 s=s.replace('android {', "android {\n    packagingOptions { jniLibs { useLegacyPackaging = true; keepDebugSymbols += ['**/libstitch_llama_cli.so'] } }\n",1)
 p.write_text(s)
@@ -134,14 +134,16 @@ download_voice() {
   test "$(wc -c < "$dest/voice.onnx")" -gt 10000000
   python -m json.tool "$dest/voice.json" >/dev/null
 }
+download_voice fr-FR fr/fr_FR/siwis/medium fr_FR-siwis-medium
 download_voice en-GB en/en_GB/alba/medium en_GB-alba-medium
 download_voice en-US en/en_US/amy/medium en_US-amy-medium
 download_voice es-ES es/es_ES/sharvard/medium es_ES-sharvard-medium
 download_voice es-MX es/es_MX/ald/medium es_MX-ald-medium
-printf '%s\n' 'Piper voice models: https://huggingface.co/rhasspy/piper-voices (v1.0.0), model cards in each locale directory. Female speaker F selected for sharvard.' > "$VOICE_ROOT/NOTICE.txt"
+printf '%s\n' 'Piper voice models: https://huggingface.co/rhasspy/piper-voices (v1.0.0), model cards in each locale directory. SIWIS French candidate (dataset CC-BY 4.0, model card included); female speaker F selected for sharvard.' > "$VOICE_ROOT/NOTICE.txt"
 for file in app/src/main/assets/carnet/*.js; do node --check "$file"; done
 node "$ROOT/tests-sherpa/test-remediation.cjs" "$(pwd)/app/src/main/assets/carnet"
 node "$ROOT/tests-sherpa/test-dialogue.cjs" "$(pwd)/app/src/main/assets/carnet"
+node "$ROOT/tests-sherpa/test-lilo-guided.cjs" "$(pwd)/app/src/main/assets/carnet"
 node "$ROOT/tests-sherpa/test-native-update.cjs" "$(pwd)/app/src/main/assets/carnet"
 node "$ROOT/tests-sherpa/test-pilot.cjs" "$(pwd)/app/src/main/assets/carnet"
 chmod +x gradlew

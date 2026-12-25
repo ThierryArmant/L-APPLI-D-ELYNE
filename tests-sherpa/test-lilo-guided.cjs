@@ -1,0 +1,26 @@
+const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm'),path=require('node:path');
+const root=process.argv[2]||'.',read=n=>fs.readFileSync(path.join(root,n),'utf8');
+const timers=[],spoken=[],mic={starts:0,start(){this.starts++},cancel(){},dispose(){},check(){}};
+const nodes=new Map();
+const section={isConnected:true,setAttribute(){},querySelector(k){if(!nodes.has(k))nodes.set(k,{checked:true,textContent:'',disabled:false});return nodes.get(k)},querySelectorAll(){return []},scrollIntoView(){},contains(){return true}};
+const ctx=vm.createContext({console,document:{hidden:false,addEventListener(){},dispatchEvent(){return true},createElement(){return section}},Event:class{},CustomEvent:class{},setTimeout(fn){timers.push(fn);return timers.length},clearTimeout(){},musicVoice:{create(){return mic}},tessSound:{setup(){},stop(){},speak(t,done){spoken.push(t);done()}},tessDay:{summary(){return ''},intent(){return null}}});
+vm.runInContext(['tess-study.js','stitch-remediation.js','stitch-dialogue.js','stitch-knowledge.js','tess-tutor.js'].map(read).join('\n')+'\nglobalThis.K=stitchKnowledge;globalThis.T=tessTutor;',ctx);
+const {K,T}=ctx;
+for(const q of ['explique moi les heures','explique moi les minutes','explique moi les secondes','explique moi la différence entre les heures les minutes et les secondes','tu peux m expliquer les heures']){
+ const a=K.createSession().answer(q,'CM2',1);assert.equal(a?.card?.title,'Heures, minutes et secondes',q);
+}
+assert.match(K.createSession().answer('explique moi le temps','CM2',1).text,/lire l’heure/);
+assert.match(T.sideQuestion('Lilo c est quoi une planète','CM2').text,/planèt|Soleil/i);
+for(const [raw,want] of [['elles jouaient a i e n t','jouaient'],['j epelle a i e n t','jouaient'],['a i s','jouais'],['elles jouaient',null]])assert.equal(T.oralCandidate(raw,{choices:['jouaient','jouais']}),want,raw);
+let finished=false,next=0,helps=0,submitted=[];
+T.armGuide();T.mount({host:{insertAdjacentElement(){}},topic:'Imparfait',subject:'Français',grade:'CM2',question:()=> 'Jouer avec elles.',markHelp(){helps++},isDone:()=>finished,safe:T.guard('jouaient'),onNext(){next++},oralAnswer(raw){const v=T.oralCandidate(raw,{choices:['jouaient','jouais']});if(v){submitted.push(v);return true}return false}});
+assert(T.isGuided());
+timers.shift()();assert.match(spoken.at(-1),/Jouer avec elles/);
+T.startVoice('Edmond');assert.match(spoken.at(-1),/Tu veux que je t’aide/);T.startVoice('oui');assert.equal(helps,1);
+T.startVoice('Lilo c est quoi une planète');assert.match(spoken.at(-1),/Reprenons notre exercice/);assert.match(spoken.at(-1),/Jouer avec elles/);
+T.startVoice('elles jouaient a i e n t');assert.deepEqual(submitted,['jouaient']);
+finished=true;T.feedback(true,true);assert.match(spoken.at(-1),/question suivante/);assert(T.available());T.startVoice('question suivante');assert.equal(next,1);
+assert.ok(read('index.html').includes('tessTutor.armGuide()'));
+assert.ok(read('college.html').includes('tessTutor.armGuide()'));
+assert.ok(read('index.html').includes('tableQuiz(i,true)'));
+console.log('V15 : demandes naturelles, clarification, question interdisciplinaire, épellation, aide mal transcrite et poursuite orale : OK');

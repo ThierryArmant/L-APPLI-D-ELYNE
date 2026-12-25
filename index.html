@@ -341,7 +341,7 @@ function exerciseIntro(i,s){
 }
 let openingClip=0
 function playClip(n){
- if(!n||muted||n===2)return
+ if(!n||muted||n===2||typeof tessTutor!=='undefined'&&tessTutor.isGuided())return
  leisure.pauseMusic()
  silence()
  lastClip=n
@@ -359,6 +359,7 @@ function audioSettings(){
 }
 function tip(correction=false){if(!correction&&!done&&!muted)used=true;
  if(muted)return audioSettings()
+ if(tessTutor.isGuided()){tessTutor.startVoice(correction?'question suivante':'un indice');return}
  const [,,,,i,s]=cur
  if(i===0){
   if(correction)return playClip(25)
@@ -915,12 +916,13 @@ function difficultyMini(l){return '<div class="difficultyMini"><div class="diffi
 function difficultyNotice(delta){return delta>0?'<div class="difficultyNotice rise" role="status"><strong>↗ Bravo, tu progresses !</strong>Tu passes au niveau suivant.</div>':delta<0?'<div class="difficultyNotice" role="status"><strong>↘ On reprend plus doucement</strong>Un exercice plus simple va t’aider à comprendre.</div>':''}
 function next(){
 if(!queue.length)return roundEnd()
+if(tessTutor.isGuided())tessTutor.armGuide()
 const prior=queue.length<total&&cur?{s:cur[5],level}:null;if(queue.length<total)openingClip=0;let task=queue.shift();baseReview=!!task.base;cur=generate(task);roundPrompts.add(cur[0]);if(task.manual!=null)cur=[...cur.slice(0,6),{...cur[6],fixed:true,tier:task.manual},cur[7]];let [q,x,h,w,i,s]=cur;level=task.manual??task.actual??cur[6]?.tier??record(s).l;support=baseReview||level===0;choosing=false;tries=0;used=done=false
 let num=i===0&&!cur[6]?.choice,free=!!cur[6]?.op||!num&&!w.length||!support&&(num&&level>0||i===1&&level===2&&!['Groupes','Vocabulaire','Nature des mots'].includes(s)||!cur[6]?.choice&&level===2&&/^\d+$/.test(x))
 if(cur[6]?.choice&&w.length)free=false;let z=Number(x.replace(',','.'));options=free?[]:shuffle([x,...shuffle(num?[(z+1).toFixed(kDecimal(x)).replace('.',','),(z+2).toFixed(kDecimal(x)).replace('.',','),Math.abs(z-1).toFixed(kDecimal(x)).replace('.',',')]:w).filter(a=>a!==x).slice(0,level===0||support?1:2)])
 const shortChoices=!free&&options.every(v=>String(v).length<=25)
 show('<section class="exercise focusedExercise"><div class="exerciseTop"><b>'+(s==='English'?'Anglais':s)+(baseReview?' · Reprise CM1':'')+'</b><small>Question '+(total-queue.length)+' / '+total+'</small></div><progress aria-label="Progression de la série" value="'+(total-queue.length-1)+'" max="'+total+'"></progress>'+difficultyMini(level)+difficultyNotice(prior?.s===s&&!baseReview&&task.manual==null?level-prior.level:0)+(cur[6]?.repeat?'<p><b>Essaie la même méthode avec un nouvel exemple.</b></p>':'')+promptBlocks(q,i,s,free)+fractionGraphic(cur[6]?.visual)+enQuizAudio(cur[6],'primary')+(s==='Dictée mémoire'?'<p id=reread>'+btn('Revoir le texte','revisitText()')+'</p>':'')+'<div class="answerCard"><div class="answerLabel" id="answerLabel">'+(free?'Ta réponse':'Réponses possibles')+'</div><div id=answers role=group aria-labelledby="answerLabel" class="'+(shortChoices?'short':'')+'">'+(cur[6]?.op?board(cur):free?'<form onsubmit="checkAnswer(this.elements[0].value);return false">'+(s==='Dictée mémoire'?'<textarea rows=3 required aria-label="Ta réponse" autocomplete=off autocorrect=off spellcheck=false></textarea>':'<input required aria-label="Ta réponse" autocomplete=off '+(num?'inputmode=decimal':'')+'>')+' <button class=go>Vérifier</button></form>':options.map((a,j)=>btn(a,'checkAnswer(options['+j+'],this)','answerChoice')).join(' '))+'</div></div><div id=feed aria-live=polite></div><div id=hint></div>'+(i===5?'<details><summary>Relire le texte</summary><article>'+stories[bookId][1]+'</article></details>':'')+scratchPaper(i)+'<div class="practiceHelp"><p class="helpTitle">Besoin d’aide ?</p><div class="quickHelp">'+btn('📖 Ma leçon',cur[6]?.op?'columnLesson()':'lesson()')+' '+btn('💡 Un indice','hint()')+' '+(i===6&&enPrimary(s)?btn('🔊 Écouter la leçon','lesson()'):videoHelp(s,i,q,true,cur[6]?.op).replace('💡 Aide et vidéo locale','▶ Vidéo'))+'</div><details class="moreHelp"><summary>Autres aides</summary><div class=tools>'+replayButton(openingClip||exerciseIntro(i,s),i===1)+' '+btn('Pas à pas','smallSteps()')+' '+spaceControl()+' '+btn(i===1?'Conseil de français':'Conseil de Mémo','tip()')+'</div></details></div><details class="exerciseExit"><summary>Changer d’atelier ou de matière</summary>'+choiceLinks(i)+'</details></section>');
- tessTutor.mount({host:main.querySelector('.quickHelp'),topic:s,grade:baseReview?'CM1':'CM2',subject:['Mathématiques','Français','Histoire','Géographie','Sciences','Lecture','Anglais','Citoyenneté','Arts et EPS'][i]||'',question:()=>[...main.querySelectorAll('.exerciseInstruction strong,.exerciseContext p,.questionCard h2,.questionCard .questionContext')].map(e=>e.textContent).join('. '),markHelp:()=>{if(!done)used=true},guide:()=>smallSteps(),questionHint:()=>cur[2],correction:()=>done?'La réponse est '+cur[1]+'. '+cur[2]:'',oralAnswer:raw=>{if(done||choosing||cur[6]?.op)return false;const semantic=i!==1&&i!==6||i===1&&/^(?:Sujet|Verbe|Compléments|Nature des mots|Groupes)$/.test(s);const v=tessTutor.oralCandidate(raw,{numeric:num,choices:options,semantic});if(v===null)return false;checkAnswer(v);return true},isDone:()=>done,safe:tessTutor.guard(x),beforeSpeak:()=>{silence();leisure.pauseMusic()},soundAllowed:()=>!muted,onExit:action=>returnChoices(action==='home'?undefined:i),daily:()=>tessLocalDay('CM2')});}
+ tessTutor.mount({host:main.querySelector('.quickHelp'),topic:s,grade:baseReview?'CM1':'CM2',subject:['Mathématiques','Français','Histoire','Géographie','Sciences','Lecture','Anglais','Citoyenneté','Arts et EPS'][i]||'',question:()=>[...main.querySelectorAll('.exerciseInstruction strong,.exerciseContext p,.questionCard h2,.questionCard .questionContext')].map(e=>e.textContent).join('. '),markHelp:()=>{if(!done)used=true},guide:()=>smallSteps(),questionHint:()=>cur[2],correction:()=>done?'La réponse est '+cur[1]+'. '+cur[2]:'',oralAnswer:raw=>{if(done||choosing||cur[6]?.op)return false;const semantic=i!==1&&i!==6||i===1&&/^(?:Sujet|Verbe|Compléments|Nature des mots|Groupes)$/.test(s);const v=tessTutor.oralCandidate(raw,{numeric:num,choices:options,semantic});if(v===null)return false;checkAnswer(v);return true},onNext:next,isDone:()=>done,safe:tessTutor.guard(x),beforeSpeak:()=>{silence();leisure.pauseMusic()},soundAllowed:()=>!muted,onExit:action=>returnChoices(action==='home'?undefined:i),daily:()=>tessLocalDay('CM2')});}
 
 function hint(){
  if(done)return
@@ -1640,8 +1642,10 @@ const leisure=(()=>{
   el('Stop').onclick=()=>exitQuiz('exit');
   function answer(raw){
    if(!valid()||st.finished)return;
-   if(globalCommand(raw))return;
-   const exerciseAction=tessWake.exerciseControl(raw);
+   const side=tessTutor.sideQuestion(raw,dailyGrade);
+    if(side&&side.subject!=='Mathématiques'){speakQuiz(side.text+' Reprenons : combien font '+st.t+' fois '+st.n+' ?');return}
+    if(globalCommand(raw))return;
+    const exerciseAction=tessWake.exerciseControl(raw);
    if(exerciseAction==='home'||exerciseAction==='exit'){exitQuiz(exerciseAction);return}
    if(exerciseAction==='pause'){pauseQuiz();return}
    if(exerciseAction==='resume'){resumeQuiz();return}
@@ -1685,15 +1689,16 @@ const leisure=(()=>{
   if(target.id==='dictation')return dictations(req.grade==='CM1'?'CM2':req.grade);
   if(target.id==='fluence')return fluencePage(req.grade);
   if(!req.grade.startsWith('CM')){
-   const route={profile:active,grade:parseInt(req.grade,10),id:target.id,mode:req.mode,level:req.level};
+   const route={profile:active,grade:parseInt(req.grade,10),id:target.id,mode:req.mode,level:req.level,guided:req.mode!=='lesson'};
    try{sessionStorage.setItem('tessStudyRoute',JSON.stringify(route))}catch{return openCollege(route.grade)}
    return openCollege(route.grade);
   }
   const [kind,a,b]=target.id.split(':'),i=Number(a),k=Number(b),n=req.level??-1;
-  if(kind==='columns')return req.mode==='lesson'?studyLesson(skills[0][i],0):startColumns(i,req.level);
+  if(req.mode!=='lesson'&&kind!=='table'&&!(kind==='memory'&&n<0)&&!(kind==='book'&&n<0))tessTutor.armGuide();
+   if(kind==='columns')return req.mode==='lesson'?studyLesson(skills[0][i],0):startColumns(i,req.level);
   if(kind==='memory')return req.mode==='lesson'?lesson('Dictée mémoire',1,false):n<0?levelsFor(1,0,0,'memory'):launchLevel(1,0,0,'memory','',n);
   if(kind==='book')return req.mode==='lesson'?readBook(i):n<0?levelsFor(5,i,0,'book'):quiz(i,n);
-  if(kind==='table'){if(req.mode==='read')return tableStudy(i,'read');if(req.mode==='oral')return tableQuiz(i,true);return req.mode==='lesson'?tableStudy(i,true):start(0,2,i,req.level??(req.grade==='CM1'?0:null))}
+  if(kind==='table'){if(req.mode==='read')return tableStudy(i,'read');if(req.mode==='oral')return tableQuiz(i,true);return req.mode==='lesson'?tableStudy(i,true):tableQuiz(i,true)}
   if(kind==='skill'){
    if(req.mode==='lesson')return studyLesson(skills[i][k],i);
    if(req.grade==='CM1'&&n<0){again=()=>chooseStudy(req);bookId=null;return begin(Array.from({length:5},()=>({i,k,base:true})))}
@@ -1726,7 +1731,7 @@ const leisure=(()=>{
   if(cmd.type==='musicClarify'){reply('Quel artiste ou quel titre veux-tu écouter ?');return}
   if(cmd.type==='libraryView'){selectKind('library');nav('artists');suggested=null;reply(files.length?'Voici ta bibliothèque musicale. Choisis un artiste ou demande-moi une chanson.':'Ta bibliothèque musicale est vide. Demande à un adulte d’ajouter des chansons.');return}
   const school=stitchKnowledge.isRequest(text)||schoolSession.accepts(text,dailyGrade,active)||schoolSession.activeQuiz(active)?schoolSession.answer(text,dailyGrade,active):null;
-  if(school){if(school.studyText){const route=tessStudy.resolve(school.studyText,dailyGrade,primaryStudyCatalog());if(route&&(route.id||route.s)){chooseStudy(route);return}}stitchKnowledge.show(ui('stitchSchoolVisual'),school);if(school.plan&&typeof stitchAI!=='undefined'&&stitchAI){const token=choiceEpoch,id=owner;ui('voiceStatus').textContent='Je réfléchis à une autre manière de t’aider…';stitchAI.chooseRemediation(text,school.plan.context,school.plan.options,3500).then(out=>{if(token===choiceEpoch&&owner===id&&id===active&&box.open&&!document.hidden){schoolSession.noteReply(out||school.text);reply(out||school.text)}});return}reply(school.studyText?'Je n’ai pas identifié cet atelier. Choisis la matière dans ton carnet.':school.text);return}
+  if(school){if(school.studyText){const route=tessStudy.resolve(school.studyText,dailyGrade,primaryStudyCatalog());if(route&&(route.id||route.s)){chooseStudy(route);return}}stitchKnowledge.show(ui('stitchSchoolVisual'),school);if(school.plan&&typeof stitchAI!=='undefined'&&stitchAI){const token=choiceEpoch,id=owner;ui('voiceStatus').textContent='Je réfléchis à une autre manière de t’aider…';stitchAI.chooseRemediation(text,school.plan.context,school.plan.options,1800).then(out=>{if(token===choiceEpoch&&owner===id&&id===active&&box.open&&!document.hidden){schoolSession.noteReply(out||school.text);reply(out||school.text)}});return}reply(school.studyText?'Je n’ai pas identifié cet atelier. Choisis la matière dans ton carnet.':school.text);return}
   schoolSession.reset();stitchKnowledge.show(ui('stitchSchoolVisual'),null);
   const study=tessStudy.resolve(text,dailyGrade,primaryStudyCatalog());
   if(study){chooseStudy(study);return}
@@ -1874,11 +1879,11 @@ const leisure=(()=>{
  const bar=$('#offlineProgress'),details=$('#offlineFiles')
  async function check(){
   if(verify.disabled)return
-  if(typeof globalThis.StitchNative!=='undefined'){state.textContent='Version Android V14 · fichiers fournis par l’APK, hors connexion.';bar.hidden=true;install.hidden=true;update.hidden=true;return}
+  if(typeof globalThis.StitchNative!=='undefined'){state.textContent='Version Android V15 · fichiers fournis par l’APK, hors connexion.';bar.hidden=true;install.hidden=true;update.hidden=true;return}
   if(!('serviceWorker' in navigator)){state.textContent='Ce navigateur ne permet pas la préparation hors connexion.';bar.hidden=true;return}
   verify.disabled=true;ready=false;controls()
   const sw=navigator.serviceWorker
-  const swScript=typeof globalThis.StitchNative!=='undefined'?'./sw.js?native=14':'./sw.js';
+  const swScript=typeof globalThis.StitchNative!=='undefined'?'./sw.js?native=15':'./sw.js';
   let timer,port,closed=false,phase='Démarrage du mode hors connexion',last='',installing=true
   function display(){state.textContent=phase+'… '+last}
   bar.removeAttribute('value');details.hidden=true;details.textContent=''
