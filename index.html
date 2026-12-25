@@ -1809,7 +1809,10 @@ const leisure=(()=>{
   if(!confirm('Activer la veille « Tess » ? Le micro sera actif sur les pages visibles du Carnet, y compris les leçons, exercices, lectures et musiques. Il se coupe lorsque tu quittes l’application ou verrouilles le profil, puis reprend à ton retour dans ce profil jusqu’à ce que tu coupes la veille. La parole est traitée sur cet appareil, sans enregistrement ni transmission. Tu peux couper la veille à tout moment.'))return;
   if(ui('voiceSpoken').checked)tessSound.prepare();tessWake.remember(active,true);wake.enable()
  }
- function routeCommand(text,spoken=false){conversationSpoken=spoken;if(spoken&&!tessWake.control(text))wake.continueDialogue();try{voiceCommand(text)}catch(e){commandActive=false;stopTess();ui('voiceStatus').textContent='Tess n’a pas pu traiter la demande. Réessaie.';scheduleWake();}}
+ async function routeCommand(text,spoken=false){conversationSpoken=spoken;if(spoken&&!tessWake.control(text))wake.continueDialogue();try{
+   if(spoken&&typeof stitchAI!=='undefined'&&stitchAI&&box.open){const id=owner;commandActive=true;suspendWake();text=await voice.resolveCommand(text);if(!box.open||owner!==id||active!==id||document.hidden){commandActive=false;scheduleWake();return}}
+   voiceCommand(text)
+  }catch(e){commandActive=false;stopTess();ui('voiceStatus').textContent='Tess n’a pas pu traiter la demande. Réessaie.';scheduleWake();}}
  const voice=musicVoice.create({commandPhrases:()=>musicVoice.commandVocabulary((library()?.songs||[]).map(voiceMeta),primaryStudyCatalog().filter(x=>x.g===dailyGrade)),commandKnown:text=>{
   const parsed=musicVoice.parse(text,(library()?.songs||[]).map(voiceMeta)),study=tessStudy.resolve(text,dailyGrade,primaryStudyCatalog());
   return parsed.type!=='unknown'||!!(study&&(study.id||study.s||study.choices?.length))||!!tessWake.control(text)||!!tessDay.navigation(text)||!!tessDay.reading(text)||!!tessDay.intent(text)

@@ -9,6 +9,8 @@ import android.media.AudioRecord
 import android.media.MediaRecorder
 import android.net.Uri
 import android.os.Bundle
+import android.os.SystemClock
+import android.util.Log
 import android.webkit.*
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.app.ActivityCompat
@@ -20,6 +22,9 @@ import androidx.webkit.WebViewFeature
 import androidx.webkit.JavaScriptReplyProxy
 import org.json.JSONObject
 import java.io.ByteArrayInputStream
+import java.io.File
+import java.security.MessageDigest
+import java.util.concurrent.TimeUnit
 import java.util.concurrent.Executors
 import kotlin.math.sqrt
 
@@ -27,10 +32,17 @@ private const val HOST = "appassets.androidplatform.net"
 private const val HOME = "https://appassets.androidplatform.net/assets/carnet/index.html"
 private const val MIC = 200
 private const val PICK = 201
+private const val AI_PICK = 202
+private const val AI_SHA256 = "9ed150d4367e68df0ac8e1540f6ddc65b42d0ee26378329d1ecbca60f93fc5f8"
 
 class MainActivity : AppCompatActivity() {
     private lateinit var web: WebView
     private val worker = Executors.newSingleThreadExecutor()
+    private val aiWorker = Executors.newSingleThreadExecutor()
+    private var aiPicker: Pair<String, JavaScriptReplyProxy>? = null
+    @Volatile private var aiBusy = false
+    @Volatile private var aiProcess: Process? = null
+    private val aiModel: File get() = File(filesDir, "ministral.gguf")
     private var engine: OnlineRecognizer? = null // worker thread only
     private var picker: ValueCallback<Array<Uri>>? = null
     private var pending: Session? = null
@@ -124,15 +136,107 @@ class MainActivity : AppCompatActivity() {
                 } catch (_: Exception) {}
             }
         }
+        if (WebViewFeature.isFeatureSupported(WebViewFeature.WEB_MESSAGE_LISTENER)) {
+            WebViewCompat.addWebMessageListener(web, "StitchAI", setOf("https://$HOST")) { _, message, origin, main, reply ->
+                if (!main || origin.host != HOST) return@addWebMessageListener
+                val raw = message.data ?: return@addWebMessageListener
+                if (raw.length > 5000) return@addWebMessageListener
+                try {
+                    val obj = JSONObject(raw)
+                    val id = obj.getString("id")
+                    if (!id.matches(Regex("[a-zA-Z0-9-]{1,80}"))) return@addWebMessageListener
+                    when(obj.getString("action")) {
+                        "status" -> aiReply(reply,id,if(aiModel.length()==2147023008L) "ready" else "missing")
+                        "import" -> if (!aiBusy && aiPicker==null && foreground) {
+                            aiPicker=Pair(id,reply)
+                            try { startActivityForResult(Intent(Intent.ACTION_OPEN_DOCUMENT).apply { addCategory(Intent.CATEGORY_OPENABLE); type="*/*" }, AI_PICK) }
+                            catch (_:Exception) { aiPicker=null; aiReply(reply,id,"error") }
+                        } else aiReply(reply,id,"busy")
+                        "choose" -> {
+                            val text=obj.getString("text").take(200)
+                            val a=obj.getJSONArray("choices")
+                            val choices=(0 until minOf(a.length(),12)).map { a.getString(it).take(100) }
+                            if (!foreground || aiBusy || aiModel.length()!=2147023008L || choices.isEmpty()) aiReply(reply,id,"unavailable")
+                            else chooseAI(reply,id,text,choices)
+                        }
+                    }
+                } catch (_:Exception) {}
+            }
+        }
         web.loadUrl(HOME)
         worker.execute { try { model() } catch (_: Throwable) {} }
     }
     @Deprecated("Compatibility with the file picker")
     override fun onActivityResult(requestCode: Int, resultCode: Int, data: Intent?) {
         super.onActivityResult(requestCode, resultCode, data)
+        if (requestCode == AI_PICK) {
+            val request=aiPicker; aiPicker=null
+            if (request!=null) {
+                val uri=data?.data
+                if (resultCode==Activity.RESULT_OK && uri!=null) importAI(request.first,request.second,uri)
+                else aiReply(request.second,request.first,"cancelled")
+            }
+        }
         if (requestCode == PICK) {
             picker?.onReceiveValue(WebChromeClient.FileChooserParams.parseResult(resultCode, data))
             picker = null
+        }
+    }
+    private fun aiReply(reply: JavaScriptReplyProxy,id:String,status:String,choice:Int=-1) {
+        val message=JSONObject().put("id",id).put("status",status).put("choice",choice).toString()
+        runOnUiThread { try { reply.postMessage(message) } catch (_:Exception) {} }
+    }
+    private fun importAI(id:String,reply:JavaScriptReplyProxy,uri:Uri) {
+        aiBusy=true
+        aiWorker.execute {
+            val tmp=File(filesDir,"ministral.part")
+            try {
+                val digest=MessageDigest.getInstance("SHA-256")
+                val expected=2147023008L
+                var size=0L
+                contentResolver.openInputStream(uri)!!.use { input ->
+                    tmp.outputStream().use { output ->
+                        val buffer=ByteArray(1024*1024)
+                        while(true) {
+                            val count=input.read(buffer); if(count<0)break
+                            size+=count; require(size<=expected)
+                            digest.update(buffer,0,count); output.write(buffer,0,count)
+                        }
+                    }
+                }
+                val hash=digest.digest().joinToString("") { "%02x".format(it.toInt() and 255) }
+                require(size==expected && hash==AI_SHA256)
+                require(tmp.renameTo(aiModel))
+                aiReply(reply,id,"ready")
+            } catch (_:Throwable) { tmp.delete(); aiReply(reply,id,"error") }
+            finally { aiBusy=false }
+        }
+    }
+    private fun chooseAI(reply:JavaScriptReplyProxy,id:String,text:String,choices:List<String>) {
+        aiBusy=true
+        aiWorker.execute {
+            var process:Process?=null
+            try {
+                if(!foreground) { aiReply(reply,id,"unavailable"); return@execute }
+                val dir=File(applicationInfo.nativeLibraryDir)
+                val executable=File(dir,"libstitch_llama_cli.so")
+                require(executable.canExecute())
+                val prompt="Transcription : "+text.replace(Regex("[\\r\\n]")," ")+"\nChoix :\n"+choices.mapIndexed { i,c -> "${i+1}. "+c.replace(Regex("[\\r\\n]")," ") }.joinToString("\n")
+                val args=listOf(executable.absolutePath,"-m",aiModel.absolutePath,"-c","1024","-t","4","-ngl","0","-n","12","--temp","0","--single-turn","--system-prompt","Tu corriges une commande vocale francaise. Choisis seulement une option du catalogue si elle correspond clairement. Reponds CHOIX: numero (0 si incertain). Aucune autre phrase.","-p",prompt)
+                val builder=ProcessBuilder(args).directory(dir).redirectErrorStream(true)
+                builder.environment()["LD_LIBRARY_PATH"]=dir.absolutePath
+                val running=builder.start(); process=running; aiProcess=running
+                val output=StringBuilder()
+                val reader=Thread { try { running.inputStream.bufferedReader().useLines { lines -> lines.forEach { line -> if(output.length<16000) output.append(line).append("\n") } } } catch (_:Exception) {} }
+                reader.start()
+                if(!running.waitFor(45, TimeUnit.SECONDS)) { running.destroyForcibly(); aiReply(reply,id,"timeout"); return@execute }
+                reader.join(1500)
+                if(reader.isAlive) { aiReply(reply,id,"error"); return@execute }
+                val result=output.toString()
+                val choice=Regex("(?im)^\\s*(?:\\*\\*)?CHOIX\\s*:\\s*(?:\\*\\*)?(\\d{1,2})\\b").findAll(result).lastOrNull()?.groupValues?.get(1)?.toIntOrNull()?:0
+                aiReply(reply,id,if(choice in 1..choices.size) "ok" else "unknown",choice-1)
+            } catch (_:Throwable) { aiReply(reply,id,"error") }
+            finally { process?.destroyForcibly(); aiProcess=null; aiBusy=false }
         }
     }
     private fun send(s: Session, type: String, text: String = "") {
@@ -166,6 +270,7 @@ class MainActivity : AppCompatActivity() {
     override fun onResume() {
         super.onResume()
         foreground = true
+        if (::web.isInitialized) web.post { if (foreground) web.evaluateJavascript("document.dispatchEvent(new Event('stitchNativeResume'))", null) }
         val s = pending
         if (s != null && ActivityCompat.checkSelfPermission(this,Manifest.permission.RECORD_AUDIO) == PackageManager.PERMISSION_GRANTED) {
             pending = null; launch(s)
@@ -173,6 +278,7 @@ class MainActivity : AppCompatActivity() {
     }
     override fun onPause() {
         foreground = false
+        aiProcess?.destroyForcibly()
         if (pending == null) cancelAll()
         super.onPause()
     }
@@ -185,6 +291,8 @@ class MainActivity : AppCompatActivity() {
         picker?.onReceiveValue(null)
         worker.execute { engine?.release(); engine = null }
         worker.shutdown()
+        aiProcess?.destroyForcibly()
+        aiWorker.shutdown()
         web.destroy()
         super.onDestroy()
     }
@@ -234,6 +342,11 @@ class MainActivity : AppCompatActivity() {
                 if (s.stop) return@execute
                 require(audio.recordingState == AudioRecord.RECORDSTATE_RECORDING)
                 send(s,"start")
+                Log.d("StitchASR", "session start id=${s.id}")
+                var lastPulse = SystemClock.elapsedRealtime()
+                var lastLog = lastPulse
+                var received = 0L
+                var finals = 0
                 val buffer = ShortArray(1600)
                 var last = ""
                 var speaking = false
@@ -241,6 +354,10 @@ class MainActivity : AppCompatActivity() {
                 while (!s.stop && foreground) {
                     val n = audio.read(buffer,0,buffer.size)
                     if (n <= 0) { if (s.stop) break; error("audio") }
+                    received += n
+                    val now = SystemClock.elapsedRealtime()
+                    if (now - lastPulse >= 2000) { lastPulse = now; send(s,"heartbeat") }
+                    if (now - lastLog >= 10000) { lastLog = now; Log.d("StitchASR", "active id=${s.id} samples=$received endpoints=$finals") }
                     val wave = FloatArray(n) { buffer[it] / 32768f }
                     val rms = sqrt(wave.sumOf { (it * it).toDouble() } / n)
                     if (rms > 0.008) {
@@ -255,7 +372,7 @@ class MainActivity : AppCompatActivity() {
                     val endpoint = recognizer.isEndpoint(online)
                     val result = recognizer.getResult(online).text.trim()
                     if (endpoint) {
-                        if (result.isNotEmpty()) send(s,"final",result)
+                        if (result.isNotEmpty()) { finals++; send(s,"final",result) }
                         recognizer.reset(online); last = ""
                     } else if (result != last && result.isNotEmpty()) {
                         last = result; send(s,"partial",result)
@@ -270,9 +387,11 @@ class MainActivity : AppCompatActivity() {
                 }
                 send(s,"end")
             } catch (_: Throwable) {
+                Log.w("StitchASR", "capture interrupted id=${s.id}")
                 if (!s.abort) send(s,"error","audio-capture")
             } finally {
                 s.record = null
+                Log.d("StitchASR", "session closed id=${s.id}")
                 try { record?.stop() } catch (_: Exception) {}
                 try { record?.release() } catch (_: Exception) {}
                 try { stream?.release() } catch (_: Exception) {}

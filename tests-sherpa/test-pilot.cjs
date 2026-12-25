@@ -12,6 +12,7 @@ r.start();const id=sent.at(-1).id;
 const evt=(type,text='')=>bridge.onmessage({data:JSON.stringify({id,type,text})});
 evt('start');evt('partial','joue');evt('final','joue Santa');r.stop();evt('end');
 assert.equal(started,1);assert.equal(ended,1);assert.equal(result,'joue Santa');assert.equal(sent.at(-1).action,'stop');
+const standby=new (context.asr.engine())();standby.wakeKeyword=true;let seen=[];let pulses=0;standby.onheartbeat=()=>pulses++;standby.onresult=e=>seen.push(Array.from(e.results,x=>x[0].transcript));standby.start();const sid=sent.at(-1).id;for(const [type,text] of [['final','musique ambiante'],['heartbeat',''],['final','Stitch']])bridge.onmessage({data:JSON.stringify({id:sid,type,text})});assert.deepEqual(seen,[['musique ambiante'],['Stitch']]);assert.equal(pulses,1);standby.abort();
 console.log('Tests pont natif, dialogues et réveil Stitch : OK');
 
 (async()=>{
@@ -26,3 +27,7 @@ console.log('Tests pont natif, dialogues et réveil Stitch : OK');
  assert.deepEqual(events,['ouvre les mathematiques','les additions']); assert(phases.includes('dialogue'));
  console.log('Dialogue sans nouveau prénom et retour en veille : OK');
 })().catch(e=>{console.error(e);process.exitCode=1});
+
+const aiEnv=vm.createContext({StitchAI:{postMessage(){}},setTimeout,clearTimeout,Date,JSON});
+vm.runInContext(read('music-voice.js')+'\nglobalThis.ai=stitchAI;',aiEnv);
+const choices=Array.from(aiEnv.ai.shortlist('jou luan',['joue louane','joue soprano','supprime profil'],()=>true));assert.equal(choices[0],'joue louane');assert(!choices.includes('supprime profil'));console.log('Choix IA local borné au catalogue : OK');

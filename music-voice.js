@@ -1,8 +1,22 @@
+/* Interprétation locale facultative : aucune commande n'est exécutée directement par le modèle. */
+const stitchAI=(()=>{
+ const native=globalThis.StitchAI;if(!native)return null;
+ let serial=0,ready=false,working=false;
+ const pending=new Map();
+ native.onmessage=e=>{try{const m=JSON.parse(e.data),p=pending.get(m.id);if(!p)return;pending.delete(m.id);clearTimeout(p.timer);p.resolve(m)}catch{}};
+ const ask=(action,extra={},timeout=15000)=>new Promise(resolve=>{const id=Date.now().toString(36)+'-'+(++serial);let timer=setTimeout(()=>{pending.delete(id);resolve({status:'timeout'})},timeout);pending.set(id,{resolve,timer});try{native.postMessage(JSON.stringify({id,action,...extra}))}catch{clearTimeout(timer);pending.delete(id);resolve({status:'error'})}});
+ const normalize=v=>String(v||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
+ function distance(a,b){let row=Array.from({length:b.length+1},(_,i)=>i);for(let i=1;i<=a.length;i++){let next=[i];for(let j=1;j<=b.length;j++)next[j]=Math.min(next[j-1]+1,row[j]+1,row[j-1]+(a[i-1]===b[j-1]?0:1));row=next}return row[b.length]}
+ function shortlist(raw,choices,known){const q=normalize(raw);if(!q||q.length>200)return [];return [...new Set(choices.filter(x=>typeof x==='string'&&x.length<=100&&known(x)&&!/\b(?:dodo|bonne nuit|verrou|efface|supprime|reset|code|parent|micro)\b/i.test(x)))].map(x=>({x,score:distance(q,normalize(x))/Math.max(q.length,normalize(x).length,1)})).filter(x=>x.score<=.72).sort((a,b)=>a.score-b.score).slice(0,12).map(x=>x.x)}
+ async function correct(raw,choices,known){if(working)return null;working=true;try{if(!ready){const s=await ask('status');ready=s.status==='ready'}if(!ready)return null;const shortlistChoices=shortlist(raw,choices,known);if(!shortlistChoices.length)return null;const m=await ask('choose',{text:String(raw).slice(0,200),choices:shortlistChoices},48000);const result=m.status==='ok'?shortlistChoices[m.choice]:null;return result&&known(result)?result:null}finally{working=false}}
+ function mount(anchor){if(!anchor?.parentElement)return;const b=document.createElement('button');b.type='button';b.textContent='Installer l’IA locale';const st=document.createElement('small');anchor.parentElement.append(b,st);const update=()=>{b.hidden=ready;st.textContent=ready?'Ministral · hors connexion':'IA locale facultative'};ask('status').then(m=>{ready=m.status==='ready';update()});b.onclick=async()=>{b.disabled=true;st.textContent='Choisis le fichier Ministral.gguf.';const m=await ask('import',{},300000);ready=m.status==='ready';update();if(!ready)st.textContent='Installation non terminée : sélectionne le fichier officiel de 2,15 Go.';b.disabled=false}}
+ return {correct,mount,shortlist};
+})();
 /* Commandes musicales locales : aucun service externe, aucun stockage vocal. */
 const musicVoice=(()=>{
  const normalize=v=>String(v||'').toLowerCase().replace(/æ/g,'ae').replace(/œ/g,'oe').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
  const clean=v=>normalize(v).replace(/^(?:hey |salut |dis |coucou )?(?:stitch|stich|stitche|stiche|stick|stik|tess)\b\s*/,'').replace(/\s*(?:s il te plait|merci)$/,'').replace(/\s+(?:en fond sonore|en musique de fond|en arriere plan|pendant que je travaille|pendant mes devoirs|pendant que je lis)(?:\s.*)?$/,'').replace(/^(mets|met|joue|lance) (?:moi )?(?:de la musique|la musique) (?!de |d )/,'$1 ').trim();
- const aliases={'huntr x':['kpop demon hunters','k pop demon hunters','golden en francais','les chasseuses de demons'],'tous en scene 2':['sing 2','sing deux','tous en scene deux'],'vaeb':['vaeb','vaib'],'twice':['twice','twais'],'avicii':['avici','avitchi'],'nathan evans':['nathan evans'],'santa':['senta','la chanteuse santa','santa la chanteuse','centa']};
+ const aliases={'huntr x':['kpop demon hunters','k pop demon hunters','golden en francais','les chasseuses de demons'],'tous en scene 2':['sing 2','sing deux','tous en scene deux'],'vaeb':['vaeb','vaib'],'twice':['twice','twais'],'avicii':['avici','avitchi'],'nathan evans':['nathan evans'],'santa':['senta','la chanteuse santa','santa la chanteuse','centa'],'louane':['luan','louan','louenne']};
  function parse(text,tracks){
   const q=(clean(text)||normalize(text)).replace(/^(?:joe|jo|joie|jou) +/,'joue ').replace(/^(?:bonjour |coucou |salut )?(?:stitch|stich|stitche|stiche|stick|stik|tess|tesse|test|tests|teste|testes|these|theses|tes|t es) +/,'').replace(/^(?:alors |dis moi |s il te plait |ensuite )+/,'');
   if(!q)return {type:'unknown'};
@@ -285,8 +299,10 @@ const musicVoice=(()=>{
    }catch{if(epoch===generation){cancel();say('Impossible de vérifier le micro hors connexion. Écris ta demande.')}}
   }
   setup.onclick=async()=>{if(!allowed()||!supported()){say('Installation du français indisponible sur cet appareil.');return}cancel();setup.disabled=true;say('Sélection du pack français…');try{const ok=await tessRecognition.install(opts,say,availableState);if(allowed()){availableState=null;if(ok)await check();else say('Installation non terminée. Choisis le pack ou réessaie.')}}catch(e){if(allowed())say(e?.message||'Impossible d’installer le français.')}finally{setup.disabled=false}};
+  if(typeof document!=='undefined'&&typeof globalThis.StitchNative!=='undefined')document.addEventListener('stitchNativeResume',()=>{if(session||preparing){cancel();document.dispatchEvent(new Event('stitchDialogueIdle'));say('Stitch reste disponible. Dis son prénom.')}});
+  if(typeof stitchAI!=='undefined'&&stitchAI)stitchAI.mount(setup);
   button.onclick=start;
-  return {cancel,check,start,dispose:()=>{disposed=true;cancel()}};
+  return {cancel,check,start,resolveCommand:async text=>{if(typeof stitchAI==='undefined'||!stitchAI||!commandKnown||!commandPhrases||commandKnown(text))return text;say('Stitch essaie de comprendre…');return await stitchAI.correct(text,commandPhrases(),commandKnown).catch(()=>null)||text},dispose:()=>{disposed=true;cancel()}};
  }
  return {parse,create,naturalSelection,commandVocabulary};
 })();

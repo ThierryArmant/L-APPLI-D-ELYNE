@@ -5,6 +5,7 @@ git clone --depth 1 --branch v2.0.4 https://github.com/k2-fsa/sherpa-onnx.git /t
 cd /tmp/tess-sherpa-source/android/SherpaOnnx
 curl --fail --location --retry 3 https://github.com/k2-fsa/sherpa-onnx/releases/download/v2.0.4/sherpa-onnx-2.0.4.aar -o /tmp/sherpa.aar
 curl --fail --location --retry 3 https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-streaming-zipformer-fr-2023-04-14.tar.bz2 -o /tmp/sherpa-fr.tar.bz2
+curl --fail --location --retry 3 https://github.com/ggml-org/llama.cpp/releases/download/b13709/llama-b13709-bin-android-arm64.tar.gz -o /tmp/stitch-llama.tar.gz
 python3 - <<'PY'
 from pathlib import Path
 import zipfile, tarfile, shutil
@@ -15,6 +16,21 @@ with zipfile.ZipFile('/tmp/sherpa.aar') as z:
         if name.startswith('jni/arm64-v8a/') and name.endswith('.so'):
             (libdir/Path(name).name).write_bytes(z.read(name))
 assert any(libdir.glob('*sherpa*')), list(libdir.iterdir())
+with tarfile.open('/tmp/stitch-llama.tar.gz') as t:
+    for m in t:
+        if not m.isfile(): continue
+        name=Path(m.name).name
+        if name=='llama-cli':
+            with t.extractfile(m) as src, open(libdir/'libstitch_llama_cli.so','wb') as dest: shutil.copyfileobj(src,dest)
+        elif name.startswith('lib') and name.endswith('.so'):
+            target=libdir/name
+            if target.exists():
+                # Sherpa's C++ runtime remains authoritative.
+                if name!='libc++_shared.so': raise RuntimeError('Native library collision: '+name)
+                continue
+            with t.extractfile(m) as src, open(target,'wb') as dest: shutil.copyfileobj(src,dest)
+assert (libdir/'libstitch_llama_cli.so').is_file(), list(libdir.iterdir())
+assert (libdir/'libllama.so').is_file(), list(libdir.iterdir())
 model='sherpa-onnx-streaming-zipformer-fr-2023-04-14'
 assets=Path('app/src/main/assets')/model
 assets.mkdir(parents=True,exist_ok=True)
@@ -79,11 +95,12 @@ s=s.replace('@keyframes stitchPulse',"   /* Pilot Android: petit contrôle laté
 p.write_text(s)
 # Le code HTML conserve ses ressources et contrôles locaux.
 # Interdiction réseau au niveau du manifeste et de la WebView.
-p=Path('app/build.gradle');s=p.read_text().replace('fr.carnet.test.sherpa','fr.carnet.test.stitch')
-s=s.replace('versionCode 20261209','versionCode 20261212').replace('versionName "2.0.4"','versionName "2.0.4-pilote4"')
+p=Path('app/build.gradle');s=p.read_text().replace('fr.carnet.test.sherpa','fr.carnet.elyne')
+s=s.replace('versionCode 20261209','versionCode 20261213').replace('versionName "2.0.4"','versionName "2.0.4-natif1"')
 s=s.replace('dependencies {',"dependencies {\n    implementation 'androidx.webkit:webkit:1.12.1'")
+s=s.replace('android {', "android {\n    packagingOptions { jniLibs { useLegacyPackaging = true; keepDebugSymbols += ['**/libstitch_llama_cli.so'] } }\n",1)
 p.write_text(s)
-p=Path('app/src/main/AndroidManifest.xml');s=p.read_text().replace('Tess - Essai Sherpa','Mon carnet - Stitch (pilote)').replace('@mipmap/ic_launcher_round','@drawable/carnet_icon').replace('@mipmap/ic_launcher','@drawable/carnet_icon')
+p=Path('app/src/main/AndroidManifest.xml');s=p.read_text().replace('Tess - Essai Sherpa','Mon carnet - Stitch').replace('@mipmap/ic_launcher_round','@drawable/carnet_icon').replace('@mipmap/ic_launcher','@drawable/carnet_icon')
 p.write_text(s)
 icon=Path('app/src/main/res/drawable-nodpi')
 icon.mkdir(parents=True,exist_ok=True)
@@ -95,7 +112,7 @@ node "$ROOT/tests-sherpa/test-pilot.cjs" "$(pwd)/app/src/main/assets/carnet"
 chmod +x gradlew
 ./gradlew --no-daemon :app:assembleDebug
 mkdir -p "$ROOT/out"
-APK="$ROOT/out/Mon-Carnet-Stitch-Pilote-4.apk"
+APK="$ROOT/out/Mon-Carnet-Elyne-Natif.apk"
 cp app/build/outputs/apk/debug/app-debug.apk "$APK"
 AAPT="$ANDROID_HOME/build-tools/35.0.0/aapt"
 "$AAPT" dump permissions "$APK" | tee "$ROOT/out/permissions.txt"
@@ -104,4 +121,4 @@ if grep -q 'android.permission.INTERNET' "$ROOT/out/permissions.txt"; then echo 
 grep -q "targetSdkVersion:'36'" "$ROOT/out/manifest.txt"
 "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --verbose "$APK"
 cd "$ROOT/out"
-sha256sum Mon-Carnet-Stitch-Pilote-4.apk > SHA256.txt
+sha256sum Mon-Carnet-Elyne-Natif.apk > SHA256.txt

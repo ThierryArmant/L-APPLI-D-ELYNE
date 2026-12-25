@@ -4,12 +4,13 @@ const tessRecognition=(()=>{
  const native=globalThis.StitchNative;
  const send=(action,id)=>native?.postMessage(JSON.stringify({action,id}));
  class Recognition {
-  constructor(){this.processLocally=true;this.lang='fr-FR';this.continuous=true;this.interimResults=true;this.maxAlternatives=1;this._id='';this._finals=[];}
+  constructor(){this.processLocally=true;this.lang='fr-FR';this.continuous=true;this.interimResults=true;this.maxAlternatives=1;this.wakeKeyword=false;this._id='';this._finals=[];}
   start(){if(active){active.abort()}this._id=Date.now().toString(36)+'-'+(++seq);this._finals=[];active=this;send('start',this._id)}
   stop(){if(active===this)send('stop',this._id)}
   abort(){if(active!==this)return;active=null;send('abort',this._id);this._finals=[]}
   _event(m){
    if(m.type==='start'){this.onstart?.();return}
+   if(m.type==='heartbeat'){this.onheartbeat?.();return}
    if(m.type==='speechstart'){this.onspeechstart?.();return}
    if(m.type==='speechend'){this.onspeechend?.();return}
    if(m.type==='error'){active=null;this.onerror?.({error:m.text});return}
@@ -17,6 +18,8 @@ const tessRecognition=(()=>{
    if(m.type!=='final'&&m.type!=='partial')return;
    const item=(text,final)=>Object.assign([{transcript:text,confidence:1}],{isFinal:final});
    const final=m.type==='final';
+   // La veille ne conserve jamais les phrases précédentes.
+   if(this.wakeKeyword){this.onresult?.({resultIndex:0,results:[item(m.text,final)]});return}
    if(final)this._finals.push(m.text);
    const results=[...this._finals.map(x=>item(x,true)),...(!final?[item(m.text,false)]:[])];
    this.onresult?.({resultIndex:Math.max(0,results.length-1),results});
