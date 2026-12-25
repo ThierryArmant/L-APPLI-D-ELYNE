@@ -19,6 +19,7 @@ const stitchAI=(()=>{
  }
  const privateRequest=raw=>typeof liloConversation!=='undefined'&&liloConversation.needsSupport(raw);
  function chat(o){return chatController&&ready&&chatCapable===true?chatController.run(o):Promise.resolve({status:'fallback',text:''})}
+ function rememberDirect(o){chatController?.rememberDirect(o)}
  function chatHistory(scope){return !!chatController?.hasHistory(scope)}
  function cancelChat(){chatController?.cancel()}
  function resetChat(){chatController?.reset()}
@@ -39,7 +40,7 @@ const stitchAI=(()=>{
   }catch{return null}finally{working=false}
  }
  function mount(anchor){if(!anchor?.parentElement)return;const b=document.createElement('button');b.type='button';b.textContent='Installer l’IA locale';const st=document.createElement('small');anchor.parentElement.append(b,st);const update=()=>{b.hidden=ready||nativeState==='loading'||nativeState==='busy';st.textContent=ready?'Ministral · hors connexion':b.hidden?'Préparation de Lilo…':'IA locale facultative'};ask('status').then(m=>{observeStatus(m);update()});b.onclick=async()=>{b.disabled=true;st.textContent='Choisis le fichier Ministral.gguf.';const m=await ask('import',{},300000);ready=m.status==='ready';chatCapable=null;update();if(!ready)st.textContent='Installation non terminée : sélectionne le fichier officiel de 2,15 Go.';b.disabled=false}}
- return {correct,mount,shortlist,pedagogicalIntent,chooseRemediation,chatAvailable,chat,chatHistory,cancelChat,resetChat};
+ return {correct,mount,shortlist,pedagogicalIntent,chooseRemediation,chatAvailable,chat,rememberDirect,chatHistory,cancelChat,resetChat};
 })();
 /* Commandes musicales locales : aucun service externe, aucun stockage vocal. */
 const musicVoice=(()=>{

@@ -95,8 +95,10 @@ Java_com_k2fsa_sherpa_onnx_LiloResident_nativeGenerate(JNIEnv *env, jobject, jlo
         const auto *vocab = llama_model_get_vocab(r->model);
         std::vector<llama_token> tokens(2048);
         int nt = llama_tokenize(vocab, prompt.data(), n, tokens.data(), tokens.size(), true, true);
-        int maxout = std::clamp(static_cast<int>(requested), 1, 180);
-        if (nt <= 0 || nt + maxout + 8 > static_cast<int>(llama_n_ctx(r->ctx))) return 5;
+        int maxout = std::clamp(static_cast<int>(requested), 1, 260);
+        if (nt <= 0) return 5;
+        maxout = std::min(maxout, static_cast<int>(llama_n_ctx(r->ctx)) - nt - 8);
+        if (maxout < 32) return 5;
         tokens.resize(nt);
         if (cancelled.load()) return 1;
         // Exact token-prefix reuse only; invalidate on a failed/aborted decode.

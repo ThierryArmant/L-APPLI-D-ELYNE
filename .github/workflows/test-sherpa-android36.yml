@@ -1,7 +1,7 @@
 name: Mon carnet - Stitch pilote natif
 on:
   push:
-    branches: [migration-android-stitch, developpement-lilou-v12, gpt-native-lilo-v16, integration-lilo-v16]
+    branches: [migration-android-stitch, developpement-lilou-v12, gpt-native-lilo-v16, integration-lilo-v16, integration-lilo-v17]
   workflow_dispatch:
 permissions:
   contents: read

@@ -1,7 +1,8 @@
 const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm'),path=require('node:path');
+const browserContext=options=>vm.createContext({URL,URLSearchParams,Promise,...options});
 const root=process.argv[2]; const read=n=>fs.readFileSync(path.join(root,n),'utf8');
 const sent=[];const bridge={postMessage:s=>sent.push(JSON.parse(s))};
-const context=vm.createContext({StitchNative:bridge,Date,JSON});
+const context=browserContext({StitchNative:bridge,Date,JSON});
 vm.runInContext(read('tess-local-asr.js')+'\nglobalThis.asr=tessRecognition;',context);
 vm.runInContext(read('tess-wake.js')+'\nglobalThis.wake=tessWake;',context);
 assert.equal(context.wake.match('Stitch'),'');assert.equal(context.wake.match('Coucou Stich'),'');assert.equal(context.wake.match('Coco stitu'),'');assert.equal(context.wake.match('Stitch joue Santa'),'joue Santa');assert.equal(context.wake.match('Tess'),'');assert.equal(context.wake.match('je mange un sandwich'),null);
@@ -19,7 +20,7 @@ console.log('Tests pont natif, dialogues et réveil Stitch : OK');
  const events=[],phases=[],recognizers=[];
  class Fake {constructor(){recognizers.push(this)}start(){this.onstart?.()}abort(){}stop(){this.onend?.()}}
  const recognizer={engine:()=>Fake,supported:()=>true,available:async()=>'available',isVosk:()=>false,hasSpeechTiming:()=>true};
- const env=vm.createContext({tessRecognition:recognizer,setTimeout,clearTimeout,Date});
+ const env=browserContext({tessRecognition:recognizer,setTimeout,clearTimeout,Date});
  vm.runInContext(read('tess-wake.js')+'\nglobalThis.w=tessWake;',env);
  const ctl=env.w.create({allowed:()=>true,onWake:x=>events.push(x),onState:s=>phases.push(s.phase)});
  const emit=x=>{const r=recognizers.at(-1),part=Object.assign([{transcript:x}],{isFinal:true});r.onresult({resultIndex:0,results:[part]})};
@@ -28,11 +29,11 @@ console.log('Tests pont natif, dialogues et réveil Stitch : OK');
  console.log('Dialogue sans nouveau prénom et retour en veille : OK');
 })().catch(e=>{console.error(e);process.exitCode=1});
 
-const aiEnv=vm.createContext({StitchAI:{postMessage(){}},setTimeout,clearTimeout,Date,JSON});
+const aiEnv=browserContext({StitchAI:{postMessage(){}},setTimeout,clearTimeout,Date,JSON});
 vm.runInContext(read('music-voice.js')+'\nglobalThis.ai=stitchAI;',aiEnv);
 const choices=Array.from(aiEnv.ai.shortlist('jou luan',['joue louane','joue soprano','supprime profil'],()=>true));assert.equal(choices[0],'joue louane');assert(!choices.includes('supprime profil'));console.log('Choix IA local borné au catalogue : OK');
 
-const tutorEnv=vm.createContext({});
+const tutorEnv=browserContext({});
 vm.runInContext(read('tess-study.js')+'\n'+read('tess-tutor.js')+'\n'+read('music-voice.js')+'\nglobalThis.school=tessStudy;globalThis.tutor=tessTutor;globalThis.music=musicVoice;',tutorEnv);
 const catalog=Array.from({length:12},(_,i)=>({g:'CM2',s:'Mathématiques',id:'table:'+(i+1),title:'Table de '+(i+1)})).concat(['Présent','Imparfait','Futur','Passé composé','Verbe'].map((title,i)=>({g:'CM2',s:'Français',id:'skill:1:'+i,title})));
 for(const raw of ['donne moi la table de sept','donne moi la table de cette','donne moi la table de sete','récite moi la table de 7']){
@@ -54,7 +55,7 @@ console.log('Tests contexte scolaire, réponses orales et variantes artistes : O
  const nodes=[],workers=[],finished=[];
  class FakeWorker{constructor(){workers.push(this);this.posts=[]}postMessage(m){this.posts.push(m)}terminate(){this.dead=true}emit(d){this.onmessage({data:d})}}
  class FakeAudio{constructor(){this.state='running';this.currentTime=1;this.destination={}}createBuffer(n,length,sr){return {duration:length/sr,copyToChannel(){}}}createGain(){return {gain:{value:1},connect(){}}}createBufferSource(){return {playbackRate:{value:1},connect(){},start(at){this.at=at;nodes.push(this)},stop(){this.stopped=true;this.onended?.()}}}}
- const soundEnv=vm.createContext({document:{hidden:false,addEventListener(){}},window:{AudioContext:FakeAudio},Worker:FakeWorker,location:{href:'https://appassets.androidplatform.net/assets/carnet/index.html'},URL,caches:{open:async()=>({match:async()=>true})},performance,console:{info(){}}});
+ const soundEnv=browserContext({document:{hidden:false,addEventListener(){}},window:{AudioContext:FakeAudio},Worker:FakeWorker,location:{href:'https://appassets.androidplatform.net/assets/carnet/index.html'},URL,caches:{open:async()=>({match:async()=>true})},performance,console:{info(){}}});
  vm.runInContext(read('tess-sound.js')+'\nglobalThis.sound=tessSound;',soundEnv);const t=soundEnv.sound,tick=()=>new Promise(resolve=>setImmediate(resolve));
  const pcm=()=>new Float32Array(24).buffer;
  t.speak('Une phrase. Deux phrases.',x=>finished.push(x));await tick();const w=workers[0],id=w.posts.at(-1).id;
@@ -68,7 +69,7 @@ console.log('Tests contexte scolaire, réponses orales et variantes artistes : O
 })().catch(e=>{console.error(e);process.exitCode=1});
 
 ;(()=>{
- const school=vm.createContext({});
+ const school=browserContext({});
  vm.runInContext(read('tess-study.js')+'\n'+read('stitch-knowledge.js')+'\nglobalThis.knowledge=stitchKnowledge;',school);
  const k=school.knowledge,s=k.createSession();
  assert.ok(k.stats().cards>=500);
@@ -88,7 +89,7 @@ console.log('Tests contexte scolaire, réponses orales et variantes artistes : O
  assert.match(s.answer('conjugue parler au futur','CM2',2).text,/je parlerai/);
  assert.match(s.answer('explique les dinosaures','CM2',2).text,/66 millions/);
  assert.equal(s.answer('montre une frise chronologique','CM2',2).timeline,true);
- assert.match(s.answer('qui était Louis XIV','CM2',2).text,/1682/);
+ assert.match(s.answer('qui était Louis XIV','CM2',2).text,/1643/);
  assert.match(s.answer('explique la photosynthèse','6e',2).text,/dioxygène/);
  assert.match(s.answer('explique le théorème de Pythagore','4e',2).text,/hypoténuse/);
  assert.match(s.answer('explique la mondialisation','4e',2).text,/échanges/);
@@ -101,7 +102,7 @@ console.log('Tests contexte scolaire, réponses orales et variantes artistes : O
 
 ;(()=>{
  const store=new Map(),storage={getItem:k=>store.get(k)??null,setItem:(k,v)=>store.set(k,v)};
- const school=vm.createContext({localStorage:storage});
+ const school=browserContext({localStorage:storage});
  vm.runInContext(read('tess-study.js')+'\n'+read('stitch-knowledge.js')+'\nglobalThis.knowledge=stitchKnowledge;',school);
  const k=school.knowledge,s=k.createSession();
  k.progress.record(0,'CM2','Mathématiques','Fractions',false,false);
@@ -131,7 +132,7 @@ console.log('Tests contexte scolaire, réponses orales et variantes artistes : O
  const events=[],recognizers=[];
  class Fake {constructor(){recognizers.push(this)}start(){this.onstart?.()}abort(){}stop(){this.onend?.()}}
  const recognizer={engine:()=>Fake,supported:()=>true,available:async()=>'available',isVosk:()=>false,hasSpeechTiming:()=>true};
- const env=vm.createContext({tessRecognition:recognizer,setTimeout,clearTimeout,Date});
+ const env=browserContext({tessRecognition:recognizer,setTimeout,clearTimeout,Date});
  vm.runInContext(read('tess-wake.js')+'\nglobalThis.w=tessWake;',env);
  const ctl=env.w.create({allowed:()=>true,onWake:x=>events.push(x),onState:()=>{}});
  const emit=(x,final=false)=>{const r=recognizers.at(-1),part=Object.assign([{transcript:x}],{isFinal:final});r.onresult({resultIndex:0,results:[part]})};
@@ -157,7 +158,7 @@ assert.equal(context.wake.control("L’îlot fais dodo"),'sleep');
 assert.equal(context.wake.match('Lilou'),'');assert.equal(context.wake.match('Lilou ouvre les maths'),'ouvre les maths');assert.equal(context.wake.match('Bonjour Lilou'),'');assert.equal(context.wake.control('Lilou fais dodo'),'sleep');
 
 ;(()=>{
- const env=vm.createContext({URL,self:{location:{href:'https://appassets.androidplatform.net/assets/carnet/tess-engine-worker.js'}}});
+ const env=browserContext({URL,self:{location:{href:'https://appassets.androidplatform.net/assets/carnet/tess-engine-worker.js'}}});
  vm.runInContext(read('tess-engine-worker.js')+'\nglobalThis.voiceStyle={prosody,spokenText,sentences};',env);
  const v=env.voiceStyle,p=v.prosody('Tu as compris ?', {inference:{noise_scale:.3,length_scale:1,noise_w:.18}});
  assert.ok(p.noise>=.55&&p.noiseW>=.60);
@@ -169,7 +170,7 @@ assert.equal(context.wake.match('Lilou'),'');assert.equal(context.wake.match('Li
 })();
 
 ;(()=>{
- const prefs=new Map(),env=vm.createContext({document:{addEventListener(){}},window:{addEventListener(){}},localStorage:{getItem:k=>prefs.get(k),setItem:(k,v)=>prefs.set(k,v)}});
+ const prefs=new Map(),env=browserContext({document:{addEventListener(){}},window:{addEventListener(){}},localStorage:{getItem:k=>prefs.get(k),setItem:(k,v)=>prefs.set(k,v)}});
  vm.runInContext(read('english-course.js')+'\n'+read('spanish-course.js')+'\nglobalThis.langTest={languageAccent,languageVoice,languageNormalize,enPool,enLesson,ES_COURSE};',env);
  const t=env.langTest;
  assert.equal(t.ES_COURSE.length,21);
@@ -192,7 +193,7 @@ assert.ok(read('tess-engine-worker.js').includes("config.speaker_id_map?.F??1"))
 assert.ok(read('english-course.js').includes("enAudioBox(t.rule,false,false,'fr')"));assert.ok(read('english-course.js').includes("locale:'fr-FR'"));assert.ok(read('college.html').includes('s.q.target?enAudioBox'));console.log('Pédagogie bilingue : explication française puis modèle dans la langue cible : OK');
 
 (async()=>{
- const calls=[],status={textContent:''},env=vm.createContext({document:{addEventListener(){}},window:{addEventListener(){}},localStorage:{getItem:()=>null},clearTimeout,StitchNative:{},tessSound:{stop(){},speak(text,done,report,options){calls.push([options.locale,text]);done(null)}}});
+ const calls=[],status={textContent:''},env=browserContext({document:{addEventListener(){}},window:{addEventListener(){}},localStorage:{getItem:()=>null},clearTimeout,StitchNative:{},tessSound:{stop(){},speak(text,done,report,options){calls.push([options.locale,text]);done(null)}}});
  vm.runInContext(read('english-course.js')+'\nglobalThis.teach=enTeach;',env);
  await env.teach({dataset:{lang:'es',en:'Hola',fr:'Bonjour'},isConnected:true,querySelector:()=>status});
  assert.deepEqual(calls.map(x=>x[0]),['fr-FR','es-ES']);assert.equal(calls[1][1],'Hola');
@@ -200,7 +201,7 @@ assert.ok(read('english-course.js').includes("enAudioBox(t.rule,false,false,'fr'
 })().catch(e=>{console.error(e);process.exitCode=1});
 
 ;(()=>{
- const env=vm.createContext({document:{addEventListener(){}},window:{addEventListener(){}}});
+ const env=browserContext({document:{addEventListener(){}},window:{addEventListener(){}}});
  vm.runInContext(read('english-course.js')+'\nglobalThis.compare=languageCompare;',env);
  assert.equal(env.compare('I am nine','I\'m nine','en').ok,true);
  assert.equal(env.compare('Hola me llamo Ana','¡Hola, me llamo Ana!','es').ok,true);
@@ -214,7 +215,7 @@ assert.ok(read('english-course.js').includes("enAudioBox(t.rule,false,false,'fr'
 (async()=>{
  let r;const calls=[],status={textContent:''},out={textContent:'',innerHTML:''};
  class Fake {constructor(){r=this}start(){this.onstart?.()}abort(){}stop(){}}
- const env=vm.createContext({document:{addEventListener(){}},window:{addEventListener(){}},localStorage:{getItem:()=>null},clearTimeout,StitchNative:{},tessRecognition:{engine:()=>Fake,available:async()=>'available'},tessSound:{stop(){},speak(text,done,report,options){calls.push([options.locale,text]);done(null)}}});
+ const env=browserContext({document:{addEventListener(){}},window:{addEventListener(){}},localStorage:{getItem:()=>null},clearTimeout,StitchNative:{},tessRecognition:{engine:()=>Fake,available:async()=>'available'},tessSound:{stop(){},speak(text,done,report,options){calls.push([options.locale,text]);done(null)}}});
  vm.runInContext(read('english-course.js')+'\nglobalThis.repeat=enRepeat;',env);
  const host={dataset:{lang:'es',en:'Hola Ana'},isConnected:true,querySelector:s=>s==='.enStatus'?status:out};
  await env.repeat(host);assert.equal(r.lang,'es-ES');

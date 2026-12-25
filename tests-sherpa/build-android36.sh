@@ -84,6 +84,7 @@ LIBDIR="$(pwd)/app/src/main/jniLibs/arm64-v8a"
   -I/tmp/lilo-llama-source/include -I/tmp/lilo-llama-source/ggml/include \
   "$ROOT/tests-sherpa/lilo-resident.cpp" -L"$LIBDIR" -lllama -lggml -lggml-base \
   -Wl,--no-undefined -Wl,-z,max-page-size=16384 -o "$LIBDIR/liblilo_resident.so"
+cp "$ROOT/tests-sherpa/LiloStore.kt" app/src/main/java/com/k2fsa/sherpa/onnx/
 cp "$ROOT/tests-sherpa/LiloResident.kt" app/src/main/java/com/k2fsa/sherpa/onnx/
 # Le carnet et son moteur natif sont embarqués dans le même APK.
 export ROOT
@@ -158,6 +159,7 @@ node "$ROOT/tests-sherpa/test-savoirs.cjs" "$(pwd)/app/src/main/assets/carnet"
 node "$ROOT/tests-sherpa/test-dialogue.cjs" "$(pwd)/app/src/main/assets/carnet"
 node "$ROOT/tests-sherpa/test-lilo-guided.cjs" "$(pwd)/app/src/main/assets/carnet"
 node "$ROOT/tests-sherpa/test-native-update.cjs" "$(pwd)/app/src/main/assets/carnet"
+node "$ROOT/tests-sherpa/test-lilo-persistence.cjs" "$(pwd)/app/src/main/assets/carnet"
 node "$ROOT/tests-sherpa/test-pilot.cjs" "$(pwd)/app/src/main/assets/carnet"
 if [[ -f "$ROOT/tests-sherpa/test-lilo-conversation.cjs" ]]; then
   node "$ROOT/tests-sherpa/test-lilo-conversation.cjs" "$(pwd)/app/src/main/assets/carnet"

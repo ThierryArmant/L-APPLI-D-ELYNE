@@ -2,8 +2,8 @@
    Tests logiciels sous Node, sans micro, sans Ministral et sans tablette. */
 const fs=require('fs'),vm=require('vm'),path=require('path'),assert=require('assert/strict');
 const root=path.join(__dirname,'..'),read=f=>fs.readFileSync(path.join(root,f),'utf8');
-const env=vm.createContext({});
-vm.runInContext(['tess-study.js','stitch-remediation.js','stitch-dialogue.js','stitch-knowledge.js'].map(read).join('\n').replace('return {createMemory,','return {toutes:cards,createMemory,')+'\nglobalThis.K=stitchKnowledge;globalThis.R=stitchRemediation;',env);
+const env=vm.createContext({Intl});
+vm.runInContext(['tess-study.js','stitch-remediation.js','stitch-dialogue.js','stitch-knowledge.js'].map(read).join('\n').replace('return {createMemory,','return {toutes:cards,createMemory,')+'\nglobalThis.K=stitchKnowledge;globalThis.R=stitchRemediation;globalThis.V=liloDessins;',env);
 const {K,R}=env,S=JSON.parse(read('tests-sherpa/scenarios-savoirs.json')),erreurs=[];
 const verifie=(ok,msg)=>{if(!ok)erreurs.push(msg)};
 // Structure
@@ -38,6 +38,10 @@ for(const [q,n] of S.confidences){const r=K.createSession().answer(q,'CM2',1);ve
 {let n=0;for(const c of K.toutes.slice(530)){if(!c.qa.length)continue;const g=c.g.split(',').pop().replace('CM','CM2'),s=K.createSession();let r=s.answer('interroge moi sur '+c.title,g,1);if(r?.card!==c){verifie(false,'quiz : '+c.title+' → '+r?.card?.title);continue}
  for(let i=0;i<c.qa.length;i++){const x=c.qa.find(([q])=>r.text.endsWith(q));if(!x){verifie(false,'question perdue : '+c.title);break}r=s.answer(x[1],g,1);n++;verifie(/^Bravo/.test(r?.text||''),'réponse juste refusée : '+c.title+' / '+x[0]+' / '+x[1]+' → '+(r?.text||'').slice(0,80));if(!/^Bravo/.test(r?.text||''))break}}
  assert.ok(n>500)}
+// Chaque fiche a son dessin, sans lien externe, sans script et sans valeur manquante.
+for(const c of K.toutes){const d=env.V.draw(c);verifie(d.length>300,'sans image : '+c.title);verifie(!/<script|<image|href=| on[a-z]+=|NaN|undefined/.test(d),'dessin suspect : '+c.title)}
+// Pendant un quiz, l'image est retenue : elle pourrait donner la réponse.
+{const s=K.createSession(),r=s.answer('interroge moi sur la capitale de l’Espagne','CM2',1);assert.equal(r.quiz,true);assert.equal(!!K.createSession().answer('parle moi de saturne','CM2',1).quiz,false)}
 // Aides ciblées
 for(const [q,t] of [['je confonds les b et les d','confusion de lettres'],['je confonds la gauche et la droite','gauche et droite'],['j’arrive pas à retenir mes tables','tables qui ne rentrent pas'],['je suis nulle','peur de se tromper'],['je comprends pas la consigne','longues consignes'],['j’ai du mal avec le compas','instruments de géométrie']])verifie(R.support(q)?.title===t,'aide : '+q+' → '+R.support(q)?.title);
 if(erreurs.length){console.error(erreurs.join('\n'));console.error(erreurs.length+' écart(s)');process.exit(1)}

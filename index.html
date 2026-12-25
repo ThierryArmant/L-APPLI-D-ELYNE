@@ -318,7 +318,7 @@ button.subjectCard:hover{filter:brightness(.98);border-color:#715ea9}
 .tessTutor .tessForm{display:flex;gap:7px;align-items:center;margin:0}.tessTutor .tessForm input{flex:1;min-width:0;width:auto;font-size:16px;padding:9px;margin:0}.tessTutor .tessForm button{flex:none;margin:0}
 .tessTutor .tessVoiceInfo{display:block;background:#fff;border-radius:9px;padding:9px;margin:8px 0;font-size:14px;line-height:1.4;white-space:pre-line;color:#17474a}.tessTutor .tessFoot{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:8px;font-size:14px}.tessTutor .tessFoot label{display:flex;align-items:center;gap:5px}.tessTutor .tessFoot input{width:auto;margin:0}.tessTutor .tessSetup[hidden]{display:none!important}.tessTutor .tessVoiceInfo{display:block;font-size:12px}
 #tessWakeStatus{color:#fff;background:#59405e;padding:5px 10px;border-radius:10px;font-weight:700}#tessWakeStatus[data-phase="on"],#tessWakeStatus[data-phase="dialogue"]{background:#087646;color:white}#tessWakeStatus[data-phase="off"]{background:#922d48;color:white}#tessWakeButton[aria-pressed="true"]{background:#09754a!important;color:white!important}</style><header><button hidden id=lockNow onclick="profileLock.lock()">🔒 Verrouiller</button><button onclick="home()">Mon carnet</button><button onclick="returnProfiles()">Changer de profil</button><button type="button" class="go" onclick="leisure.openAssistant()">🎧 Tess</button><button id="tessWakeButton" type="button" onclick="leisure.toggleWake()">🎙 Activer « Tess »</button><small id="tessWakeStatus" role="status" aria-live="polite">Micro coupé.</small><button id=menu aria-expanded="false" aria-controls=links onclick="this.setAttribute('aria-expanded',this.getAttribute('aria-expanded')!=='true')">☰ Menu</button><nav id=links><button onclick="notebook()">Leçons</button><button id=audioMenu onclick="audioSettings()">🔊 Voix</button><button id=profile onclick="profiles()">Personnaliser mon profil</button><button onclick="books()">Lecture</button><button onclick="album()">Mes cartes</button><button onclick="leisure.open()">♫ Ma musique</button><button onclick="readingLibrary()">📚 Mes lectures plaisir</button><button onclick="stats()">Progrès</button></nav></header><main></main><dialog></dialog>
-<script>
+<script src="lilo-persistence.js?v=1"></script><script>
 const $=s=>document.querySelector(s),main=$('main'),pop=$('dialog'),rand=n=>Math.floor(Math.random()*n),pick=a=>a[rand(a.length)],shuffle=a=>{a=[...a];for(let i=a.length-1;i;i--){let j=rand(i+1);[a[i],a[j]]=[a[j],a[i]]}return a},btn=(label,fn,c='')=>'<button class="'+c+'" onclick="'+fn+'">'+label+'</button>'
 function emptyProgress(){return {stars:0,log:{},read:[],retry:[],seen:{},fluence:[]}}
 let d=emptyProgress(),timer,voice=true
@@ -398,6 +398,7 @@ function warnStorage(){
 }
 function writeKey(k,value){
  cache.set(k,value)
+ if(typeof liloPersistence!=='undefined')liloPersistence.saveState(k,value);
  if(!database){
   try{localStorage.setItem(k,value)}catch{warnStorage()}
   return Promise.resolve()
@@ -421,7 +422,7 @@ function openStorage(){
    const tx=db.transaction('carnets')
    const cursor=tx.objectStore('carnets').openCursor()
    cursor.onsuccess=()=>{const c=cursor.result;if(c){if(c.key!=="voixCM2v1")cache.set(c.key,c.value);c.continue()}}
-   tx.oncomplete=()=>{database=db;resolve()}
+   tx.oncomplete=async()=>{database=db;try{if(typeof liloPersistence!=='undefined'&&liloPersistence.available){liloPersistence.persist();const keys=new Set(await liloPersistence.stateKeys());try{for(let i=0;i<localStorage.length;i++)keys.add(localStorage.key(i))}catch{}for(const key of keys){if(!liloPersistence.allowed(key)||key.startsWith('carnetCollege-')||cache.has(key))continue;let value=null;try{value=localStorage.getItem(key)}catch{}if(value===null)value=await liloPersistence.readState(key);if(value!==null)await writeKey(key,value)}for(const [key,value] of cache)liloPersistence.saveState(key,value)}}catch{}resolve()}
    tx.onabort=()=>{db.close();resolve()}
   }
  })
@@ -1260,14 +1261,14 @@ const originalSmallSteps=smallSteps;smallSteps=function(){if(cur[5]==='Fractions
 <div class=modes><button aria-pressed=false id=randomSong>Aléatoire</button><button aria-pressed=false id=repeatSong>Répéter la liste</button><button aria-pressed=false id=repeatTrack>Répéter ce titre</button></div>
 <label>Volume <input type=range id=songVolume min=0 max=1 step=.05 value=1 aria-label="Volume de la musique"></label></div>
 <label class=import>＋ Ajouter des chansons<input type=file id=musicFiles multiple accept="audio/mpeg,audio/mp4,audio/wav,audio/ogg,audio/flac,audio/aac,audio/webm,.mp3,.m4a,.wav,.ogg,.flac,.aac,.opus"></label>
-<div role=status id=notice></div>
+<div role=status id=notice></div><small id="musicBackupStatus" role="status"></small>
 <div class="musicNav" id="musicNav" hidden><button id="musicArtists" aria-pressed="true">Artistes</button><button id="musicAlbums" aria-pressed="false">Albums</button><button id="musicTracks" aria-pressed="false">Titres</button></div>
 <div id="musicContent"></div>
 <form id="musicEdit" hidden><h3>Modifier le classement</h3><label>Artiste<input id="editArtist" type="text" maxlength="180"></label><label>Album<input id="editAlbum" type="text" maxlength="180"></label><label>Titre<input id="editTitle" type="text" maxlength="180" required></label><label>Photo de l’artiste (facultatif)<input type="file" id="editPortrait" accept="image/jpeg,image/png,image/webp"></label><label>Pochette de l’album (facultatif)<input type="file" id="editCover" accept="image/jpeg,image/png,image/webp"></label><p><small>Les photos et les chansons restent uniquement sur cet appareil.</small></p><div class="row"><button class="go" type="submit">Enregistrer</button><button type="button" id="editCancel">Annuler</button></div></form>
 <div id=songs></div>
-<p><small>Choisis des fichiers audio de cet appareil. Ils restent dans ce navigateur pour ton profil. Garde les originaux. Effacer les données du site efface aussi les playlists.</small></p>
+<p><small>Choisis des fichiers audio de cet appareil. Ils restent sur cet appareil, pour ton profil. Garde les originaux. Ne désinstalle pas le carnet et n’efface pas ses données.</small></p>
 </dialog>
-<script src="music-library.js?v=43"></script><script src="tess-indicator.js?v=75"></script><script src="tess-local-asr.js?v=84"></script><script src="lilo-conversation.js?v=1"></script><script src="music-voice.js?v=79"></script><script src="tess-study.js?v=67"></script><script src="lilo-visuals.js?v=1"></script><script src="stitch-knowledge.js?v=5"></script><script src="tess-wake.js?v=81"></script><script src="tess-day.js?v=70"></script><script src="tess-sound.js?v=81"></script><script src="stitch-remediation.js?v=2"></script><script src="stitch-dialogue.js?v=1"></script><script src="tess-tutor.js?v=80"></script><script>
+<script src="music-library.js?v=43"></script><script src="tess-indicator.js?v=75"></script><script src="tess-local-asr.js?v=84"></script><script src="lilo-conversation.js?v=2"></script><script src="music-voice.js?v=80"></script><script src="tess-study.js?v=67"></script><script src="lilo-visuals.js?v=1"></script><script src="stitch-knowledge.js?v=6"></script><script src="tess-wake.js?v=81"></script><script src="tess-day.js?v=70"></script><script src="tess-sound.js?v=81"></script><script src="stitch-remediation.js?v=2"></script><script src="stitch-dialogue.js?v=1"></script><script src="tess-tutor.js?v=80"></script><script>
 const leisure=(()=>{
  const ui=id=>document.getElementById(id),box=ui('fun'),audio=new Audio();
  const schoolSession=stitchKnowledge.createSession()
@@ -1309,7 +1310,8 @@ const leisure=(()=>{
   if(url)URL.revokeObjectURL(url)
   url='';track=-1;history=[];bag=[];ui('funBar').hidden=true
  }
- function switchUser(){schoolSession.reset();stitchKnowledge.show(ui('stitchSchoolVisual'),null);stopTableQuiz();disableWake();voice.cancel();stopTess();clearVoiceChoices();suggested=null;lastChoice=null;lastMood='any';choiceEpoch++;dailyGrade='CM2';reset();owner=-1;lists=[];list=0;view='artists';artist=null;album=null;voiceSelection=null;cancelEdit();ui('newList').hidden=true;ui('playlistName').value='';draw()}
+ function switchUser(){ui("musicBackupStatus").textContent="";schoolSession.reset();stitchKnowledge.show(ui('stitchSchoolVisual'),null);stopTableQuiz();disableWake();voice.cancel();stopTess();clearVoiceChoices();suggested=null;lastChoice=null;lastMood='any';choiceEpoch++;dailyGrade='CM2';reset();owner=-1;lists=[];list=0;view='artists';artist=null;album=null;voiceSelection=null;cancelEdit();ui('newList').hidden=true;ui('playlistName').value='';draw()}
+ function backupMusic(id,data){if(typeof liloPersistence==='undefined'||!liloPersistence.available)return;const status=ui('musicBackupStatus');if(active===id)status.textContent='Sauvegarde locale de secours en cours…';liloPersistence.queueMusic(id,data).then(ok=>{if(active===id&&ok)status.textContent='Bibliothèque sauvegardée sur la tablette.'},()=>{if(active===id)status.textContent='Sauvegarde de secours incomplète. Rouvre Ma musique pour réessayer.'})}
  async function open(g){
   if(!profileLock.canEdit(active))return;
   if(tableQuizState&&!tableQuizState.finished){ui('tableQuizAuto').checked=false;tableQuizState.micro?.cancel();stopTess()}
@@ -1323,7 +1325,7 @@ const leisure=(()=>{
   const id=active
   busy=true;notice('Ouverture…');draw()
   try{
-   let saved=await storeMusic(id)
+   let saved=await storeMusic(id);if(typeof liloPersistence!=='undefined'&&liloPersistence.available){liloPersistence.persist();if(!saved?.some(x=>x.songs?.length)){const restored=await liloPersistence.restoreMusic(id);if(restored?.some(x=>x.songs?.length)){saved=restored;await storeMusic(id,saved)}}else backupMusic(id,saved)}
    if(active===id){let next=normalizeLists(saved||[{name:'Mes playlists',songs:[]}]);let lib=next.find(x=>x.kind==='library');let dirty=false;for(const f of lib.songs){if(!Object.hasOwn(lib.meta,musicKey(f))){lib.meta[musicKey(f)]=await musicReadTags(f);dirty=true;}}if(active===id){if(dirty)await storeMusic(id,next);if(active===id){lists=next;owner=id;list=special('library');view='artists';artist=null;album=null;voiceSelection=null;notice('')}}}
   }catch{db=null;notice('Stockage indisponible. Réessaie hors navigation privée.')}
   finally{busy=false;draw();if(box.open&&active!==id)open();else if(box.open){voice.check();if(g)tessReply('Bonjour ! '+tessDay.summary(refreshDaily())+' Que veux-tu faire ?');else scheduleWake()}}
@@ -1333,6 +1335,7 @@ const leisure=(()=>{
   const id=owner;busy=true;notice('Enregistrement…');draw()
   try{
    next=normalizeLists(next);let lib=next.find(x=>x.kind==='library');for(const f of lib.songs)if(!Object.hasOwn(lib.meta,musicKey(f)))lib.meta[musicKey(f)]=await musicReadTags(f);await storeMusic(id,next)
+   backupMusic(id,next);
    if(owner!==id||active!==id)return
    if(index!==list||pos<0)reset()
    lists=next;list=index;track=pos;history=[];bag=[];notice('')
@@ -1556,6 +1559,7 @@ const leisure=(()=>{
  }
  function stopTess(){replyToken++;replyActive=false;stitchAI?.cancelChat?.();tessSound.stop();if(voiceVolume!==null){audio.volume=voiceVolume;voiceVolume=null}}
  function tryResidentReply(text,school=null,fallback='Je n’ai pas trouvé une fiche suffisamment précise. Précise la notion.'){
+  if(liloConversation.directRecit(text,school)){stitchAI?.rememberDirect({scope:'primary:'+active+':'+dailyGrade,text,school,grade:dailyGrade,knowledge:stitchKnowledge});schoolSession.noteReply(school.text);tessReply(school.text);return true}
   if(typeof liloConversation==='undefined'||!stitchAI?.chatAvailable||!liloConversation.eligible(text,{school,activeQuiz:schoolSession.activeQuiz(active),hasHistory:stitchAI.chatHistory('primary:'+active+':'+dailyGrade)}))return false;
   const token=++replyToken,id=owner,scope='primary:'+active+':'+dailyGrade,grade=dailyGrade,follow=conversationSpoken;
   const valid=()=>token===replyToken&&box.open&&owner===id&&id===active&&!busy&&!document.hidden&&profileLock.canEdit(active);

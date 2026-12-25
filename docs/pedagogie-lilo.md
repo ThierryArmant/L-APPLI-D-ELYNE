@@ -18,7 +18,7 @@ Les fiches ne modifient pas le modèle. Pour chaque question, `search` retrouve 
 `find` reste compatible : les 530 fiches de la V15 gardent la priorité sur leurs notions.
 
 ## Contenu
-- 573 fiches nouvelles, soit 1 103 au total : culture générale, capitales, toutes les matières du CM1 à la 3e, méthodes de travail.
+- 779 fiches nouvelles, soit 1 309 au total : espace (chaque planète, étoiles, constellations, astronautes), dinosaures, humains de la Préhistoire, histoire de France de l'Antiquité à nos jours, rois et présidents, culture générale, capitales, toutes les matières du CM1 à la 3e, méthodes de travail.
 - 22 remédiations nouvelles (53 au total) : prérequis, trois étapes, entraînement, correction.
 - 7 aides nouvelles (15 au total) : confusion b/d, gauche et droite, tables, instruments de géométrie, copie, peur de se tromper, longues consignes. Elles répondent à un besoin exprimé, jamais à un diagnostic.
 
@@ -30,6 +30,24 @@ Les textes sont originaux. Aucun manuel, dictionnaire ou encyclopédie n'a été
 - Quiz : une réponse juste est acceptée avec ou sans article, en lettres ou en chiffres.
 - Les commandes (musique, leçons, retour) ne sont pas interceptées.
 
+## Récits explicites
+72 fiches ont un champ `recit` : une histoire complète, en phrases simples, lue en entier par la réponse directe. `search` le renvoie aussi (900 caractères au plus). Pour ces questions, préférer le récit à un résumé trop court.
+
+## Dessins
+Les 1 309 fiches ont une illustration, dessinée en SVG sur la tablette. Aucune image téléchargée, aucun appel réseau, aucun texte du modèle dans les dessins.
+- `liloDessins.draw(card)` renvoie le SVG ; `liloDessins.render(host, card)` l'insère. `stitchKnowledge.show` l'appelle déjà.
+- 64 scènes avec personnages, reprises par d'autres fiches de la même période ; planètes, constellations, cartes simplifiées, frises, corps humain, schémas de maths, phrases en couleurs.
+- `liloLoupe.ouvrir(card)` : plein écran, zoom au doigt, boutons, clavier. Pour Saturne : plongée animée jusqu'aux grains de glace. C'est une image de synthèse.
+- Si `liloVisuals` (photos de la NASA) est présent, la photo passe en premier pour Saturne et le voyage reste proposé.
+- Pendant un quiz, l'image est masquée (`quiz:true`), car elle pourrait donner la réponse.
+- `prefers-reduced-motion` coupe les animations.
+- Les scènes sont imaginées : costumes et décors sont simplifiés, les visages ne sont pas des portraits. Les cartes ne sont pas à l'échelle.
+- Les émojis dépendent de la police de la tablette : à vérifier sur l'appareil.
+
+## Étiquettes trompeuses
+Les fiches du collège et d'anglais de la V15 portent des étiquettes internes (« Mesurer l'espace occupé », « culture », « questions »). « C'est quoi l'espace » ouvrait donc « Aires et volumes », et cette fiche partait au modèle comme source. Une étiquette seule ne suffit plus : le titre doit aussi correspondre.
+Les rois se comprennent sous toutes leurs formes : « Louis XIV », « Louis 14 », « Louis quatorze ».
+
 ## Confidences
 Si l'enfant dit vouloir mourir, se faire du mal, être frappé, touché ou harcelé, Lilo l'oriente vers un adulte et donne le 3114, le 119, le 3018, le 17, le 15 ou le 112 selon le cas. Cette réponse passe avant un quiz ou une leçon. `search` renvoie alors un tableau vide. Rien n'est enregistré ni transmis.
 Cette détection repose sur des tournures précises : elle peut en manquer. **Le routeur ne doit jamais confier ces phrases au modèle** : tester `stitchKnowledge.besoin(texte)` ou le champ `besoin:true` de la réponse avant tout envoi. Au commit `2d72dd7`, `liloConversation.eligible` laisse encore passer « pourquoi il me frappe ».
@@ -37,16 +55,16 @@ Cette détection repose sur des tournures précises : elle peut en manquer. **Le
 ## Tests
     node tests-sherpa/test-savoirs.cjs
 
-- 105 formulations d'enfants, 19 commandes, 10 questions sans réponse, 8 confidences.
+- 233 formulations d'enfants, 19 commandes, 10 questions sans réponse, 8 confidences.
 - Chaque fiche se retrouve par son titre, et chaque réponse de référence est acceptée dans son quiz.
-- Comparaison avec la V15 sur 7 940 demandes : aucune réponse existante modifiée ; 4 questions sans réponse en ont désormais une.
+- Comparaison avec la V15 sur 7 940 demandes : les seules réponses modifiées sont celles de 3 anciennes fiches qui racontent désormais un récit complet ; 4 questions sans réponse en ont désormais une.
 - Deux essais de 40 questions non préparées : environ 6 sur 10, puis 7 sur 10 avec une source utile. Les trous repérés ont ensuite été comblés. Il en reste forcément d'autres.
 
 Ces tests sont logiciels. Ils ne mesurent ni la reconnaissance vocale, ni les réponses réelles de Ministral, ni la vitesse sur la tablette.
 
 ## À faire à l'intégration
 - Changer le numéro de version de `stitch-knowledge.js` et `stitch-remediation.js` dans `index.html`, `college.html` et `sw.js`, sinon l'ancienne version peut rester en cache.
-- Faire relire les fiches par un enseignant. Faits susceptibles de changer : pays de l'Union européenne et de la zone euro, régions, numéros d'aide, brevet.
+- Faire relire les fiches par un enseignant. Faits susceptibles de changer : nombre de lunes et missions spatiales (état fin 2026), président en exercice, pays de l'Union européenne et de la zone euro, régions, numéros d'aide, brevet.
 
 ## Ajouter une fiche
 Dans `stitch-knowledge.js`, ajouter une ligne au tableau `savoirs` : `id` unique, `g`, `s`, `title`, `rule` (420 caractères au plus), `ex`, `qa`, `src`, `alias` (formulations séparées par `|`). Puis lancer le test.

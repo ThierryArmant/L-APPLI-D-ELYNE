@@ -1,10 +1,11 @@
-<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Lilo V14</title><style>body{font:18px system-ui;margin:3rem;max-width:40rem;color:#203449}button{padding:.8rem 1.2rem;font:inherit}</style></head><body><h1>Lilo · V14</h1><p id="status" role="status">Vérification des fichiers de cette version…</p><button id="retry" hidden>Réessayer</button><script>
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Lilo V17</title><style>body{font:18px system-ui;margin:3rem;max-width:40rem;color:#203449}button{padding:.8rem 1.2rem;font:inherit}</style></head><body><h1>Lilo · V17</h1><p id="status" role="status">Vérification des fichiers de cette version…</p><button id="retry" hidden>Réessayer</button><script src="/assets/carnet/lilo-persistence.js"></script><script>
 (async()=>{
  const status=document.getElementById('status'),retry=document.getElementById('retry');
  const root=new URL('/assets/carnet/',location.origin).href,expected=new URL('sw.js?native=17',root).href;
  retry.onclick=()=>location.reload();
  try {
   if(!navigator.serviceWorker)throw Error('Moteur hors connexion indisponible');
+  if(typeof liloPersistence!=='undefined')await liloPersistence.hydrateLocal();
   // La page de démarrage est volontairement hors de la portée de l'ancien worker.
   // Les progrès, devoirs, IndexedDB et packs de voix ne sont jamais effacés.
   let reg=await navigator.serviceWorker.getRegistration(root);
@@ -23,6 +24,6 @@
    };poll();
   });
   location.replace(root+'index.html');
- }catch(e){status.textContent='Impossible de préparer la V14. '+String(e.message||e)+'. Tes données sont conservées.';retry.hidden=false}
+ }catch(e){status.textContent='Impossible de préparer la V17. '+String(e.message||e)+'. Tes données sont conservées.';retry.hidden=false}
 })();
 </script></body></html>
