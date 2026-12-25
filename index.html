@@ -445,7 +445,7 @@ function openCarnet(i,greet=true){
  if(!sessions.has(i)){try{Object.assign(d,JSON.parse(readKey(storageKey)||'{}'))}catch{warnStorage()}}
  writeKey('cm2Avatar',String(i))
  sessions.set(i,d)
- pausedTask=null;queue=[];cur=null;bookId=null;roundAnswers=[];nextRoute=null
+ pausedTask=null;queue=[];cur=null;bookId=null;roundAnswers=[];nextRoute=null;adaptiveSeries=null
  avatarHeader()
  home()
  leisure.restoreWake();
@@ -620,8 +620,8 @@ let baseReview=false,queue=[],cur,used,tries,done,total,win,level,options,again,
 function mathCatalogPage(){
  const levelLinks='<details class="mathPosed"><summary>Choisir un niveau de calcul</summary><div class="mathPosedActions">'+math.slice(0,4).map((v,k)=>btn(v,'levelsFor(0,'+k+')')).join(' ')+'</div></details>';
  const posed='<details class="mathPosed"><summary>Poser les opérations sur le cahier</summary><div class="mathPosedActions">'+math.slice(0,3).map((v,k)=>btn(v,"levelsFor(0,"+k+",0,'columns')")).join(' ')+'</div></details>';
- const auto=liloMathCatalog.foundations(f=>f.route==='tables'?'leisure.tablesPage()':'start(0,'+skills[0].indexOf(f.title)+',0)',f=>f.route==='tables'?'Réviser mes tables':'5 questions · '+skillName(f.title),levelLinks+posed);
- return auto+'<div class="mathStudyActions">'+btn('Mon parcours adapté','takeRoute(recommend(0))','go')+' '+btn('Défis sur mesure','personalStart(0)')+' '+btn('Reprise CM1','reviewCM1(0)')+' '+btn('Voir les leçons','notebook(0)')+' '+replayButton(topicIntro(0))+'</div>'+special(0)+liloMathCatalog.catalog(skills[0],{action:s=>'levelsFor(0,'+skills[0].indexOf(s)+')',subtitle:skillName})+(mayOpen()?btn('Grand défi de fin d’année','challenge()'):'')
+ const auto=liloMathCatalog.foundations(f=>f.route==='tables'?'leisure.tablesPage()':'start(0,'+skills[0].indexOf(f.title)+',0)',f=>f.route==='tables'?'Réviser mes tables':'5 questions · palier '+(liloSeries.stageFor(record(f.title),liloSeries.maxStage(f.title))+1)+' / '+(liloSeries.maxStage(f.title)+1),levelLinks+posed);
+ return auto+'<div class="mathStudyActions">'+btn('Mon parcours adapté','takeRoute(recommend(0))','go')+' '+btn('Défis sur mesure','personalStart(0)')+' '+btn('Reprise CM1','reviewCM1(0)')+' '+btn('Voir les leçons','notebook(0)')+' '+replayButton(topicIntro(0))+'</div>'+special(0)+liloMathCatalog.catalog(skills[0],{action:s=>'levelsFor(0,'+skills[0].indexOf(s)+')',subtitle:s=>liloSeries.maxStage(s)>2?'Palier '+(liloSeries.stageFor(record(s),liloSeries.maxStage(s))+1)+' / '+(liloSeries.maxStage(s)+1):skillName(s)})+(mayOpen()?btn('Grand défi de fin d’année','challenge()'):'')
 }
 function openTopic(i){if(i===5)return books();if(i===0){show('<div class="mathCatalogPage">'+btn('← Toutes les matières','returnChoices()')+'<h1>Mathématiques</h1>'+mathCatalogPage()+'</div>');playClip(topicIntro(0));return;}show(btn('← Toutes les matières','returnChoices()')+'<h1>'+names[i]+'</h1>'+replayButton(topicIntro(i),i===1)+' '+btn('Reprise CM1','reviewCM1('+i+')')+' '+btn('Voir les leçons','notebook('+i+')')+special(i)+(i===6?btn('🔊 Banque audio historique','englishPage()'):'')+'<p>'+btn('Mon parcours adapté','takeRoute(recommend('+i+'))','go')+(i<2?' '+btn('Défis sur mesure','personalStart('+i+')'):'')+'</p>'+(i===0?'<section><h2 style="margin:0">Je pose mes opérations</h2><p>Une case par chiffre, en commençant par les unités.</p>'+math.slice(0,3).map((v,k)=>btn(v,"levelsFor(0,"+k+",0,'columns')",'go')).join(' ')+'</section>':'')+(i===0&&mayOpen()?btn('Grand défi de fin d’année','challenge()'):'')+'<p>Choisis un atelier. Chaque compétence avance à son rythme.</p><div class=grid>'+skills[i].map((s,k)=>btn((s==='English'?'Mots interrogatifs · révision':s)+'<br><small>'+skillName(s)+'</small>','levelsFor('+i+','+k+')','tile')).join('')+'</div>'+(i?'':'<h2>Mes tables</h2>'+btn('📚 Apprendre les tables de 2 à 12','leisure.tablesPage()','go')));playClip(topicIntro(i))}
 function record(s){
@@ -634,13 +634,18 @@ function record(s){
  }
  return r
 }
-function start(i,k,t,manual=null){bookId=null;again=()=>start(i,k,t,manual);begin(Array.from({length:5},()=>({i,k,t,manual,pinned:true})));playClip(exerciseIntro(cur[4],cur[5]))}
+function start(i,k,t,manual=null){bookId=null;again=()=>start(i,k,t,manual);begin(Array.from({length:5},()=>({i,k,t,manual,pinned:true,adaptive:manual==null})));playClip(exerciseIntro(cur[4],cur[5]))}
 function mix(){bookId=null;again=mix;begin(plan(),4);playClip(4)}
 function retry(){bookId=null;again=()=>d.retry.length?retry():home();begin(d.retry.slice(0,5).map(q=>({q})))}
 let roundPrompts=new Set()
 function begin(list,intro=0){
  roundAnswers=[];nextRoute=null
  focusedRound=list.length===5&&list.every(t=>t.pinned&&t.manual==null&&t.k===list[0].k&&t.i===list[0].i)
+ adaptiveSeries=null;
+ if(focusedRound&&list.every(t=>t.adaptive)&&typeof liloSeries!=='undefined'){
+  const task=list[0],skill=task.t?'Table de '+task.t:skills[task.i][task.k],r=record(skill),max=liloSeries.maxStage(skill);
+  adaptiveSeries={skill,max,stage:liloSeries.stageFor(r,max),result:null};
+ }
  roundPrompts=new Set();pausedTask=null;openingClip=intro;streak=errors=0;queue=list;total=list.length;win=0;next()}
 function generate(task){
 if(task.story!=null)return readingItem(task)
@@ -648,17 +653,27 @@ if(task.personal)return personalItem(task)
 const {i,k,t,q,base,columns}=task
 if(q){if(q[4]===5)bookId=stories.findIndex(a=>a[0]===q[5]);return q}
 let s=t?'Table de '+t:skills[i][k],l=record(s).l
-if(task.manual!=null)l=task.manual;else if(base)l=0;else if(record(s).support)l=Math.max(0,l-1)
+if(adaptiveSeries&&s===adaptiveSeries.skill)l=liloSeries.oldLevel(adaptiveSeries.stage,adaptiveSeries.max);else if(task.manual!=null)l=task.manual;else if(base)l=0;else if(record(s).support)l=Math.max(0,l-1)
 task.actual=l
 if(columns)return columnTask(k,l)
+if(adaptiveSeries&&adaptiveSeries.skill===s&&adaptiveSeries.max>2){
+ let best=null,age=Infinity;
+ for(let j=0;j<90;j++){const v=liloSeries.question(s,adaptiveSeries.stage);if(!v)break;if(roundPrompts.has(v.q))continue;const seen=d.seen[v.q]||0;if(seen<age){best=v;age=seen;if(!age)break}}
+ if(best)return [best.q,best.x,best.h,[],0,s,{series:true},best.e]
+}
 if(t){
- const candidates=Array.from({length:l===0?5:12},(_,i)=>i+1)
+ const candidates=Array.from({length:l===0?6:12},(_,i)=>i+1)
  const key=n=>l===2?t+' × … = '+t*n:t+' × '+n
  const n=shuffle(candidates.filter(n=>!roundPrompts.has(key(n)))).sort((a,b)=>(d.seen[key(a)]||0)-(d.seen[key(b)]||0))[0]
  if(l===2)return [key(n),String(n),'Cherche combien de fois '+t+' dans '+t*n+'.',[],0,s]
  return [t+' × '+n,String(t*n),'Ajoute '+t+' au résultat de '+t+' × '+(n-1)+'.',[],0,s]
 }
-if(i)return selectItem(i,s,l)
+if(i){
+ const item=selectItem(i,s,l);
+ if(item)return item;
+ // A small legacy pool must never crash a series or count repeated items as distinct.
+ const pool=gradedPool(i,s,l);return shuffle(pool)[0]||foundation(s,i)
+}
 if(k===7){
  const r=record(s),prior=roundAnswers.filter(a=>a.s===s&&a.actual===l),manual=task.manual!=null&&task.manual!==r.l
  const doneSteps=manual?prior.filter(a=>a.solo).map(a=>a.foundationStep):r.fractionBasics||[]
@@ -862,7 +877,7 @@ function columnLesson(){
  const k=cur[6].k,ex=[operation(0,48,27),operation(1,302,158),operation(2,46,3)][k]
  $('#rule').insertAdjacentHTML('afterbegin','<h3>Un exemple pas à pas</h3><b>'+ex[0]+' = '+ex[1]+'</b>'+steps(ex))
 }
-let roundAnswers=[],nextRoute=null,focusedRound=false
+let roundAnswers=[],nextRoute=null,focusedRound=false,adaptiveSeries=null
 function targets(){
  const pool=skills.flatMap((list,i)=>list.map((s,k)=>({s,i,k})))
  stories.forEach(([s],k)=>pool.push({s,i:5,k}))
@@ -898,11 +913,12 @@ function roundEnd(){
  const mastered=total>=3&&solo>=Math.ceil(.8*total)
  const higher=same&&record(first.s).l>first.before
  nextRoute=mastered&&!higher&&(!same||record(first.s).l===2&&record(first.s).ready)?recommend(same?first.i:-1,first.s):answerRoute(focus)
- const caption=higher?'Bravo ! Tu montes une marche':mastered?'Bravo ! Nouveau défi':focus.solo?'Continue ton entraînement':'On reprend ensemble'
+ const series=adaptiveSeries?.result;
+ const caption=series?(series.direction>0?'Bravo ! Tu montes un palier':series.direction<0?'On reprend plus doucement':series.mastered?'Bravo ! Tu maîtrises ce palier':'On consolide ensemble'):higher?'Bravo ! Tu montes une marche':mastered?'Bravo ! Nouveau défi':focus.solo?'Continue ton entraînement':'On reprend ensemble'
  const chips=roundAnswers.map(a=>'<span class="'+(a.solo?'alone':'guided')+'">'+(a.solo?'✓':a.ok?'↻':'…')+'</span>').join('')
  const answers=roundAnswers.map((a,j)=>'<article><b>'+(j+1)+'. '+a.q+'</b><p>✓ '+a.x+'</p>'+a.help+'<p>'+videoHelp(a.s,a.i,a.q,false,a.columns)+'</p></article>').join('')
  show('<section class="summaryGame"><h1>'+caption+'</h1><div class="gameMarks">'+chips+'</div><p><b>'+solo+' / '+total+' sans aide du premier coup</b><br>'+win+' / '+total+' réussis en tout</p>'+
- btn((nextRoute.i===5?'Lire → ':higher?'Niveau suivant → ':'Suite → ')+nextRoute.s,'takeRoute(nextRoute)','go')+
+ (series?btn('5 nouvelles questions · palier '+(series.next+1)+' / '+(adaptiveSeries.max+1),'again()','go'):btn((nextRoute.i===5?'Lire → ':higher?'Niveau suivant → ':'Suite → ')+nextRoute.s,'takeRoute(nextRoute)','go'))+
  '<details><summary>Mes corrigés</summary>'+answers+'</details>'+
  btn('Autre série','again()')+' '+btn('Mes cartes','album()')+' '+btn('Accueil','home()')+' '+btn('Fin de séance','home();playClip(40)')+(d.retry.length?' '+btn('Je réessaie','retry()'):'')+'</section>')
 }
@@ -932,7 +948,7 @@ const prior=queue.length<total&&cur?{s:cur[5],level}:null;if(queue.length<total)
 let num=i===0&&!cur[6]?.choice,free=!!cur[6]?.op||!num&&!w.length||!support&&(num&&level>0||i===1&&level===2&&!['Groupes','Vocabulaire','Nature des mots'].includes(s)||!cur[6]?.choice&&level===2&&/^\d+$/.test(x))
 if(cur[6]?.choice&&w.length)free=false;let z=Number(x.replace(',','.'));options=free?[]:shuffle([x,...shuffle(num?[(z+1).toFixed(kDecimal(x)).replace('.',','),(z+2).toFixed(kDecimal(x)).replace('.',','),Math.abs(z-1).toFixed(kDecimal(x)).replace('.',',')]:w).filter(a=>a!==x).slice(0,level===0||support?1:2)])
 const shortChoices=!free&&options.every(v=>String(v).length<=25)
-show('<section class="exercise focusedExercise"><div class="exerciseTop"><b>'+(s==='English'?'Anglais':s)+(baseReview?' · Reprise CM1':'')+'</b><small>Question '+(total-queue.length)+' / '+total+'</small>'+difficultyMini(level)+'</div><progress aria-label="Progression de la série" value="'+(total-queue.length-1)+'" max="'+total+'"></progress>'+difficultyNotice(prior?.s===s&&!baseReview&&task.manual==null?level-prior.level:0)+(cur[6]?.repeat?'<p><b>Essaie la même méthode avec un nouvel exemple.</b></p>':'')+'<div class="liloExerciseGrid"><div class="liloExerciseWork">'+promptBlocks(q,i,s,free)+fractionGraphic(cur[6]?.visual)+enQuizAudio(cur[6],'primary')+(s==='Dictée mémoire'?'<p id=reread>'+btn('Revoir le texte','revisitText()')+'</p>':'')+'<div class="answerCard"><div class="answerLabel" id="answerLabel">'+(free?'Ta réponse':'Réponses possibles')+'</div><div id=answers role=group aria-labelledby="answerLabel" class="'+(shortChoices?'short':'')+'">'+(cur[6]?.op?board(cur):free?'<form onsubmit="checkAnswer(this.elements[0].value);return false">'+(s==='Dictée mémoire'?'<textarea rows=3 required aria-label="Ta réponse" autocomplete=off autocorrect=off spellcheck=false></textarea>':'<input required aria-label="Ta réponse" autocomplete=off '+(num?'inputmode=decimal':'')+'>')+' <button class=go>Vérifier</button></form>':options.map((a,j)=>btn(a,'checkAnswer(options['+j+'],this)','answerChoice')).join(' '))+'</div></div><div id=feed aria-live=polite></div><div id=hint></div>'+(i===5?'<details><summary>Relire le texte</summary><article>'+stories[bookId][1]+'</article></details>':'')+scratchPaper(i)+'</div><div class="liloExerciseSidebar"><div class="practiceHelp"><p class="helpTitle">Besoin d’aide ?</p><div class="quickHelp">'+btn('📖 Ma leçon',cur[6]?.op?'columnLesson()':'lesson()')+' '+btn('💡 Indice écrit','hint()')+' '+(i===6&&enPrimary(s)?btn('🔊 Écouter la leçon','lesson()'):videoHelp(s,i,q,true,cur[6]?.op).replace('💡 Aide et vidéo locale','▶ Vidéo'))+'</div><details class="moreHelp"><summary>Autres aides</summary><div class=tools>'+replayButton(openingClip||exerciseIntro(i,s),i===1)+' '+btn('Pas à pas','smallSteps()')+' '+spaceControl()+' '+btn(i===1?'Conseil de français':'Conseil de Mémo','tip()')+'</div></details></div><details class="exerciseExit"><summary>Changer d’atelier ou de matière</summary>'+choiceLinks(i)+'</details></div></div></section>');
+show('<section class="exercise focusedExercise"><div class="exerciseTop"><b>'+(s==='English'?'Anglais':s)+(baseReview?' · Reprise CM1':'')+'</b><small>Question '+(total-queue.length)+' / '+total+'</small>'+(adaptiveSeries&&adaptiveSeries.max>2?'<div class="difficultyMini"><strong>Palier '+(adaptiveSeries.stage+1)+' / '+(adaptiveSeries.max+1)+'</strong></div>':difficultyMini(level))+'</div><progress aria-label="Progression de la série" value="'+(total-queue.length-1)+'" max="'+total+'"></progress>'+difficultyNotice(prior?.s===s&&!baseReview&&task.manual==null?level-prior.level:0)+(cur[6]?.repeat?'<p><b>Essaie la même méthode avec un nouvel exemple.</b></p>':'')+'<div class="liloExerciseGrid"><div class="liloExerciseWork">'+promptBlocks(q,i,s,free)+fractionGraphic(cur[6]?.visual)+enQuizAudio(cur[6],'primary')+(s==='Dictée mémoire'?'<p id=reread>'+btn('Revoir le texte','revisitText()')+'</p>':'')+'<div class="answerCard"><div class="answerLabel" id="answerLabel">'+(free?'Ta réponse':'Réponses possibles')+'</div><div id=answers role=group aria-labelledby="answerLabel" class="'+(shortChoices?'short':'')+'">'+(cur[6]?.op?board(cur):free?'<form onsubmit="checkAnswer(this.elements[0].value);return false">'+(s==='Dictée mémoire'?'<textarea rows=3 required aria-label="Ta réponse" autocomplete=off autocorrect=off spellcheck=false></textarea>':'<input required aria-label="Ta réponse" autocomplete=off '+(num?'inputmode=decimal':'')+'>')+' <button class=go>Vérifier</button></form>':options.map((a,j)=>btn(a,'checkAnswer(options['+j+'],this)','answerChoice')).join(' '))+'</div></div><div id=feed aria-live=polite></div><div id=hint></div>'+(i===5?'<details><summary>Relire le texte</summary><article>'+stories[bookId][1]+'</article></details>':'')+scratchPaper(i)+'</div><div class="liloExerciseSidebar"><div class="practiceHelp"><p class="helpTitle">Besoin d’aide ?</p><div class="quickHelp">'+btn('📖 Ma leçon',cur[6]?.op?'columnLesson()':'lesson()')+' '+btn('💡 Indice écrit','hint()')+' '+(i===6&&enPrimary(s)?btn('🔊 Écouter la leçon','lesson()'):videoHelp(s,i,q,true,cur[6]?.op).replace('💡 Aide et vidéo locale','▶ Vidéo'))+'</div><details class="moreHelp"><summary>Autres aides</summary><div class=tools>'+replayButton(openingClip||exerciseIntro(i,s),i===1)+' '+btn('Pas à pas','smallSteps()')+' '+spaceControl()+' '+btn(i===1?'Conseil de français':'Conseil de Mémo','tip()')+'</div></details></div><details class="exerciseExit"><summary>Changer d’atelier ou de matière</summary>'+choiceLinks(i)+'</details></div></div></section>');
  tessTutor.mount({host:main.querySelector('.quickHelp'),topic:s,grade:baseReview?'CM1':'CM2',subject:['Mathématiques','Français','Histoire','Géographie','Sciences','Lecture','Anglais','Citoyenneté','Arts et EPS'][i]||'',question:()=>[...main.querySelectorAll('.exerciseInstruction strong,.exerciseContext p,.questionCard h2,.questionCard .questionContext')].map(e=>e.textContent).join('. '),markHelp:()=>{if(!done)used=true},guide:()=>smallSteps(),questionHint:()=>cur[2],correction:()=>done?'La réponse est '+cur[1]+'. '+cur[2]:'',oralAnswer:raw=>{if(done||choosing||cur[6]?.op)return false;const semantic=i!==1&&i!==6||i===1&&/^(?:Sujet|Verbe|Compléments|Nature des mots|Groupes)$/.test(s);const v=tessTutor.oralCandidate(raw,{numeric:num,choices:options,semantic});if(v===null)return false;checkAnswer(v);return true},profileScope:active,onNext:next,isDone:()=>done,safe:tessTutor.guard(x),beforeSpeak:()=>{silence();leisure.pauseMusic()},soundAllowed:()=>!muted,onExit:action=>returnChoices(action==='home'?undefined:i),daily:()=>tessLocalDay('CM2')});}
 
 function hint(){
@@ -989,7 +1005,7 @@ if(cur[6]?.personal){
   queue[0]={personal:true,i,focus:s,previous:cur[6].tier,variant:cur[6].variant}
  }
 }
-if(!baseReview&&(!cur[6]?.fixed||level===stat.l))trackStep(stat,q,ok);else if(ok&&!used&&!tries)stat.solo=(stat.solo||0)+1
+if(adaptiveSeries&&adaptiveSeries.skill===s)trackSeries(stat,q,ok);else if(!baseReview&&(!cur[6]?.fixed||level===stat.l))trackStep(stat,q,ok);else if(ok&&!used&&!tries)stat.solo=(stat.solo||0)+1
 if(tries||!ok||used){
  d.retry.push(cur)
  if(!baseReview&&i!==5&&queue.length&&!queue[0].q&&!queue[0].personal){
@@ -1124,6 +1140,23 @@ function progressText(value){
  const el=document.createElement('span')
  el.textContent=String(value)
  return el.innerHTML
+}
+function trackSeries(r,q,ok){
+ const series=adaptiveSeries,solo=ok&&!tries&&!used;
+ r.solo=(r.solo||0)+Number(solo);r.help=(r.help||0)+Number(used);
+ r.recent=[...(r.recent||[]),!ok?'X':tries?'R':used?'A':'S'].slice(-10);
+ r.playedAt=Date.now();
+ if(!solo){r.due=Date.now()+86400000;r.ready=false}else if(r.due&&r.due<=Date.now())r.due=0;
+ if(cur[5]==='Fractions'&&level===0&&cur[6]?.foundationStep!=null){
+  r.fractionBasics??=[];r.needFractionBasics=true;
+  if(solo&&!r.fractionBasics.includes(cur[6].foundationStep))r.fractionBasics.push(cur[6].foundationStep)
+ }
+ if(roundAnswers.length!==5||series.result)return;
+ const eligible=cur[5]!=='Fractions'||level!==0||r.fractionBasics?.length===5;
+ series.result=liloSeries.decide(roundAnswers,series.stage,series.max,eligible);
+ const from=r.l;r.seriesStage=series.result.next;r.l=liloSeries.oldLevel(r.seriesStage,series.max);
+ r.ready=series.result.mastered;r.support=false;
+ r.window=[];r.good=[];r.windowLevel=r.l;r.lastStep={from,to:r.l};
 }
 function trackStep(r,q,ok){
  const from=r.l
@@ -1278,7 +1311,7 @@ const originalSmallSteps=smallSteps;smallSteps=function(){if(cur[5]==='Fractions
 <div id=songs></div>
 <p><small>Choisis des fichiers audio de cet appareil. Ils restent sur cet appareil, pour ton profil. Garde les originaux. Ne désinstalle pas le carnet et n’efface pas ses données.</small></p></div>
 </dialog>
-<script src="music-library.js?v=43"></script><script src="tess-indicator.js?v=75"></script><script src="tess-local-asr.js?v=84"></script><script src="lilo-conversation.js?v=2"></script><script src="music-voice.js?v=80"></script><script src="tess-study.js?v=67"></script><script src="lilo-visuals.js?v=1"></script><script src="stitch-knowledge.js?v=6"></script><script src="lilo-learning.js?v=1"></script><script src="lilo-classroom.js?v=1"></script><script src="lilo-math-catalog.js?v=1"></script><script src="tess-wake.js?v=81"></script><script src="tess-day.js?v=70"></script><script src="tess-sound.js?v=81"></script><script src="stitch-remediation.js?v=2"></script><script src="stitch-dialogue.js?v=1"></script><script src="tess-tutor.js?v=80"></script><script>
+<script src="music-library.js?v=43"></script><script src="tess-indicator.js?v=75"></script><script src="tess-local-asr.js?v=84"></script><script src="lilo-conversation.js?v=2"></script><script src="music-voice.js?v=80"></script><script src="tess-study.js?v=67"></script><script src="lilo-visuals.js?v=1"></script><script src="stitch-knowledge.js?v=6"></script><script src="lilo-learning.js?v=1"></script><script src="lilo-classroom.js?v=1"></script><script src="lilo-math-catalog.js?v=1"></script><script src="lilo-series.js?v=1"></script><script src="tess-wake.js?v=81"></script><script src="tess-day.js?v=70"></script><script src="tess-sound.js?v=81"></script><script src="stitch-remediation.js?v=2"></script><script src="stitch-dialogue.js?v=1"></script><script src="tess-tutor.js?v=80"></script><script>
 const leisure=(()=>{
  const ui=id=>document.getElementById(id),box=ui('fun'),audio=new Audio();
  const schoolSession=stitchKnowledge.createSession()
@@ -1646,30 +1679,40 @@ const leisure=(()=>{
   if(!Number.isInteger(t)||t<0||t>12||!profileLock.canEdit(active))return;
   stopTableQuiz();voice.cancel();stopTess();if(box.open)box.close();if(ui('voiceSpoken').checked)tessSound.prepare();
   show('<section id="tableOralQuiz">'+btn(t?'← Table de '+t:'← Toutes les tables',t?'leisure.openTable('+t+')':'leisure.tablesPage()')+'<h1>Tess · '+(t?'Table de '+t:'Tables mélangées')+'</h1><p>Réponds à voix haute ou écris le résultat. Tu peux demander un indice.</p><p id="tableQuizProgress" aria-live="polite"></p><div class="rememberBox" style="text-align:center"><small>TA QUESTION</small><h2 id="tableQuizQuestion" style="font-size:2rem;margin:.5em 0"></h2></div><p id="tableQuizFeedback" role="status" aria-live="polite"></p><div id="tableQuizVisual" hidden></div><form id="tableQuizForm"><label for="tableQuizAnswer">Ta réponse</label><input id="tableQuizAnswer" inputmode="numeric" autocomplete="off" placeholder="Écris le nombre"><button type="submit" class="go">Vérifier</button></form><p><button id="tableQuizVoice" type="button">🎙 Répondre à Tess</button> <button id="tableQuizSpeak" type="button">🔊 Réécouter</button> <button id="tableQuizHint" type="button">💡 Un indice</button> <button id="tableQuizStop" type="button">■ Arrêter l’interrogation</button></p><p><label><input type="checkbox" id="tableQuizAuto"> Dialogue oral : Tess écoute après chaque question, sans que tu aies à l’appeler</label></p><small id="tableQuizMic" role="status"></small><button id="tableQuizSetup" type="button" hidden>Installer le français hors connexion</button><div id="tableQuizFinish" hidden></div></section>');
-  const host=ui('tableOralQuiz'),st={profile:active,host,micro:null,queue:shuffle(t?Array.from({length:12},(_,i)=>({t,n:i+1})):[...Array.from({length:11},(_,i)=>({t:i+2,n:rand(12)+1})),{t:rand(11)+2,n:rand(12)+1}]),count:0,correct:0,missed:new Map(),retry:false,attempt:0,assisted:false,t,n:0,finished:false,paused:!auto,listening:false};
+  const topic=t?'Table de '+t:'Tables mélangées',r=record(topic),stage=liloSeries.stageFor(r,2),limit=[5,10,12][stage];
+  const candidates=(t?[t]:Array.from({length:stage===0?4:stage===1?8:11},(_,i)=>i+2)).flatMap(t=>Array.from({length:limit},(_,i)=>({t,n:i+1})));
+  const key=v=>v.t+' × '+v.n;
+  const host=ui('tableOralQuiz'),st={profile:active,host,micro:null,queue:shuffle(candidates).sort((a,b)=>(d.seen[key(a)]||0)-(d.seen[key(b)]||0)).slice(0,5),count:0,correct:0,results:[],stage,attempt:0,assisted:false,t,n:0,finished:false,paused:!auto,listening:false};
   tableQuizState=st;
   const valid=()=>tableQuizState===st&&st.host.isConnected&&st.profile===active&&!box.open&&!document.hidden&&!document.querySelector('header').inert&&!document.querySelector('#pinPanel')&&profileLock.canEdit(active);
   const el=id=>ui('tableQuiz'+id);el('Auto').checked=!!auto;
-  function markMiss(){if(!st.retry)st.missed.set(st.t+':'+st.n,{t:st.t,n:st.n})}
+  function markResult(ok){
+   const q=key(st),solo=ok&&st.attempt===1&&!st.assisted;
+   st.results.push({q,solo,ok});if(solo)st.correct++;
+   d.seen[q]=Date.now();r.n++;r.ok+=Number(ok);r.solo=(r.solo||0)+Number(solo);r.help=(r.help||0)+Number(st.assisted);
+   r.recent=[...(r.recent||[]),!ok?'X':st.attempt>1?'R':st.assisted?'A':'S'].slice(-10);r.playedAt=Date.now();if(!solo){r.due=Date.now()+86400000;r.ready=false}
+   stitchKnowledge.progress.record(active,dailyGrade,'Mathématiques',topic,ok,solo);
+   if(st.results.length===5){const decision=liloSeries.decide(st.results,stage,2);r.seriesStage=r.l=decision.next;r.ready=decision.mastered;r.support=false;r.window=[];r.good=[];r.windowLevel=r.l;st.decision=decision}
+   save();
+  }
   function speakQuiz(message,listen=true){
    if(!valid())return;st.micro?.cancel();suspendWake();tessReply(message,()=>{if(valid()&&!st.finished&&listen&&el('Auto').checked)st.micro.start('',{followup:true})});
   }
   function ask(prefix=''){
    if(!valid())return;
-   if(!st.queue.length&&!st.retry&&st.missed.size){st.queue=[...st.missed.values()];st.retry=true;}
    if(!st.queue.length){
-    st.finished=true;el('Progress').textContent='Interrogation terminée';el('Question').textContent=st.correct+' / 12';el('Feedback').textContent=st.correct===12?'Bravo ! Tu as répondu correctement aux douze calculs sans indice.':'Bravo pour tes efforts ! '+st.correct+' réponses justes du premier coup. Les calculs à revoir ont été repris.';
+    st.finished=true;el('Progress').textContent='Interrogation terminée';el('Question').textContent=st.correct+' / 5';el('Feedback').textContent='Bravo pour tes efforts ! '+st.correct+' réponses sans aide sur cinq. '+(st.decision?.direction>0?'Tu montes un palier.':st.decision?.direction<0?'On reprend plus doucement.':'On consolide ensemble.');
     for(const id of ['Form','Voice','Speak','Hint','Auto','Setup','Stop'])el(id).hidden=true;el('Auto').closest('label').hidden=true;
-    el('Finish').hidden=false;el('Finish').innerHTML=btn('Recommencer','leisure.tableQuiz('+t+')','go')+' '+btn(t?'Relire la table':'Revoir mes tables',t?'leisure.openTable('+t+')':'leisure.tablesPage()');
+    el('Finish').hidden=false;el('Finish').innerHTML=btn('5 nouvelles questions · palier '+(r.l+1)+' / 3','leisure.tableQuiz('+t+')','go')+' '+btn(t?'Relire la table':'Revoir mes tables',t?'leisure.openTable('+t+')':'leisure.tablesPage()');
     speakQuiz(prefix+' '+el('Feedback').textContent,false);return;
    }
-   const item=st.queue.shift();st.t=item.t;st.n=item.n;st.attempt=0;st.assisted=false;if(!st.retry)st.count++;
-   el('Progress').textContent=st.retry?'Révision des calculs difficiles':'Question '+st.count+' / 12 · '+st.correct+' réussies sans aide';
+   const item=st.queue.shift();st.t=item.t;st.n=item.n;st.attempt=0;st.assisted=false;st.count++;
+   el('Progress').textContent='Palier '+(stage+1)+' / 3 · Question '+st.count+' / 5 · '+st.correct+' réussies sans aide';
    el('Question').textContent=st.t+' × '+st.n+' = ?';el('Answer').value='';
    speakQuiz(prefix+' Combien font '+st.t+' fois '+st.n+' ?');
   }
   function hint(){
-   if(!valid()||st.finished)return;st.assisted=true;markMiss();
+   if(!valid()||st.finished)return;st.assisted=true;
    const h=st.n===1?'Un seul groupe de '+st.t+'.':'Pense à '+(st.n-1)+' groupes de '+st.t+', puis ajoute encore '+st.t+'.';
    el('Feedback').textContent=h;speakQuiz(h+' Essaie encore.');
   }
@@ -1713,10 +1756,9 @@ const leisure=(()=>{
    const value=tessStudy.numberAnswer(raw);
    if(value===null){el('Feedback').textContent='Je n’ai pas reconnu un nombre. Réessaie ou écris ta réponse.';speakQuiz(el('Feedback').textContent);return}
    stitchKnowledge.show(el('Visual'),null);st.attempt++;
-   if(value===st.t*st.n){if(!st.retry&&st.attempt===1&&!st.assisted)st.correct++;el('Feedback').textContent='✓ Bravo ! '+st.t+' × '+st.n+' = '+value;ask('Bravo !');return}
-   markMiss();
+   if(value===st.t*st.n){markResult(true);el('Feedback').textContent='✓ Bravo ! '+st.t+' × '+st.n+' = '+value;ask('Bravo !');return}
    if(st.attempt===1){const h='Pas encore. '+(st.n===1?'Il y a un seul groupe de '+st.t+'.':'Compte '+st.n+' groupes de '+st.t+', ou ajoute '+st.t+' au résultat précédent.');el('Feedback').textContent=h;speakQuiz(h+' Réessaie.');return}
-   const result=st.t*st.n,ex='On reprend : '+Array.from({length:st.n},()=>st.t).join(' + ')+' = '+result+'.';el('Feedback').textContent=ex;ask('On additionne '+st.n+' groupes de '+st.t+' : cela fait '+result+'.');
+   const result=st.t*st.n,ex='On reprend : '+Array.from({length:st.n},()=>st.t).join(' + ')+' = '+result+'.';el('Feedback').textContent=ex;markResult(false);ask('On additionne '+st.n+' groupes de '+st.t+' : cela fait '+result+'.');
   }
   st.micro=musicVoice.create({button:el('Voice'),setup:el('Setup'),status:el('Mic'),silenceMs:1000,allowed:()=>valid()&&!st.finished&&!replyActive,onCommand:answer,onListening:v=>{st.listening=v;audio.muted=v;if(v)suspendWake();else scheduleWake()}});
   el('Form').onsubmit=e=>{e.preventDefault();st.micro.cancel();stopTess();answer(el('Answer').value)};

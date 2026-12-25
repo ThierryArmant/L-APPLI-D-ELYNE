@@ -1,0 +1,7 @@
+# Séries adaptatives Lilo V18 (laboratoire)
+
+Les séries d'atelier en mode adapté conservent le même palier durant cinq questions. L'aide et les essais supplémentaires ne sont pas des réussites autonomes. 4–5 réussites autonomes distinctes permettent de monter (si les prérequis, notamment les cinq bases des fractions, sont acquis), 3 consolident, 0–2 proposent un palier inférieur. Toute série interrompue garde l'historique des réponses mais ne modifie pas le palier. Le bouton de bilan propose cinq nouvelles questions dans le même atelier, sans imposer une boucle.
+
+Les quatre opérations et les problèmes CM2 ont six paliers; problèmes CE2 quatre, CM1 cinq. Les problèmes passent d'une opération à plusieurs opérations, avec composantes séparées, budget et partage. Les autres ateliers utilisent les trois niveaux de leur banque existante; les tables vocales utilisent trois paliers. Les exercices choisis manuellement, dictées, lectures, opérations posées et parcours mixtes gardent leur fonctionnement spécifique. Les questions déjà vues sont écartées en priorité lorsque la banque le permet. Les petits pools et tables finies peuvent nécessiter une répétition; une répétition n'est pas une nouvelle preuve de maîtrise.
+
+Le champ supplémentaire seriesStage s'ajoute au suivi du profil sans effacer l'historique; le champ l reste compatible avec les trois niveaux historiques. Aucun audio, transcription ou service extérieur n'est ajouté. La V17 reste stable et la V18 n'est pas compilée ni testée sur Lenovo.
