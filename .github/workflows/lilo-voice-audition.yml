@@ -1,0 +1,59 @@
+name: Lilo - audition de voix françaises (sans APK)
+on:
+  push:
+    branches: [gpt-voix-lilo-audition]
+    paths:
+      - '.github/workflows/lilo-voice-audition.yml'
+      - 'tests-sherpa/voice-lab/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audition:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Installer l'outil d'audition CPU
+        run: |
+          python -m pip install --disable-pip-version-check --only-binary=:all: piper-tts==1.6.1 praat-parselmouth==0.4.6
+      - name: Récupérer les modèles publics et leurs licences
+        run: |
+          set -euo pipefail
+          fetch_voice() {
+            local key="$1" family="$2" rev="$3"
+            local base="https://huggingface.co/rhasspy/piper-voices/resolve/$rev/fr/fr_FR/$family/medium"
+            local tag="fr_FR-$family-medium"
+            mkdir -p "voice-models/$key"
+            curl --fail --location --retry 3 "$base/$tag.onnx" -o "voice-models/$key/voice.onnx"
+            curl --fail --location --retry 3 "$base/$tag.onnx.json" -o "voice-models/$key/voice.onnx.json"
+            curl --fail --location --retry 3 "$base/MODEL_CARD" -o "voice-models/$key/MODEL_CARD"
+          }
+          fetch_voice siwis-v17 siwis v1.0.0
+          fetch_voice upmc-b3 upmc 03b8afc6a42ab34599a268d00c874e0024f4345c
+          fetch_voice mls mls v1.0.0
+      - name: Synthétiser uniquement les textes fixes de l'audition
+        run: |
+          python tests-sherpa/voice-lab/audition.py --models voice-models --out voice-results
+      - name: Déposer les extraits à écouter
+        uses: actions/upload-artifact@v4
+        with:
+          name: Lilo-Audition-Voix
+          path: |
+            voice-results/audition/
+            voice-results/notices/
+            voice-results/modeles-et-sources.csv
+            voice-results/CORRESPONDANCE-apres-ecoute.csv
+            voice-results/LISEZ-MOI.txt
+          if-no-files-found: error
+          retention-days: 7
+      - name: Déposer le criblage complet MLS
+        uses: actions/upload-artifact@v4
+        with:
+          name: Lilo-Audition-MLS-125
+          path: voice-results/screening/
+          if-no-files-found: error
+          retention-days: 7
