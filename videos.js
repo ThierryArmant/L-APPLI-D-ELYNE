@@ -266,7 +266,7 @@ const labVideos=[['y150',2023],[2204],['y138',2200],['mixScience'],[743],['day',
 const eraVideos=[1292,2038,3325,1913,2569,4344,810,815,787,763,821,745]
 function videoHelp(s,i,q='',exercise=false,op=false){
  let list=i===5?'886,885':s.startsWith('Table de ')?'1010,1013':videoTopics[s]
- if(!list)return ''
+ if(!list)return videoButton([],exercise,s)
  const rules={
  'Lecture':[[/fluence/,885]],
  'Décimaux':[[/compar|grand|petit|ordre/,965],[/\+|somme/,964]],
@@ -311,16 +311,22 @@ function videoHelp(s,i,q='',exercise=false,op=false){
  return videoButton(ids.slice(0,3),exercise,key,i===1?memoFor(s,q):null)
 }
 function videoButton(ids,exercise=false,key='',memo=null){
- if(!ids.length)return ''
+ // The timeline and lab passed only reference IDs: recover their original
+ // subject key instead of hiding the video button when no guide was found.
+ if(!key){
+  const lab=labVideos.indexOf(ids),era=ids.length===1?eraVideos.indexOf(ids[0]):-1;
+  if(lab>=0)key=['Matière et énergie','Objets et signaux','Le vivant','Matière et énergie','Mouvement','Terre et espace'][lab];
+  else if(era>=0)key=['Préhistoire','Antiquité','Vie au Moyen Âge','Explorations','Monarchie','Révolution','Âge industriel','La République','Guerres et Europe','Guerres et Europe','La République','Guerres et Europe'][era];
+ }
+ if(!key)return '';
  const topic=Object.keys(guides).indexOf(key)
  const page=memo?memo[0]:0
  const label='💡 Aide et vidéo locale'
- if(topic<0&&!exercise)return ''
- return '<button type="button" class="videoHelp" data-videos="'+ids.join(',')+'" data-exercise="'+Number(exercise)+'" data-topic="'+topic+'" data-page="'+page+'" data-memo="'+(memo?.[1]||'')+'" onclick="openVideoHelp(this)">'+label+'</button>'
+ return '<button type="button" class="videoHelp" data-videos="'+ids.join(',')+'" data-exercise="'+Number(exercise)+'" data-topic="'+topic+'" data-key="'+encodeURIComponent(key)+'" data-page="'+page+'" data-memo="'+(memo?.[1]||'')+'" onclick="openVideoHelp(this)">'+label+'</button>'
 }
 function openVideoHelp(button){
  const exercise=button.dataset.exercise==='1'
- const key=Object.keys(guides)[Number(button.dataset.topic)]
+ const key=button.dataset.key?decodeURIComponent(button.dataset.key):Object.keys(guides)[Number(button.dataset.topic)]
  const panel=document.createElement('dialog')
  panel.id='videoPanel'
  panel.setAttribute('aria-labelledby','videoTitle')
@@ -332,8 +338,8 @@ function openVideoHelp(button){
  panel.onclose=()=>panel.remove()
  panel.querySelector('p').textContent='Tu restes dans le carnet : les vidéos installées et les aides fonctionnent sans ouvrir de site extérieur.'
  function markHelp(){if(exercise&&!done)used=true;silence()}
- if(key){const video=document.createElement('div');panel.append(video);localFilms.player(video,'primary:'+key,{titles:button.dataset.videos.split(',').map(id=>videoLibrary[id]?.[0]).filter(Boolean)})}
- if(key){
+ if(key){const video=document.createElement('div');panel.append(video);localFilms.player(video,'primary:'+key,{titles:button.dataset.videos.split(',').map(id=>videoLibrary[id]?.[0]).filter(Boolean),onPlay:markHelp})}
+ if(key&&Object.hasOwn(guides,key)){
   const drill=document.createElement('button'),area=document.createElement('div')
   drill.textContent='Je vérifie si j’ai compris · sans note'
   drill.className='go'

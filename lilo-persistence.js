@@ -48,5 +48,50 @@ const liloPersistence=(()=>{
   }
   return saved.lists.map(l=>({name:l.name,...(l.kind?{kind:l.kind}:{}),...(l.meta?{meta:l.meta}:{}),songs:l.songs.map(id=>{const f=files.get(id);if(!f)throw Error('Sauvegarde incomplète');return f})}));
  }
- return {available:!!native,exportJson,persist,allowed,saveState,stateKeys,readState,hydrateLocal,queueMusic,restoreMusic};
+ // Common learning films (not profile data). Keep the manifest atomic, and never
+ // replace a confirmed native reference with an incomplete transfer.
+ const filmChains=new Map();
+ const filmKey=k=>typeof k==='string'&&/^(?:primary:[^/\\\x00-\x1f\x7f]{1,120}|college:(?:[mc][0-9]{1,4}|(?:en|es)-[3-6]-[a-zA-Z0-9_-]{1,100}))$/u.test(k);
+ async function filmHash(key){return Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(key))),v=>v.toString(16).padStart(2,'0')).join('')}
+ async function filmEntries(key){
+  if(!native||!filmKey(key))return [];
+  const m=await ask('filmGet',{key});if(!m.value)return [];
+  const v=JSON.parse(m.value);if(v.version!==1||v.key!==key||!Array.isArray(v.clips))throw Error('Catalogue vidéo invalide');
+  return v.clips.filter(c=>/^[a-f0-9]{64}$/.test(c.id)&&c.size>=16&&['video/mp4','video/webm'].includes(c.type));
+ }
+ async function filmKeys(){if(!native)return [];const r=await ask('filmKeys');return r.keys.filter(filmKey)}
+ async function backupFilms(key,clips,{migration=false}={}){
+  if(!native||!filmKey(key))return false;
+  const previous=await filmEntries(key),byName=new Map(previous.map(c=>[c.name,c]));
+  for(const clip of clips){
+   const f=clip.file;if(!(f instanceof Blob)||f.size<16)continue;
+   if(migration&&byName.has(f.name))continue;
+   const type=/\.mp4$/i.test(f.name)?'video/mp4':/\.webm$/i.test(f.name)?'video/webm':'';
+   if(!type)continue;
+   const id=await fileId(f),size=f.size;
+   const state=await ask('filmBegin',{key,file:id,size});
+   if(!state.exists){
+    for(let offset=0;offset<size;offset+=65536){const data=b64(await f.slice(offset,offset+65536).arrayBuffer());await ask('filmChunk',{key,file:id,offset,data})}
+    await ask('filmEnd',{key,file:id,size})
+   }
+   const str=(v,max)=>String(v||'').slice(0,max);
+   byName.set(f.name,{id,name:f.name,size,type,lastModified:f.lastModified||0,title:str(clip.title,160),source:str(clip.source,400),license:str(clip.license,100),origin:str(clip.origin,300)});
+  }
+  if(byName.size)await ask('filmPut',{key,value:JSON.stringify({version:1,key,clips:[...byName.values()]})});
+  return true;
+ }
+ function queueFilms(key,clips,options){
+  if(!native)return Promise.resolve(false);
+  const old=filmChains.get(key)||Promise.resolve(),next=old.catch(()=>{}).then(()=>backupFilms(key,clips,options));filmChains.set(key,next);return next;
+ }
+ async function removeFilms(key){
+  if(!native)return false;const old=filmChains.get(key)||Promise.resolve(),next=old.catch(()=>{}).then(()=>ask('filmDelete',{key}));filmChains.set(key,next);await next;return true;
+ }
+ async function filmBlob(key,clip){
+  if(!filmKey(key)||!/^[a-f0-9]{64}$/.test(clip.id))throw Error('Vidéo inconnue');
+  const hash=await filmHash(key),r=await fetch('./lilo-films/'+hash+'/'+clip.id,{cache:'no-store'});
+  if(!r.ok)throw Error('Vidéo indisponible');const b=await r.blob();if(b.size!==clip.size)throw Error('Vidéo incomplète');
+  return new Blob([b],{type:clip.type});
+ }
+ return {available:!!native,exportJson,persist,allowed,saveState,stateKeys,readState,hydrateLocal,queueMusic,restoreMusic,filmKey,filmEntries,filmKeys,queueFilms,removeFilms,filmBlob};
 })();
