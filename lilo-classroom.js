@@ -89,6 +89,45 @@
  @media(max-width:839px),(orientation:portrait){
   .liloExerciseSidebar .tessActions{grid-template-columns:repeat(2,minmax(0,1fr))}
  }
+
+ /* Catalogue maths : couleurs par famille, jamais par résultat scolaire. */
+ .mathCatalogPage{max-width:1280px;margin:auto}
+ .mathCatalogPage h1{margin:8px 0 14px}
+ .mathDomain{--family:#314f83;--family-bg:#e9f1ff;--family-line:#b8cbed;border:1px solid var(--family-line);background:var(--family-bg);border-radius:20px;padding:clamp(12px,2vw,20px);margin:0;min-width:0;box-shadow:none;color:var(--family)}
+ .mathDomain[data-math-domain="fundamentals"]{--family:#1546a0;--family-bg:#e1ecff;--family-line:#a9c5ff}
+ .mathDomain[data-math-domain="numbers"]{--family:#6434a0;--family-bg:#f0e5ff;--family-line:#d5b8f5}
+ .mathDomain[data-math-domain="geometry"]{--family:#006e71;--family-bg:#ddf6f2;--family-line:#9edfd4}
+ .mathDomain[data-math-domain="measure"]{--family:#984500;--family-bg:#fff0d9;--family-line:#f7ce97}
+ .mathDomain[data-math-domain="problems"]{--family:#1e7136;--family-bg:#e0f6e5;--family-line:#a9dfb4}
+ .mathDomain[data-math-domain="data"]{--family:#a12a65;--family-bg:#ffe8f2;--family-line:#f3b4d2}
+ .mathDomain[data-math-domain="logic"]{--family:#69530c;--family-bg:#fff6ce;--family-line:#e6d37c}
+ .mathDomain[data-math-domain="other"]{--family:#465466;--family-bg:#edf1f6;--family-line:#c8d2e0}
+ .mathDomainTitle{margin:0 0 12px}
+ .mathDomainTitle h2{color:var(--family);font-size:clamp(20px,2.4vw,25px);line-height:1.2;margin:0}
+ .mathDomainTitle p{margin:4px 0 0;font-size:15px;color:var(--family)}
+ .mathFundamentals{margin:0 0 12px;border-top:5px solid var(--family)}
+ .mathFundamentalGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(126px,100%),1fr));gap:9px}
+ .mathDomainGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(310px,100%),1fr));gap:14px;align-items:start}
+ .mathTopicGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(150px,100%),1fr));gap:8px}
+ .mathCatalogTile{display:flex;align-items:center;gap:8px;min-width:0;width:100%;margin:0;background:#fff;color:var(--family);border:1px solid var(--family-line);border-radius:14px;padding:12px;min-height:70px;text-align:left;justify-content:flex-start;box-shadow:0 2px 6px #2133440b;line-height:1.3}
+ .mathCatalogTile b{display:block;color:var(--family);font-size:17px;font-weight:800;overflow-wrap:anywhere}
+ .mathCatalogTile small{display:block;color:#43566a;font-size:13px;font-weight:650;margin-top:3px;overflow-wrap:anywhere}
+ .mathCatalogTile:focus-visible{outline:3px solid var(--family);outline-offset:2px}
+ .mathCatalogTile:hover{border-color:var(--family);transform:none}
+ .mathTileIcon{background:var(--family);color:#fff;border-radius:12px;width:40px;height:40px;flex-shrink:0;display:grid;place-items:center;font-size:27px;font-weight:800}
+ .mathPosed{margin:12px 0 0;color:var(--family);font-weight:700}
+ .mathPosed summary{cursor:pointer;min-height:42px;padding:8px 0}
+ .mathPosedActions,.mathStudyActions{display:flex;flex-wrap:wrap;gap:7px;align-items:center}
+ .mathPosedActions button,.mathStudyActions button{font-size:14px;min-height:44px;margin:0}
+ .mathStudyActions{margin:10px 0 14px}
+ @media(min-width:840px) and (orientation:landscape){
+  body:has(.mathCatalogPage){max-width:1440px;padding-left:clamp(12px,2vw,24px)}
+  body:has(.mathCatalogPage)>main{max-width:1440px}
+  .mathFundamentalGrid{grid-template-columns:repeat(5,minmax(0,1fr))}
+  .mathDomainGrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .mathFundamentalGrid .mathCatalogTile{flex-direction:column;align-items:flex-start;gap:7px;min-height:100px;padding:10px}
+ }
+ @media(max-width:480px){.mathDomainGrid{grid-template-columns:1fr}.mathFundamentalGrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
  @media(min-width:720px){
   .liloLessonStage:has(.lessonVisual:not([hidden])){grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);grid-template-areas:"visual speech"}
   .liloLessonStage:has(.lessonVisual:not([hidden])) .lessonVisual{grid-area:visual}
