@@ -42,6 +42,8 @@ class MainActivity : AppCompatActivity() {
     private var aiPicker: Pair<String, JavaScriptReplyProxy>? = null
     @Volatile private var aiBusy = false
     @Volatile private var aiProcess: Process? = null
+    @Volatile private var aiRequestId: String? = null
+    @Volatile private var aiCancelled = false
     private val aiModel: File get() = File(filesDir, "ministral.gguf")
     private var engine: OnlineRecognizer? = null // worker thread only
     private var languageEngine: OfflineRecognizer? = null // worker thread only
@@ -160,12 +162,13 @@ class MainActivity : AppCompatActivity() {
                             try { startActivityForResult(Intent(Intent.ACTION_OPEN_DOCUMENT).apply { addCategory(Intent.CATEGORY_OPENABLE); type="*/*" }, AI_PICK) }
                             catch (_:Exception) { aiPicker=null; aiReply(reply,id,"error") }
                         } else aiReply(reply,id,"busy")
+                        "cancel" -> if(aiRequestId==id){aiCancelled=true;aiProcess?.destroyForcibly()}
                         "choose" -> {
                             val text=obj.getString("text").take(200)
                             val a=obj.getJSONArray("choices")
                             val choices=(0 until minOf(a.length(),12)).map { a.getString(it).take(100) }
                             if (!foreground || aiBusy || aiModel.length()!=2147023008L || choices.isEmpty()) aiReply(reply,id,"unavailable")
-                            else chooseAI(reply,id,text,choices,obj.optString("mode")=="pedagogy")
+                            else chooseAI(reply,id,text,choices,obj.optString("mode")=="pedagogy",obj.optLong("budgetMs",45000L).coerceIn(1000L,45000L))
                         }
                     }
                 } catch (_:Exception) {}
@@ -220,12 +223,13 @@ class MainActivity : AppCompatActivity() {
             finally { aiBusy=false }
         }
     }
-    private fun chooseAI(reply:JavaScriptReplyProxy,id:String,text:String,choices:List<String>,pedagogy:Boolean=false) {
-        aiBusy=true
+    private fun chooseAI(reply:JavaScriptReplyProxy,id:String,text:String,choices:List<String>,pedagogy:Boolean=false,budgetMs:Long=45000L) {
+        aiBusy=true;aiRequestId=id;aiCancelled=false
         aiWorker.execute {
+            val start=System.nanoTime()
             var process:Process?=null
             try {
-                if(!foreground) { aiReply(reply,id,"unavailable"); return@execute }
+                if(!foreground||aiCancelled) { aiReply(reply,id,"unavailable"); return@execute }
                 val dir=File(applicationInfo.nativeLibraryDir)
                 val executable=File(dir,"libstitch_llama_cli.so")
                 require(executable.canExecute())
@@ -234,17 +238,18 @@ class MainActivity : AppCompatActivity() {
                 val builder=ProcessBuilder(args).directory(dir).redirectErrorStream(true)
                 builder.environment()["LD_LIBRARY_PATH"]=dir.absolutePath
                 val running=builder.start(); process=running; aiProcess=running
+                if(aiCancelled){running.destroyForcibly();aiReply(reply,id,"cancelled");return@execute}
                 val output=StringBuilder()
                 val reader=Thread { try { running.inputStream.bufferedReader().useLines { lines -> lines.forEach { line -> if(output.length<16000) output.append(line).append("\n") } } } catch (_:Exception) {} }
                 reader.start()
-                if(!running.waitFor(45, TimeUnit.SECONDS)) { running.destroyForcibly(); aiReply(reply,id,"timeout"); return@execute }
-                reader.join(1500)
+                if(!running.waitFor(budgetMs, TimeUnit.MILLISECONDS)) { running.destroyForcibly(); aiReply(reply,id,"timeout"); return@execute }
+                reader.join(250)
                 if(reader.isAlive) { aiReply(reply,id,"error"); return@execute }
                 val result=output.toString()
                 val choice=Regex("(?im)^\\s*(?:\\*\\*)?CHOIX\\s*:\\s*(?:\\*\\*)?(\\d{1,2})\\b").findAll(result).lastOrNull()?.groupValues?.get(1)?.toIntOrNull()?:0
                 aiReply(reply,id,if(choice in 1..choices.size) "ok" else "unknown",choice-1)
             } catch (_:Throwable) { aiReply(reply,id,"error") }
-            finally { process?.destroyForcibly(); aiProcess=null; aiBusy=false }
+            finally { process?.destroyForcibly(); aiProcess=null; aiRequestId=null; aiBusy=false; Log.d("StitchAI", "latencyMs="+((System.nanoTime()-start)/1000000L)) }
         }
     }
     private fun send(s: Session, type: String, text: String = "") {

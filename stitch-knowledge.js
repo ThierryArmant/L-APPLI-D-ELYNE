@@ -85,8 +85,8 @@ const stitchKnowledge=(()=>{
  const reviewIntent=q=>/^(?:mes progres|mes difficultes|revoir mes difficultes|reviser mes difficultes|que dois je reviser|qu est ce que je dois reviser|qu est ce que je dois travailler|que dois je travailler|aide moi a reviser|qu est ce que je dois revoir)$/.test(q);
 
  function createSession(){
-  let owner=null,last=null,quiz=null,pendingReview=null,remedyStep=0,practiceCard=null;
-  function reset(){last=null;quiz=null;owner=null;pendingReview=null;remedyStep=0;practiceCard=null}
+  let owner=null,last=null,quiz=null,pendingReview=null,remedyStep=0,practiceCard=null,lastReply='',lastGrade=null,exampleStep=0,offer=null;
+  function reset(){last=null;quiz=null;owner=null;pendingReview=null;remedyStep=0;practiceCard=null;lastReply='';lastGrade=null;exampleStep=0;offer=null}
   function question(){return quiz.items[quiz.index]}
   function next(){
    let pool=quiz.items.map((v,i)=>({v,i})).filter(x=>!quiz.used.has(x.i)&&x.v.l===quiz.level);
@@ -95,7 +95,7 @@ const stitchKnowledge=(()=>{
    quiz.index=pool[0].i;quiz.level=pool[0].v.l;quiz.tries=0;quiz.assisted=false;
    return question().q;
   }
-  function answer(raw,grade='CM2',profile='default'){
+  function baseAnswer(raw,grade='CM2',profile='default'){
    if(owner!==profile){reset();owner=profile}
    let q=strip(raw);if(!q)return null;
    if(!quiz&&/^(?:corrige mon entrainement|correction de l entrainement|corrige l exercice d entrainement)$/.test(q))return {text:practiceCard?.solution||'Demande d’abord un exercice plus facile sur une notion.'};
@@ -161,7 +161,61 @@ const stitchKnowledge=(()=>{
    quiz=null;last=c;remedyStep=0;practiceCard=null;
    return {text:((/^(?:qui |quand |pourquoi |combien |comment )/.test(q)&&!contains(q,norm(c.title)))?'Je peux te rappeler cette notion. ':'')+c.rule+(c.ex&&c.ex.length<260?' Par exemple : '+c.ex:''),card:c};
   }
-  return {answer,reset,activeQuiz:profile=>owner===profile&&!!quiz};
+  function accepts(raw,grade,profile){
+   if(typeof stitchDialogue==='undefined')return false;
+   const context=owner===profile&&lastGrade===grade&&(last||quiz||pendingReview);
+   return !!(context&&(stitchDialogue.intent(raw)||stitchDialogue.contextual(raw))||stitchDialogue.schoolQuestion(raw));
+  }
+  function answer(raw,grade='CM2',profile='default'){
+   if(owner!==profile||lastGrade&&lastGrade!==grade){reset();owner=profile}
+   lastGrade=grade;
+   const previous=last;
+   if(typeof stitchDialogue==='undefined')return baseAnswer(raw,grade,profile);
+   const kind=stitchDialogue.intent(raw),q=strip(raw);
+   let result=null;
+   if(nav(q)){reset();return null}
+   // Une réponse orale n'est jamais évaluée si l'élève remercie ou demande de répéter.
+   if(quiz&&kind==='thanks')result={text:'Avec plaisir ! Reprenons : '+question().q,card:quiz.card};
+   else if(quiz&&kind==='repeat')result={text:question().q,card:quiz.card};
+   else if(quiz&&['simpler','method','hint','example','why','practice'].includes(kind)){
+    quiz.assisted=true;
+    const item=question(),c=quiz.card;
+    let hint=stitchDialogue.alternate(c,remedyStep++)||item.h;
+    if(!hint||(' '+norm(hint)+' ').includes(' '+norm(item.a)+' '))hint='Repère une information utile dans la consigne. Essaie une étape.';
+    result={text:hint+' '+item.q,card:c};
+   }else if(!quiz&&last&&!pendingReview){
+    const c=last;
+    if(kind==='repeat'&&lastReply)result={text:lastReply,card:c};
+    else if(kind==='why'){offer='example';result={text:stitchDialogue.use(c,grade)+' Veux-tu un exemple ?',card:c}}
+    else if(kind==='example'||kind==='yes'&&offer==='example'){
+     const r=typeof stitchRemediation!=='undefined'&&stitchRemediation.find(c.title,c.s);
+     if(exampleStep++===0&&c.ex){offer='practice';result={text:c.ex+' Veux-tu essayer un exercice ?',card:c}}
+     else if(r?.practice){practiceCard=r;offer=null;result={text:r.practice+' Quand tu as essayé, demande la correction de l’entraînement.',card:c}}
+     else {offer='quiz';result={text:(c.ex||c.rule)+' Veux-tu que je t’interroge ?',card:c}}
+    }else if(kind==='practice'||kind==='yes'&&offer==='practice'){
+     const r=typeof stitchRemediation!=='undefined'&&stitchRemediation.find(c.title,c.s);
+     if(r?.practice){practiceCard=r;offer=null;result={text:r.practice+' Quand tu as essayé, demande la correction de l’entraînement.',card:c}}
+     else result=baseAnswer('interroge moi sur '+c.title,grade,profile);
+    }else if(kind==='quiz'||kind==='yes'&&offer==='quiz'){offer=null;result=baseAnswer('interroge moi sur '+c.title,grade,profile)}
+    else if(kind==='thanks'){offer='quiz';result={text:'Bravo pour tes efforts ! Veux-tu que je t’interroge sur '+c.title+' ?',card:c}}
+    else if(kind==='no'){offer=null;result={text:'Pas de souci, on reste sur '+c.title+'. Dis-moi ce que tu préfères reprendre.',card:c}}
+    else if(kind==='yes'){offer='example';result={text:'D’accord. Veux-tu un exemple sur '+c.title+' ?',card:c}}
+    else if(kind==='stop'){reset();return {text:'D’accord, on fait une pause.'}}
+    else if(['simpler','method','hint'].includes(kind)){
+     const step=remedyStep++,hint=stitchDialogue.alternate(c,step)||'On reprend une seule étape. Dis-moi ce que tu dois trouver.';
+     offer=null;result={text:hint,card:c};
+    }else if(stitchDialogue.contextual(raw)){
+     const opts=stitchDialogue.plan(c,grade,remedyStep++);
+     if(opts.length)result={text:opts[4].text,card:c,plan:{options:opts,context:grade+' · '+c.s+' · '+c.title}};
+    }
+   }
+   if(!result){const rewritten=stitchDialogue.rewrite(raw);result=baseAnswer(!quiz&&/^explique\b/.test(rewritten)&&!/^explique\b/.test(strip(raw))?rewritten:raw,grade,profile);}
+   // Les anciennes réponses numériques doivent conserver signes et séparateurs.
+   if(!result&&stitchDialogue.schoolQuestion(raw))result={text:'Je n’ai pas trouvé une fiche suffisamment précise pour cette question. Dis-moi la matière et le nom de la notion ; je préfère vérifier plutôt qu’inventer.'};
+   if(result){if(last&&last!==previous){exampleStep=0;offer=null;remedyStep=0;practiceCard=null}lastReply=result.text||lastReply;}
+   return result;
+  }
+  return {answer,reset,accepts,noteReply:text=>{if(typeof text==='string'&&text.length<=1000)lastReply=text},activeQuiz:profile=>owner===profile&&!!quiz,context:()=>last?{title:last.title,subject:last.s,grade:lastGrade}:null};
  }
  // Repères visuels réutilisant les illustrations historiques du carnet.
  function show(host,res){

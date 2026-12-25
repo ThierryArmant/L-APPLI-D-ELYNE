@@ -4,17 +4,17 @@ const stitchAI=(()=>{
  let serial=0,ready=false,working=false;
  const pending=new Map();
  native.onmessage=e=>{try{const m=JSON.parse(e.data),p=pending.get(m.id);if(!p)return;pending.delete(m.id);clearTimeout(p.timer);p.resolve(m)}catch{}};
- const ask=(action,extra={},timeout=15000)=>new Promise(resolve=>{const id=Date.now().toString(36)+'-'+(++serial);let timer=setTimeout(()=>{pending.delete(id);resolve({status:'timeout'})},timeout);pending.set(id,{resolve,timer});try{native.postMessage(JSON.stringify({id,action,...extra}))}catch{clearTimeout(timer);pending.delete(id);resolve({status:'error'})}});
+ const ask=(action,extra={},timeout=15000)=>new Promise(resolve=>{const id=Date.now().toString(36)+'-'+(++serial);let timer=setTimeout(()=>{pending.delete(id);if(action==='choose')try{native.postMessage(JSON.stringify({id,action:'cancel'}))}catch{}resolve({status:'timeout'})},timeout);pending.set(id,{resolve,timer});try{native.postMessage(JSON.stringify({id,action,...extra}))}catch{clearTimeout(timer);pending.delete(id);resolve({status:'error'})}});
  const normalize=v=>String(v||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
  function distance(a,b){let row=Array.from({length:b.length+1},(_,i)=>i);for(let i=1;i<=a.length;i++){let next=[i];for(let j=1;j<=b.length;j++)next[j]=Math.min(next[j-1]+1,row[j]+1,row[j-1]+(a[i-1]===b[j-1]?0:1));row=next}return row[b.length]}
  function shortlist(raw,choices,known){const q=normalize(raw);if(!q||q.length>200)return [];const ranked=[...new Set(choices.filter(x=>typeof x==='string'&&x.length<=100&&!/\b(?:dodo|bonne nuit|verrou|efface|supprime|reset|code|parent|micro)\b/i.test(x)))].map(x=>{const n=normalize(x);return {x,score:distance(q,n)/Math.max(q.length,n.length,1)}}).filter(x=>x.score<=.72).sort((a,b)=>a.score-b.score);const result=[];for(const item of ranked){if(known(item.x))result.push(item.x);if(result.length>=12)break}return result}
- async function correct(raw,choices,known){if(working)return null;working=true;try{if(!ready){const s=await ask('status');ready=s.status==='ready'}if(!ready)return null;const shortlistChoices=shortlist(raw,choices,known);if(!shortlistChoices.length)return null;const m=await ask('choose',{text:String(raw).slice(0,200),choices:shortlistChoices},48000);const result=m.status==='ok'?shortlistChoices[m.choice]:null;return result&&known(result)?result:null}finally{working=false}}
+ async function correct(raw,choices,known){if(working)return null;working=true;try{if(!ready){const s=await ask('status');ready=s.status==='ready'}if(!ready)return null;const shortlistChoices=shortlist(raw,choices,known);if(!shortlistChoices.length)return null;const m=await ask('choose',{text:String(raw).slice(0,200),choices:shortlistChoices,budgetMs:3500},4000);const result=m.status==='ok'?shortlistChoices[m.choice]:null;return result&&known(result)?result:null}finally{working=false}}
  async function pedagogicalIntent(raw,context){if(working)return null;working=true;try{if(!ready){const s=await ask('status');ready=s.status==='ready'}if(!ready)return null;const choices=['relis la question','un indice','explique la methode pas a pas'];const msg=await ask('choose',{text:('Exercice : '+context+' ; demande : '+raw).slice(0,200),choices},48000);return msg.status==='ok'?choices[msg.choice]||null:null}catch{return null}finally{working=false}}
- async function chooseRemediation(raw,context,options){
+ async function chooseRemediation(raw,context,options,deadline=4800){
   if(working||!Array.isArray(options)||!options.length)return null;working=true;
-  try{if(!ready){const s=await ask('status');ready=s.status==='ready'}if(!ready)return null;
+  try{if(!ready){const s=await ask('status',{},Math.min(800,deadline));ready=s.status==='ready'}if(!ready)return null;
    const choices=options.slice(0,8).map(x=>String(x.label).slice(0,100));
-   const msg=await ask('choose',{mode:'pedagogy',text:('Niveau et notion : '+context+' ; difficulté exprimée : '+raw).slice(0,200),choices},48000);
+   const msg=await ask('choose',{mode:'pedagogy',text:('Niveau et notion : '+context+' ; difficulté exprimée : '+raw).slice(0,200),choices,budgetMs:Math.max(1000,Math.min(4500,deadline-200))},Math.max(1000,deadline));
    return msg.status==='ok'&&Number.isInteger(msg.choice)&&msg.choice>=0&&msg.choice<choices.length?options[msg.choice].text:null;
   }catch{return null}finally{working=false}
  }
