@@ -13,7 +13,7 @@ const stitchKnowledge=(()=>{
  for(const c of cards)for(const [q,a] of c.qa){if(q&&a){const key=strip(q);const rows=qa.get(key)||[];rows.push({c,a});qa.set(key,rows)}}
  const gmatch=(c,grade)=>c.g.split(',').includes(/^CM/.test(grade)?'CM':grade);
  const nav=q=>/^(?:ouvre|lance|joue|jou |mets|met |ecoute|arrete|retour|quitte|passe |change |va |fais dodo|reste en veille|je veux faire|je veux ecouter|je voudrais ecouter)/.test(q);
- const isQuestion=q=>/^(?:un autre exemple|un exemple|encore un exemple|donne moi un exemple|repete|explique|qu est ce|c est quoi|que signifie|que veut dire|quel |quelle |quelles |quels |qui |quand |pourquoi |comment |combien |conjugue |montre |raconte |parle moi |apprends moi |interroge moi|questionne moi|fais moi reviser)/.test(q);
+ const isQuestion=q=>reviewIntent(q)||reviewFollow(q)||/^(?:un autre exemple|un exemple|encore un exemple|donne moi un exemple|repete|explique|qu est ce|c est quoi|que signifie|que veut dire|quel |quelle |quelles |quels |qui |quand |pourquoi |comment |combien |conjugue |montre |raconte |parle moi |apprends moi |interroge moi|questionne moi|fais moi reviser)/.test(q);
  const quizIntent=q=>/^(?:interroge moi|questionne moi|fais moi reviser)\b/.test(q);
  const contains=(s,v)=>(' '+s+' ').includes(' '+v+' ');
  function find(raw,grade='CM2',subject=''){
@@ -51,40 +51,85 @@ const stitchKnowledge=(()=>{
   const list=a.map((x,j)=>((j===0&&/^[aeiouéèê]/i.test(x))?'j’':p[j]+' ')+x+' '+v.pp+(v.aux&&j>=3?'s':''));
   return {c,text:v.verb+' au '+t+' : '+list.join(', ')+'.'+(v.aux?' Avec être, adapte le participe au genre et au nombre du sujet. Ici, les formes sont au masculin.':'')};
  }
+
+ /* Suivi local par profil : uniquement agrégats d'exercices, pas de texte
+    libre, de voix, de nom, ni de transmissions réseau. */
+ const memoryKey='stitch:progress:v1';
+ function createMemory(storage){
+  let fallback={};
+  const get=()=>{try{const raw=storage?.getItem(memoryKey);const d=raw?JSON.parse(raw):fallback;return d&&typeof d==='object'&&!Array.isArray(d)?d:{}}catch{return fallback}};
+  const put=d=>{fallback=d;try{storage?.setItem(memoryKey,JSON.stringify(d))}catch{}};
+  const key=p=>/^[0-3]$/.test(String(p))?'p'+p:null;
+  const gradeOk=g=>['CM1','CM2','6e','5e','4e','3e'].includes(g);
+  function record(profile,grade,subject,topic,ok,solo){
+   const id=key(profile);if(!id||!gradeOk(grade)||!topic||typeof ok!=='boolean'||typeof solo!=='boolean')return;
+   const d=get(),rows=Array.isArray(d[id])?d[id]:[],label=String(topic).slice(0,100),s=String(subject||'').slice(0,60);
+   let row=rows.find(x=>x.grade===grade&&x.subject===s&&norm(x.topic)===norm(label));
+   if(!row){row={grade,subject:s,topic:label,total:0,correct:0,solo:0,recent:[],at:0};rows.push(row)}
+   row.total=Math.min(100000,(Number(row.total)||0)+1);row.correct=Math.min(row.total,(Number(row.correct)||0)+Number(ok));row.solo=Math.min(row.correct,(Number(row.solo)||0)+Number(ok&&solo));
+   row.recent=[...(Array.isArray(row.recent)?row.recent:[]),ok?(solo?'S':'A'):'R'].slice(-8);row.at=Date.now();
+   d[id]=rows.sort((a,b)=>b.at-a.at).slice(0,180);put(d);
+  }
+  function review(profile,grade){
+   const id=key(profile);if(!id)return [];
+   const rows=get()[id];return (Array.isArray(rows)?rows:[]).filter(x=>x.grade===grade&&Array.isArray(x.recent)&&x.recent.length>0&&x.recent.some(v=>v!=='S')).map(x=>({...x,priority:(x.recent.filter(v=>v==='R').length*3+x.recent.filter(v=>v==='A').length)/x.recent.length})).sort((a,b)=>b.priority-a.priority||b.at-a.at).slice(0,3);
+  }
+  function clear(profile,grades){const id=key(profile);if(!id)return;const d=get();if(!Array.isArray(d[id]))return;d[id]=grades?d[id].filter(x=>!grades.includes(x.grade)):[];put(d)}
+  function level(profile,grade,subject,topic){const id=key(profile),rows=id?get()[id]:null;const r=Array.isArray(rows)?rows.find(x=>x.grade===grade&&x.subject===subject&&norm(x.topic)===norm(topic)):null;const recent=r?.recent||[];return recent.length>=8&&recent.every(x=>x==='S')?2:recent.length>=4&&recent.slice(-4).every(x=>x==='S')?1:0}
+  return {record,review,clear,level};
+ }
+ let local=null;try{if(typeof localStorage!=='undefined')local=localStorage}catch{}
+ const progress=createMemory(local);
+ const reviewFollow=q=>/^(?:une explication|explique moi|la lecon|un exercice|des exercices|un entrainement)$/.test(q);
+ const reviewIntent=q=>/^(?:mes progres|mes difficultes|revoir mes difficultes|reviser mes difficultes|que dois je reviser|qu est ce que je dois reviser|qu est ce que je dois travailler|que dois je travailler|aide moi a reviser|qu est ce que je dois revoir)$/.test(q);
+
  function createSession(){
-  let owner=null,last=null,quiz=null;
-  function reset(){last=null;quiz=null;owner=null}
+  let owner=null,last=null,quiz=null,pendingReview=null;
+  function reset(){last=null;quiz=null;owner=null;pendingReview=null}
   function question(){return quiz.items[quiz.index]}
   function next(){
    let pool=quiz.items.map((v,i)=>({v,i})).filter(x=>!quiz.used.has(x.i)&&x.v.l===quiz.level);
    if(!pool.length)pool=quiz.items.map((v,i)=>({v,i})).filter(x=>!quiz.used.has(x.i)).sort((a,b)=>Math.abs(a.v.l-quiz.level)-Math.abs(b.v.l-quiz.level));
    if(!pool.length){const count=quiz.correct,total=quiz.used.size;quiz=null;return 'Bravo pour tes efforts ! Tu as réussi '+count+' question'+(count===1?'':'s')+' sur '+total+'. Tu peux revoir la leçon ou recommencer.'}
-   quiz.index=pool[0].i;quiz.level=pool[0].v.l;quiz.tries=0;
+   quiz.index=pool[0].i;quiz.level=pool[0].v.l;quiz.tries=0;quiz.assisted=false;
    return question().q;
   }
   function answer(raw,grade='CM2',profile='default'){
    if(owner!==profile){reset();owner=profile}
-   const q=strip(raw);if(!q)return null;
+   let q=strip(raw);if(!q)return null;
+   if(pendingReview&&reviewFollow(q)){
+    const r=pendingReview;pendingReview=null;
+    if(/exercice|entrainement/.test(q))return {text:'On va travailler '+r.topic+'.',studyText:'je veux travailler '+r.topic};
+    const c=cards.find(x=>gmatch(x,grade)&&norm(x.title)===norm(r.topic))||find(r.topic,grade,r.subject);
+    if(c){last=c;return {text:c.rule+(c.ex&&c.ex.length<260?' Par exemple : '+c.ex:''),card:c}}
+    return {text:'Je peux ouvrir la leçon de ton carnet sur '+r.topic+'.',studyText:'ouvre la leçon '+r.topic};
+   }
+   if(reviewIntent(q)){
+    quiz=null;const topics=progress.review(profile,grade);
+    if(!topics.length)return {text:'Je n’ai pas encore repéré de difficulté dans cette classe. Choisis une notion ou fais quelques exercices : je pourrai te proposer des révisions à ton rythme.'};
+    const first=topics[0];pendingReview=first;return {text:'Je te propose de revoir '+first.topic+'. '+(topics.length>1?'Ensuite, nous pourrons revoir '+topics.slice(1).map(x=>x.topic).join(' et ')+'. ':'')+' Dis-moi si tu veux une explication ou un exercice.',review:topics};
+   }
    if(nav(q)){reset();return null}
+   if(!reviewFollow(q))pendingReview=null;
    if(/^(?:stop|pause|on arrete|j arrete|arretons|faisons une pause)$/.test(q)&&quiz){quiz=null;return {text:'D’accord, on fait une pause.'}}
    if(quiz&&(!isQuestion(q)||/^(?:repete|redis|relis|la question)$/.test(q))){
     const item=question();
     if(/^(?:repete|redis|relis|la question)$/.test(q))return {text:item.q};
-    if(/^(?:indice|un indice|aide moi|je ne sais pas|je sais pas|je ne comprends pas|je comprends pas)$/.test(q))return {text:item.h+' '+item.q};
+    if(/^(?:indice|un indice|aide moi|je ne sais pas|je sais pas|je ne comprends pas|je comprends pas)$/.test(q)){quiz.assisted=true;return {text:item.h+' '+item.q}}
     if(typeof item.a==='string'){
      const attempt=q.replace(/^(?:je pense que |c est |ce sont |ma reponse est |je reponds )/,'');
-     if(norm(item.a)===attempt){quiz.correct++;quiz.streak++;quiz.used.add(quiz.index);if(quiz.streak>=2){quiz.level=Math.min(2,quiz.level+1);quiz.streak=0}return {text:'Bravo ! C’est correct. '+next()}}
+     if(norm(item.a)===attempt){progress.record(profile,grade,quiz.card.s,quiz.card.title,true,!quiz.tries&&!quiz.assisted);quiz.correct++;quiz.streak=quiz.tries||quiz.assisted?0:quiz.streak+1;quiz.used.add(quiz.index);if(quiz.streak>=2){quiz.level=Math.min(2,quiz.level+1);quiz.streak=0}return {text:'Bravo ! C’est correct. '+next()}}
      quiz.streak=0;quiz.tries++;
      if(quiz.tries<2)return {text:'Je ne peux pas confirmer cette réponse. '+item.h+' Essaie de reformuler ou écris ta réponse.'};
-     quiz.used.add(quiz.index);quiz.level=Math.max(0,quiz.level-1);return {text:'La réponse de référence est : '+item.a+'. À toi de comparer avec ta proposition. '+next()};
+     progress.record(profile,grade,quiz.card.s,quiz.card.title,false,false);quiz.used.add(quiz.index);quiz.level=Math.max(0,quiz.level-1);return {text:'La réponse de référence est : '+item.a+'. À toi de comparer avec ta proposition. '+next()};
     }
     let n=raw.match(/^\s*(\d+)\s*(?:minutes?|secondes?|heures?)?\s*[.!?]?$/i)?.[1];
     if(n===undefined&&typeof tessStudy!=='undefined')n=tessStudy.numberAnswer(q.replace(/^(?:je pense que |c est |ca fait |ma reponse est )/,'').replace(/\s+(?:minutes?|secondes?|heures?)$/,''));
     if(n===null||n===undefined||n===''){return {text:'Dis seulement le nombre que tu trouves, ou écris-le. '+item.q}}
-    if(Number(n)===item.a){quiz.correct++;quiz.streak++;quiz.used.add(quiz.index);if(quiz.streak>=2){quiz.level=Math.min(2,quiz.level+1);quiz.streak=0}return {text:'Bravo ! C’est correct. '+next()}}
+    if(Number(n)===item.a){progress.record(profile,grade,quiz.card.s,quiz.card.title,true,!quiz.tries&&!quiz.assisted);quiz.correct++;quiz.streak=quiz.tries||quiz.assisted?0:quiz.streak+1;quiz.used.add(quiz.index);if(quiz.streak>=2){quiz.level=Math.min(2,quiz.level+1);quiz.streak=0}return {text:'Bravo ! C’est correct. '+next()}}
     quiz.streak=0;quiz.tries++;
     if(quiz.tries<2)return {text:'Pas tout à fait. '+item.h+' Essaie encore.'};
-    quiz.used.add(quiz.index);quiz.level=Math.max(0,quiz.level-1);return {text:'Le résultat était '+item.a+'. '+item.h+' Reprenons plus doucement. '+next()};
+    progress.record(profile,grade,quiz.card.s,quiz.card.title,false,false);quiz.used.add(quiz.index);quiz.level=Math.max(0,quiz.level-1);return {text:'Le résultat était '+item.a+'. '+item.h+' Reprenons plus doucement. '+next()};
    }
    if(last&&/^(?:un autre exemple|donne moi un exemple|encore un exemple|un exemple|repete|explique autrement)$/.test(q)){return {text:last.ex||last.rule,card:last}}
    if(!isQuestion(q))return null;
@@ -98,7 +143,7 @@ const stitchKnowledge=(()=>{
    if(quizIntent(q)){
     const items=c.quiz||c.qa.filter(x=>x[0]&&x[1]&&x[1].length<=80).slice(0,6).map(([q,a],i)=>({q,a,l:Math.min(2,Math.floor(i/2)),h:'Repère le mot-clé puis rappelle-toi la règle. Tu peux demander la leçon.'}));
     if(!items.length)return null;
-    quiz={items,level:0,correct:0,streak:0,used:new Set(),index:0,tries:0};last=c;
+    quiz={items,level:progress.level(profile,grade,c.s,c.title),correct:0,streak:0,used:new Set(),index:0,tries:0,assisted:false,card:c};last=c;
     return {text:'Très bien, je vais t’interroger progressivement. '+next(),card:c};
    }
    quiz=null;last=c;
@@ -110,6 +155,7 @@ const stitchKnowledge=(()=>{
  function show(host,res){
   if(!host||typeof document==='undefined')return;
   host.replaceChildren();host.hidden=true;if(!res)return;
+  if(res.review?.length){host.hidden=false;const list=document.createElement('ul');for(const r of res.review){const li=document.createElement('li');li.textContent=r.subject+' · '+r.topic;list.append(li)}host.append(list)}
   function el(tag,text){const n=document.createElement(tag);if(text)n.textContent=text;return n}
   function art(card,parent){
    if(card.sprite<0||card.sprite===undefined)return;
@@ -127,5 +173,5 @@ const stitchKnowledge=(()=>{
   }
   if(res.card?.visual){host.hidden=false;art(res.card.visual,host)}
  }
- return {createSession,find,show,isRequest:raw=>isQuestion(strip(raw))&&!nav(strip(raw)),stats:()=>({cards:cards.length,questions:cards.reduce((n,c)=>n+c.qa.length+(c.quiz?.length||0),0),verbs:cards.filter(c=>c.conjugation).length,subjects:[...new Set(cards.map(c=>c.s))]})};
+ return {createMemory,progress,createSession,find,show,isRequest:raw=>isQuestion(strip(raw))&&!nav(strip(raw)),stats:()=>({cards:cards.length,questions:cards.reduce((n,c)=>n+c.qa.length+(c.quiz?.length||0),0),verbs:cards.filter(c=>c.conjugation).length,subjects:[...new Set(cards.map(c=>c.s))]})};
 })();

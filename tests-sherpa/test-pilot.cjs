@@ -98,3 +98,31 @@ console.log('Tests contexte scolaire, réponses orales et variantes artistes : O
  assert.ok(read('sw.js').includes("'stitch-knowledge.js'"));
  console.log('Tests mémoire scolaire, conjugaison, quiz adaptatif, profils et frise : OK');
 })();
+
+;(()=>{
+ const store=new Map(),storage={getItem:k=>store.get(k)??null,setItem:(k,v)=>store.set(k,v)};
+ const school=vm.createContext({localStorage:storage});
+ vm.runInContext(read('tess-study.js')+'\n'+read('stitch-knowledge.js')+'\nglobalThis.knowledge=stitchKnowledge;',school);
+ const k=school.knowledge,s=k.createSession();
+ k.progress.record(0,'CM2','Mathématiques','Fractions',false,false);
+ k.progress.record(0,'CM2','Mathématiques','Fractions',true,false);
+ k.progress.record(0,'CM2','Français','Accords',true,true);
+ k.progress.record(1,'CM2','Histoire','Révolution',false,false);
+ assert.equal(k.createMemory(storage).review(0,'CM2')[0].topic,'Fractions');
+ assert.equal(k.createMemory(storage).review(1,'CM2')[0].topic,'Révolution');
+ assert.equal(k.progress.review(0,'6e').length,0);
+ for(let j=0;j<4;j++)k.progress.record(0,'CM2','Français','Accords',true,true);
+ assert.equal(k.progress.level(0,'CM2','Français','Accords'),1);
+ assert.equal(k.progress.level(0,'CM2','Mathématiques','Fractions'),0);
+ assert.match(s.answer('Que dois-je réviser ?','CM2',0).text,/Fractions/);
+ assert.equal(s.answer('un exercice','CM2',0).studyText,'je veux travailler Fractions');
+ assert.match(s.answer('Que dois-je réviser ?','CM2',0).text,/Fractions/);
+ assert.match(s.answer('une explication','CM2',0).text,/dénominateur/);
+ k.progress.clear(0,['CM2']);
+ assert.equal(k.progress.review(0,'CM2').length,0);
+ assert.equal(k.progress.review(1,'CM2').length,1);
+ assert.ok(read('index.html').includes('stitchKnowledge.progress.record'));
+ assert.ok(read('college.html').includes('stitchKnowledge.progress.record'));
+ assert.ok(read('tess-tutor.js').includes('state.correction()'));
+ console.log('Tests suivi individuel, persistance, révision orale, séparation des profils : OK');
+})();

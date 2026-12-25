@@ -111,13 +111,13 @@ const tessTutor=(()=>{
   tessSound.speak(text,error=>{if(state===st&&epoch===token){st.speaking=false;notify();if(error)st.b3Info.textContent=error;follow(st)}},message=>{if(state===st)st.b3Info.textContent=message});
  }
  function unmount(){stopSpeech();if(state){clearTimeout(state.followTimer);state.auto=false;state.micro.dispose();state=null;notify()}}
- function mount({host,topic,subject,question,markHelp,isDone,safe,beforeSpeak=()=>{},soundAllowed=()=>true,daily=()=>null,guide=null,onExit=null,oralAnswer=null,questionHint=()=>''}){
+ function mount({host,topic,subject,grade='CM2',question,markHelp,isDone,safe,beforeSpeak=()=>{},soundAllowed=()=>true,daily=()=>null,guide=null,onExit=null,oralAnswer=null,questionHint=()=>'',correction=()=>''}){
   unmount();if(!host)return;
   const section=document.createElement('section');section.className='tessTutor';section.setAttribute('aria-label','Tess, aide pédagogique');
   section.innerHTML='<div class="tessTutorHead"><strong>🎧 Tess</strong><small>Je t’aide à trouver par toi-même.</small></div><div class="tessActions"><button type="button" class="tessListen" aria-pressed="false">🎙 Parler à Tess</button><button type="button" class="tessRead">🔊 Relire</button><button type="button" class="tessHint">💡 Un indice</button><button type="button" class="tessExit">■ Quitter l’exercice</button></div><p class="tessStatus" role="status" aria-live="polite">Dis-moi où tu bloques.</p><form class="tessForm"><input maxlength="180" aria-label="Écris à Tess" placeholder="Je ne comprends pas…"><button type="submit">Envoyer</button></form><div class="tessFoot"><label><input class="tessSpeak" type="checkbox" checked> Réponse vocale</label><button class="tessSetup" type="button" hidden>Installer le français hors connexion</button></div><button type="button" class="tessVoiceInstall">Installer la voix B3</button><small class="tessB3Info"></small><small class="tessVoiceInfo" role="status" aria-live="polite"></small><small class="tessDailyInfo"></small>';
   host.insertAdjacentElement('afterend',section);
   const el=x=>section.querySelector(x),status=el('.tessStatus'),listen=el('.tessListen'),setup=el('.tessSetup');
-  const st={section,status,speak:el('.tessSpeak'),voiceInfo:el('.tessVoiceInfo'),safe,markHelp,isDone,beforeSpeak,soundAllowed,kind:category(topic,subject,question()),question,hint:0,engaged:false,phase:'start'};
+  const st={section,status,speak:el('.tessSpeak'),voiceInfo:el('.tessVoiceInfo'),safe,markHelp,isDone,beforeSpeak,soundAllowed,kind:category(topic,subject,question()),topic,subject,grade,question,questionHint,correction,hint:0,engaged:false,phase:'start'};
   st.b3Info=el('.tessB3Info');state=st;st.listening=false;st.speaking=false;st.auto=false;st.followTimer=null;
   function refreshDaily(){const info=daily();if(info)el('.tessDailyInfo').textContent=tessDay.summary(info)}
   function command(text){
@@ -140,6 +140,11 @@ const tessTutor=(()=>{
    if(type==='hint'||type==='method'){markHelp();const n=st.hint++;st.phase='guided';
     if(type==='method'&&typeof guide==='function'){try{guide();say('Je t’ai ouvert une étape guidée. Essaie-la, puis reviens à ta question.');return}catch{}}
     const specific=n===0?String(questionHint()||''):'';say((specific&&st.safe(specific)?specific:nextHint(st.kind,n))+(n<1?' Dis-moi si tu veux un autre indice.':' Essaie cette étape sur ton brouillon.'));return}
+   // Une règle demandée pendant l'exercice doit rester une aide, jamais le corrigé.
+   if(typeof stitchKnowledge!=='undefined'&&/^(?:stitch |stich |tess )?(?:qu est ce|c est quoi|que signifie|que veut dire|explique)\b/.test(norm(text))){
+    const card=stitchKnowledge.find(text,st.grade,st.subject);
+    if(card&&norm(card.s)===norm(st.subject)&&card.rule&&st.safe(card.rule)){markHelp();say(card.rule+' Essaie maintenant de l’appliquer à ta question.');return}
+   }
    if(typeof stitchAI!=='undefined'&&stitchAI?.pedagogicalIntent&&/\b(?:comment|pourquoi|explique|aide|comprendre|comprends|montre|bloque|difficile)\b/.test(norm(text))){
     const token=++epoch;st.speaking=true;notify();status.textContent='Je cherche comment t’aider…';
     stitchAI.pedagogicalIntent(text,subject+' · '+topic).then(action=>{if(state!==st||epoch!==token||isDone())return;st.speaking=false;notify();if(action){command(action);return}say('Je peux te montrer une méthode ou te donner un indice. Par quoi veux-tu commencer ?')});return;
@@ -160,7 +165,9 @@ const tessTutor=(()=>{
   const engaged=state.engaged;state.micro.cancel();
   if(finished){for(const b of state.section.querySelectorAll('button,input'))b.disabled=true;}
   if(!engaged)return false;
-  say(ok?'Bravo, tu as réussi ! Tu peux expliquer comment tu as trouvé.':finished?'Tu as essayé, c’est important. Regarde la correction de ton carnet et essaie de retenir la méthode.':'Pas encore, mais tu peux y arriver. '+nextHint(state.kind,Math.max(0,state.hint++))+' Essaie encore.');
+  if(ok){say('Bravo, tu as réussi ! Tu peux expliquer comment tu as trouvé.',true)}
+  else if(finished){const correction=String(state.correction()||'').trim();say('Tu as essayé, c’est important. '+(correction||'Regarde la correction de ton carnet et essaie de retenir la méthode.'),true)}
+  else {const specific=String(state.questionHint()||'').trim();const hint=state.hint===0&&specific&&state.safe(specific)?specific:nextHint(state.kind,state.hint);state.hint++;say('Pas encore, mais tu peux y arriver. '+hint+' Essaie encore.')}
   return true;
  }
  function cancel(){if(state){state.auto=false;clearTimeout(state.followTimer)}stopSpeech();state?.micro.cancel()}
