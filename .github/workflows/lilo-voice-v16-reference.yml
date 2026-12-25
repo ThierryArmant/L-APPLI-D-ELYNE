@@ -1,0 +1,47 @@
+name: Lilo - récupérer la référence vocale V16 (sans APK)
+on:
+  push:
+    branches: [gpt-voix-lilo-audition]
+    paths: ['.github/workflows/lilo-voice-v16-reference.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  fetch-model:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Retrouver les poids exacts utilisés en V16
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p v16-reference
+          cd v16-reference
+          base=https://huggingface.co/rhasspy/piper-voices/resolve/v1.0.0/fr/fr_FR/siwis/medium
+          curl --fail --location --retry 3 "$base/fr_FR-siwis-medium.onnx" -o voice.onnx
+          curl --fail --location --retry 3 "$base/fr_FR-siwis-medium.onnx.json" -o voice.json
+          curl --fail --location --retry 3 "$base/MODEL_CARD" -o MODEL_CARD
+          echo '641d1ab097da2b81128c076810edb052b385decc8be3381814802a64a73baf99  voice.onnx' | sha256sum -c
+          echo '39479916c2db192b5ac9764daddd0c744d83e023ad890c6976c0633ae4df8959  voice.json' | sha256sum -c
+          split -b 24M -d -a 2 voice.onnx voice-part-
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Lilo-V16-reference-00
+          path: v16-reference/voice-part-00
+          retention-days: 7
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Lilo-V16-reference-01
+          path: v16-reference/voice-part-01
+          retention-days: 7
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Lilo-V16-reference-02
+          path: |
+            v16-reference/voice-part-02
+            v16-reference/voice.json
+            v16-reference/MODEL_CARD
+          retention-days: 7
+          if-no-files-found: error
