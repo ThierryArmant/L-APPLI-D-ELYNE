@@ -120,7 +120,7 @@ const tessTutor=(()=>{
  const notify=()=>document.dispatchEvent(new Event("tessTutorState"));
  const busy=()=>!!(state&&(state.listening||state.speaking));
  function follow(st){clearTimeout(st.followTimer);if(!st.auto||!canListen(st)||document.hidden)return;st.followTimer=setTimeout(()=>{if(state===st&&st.auto&&canListen(st)&&st.section.isConnected&&!st.listening&&!st.speaking&&!document.hidden)st.micro.start('',{followup:true})},70)}
- function stopSpeech(){epoch++;if(state?.speaking){state.speaking=false;notify()}if(typeof tessSound!=='undefined')tessSound.stop()}
+ function stopSpeech(){epoch++;if(state?.chatting){state.chatting=false;if(typeof stitchAI!=='undefined')stitchAI?.cancelChat?.();}if(state?.speaking){state.speaking=false;notify()}if(typeof tessSound!=='undefined')tessSound.stop()}
  function say(text,read=false,spoken=true){
   if(!state)return;
   if(!read&&!state.safe(text))text=fallback.find(state.safe)||'…';
@@ -130,15 +130,35 @@ const tessTutor=(()=>{
   tessSound.speak(text,error=>{if(state===st&&epoch===token){st.speaking=false;notify();if(error)st.b3Info.textContent=error;follow(st)}},message=>{if(state===st)st.b3Info.textContent=message});
  }
  function unmount(){stopSpeech();if(state){clearTimeout(state.followTimer);state.auto=false;state.micro.dispose();state=null;notify()}}
- function mount({host,topic,subject,grade='CM2',question,markHelp,isDone,safe,beforeSpeak=()=>{},soundAllowed=()=>true,daily=()=>null,guide=null,onExit=null,oralAnswer=null,questionHint=()=>'',correction=()=>'',onNext=null}){
+ function mount({host,topic,subject,grade='CM2',question,markHelp,isDone,safe,beforeSpeak=()=>{},soundAllowed=()=>true,daily=()=>null,guide=null,onExit=null,oralAnswer=null,questionHint=()=>'',correction=()=>'',onNext=null,profileScope=null}){
   const guided=pendingGuide;pendingGuide=false;unmount();if(!host)return;
   const section=document.createElement('section');section.className='tessTutor';section.setAttribute('aria-label','Lilo, aide pédagogique');
   section.innerHTML='<div class="tessTutorHead"><strong>🎧 Lilo</strong><small>Je t’aide à trouver par toi-même.</small></div><div class="tessActions"><button type="button" class="tessListen" aria-pressed="false">🎙 Parler à Lilo</button><button type="button" class="tessRead">🔊 Relire</button><button type="button" class="tessHint">💡 Un indice</button><button type="button" class="tessExit">■ Quitter l’exercice</button></div><p class="tessStatus" role="status" aria-live="polite">Dis-moi où tu bloques.</p><form class="tessForm"><input maxlength="180" aria-label="Écris à Lilo" placeholder="Je ne comprends pas…"><button type="submit">Envoyer</button></form><div class="tessFoot"><label><input class="tessSpeak" type="checkbox" checked> Réponse vocale</label><button class="tessSetup" type="button" hidden>Installer le français hors connexion</button></div><button type="button" class="tessVoiceInstall">Installer la voix B3</button><small class="tessB3Info"></small><small class="tessVoiceInfo" role="status" aria-live="polite"></small><small class="tessDailyInfo"></small>';
   host.insertAdjacentElement('afterend',section);
   const el=x=>section.querySelector(x),status=el('.tessStatus'),listen=el('.tessListen'),setup=el('.tessSetup');
-  const st={section,status,speak:el('.tessSpeak'),voiceInfo:el('.tessVoiceInfo'),safe,markHelp,isDone,beforeSpeak,soundAllowed,kind:category(topic,subject,question()),topic,subject,grade,question,questionHint,correction,onNext,guided,hint:0,engaged:guided,phase:'start',confirmHelp:false};
+  const st={section,status,speak:el('.tessSpeak'),voiceInfo:el('.tessVoiceInfo'),safe,markHelp,isDone,beforeSpeak,soundAllowed,kind:category(topic,subject,question()),topic,subject,grade,question,questionHint,correction,onNext,guided,profileScope,hint:0,engaged:guided,phase:'start',confirmHelp:false};
   st.b3Info=el('.tessB3Info');state=st;st.listening=false;st.speaking=false;st.auto=guided;st.followTimer=null;
   function refreshDaily(){const info=daily();if(info)el('.tessDailyInfo').textContent=tessDay.summary(info)}
+  function trySideChat(text,side){
+   if(profileScope===null||typeof stitchAI==='undefined'||!stitchAI?.chatAvailable||typeof liloConversation==='undefined'||!liloConversation.eligible(text))return false;
+   stopSpeech();st.micro.cancel();const token=++epoch;st.speaking=true;st.chatting=true;notify();status.textContent='Je réfléchis…';
+   const valid=()=>state===st&&epoch===token&&!document.hidden&&st.section.isConnected&&!st.isDone();
+   const resume=()=>say('Reprenons notre exercice. '+question(),true);
+   (async()=>{
+    let result={status:'fallback',text:''};
+    if(await stitchAI.chatAvailable()&&valid()){
+     result=await stitchAI.chat({text,scope:'exercise:'+profileScope+':'+grade+':'+topic,grade,subject:side.subject,topic:side.title,knowledge:stitchKnowledge,valid,
+      onText:value=>{if(valid()){if(!st.safe(value))throw Error('réponse non validée');status.textContent=value}},
+      onSpeak:part=>new Promise(resolve=>{if(!valid()||!st.safe(part)||!st.speak.checked||!st.soundAllowed()){resolve();return}st.beforeSpeak();tessSound.speak(part,resolve,message=>{if(valid())st.b3Info.textContent=message})}),
+      stopAudio:()=>tessSound.stop()});
+    }
+    if(!valid())return;
+    st.chatting=false;st.speaking=false;notify();
+    if(result.text){resume();return}
+    say(side.text+' Reprenons notre exercice. '+question(),true);
+   })().catch(()=>{if(valid()){st.chatting=false;st.speaking=false;notify();say(side.text+' Reprenons notre exercice. '+question(),true)}});
+   return true;
+  }
   function command(text){
    if(state!==st||!canListen(st))return;
    const exerciseAction=typeof tessWake!=='undefined'&&tessWake.exerciseControl(text);
@@ -156,7 +176,7 @@ const tessTutor=(()=>{
    if(isDone()){const side=sideQuestion(text,grade);if(side){say(side.text+' Dis « question suivante » quand tu es prête.',true);return}say('Tu peux dire « question suivante » ou me poser une question.',true);return}
    const side=sideQuestion(text,grade);
    if(side&&norm(side.subject)!==norm(st.subject)&&st.safe(side.text)){
-    say(side.text+' Reprenons notre exercice. '+question(),true);return;
+    if(trySideChat(text,side))return;say(side.text+' Reprenons notre exercice. '+question(),true);return;
    }
    if(type==='read'){say(question(),true);return}
    if(type==='hello'){say('Bonjour ! Qu’est-ce qui te pose problème dans cet exercice ?');return}

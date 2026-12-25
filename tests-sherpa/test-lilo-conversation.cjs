@@ -1,0 +1,54 @@
+const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm'),path=require('node:path');
+const root=process.argv[2]||'.',read=n=>fs.readFileSync(path.join(root,n),'utf8');
+const env=vm.createContext({setTimeout,clearTimeout,Date,console});
+vm.runInContext(read('lilo-conversation.js')+'\nglobalThis.L=liloConversation',env);
+const L=env.L;
+const tick=()=>new Promise(r=>setImmediate(r));
+const planet={id:'science-planetes-cm',g:'CM,6e',s:'Sciences',title:'Planètes',rule:'Une planète est un astre qui tourne autour d’une étoile.',ex:'La Terre tourne autour du Soleil.',src:'fiche vérifiée'};
+const frac={id:'math-fractions-cm',g:'CM',s:'Mathématiques',title:'Fractions',rule:'Une fraction représente des parts égales.',ex:'Une moitié correspond à deux quarts.',src:'fiche vérifiée'};
+const knowledge={search:(q)=>/plan[eè]te/i.test(q)?[planet]:/fraction/i.test(q)?[frac]:[]};
+(async()=>{
+ assert(!L.eligible('calcule 7 fois 4'));
+ assert(!L.eligible('explique-moi la fraction',{activeQuiz:true}));
+ assert(!L.eligible('ouvre les mathématiques'));
+ assert(!L.eligible('explique-moi le code parental'));
+ assert(L.eligible('c’est quoi une planète'));
+ assert(L.eligible('et si j’en prends deux',{hasHistory:true}));
+ const posts=[],spoken=[],updates=[],callbacks=[];let stops=0;
+ const ctrl=L.create({post:m=>posts.push(m)});
+ const options={scope:'profile-a',grade:'CM2',text:'Explique-moi les fractions',knowledge,onText:v=>updates.push(v),onSpeak:v=>{spoken.push(v);return new Promise(r=>callbacks.push(r))},stopAudio:()=>{stops++}};
+ const p=ctrl.run(options);const req=posts.at(-1);
+ assert.equal(req.action,'chat');assert.equal(req.sources[0].id,frac.id);assert(!JSON.stringify(req).includes('profile-a'));assert.equal(req.history.length,0);
+ ctrl.accept({id:req.id,type:'start'});
+ ctrl.accept({id:req.id,type:'delta',text:'Une fraction partage un tout en parts égales. '});await tick();assert.equal(spoken.length,1);
+ ctrl.accept({id:req.id,type:'delta',text:'Imagine une pizza. '});
+ ctrl.accept({id:req.id,type:'done',status:'ok'});await tick();assert.equal(spoken.length,1,'la deuxième phrase ne doit pas interrompre la première');
+ callbacks.shift()();await tick();assert.equal(spoken.length,2);callbacks.shift()();
+ const result=await p;assert.equal(result.status,'ok');assert.match(result.text,/pizza/);assert(ctrl.hasHistory('profile-a'));assert(!ctrl.hasHistory('profile-b'));
+ // Le suivi reprend les sources en mémoire vive même si la question est très courte.
+ const p2=ctrl.run({...options,text:'Et si j’en prends deux ?'});const req2=posts.at(-1);assert.equal(req2.history.length,2);assert.equal(req2.sources[0].id,frac.id);
+ ctrl.accept({id:req.id,type:'delta',text:'événement périmé. '});ctrl.cancel();assert.equal((await p2).status,'cancelled');assert.equal(posts.at(-1).action,'cancel');
+ assert(stops>0);
+ const p3=ctrl.run({...options,scope:'profile-b',text:'C’est quoi une planète ?'});const req3=posts.at(-1);assert.equal(req3.history.length,0);assert.equal(req3.sources[0].id,planet.id);
+ ctrl.accept({id:req3.id,type:'delta',text:'Va sur https://exemple.fr. '});assert.equal((await p3).status,'fallback');assert(!updates.some(u=>u.includes('exemple.fr')));
+ const before=posts.length;assert.equal((await ctrl.run({...options,scope:'profile-c',text:'C’est quoi un trou noir ?'})).status,'fallback');assert.equal(posts.length,before);
+ assert.equal((await ctrl.run({...options,scope:'profile-c',activeQuiz:true})).status,'fallback');
+ // On ne peut plus continuer une réponse si le parent ferme le profil.
+ let allowed=true;const p4=ctrl.run({...options,scope:'profile-d',valid:()=>allowed});const id4=posts.at(-1).id;allowed=false;ctrl.accept({id:id4,type:'delta',text:'Une part. '});assert.equal((await p4).status,'cancelled');
+ ctrl.reset();assert(!ctrl.hasHistory('profile-a'));
+ // Compatibilité : seul un status explicite permet d'utiliser la nouvelle action native.
+ const wire=[];const native={postMessage:s=>wire.push(JSON.parse(s))};
+ const e=vm.createContext({setTimeout,clearTimeout,Date,console,StitchAI:native});
+ vm.runInContext(read('lilo-conversation.js')+'\n'+read('music-voice.js')+'\nglobalThis.A=stitchAI',e);
+ const old=e.A.chatAvailable();native.onmessage({data:JSON.stringify({id:wire.at(-1).id,status:'ready'})});assert.equal(await old,false);
+ assert.equal((await e.A.chat({scope:'p',text:'explique les fractions',knowledge})).status,'fallback');assert(!wire.some(x=>x.action==='chat'));
+ const wire2=[];const native2={postMessage:s=>wire2.push(JSON.parse(s))};
+ const e2=vm.createContext({setTimeout,clearTimeout,Date,console,StitchAI:native2});
+ vm.runInContext(read('lilo-conversation.js')+'\n'+read('music-voice.js')+'\nglobalThis.A=stitchAI',e2);
+ const fresh=e2.A.chatAvailable();native2.onmessage({data:JSON.stringify({id:wire2.at(-1).id,status:'ready',capabilities:['chat']})});assert.equal(await fresh,true);
+ const answer=e2.A.chat({scope:'p',text:'explique les fractions',grade:'CM2',knowledge});
+ const id=wire2.at(-1).id;assert.equal(wire2.at(-1).action,'chat');
+ native2.onmessage({data:JSON.stringify({id,type:'delta',text:'Une fraction est une part.'})});native2.onmessage({data:JSON.stringify({id,type:'done',status:'ok'})});assert.equal((await answer).status,'ok');
+ assert.equal(await e2.A.chooseRemediation('aide','CM2', [{label:'une étape',text:'essaye'}]),null);
+ console.log('V16 interface : handshake, ancrage local, flux par phrases, mémoire bornée, isolation, annulation et refus des commandes/quiz : OK');
+})().catch(e=>{console.error(e);process.exitCode=1});
