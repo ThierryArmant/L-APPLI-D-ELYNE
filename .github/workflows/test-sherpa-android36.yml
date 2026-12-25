@@ -1,0 +1,28 @@
+name: Test Sherpa français Android 16
+on:
+  push:
+    branches: [test-sherpa-android36]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Préparer le SDK et les sources officielles
+        run: |
+          sdkmanager "platforms;android-36" "build-tools;35.0.0"
+          bash tests-sherpa/build-android36.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Tess-Sherpa-Test-Android36
+          path: out/*
+          if-no-files-found: error
+          retention-days: 7
