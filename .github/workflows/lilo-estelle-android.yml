@@ -49,3 +49,5 @@ jobs:
           PY
           ! grep -q 'android.permission.INTERNET' out/permissions.txt
           cat out/manifest.txt | head -n 8
+
+# Revalidate the Lilo display-name normalisation in assembled assets.

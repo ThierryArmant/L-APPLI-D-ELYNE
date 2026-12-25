@@ -7,6 +7,9 @@ import sys
 p=Path(sys.argv[1]);s=p.read_text()
 def replace(old,new):
     global s
+    # Android build normalises the displayed name Tess to Lilo before invoking this patch.
+    if s.count(old)==0 and 'Tess' in old and s.count(old.replace('Tess','Lilo'))==1:
+        old=old.replace('Tess','Lilo');new=new.replace('Tess','Lilo')
     if s.count(old)!=1: raise RuntimeError(f'Sound anchor count {s.count(old)}: {old[:130]}')
     s=s.replace(old,new,1)
 replace(' const notify=()=>document.dispatchEvent', ''' const nativeVoice=globalThis.StitchVoice;
