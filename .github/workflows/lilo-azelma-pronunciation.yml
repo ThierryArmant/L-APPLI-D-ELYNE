@@ -1,0 +1,62 @@
+name: Azelma - audition prononciation française (sans APK)
+on:
+  push:
+    branches: [gpt-native-azelma-v18-lab]
+    paths: ['.github/workflows/lilo-azelma-pronunciation.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audition:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    strategy:
+      fail-fast: false
+      matrix:
+        language: [french, french_24l]
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Installer moteur CPU
+        run: |
+          python -m pip install --disable-pip-version-check torch==2.8.0 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install --disable-pip-version-check pocket-tts==4.0.1 tokenizers==0.22.1 huggingface-hub==0.36.0
+      - name: Synthèse des mêmes phrases en français avec la voix officielle correspondante
+        env:
+          OMP_NUM_THREADS: '2'
+          MKL_NUM_THREADS: '2'
+          LANGUAGE_MODEL: ${{ matrix.language }}
+          HF_HUB_DISABLE_IMPLICIT_TOKEN: '1'
+          HF_HUB_DISABLE_TELEMETRY: '1'
+        run: |
+          mkdir -p samples
+          python - <<'PY'
+          from pocket_tts import TTSModel
+          from scipy.io import wavfile
+          from pathlib import Path
+          import os, torch, numpy as np, time
+          torch.set_num_threads(2)
+          language=os.environ["LANGUAGE_MODEL"]
+          model=TTSModel.load_model(language=language)
+          texts={
+              "prononciation":"Salut ! Tu prends huit billes, puis tu en ajoutes quatre. Combien en as-tu maintenant ? Ce matin, les enfants ont préparé une tarte aux pommes. Ils vont prendre le train pour Marseille. Très bien, on continue ensemble.",
+              "dictee":"Le petit chat s'endort près de la fenêtre. Une jeune fille regarde les oiseaux qui chantent. Écris tranquillement la phrase, puis relis-la."
+          }
+          for voice in ["azelma","estelle"]:
+              state=model.get_state_for_audio_prompt(voice)
+              for key,text in texts.items():
+                  torch.manual_seed(42)
+                  start=time.monotonic()
+                  audio=model.generate_audio(state,text).detach().cpu().numpy().reshape(-1)
+                  assert np.isfinite(audio).all() and len(audio)>model.sample_rate
+                  audio=audio*min(1.0,0.98/float(np.max(np.abs(audio))))
+                  wavfile.write(f"samples/{language}-{voice}-{key}.wav",model.sample_rate,(32767*audio).astype(np.int16))
+                  print(language,voice,key,"duration",len(audio)/model.sample_rate,"wall",time.monotonic()-start,flush=True)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Lilo-Prononciation-${{ matrix.language }}
+          path: samples/*.wav
+          if-no-files-found: error
+          retention-days: 7
