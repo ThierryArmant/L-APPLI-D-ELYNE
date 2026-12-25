@@ -134,6 +134,8 @@ icon.mkdir(parents=True,exist_ok=True)
 shutil.copy2(root/'carnet192.png',icon/'carnet_icon.png')
 shutil.copy2(root/'tests-sherpa/PilotActivity.kt',Path('app/src/main/java/com/k2fsa/sherpa/onnx/MainActivity.kt'))
 PY
+# Estelle native optionnelle, uniquement dans la build de laboratoire.
+bash "$ROOT/tests-sherpa/estelle-android/install-android.sh" "$ROOT"
 # Voix pédagogiques intégrées : modèles Piper publics, version stable et fiches de licence.
 VOICE_ROOT=app/src/main/assets/carnet/language-voices
 download_voice() {
