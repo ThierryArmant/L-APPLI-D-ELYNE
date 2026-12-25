@@ -9,14 +9,15 @@ const stitchAI=(()=>{
  function distance(a,b){let row=Array.from({length:b.length+1},(_,i)=>i);for(let i=1;i<=a.length;i++){let next=[i];for(let j=1;j<=b.length;j++)next[j]=Math.min(next[j-1]+1,row[j]+1,row[j-1]+(a[i-1]===b[j-1]?0:1));row=next}return row[b.length]}
  function shortlist(raw,choices,known){const q=normalize(raw);if(!q||q.length>200)return [];return [...new Set(choices.filter(x=>typeof x==='string'&&x.length<=100&&known(x)&&!/\b(?:dodo|bonne nuit|verrou|efface|supprime|reset|code|parent|micro)\b/i.test(x)))].map(x=>({x,score:distance(q,normalize(x))/Math.max(q.length,normalize(x).length,1)})).filter(x=>x.score<=.72).sort((a,b)=>a.score-b.score).slice(0,12).map(x=>x.x)}
  async function correct(raw,choices,known){if(working)return null;working=true;try{if(!ready){const s=await ask('status');ready=s.status==='ready'}if(!ready)return null;const shortlistChoices=shortlist(raw,choices,known);if(!shortlistChoices.length)return null;const m=await ask('choose',{text:String(raw).slice(0,200),choices:shortlistChoices},48000);const result=m.status==='ok'?shortlistChoices[m.choice]:null;return result&&known(result)?result:null}finally{working=false}}
+ async function pedagogicalIntent(raw,context){if(working)return null;working=true;try{if(!ready){const s=await ask('status');ready=s.status==='ready'}if(!ready)return null;const choices=['relis la question','un indice','explique la methode pas a pas'];const msg=await ask('choose',{text:('Exercice : '+context+' ; demande : '+raw).slice(0,200),choices},48000);return msg.status==='ok'?choices[msg.choice]||null:null}catch{return null}finally{working=false}}
  function mount(anchor){if(!anchor?.parentElement)return;const b=document.createElement('button');b.type='button';b.textContent='Installer l’IA locale';const st=document.createElement('small');anchor.parentElement.append(b,st);const update=()=>{b.hidden=ready;st.textContent=ready?'Ministral · hors connexion':'IA locale facultative'};ask('status').then(m=>{ready=m.status==='ready';update()});b.onclick=async()=>{b.disabled=true;st.textContent='Choisis le fichier Ministral.gguf.';const m=await ask('import',{},300000);ready=m.status==='ready';update();if(!ready)st.textContent='Installation non terminée : sélectionne le fichier officiel de 2,15 Go.';b.disabled=false}}
- return {correct,mount,shortlist};
+ return {correct,mount,shortlist,pedagogicalIntent};
 })();
 /* Commandes musicales locales : aucun service externe, aucun stockage vocal. */
 const musicVoice=(()=>{
  const normalize=v=>String(v||'').toLowerCase().replace(/æ/g,'ae').replace(/œ/g,'oe').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
  const clean=v=>normalize(v).replace(/^(?:hey |salut |dis |coucou )?(?:stitch|stich|stitche|stiche|stick|stik|tess)\b\s*/,'').replace(/\s*(?:s il te plait|merci)$/,'').replace(/\s+(?:en fond sonore|en musique de fond|en arriere plan|pendant que je travaille|pendant mes devoirs|pendant que je lis)(?:\s.*)?$/,'').replace(/^(mets|met|joue|lance) (?:moi )?(?:de la musique|la musique) (?!de |d )/,'$1 ').trim();
- const aliases={'huntr x':['kpop demon hunters','k pop demon hunters','golden en francais','les chasseuses de demons'],'tous en scene 2':['sing 2','sing deux','tous en scene deux'],'vaeb':['vaeb','vaib'],'twice':['twice','twais'],'avicii':['avici','avitchi'],'nathan evans':['nathan evans'],'santa':['senta','la chanteuse santa','santa la chanteuse','centa'],'louane':['luan','louan','louenne']};
+ const aliases={"huntr x":["kpop demon hunters","k pop demon hunters","golden en francais","les chasseuses de demons","hunter x","hunters x","hanter x","hanteur x"],"tous en scene 2":["sing 2","sing deux","tous en scene deux"],"vaeb":["vaeb","vaib","veb"],"twice":["twice","twais","touais","twaisse"],"avicii":["avici","avitchi","avit chi"],"nathan evans":["natan evans","nathan evance","natan evance","wellerman","weller man","ouelerman","welerman"],"santa":["senta","centa","sanda","santa la chanteuse","la chanteuse santa","senta la chanteuse","santah"],"louane":["luan","louan","louenne","lou anne","l ouane","lou hann","louane la chanteuse"],"helena":["elena","helena bailly","elena bailly","helena bailli"],"marine":["marine la chanteuse","marine de la star ac","marine delplace"],"soprano":["sop rano","sopranot","sopranaux","sopranno"],"katseye":["katseye","catseye","cat's eye","cats eye","cat sai","kat sai","katseil","cats aie","kat say","cat say","kat eye","cat taille"],"taylor swift":["tailor swift","taylor souift","tailleur swift","taylor swifte","taylor suisse","taylor suift"],"imagine dragons":["imagine dragon","imagine dragones","imagin dragons","imagin dragon"],"dua lipa":["doua lipa","doualipa","dua lippa","doua lippa"],"blackpink":["black pink","blak pink","black pinque","black ping","blac pink"],"rose":["rosee","rosay","rosé","rose de blackpink","rose black pink"],"bruno mars":["brunomars","bruneau mars","bruno marse"]};
  function parse(text,tracks){
   const q=(clean(text)||normalize(text)).replace(/^(?:joe|jo|joie|jou) +/,'joue ').replace(/^(?:bonjour |coucou |salut )?(?:stitch|stich|stitche|stiche|stick|stik|tess|tesse|test|tests|teste|testes|these|theses|tes|t es) +/,'').replace(/^(?:alors |dis moi |s il te plait |ensuite )+/,'');
   if(!q)return {type:'unknown'};
@@ -78,8 +79,8 @@ const musicVoice=(()=>{
   const explicitArtist=/\b(?:artiste|chanteuse|chanteur|une chanson de|des chansons de|un morceau de|du)\b/.test(q);
   const wants=/\b(?:joue|jouer|mets|met|mettre|lance|lancer|ecouter|ecoute|musique|chanson|titre|entendre|cherche|chercher|trouve|trouver|voudrais|aimerais|veux|propose|proposer|choisis|choisir)\b/.test(q);
   const artistNames=[...new Set(candidates.flatMap(m=>m.artists))];
-  const canonical=key=>Object.keys(aliases).find(a=>a===key||aliases[a].includes(key))||key;
-  const artistMatches=(name,key)=>name===key||name.startsWith(key+' ')||name.endsWith(' '+key);
+  const canonical=key=>Object.keys(aliases).find(a=>a===key||aliases[a].some(v=>normalize(v)===key))||key;
+  const artistMatches=(name,key)=>canonical(name)===key||name===key||name.startsWith(key+' ')||name.endsWith(' '+key);
   function group(key){return candidates.filter(m=>m.artists.some(a=>artistMatches(a,key))||(key.length>=3&&(m.filename===key||m.filename.startsWith(key+' '))))}
   const groupResult=(g,field='artist')=>({type:'group',field,index:g[0].i,indices:g.map(m=>m.i)});
   const trackResult=g=>g.length===1?{type:'play',index:g[0].i}:{type:'ambiguous',indices:g.map(m=>m.i)};
@@ -114,6 +115,11 @@ const musicVoice=(()=>{
    if(names.length){const distinct=names.filter((k,i)=>!names.slice(0,i).some(a=>has(a,k)));if(distinct.length>1)return {type:'ambiguous'};return groupResult(group(distinct[0]))}
   }
   // Saisie du titre sans verbe : suffixe de fichier ou faute de transcription limitée.
+  if(wants&&cleaned.length>=5&&cleaned.length<=60){
+   const compact=v=>normalize(v).replace(/ /g,'');const dist=(a,b)=>{let r=Array.from({length:b.length+1},(_,i)=>i);for(let i=1;i<=a.length;i++){const n=[i];for(let j=1;j<=b.length;j++)n[j]=Math.min(n[j-1]+1,r[j]+1,r[j-1]+Number(a[i-1]!==b[j-1]));r=n}return r[b.length]};
+   const raw=compact(cleaned),near=[...new Set(artistNames.map(canonical))].map(k=>({k,n:Math.min(...[k,...(aliases[k]||[])].map(v=>dist(raw,compact(v))))})).filter(x=>x.n<=Math.min(2,Math.floor(raw.length/5))).sort((a,b)=>a.n-b.n);
+   if(near.length===1)return groupResult(group(near[0].k));if(near.length>1){const tied=near.filter(x=>x.n<=near[0].n+1);if(tied.length===1)return groupResult(group(near[0].k));return {type:'ambiguous',indices:[...new Set(tied.flatMap(x=>group(x.k).map(v=>v.i)))]}}
+  }
   if(!explicitArtist&&cleaned.length>=3){
    found=candidates.filter(m=>m.titles.some(t=>has(t,cleaned))&&!m.artists.includes(cleaned));if(found.length)return trackResult(found);
    const distance=(a,b)=>{let r=Array.from({length:b.length+1},(_,i)=>i);for(let i=1;i<=a.length;i++){const n=[i];for(let j=1;j<=b.length;j++)n[j]=Math.min(n[j-1]+1,r[j]+1,r[j-1]+(a[i-1]===b[j-1]?0:1));r=n}return r[b.length]};
@@ -147,7 +153,9 @@ const musicVoice=(()=>{
  function commandVocabulary(tracks=[],topics=[]){
   const words=['ouvre ma musique','montre ma bibliothèque musicale','ouvre ma bibliothèque','baisse le volume','baisse le son','monte le volume','augmente le son','arrête la musique','coupe la musique','pause la musique','chanson suivante','reprends la musique','ouvre mes devoirs','ouvre mes lectures','ouvre les contes de perrault','ouvre le conte de perrault','ouvre la lecture','ouvre les leçons','retour à l accueil','arrête l exercice','bonne nuit tess','joue une chanson','mets de la musique'];
   const numbers=['','un','deux','trois','quatre','cinq','six','sept','huit','neuf','dix','onze','douze'];
-  for(const n of numbers.slice(1))words.push('table de '+n,'travaille la table de '+n,'interroge moi sur la table de '+n,'je veux faire la table de '+n);
+  for(const n of numbers.slice(1))words.push('table de '+n,'donne moi la table de '+n,'interroge moi sur la table de '+n);
+  for(const n of ['cette','sete','set'])words.push('table de '+n,'donne moi la table de '+n,'interroge moi sur la table de '+n);
+  for(const t of ['additions','soustractions','multiplications','divisions','fractions','imparfait','présent','futur','passé composé','verbes','conjugaison','leçon','grammaire','dictée','mathématiques','français','anglais'])words.push('interroge moi sur '+t,'explique moi '+t,'je veux faire '+t);
   const phrase=v=>String(v||'').toLowerCase().normalize('NFC').replace(/œ/g,'oe').replace(/æ/g,'ae').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
   const names=new Set(tracks.flatMap(m=>[m.artist,m.albumArtist,m.guessedArtist]).map(phrase).filter(v=>v&&v.length<=60));
   for(const n of names){

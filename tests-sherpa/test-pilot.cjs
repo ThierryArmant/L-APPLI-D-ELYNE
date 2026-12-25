@@ -31,3 +31,21 @@ console.log('Tests pont natif, dialogues et réveil Stitch : OK');
 const aiEnv=vm.createContext({StitchAI:{postMessage(){}},setTimeout,clearTimeout,Date,JSON});
 vm.runInContext(read('music-voice.js')+'\nglobalThis.ai=stitchAI;',aiEnv);
 const choices=Array.from(aiEnv.ai.shortlist('jou luan',['joue louane','joue soprano','supprime profil'],()=>true));assert.equal(choices[0],'joue louane');assert(!choices.includes('supprime profil'));console.log('Choix IA local borné au catalogue : OK');
+
+const tutorEnv=vm.createContext({});
+vm.runInContext(read('tess-study.js')+'\n'+read('tess-tutor.js')+'\n'+read('music-voice.js')+'\nglobalThis.school=tessStudy;globalThis.tutor=tessTutor;globalThis.music=musicVoice;',tutorEnv);
+const catalog=Array.from({length:12},(_,i)=>({g:'CM2',s:'Mathématiques',id:'table:'+(i+1),title:'Table de '+(i+1)})).concat(['Présent','Imparfait','Futur','Passé composé','Verbe'].map((title,i)=>({g:'CM2',s:'Français',id:'skill:1:'+i,title})));
+for(const raw of ['donne moi la table de sept','donne moi la table de cette','donne moi la table de sete','récite moi la table de 7']){
+ const r=tutorEnv.school.resolve(raw,'CM2',catalog);assert.equal(r.id,'table:7');assert.equal(r.mode,'read');
+}
+assert.equal(tutorEnv.school.resolve('interroge moi sur la table de cette','CM2',catalog).mode,'oral');
+assert.equal(tutorEnv.school.resolve('interroge moi sur les verbes','CM2',catalog).choices.length,5);
+for(const [raw,value] of [['cette','7'],['quarante deux','42'],['trois cent vingt sept','327'],['deux mille quarante','2040'],['ouvre les maths',null]])assert.equal(tutorEnv.tutor.oralCandidate(raw,{numeric:true}),value);
+assert.equal(tutorEnv.tutor.oralCandidate('réponse numéro deux',{choices:['mange','manges']}),'manges');
+assert.equal(tutorEnv.tutor.oralCandidate('mange',{choices:['mange','manges']}),null);
+const artists=['Santa','Louane','Soprano','KATSEYE','Taylor Swift','BLACKPINK','Héléna','Imagine Dragons','Dua Lipa','Nathan Evans'];
+const tracks=artists.map(artist=>({artist,title:'Exemple '+artist,filename:artist+' - Exemple.mp3'}));
+for(const [raw,artist] of [['jou santa','Santa'],['joue senta','Santa'],['mets du luan','Louane'],['joue soprano','Soprano'],['joue cat sai','KATSEYE'],['écoute taylor souift','Taylor Swift'],['mets black pinque','BLACKPINK'],['joue elena','Héléna'],['joue imagine dragon','Imagine Dragons'],['joue doua lipa','Dua Lipa'],['joue wellerman','Nathan Evans']]){
+ const r=tutorEnv.music.parse(raw,tracks);assert.equal(r.type,'group',raw);assert.equal(artists[r.index],artist,raw);
+}
+console.log('Tests contexte scolaire, réponses orales et variantes artistes : OK');

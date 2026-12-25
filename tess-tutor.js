@@ -74,6 +74,23 @@ const tessTutor=(()=>{
   if(/^(je pense|je crois|j ai trouve|j ai fait|j ai essaye|j ai divise|j ai multiplie|j ai relu|ma reponse|est ce que|c est |j ai mis)/.test(q))return 'attempt';
   return 'other';
  }
+ /* Interprétation limitée au contexte de l'exercice. Une transcription ne
+    permet pas de vérifier une orthographe ou des terminaisons homophones. */
+ function oralCandidate(raw,{numeric=false,choices=[],semantic=false}={}){
+  const original=String(raw||'').trim(),q=norm(original).replace(/^(?:stitch|stich|stitche|stiche|stick|stik|tess)\b\s*/,'');
+  const ordinal=/^(?:je choisis (?:la )?|(?:ma |la )?reponse (?:est )?|(?:le |la )?choix )?(?:numero |option )([1-9]|un|une|deux|trois|quatre|cinq)$/.exec(q);
+  if(ordinal){const n=tessStudy.numberAnswer(ordinal[1]);return choices[n-1]??null}
+  if(numeric){
+   const plain=original.replace(/^(?:(?:stitch|stich|tess)[, ]+)?(?:(?:ma réponse est|ma reponse est|je pense que|je dirais|c['’]est|ça fait|ca fait|le résultat est|le resultat est|je réponds|je reponds)\s+)?/i,'').replace(/[.!?]$/,'').trim();
+   if(/^-?\d{1,9}(?:[.,]\d{1,6})?$/.test(plain))return plain.replace(',','.');
+   const v=tessStudy.numberAnswer(plain);if(v!==null)return String(v);
+   const parts=plain.split(/\s+virgule\s+/i);if(parts.length===2){const a=tessStudy.numberAnswer(parts[0]),b=tessStudy.numberAnswer(parts[1]);if(a!==null&&b!==null)return a+'.'+b}
+   return null;
+  }
+  if(!semantic)return null;
+  const value=q.replace(/^(?:(?:ma |la )?reponse est|je pense que|je choisis|je dirais|je reponds|c est)\s+/,'');
+  const matches=choices.filter(x=>norm(x)===value);return matches.length===1?String(matches[0]):null;
+ }
  function nextHint(kind,n){const list=methods[kind]||generic;return list[Math.min(n,list.length-1)]}
  function guard(answer){
   const a=norm(answer);
@@ -94,7 +111,7 @@ const tessTutor=(()=>{
   tessSound.speak(text,error=>{if(state===st&&epoch===token){st.speaking=false;notify();if(error)st.b3Info.textContent=error;follow(st)}},message=>{if(state===st)st.b3Info.textContent=message});
  }
  function unmount(){stopSpeech();if(state){clearTimeout(state.followTimer);state.auto=false;state.micro.dispose();state=null;notify()}}
- function mount({host,topic,subject,question,markHelp,isDone,safe,beforeSpeak=()=>{},soundAllowed=()=>true,daily=()=>null,guide=null,onExit=null}){
+ function mount({host,topic,subject,question,markHelp,isDone,safe,beforeSpeak=()=>{},soundAllowed=()=>true,daily=()=>null,guide=null,onExit=null,oralAnswer=null,questionHint=()=>''}){
   unmount();if(!host)return;
   const section=document.createElement('section');section.className='tessTutor';section.setAttribute('aria-label','Tess, aide pédagogique');
   section.innerHTML='<div class="tessTutorHead"><strong>🎧 Tess</strong><small>Je t’aide à trouver par toi-même.</small></div><div class="tessActions"><button type="button" class="tessListen" aria-pressed="false">🎙 Parler à Tess</button><button type="button" class="tessRead">🔊 Relire</button><button type="button" class="tessHint">💡 Un indice</button><button type="button" class="tessExit">■ Quitter l’exercice</button></div><p class="tessStatus" role="status" aria-live="polite">Dis-moi où tu bloques.</p><form class="tessForm"><input maxlength="180" aria-label="Écris à Tess" placeholder="Je ne comprends pas…"><button type="submit">Envoyer</button></form><div class="tessFoot"><label><input class="tessSpeak" type="checkbox" checked> Réponse vocale</label><button class="tessSetup" type="button" hidden>Installer le français hors connexion</button></div><button type="button" class="tessVoiceInstall">Installer la voix B3</button><small class="tessB3Info"></small><small class="tessVoiceInfo" role="status" aria-live="polite"></small><small class="tessDailyInfo"></small>';
@@ -110,18 +127,23 @@ const tessTutor=(()=>{
    if(exerciseAction==='pause'){st.auto=false;clearTimeout(st.followTimer);st.micro.cancel();stopSpeech();status.textContent='On fait une pause. Tu peux reprendre quand tu veux ou dire « Tess, retour accueil ».';return}
    if(exerciseAction==='call'||exerciseAction==='resume'){st.auto=true;status.textContent='Je t’écoute. Tu peux demander de l’aide ou dire « arrête l’exercice ».';setTimeout(()=>{if(state===st&&!isDone()&&!st.listening&&!st.speaking)st.micro.start()},80);return}
    const control=typeof tessWake!=='undefined'&&tessWake.control(text);if(control){st.auto=false;clearTimeout(st.followTimer);document.dispatchEvent(new CustomEvent('tessWakeControl',{detail:control}));status.textContent=control==='sleep'?'Bonne nuit ! Le micro est coupé.':'Je reste en veille.';return}
+   if(typeof oralAnswer==='function'){const was=st.engaged;st.engaged=true;if(oralAnswer(text))return;st.engaged=was}
    if(!document.dispatchEvent(new CustomEvent('tessGlobalCommand',{detail:text,cancelable:true}))){st.auto=false;clearTimeout(st.followTimer);return}
    st.engaged=true;refreshDaily();const dailyIntent=typeof tessDay!=='undefined'?tessDay.intent(text):null;if(dailyIntent?.type==='why'){say(tessDay.why);return}if(dailyIntent?.type==='homework'||dailyIntent?.type==='done'){const info=daily();say((info?tessDay.summary(info):'Consulte ton agenda.')+' Nous pouvons terminer cette question, puis regarder ton agenda.');return}if(dailyIntent?.type==='reading'||dailyIntent?.type==='mood'){say('On pourra choisir une lecture ou une musique dans l’espace Tess après cet exercice.');return}const type=intent(text);
    if(type==='read'){say(question(),true);return}
    if(type==='hello'){say('Bonjour ! Qu’est-ce qui te pose problème dans cet exercice ?');return}
    if(type==='thanks'){say('Avec plaisir. Tu peux essayer à ton rythme.');return}
    if(type==='support'){say('Tu as le droit de te tromper. Fais une petite pause si tu en as besoin. Tu peux aussi demander de l’aide à un adulte.');return}
-   if(type==='try'){st.phase='attempt';say('Très bien ! Essaie dans la zone de réponse, puis appuie sur Vérifier.');return}
-   if(type==='attempt'){st.phase='attempt';say('Explique-toi pourquoi tu as choisi cette proposition. Je ne la valide pas à ta place : utilise le bouton Vérifier quand tu es prête.');return}
+   if(type==='try'){st.phase='attempt';say('Très bien ! Tu peux dire ta réponse, choisir une option à l’écran ou l’écrire.');return}
+   if(type==='attempt'){st.phase='attempt';say('Je n’ai pas identifié ta réponse avec certitude. Répète le résultat ou dis le numéro de ton choix. Pour vérifier l’orthographe, écris la réponse.');return}
    if(type==='refuse'){markHelp();say('Je ne te donnerai pas la réponse. On va chercher ensemble. '+nextHint(st.kind,st.hint++));return}
    if(type==='hint'||type==='method'){markHelp();const n=st.hint++;st.phase='guided';
     if(type==='method'&&typeof guide==='function'){try{guide();say('Je t’ai ouvert une étape guidée. Essaie-la, puis reviens à ta question.');return}catch{}}
-    say(nextHint(st.kind,n)+(n<1?' Dis-moi si tu veux un autre indice.':' Essaie cette étape sur ton brouillon.'));return}
+    const specific=n===0?String(questionHint()||''):'';say((specific&&st.safe(specific)?specific:nextHint(st.kind,n))+(n<1?' Dis-moi si tu veux un autre indice.':' Essaie cette étape sur ton brouillon.'));return}
+   if(typeof stitchAI!=='undefined'&&stitchAI?.pedagogicalIntent&&/\b(?:comment|pourquoi|explique|aide|comprendre|comprends|montre|bloque|difficile)\b/.test(norm(text))){
+    const token=++epoch;st.speaking=true;notify();status.textContent='Je cherche comment t’aider…';
+    stitchAI.pedagogicalIntent(text,subject+' · '+topic).then(action=>{if(state!==st||epoch!==token||isDone())return;st.speaking=false;notify();if(action){command(action);return}say('Je peux te montrer une méthode ou te donner un indice. Par quoi veux-tu commencer ?')});return;
+   }
    say('Je peux relire la question, t’aider à trouver une méthode ou te donner un indice. Dis-moi ce que tu préfères.');
   }
   st.command=command;
@@ -138,12 +160,12 @@ const tessTutor=(()=>{
   const engaged=state.engaged;state.micro.cancel();
   if(finished){for(const b of state.section.querySelectorAll('button,input'))b.disabled=true;}
   if(!engaged)return false;
-  say(ok?'Bravo, tu as réussi ! Tu peux expliquer comment tu as trouvé.':finished?'Tu as essayé, c’est important. Regarde la correction de ton carnet et essaie de retenir la méthode.':'Pas encore. Tu peux essayer une autre méthode. Dis-moi où tu bloques.');
+  say(ok?'Bravo, tu as réussi ! Tu peux expliquer comment tu as trouvé.':finished?'Tu as essayé, c’est important. Regarde la correction de ton carnet et essaie de retenir la méthode.':'Pas encore, mais tu peux y arriver. '+nextHint(state.kind,Math.max(0,state.hint++))+' Essaie encore.');
   return true;
  }
  function cancel(){if(state){state.auto=false;clearTimeout(state.followTimer)}stopSpeech();state?.micro.cancel()}
  function available(){return !!(state&&state.section.isConnected&&!state.isDone())}
  function startVoice(tail=''){if(!available())return false;const st=state;if(st.listening&&!String(tail).trim()){st.micro.start();return true}if(busy())return false;st.auto=true;st.section.scrollIntoView({block:'nearest'});if(String(tail).trim()){st.command(tail);return true}st.micro.start();return true}
  if(typeof document!=='undefined'){document.addEventListener('visibilitychange',()=>{if(document.hidden)cancel()});document.addEventListener('pointerdown',e=>{if(state&&!state.section.contains(e.target))cancel()})}
- return {mount,unmount,cancel,feedback,delayForSubject,category,intent,nextHint,guard,available,busy,startVoice};
+ return {mount,unmount,cancel,feedback,delayForSubject,category,intent,nextHint,guard,available,busy,startVoice,oralCandidate};
 })();
