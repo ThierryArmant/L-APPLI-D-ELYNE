@@ -1,0 +1,78 @@
+name: Lilo - nouvelles voix conversationnelles (audition seule)
+on:
+  push:
+    branches: [gpt-voix-lilo-audition]
+    paths: ['.github/workflows/lilo-voice-conversation.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  pocket:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Installer Pocket TTS CPU
+        run: |
+          python -m pip install --disable-pip-version-check torch==2.8.0 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install --disable-pip-version-check pocket-tts==4.0.1
+      - name: Audition de profils officiels, modèle français sans clonage
+        env:
+          OMP_NUM_THREADS: '2'
+          MKL_NUM_THREADS: '2'
+        run: |
+          mkdir -p samples
+          python - <<'PY'
+          from pocket_tts import TTSModel
+          from scipy.io import wavfile
+          import torch, numpy as np, time, traceback
+          torch.set_num_threads(2)
+          text="Salut ! Je suis Lilo. Aujourd'hui, on va découvrir les fractions ensemble. Ne t'inquiète pas, je vais t'expliquer tranquillement. Tu es prête ? C'est parti !"
+          model=TTSModel.load_model(language='french')
+          for voice in ['estelle','alba','cosette','azelma','eponine','eve','lola']:
+              try:
+                  torch.manual_seed(42)
+                  start=time.monotonic()
+                  state=model.get_state_for_audio_prompt(voice)
+                  audio=model.generate_audio(state,text).detach().cpu().numpy().reshape(-1)
+                  assert np.isfinite(audio).all() and len(audio)>model.sample_rate
+                  audio=audio*min(1.0,0.98/float(np.max(np.abs(audio))))
+                  wavfile.write(f'samples/Pocket-{voice}.wav',model.sample_rate,(32767*audio).astype(np.int16))
+                  print(voice, 'duration',len(audio)/model.sample_rate,'wall',time.monotonic()-start,flush=True)
+              except Exception:
+                  traceback.print_exc()
+          from pathlib import Path
+          assert list(Path('samples').glob('*.wav'))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Lilo-Pocket-Audition
+          path: samples/*.wav
+          if-no-files-found: error
+          retention-days: 7
+  paradis:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Installer Paradis CPU
+        run: python -m pip install --disable-pip-version-check paradis-tts==0.1.4
+      - name: Audition française
+        run: |
+          mkdir -p samples
+          python - <<'PY'
+          from paradis_tts import ParadisTTS
+          tts=ParadisTTS()
+          audio=tts("Salut ! Je suis Lilo. Aujourd'hui, on va découvrir les fractions ensemble. Ne t'inquiète pas, je vais t'expliquer tranquillement. Tu es prête ? C'est parti !")
+          tts.save(audio,"samples/Paradis.wav")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Lilo-Paradis-Audition
+          path: samples/*.wav
+          if-no-files-found: error
+          retention-days: 7
