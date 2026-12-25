@@ -1603,13 +1603,13 @@ const leisure=(()=>{
   if(!Number.isInteger(t)||t<0||t>12||!profileLock.canEdit(active))return;
   stopTableQuiz();voice.cancel();stopTess();if(box.open)box.close();if(ui('voiceSpoken').checked)tessSound.prepare();
   show('<section id="tableOralQuiz">'+btn(t?'← Table de '+t:'← Toutes les tables',t?'leisure.openTable('+t+')':'leisure.tablesPage()')+'<h1>Tess · '+(t?'Table de '+t:'Tables mélangées')+'</h1><p>Réponds à voix haute ou écris le résultat. Tu peux demander un indice.</p><p id="tableQuizProgress" aria-live="polite"></p><div class="rememberBox" style="text-align:center"><small>TA QUESTION</small><h2 id="tableQuizQuestion" style="font-size:2rem;margin:.5em 0"></h2></div><p id="tableQuizFeedback" role="status" aria-live="polite"></p><form id="tableQuizForm"><label for="tableQuizAnswer">Ta réponse</label><input id="tableQuizAnswer" inputmode="numeric" autocomplete="off" placeholder="Écris le nombre"><button type="submit" class="go">Vérifier</button></form><p><button id="tableQuizVoice" type="button">🎙 Répondre à Tess</button> <button id="tableQuizSpeak" type="button">🔊 Réécouter</button> <button id="tableQuizHint" type="button">💡 Un indice</button> <button id="tableQuizStop" type="button">■ Arrêter l’interrogation</button></p><p><label><input type="checkbox" id="tableQuizAuto"> Dialogue oral : Tess écoute après chaque question, sans que tu aies à l’appeler</label></p><small id="tableQuizMic" role="status"></small><button id="tableQuizSetup" type="button" hidden>Installer le français hors connexion</button><div id="tableQuizFinish" hidden></div></section>');
-  const host=ui('tableOralQuiz'),st={profile:active,host,micro:null,queue:shuffle(t?Array.from({length:12},(_,i)=>({t,n:i+1})):[...Array.from({length:11},(_,i)=>({t:i+2,n:rand(12)+1})),{t:rand(11)+2,n:rand(12)+1}]),count:0,correct:0,missed:new Map(),retry:false,attempt:0,assisted:false,t,n:0,finished:false,paused:false};
+  const host=ui('tableOralQuiz'),st={profile:active,host,micro:null,queue:shuffle(t?Array.from({length:12},(_,i)=>({t,n:i+1})):[...Array.from({length:11},(_,i)=>({t:i+2,n:rand(12)+1})),{t:rand(11)+2,n:rand(12)+1}]),count:0,correct:0,missed:new Map(),retry:false,attempt:0,assisted:false,t,n:0,finished:false,paused:!auto,listening:false};
   tableQuizState=st;
   const valid=()=>tableQuizState===st&&st.host.isConnected&&st.profile===active&&!box.open&&!document.hidden&&!document.querySelector('header').inert&&!document.querySelector('#pinPanel')&&profileLock.canEdit(active);
   const el=id=>ui('tableQuiz'+id);el('Auto').checked=!!auto;
   function markMiss(){if(!st.retry)st.missed.set(st.t+':'+st.n,{t:st.t,n:st.n})}
   function speakQuiz(message,listen=true){
-   if(!valid())return;st.micro?.cancel();suspendWake();tessReply(message,()=>{if(valid()&&!st.finished&&listen&&el('Auto').checked)st.micro.start()});
+   if(!valid())return;st.micro?.cancel();suspendWake();tessReply(message,()=>{if(valid()&&!st.finished&&listen&&el('Auto').checked)st.micro.start('',{followup:true})});
   }
   function ask(prefix=''){
    if(!valid())return;
@@ -1633,7 +1633,7 @@ const leisure=(()=>{
   function pauseQuiz(){if(!valid()||st.finished)return;st.paused=true;el('Auto').checked=false;st.micro.cancel();stopTess();el('Feedback').textContent='Interrogation en pause. Dis « Tess, reprends » ou coche Dialogue oral pour continuer.';scheduleWake()}
   function resumeQuiz(){if(!valid()||st.finished)return;st.paused=false;el('Auto').checked=true;speakQuiz('Combien font '+st.t+' fois '+st.n+' ?')}
   function exitQuiz(action){if(!valid())return;stopTableQuiz();if(action==='home')home();else if(t)tableStudy(t);else tablesPage();scheduleWake()}
-  st.resume=resumeQuiz;st.exit=exitQuiz;
+  st.resume=resumeQuiz;st.exit=exitQuiz;st.answer=answer;
   el('Stop').onclick=()=>exitQuiz('exit');
   function answer(raw){
    if(!valid()||st.finished)return;
@@ -1654,7 +1654,7 @@ const leisure=(()=>{
    if(st.attempt===1){const h='Pas encore. '+(st.n===1?'Il y a un seul groupe de '+st.t+'.':'Compte '+st.n+' groupes de '+st.t+', ou ajoute '+st.t+' au résultat précédent.');el('Feedback').textContent=h;speakQuiz(h+' Réessaie.');return}
    const result=st.t*st.n,ex='On reprend : '+Array.from({length:st.n},()=>st.t).join(' + ')+' = '+result+'.';el('Feedback').textContent=ex;ask('On additionne '+st.n+' groupes de '+st.t+' : cela fait '+result+'.');
   }
-  st.micro=musicVoice.create({button:el('Voice'),setup:el('Setup'),status:el('Mic'),silenceMs:1000,allowed:()=>valid()&&!st.finished&&!replyActive,onCommand:answer,onListening:v=>{audio.muted=v;if(v)suspendWake();else scheduleWake()}});
+  st.micro=musicVoice.create({button:el('Voice'),setup:el('Setup'),status:el('Mic'),silenceMs:1000,allowed:()=>valid()&&!st.finished&&!replyActive,onCommand:answer,onListening:v=>{st.listening=v;audio.muted=v;if(v)suspendWake();else scheduleWake()}});
   el('Form').onsubmit=e=>{e.preventDefault();st.micro.cancel();stopTess();answer(el('Answer').value)};
   el('Speak').onclick=()=>speakQuiz('Combien font '+st.t+' fois '+st.n+' ?');el('Hint').onclick=hint;
   el('Auto').onchange=()=>{if(el('Auto').checked){st.paused=false;if(!replyActive)st.micro.start()}else{st.paused=true;st.micro.cancel();scheduleWake()}};
@@ -1667,7 +1667,7 @@ const leisure=(()=>{
  }
  function chooseStudy(req){
   if(!profileLock.canEdit(active))return;
-  voice.cancel();stopTess();suggested=null;if(box.open)box.close();
+  commandActive=false;handoff=false;clearTimeout(handoffTimer);voice.cancel();stopTess();suggested=null;if(box.open)box.close();scheduleWake();
   const pool=req.grade.startsWith('CM')?primaryStudyCatalog().filter(x=>x.g===req.grade):tessCollegeCatalog.filter(x=>x.g===req.grade);
   if(req.id==='tables')return req.mode==='lesson'?tablesPage():tableQuiz(0,true);
   const target=req.id&&pool.find(x=>x.id===req.id);
@@ -1763,18 +1763,18 @@ const leisure=(()=>{
   }
  }
  // WAKE_CYCLE_51 : veille réarmée après chaque échange, y compris fenêtre Tess ouverte.
- function wakeAllowed(){return (!tableQuizState||tableQuizState.finished||tableQuizState.paused||!tableQuizState.host.isConnected)&&!document.hidden&&!document.querySelector('header').inert&&!document.querySelector('#pinPanel')&&!!ui('tessWakeButton')&&profileLock.canEdit(active)&&!tessTutor.busy()&&!micActive&&!replyActive&&!commandActive&&!handoff&&(!box.open||(!busy&&owner===active))}
+ function wakeAllowed(){return (!tableQuizState||tableQuizState.finished||!tableQuizState.listening||!tableQuizState.host.isConnected)&&!document.hidden&&!document.querySelector('header').inert&&!document.querySelector('#pinPanel')&&!!ui('tessWakeButton')&&profileLock.canEdit(active)&&!tessTutor.busy()&&!micActive&&!replyActive&&!commandActive&&!handoff&&(!box.open||(!busy&&owner===active))}
  function suspendWake(){clearTimeout(wakeTimer);wake.suspend()}
- function scheduleWake(){clearTimeout(wakeTimer);if(wake.enabled())wakeTimer=setTimeout(()=>{if(wakeAllowed())wake.resume()},100)}
+ function scheduleWake(){clearTimeout(wakeTimer);if(wake.enabled()&&!document.hidden)wakeTimer=setTimeout(()=>{if(wakeAllowed())wake.resume();else if(profileLock.canEdit(active)&&!document.querySelector('header').inert&&!document.querySelector('#pinPanel'))scheduleWake()},180)}
  function disableWake(){backgroundPlan=null;conversationSpoken=false;clearTimeout(wakeTimer);clearTimeout(handoffTimer);handoff=false;commandActive=false;wake.disable()}
  function applyWakeControl(action){
   commandActive=false;handoff=false;
-  if(action==='sleep'){if(tableQuizState){ui('tableQuizAuto').checked=false;tableQuizState.micro.cancel()}disableWake();voice.cancel();stopTess();tessTutor.cancel();ui('voiceStatus').textContent='Bonne nuit ! Le micro est coupé.';return}
+  if(action==='sleep'){tessWake.remember(active,false);if(tableQuizState){ui('tableQuizAuto').checked=false;tableQuizState.micro.cancel()}disableWake();voice.cancel();stopTess();tessTutor.cancel();ui('voiceStatus').textContent='Bonne nuit ! Le micro est coupé.';return}
   if(document.hidden||document.querySelector('header').inert||document.querySelector('#pinPanel')||!profileLock.canEdit(active))return;
   ui('voiceStatus').textContent='Je reste en veille. Dis « Tess » quand tu as besoin de moi.';
-  if(!wake.enabled())wake.enable();scheduleWake();
+  tessWake.remember(active,true);if(!wake.enabled())wake.enable();scheduleWake();
  }
- function openAssistant(){if(!profileLock.canEdit(active))return;if(tableQuizState&&!tableQuizState.finished&&tableQuizState.host.isConnected){if(!replyActive){tableQuizState.paused=false;suspendWake();tableQuizState.micro.start()}return}if(tessTutor.available()&&!box.open){suspendWake();tessTutor.startVoice();scheduleWake()}else open()}
+ function openAssistant(){if(!profileLock.canEdit(active))return;if(tableQuizState&&!tableQuizState.finished&&tableQuizState.host.isConnected){if(!replyActive){tableQuizState.paused=false;suspendWake();tableQuizState.micro.start()}return}if(tessTutor.available()&&!box.open){suspendWake();tessTutor.startVoice();scheduleWake()}else open().then(()=>{if(box.open&&owner===active&&!busy&&!micActive)voice.start()})}
  const wake=tessWake.create({allowed:wakeAllowed,onState:({enabled,phase,text})=>{
   const b=ui('tessWakeButton'),s=ui('tessWakeStatus'),panel=ui('tessWakePanelStatus'),stop=ui('tessWakePanelStop');
   if(b){b.textContent=enabled?'■ Couper la veille Tess':'🎙 Activer « Tess »';b.setAttribute('aria-pressed',String(enabled))}if(s){s.textContent=text;s.dataset.phase=phase}
@@ -1784,7 +1784,7 @@ const leisure=(()=>{
   const control=tessWake.control(tail);if(control){applyWakeControl(control);return}
   if(tail&&(directReading(tail)||navigateLocal(tail)))return;
   if(tail&&tessTutor.available()&&globalCommand(tail))return;
-  if(tableQuizState?.paused&&tableQuizState.host.isConnected){const act=tessWake.exerciseControl(tail);if(act==='resume'){tableQuizState.resume();return}if(act==='home'||act==='exit'){tableQuizState.exit(act);return}if(!tail){tableQuizState.paused=false;tableQuizState.micro.start();return}}
+  if(tableQuizState&&!tableQuizState.finished&&tableQuizState.host.isConnected){const act=tessWake.exerciseControl(tail);if(act==='resume'){tableQuizState.resume();return}if(act==='home'||act==='exit'){tableQuizState.exit(act);return}if(!tail){tableQuizState.paused=false;tableQuizState.micro.start('',{followup:true});return}tableQuizState.answer(tail);scheduleWake();return}
   handoff=true;suspendWake();
   // Dans un exercice, Tess utilise le tuteur de la question sans quitter la page.
   if(!box.open&&tessTutor.available()){
@@ -1804,10 +1804,10 @@ const leisure=(()=>{
   },80);
  }});
  function toggleWake(){
-  if(wake.enabled()){disableWake();return}
+  if(wake.enabled()){tessWake.remember(active,false);disableWake();return}
   if(!wakeAllowed())return;
-  if(!confirm('Activer la veille « Tess » ? Le micro sera actif sur les pages visibles du Carnet, y compris les leçons, exercices, lectures et musiques. Il se coupe lorsque tu quittes l’application ou verrouilles le profil. La parole est traitée sur cet appareil, sans enregistrement ni transmission. Tu peux couper la veille à tout moment.'))return;
-  if(ui('voiceSpoken').checked)tessSound.prepare();wake.enable()
+  if(!confirm('Activer la veille « Tess » ? Le micro sera actif sur les pages visibles du Carnet, y compris les leçons, exercices, lectures et musiques. Il se coupe lorsque tu quittes l’application ou verrouilles le profil, puis reprend à ton retour dans ce profil jusqu’à ce que tu coupes la veille. La parole est traitée sur cet appareil, sans enregistrement ni transmission. Tu peux couper la veille à tout moment.'))return;
+  if(ui('voiceSpoken').checked)tessSound.prepare();tessWake.remember(active,true);wake.enable()
  }
  function routeCommand(text,spoken=false){conversationSpoken=spoken;try{voiceCommand(text)}catch(e){commandActive=false;stopTess();ui('voiceStatus').textContent='Tess n’a pas pu traiter la demande. Réessaie.';scheduleWake();}}
  const voice=musicVoice.create({commandPhrases:()=>musicVoice.commandVocabulary((library()?.songs||[]).map(voiceMeta),primaryStudyCatalog().filter(x=>x.g===dailyGrade)),commandKnown:text=>{
@@ -1819,11 +1819,11 @@ const leisure=(()=>{
   else scheduleWake();
   audio.muted=state
  }});
- ui('tessWakePanelStop').onclick=disableWake;
+ ui('tessWakePanelStop').onclick=()=>{tessWake.remember(active,false);disableWake()};
  ui('voiceSpoken').onchange=e=>{if(!e.target.checked){stopTess();scheduleWake()}};
  ui('voiceForm').onsubmit=e=>{e.preventDefault();voice.cancel();const text=ui('voiceText').value.trim();ui('voiceText').value='';if(text)routeCommand(text)};
  box.addEventListener('close',()=>{backgroundPlan=null;conversationSpoken=false;clearVoiceChoices();clearTimeout(handoffTimer);handoff=false;commandActive=false;voice.cancel();stopTess();suggested=null;if(ui('tessWakeButton')&&!document.hidden)scheduleWake();else disableWake()});
- document.addEventListener('visibilitychange',()=>{if(document.hidden){if(tableQuizState){ui('tableQuizAuto').checked=false;tableQuizState.micro.cancel()}disableWake();voice.cancel();stopTess();suggested=null}});
+ document.addEventListener('visibilitychange',()=>{if(document.hidden){if(tableQuizState){ui('tableQuizAuto').checked=false;tableQuizState.micro.cancel()}disableWake();voice.cancel();stopTess();suggested=null}else if(tessWake.preference(active)&&wakeAllowed())wake.enable()});
  document.addEventListener('pagehide',disableWake);
  new MutationObserver(()=>{if(tableQuizState&&!tableQuizState.host.isConnected)stopTableQuiz();if(wake.enabled())scheduleWake()}).observe(main,{childList:true,subtree:false});
  document.addEventListener('tessTutorState',()=>{audio.muted=micActive||tessTutor.busy();if(tessTutor.busy())suspendWake();else scheduleWake()});
@@ -1832,7 +1832,7 @@ const leisure=(()=>{
  new MutationObserver(()=>{if(document.querySelector('header').inert||document.querySelector('header').style.display==='none'){stopTableQuiz();if(wake.enabled())disableWake()}}).observe(document.querySelector('header'),{attributes:true,attributeFilter:['inert','style']});
  new MutationObserver(()=>{if(document.querySelector('#pinPanel')){stopTableQuiz();disableWake();voice.cancel();tessTutor.cancel()}}).observe(document.body,{childList:true});
  tessIndicator.mount({visible:()=>profileLock.canEdit(active)&&!document.querySelector('header').inert&&!document.querySelector('header').hidden&&!document.querySelector('#pinPanel'),toggle:toggleWake,talk:async()=>{if(!profileLock.canEdit(active))return;if(tableQuizState&&!tableQuizState.finished&&tableQuizState.host.isConnected||tessTutor.available()&&!box.open){openAssistant();return}if(!box.open)await open();if(box.open&&owner===active&&!busy)voice.start()}});
- return {open,voiceRequest:async text=>{await open();if(box.open&&owner===active&&!busy)routeCommand(text,true)},openAssistant,toggleWake,stopTableQuiz,readTable,tablesPage,openTable:tableStudy,tableQuiz,studyClass:g=>chooseStudy({grade:g,mode:'exercise',level:null}),transferWake:()=>tessWake.transfer(active,wake.enabled()),restoreWake:()=>{if(tessWake.takeTransfer(active)&&wakeAllowed())wake.enable()},pauseMusic:()=>audio.pause(),close:()=>{voice.cancel();stopTess();box.close()},switchUser,pause:()=>{stopTableQuiz();disableWake();voice.cancel();stopTess();audio.pause()}}
+ return {open,voiceRequest:async text=>{await open();if(box.open&&owner===active&&!busy)routeCommand(text,true)},openAssistant,toggleWake,stopTableQuiz,readTable,tablesPage,openTable:tableStudy,tableQuiz,studyClass:g=>chooseStudy({grade:g,mode:'exercise',level:null}),transferWake:()=>tessWake.transfer(active,wake.enabled()),restoreWake:()=>{const transfer=tessWake.takeTransfer(active);if((transfer||tessWake.preference(active))&&wakeAllowed())wake.enable()},pauseMusic:()=>audio.pause(),close:()=>{voice.cancel();stopTess();box.close()},switchUser,pause:()=>{stopTableQuiz();disableWake();voice.cancel();stopTess();audio.pause()}}
 })()
 </script>
 <section id="offlinePanel" style="margin-top:24px;padding:16px">

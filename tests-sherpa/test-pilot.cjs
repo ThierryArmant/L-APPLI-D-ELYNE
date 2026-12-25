@@ -4,7 +4,7 @@ const sent=[];const bridge={postMessage:s=>sent.push(JSON.parse(s))};
 const context=vm.createContext({StitchNative:bridge,Date,JSON});
 vm.runInContext(read('tess-local-asr.js')+'\nglobalThis.asr=tessRecognition;',context);
 vm.runInContext(read('tess-wake.js')+'\nglobalThis.wake=tessWake;',context);
-assert.equal(context.wake.match('Stitch'),'');assert.equal(context.wake.match('Coucou Stich'),'');assert.equal(context.wake.match('Stitch joue Santa'),'joue Santa');assert.equal(context.wake.match('Tess'),'');assert.equal(context.wake.match('je mange un sandwich'),null);
+assert.equal(context.wake.match('Stitch'),'');assert.equal(context.wake.match('Coucou Stich'),'');assert.equal(context.wake.match('Coco stitu'),'');assert.equal(context.wake.match('Stitch joue Santa'),'joue Santa');assert.equal(context.wake.match('Tess'),'');assert.equal(context.wake.match('je mange un sandwich'),null);
 assert.equal(context.wake.control('Stitch fais dodo'),'sleep');
 const r=new (context.asr.engine())();let started=0,ended=0,result='';
 r.onstart=()=>started++;r.onend=()=>ended++;r.onresult=e=>result=Array.from(e.results,x=>x[0].transcript).join(' ');

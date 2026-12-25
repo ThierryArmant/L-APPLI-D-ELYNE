@@ -26,7 +26,7 @@ jobs:
           bash tests-sherpa/build-android36.sh
       - uses: actions/upload-artifact@v4
         with:
-          name: Mon-Carnet-Stitch-Pilote-2
+          name: Mon-Carnet-Stitch-Pilote-3
           path: out/*
           if-no-files-found: error
           retention-days: 7

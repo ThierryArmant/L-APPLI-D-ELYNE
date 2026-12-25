@@ -2,15 +2,15 @@
 const tessWake=(()=>{
  // Les variantes restent limitées au début de la phrase. Le français
  // confond parfois le prénom court Tess avec « test », « t'es » ou « tèse ».
- const name='(?:tess+e?|tesse|these|theses|tese|thess+e?|thes|tes|tests?|testes?|t[’\']es)';
+ const name='(?:stitch|stich|stitche|stiche|stick|stik|stitu|stitue|tess+e?|tesse|these|theses|tese|thess+e?|thes|tes|tests?|testes?|t[’\']es)';
  const folded=v=>String(v||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim();
  const match=value=>{
   const q=folded(value);
-  const exact=new RegExp('^[\\s\\p{P}]*(?:coucou[\\s,!.?]+)?'+name+'[\\s\\p{P}]*$','iu');
+  const exact=new RegExp('^[\\s\\p{P}]*(?:(?:coucou|coco)[\\s,!.?]+)?'+name+'[\\s\\p{P}]*$','iu');
   if(exact.test(q))return '';
-  const classic=/^[\s\p{P}]*(?:coucou[\s,!.?]+)?(?:tess+e?|tesse|thess+e?)\b[\s\p{P}]*/iu.exec(q);
+  const classic=/^[\s\p{P}]*(?:(?:coucou|coco)[\s,!.?]+)?(?:stitch|stich|stitche|stiche|stick|stik|stitu|stitue|tess+e?|tesse|thess+e?)\b[\s\p{P}]*/iu.exec(q);
   if(classic)return q.slice(classic[0].length).trim();
-  const spoken=new RegExp('^[\\s\\p{P}]*(?:coucou[\\s,!.?]+)?'+name+'[\\s,!.?]+((?:joue|mets|met|lance|ouvre|aide|explique|reste|fais|faire|donne|je veux|je voudrais|bonne nuit|interroge|questionne|apprends|relis|baisse|baisser|diminue|diminuer|monte|monter|augmente|augmenter|moins fort|plus fort|arrete|arrêter|arreter|stop|stoppe|pause|coupe|reprends|continue|suivant|precedent|peux tu|tu peux|pourrais tu|on|retour|quitte|quitter|reviens|revenir|accueil|je|j|montre|affiche)\\b.*)$','iu').exec(q);
+  const spoken=new RegExp('^[\\s\\p{P}]*(?:(?:coucou|coco)[\\s,!.?]+)?'+name+'[\\s,!.?]+((?:joue|mets|met|lance|ouvre|aide|explique|reste|fais|faire|donne|je veux|je voudrais|bonne nuit|interroge|questionne|apprends|relis|baisse|baisser|diminue|diminuer|monte|monter|augmente|augmenter|moins fort|plus fort|arrete|arrêter|arreter|stop|stoppe|pause|coupe|reprends|continue|suivant|precedent|peux tu|tu peux|pourrais tu|on|retour|quitte|quitter|reviens|revenir|accueil|je|j|montre|affiche)\\b.*)$','iu').exec(q);
   return spoken?spoken[1].trim():null;
  };
  // Les commandes de veille sont volontairement précises : une chanson
@@ -60,7 +60,7 @@ const tessWake=(()=>{
      for(let i=e.resultIndex||0;i<e.results.length;i++){
       const part=e.results[i];let tail=null;
       for(let j=0;j<Math.min(5,part.length||1);j++){const candidate=match(part[j]?.transcript);if(candidate!==null){tail=candidate;break}}
-      if(part.isFinal!==false){pendingShort=false;clearTimeout(shortTimer);if(tail===''&&speechActive){pendingShort=true;continue}if(tail!==null&&wakeNow(tail))return;continue}
+      if(part.isFinal!==false){pendingShort=false;clearTimeout(shortTimer);if(tail===''&&speechActive&&!tessRecognition.hasSpeechTiming?.()){pendingShort=true;continue}if(tail!==null&&wakeNow(tail))return;continue}
       // Ne retient qu'un booléen, jamais le contenu des paroles ambiantes.
       pendingShort=tail==='';if(pendingShort)armShort();else clearTimeout(shortTimer);
      }
@@ -88,5 +88,8 @@ const tessWake=(()=>{
  }
  function transfer(profile,enabled){try{if(enabled)sessionStorage.setItem('tessWakeTransfer',JSON.stringify({profile,until:Date.now()+300000}));else sessionStorage.removeItem('tessWakeTransfer')}catch{}}
  function takeTransfer(profile){try{const v=JSON.parse(sessionStorage.getItem('tessWakeTransfer')||'null');sessionStorage.removeItem('tessWakeTransfer');return !!(v&&v.profile===profile&&v.until>Date.now())}catch{return false}}
- return {create,match,control,exerciseControl,transfer,takeTransfer};
+ // Préférence explicite par profil. Aucun son ni texte n'est conservé.
+ function remember(profile,enabled){try{const key='stitch-wake-opt-in:'+profile;if(enabled)localStorage.setItem(key,'1');else localStorage.removeItem(key)}catch{}}
+ function preference(profile){try{return localStorage.getItem('stitch-wake-opt-in:'+profile)==='1'}catch{return false}}
+ return {create,match,control,exerciseControl,transfer,takeTransfer,remember,preference};
 })();
