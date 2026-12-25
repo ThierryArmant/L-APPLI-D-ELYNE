@@ -1,17 +1,22 @@
 /* WAKE_RELEASE_75 — veille locale, opt-in, sans historique de parole. */
 const tessWake=(()=>{
- // Les variantes restent limitées au début de la phrase. Le français
- // confond parfois le prénom court Lilo avec « test », « t'es » ou « tèse ».
- const name='(?:lilou|lilo|stitch|stich|stitche|stiche|stick|stik|stitu|stitue|stch|stitchh|l[’\\x27]?\\s*ilot|tess+e?|tesse|these|theses|tese|thess+e?|thes|tes|tests?|testes?|t[’\']es)';
+ // Les appels explicites restent permis, mais pas les homophones courants.
  const folded=v=>String(v||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim();
+ const normalizeTail=v=>folded(v).toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
  const match=value=>{
-  const q=folded(value);
-  const exact=new RegExp('^[\\s\\p{P}]*(?:(?:coucou|coco|salut|bonjour)[\\s,!.?]+)?'+name+'[\\s\\p{P}]*$','iu');
-  if(exact.test(q))return '';
-  const classic=/^[\s\p{P}]*(?:(?:coucou|coco|salut|bonjour)[\s,!.?]+)?(?:lilou|lilo|stitch|stich|stitche|stiche|stick|stik|stitu|stitue|stch|stitchh|tess+e?|tesse|thess+e?)\b[\s\p{P}]*/iu.exec(q);
-  if(classic)return q.slice(classic[0].length).trim();
-  const spoken=new RegExp('^[\\s\\p{P}]*(?:(?:coucou|coco|salut|bonjour)[\\s,!.?]+)?'+name+'[\\s,!.?]+((?:joue|mets|met|lance|ouvre|aide|explique|reste|fais|faire|donne|je veux|je voudrais|bonne nuit|interroge|questionne|apprends|relis|baisse|baisser|diminue|diminuer|monte|monter|augmente|augmenter|moins fort|plus fort|arrete|arrêter|arreter|stop|stoppe|pause|coupe|reprends|continue|suivant|precedent|peux tu|tu peux|pourrais tu|on|retour|quitte|quitter|reviens|revenir|accueil|je|j|montre|affiche)\\b.*)$','iu').exec(q);
-  return spoken?spoken[1].trim():null;
+  const q=folded(value).replace(/^[\s\p{P}]+/u,'');
+  const greet=/^(?:coucou|coco|salut|bonjour|hey)\b[\s\p{P}]+/iu.exec(q);
+  const rest=greet?q.slice(greet[0].length):q;
+  // « îlot » est un nom commun : seul, il ne suffit pas sans salutation.
+  const strong=/^(?:lilou|lilo|stitch|stich|stitche|stiche|stitu|stitue|stch|stitchh|tess|tesse)(?=$|[\s\p{P}])/iu.exec(rest);
+  const ambiguous=/^(?:l[’']?\s*ilot|stick|stik)(?=$|[\s\p{P}])/iu.exec(rest);
+  const hit=strong||ambiguous;if(!hit)return null;
+  const tail=rest.slice(hit[0].length).replace(/^[\s\p{P}]+|[\s\p{P}]+$/gu,'').trim();
+  if(!tail)return strong||greet?'':null;
+  const t=normalizeTail(tail);
+  // Une demande explicite, pas une phrase qui parle de Lilo à la troisième personne.
+  const addressed=/^(?:joue|mets|met|lance|ouvre|aide|explique|m expliquer|reste|fais|faire|donne|interroge|questionne|apprends|relis|lis|raconte|parle moi|baisse|baisser|diminue|diminuer|monte|monter|augmente|augmenter|moins fort|plus fort|arrete|arreter|stop|stoppe|pause|coupe|reprends|continue|suivant|precedent|peux tu|tu peux|tu sais|pourrais tu|est ce que|c est quoi|c est qui|qu est ce|que veut dire|que signifie|qui est|qui etait|qui a|pourquoi|comment|quel|quelle|quels|quelles|combien|ou est|ou sont|quand|retour|quitte|quitter|reviens|revenir|accueil|montre|affiche|je veux|je voudrais|j aimerais|je ne veux|je ne comprends|j ai pas compris|je n ai pas compris|j ai une question|je suis|j ai fini|je sais pas|je ne sais pas|j en ai marre|on arrete|on reprend|on continue|on passe|on peut|autre chose|ca suffit|bonne nuit|dodo)\b/.test(t);
+  return addressed||control(tail)||dialogueControl(tail)?tail:null;
  };
  // Les commandes de veille sont volontairement précises : une chanson
  // « pour dormir » ne doit jamais couper le microphone.
@@ -85,7 +90,7 @@ const tessWake=(()=>{
     // Seulement pour les variantes explicites de Lilo, attendre une
     // transcription stable. Aucune commande provisoire n'est exécutée.
     let stableName=false;
-    const reliableName=raw=>/^[\s\p{P}]*(?:(?:coucou|coco|salut|bonjour)[\s,!.?]+)?(?:lilou|lilo|stitch|stich|stitche|stiche|stick|stik|stitu|stitue|stch|stitchh)[\s\p{P}]*$/iu.test(folded(raw));
+    const reliableName=raw=>/^[\s\p{P}]*(?:(?:coucou|coco|salut|bonjour)[\s,!.?]+)?(?:lilou|lilo|stitch|stich|stitche|stiche|stitu|stitue|stch|stitchh)[\s\p{P}]*$/iu.test(folded(raw));
     function armShort(ms=local?200:500){clearTimeout(shortTimer);if(speechActive&&!stableName)return;shortTimer=setTimeout(()=>{if(pendingShort&&(!speechActive||stableName))wakeNow('')},speechActive?Math.max(ms,700):ms)}
     function renew(){if(rec!==r||dialogue||!enabled)return;if(speechActive&&Date.now()-started<45000){renewTimer=setTimeout(renew,1500);return}again()}
     function pulse(){clearTimeout(pulseTimer);pulseTimer=setTimeout(()=>{if(rec===r){if(dialogue)nextDialogue=true;again()}},7000)}

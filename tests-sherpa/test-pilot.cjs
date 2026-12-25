@@ -146,7 +146,11 @@ console.log('Tests contexte scolaire, réponses orales et variantes artistes : O
  console.log('Réveil prénom bref sans fin de parole et commande complète : OK');
 })().catch(e=>{console.error(e);process.exitCode=1});
 
-for(const raw of ['Lilo',"l’ilot","l'îlot",'l ilot','Lilot','Bonjour l’îlot'])assert.equal(context.wake.match(raw),'',raw);
+for(const raw of ['Lilo','Lilou','Coucou Lilo','Bonjour l’îlot','Salut Lilo','Coco stitu'])assert.equal(context.wake.match(raw),'',raw);
+for(const raw of ['test','tes','thèse','tests','Stick','Lilo est un personnage','Lilo et Stitch','l’ilot',"l'îlot",'l ilot','Lilot','test ouvre les maths','Lilo est dans le film']) {
+ assert.equal(context.wake.match(raw),null,raw);
+}
+for(const [raw,want] of [['Lilo c’est quoi une planète','c’est quoi une planete'],['Lilo pourquoi Saturne a des anneaux','pourquoi Saturne a des anneaux'],['Lilo stop','stop'],['Lilo j’ai fini','j’ai fini'],['Lilo on passe à autre chose','on passe a autre chose'],['Lilo fais dodo','fais dodo'],['Lilo je ne comprends pas','je ne comprends pas']])assert.equal(context.wake.match(raw),want,raw);
 assert.equal(context.wake.match("L’îlot explique les fractions"),'explique les fractions');
 for(const raw of ['Je visite un îlot',"L’îlot est au milieu de la mer",'un îlot','je mange un sandwich'])assert.equal(context.wake.match(raw),null,raw);
 assert.equal(context.wake.control("L’îlot fais dodo"),'sleep');
