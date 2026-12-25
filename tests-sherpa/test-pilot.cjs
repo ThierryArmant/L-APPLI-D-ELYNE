@@ -126,3 +126,24 @@ console.log('Tests contexte scolaire, réponses orales et variantes artistes : O
  assert.ok(read('tess-tutor.js').includes('state.correction()'));
  console.log('Tests suivi individuel, persistance, révision orale, séparation des profils : OK');
 })();
+
+(async()=>{
+ const events=[],recognizers=[];
+ class Fake {constructor(){recognizers.push(this)}start(){this.onstart?.()}abort(){}stop(){this.onend?.()}}
+ const recognizer={engine:()=>Fake,supported:()=>true,available:async()=>'available',isVosk:()=>false,hasSpeechTiming:()=>true};
+ const env=vm.createContext({tessRecognition:recognizer,setTimeout,clearTimeout,Date});
+ vm.runInContext(read('tess-wake.js')+'\nglobalThis.w=tessWake;',env);
+ const ctl=env.w.create({allowed:()=>true,onWake:x=>events.push(x),onState:()=>{}});
+ const emit=(x,final=false)=>{const r=recognizers.at(-1),part=Object.assign([{transcript:x}],{isFinal:final});r.onresult({resultIndex:0,results:[part]})};
+ ctl.enable();await new Promise(r=>setTimeout(r,5));
+ recognizers.at(-1).onspeechstart();emit('Stich'); // aucun speechend ni final
+ await new Promise(r=>setTimeout(r,750));assert.deepEqual(events,['']);
+ ctl.endDialogue();await ctl.resume();recognizers.at(-1).onspeechstart();emit('Stitch');emit('Stitch ouvre les maths');emit('Stitch ouvre les maths',true);
+ assert.deepEqual(events,['','ouvre les maths']);
+ ctl.endDialogue();await ctl.resume();recognizers.at(-1).onspeechstart();emit('test');await new Promise(r=>setTimeout(r,750));assert.equal(events.length,2);
+ ctl.disable();
+ assert.equal(env.w.match('Bonjour Stich'),'');assert.equal(env.w.match('je mange un sandwich'),null);
+ console.log('Réveil prénom bref sans fin de parole et commande complète : OK');
+})().catch(e=>{console.error(e);process.exitCode=1});
+
+assert.equal(context.wake.match('Lilou'),'');assert.equal(context.wake.match('Lilou ouvre les maths'),'ouvre les maths');assert.equal(context.wake.match('Bonjour Lilou'),'');assert.equal(context.wake.control('Lilou fais dodo'),'sleep');

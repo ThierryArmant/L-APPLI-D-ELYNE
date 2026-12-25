@@ -127,6 +127,10 @@ class MainActivity : AppCompatActivity() {
                     if (!id.matches(Regex("[a-zA-Z0-9-]{1,80}"))) return@addWebMessageListener
                     when (obj.getString("action")) {
                         "start" -> begin(Session(id, reply))
+                        "wakeDiagnostic" -> {
+                            val event = obj.optString("event")
+                            if (event in setOf("candidate-partial", "candidate-short", "candidate-command", "no-match-final", "accepted", "gate-blocked")) Log.d("StitchWake", event)
+                        }
                         "stop" -> if (current?.id == id) halt(current, false)
                         "abort" -> {
                             if (pending?.id == id) pending = null
