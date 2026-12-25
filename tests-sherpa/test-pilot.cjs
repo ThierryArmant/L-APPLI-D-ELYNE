@@ -55,7 +55,7 @@ console.log('Tests contexte scolaire, réponses orales et variantes artistes : O
  class FakeWorker{constructor(){workers.push(this);this.posts=[]}postMessage(m){this.posts.push(m)}terminate(){this.dead=true}emit(d){this.onmessage({data:d})}}
  class FakeAudio{constructor(){this.state='running';this.currentTime=1;this.destination={}}createBuffer(n,length,sr){return {duration:length/sr,copyToChannel(){}}}createGain(){return {gain:{value:1},connect(){}}}createBufferSource(){return {playbackRate:{value:1},connect(){},start(at){this.at=at;nodes.push(this)},stop(){this.stopped=true;this.onended?.()}}}}
  const soundEnv=vm.createContext({document:{hidden:false,addEventListener(){}},window:{AudioContext:FakeAudio},Worker:FakeWorker,location:{href:'https://appassets.androidplatform.net/assets/carnet/index.html'},URL,caches:{open:async()=>({match:async()=>true})},performance,console:{info(){}}});
- vm.runInContext(read('tess-sound.js')+'\nglobalThis.sound=tessSound;',soundEnv);const t=soundEnv.sound,tick=async()=>{for(let i=0;i<8;i++)await Promise.resolve()};
+ vm.runInContext(read('tess-sound.js')+'\nglobalThis.sound=tessSound;',soundEnv);const t=soundEnv.sound,tick=()=>new Promise(resolve=>setImmediate(resolve));
  const pcm=()=>new Float32Array(24).buffer;
  t.speak('Une phrase. Deux phrases.',x=>finished.push(x));await tick();const w=workers[0],id=w.posts.at(-1).id;
  w.emit({type:'chunk',id,sampleRate:24,pcm:pcm()});assert.equal(nodes.length,1);assert.equal(finished.length,0);
