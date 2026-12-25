@@ -47,8 +47,11 @@ Toutes les fiches ont une illustration, dessinée en SVG sur la tablette. Aucune
 ## Entraîneur (`liloExos`)
 Exercices de maths, de français et d'histoire, du CM1 à la 3e. « Interroge-moi en maths », « entraîne-moi sur les équations », « fais-moi un quiz de français » lancent dix questions.
 - Maths et conjugaison : nombres et verbes tirés au hasard, réponse **calculée**. Le modèle de langage n'intervient jamais.
-- Trois niveaux de difficulté par notion ; deux réussites sans aide font monter, une erreur double fait redescendre.
-- Une erreur donne un indice et répète la question ; la deuxième donne la réponse et l'explication. Les notions à revoir (suivi local existant) passent d'abord.
+- Trois paliers par notion. Le palier ne change qu'après cinq questions : 4 ou 5 réussites sans aide font monter, 3 maintiennent, 2 ou moins font redescendre.
+- Une erreur donne un indice et répète la question ; la deuxième donne la réponse et l'explication, puis un exercice inédit du même genre.
+- Erreurs fréquentes : `err:[[résultat, message]]`. Le message n'apparaît que si la réponse est exactement ce résultat (« C'est l'aire. Le périmètre, c'est le tour »). `liloExos.erreur(exercice, réponse)` renvoie ce message ou une chaîne vide.
+- Problèmes de CM, de 6e-5e et de 4e-3e : opération à choisir, données inutiles, étapes, raisonnement à l'envers.
+- Pour un autre moteur de séries : `liloExos.themes()`, `fabrique(titre, palier)`, `juge(exercice, réponse)`, `erreur(…)`, `attendu(exercice)`. Les notions à revoir (suivi local existant) passent d'abord.
 - Réponses acceptées : chiffres ou lettres, « moins 3 », « 2,5 » ou « deux virgule cinq », « 3/4 » ou « trois quarts », `5x + 3` ou « cinq x plus trois », numéro ou texte d'un choix.
 - Conjugaison à l'oral : si le son est juste mais l'écriture différente, la réponse est validée et l'orthographe montrée.
 - `createSession().exercice(profil)` renvoie l'exercice en cours ; `quiz:true` reste vrai pendant la série.

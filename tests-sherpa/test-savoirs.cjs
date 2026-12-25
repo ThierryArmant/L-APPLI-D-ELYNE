@@ -40,7 +40,7 @@ for(const [q,n] of S.confidences){const r=K.createSession().answer(q,'CM2',1);ve
  assert.ok(n>500)}
 // Entraîneur : tous les exercices, à tous les niveaux, avec des nombres tirés au hasard (tirage reproductible).
 {const X=env.X;let g=20261225;X.hasard(()=>(g=(g*16807)%2147483647)/2147483647);
- const titres=new Set(K.toutes.map(c=>c.title));let n=0,calculs=0;
+ const titres=new Set(K.toutes.map(c=>c.title));let n=0,calculs=0,types=0;
  const lettres=v=>String(v).replace('.',' virgule ').replace(/^-/,'moins ');
  for(const th of X.themes()){verifie(titres.has(th.t),'exercice sans fiche : '+th.t);
   for(let l=0;l<3;l++)for(let k=0;k<60;k++){const it=X.fabrique(th.t,l),bon=X.attendu(it);n++;
@@ -51,16 +51,21 @@ for(const [q,n] of S.confidences){const r=K.createSession().answer(q,'CM2',1);ve
    else if(typeof it.a==='string'){oui(it.a);oui('c’est '+it.a)}
    else if(typeof it.a==='object'){oui(it.a.d===1?String(it.a.n):it.a.n+'/'+it.a.d);oui(bon.replace(/ \(.*/,''));if(it.a.d>1)oui(it.a.n+' sur '+it.a.d);non('99 sur 98');if(it.irr)verifie(X.juge(it,2*it.a.n+' sur '+2*it.a.d)==='simplifie','simplifier : '+it.q)}
    else{oui(String(it.a));oui(bon);oui(lettres(it.a));oui('ça fait '+bon);non(String(it.a+1));if(it.a)non(String(-it.a))}
+   for(const [v,m] of it.err||[]){const b=typeof it.a==='object'?it.a.n/it.a.d:it.a;if(Math.abs(v-b)>1e-9&&Number.isInteger(v)&&v>=0){verifie(X.juge(it,String(v))==='non'&&!!X.erreur(it,String(v)),'erreur type muette : '+it.q+' / '+v);types++}verifie(!!m,'message vide')}
+   if(typeof it.a==='number')verifie(X.erreur(it,String(it.a))==='','bonne réponse signalée comme erreur : '+it.q);
    // Recalcul indépendant à partir de l'énoncé lu par l'enfant.
    const m=it.q.replace(/\((moins [\d,]+)\)/g,'$1').match(/^Combien font (moins )?([\d ,]+?) (plus|moins|fois|divisé par) (moins )?([\d ,]+?) \?$/);
    if(m){const v=(s,x)=>(s?-1:1)*Number(x.replace(/ /g,'').replace(',','.')),a=v(m[1],m[2]),b=v(m[4],m[5]),r={plus:a+b,moins:a-b,fois:a*b,'divisé par':a/b}[m[3]];calculs++;verifie(Math.abs(r-it.a)<1e-6,'calcul faux : '+it.q+' → '+it.a)}
   }}
- assert.ok(n>10000&&calculs>1000,'exercices contrôlés : '+n+' / '+calculs);
+ assert.ok(types>1500,'erreurs types : '+types);assert.ok(n>10000&&calculs>1000,'exercices contrôlés : '+n+' / '+calculs);
  // Une série complète se joue du début à la fin, dans chaque matière et chaque classe.
  for(const g of ['CM1','CM2','6e','5e','4e','3e'])for(const m of ['maths','français','histoire'])for(let tour=0;tour<40;tour++){const s=K.createSession();let r=s.answer('interroge moi en '+m,g,1),k=0;
   verifie(r?.quiz===true&&/dix questions/.test(r.text),'série : '+m+' '+g+' → '+r?.text);
   while(s.activeQuiz(1)&&k++<12){const x=s.exercice(1);r=s.answer(k%4===0?'je ne sais pas':X.attendu(x).replace(/ \(.*/,''),g,1);if(k%4===0){verifie(!!r?.text,'indice muet');r=s.answer(X.attendu(x).replace(/ \(.*/,''),g,1)}verifie(/Bravo/.test(r?.text||''),'série interrompue : '+m+' '+g+' : '+x.q+' → '+X.attendu(x)+' → '+r?.text)}
   verifie(/10 questions sur 10/.test(r?.text||''),'fin de série : '+m+' '+g+' → '+r?.text)}
+ // Cinq questions au même palier, puis montée ; après un échec, un exercice analogue.
+ {const s=K.createSession();s.answer('entraîne moi sur les équations','4e',1);const vus=[];for(let k=0;k<10;k++){const x=s.exercice(1);vus.push(x.l);s.answer(X.attendu(x),'4e',1)}const d=vus[0],m=Math.min(2,d+1);assert.deepEqual(vus,[d,d,d,d,d,m,m,m,m,m],'paliers : '+vus)}
+ {const s=K.createSession();s.answer('entraîne moi sur les fractions','5e',1);const a=s.exercice(1);s.answer('97','5e',1);const r=s.answer('98','5e',1),b=s.exercice(1);assert.match(r.text,/même genre/);assert.ok(b.t===a.t&&b.l===a.l&&b.q!==a.q&&b.reprise)}
  // Deux erreurs : la réponse est donnée, avec l'explication.
  {const s=K.createSession();s.answer('entraîne moi sur les équations','4e',1);const x=s.exercice(1);assert.match(s.answer('9999','4e',1).text,/Essaie encore/);const r=s.answer('9999','4e',1).text;verifie(r.includes(x.s)&&r.includes('La réponse était'),'correction : '+r)}
  X.hasard()}
