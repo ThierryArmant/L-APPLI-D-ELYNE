@@ -13,7 +13,7 @@ import java.io.FileOutputStream
 class LiloStore(filesDir: File) {
     private val root=File(filesDir,"lilo-data-v1").apply { mkdirs() }
     private val states=File(root,"state").apply { mkdirs() }
-    private val keyPattern=Regex("(?:carnetCM2[0-3]?|carnetCollege-v1\\.profile\\.[0-3]|cm2(?:Name|Avatar|Image)[0-3]?|themeCM[0-3]|airyReading[0-3]|voixMute|classic:[0-3]:[a-zA-Z0-9._-]{1,120}|bd:[0-3]:[a-zA-Z0-9._-]{1,120})")
+    private val keyPattern=Regex("(?:carnetCM2[0-3]?|carnetCollege-v1\\.profile\\.[0-3]|cm2(?:Name|Avatar|Image)[0-3]?|themeCM[0-3]|airyReading[0-3]|voixMute|stitch:progress:v1|lilo:learning:v1:[0-3]|classic:[0-3]:[a-zA-Z0-9._-]{1,120}|bd:[0-3]:[a-zA-Z0-9._-]{1,120})")
     private val filePattern=Regex("[a-f0-9]{64}")
     private fun profile(o:JSONObject):File {
         val n=o.getInt("profile");require(n in 0..3)

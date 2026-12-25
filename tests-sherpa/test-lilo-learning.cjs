@@ -1,0 +1,16 @@
+const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm'),path=require('node:path');
+const root=process.argv[2]||'.',data=new Map(),storage={getItem:k=>data.get(k)??null,setItem:(k,v)=>data.set(k,v)},env=vm.createContext({localStorage:storage});
+vm.runInContext(fs.readFileSync(path.join(root,'lilo-learning.js'),'utf8')+'\nglobalThis.L=liloLearning;',env);
+let now=new Date(2026,0,1,12).getTime(),saves=[];const m=env.L.create({storage,clock:()=>now,backup:(k,v)=>saves.push([k,v])});
+const add=(ok,solo,p=0)=>m.record(p,'CM2','Mathématiques','Fractions',ok,solo);
+add(false,false);assert.equal(m.review(0,'CM2')[0].topic,'Fractions');assert.equal(m.review(1,'CM2').length,0);
+add(true,false);assert.equal(m.review(0,'CM2').length,1);add(true,true);assert.equal(m.review(0,'CM2').length,0);
+for(let i=0;i<20;i++)add(true,true);
+let row=m.snapshot(0).rows[0];assert.equal(row.stage,0);assert.equal(row.streak,1);
+now+=86400000;assert.equal(m.review(0,'CM2').length,1);add(true,true);row=m.snapshot(0).rows[0];assert.equal(row.stage,1);assert.equal(m.review(0,'CM2').length,0);
+now+=3*86400000;assert.equal(m.review(0,'CM2').length,1);add(true,true);assert.equal(m.snapshot(0).rows[0].stage,2);
+assert.equal(m.weekly(0,'CM2').attempts,25);assert.equal(m.weekly(0,'CM2').activeDays,3);
+add(false,false);assert.equal(m.snapshot(0).rows[0].stage,0);assert.equal(m.review(0,'CM2').length,1);
+m.record(1,'CM2','Mathématiques','Division',true,true);m.clear(0,['CM2']);assert.equal(m.weekly(0,'CM2').attempts,0);assert.equal(m.weekly(1,'CM2').attempts,1);
+data.set('stitch:progress:v1',JSON.stringify({p0:[{grade:'CM2',subject:'Sciences',topic:'Terre',recent:['R'],at:now}]}));assert.equal(m.review(0,'CM2')[0].topic,'Terre');assert.equal(m.weekly(0,'CM2').attempts,0);
+assert(saves.every(([k,v])=>/^lilo:learning:v1:[01]$/.test(k)&&!v.includes('transcription')));console.log('Révisions espacées, erreurs, autonomie, bilan 7 jours, profils, ancien historique : OK');

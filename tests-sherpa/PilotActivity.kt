@@ -33,12 +33,14 @@ private const val HOME = "https://appassets.androidplatform.net/assets/lilo-star
 private const val MIC = 200
 private const val PICK = 201
 private const val AI_PICK = 202
+private const val EXPORT_PICK = 203
 private const val AI_SHA256 = "9ed150d4367e68df0ac8e1540f6ddc65b42d0ee26378329d1ecbca60f93fc5f8"
 
 class MainActivity : AppCompatActivity() {
     private lateinit var web: WebView
     private val localStore by lazy { LiloStore(filesDir) }
     private val storeWorker = Executors.newSingleThreadExecutor()
+    private var exportRequest: Triple<String,String,JavaScriptReplyProxy>? = null
     private val worker = Executors.newSingleThreadExecutor()
     private val aiWorker = Executors.newSingleThreadExecutor()
     private val resident = LiloResident()
@@ -191,6 +193,13 @@ class MainActivity : AppCompatActivity() {
                 val obj=try{JSONObject(raw)}catch(_:Exception){return@addWebMessageListener}
                 val id=obj.optString("id")
                 if(!id.matches(Regex("[a-zA-Z0-9-]{1,80}")))return@addWebMessageListener
+                if(obj.optString("action")=="exportJson"){
+                    val name=obj.optString("filename");val value=obj.optString("value")
+                    fun fail(){try{reply.postMessage(JSONObject().put("id",id).put("status","error").toString())}catch(_:Exception){}}
+                    if(exportRequest!=null||!name.matches(Regex("[a-zA-Z0-9_-]{1,80}\\.json"))||value.length !in 2..2000000){fail();return@addWebMessageListener}
+                    try{JSONObject(value);exportRequest=Triple(id,value,reply);startActivityForResult(Intent(Intent.ACTION_CREATE_DOCUMENT).apply{addCategory(Intent.CATEGORY_OPENABLE);type="application/json";putExtra(Intent.EXTRA_TITLE,name)},EXPORT_PICK)}catch(_:Exception){exportRequest=null;fail()}
+                    return@addWebMessageListener
+                }
                 storeWorker.execute {
                     val answer=try{localStore.handle(obj)}catch(_:Exception){JSONObject().put("id",id).put("status","error")}
                     runOnUiThread { try {reply.postMessage(answer.toString())}catch(_:Exception){} }
@@ -203,6 +212,17 @@ class MainActivity : AppCompatActivity() {
     @Deprecated("Compatibility with the file picker")
     override fun onActivityResult(requestCode: Int, resultCode: Int, data: Intent?) {
         super.onActivityResult(requestCode, resultCode, data)
+        if (requestCode == EXPORT_PICK) {
+            val request=exportRequest;exportRequest=null
+            if(request!=null){
+                val uri=data?.data
+                storeWorker.execute {
+                    val saved=try{if(resultCode==Activity.RESULT_OK&&uri!=null){contentResolver.openOutputStream(uri,"wt")?.use{it.write(request.second.toByteArray(Charsets.UTF_8));true}?:false}else false}catch(_:Exception){false}
+                    runOnUiThread{try{request.third.postMessage(JSONObject().put("id",request.first).put("status","ok").put("saved",saved).toString())}catch(_:Exception){}}
+                }
+            }
+            return
+        }
         if (requestCode == AI_PICK) {
             val request=aiPicker; aiPicker=null
             if (request!=null) {
