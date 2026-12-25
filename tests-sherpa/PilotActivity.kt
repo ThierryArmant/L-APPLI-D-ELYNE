@@ -51,7 +51,7 @@ class MainActivity : AppCompatActivity() {
     private var pending: Session? = null
     private var current: Session? = null
     @Volatile private var foreground = false
-    private class Session(val id: String, val reply: JavaScriptReplyProxy, val language: String = "fr") {
+    private class Session(val id: String, val reply: JavaScriptReplyProxy, val language: String = "fr", val wake: Boolean = false) {
         @Volatile var stop = false
         @Volatile var abort = false
         @Volatile var record: AudioRecord? = null
@@ -131,7 +131,7 @@ class MainActivity : AppCompatActivity() {
                     when (obj.getString("action")) {
                         "start" -> {
                             val lang = obj.optString("lang", "fr").lowercase().substringBefore('-')
-                            if (lang in setOf("fr","en","es")) begin(Session(id, reply, lang))
+                            if (lang in setOf("fr","en","es")) begin(Session(id, reply, lang,obj.optBoolean("wake",false)))
                         }
                         "wakeDiagnostic" -> {
                             val event = obj.optString("event")
@@ -356,7 +356,7 @@ class MainActivity : AppCompatActivity() {
                 if (s.stop) return@execute
                 require(audio.recordingState == AudioRecord.RECORDSTATE_RECORDING)
                 send(s,"start")
-                Log.d("StitchASR", "session start id=${s.id}")
+                Log.d("StitchASR", "session start id=${s.id} mode="+(if(s.wake) "wake" else "dialogue"))
                 var lastPulse = SystemClock.elapsedRealtime()
                 var lastLog = lastPulse
                 var received = 0L
@@ -387,7 +387,7 @@ class MainActivity : AppCompatActivity() {
                     val endpoint = recognizer.isEndpoint(online)
                     val result = recognizer.getResult(online).text.trim()
                     if (endpoint) {
-                        if (result.isNotEmpty()) { finals++; if (speechEndedAt > 0) Log.d("StitchASR", "final after silence ms=${SystemClock.elapsedRealtime() - speechEndedAt}"); send(s,"final",result) }
+                        if (result.isNotEmpty()) { finals++; if(s.wake){ val folded=java.text.Normalizer.normalize(result.lowercase(),java.text.Normalizer.Form.NFD).replace(Regex("\\p{M}+"),"").replace(Regex("[^a-z0-9]+")," ").trim(); val candidate=Regex("^(?:(?:bonjour|salut|coucou|coco) )?(?:lilo|lilou|l ilot|lilot|stitch|stich)(?:$| (?:explique|aide|ouvre|donne|interroge|joue|mets|lance|fais|reste)\\b)").containsMatchIn(folded); Log.d("StitchWake","native-final "+(if(candidate) "candidate" else "other")) }; if (speechEndedAt > 0) Log.d("StitchASR", "final after silence ms=${SystemClock.elapsedRealtime() - speechEndedAt}"); send(s,"final",result) }
                         recognizer.reset(online); last = ""
                     } else if (result != last && result.isNotEmpty()) {
                         last = result; send(s,"partial",result)

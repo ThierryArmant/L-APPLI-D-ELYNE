@@ -2,10 +2,10 @@
 const tessRecognition=(()=>{
  let active=null,seq=0;
  const native=globalThis.StitchNative;
- const send=(action,id,lang)=>native?.postMessage(JSON.stringify({action,id,...(lang?{lang}: {})}));
+ const send=(action,id,lang,wake=false)=>native?.postMessage(JSON.stringify({action,id,...(lang?{lang,wake}: {})}));
  class Recognition {
   constructor(){this.processLocally=true;this.lang='fr-FR';this.continuous=true;this.interimResults=true;this.maxAlternatives=1;this.wakeKeyword=false;this._id='';this._finals=[];}
-  start(){if(active){active.abort()}this._id=Date.now().toString(36)+'-'+(++seq);this._finals=[];active=this;send('start',this._id,this.lang)}
+  start(){if(active){active.abort()}this._id=Date.now().toString(36)+'-'+(++seq);this._finals=[];active=this;send('start',this._id,this.lang,this.wakeKeyword)}
   stop(){if(active===this)send('stop',this._id)}
   abort(){if(active!==this)return;active=null;send('abort',this._id);this._finals=[]}
   _event(m){

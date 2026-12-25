@@ -2,7 +2,7 @@
 const tessWake=(()=>{
  // Les variantes restent limitées au début de la phrase. Le français
  // confond parfois le prénom court Tess avec « test », « t'es » ou « tèse ».
- const name='(?:lilou|lilo|stitch|stich|stitche|stiche|stick|stik|stitu|stitue|stch|stitchh|tess+e?|tesse|these|theses|tese|thess+e?|thes|tes|tests?|testes?|t[’\']es)';
+ const name='(?:lilou|lilo|stitch|stich|stitche|stiche|stick|stik|stitu|stitue|stch|stitchh|l[’\\x27]?\\s*ilot|tess+e?|tesse|these|theses|tese|thess+e?|thes|tes|tests?|testes?|t[’\']es)';
  const folded=v=>String(v||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim();
  const match=value=>{
   const q=folded(value);
@@ -16,7 +16,7 @@ const tessWake=(()=>{
  // Les commandes de veille sont volontairement précises : une chanson
  // « pour dormir » ne doit jamais couper le microphone.
  function control(value){
-  const q=String(value||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim().replace(/^(?:coucou )?(?:lilou|lilo|stitch|stich|stitche|stiche|stick|stik|tess|tesse)\b\s*/,'').replace(/\s+(?:s il te plait|merci)$/,'');
+  const q=String(value||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim().replace(/^(?:coucou )?(?:lilou|lilo|l ilot|lilot|stitch|stich|stitche|stiche|stick|stik|tess|tesse)\b\s*/,'').replace(/\s+(?:s il te plait|merci)$/,'');
   if(/^(?:dodo|fais dodo|va dormir|endors toi|bonne nuit|coupe (?:la veille|le micro)|arrete (?:la veille|le micro))$/.test(q))return 'sleep';
   if(/^(?:veille|reste en veille|mets toi en veille|active la veille|reste a l ecoute|reste eveillee|reveille toi|ecoute moi)$/.test(q))return 'standby';
   return null;
@@ -25,7 +25,7 @@ const tessWake=(()=>{
  // ou la musique en dehors du contexte auquel l'enfant s'adresse.
  function exerciseControl(value){
   if(match(value)==='')return 'call';
-  const q=folded(value).toLowerCase().replace(/[^a-z0-9]+/g,' ').trim().replace(/^(?:coucou )?(?:lilou|lilo|stitch|stich|stitche|stiche|stick|stik|tess|tesse|test|tests|teste|tes|these|theses|t es) +/,'').replace(/ (?:s il te plait|merci|stp)$/,'');
+  const q=folded(value).toLowerCase().replace(/[^a-z0-9]+/g,' ').trim().replace(/^(?:coucou )?(?:lilou|lilo|l ilot|lilot|stitch|stich|stitche|stiche|stick|stik|tess|tesse|test|tests|teste|tes|these|theses|t es) +/,'').replace(/ (?:s il te plait|merci|stp)$/,'');
   if(/^(?:accueil|retour|retour (?:a l |a |au )?accueil|(?:reviens|revenir|retourne|retourner|va|aller) (?:a l |a |au )?accueil|(?:reviens|retourne|va) (?:au |a la )?(?:menu|page principale)|(?:je veux )?(?:sortir|quitter|revenir a l accueil)|toutes les matieres|je veux faire autre chose)$/.test(q))return 'home';
   if(/^(?:pause|une pause|fais (?:une )?pause|faire une pause|(?:je veux|j aimerais|on peut|est ce qu on peut) (?:faire|prendre) une pause|je suis fatiguee?)$/.test(q))return 'pause';
   if(/^(?:stop|arrete|arreter|on arrete|on s arrete|arrete moi|arrete (?:l |cet |les )?(?:interrogation|exercice|exercices)|arrete de (?:m interroger|me poser des questions)|ne m interroge plus|je veux arreter(?: l exercice| les exercices)?|j en ai assez|j en ai marre|je ne veux plus (?:repondre|faire (?:cet |l )exercice)|je ne veux plus travailler|ca suffit|quitte (?:l |cet )?exercice|sortir de (?:l |cet )?exercice|sors de la|fin de l exercice)$/.test(q))return 'exit';
@@ -87,14 +87,14 @@ const tessWake=(()=>{
     r.onheartbeat=()=>{if(rec===r&&native)pulse()};
     r.onstart=()=>{if(rec===r){clearTimeout(watchdog);if(native)pulse();if(dialogue){show('dialogue','🎙 Dialogue actif · Je t’écoute.');dialogueTimer=setTimeout(expireDialogue,12000)}else {show('on','🎙 Veille locale active · dis « Tess ».');if(native)renewTimer=setTimeout(renew,20000)}}};
     r.onresult=e=>{
-     if(rec!==r||!enabled||!allowed())return;
+     if(rec!==r||!enabled)return;if(!allowed()){if(!dialogue)diag('gate-blocked');return}
      if(dialogue){const results=Array.from(e.results||[]);const text=results.map(x=>String(x?.[0]?.transcript||'').trim()).filter(Boolean).join(' ');if(!text)return;latest=text;if(results.length&&results.every(x=>x.isFinal===true)){wakeNow(dialogueText(latest));return}if(!speechActive)armDialogue();return}
      for(let i=e.resultIndex||0;i<e.results.length;i++){
       const part=e.results[i];let tail=null,reliable=false;
       for(let j=0;j<Math.min(5,part.length||1);j++){const raw=part[j]?.transcript,candidate=match(raw);if(candidate!==null){tail=candidate;reliable=reliableName(raw);break}}
       if(part.isFinal!==false){pendingShort=false;stableName=false;clearTimeout(shortTimer);diag(tail===null?'no-match-final':tail===''?'candidate-short':'candidate-command');if(tail===''&&speechActive&&!tessRecognition.hasSpeechTiming?.()){pendingShort=true;continue}if(tail!==null&&wakeNow(tail))return;continue}
       // Ne retient qu'un booléen, jamais le contenu des paroles ambiantes.
-      pendingShort=tail==='';stableName=pendingShort&&reliable;if(pendingShort){diag('candidate-partial');armShort()}else clearTimeout(shortTimer);
+      pendingShort=tail===''&&reliable;stableName=pendingShort;if(pendingShort){diag('candidate-partial');armShort()}else clearTimeout(shortTimer);
      }
     };
     r.onspeechstart=()=>{speechActive=true;pendingShort=false;stableName=false;quietSince=0;clearTimeout(shortTimer);if(dialogue){clearTimeout(dialogueTimer);dialogueTimer=setTimeout(expireDialogue,30000)}};

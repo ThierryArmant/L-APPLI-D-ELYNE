@@ -91,7 +91,7 @@ for folder in ('audio','bd','classics'):
 for p in assets.iterdir():
     if p.suffix in ('.js','.html') and p.name!='sw.js':
         s=p.read_text()
-        s=re.sub(r'\bTess\b(?![-\w])','Stitch',s)
+        s=re.sub(r'\b(?:Tess|Stitch)\b(?![-\w])','Lilo',s)
         p.write_text(s)
 shutil.copy2(root/'tests-sherpa/pilot-asr.js',assets/'tess-local-asr.js')
 p=assets/'tess-wake.js';s=p.read_text()
@@ -110,11 +110,11 @@ p.write_text(s)
 # Le code HTML conserve ses ressources et contrôles locaux.
 # Interdiction réseau au niveau du manifeste et de la WebView.
 p=Path('app/build.gradle');s=p.read_text().replace('fr.carnet.test.sherpa','fr.carnet.elyne')
-s=s.replace('versionCode 20261209','versionCode 20261226').replace('versionName "2.0.4"','versionName "2.0.4-natif12"')
+s=s.replace('versionCode 20261209','versionCode 20261227').replace('versionName "2.0.4"','versionName "2.0.4-natif13"')
 s=s.replace('dependencies {',"dependencies {\n    implementation 'androidx.webkit:webkit:1.12.1'")
 s=s.replace('android {', "android {\n    packagingOptions { jniLibs { useLegacyPackaging = true; keepDebugSymbols += ['**/libstitch_llama_cli.so'] } }\n",1)
 p.write_text(s)
-p=Path('app/src/main/AndroidManifest.xml');s=p.read_text().replace('Tess - Essai Sherpa','Mon carnet - Stitch').replace('@mipmap/ic_launcher_round','@drawable/carnet_icon').replace('@mipmap/ic_launcher','@drawable/carnet_icon')
+p=Path('app/src/main/AndroidManifest.xml');s=p.read_text().replace('Tess - Essai Sherpa','Mon carnet - Lilo').replace('@mipmap/ic_launcher_round','@drawable/carnet_icon').replace('@mipmap/ic_launcher','@drawable/carnet_icon')
 p.write_text(s)
 icon=Path('app/src/main/res/drawable-nodpi')
 icon.mkdir(parents=True,exist_ok=True)

@@ -12,7 +12,7 @@ r.start();const id=sent.at(-1).id;
 const evt=(type,text='')=>bridge.onmessage({data:JSON.stringify({id,type,text})});
 evt('start');evt('partial','joue');evt('final','joue Santa');r.stop();evt('end');
 assert.equal(started,1);assert.equal(ended,1);assert.equal(result,'joue Santa');assert.equal(sent.at(-1).action,'stop');
-const standby=new (context.asr.engine())();standby.wakeKeyword=true;let seen=[];let pulses=0;standby.onheartbeat=()=>pulses++;standby.onresult=e=>seen.push(Array.from(e.results,x=>x[0].transcript));standby.start();const sid=sent.at(-1).id;for(const [type,text] of [['final','musique ambiante'],['heartbeat',''],['final','Stitch']])bridge.onmessage({data:JSON.stringify({id:sid,type,text})});assert.deepEqual(seen,[['musique ambiante'],['Stitch']]);assert.equal(pulses,1);standby.abort();
+const standby=new (context.asr.engine())();standby.wakeKeyword=true;let seen=[];let pulses=0;standby.onheartbeat=()=>pulses++;standby.onresult=e=>seen.push(Array.from(e.results,x=>x[0].transcript));standby.start();assert.equal(sent.at(-1).wake,true);const sid=sent.at(-1).id;for(const [type,text] of [['final','musique ambiante'],['heartbeat',''],['final','Stitch']])bridge.onmessage({data:JSON.stringify({id:sid,type,text})});assert.deepEqual(seen,[['musique ambiante'],['Stitch']]);assert.equal(pulses,1);standby.abort();
 console.log('Tests pont natif, dialogues et réveil Stitch : OK');
 
 (async()=>{
@@ -146,6 +146,10 @@ console.log('Tests contexte scolaire, réponses orales et variantes artistes : O
  console.log('Réveil prénom bref sans fin de parole et commande complète : OK');
 })().catch(e=>{console.error(e);process.exitCode=1});
 
+for(const raw of ['Lilo',"l’ilot","l'îlot",'l ilot','Lilot','Bonjour l’îlot'])assert.equal(context.wake.match(raw),'',raw);
+assert.equal(context.wake.match("L’îlot explique les fractions"),'explique les fractions');
+for(const raw of ['Je visite un îlot',"L’îlot est au milieu de la mer",'un îlot','je mange un sandwich'])assert.equal(context.wake.match(raw),null,raw);
+assert.equal(context.wake.control("L’îlot fais dodo"),'sleep');
 assert.equal(context.wake.match('Lilou'),'');assert.equal(context.wake.match('Lilou ouvre les maths'),'ouvre les maths');assert.equal(context.wake.match('Bonjour Lilou'),'');assert.equal(context.wake.control('Lilou fais dodo'),'sleep');
 
 ;(()=>{
