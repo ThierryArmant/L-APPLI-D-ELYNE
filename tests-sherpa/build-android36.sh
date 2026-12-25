@@ -74,6 +74,17 @@ p.write_text(s)
 main='app/src/main/java/com/k2fsa/sherpa/onnx/MainActivity.kt'
 replace(main,[('val type = 0','val type = 7'),('    private fun onclick() {','    override fun onPause() {\n        if (isRecording) onclick()\n        super.onPause()\n    }\n\n    private fun onclick() {'),('setContentView(R.layout.activity_main)','setContentView(R.layout.activity_main)\n        androidx.core.view.ViewCompat.setOnApplyWindowInsetsListener(findViewById(android.R.id.content)) { view, insets ->\n            val bars = insets.getInsets(androidx.core.view.WindowInsetsCompat.Type.systemBars())\n            view.setPadding(bars.left,bars.top,bars.right,bars.bottom)\n            insets\n        }')])
 PY
+# JNI wrapper compiled against the exact release used by the bundled libraries.
+git clone --depth 1 --branch b13709 https://github.com/ggml-org/llama.cpp.git /tmp/lilo-llama-source
+NDK="${ANDROID_HOME}/ndk/27.2.12479018"
+CXX="$NDK/toolchains/llvm/prebuilt/linux-x86_64/bin/aarch64-linux-android28-clang++"
+test -x "$CXX"
+LIBDIR="$(pwd)/app/src/main/jniLibs/arm64-v8a"
+"$CXX" -std=c++17 -O2 -fPIC -shared \
+  -I/tmp/lilo-llama-source/include -I/tmp/lilo-llama-source/ggml/include \
+  "$ROOT/tests-sherpa/lilo-resident.cpp" -L"$LIBDIR" -lllama -lggml -lggml-base \
+  -Wl,--no-undefined -Wl,-z,max-page-size=16384 -o "$LIBDIR/liblilo_resident.so"
+cp "$ROOT/tests-sherpa/LiloResident.kt" app/src/main/java/com/k2fsa/sherpa/onnx/
 # Le carnet et son moteur natif sont embarqués dans le même APK.
 export ROOT
 python3 - <<'PY'
@@ -146,6 +157,9 @@ node "$ROOT/tests-sherpa/test-dialogue.cjs" "$(pwd)/app/src/main/assets/carnet"
 node "$ROOT/tests-sherpa/test-lilo-guided.cjs" "$(pwd)/app/src/main/assets/carnet"
 node "$ROOT/tests-sherpa/test-native-update.cjs" "$(pwd)/app/src/main/assets/carnet"
 node "$ROOT/tests-sherpa/test-pilot.cjs" "$(pwd)/app/src/main/assets/carnet"
+if [[ -f "$ROOT/tests-sherpa/test-lilo-conversation.cjs" ]]; then
+  node "$ROOT/tests-sherpa/test-lilo-conversation.cjs" "$(pwd)/app/src/main/assets/carnet"
+fi
 chmod +x gradlew
 ./gradlew --no-daemon :app:assembleDebug
 mkdir -p "$ROOT/out"
