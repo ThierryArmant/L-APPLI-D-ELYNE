@@ -8,7 +8,7 @@ const enLegacyPhrases=["Hello!", "How are you?", "I am fine, thank you.", "How o
 let enSpeechTicket=0,enPrivateAudio=null,enPrivateURL=null;
 let enRecognition=null,enRecorder=null,enStream=null,enRecordTimer=null,enPlaybackURL=null,enRecordAudio=null;
 let enLocalSpeaking=false;
-const bundledLanguageVoice=locale=>['en-GB','en-US','es-ES','es-MX'].includes(locale);
+const bundledLanguageVoice=locale=>['fr-FR','en-GB','en-US','es-ES','es-MX'].includes(locale);
 function enStop(){
  if(enLocalSpeaking&&typeof tessSound!=='undefined'){enLocalSpeaking=false;tessSound.stop()}
  enSpeechTicket++;if(enPrivateAudio){enPrivateAudio.pause();enPrivateAudio=null}if(enPrivateURL){URL.revokeObjectURL(enPrivateURL);enPrivateURL=null}
@@ -21,14 +21,14 @@ function enStop(){
 }
 const LANG_ACCENTS={en:[['en-GB','Royaume-Uni'],['en-US','États-Unis']],es:[['es-ES','Espagne'],['es-MX','Mexique'],['es-AR','Argentine'],['es-CO','Colombie']]};
 function languageNormalize(value,lang){return lang==='es'?String(value).normalize('NFC').toLowerCase().replace(/[¡!¿?.,;:]/g,'').trim().replace(/\s+/g,' '):enNormalize(value)}
-function languageAccent(lang){const choices=LANG_ACCENTS[lang]||LANG_ACCENTS.en;let saved;try{saved=localStorage.getItem('elyne-accent-'+lang)}catch{}return choices.some(v=>v[0]===saved)?saved:choices[0][0]}
+function languageAccent(lang){if(lang==='fr')return 'fr-FR';const choices=LANG_ACCENTS[lang]||LANG_ACCENTS.en;let saved;try{saved=localStorage.getItem('elyne-accent-'+lang)}catch{}return choices.some(v=>v[0]===saved)?saved:choices[0][0]}
 function languageVoice(voices,locale){const code=locale.toLowerCase();return voices.filter(v=>v.localService===true&&v.lang.replace('_','-').toLowerCase()===code).sort((a,b)=>Number(/female|woman|femme|mujer/i.test(b.name||''))-Number(/female|woman|femme|mujer/i.test(a.name||'')))[0]}
 function languageSetAccent(lang,value){if(!LANG_ACCENTS[lang]?.some(v=>v[0]===value))return;enStop();try{localStorage.setItem('elyne-accent-'+lang,value)}catch{}}
 function languageAccentSelect(lang){return '<label>Accent <select onchange="languageSetAccent(\''+lang+'\',this.value)">'+LANG_ACCENTS[lang].map(([value,label])=>'<option value="'+value+'"'+(languageAccent(lang)===value?' selected':'')+'>'+label+'</option>').join('')+'</select></label>'}
-async function enSay(txt,slow=false,host){
+async function enSay(txt,slow=false,host,overrideLang){
  const status=host?.querySelector('.enStatus');
  enStop();try{if(typeof player!=='undefined')player.pause()}catch{}
- const lang=host?.dataset.lang||'en',locale=languageAccent(lang),ticket=enSpeechTicket;
+ const lang=overrideLang||host?.dataset.lang||'en',locale=languageAccent(lang),ticket=enSpeechTicket;
  if(globalThis.StitchNative&&typeof tessSound!=='undefined'&&bundledLanguageVoice(locale)){
   if(!host?.isConnected)return;
   enLocalSpeaking=true;delete host.dataset.noVoice;
@@ -47,8 +47,20 @@ async function enSay(txt,slow=false,host){
  if(!voice){host.dataset.noVoice='1';if(status)status.textContent='Aucune voix locale pour '+locale+'. Demande à un parent de télécharger cet accent dans les réglages de synthèse vocale Android, puis sélectionne une voix féminine si disponible.';return}
  delete host.dataset.noVoice;const u=new SpeechSynthesisUtterance(txt);u.voice=voice;u.lang=voice.lang;u.rate=slow?.73:.92;u.onstart=()=>{if(status)status.textContent='Écoute…'};u.onend=()=>{if(status)status.textContent='À toi !'};u.onerror=()=>{if(status)status.textContent='La lecture a été interrompue.'};speechSynthesis.speak(u)
 }
-function enAudioBox(txt,oral=false,hidden=false,lang='en'){
- return '<div class="enAudio" data-en="'+enEscape(txt)+'" data-lang="'+lang+'"><div class="enControls"><button type="button" onclick="enSay(this.closest(\'.enAudio\').dataset.en,false,this.closest(\'.enAudio\'))">🔊 Écouter</button><button type="button" onclick="enSay(this.closest(\'.enAudio\').dataset.en,true,this.closest(\'.enAudio\'))">🐢 Lentement</button>'+(oral?'<button type="button" onclick="enRepeat(this.closest(\'.enAudio\'))">🎙 Je répète</button><button type="button" onclick="enRecord(this.closest(\'.enAudio\'))">M’enregistrer</button>':'')+(hidden?'<button type="button" onclick="enReveal(this.closest(\'.enAudio\'))">Voir le texte (aide)</button>':'')+'</div><p class="enStatus" role="status"></p><div class="enResult"></div></div>'
+function enAudioBox(txt,oral=false,hidden=false,lang='en',translation=''){
+ return '<div class="enAudio" data-en="'+enEscape(txt)+'" data-lang="'+lang+'" data-fr="'+enEscape(translation)+'"><div class="enControls"><button type="button" onclick="enSay(this.closest(\'.enAudio\').dataset.en,false,this.closest(\'.enAudio\'))">🔊 '+(lang==='fr'?'Écouter l’explication':'Écouter')+'</button><button type="button" onclick="enSay(this.closest(\'.enAudio\').dataset.en,true,this.closest(\'.enAudio\'))">🐢 Lentement</button>'+(translation?'<button type="button" onclick="enTeach(this.closest(\'.enAudio\'))">Comprendre et répéter</button>':'')+(oral?'<button type="button" onclick="enRepeat(this.closest(\'.enAudio\'))">🎙 Je répète</button><button type="button" onclick="enRecord(this.closest(\'.enAudio\'))">M’enregistrer</button>':'')+(hidden?'<button type="button" onclick="enReveal(this.closest(\'.enAudio\'))">Voir le texte (aide)</button>':'')+'</div><p class="enStatus" role="status"></p><div class="enResult"></div></div>'
+}
+function enTeach(host){
+ if(!host?.isConnected)return;
+ if(!globalThis.StitchNative||typeof tessSound==='undefined'){enSay(host.dataset.fr,false,host,'fr');return}
+ enStop();const ticket=enSpeechTicket,status=host.querySelector('.enStatus');
+ enLocalSpeaking=true;
+ tessSound.speak('En français, cela veut dire : '+host.dataset.fr+'. Écoute maintenant et répète.',error=>{
+  if(ticket!==enSpeechTicket||!host.isConnected)return;
+  enLocalSpeaking=false;
+  if(error){status.textContent=error;return}
+  enSay(host.dataset.en,false,host);
+ },message=>{if(ticket===enSpeechTicket)status.textContent=message},{locale:'fr-FR'});
 }
 function enReveal(host){if(!host.dataset.noVoice){if(typeof used!=='undefined')used=true;if(typeof useHelp==='function')useHelp();}host.querySelector('.enResult').textContent=host.dataset.en}
 async function enRepeat(host){
@@ -85,7 +97,7 @@ async function enRecord(host){
 }
 function enLesson(t){
  const lang=t.lang||'en';
- return '<div class="enLesson"><h3>Je retiens</h3><div class="enRule">'+enEscape(t.rule)+'</div><h3>J’écoute, je lis et je répète</h3>'+languageAccentSelect(lang)+'<p>Écoute la phrase, puis répète-la. Tu peux t’enregistrer ou essayer la reconnaissance locale si elle est disponible.</p>'+t.rows.map(([en,fr])=>'<section class="enPhrase"><strong lang="'+lang+'">'+enEscape(en)+'</strong><p>'+enEscape(fr)+'</p>'+enAudioBox(en,true,false,lang)+'</section>').join('')+'<details><summary>Pour les parents</summary><p>Activités originales pour pratiquer la compréhension, la lecture, l’expression et l’échange. La reconnaissance de mots ne mesure pas l’accent ni la fluidité. Rien n’est envoyé à un service vocal en ligne. L’enregistrement est temporaire.</p><p><a target="_blank" rel="noopener noreferrer" href="'+(lang==='es'?'https://eduscol.education.fr/2326/langues-vivantes':t.g==='CM'?enRef:'https://eduscol.education.gouv.fr/media/127310/download')+'">Repères Éduscol ↗</a></p></details></div>'
+ return '<div class="enLesson"><h3>Je retiens</h3><div class="enRule">'+enEscape(t.rule)+enAudioBox(t.rule,false,false,'fr')+'</div><h3>J’écoute, je lis et je répète</h3>'+languageAccentSelect(lang)+'<p>Écoute la phrase, puis répète-la. Tu peux t’enregistrer ou essayer la reconnaissance locale si elle est disponible.</p>'+t.rows.map(([en,fr])=>'<section class="enPhrase"><strong lang="'+lang+'">'+enEscape(en)+'</strong><p>'+enEscape(fr)+'</p>'+enAudioBox(en,true,false,lang,fr)+'</section>').join('')+'<details><summary>Pour les parents</summary><p>Activités originales pour pratiquer la compréhension, la lecture, l’expression et l’échange. La reconnaissance de mots ne mesure pas l’accent ni la fluidité. Rien n’est envoyé à un service vocal en ligne. L’enregistrement est temporaire.</p><p><a target="_blank" rel="noopener noreferrer" href="'+(lang==='es'?'https://eduscol.education.fr/2326/langues-vivantes':t.g==='CM'?enRef:'https://eduscol.education.gouv.fr/media/127310/download')+'">Repères Éduscol ↗</a></p></details></div>'
 }
 function enPool(t,l){
  const lang=t.lang||'en',language=lang==='es'?'espagnol':'anglais',pairs=t.rows, result=[];
@@ -96,6 +108,7 @@ function enPool(t,l){
  if(l===1){result.push({p:'Comment dit-on en '+language+' « '+fr+' » ?',x:en,w:wrongEn,h:hint,e:ex});result.push({p:'Écoute le message n° '+(j+1)+' : que signifie-t-il ?',x:fr,w:wrongFr,h:hint,e:ex,audio:en,lang,listen:true})}
  if(l===2){result.push({p:'Écris en '+language+' : « '+fr+' »',x:en,w:[],h:hint,e:ex});result.push({p:'Écoute le message n° '+(j+1)+' et écris ce que tu entends en '+language+'.',x:en,w:[],h:hint,e:ex,audio:en,lang,listen:true})}
  }
+ for(const v of result){v.lang=lang;const pair=pairs.find(([a,b])=>v.audio===a||v.x===a||v.x===b);if(pair){v.target=pair[0];v.translation=pair[1]}}
  return t.id==='alphabet'?result.filter(v=>v.listen||l===2&&v.p.includes('Écris en '+language)):result
 }
 function enQuizAudio(meta){return meta?.audio?enAudioBox(meta.audio,false,!!meta.listen,meta.lang||'en'):''}
