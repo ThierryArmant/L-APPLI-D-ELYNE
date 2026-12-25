@@ -17,7 +17,7 @@ jobs:
       - name: Installer Pocket TTS CPU
         run: |
           python -m pip install --disable-pip-version-check torch==2.8.0 --index-url https://download.pytorch.org/whl/cpu
-          python -m pip install --disable-pip-version-check pocket-tts==4.0.1
+          python -m pip install --disable-pip-version-check pocket-tts==4.0.1 tokenizers==0.22.1 huggingface-hub==0.36.0
       - name: Audition de profils officiels, modèle français sans clonage
         env:
           OMP_NUM_THREADS: '2'
@@ -49,30 +49,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: Lilo-Pocket-Audition
-          path: samples/*.wav
-          if-no-files-found: error
-          retention-days: 7
-  paradis:
-    runs-on: ubuntu-latest
-    timeout-minutes: 12
-    steps:
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.11'
-      - name: Installer Paradis CPU
-        run: python -m pip install --disable-pip-version-check paradis-tts==0.1.4
-      - name: Audition française
-        run: |
-          mkdir -p samples
-          python - <<'PY'
-          from paradis_tts import ParadisTTS
-          tts=ParadisTTS()
-          audio=tts("Salut ! Je suis Lilo. Aujourd'hui, on va découvrir les fractions ensemble. Ne t'inquiète pas, je vais t'expliquer tranquillement. Tu es prête ? C'est parti !")
-          tts.save(audio,"samples/Paradis.wav")
-          PY
-      - uses: actions/upload-artifact@v4
-        with:
-          name: Lilo-Paradis-Audition
           path: samples/*.wav
           if-no-files-found: error
           retention-days: 7
