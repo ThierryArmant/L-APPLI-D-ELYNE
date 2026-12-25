@@ -31,10 +31,10 @@ Les textes sont originaux. Aucun manuel, dictionnaire ou encyclopédie n'a été
 - Les commandes (musique, leçons, retour) ne sont pas interceptées.
 
 ## Récits explicites
-72 fiches ont un champ `recit` : une histoire complète, en phrases simples, lue en entier par la réponse directe. `search` le renvoie aussi (900 caractères au plus). Pour ces questions, préférer le récit à un résumé trop court.
+Une centaine de fiches ont un champ `recit` : une histoire complète, en phrases simples, lue en entier par la réponse directe. `search` le renvoie aussi (900 caractères au plus). Pour ces questions, préférer le récit à un résumé trop court.
 
 ## Dessins
-Les 1 309 fiches ont une illustration, dessinée en SVG sur la tablette. Aucune image téléchargée, aucun appel réseau, aucun texte du modèle dans les dessins.
+Toutes les fiches ont une illustration, dessinée en SVG sur la tablette. Aucune image téléchargée, aucun appel réseau, aucun texte du modèle dans les dessins.
 - `liloDessins.draw(card)` renvoie le SVG ; `liloDessins.render(host, card)` l'insère. `stitchKnowledge.show` l'appelle déjà.
 - 64 scènes avec personnages, reprises par d'autres fiches de la même période ; planètes, constellations, cartes simplifiées, frises, corps humain, schémas de maths, phrases en couleurs.
 - `liloLoupe.ouvrir(card)` : plein écran, zoom au doigt, boutons, clavier. Pour Saturne : plongée animée jusqu'aux grains de glace. C'est une image de synthèse.
@@ -43,6 +43,25 @@ Les 1 309 fiches ont une illustration, dessinée en SVG sur la tablette. Aucune 
 - `prefers-reduced-motion` coupe les animations.
 - Les scènes sont imaginées : costumes et décors sont simplifiés, les visages ne sont pas des portraits. Les cartes ne sont pas à l'échelle.
 - Les émojis dépendent de la police de la tablette : à vérifier sur l'appareil.
+
+## Entraîneur (`liloExos`)
+Exercices de maths, de français et d'histoire, du CM1 à la 3e. « Interroge-moi en maths », « entraîne-moi sur les équations », « fais-moi un quiz de français » lancent dix questions.
+- Maths et conjugaison : nombres et verbes tirés au hasard, réponse **calculée**. Le modèle de langage n'intervient jamais.
+- Trois niveaux de difficulté par notion ; deux réussites sans aide font monter, une erreur double fait redescendre.
+- Une erreur donne un indice et répète la question ; la deuxième donne la réponse et l'explication. Les notions à revoir (suivi local existant) passent d'abord.
+- Réponses acceptées : chiffres ou lettres, « moins 3 », « 2,5 » ou « deux virgule cinq », « 3/4 » ou « trois quarts », `5x + 3` ou « cinq x plus trois », numéro ou texte d'un choix.
+- Conjugaison à l'oral : si le son est juste mais l'écriture différente, la réponse est validée et l'orthographe montrée.
+- `createSession().exercice(profil)` renvoie l'exercice en cours ; `quiz:true` reste vrai pendant la série.
+
+## Jeux de cartes (`liloCartes`)
+Quinze jeux tactiles, au doigt, au stylet ou à la souris : fleuves, rivières, villes, régions, montagnes et mers de France ; pays, capitales, villes, fleuves et mers d'Europe ; continents, océans et capitales du monde ; suivre un fleuve de la source à l'arrivée.
+- `liloCartes.ouvrir(id)` ou `ouvrir('menu')` ; `fermer()`. `answer` renvoie `jeu:id`, et `show` ouvre le jeu. Les fiches de géographie proposent un bouton « Jouer ».
+- Événements sur `document` : `lilo-jeu-parole` (`detail.texte`, à lire à voix haute) et `lilo-jeu-fin` (`detail.jeu, titre, bon, total`).
+- Au doigt, l'épingle dépasse de 52 pixels pour rester visible ; au stylet, elle est sous la pointe.
+- Fonds : Natural Earth, domaine public, simplifiés, frontières selon la version française. Le Luxembourg, Malte et les Comores sont trop petits pour la carte du monde.
+
+## Méthodes et confusions
+18 fiches de méthode (réviser, lire un énoncé, prendre des notes…) et des fiches « Ne plus confondre » avec un tableau des deux notions. « Je confonds a et à » et « je comprends rien aux fractions » ont maintenant une réponse.
 
 ## Étiquettes trompeuses
 Les fiches du collège et d'anglais de la V15 portent des étiquettes internes (« Mesurer l'espace occupé », « culture », « questions »). « C'est quoi l'espace » ouvrait donc « Aires et volumes », et cette fiche partait au modèle comme source. Une étiquette seule ne suffit plus : le titre doit aussi correspondre.
