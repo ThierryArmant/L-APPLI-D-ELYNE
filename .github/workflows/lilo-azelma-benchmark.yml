@@ -1,0 +1,52 @@
+name: Azelma 4.0.1 - banc d'essai hors réseau (sans APK)
+on:
+  push:
+    branches: [gpt-native-azelma-v18-lab]
+    paths:
+      - '.github/workflows/lilo-azelma-benchmark.yml'
+      - 'tests-sherpa/azelma-lab/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  bench:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [fp32, int8]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Installer dépendances reproductibles CPU
+        run: |
+          python -m pip install --disable-pip-version-check torch==2.8.0 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install --disable-pip-version-check pocket-tts==4.0.1 tokenizers==0.22.1 huggingface-hub==0.36.0
+      - name: Récupérer et vérifier les trois fichiers publics épinglés
+        env:
+          HF_HUB_DISABLE_IMPLICIT_TOKEN: '1'
+          HF_HUB_DISABLE_TELEMETRY: '1'
+        run: python tests-sherpa/azelma-lab/bench.py prepare
+      - name: Mesurer synthèse locale, interruption, reprise
+        env:
+          HF_HUB_OFFLINE: '1'
+          HF_HUB_DISABLE_IMPLICIT_TOKEN: '1'
+          HF_HUB_DISABLE_TELEMETRY: '1'
+          OMP_NUM_THREADS: '2'
+          MKL_NUM_THREADS: '2'
+        run: |
+          set -euo pipefail
+          flag=""
+          if [ "${{ matrix.mode }}" = int8 ]; then flag=--quantized; fi
+          python tests-sherpa/azelma-lab/bench.py bench $flag
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Azelma-Lab-${{ matrix.mode }}
+          path: |
+            azelma-results/*.json
+            azelma-results/*.wav
+          if-no-files-found: error
+          retention-days: 7
