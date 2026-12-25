@@ -160,11 +160,12 @@ const tessTutor=(()=>{
    return true;
   }
   function command(text){
-   if(state!==st||!canListen(st))return;
+   if(state!==st)return;
    const support=typeof liloConversation!=='undefined'?liloConversation.supportReply(text,typeof stitchKnowledge!=='undefined'?stitchKnowledge:null,grade):null;if(support){st.auto=false;clearTimeout(st.followTimer);st.micro.cancel();if(typeof stitchAI!=='undefined')stitchAI?.resetChat();say(support,true);return}
    const exerciseAction=typeof tessWake!=='undefined'&&tessWake.exerciseControl(text);
-   if(exerciseAction==='home'||exerciseAction==='exit'){st.auto=false;clearTimeout(st.followTimer);st.micro.cancel();stopSpeech();if(onExit)onExit(exerciseAction);else status.textContent='Exercice arrêté. Tu peux revenir aux matières.';return}
-   if(exerciseAction==='pause'){st.auto=false;clearTimeout(st.followTimer);st.micro.cancel();stopSpeech();status.textContent='On fait une pause. Tu peux reprendre quand tu veux ou dire « Lilo, retour accueil ».';return}
+   if(exerciseAction==='home'||exerciseAction==='exit'){st.auto=false;clearTimeout(st.followTimer);st.micro.cancel();stopSpeech();if(typeof stitchAI!=='undefined')stitchAI?.resetChat();document.dispatchEvent(new Event('stitchDialogueIdle'));if(onExit)onExit(exerciseAction);else status.textContent='Exercice arrêté. Tu peux revenir aux matières.';return}
+   if(exerciseAction==='pause'){st.auto=false;clearTimeout(st.followTimer);st.micro.cancel();stopSpeech();document.dispatchEvent(new Event('stitchDialogueIdle'));status.textContent='On fait une pause. Tu peux reprendre quand tu veux ou dire « Lilo, retour accueil ».';return}
+   if(!canListen(st))return;
    if(exerciseAction==='call'||exerciseAction==='resume'){st.auto=true;status.textContent='Je t’écoute. Tu peux demander de l’aide ou dire « arrête l’exercice ».';setTimeout(()=>{if(state===st&&!isDone()&&!st.listening&&!st.speaking)st.micro.start()},80);return}
    const control=typeof tessWake!=='undefined'&&tessWake.control(text);if(control){st.auto=false;clearTimeout(st.followTimer);document.dispatchEvent(new CustomEvent('tessWakeControl',{detail:control}));status.textContent=control==='sleep'?'Bonne nuit ! Le micro est coupé.':'Je reste en veille.';return}
    const clean=norm(text).replace(/^(?:lilo|lilou|stitch|tess)\b\s*/,'');
@@ -224,7 +225,7 @@ const tessTutor=(()=>{
  }
  function cancel(){if(state){state.auto=false;clearTimeout(state.followTimer)}pendingGuide=false;stopSpeech();state?.micro.cancel()}
  function available(){return !!(state&&state.section.isConnected&&canListen(state))}
- function startVoice(tail=''){if(!available())return false;const st=state;if(st.listening&&!String(tail).trim()){st.micro.start();return true}if(busy())return false;st.auto=true;st.section.scrollIntoView({block:'nearest'});if(String(tail).trim()){st.command(tail);return true}st.micro.start();return true}
+ function startVoice(tail=''){if(!available())return false;const st=state;if(st.listening&&!String(tail).trim()){st.micro.start();return true}if(busy()&&!(typeof tessWake!=='undefined'&&['home','exit','pause'].includes(tessWake.exerciseControl(tail))))return false;st.auto=true;st.section.scrollIntoView({block:'nearest'});if(String(tail).trim()){st.command(tail);return true}st.micro.start();return true}
  if(typeof document!=='undefined'){document.addEventListener('visibilitychange',()=>{if(document.hidden)cancel()});document.addEventListener('pointerdown',e=>{if(state&&!state.section.contains(e.target)&&!e.target.closest?.('.focusedExercise,.focusedQuiz'))cancel()})}
  return {armGuide,isGuided,sideQuestion,mount,unmount,cancel,feedback,delayForSubject,category,intent,nextHint,guard,available,busy,startVoice,oralCandidate};
 })();
