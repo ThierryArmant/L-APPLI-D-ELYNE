@@ -74,6 +74,20 @@ p.write_text(s)
 main='app/src/main/java/com/k2fsa/sherpa/onnx/MainActivity.kt'
 replace(main,[('val type = 0','val type = 7'),('    private fun onclick() {','    override fun onPause() {\n        if (isRecording) onclick()\n        super.onPause()\n    }\n\n    private fun onclick() {'),('setContentView(R.layout.activity_main)','setContentView(R.layout.activity_main)\n        androidx.core.view.ViewCompat.setOnApplyWindowInsetsListener(findViewById(android.R.id.content)) { view, insets ->\n            val bars = insets.getInsets(androidx.core.view.WindowInsetsCompat.Type.systemBars())\n            view.setPadding(bars.left,bars.top,bars.right,bars.bottom)\n            insets\n        }')])
 PY
+# V18: generate verified, pre-tokenized wake phrases at build time only.
+# No tokenizer download or network call from the APK.
+python3 "$ROOT/tests-sherpa/test-wake-hotwords.py"
+curl --fail --location --retry 3 --max-time 120 \
+  'https://huggingface.co/shaojieli/icefall-asr-commonvoice-fr-pruned-transducer-stateless7-streaming-2023-04-02/resolve/fc345f5daa9e07fcf588e845b0d964b49dc11124/data/lang_bpe_500/bpe.model' \
+  -o /tmp/lilo-wake-bpe.model
+python3 -m venv /tmp/lilo-wake-tokenizer
+/tmp/lilo-wake-tokenizer/bin/python -m pip install --disable-pip-version-check --only-binary=:all: sentencepiece==0.2.1
+FR_ASSETS="app/src/main/assets/sherpa-onnx-streaming-zipformer-fr-2023-04-14"
+/tmp/lilo-wake-tokenizer/bin/python "$ROOT/tests-sherpa/make-wake-hotwords.py" \
+  --model /tmp/lilo-wake-bpe.model --tokens "$FR_ASSETS/tokens.txt" \
+  --output "$FR_ASSETS/lilo-wake-hotwords.txt"
+# The APK contains only the three static tokenized phrases (not the tokenizer).
+
 # JNI wrapper compiled against the exact release used by the bundled libraries.
 git clone --depth 1 --branch b13709 https://github.com/ggml-org/llama.cpp.git /tmp/lilo-llama-source
 NDK="${ANDROID_HOME}/ndk/27.2.12479018"
@@ -84,6 +98,7 @@ LIBDIR="$(pwd)/app/src/main/jniLibs/arm64-v8a"
   -I/tmp/lilo-llama-source/include -I/tmp/lilo-llama-source/ggml/include \
   "$ROOT/tests-sherpa/lilo-resident.cpp" -L"$LIBDIR" -lllama -lggml -lggml-base \
   -Wl,--no-undefined -Wl,-z,max-page-size=16384 -o "$LIBDIR/liblilo_resident.so"
+cp "$ROOT/tests-sherpa/LiloAudioLab.kt" app/src/main/java/com/k2fsa/sherpa/onnx/
 cp "$ROOT/tests-sherpa/LiloStore.kt" app/src/main/java/com/k2fsa/sherpa/onnx/
 cp "$ROOT/tests-sherpa/LiloResident.kt" app/src/main/java/com/k2fsa/sherpa/onnx/
 # Le carnet et son moteur natif sont embarqués dans le même APK.
@@ -123,7 +138,7 @@ p.write_text(s)
 # Le code HTML conserve ses ressources et contrôles locaux.
 # Interdiction réseau au niveau du manifeste et de la WebView.
 p=Path('app/build.gradle');s=p.read_text().replace('fr.carnet.test.sherpa','fr.carnet.elyne')
-s=s.replace('versionCode 20261209','versionCode 20261231').replace('versionName "2.0.4"','versionName "2.0.4-natif17"')
+s=s.replace('versionCode 20261209','versionCode 20261234').replace('versionName "2.0.4"','versionName "2.0.4-natif18"')
 s=s.replace('dependencies {',"dependencies {\n    implementation 'androidx.webkit:webkit:1.12.1'")
 s=s.replace('android {', "android {\n    packagingOptions { jniLibs { useLegacyPackaging = true; keepDebugSymbols += ['**/libstitch_llama_cli.so'] } }\n",1)
 p.write_text(s)
@@ -134,6 +149,7 @@ icon.mkdir(parents=True,exist_ok=True)
 shutil.copy2(root/'carnet192.png',icon/'carnet_icon.png')
 shutil.copy2(root/'tests-sherpa/PilotActivity.kt',Path('app/src/main/java/com/k2fsa/sherpa/onnx/MainActivity.kt'))
 PY
+bash "$ROOT/tests-sherpa/estelle-android/install-android.sh" "$ROOT"
 # Voix pédagogiques intégrées : modèles Piper publics, version stable et fiches de licence.
 VOICE_ROOT=app/src/main/assets/carnet/language-voices
 download_voice() {
@@ -156,6 +172,7 @@ for file in app/src/main/assets/carnet/*.js; do node --check "$file"; done
 node "$ROOT/tests-sherpa/test-remediation.cjs" "$(pwd)/app/src/main/assets/carnet"
 node "$ROOT/tests-sherpa/test-lilo-visuals.cjs" "$(pwd)/app/src/main/assets/carnet"
 node "$ROOT/tests-sherpa/test-savoirs.cjs" "$(pwd)/app/src/main/assets/carnet"
+node "$ROOT/tests-sherpa/test-cartes.cjs" "$(pwd)/app/src/main/assets/carnet"
 node "$ROOT/tests-sherpa/test-dialogue.cjs" "$(pwd)/app/src/main/assets/carnet"
 node "$ROOT/tests-sherpa/test-lilo-guided.cjs" "$(pwd)/app/src/main/assets/carnet"
 node "$ROOT/tests-sherpa/test-native-update.cjs" "$(pwd)/app/src/main/assets/carnet"
@@ -174,6 +191,16 @@ chmod +x gradlew
 mkdir -p "$ROOT/out"
 APK="$ROOT/out/Mon-Carnet-Elyne-Natif.apk"
 cp app/build/outputs/apk/debug/app-debug.apk "$APK"
+python3 - "$APK" <<'PY'
+import sys, zipfile
+with zipfile.ZipFile(sys.argv[1]) as apk:
+    assert "assets/sherpa-onnx-streaming-zipformer-fr-2023-04-14/lilo-wake-hotwords.txt" in apk.namelist(), "Missing wake hotwords in APK"
+    expected={'lib/arm64-v8a/liblilo_estelle.so':None,'assets/estelle-24l/model.safetensors':672178676,'assets/estelle-24l/tokenizer.json':246403,'assets/estelle-24l/estelle.safetensors':30285152,'assets/estelle-24l/notices/NOTICE.txt':None}
+    for name,size in expected.items():
+        actual=apk.getinfo(name).file_size
+        assert actual>0 and (size is None or actual==size),(name,actual,size)
+    assert b'StitchVoice' in apk.read('assets/carnet/tess-sound.js')
+PY
 AAPT="$ANDROID_HOME/build-tools/35.0.0/aapt"
 "$AAPT" dump permissions "$APK" | tee "$ROOT/out/permissions.txt"
 "$AAPT" dump badging "$APK" | tee "$ROOT/out/manifest.txt"

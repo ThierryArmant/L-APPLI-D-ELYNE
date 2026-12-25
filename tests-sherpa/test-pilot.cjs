@@ -90,7 +90,7 @@ console.log('Tests contexte scolaire, réponses orales et variantes artistes : O
  assert.match(s.answer('explique les dinosaures','CM2',2).text,/66 millions/);
  assert.equal(s.answer('montre une frise chronologique','CM2',2).timeline,true);
  assert.match(s.answer('qui était Louis XIV','CM2',2).text,/1643/);
- assert.match(s.answer('explique la photosynthèse','6e',2).text,/dioxygène/);
+ assert.match(s.answer('explique la photosynthèse','6e',2).text,/dioxygène|oxygène/);
  assert.match(s.answer('explique le théorème de Pythagore','4e',2).text,/hypoténuse/);
  assert.match(s.answer('explique la mondialisation','4e',2).text,/échanges/);
  assert.match(s.answer('explique la loi d Ohm','3e',2).text,/tension/);

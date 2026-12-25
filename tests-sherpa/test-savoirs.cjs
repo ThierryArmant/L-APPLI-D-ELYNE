@@ -3,7 +3,7 @@
 const fs=require('fs'),vm=require('vm'),path=require('path'),assert=require('assert/strict');
 const root=path.join(__dirname,'..'),read=f=>fs.readFileSync(path.join(root,f),'utf8');
 const env=vm.createContext({Intl});
-vm.runInContext(['tess-study.js','stitch-remediation.js','stitch-dialogue.js','stitch-knowledge.js'].map(read).join('\n').replace('return {createMemory,','return {toutes:cards,createMemory,')+'\nglobalThis.K=stitchKnowledge;globalThis.R=stitchRemediation;globalThis.V=liloDessins;',env);
+vm.runInContext(['tess-study.js','stitch-remediation.js','stitch-dialogue.js','stitch-knowledge.js'].map(read).join('\n').replace('return {createMemory,','return {toutes:cards,createMemory,')+'\nglobalThis.K=stitchKnowledge;globalThis.R=stitchRemediation;globalThis.V=liloDessins;globalThis.X=liloExos;',env);
 const {K,R}=env,S=JSON.parse(read('tests-sherpa/scenarios-savoirs.json')),erreurs=[];
 const verifie=(ok,msg)=>{if(!ok)erreurs.push(msg)};
 // Structure
@@ -35,9 +35,42 @@ for(const [q,n] of S.confidences){const r=K.createSession().answer(q,'CM2',1);ve
 {const s=K.createSession();s.answer('interroge moi sur le vent','CM2',1);const r=s.answer('l’air qui se déplace','CM2',1);assert.match(r.text,/Bravo/)}
 {const s=K.createSession();s.answer('interroge moi sur les araignées','CM2',1);assert.doesNotMatch(s.answer('neuf','CM2',1).text,/Bravo/)}
 // Toute réponse de référence est acceptée dans son propre quiz, sans être prise pour une question.
-{let n=0;for(const c of K.toutes.slice(530)){if(!c.qa.length)continue;const g=c.g.split(',').pop().replace('CM','CM2'),s=K.createSession();let r=s.answer('interroge moi sur '+c.title,g,1);if(r?.card!==c){verifie(false,'quiz : '+c.title+' → '+r?.card?.title);continue}
+{let n=0;for(const c of K.toutes.slice(530)){if(!c.qa.length||env.X.themes().some(x=>x.t===c.title))continue;const g=c.g.split(',').pop().replace('CM','CM2'),s=K.createSession();let r=s.answer('interroge moi sur '+c.title,g,1);if(r?.card!==c){verifie(false,'quiz : '+c.title+' → '+r?.card?.title);continue}
  for(let i=0;i<c.qa.length;i++){const x=c.qa.find(([q])=>r.text.endsWith(q));if(!x){verifie(false,'question perdue : '+c.title);break}r=s.answer(x[1],g,1);n++;verifie(/^Bravo/.test(r?.text||''),'réponse juste refusée : '+c.title+' / '+x[0]+' / '+x[1]+' → '+(r?.text||'').slice(0,80));if(!/^Bravo/.test(r?.text||''))break}}
  assert.ok(n>500)}
+// Entraîneur : tous les exercices, à tous les niveaux, avec des nombres tirés au hasard (tirage reproductible).
+{const X=env.X;let g=20261225;X.hasard(()=>(g=(g*16807)%2147483647)/2147483647);
+ const titres=new Set(K.toutes.map(c=>c.title));let n=0,calculs=0,types=0;
+ const lettres=v=>String(v).replace('.',' virgule ').replace(/^-/,'moins ');
+ for(const th of X.themes()){verifie(titres.has(th.t),'exercice sans fiche : '+th.t);
+  for(let l=0;l<3;l++)for(let k=0;k<60;k++){const it=X.fabrique(th.t,l),bon=X.attendu(it);n++;
+   verifie(!/NaN|undefined|Infinity|\[object/.test(it.q+it.h+it.s+bon),'exercice cassé : '+it.q+' / '+it.s);verifie(it.q.length<=330&&it.h&&it.s,'exercice incomplet : '+it.q);
+   const oui=v=>verifie(X.juge(it,v)==='oui','réponse juste refusée : '+it.q+' → '+v+' ('+X.juge(it,v)+')'),non=v=>verifie(X.juge(it,v)!=='oui'&&X.juge(it,v)!=='oral','réponse fausse acceptée : '+it.q+' → '+v);
+   if(it.ch){verifie(new Set(it.ch).size===it.ch.length&&it.ch.length>=2&&it.ch.includes(it.a),'choix : '+it.q);const r=it.ch.indexOf(it.a);oui(['un','deux','trois'][r]);oui(String(r+1));oui(it.a);non(String((r+1)%it.ch.length+1))}
+   else if(Array.isArray(it.a)){oui(bon);oui(bon.replace(/−/g,' moins ').replace(/\+/g,'plus').replace(/x²/g,'x au carré'));non(bon+' + 1')}
+   else if(typeof it.a==='string'){oui(it.a);oui('c’est '+it.a)}
+   else if(typeof it.a==='object'){oui(it.a.d===1?String(it.a.n):it.a.n+'/'+it.a.d);oui(bon.replace(/ \(.*/,''));if(it.a.d>1)oui(it.a.n+' sur '+it.a.d);non('99 sur 98');if(it.irr)verifie(X.juge(it,2*it.a.n+' sur '+2*it.a.d)==='simplifie','simplifier : '+it.q)}
+   else{oui(String(it.a));oui(bon);oui(lettres(it.a));oui('ça fait '+bon);non(String(it.a+1));if(it.a)non(String(-it.a))}
+   for(const [v,m] of it.err||[]){const b=typeof it.a==='object'?it.a.n/it.a.d:it.a;if(Math.abs(v-b)>1e-9&&Number.isInteger(v)&&v>=0){verifie(X.juge(it,String(v))==='non'&&!!X.erreur(it,String(v)),'erreur type muette : '+it.q+' / '+v);types++}verifie(!!m,'message vide')}
+   if(typeof it.a==='number')verifie(X.erreur(it,String(it.a))==='','bonne réponse signalée comme erreur : '+it.q);
+   // Recalcul indépendant à partir de l'énoncé lu par l'enfant.
+   const m=it.q.replace(/\((moins [\d,]+)\)/g,'$1').match(/^Combien font (moins )?([\d ,]+?) (plus|moins|fois|divisé par) (moins )?([\d ,]+?) \?$/);
+   if(m){const v=(s,x)=>(s?-1:1)*Number(x.replace(/ /g,'').replace(',','.')),a=v(m[1],m[2]),b=v(m[4],m[5]),r={plus:a+b,moins:a-b,fois:a*b,'divisé par':a/b}[m[3]];calculs++;verifie(Math.abs(r-it.a)<1e-6,'calcul faux : '+it.q+' → '+it.a)}
+  }}
+ assert.ok(types>1500,'erreurs types : '+types);assert.ok(n>10000&&calculs>1000,'exercices contrôlés : '+n+' / '+calculs);
+ // Une série complète se joue du début à la fin, dans chaque matière et chaque classe.
+ for(const g of ['CM1','CM2','6e','5e','4e','3e'])for(const m of ['maths','français','histoire'])for(let tour=0;tour<40;tour++){const s=K.createSession();let r=s.answer('interroge moi en '+m,g,1),k=0;
+  verifie(r?.quiz===true&&/dix questions/.test(r.text),'série : '+m+' '+g+' → '+r?.text);
+  while(s.activeQuiz(1)&&k++<12){const x=s.exercice(1);r=s.answer(k%4===0?'je ne sais pas':X.attendu(x).replace(/ \(.*/,''),g,1);if(k%4===0){verifie(!!r?.text,'indice muet');r=s.answer(X.attendu(x).replace(/ \(.*/,''),g,1)}verifie(/Bravo/.test(r?.text||''),'série interrompue : '+m+' '+g+' : '+x.q+' → '+X.attendu(x)+' → '+r?.text)}
+  verifie(/10 questions sur 10/.test(r?.text||''),'fin de série : '+m+' '+g+' → '+r?.text)}
+ // Cinq questions au même palier, puis montée ; après un échec, un exercice analogue.
+ {const s=K.createSession();s.answer('entraîne moi sur les équations','4e',1);const vus=[];for(let k=0;k<10;k++){const x=s.exercice(1);vus.push(x.l);s.answer(X.attendu(x),'4e',1)}const d=vus[0],m=Math.min(2,d+1);assert.deepEqual(vus,[d,d,d,d,d,m,m,m,m,m],'paliers : '+vus)}
+ {const s=K.createSession();s.answer('entraîne moi sur les fractions','5e',1);const a=s.exercice(1);s.answer('97','5e',1);const r=s.answer('98','5e',1),b=s.exercice(1);assert.match(r.text,/même genre/);assert.ok(b.t===a.t&&b.l===a.l&&b.q!==a.q&&b.reprise)}
+ // Deux erreurs : la réponse est donnée, avec l'explication.
+ {const s=K.createSession();s.answer('entraîne moi sur les équations','4e',1);const x=s.exercice(1);assert.match(s.answer('9999','4e',1).text,/Essaie encore/);const r=s.answer('9999','4e',1).text;verifie(r.includes(x.s)&&r.includes('La réponse était'),'correction : '+r)}
+ X.hasard()}
+// Récits : complets, mais jamais plus de 900 caractères pour le modèle.
+{const L=K.toutes.filter(c=>c.recit);assert.ok(new Set(L.map(c=>c.title)).size>=100);for(const c of L){verifie(c.recit.length>=300&&c.recit.length<=900,'récit : '+c.title+' '+c.recit.length)}}
 // Chaque fiche a son dessin, sans lien externe, sans script et sans valeur manquante.
 for(const c of K.toutes){const d=env.V.draw(c);verifie(d.length>300,'sans image : '+c.title);verifie(!/<script|<image|href=| on[a-z]+=|NaN|undefined/.test(d),'dessin suspect : '+c.title)}
 // Pendant un quiz, l'image est retenue : elle pourrait donner la réponse.
