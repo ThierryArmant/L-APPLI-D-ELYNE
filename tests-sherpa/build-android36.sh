@@ -42,7 +42,7 @@ p=Path('app/src/main/AndroidManifest.xml');s=p.read_text().replace('android:allo
 assert 'android.permission.INTERNET' not in s
 p.write_text(s)
 main='app/src/main/java/com/k2fsa/sherpa/onnx/MainActivity.kt'
-replace(main,[('val type = 0','val type = 7'),('private var isRecording: Boolean','@Volatile private var isRecording: Boolean'),('    private fun onclick() {','    override fun onPause() {\n        if (isRecording) onclick()\n        super.onPause()\n    }\n\n    private fun onclick() {'),('setContentView(R.layout.activity_main)','setContentView(R.layout.activity_main)\n        androidx.core.view.ViewCompat.setOnApplyWindowInsetsListener(findViewById(android.R.id.content)) { view, insets ->\n            val bars = insets.getInsets(androidx.core.view.WindowInsetsCompat.Type.systemBars())\n            view.setPadding(bars.left,bars.top,bars.right,bars.bottom)\n            insets\n        }')])
+replace(main,[('val type = 0','val type = 7'),('    private fun onclick() {','    override fun onPause() {\n        if (isRecording) onclick()\n        super.onPause()\n    }\n\n    private fun onclick() {'),('setContentView(R.layout.activity_main)','setContentView(R.layout.activity_main)\n        androidx.core.view.ViewCompat.setOnApplyWindowInsetsListener(findViewById(android.R.id.content)) { view, insets ->\n            val bars = insets.getInsets(androidx.core.view.WindowInsetsCompat.Type.systemBars())\n            view.setPadding(bars.left,bars.top,bars.right,bars.bottom)\n            insets\n        }')])
 PY
 chmod +x gradlew
 ./gradlew --no-daemon :app:assembleDebug
