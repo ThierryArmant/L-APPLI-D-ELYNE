@@ -226,7 +226,7 @@ const musicVoice=(()=>{
      try{r.commandPhrases=commandPhrases();r.oncontextresult=text=>{if(recognition!==r||session!==s)return;s.contextCandidate=text;if(!s.speaking)armIdle(s)}}catch{}
     }
     recognition=r;preparing=false;s.began=Date.now();buttons();
-    r.onstart=()=>{if(recognition!==r||s.finishing)return;indicatorPhase('listening');clearTimeout(timer);if(!s.opened){s.opened=true;limit=setTimeout(()=>finish(s),90000);if(s.followup){const expire=()=>{if(session!==s||transcript(s))return;if(s.speaking){noSpeech=setTimeout(expire,3000);return}cancel();say('Je reste disponible. Dis « Tess » pour reprendre.')};noSpeech=setTimeout(expire,12000)}}listeningText(s);armIdle(s)};
+    r.onstart=()=>{if(recognition!==r||s.finishing)return;indicatorPhase('listening');clearTimeout(timer);if(!s.opened){s.opened=true;limit=setTimeout(()=>finish(s),90000);if(s.followup){const expire=()=>{if(session!==s||transcript(s))return;if(s.speaking){noSpeech=setTimeout(expire,3000);return}cancel();document.dispatchEvent(new Event('stitchDialogueIdle'));say('Je reste disponible. Dis « Tess » pour reprendre.')};noSpeech=setTimeout(expire,12000)}}listeningText(s);armIdle(s)};
     r.onspeechstart=()=>{if(recognition===r&&session===s){s.speaking=true;s.quietSince=null;s.lastFinal=false;s.contextCandidate=null;resetIdle(s)}};
     r.onspeechend=()=>{if(recognition===r&&session===s){s.speaking=false;s.quietSince??=Date.now();armIdle(s)}};
     r.onresult=e=>{

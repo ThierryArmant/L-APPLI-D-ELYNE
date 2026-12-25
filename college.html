@@ -406,7 +406,7 @@ const collegeTess=(()=>{
  function suspend(){clearTimeout(timer);wake.suspend()}
  function schedule(){clearTimeout(timer);if(wake.enabled()&&permitted())timer=setTimeout(()=>{if(allowed())wake.resume();else schedule()},180)}
  function stopSpeech(){talkToken++;speaking=false;tessSound.stop()}
- function reply(text){$('ctReply').textContent=text;stopSpeech();const follow=conversationSpoken&&/\?/.test(text);const next=()=>{if(follow&&permitted()&&dialog.open)voice.start('',{followup:true});else schedule()};if(!$('ctSpoken').checked){next();return}stopVoice();speaking=true;const token=++talkToken;suspend();tessSound.speak(text,e=>{if(token!==talkToken)return;speaking=false;if(e)$('ctVoiceInfo').textContent=e;next()},m=>{$('ctVoiceInfo').textContent=m})}
+ function reply(text){$('ctReply').textContent=text;stopSpeech();const follow=conversationSpoken;const next=()=>{if(follow&&permitted()&&dialog.open)voice.start('',{followup:true});else schedule()};if(!$('ctSpoken').checked){next();return}stopVoice();speaking=true;const token=++talkToken;suspend();tessSound.speak(text,e=>{if(token!==talkToken)return;speaking=false;if(e)$('ctVoiceInfo').textContent=e;next()},m=>{$('ctVoiceInfo').textContent=m})}
  function disable(){conversationSpoken=false;clearTimeout(timer);handoff=false;wake.disable();voice.cancel();stopSpeech();tessTutor.cancel()}
  function openDialog(){if(!permitted())return false;suspend();stopVoice();tessTutor.cancel();if(!dialog.open)dialog.showModal();tessSound.prepare();voice.check();return true}
  function open(){if(!permitted())return;if(tessTutor.available()&&!dialog.open){suspend();tessTutor.startVoice();schedule();return}if(openDialog()&&!mic)voice.start();schedule()}
@@ -441,7 +441,7 @@ const collegeTess=(()=>{
   if(tessDay.otherDomain(text)||/^(?:joue|mets|met|ecoute|lance)\b/i.test(text)&&!req){try{sessionStorage.setItem('tessPrimaryMusic',JSON.stringify({profile:profileNumber,text}))}catch{}primary('musique');return true}return false;
  }
  function command(text,spoken=false){
-  conversationSpoken=spoken;
+  conversationSpoken=spoken;if(spoken&&!tessWake.control(text))wake.continueDialogue();
   if(!permitted()||!dialog.open)return;
   if(navigateLocal(text)||readingLocal(text))return;
   const control=tessWake.control(text);if(control){applyControl(control);return}
@@ -469,7 +469,7 @@ const collegeTess=(()=>{
  }});
  function applyControl(action){
   if(action==='sleep'){tessWake.remember(profileNumber,false);disable();$('ctReply').textContent='Bonne nuit ! Le micro est coupé.';return}
-  if(!permitted())return;handoff=false;tessWake.remember(profileNumber,true);$('ctReply').textContent='Je reste en veille. Dis « Tess » quand tu as besoin de moi.';if(!wake.enabled())wake.enable();schedule()
+  if(!permitted())return;handoff=false;wake.endDialogue();tessWake.remember(profileNumber,true);$('ctReply').textContent='Je reste en veille. Dis « Tess » quand tu as besoin de moi.';if(!wake.enabled())wake.enable();schedule()
  }
  function toggle(){if(wake.enabled()){tessWake.remember(profileNumber,false);disable();return}if(!permitted())return;if(!confirm('Activer la veille Tess ? Le micro écoute localement le mot Tess sur les pages visibles du carnet. Le micro s’arrête quand tu quittes le carnet et reprend quand tu reviens dans ton profil. Tu peux couper la veille à tout moment.'))return;tessSound.prepare();tessWake.remember(profileNumber,true);wake.enable()}
  $('ctClose').onclick=()=>dialog.close();
@@ -480,12 +480,13 @@ const collegeTess=(()=>{
  dialog.addEventListener('close',()=>{conversationSpoken=false;voice.cancel();stopSpeech();handoff=false;schedule()});
  document.addEventListener('tessTutorState',()=>{if(tessTutor.busy())suspend();else schedule()});
  document.addEventListener('tessWakeControl',e=>applyControl(e.detail));
+ document.addEventListener('stitchDialogueIdle',()=>{wake.endDialogue();schedule()});
  document.addEventListener('tessGlobalCommand',e=>{if(globalCommand(e.detail))e.preventDefault()});
  document.addEventListener('visibilitychange',()=>{if(document.hidden)disable();else if(permitted()&&tessWake.preference(profileNumber))wake.enable()});
  document.addEventListener('pagehide',disable);
  new MutationObserver(()=>{if(!permitted())disable();else schedule()}).observe(document.querySelector('header'),{attributes:true,attributeFilter:['inert','style']});
  tessIndicator.mount({visible:()=>permitted()&&!document.querySelector('header')?.hidden,toggle,talk:()=>{if(!permitted())return;if(tessTutor.available()&&!dialog.open){open();return}if(!dialog.open&&!openDialog())return;voice.start()}});
- return {open,toggle,transfer:()=>tessWake.transfer(profileNumber,wake.enabled()),restore:()=>{const transfer=tessWake.takeTransfer(profileNumber);if((transfer||tessWake.preference(profileNumber))&&permitted())wake.enable()}};
+ return {open,toggle,transfer:()=>{tessWake.transfer(profileNumber,wake.enabled());tessWake.transferDialogue(profileNumber,wake.isDialogue())},restore:()=>{const transfer=tessWake.takeTransfer(profileNumber);if(tessWake.takeDialogueTransfer(profileNumber))wake.continueDialogue();if((transfer||tessWake.preference(profileNumber))&&permitted())wake.enable()}};
 })();
 window.addEventListener('storage',e=>{if(e.key===lockKey||e.key===null)location.reload()});
 window.addEventListener('pageshow',e=>{if(e.persisted)protectCollege()});

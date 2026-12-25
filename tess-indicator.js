@@ -9,6 +9,7 @@ const tessIndicator=(()=>{
   if([...sources.values()].includes('listening'))return ['listening','Je t’écoute'];
   if([...sources.values()].includes('thinking'))return ['thinking','Je comprends ta demande'];
   if([...sources.values()].includes('starting'))return ['starting','Micro en préparation'];
+  if(wakeState.enabled&&wakeState.phase==='dialogue')return ['listening','Dialogue actif · Je t’écoute'];
   if(wakeState.enabled&&wakeState.phase==='on')return ['standby','En veille · Dis Tess'];
   if(wakeState.enabled&&wakeState.phase==='heard')return ['starting','J’ai entendu ta demande'];
   if(wakeState.enabled&&wakeState.phase==='starting')return ['starting','Préparation de la veille'];

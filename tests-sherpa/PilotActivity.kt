@@ -208,7 +208,7 @@ class MainActivity : AppCompatActivity() {
         val config = OnlineRecognizerConfig(
             featConfig = getFeatureConfig(sampleRate = 16000, featureDim = 80),
             modelConfig = getModelConfig(type = 7)!!.apply { numThreads = 2 },
-            endpointConfig = getEndpointConfig(), enableEndpoint = true
+            endpointConfig = getEndpointConfig().apply { rule2.minTrailingSilence = 1.0f }, enableEndpoint = true
         )
         return OnlineRecognizer(assetManager = assets, config = config).also { engine = it }
     }
@@ -223,7 +223,7 @@ class MainActivity : AppCompatActivity() {
                 if (s.stop || !foreground) return@execute
                 val min = AudioRecord.getMinBufferSize(16000, AudioFormat.CHANNEL_IN_MONO, AudioFormat.ENCODING_PCM_16BIT)
                 require(min > 0)
-                val audio = AudioRecord(MediaRecorder.AudioSource.VOICE_RECOGNITION,16000,
+                val audio = AudioRecord(MediaRecorder.AudioSource.MIC,16000,
                     AudioFormat.CHANNEL_IN_MONO,AudioFormat.ENCODING_PCM_16BIT,maxOf(min * 2,6400))
                 record = audio
                 s.record = audio

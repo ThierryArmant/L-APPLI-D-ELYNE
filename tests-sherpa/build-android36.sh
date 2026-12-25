@@ -80,7 +80,7 @@ p.write_text(s)
 # Le code HTML conserve ses ressources et contrôles locaux.
 # Interdiction réseau au niveau du manifeste et de la WebView.
 p=Path('app/build.gradle');s=p.read_text().replace('fr.carnet.test.sherpa','fr.carnet.test.stitch')
-s=s.replace('versionCode 20261209','versionCode 20261211').replace('versionName "2.0.4"','versionName "2.0.4-pilote3"')
+s=s.replace('versionCode 20261209','versionCode 20261212').replace('versionName "2.0.4"','versionName "2.0.4-pilote4"')
 s=s.replace('dependencies {',"dependencies {\n    implementation 'androidx.webkit:webkit:1.12.1'")
 p.write_text(s)
 p=Path('app/src/main/AndroidManifest.xml');s=p.read_text().replace('Tess - Essai Sherpa','Mon carnet - Stitch (pilote)').replace('@mipmap/ic_launcher_round','@drawable/carnet_icon').replace('@mipmap/ic_launcher','@drawable/carnet_icon')
@@ -95,7 +95,7 @@ node "$ROOT/tests-sherpa/test-pilot.cjs" "$(pwd)/app/src/main/assets/carnet"
 chmod +x gradlew
 ./gradlew --no-daemon :app:assembleDebug
 mkdir -p "$ROOT/out"
-APK="$ROOT/out/Mon-Carnet-Stitch-Pilote-3.apk"
+APK="$ROOT/out/Mon-Carnet-Stitch-Pilote-4.apk"
 cp app/build/outputs/apk/debug/app-debug.apk "$APK"
 AAPT="$ANDROID_HOME/build-tools/35.0.0/aapt"
 "$AAPT" dump permissions "$APK" | tee "$ROOT/out/permissions.txt"
@@ -104,4 +104,4 @@ if grep -q 'android.permission.INTERNET' "$ROOT/out/permissions.txt"; then echo 
 grep -q "targetSdkVersion:'36'" "$ROOT/out/manifest.txt"
 "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --verbose "$APK"
 cd "$ROOT/out"
-sha256sum Mon-Carnet-Stitch-Pilote-3.apk > SHA256.txt
+sha256sum Mon-Carnet-Stitch-Pilote-4.apk > SHA256.txt
