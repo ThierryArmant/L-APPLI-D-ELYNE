@@ -62,13 +62,13 @@ const tessWake=(()=>{
     function finishDialogue(){
       if(rec!==r||finishing||speechActive||!latest.trim())return;
       finishing=true;clearTimeout(shortTimer);clearTimeout(dialogueTimer);
-      flushTimer=setTimeout(()=>{if(rec===r)wakeNow(dialogueText(latest))},650);
+      flushTimer=setTimeout(()=>{if(rec===r)wakeNow(dialogueText(latest))},local?400:650);
       try{r.stop()}catch{wakeNow(dialogueText(latest))}
     }
     function armDialogue(){
       if(rec!==r||speechActive||finishing||!latest.trim())return;
       quietSince ||= Date.now();clearTimeout(shortTimer);
-      shortTimer=setTimeout(finishDialogue,Math.max(0,1000-(Date.now()-quietSince)));
+      shortTimer=setTimeout(finishDialogue,Math.max(0,(local?850:1000)-(Date.now()-quietSince)));
     }
     // Un appel très bref n'aboutit pas toujours à un résultat final.
     // Ne jamais lancer une commande provisoire : seule la forme du prénom

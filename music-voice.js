@@ -7,7 +7,7 @@ const stitchAI=(()=>{
  const ask=(action,extra={},timeout=15000)=>new Promise(resolve=>{const id=Date.now().toString(36)+'-'+(++serial);let timer=setTimeout(()=>{pending.delete(id);resolve({status:'timeout'})},timeout);pending.set(id,{resolve,timer});try{native.postMessage(JSON.stringify({id,action,...extra}))}catch{clearTimeout(timer);pending.delete(id);resolve({status:'error'})}});
  const normalize=v=>String(v||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
  function distance(a,b){let row=Array.from({length:b.length+1},(_,i)=>i);for(let i=1;i<=a.length;i++){let next=[i];for(let j=1;j<=b.length;j++)next[j]=Math.min(next[j-1]+1,row[j]+1,row[j-1]+(a[i-1]===b[j-1]?0:1));row=next}return row[b.length]}
- function shortlist(raw,choices,known){const q=normalize(raw);if(!q||q.length>200)return [];return [...new Set(choices.filter(x=>typeof x==='string'&&x.length<=100&&known(x)&&!/\b(?:dodo|bonne nuit|verrou|efface|supprime|reset|code|parent|micro)\b/i.test(x)))].map(x=>({x,score:distance(q,normalize(x))/Math.max(q.length,normalize(x).length,1)})).filter(x=>x.score<=.72).sort((a,b)=>a.score-b.score).slice(0,12).map(x=>x.x)}
+ function shortlist(raw,choices,known){const q=normalize(raw);if(!q||q.length>200)return [];const ranked=[...new Set(choices.filter(x=>typeof x==='string'&&x.length<=100&&!/\b(?:dodo|bonne nuit|verrou|efface|supprime|reset|code|parent|micro)\b/i.test(x)))].map(x=>{const n=normalize(x);return {x,score:distance(q,n)/Math.max(q.length,n.length,1)}}).filter(x=>x.score<=.72).sort((a,b)=>a.score-b.score);const result=[];for(const item of ranked){if(known(item.x))result.push(item.x);if(result.length>=12)break}return result}
  async function correct(raw,choices,known){if(working)return null;working=true;try{if(!ready){const s=await ask('status');ready=s.status==='ready'}if(!ready)return null;const shortlistChoices=shortlist(raw,choices,known);if(!shortlistChoices.length)return null;const m=await ask('choose',{text:String(raw).slice(0,200),choices:shortlistChoices},48000);const result=m.status==='ok'?shortlistChoices[m.choice]:null;return result&&known(result)?result:null}finally{working=false}}
  async function pedagogicalIntent(raw,context){if(working)return null;working=true;try{if(!ready){const s=await ask('status');ready=s.status==='ready'}if(!ready)return null;const choices=['relis la question','un indice','explique la methode pas a pas'];const msg=await ask('choose',{text:('Exercice : '+context+' ; demande : '+raw).slice(0,200),choices},48000);return msg.status==='ok'?choices[msg.choice]||null:null}catch{return null}finally{working=false}}
  function mount(anchor){if(!anchor?.parentElement)return;const b=document.createElement('button');b.type='button';b.textContent='Installer l’IA locale';const st=document.createElement('small');anchor.parentElement.append(b,st);const update=()=>{b.hidden=ready;st.textContent=ready?'Ministral · hors connexion':'IA locale facultative'};ask('status').then(m=>{ready=m.status==='ready';update()});b.onclick=async()=>{b.disabled=true;st.textContent='Choisis le fichier Ministral.gguf.';const m=await ask('import',{},300000);ready=m.status==='ready';update();if(!ready)st.textContent='Installation non terminée : sélectionne le fichier officiel de 2,15 Go.';b.disabled=false}}
@@ -224,7 +224,7 @@ const musicVoice=(()=>{
   function finish(s){
    if(session!==s||s.finishing)return;s.finishing=true;buttons();clearTimeout(limit);clearTimeout(retry);clearTimeout(timer);clearTimeout(idle);
    indicatorPhase('thinking');say('Tess termine l’écoute…');const r=recognition;
-   if(!r||(tessRecognition.isVosk()&&s.lastFinal&&!s.speaking&&(!r.commandPhrases||s.contextCandidate||!commandKnown||(commandKnown(transcript(s))&&!/^(?:joue|mets|met|joe|jo|joie|jou|lance|écoute|ecoute)$/i.test(transcript(s).trim()))))){deliver(s);return}
+   if(!r||((tessRecognition.hasSpeechTiming?.()||tessRecognition.isVosk())&&s.lastFinal&&!s.speaking&&(!r.commandPhrases||s.contextCandidate||!commandKnown||(commandKnown(transcript(s))&&!/^(?:joue|mets|met|joe|jo|joie|jou|lance|écoute|ecoute)$/i.test(transcript(s).trim()))))){deliver(s);return}
    // stop() laisse le moteur renvoyer les derniers mots, contrairement à abort().
    timer=setTimeout(()=>deliver(s),r.commandPhrases?850:s.lastFinal?350:900);
    try{r.stop()}catch{deliver(s)}
@@ -256,6 +256,9 @@ const musicVoice=(()=>{
      // SpeechRecognition fournit les résultats cumulatifs de cette session.
      // Remplacer les hypothèses provisoires au lieu de dupliquer les mots.
      const results=e.results||[];s.segment=Array.from(results,result=>result?.[0]?.transcript||'');s.lastFinal=results.length>0&&Array.from(results).every(result=>result.isFinal===true);
+     // Sherpa a déjà attendu un silence acoustique avant son résultat final.
+     // Pour une réponse courte en maths, ou une commande connue, ne pas attendre une seconde fois.
+     if(tessRecognition.hasSpeechTiming?.()&&s.lastFinal&&!s.speaking&&!/^(?:joue|mets|met|joe|jo|joie|jou|lance|écoute|ecoute)$/i.test(transcript(s).trim())&&(idleDelay(s)===1000||commandKnown?.(transcript(s)))){finish(s);return}
      if(!tessRecognition.isVosk()){
       // Chrome natif ne fournit pas toujours un repère de silence fiable.
       resetIdle(s);s.quietSince=null;if(s.lastFinal){s.speaking=false;armIdle(s)}

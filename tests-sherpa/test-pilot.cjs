@@ -49,3 +49,20 @@ for(const [raw,artist] of [['jou santa','Santa'],['joue senta','Santa'],['mets d
  const r=tutorEnv.music.parse(raw,tracks);assert.equal(r.type,'group',raw);assert.equal(artists[r.index],artist,raw);
 }
 console.log('Tests contexte scolaire, réponses orales et variantes artistes : OK');
+
+(async()=>{
+ const nodes=[],workers=[],finished=[];
+ class FakeWorker{constructor(){workers.push(this);this.posts=[]}postMessage(m){this.posts.push(m)}terminate(){this.dead=true}emit(d){this.onmessage({data:d})}}
+ class FakeAudio{constructor(){this.state='running';this.currentTime=1;this.destination={}}createBuffer(n,length,sr){return {duration:length/sr,copyToChannel(){}}}createGain(){return {gain:{value:1},connect(){}}}createBufferSource(){return {playbackRate:{value:1},connect(){},start(at){this.at=at;nodes.push(this)},stop(){this.stopped=true;this.onended?.()}}}}
+ const soundEnv=vm.createContext({document:{hidden:false,addEventListener(){}},window:{AudioContext:FakeAudio},Worker:FakeWorker,location:{href:'https://appassets.androidplatform.net/assets/carnet/index.html'},URL,caches:{open:async()=>({match:async()=>true})},performance,console:{info(){}}});
+ vm.runInContext(read('tess-sound.js')+'\nglobalThis.sound=tessSound;',soundEnv);const t=soundEnv.sound,tick=async()=>{for(let i=0;i<8;i++)await Promise.resolve()};
+ const pcm=()=>new Float32Array(24).buffer;
+ t.speak('Une phrase. Deux phrases.',x=>finished.push(x));await tick();const w=workers[0],id=w.posts.at(-1).id;
+ w.emit({type:'chunk',id,sampleRate:24,pcm:pcm()});assert.equal(nodes.length,1);assert.equal(finished.length,0);
+ w.emit({type:'chunk',id,sampleRate:24,pcm:pcm()});assert(nodes[1].at>nodes[0].at);nodes[0].onended();w.emit({type:'done',id});assert.equal(finished.length,0);nodes[1].onended();assert.equal(finished.length,1);
+ t.speak('Ancienne réponse.',x=>finished.push(x));await tick();const old=w.posts.at(-1).id;w.emit({type:'chunk',id:old,sampleRate:24,pcm:pcm()});
+ t.speak('Nouvelle réponse.',x=>finished.push(x));assert(w.posts.some(m=>m.type==='cancel'&&m.id===old));assert(nodes.at(-1).stopped);await tick();w.emit({type:'done',id:old,cancelled:true});
+ const next=w.posts.at(-1).id,n=nodes.length;w.emit({type:'chunk',id:old,sampleRate:24,pcm:pcm()});assert.equal(nodes.length,n);
+ w.emit({type:'chunk',id:next,sampleRate:24,pcm:pcm()});w.emit({type:'done',id:next});nodes.at(-1).onended();assert.equal(finished.length,3);
+ console.log('Voix progressive, annulation et reprise du dialogue : OK');
+})().catch(e=>{console.error(e);process.exitCode=1});

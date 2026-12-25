@@ -5,7 +5,7 @@ const tessSound=(()=>{
 
  const root=new URL('./',location.href).href,base=root+'tess-local/',cacheName='tess-b3:'+root;
  const indicator=phase=>{if(typeof tessIndicator!=='undefined')tessIndicator.setSpeech(phase)};
- let worker=null,context=null,source=null,sequence=0,active=null,inFlight=false,pending=null,warmed=false;
+ let worker=null,context=null,sequence=0,active=null,inFlight=null,pending=null,warmed=false;
  const notify=()=>document.dispatchEvent(new Event('tess-b3-change'));
  async function installed(){try{const c=await caches.open(cacheName);return !!(await c.match(base+'ready'))&&!!(await c.match(base+'voice.onnx'))}catch{return false}}
  async function install(file,progress=()=>{}){
@@ -16,7 +16,7 @@ const tessSound=(()=>{
    const hash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',await file.slice(f.offset,f.offset+f.size).arrayBuffer())),n=>n.toString(16).padStart(2,'0')).join('');
    if(hash!==f.sha)throw Error('Le fichier est endommagé. Télécharge à nouveau le pack B3.');
   }
-  stop();if(worker){worker.terminate();worker=null;inFlight=false;warmed=false}
+  stop();if(worker){worker.terminate();worker=null;inFlight=null;warmed=false}
   const cache=await caches.open(cacheName);
   await cache.delete(base+'ready');
   for(let i=0;i<files.length;i++){
@@ -26,44 +26,54 @@ const tessSound=(()=>{
   }
   await cache.put(base+'ready',new Response('B3'));notify();try{await navigator.storage.persist()}catch{}
  }
+ function stopNodes(job){for(const node of job.nodes){try{node.stop()}catch{}}job.nodes.clear()}
  function end(job,error){
-  if(active!==job)return;active=null;indicator('off');try{job.done?.(error)}catch{}
+  if(active!==job)return;active=null;if(error)stopNodes(job);indicator('off');try{job.done?.(error)}catch{}
  }
  function stop(){
   sequence++;pending=null;const a=active;active=null;indicator('off');
-  if(source){try{source.stop()}catch{}source=null}if(a)try{a.done?.(null)}catch{}
+  if(inFlight!==null)try{worker?.postMessage({type:'cancel',id:inFlight})}catch{}
+  if(a){stopNodes(a);try{a.done?.(null)}catch{}}
  }
  function unlock(){try{context??=new (window.AudioContext||window.webkitAudioContext)();if(context.state==='suspended')context.resume().catch(()=>{})}catch{}}
+ function maybeEnd(job){if(active===job&&job.rendered&&!job.nodes.size)end(job,null)}
+ function playChunk(job,data){
+  try{
+   const input=new Float32Array(data.pcm);if(!input.length)return;
+   const buffer=context.createBuffer(1,input.length,data.sampleRate);buffer.copyToChannel(input,0);
+   const node=context.createBufferSource();node.buffer=buffer;
+   const gain=context.createGain();gain.gain.value=.8;node.connect(gain);gain.connect(context.destination);
+   node.playbackRate.value=.98;const at=Math.max(context.currentTime+.015,job.endAt||0);job.endAt=at+buffer.duration/.98;
+   job.nodes.add(node);node.onended=()=>{job.nodes.delete(node);maybeEnd(job)};
+   node.start(at);if(!job.started){job.started=true;console.info('StitchVoice: première phrase prête après '+Math.round(performance.now()-job.startTime)+' ms');indicator('replying');job.status?.('Voix B3 · hors connexion')}
+  }catch{end(job,'La lecture audio a échoué.')}
+ }
  // Précharge uniquement les modèles locaux déjà installés, sans requête de parole.
  function ensureWorker(){
   if(worker)return;
-  worker=new Worker(root+'tess-engine-worker.js?v=67');warmed=false;
+  worker=new Worker(root+'tess-engine-worker.js?v=76');warmed=false;
   worker.onmessage=e=>{
-   if(e.data.type==='warmup'){if(e.data.error&&!active){worker?.terminate();worker=null;warmed=false}return}
-   inFlight=false;const job=active;
-   if(job&&job.id===e.data.id){
-    if(e.data.error){end(job,'La voix B3 n’a pas pu lire ce message. Lis-le à l’écran.');worker.terminate();worker=null;warmed=false}
-    else try{
-     const input=new Float32Array(e.data.pcm),buffer=context.createBuffer(1,input.length,e.data.sampleRate);
-     buffer.copyToChannel(input,0);const node=context.createBufferSource();node.buffer=buffer;
-     const gain=context.createGain();gain.gain.value=.8;node.connect(gain);gain.connect(context.destination);source=node;node.playbackRate.value=.92;
-     node.onended=()=>{if(source===node){source=null;end(job,null)}};node.start();indicator('replying');
-     job.status?.('Voix B3 · hors connexion');
-    }catch{end(job,'La lecture audio a échoué.')}
-   }
+   const d=e.data;
+   if(d.type==='warmup'){if(d.error&&!active){worker?.terminate();worker=null;warmed=false}return}
+   if(d.id!==inFlight)return;
+   const job=active&&active.id===d.id?active:null;
+   if(d.type==='chunk'){if(job)playChunk(job,d);return}
+   if(d.type!=='done')return;
+   inFlight=null;
+   if(job){if(d.error){end(job,'La voix B3 n’a pas pu lire ce message. Lis-le à l’écran.');worker?.terminate();worker=null;warmed=false}else{job.rendered=true;maybeEnd(job)}}
    dispatch();
   };
-  worker.onerror=()=>{worker?.terminate();worker=null;warmed=false;inFlight=false;const job=active;if(job)end(job,'Moteur B3 indisponible. Réessaie après avoir rouvert le carnet.');pending=null};
+  worker.onerror=()=>{worker?.terminate();worker=null;warmed=false;inFlight=null;const job=active;pending=null;if(job)end(job,'Moteur B3 indisponible. Réessaie après avoir rouvert le carnet.')};
  }
  function prepare(){unlock();installed().then(ok=>{if(!ok||document.hidden)return;try{ensureWorker();if(!warmed){warmed=true;worker.postMessage({type:'warmup'})}}catch{}})}
  function dispatch(){
-  if(inFlight||!pending)return;
+  if(inFlight!==null||!pending)return;
   const job=pending;pending=null;if(active!==job)return;
-  try{ensureWorker();inFlight=true;warmed=true;worker.postMessage({id:job.id,text:job.text})}
-  catch{inFlight=false;end(job,'Moteur B3 indisponible.')}
+  try{ensureWorker();inFlight=job.id;warmed=true;worker.postMessage({id:job.id,text:job.text})}
+  catch{inFlight=null;end(job,'Moteur B3 indisponible.')}
  }
  function speak(text,done,status){
-  stop();unlock();const job={id:++sequence,text:String(text||'').trim().slice(0,2000),done,status};active=job;indicator('thinking');
+  stop();unlock();const job={id:++sequence,text:String(text||'').trim().slice(0,2000),done,status,nodes:new Set(),rendered:false,started:false,endAt:0,startTime:performance.now()};active=job;indicator('thinking');
   installed().then(ok=>{
    if(active!==job)return;if(!ok){end(job,'Installe la voix B3 pour écouter Tess.');return}
    if(!context){end(job,'Audio local indisponible.');return}
@@ -75,7 +85,7 @@ const tessSound=(()=>{
   button.onclick=()=>{
    const input=document.createElement('input');input.type='file';input.onchange=async()=>{
     if(!input.files?.length)return;button.disabled=true;
-    try{await install(input.files[0],s=>status.textContent=s);status.textContent='Voix B3 installée. Tu peux parler à Tess.';unlock()}
+    try{await install(input.files[0],s=>status.textContent=s);status.textContent='Voix B3 installée. Tu peux parler à Tess.';prepare()}
     catch(e){status.textContent=e.message;button.disabled=false}update();
    };input.click();
   };

@@ -316,7 +316,7 @@ class MainActivity : AppCompatActivity() {
         val config = OnlineRecognizerConfig(
             featConfig = getFeatureConfig(sampleRate = 16000, featureDim = 80),
             modelConfig = getModelConfig(type = 7)!!.apply { numThreads = 2 },
-            endpointConfig = getEndpointConfig().apply { rule2.minTrailingSilence = 1.0f }, enableEndpoint = true
+            endpointConfig = getEndpointConfig().apply { rule2.minTrailingSilence = 0.85f }, enableEndpoint = true
         )
         return OnlineRecognizer(assetManager = assets, config = config).also { engine = it }
     }
@@ -351,6 +351,7 @@ class MainActivity : AppCompatActivity() {
                 var last = ""
                 var speaking = false
                 var quiet = 0
+                var speechEndedAt = 0L
                 while (!s.stop && foreground) {
                     val n = audio.read(buffer,0,buffer.size)
                     if (n <= 0) { if (s.stop) break; error("audio") }
@@ -362,17 +363,17 @@ class MainActivity : AppCompatActivity() {
                     val rms = sqrt(wave.sumOf { (it * it).toDouble() } / n)
                     if (rms > 0.008) {
                         quiet = 0
-                        if (!speaking) { speaking = true; send(s,"speechstart") }
+                        if (!speaking) { speaking = true; speechEndedAt = 0L; send(s,"speechstart") }
                     } else if (speaking) {
                         quiet += n
-                        if (quiet >= 4000) { speaking = false; send(s,"speechend") }
+                        if (quiet >= 4000) { speaking = false; speechEndedAt = now; send(s,"speechend") }
                     }
                     online.acceptWaveform(wave,16000)
                     while (recognizer.isReady(online)) recognizer.decode(online)
                     val endpoint = recognizer.isEndpoint(online)
                     val result = recognizer.getResult(online).text.trim()
                     if (endpoint) {
-                        if (result.isNotEmpty()) { finals++; send(s,"final",result) }
+                        if (result.isNotEmpty()) { finals++; if (speechEndedAt > 0) Log.d("StitchASR", "final after silence ms=${SystemClock.elapsedRealtime() - speechEndedAt}"); send(s,"final",result) }
                         recognizer.reset(online); last = ""
                     } else if (result != last && result.isNotEmpty()) {
                         last = result; send(s,"partial",result)
