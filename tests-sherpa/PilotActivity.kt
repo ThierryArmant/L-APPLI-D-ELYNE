@@ -38,6 +38,9 @@ private const val AI_SHA256 = "9ed150d4367e68df0ac8e1540f6ddc65b42d0ee26378329d1
 
 class MainActivity : AppCompatActivity() {
     private lateinit var web: WebView
+    private val journal by lazy { LiloJournal(filesDir) }
+    private val journalWorker=Executors.newSingleThreadExecutor()
+    private fun closeJournal(){journalWorker.execute{journal.lock()}}
     private val localStore by lazy { LiloStore(filesDir) }
     private val storeWorker = Executors.newSingleThreadExecutor()
     private var exportRequest: Triple<String,String,JavaScriptReplyProxy>? = null
@@ -115,6 +118,9 @@ class MainActivity : AppCompatActivity() {
             override fun shouldOverrideUrlLoading(view: WebView, request: WebResourceRequest): Boolean =
                 !local(request.url)
             override fun onPageStarted(view: WebView, url: String, favicon: android.graphics.Bitmap?) {
+                closeJournal()
+                if(Uri.parse(url).path=="/assets/carnet/journal.html") window.addFlags(android.view.WindowManager.LayoutParams.FLAG_SECURE)
+                else window.clearFlags(android.view.WindowManager.LayoutParams.FLAG_SECURE)
                 cancelAll()
                 aiCancelled=true; resident.cancel(); aiProcess?.destroyForcibly()
             }
@@ -213,6 +219,21 @@ class MainActivity : AppCompatActivity() {
                 storeWorker.execute {
                     val answer=try{localStore.handle(obj)}catch(_:Exception){JSONObject().put("id",id).put("status","error")}
                     runOnUiThread { try {reply.postMessage(answer.toString())}catch(_:Exception){} }
+                }
+            }
+        }
+        if (WebViewFeature.isFeatureSupported(WebViewFeature.WEB_MESSAGE_LISTENER)) {
+            WebViewCompat.addWebMessageListener(web, "StitchJournal", setOf("https://$HOST")) { _,message,origin,main,reply ->
+                if(!main||origin.host!=HOST||Uri.parse(web.url ?: "").path!="/assets/carnet/journal.html")return@addWebMessageListener
+                val raw=message.data?:return@addWebMessageListener
+                if(raw.length>2000000)return@addWebMessageListener
+                val obj=try{JSONObject(raw)}catch(_:Exception){return@addWebMessageListener}
+                val id=obj.optString("id")
+                if(!id.matches(Regex("[a-zA-Z0-9-]{1,80}")))return@addWebMessageListener
+                if(!foreground && obj.optString("action")!="lock")return@addWebMessageListener
+                journalWorker.execute{
+                    val answer=try{journal.handle(obj)}catch(_:Exception){JSONObject().put("status","error")}
+                    runOnUiThread{try{reply.postMessage(answer.put("id",id).toString())}catch(_:Exception){}}
                 }
             }
         }
@@ -450,6 +471,8 @@ class MainActivity : AppCompatActivity() {
     }
     override fun onPause() {
         foreground = false
+        closeJournal()
+        if(::web.isInitialized&&Uri.parse(web.url ?: "").path=="/assets/carnet/journal.html")web.evaluateJavascript("window.journalLock?.()",null)
         aiCancelled=true; resident.cancel(); aiProcess?.destroyForcibly()
         if (pending == null) cancelAll()
         super.onPause()
@@ -459,6 +482,7 @@ class MainActivity : AppCompatActivity() {
         super.onStop()
     }
     override fun onDestroy() {
+        closeJournal();journalWorker.shutdown()
         cancelAll()
         picker?.onReceiveValue(null)
         worker.execute { engine?.release(); engine = null; languageEngine?.release(); languageEngine = null }

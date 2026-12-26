@@ -557,7 +557,8 @@ const subjectColorsCM=['#ffebc7','#e7e1ff','#ffdfd8','#daf1fc','#daf2df','#fbe1e
 function subjectCard(i,action){
  return btn('<i aria-hidden="true">'+subjectIconsCM[i]+'</i><b>'+names[i]+'</b><small>'+desc[i]+'</small>',action,'tile subjectCard" style="background:'+subjectColorsCM[i])
 }
-function home(){show(liloHomeV20.styles()+'<div class="hero lh-hero"><div><small>'+themes[theme(active)].toUpperCase()+' · CM2</small><h1>Bonjour'+(readKey('cm2Name'+active)?' '+nameMarkup(active):'')+' !</h1><p><small>'+meter()+'</small></p></div>'+scene()+'</div>'+liloV19.home('primary')+liloHomeV20.explore('primary')+liloHomeV20.lessons('primary',names.map((n,i)=>subjectCard(i,'openTopic('+i+')')).join(''))+liloHomeV20.shortcuts('primary')+'<section class="lh-class"><h2>Choisir ma classe</h2><div class=row><b>CM1 / CM2 ✓</b> '+[6,5,4,3].map(g=>btn(g+'e','openCollege('+g+')')).join('')+'</div></section>')}
+function openPrivateJournal(){if(!profileLock.canEdit(active))return;leisure.pause();silence();location.href="journal.html?p="+active}
+function home(){show(liloHomeV20.styles()+'<div class="hero lh-hero"><div><small>'+themes[theme(active)].toUpperCase()+' · CM2</small><h1>Bonjour'+(readKey('cm2Name'+active)?' '+nameMarkup(active):'')+' !</h1><p><small>'+meter()+'</small></p></div>'+scene()+'</div>'+(typeof globalThis.StitchJournal!=='undefined'?'<section class="lh-class" style="background:#eee3fa"><h2>Mon espace personnel</h2>'+btn('📖 Mon journal secret','openPrivateJournal()','go')+'</section>':'')+liloV19.home('primary')+liloHomeV20.explore('primary')+liloHomeV20.lessons('primary',names.map((n,i)=>subjectCard(i,'openTopic('+i+')')).join(''))+liloHomeV20.shortcuts('primary')+'<section class="lh-class"><h2>Choisir ma classe</h2><div class=row><b>CM1 / CM2 ✓</b> '+[6,5,4,3].map(g=>btn(g+'e','openCollege('+g+')')).join('')+'</div></section>')}
 const math=['Addition','Soustraction','Multiplication','Division','Problèmes CE2','Problèmes CM1','Problèmes CM2','Fractions','Décimaux','Géométrie','Mesures','Proportionnalité','Logique','Probabilités','Durées']
 function calc(k,t){let a=12+rand(77),b=2+rand(8),c=2+rand(9),m=t||b,n=1+rand(10),r=rand(b-1)+1,f=x=>x.toFixed(1).replace('.',','),v=a*b
 let [q,x,h]=[
@@ -2021,7 +2022,7 @@ const leisure=(()=>{
   if(!('serviceWorker' in navigator)){state.textContent='Ce navigateur ne permet pas la préparation hors connexion.';bar.hidden=true;return}
   verify.disabled=true;ready=false;controls()
   const sw=navigator.serviceWorker
-  const swScript=typeof globalThis.StitchNative!=='undefined'?'./sw.js?native=21':'./sw.js';
+  const swScript=typeof globalThis.StitchNative!=='undefined'?'./sw.js?native=22':'./sw.js';
   let timer,port,closed=false,phase='Démarrage du mode hors connexion',last='',installing=true
   function display(){state.textContent=phase+'… '+last}
   bar.removeAttribute('value');details.hidden=true;details.textContent=''
