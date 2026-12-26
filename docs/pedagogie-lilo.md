@@ -63,6 +63,15 @@ Seize jeux tactiles, au doigt, au stylet ou à la souris : fleuves, rivières, v
 - Au doigt, l'épingle dépasse de 52 pixels pour rester visible ; au stylet, elle est sous la pointe.
 - Fonds : Natural Earth, domaine public, simplifiés, frontières selon la version française. Le Luxembourg, Malte et les Comores sont trop petits pour la carte du monde.
 
+## Salle de jeux (`liloJeux`)
+68 jeux tactiles en 9 matières (23 en maths), plus les 16 jeux de cartes dans le même menu. Doigt, stylet ou souris ; on peut aussi toucher au lieu de glisser. Tout est local.
+
+- `liloJeux.accueil()` : tuiles prêtes pour la page d'accueil (`id`, `ic`, `titre`, `couleur`). Au toucher : `liloJeux.ouvrir(tuile.id)`.
+- `ouvrir('menu')`, `ouvrir('menu:Histoire')`, `ouvrir('m-horloge')`, `fermer()`, `demande(phrase)`.
+- Événements : `lilo-jeu-parole` (`detail.texte`, à lire à voix haute) et `lilo-jeu-fin` (`detail.jeu, titre, matiere, bon, total`). Rien n'est enregistré par le module.
+- Une étoile = réussi du premier coup. Après une erreur : un indice, puis la bonne place est montrée.
+- Mécaniques : trier, frise, paires (avec mode mémoire), phrase à remettre en ordre, dessin à légender, axe gradué, fraction à colorier, horloge, molécule, équation chimique, circuit, compte est bon, monnaie, rectangle, symétrie.
+
 ## Méthodes et confusions
 18 fiches de méthode (réviser, lire un énoncé, prendre des notes…) et des fiches « Ne plus confondre » avec un tableau des deux notions. « Je confonds a et à » et « je comprends rien aux fractions » ont maintenant une réponse.
 
@@ -85,6 +94,8 @@ Encyclopédie des 8-13 ans, textes sous CC BY-SA 3.0, utilisable hors connexion.
 - `answer` renvoie alors `vikidia:true`, un texte qui commence par « D'après Vikidia », et `card.src` avec la licence. Lire ce texte tel quel, sans le faire réécrire par le modèle.
 - Afficher la source et la licence, avec un lien vers fr.vikidia.org, dans l'espace parental.
 - Testé avec un petit fichier fabriqué (`test-vikidia.cjs`), pas encore avec le vrai.
+
+Lecture du format essayée sur un vrai fichier Kiwix (édition sicilienne, 2 947 pages) ; l'édition française reste à essayer.
 
 ## Étiquettes trompeuses
 Les fiches du collège et d'anglais de la V15 portent des étiquettes internes (« Mesurer l'espace occupé », « culture », « questions »). « C'est quoi l'espace » ouvrait donc « Aires et volumes », et cette fiche partait au modèle comme source. Une étiquette seule ne suffit plus : le titre doit aussi correspondre.

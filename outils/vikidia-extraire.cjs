@@ -19,13 +19,19 @@ const texte=h=>h.replace(/<sup\b[\s\S]*?<\/sup>/gi,'').replace(/<br\s*\/?>/gi,' 
 // Enlève un bloc et tout son contenu, même imbriqué.
 function sansBlocs(h,balise,test){const re=new RegExp('<(/?)'+balise+'\\b([^>]*)>','gi');let s='',p=0,n=0,m;while((m=re.exec(h))){if(n){n+=m[1]?-1:/\/$/.test(m[2])?0:1;if(!n)p=re.lastIndex;continue}if(!m[1]&&test(m[2])){s+=h.slice(p,m.index);n=1}}return n?s:s+h.slice(p)}
 const INTERDIT=/\b(?:sexe|sexes|sexuel\w*|sexualite|porno\w*|prostitu\w*|viol|viols|violeur|inceste|pedophil\w*|suicid\w*|automutil\w*|scarific\w*|drogue\w*|cocaine|heroine drogue|cannabis|lsd|torture\w*|decapit\w*|masturb\w*|erotique\w*|preservatif|fellation|anorexie|boulimie|tueur en serie|serial killer|bombe artisanale|explosif\w*|snuff|bdsm|strip tease|casino|poker)\b/;
-const CROCHET=/^(?:Catégorie|Utilisateur|Vikidia|Aide|Modèle|Portail|Fichier|Discussion|MediaWiki|Spécial|Projet|Page principale|Accueil)\s*:|^(?:Accueil|Main Page)$/i;
+const CROCHET=/^(?:Catégorie|Catigurìa|Discussion \w+|MediaWiki|Utilisateur|Vikidia|Aide|Modèle|Portail|Fichier|Discussion|MediaWiki|Spécial|Projet|Page principale|Accueil)\s*:|^(?:Accueil|Main Page)$/i;
 function resume(html){
- const brut=html;if(/homonymie|page d[’']homonymie/i.test((brut.match(/<(?:div|table)[^>]*(?:homonym)[^>]*>/i)||[''])[0]))return {raison:'homonymie'};
+ const brut=html,ns=(brut.match(/<body[^>]*\bns-(\d+)/)||[])[1];if(ns&&ns!=='0')return {raison:'page technique ou liste'};
+ // Les catégories, en bas de page, disent si l'article est une ébauche, une homonymie ou un sujet à écarter.
+ const cat=nn(texte(((brut.match(/id="(?:mw-normal-)?catlinks"[\s\S]*/)||[''])[0]).replace(/<\/li>/g,' ; ').slice(0,6000)));
+ if(/\bhomonymies?\b/.test(cat))return {raison:'homonymie'};if(INTERDIT.test(cat))return {raison:'sujet inadapté'};
+ if(/homonymie|page d[’']homonymie/i.test((brut.match(/<(?:div|table)[^>]*(?:homonym)[^>]*>/i)||[''])[0]))return {raison:'homonymie'};
  let h=brut.replace(/<!--[\s\S]*?-->/g,'').replace(/<(script|style|figure|audio|video|math|svg)\b[\s\S]*?<\/\1>/gi,'');
- const eb=/(?:article|cet article|page)[^<]{0,60}\bébauche\b|class="[^"]*ebauche/i.test(h);
+ h=sansBlocs(h,'center',()=>true);
+ const BAND=/ébauche|abbozzu|(?:tu peux|vous pouvez|n[’']hésite pas)[^.]{0,80}(?:aider|modifier|compléter|améliorer)|cet article (?:est à|doit être|manque|a besoin)|pour plus de détails|article (?:connexe|principal)|page d[’']aide/i;
+ const eb=/\bebauches?\b/.test(cat)||/(?:article|cet article|page)[^<]{0,60}\bébauche\b|class="[^"]*ebauche/i.test(h);
  h=sansBlocs(h,'table',()=>true);h=sansBlocs(h,'div',a=>/infobox|bandeau|navbox|homonym|hatnote|thumb|toc|ebauche|noprint|metadata|messagebox|catlinks/i.test(a));
- const a=h.search(/<h2\b/i),tete=a>0?h.slice(0,a):h,P=[...tete.matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>/gi)].map(m=>texte(m[1])).filter(p=>p.length>25);
+ const a=h.search(/<h2\b/i),tete=a>0?h.slice(0,a):h,P=[...tete.matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>/gi)].filter(m=>!/class="external text"[^>]*(?:action=edit|veaction)/.test(m[1])).map(m=>texte(m[1])).filter(p=>p.length>25&&!(p.length<260&&BAND.test(p)));
  let t='';for(const p of P){if(t&&t.length+p.length>620)break;t+=(t?' ':'')+p}
  if(t.length>620){const c=t.slice(0,620);t=c.slice(0,Math.max(c.lastIndexOf('. '),c.lastIndexOf('! '),c.lastIndexOf('? '))+1)}
  if(/peut désigner|peut faire référence|a plusieurs (?:sens|significations)/i.test(t.slice(0,160)))return {raison:'homonymie'};

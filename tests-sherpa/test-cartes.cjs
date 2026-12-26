@@ -14,7 +14,7 @@ for(const j of C.jeux()){const L=j.cibles();assert.ok(L.length>=4,j.id);assert.e
 for(const z of C.jeu('fr-tracer').cibles()){const J=C.jalons(z);assert.ok(J.length>=12,z.n);for(const q of z.cours)assert.ok(J.some(p=>Math.hypot(p[0]-q[0],p[1]-q[1])<45),z.n+' : extrémité éloignée')}
 // L'enfant demande un jeu ; la musique et les questions de cours gardent leur route.
 const S=()=>K.createSession();
-for(const [q,id] of [['je veux jouer aux capitales','eu-capitales'],['jeu des fleuves','fr-fleuves'],['place les régions de France','fr-regions'],['jouer aux capitales du monde','mo-capitales'],['je veux suivre la Loire avec mon doigt','fr-tracer'],['on joue à la géographie','menu'],['place les océans','mo-oceans'],['jeu des départements','fr-departements']]){assert.equal(K.isRequest(q),true,q);assert.equal(S().answer(q,'CM2',1)?.jeu,id,q)}
+for(const [q,id] of [['je veux jouer aux capitales','eu-capitales'],['jeu des fleuves','fr-fleuves'],['place les régions de France','fr-regions'],['jouer aux capitales du monde','mo-capitales'],['je veux suivre la Loire avec mon doigt','fr-tracer'],['on joue à la géographie','menu:Géographie'],['place les océans','mo-oceans'],['jeu des départements','fr-departements']]){assert.equal(K.isRequest(q),true,q);assert.equal(S().answer(q,'CM2',1)?.jeu,id,q)}
 for(const q of ['je veux jouer de la musique','joue Stromae','joue ma chanson','mets pause'])assert.equal(C.demande(q),null,q);
 assert.match(S().answer('c’est quoi la capitale de l’Espagne','CM2',1).text,/Madrid/);
 console.log('Cartes : '+C.jeux().length+' jeux, '+n+' emplacements vérifiés : OK');
