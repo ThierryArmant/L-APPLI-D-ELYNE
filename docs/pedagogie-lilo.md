@@ -101,6 +101,14 @@ Essayé avec `vikidia_fr_all_nopic_2026-09.zim` (103 Mo) : **38 616 articles gar
 
 Priorité : une fiche de Lilo qui porte sur le sujet passe devant ; si elle n'est qu'approchante, l'article exact de Vikidia l'emporte.
 
+### Brancher Vikidia
+- Fichier `vikidia-fiches.json`, à livrer dans les ressources de l'appli avec `vikidia-LICENCE.txt`. Après l'ouverture : `await liloVikidia.installer('vikidia-fiches.json')` (fichier local, jamais une adresse Internet). Ne pas l'ajouter à la liste obligatoire de `sw.js`.
+- Interrupteur parental : `liloVikidia.couper()` libère la mémoire, `installer` recharge, `actif()` donne l'état.
+- Vikidia n'a pas de voix : `answer().text` est déjà la version à lire (sans parenthèses, trois phrases environ) ; le texte entier est dans `card.rule`.
+
+## Relances (`liloSuites`)
+« laquelle est la plus grosse ? », « et la plus petite ? », « pourquoi ? » gardent le sujet en cours (planètes, océans, continents, fleuves et montagnes de France). Sinon Lilo demande une précision (`precision:true`), sans revenir au menu. **Il faut garder la même session** (`createSession`) d'une phrase à l'autre.
+
 ## Étiquettes trompeuses
 Les fiches du collège et d'anglais de la V15 portent des étiquettes internes (« Mesurer l'espace occupé », « culture », « questions »). « C'est quoi l'espace » ouvrait donc « Aires et volumes », et cette fiche partait au modèle comme source. Une étiquette seule ne suffit plus : le titre doit aussi correspondre.
 Les rois se comprennent sous toutes leurs formes : « Louis XIV », « Louis 14 », « Louis quatorze ».

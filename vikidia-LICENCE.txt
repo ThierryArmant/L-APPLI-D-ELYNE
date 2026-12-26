@@ -1,0 +1,4 @@
+vikidia-fiches.json contient des débuts d'articles de Vikidia, l'encyclopédie des 8-13 ans.
+Source : https://fr.vikidia.org (archive hors ligne Kiwix, septembre 2026). Auteurs : les contributeurs de Vikidia ; l'historique de chaque article est sur le site.
+Licence : Creative Commons Attribution - Partage dans les mêmes conditions 3.0 (CC BY-SA 3.0), https://creativecommons.org/licenses/by-sa/3.0/deed.fr
+Modifications : articles raccourcis et triés, phrases inadaptées à un enfant retirées, mise en garde ajoutée aux champignons.

@@ -1769,7 +1769,7 @@ const stitchKnowledge=(()=>{
    let c=find(q,grade);
    const vk=!quizIntent(q)&&viki(raw);
    const proche=c=>{const T=liloVikidia.nn(c.title);const sj=liloVikidia.art(liloVikidia.sujet(raw));return ['Mathématiques','Français','Méthodes'].includes(c.s)||!/^(?:aqueduc|attentat|harry potter)s?$/.test(sj)&&(/\b(?:lascaux|petain)\b/.test(sj)||String(c.alias||'').split('|').some(x=>liloVikidia.art(liloVikidia.nn(x))===sj))||liloVikidia.art(liloVikidia.sujet(raw)).split(' ').filter(w=>w.length>2).every(w=>T.includes(w.slice(0,Math.max(4,w.length-2))))};
-   if(vk&&(!c||!proche(c))){quiz=null;const f=liloVikidia.fiche(vk);last=f;return {text:'D’après Vikidia : '+vk.texte,card:f,vikidia:true}}
+   if(vk&&(!c||!proche(c))){quiz=null;const f=liloVikidia.fiche(vk);last=f;return {text:'D’après Vikidia : '+liloVikidia.oral(vk.texte),card:f,vikidia:true}}
    if(!c&&last&&/^(?:explique moi|comment faire|pourquoi|comment ca marche)$/.test(q))c=last;
    if(!c)return null;
    if(quizIntent(q)){
@@ -1787,6 +1787,7 @@ const stitchKnowledge=(()=>{
    const context=owner===profile&&lastGrade===grade&&(last||quiz||pendingReview);
    return !!(context&&(stitchDialogue.intent(raw)||stitchDialogue.contextual(raw))||stitchDialogue.schoolQuestion(raw));
   }
+  let suivi='',demandee='';
   function answer(raw,grade='CM2',profile='default'){
    raw=relance(raw);
    if(besoin(strip(raw))){reset();return {text:besoin(strip(raw)),besoin:true}}
@@ -1795,6 +1796,10 @@ const stitchKnowledge=(()=>{
    const previous=last;
    if(typeof stitchDialogue==='undefined')return baseAnswer(raw,grade,profile);
    if(jeuCarte(strip(raw))&&!quiz){const id=jeuCarte(strip(raw)),menu=id.startsWith('menu');reset();owner=profile;lastGrade=grade;return {text:menu?'Choisis ton jeu !':'C’est parti ! '+liloJeux.titre(id)+'.',jeu:id}}
+   if(typeof liloSuites!=='undefined'&&!quiz){const sq=strip(raw),k=liloSuites.lire(sq),T=liloSuites.theme(last,demandee);
+    if(k&&T?.[k]){suivi=T[k][1];return {text:T[k][0],card:last,suite:true}}
+    if(suivi&&/^(?:et |mais )?pourquoi(?: (?:ca|donc|elle|il))?$/.test(sq)){const s=suivi;suivi='';return {text:s,card:last,suite:true}}
+    if(k||liloSuites.vague(sq))return {text:last?'Tu parles de « '+last.title+' » ? Redis-moi ta question avec le nom de ce que tu cherches.':'De quoi parles-tu ? Dis-moi le sujet, et je te réponds.',card:last||undefined,suite:true,precision:true};suivi='';demandee=sq}
    const kind=stitchDialogue.intent(raw),q=strip(raw);
    let result=null;
    const exoJuste=!!quiz&&question().exo&&entraineur().juge(question(),raw)==='oui';
@@ -1870,7 +1875,7 @@ const stitchKnowledge=(()=>{
   if(res.card?.visual&&!res.quiz){host.hidden=false;art(res.card.visual,host)}
   illustrer();
  }
- return {createMemory,progress,createSession,find,search,besoin:raw=>!!besoin(strip(raw)),show,isRequest:raw=>{const q=strip(relance(raw));return !!jeuCarte(q)||!!calcule(raw)?.texte||isQuestion(q)&&!nav(q)},stats:()=>({cards:cards.length,questions:cards.reduce((n,c)=>n+c.qa.length+(c.quiz?.length||0),0),verbs:cards.filter(c=>c.conjugation).length,subjects:[...new Set(cards.map(c=>c.s))]})};
+ return {createMemory,progress,createSession,find,search,besoin:raw=>!!besoin(strip(raw)),show,isRequest:raw=>{const q=strip(relance(raw));return !!jeuCarte(q)||typeof liloSuites!=='undefined'&&(!!liloSuites.lire(q)||liloSuites.vague(q))||!!calcule(raw)?.texte||isQuestion(q)&&!nav(q)},stats:()=>({cards:cards.length,questions:cards.reduce((n,c)=>n+c.qa.length+(c.quiz?.length||0),0),verbs:cards.filter(c=>c.conjugation).length,subjects:[...new Set(cards.map(c=>c.s))]})};
 })();
 
 /* Atelier visuel de Lilo (V17) : chaque fiche reçoit un dessin original, produit sur la tablette.
@@ -2827,7 +2832,7 @@ const liloCartes=(()=>{
  function demande(raw){const q=nn(raw).replace(/^(?:(?:coucou|salut|lilo|lilou|stitch|alors|bon)\s+)+/,'');
   const veut=/^(?:(?:je veux|je voudrais|j aimerais|on peut|on va|viens on|allez|fais moi|donne moi|lance|ouvre|montre moi|on fait) (?:bien )?)?(?:(?:jouer|joue|on joue|place|placer|situe|situer|trace|tracer|suivre|un jeu|le jeu|jeu|jeux|des jeux|la carte|carte)\b)/.test(q)||/^interroge moi sur les capitales\b/.test(q);
   if(!veut)return null;
-  const mo=/\bmonde\b/.test(q),eu=/\beurope|europeen/.test(q),fr=/\bfrance|francais/.test(q);
+  const mo=/\b[a-z]{0,2}monde\b|\bmondiales?\b/.test(q),eu=/\beurope|europeen/.test(q),fr=/\bfrance|francais/.test(q);
   if(/\b(?:suivre|trace|tracer)\b/.test(q)&&/\b(?:fleuves?|rivieres?|seine|loire|rhone|garonne|rhin)\b/.test(q))return 'fr-tracer';
   if(/\bfleuves?\b/.test(q))return eu?'eu-fleuves':'fr-fleuves';if(/\brivieres?\b/.test(q))return 'fr-rivieres';
   if(/\bcapitales?\b/.test(q))return mo?'mo-capitales':'eu-capitales';if(/\bvilles?\b/.test(q))return eu?'eu-villes':'fr-villes';
@@ -3335,7 +3340,7 @@ Il dort [dans le jardin].|3|Il dort où ? Dans le jardin.
  const nn=v=>String(v||'').toLowerCase().replace(/œ/g,'oe').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
  const MOTS=[['h-frise','frise'],['h-qui','personnages?'],['h-chateau','chateau fort|chateau'],['p-molecules','molecules?'],['p-equations','equations? chimiques?|equilibrer'],['p-circuit','circuits?|allume la lampe|electricite'],['p-ph','acide|ph'],['s-corps','organes|corps humain'],['s-cellule','cellule'],['s-planetes','planetes'],['s-animaux','classer les animaux'],['s-tri','tri des dechets|dechets'],['f-natures','nature des mots'],['f-phrases','phrases en francais|remettre une phrase'],['f-contraires','contraires'],['f-synonymes','synonymes'],['f-homophones','homophones'],['f-figures','figures de style'],['a-irreguliers','verbes irreguliers'],['m-tables','tables?(?: de multiplication)?'],['m-horloge','horloge|heure'],['m-fractions','fractions?'],['m-compte','compte est bon'],['m-monnaie','monnaie|marchande|magasin'],['m-symetrie','symetrie|miroir'],['m-droite','droite graduee'],['m-angles','angles?'],['m-relatifs','nombres relatifs|relatifs'],['m-pythagore','pythagore'],['m-equations','equations?'],['m-puissances','puissances'],['m-litteral','calcul litteral'],['m-priorites','priorites'],['m-premiers','nombres premiers'],['m-unites','unites|conversions'],['m-cent','complements? a cent|complements? a 100'],['x-instruments','instruments']];
  const SUJ=[['Mathématiques','maths?|mathematiques|calcul'],['Français','francais|conjugaison|grammaire'],['Histoire','histoire'],['Géographie','geographie|geo'],['Physique-chimie','physique|chimie|physique chimie'],['Sciences','sciences?|svt'],['Anglais','anglais'],['Espagnol','espagnol'],['Arts et musique','musique|arts?'],['Vivre ensemble','emc|vivre ensemble']];
- function demande(raw){const q=nn(raw).replace(/^(?:(?:coucou|salut|lilo|lilou|stitch|alors|bon|allez)\s+)+(?=\S)/,'');const geo=typeof liloCartes!=='undefined'?liloCartes.demande(raw):null;if(geo&&geo!=='menu')return geo;
+ function demande(raw){const q=nn(raw).replace(/^(?:(?:coucou|salut|lilo|lilou|stitch|alors|bon|allez)\s+)+(?=\S)/,'');if(/^(?:j ai (?:trop )?envie de|je veux|je voudrais|on peut|on va|viens on(?: va)?|on) (?:jouer|joue)$/.test(q))return 'menu';for(const z of accueil())if(z.id!=='menu'&&nn(z.titre)===q.replace(/^(?:je veux|ouvre|lance|montre moi)(?: aller a| faire)? /,''))return z.id;const geo=typeof liloCartes!=='undefined'?liloCartes.demande(raw):null;if(geo&&geo!=='menu')return geo;
   const m=q.match(/^(?:(?:je veux|je voudrais|j aimerais|on peut|on va|viens on|fais moi|donne moi|lance|ouvre|montre moi|on fait)(?: bien| faire)? )?(?:(?:jouer|joue|on joue)(?: a| au| aux| avec| en| sur)|(?:un |le |les |des |tes )?(?:jeu|jeux)(?: de| d| des| du| sur| en)?)(?: (?:la |le |les |l |un |une )?(?:jeux? (?:de |d |des |du )?)?(.*))?$/);if(!m)return null;const s=(m[1]||'').trim();
   if(!s)return /\bjeux?$/.test(q)?'menu':null;for(const [id,r] of MOTS)if(new RegExp('^(?:'+r+')$').test(s))return id;for(const [t,r] of SUJ)if(new RegExp('^(?:'+r+')$').test(s)&&!(t==='Arts et musique'&&!/\bjeux?\b/.test(q)))return 'menu:'+t;return null}
  function ouvrir(id='menu'){if(typeof document==='undefined')return;if(id.startsWith('menu')){fermer();return menu(id.split(':')[1])}if(typeof liloCartes!=='undefined'&&liloCartes.jeu(id)){fermer();return liloCartes.ouvrir(id)}const j=jeu(id);if(j)partie(j)}
@@ -3344,8 +3349,28 @@ Il dort [dans le jardin].|3|Il dort où ? Dans le jardin.
  const pourFiche=c=>{if(!c)return null;const t=nn(c.title);for(const [r,id] of [['chateaux? forts?|chevaliers','h-chateau'],['volcan','s-volcan'],['fleur','s-fleur'],['cellule','s-cellule'],['atomes molecules|formules chimiques','p-molecules'],['circuit|electricite','p-circuit'],['ph$','p-ph'],['fraction','m-fractions'],['tables de multiplication','m-tables'],['heures minutes|lecture de l heure','m-horloge'],['symetrie axiale','m-symetrie'],['homophones a|homophones et','f-homophones'],['nature des mots|classes de mots','f-natures'],['figures de style|comparaison et metaphore','f-figures'],['verbes irreguliers anglais','a-irreguliers'],['etats','p-etats'],['organes|corps','s-corps']])if(new RegExp('\\b(?:'+r+')').test(t))return id;const f=FI[c.s];return !f?null:f===1?'menu:'+c.s:jeu(f)?f:'menu:'+f};
  // Tuiles prêtes pour la page d'accueil : au toucher, liloJeux.ouvrir(tuile.id).
  const accueil=()=>[['menu:Géographie','🗺️','Mes cartes et jeux de géographie'],['menu:Mathématiques','🧮','Mes défis de mathématiques'],['menu:Histoire','🏰','Mes voyages dans l’histoire'],['menu:Sciences','🔬','Mes découvertes scientifiques'],['menu:Physique-chimie','🧪','Mon labo de physique-chimie'],['menu:Français','✍️','Mes jeux de français'],['menu:Anglais','🇬🇧','Je joue en anglais'],['menu','🎮','Tous mes jeux']].map(([id,ic,titre])=>({id,ic,titre,couleur:MAT[id.split(':')[1]]||'#1d2145'}));
- return {accueil,ouvrir,fermer,menu,demande,titre,pourFiche,jeux:()=>JEUX,jeu,dessins:()=>DESSINS,etat:()=>dlg?._A||null,ouvert:()=>!!dlg};
+ // Pour que Lilo accompagne : la dernière phrase affichée, à relire si l'enfant dit « répète » ou « aide-moi ».
+ const consigne=()=>dlg?._A?.dit?.textContent||'';
+ return {consigne,accueil,ouvrir,fermer,menu,demande,titre,pourFiche,jeux:()=>JEUX,jeu,dessins:()=>DESSINS,etat:()=>dlg?._A||null,ouvert:()=>!!dlg};
 })();
+
+/* Relances : « laquelle est la plus grosse ? », « et la plus petite ? », « pourquoi ? », d'après le dernier sujet. */
+const liloSuites=(()=>{
+ const nn=v=>String(v||'').toLowerCase().replace(/œ/g,'oe').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
+ const C=[['petit','petite?s?|minuscule|courte?s?|moins grande?'],['grand','grosse?s?|grande?s?|geante?|enorme|large|long(?:ue)?s?|etendue?'],['chaud','chaude?s?|brulante?'],['froid','froide?s?|glacee?'],['proche','proche|pres|premiere'],['loin','loin|lointaine?|eloignee?|derniere'],['rapide','rapide|vite'],['profond','profonde?|creuse'],['haut','haute?s?|elevee?'],['peuple','peuplee?|habitants']];
+ const TH=[
+ [/planete|systeme solaire/,{grand:['Jupiter est la plus grosse planète du système solaire. Elle est environ onze fois plus large que la Terre.','Jupiter s’est formée loin du Soleil, là où il y avait beaucoup de glace et de gaz à attirer.'],petit:['Mercure est la plus petite planète du système solaire. Elle est à peine plus grosse que la Lune.','Près du Soleil, il faisait trop chaud pour la glace. Il restait surtout de la roche et du métal, en petite quantité.'],chaud:['Vénus est la plus chaude : environ 465 degrés !','Son air épais garde la chaleur, comme une énorme serre. Voilà pourquoi elle bat même Mercure, plus proche du Soleil.'],froid:['Uranus a le record de froid : jusqu’à environ moins 224 degrés.','Elle est très loin du Soleil, et son cœur donne très peu de chaleur.'],proche:['Mercure est la plus proche du Soleil.','C’est là qu’elle s’est formée. Elle fait le tour du Soleil en 88 jours seulement.'],loin:['Neptune est la plus loin du Soleil.','Elle est si loin qu’il lui faut environ 165 ans pour faire un seul tour.'],rapide:['Mercure est la plus rapide. Elle fait le tour du Soleil en 88 jours.','Plus une planète est près du Soleil, plus il l’attire fort, et plus elle tourne vite autour.']}],
+ [/ocean/,{grand:['L’océan Pacifique est le plus grand. Il couvre environ un tiers de la Terre.','Il occupe tout l’espace entre l’Asie, l’Océanie et l’Amérique.'],petit:['L’océan Arctique est le plus petit. Il entoure le pôle Nord.','Il est presque enfermé entre l’Amérique, l’Europe et l’Asie.'],froid:['L’océan Arctique est très froid : une grande partie est couverte de glace.','Au pôle, le Soleil reste bas et chauffe peu.'],profond:['L’océan Pacifique est le plus profond. La fosse des Mariannes descend à près de 11 kilomètres.','À cet endroit, une plaque de la croûte terrestre plonge sous une autre et creuse une fosse.']}],
+ [/continent/,{grand:['L’Asie est le plus grand continent.','Elle s’étend de la Turquie au Japon et couvre presque un tiers des terres.'],petit:['L’Océanie est le plus petit continent.','Elle réunit surtout l’Australie, la Nouvelle-Zélande et beaucoup de petites îles.'],peuple:['L’Asie est le continent le plus peuplé : plus de la moitié des humains y vivent.','L’Inde et la Chine y ont chacune plus d’un milliard d’habitants.'],froid:['L’Antarctique est le plus froid.','Il est au pôle Sud, il est haut, et sa glace renvoie la lumière du Soleil.']}],
+ [/fleuves? de france|grands fleuves/,{grand:['La Loire est le plus long fleuve de France : environ 1 000 kilomètres.','Elle naît en Ardèche et fait un grand détour avant de rejoindre l’Atlantique. Le Rhin est plus long, mais il coule surtout dans d’autres pays.'],petit:['Parmi les cinq grands fleuves de France, la Garonne est le plus court.','Elle va des Pyrénées à l’Atlantique, un trajet plus direct.']}],
+ [/montagnes? de france|massifs? (?:montagneux|de france)/,{haut:['Les Alpes sont les plus hautes. Le mont Blanc dépasse 4 800 mètres.','Ce sont des montagnes jeunes : l’érosion a eu moins de temps pour les user.'],grand:['Les Alpes sont les plus hautes. Le mont Blanc dépasse 4 800 mètres.','Ce sont des montagnes jeunes : l’érosion a eu moins de temps pour les user.']}]];
+ // Forme elliptique seulement : une question qui nomme son sujet suit le chemin habituel.
+ const RE=/^(?:et |mais |alors |du coup )*(?:(?:c est )?(?:laqu\w+|lequ\w+|quelle|quel|qui)(?: (?:est|c est|sont|c|planete|ocean|continent|fleuve|montagne))*|c est (?:la|le) quel(?:le)?|)\s*(?:la|le|les|celle|celui)?\s*(?:qui est |qui va )?(?:la |le |les )?plus (?:pres |loin )?(.*)$/;
+ const cle=v=>{for(const [k,r] of C)if(new RegExp('^(?:'+r+')(?: (?:de toutes|de tous|du soleil|des? \\w+))?$').test(v))return k;return ''};
+ function lire(raw){const q=nn(raw);const m=q.match(RE);if(!m)return '';const f=q.match(/plus (pres|loin)\b/);return f?(f[1]==='pres'?'proche':'loin'):cle(m[1])}
+ const vague=raw=>/^(?:et )?(?:laqu\w+|lequ\w+)(?: \w+){0,5}$/.test(nn(raw));
+ function theme(c,question){if(!c)return null;for(const v of [question,c.title]){const t=nn(v),f=t&&TH.find(z=>z[0].test(t));if(f)return f[1]}return null}
+ return {lire,vague,theme}})();
 
 /* Bibliothèque de secours tirée de Vikidia. Inactive tant que le fichier n'est pas chargé.
    Un article ne s'ouvre que si le sujet demandé est exactement son titre, ou un autre nom connu. */
@@ -3357,7 +3382,11 @@ const liloVikidia=(()=>{
  function sujet(raw){const q=nn(raw).replace(/^(?:(?:coucou|salut|lilo|lilou|stitch|s il te plait|stp|alors|euh|dis|bon)\s+)+(?=\S)/,'').replace(/\s+(?:s il te plait|stp|lilo)$/,'');let m=q.match(DEM);if(m)return m[1];m=q.match(/^(.+?) c est (?:quoi|qui|ou)$/);return m?m[1]:''}
  function chercher(raw){if(!D)return null;const s=sujet(raw);if(!s)return null;for(const k of [s,art(s),sansS(art(s))]){const i=T.get(k);if(i!==undefined){const [titre,texte]=D.articles[i];return {titre,texte,source:'Vikidia',licence:D.licence||'CC BY-SA 3.0'}}}return null}
  const fiche=a=>({id:'vikidia-'+nn(a.titre).replace(/ /g,'-'),g:'CM,6e,5e,4e,3e',s:'Vikidia',title:a.titre,rule:a.texte,ex:'',qa:[],alias:'',src:'Vikidia · '+a.licence});
- return {nn,art,charger,chercher,fiche,sujet,actif:()=>!!D,hasard:()=>{const a=D&&D.articles[Math.floor(Math.random()*D.articles.length)];return a?{titre:a[0],texte:a[1]}:null},taille:()=>D?D.articles.length:0}})();
+ // Version lue par Lilo : sans parenthèses ni écritures étrangères, trois phrases environ. Le texte entier reste sur la fiche.
+ function oral(t){let v=t.replace(/\b(de|d[’']|à|est|environ) \(([^()]*)\)/g,'$1 $2');for(let k=0;k<3;k++)v=v.replace(/\s*\([^()]*\)/g,'').replace(/\s*\[[^\]]*\]/g,'');v=v.replace(/[\u0370-\u1dff\u2e80-\uffff]+/g,'').replace(/[«"“]\s*[»"”]/g,'').replace(/\s+([,.;])/g,'$1').replace(/,\s*([,.])/g,'$1').replace(/\s+/g,' ').trim();const P=v.split(/(?<=[.!?…])\s+(?=[A-ZÀ-ÝŒ«"\d])/);let s=P[0]||t;for(const p of P.slice(1)){if(s.length+p.length>300&&!/^Attention :/.test(p))continue;s+=' '+p}return s}
+ // Interrupteur parental : couper() vide la mémoire ; installer(adresse locale) recharge.
+ const couper=()=>{D=T=null};async function installer(url='vikidia-fiches.json'){const r=await fetch(url);if(!r.ok)return false;return charger(await r.json())}
+ return {oral,couper,installer,nn,art,charger,chercher,fiche,sujet,actif:()=>!!D,hasard:()=>{const a=D&&D.articles[Math.floor(Math.random()*D.articles.length)];return a?{titre:a[0],texte:a[1]}:null},taille:()=>D?D.articles.length:0}})();
 /* Lilo calcule et explique : opérations, tables, fractions, pourcentages, conversions, nombres romains, dates.
    Tout est calculé ici, jamais demandé au modèle. */
 const liloCalcul=(()=>{
