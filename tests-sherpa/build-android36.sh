@@ -141,7 +141,7 @@ p.write_text(s)
 # Le code HTML conserve ses ressources et contrôles locaux.
 # Interdiction réseau au niveau du manifeste et de la WebView.
 p=Path('app/build.gradle');s=p.read_text().replace('fr.carnet.test.sherpa','fr.carnet.elyne')
-s=s.replace('versionCode 20261209','versionCode 20261238').replace('versionName "2.0.4"','versionName "2.0.4-natif20.1"')
+s=s.replace('versionCode 20261209','versionCode 20261239').replace('versionName "2.0.4"','versionName "2.0.4-natif21"')
 s=s.replace('dependencies {',"dependencies {\n    implementation 'androidx.webkit:webkit:1.12.1'")
 s=s.replace('android {', "android {\n    packagingOptions { jniLibs { useLegacyPackaging = true; keepDebugSymbols += ['**/libstitch_llama_cli.so'] } }\n",1)
 p.write_text(s)
@@ -182,6 +182,7 @@ node "$ROOT/tests-sherpa/test-lilo-home-v20.cjs" "$(pwd)/app/src/main/assets/car
 node "$ROOT/tests-sherpa/test-outils.cjs" "$(pwd)/app/src/main/assets/carnet"
 node "$ROOT/tests-sherpa/test-dialogue.cjs" "$(pwd)/app/src/main/assets/carnet"
 node "$ROOT/tests-sherpa/test-lilo-guided.cjs" "$(pwd)/app/src/main/assets/carnet"
+node "$ROOT/tests-sherpa/test-music-multi-import.cjs" "$ROOT"
 node "$ROOT/tests-sherpa/test-native-update.cjs" "$(pwd)/app/src/main/assets/carnet"
 node "$ROOT/tests-sherpa/test-lilo-persistence.cjs" "$(pwd)/app/src/main/assets/carnet"
 node "$ROOT/tests-sherpa/test-lilo-films.cjs" "$(pwd)/app/src/main/assets/carnet"
@@ -216,7 +217,7 @@ if grep -q 'android.permission.INTERNET' "$ROOT/out/permissions.txt"; then echo 
 grep -q "targetSdkVersion:'36'" "$ROOT/out/manifest.txt"
 grep -Fq "application-label:'Lilo - Mon carnet'" "$ROOT/out/manifest.txt"
 grep -Fq "name='fr.carnet.elyne'" "$ROOT/out/manifest.txt"
-grep -Fq "versionCode='20261238'" "$ROOT/out/manifest.txt"
+grep -Fq "versionCode='20261239'" "$ROOT/out/manifest.txt"
 "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --verbose "$APK"
 cd "$ROOT/out"
 sha256sum Mon-Carnet-Elyne-Natif.apk > SHA256.txt
