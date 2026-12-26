@@ -1,0 +1,13 @@
+private/
+*.jks
+*.keystore
+*.apk
+*.aab
+*.env
+.env*
+google-services.json
+*service-account*.json
+local.properties
+.gradle/
+build/
+__pycache__/

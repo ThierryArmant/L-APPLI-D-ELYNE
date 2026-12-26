@@ -1,7 +1,7 @@
 name: Validation V20 sans tablette
 on:
   push:
-    branches: [integration-lilo-v20, integration-lilo-v21, integration-lilo-v22-journal, integration-lilo-v23]
+    branches: [integration-lilo-v20, integration-lilo-v21, integration-lilo-v22-journal, integration-lilo-v23, integration-lilo-v23-famille]
   workflow_dispatch:
 permissions:
   contents: read
@@ -48,3 +48,10 @@ jobs:
         run: |
           node tests-sherpa/test-lilo-ui-v20.cjs
           node tests-sherpa/test-journal-ui.cjs
+      - name: Téléphonie familiale — sécurité et flux audio
+        if: github.ref_name == 'integration-lilo-v23-famille'
+        run: |
+          python3 famille/integration/test-handoff.py "$PWD"
+          node famille/server/test-family-server.mjs
+          node famille/android/test-call-engine.cjs
+          node famille/android/test-webrtc-browser.mjs
