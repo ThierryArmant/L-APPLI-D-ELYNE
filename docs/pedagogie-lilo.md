@@ -95,9 +95,11 @@ Encyclopédie des 8-13 ans, textes sous CC BY-SA 3.0, utilisable hors connexion.
 - Afficher la source et la licence, avec un lien vers fr.vikidia.org, dans l'espace parental.
 - Testé avec un petit fichier fabriqué (`test-vikidia.cjs`), pas encore avec le vrai.
 
-Essayé avec `vikidia_fr_all_nopic_2026-09.zim` (103 Mo) : **38 616 articles gardés**, 27 599 autres noms, fichier de 14,7 Mo (5,7 Mo compressé). Sur PC : lecture et index en 0,2 s, réponse en quelques millisecondes, environ 100 Mo de mémoire ; à mesurer sur la tablette.
+Essayé avec `vikidia_fr_all_nopic_2026-09.zim` (103 Mo) : **38 579 articles gardés**, 27 599 autres noms, fichier de 14,7 Mo (5,7 Mo compressé). Sur PC : lecture et index en 0,2 s, réponse en quelques millisecondes, environ 100 Mo de mémoire ; à mesurer sur la tablette.
 
 Écartés : listes, homonymies, films d'horreur, sexualité explicite, crimes et attentats récents, enfants réels d'aujourd'hui, Père Noël et petite souris (fiches de Lilo à la place). Une phrase inadaptée est retirée sans jeter l'article. Une mise en garde est ajoutée aux champignons. Ce tri est automatique : il ne garantit pas chaque article.
+
+Choix de la famille, en tête de `outils/vikidia-extraire.cjs` : `RETIRE` (titres retirés), `COLLEGE` (réservés au collège : en CM, `reserve:true` et Lilo renvoie vers un adulte), `TERREUR` (ouvert à tous, suivi d'un mot rassurant). Troisième valeur d'un article : `c`, `a` ou rien.
 
 Priorité : une fiche de Lilo qui porte sur le sujet passe devant ; si elle n'est qu'approchante, l'article exact de Vikidia l'emporte.
 

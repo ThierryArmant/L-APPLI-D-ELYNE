@@ -16,8 +16,9 @@ for(const q of ['parle moi du tatou velu','c’est quoi un tatou velu','les tato
 // Les fiches de Lilo passent d'abord ; un sujet voisin n'ouvre rien ; les confidences restent prioritaires.
 assert.ok(!dit('c’est quoi un volcan').vikidia);assert.ok(!dit('parle moi du tatou géant')?.vikidia);assert.ok(!dit('joue tatou velu')?.vikidia);assert.ok(dit('je veux mourir').besoin);
 // Règles de protection de l'enfant.
-const {soigne}=require('../outils/vikidia-extraire.cjs');const S='C’est un sujet bien connu, dont on parle souvent dans les livres et à l’école depuis très longtemps. ';
+const {soigne,niveau}=require('../outils/vikidia-extraire.cjs');const S='C’est un sujet bien connu, dont on parle souvent dans les livres et à l’école depuis très longtemps. ';
 assert.match(soigne('Bolet','Le bolet est un champignon comestible. '+S).t,/ne mange jamais un champignon/);
-assert.ok(soigne('Père Noël',S).raison);assert.ok(soigne('Un film','Ceci est un film d’horreur. '+S).raison);assert.ok(soigne('Attentat de Paris','En 2015, un drame a lieu. '+S).raison);assert.ok(soigne('Un enfant','Jo Exemple, né le 2 mars 2014 à Paris, est un chanteur. '+S).raison);
+assert.ok(soigne('Père Noël',S).raison);assert.ok(soigne('Un film','Ceci est un film d’horreur. '+S).raison);assert.ok(!soigne('Attentat de Paris','En 2015, un attentat terroriste a lieu. '+S).raison);assert.equal(niveau('Attentat de Paris','En 2015, un attentat terroriste a lieu.'),'a');assert.ok(soigne('Meurtre de Jo','En 2015, un drame a lieu. '+S).raison);assert.ok(soigne('Squid Game',S).raison);assert.equal(niveau('Peine de mort',S),'c');
+{W.charger({articles:[['Peine de mort',S,'c'],['Terrorisme',S,'a']]});assert.ok(dit('c’est quoi la peine de mort')?.reserve||!dit('c’est quoi la peine de mort')?.vikidia);assert.ok(!K.createSession().answer('c’est quoi la peine de mort','4e',1)?.reserve)}assert.ok(soigne('Un enfant','Jo Exemple, né le 2 mars 2014 à Paris, est un chanteur. '+S).raison);
 assert.doesNotMatch(soigne('Un savant','Un savant est né en 1912. '+S+'Il se donne la mort en 1954.').t,/mort/);assert.ok(soigne('Pantalon','Le pantalon est un vêtement. '+S+'Il est porté par les deux sexes.').t.includes('sexes'));
 console.log('Vikidia : lecture, tri et secours : OK');
