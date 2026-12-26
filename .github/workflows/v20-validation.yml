@@ -7,7 +7,7 @@ permissions:
   contents: read
 jobs:
   tests:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
@@ -16,7 +16,7 @@ jobs:
           node-version: '22'
       - name: Tests de non-régression
         run: |
-          for test in test-lilo-home-v20 test-lilo-v19 test-lilo-visuals test-outils test-jeux test-cartes test-dialogue test-native-update test-lilo-persistence test-lilo-conversation test-lilo-learning test-lilo-series test-lilo-guided test-savoirs test-vikidia; do
+          for test in test-lilo-home-v20 test-lilo-v19 test-lilo-visuals test-outils test-jeux test-cartes test-dialogue test-native-update test-lilo-persistence test-lilo-conversation test-lilo-learning test-lilo-series test-lilo-guided test-savoirs test-vikidia test-problemes test-language-voices test-game-design-logic; do
             node "tests-sherpa/$test.cjs" "$PWD" || exit 1
           done
       - name: Pont Android simulé (ressources natives)

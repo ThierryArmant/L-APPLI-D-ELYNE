@@ -98,13 +98,18 @@ async function speak(text,id,locale='fr-FR',slow=false){
  }
 }
 let queue=Promise.resolve(),current=null;const queued=new Set();
-self.onmessage=e=>{const {id,text,type,locale='fr-FR',slow=false}=e.data;
+self.onmessage=e=>{const {id,text,type,locale='fr-FR',slow=false,parts}=e.data;
  if(type==='cancel'){if(current===id||queued.has(id))cancelled.add(id);return}
  if(type!=='warmup')queued.add(id);
  queue=queue.then(async()=>{
   if(type==='warmup'){try{await init();self.postMessage({type:'warmup'})}catch(e){self.postMessage({type:'warmup',error:String(e.message||e)})}return}
   queued.delete(id);current=id;
-  try{if(!cancelled.has(id))await speak(text,id,locale,slow);self.postMessage({type:'done',id,cancelled:cancelled.has(id)})}
+  try{if(!cancelled.has(id)){
+    if(parts!==undefined){
+     if(!Array.isArray(parts)||!parts.length||parts.length>5||parts.some(p=>!p||!supportedLocales.has(p.locale)||typeof p.text!=='string'||!p.text.trim()||p.text.length>500))throw Error('Séquence de langues non valide');
+     for(const p of parts){if(cancelled.has(id))break;await speak(p.text,id,p.locale,p.slow===true)}
+    }else await speak(text,id,locale,slow);
+   }self.postMessage({type:'done',id,cancelled:cancelled.has(id)})}
   catch(e){self.postMessage({type:'done',id,error:String(e.message||e)})}
   finally{cancelled.delete(id);current=null}
  });

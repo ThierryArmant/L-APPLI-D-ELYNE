@@ -15,7 +15,7 @@ const liloHomeV20=(()=>{
  ];
  const suggestions=[['🪐','Les planètes','Explique-moi les planètes'],['🏛️','Les aqueducs','C’est quoi un aqueduc ?'],['🌋','Les volcans','Explique-moi les volcans'],['🦕','Les dinosaures','Explique-moi les dinosaures']];
  const attr=v=>esc(JSON.stringify(v));
- const gameButton=(cat,route)=>{const [mat,icon,title,sub,bg,fg]=cat;return '<button type="button" class="lh-game" style="--lh-bg:'+bg+';--lh-fg:'+fg+'" onclick="liloHomeV20.play('+attr('menu:'+mat)+','+attr(route)+')"><span class="lh-icon" aria-hidden="true">'+icon+'</span><span><b>'+esc(title)+'</b><small>'+esc(sub)+'</small></span><span class="lh-arrow" aria-hidden="true">›</span></button>'};
+ const gameButton=(cat,route)=>{const [mat,icon,title,sub,bg,fg]=cat;return '<button type="button" class="lh-game" style="--lh-bg:'+bg+';--lh-fg:'+fg+'" onclick="liloHomeV20.play('+attr('menu:'+mat)+','+attr(route)+')"><span class="lh-icon lg-home-art" aria-hidden="true" style="'+(typeof liloGameDesign!=='undefined'?liloGameDesign.photoStyle({mat}):'')+'"></span><span><b>'+esc(title)+'</b><small>'+esc(sub)+'</small></span><span class="lh-arrow" aria-hidden="true">›</span></button>'};
  function games(route='primary'){
   const available=new Set(typeof liloJeux!=='undefined'?liloJeux.jeux().map(x=>x.mat):[]);
   if(typeof liloCartes!=='undefined'&&liloCartes.jeux().length)available.add('Géographie');

@@ -72,6 +72,16 @@ Seize jeux tactiles, au doigt, au stylet ou à la souris : fleuves, rivières, v
 - Une étoile = réussi du premier coup. Après une erreur : un indice, puis la bonne place est montrée.
 - Mécaniques : trier, frise, paires (avec mode mémoire), phrase à remettre en ordre, dessin à légender, axe gradué, fraction à colorier, horloge, molécule, équation chimique, circuit, compte est bon, monnaie, rectangle, symétrie.
 
+## Le voyage des problèmes (`liloProblemes`)
+13 mondes progressifs, 5 histoires par partie, tirées au hasard : réunir, enlever, comparer, multiplier, partager, grouper (avec reste), choisir l'opération avec un nombre inutile, deux étapes, trois étapes, énigmes, puis fractions (6e), pourcentages et proportion (5e), équations et vitesse (4e-3e).
+
+- Démarche : écouter l'histoire, **manipuler** (paquets de 10 à ouvrir, partages, barres…), **construire le calcul** en touchant les nombres du texte et l'opération, calculer, puis lire la phrase-réponse. Plusieurs chemins justes sont acceptés.
+- **Brouillon** : le bouton « ✏️ Brouillon » change la zone centrale en feuille quadrillée (stylet, doigt ou souris ; trois couleurs, gomme, annuler, effacer, image visible derrière). Dès qu'un stylet a servi, les doigts et la paume ne marquent plus. Les traits restent pendant tout le problème ; ils ne sont ni lus, ni notés, ni enregistrés.
+- Erreur d'opération : Lilo dit ce que cela donnerait et pourquoi c'est impossible dans l'histoire. Aide en trois temps : la question, le schéma en barres, le calcul fait ensemble.
+- Règle : 4 ou 5 réussites autonomes → monde suivant conseillé ; 3 → rester ; 0 à 2 → monde précédent conseillé. Aucun monde n'est verrouillé.
+- `ouvrir()` (carte) ou `ouvrir(0…12)` ; `liloJeux.ouvrir('problemes')`. Fin : `lilo-jeu-fin` avec `niveau` et `conseil` (`monter`, `rester`, `descendre`).
+- Les étoiles restent en mémoire jusqu'à la fermeture de l'appli. Pour les garder par profil : `liloProblemes.lier({lire:()=>objet, ecrire:objet=>…})`, objet `{numéroDuMonde: meilleurScore}`.
+
 ## Outils de maths (`liloOutils`) et atelier de géométrie (`liloGeo`)
 - `liloOutils.ouvrir('menu')` ou `ouvrir('multiplication',{p:{a:6,b:7}})` : 20 outils à manipuler (horloge, durées, blocs, grilles, partage, fractions, décimaux, conversions, proportion, pourcentage, aire, volume, angle, triangle, Pythagore, relatifs, balance, barres, hasard). Les ronds orange se glissent au doigt.
 - **Pendant un exercice** : `show` ajoute « 👀 Voir avec un dessin » si `liloOutils.pour(question)` reconnaît l'énoncé. L'outil s'ouvre avec les nombres de la question, le résultat remplacé par « ? » et aucun bouton pour le révéler. L'exercice, ses chiffres et ses unités ne changent pas.
@@ -90,22 +100,30 @@ Seize jeux tactiles, au doigt, au stylet ou à la souris : fleuves, rivières, v
 ## Fiches tirées de données
 - 197 fiches de pays et territoires : capitale, taille, voisins, population. Frontières, surfaces et populations (2019 le plus souvent) : Natural Earth. Chaque fiche montre sa carte.
 - 100 départements : numéro, préfecture, région, voisins, carte.
-- Le reste des fiches est rédigé et relu par recoupement, sans vérification source par source. Points contrôlés en ligne en décembre 2026 : capitale de la Guinée équatoriale, préfectures, règles sur les réseaux sociaux.
+- **Relecture générale du 26/12/2026** : textes des fiches, récits, questions d'exercices et données des jeux relus un par un. Conjugaisons régulières comparées à la règle par programme, irrégulières relues. Points récents ou fragiles contrôlés en ligne (Panthéon, espace, capitales, lois, biographie de Simone Veil). Les autres faits reposent sur des connaissances établies, sans source notée fiche par fiche.
+- Corrigé ce jour-là : Maroc (taille, voisins), Syrie, Algérie, Mauritanie (voisins), pays de la mer Caspienne, accords « 1,9 million », famille de Simone Veil, révolte de 1791 à Saint-Domingue, taille de Mercure et de Jupiter, nombre de lunes, élection du maire, mélèze, titre du papillon.
 
-## Bibliothèque Vikidia (facultative)
-Encyclopédie des 8-13 ans, textes sous CC BY-SA 3.0, utilisable hors connexion. **Aucun article n'est encore dans le dépôt.**
+## Bibliothèque Vikidia (relue, active)
+Encyclopédie écrite par des bénévoles, dont des enfants. Textes sous CC BY-SA 3.0, utilisables hors connexion.
+
+**Seuls les articles lus un par un sont dans `vikidia-fiches.json`.** Deux tranches lues le 26/12/2026, en commençant par les articles les plus cités par les autres : 3465 lus, 2634 gardés (dont 37 récrits), 831 écartés (faux, périmés, confus, mal écrits, sans intérêt). Liste dans `outils/vikidia-relus.json`. La lecture s'est faite sur le texte court que Lilo prononce, sans contrôle en ligne de chaque date : une erreur discrète reste possible. Ne pas s'en servir pour une leçon, un exercice ou un jeu.
+
+`charger` **refuse tout fichier sans `relue:true`**, donc l'ancienne extraction complète. Ne pas ajouter ce champ à la main : il veut dire que quelqu'un a lu.
+
+Les étapes ci-dessous décrivent l'extraction de départ, avant lecture.
+
+Tri de confiance : seuls restent les articles terminés, avec une source, sans alerte des relecteurs, sans dates incohérentes, sans faute repérée ; les phrases qui vieillissent (fonctions en cours, populations, « actuellement ») sont retirées.
 1. Télécharger le dernier `vikidia_fr_all_nopic_….zim` depuis https://download.kiwix.org/zim/vikidia/
-2. `node outils/vikidia-extraire.cjs fichier.zim vikidia-fiches.json` (Node 22.15 ou plus ; `xz` pour les anciens fichiers). Garde le début des articles ; écarte ébauches courtes, homonymies, listes et sujets inadaptés. Le bilan du tri s'affiche.
-3. Relire un échantillon, puis placer le fichier dans l'APK et appeler une fois `liloVikidia.charger(donnees)`.
+2. `node outils/vikidia-extraire.cjs fichier.zim vikidia-fiches.json` (Node 22.15 ou plus ; `xz` pour les anciens fichiers). Garde le début des articles ; écarte ébauches, articles sans source, homonymies, listes et sujets inadaptés. Le bilan du tri s'affiche.
+3. Lire chaque article, ne garder que les bons, puis marquer le fichier `relue:true`.
 
 - Les fiches de Lilo passent d'abord. Vikidia ne répond que si le sujet demandé est exactement un titre d'article, ou un autre nom connu.
 - `answer` renvoie alors `vikidia:true`, un texte qui commence par « D'après Vikidia », et `card.src` avec la licence. Lire ce texte tel quel, sans le faire réécrire par le modèle.
 - Afficher la source et la licence, avec un lien vers fr.vikidia.org, dans l'espace parental.
-- Testé avec un petit fichier fabriqué (`test-vikidia.cjs`), pas encore avec le vrai.
 
-Essayé avec `vikidia_fr_all_nopic_2026-09.zim` (103 Mo) : **38 579 articles gardés**, 27 599 autres noms, fichier de 14,7 Mo (5,7 Mo compressé). Sur PC : lecture et index en 0,2 s, réponse en quelques millisecondes, environ 100 Mo de mémoire ; à mesurer sur la tablette.
+Essayé avec `vikidia_fr_all_nopic_2026-09.zim` (103 Mo) : 7 938 articles après le tri automatique (38 579 avant). Après lecture : **2634 articles**, 3168 autres noms, 0,7 Mo.
 
-Écartés : listes, homonymies, films d'horreur, sexualité explicite, crimes et attentats récents, enfants réels d'aujourd'hui, Père Noël et petite souris (fiches de Lilo à la place). Une phrase inadaptée est retirée sans jeter l'article. Une mise en garde est ajoutée aux champignons. Ce tri est automatique : il ne garantit pas chaque article.
+Écartés : listes, homonymies, films d'horreur, sexualité explicite, crimes et attentats récents, enfants réels d'aujourd'hui, Père Noël et petite souris (fiches de Lilo à la place). Une phrase inadaptée est retirée sans jeter l'article. Une mise en garde est ajoutée aux champignons. Ce tri est automatique ; la lecture vient ensuite.
 
 Choix de la famille, en tête de `outils/vikidia-extraire.cjs` : `RETIRE` (titres retirés), `COLLEGE` (réservés au collège : en CM, `reserve:true` et Lilo renvoie vers un adulte), `TERREUR` (ouvert à tous, suivi d'un mot rassurant). Troisième valeur d'un article : `c`, `a` ou rien.
 
@@ -113,8 +131,15 @@ Priorité : une fiche de Lilo qui porte sur le sujet passe devant ; si elle n'es
 
 ### Brancher Vikidia
 - Fichier `vikidia-fiches.json`, à livrer dans les ressources de l'appli avec `vikidia-LICENCE.txt`. Après l'ouverture : `await liloVikidia.installer('vikidia-fiches.json')` (fichier local, jamais une adresse Internet). Ne pas l'ajouter à la liste obligatoire de `sw.js`.
-- Interrupteur parental : `liloVikidia.couper()` libère la mémoire, `installer` recharge, `actif()` donne l'état.
+- Active dès le chargement. Interrupteur du parent : `liloVikidia.autoriser(false)` coupe, `autoriser(true)` rétablit ; `permis()` donne l'état.
+- `liloVikidia.couper()` libère la mémoire, `installer` recharge, `actif()` donne l'état.
 - Vikidia n'a pas de voix : `answer().text` est déjà la version à lire (sans parenthèses, trois phrases environ) ; le texte entier est dans `card.rule`.
+
+### Images des articles Vikidia
+Aucune image n'est téléchargée. `liloDessins` lit le début de l'article : lieu → carte avec le pays ou le département nommé dans le texte ; personne morte → frise de vie avec ses dates ; animal, objet, métier… → symbole. Environ 63 % des articles (tirage de 9 000). Si le texte ne dit pas quoi montrer, il n'y a **pas d'image** : `show` affiche l'article entier, avec sa source. Les symboles sont des repères, pas des photos.
+
+### Du jeu à la leçon
+`lilo-jeu-fin` donne aussi `lecon` (demande à poser à Lilo) et `conseil:'lecon'` sous 60 % de réussite. L'écran de fin propose « 📖 La leçon », puis « Je rejoue ». `liloJeux.demande` compare les sons : « conte est bon », « compte et bon » ouvrent `m-compte`.
 
 ## Relances (`liloSuites`)
 « laquelle est la plus grosse ? », « et la plus petite ? », « pourquoi ? » gardent le sujet en cours (planètes, océans, continents, fleuves et montagnes de France). Sinon Lilo demande une précision (`precision:true`), sans revenir au menu. **Il faut garder la même session** (`createSession`) d'une phrase à l'autre.
@@ -143,3 +168,16 @@ Ces tests sont logiciels. Ils ne mesurent ni la reconnaissance vocale, ni les r�
 
 ## Ajouter une fiche
 Dans `stitch-knowledge.js`, ajouter une ligne au tableau `savoirs` : `id` unique, `g`, `s`, `title`, `rule` (420 caractères au plus), `ex`, `qa`, `src`, `alias` (formulations séparées par `|`). Puis lancer le test.
+
+## Garde-fou : la bonne fiche pour la bonne question
+- « C'est quoi… », « qui est… », « parle-moi de… » : si la fiche trouvée ne traite pas tous les mots du sujet, `answer` renvoie `{text, sansFiche:true}` **sans `card`**. Lilo dit qu'elle n'a pas de fiche vérifiée et propose parfois une fiche proche ; « oui » l'ouvre, « non » la refuse (`accepts` les reconnaît).
+- **Ne pas passer une réponse `sansFiche` au modèle génératif** : lire le texte tel quel.
+- Mesure sur 7 395 sujets hors programme : 945 fiches voisines données comme réponse avant, 89 après, presque toutes légitimes (« Victor Schoelcher » → « La traite et l'esclavage »).
+
+## Prononciation des langues
+- Les jeux d'anglais et d'espagnol émettent `lilo-jeu-prononce` (annulable) : `detail={texte, langue:'en-GB'|'es-ES', lent}`. L'appli doit appeler `preventDefault()`, puis lire avec la voix de cette langue (`tessSound.speak(texte, fin, etat, {locale, slow})`), veille suspendue comme pour `lilo-jeu-parole`. Sans réponse de l'appli, le jeu essaie une voix installée sur l'appareil, ou écrit qu'il n'y en a pas.
+- Un mot étranger ne passe plus par `lilo-jeu-parole`, donc plus par la voix française.
+- « Comment dit-on en anglais… » : `answer` ajoute `langue`. Pas de voix allemande dans l'appli à ce jour.
+
+## Cartes : zoom et panneau flottant
+Carte en plein écran ; deux doigts, boutons ＋ － ⤢ ou molette pour zoomer, un doigt pour déplacer, appui court pour répondre. Le panneau flotte et change de côté avec ⇄. À l'étape suivante, la carte entière revient. Les noms sont dessinés au-dessus des couleurs.

@@ -127,16 +127,19 @@ const tessTutor=(()=>{
   state.status.textContent=text;stopSpeech();
   if(!spoken||!state.speak.checked||!state.soundAllowed()||typeof tessSound==='undefined'){follow(state);return}
   state.beforeSpeak();const st=state,token=epoch;st.speaking=true;notify();
-  tessSound.speak(text,error=>{if(state===st&&epoch===token){st.speaking=false;notify();if(error)st.b3Info.textContent=error;follow(st)}},message=>{if(state===st)st.b3Info.textContent=message});
+  const parts=read&&st.languageMeta&&typeof languageSpeechParts==='function'?languageSpeechParts(text,st.languageMeta()):[{text,locale:'fr-FR'}];
+  // Single cancellable playback job; one wake suspension, no gap between voices.
+  const options=parts.length===1?{locale:parts[0].locale}:{parts};
+  tessSound.speak(text,error=>{if(state===st&&epoch===token){st.speaking=false;notify();if(error)st.b3Info.textContent=error;follow(st)}},message=>{if(state===st&&epoch===token)st.b3Info.textContent=message},options);
  }
  function unmount(){stopSpeech();if(state){clearTimeout(state.followTimer);state.auto=false;state.micro.dispose();state=null;notify()}}
- function mount({host,topic,subject,grade='CM2',question,markHelp,isDone,safe,beforeSpeak=()=>{},soundAllowed=()=>true,daily=()=>null,guide=null,onExit=null,oralAnswer=null,questionHint=()=>'',correction=()=>'',onNext=null,profileScope=null}){
+ function mount({host,topic,subject,grade='CM2',question,markHelp,isDone,safe,beforeSpeak=()=>{},soundAllowed=()=>true,daily=()=>null,guide=null,onExit=null,oralAnswer=null,questionHint=()=>'',correction=()=>'',onNext=null,profileScope=null,languageMeta=null}){
   const guided=pendingGuide;pendingGuide=false;unmount();if(!host)return;
   const section=document.createElement('section');section.className='tessTutor';section.setAttribute('aria-label','Lilo, aide pédagogique');
   section.innerHTML='<div class="tessTutorHead"><strong>🎧 Lilo</strong><small>Je t’aide à trouver par toi-même.</small></div><div class="tessActions"><button type="button" class="tessListen" aria-pressed="false">🎙 Parler à Lilo</button><button type="button" class="tessRead">🔊 Relire</button><button type="button" class="tessHint">💡 Un indice</button><button type="button" class="tessExit">■ Quitter l’exercice</button></div><p class="tessStatus" role="status" aria-live="polite">Dis-moi où tu bloques.</p><div class="tessSideVisual" hidden></div><form class="tessForm"><input maxlength="180" aria-label="Écris à Lilo" placeholder="Je ne comprends pas…"><button type="submit">Envoyer</button></form><div class="tessFoot"><label><input class="tessSpeak" type="checkbox" checked> Réponse vocale</label><button class="tessSetup" type="button" hidden>Installer le français hors connexion</button></div><button type="button" class="tessVoiceInstall">Installer la voix B3</button><small class="tessB3Info"></small><small class="tessVoiceInfo" role="status" aria-live="polite"></small><small class="tessDailyInfo"></small>';
   host.insertAdjacentElement('afterend',section);
   const el=x=>section.querySelector(x),status=el('.tessStatus'),listen=el('.tessListen'),setup=el('.tessSetup');
-  const st={section,status,speak:el('.tessSpeak'),voiceInfo:el('.tessVoiceInfo'),safe,markHelp,isDone,beforeSpeak,soundAllowed,kind:category(topic,subject,question()),topic,subject,grade,question,questionHint,correction,onNext,guided,profileScope,hint:0,engaged:guided,phase:'start',confirmHelp:false};
+  const st={section,status,speak:el('.tessSpeak'),voiceInfo:el('.tessVoiceInfo'),safe,markHelp,isDone,beforeSpeak,soundAllowed,kind:category(topic,subject,question()),topic,subject,grade,question,questionHint,correction,onNext,guided,profileScope,languageMeta,hint:0,engaged:guided,phase:'start',confirmHelp:false};
   st.b3Info=el('.tessB3Info');state=st;st.listening=false;st.speaking=false;st.auto=guided;st.followTimer=null;
   function refreshDaily(){const info=daily();if(info)el('.tessDailyInfo').textContent=tessDay.summary(info)}
   function trySideChat(text,side){
@@ -206,7 +209,7 @@ const tessTutor=(()=>{
   }
   st.command=command;
   st.micro=musicVoice.create({silenceMs:delayForSubject(subject),button:listen,setup,status:st.voiceInfo,onCommand:command,allowed:()=>state===st&&canListen(st)&&section.isConnected&&!document.hidden,onListening:v=>{st.listening=v;notify();if(v){st.auto=true;clearTimeout(st.followTimer);stopSpeech();beforeSpeak();st.engaged=true;refreshDaily();status.textContent='Préparation du micro…'}else if(status.textContent==='Préparation du micro…')status.textContent='Écoute terminée.'}});
-  el('.tessRead').onclick=()=>command('relis la question');
+  el('.tessRead').onclick=()=>{st.micro.cancel();say(question(),true)};
   el('.tessHint').onclick=()=>command('un indice');
   el('.tessExit').onclick=()=>command('quitte cet exercice');
   el('.tessForm').onsubmit=e=>{e.preventDefault();st.micro.cancel();const input=e.target.querySelector('input'),value=input.value;input.value='';if(value.trim())command(value)};
@@ -228,5 +231,5 @@ const tessTutor=(()=>{
  function available(){return !!(state&&state.section.isConnected&&canListen(state))}
  function startVoice(tail=''){if(!available())return false;const st=state;if(st.listening&&!String(tail).trim()){st.micro.start();return true}if(busy()&&!(typeof tessWake!=='undefined'&&['home','exit','pause'].includes(tessWake.exerciseControl(tail))))return false;st.auto=true;st.section.scrollIntoView({block:'nearest'});if(String(tail).trim()){st.command(tail);return true}st.micro.start();return true}
  if(typeof document!=='undefined'){document.addEventListener('visibilitychange',()=>{if(document.hidden)cancel()});document.addEventListener('pointerdown',e=>{if(state&&!state.section.contains(e.target)&&!e.target.closest?.('.focusedExercise,.focusedQuiz'))cancel()})}
- return {armGuide,isGuided,sideQuestion,mount,unmount,cancel,feedback,delayForSubject,category,intent,nextHint,guard,available,busy,startVoice,oralCandidate};
+ return {readQuestion:()=>{if(state&&state.section.isConnected){state.micro.cancel();say(state.question(),true)}},armGuide,isGuided,sideQuestion,mount,unmount,cancel,feedback,delayForSubject,category,intent,nextHint,guard,available,busy,startVoice,oralCandidate};
 })();

@@ -11,6 +11,7 @@ const server=http.createServer((req,res)=>{const u=new URL(req.url,'http://127.0
   browser=await chromium.launch({headless:true});
   const context=await browser.newContext({viewport:{width:1280,height:800},serviceWorkers:'block'});
   await context.route('**/*',r=>r.request().url().startsWith(origin+'/')?r.continue():r.abort());
+  await context.addInitScript(()=>{delete window.SpeechRecognition;delete window.webkitSpeechRecognition});
   const page=await context.newPage();page.on('pageerror',e=>console.error('Page:',e.message));
   await page.goto(origin+'/index.html?profil=0');
   await page.locator('#lh-games-title').waitFor({state:'visible',timeout:30000});

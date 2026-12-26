@@ -24,6 +24,27 @@ function enStop(){
 }
 const LANG_ACCENTS={en:[['en-GB','Royaume-Uni'],['en-US','États-Unis']],es:[['es-ES','Espagne'],['es-MX','Mexique'],['es-AR','Argentine'],['es-CO','Colombie']]};
 function languageNormalize(value,lang){return lang==='es'?String(value).normalize('NFC').toLowerCase().replace(/[¡!¿?.,;:]/g,'').trim().replace(/\s+/g,' '):enNormalize(value)}
+// Explicit, bundled languages only. Unknown tags must never fall back to French.
+function languageVoiceOptions(locale,slow=false){
+ if(!['en-GB','en-US','es-ES','es-MX'].includes(locale))return null;
+ return {locale,slow:slow===true};
+}
+// A generated question carries the exact visible foreign model in metadata.
+// Do not guess from the text and never reveal a concealed listening answer.
+function languageGameOptions(detail){
+ if(!Array.isArray(detail?.parts))return languageVoiceOptions(detail?.langue,detail?.lent);
+ const valid=['fr-FR','en-GB','en-US','es-ES','es-MX'],parts=detail.parts;
+ if(!parts.length||parts.length>5||parts.some(p=>!p||!valid.includes(p.locale)||typeof p.text!=='string'||!p.text.trim()||p.text.length>500))return null;
+ return {parts:parts.map(p=>({text:p.text.trim(),locale:p.locale,slow:p.slow===true}))};
+}
+function languageSpeechParts(text,meta){
+ text=String(text);const lang=meta?.lang,word=meta?.audio;
+ if(!['en','es'].includes(lang)||meta.listen||typeof word!=='string'||!word.trim())return [{text,locale:'fr-FR'}];
+ const marker='« '+word+' »',at=text.indexOf(marker);
+ if(at<0)return [{text,locale:'fr-FR'}];
+ const locale=languageAccent(lang),option=languageVoiceOptions(locale)||languageVoiceOptions(lang==='en'?'en-GB':'es-ES');
+ return [{text:text.slice(0,at).trim(),locale:'fr-FR'},{text:word,locale:option.locale},{text:text.slice(at+marker.length).trim(),locale:'fr-FR'}].filter(v=>v.text&&/[\p{L}\p{N}]/u.test(v.text));
+}
 function languageAccent(lang){if(lang==='fr')return 'fr-FR';const choices=LANG_ACCENTS[lang]||LANG_ACCENTS.en;let saved;try{saved=localStorage.getItem('elyne-accent-'+lang)}catch{}return choices.some(v=>v[0]===saved)?saved:choices[0][0]}
 function languageVoice(voices,locale){const code=locale.toLowerCase();return voices.filter(v=>v.localService===true&&v.lang.replace('_','-').toLowerCase()===code).sort((a,b)=>Number(/female|woman|femme|mujer/i.test(b.name||''))-Number(/female|woman|femme|mujer/i.test(a.name||'')))[0]}
 function languageSetAccent(lang,value){if(!LANG_ACCENTS[lang]?.some(v=>v[0]===value))return;enStop();try{localStorage.setItem('elyne-accent-'+lang,value)}catch{}}
@@ -34,7 +55,7 @@ async function enSay(txt,slow=false,host,overrideLang){
  const lang=overrideLang||host?.dataset.lang||'en',locale=languageAccent(lang),ticket=enSpeechTicket;
  if(globalThis.StitchNative&&typeof tessSound!=='undefined'&&bundledLanguageVoice(locale)){
   if(!host?.isConnected)return;
-  enLocalSpeaking=true;enSetBusy(true);delete host.dataset.noVoice;
+  enLocalSpeaking=true;enSetBusy(true);if(typeof tessTutor!=='undefined')tessTutor.cancel();delete host.dataset.noVoice;
   tessSound.speak(txt,error=>{if(ticket!==enSpeechTicket)return;enLocalSpeaking=false;enSetBusy(false);if(error)host.dataset.noVoice='1';if(status)status.textContent=error||'À toi !'},message=>{if(ticket===enSpeechTicket&&status)status.textContent=message},{locale,slow});return;
  }
  const idx=lang==='en'&&locale==='en-GB'?enLegacyPhrases.findIndex(v=>enNormalize(v)===enNormalize(txt)):-1;
@@ -57,7 +78,7 @@ function enTeach(host){
  if(!host?.isConnected)return;
  if(!globalThis.StitchNative||typeof tessSound==='undefined'){enSay(host.dataset.fr,false,host,'fr');return}
  enStop();const ticket=enSpeechTicket,status=host.querySelector('.enStatus');
- enLocalSpeaking=true;enSetBusy(true);
+ enLocalSpeaking=true;enSetBusy(true);if(typeof tessTutor!=='undefined')tessTutor.cancel();
  tessSound.speak('En français, cela veut dire : '+host.dataset.fr+'. Écoute maintenant et répète.',error=>{
   if(ticket!==enSpeechTicket||!host.isConnected)return;
   enLocalSpeaking=false;enSetBusy(false);

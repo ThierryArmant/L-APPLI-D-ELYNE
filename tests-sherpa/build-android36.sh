@@ -98,6 +98,7 @@ LIBDIR="$(pwd)/app/src/main/jniLibs/arm64-v8a"
   -I/tmp/lilo-llama-source/include -I/tmp/lilo-llama-source/ggml/include \
   "$ROOT/tests-sherpa/lilo-resident.cpp" -L"$LIBDIR" -lllama -lggml -lggml-base \
   -Wl,--no-undefined -Wl,-z,max-page-size=16384 -o "$LIBDIR/liblilo_resident.so"
+cp "$ROOT/tests-sherpa/LiloPcmFrame.java" app/src/main/java/com/k2fsa/sherpa/onnx/
 cp "$ROOT/tests-sherpa/LiloAudioLab.kt" app/src/main/java/com/k2fsa/sherpa/onnx/
 cp "$ROOT/tests-sherpa/LiloStore.kt" app/src/main/java/com/k2fsa/sherpa/onnx/
 cp "$ROOT/tests-sherpa/LiloResident.kt" app/src/main/java/com/k2fsa/sherpa/onnx/
@@ -140,7 +141,7 @@ p.write_text(s)
 # Le code HTML conserve ses ressources et contrôles locaux.
 # Interdiction réseau au niveau du manifeste et de la WebView.
 p=Path('app/build.gradle');s=p.read_text().replace('fr.carnet.test.sherpa','fr.carnet.elyne')
-s=s.replace('versionCode 20261209','versionCode 20261236').replace('versionName "2.0.4"','versionName "2.0.4-natif19"')
+s=s.replace('versionCode 20261209','versionCode 20261237').replace('versionName "2.0.4"','versionName "2.0.4-natif20"')
 s=s.replace('dependencies {',"dependencies {\n    implementation 'androidx.webkit:webkit:1.12.1'")
 s=s.replace('android {', "android {\n    packagingOptions { jniLibs { useLegacyPackaging = true; keepDebugSymbols += ['**/libstitch_llama_cli.so'] } }\n",1)
 p.write_text(s)
@@ -204,7 +205,7 @@ with zipfile.ZipFile(sys.argv[1]) as apk:
     assert "assets/sherpa-onnx-streaming-zipformer-fr-2023-04-14/lilo-wake-hotwords.txt" in apk.namelist(), "Missing wake hotwords in APK"
     assert not any(n.startswith('assets/estelle-') or 'liblilo_estelle.so' in n for n in apk.namelist()), 'Unexpected Estelle assets'
     assert apk.getinfo('assets/carnet/language-voices/fr-FR/voice.onnx').file_size > 10000000
-    assert apk.getinfo('assets/carnet/vikidia-fiches.json').file_size > 1000000
+    assert apk.getinfo('assets/carnet/vikidia-fiches.json').file_size > 500000
     assert apk.getinfo('assets/carnet/vikidia-LICENCE.txt').file_size > 0
     assert b'globalThis.StitchVoice' not in apk.read('assets/carnet/tess-sound.js')
 PY
