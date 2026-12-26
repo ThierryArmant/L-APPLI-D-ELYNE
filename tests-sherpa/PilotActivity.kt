@@ -149,7 +149,7 @@ class MainActivity : AppCompatActivity() {
                         }
                         "wakeDiagnostic" -> {
                             val event = obj.optString("event")
-                            if (event in setOf("candidate-partial", "candidate-short", "candidate-command", "no-match-final", "accepted", "gate-blocked")) Log.d("StitchWake", event)
+                            if (event in setOf("candidate-partial", "candidate-short", "candidate-command", "no-match-final", "accepted", "gate-blocked", "restart-heartbeat", "restart-end", "restart-capture")) Log.d("StitchWake", event)
                         }
                         "stop" -> if (current?.id == id) halt(current, false)
                         "abort" -> {
@@ -735,3 +735,4 @@ class MainActivity : AppCompatActivity() {
     }
 
 }
+
