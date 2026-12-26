@@ -106,7 +106,7 @@ Seize jeux tactiles, au doigt, au stylet ou à la souris : fleuves, rivières, v
 ## Bibliothèque Vikidia (relue, active)
 Encyclopédie écrite par des bénévoles, dont des enfants. Textes sous CC BY-SA 3.0, utilisables hors connexion.
 
-**Seuls les articles lus un par un sont dans `vikidia-fiches.json`.** Première tranche du 26/12/2026, les articles les plus cités par les autres : 1 765 lus, 1 353 gardés (dont 23 récrits), 412 écartés (faux, périmés, confus, mal écrits, sans intérêt). Liste dans `outils/vikidia-relus.json`. La lecture s'est faite sur le texte court que Lilo prononce, sans contrôle en ligne de chaque date : une erreur discrète reste possible. Ne pas s'en servir pour une leçon, un exercice ou un jeu.
+**Seuls les articles lus un par un sont dans `vikidia-fiches.json`.** Deux tranches lues le 26/12/2026, en commençant par les articles les plus cités par les autres : 3465 lus, 2634 gardés (dont 37 récrits), 831 écartés (faux, périmés, confus, mal écrits, sans intérêt). Liste dans `outils/vikidia-relus.json`. La lecture s'est faite sur le texte court que Lilo prononce, sans contrôle en ligne de chaque date : une erreur discrète reste possible. Ne pas s'en servir pour une leçon, un exercice ou un jeu.
 
 `charger` **refuse tout fichier sans `relue:true`**, donc l'ancienne extraction complète. Ne pas ajouter ce champ à la main : il veut dire que quelqu'un a lu.
 
@@ -121,7 +121,7 @@ Tri de confiance : seuls restent les articles terminés, avec une source, sans a
 - `answer` renvoie alors `vikidia:true`, un texte qui commence par « D'après Vikidia », et `card.src` avec la licence. Lire ce texte tel quel, sans le faire réécrire par le modèle.
 - Afficher la source et la licence, avec un lien vers fr.vikidia.org, dans l'espace parental.
 
-Essayé avec `vikidia_fr_all_nopic_2026-09.zim` (103 Mo) : 7 938 articles après le tri automatique (38 579 avant). Après lecture : **1 353 articles**, 2 125 autres noms, 0,4 Mo.
+Essayé avec `vikidia_fr_all_nopic_2026-09.zim` (103 Mo) : 7 938 articles après le tri automatique (38 579 avant). Après lecture : **2634 articles**, 3168 autres noms, 0,7 Mo.
 
 Écartés : listes, homonymies, films d'horreur, sexualité explicite, crimes et attentats récents, enfants réels d'aujourd'hui, Père Noël et petite souris (fiches de Lilo à la place). Une phrase inadaptée est retirée sans jeter l'article. Une mise en garde est ajoutée aux champignons. Ce tri est automatique ; la lecture vient ensuite.
 
