@@ -1,0 +1,24 @@
+// Niveaux des jeux et trois voyages de problèmes : chaque palier doit être complet, sans ambiguïté et juste.
+const fs=require('fs'),path=require('path'),assert=require('assert/strict'),lis=f=>fs.readFileSync(path.join(__dirname,'..',f),'utf8');
+const {J,P}=new Function(['tess-study.js','stitch-remediation.js','stitch-dialogue.js','stitch-knowledge.js'].map(lis).join('\n')+';return {J:liloJeux,P:liloProblemes}')();
+const EX='⁰¹²³⁴⁵⁶⁷⁸⁹',val=t=>{let s=t.replace(/[\u00a0\u202f ]/g,'').replace(/,/g,'.').replace(/−/g,'-').replace(/×/g,'*').replace(/÷/g,'/').replace(/%/g,'/100').replace(/(⁻?)([⁰¹²³⁴⁵⁶⁷⁸⁹]+)/g,(_,m,e)=>`**(${m?'-':''}${[...e].map(c=>EX.indexOf(c)).join('')})`);return /^[\d.+\-*/()]+$/.test(s)?Function('return '+s)():NaN},eg=(a,b)=>Math.abs(a-b)<1e-9;
+let paliers=0,n=0,jeux=0;const TOUT=process.argv.includes('--tout');
+for(const j of J.jeux()){const N=J.niveaux(j.id);if(!N)continue;jeux++;assert.ok(N.length>=2&&N.every(Boolean)&&new Set(N).size===N.length,j.id);
+ for(let v=0;v<N.length;v++)try{paliers++;for(let k=0;k<150;k++){const d=J.donnees(j.id,v),o=`${j.id} niveau ${v+1}`;
+  if(j.m==='choix'||j.m==='entendre'){const g=d.g;assert.ok(g.length>=5,o+' '+g.length);for(const q of g){n++;if(j.m==='choix'){const c=[...new Set([q.ok,...q.faux])];assert.ok(c.length>=4,o+' '+c);assert.ok(q.q&&q.i&&q.e);assert.doesNotMatch([q.ok,...q.faux,q.s,q.e,q.i].join(' '),/undefined|NaN|h -|\b\d+ h 60/,o)}}}
+  if(j.m==='paires'){const l=d.l;assert.ok(l.length>=6,o+' '+l.length);const t=l.flat();assert.equal(new Set(t).size,t.length,o+' '+t);assert.doesNotMatch(t.join(' '),/undefined|NaN/);for(const [a,b] of l){n++;const x=val(a),y=val(b);if(Number.isFinite(x)&&Number.isFinite(y)&&j.id!=='m-cent')assert.ok(eg(x,y),`${o} ${a} = ${b}`)}
+   if(j.id==='m-cent'){const S=[20,100,100,1000,10][v];for(const [a,b] of l)assert.ok(eg(val(a)+val(b),S),o+a+b);assert.equal(l.flatMap(([a])=>t.filter(q=>eg(val(q)+val(a),S))).length,l.length,o+' ambigu')}
+   if(j.id==='m-equations')for(const [q,r] of l){const x=val(r.slice(4)),[g,h]=q.split(' = ').map(z=>val(z.replace(/(\d)x/g,`$1*(${x})`).replace(/x/g,`(${x})`)));assert.ok(eg(g,h),q+' '+r)}
+   if(j.id==='m-litteral')for(const [a,b] of l)for(const x of [2,5,-3]){const f=z=>val(z.replace(/²/g,'²').replace(/(\d)x/g,`$1*(${x})`).replace(/x/g,`(${x})`).replace(/\)\(/g,')*(').replace(/(\d)\(/g,'$1*('));assert.ok(eg(f(a),f(b)),a+' '+b)}
+   if(j.id==='m-conv'){const M=t=>{t=t.replace(',','.').replace('une demi-heure','30 min').replace('un quart d’heure','15 min').replace('trois quarts d’heure','45 min');const m=t.match(/^([\d.]+) (heures?|minutes?|min|secondes|jours|semaines|h)(?: (\d+)(?: s)?)?$/);assert.ok(m,t);const u={h:60,m:1,s:1/60,j:1440}[m[2]==='semaines'?'j':m[2][0]]*(m[2]==='semaines'?7:1);return m[1]*u+(m[3]?m[3]*(u===1?1/60:1):0)};for(const [a,b] of l)assert.ok(eg(M(a),M(b)),a+' '+b)}}
+  if(j.m==='tri'&&d.l){const l=d.l;for(const z of l)assert.ok(z[0]&&z[2]&&z[1]>=0&&z[1]<d.p.length&&!/undefined|NaN/.test(z.join()),o+z);assert.equal(new Set(l.map(z=>z[0])).size,l.length,o);d.p.forEach((_,p)=>assert.ok(l.some(z=>z[1]===p),o+' panier vide '+d.p[p]));assert.ok(l.length>=9,o+l.length);n+=l.length;
+   if(j.id==='m-comparer')for(const [q,s] of l){const [a,b]=q.split(' … ').map(val);assert.equal(eg(a,b)?1:a<b?0:2,s,q)}
+   if(j.id==='m-relatifs')for(const [q,s] of l)assert.equal(Math.sign(val(q))+1,s,q)}
+  if(j.m==='axe'){assert.equal(d.l.length,8,o);for(const q of d.l){n++;assert.ok(q.v>=q.min&&q.v<=q.max&&(q.max-q.min)>0,o);assert.ok(eg(val(q.t),q.v),q.t)}}
+  if(j.m==='fraction')for(const [a,b,c] of d.fr)assert.ok(a<b&&c>=1);
+  if(j.m==='ordre')assert.ok(d.l.length>=6)}}catch(e){if(!TOUT)throw e;console.log('KO',j.id,v+1,e.message.slice(0,300))}}
+// Suivi : 80 % ouvre le palier suivant ; les données peuvent être rangées par l'appli.
+let R={};J.lier({lire:()=>R,ecrire:o=>{R=o}});assert.equal(J.niveau('m-lire'),1);R={'m-lire':[90]};assert.equal(J.niveau('m-lire'),2);R={'m-lire':[90,60]};assert.equal(J.niveau('m-lire'),2);R={'m-lire':[90,100,80,85,90]};assert.equal(J.niveau('m-lire'),5);assert.equal(J.niveau('x-ecouter'),0);
+// Problèmes : les trois voyages.
+const cal=(a,o,b)=>o==='+'?a+b:o==='−'?a-b:o==='×'?a*b:a/b;let h=0,pi=0;P.mondes().forEach((M,m)=>{for(const v of [0,1,2])for(let k=0;k<250;k++){const L=P.tirer(m,v);assert.equal(L.length,5,M.n+v);for(const p of L){h++;assert.doesNotMatch([p.t,p.q,p.f,p.i].join(' '),/undefined|NaN/);if(p.inutile){pi++;assert.ok(!p.r.flat().some(s=>s.slice(0,3).includes(p.inutile)),p.t)}if(!p.r)continue;for(const r of p.r){const D=P.nombres(p);for(const [a,o,b,x,z] of r){assert.ok(D.some(q=>eg(q,a))&&D.some(q=>eg(q,b)),p.t);assert.ok(z!==undefined?a===b*x+z:eg(cal(a,o,b),x),p.t);assert.ok(x>0,p.t);D.push(x)}}}}});
+console.log(`Niveaux : ${jeux} jeux, ${paliers} paliers, ${n} questions ; problèmes : 3 voyages, ${h} histoires, ${pi} avec un nombre inutile : OK`);

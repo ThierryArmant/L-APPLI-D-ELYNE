@@ -197,3 +197,14 @@ Carte en plein écran ; deux doigts, boutons ＋ － ⤢ ou molette pour zoomer,
 **Fiches.** 34 animaux de l'époque des dinosaures, dessinés à l'échelle d'un enfant de 1,40 m, et 20 fiches de musique.
 
 Contrôle : `node tests-sherpa/test-album-musique.cjs`. Les mélodies n'ont pas été vérifiées à l'oreille, et rien n'a été essayé sur la tablette.
+
+## Niveaux et progressions (26 décembre, soir)
+
+Avant, un jeu tirait de nouveaux nombres mais gardait toujours la même difficulté. Désormais, **44 jeux ont de 2 à 5 niveaux (174 paliers)** : tous les jeux de maths et d'heure, l'équilibrage des équations chimiques, cinq jeux de musique et six de français, avec de nouveaux mots et de nouvelles phrases.
+- Un niveau est réussi à 80 % de bonnes réponses du premier coup. L'écran de fin propose alors le suivant ; sous 50 %, il propose le précédent. Le bouton « Niveau 2 ▾ » permet de choisir librement.
+- **Le voyage des problèmes** se fait trois fois : nombres qui grandissent, plus grands nombres, puis plus grands nombres avec parfois un nombre inutile.
+- Rangement : `liloJeux.lier({lire,ecrire})` et `liloProblemes.lier({lire,ecrire})` permettent de garder la progression par profil. Sans cela, `localStorage` (`lilo.jeux.niveaux.v1`, `lilo.problemes.voyage.v1`) garde seulement les meilleurs scores.
+- `lilo-jeu-fin` porte en plus `niveau` et `niveaux` (et `voyage` pour les problèmes).
+- API : `liloJeux.niveaux(id)`, `niveau(id)`, `donnees(id,n)`.
+
+Contrôle : `node tests-sherpa/test-niveaux.cjs`. Sans niveaux pour l'instant : langues, histoire, sciences et géographie.
