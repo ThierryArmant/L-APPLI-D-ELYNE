@@ -127,7 +127,13 @@ class MainActivity : AppCompatActivity() {
                 picker = callback
                 return try {
                     // Android's system picker grants access only to files the user selects.
-                    startActivityForResult(params.createIntent(), PICK)
+                    val intent = params.createIntent().apply {
+                        if (params.mode == WebChromeClient.FileChooserParams.MODE_OPEN_MULTIPLE) {
+                            putExtra(Intent.EXTRA_ALLOW_MULTIPLE, true)
+                        }
+                        addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
+                    }
+                    startActivityForResult(intent, PICK)
                     true
                 } catch (_: Exception) { picker = null; callback.onReceiveValue(null); true }
             }
@@ -236,8 +242,24 @@ class MainActivity : AppCompatActivity() {
             }
         }
         if (requestCode == PICK) {
-            picker?.onReceiveValue(WebChromeClient.FileChooserParams.parseResult(resultCode, data))
+            val callback = picker
             picker = null
+            val selected = linkedSetOf<Uri>()
+            if (resultCode == Activity.RESULT_OK && data != null) {
+                val clip = data.clipData
+                if (clip != null) {
+                    for (i in 0 until clip.itemCount) {
+                        clip.getItemAt(i).uri?.let { selected.add(it) }
+                    }
+                }
+                data.data?.let { selected.add(it) }
+                if (selected.isEmpty()) {
+                    WebChromeClient.FileChooserParams.parseResult(resultCode, data)?.forEach { selected.add(it) }
+                }
+            }
+            // Only aggregate counts, never names, URI contents or titles.
+            Log.d("LiloMusicPicker", "selection count=${selected.size} result=$resultCode")
+            callback?.onReceiveValue(if (selected.isEmpty()) null else selected.toTypedArray())
         }
     }
     private fun residentStatus(reply: JavaScriptReplyProxy,id:String) {

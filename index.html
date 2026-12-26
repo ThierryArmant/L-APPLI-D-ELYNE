@@ -1373,19 +1373,28 @@ const leisure=(()=>{
   }catch{db=null;notice('Stockage indisponible. Réessaie hors navigation privée.')}
   finally{busy=false;draw();if(box.open&&active!==id)open();else if(box.open){voice.check();if(g)tessReply('Bonjour ! '+tessDay.summary(refreshDaily())+' Que veux-tu faire ?');else scheduleWake()}}
  }
- async function save(next,index=list,pos=track){
+ async function save(next,index=list,pos=track,importCount=0){
   if(busy||owner!==active)return
-  const id=owner;busy=true;notice('Enregistrement…');draw()
+  const id=owner;busy=true;notice(importCount?'Importation de '+importCount+' morceau(x)…':'Enregistrement…');draw()
   try{
-   next=normalizeLists(next);let lib=next.find(x=>x.kind==='library');for(const f of lib.songs)if(!Object.hasOwn(lib.meta,musicKey(f)))lib.meta[musicKey(f)]=await musicReadTags(f);await storeMusic(id,next)
+   next=normalizeLists(next);let lib=next.find(x=>x.kind==='library');
+   const missing=lib.songs.filter(f=>!Object.hasOwn(lib.meta,musicKey(f)));
+   for(let i=0;i<missing.length;i++){
+    if(owner!==id||active!==id)return;
+    const f=missing[i];if(importCount)notice('Lecture des informations : '+(i+1)+' / '+missing.length);
+    lib.meta[musicKey(f)]=await musicReadTags(f);
+   }
+   if(owner!==id||active!==id)return;
+   if(importCount)notice('Enregistrement des '+importCount+' morceau(x) sur la tablette…');
+   await storeMusic(id,next)
    backupMusic(id,next);
    if(owner!==id||active!==id)return
    if(index!==list||pos<0)reset()
-   lists=next;list=index;track=pos;history=[];bag=[];notice('')
+   lists=next;list=index;track=pos;history=[];bag=[];notice(importCount?importCount+' morceau(x) ajouté(s).':'')
   }catch{notice('Enregistrement impossible. Vérifie la place disponible ou ajoute moins de morceaux.')}
   finally{busy=false;draw();if(box.open&&owner!==active)open()}
  }
- function update(songs,pos){let next=lists.slice();next[list]={...next[list],songs};return save(next,list,pos)}
+ function update(songs,pos,importCount=0){let next=lists.slice();next[list]={...next[list],songs};return save(next,list,pos,importCount)}
  const fmt=v=>isFinite(v)?Math.floor(v/60)+':'+String(Math.floor(v%60)).padStart(2,'0'):'0:00'
  function clock(){
   ui('elapsedSong').textContent=fmt(audio.currentTime);ui('lengthSong').textContent=fmt(audio.duration)
@@ -1500,11 +1509,15 @@ const leisure=(()=>{
  }
  ui('delList').onclick=()=>{if(lists.length>1&&!lists[list]?.kind&&confirm('Supprimer la playlist « '+lists[list].name+' » et ses copies locales ?'))save(lists.filter((_,j)=>j!==list),0,-1)}
  ui('musicFiles').onchange=e=>{
-  const a=current().slice()
-  for(const f of e.target.files)if(f.size&&/\.(mp3|wav|ogg|flac|aac|m4a|opus|webm)$/i.test(f.name)&&!a.some(x=>x.name===f.name&&x.size===f.size))a.push(f)
-  e.target.value=''
-  if(a.length===current().length)return notice('Aucun nouveau fichier audio compatible.')
-  update(a,track)
+  const selected=Array.from(e.target.files||[]),a=current().slice(),before=a.length;
+  const keys=new Set(a.map(musicKey));
+  for(const f of selected){
+   if(!f.size||!/\.(mp3|wav|ogg|flac|aac|m4a|opus|webm)$/i.test(f.name))continue;
+   const key=musicKey(f);if(keys.has(key))continue;keys.add(key);a.push(f)
+  }
+  e.target.value='';
+  if(a.length===before)return notice(selected.length?'Aucun nouveau fichier audio compatible.':'Aucun fichier reçu du sélecteur Android.');
+  update(a,track,a.length-before)
  }
  ui('toggleSong').onclick=()=>audio.paused?play(track>=0?track:selected()[0]?.i??0):audio.pause()
  ui('stopSong').onclick=()=>{reset();draw()}

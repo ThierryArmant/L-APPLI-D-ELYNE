@@ -1,0 +1,10 @@
+const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm'),path=require('node:path');
+const root=process.argv[2]||'.',html=fs.readFileSync(path.join(root,'index.html'),'utf8'),native=fs.readFileSync(path.join(root,'tests-sherpa/PilotActivity.kt'),'utf8');
+const handler=html.slice(html.indexOf("ui('musicFiles').onchange=e=>{"),html.indexOf("ui('toggleSong').onclick=()=>",html.indexOf("ui('musicFiles').onchange=e=>{")));
+const old={name:'deja.mp3',size:1},one={name:'un.mp3',size:2},two={name:'deux.m4a',size:3},node={};let result,noticeText;
+const env=vm.createContext({ui:()=>node,current:()=>[old],musicKey:f=>JSON.stringify([f.name,f.size]),track:0,update:(files,track,n)=>result={files,n},notice:t=>noticeText=t});
+vm.runInContext(handler,env);node.onchange({target:{files:[old,one,two,one,{name:'non.txt',size:5}],value:'yes'}});
+assert.equal(result.n,2);assert.deepEqual(Array.from(result.files,x=>x.name),['deja.mp3','un.mp3','deux.m4a']);node.onchange({target:{files:[],value:'yes'}});assert.match(noticeText,/Aucun fichier reçu/);
+assert.match(native,/MODE_OPEN_MULTIPLE/);assert.match(native,/EXTRA_ALLOW_MULTIPLE/);assert.match(native,/data\.clipData/);assert.match(native,/clip\.getItemAt\(i\)\.uri/);
+for(const m of html.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/gi))if(m[1].trim())new vm.Script(m[1]);
+console.log('Import musical : sélection multiple, doublons, fichiers non audio, retour vide, branche ClipData et syntaxe : OK (pas de test réel Android).');
