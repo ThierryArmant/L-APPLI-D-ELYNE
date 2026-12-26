@@ -19,8 +19,13 @@ function request(action,fields={}){
 const ink=['#4b2c70','#8f5cc1','#c04b8b','#c77080','#a76c2b','#214b82','#244638'];
 const positions=['0 0','100% 0','0 100%','100% 100%'];
 const status=t=>{$('authStatus').textContent=t};
+function visibility(input,button,shown,label){$(input).type=shown?'text':'password';$(button).setAttribute('aria-pressed',String(shown));$(button).textContent=(shown?'Masquer ':'Afficher ')+label}
+function hideSecrets(){visibility('pin','showPin',false,'le code');visibility('recoveryInput','showRecovery',false,'la clé')}
+$('showPin').onclick=()=>visibility('pin','showPin',$('pin').type==='password','le code');
+$('showRecovery').onclick=()=>visibility('recoveryInput','showRecovery',$('recoveryInput').type==='password','la clé');
+$('copyRecovery').onclick=async()=>{const v=$('recoveryCode').textContent.replace(/\s/g,'');if(!v)return;try{await navigator.clipboard.writeText(v);$('copyStatus').textContent='Clé copiée. Conserve-la hors de la tablette puis efface le presse-papiers.'}catch{const sel=getSelection(),range=document.createRange();range.selectNodeContents($('recoveryCode'));sel.removeAllRanges();sel.addRange(range);$('copyStatus').textContent='Clé sélectionnée : utilise Copier, puis efface le presse-papiers.'}};
 function authMode(m){
- mode=m;firstPin='';oldPin='';$('pin').value='';$('recoveryInput').value='';$('recoveryInput').hidden=m!=='recover';
+ mode=m;firstPin='';oldPin='';$('pin').value='';$('recoveryInput').value='';$('recoveryInput').hidden=m!=='recover';$('showRecovery').hidden=m!=='recover';hideSecrets();
  $('authTitle').textContent=m==='create'?'Choisis ton code':m==='recover'?'Retrouver mon journal':m==='change'?'Changer mon code':'Ton code secret';
  $('authHelp').textContent=m==='create'?'Quatre chiffres que toi seule connais.':m==='recover'?'Avec la clé de secours, choisis un nouveau code à quatre chiffres.':m==='change'?'Saisis ton ancien code à quatre chiffres.':'';
  $('forgot').hidden=m!=='unlock';status('');
@@ -40,28 +45,28 @@ for(const k of ['1','2','3','4','5','6','7','8','9','0','⌫']){
  const b=document.createElement('button');b.type='button';b.textContent=k;b.onclick=()=>key(k);$('keypad').append(b);
 }
 $('auth').addEventListener('keydown',e=>{if(e.target===$('recoveryInput'))return;if(/^[0-9]$/.test(e.key)){key(e.key);e.preventDefault()}else if(e.key==='Backspace'){key('⌫');e.preventDefault()}else if(e.key==='Enter'){validate();e.preventDefault()}});
-$('openBtn').onclick=openCover;$('forgot').onclick=()=>authMode('recover');$('cancel').onclick=()=>{if(busy)return;$('auth').hidden=true;$('pin').value='';$('recoveryInput').value='';firstPin='';oldPin='';if(!opened)epoch++};
+$('openBtn').onclick=openCover;$('forgot').onclick=()=>authMode('recover');$('cancel').onclick=()=>{if(busy)return;$('auth').hidden=true;$('pin').value='';$('recoveryInput').value='';firstPin='';oldPin='';hideSecrets();if(!opened)epoch++};
 async function validate(){
  const pin=$('pin').value;if(busy||!/^[0-9]{4}$/.test(pin)){status('Saisis les quatre chiffres.');return}
  if(mode==='change'&&!oldPin){oldPin=pin;$('pin').value='';status('Choisis ton nouveau code.');return}
  if((mode==='create'||mode==='recover'||mode==='change')&&!firstPin){firstPin=pin;$('pin').value='';status('Saisis une seconde fois ton nouveau code.');return}
  if(firstPin&&pin!==firstPin){firstPin='';$('pin').value='';status('Les codes ne correspondent pas. Recommence.');return}
- const e=epoch;busy=true;const recovery=$('recoveryInput').value.trim();$('pin').value='';firstPin='';
+ const e=epoch;busy=true;const recovery=$('recoveryInput').value.replace(/\s/g,'');$('pin').value='';firstPin='';
  try{
   if(mode==='change')await flush();
   const r=await request(mode,{pin,...(mode==='recover'?{recovery}:mode==='change'?{oldPin}:{})});
   oldPin='';
   if(e!==epoch)return;
   if(r.status!=='ok'){status(r.wait?'Réessaie dans '+r.wait+' secondes.':r.status==='denied'?'Code incorrect.':'Le journal ne peut pas être ouvert.');return}
-  $('auth').hidden=true;$('recoveryInput').value='';
-  if(r.recovery){$('recoveryCode').textContent=r.recovery;$('recoveryNotice').hidden=false;return}
+  $('auth').hidden=true;$('recoveryInput').value='';hideSecrets();
+  if(r.recovery){$('recoveryCode').textContent=r.recovery.match(/.{1,4}/g).join(' ');$('copyStatus').textContent='';$('recoveryNotice').hidden=false;return}
   if(mode==='change'){lock();$('closedStatus').textContent='Ton code a été changé.';return}
   await openBook(e);
  }catch{oldPin='';if(e===epoch)status('Impossible de valider le code. Recommence.')}
  finally{busy=false}
 }
 $('validate').onclick=validate;
-$('recoveryDone').onclick=()=>{$('recoveryCode').textContent='';$('recoveryNotice').hidden=true;openBook(epoch)};
+$('recoveryDone').onclick=()=>{$('recoveryCode').textContent='';$('copyStatus').textContent='';$('recoveryNotice').hidden=true;openBook(epoch)};
 function readPage(i){return request('get',{page:i}).then(r=>{if(r.status!=='ok')throw Error();const v=JSON.parse(r.value);if(!Array.isArray(v.strokes))throw Error();return {date:String(v.date||'').slice(0,32),strokes:v.strokes,text:typeof v.text==='string'?v.text.slice(0,12000):''}})}
 async function openBook(e){
  if(e!==epoch)return;opened=true;$('closed').hidden=true;$('back').hidden=true;$('book').hidden=false;spread=0;await loadSpread(e)
@@ -147,7 +152,7 @@ $('pen').onclick=()=>{inputMode='pen';erase=false;tool()};$('eraser').onclick=()
 $('undo').onclick=()=>{const p=pages.find(x=>x.index===selected);if(p&&p.data.strokes.length){p.finish();p.data.strokes.pop();p.dirty=true;render(p);enqueue(p)}};
 function lock(){
  for(const p of pages){p.finish();if(p.dirty)enqueue(p);p.observer.disconnect()}
- epoch++;opened=false;oldPin='';pages=[];saving=Promise.resolve();$('spread').replaceChildren();$('book').hidden=true;$('closed').hidden=false;$('back').hidden=false;$('auth').hidden=true;$('recoveryNotice').hidden=true;$('recoveryCode').textContent='';$('pin').value='';$('recoveryInput').value='';firstPin='';request('lock').catch(()=>{})
+ epoch++;opened=false;oldPin='';pages=[];saving=Promise.resolve();$('spread').replaceChildren();$('book').hidden=true;$('closed').hidden=false;$('back').hidden=false;$('auth').hidden=true;$('recoveryNotice').hidden=true;$('recoveryCode').textContent='';$('pin').value='';$('recoveryInput').value='';firstPin='';hideSecrets();$('copyStatus').textContent='';request('lock').catch(()=>{})
 }
 window.journalLock=lock;
 $('closeBook').onclick=async()=>{if(busy)return;busy=true;try{await flush();lock()}catch{$('saveStatus').textContent='Enregistrement en échec. Réessaie avant de fermer.'}finally{busy=false}};

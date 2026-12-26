@@ -41,7 +41,7 @@ const {chromium}=require('playwright');
  await enter('1357');await enter('2468');await enter('2468');await page.locator('#openBtn').waitFor();
  await page.locator('#openBtn').click();await enter('1357');await page.waitForFunction(()=>document.querySelector('#authStatus').textContent==='Code incorrect.');
  await enter('2468');await canvas.waitFor();assert.equal(await typed.inputValue(),'Ma journée à cheval.\nUne deuxième ligne.');
- await page.locator('#closeBook').click();await page.locator('#openBtn').click();await page.locator('#forgot').click();await page.locator('#recoveryInput').fill('test-recovery-not-a-real-key');await enter('8642');await enter('8642');await canvas.waitFor();assert.equal(await typed.inputValue(),'Ma journée à cheval.\nUne deuxième ligne.');
+ await page.locator('#closeBook').click();await page.locator('#openBtn').click();await page.locator('#forgot').click();await page.locator('#showRecovery').click();assert.equal(await page.locator('#recoveryInput').getAttribute('type'),'text');await page.locator('#recoveryInput').fill('test- recovery-not-a-real-key');await page.locator('#showRecovery').click();assert.equal(await page.locator('#recoveryInput').getAttribute('type'),'password');await enter('8642');await enter('8642');await canvas.waitFor();assert.equal(await typed.inputValue(),'Ma journée à cheval.\nUne deuxième ligne.');
  await page.locator('#next').click();await page.waitForFunction(()=>document.querySelector('#pageInfo').textContent==='3–4');
  await page.locator('#prev').click();await page.waitForFunction(()=>document.querySelector('#pageInfo').textContent==='1–2');
  await page.evaluate(()=>window.journalLock());assert.equal(await page.locator('#spread canvas').count(),0);

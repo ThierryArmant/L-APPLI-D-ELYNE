@@ -1,7 +1,7 @@
 name: Validation V20 sans tablette
 on:
   push:
-    branches: [integration-lilo-v20, integration-lilo-v21, integration-lilo-v22-journal]
+    branches: [integration-lilo-v20, integration-lilo-v21, integration-lilo-v22-journal, integration-lilo-v23]
   workflow_dispatch:
 permissions:
   contents: read
