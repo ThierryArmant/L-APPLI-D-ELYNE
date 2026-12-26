@@ -3,6 +3,10 @@ const tessWake=(()=>{
  // Les appels explicites restent permis, mais pas les homophones courants.
  const folded=v=>String(v||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim();
  const normalizeTail=v=>folded(v).toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
+ // Le moteur natif a déjà reconnu « l’îlot » à la place du prénom.
+ // Un homophone isolé ET final peut ouvrir l'écoute locale, sans exécuter de commande.
+ // Jamais de déclenchement provisoire, ni au milieu d'une phrase.
+ const nativeFinalAlias=v=>/^(?:l ilot|lilot|li lo|li lou)$/.test(normalizeTail(v));
  const match=value=>{
   const q=folded(value).replace(/^[\s\p{P}]+/u,'');
   const greet=/^(?:coucou|coco|salut|bonjour|hey)\b[\s\p{P}]+/iu.exec(q);
@@ -102,7 +106,7 @@ const tessWake=(()=>{
      if(dialogue){const results=Array.from(e.results||[]);const text=results.map(x=>String(x?.[0]?.transcript||'').trim()).filter(Boolean).join(' ');if(!text)return;latest=text;if(results.length&&results.every(x=>x.isFinal===true)){wakeNow(dialogueText(latest));return}if(!speechActive)armDialogue();return}
      for(let i=e.resultIndex||0;i<e.results.length;i++){
       const part=e.results[i];let tail=null,reliable=false;
-      for(let j=0;j<Math.min(5,part.length||1);j++){const raw=part[j]?.transcript,candidate=match(raw);if(candidate!==null){tail=candidate;reliable=reliableName(raw);break}}
+      for(let j=0;j<Math.min(5,part.length||1);j++){const raw=part[j]?.transcript;let candidate=match(raw);if(candidate===null&&native&&local&&part.isFinal===true&&nativeFinalAlias(raw))candidate='';if(candidate!==null){tail=candidate;reliable=reliableName(raw);break}}
       if(part.isFinal!==false){pendingShort=false;stableName=false;clearTimeout(shortTimer);diag(tail===null?'no-match-final':tail===''?'candidate-short':'candidate-command');if(tail===''&&speechActive&&!tessRecognition.hasSpeechTiming?.()){pendingShort=true;continue}if(tail!==null&&wakeNow(tail))return;continue}
       // Ne retient qu'un booléen, jamais le contenu des paroles ambiantes.
       pendingShort=tail===''&&reliable;stableName=pendingShort;if(pendingShort){diag('candidate-partial');armShort()}else clearTimeout(shortTimer);

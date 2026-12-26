@@ -225,3 +225,21 @@ assert.ok(read('english-course.js').includes("enAudioBox(t.rule,false,false,'fr'
  assert.ok(out.innerHTML.includes('À réécouter : ana'));assert.ok(calls.at(-1)[1].includes('Réécoute'));
  console.log('Exercice oral simulé : retour français positif, mot à réécouter si écart : OK');
 })().catch(e=>{console.error(e);process.exitCode=1});
+
+;(async()=>{
+ const events=[],recognizers=[];
+ class Fake {constructor(){recognizers.push(this)}start(){this.onstart?.()}abort(){}stop(){this.onend?.()}}
+ const recognizer={engine:()=>Fake,supported:()=>true,available:async()=>'available',isVosk:()=>false,hasSpeechTiming:()=>true};
+ const env=browserContext({tessRecognition:recognizer,StitchNative:{postMessage(){}},setTimeout,clearTimeout,Date});
+ vm.runInContext(read('tess-wake.js')+'\nglobalThis.w=tessWake;',env);
+ const ctl=env.w.create({allowed:()=>true,onWake:x=>events.push(x),onState:()=>{}});
+ const emit=(x,final=true)=>{const r=recognizers.at(-1),part=Object.assign([{transcript:x}],{isFinal:final});r.onresult({resultIndex:0,results:[part]})};
+ ctl.enable();await new Promise(r=>setTimeout(r,5));
+ for(const q of ['un îlot','l’îlot est au milieu de la mer','je parle de Lilo','Lilo et Stitch','stick'])emit(q);
+ emit('l’îlot',false);await new Promise(r=>setTimeout(r,750));assert.deepEqual(events,[]);
+ emit('l’îlot');assert.deepEqual(events,['']);
+ ctl.endDialogue();await ctl.resume();emit('li lo');assert.deepEqual(events,['','']);
+ ctl.endDialogue();await ctl.resume();emit('Lilo joue aux capitales');assert.deepEqual(events,['','','joue aux capitales']);
+ ctl.disable();
+ console.log('Réveil natif : homophones isolés finaux, aucune commande implicite, phrases ambiantes rejetées : OK');
+})().catch(e=>{console.error(e);process.exitCode=1});
