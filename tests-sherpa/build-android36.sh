@@ -112,6 +112,8 @@ assets.mkdir(parents=True,exist_ok=True)
 for p in root.iterdir():
     if p.is_file() and p.suffix in ('.html','.js','.webp','.png','.webmanifest'):
         shutil.copy2(p,assets/p.name)
+for name in ('vikidia-fiches.json','vikidia-LICENCE.txt'):
+    shutil.copy2(root/name,assets/name)
 for folder in ('audio','bd','classics'):
     shutil.copytree(root/folder,assets/folder,dirs_exist_ok=True)
 # Le nom visible change, mais pas les identifiants de données ni les noms de packs.
@@ -138,7 +140,7 @@ p.write_text(s)
 # Le code HTML conserve ses ressources et contrôles locaux.
 # Interdiction réseau au niveau du manifeste et de la WebView.
 p=Path('app/build.gradle');s=p.read_text().replace('fr.carnet.test.sherpa','fr.carnet.elyne')
-s=s.replace('versionCode 20261209','versionCode 20261235').replace('versionName "2.0.4"','versionName "2.0.4-natif18.1"')
+s=s.replace('versionCode 20261209','versionCode 20261236').replace('versionName "2.0.4"','versionName "2.0.4-natif19"')
 s=s.replace('dependencies {',"dependencies {\n    implementation 'androidx.webkit:webkit:1.12.1'")
 s=s.replace('android {', "android {\n    packagingOptions { jniLibs { useLegacyPackaging = true; keepDebugSymbols += ['**/libstitch_llama_cli.so'] } }\n",1)
 p.write_text(s)
@@ -172,6 +174,9 @@ node "$ROOT/tests-sherpa/test-remediation.cjs" "$(pwd)/app/src/main/assets/carne
 node "$ROOT/tests-sherpa/test-lilo-visuals.cjs" "$(pwd)/app/src/main/assets/carnet"
 node "$ROOT/tests-sherpa/test-savoirs.cjs" "$(pwd)/app/src/main/assets/carnet"
 node "$ROOT/tests-sherpa/test-cartes.cjs" "$(pwd)/app/src/main/assets/carnet"
+node "$ROOT/tests-sherpa/test-jeux.cjs"
+node "$ROOT/tests-sherpa/test-vikidia.cjs"
+node "$ROOT/tests-sherpa/test-lilo-v19.cjs" "$(pwd)/app/src/main/assets/carnet"
 node "$ROOT/tests-sherpa/test-dialogue.cjs" "$(pwd)/app/src/main/assets/carnet"
 node "$ROOT/tests-sherpa/test-lilo-guided.cjs" "$(pwd)/app/src/main/assets/carnet"
 node "$ROOT/tests-sherpa/test-native-update.cjs" "$(pwd)/app/src/main/assets/carnet"
@@ -197,6 +202,8 @@ with zipfile.ZipFile(sys.argv[1]) as apk:
     assert "assets/sherpa-onnx-streaming-zipformer-fr-2023-04-14/lilo-wake-hotwords.txt" in apk.namelist(), "Missing wake hotwords in APK"
     assert not any(n.startswith('assets/estelle-') or 'liblilo_estelle.so' in n for n in apk.namelist()), 'Unexpected Estelle assets'
     assert apk.getinfo('assets/carnet/language-voices/fr-FR/voice.onnx').file_size > 10000000
+    assert apk.getinfo('assets/carnet/vikidia-fiches.json').file_size > 1000000
+    assert apk.getinfo('assets/carnet/vikidia-LICENCE.txt').file_size > 0
     assert b'globalThis.StitchVoice' not in apk.read('assets/carnet/tess-sound.js')
 PY
 AAPT="$ANDROID_HOME/build-tools/35.0.0/aapt"

@@ -57,14 +57,59 @@ Exercices de maths, de français et d'histoire, du CM1 à la 3e. « Interroge-mo
 - `createSession().exercice(profil)` renvoie l'exercice en cours ; `quiz:true` reste vrai pendant la série.
 
 ## Jeux de cartes (`liloCartes`)
-Quinze jeux tactiles, au doigt, au stylet ou à la souris : fleuves, rivières, villes, régions, montagnes et mers de France ; pays, capitales, villes, fleuves et mers d'Europe ; continents, océans et capitales du monde ; suivre un fleuve de la source à l'arrivée.
+Seize jeux tactiles, au doigt, au stylet ou à la souris : fleuves, rivières, villes, régions, départements, montagnes et mers de France ; pays, capitales, villes, fleuves et mers d'Europe ; continents, océans et capitales du monde ; suivre un fleuve de la source à l'arrivée.
 - `liloCartes.ouvrir(id)` ou `ouvrir('menu')` ; `fermer()`. `answer` renvoie `jeu:id`, et `show` ouvre le jeu. Les fiches de géographie proposent un bouton « Jouer ».
 - Événements sur `document` : `lilo-jeu-parole` (`detail.texte`, à lire à voix haute) et `lilo-jeu-fin` (`detail.jeu, titre, bon, total`).
 - Au doigt, l'épingle dépasse de 52 pixels pour rester visible ; au stylet, elle est sous la pointe.
 - Fonds : Natural Earth, domaine public, simplifiés, frontières selon la version française. Le Luxembourg, Malte et les Comores sont trop petits pour la carte du monde.
 
+## Salle de jeux (`liloJeux`)
+68 jeux tactiles en 9 matières (23 en maths), plus les 16 jeux de cartes dans le même menu. Doigt, stylet ou souris ; on peut aussi toucher au lieu de glisser. Tout est local.
+
+- `liloJeux.accueil()` : tuiles prêtes pour la page d'accueil (`id`, `ic`, `titre`, `couleur`). Au toucher : `liloJeux.ouvrir(tuile.id)`.
+- `ouvrir('menu')`, `ouvrir('menu:Histoire')`, `ouvrir('m-horloge')`, `fermer()`, `demande(phrase)`.
+- Événements : `lilo-jeu-parole` (`detail.texte`, à lire à voix haute) et `lilo-jeu-fin` (`detail.jeu, titre, matiere, bon, total`). Rien n'est enregistré par le module.
+- Une étoile = réussi du premier coup. Après une erreur : un indice, puis la bonne place est montrée.
+- Mécaniques : trier, frise, paires (avec mode mémoire), phrase à remettre en ordre, dessin à légender, axe gradué, fraction à colorier, horloge, molécule, équation chimique, circuit, compte est bon, monnaie, rectangle, symétrie.
+
 ## Méthodes et confusions
 18 fiches de méthode (réviser, lire un énoncé, prendre des notes…) et des fiches « Ne plus confondre » avec un tableau des deux notions. « Je confonds a et à » et « je comprends rien aux fractions » ont maintenant une réponse.
+
+## Ce que Lilo calcule (`liloCalcul`, `liloVerbes`)
+- `liloCalcul.demande(phrase)` : opérations expliquées, tables, multiples, diviseurs, nombres premiers, fractions, pourcentages, racines, conversions, nombres en lettres et en chiffres romains, siècles, calendrier. Renvoie `{texte, r}` ou `null`. La réponse de `answer` porte `calcul:true`. Pendant une série, Lilo donne un indice, pas le résultat.
+- `liloVerbes.demande(phrase)` : 6 736 verbes, 13 temps. Environ 270 000 formes ont été comparées à la base de mlconjug3 (licence MIT, Sekou Diao et contributeurs), dont vient aussi la liste des infinitifs. Les verbes en désaccord ont été écartés, sauf quand la base se trompait (« vous prédisez »). Un verbe inconnu n'est jamais deviné.
+
+## Fiches tirées de données
+- 197 fiches de pays et territoires : capitale, taille, voisins, population. Frontières, surfaces et populations (2019 le plus souvent) : Natural Earth. Chaque fiche montre sa carte.
+- 100 départements : numéro, préfecture, région, voisins, carte.
+- Le reste des fiches est rédigé et relu par recoupement, sans vérification source par source. Points contrôlés en ligne en décembre 2026 : capitale de la Guinée équatoriale, préfectures, règles sur les réseaux sociaux.
+
+## Bibliothèque Vikidia (facultative)
+Encyclopédie des 8-13 ans, textes sous CC BY-SA 3.0, utilisable hors connexion. **Aucun article n'est encore dans le dépôt.**
+1. Télécharger le dernier `vikidia_fr_all_nopic_….zim` depuis https://download.kiwix.org/zim/vikidia/
+2. `node outils/vikidia-extraire.cjs fichier.zim vikidia-fiches.json` (Node 22.15 ou plus ; `xz` pour les anciens fichiers). Garde le début des articles ; écarte ébauches courtes, homonymies, listes et sujets inadaptés. Le bilan du tri s'affiche.
+3. Relire un échantillon, puis placer le fichier dans l'APK et appeler une fois `liloVikidia.charger(donnees)`.
+
+- Les fiches de Lilo passent d'abord. Vikidia ne répond que si le sujet demandé est exactement un titre d'article, ou un autre nom connu.
+- `answer` renvoie alors `vikidia:true`, un texte qui commence par « D'après Vikidia », et `card.src` avec la licence. Lire ce texte tel quel, sans le faire réécrire par le modèle.
+- Afficher la source et la licence, avec un lien vers fr.vikidia.org, dans l'espace parental.
+- Testé avec un petit fichier fabriqué (`test-vikidia.cjs`), pas encore avec le vrai.
+
+Essayé avec `vikidia_fr_all_nopic_2026-09.zim` (103 Mo) : **38 579 articles gardés**, 27 599 autres noms, fichier de 14,7 Mo (5,7 Mo compressé). Sur PC : lecture et index en 0,2 s, réponse en quelques millisecondes, environ 100 Mo de mémoire ; à mesurer sur la tablette.
+
+Écartés : listes, homonymies, films d'horreur, sexualité explicite, crimes et attentats récents, enfants réels d'aujourd'hui, Père Noël et petite souris (fiches de Lilo à la place). Une phrase inadaptée est retirée sans jeter l'article. Une mise en garde est ajoutée aux champignons. Ce tri est automatique : il ne garantit pas chaque article.
+
+Choix de la famille, en tête de `outils/vikidia-extraire.cjs` : `RETIRE` (titres retirés), `COLLEGE` (réservés au collège : en CM, `reserve:true` et Lilo renvoie vers un adulte), `TERREUR` (ouvert à tous, suivi d'un mot rassurant). Troisième valeur d'un article : `c`, `a` ou rien.
+
+Priorité : une fiche de Lilo qui porte sur le sujet passe devant ; si elle n'est qu'approchante, l'article exact de Vikidia l'emporte.
+
+### Brancher Vikidia
+- Fichier `vikidia-fiches.json`, à livrer dans les ressources de l'appli avec `vikidia-LICENCE.txt`. Après l'ouverture : `await liloVikidia.installer('vikidia-fiches.json')` (fichier local, jamais une adresse Internet). Ne pas l'ajouter à la liste obligatoire de `sw.js`.
+- Interrupteur parental : `liloVikidia.couper()` libère la mémoire, `installer` recharge, `actif()` donne l'état.
+- Vikidia n'a pas de voix : `answer().text` est déjà la version à lire (sans parenthèses, trois phrases environ) ; le texte entier est dans `card.rule`.
+
+## Relances (`liloSuites`)
+« laquelle est la plus grosse ? », « et la plus petite ? », « pourquoi ? » gardent le sujet en cours (planètes, océans, continents, fleuves et montagnes de France). Sinon Lilo demande une précision (`precision:true`), sans revenir au menu. **Il faut garder la même session** (`createSession`) d'une phrase à l'autre.
 
 ## Étiquettes trompeuses
 Les fiches du collège et d'anglais de la V15 portent des étiquettes internes (« Mesurer l'espace occupé », « culture », « questions »). « C'est quoi l'espace » ouvrait donc « Aires et volumes », et cette fiche partait au modèle comme source. Une étiquette seule ne suffit plus : le titre doit aussi correspondre.

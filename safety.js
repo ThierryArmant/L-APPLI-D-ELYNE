@@ -127,14 +127,14 @@ const localFilms=(()=>{
    const dialog=host.closest('dialog');if(dialog)dialog.addEventListener('close',()=>v.pause(),{once:true});
   }).catch(()=>{area.textContent='Bibliothèque vidéo locale indisponible.'})
  }
- async function authorize(){
+ async function authorize(title="Vidéos · Espace parents"){
   const cfg=JSON.parse(localStorage.getItem('carnetCM2.locks.v1')||'null');
   if(!cfg?.parent){alert('Crée d’abord un code parent depuis le choix des profils.');return false}
   const attemptsKey='carnetCM2.locks.v1.attempts',attempts=JSON.parse(localStorage.getItem(attemptsKey)||'{}');
   if((attempts.until||0)>Date.now()){alert('Patiente 30 secondes avant de réessayer.');return false}
   const pin=await new Promise(resolve=>{
    const d=document.createElement('dialog');d.innerHTML='<form><h2>Vidéos · Espace parents</h2><label>Code parent <input type="password" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" required autocomplete="off"></label><p><button>Ouvrir</button> <button type="button">Annuler</button></p></form>';
-   let value=null;d.querySelector('form').onsubmit=e=>{e.preventDefault();value=d.querySelector('input').value;d.close()};d.querySelector('[type=button]').onclick=()=>d.close();d.onclose=()=>{d.remove();resolve(value)};document.body.append(d);d.showModal();d.querySelector('input').focus()
+   let value=null;d.querySelector('h2').textContent=title;d.querySelector('form').onsubmit=e=>{e.preventDefault();value=d.querySelector('input').value;d.close()};d.querySelector('[type=button]').onclick=()=>d.close();d.onclose=()=>{d.remove();resolve(value)};document.body.append(d);d.showModal();d.querySelector('input').focus()
   });if(!/^\d{6}$/.test(pin||''))return false;
   const key=await crypto.subtle.importKey('raw',new TextEncoder().encode(pin),'PBKDF2',false,['deriveBits']);
   const result=await crypto.subtle.deriveBits({name:'PBKDF2',hash:'SHA-256',salt:new TextEncoder().encode(cfg.parent.salt),iterations:600000},key,256);
@@ -175,6 +175,6 @@ const localFilms=(()=>{
  // Automatic migration is additive. If interrupted, the original IndexedDB
  // remains and the next startup retries; it is never deleted by the migration.
  if(vault())setTimeout(()=>migrate(),1800);
- return {player,manage}
+ return {player,manage,authorize}
 })();
 

@@ -3,7 +3,7 @@
 const fs=require('fs'),vm=require('vm'),path=require('path'),assert=require('assert/strict');
 const root=path.join(__dirname,'..'),read=f=>fs.readFileSync(path.join(root,f),'utf8');
 const env=vm.createContext({Intl});
-vm.runInContext(['tess-study.js','stitch-remediation.js','stitch-dialogue.js','stitch-knowledge.js'].map(read).join('\n').replace('return {createMemory,','return {toutes:cards,createMemory,')+'\nglobalThis.K=stitchKnowledge;globalThis.R=stitchRemediation;globalThis.V=liloDessins;globalThis.X=liloExos;',env);
+vm.runInContext(['tess-study.js','stitch-remediation.js','stitch-dialogue.js','stitch-knowledge.js'].map(read).join('\n').replace('return {createMemory,','return {toutes:cards,createMemory,')+'\nglobalThis.K=stitchKnowledge;globalThis.R=stitchRemediation;globalThis.V=liloDessins;globalThis.X=liloExos;globalThis.L=liloCalcul;',env);
 const {K,R}=env,S=JSON.parse(read('tests-sherpa/scenarios-savoirs.json')),erreurs=[];
 const verifie=(ok,msg)=>{if(!ok)erreurs.push(msg)};
 // Structure
@@ -69,6 +69,14 @@ for(const [q,n] of S.confidences){const r=K.createSession().answer(q,'CM2',1);ve
  // Deux erreurs : la réponse est donnée, avec l'explication.
  {const s=K.createSession();s.answer('entraîne moi sur les équations','4e',1);const x=s.exercice(1);assert.match(s.answer('9999','4e',1).text,/Essaie encore/);const r=s.answer('9999','4e',1).text;verifie(r.includes(x.s)&&r.includes('La réponse était'),'correction : '+r)}
  X.hasard()}
+// Calculatrice expliquée et conjugueur.
+{const S=()=>K.createSession(),dit=q=>S().answer(q,'CM2',1)?.text||'';
+ for(const [q,r] of [['combien font 348 fois 27',/9 396/],['calcule 3 + 4 x 5',/est 23\b/],['combien font 100 divisé par 7',/quotient est 14 et il reste 2/],['20 pour cent de 150',/font 30\b/],['combien de grammes dans 2 kilos',/2 000 grammes/],['écris 92 en lettres',/quatre-vingt-douze/],['est-ce que 91 est un nombre premier',/7 fois 13/],['1515 c’est quel siècle',/XVIe/],['récite la table de 7',/8 fois 7, 56/],['combien font 5 divisé par 0',/On ne peut pas/],['quel jour était le 14 juillet 1789',/mardi/],['conjugue finir au subjonctif',/que nous finissions/],['conjugue prendre au futur',/ils prendront/],['conjugue aller au passé composé',/je suis allé/],['conjugue manger à l’imparfait',/je mangeais/],['conjugue appeler au présent',/j’appelle, tu appelles/]]){verifie(K.isRequest(q),'calcul non reconnu : '+q);verifie(r.test(dit(q)),'calcul : '+q+' → '+dit(q))}
+ for(const q of ['joue la chanson 7','1914-1918','mets le volume à 5','conjugue blabler au futur'])verifie(!/égale|fait|futur :/.test(dit(q)),'calcul abusif : '+q+' → '+dit(q));
+ let g=99;const h=(a,b)=>a+(g=(g*16807)%2147483647)%(b-a+1);for(let k=0;k<1500;k++){const a=h(0,999),b=h(1,99),[m,f]=[['plus',(x,y)=>x+y],['moins',(x,y)=>x-y],['fois',(x,y)=>x*y],['divisé par',(x,y)=>x/y]][k%4],r=env.L.demande(`combien font ${a} ${m} ${b}`)?.r;verifie(Math.abs(r-f(a,b))<1e-9,`${a} ${m} ${b} → ${r}`)}
+ for(let n=1;n<4000;n++)verifie(env.L.deRomain(env.L.romain(n).toLowerCase())===n,'romain '+n);
+ // Pendant une série, demander le résultat ne le donne pas.
+ {const s=S();s.answer('entraîne moi sur les tables','CM2',1);const x=s.exercice(1),r=s.answer(x.q.replace(/ \?$/,''),'CM2',1)?.text||'';verifie(!new RegExp('(?:^|\\D)'+x.a+'(?:\\D|$)').test(r.replace(x.q,'').replace(x.h,'')),'résultat donné pendant la série : '+r)}}
 // Récits : complets, mais jamais plus de 900 caractères pour le modèle.
 {const L=K.toutes.filter(c=>c.recit);assert.ok(new Set(L.map(c=>c.title)).size>=100);for(const c of L){verifie(c.recit.length>=300&&c.recit.length<=900,'récit : '+c.title+' '+c.recit.length)}}
 // Chaque fiche a son dessin, sans lien externe, sans script et sans valeur manquante.
@@ -78,4 +86,7 @@ for(const c of K.toutes){const d=env.V.draw(c);verifie(d.length>300,'sans image 
 // Aides ciblées
 for(const [q,t] of [['je confonds les b et les d','confusion de lettres'],['je confonds la gauche et la droite','gauche et droite'],['j’arrive pas à retenir mes tables','tables qui ne rentrent pas'],['je suis nulle','peur de se tromper'],['je comprends pas la consigne','longues consignes'],['j’ai du mal avec le compas','instruments de géométrie']])verifie(R.support(q)?.title===t,'aide : '+q+' → '+R.support(q)?.title);
 if(erreurs.length){console.error(erreurs.join('\n'));console.error(erreurs.length+' écart(s)');process.exit(1)}
+// Relances elliptiques : le sujet en cours est gardé, et une relance obscure demande une précision.
+for(const [d,q,re] of [['explique moi les planètes','laquelle est la plus grosse',/^Jupiter/],['explique moi les planètes','et la plus petite',/^Mercure/],['explique moi les planètes','laquille est la plus chaude',/^Vénus/],['c’est quoi les océans','lequel est le plus grand',/Pacifique/],['c’est quoi les continents','quel est le plus grand',/^L’Asie/],['quels sont les fleuves de France','lequel est le plus long',/Loire/],['c’est quoi un volcan','laquelle est la plus grosse',/^Tu parles de/]]){const s=K.createSession();s.answer(d,'CM2',1);const r=s.answer(q,'CM2',1);if(!re.test(r?.text||'')||!K.isRequest(q))throw Error('relance : '+d+' / '+q+' → '+r?.text)}
+{const s=K.createSession();s.answer('explique moi les planètes','CM2',1);s.answer('laquelle est la plus chaude','CM2',1);if(!/serre/.test(s.answer('pourquoi','CM2',1)?.text||''))throw Error('relance : pourquoi')}
 console.log('V16 : '+K.toutes.length+' fiches, '+S.attendus.length+' formulations d’enfants, '+S.commandes.length+' commandes préservées, '+S.inconnus.length+' questions sans source, confidences et aides : OK');
