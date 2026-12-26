@@ -73,7 +73,7 @@ Seize jeux tactiles, au doigt, au stylet ou à la souris : fleuves, rivières, v
 - Mécaniques : trier, frise, paires (avec mode mémoire), phrase à remettre en ordre, dessin à légender, axe gradué, fraction à colorier, horloge, molécule, équation chimique, circuit, compte est bon, monnaie, rectangle, symétrie.
 
 ## Outils de maths (`liloOutils`) et atelier de géométrie (`liloGeo`)
-- `liloOutils.ouvrir('menu')` ou `ouvrir('multiplication',{p:{a:6,b:7}})` : 21 outils à manipuler (horloge, durées, blocs, grilles, partage, fractions, décimaux, conversions, proportion, pourcentage, aire, volume, angle, triangle, Pythagore, relatifs, balance, barres, hasard). Les ronds orange se glissent au doigt.
+- `liloOutils.ouvrir('menu')` ou `ouvrir('multiplication',{p:{a:6,b:7}})` : 20 outils à manipuler (horloge, durées, blocs, grilles, partage, fractions, décimaux, conversions, proportion, pourcentage, aire, volume, angle, triangle, Pythagore, relatifs, balance, barres, hasard). Les ronds orange se glissent au doigt.
 - **Pendant un exercice** : `show` ajoute « 👀 Voir avec un dessin » si `liloOutils.pour(question)` reconnaît l'énoncé. L'outil s'ouvre avec les nombres de la question, le résultat remplacé par « ? » et aucun bouton pour le révéler. L'exercice, ses chiffres et ses unités ne changent pas.
 - Horloge : petite aiguille bleue et large (heures), grande orange (minutes), trotteuse verte et fine ; 12 h / 24 h, passage de 60 minutes et de minuit. Jeux : `m-lire`, `m-horloge`, `m-minutes`, `m-24h`, `m-durees`, `m-conv`.
 - `liloGeo.ouvrir('menu'|'regle'|'equerre'|'rapporteur'|'compas'|'libre'|0…9)` : instruments à déplacer et tourner, crayon qui suit les bords, 10 défis vérifiés avec tolérance. Fin d'un défi : `lilo-jeu-fin`.
