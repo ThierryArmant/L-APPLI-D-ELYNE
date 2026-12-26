@@ -65,6 +65,7 @@ class MainActivity : AppCompatActivity() {
     private var pending: Session? = null
     private var current: Session? = null
     @Volatile private var foreground = false
+    private var familyOpening = false // Lilo family-calls
     private class Session(val id: String, val reply: JavaScriptReplyProxy, val language: String = "fr", val wake: Boolean = false, val bridge: String = "legacy") {
         val requestedAt = SystemClock.elapsedRealtime()
         @Volatile var stop = false
@@ -82,9 +83,26 @@ class MainActivity : AppCompatActivity() {
         androidx.core.view.WindowCompat.setDecorFitsSystemWindows(window, false)
         val frame = android.widget.FrameLayout(this)
         web = WebView(this)
-        frame.addView(web, android.widget.FrameLayout.LayoutParams(
-            android.view.ViewGroup.LayoutParams.MATCH_PARENT,
-            android.view.ViewGroup.LayoutParams.MATCH_PARENT))
+        // Lilo family-calls: barre réservée, jamais au-dessus des contrôles pédagogiques.
+        val familyLayout = android.widget.LinearLayout(this).apply {
+            orientation = android.widget.LinearLayout.VERTICAL
+        }
+        val familyBar = android.widget.LinearLayout(this).apply {
+            orientation = android.widget.LinearLayout.HORIZONTAL
+            gravity = android.view.Gravity.END or android.view.Gravity.CENTER_VERTICAL
+            setBackgroundColor(android.graphics.Color.rgb(240,245,249))
+        }
+        val familyButton = android.widget.Button(this).apply {
+            text = "Ma famille et SOS"
+            isAllCaps = false
+            contentDescription = "Ouvrir les contacts de ma famille et les informations de secours"
+            minHeight = (48 * resources.displayMetrics.density).toInt()
+            setOnClickListener { openFamilyCalls() }
+        }
+        familyBar.addView(familyButton)
+        familyLayout.addView(familyBar, android.widget.LinearLayout.LayoutParams(-1,-2))
+        familyLayout.addView(web, android.widget.LinearLayout.LayoutParams(-1,0,1f))
+        frame.addView(familyLayout, android.widget.FrameLayout.LayoutParams(-1,-1))
         setContentView(frame)
         ViewCompat.setOnApplyWindowInsetsListener(frame) { v, insets ->
             val bars = insets.getInsets(WindowInsetsCompat.Type.systemBars() or
@@ -443,7 +461,7 @@ class MainActivity : AppCompatActivity() {
     private fun begin(s: Session) {
         cancelAll()
         current = s
-        if (!foreground) { send(s,"error","aborted"); return }
+        if (!foreground || familyOpening) { send(s,"error","aborted"); return }
         if (ActivityCompat.checkSelfPermission(this, Manifest.permission.RECORD_AUDIO) != PackageManager.PERMISSION_GRANTED) {
             pending = s
             ActivityCompat.requestPermissions(this,arrayOf(Manifest.permission.RECORD_AUDIO),MIC)
@@ -460,9 +478,33 @@ class MainActivity : AppCompatActivity() {
             } else if (foreground) { pending = null; launch(s) }
         }
     }
+    private fun openFamilyCalls() {
+        if (!foreground || familyOpening) return
+        familyOpening = true
+        cancelAll()
+        aiCancelled=true; resident.cancel(); aiProcess?.destroyForcibly()
+        var launched=false
+        fun open() {
+            if(launched)return
+            launched=true
+            if(!foreground){familyOpening=false;return}
+            try{startActivity(Intent(this,LiloFamilyActivity::class.java))}
+            catch(_:Exception){familyOpening=false}
+        }
+        // Pause explicit music and speech; the native onPause stops Sherpa.
+        val js = "(function(){try{if(typeof leisure!=='undefined')leisure.pause()}catch(e){};" +
+            "try{if(typeof silence==='function')silence()}catch(e){};" +
+            "try{if(typeof stopVoice==='function')stopVoice()}catch(e){};" +
+            "try{if(window.speechSynthesis)window.speechSynthesis.cancel()}catch(e){};" +
+            "document.querySelectorAll('audio,video').forEach(function(m){try{m.pause()}catch(e){}})})()"
+        web.evaluateJavascript(js){open()}
+        web.postDelayed({open()}, 400)
+    }
+
     override fun onResume() {
         super.onResume()
         foreground = true
+        familyOpening = false
         if (::web.isInitialized) web.post { if (foreground) web.evaluateJavascript("document.dispatchEvent(new Event('stitchNativeResume'))", null) }
         val s = pending
         if (s != null && ActivityCompat.checkSelfPermission(this,Manifest.permission.RECORD_AUDIO) == PackageManager.PERMISSION_GRANTED) {
@@ -784,4 +826,5 @@ class MainActivity : AppCompatActivity() {
     }
 
 }
+
 

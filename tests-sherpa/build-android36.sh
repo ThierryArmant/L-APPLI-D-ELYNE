@@ -152,7 +152,30 @@ icon=Path('app/src/main/res/drawable-nodpi')
 icon.mkdir(parents=True,exist_ok=True)
 shutil.copy2(root/'lilo-launcher-stitch.png',icon/'carnet_icon.png')
 shutil.copy2(root/'tests-sherpa/PilotActivity.kt',Path('app/src/main/java/com/k2fsa/sherpa/onnx/MainActivity.kt'))
+# Lilo family-calls : isolated OS call handoff, no INTERNET permission.
+for name in ('LiloFamilyActivity.kt','LiloFamilyPolicy.java'):
+    shutil.copy2(root/'tests-sherpa'/name,Path('app/src/main/java/com/k2fsa/sherpa/onnx')/name)
+family_icon=Path('app/src/main/res/drawable/lilo_family_icon.xml')
+family_icon.parent.mkdir(parents=True,exist_ok=True)
+shutil.copy2(root/'tests-sherpa/LiloFamilyIcon.xml',family_icon)
+p=Path('app/src/main/AndroidManifest.xml')
+s=p.read_text()
+assert 'android.permission.INTERNET' not in s
+assert 'android.permission.CALL_PHONE' not in s
+if 'android.permission.ACCESS_NETWORK_STATE' not in s:
+    assert s.count('<application')==1
+    s=s.replace('<application','<uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />\n    <application',1)
+if 'org.linphone' not in s:
+    if '<queries>' in s:
+        s=s.replace('<queries>','<queries>\n        <package android:name="org.linphone" />',1)
+    else:
+        assert s.count('<application')==1
+        s=s.replace('<application','<queries><package android:name="org.linphone" /></queries>\n    <application',1)
+assert s.count('</application>')==1
+s=s.replace('</application>','    <activity android:name="com.k2fsa.sherpa.onnx.LiloFamilyActivity" android:exported="false" android:taskAffinity="fr.carnet.elyne.family" />\n    <activity-alias android:name="com.k2fsa.sherpa.onnx.LiloFamilyLauncher" android:targetActivity="com.k2fsa.sherpa.onnx.LiloFamilyActivity" android:label="Lilo - Famille et SOS" android:icon="@drawable/lilo_family_icon" android:exported="true"><intent-filter><action android:name="android.intent.action.MAIN" /><category android:name="android.intent.category.LAUNCHER" /></intent-filter></activity-alias>\n    </application>',1)
+p.write_text(s)
 PY
+python3 "$ROOT/tests-sherpa/test-family-calls.py"
 # Voix pédagogiques intégrées : modèles Piper publics, version stable et fiches de licence.
 VOICE_ROOT=app/src/main/assets/carnet/language-voices
 download_voice() {
@@ -216,6 +239,9 @@ AAPT="$ANDROID_HOME/build-tools/35.0.0/aapt"
 "$AAPT" dump permissions "$APK" | tee "$ROOT/out/permissions.txt"
 "$AAPT" dump badging "$APK" | tee "$ROOT/out/manifest.txt"
 if grep -q 'android.permission.INTERNET' "$ROOT/out/permissions.txt"; then echo 'Permission Internet interdite'; exit 1; fi
+if grep -q 'android.permission.CALL_PHONE' "$ROOT/out/permissions.txt"; then echo 'Permission CALL_PHONE interdite'; exit 1; fi
+grep -q 'android.permission.ACCESS_NETWORK_STATE' "$ROOT/out/permissions.txt"
+
 grep -q "targetSdkVersion:'36'" "$ROOT/out/manifest.txt"
 grep -Fq "application-label:'Lilo - Mon carnet'" "$ROOT/out/manifest.txt"
 grep -Fq "name='fr.carnet.elyne'" "$ROOT/out/manifest.txt"
@@ -223,3 +249,4 @@ grep -Fq "versionCode='20261240'" "$ROOT/out/manifest.txt"
 "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --verbose "$APK"
 cd "$ROOT/out"
 sha256sum Mon-Carnet-Elyne-Natif.apk > SHA256.txt
+
