@@ -95,7 +95,11 @@ Encyclopédie des 8-13 ans, textes sous CC BY-SA 3.0, utilisable hors connexion.
 - Afficher la source et la licence, avec un lien vers fr.vikidia.org, dans l'espace parental.
 - Testé avec un petit fichier fabriqué (`test-vikidia.cjs`), pas encore avec le vrai.
 
-Lecture du format essayée sur un vrai fichier Kiwix (édition sicilienne, 2 947 pages) ; l'édition française reste à essayer.
+Essayé avec `vikidia_fr_all_nopic_2026-09.zim` (103 Mo) : **38 616 articles gardés**, 27 599 autres noms, fichier de 14,7 Mo (5,7 Mo compressé). Sur PC : lecture et index en 0,2 s, réponse en quelques millisecondes, environ 100 Mo de mémoire ; à mesurer sur la tablette.
+
+Écartés : listes, homonymies, films d'horreur, sexualité explicite, crimes et attentats récents, enfants réels d'aujourd'hui, Père Noël et petite souris (fiches de Lilo à la place). Une phrase inadaptée est retirée sans jeter l'article. Une mise en garde est ajoutée aux champignons. Ce tri est automatique : il ne garantit pas chaque article.
+
+Priorité : une fiche de Lilo qui porte sur le sujet passe devant ; si elle n'est qu'approchante, l'article exact de Vikidia l'emporte.
 
 ## Étiquettes trompeuses
 Les fiches du collège et d'anglais de la V15 portent des étiquettes internes (« Mesurer l'espace occupé », « culture », « questions »). « C'est quoi l'espace » ouvrait donc « Aires et volumes », et cette fiche partait au modèle comme source. Une étiquette seule ne suffit plus : le titre doit aussi correspondre.

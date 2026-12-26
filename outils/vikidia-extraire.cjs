@@ -15,11 +15,26 @@ function ouvrir(chemin){
  function contenu(e){if(cle!==e.grappe){const p=pos(e.grappe),b=lis(p,suite.get(p)-p),t=b[0]&15;let d=b.subarray(1);if(t===5)d=zlib.zstdDecompressSync(d);else if(t===4)d=cp.execFileSync('xz',['-dc','--single-stream','--quiet'],{input:d,maxBuffer:1<<30});else if(t>1)throw Error('compression inconnue '+t);const L=b[0]&16?8:4,o=k=>L===8?Number(d.readBigUInt64LE(k*8)):d.readUInt32LE(k*4);cle=e.grappe;ouvert={d,o}}return ouvert.d.subarray(ouvert.o(e.bloc),ouvert.o(e.bloc+1))}
  return {nE,entree,contenu,fermer:()=>fs.closeSync(fd)}}
 const ENT={amp:'&',lt:'<',gt:'>',quot:'"',nbsp:' ',apos:'’',laquo:'«',raquo:'»',eacute:'é',egrave:'è',agrave:'à',ccedil:'ç',ecirc:'ê',oelig:'œ',hellip:'…',ndash:'–',mdash:'—',rsquo:'’',lsquo:'‘',thinsp:' ',ensp:' '};
-const texte=h=>h.replace(/<sup\b[\s\S]*?<\/sup>/gi,'').replace(/<br\s*\/?>/gi,' ').replace(/<[^>]+>/g,'').replace(/&#x([0-9a-f]+);/gi,(_,c)=>String.fromCodePoint(parseInt(c,16))).replace(/&#(\d+);/g,(_,c)=>String.fromCodePoint(+c)).replace(/&([a-z]+);/gi,(m,c)=>ENT[c]??m).replace(/[\u00a0\u202f\u2009]/g,' ').replace(/\[\s*(?:\d+|note[^\]]*|modifier[^\]]*)\s*\]/gi,'').replace(/\s+/g,' ').replace(/\(\s*[;,]?\s*\)/g,'').replace(/ ([,.])/g,'$1').trim();
+const EXP={2:'²',3:'³'};
+// Garde les exposants utiles (XIIe, m²), enlève les appels de note.
+const texte=h=>h.replace(/<sup\b([^>]*)>([\s\S]*?)<\/sup>/gi,(_,a,c)=>{const v=c.replace(/<[^>]+>/g,'').trim();return /reference|noprint/i.test(a)?'':/^(?:e|er|ère|ème|ième|re|ers|es|nd|nde|o|os)$/i.test(v)?v:EXP[v]||(/^\((?:wp|\w\w)\)$/.test(v)?'':/^-?\d+$/.test(v)?'':'')}).replace(/<br\s*\/?>/gi,' ').replace(/<[^>]+>/g,'').replace(/&#x([0-9a-f]+);/gi,(_,c)=>String.fromCodePoint(parseInt(c,16))).replace(/&#(\d+);/g,(_,c)=>String.fromCodePoint(+c)).replace(/&([a-z]+);/gi,(m,c)=>ENT[c]??m).replace(/[\u00a0\u202f\u2009]/g,' ').replace(/\[\s*(?:\d+|note[^\]]*|modifier[^\]]*)\s*\]/gi,'').replace(/ ?\((?:wp|vkd|en|ru|de|es|it|pt|ja|zh|ar)\)/g,'').replace(/\s+/g,' ').replace(/\(\s*[;,]?\s*\)/g,'').replace(/,\s*\./g,'.').replace(/ ([,.])/g,'$1').trim();
 // Enlève un bloc et tout son contenu, même imbriqué.
 function sansBlocs(h,balise,test){const re=new RegExp('<(/?)'+balise+'\\b([^>]*)>','gi');let s='',p=0,n=0,m;while((m=re.exec(h))){if(n){n+=m[1]?-1:/\/$/.test(m[2])?0:1;if(!n)p=re.lastIndex;continue}if(!m[1]&&test(m[2])){s+=h.slice(p,m.index);n=1}}return n?s:s+h.slice(p)}
 const INTERDIT=/\b(?:sexe|sexes|sexuel\w*|sexualite|porno\w*|prostitu\w*|viol|viols|violeur|inceste|pedophil\w*|suicid\w*|automutil\w*|scarific\w*|drogue\w*|cocaine|heroine drogue|cannabis|lsd|torture\w*|decapit\w*|masturb\w*|erotique\w*|preservatif|fellation|anorexie|boulimie|tueur en serie|serial killer|bombe artisanale|explosif\w*|snuff|bdsm|strip tease|casino|poker)\b/;
 const CROCHET=/^(?:Catégorie|Catigurìa|Discussion \w+|MediaWiki|Utilisateur|Vikidia|Aide|Modèle|Portail|Fichier|Discussion|MediaWiki|Spécial|Projet|Page principale|Accueil)\s*:|^(?:Accueil|Main Page)$/i;
+// Sujets écartés en entier.
+const ECARTE=/film d horreur|films d horreur|slasher|\b(?:vulve|vagin|penis|clitoris|testicules?|scrotum|prepuce|erection|ejaculation|orgasme|castration|eunuques?|bordel|pedopornograph\w*|satanis\w*|branlettes?|8kun|4chan)\b|necrophil|zoophil|cannibal|\bmutilation/;
+const AGE=/interdits? aux (?:moins|mineurs)/,MOT=/\bsexes?\b/g;
+// Phrases retirées ; si c'est la première, l'article est écarté.
+const PHRASE=/\b(?:s empoisonn\w*|se pend(?:u|ait)?|s est pendue?|se donne(?:r|nt)? la mort|s est donne la mort|met(?:tre)? fin a (?:ses jours|sa vie)|mis fin a (?:ses jours|sa vie)|se tue d|seppuku|hara kiri|violees?|a viole|ont viole|violeurs?|negres?|negresses?|bougnoul\w*|merde|putes?|encul\w*|connards?|stupefiants?|eventr\w*|demembr\w*|excision)\b/;
+const phrases=t=>t.split(/(?<=[.!?…])\s+(?=[A-ZÀ-ÝŒ«"\d])/);
+const CHAMPI='Attention : ne cueille et ne mange jamais un champignon trouvé dehors. Montre-le à un adulte, et à un pharmacien.';
+function soigne(titre,t){const mal=p=>{const q=nn(p).replace(MOT,'');return PHRASE.test(q)||ECARTE.test(q)||INTERDIT.test(q)};const ti=nn(titre);if(/^(?:pere noel|petite souris|lapin de paques|pere fouettard|fee des dents|cloches de paques)$/.test(ti))return {raison:'croyance d’enfant, laissée à la famille'};
+ if(/^(?:attentats?|attaques?|fusillades?|tueries?|meurtres?|assassinat|enlevement|affaire)\b/.test(ti)&&/\b(?:19[89]\d|20\d\d)\b/.test(t.slice(0,300)))return {raison:'crime ou attentat récent'};
+ if(AGE.test(nn(t))||ECARTE.test(nn(titre)))return {raison:'sujet inadapté'};
+ const an=(t.match(/^[^.]{0,160}?\bnée? (?:le |en )?[^.,(]{0,22}?\b(\d{4})\b/)||[])[1];if(an>=2008&&!/chien|chat|cheval|panda|animal/i.test(t))return {raison:'enfant ou adolescent réel'};
+ t=t.replace(/(\bnée? [^.()]{0,60}) \(\d+ ans\)/g,'$1');let P=phrases(t);if(P.some(mal)){if(mal(P[0]))return {raison:'sujet inadapté'};P=P.filter(p=>!mal(p));t=P.join(' ');if(t.length<90)return {raison:'trop court'}}
+ if(/\bchampignons?\b/i.test(P[0]+titre)&&!/levure|mycose|peau|virus|jeu|personnage|atomique|nucléaire/i.test(t))t+=' '+CHAMPI;return {t}}
 function resume(html){
  const brut=html,ns=(brut.match(/<body[^>]*\bns-(\d+)/)||[])[1];if(ns&&ns!=='0')return {raison:'page technique ou liste'};
  // Les catégories, en bas de page, disent si l'article est une ébauche, une homonymie ou un sujet à écarter.
@@ -35,17 +50,18 @@ function resume(html){
  let t='';for(const p of P){if(t&&t.length+p.length>620)break;t+=(t?' ':'')+p}
  if(t.length>620){const c=t.slice(0,620);t=c.slice(0,Math.max(c.lastIndexOf('. '),c.lastIndexOf('! '),c.lastIndexOf('? '))+1)}
  if(/peut désigner|peut faire référence|a plusieurs (?:sens|significations)/i.test(t.slice(0,160)))return {raison:'homonymie'};
- if(t.length<110)return {raison:'trop court'};if(!/[.!?…»]$/.test(t))return {raison:'phrase coupée'};
+ if(t.length<110)return {raison:'trop court'};if(!/[.!?…»]$/.test(t)){t=phrases(t).slice(0,-1).join(' ');if(t.length<90||!/[.!?…»]$/.test(t))return {raison:'phrase coupée'}}
  return {t,eb}}
 function extraire(chemin,trace=()=>{}){
- const z=ouvrir(chemin),A=[],vus=new Map(),R=[],bilan={gardés:0};const non=r=>{bilan[r]=(bilan[r]||0)+1};const E=[];
+ const z=ouvrir(chemin),A=[],vus=new Map(),R=[],bilan={gardés:0};const HOM=new Set(),non=r=>{bilan[r]=(bilan[r]||0)+1};const E=[];
  for(let i=0;i<z.nE;i++){const e=z.entree(i);e.i=i;if(e.ns==='A'||e.ns==='C'){if(e.vers!==null)R.push(e);else if(/^text\/html/.test(e.mime||''))E.push(e)}}
  E.sort((a,b)=>a.grappe-b.grappe||a.bloc-b.bloc);let n=0;
  for(const e of E){if(++n%2000===0)trace(n+' / '+E.length);const titre=e.titre.replace(/_/g,' ').trim();if(CROCHET.test(titre)||/^(?:\d{1,4}|Années? \d+|Liste (?:de|des) .*)$/i.test(titre)){non('page technique ou liste');continue}
   if(INTERDIT.test(nn(titre))){non('sujet inadapté');continue}let r;try{r=resume(z.contenu(e).toString('utf8'))}catch(x){non('illisible');continue}
-  if(r.raison){non(r.raison);continue}if(INTERDIT.test(nn(r.t))){non('sujet inadapté');continue}if(r.eb&&r.t.length<180){non('ébauche');continue}
+  if(r.raison){if(r.raison==='homonymie')HOM.add(nn(titre.replace(/ \(.*\)$/,'')));non(r.raison);if(trace.ecarte)trace.ecarte(titre,r.raison);continue}if(r.eb&&r.t.length<180){non('ébauche');continue}const g=soigne(titre,r.t);if(g.raison){if(trace.ecarte)trace.ecarte(titre,g.raison+' soigne');non(g.raison);continue}r.t=g.t;
   vus.set(e.i,A.length);A.push([titre,r.t]);bilan.gardés++}
- const red={},titres=new Set(A.map(a=>nn(a[0])));for(const e of R){let v=e.vers,k=0;while(k++<4&&!vus.has(v)){const s=z.entree(v);if(s.vers===null)break;v=s.vers}const c=nn(e.titre);if(vus.has(v)&&c&&!titres.has(c)&&!INTERDIT.test(c))red[c]=vus.get(v)}
- z.fermer();return {source:'Vikidia, l’encyclopédie des 8-13 ans',licence:'CC BY-SA 3.0',adresse:'https://fr.vikidia.org',articles:A,redirections:red,bilan}}
-module.exports={extraire,resume,nn};
+ // « Narcisse (mythologie) » répond aussi à « Narcisse », si aucun autre article ne porte ce nom.
+ const red={},base={};A.forEach((a,i)=>{const m=a[0].match(/^(.+?) \((.+)\)$/);if(m){const b=nn(m[1]);(base[b]=base[b]||[]).push(/film|album|chanson|série|jeu|groupe|manga|chanteu|rappeu|footballeu/i.test(m[2])?-1:i)}});const titres=new Set(A.map(a=>nn(a[0])));for(const e of R){let v=e.vers,k=0;while(k++<4&&!vus.has(v)){const s=z.entree(v);if(s.vers===null)break;v=s.vers}const c=nn(e.titre);if(vus.has(v)&&c&&!titres.has(c)&&!INTERDIT.test(c))red[c]=vus.get(v)}for(const b in base)if(b&&base[b].length===1&&base[b][0]>=0&&!titres.has(b)&&!(b in red)&&!HOM.has(b))red[b]=base[b][0];
+ z.fermer();const d=(String(chemin).match(/(\d{4}-\d\d)\.zim/)||[])[1]||'';return {source:'Vikidia, l’encyclopédie des 8-13 ans',date:d,modifications:'Débuts d’articles seulement, tri et consignes de sécurité ajoutés par Lilo.',licence:'CC BY-SA 3.0',adresse:'https://fr.vikidia.org',articles:A,redirections:red,bilan}}
+module.exports={extraire,resume,soigne,nn};
 if(require.main===module){const [src,dst='vikidia-fiches.json']=process.argv.slice(2);if(!src){console.error('Usage : node vikidia-extraire.cjs fichier.zim [sortie.json]');process.exit(1)}const r=extraire(src,t=>process.stderr.write('\r'+t));fs.writeFileSync(dst,JSON.stringify(r));console.log('\n',r.bilan,Object.keys(r.redirections).length+' autres noms',(fs.statSync(dst).size/1e6).toFixed(1)+' Mo → '+dst)}
