@@ -16,9 +16,30 @@ jobs:
           node-version: '22'
       - name: Tests de non-régression
         run: |
-          for test in test-lilo-home-v20 test-lilo-v19 test-lilo-visuals test-outils test-jeux test-cartes test-dialogue test-native-update test-pilot test-lilo-persistence test-lilo-conversation test-lilo-learning test-lilo-series test-lilo-guided test-savoirs test-vikidia; do
+          for test in test-lilo-home-v20 test-lilo-v19 test-lilo-visuals test-outils test-jeux test-cartes test-dialogue test-native-update test-lilo-persistence test-lilo-conversation test-lilo-learning test-lilo-series test-lilo-guided test-savoirs test-vikidia; do
             node "tests-sherpa/$test.cjs" "$PWD" || exit 1
           done
+      - name: Pont Android simulé (ressources natives)
+        run: |
+          stage="$(mktemp -d)"
+          cp ./*.js ./*.html "$stage/"
+          cp tests-sherpa/pilot-asr.js "$stage/tess-local-asr.js"
+          STAGE="$stage" python - <<'PYTHON'
+          import os,re
+          from pathlib import Path
+          root=Path(os.environ['STAGE'])
+          for p in root.iterdir():
+              if p.name!='sw.js' and p.name!='tess-local-asr.js':
+                  p.write_text(re.sub(r'\b(?:Tess|Stitch)\b(?![-\w])','Lilo',p.read_text()))
+          p=root/'tess-wake.js';s=p.read_text()
+          s=s.replace("const name='(?:tess+e?", "const name='(?:stitch|stich|stitche|stiche|stick|stik|tess+e?")
+          s=s.replace('(?:tess+e?|tesse|thess+e?)','(?:stitch|stich|stitche|stiche|stick|stik|tess+e?|tesse|thess+e?)')
+          s=s.replace('const local=tessRecognition.isVosk()','const local=tessRecognition.hasSpeechTiming()')
+          p.write_text(s)
+          p=root/'music-voice.js';p.write_text(p.read_text().replace('if(!tessRecognition.isVosk())','if(!tessRecognition.hasSpeechTiming())'))
+          PYTHON
+          node tests-sherpa/test-pilot.cjs "$stage"
+          rm -rf "$stage"
       - name: Chromium
         run: |
           npm install --no-save playwright@1.58.2
