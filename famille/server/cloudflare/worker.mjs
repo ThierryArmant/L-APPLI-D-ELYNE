@@ -19,7 +19,8 @@ export default {
   async fetch(request,env){
     const u=new URL(request.url);
     if(!u.pathname.startsWith('/v1/')||!['GET','POST'].includes(request.method))return new Response('Not found',{status:404});
-    const ns=env.FAMILY.jurisdiction('eu');
+    // workerd local does not implement jurisdiction restrictions; production defaults to EU.
+    const ns=env.FAMILY_TEST_LOCAL==='1'?env.FAMILY:env.FAMILY.jurisdiction('eu');
     return ns.get(ns.idFromName('private-family-v1')).fetch(request);
   }
 };

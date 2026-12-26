@@ -22,14 +22,14 @@ jobs:
       - name: Compiler puis tester le Worker local (aucun service externe)
         run: |
           cd famille/server/cloudflare
-          npm install --no-save wrangler@4
+          npm install --no-save wrangler@4.177.0
           npx wrangler deploy --dry-run --outdir /tmp/lilo-worker-build
           export FAMILY_TEST_SECRET="$(node -e 'console.log(require("crypto").randomBytes(32).toString("base64url"))')"
-          npx wrangler dev --local --ip 127.0.0.1 --port 8789 --persist-to /tmp/lilo-worker-db --var "FAMILY_BOOTSTRAP_SECRET:$FAMILY_TEST_SECRET" > /tmp/lilo-worker-log 2>&1 &
+          WRANGLER_SEND_METRICS=false npx wrangler dev --local --ip 127.0.0.1 --port 8789 --persist-to /tmp/lilo-worker-db --var FAMILY_TEST_LOCAL:1 --var "FAMILY_BOOTSTRAP_SECRET:$FAMILY_TEST_SECRET" > /tmp/lilo-worker-log 2>&1 &
           PID=$!
           trap 'kill "$PID" 2>/dev/null || true' EXIT
-          for i in $(seq 1 50); do
+          for i in $(seq 1 12); do
             if curl -fsS http://127.0.0.1:8789/v1/health >/dev/null; then break; fi
             sleep 1
           done
-          node test-worker.mjs || { echo "Worker local en échec; consulter le runtime sans publier les secrets."; exit 1; }
+          node test-worker.mjs || { sed "s/$FAMILY_TEST_SECRET/[SECRET_TEST]/g" /tmp/lilo-worker-log | tail -60; exit 1; }
