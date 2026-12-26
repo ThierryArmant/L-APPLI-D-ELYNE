@@ -1,0 +1,20 @@
+name: Journal V23 - validation isolée
+on:
+  push:
+    branches: [gpt-journal-clavier-v23]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  journal:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node tests-sherpa/test-journal-static.cjs .
+      - run: npm install --no-save playwright@1.58.2
+      - run: npx playwright install --with-deps chromium
+      - run: node tests-sherpa/test-journal-ui.cjs

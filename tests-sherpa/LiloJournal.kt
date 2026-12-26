@@ -107,6 +107,20 @@ class LiloJournal(private val files: File) {
             return result
         }
         require(unlocked==p)
+        if(action=="change"){
+            val m=read(mf)
+            if(!guard(m))return JSONObject().put("status","denied").put("wait",((m.optLong("until")-System.currentTimeMillis())/1000).coerceAtLeast(1))
+            val pin=o.getString("pin");require(pin.matches(Regex("[0-9]{4}")))
+            val k=try{
+                val pk=pinKey(p,o.getString("oldPin"),m.getString("salt"))
+                try{open(pk,m.getJSONObject("pin"),"pin:"+p)}finally{pk.fill(0)}
+            }catch(_:Exception){return failure(p,m)}
+            try{
+                val salt=enc(rnd(16));val pk=pinKey(p,pin,salt)
+                try{m.put("salt",salt).put("pin",seal(pk,k,"pin:"+p))}finally{pk.fill(0)}
+                m.put("fail",0).put("until",0);write(mf,m);lock();return result
+            }finally{k.fill(0)}
+        }
         val key=dataKey?:throw IllegalStateException()
         val page=o.getInt("page");require(page in 0..4999)
         val f=File(dir(p),"page-"+page+".json")
@@ -117,7 +131,7 @@ class LiloJournal(private val files: File) {
         }
         if(action=="put"){
             val value=o.getString("value");require(value.length in 2..1500000)
-            val obj=JSONObject(value);require(obj.optJSONArray("strokes")!=null&&obj.optString("date").length<=32)
+            val obj=JSONObject(value);require(obj.optJSONArray("strokes")!=null&&obj.optString("date").length<=32&&obj.optString("text").length<=12000)
             write(f,seal(key,value.toByteArray(Charsets.UTF_8),aad));return result
         }
         throw IllegalArgumentException()
