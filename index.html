@@ -1997,11 +1997,11 @@ const leisure=(()=>{
  const bar=$('#offlineProgress'),details=$('#offlineFiles')
  async function check(){
   if(verify.disabled)return
-  if(typeof globalThis.StitchNative!=='undefined'){state.textContent='Version Android V18 · fichiers fournis par l’APK, hors connexion.';bar.hidden=true;install.hidden=true;update.hidden=true;return}
+  if(typeof globalThis.StitchNative!=='undefined'){state.textContent='Version Android V18.1 · fichiers fournis par l’APK, hors connexion.';bar.hidden=true;install.hidden=true;update.hidden=true;return}
   if(!('serviceWorker' in navigator)){state.textContent='Ce navigateur ne permet pas la préparation hors connexion.';bar.hidden=true;return}
   verify.disabled=true;ready=false;controls()
   const sw=navigator.serviceWorker
-  const swScript=typeof globalThis.StitchNative!=='undefined'?'./sw.js?native=18':'./sw.js';
+  const swScript=typeof globalThis.StitchNative!=='undefined'?'./sw.js?native=181':'./sw.js';
   let timer,port,closed=false,phase='Démarrage du mode hors connexion',last='',installing=true
   function display(){state.textContent=phase+'… '+last}
   bar.removeAttribute('value');details.hidden=true;details.textContent=''

@@ -138,9 +138,9 @@ p.write_text(s)
 # Le code HTML conserve ses ressources et contrôles locaux.
 # Interdiction réseau au niveau du manifeste et de la WebView.
 p=Path('app/build.gradle');s=p.read_text().replace('fr.carnet.test.sherpa','fr.carnet.elyne')
-s=s.replace('versionCode 20261209','versionCode 20261234').replace('versionName "2.0.4"','versionName "2.0.4-natif18"')
+s=s.replace('versionCode 20261209','versionCode 20261235').replace('versionName "2.0.4"','versionName "2.0.4-natif18.1"')
 s=s.replace('dependencies {',"dependencies {\n    implementation 'androidx.webkit:webkit:1.12.1'")
-s=s.replace('android {', "android {\n    androidResources { noCompress += ['safetensors'] }\n    packagingOptions { jniLibs { useLegacyPackaging = true; keepDebugSymbols += ['**/libstitch_llama_cli.so'] } }\n",1)
+s=s.replace('android {', "android {\n    packagingOptions { jniLibs { useLegacyPackaging = true; keepDebugSymbols += ['**/libstitch_llama_cli.so'] } }\n",1)
 p.write_text(s)
 p=Path('app/src/main/AndroidManifest.xml');s=p.read_text().replace('Tess - Essai Sherpa','Mon carnet - Lilo').replace('@mipmap/ic_launcher_round','@drawable/carnet_icon').replace('@mipmap/ic_launcher','@drawable/carnet_icon')
 p.write_text(s)
@@ -149,7 +149,6 @@ icon.mkdir(parents=True,exist_ok=True)
 shutil.copy2(root/'carnet192.png',icon/'carnet_icon.png')
 shutil.copy2(root/'tests-sherpa/PilotActivity.kt',Path('app/src/main/java/com/k2fsa/sherpa/onnx/MainActivity.kt'))
 PY
-bash "$ROOT/tests-sherpa/estelle-android/install-android.sh" "$ROOT"
 # Voix pédagogiques intégrées : modèles Piper publics, version stable et fiches de licence.
 VOICE_ROOT=app/src/main/assets/carnet/language-voices
 download_voice() {
@@ -187,7 +186,6 @@ if [[ -f "$ROOT/tests-sherpa/test-lilo-conversation.cjs" ]]; then
   node "$ROOT/tests-sherpa/test-lilo-conversation.cjs" "$(pwd)/app/src/main/assets/carnet"
 fi
 chmod +x gradlew
-# Le modèle Estelle de 672 Mo ne doit pas être compressé en mémoire par AGP.
 # Limiter aussi la concurrence Gradle pour éviter les pics mémoire du runner.
 ./gradlew --no-daemon --max-workers=2 '-Dorg.gradle.jvmargs=-Xmx4g -Dfile.encoding=UTF-8' :app:assembleDebug
 mkdir -p "$ROOT/out"
@@ -197,11 +195,9 @@ python3 - "$APK" <<'PY'
 import sys, zipfile
 with zipfile.ZipFile(sys.argv[1]) as apk:
     assert "assets/sherpa-onnx-streaming-zipformer-fr-2023-04-14/lilo-wake-hotwords.txt" in apk.namelist(), "Missing wake hotwords in APK"
-    expected={'lib/arm64-v8a/liblilo_estelle.so':None,'assets/estelle-24l/model.safetensors':672178676,'assets/estelle-24l/tokenizer.json':246403,'assets/estelle-24l/estelle.safetensors':30285152,'assets/estelle-24l/notices/NOTICE.txt':None}
-    for name,size in expected.items():
-        actual=apk.getinfo(name).file_size
-        assert actual>0 and (size is None or actual==size),(name,actual,size)
-    assert b'StitchVoice' in apk.read('assets/carnet/tess-sound.js')
+    assert not any(n.startswith('assets/estelle-') or 'liblilo_estelle.so' in n for n in apk.namelist()), 'Unexpected Estelle assets'
+    assert apk.getinfo('assets/carnet/language-voices/fr-FR/voice.onnx').file_size > 10000000
+    assert b'globalThis.StitchVoice' not in apk.read('assets/carnet/tess-sound.js')
 PY
 AAPT="$ANDROID_HOME/build-tools/35.0.0/aapt"
 "$AAPT" dump permissions "$APK" | tee "$ROOT/out/permissions.txt"
