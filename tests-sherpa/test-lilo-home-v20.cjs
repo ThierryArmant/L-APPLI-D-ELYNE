@@ -1,8 +1,11 @@
 const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm'),path=require('node:path');
 const root=process.argv[2]||path.join(__dirname,'..'),read=p=>fs.readFileSync(path.join(root,p),'utf8'),calls=[];
 const context=vm.createContext({Intl,leisure:{ask:q=>calls.push(['primary','ask',q]),game:id=>calls.push(['primary','game',id])},collegeTess:{ask:q=>calls.push(['college','ask',q]),game:id=>calls.push(['college','game',id])}});
-vm.runInContext(['stitch-remediation.js','stitch-dialogue.js','stitch-knowledge.js','lilo-home-v20.js'].map(read).join('\n')+'\nglobalThis.H=liloHomeV20;globalThis.G=liloJeux;globalThis.C=liloCartes;',context);
-const H=context.H,G=context.G;
+vm.runInContext(['stitch-remediation.js','stitch-dialogue.js','stitch-knowledge.js','lilo-home-v20.js','lilo-v19.js'].map(read).join('\n')+'\nglobalThis.H=liloHomeV20;globalThis.G=liloJeux;globalThis.C=liloCartes;globalThis.V=liloV19;',context);
+const H=context.H,G=context.G,V=context.V;
+for(const q of ['je veux jouer au compte est bon','je veux jouer au compte et bon','je veux jouer au conte est bon',"bonjour lilo je veux jouer au compte est bon s'il te plaît"])assert.equal(V.gameId(q),'m-compte',q);
+assert.equal(V.gameId('je veux faire des jeux de géographie'),'menu:Géographie');
+for(const q of ["c'est quoi un compte bancaire","explique-moi le compte est bon","je veux jouer au badminton"])assert.equal(V.gameId(q),null,q);
 for(const route of ['primary','college']){
  const games=H.games(route);
  for(const m of new Set([...G.jeux().map(x=>x.mat),'Géographie']))assert.ok(games.includes('menu:'+m),m);
