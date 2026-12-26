@@ -1790,8 +1790,9 @@ const stitchKnowledge=(()=>{
    if(exact){const choices=exact.filter(x=>gmatch(x.c,grade));const usable=choices.length?choices:exact;if(new Set(usable.map(x=>norm(x.a))).size===1){quiz=null;last=usable[0].c;const lg=/^comment (?:dit on|on dit|se dit)\b.*\banglais\b/.test(q)?'en-GB':/^comment (?:dit on|on dit|se dit)\b.*\bespagnol\b/.test(q)?'es-ES':'';return {text:usable[0].a,card:last,...(lg?{langue:lg}:{})}}}
    let c=find(q,grade);
    const vk=!quizIntent(q)&&viki(raw);
+   const ouvre=()=>{quiz=null;if(vk.niveau==='c'&&/^CM/.test(grade))return {text:'C’est un sujet important et sérieux. Parles-en d’abord avec un adulte de ta famille.',reserve:true};const f=liloVikidia.fiche(vk);last=f;return {text:'D’après Vikidia : '+liloVikidia.oral(vk.texte)+(vk.niveau==='a'?' '+liloVikidia.ADULTE:''),card:f,vikidia:true}};
    const proche=c=>{const T=liloVikidia.nn(c.title);const sj=liloVikidia.art(liloVikidia.sujet(raw));return ['Mathématiques','Français','Méthodes'].includes(c.s)||!/^(?:harry potter)s?$/.test(sj)&&(/\b(?:lascaux|petain)\b/.test(sj)||String(c.alias||'').split('|').some(x=>liloVikidia.art(liloVikidia.nn(x))===sj))||liloVikidia.art(liloVikidia.sujet(raw)).split(' ').filter(w=>w.length>2).every(w=>T.includes(w.slice(0,Math.max(4,w.length-2))))};
-   if(vk&&(!c||!proche(c))){quiz=null;if(vk.niveau==='c'&&/^CM/.test(grade))return {text:'C’est un sujet important et sérieux. Parles-en d’abord avec un adulte de ta famille.',reserve:true};const f=liloVikidia.fiche(vk);last=f;return {text:'D’après Vikidia : '+liloVikidia.oral(vk.texte)+(vk.niveau==='a'?' '+liloVikidia.ADULTE:''),card:f,vikidia:true}}
+   if(vk&&(!c||!proche(c)))return ouvre();
    if(!c&&last&&/^(?:explique moi|comment faire|pourquoi|comment ca marche)$/.test(q))c=last;
    if(!c)return null;
    if(quizIntent(q)){
@@ -1800,7 +1801,7 @@ const stitchKnowledge=(()=>{
     remedyStep=0;quiz={items,level:progress.level(profile,grade,c.s,c.title),correct:0,streak:0,used:new Set(),index:0,tries:0,assisted:false,card:c};last=c;
     return {text:'Très bien, je vais t’interroger progressivement. '+next(),card:c};
    }
-   {const g=garde(c,raw);if(g){quiz=null;last=null;proposee=g.proche;return {text:g.text,sansFiche:true}}}
+   {const g=garde(c,raw);if(g&&vk)return ouvre();if(g){quiz=null;last=null;proposee=g.proche;return {text:g.text,sansFiche:true}}}
    quiz=null;last=c;remedyStep=0;practiceCard=null;
    return {text:((!c.id.startsWith('savoir-')&&/^(?:qui |quand |pourquoi |combien |comment )/.test(q)&&!contains(q,norm(c.title)))?'Je peux te rappeler cette notion. ':'')+dire(c,q),card:c};
   }
@@ -3911,13 +3912,13 @@ const liloSuites=(()=>{
  function theme(c,question){if(!c)return null;for(const v of [question,c.title]){const t=nn(v),f=t&&TH.find(z=>z[0].test(t));if(f)return f[1]}return null}
  return {lire,vague,theme}})();
 
-/* Bibliothèque de secours tirée de Vikidia. Muette par défaut : écrite par des bénévoles, dont des enfants, elle n'a pas été relue
-   article par article. Rien ne sort sans autoriser(true), appelé depuis l'espace parental, et sans fichier chargé.
+/* Bibliothèque de secours tirée de Vikidia. Active dès que le fichier est chargé, mais seul un fichier relu article par article
+   (relue:true) est accepté : l'ancienne extraction complète est refusée. Le parent la coupe avec autoriser(false).
    Un article ne s'ouvre que si le sujet demandé est exactement son titre, ou un autre nom connu. */
 const liloVikidia=(()=>{
- let D=null,T=null,permis=false;const autoriser=v=>{permis=v===true;return permis};const nn=v=>String(v||'').toLowerCase().replace(/œ/g,'oe').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
+ let D=null,T=null,permis=true;const autoriser=v=>{permis=v===true;return permis};const nn=v=>String(v||'').toLowerCase().replace(/œ/g,'oe').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
  const sansS=v=>v.split(' ').map(w=>w.length>3?w.replace(/[sx]$/,''):w).join(' '),art=v=>v.replace(/^(?:(?:le|la|les|l|un|une|des|du|de|d)\s+)+(?=\S)/,'');
- function charger(d){if(!d||!Array.isArray(d.articles))return false;D=d;T=new Map();const met=(k,i)=>{if(k&&!T.has(k))T.set(k,i)};d.articles.forEach((a,i)=>met(nn(a[0]),i));d.articles.forEach((a,i)=>met(art(nn(a[0])),i));for(const k in d.redirections||{})met(art(k),d.redirections[k]);d.articles.forEach((a,i)=>met(sansS(art(nn(a[0]))),i));return true}
+ function charger(d){if(!d||d.relue!==true||!Array.isArray(d.articles))return false;D=d;T=new Map();const met=(k,i)=>{if(k&&!T.has(k))T.set(k,i)};d.articles.forEach((a,i)=>met(nn(a[0]),i));d.articles.forEach((a,i)=>met(art(nn(a[0])),i));for(const k in d.redirections||{})met(art(k),d.redirections[k]);d.articles.forEach((a,i)=>met(sansS(art(nn(a[0]))),i));return true}
  const DEM=/^(?:(?:est ce que )?tu (?:connais|sais)|(?:tu peux |peux tu )?(?:me |m )?(?:parler?|parle|raconter?|raconte|expliquer?|explique|decris|presente|montre)(?: moi)?(?: ce que c est)?|c est (?:quoi|qui)|qu est ce que(?: c est)?(?: que)?|qu est ce qu|qui (?:est|etait|sont|etaient)|que (?:veut dire|signifie)|definition|ou (?:est|sont|se trouve|se trouvent)|dis moi (?:tout sur|ce qu est))\s+(?:que\s+|qu\s+)?(.+)$/;
  function sujet(raw){const q=nn(raw).replace(/^(?:(?:coucou|salut|lilo|lilou|stitch|s il te plait|stp|alors|euh|dis|bon)\s+)+(?=\S)/,'').replace(/\s+(?:s il te plait|stp|lilo)$/,'');let m=q.match(DEM);if(m)return m[1];m=q.match(/^(.+?) c est (?:quoi|qui|ou)$/);return m?m[1]:''}
  function chercher(raw){if(!D||!permis)return null;const s=sujet(raw);if(!s)return null;for(const k of [s,art(s),sansS(art(s))]){const i=T.get(k);if(i!==undefined){const [titre,texte,niveau='']=D.articles[i];return {titre,texte,niveau,source:'Vikidia',licence:D.licence||'CC BY-SA 3.0'}}}return null}

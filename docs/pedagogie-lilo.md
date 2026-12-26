@@ -103,23 +103,27 @@ Seize jeux tactiles, au doigt, au stylet ou à la souris : fleuves, rivières, v
 - **Relecture générale du 26/12/2026** : textes des fiches, récits, questions d'exercices et données des jeux relus un par un. Conjugaisons régulières comparées à la règle par programme, irrégulières relues. Points récents ou fragiles contrôlés en ligne (Panthéon, espace, capitales, lois, biographie de Simone Veil). Les autres faits reposent sur des connaissances établies, sans source notée fiche par fiche.
 - Corrigé ce jour-là : Maroc (taille, voisins), Syrie, Algérie, Mauritanie (voisins), pays de la mer Caspienne, accords « 1,9 million », famille de Simone Veil, révolte de 1791 à Saint-Domingue, taille de Mercure et de Jupiter, nombre de lunes, élection du maire, mélèze, titre du papillon.
 
-## Bibliothèque Vikidia (facultative, coupée par défaut)
+## Bibliothèque Vikidia (relue, active)
 Encyclopédie écrite par des bénévoles, dont des enfants. Textes sous CC BY-SA 3.0, utilisables hors connexion.
 
-**Elle reste muette tant que l'espace parental n'a pas appelé `liloVikidia.autoriser(true)`.** Sur 95 articles tirés au hasard après le tri le plus strict, environ 4 contenaient encore une erreur ou une phrase cassée. Ne jamais s'en servir pour une leçon, un exercice ou un jeu.
+**Seuls les articles lus un par un sont dans `vikidia-fiches.json`.** Première tranche du 26/12/2026, les articles les plus cités par les autres : 1 765 lus, 1 353 gardés (dont 23 récrits), 412 écartés (faux, périmés, confus, mal écrits, sans intérêt). Liste dans `outils/vikidia-relus.json`. La lecture s'est faite sur le texte court que Lilo prononce, sans contrôle en ligne de chaque date : une erreur discrète reste possible. Ne pas s'en servir pour une leçon, un exercice ou un jeu.
+
+`charger` **refuse tout fichier sans `relue:true`**, donc l'ancienne extraction complète. Ne pas ajouter ce champ à la main : il veut dire que quelqu'un a lu.
+
+Les étapes ci-dessous décrivent l'extraction de départ, avant lecture.
 
 Tri de confiance : seuls restent les articles terminés, avec une source, sans alerte des relecteurs, sans dates incohérentes, sans faute repérée ; les phrases qui vieillissent (fonctions en cours, populations, « actuellement ») sont retirées.
 1. Télécharger le dernier `vikidia_fr_all_nopic_….zim` depuis https://download.kiwix.org/zim/vikidia/
 2. `node outils/vikidia-extraire.cjs fichier.zim vikidia-fiches.json` (Node 22.15 ou plus ; `xz` pour les anciens fichiers). Garde le début des articles ; écarte ébauches, articles sans source, homonymies, listes et sujets inadaptés. Le bilan du tri s'affiche.
-3. Relire un échantillon, puis placer le fichier dans l'APK et appeler une fois `liloVikidia.charger(donnees)`.
+3. Lire chaque article, ne garder que les bons, puis marquer le fichier `relue:true`.
 
 - Les fiches de Lilo passent d'abord. Vikidia ne répond que si le sujet demandé est exactement un titre d'article, ou un autre nom connu.
 - `answer` renvoie alors `vikidia:true`, un texte qui commence par « D'après Vikidia », et `card.src` avec la licence. Lire ce texte tel quel, sans le faire réécrire par le modèle.
 - Afficher la source et la licence, avec un lien vers fr.vikidia.org, dans l'espace parental.
 
-Essayé avec `vikidia_fr_all_nopic_2026-09.zim` (103 Mo) : **7 938 articles gardés** (38 579 avant le tri de confiance), 8 189 autres noms, fichier de 3,2 Mo.
+Essayé avec `vikidia_fr_all_nopic_2026-09.zim` (103 Mo) : 7 938 articles après le tri automatique (38 579 avant). Après lecture : **1 353 articles**, 2 125 autres noms, 0,4 Mo.
 
-Écartés : listes, homonymies, films d'horreur, sexualité explicite, crimes et attentats récents, enfants réels d'aujourd'hui, Père Noël et petite souris (fiches de Lilo à la place). Une phrase inadaptée est retirée sans jeter l'article. Une mise en garde est ajoutée aux champignons. Ce tri est automatique : il ne garantit pas chaque article.
+Écartés : listes, homonymies, films d'horreur, sexualité explicite, crimes et attentats récents, enfants réels d'aujourd'hui, Père Noël et petite souris (fiches de Lilo à la place). Une phrase inadaptée est retirée sans jeter l'article. Une mise en garde est ajoutée aux champignons. Ce tri est automatique ; la lecture vient ensuite.
 
 Choix de la famille, en tête de `outils/vikidia-extraire.cjs` : `RETIRE` (titres retirés), `COLLEGE` (réservés au collège : en CM, `reserve:true` et Lilo renvoie vers un adulte), `TERREUR` (ouvert à tous, suivi d'un mot rassurant). Troisième valeur d'un article : `c`, `a` ou rien.
 
@@ -127,8 +131,8 @@ Priorité : une fiche de Lilo qui porte sur le sujet passe devant ; si elle n'es
 
 ### Brancher Vikidia
 - Fichier `vikidia-fiches.json`, à livrer dans les ressources de l'appli avec `vikidia-LICENCE.txt`. Après l'ouverture : `await liloVikidia.installer('vikidia-fiches.json')` (fichier local, jamais une adresse Internet). Ne pas l'ajouter à la liste obligatoire de `sw.js`.
-- Accord du parent : `liloVikidia.autoriser(true)` ; `permis()` donne l'état. Réglage d'origine : non.
-- Interrupteur parental : `liloVikidia.couper()` libère la mémoire, `installer` recharge, `actif()` donne l'état.
+- Active dès le chargement. Interrupteur du parent : `liloVikidia.autoriser(false)` coupe, `autoriser(true)` rétablit ; `permis()` donne l'état.
+- `liloVikidia.couper()` libère la mémoire, `installer` recharge, `actif()` donne l'état.
 - Vikidia n'a pas de voix : `answer().text` est déjà la version à lire (sans parenthèses, trois phrases environ) ; le texte entier est dans `card.rule`.
 
 ### Images des articles Vikidia
