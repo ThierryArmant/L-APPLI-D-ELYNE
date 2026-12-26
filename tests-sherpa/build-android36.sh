@@ -99,6 +99,7 @@ LIBDIR="$(pwd)/app/src/main/jniLibs/arm64-v8a"
   "$ROOT/tests-sherpa/lilo-resident.cpp" -L"$LIBDIR" -lllama -lggml -lggml-base \
   -Wl,--no-undefined -Wl,-z,max-page-size=16384 -o "$LIBDIR/liblilo_resident.so"
 cp "$ROOT/tests-sherpa/LiloAudioLab.kt" app/src/main/java/com/k2fsa/sherpa/onnx/
+cp "$ROOT/tests-sherpa/LiloPcmFrame.java" app/src/main/java/com/k2fsa/sherpa/onnx/
 cp "$ROOT/tests-sherpa/LiloStore.kt" app/src/main/java/com/k2fsa/sherpa/onnx/
 cp "$ROOT/tests-sherpa/LiloResident.kt" app/src/main/java/com/k2fsa/sherpa/onnx/
 # Le carnet et son moteur natif sont embarqués dans le même APK.

@@ -516,6 +516,7 @@ class MainActivity : AppCompatActivity() {
             var stream: OnlineStream? = null
             var audioEffect: android.media.audiofx.AudioEffect? = null
             val buffer = ShortArray(1600)
+            val pcmFrame = LiloPcmFrame(buffer.size)
             var captureReadyAt = 0L
             var previousReadAt = 0L
             var firstReadMs = -1L
@@ -574,14 +575,15 @@ class MainActivity : AppCompatActivity() {
                     previousReadAt = now
                     if (now - lastPulse >= 2000) { lastPulse = now; send(s,"heartbeat") }
                     if (now - lastLog >= 10000) { lastLog = now; Log.d("StitchASR", "active id=${s.id} samples=$received endpoints=$finals") }
-                    val wave = FloatArray(n) { buffer[it] / 32768f }
-                    val rms = sqrt(wave.sumOf { (it * it).toDouble() } / n)
+                    // Same PCM and RMS, one reused full-sized float buffer per capture.
+                    val wave = pcmFrame.convert(buffer, n)
+                    val rms = pcmFrame.rms()
                     run {
                         frames++
                         if (rms > 0.008) audibleFrames++
                         if (rms > 0.004 && rms <= 0.008) softFrames++
                         if (rms <= profile.timingThreshold) { quietFrames++; quietRmsMilliSum += rms * 1000 }
-                        if ((0 until n).any { buffer[it].toInt() >= 32700 || buffer[it].toInt() <= -32700 }) clippedFrames++
+                        if (pcmFrame.clipped()) clippedFrames++
                         peakRmsMilli = maxOf(peakRmsMilli, (rms * 1000).toInt())
                     }
                     // VAD only supplies timing events; every frame, including the first
@@ -622,6 +624,7 @@ class MainActivity : AppCompatActivity() {
                 if (!s.abort) send(s,"error","audio-capture")
             } finally {
                 buffer.fill(0)
+                pcmFrame.clear()
                 if (captureReadyAt > 0L) {
                     // Aggregate technical metrics only; no waveform, recognized text or voice sample.
                     Log.d("LiloAudioLab", "capture summary profile=${audioLabProfile.key} mode=${if(s.wake) "wake" else "dialogue"} soft_frames=$softFrames quiet_rms_milli=${if(quietFrames>0) quietRmsMilliSum/quietFrames else -1.0} speech_ends=$speechEnds timed_finals=$timedFinals avg_final_ms=${if(timedFinals>0) finalDelayMsSum/timedFinals else -1L} ready_ms=${captureReadyAt - s.requestedAt} first_read_ms=$firstReadMs max_gap_ms=$maxReadGapMs frames=$frames audible_frames=$audibleFrames clipped_frames=$clippedFrames peak_rms_milli=$peakRmsMilli decode_ms=${decodeNanos / 1000000L}")
