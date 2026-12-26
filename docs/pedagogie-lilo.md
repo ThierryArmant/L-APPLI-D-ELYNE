@@ -116,6 +116,12 @@ Priorité : une fiche de Lilo qui porte sur le sujet passe devant ; si elle n'es
 - Interrupteur parental : `liloVikidia.couper()` libère la mémoire, `installer` recharge, `actif()` donne l'état.
 - Vikidia n'a pas de voix : `answer().text` est déjà la version à lire (sans parenthèses, trois phrases environ) ; le texte entier est dans `card.rule`.
 
+### Images des articles Vikidia
+Aucune image n'est téléchargée. `liloDessins` lit le début de l'article : lieu → carte avec le pays ou le département nommé dans le texte ; personne morte → frise de vie avec ses dates ; animal, objet, métier… → symbole. Environ 63 % des articles (tirage de 9 000). Si le texte ne dit pas quoi montrer, il n'y a **pas d'image** : `show` affiche l'article entier, avec sa source. Les symboles sont des repères, pas des photos.
+
+### Du jeu à la leçon
+`lilo-jeu-fin` donne aussi `lecon` (demande à poser à Lilo) et `conseil:'lecon'` sous 60 % de réussite. L'écran de fin propose « 📖 La leçon », puis « Je rejoue ». `liloJeux.demande` compare les sons : « conte est bon », « compte et bon » ouvrent `m-compte`.
+
 ## Relances (`liloSuites`)
 « laquelle est la plus grosse ? », « et la plus petite ? », « pourquoi ? » gardent le sujet en cours (planètes, océans, continents, fleuves et montagnes de France). Sinon Lilo demande une précision (`precision:true`), sans revenir au menu. **Il faut garder la même session** (`createSession`) d'une phrase à l'autre.
 
