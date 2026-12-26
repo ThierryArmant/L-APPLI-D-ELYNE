@@ -75,6 +75,17 @@ Seize jeux tactiles, au doigt, au stylet ou à la souris : fleuves, rivières, v
 - 100 départements : numéro, préfecture, région, voisins, carte.
 - Le reste des fiches est rédigé et relu par recoupement, sans vérification source par source. Points contrôlés en ligne en décembre 2026 : capitale de la Guinée équatoriale, préfectures, règles sur les réseaux sociaux.
 
+## Bibliothèque Vikidia (facultative)
+Encyclopédie des 8-13 ans, textes sous CC BY-SA 3.0, utilisable hors connexion. **Aucun article n'est encore dans le dépôt.**
+1. Télécharger le dernier `vikidia_fr_all_nopic_….zim` depuis https://download.kiwix.org/zim/vikidia/
+2. `node outils/vikidia-extraire.cjs fichier.zim vikidia-fiches.json` (Node 22.15 ou plus ; `xz` pour les anciens fichiers). Garde le début des articles ; écarte ébauches courtes, homonymies, listes et sujets inadaptés. Le bilan du tri s'affiche.
+3. Relire un échantillon, puis placer le fichier dans l'APK et appeler une fois `liloVikidia.charger(donnees)`.
+
+- Les fiches de Lilo passent d'abord. Vikidia ne répond que si le sujet demandé est exactement un titre d'article, ou un autre nom connu.
+- `answer` renvoie alors `vikidia:true`, un texte qui commence par « D'après Vikidia », et `card.src` avec la licence. Lire ce texte tel quel, sans le faire réécrire par le modèle.
+- Afficher la source et la licence, avec un lien vers fr.vikidia.org, dans l'espace parental.
+- Testé avec un petit fichier fabriqué (`test-vikidia.cjs`), pas encore avec le vrai.
+
 ## Étiquettes trompeuses
 Les fiches du collège et d'anglais de la V15 portent des étiquettes internes (« Mesurer l'espace occupé », « culture », « questions »). « C'est quoi l'espace » ouvrait donc « Aires et volumes », et cette fiche partait au modèle comme source. Une étiquette seule ne suffit plus : le titre doit aussi correspondre.
 Les rois se comprennent sous toutes leurs formes : « Louis XIV », « Louis 14 », « Louis quatorze ».
