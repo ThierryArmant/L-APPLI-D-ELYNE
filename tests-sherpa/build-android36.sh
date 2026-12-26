@@ -151,6 +151,25 @@ icon=Path('app/src/main/res/drawable-nodpi')
 icon.mkdir(parents=True,exist_ok=True)
 shutil.copy2(root/'lilo-launcher-stitch.png',icon/'carnet_icon.png')
 shutil.copy2(root/'tests-sherpa/PilotActivity.kt',Path('app/src/main/java/com/k2fsa/sherpa/onnx/MainActivity.kt'))
+# Lilo family-calls : isolated OS call handoff, no INTERNET permission.
+for name in ('LiloFamilyActivity.kt','LiloFamilyPolicy.java'):
+    shutil.copy2(root/'tests-sherpa'/name,Path('app/src/main/java/com/k2fsa/sherpa/onnx')/name)
+p=Path('app/src/main/AndroidManifest.xml')
+s=p.read_text()
+assert 'android.permission.INTERNET' not in s
+assert 'android.permission.CALL_PHONE' not in s
+if 'android.permission.ACCESS_NETWORK_STATE' not in s:
+    assert s.count('<application')==1
+    s=s.replace('<application','<uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />\n    <application',1)
+if 'org.linphone' not in s:
+    if '<queries>' in s:
+        s=s.replace('<queries>','<queries>\n        <package android:name="org.linphone" />',1)
+    else:
+        assert s.count('<application')==1
+        s=s.replace('<application','<queries><package android:name="org.linphone" /></queries>\n    <application',1)
+assert s.count('</application>')==1
+s=s.replace('</application>','    <activity android:name="com.k2fsa.sherpa.onnx.LiloFamilyActivity" android:exported="false" />\n    </application>',1)
+p.write_text(s)
 PY
 # Voix pédagogiques intégrées : modèles Piper publics, version stable et fiches de licence.
 VOICE_ROOT=app/src/main/assets/carnet/language-voices
@@ -221,3 +240,4 @@ grep -Fq "versionCode='20261239'" "$ROOT/out/manifest.txt"
 "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --verbose "$APK"
 cd "$ROOT/out"
 sha256sum Mon-Carnet-Elyne-Natif.apk > SHA256.txt
+
