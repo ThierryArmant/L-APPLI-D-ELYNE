@@ -76,6 +76,7 @@ Seize jeux tactiles, au doigt, au stylet ou à la souris : fleuves, rivières, v
 13 mondes progressifs, 5 histoires par partie, tirées au hasard : réunir, enlever, comparer, multiplier, partager, grouper (avec reste), choisir l'opération avec un nombre inutile, deux étapes, trois étapes, énigmes, puis fractions (6e), pourcentages et proportion (5e), équations et vitesse (4e-3e).
 
 - Démarche : écouter l'histoire, **manipuler** (paquets de 10 à ouvrir, partages, barres…), **construire le calcul** en touchant les nombres du texte et l'opération, calculer, puis lire la phrase-réponse. Plusieurs chemins justes sont acceptés.
+- **Brouillon** : le bouton « ✏️ Brouillon » change la zone centrale en feuille quadrillée (stylet, doigt ou souris ; trois couleurs, gomme, annuler, effacer, image visible derrière). Dès qu'un stylet a servi, les doigts et la paume ne marquent plus. Les traits restent pendant tout le problème ; ils ne sont ni lus, ni notés, ni enregistrés.
 - Erreur d'opération : Lilo dit ce que cela donnerait et pourquoi c'est impossible dans l'histoire. Aide en trois temps : la question, le schéma en barres, le calcul fait ensemble.
 - Règle : 4 ou 5 réussites autonomes → monde suivant conseillé ; 3 → rester ; 0 à 2 → monde précédent conseillé. Aucun monde n'est verrouillé.
 - `ouvrir()` (carte) ou `ouvrir(0…12)` ; `liloJeux.ouvrir('problemes')`. Fin : `lilo-jeu-fin` avec `niveau` et `conseil` (`monter`, `rester`, `descendre`).
