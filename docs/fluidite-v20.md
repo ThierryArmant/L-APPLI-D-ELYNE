@@ -90,3 +90,18 @@ réglages et les mêmes scénarios. Vérifier session vocale 10 min, langues,
 jeu, explication longue et retour de veille. Ne collecter que métriques et
 catégories techniques ; aucune voix ni transcription. Une amélioration sur PC
 n'est pas une garantie du résultat sur la tablette.
+
+## Revalidation du lot pédagogique a090cc2 (26 décembre 2026)
+
+Le même script s'applique sans adaptation du moteur sur le fichier Claude
+`a090cc2f03daa473dc73b3650a246c4b025b3d4b`. Six suites Claude passent avec
+le correctif : savoirs (1 893 fiches, 232 formulations, 19 commandes,
+10 questions sans source), Vikidia, jeux, outils, problèmes et cartes.
+Comparaison exhaustive avec les dépendances exactes de ce commit :
+16 362 requêtes, 32 724 classements identiques, 14 166 ms → 3 730 ms
+(×3,80 sur le banc local). Chargement de 38 579 articles SYNTHÉTIQUES :
+486 ms → 339 ms ; démarrage 367 ms → 361 ms. Le corpus réel prévu par Claude
+est de 7 938 articles. Le test différentiel vérifie désormais également
+l'interdiction par défaut, le résultat après accord explicite et le retrait
+immédiat de l'accord parental. Ces mesures ne sont pas celles de la Lenovo.
+Aucun APK compilé ni installation ; voix et langues à confirmer sur tablette.

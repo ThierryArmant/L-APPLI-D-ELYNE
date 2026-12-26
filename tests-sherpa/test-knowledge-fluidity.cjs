@@ -7,8 +7,9 @@ const deps=['tess-study.js','stitch-remediation.js','stitch-dialogue.js'].map(x=
 function init(file){
  const s=fs.readFileSync(file,'utf8');
  assert.equal(s.split('return {createMemory,').length,2,'knowledge export anchor');
- assert.equal(s.split('return {ADULTE,oral,').length,2,'Vikidia export anchor');
- const code=s.replace('return {createMemory,','return {__test:{index,classe},createMemory,').replace('return {ADULTE,oral,','return {__map:()=>Array.from(T||[]),ADULTE,oral,');
+ const vAnchor=s.includes('return {autoriser,permis:()=>permis,ADULTE,oral,')?'return {autoriser,permis:()=>permis,ADULTE,oral,':'return {ADULTE,oral,';
+ assert.equal(s.split(vAnchor).length,2,'Vikidia export anchor');
+ const code=s.replace('return {createMemory,','return {__test:{index,classe},createMemory,').replace(vAnchor,'return {__map:()=>Array.from(T||[]),'+vAnchor.slice(8));
  const env=vm.createContext({Intl});const start=performance.now();
  vm.runInContext(deps+'\n'+code+'\nglobalThis.K=stitchKnowledge;globalThis.V=liloVikidia;',env);
  return {K:env.K,V:env.V,initMs:performance.now()-start};
@@ -42,6 +43,17 @@ for(let i=articles.length;i<38579;i++)articles.push([(i%3===0?'Le ':i%3===1?'Les
 const source={articles,redirections:{'le toutou':1,'chiens':0,'un sujet alternatif':22,'ecole':4},licence:'CC BY-SA 3.0'};
 let start=performance.now();assert(old.V.charger(source));const oldLoad=performance.now()-start;start=performance.now();assert(fast.V.charger(source));const fastLoad=performance.now()-start;
 assert.equal(JSON.stringify(fast.V.__map()),JSON.stringify(old.V.__map()),'every key and insertion priority must be identical');
+assert.equal(typeof old.V.autoriser,typeof fast.V.autoriser);
+const parentalGate=typeof fast.V.autoriser==='function';
+if(parentalGate){
+ for(const V of [old.V,fast.V]){
+  assert.equal(V.permis(),false,'no inherited parental permission');
+  assert.equal(V.chercher('c’est quoi un chien'),null,'blocked by default');
+  V.autoriser(true);
+  assert(V.chercher('c’est quoi un chien'),'positive lookup after explicit consent');
+ }
+}
 for(const q of ['c’est quoi un chien','parle-moi du toutou','c’est quoi l’école','c’est quoi le sujet alternatif','parle moi des tableaux','c’est quoi le sujet synthétique 1000','c’est quoi une notion absente'])assert.equal(JSON.stringify(fast.V.chercher(q)),JSON.stringify(old.V.chercher(q)),q);
+if(parentalGate)for(const V of [old.V,fast.V]){V.autoriser(false);assert.equal(V.chercher('c’est quoi un chien'),null,'revoked parental consent');}
 old.V.couper();fast.V.couper();assert.equal(fast.V.actif(),false);assert.equal(fast.V.taille(),0);
-console.log(JSON.stringify({cards:old.K.stats().cards,cases:cases.length,rankingComparisons:cases.length*2,oldMs:Math.round(oldMs),fastMs:Math.round(newMs),speedup:+(oldMs/newMs).toFixed(2),startupOldMs:Math.round(old.initMs),startupFastMs:Math.round(fast.initMs),syntheticVikidiaArticles:articles.length,oldLoadMs:Math.round(oldLoad),fastLoadMs:Math.round(fastLoad)}));
+console.log(JSON.stringify({cards:old.K.stats().cards,cases:cases.length,rankingComparisons:cases.length*2,oldMs:Math.round(oldMs),fastMs:Math.round(newMs),speedup:+(oldMs/newMs).toFixed(2),startupOldMs:Math.round(old.initMs),startupFastMs:Math.round(fast.initMs),parentalGateTested:parentalGate,syntheticVikidiaArticles:articles.length,oldLoadMs:Math.round(oldLoad),fastLoadMs:Math.round(fastLoad)}));
