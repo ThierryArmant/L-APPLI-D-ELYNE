@@ -3998,6 +3998,180 @@ Le roi aime … enfants à lui.|3|Au singulier : son enfant à lui.`)]],
  function choixNiveau(j){const d=boite(),c=MAT[j.mat],N=NIV[j.id],s=scores(j.id),pr=niveauDe(j.id),b=h('div','height:100%;overflow:auto;box-sizing:border-box;padding:16px 20px 28px;display:flex;flex-direction:column;align-items:center;gap:12px'),t=h('div','width:100%;display:flex;justify-content:space-between;gap:10px');t.append(bt('‹ Jeux',()=>menu(j.mat)),bt('✕ Fermer',fermer));b.append(t,h('h2','margin:0;font-size:28px;text-align:center',`${j.ic} ${j.titre}`),h('p','margin:0;font-size:19px;text-align:center','Choisis ton niveau.'));
   N.forEach(([n],k)=>{const z=bt('',()=>partie(j,k),`width:100%;max-width:640px;min-height:64px;border-radius:18px;display:flex;align-items:center;gap:14px;text-align:left;font-size:20px;line-height:1.25;${k===pr?`background:${c};color:#fff`:''}`);z.dataset.niveau=k+1;z.append(h('b','min-width:92px','Niveau '+(k+1)),h('span','flex:1',n),h('span','',s[k]>=REUSSI?'⭐':k===pr?'👉':s[k]?'…':''));b.append(z)});d.append(b)}
 
+  /* ---------- Niveaux d'histoire et de sciences : de nouvelles questions à chaque palier ---------- */
+ const ROM=['','Ier','IIe','IIIe','IVe','Ve','VIe','VIIe','VIIIe','IXe','Xe','XIe','XIIe','XIIIe','XIVe','XVe','XVIe','XVIIe','XVIIIe','XIXe','XXe','XXIe'];
+ const siecles=(a,b,piege)=>{const S=mele([...Array(b-a+1)].map((_,k)=>a+k)).slice(0,5).sort((x,y)=>x-y);return {p:S.map(s=>ROM[s]+' siècle'),l:lot(20,k=>{const c=k%5,s=S[c],y=piege&&k%2?RR(0,1)?s*100:(s-1)*100+1:(s-1)*100+RR(2,98);return [String(y),c,y%100===0?`${y} est la dernière année du ${ROM[s]} siècle.`:y%100===1?`Le ${ROM[s]} siècle commence en ${y}.`:y>=1e3?`${Math.floor(y/100)} plus 1 égale ${s}.`:`On compte ${Math.floor(y/100)} siècles entiers, plus 1 : ${s}.`]})}};
+ // Schémas, deuxième niveau : on lit le rôle, et il faut trouver l'endroit.
+ const ROLE={volcan:{'le cratère':'L’ouverture tout en haut','la cheminée':'Le conduit où monte la lave','la chambre magmatique':'Le réservoir de roche fondue','la coulée de lave':'La roche fondue qui descend','le nuage de cendres':'Les fines poussières dans le ciel','le cône volcanique':'La montagne faite de laves empilées'},
+  fleur:{'un pétale':'Coloré, il attire les insectes','une étamine':'Elle porte le pollen','le pistil':'Il deviendra le fruit','un sépale':'Vert, il protégeait le bouton','la tige':'Elle porte la fleur et conduit la sève','une feuille':'Elle capte la lumière'},
+  cellule:{'le noyau':'Il abrite l’information génétique','l’ADN':'La longue molécule qui porte les gènes','la membrane':'La limite de la cellule','le cytoplasme':'Le milieu qui remplit la cellule','une mitochondrie':'Elle fournit de l’énergie'},
+  corps:{'le cerveau':'Il commande et réfléchit','les poumons':'L’oxygène y passe dans le sang','le cœur':'Il pompe le sang','le foie':'Il fabrique la bile et stocke du sucre','l’estomac':'Il brasse les aliments avec un liquide acide','l’intestin':'Les nutriments y passent dans le sang','la vessie':'Elle garde l’urine'},
+  planetes:{'Mercure':'La plus proche du Soleil','Vénus':'La plus chaude','la Terre':'La seule où l’on connaît la vie','Mars':'La planète rouge','Jupiter':'La plus grande','Saturne':'Ses anneaux sont les plus visibles','Uranus':'Elle tourne couchée sur le côté','Neptune':'La plus éloignée du Soleil'},
+  chateau:{'le donjon':'La plus haute tour, dernier refuge','le pont-levis':'On le relève pour fermer l’entrée','les douves':'Le fossé, souvent rempli d’eau','les remparts':'Les grands murs de défense','une meurtrière':'La fente étroite pour tirer','les créneaux':'Les dents en haut des murs','une tour de guet':'De là, on surveille l’horizon'}};
+ for(const [id,d] of [['h-chateau','chateau'],['s-cellule','cellule'],['s-corps','corps'],['s-fleur','fleur'],['s-volcan','volcan'],['s-planetes','planetes']])NIV[id]=[['Place les noms',null],['À quoi ça sert ? Trouve l’endroit',()=>({role:ROLE[d]})]];
+ NIV['s-planetes'][1][0]='Reconnais la planète à son indice';
+ Object.assign(NIV,{
+ 'h-frise':[['Les grandes étapes',()=>({l:[[-17000,'🎨','La grotte de Lascaux'],[-3300,'✍️','L’invention de l’écriture'],[-52,'⚔️','La bataille d’Alésia'],[800,'👑','Charlemagne empereur'],[1163,'⛪','Le début de Notre-Dame de Paris'],[1492,'🚢','Colomb arrive en Amérique'],[1789,'🇫🇷','La Révolution française'],[1889,'🗼','La tour Eiffel'],[1969,'🌙','Les premiers pas sur la Lune']]})],['La grande frise',null],['De la Révolution à 1914',()=>({ec:1,l:[[1789,'🏰','La prise de la Bastille'],[1792,'🇫🇷','La Ire République'],[1804,'👑','Napoléon Ier empereur'],[1815,'⚔️','La bataille de Waterloo'],[1830,'🥁','Les Trois Glorieuses'],[1848,'⛓️','L’abolition définitive de l’esclavage'],[1852,'🎩','Le Second Empire'],[1870,'🏛️','La IIIe République'],[1882,'🏫','L’école obligatoire'],[1889,'🗼','La tour Eiffel'],[1905,'⚖️','La séparation des Églises et de l’État'],[1914,'🪖','Le début de la Grande Guerre']]})],['Le XXe siècle',()=>({ec:1,l:[[1914,'🪖','Le début de la Grande Guerre'],[1918,'🕊️','L’armistice du 11 novembre'],[1936,'🚲','Les congés payés en France'],[1939,'⚠️','Le début de la Seconde Guerre mondiale'],[1944,'🗳️','Les Françaises obtiennent le droit de vote'],[1945,'🌐','La création de l’ONU'],[1957,'🇪🇺','Le traité de Rome'],[1958,'🏛️','La Ve République'],[1962,'🕊️','L’indépendance de l’Algérie'],[1969,'🌙','Les premiers pas sur la Lune'],[1981,'⚖️','L’abolition de la peine de mort'],[1989,'🧱','La chute du mur de Berlin'],[2002,'💶','Les pièces et billets en euros']]})]],
+ 'h-inventions':[['Des dates très éloignées',()=>({l:[[-3300,'✍️','L’écriture'],[105,'📜','Le papier perfectionné en Chine'],[1450,'📖','L’imprimerie de Gutenberg'],[1609,'🔭','La lunette de Galilée'],[1783,'🎈','La montgolfière'],[1885,'💉','Le vaccin contre la rage'],[1957,'🛰️','Le premier satellite'],[2007,'📱','Les smartphones à écran tactile']]})],['La frise des sciences',null],['La conquête de l’espace',()=>({ec:1,l:[[1957,'🛰️','Spoutnik, premier satellite'],[1961,'👨‍🚀','Gagarine dans l’espace'],[1965,'🧑‍🚀','La première sortie dans l’espace'],[1969,'🌙','Les premiers pas sur la Lune'],[1977,'📡','Le départ des sondes Voyager'],[1981,'🚀','La première navette spatiale'],[1990,'🔭','Le télescope Hubble'],[1998,'🛰️','Le début de la Station spatiale internationale'],[2012,'🤖','Curiosity se pose sur Mars'],[2014,'☄️','Philae se pose sur une comète'],[2021,'🔭','Le télescope James-Webb']]})]],
+ 'h-periodes':[['Les images célèbres',null],['Un peu plus dur',()=>T(['Préhistoire','Antiquité','Moyen Âge','Temps modernes','Époque contemporaine'],`🔥 Apprendre à maîtriser le feu|0|C’est bien avant l’écriture.
+🗿 Dresser les menhirs de Carnac|0|C’est au Néolithique.
+🦣 Chasser le mammouth|0|Les chasseurs vivaient avant l’écriture.
+🏺 Les premiers Jeux olympiques|1|Ils ont lieu en Grèce, en 776 avant Jésus-Christ.
+🌉 Construire le pont du Gard|1|Les Romains le bâtissent au Ier siècle.
+✍️ L’invention de l’écriture|1|Elle marque le début de l’Antiquité, vers 3300 avant Jésus-Christ.
+⛪ Bâtir Notre-Dame de Paris|2|Le chantier commence en 1163.
+🐀 La grande peste noire|2|Elle arrive en Europe en 1347.
+⚔️ La guerre de Cent Ans|2|Elle dure de 1337 à 1453.
+📜 L’édit de Nantes|3|Henri IV le signe en 1598.
+🎭 Molière joue ses comédies|3|Il vit au XVIIe siècle.
+💡 L’Encyclopédie de Diderot|3|C’est au XVIIIe siècle, avant la Révolution.
+🗼 Élever la tour Eiffel|4|C’est en 1889.
+🏖️ Les premiers congés payés|4|C’est en 1936.
+🧱 Le mur de Berlin|4|Il est construit en 1961.`)],['Les objets et les métiers',()=>T(['Antiquité','Moyen Âge','Temps modernes','Époque contemporaine'],`🏟️ Un gladiateur dans l’arène|0|On voit ces combats chez les Romains.
+📜 Un scribe qui écrit en hiéroglyphes|0|Les scribes travaillent pour les pharaons.
+🏺 Une amphore de vin sur un bateau romain|0|Elle servait au transport.
+🛡️ Un chevalier en cotte de mailles|1|La chevalerie est du Moyen Âge.
+🖋️ Un moine qui copie un livre à la main|1|C’est avant l’imprimerie.
+🎶 Un troubadour chante de château en château|1|Les troubadours vivent aux XIIe et XIIIe siècles.
+🤺 Un mousquetaire du roi|2|Les mousquetaires servent Louis XIII et Louis XIV.
+👒 Un marquis en perruque à Versailles|2|La mode vient de la cour de Louis XIV.
+🎨 Un peintre à la cour de François Ier|2|François Ier règne au XVIe siècle.
+⛏️ Un mineur de charbon et sa lampe|3|C’est la révolution industrielle.
+🚗 Un ouvrier sur une chaîne de montage|3|Les chaînes se répandent au XXe siècle.
+👩‍🚀 Une astronaute|3|Le premier humain va dans l’espace en 1961.`)]],
+ 'h-qui':[['Les plus célèbres',()=>({l:[['Vercingétorix','se rend à César à Alésia'],['Clovis','est baptisé à Reims'],['Charlemagne','devient empereur en 800'],['Jeanne d’Arc','aide à libérer Orléans'],['Christophe Colomb','arrive en Amérique en 1492'],['Louis XIV','s’installe à Versailles'],['Napoléon','fait adopter le Code civil'],['Jules Ferry','rend l’école obligatoire'],['Charles de Gaulle','lance l’appel du 18 juin']]})],['Un peu moins connus',()=>({l:[['Gutenberg','met au point l’imprimerie'],['Henri IV','signe l’édit de Nantes'],['Victor Schœlcher','fait abolir l’esclavage'],['Marie Curie','reçoit deux prix Nobel'],['Jean Moulin','unifie la Résistance'],['Simone Veil','défend la loi sur l’IVG'],['Olympe de Gouges','écrit les droits de la femme'],['Hugues Capet','fonde la dynastie des Capétiens'],['Louis Pasteur','met au point le vaccin contre la rage'],['Saint Louis','rend la justice sous un chêne, dit-on']]})],['Pour les experts',()=>({l:[['Hannibal','traverse les Alpes avec des éléphants'],['Périclès','dirige Athènes au Ve siècle av. J.-C.'],['Auguste','est le premier empereur romain'],['Guillaume le Conquérant','devient roi d’Angleterre en 1066'],['Philippe Auguste','gagne la bataille de Bouvines'],['François Ier','impose le français dans les actes officiels'],['Richelieu','est ministre de Louis XIII'],['Toussaint Louverture','mène la révolte des esclaves à Saint-Domingue'],['Haussmann','transforme les rues de Paris'],['Robert Badinter','fait abolir la peine de mort'],['Léon Blum','dirige le Front populaire']]})]],
+ 'h-siecles':[['Des dates célèbres',null],['Du Moyen Âge à aujourd’hui',()=>siecles(11,20)],['Avant l’an 1000 aussi',()=>siecles(2,20)],['Le piège des années en 00',()=>siecles(14,20,1)]],
+ 'p-molecules':[['Deux ou trois atomes',()=>({noms:['H₂','O₂','N₂','HCl','H₂O','CO₂']})],['Quatre atomes et plus',()=>({noms:['CH₄','NH₃','CO₂','H₂O₂','C₂H₄']})],['Les grandes molécules',()=>({noms:['C₂H₄','C₂H₆O','CH₄','H₂O₂','C₂H₆']})]],
+ 'p-etats':[['Solide, liquide ou gaz',null],['Les changements d’état',()=>T(['🫠 Fusion','🧊 Solidification','♨️ Vaporisation','💧 Condensation'],`🍦 Une glace coule au soleil|0|Du solide au liquide : c’est la fusion.
+🧈 Le beurre fond dans la poêle|0|Du solide au liquide : c’est la fusion.
+⛄ La neige fond au printemps|0|Du solide au liquide : c’est la fusion.
+🧊 L’eau devient glaçon au congélateur|1|Du liquide au solide : c’est la solidification.
+🕯️ La cire qui a coulé durcit|1|Du liquide au solide : c’est la solidification.
+🌋 La lave refroidit et devient roche|1|Du liquide au solide : c’est la solidification.
+🍲 L’eau bout dans la casserole|2|Du liquide au gaz : c’est la vaporisation.
+👕 Le linge sèche dehors|2|L’eau devient de la vapeur : elle s’évapore.
+💦 Une flaque disparaît au soleil|2|L’eau s’évapore : c’est une vaporisation.
+🪞 Le miroir se couvre de gouttes après la douche|3|La vapeur redevient liquide.
+🌫️ La buée sur la vitre froide|3|La vapeur de l’air redevient liquide.
+🥤 Des gouttes sur un verre glacé|3|La vapeur de l’air redevient liquide au contact du froid.`)],['Corps purs et mélanges',()=>T(['Mélange homogène','Mélange hétérogène','Corps pur'],`🌊 L’eau salée, bien remuée|0|On ne voit plus le sel : il est dissous.
+🥤 Un sirop à l’eau|0|On ne distingue plus les deux liquides.
+💨 L’air|0|C’est un mélange de gaz, surtout diazote et dioxygène.
+🏅 Un alliage comme le bronze|0|C’est du cuivre et de l’étain bien mélangés.
+🫒 L’eau et l’huile|1|On voit deux couches.
+🏖️ L’eau et le sable|1|On voit les grains.
+🥗 Une salade de fruits|1|On voit les morceaux.
+🍊 Un jus d’orange avec de la pulpe|1|On voit la pulpe.
+💧 L’eau distillée|2|Il n’y a que des molécules d’eau.
+🎈 L’hélium|2|Il n’y a que des atomes d’hélium.
+🥇 L’or pur|2|Il n’y a que des atomes d’or.
+💎 Un diamant|2|Il est fait d’atomes de carbone.`)]],
+ 'p-conducteurs':[['Le courant électrique',null],['Et la chaleur ?',()=>T(['🔥 Conduit bien la chaleur','🧤 Isole de la chaleur'],`🍳 Le fond d’une poêle|0|Le métal conduit bien la chaleur.
+🥄 Une cuillère en métal dans la soupe|0|Le manche devient vite chaud.
+🥤 Une canette en aluminium|0|L’aluminium conduit bien la chaleur.
+🔩 Un tuyau en cuivre|0|Le cuivre est un excellent conducteur.
+♨️ Un radiateur en fonte|0|La fonte est un métal : elle transmet la chaleur.
+🪵 Une cuillère en bois|1|Le bois conduit mal la chaleur.
+🧣 Un pull en laine|1|La laine retient de l’air, qui isole.
+🪟 L’air entre deux vitres|1|L’air immobile est un bon isolant.
+🍾 Un bouchon de liège|1|Le liège contient beaucoup d’air.
+📦 Une boîte en polystyrène|1|Elle garde le froid ou le chaud.
+🦆 Un duvet en plumes|1|Les plumes retiennent l’air.`)]],
+ 'p-ph':[['Les produits de la maison',null],['Plus précis',()=>({tol:.9,l:[['🫃 Le suc de l’estomac',1.5],['🥗 Le vinaigre',2.8],['🥣 Le yaourt',4.5],['🌧️ La pluie, sans pollution',5.6],['🩸 Le sang',7.4],['🌊 L’eau de mer',8.1],['🧪 L’eau et le bicarbonate',8.3],['🧴 L’ammoniaque ménagère',11],['🧽 L’eau de Javel',12],['🍋 Le jus de citron',2.2]]})]],
+ 'p-symboles':[['Les plus connus',()=>({l:[['H','hydrogène'],['O','oxygène'],['C','carbone'],['N','azote'],['Fe','fer'],['Cu','cuivre'],['Al','aluminium'],['He','hélium']]})],['Les pièges',()=>({l:[['Na','sodium'],['K','potassium'],['Au','or'],['Ag','argent'],['Pb','plomb'],['Sn','étain'],['Hg','mercure'],['Cl','chlore'],['Ca','calcium'],['Zn','zinc']]})],['Molécules et ions',()=>({l:[['H₂O','l’eau'],['O₂','le dioxygène'],['CO₂','le dioxyde de carbone'],['CH₄','le méthane'],['Na⁺','l’ion sodium'],['Cl⁻','l’ion chlorure'],['H⁺','l’ion hydrogène'],['HO⁻','l’ion hydroxyde'],['Cu²⁺','l’ion cuivre II']]})]],
+ 'p-energies':[['Renouvelable ou non',null],['Les formes d’énergie',()=>T(['🧪 Chimique','🏃 De mouvement','🔥 Thermique','💡 Lumineuse'],`🍫 Dans un carré de chocolat|0|Ton corps l’utilise pour bouger.
+🔋 Dans une pile neuve|0|Des réactions chimiques donnent de l’électricité.
+⛽ Dans le réservoir d’essence|0|Elle est libérée en brûlant.
+🌬️ Celle du vent|1|C’est de l’air qui bouge.
+🚲 Celle d’un vélo qui roule|1|On l’appelle énergie cinétique.
+⚽ Celle d’un ballon lancé|1|On l’appelle énergie cinétique.
+☕ Celle d’un chocolat chaud|2|Il cède de la chaleur.
+🌋 Celle qui vient du sous-sol|2|C’est la géothermie.
+♨️ Celle d’un radiateur|2|Il chauffe la pièce.
+🔦 Celle que donne une lampe de poche|3|On la voit !
+☀️ Celle que capte un panneau photovoltaïque|3|Il la transforme en électricité.
+✨ Celle du laser|3|C’est un faisceau de lumière.`)]],
+ 'p-temperatures':[['Autour de nous',null],['Des extrêmes de l’Univers',()=>({min:-300,max:1500,pas:300,tol:90,l:[['🥶 Le plus grand froid possible',-273],['🧪 L’azote liquide bout',-196],['♨️ L’eau bout',100],['🪙 Le plomb fond',327],['🪐 La surface de Vénus',464],['🥫 L’aluminium fond',660],['🥇 L’or fond',1064],['🌋 La lave la plus chaude des volcans actuels',1200]]})]],
+ 's-animaux':[['Les vertébrés',null],['Les plus surprenants',()=>T(['🐾 Mammifère','🪶 Oiseau','🦎 Reptile','🐸 Amphibien','🐟 Poisson'],`L’ornithorynque|0|Il pond des œufs, mais il allaite ses petits.
+🦭 Le phoque|0|Il a des poils et allaite.
+🐋 L’orque|0|C’est le plus grand des dauphins.
+🦔 Le hérisson|0|Ses piquants sont des poils durcis.
+L’autruche|1|Elle a des plumes, mais elle ne vole pas.
+🦜 Le perroquet|1|Il a des plumes.
+🐦 Le kiwi|1|Cet oiseau de Nouvelle-Zélande ne vole pas.
+🦎 Le caméléon|2|Il a des écailles soudées.
+L’orvet|2|C’est un lézard sans pattes.
+🐊 L’alligator|2|Il a des écailles soudées.
+🐸 Le crapaud|3|Il grandit dans l’eau sous forme de têtard.
+L’axolotl|3|Il respire dans l’eau et garde ses branchies.
+Le triton|3|Sa peau est nue, et il pond dans l’eau.
+L’anguille|4|Elle ressemble à un serpent, mais elle a des branchies.
+🐠 Le poisson-clown|4|Il a des nageoires et des branchies.
+La raie|4|C’est une cousine du requin.`)],['Les animaux sans squelette',()=>T(['🐜 Insecte','🕷️ Arachnide','🦀 Crustacé','🐌 Mollusque'],`🐝 L’abeille|0|Elle a 6 pattes.
+🐞 La coccinelle|0|Elle a 6 pattes, et des ailes sous sa carapace.
+🦋 Le papillon|0|Il a 6 pattes et 4 ailes.
+🦗 Le criquet|0|Il a 6 pattes.
+🕷️ L’épeire, une araignée|1|Elle a 8 pattes.
+🦂 Le scorpion|1|Il a 8 pattes, plus deux pinces.
+🩸 La tique|1|Adulte, elle a 8 pattes.
+🦀 Le crabe|2|Il a une carapace, et 10 pattes avec les pinces.
+🦐 La crevette|2|Elle a deux paires d’antennes.
+🪵 Le cloporte|2|C’est un crustacé qui vit sur la terre !
+🐌 L’escargot|3|Son corps est mou, avec une coquille.
+🐙 La pieuvre|3|Son corps est mou, sans coquille.
+🦪 L’huître|3|Son corps mou est protégé par deux coquilles.`)]],
+ 's-petits':[['À la ferme et dans la forêt',null],['Des petits plus rares',()=>({l:[['🦆 la cane','le caneton'],['🪿 l’oie','l’oison'],['🦅 l’aigle','l’aiglon'],['🫏 l’ânesse','l’ânon'],['🐋 la baleine','le baleineau'],['🐘 l’éléphante','l’éléphanteau'],['🦒 la girafe','le girafon'],['🐇 la hase (femelle du lièvre)','le levraut'],['🕊️ le pigeon','le pigeonneau'],['🦁 la lionne','le lionceau'],['🦃 la dinde','le dindonneau']]})],['Qui fait ce bruit ?',()=>({l:[['🐎 le cheval','il hennit'],['🐘 l’éléphant','il barrit'],['🦌 le cerf','il brame'],['🐸 la grenouille','elle coasse'],['🐦‍⬛ le corbeau','il croasse'],['🦁 le lion','il rugit'],['🐺 le loup','il hurle'],['🐑 le mouton','il bêle'],['🐄 la vache','elle meugle'],['🐖 le cochon','il grogne'],['🐍 le serpent','il siffle']]})]],
+ 's-regime':[['Trois régimes',null],['Des régimes surprenants',()=>T(['🌿 Herbivore','🥩 Carnivore','🍽️ Omnivore'],`🐘 L’éléphant|0|Il mange des herbes, des feuilles et des écorces.
+🦛 L’hippopotame|0|Il broute surtout de l’herbe, la nuit.
+🐨 Le koala|0|Il mange des feuilles d’eucalyptus.
+🐛 La chenille du chou|0|Elle mange des feuilles.
+🐞 La coccinelle|1|Elle dévore des pucerons.
+🦇 La pipistrelle|1|Cette chauve-souris chasse des insectes.
+🐧 Le manchot|1|Il mange des poissons.
+La libellule|1|Elle chasse en vol d’autres insectes.
+🦊 Le renard|2|Il mange des campagnols, mais aussi des fruits.
+🐗 Le sanglier|2|Il mange des glands, des racines et de petits animaux.
+🦡 Le blaireau|2|Il mange des vers, des fruits et des racines.
+🐀 Le rat|2|Il mange de tout.`)],['Dans la chaîne alimentaire',()=>T(['🌱 Producteur','🍴 Consommateur','🍄 Décomposeur'],`🌾 L’herbe de la prairie|0|Elle fabrique sa matière avec la lumière.
+🌳 Le chêne|0|Il fabrique sa matière avec la lumière.
+🌊 Les algues|0|Elles utilisent la lumière, comme les plantes.
+🦠 Le plancton végétal|0|Il fabrique sa matière avec la lumière.
+🐇 Le lapin|1|Il mange des plantes.
+🦉 La chouette|1|Elle mange des campagnols.
+🐟 La sardine|1|Elle mange du plancton.
+🧒 Toi !|1|Tu manges des plantes et des animaux, ou seulement des plantes.
+🪱 Le ver de terre|2|Il transforme les feuilles mortes en terre.
+🍄 Les champignons du sol|2|Ils décomposent le bois mort.
+🦠 Les bactéries du sol|2|Elles décomposent les restes.`)]],
+ 's-tri':[['Les bacs de la maison',null],['Où l’apporter ?',()=>T(['🔋 Bac à piles du magasin','💊 Pharmacie','🏭 Déchèterie','👕 Borne à vêtements'],`🔋 Une pile usée|0|Elle contient des métaux à récupérer.
+🔦 La batterie d’une vieille lampe|0|Les petites batteries vont avec les piles.
+🎮 Les piles de la manette|0|On les dépose à l’entrée des magasins.
+💊 Des médicaments périmés|1|Seulement les médicaments, sans la boîte en carton.
+🧴 Un reste de sirop pour la toux|1|On ne le verse jamais dans l’évier.
+🩹 Un tube de pommade entamé|1|C’est aussi un médicament.
+🪣 Un pot de peinture|2|Il pollue : on l’apporte à la déchèterie.
+🛋️ Un vieux canapé|2|Il est trop gros pour la poubelle.
+🧱 Des gravats|2|La déchèterie a une benne pour eux.
+👖 Un jean trop petit|3|Propre et sec, il aura une deuxième vie.
+👟 Des chaussures, attachées par paire|3|Elles peuvent resservir.
+🧸 Des draps usés mais propres|3|On peut en faire de l’isolant ou des chiffons.`)]],
+ 'x-oeuvres':[['Les plus célèbres',()=>({l:[['La Joconde','Léonard de Vinci'],['Les Nymphéas','Claude Monet'],['Guernica','Pablo Picasso'],['La Nuit étoilée','Vincent van Gogh'],['Le Penseur','Auguste Rodin'],['Les Quatre Saisons','Antonio Vivaldi'],['La Flûte enchantée','Mozart']]})],['Pour les curieux',()=>({l:[['Le David','Michel-Ange'],['La Jeune Fille à la perle','Johannes Vermeer'],['La Liberté guidant le peuple','Eugène Delacroix'],['Le Cri','Edvard Munch'],['La Grande Vague de Kanagawa','Hokusai'],['Carmen','Georges Bizet'],['La Naissance de Vénus','Sandro Botticelli'],['La Petite Danseuse de quatorze ans','Edgar Degas'],['Le Radeau de la Méduse','Théodore Géricault']]})]],
+ 'x-instruments':[['Trois familles',null],['Cinq familles',()=>T(['Cordes frottées','Cordes pincées','Bois','Cuivres','Percussions'],`🎻 Le violon|0|On frotte ses cordes avec un archet.
+🎻 L’alto|0|Il est un peu plus grand que le violon.
+🎻 La contrebasse|0|On la joue debout, avec un archet.
+🎸 La guitare|1|Les doigts pincent ses cordes.
+🎼 La harpe|1|Les doigts pincent ses cordes.
+🪕 Le banjo|1|On pince ses cordes.
+🎶 Le hautbois|2|Il a une anche double.
+🎶 Le basson|2|C’est le grave de la famille.
+🎷 Le saxophone|2|Il est en métal, mais il a une anche.
+🎺 Le cor|3|On fait vibrer ses lèvres.
+🎺 Le trombone|3|On fait vibrer ses lèvres.
+🎺 Le tuba|3|On fait vibrer ses lèvres.
+🥁 Les timbales|4|On les frappe avec des baguettes.
+🎵 Le xylophone|4|On frappe ses lames.
+👏 Les castagnettes|4|On les entrechoque.`)]],
+ });
+
  /* ---------- Cadre commun d'une partie ---------- */
  function partie(j,niv=niveauDe(j.id)){const d=boite(),c=MAT[j.mat],NN=NIV[j.id],A={j,niv,n:0,total:0,bon:0,sol:null,vif:c};
   const haut=h('div',`display:flex;align-items:center;gap:10px;padding:7px 12px;background:${c};color:#fff`),score=h('div','flex:1;text-align:center;font-weight:800;font-size:19px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis');score.dataset.score='';const x=bt('✕',fermer,'padding:0 16px');x.setAttribute('aria-label','Fermer');haut.append(bt('‹ Jeux',()=>menu(j.mat)),score,x);
@@ -4031,7 +4205,7 @@ Le roi aime … enfants à lui.|3|Au singulier : son enfant à lui.`)]],
   const pose=k=>{if(A.fige)return;if(k===cur[1]){const s=h('span',`background:${VIF[k%VIF.length]};color:#fff;border-radius:12px;padding:3px 10px;font-size:15px`);if(cur[0][0]==='<'){s.innerHTML=cur[0].replace(/width="130" height="130"/,'width="44" height="44"')}else s.textContent=cur[0];B[k]._s.append(s);A.main.replaceChildren();A.gagne((er?'Oui ! ':'Bravo ! ')+cur[2],!er,1300,cur[0]+'. '+P[k]+'.');return}er++;A.secoue(B[k]);if(er<2)A.msg('Pas dans ce panier. Essaie encore !','non');else{A.msg(cur[2]+' Touche le bon panier.','non',cur[0]+'. '+P[cur[1]]+'.');B[cur[1]].animate?.([{transform:'scale(1)'},{transform:'scale(1.05)'},{transform:'scale(1)'}],{duration:500,iterations:3})}};
   A.tour=n=>{cur=jeu[n];er=0;const e=etiq(cur[0][0]==='<'?'':cur[0],A.vif);if(cur[0][0]==='<')e.innerHTML=cur[0];saisir(e,(x,y)=>{const k=B.findIndex(b=>dans(b,x,y));if(k>=0)pose(k)});A.main.replaceChildren(e,...(A.langue?A.ecoute(cur[0]):[]));if(!n)A.msg('Glisse la carte dans le bon panier, ou touche le panier.');A.sol=()=>[{glisse:[mi(e),mi(B[cur[1]])]}]}},
  /* Frise : glisser l'événement au bon endroit, la date se découvre ensuite */
- frise(A,d){const L=mele(d.l).filter((z,k,a)=>a.findIndex(q=>Math.abs(q[0]-z[0])<(Math.abs(z[0])<1000?40:6))===k).slice(0,7),sur=[L[0]],file=L.slice(1);A.total=file.length;const r=h('div','display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px;width:100%');A.zone.append(h('div','font-weight:800;color:#5b6078;white-space:pre','⬅ plus ancien      plus récent ➡'),r);let cur,er,T=[];
+ frise(A,d){const L=mele(d.l).filter((z,k,a)=>a.findIndex(q=>Math.abs(q[0]-z[0])<(d.ec||(Math.abs(z[0])<1000?40:6)))===k).slice(0,7),sur=[L[0]],file=L.slice(1);A.total=file.length;const r=h('div','display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px;width:100%');A.zone.append(h('div','font-weight:800;color:#5b6078;white-space:pre','⬅ plus ancien      plus récent ➡'),r);let cur,er,T=[];
   const carte=(z,c)=>{const k=h('div',`width:clamp(104px,12vw,140px);min-height:128px;border-radius:16px;background:#fff;border:3px solid ${c||A.vif};padding:8px;box-sizing:border-box;text-align:center;font-size:15px;line-height:1.2;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px`);k.append(h('div','font-size:36px',z[1]),h('div','',z[2]),h('div',`font-weight:800;color:${A.vif}`,an(z[0])));return k};
   const dessine=()=>{T=[];r.replaceChildren();sur.forEach((z,k)=>{r.append(trou(k),carte(z))});r.append(trou(sur.length))};
   const trou=k=>{const b=bt('＋',()=>pose(k),'width:46px;min-height:110px;padding:0;border-radius:14px;background:#dfe5fb;font-size:26px;color:#3d4bd8');b.setAttribute('aria-label','Placer ici');T[k]=b;return b};
@@ -4056,7 +4230,7 @@ Le roi aime … enfants à lui.|3|Au singulier : son enfant à lui.`)]],
   const coord=(x,y)=>{const m=s.getScreenCTM();return [(x-m.e)/m.a,(y-m.f)/m.d]},ec=(x,y)=>{const m=s.getScreenCTM();return [x*m.a+m.e,y*m.d+m.f]};
   const pose=(X,Y)=>{if(A.fige)return;const [x,y]=coord(X,Y),R=D.p.filter(p=>!p.ok).map(p=>[Math.hypot(p[1]-x,p[2]-y),p]).sort((a,b)=>a[0]-b[0])[0];if(R[0]>75)return;if(R[1]===cur||cur[0]===R[1][0]){R[1].ok=1;const k=D.p.indexOf(R[1]);s.querySelector(`[data-k="${k}"]`).remove();const t=cur[0],w=t.length*10.5+18,cx=Math.max(w/2+3,Math.min(797-w/2,cur[1]));G.insertAdjacentHTML('beforeend',`<rect x="${cx-w/2}" y="${cur[2]-16}" width="${w}" height="32" rx="16" fill="${A.vif}" stroke="#fff" stroke-width="2.5"/><text x="${cx}" y="${cur[2]+6}" text-anchor="middle" font-size="18" font-weight="800" fill="#fff">${t}</text>`);A.main.replaceChildren();A.gagne((er?'Oui ! ':'Bravo ! ')+cur[3],!er,1900);return}er++;A.secoue(z);if(er<2)A.msg('Pas ici. '+(cur[4]||'Observe bien le dessin.'),'non');else{A.msg('Regarde, c’est ce point qui clignote.','non');s.querySelector(`[data-k="${D.p.indexOf(cur)}"] circle`).animate?.([{fill:'#fff'},{fill:'#ffd23c'}],{duration:350,iterations:8,direction:'alternate'})}};
   D.p.forEach(p=>delete p.ok);s.style.touchAction='none';s.addEventListener('pointerup',e=>{if(e.target.closest('.pt'))pose(e.clientX,e.clientY)});
-  A.tour=n=>{cur=L[n];er=0;const e=etiq(cur[0],A.vif);saisir(e,pose,{pointe:true});A.main.replaceChildren(e);if(!n)A.msg('Glisse le nom sur le bon point.');A.sol=()=>[{glisse:[mi(e),ec(cur[1],cur[2])]}]}},
+  A.tour=n=>{cur=L[n];er=0;const e=etiq(d.role?.[cur[0]]||cur[0],A.vif);saisir(e,pose,{pointe:true});A.main.replaceChildren(e);if(!n)A.msg(d.role?'Lis l’indice, puis glisse-le sur le bon point.':'Glisse le nom sur le bon point.');A.sol=()=>[{glisse:[mi(e),ec(cur[1],cur[2])]}]}},
  /* Placer sur un axe */
  axe(A,d){let L=d.l?d.l[0].t?d.l:mele(d.l).slice(0,8).map(([t,v])=>({t,v,min:d.min,max:d.max,pas:d.pas,tol:d.tol})):null;if(!L){const f=(a,b)=>`${a}/${b}`;L=[()=>{const v=i(1,9)*10+i(1,9);return {t:String(v),v,min:0,max:100,pas:10}},()=>{const v=i(12,96)*10;return {t:String(v),v,min:0,max:1000,pas:100}},()=>{const v=i(11,98)/10;return {t:N(v),v,min:0,max:10,pas:1}},()=>{const v=i(11,95)/100;return {t:N(v),v,min:0,max:1,pas:.1}},()=>{const b=au([2,3,4,5]),a=i(1,3*b-1);return {t:f(a,b),v:a/b,min:0,max:3,pas:1}},()=>{const v=-i(1,9);return {t:N(v),v,min:-10,max:10,pas:5}},()=>{const v=-i(11,45)/10;return {t:N(v),v,min:-5,max:5,pas:1}},()=>{const v=i(21,79)/10;return {t:N(v),v,min:2,max:8,pas:1}}].map(q=>q())}
   A.total=L.length;const X=v=>70+(v-cur.min)/(cur.max-cur.min)*860;let cur,er,s;const pH=['#d7263d','#e4572e','#f28f3b','#f6c445','#e8dc4a','#b8d94a','#7cc95b','#3fb068','#2a9d8f','#2a7f9e','#2f62a8','#3f4aa0','#4b3a95','#4a2c85','#3d1f70'],box=h('div','width:100%;max-width:1150px;height:clamp(150px,34vh,260px)');A.zone.append(box);
@@ -4086,7 +4260,7 @@ Le roi aime … enfants à lui.|3|Au singulier : son enfant à lui.`)]],
  choix(A,d){const L=d.g;A.total=L.length;const box=h('div','width:100%;max-width:900px;flex:1;min-height:200px');A.zone.append(box);
   A.tour=n=>{const q=L[n];let er=0;box.replaceChildren(svg('0 0 800 '+(q.h||280),q.s));const B=mele([...new Set([q.ok,...q.faux])].slice(0,4)).map(v=>{const b=bt(v,()=>{if(A.fige)return;if(v===q.ok){if(q.apres)box.replaceChildren(svg('0 0 800 '+(q.h||280),q.apres));b.style.background='#d7f5e1';return A.gagne((er?'Oui ! ':'Bravo ! ')+q.e,!er,2200)}er++;b.disabled=true;b.style.opacity=.4;A.secoue(b);A.msg(q.why?.[v]||q.i,'non');if(q.aide)box.replaceChildren(svg('0 0 800 '+(q.h||280),q.aide))},'font-size:22px;min-height:58px');b._v=v;return b});A.main.replaceChildren(...B);A.msg(q.q);A.sol=()=>[{el:B.find(b=>b._v===q.ok)}]}},
  /* Construire une molécule */
- molecule(A){const AT={H:['#f4f6fb','#1d2145','hydrogène'],O:['#d7263d','#fff','oxygène'],C:['#33363f','#fff','carbone'],N:['#2f62d8','#fff','azote'],Cl:['#1f8a44','#fff','chlore']},L=[['H₂O','l’eau','Notre corps en contient environ 60 %.',[['O',300,170],['H',190,250],['H',410,250]],[[0,1,1],[0,2,1]]],['CO₂','le dioxyde de carbone','C’est le gaz que tu rejettes en soufflant.',[['C',300,190],['O',150,190],['O',450,190]],[[0,1,2],[0,2,2]]],['O₂','le dioxygène','C’est le gaz dont on a besoin pour respirer.',[['O',220,190],['O',380,190]],[[0,1,2]]],['CH₄','le méthane','C’est le gaz de ville, et celui que rotent les vaches.',[['C',300,190],['H',300,70],['H',300,310],['H',170,190],['H',430,190]],[[0,1,1],[0,2,1],[0,3,1],[0,4,1]]],['NH₃','l’ammoniac','Il sert à fabriquer des engrais.',[['N',300,160],['H',180,250],['H',300,310],['H',420,250]],[[0,1,1],[0,2,1],[0,3,1]]],['N₂','le diazote','Il forme 78 % de l’air.',[['N',220,190],['N',380,190]],[[0,1,3]]],['HCl','le chlorure d’hydrogène','Dans l’eau, il donne l’acide chlorhydrique. Il y en a dans l’estomac.',[['H',220,190],['Cl',390,190]],[[0,1,1]]]];const file=mele(L).slice(0,5);A.total=file.length;const box=h('div','width:100%;max-width:760px;flex:1;min-height:200px');A.zone.append(box);
+ molecule(A,d={}){const AT={H:['#f4f6fb','#1d2145','hydrogène'],O:['#d7263d','#fff','oxygène'],C:['#33363f','#fff','carbone'],N:['#2f62d8','#fff','azote'],Cl:['#1f8a44','#fff','chlore']},L=[['H₂O','l’eau','Notre corps en contient environ 60 %.',[['O',300,170],['H',190,250],['H',410,250]],[[0,1,1],[0,2,1]]],['CO₂','le dioxyde de carbone','C’est le gaz que tu rejettes en soufflant.',[['C',300,190],['O',150,190],['O',450,190]],[[0,1,2],[0,2,2]]],['O₂','le dioxygène','C’est le gaz dont on a besoin pour respirer.',[['O',220,190],['O',380,190]],[[0,1,2]]],['CH₄','le méthane','C’est le gaz de ville, et celui que rotent les vaches.',[['C',300,190],['H',300,70],['H',300,310],['H',170,190],['H',430,190]],[[0,1,1],[0,2,1],[0,3,1],[0,4,1]]],['NH₃','l’ammoniac','Il sert à fabriquer des engrais.',[['N',300,160],['H',180,250],['H',300,310],['H',420,250]],[[0,1,1],[0,2,1],[0,3,1]]],['N₂','le diazote','Il forme 78 % de l’air.',[['N',220,190],['N',380,190]],[[0,1,3]]],['HCl','le chlorure d’hydrogène','Dans l’eau, il donne l’acide chlorhydrique. Il y en a dans l’estomac.',[['H',220,190],['Cl',390,190]],[[0,1,1]]],['H₂','le dihydrogène','C’est le gaz le plus léger. Il peut servir de carburant.',[['H',230,190],['H',370,190]],[[0,1,1]]],['H₂O₂','l’eau oxygénée','Elle ressemble à l’eau, mais elle désinfecte et décolore.',[['O',235,190],['O',365,190],['H',140,110],['H',460,270]],[[0,1,1],[0,2,1],[1,3,1]]],['C₂H₄','l’éthylène','Les fruits en dégagent en mûrissant.',[['C',235,190],['C',365,190],['H',140,95],['H',140,285],['H',460,95],['H',460,285]],[[0,1,2],[0,2,1],[0,3,1],[1,4,1],[1,5,1]]],['C₂H₆','l’éthane','On en trouve dans le gaz naturel.',[['C',235,190],['C',365,190],['H',235,70],['H',235,310],['H',365,70],['H',365,310],['H',115,190],['H',485,190]],[[0,1,1],[0,2,1],[0,3,1],[0,6,1],[1,4,1],[1,5,1],[1,7,1]]],['C₂H₆O','l’éthanol','C’est l’alcool des désinfectants.',[['C',195,190],['C',305,190],['O',410,190],['H',500,190],['H',195,75],['H',195,305],['H',98,190],['H',305,75],['H',305,305]],[[0,1,1],[1,2,1],[2,3,1],[0,4,1],[0,5,1],[0,6,1],[1,7,1],[1,8,1]]]];const file=mele(d.noms?L.filter(z=>d.noms.includes(z[0])):L).slice(0,5);A.total=file.length;const box=h('div','width:100%;max-width:760px;flex:1;min-height:200px');A.zone.append(box);
   A.tour=n=>{const [f,nom,fait,at,li]=file[n],mis=at.map(()=>null);let er=0;box.replaceChildren(svg('60 20 480 340',''));const s=box.querySelector('svg');const peint=()=>{s.innerHTML=li.map(([a,b,k])=>{const [,x,y]=at[a],[,u,v]=at[b],l=Math.hypot(u-x,v-y),p=-(v-y)/l*11,q=(u-x)/l*11;return [...Array(k)].map((_,m)=>{const o=m-(k-1)/2;return `<line x1="${x+p*o}" y1="${y+q*o}" x2="${u+p*o}" y2="${v+q*o}" stroke="#5b6078" stroke-width="7"/>`}).join('')}).join('')+at.map(([e,x,y],k)=>mis[k]?`<circle cx="${x}" cy="${y}" r="${e==='H'?36:48}" fill="${AT[e][0]}" stroke="#1d2145" stroke-width="4"/><text x="${x}" y="${y+12}" text-anchor="middle" font-size="34" font-weight="800" fill="${AT[e][1]}">${e}</text>`:`<circle cx="${x}" cy="${y}" r="${e==='H'?36:48}" fill="#fff" stroke="#1d2145" stroke-width="4" stroke-dasharray="9 8"/>`).join('')};peint();
    const pose=(e,X,Y)=>{if(A.fige)return;const m=s.getScreenCTM(),x=(X-m.e)/m.a,y=(Y-m.f)/m.d,k=at.map((p,j)=>[mis[j]?1e9:Math.hypot(p[1]-x,p[2]-y),j]).sort((a,b)=>a[0]-b[0])[0];if(k[0]>90)return;if(at[k[1]][0]!==e){er++;A.secoue(box);return A.msg(f.replace(/[₀-₉]/g,'').includes(e)?`Le ${AT[e][2]} va ailleurs. Compte les traits : ${at[0][0]==='H'?'':'le plus lié est souvent au centre.'}`:`Il n’y a pas de ${AT[e][2]} dans ${f}. Lis bien la formule.`,'non')}mis[k[1]]=e;peint();if(mis.every(Boolean))A.gagne(`Bravo ! ${f}, c’est ${nom}. ${fait}`,!er,3000)};
    const R=Object.keys(AT).map(e=>{const b=h('div',`width:62px;height:62px;border-radius:50%;background:${AT[e][0]};color:${AT[e][1]};border:3px solid #1d2145;box-sizing:border-box;display:flex;align-items:center;justify-content:center;font:800 24px ${F};touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none`,e);b.setAttribute('aria-label',AT[e][2]);saisir(b,(x,y)=>pose(e,x,y),{tape(){const j=at.findIndex((p,q)=>!mis[q]&&p[0]===e),m=s.getScreenCTM(),p=at[j<0?mis.findIndex(z=>!z):j];if(p)pose(e,p[1]*m.a+m.e,p[2]*m.d+m.f)}});return [e,b]});

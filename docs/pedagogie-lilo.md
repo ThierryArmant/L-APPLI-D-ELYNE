@@ -207,4 +207,8 @@ Avant, un jeu tirait de nouveaux nombres mais gardait toujours la même difficul
 - `lilo-jeu-fin` porte en plus `niveau` et `niveaux` (et `voyage` pour les problèmes).
 - API : `liloJeux.niveaux(id)`, `niveau(id)`, `donnees(id,n)`.
 
-Contrôle : `node tests-sherpa/test-niveaux.cjs`. Sans niveaux pour l'instant : langues, histoire, sciences et géographie.
+Contrôle : `node tests-sherpa/test-niveaux.cjs`. Sans niveaux pour l'instant : langues et géographie.
+
+## Lot V23 : niveaux d'histoire et de sciences
+
+24 jeux de plus, soit **68 jeux et 235 paliers** au total : frises (de la Révolution à 1914, XXe siècle, conquête de l'espace), siècles tirés au hasard avec le piège des années en 00, personnages, changements d'état, mélanges, symboles et ions, énergies, molécules plus grandes, invertébrés, chaîne alimentaire, déchets particuliers, familles d'instruments et œuvres. Sur les schémas (château, cellule, organes, fleur, volcan, planètes), le niveau 2 donne un indice à la place du nom.
