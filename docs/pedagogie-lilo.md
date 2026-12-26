@@ -181,3 +181,19 @@ Dans `stitch-knowledge.js`, ajouter une ligne au tableau `savoirs` : `id` unique
 
 ## Cartes : zoom et panneau flottant
 Carte en plein écran ; deux doigts, boutons ＋ － ⤢ ou molette pour zoomer, un doigt pour déplacer, appui court pour répondre. Le panneau flotte et change de côté avec ⇄. À l'étape suivante, la carte entière revient. Les noms sont dessinés au-dessus des couleurs.
+
+## Lot musique, album et dinosaures (26 décembre)
+
+**Musique.** Vingt jeux dans « Arts et musique » : reconnaître un instrument, une famille ou un compositeur, associer un son et une image, memory des sons, aigu/grave, nuances, solo/duo/trio, majeur/mineur (collège), rythmes à reconnaître et à frapper, mélodie à refaire, notes sur la portée, piano guidé, orchestre à diriger, boîte à musique en écoute libre.
+- Sons : `audio/musique/` (89 fichiers mp3, environ 6 Mo), fabriqués par synthèse. Licence dans `LICENCE.txt`. Œuvres publiées avant 1929.
+- Rien ne démarre sans un toucher. Le son s'arrête à la fermeture du jeu et dès que Lilo parle (`lilo-jeu-parole`).
+- Événement `lilo-jeu-son`, `detail.etat` = `debut` ou `fin` : à écouter pour suspendre le réveil vocal pendant un extrait.
+- `liloJeux.son.volume(0…1)` règle ou limite le volume. `liloJeux.son.stop()` arrête tout.
+
+**Changer d'avis.** Dans les jeux d'association, toucher à nouveau la carte choisie la repose.
+
+**Album.** `liloAlbum.ouvrir()`, `ouvrir('Dinosaures')`, `ouvrir('Dinosaures','Le tricératops')`, `fermer()`, `collections()`, `demande(texte)`. Aussi `liloJeux.ouvrir('album')` ou `'album:Dinosaures'`. Toutes les fiches y sont rangées, plus les articles Vikidia relus. Les sujets Vikidia réservés au collège n'y figurent pas, et la coupure parentale de Vikidia s'applique. La fenêtre porte aussi la classe `liloJeux` : la barre et la voix de l'appli la reconnaissent comme un jeu.
+
+**Fiches.** 34 animaux de l'époque des dinosaures, dessinés à l'échelle d'un enfant de 1,40 m, et 20 fiches de musique.
+
+Contrôle : `node tests-sherpa/test-album-musique.cjs`. Les mélodies n'ont pas été vérifiées à l'oreille, et rien n'a été essayé sur la tablette.
