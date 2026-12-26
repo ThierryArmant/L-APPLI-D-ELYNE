@@ -14,8 +14,11 @@ for(const j of J.jeux()){const N=J.niveaux(j.id);if(!N)continue;jeux++;assert.ok
   if(j.m==='tri'&&d.l){const l=d.l;for(const z of l)assert.ok(z[0]&&z[2]&&z[1]>=0&&z[1]<d.p.length&&!/undefined|NaN/.test(z.join()),o+z);assert.equal(new Set(l.map(z=>z[0])).size,l.length,o);d.p.forEach((_,p)=>assert.ok(l.some(z=>z[1]===p),o+' panier vide '+d.p[p]));assert.ok(l.length>=9,o+l.length);n+=l.length;
    if(j.id==='m-comparer')for(const [q,s] of l){const [a,b]=q.split(' … ').map(val);assert.equal(eg(a,b)?1:a<b?0:2,s,q)}
    if(j.id==='m-relatifs')for(const [q,s] of l)assert.equal(Math.sign(val(q))+1,s,q)}
-  if(j.m==='axe'){assert.equal(d.l.length,8,o);for(const q of d.l){n++;assert.ok(q.v>=q.min&&q.v<=q.max&&(q.max-q.min)>0,o);assert.ok(eg(val(q.t),q.v),q.t)}}
+  if(j.m==='axe'&&!d.l[0].t){assert.ok(d.l.length>=8,o);for(const [t,x] of d.l){n++;assert.ok(t&&x>=d.min&&x<=d.max,o+t)}}else if(j.m==='axe'){assert.equal(d.l.length,8,o);for(const q of d.l){n++;assert.ok(q.v>=q.min&&q.v<=q.max&&(q.max-q.min)>0,o);assert.ok(eg(val(q.t),q.v),q.t)}}
   if(j.m==='fraction')for(const [a,b,c] of d.fr)assert.ok(a<b&&c>=1);
+  if(j.m==='frise'){assert.ok(d.l.length>=7,o);for(const z of d.l){n++;assert.ok(Number.isFinite(z[0])&&z[1]&&z[2],o)}const e=d.ec,G=[...d.l].sort((a,b)=>a[0]-b[0]).filter((z,k,L)=>!k||z[0]-L[k-1][0]>=(e||(Math.abs(z[0])<1000?40:6)));assert.ok(G.length>=7,o+' trop serrée')}
+  if(j.m==='legende'){const D=J.dessins()[d.d];if(d.role){assert.deepEqual(Object.keys(d.role).sort(),D.p.map(p=>p[0]).sort(),o);assert.equal(new Set(Object.values(d.role)).size,D.p.length)}n+=D.p.length}
+  if(j.id==='h-siecles'&&v)for(const [y,k] of d.l){const c=Math.ceil(+y/100),R=['','Ier','IIe','IIIe','IVe','Ve','VIe','VIIe','VIIIe','IXe','Xe','XIe','XIIe','XIIIe','XIVe','XVe','XVIe','XVIIe','XVIIIe','XIXe','XXe'];assert.equal(d.p[k],R[c]+' siècle',y)}
   if(j.m==='ordre')assert.ok(d.l.length>=6)}}catch(e){if(!TOUT)throw e;console.log('KO',j.id,v+1,e.message.slice(0,300))}}
 // Suivi : 80 % ouvre le palier suivant ; les données peuvent être rangées par l'appli.
 let R={};J.lier({lire:()=>R,ecrire:o=>{R=o}});assert.equal(J.niveau('m-lire'),1);R={'m-lire':[90]};assert.equal(J.niveau('m-lire'),2);R={'m-lire':[90,60]};assert.equal(J.niveau('m-lire'),2);R={'m-lire':[90,100,80,85,90]};assert.equal(J.niveau('m-lire'),5);assert.equal(J.niveau('x-ecouter'),0);
