@@ -57,7 +57,7 @@ Exercices de maths, de français et d'histoire, du CM1 à la 3e. « Interroge-mo
 - `createSession().exercice(profil)` renvoie l'exercice en cours ; `quiz:true` reste vrai pendant la série.
 
 ## Jeux de cartes (`liloCartes`)
-Quinze jeux tactiles, au doigt, au stylet ou à la souris : fleuves, rivières, villes, régions, montagnes et mers de France ; pays, capitales, villes, fleuves et mers d'Europe ; continents, océans et capitales du monde ; suivre un fleuve de la source à l'arrivée.
+Seize jeux tactiles, au doigt, au stylet ou à la souris : fleuves, rivières, villes, régions, départements, montagnes et mers de France ; pays, capitales, villes, fleuves et mers d'Europe ; continents, océans et capitales du monde ; suivre un fleuve de la source à l'arrivée.
 - `liloCartes.ouvrir(id)` ou `ouvrir('menu')` ; `fermer()`. `answer` renvoie `jeu:id`, et `show` ouvre le jeu. Les fiches de géographie proposent un bouton « Jouer ».
 - Événements sur `document` : `lilo-jeu-parole` (`detail.texte`, à lire à voix haute) et `lilo-jeu-fin` (`detail.jeu, titre, bon, total`).
 - Au doigt, l'épingle dépasse de 52 pixels pour rester visible ; au stylet, elle est sous la pointe.
@@ -65,6 +65,15 @@ Quinze jeux tactiles, au doigt, au stylet ou à la souris : fleuves, rivières, 
 
 ## Méthodes et confusions
 18 fiches de méthode (réviser, lire un énoncé, prendre des notes…) et des fiches « Ne plus confondre » avec un tableau des deux notions. « Je confonds a et à » et « je comprends rien aux fractions » ont maintenant une réponse.
+
+## Ce que Lilo calcule (`liloCalcul`, `liloVerbes`)
+- `liloCalcul.demande(phrase)` : opérations expliquées, tables, multiples, diviseurs, nombres premiers, fractions, pourcentages, racines, conversions, nombres en lettres et en chiffres romains, siècles, calendrier. Renvoie `{texte, r}` ou `null`. La réponse de `answer` porte `calcul:true`. Pendant une série, Lilo donne un indice, pas le résultat.
+- `liloVerbes.demande(phrase)` : 6 736 verbes, 13 temps. Environ 270 000 formes ont été comparées à la base de mlconjug3 (licence MIT, Sekou Diao et contributeurs), dont vient aussi la liste des infinitifs. Les verbes en désaccord ont été écartés, sauf quand la base se trompait (« vous prédisez »). Un verbe inconnu n'est jamais deviné.
+
+## Fiches tirées de données
+- 197 fiches de pays et territoires : capitale, taille, voisins, population. Frontières, surfaces et populations (2019 le plus souvent) : Natural Earth. Chaque fiche montre sa carte.
+- 100 départements : numéro, préfecture, région, voisins, carte.
+- Le reste des fiches est rédigé et relu par recoupement, sans vérification source par source. Points contrôlés en ligne en décembre 2026 : capitale de la Guinée équatoriale, préfectures, règles sur les réseaux sociaux.
 
 ## Étiquettes trompeuses
 Les fiches du collège et d'anglais de la V15 portent des étiquettes internes (« Mesurer l'espace occupé », « culture », « questions »). « C'est quoi l'espace » ouvrait donc « Aires et volumes », et cette fiche partait au modèle comme source. Une étiquette seule ne suffit plus : le titre doit aussi correspondre.
