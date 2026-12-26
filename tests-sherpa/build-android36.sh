@@ -141,15 +141,15 @@ p.write_text(s)
 # Le code HTML conserve ses ressources et contrôles locaux.
 # Interdiction réseau au niveau du manifeste et de la WebView.
 p=Path('app/build.gradle');s=p.read_text().replace('fr.carnet.test.sherpa','fr.carnet.elyne')
-s=s.replace('versionCode 20261209','versionCode 20261237').replace('versionName "2.0.4"','versionName "2.0.4-natif20"')
+s=s.replace('versionCode 20261209','versionCode 20261238').replace('versionName "2.0.4"','versionName "2.0.4-natif20.1"')
 s=s.replace('dependencies {',"dependencies {\n    implementation 'androidx.webkit:webkit:1.12.1'")
 s=s.replace('android {', "android {\n    packagingOptions { jniLibs { useLegacyPackaging = true; keepDebugSymbols += ['**/libstitch_llama_cli.so'] } }\n",1)
 p.write_text(s)
-p=Path('app/src/main/AndroidManifest.xml');s=p.read_text().replace('Tess - Essai Sherpa','Mon carnet - Lilo').replace('@mipmap/ic_launcher_round','@drawable/carnet_icon').replace('@mipmap/ic_launcher','@drawable/carnet_icon')
+p=Path('app/src/main/AndroidManifest.xml');s=p.read_text().replace('Tess - Essai Sherpa','Lilo - Mon carnet').replace('@mipmap/ic_launcher_round','@drawable/carnet_icon').replace('@mipmap/ic_launcher','@drawable/carnet_icon')
 p.write_text(s)
 icon=Path('app/src/main/res/drawable-nodpi')
 icon.mkdir(parents=True,exist_ok=True)
-shutil.copy2(root/'carnet192.png',icon/'carnet_icon.png')
+shutil.copy2(root/'lilo-launcher-stitch.png',icon/'carnet_icon.png')
 shutil.copy2(root/'tests-sherpa/PilotActivity.kt',Path('app/src/main/java/com/k2fsa/sherpa/onnx/MainActivity.kt'))
 PY
 # Voix pédagogiques intégrées : modèles Piper publics, version stable et fiches de licence.
@@ -214,6 +214,9 @@ AAPT="$ANDROID_HOME/build-tools/35.0.0/aapt"
 "$AAPT" dump badging "$APK" | tee "$ROOT/out/manifest.txt"
 if grep -q 'android.permission.INTERNET' "$ROOT/out/permissions.txt"; then echo 'Permission Internet interdite'; exit 1; fi
 grep -q "targetSdkVersion:'36'" "$ROOT/out/manifest.txt"
+grep -Fq "application-label:'Lilo - Mon carnet'" "$ROOT/out/manifest.txt"
+grep -Fq "name='fr.carnet.elyne'" "$ROOT/out/manifest.txt"
+grep -Fq "versionCode='20261238'" "$ROOT/out/manifest.txt"
 "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --verbose "$APK"
 cd "$ROOT/out"
 sha256sum Mon-Carnet-Elyne-Natif.apk > SHA256.txt
