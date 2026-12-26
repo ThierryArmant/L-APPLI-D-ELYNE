@@ -1,0 +1,8 @@
+# Replace with the real hostname; TLS certificate must be valid.
+famille.example.invalid {
+    reverse_proxy 127.0.0.1:8787
+    header {
+        Cache-Control "no-store"
+        X-Content-Type-Options "nosniff"
+    }
+}
