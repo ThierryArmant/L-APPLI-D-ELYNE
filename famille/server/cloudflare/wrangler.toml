@@ -1,0 +1,17 @@
+name = "lilo-famille"
+main = "worker.mjs"
+compatibility_date = "2026-12-01"
+compatibility_flags = ["nodejs_compat"]
+workers_dev = true
+preview_urls = false
+
+[observability]
+enabled = false
+
+[[durable_objects.bindings]]
+name = "FAMILY"
+class_name = "FamilyState"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["FamilyState"]
