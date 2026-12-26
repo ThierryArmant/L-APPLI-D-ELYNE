@@ -6,3 +6,5 @@ vm.runInContext(read('lilo-v19.js')+'\nglobalThis.V=liloV19;',env);
 (async()=>{assert.equal(await env.V.start(),true);assert.equal(installed,1);assert.equal(await env.V.start(),true);assert.equal(installed,1);stored.set('lilo.vikidia.enabled.v1','0');loaded=false;assert.equal(await env.V.start(),false);
 for(const p of ['index.html','college.html']){const s=read(p);assert.match(s,/school\.reserve\|\|school\.calcul\|\|school\.precision\|\|school\.vikidia/);assert.match(s,/lilo-jeu-parole/);assert.match(s,/liloV19\.bind\(/);assert.match(s,/liloV19\.home\(/);assert.match(s,/liloV19\.parents\(/);for(const m of s.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/gi)){if(m[1].trim())new vm.Script(m[1]);}}
 console.log('V19 : contrôle parental persistant, garde-fous, jeux et scripts : OK (structure, pas de test tablette).')})().catch(e=>{console.error(e);process.exitCode=1});
+
+for(const q of ['Arrête le jeu','Quitte le jeu','Je veux sortir du jeu','Lilo, ferme la partie'])assert.equal(env.V.gameExit(q),true,q);assert.equal(env.V.gameExit('Explique comment quitter le jeu'),false);

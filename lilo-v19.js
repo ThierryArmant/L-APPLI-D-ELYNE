@@ -1,7 +1,7 @@
 /* V19: shared game controls and offline encyclopedia with parental switch. */
 const liloV19=(()=>{
  const key='lilo.vikidia.enabled.v1',selector='.liloCartes[open],.liloJeux[open]';
- const active=()=>document.querySelector(selector),last=new WeakMap();let loading=null,enabled=false;
+ const active=()=>Array.from(document.querySelectorAll(selector)).at(-1)||null,last=new WeakMap();let loading=null,enabled=false;
  const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  const preference=()=>{try{return localStorage.getItem(key)!=='0'}catch{return false}};
  const remember=v=>{try{localStorage.setItem(key,v?'1':'0');return true}catch{return false}};
@@ -14,20 +14,22 @@ const liloV19=(()=>{
  function open(id){if(typeof liloJeux!=='undefined'&&typeof id==='string'){try{close();liloJeux.ouvrir(id);return !!active()}catch(e){close();return false}}return false}
  // Reconnaissance de secours limitée aux demandes de jeu, sans inventer d'action.
  const normalizeGame=v=>String(v||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/œ/g,'oe').replace(/[^a-z0-9]+/g,' ').trim();
- function gameId(text){if(typeof liloJeux==='undefined')return null;const original=liloJeux.demande(text);if(original)return original;
+ function gameId(text,inGame=false){if(typeof liloJeux==='undefined')return null;const original=liloJeux.demande(text);if(original)return original;
   const q=normalizeGame(text).replace(/^(?:(?:bonjour|salut|coucou|lilo|lilou|l ilot|alors)\s+)+/,'').replace(/(?:\s+(?:s il te plait|s il vous plait|stp|lilo|merci))+$/,'').trim();
   const cleaned=liloJeux.demande(q);if(cleaned)return cleaned;
   const m=q.match(/^(?:(?:je veux|je voudrais|j aimerais|on peut|on va|viens on|lance|ouvre|montre moi|fais moi) (?:bien )?(?:faire )?|)(?:jouer|joue|jouons|un jeu|le jeu|des jeux|les jeux|jeu|jeux)(?: (?:a|au|aux|avec|en|sur|de|du|des|d|l|le|la|les|un|une))* (.+)$/);
-  if(!m)return null;const subject=m[1].trim();
+  if(!m&&!inGame)return null;const subject=m?m[1].trim():q;
   if(/^(?:le )?(?:compte|conte|comte|con te) (?:est|et|es|e) (?:bon|bonne)$/.test(subject)&&liloJeux.jeu('m-compte'))return 'm-compte';
-  const direct=liloJeux.demande('jouer au '+subject);if(direct)return direct;
-  const candidates=[...liloJeux.jeux(),...(typeof liloCartes!=='undefined'?liloCartes.jeux():[])].filter(x=>x?.id&&x?.titre);
+  const direct=m?liloJeux.demande('jouer au '+subject):null;if(direct)return direct;
+  if(!m)return null;const candidates=[...liloJeux.jeux(),...(typeof liloCartes!=='undefined'?liloCartes.jeux():[])].filter(x=>x?.id&&x?.titre);
   const title=v=>normalizeGame(v).replace(/^(?:le|la|les|un|une|l) /,'');
   const hits=candidates.filter(x=>title(x.titre)===title(subject));return hits.length===1?hits[0].id:null
  }
- function close(){if(typeof liloJeux!=='undefined')liloJeux.fermer();if(typeof liloCartes!=='undefined')liloCartes.fermer()}
+ function gameIntent(text){const q=normalizeGame(text).replace(/^(?:(?:bonjour|salut|coucou|lilo|lilou) )+/,'');return /^(?:(?:je veux|je voudrais|j aimerais|on peut|on va|viens on) (?:bien )?(?:jouer(?: a| au| aux| avec| en| sur|$)|faire (?:un jeu|des jeux))|(?:ouvre|lance|montre moi) (?:le jeu|un jeu|les jeux)|jouer (?:a|au|aux)|(?:change|changer) de jeu)(?: |$)/.test(q)}
+ function gameExit(text){const q=normalizeGame(text).replace(/^(?:lilo|bonjour lilo) /,'').replace(/ (?:s il te plait|stp|lilo|merci)$/,'');return /^(?:(?:je veux |je voudrais )?(?:quitter|fermer|arreter|sortir de|sortir du)|quitte|ferme|arrete|stop)(?: (?:le|la|les|ce|cette|du))? (?:jeu|jeux|partie)$/.test(q)}
+ function close(){if(typeof liloOutils!=='undefined')liloOutils.fermer();if(typeof liloGeo!=='undefined')liloGeo.fermer();if(typeof liloJeux!=='undefined')liloJeux.fermer();if(typeof liloCartes!=='undefined')liloCartes.fermer()}
  function rememberSpeech(text){const d=active();if(d)last.set(d,String(text||'').slice(0,500));return !!d}
  const repeat=()=>{const d=active();return d&&(last.get(d)||liloJeux.consigne()||'Choisis ton jeu.');};
- function bind({permitted,speak,talk,stop,schedule,onClose}){let previous=null;const sync=()=>{const d=active(),newGame=!!d&&d!==previous;if(previous&&!d){onClose?.();schedule()}previous=d;if(!d||!permitted())return;const container=d.firstElementChild;if(!container||container.querySelector('[data-lilo-game]'))return;const bar=document.createElement('div');bar.dataset.liloGame='';bar.style.cssText='display:flex;align-items:center;justify-content:center;gap:6px;flex-wrap:wrap;flex-shrink:0;padding:4px;background:#edf6ff;color:#15293e';const status=document.createElement('span');status.textContent='Lilo';bar.append(status);for(const [label,action] of [['🎙 Parler',talk],['🔊 Réécouter',()=>speak(repeat())],['■ Arrêter',stop]]){const b=document.createElement('button');b.type='button';b.textContent=label;b.style.cssText='min-height:40px;padding:4px 12px';b.onclick=()=>{if(permitted())action()};bar.append(b)}container.prepend(bar);if(newGame&&!last.has(d)){last.set(d,'Choisis ton jeu.');speak('Choisis ton jeu.')}else schedule()};const o=new MutationObserver(sync);o.observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['open']});sync()}
- return {active,home,open,gameId,close,parents,start,rememberSpeech,repeat,bind};
+ function bind({permitted,speak,talk,stop,schedule,onClose}){let previous=null;const sync=()=>{const d=active(),newGame=!!d&&d!==previous;if(previous&&!d){onClose?.();schedule()}previous=d;if(!d||!permitted())return;const container=d.firstElementChild;if(!container||container.querySelector('[data-lilo-game]'))return;const bar=document.createElement('div');bar.dataset.liloGame='';bar.style.cssText='display:flex;align-items:center;justify-content:center;gap:6px;flex-wrap:wrap;flex-shrink:0;padding:4px;background:#edf6ff;color:#15293e';const status=document.createElement('span');status.textContent='Lilo';bar.append(status);for(const [label,action] of [['🎙 Parler',talk],['🔊 Réécouter',()=>speak(repeat())],['■ Arrêter',stop]]){const b=document.createElement('button');b.type='button';b.textContent=label;b.style.cssText='min-height:40px;padding:4px 12px';b.onclick=()=>{if(permitted())action()};bar.append(b)}container.prepend(bar);if(newGame&&!last.has(d)&&!d.matches('.liloOutils,.liloGeo')){last.set(d,'Choisis ton jeu.');speak('Choisis ton jeu.')}else schedule()};const o=new MutationObserver(sync);o.observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['open']});sync()}
+ return {active,home,open,gameId,gameIntent,gameExit,close,parents,start,rememberSpeech,repeat,bind};
 })();

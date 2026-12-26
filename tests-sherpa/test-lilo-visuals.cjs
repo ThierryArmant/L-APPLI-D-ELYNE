@@ -10,3 +10,5 @@ assert.match(V.lookup('saturne-particules').kind,/pas une photographie/);
 for(const page of ['index.html','college.html']){const txt=read(page);assert(txt.indexOf('lilo-visuals.js')>=0&&txt.indexOf('lilo-visuals.js')<txt.indexOf('stitch-knowledge.js'))}
 assert.equal(V.forCard({id:'savoir-culture-generale-les-anneaux-de-saturne'}).asset,'saturne');
 console.log('Saturne : trois ressources locales, provenance et nature distinctes, cache et ordre des scripts : OK');
+
+assert.equal(V.forCard({title:'Aqueduc'}).asset,'aqueduc');assert.equal(V.forCard({title:'Les aqueducs romains'}).asset,'aqueduc');assert.equal(V.forCard({title:'Colisée'}),null);assert.match(V.lookup('aqueduc').kind,/reconstitution/);assert(read('sw.js').includes('lilo-aqueduc.webp'));assert.equal(fs.readFileSync(path.join(root,'lilo-aqueduc.webp')).toString('ascii',8,12),'WEBP');console.log('Aqueduc : illustration locale identifiée et agrandissable');

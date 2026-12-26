@@ -1,6 +1,7 @@
 /* Catalogue de supports locaux, indépendants du modèle de langage. */
 const liloVisuals=(()=>{
  const assets=Object.freeze({
+  'aqueduc':Object.freeze({file:'lilo-aqueduc.webp',title:'Comment fonctionne un aqueduc ?',label:'L’eau descend doucement dans un canal aménagé au sommet. Les arches permettent de franchir un obstacle.',kind:'Illustration pédagogique originale — reconstitution',credit:'Mon carnet · illustration générée',id:'aqueduc-2026'}),
   'saturne':Object.freeze({file:'lilo-saturne.webp',title:'Saturne et ses anneaux',label:'Observe la planète et ses vastes anneaux.',kind:'Photographie composite en couleurs naturelles · Cassini, 6 octobre 2004',credit:'NASA/JPL/Space Science Institute',source:'https://science.nasa.gov/photojournal/the-greatest-saturn-portrait-yet/',id:'PIA06193'}),
   'saturne-anneaux':Object.freeze({file:'lilo-saturne-anneaux.webp',title:'Au plus près des anneaux',label:'On distingue plusieurs bandes et des espaces entre elles.',kind:'Photographie en couleurs naturelles · Cassini, 21 juin 2004',credit:'NASA/JPL/Space Science Institute',source:'https://science.nasa.gov/photojournal/ringscape-in-color/',id:'PIA05421'}),
   'saturne-particules':Object.freeze({file:'lilo-saturne-particules.webp',title:'Les morceaux de glace',label:'Les anneaux contiennent surtout des morceaux de glace, de tailles variées. Ils ne forment pas une surface solide.',kind:'Illustration scientifique, pas une photographie des particules · 2007',credit:'NASA/JPL/University of Colorado · Marty Peterson, d’après William K. Hartmann',source:'https://science.nasa.gov/photojournal/saturns-recycling-rings/',id:'PIA10081'})
@@ -46,7 +47,7 @@ const liloVisuals=(()=>{
    stageButtons.forEach(([id,b])=>{b.setAttribute('aria-pressed',String(id===k));b.style.background=id===k?'#007caa':'#243660'});
    image.onload=fit;image.src=a.file;if(image.complete&&image.naturalWidth)fit();
   }
-  for(const [i,k] of stages.entries()){const b=button(['1 · Planète','2 · Anneaux','3 · Particules'][i],()=>show(k));b.setAttribute('aria-pressed','false');stageButtons.push([k,b]);steps.append(b)}
+  for(const [i,k] of (stages.includes(key)?stages:[]).entries()){const b=button(['1 · Planète','2 · Anneaux','3 · Particules'][i],()=>show(k));b.setAttribute('aria-pressed','false');stageButtons.push([k,b]);steps.append(b)}
   function distance(t){return Math.hypot(t[0].clientX-t[1].clientX,t[0].clientY-t[1].clientY)}
   viewport.addEventListener('touchstart',e=>{
    const t=e.touches;if(t.length===2){start={type:'pinch',length:distance(t),scale};e.preventDefault()}else if(t.length===1){start={type:'pan',x:t[0].clientX,y:t[0].clientY,left:viewport.scrollLeft,top:viewport.scrollTop}}
@@ -68,8 +69,8 @@ const liloVisuals=(()=>{
   const title=el('figcaption',a.title,'font-weight:750;margin:8px 0 4px;color:#b9e8ff;font-size:1.1rem');
   const label=el('p',typeof spec?.label==='string'?spec.label:a.label,'margin:4px 0 8px;line-height:1.45');
   const foot=el('small',a.kind+' · '+a.credit,'display:block;color:#b0bddb;');
-  panel.append(preview,title,label,button('🔎 Explorer les 3 niveaux',()=>open(panel,key)),foot);host.append(panel);host.hidden=false;return true;
+  panel.append(preview,title,label,button(stages.includes(key)?'🔎 Explorer les 3 niveaux':'🔎 Agrandir l’illustration',()=>open(panel,key)),foot);host.append(panel);host.hidden=false;return true;
  }
- function forCard(card){return card?.id==='savoir-culture-generale-les-anneaux-de-saturne'?{asset:'saturne'}:null}
+ function forCard(card){if(card?.id==='savoir-culture-generale-les-anneaux-de-saturne')return {asset:'saturne'};if(/\baqueducs?\b/i.test(card?.title||''))return {asset:'aqueduc'};return null}
  return {lookup,render,open,forCard};
 })();

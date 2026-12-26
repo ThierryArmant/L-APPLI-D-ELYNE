@@ -1,0 +1,27 @@
+name: Validation V20 sans tablette
+on:
+  push:
+    branches: [integration-lilo-v20]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Tests de non-régression
+        run: |
+          for test in test-lilo-home-v20 test-lilo-v19 test-lilo-visuals test-outils test-jeux test-cartes test-dialogue test-native-update test-pilot test-lilo-persistence test-lilo-conversation test-lilo-learning test-lilo-series test-lilo-guided test-savoirs test-vikidia; do
+            node "tests-sherpa/$test.cjs" "$PWD" || exit 1
+          done
+      - name: Chromium
+        run: |
+          npm install --no-save playwright@1.58.2
+          npx playwright install --with-deps chromium
+      - name: Parcours écran tablette simulé
+        run: node tests-sherpa/test-lilo-ui-v20.cjs
