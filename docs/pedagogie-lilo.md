@@ -100,20 +100,24 @@ Seize jeux tactiles, au doigt, au stylet ou à la souris : fleuves, rivières, v
 ## Fiches tirées de données
 - 197 fiches de pays et territoires : capitale, taille, voisins, population. Frontières, surfaces et populations (2019 le plus souvent) : Natural Earth. Chaque fiche montre sa carte.
 - 100 départements : numéro, préfecture, région, voisins, carte.
-- Le reste des fiches est rédigé et relu par recoupement, sans vérification source par source. Points contrôlés en ligne en décembre 2026 : capitale de la Guinée équatoriale, préfectures, règles sur les réseaux sociaux.
+- **Relecture générale du 26/12/2026** : textes des fiches, récits, questions d'exercices et données des jeux relus un par un. Conjugaisons régulières comparées à la règle par programme, irrégulières relues. Points récents ou fragiles contrôlés en ligne (Panthéon, espace, capitales, lois, biographie de Simone Veil). Les autres faits reposent sur des connaissances établies, sans source notée fiche par fiche.
+- Corrigé ce jour-là : Maroc (taille, voisins), Syrie, Algérie, Mauritanie (voisins), pays de la mer Caspienne, accords « 1,9 million », famille de Simone Veil, révolte de 1791 à Saint-Domingue, taille de Mercure et de Jupiter, nombre de lunes, élection du maire, mélèze, titre du papillon.
 
-## Bibliothèque Vikidia (facultative)
-Encyclopédie des 8-13 ans, textes sous CC BY-SA 3.0, utilisable hors connexion. **Aucun article n'est encore dans le dépôt.**
+## Bibliothèque Vikidia (facultative, coupée par défaut)
+Encyclopédie écrite par des bénévoles, dont des enfants. Textes sous CC BY-SA 3.0, utilisables hors connexion.
+
+**Elle reste muette tant que l'espace parental n'a pas appelé `liloVikidia.autoriser(true)`.** Sur 95 articles tirés au hasard après le tri le plus strict, environ 4 contenaient encore une erreur ou une phrase cassée. Ne jamais s'en servir pour une leçon, un exercice ou un jeu.
+
+Tri de confiance : seuls restent les articles terminés, avec une source, sans alerte des relecteurs, sans dates incohérentes, sans faute repérée ; les phrases qui vieillissent (fonctions en cours, populations, « actuellement ») sont retirées.
 1. Télécharger le dernier `vikidia_fr_all_nopic_….zim` depuis https://download.kiwix.org/zim/vikidia/
-2. `node outils/vikidia-extraire.cjs fichier.zim vikidia-fiches.json` (Node 22.15 ou plus ; `xz` pour les anciens fichiers). Garde le début des articles ; écarte ébauches courtes, homonymies, listes et sujets inadaptés. Le bilan du tri s'affiche.
+2. `node outils/vikidia-extraire.cjs fichier.zim vikidia-fiches.json` (Node 22.15 ou plus ; `xz` pour les anciens fichiers). Garde le début des articles ; écarte ébauches, articles sans source, homonymies, listes et sujets inadaptés. Le bilan du tri s'affiche.
 3. Relire un échantillon, puis placer le fichier dans l'APK et appeler une fois `liloVikidia.charger(donnees)`.
 
 - Les fiches de Lilo passent d'abord. Vikidia ne répond que si le sujet demandé est exactement un titre d'article, ou un autre nom connu.
 - `answer` renvoie alors `vikidia:true`, un texte qui commence par « D'après Vikidia », et `card.src` avec la licence. Lire ce texte tel quel, sans le faire réécrire par le modèle.
 - Afficher la source et la licence, avec un lien vers fr.vikidia.org, dans l'espace parental.
-- Testé avec un petit fichier fabriqué (`test-vikidia.cjs`), pas encore avec le vrai.
 
-Essayé avec `vikidia_fr_all_nopic_2026-09.zim` (103 Mo) : **38 579 articles gardés**, 27 599 autres noms, fichier de 14,7 Mo (5,7 Mo compressé). Sur PC : lecture et index en 0,2 s, réponse en quelques millisecondes, environ 100 Mo de mémoire ; à mesurer sur la tablette.
+Essayé avec `vikidia_fr_all_nopic_2026-09.zim` (103 Mo) : **7 938 articles gardés** (38 579 avant le tri de confiance), 8 189 autres noms, fichier de 3,2 Mo.
 
 Écartés : listes, homonymies, films d'horreur, sexualité explicite, crimes et attentats récents, enfants réels d'aujourd'hui, Père Noël et petite souris (fiches de Lilo à la place). Une phrase inadaptée est retirée sans jeter l'article. Une mise en garde est ajoutée aux champignons. Ce tri est automatique : il ne garantit pas chaque article.
 
@@ -123,6 +127,7 @@ Priorité : une fiche de Lilo qui porte sur le sujet passe devant ; si elle n'es
 
 ### Brancher Vikidia
 - Fichier `vikidia-fiches.json`, à livrer dans les ressources de l'appli avec `vikidia-LICENCE.txt`. Après l'ouverture : `await liloVikidia.installer('vikidia-fiches.json')` (fichier local, jamais une adresse Internet). Ne pas l'ajouter à la liste obligatoire de `sw.js`.
+- Accord du parent : `liloVikidia.autoriser(true)` ; `permis()` donne l'état. Réglage d'origine : non.
 - Interrupteur parental : `liloVikidia.couper()` libère la mémoire, `installer` recharge, `actif()` donne l'état.
 - Vikidia n'a pas de voix : `answer().text` est déjà la version à lire (sans parenthèses, trois phrases environ) ; le texte entier est dans `card.rule`.
 
@@ -159,3 +164,16 @@ Ces tests sont logiciels. Ils ne mesurent ni la reconnaissance vocale, ni les r�
 
 ## Ajouter une fiche
 Dans `stitch-knowledge.js`, ajouter une ligne au tableau `savoirs` : `id` unique, `g`, `s`, `title`, `rule` (420 caractères au plus), `ex`, `qa`, `src`, `alias` (formulations séparées par `|`). Puis lancer le test.
+
+## Garde-fou : la bonne fiche pour la bonne question
+- « C'est quoi… », « qui est… », « parle-moi de… » : si la fiche trouvée ne traite pas tous les mots du sujet, `answer` renvoie `{text, sansFiche:true}` **sans `card`**. Lilo dit qu'elle n'a pas de fiche vérifiée et propose parfois une fiche proche ; « oui » l'ouvre, « non » la refuse (`accepts` les reconnaît).
+- **Ne pas passer une réponse `sansFiche` au modèle génératif** : lire le texte tel quel.
+- Mesure sur 7 395 sujets hors programme : 945 fiches voisines données comme réponse avant, 89 après, presque toutes légitimes (« Victor Schoelcher » → « La traite et l'esclavage »).
+
+## Prononciation des langues
+- Les jeux d'anglais et d'espagnol émettent `lilo-jeu-prononce` (annulable) : `detail={texte, langue:'en-GB'|'es-ES', lent}`. L'appli doit appeler `preventDefault()`, puis lire avec la voix de cette langue (`tessSound.speak(texte, fin, etat, {locale, slow})`), veille suspendue comme pour `lilo-jeu-parole`. Sans réponse de l'appli, le jeu essaie une voix installée sur l'appareil, ou écrit qu'il n'y en a pas.
+- Un mot étranger ne passe plus par `lilo-jeu-parole`, donc plus par la voix française.
+- « Comment dit-on en anglais… » : `answer` ajoute `langue`. Pas de voix allemande dans l'appli à ce jour.
+
+## Cartes : zoom et panneau flottant
+Carte en plein écran ; deux doigts, boutons ＋ － ⤢ ou molette pour zoomer, un doigt pour déplacer, appui court pour répondre. Le panneau flotte et change de côté avec ⇄. À l'étape suivante, la carte entière revient. Les noms sont dessinés au-dessus des couleurs.
