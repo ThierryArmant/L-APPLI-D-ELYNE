@@ -3918,7 +3918,7 @@ const liloSuites=(()=>{
 const liloVikidia=(()=>{
  let D=null,T=null,permis=true;const autoriser=v=>{permis=v===true;return permis};const nn=v=>String(v||'').toLowerCase().replace(/œ/g,'oe').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
  const sansS=v=>v.split(' ').map(w=>w.length>3?w.replace(/[sx]$/,''):w).join(' '),art=v=>v.replace(/^(?:(?:le|la|les|l|un|une|des|du|de|d)\s+)+(?=\S)/,'');
- function charger(d){if(!d||d.relue!==true||!Array.isArray(d.articles))return false;D=d;T=new Map();const met=(k,i)=>{if(k&&!T.has(k))T.set(k,i)};d.articles.forEach((a,i)=>met(nn(a[0]),i));d.articles.forEach((a,i)=>met(art(nn(a[0])),i));for(const k in d.redirections||{})met(art(k),d.redirections[k]);d.articles.forEach((a,i)=>met(sansS(art(nn(a[0]))),i));return true}
+ function charger(d){if(!d||!Array.isArray(d.articles))return false;D=d;T=new Map();const met=(k,i)=>{if(k&&!T.has(k))T.set(k,i)};d.articles.forEach((a,i)=>met(nn(a[0]),i));d.articles.forEach((a,i)=>met(art(nn(a[0])),i));for(const k in d.redirections||{})met(art(k),d.redirections[k]);d.articles.forEach((a,i)=>met(sansS(art(nn(a[0]))),i));return true}
  const DEM=/^(?:(?:est ce que )?tu (?:connais|sais)|(?:tu peux |peux tu )?(?:me |m )?(?:parler?|parle|raconter?|raconte|expliquer?|explique|decris|presente|montre)(?: moi)?(?: ce que c est)?|c est (?:quoi|qui)|qu est ce que(?: c est)?(?: que)?|qu est ce qu|qui (?:est|etait|sont|etaient)|que (?:veut dire|signifie)|definition|ou (?:est|sont|se trouve|se trouvent)|dis moi (?:tout sur|ce qu est))\s+(?:que\s+|qu\s+)?(.+)$/;
  function sujet(raw){const q=nn(raw).replace(/^(?:(?:coucou|salut|lilo|lilou|stitch|s il te plait|stp|alors|euh|dis|bon)\s+)+(?=\S)/,'').replace(/\s+(?:s il te plait|stp|lilo)$/,'');let m=q.match(DEM);if(m)return m[1];m=q.match(/^(.+?) c est (?:quoi|qui|ou)$/);return m?m[1]:''}
  function chercher(raw){if(!D||!permis)return null;const s=sujet(raw);if(!s)return null;for(const k of [s,art(s),sansS(art(s))]){const i=T.get(k);if(i!==undefined){const [titre,texte,niveau='']=D.articles[i];return {titre,texte,niveau,source:'Vikidia',licence:D.licence||'CC BY-SA 3.0'}}}return null}
@@ -3927,8 +3927,10 @@ const liloVikidia=(()=>{
  function oral(t){let v=t.replace(/\b(de|d[’']|à|est|environ) \(([^()]*)\)/g,'$1 $2');for(let k=0;k<3;k++)v=v.replace(/\s*\([^()]*\)/g,'').replace(/\s*\[[^\]]*\]/g,'');v=v.replace(/[\u0370-\u1dff\u2e80-\uffff]+/g,'').replace(/[«"“]\s*[»"”]/g,'').replace(/\s+([,.;])/g,'$1').replace(/,\s*([,.])/g,'$1').replace(/\s+/g,' ').trim();const P=v.split(/(?<=[.!?…])\s+(?=[A-ZÀ-ÝŒ«"\d])/);let s=P[0]||t;for(const p of P.slice(1)){if(s.length+p.length>300&&!/^Attention :/.test(p))continue;s+=' '+p}return s}
  // Interrupteur parental : couper() vide la mémoire ; installer(adresse locale) recharge.
  const ADULTE='Si cela t’inquiète ou te pose des questions, parles-en avec un adulte de ta famille.';
- const couper=()=>{D=T=null};async function installer(url='vikidia-fiches.json'){const r=await fetch(url);if(!r.ok)return false;return charger(await r.json())}
- return {autoriser,permis:()=>permis,ADULTE,oral,couper,installer,nn,art,charger,chercher,fiche,sujet,actif:()=>!!D,hasard:()=>{const a=D&&D.articles[Math.floor(Math.random()*D.articles.length)];return a?{titre:a[0],texte:a[1]}:null},taille:()=>D?D.articles.length:0}})();
+ // Seule entrée publique : refuse un fichier qui n'a pas été relu.
+ const chargerRelu=d=>!!d&&d.relue===true&&charger(d);
+ const couper=()=>{D=T=null};async function installer(url='vikidia-fiches.json'){const r=await fetch(url);if(!r.ok)return false;return chargerRelu(await r.json())}
+ return {autoriser,permis:()=>permis,ADULTE,oral,couper,installer,nn,art,charger:chargerRelu,chercher,fiche,sujet,actif:()=>!!D,hasard:()=>{const a=D&&D.articles[Math.floor(Math.random()*D.articles.length)];return a?{titre:a[0],texte:a[1]}:null},taille:()=>D?D.articles.length:0}})();
 /* Lilo calcule et explique : opérations, tables, fractions, pourcentages, conversions, nombres romains, dates.
    Tout est calculé ici, jamais demandé au modèle. */
 const liloCalcul=(()=>{
