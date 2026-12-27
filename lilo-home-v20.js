@@ -50,7 +50,7 @@ const liloHomeV20=(()=>{
    const panel=document.createElement('div');host.prepend(panel);
    if(liloVisuals.render(panel,spec))host.hidden=false;else panel.remove();
   }
-  if(res.vikidia||res.card.s==='Vikidia'){
+  if((res.vikidia||res.card.s==='Vikidia')&&!host.querySelector('[data-vikidia]')){
    const article=document.createElement('article');article.style.cssText='padding:14px;border:1px solid #bdd5eb;border-radius:12px;background:#eff7ff;color:#1b3653;margin:10px 0';
    const title=document.createElement('h3');title.textContent=res.card.title||'Découverte';
    const source=document.createElement('small');source.textContent='Source : '+(res.card.src||'Vikidia · CC BY-SA 3.0');

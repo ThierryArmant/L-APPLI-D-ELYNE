@@ -212,3 +212,20 @@ Contrôle : `node tests-sherpa/test-niveaux.cjs`. Sans niveaux pour l'instant : 
 ## Lot V23 : niveaux d'histoire et de sciences
 
 24 jeux de plus, soit **68 jeux et 235 paliers** au total : frises (de la Révolution à 1914, XXe siècle, conquête de l'espace), siècles tirés au hasard avec le piège des années en 00, personnages, changements d'état, mélanges, symboles et ions, énergies, molécules plus grandes, invertébrés, chaîne alimentaire, déchets particuliers, familles d'instruments et œuvres. Sur les schémas (château, cellule, organes, fleur, volcan, planètes), le niveau 2 donne un indice à la place du nom.
+
+## Lot V24 : atelier de piano, recherche Vikidia, barre de question (27 décembre)
+
+**Atelier de piano** (`liloPiano`). Clavier tactile à plusieurs doigts, de 2 à 4 blocs de 12 touches (octaves), réglable par « − » et « + » ; vrai piano enregistré (`audio/piano/`, 21 fichiers, 1,6 Mo).
+- Écrans : `liloPiano.ouvrir()` puis `'libre'`, `'bilan'`, `'notes'`, `'morceaux'`, `'morceau:<id>'`, `'composer'`, `'creations'`, `'lecons'`. Aussi `liloJeux.ouvrir('piano')`, et « Lilo, ouvre le piano ».
+- Lecture des notes : 9 étapes, 8 exercices (lire et jouer, nommer, trouver la touche, écrire sur la portée, oreille, dictée, rythmes). Une note est sue après plusieurs réussites du premier coup ; les moins sûres reviennent plus souvent.
+- 30 morceaux, gammes et arpèges : main droite, main gauche ou deux mains. Lilo attend la bonne note. Les doigtés sont des propositions, à valider par une professeure.
+- Composer : au clavier, avec accompagnement automatique, ou à partir d'une humeur. 30 créations au plus.
+- Rangement : `liloPiano.lier({lire,ecrire})` par profil ; sinon `localStorage` `lilo.piano.v1`. Aucun enregistrement du micro.
+- `liloPiano.touche(midi, enfoncee, force)` permettra de brancher un clavier MIDI.
+- `lilo-jeu-son` est émis au début et à la fin de chaque son, touche seule comprise.
+
+**Recherche.** Lilo comprend « cherche X sur Vikidia », « des infos sur X », un mot seul, une faute d'une lettre. Sans article, elle propose des sujets voisins. 2 840 articles relus.
+
+**Barre de question** (`lilo-saisie.js`, branche de fusion). Quand le clavier monte, la barre passe en haut de la zone visible. La question reste affichée au-dessus de la réponse ; elle n'est pas enregistrée.
+
+Contrôle : `node tests-sherpa/test-piano.cjs`. Rien n'a été essayé sur la tablette ; le délai entre le toucher et le son reste à vérifier.
