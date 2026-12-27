@@ -1919,9 +1919,9 @@ const stitchKnowledge=(()=>{
    if(cal?.texte&&!qa.get(q))return {text:cal.texte,calcul:true};
    if(allemandCours(raw)){quiz=null;last=null;return {text:'Les langues proposées ici sont l’anglais, l’espagnol, l’italien et le latin. Laquelle veux-tu travailler ?',sansFiche:true}}
    if(!isQuestion(q))return null;
-   const vb=initiationExacte(raw)||/\b(?:italien|latin)\b/.test(q)?null:conjugueur(raw);
+   const autreLangue=!!initiationExacte(raw)||/\b(?:italien|italienne|latin|latine)\b/.test(q),vb=autreLangue?null:conjugueur(raw);
    if(vb){quiz=null;const c=cards.find(x=>x.conjugation&&x.conjugation.verb===vb.verbe)||cards.find(x=>x.title==='Les trois groupes de verbes');last=c;if(vb.inconnu)return {text:'Je ne suis pas sûre de bien conjuguer '+vb.verbe+' à ce temps. Vérifie dans un livre de conjugaison.',card:c};const PR=['je','tu','il','nous','vous','ils'],F=vb.formes&&vb.formes.length===6?vb.formes.map((z,k)=>(k===0&&/^[aeiouhéèêœ]/i.test(z)?'j’':PR[k]+' ')+z).join(', '):null;return {text:vb.texte,card:F?{id:'conjugaison-'+norm(vb.verbe+' '+vb.temps).replace(/ /g,'-'),g:c.g,s:'Français',title:'Conjugaison : '+vb.verbe,rule:vb.texte,ex:'',qa:[],alias:'',conjugation:{verb:vb.verbe,temps:vb.temps,forms:[F],pp:vb.pp}}:c}}
-   const conj=initiationExacte(raw)||/\b(?:italien|latin)\b/.test(q)?null:conjugation(q);if(conj){quiz=null;last=conj.c;return {text:conj.text,card:last}}
+   const conj=autreLangue?null:conjugation(q);if(conj){quiz=null;last=conj.c;return {text:conj.text,card:last}}
    if(/\b(?:frise|chronologie|chronologique)\b/.test(q)&&!/\b(?:musique|chanson)\b/.test(q)){quiz=null;return {text:'Voici des repères dans le temps. Les intervalles ne sont pas proportionnels. Choisis une époque pour découvrir son histoire.',timeline:true}}
    if(bloque(q)&&typeof stitchRemediation!=='undefined'){const c=find('explique '+bloque(q),grade);if(c){quiz=null;last=c;remedyStep=1;return {text:'D’accord, on reprend doucement. '+stitchRemediation.response(c.title,c.s,'je ne comprends pas',0,{practice:true}),card:c}}}
    if(veutEntrainer(q)){const X=entraineur(),s=X.serie(q,grade,progress.review(profile,grade).map(r=>r.topic)),deja=find(q,grade);
