@@ -22,6 +22,17 @@ const tessWake=(()=>{
   const addressed=/^(?:joue|mets|met|lance|ouvre|aide|explique|m expliquer|reste|fais|faire|donne|interroge|questionne|apprends|relis|lis|raconte|parle moi|baisse|baisser|diminue|diminuer|monte|monter|augmente|augmenter|moins fort|plus fort|arrete|arreter|stop|stoppe|pause|coupe|reprends|continue|suivant|precedent|peux tu|tu peux|tu sais|pourrais tu|est ce que|c est quoi|c est qui|qu est ce|que veut dire|que signifie|qui est|qui etait|qui a|pourquoi|comment|quel|quelle|quels|quelles|combien|ou est|ou sont|quand|retour|quitte|quitter|reviens|revenir|accueil|montre|affiche|je veux|je voudrais|j aimerais|je ne veux|je ne comprends|j ai pas compris|je n ai pas compris|j ai une question|je suis|j ai fini|je sais pas|je ne sais pas|j en ai marre|on arrete|on reprend|on continue|on passe|on peut|autre chose|ca suffit|bonne nuit|dodo)\b/.test(t);
   return addressed||control(tail)||dialogueControl(tail)?tail:null;
  };
+ // V25_MUSIC_WAKE: do not confuse song lyrics or old wake aliases with Lilo.
+ // Only a FINAL, explicit call by the current name may interrupt music.
+ const matchMusic=value=>{
+  const q=folded(value).replace(/^[\s\p{P}]+/u,'');
+  const m=/^(?:(?:coucou|salut|bonjour|hey)\b[\s\p{P}]+)?lilo(?=$|[\s\p{P}])/iu.exec(q);
+  if(!m)return null;
+  const tail=q.slice(m[0].length).replace(/^[\s\p{P}]+|[\s\p{P}]+$/gu,'').trim();
+  if(!tail)return '';
+  const normal=match(q);if(normal!==null)return normal;
+  return /^(?:change de (?:chanson|musique)|(?:chanson|titre|morceau) (?:suivante?|precedente?)|une autre (?:chanson|musique)|repete (?:ce titre|cette chanson)|encore|ajoute (?:ce titre|cette chanson) a mes favoris|mes favoris)(?: (?:s il te plait|merci))?$/.test(normalizeTail(tail))?tail:null;
+ };
  // Les commandes de veille sont volontairement précises : une chanson
  // « pour dormir » ne doit jamais couper le microphone.
  function control(value){
@@ -47,7 +58,7 @@ const tessWake=(()=>{
   if(/^(?:reprends|reprendre|continue|continuer|on reprend|on continue|reprends l exercice|reprendre l exercice|reprends l interrogation)$/.test(q))return 'resume';
   return null;
  }
- function create({allowed,onWake,onState}){
+ function create({allowed,onWake,onState,musicPlaying=()=>false}){
   let enabled=false,rec=null,retry=null,watchdog=null,shortTimer=null,dialogueTimer=null,flushTimer=null,pulseTimer=null,epoch=0,checking=false,fastFailures=0,unhealthyRestarts=0,started=0,biasAllowed=true,nextDialogue=false,runningDialogue=false;
   const engine=()=>tessRecognition.engine();
   const show=(phase,text)=>{if(typeof tessIndicator!=='undefined')tessIndicator.wake({enabled,phase,text});onState?.({enabled,phase,text})};
@@ -58,15 +69,15 @@ const tessWake=(()=>{
   function launch(id){
    if(!enabled||id!==epoch)return;if(!allowed()){suspend();return}
    let biased=false;
-   const dialogue=nextDialogue;nextDialogue=false;runningDialogue=dialogue;
+   const strict=!!musicPlaying(),dialogue=nextDialogue&&!strict;nextDialogue=false;runningDialogue=dialogue;
    try{
     const R=engine(),r=new R();r.processLocally=true;if(r.processLocally!==true)throw Error('local');
-    r.lang='fr-FR';r.continuous=true;r.interimResults=true;r.maxAlternatives=5;if(!dialogue)r.wakeKeyword=true;
+    r.lang='fr-FR';r.continuous=true;r.interimResults=true;r.maxAlternatives=5;if(!dialogue)r.wakeKeyword=true;if(strict)r.musicPlayback=true;
     // Accentuer le prénom dans le moteur local si ce navigateur le permet.
     try{if(!dialogue&&biasAllowed&&'phrases' in r&&typeof globalThis.SpeechRecognitionPhrase==='function'){r.phrases=[new SpeechRecognitionPhrase('Lilo',8),new SpeechRecognitionPhrase('Coucou Lilo',5)];biased=true}}catch{}
     rec=r;started=Date.now();let pendingShort=false,speechActive=false,latest='',quietSince=0,finishing=false;const local=tessRecognition.hasSpeechTiming?.()||tessRecognition.isVosk();
     const diag=event=>{try{globalThis.StitchNative?.postMessage(JSON.stringify({action:'wakeDiagnostic',id:r._id||'wake',event}))}catch{}};
-    const wakeNow=tail=>{if(rec!==r||!enabled||!allowed()){diag('gate-blocked');return false}diag('accepted');pendingShort=false;clearTimeout(shortTimer);nextDialogue=!control(tail)&&!dialogueControl(tail);suspend();show('heard','✓ Lilo t’a entendu. Je t’écoute.');onWake(tail);return true};
+    const wakeNow=tail=>{if(rec!==r||!enabled||!allowed()||strict!==!!musicPlaying()){diag('gate-blocked');return false}diag('accepted');pendingShort=false;clearTimeout(shortTimer);nextDialogue=!strict&&!control(tail)&&!dialogueControl(tail);suspend();show('heard','✓ Lilo t’a entendu. Je t’écoute.');onWake(tail);return true};
     // Après une interaction, une nouvelle demande est acceptée sans le prénom.
     // Les paroles sont uniquement conservées en mémoire le temps de cet échange.
     function dialogueText(raw){const tail=match(raw);return tail===null?String(raw||'').trim():tail}
@@ -103,9 +114,17 @@ const tessWake=(()=>{
     const native=typeof globalThis.StitchNative!=='undefined';
     let firstBeat=null;
     r.onheartbeat=()=>{if(rec===r&&native){firstBeat??=Date.now();if(Date.now()-firstBeat>=10000)unhealthyRestarts=0;pulse()}};
-    r.onstart=()=>{if(rec===r){clearTimeout(watchdog);if(native)pulse();if(dialogue){show('dialogue','🎙 Dialogue actif · Je t’écoute.');dialogueTimer=setTimeout(expireDialogue,12000)}else show('on','🎙 Veille locale active · dis « Lilo ».')}};
+    r.onstart=()=>{if(rec===r){clearTimeout(watchdog);if(native)pulse();if(dialogue){show('dialogue','🎙 Dialogue actif · Je t’écoute.');dialogueTimer=setTimeout(expireDialogue,12000)}else show('on',strict?'🎙 Musique · dis « Lilo » pour une commande.':'🎙 Veille locale active · dis « Lilo ».')}};
     r.onresult=e=>{
-     if(rec!==r||!enabled)return;if(!allowed()){if(!dialogue)diag('gate-blocked');return}
+     if(rec!==r||!enabled)return;if(!allowed()||strict!==!!musicPlaying()){if(!dialogue)diag('gate-blocked');return}
+     if(strict){
+      for(let i=e.resultIndex||0;i<e.results.length;i++){
+       const part=e.results[i];if(part.isFinal!==true)continue;
+       // Only the best final hypothesis, not a low-ranked alternative or homophone.
+       const tail=matchMusic(part[0]?.transcript);if(tail!==null&&wakeNow(tail))return;
+      }
+      return;
+     }
      if(dialogue){const results=Array.from(e.results||[]);const text=results.map(x=>String(x?.[0]?.transcript||'').trim()).filter(Boolean).join(' ');if(!text)return;latest=text;if(results.length&&results.every(x=>x.isFinal===true)){wakeNow(dialogueText(latest));return}if(!speechActive)armDialogue();return}
      for(let i=e.resultIndex||0;i<e.results.length;i++){
       const part=e.results[i];let tail=null,reliable=false;
@@ -150,7 +169,7 @@ const tessWake=(()=>{
   }
   function enable(){if(enabled)return;enabled=true;resume()}
   if(typeof document!=='undefined'&&typeof globalThis.StitchNative!=='undefined')document.addEventListener('stitchNativeResume',()=>{if(enabled){nextDialogue=nextDialogue||runningDialogue;suspend();resume()}});
-  return {enable,disable,suspend,resume,continueDialogue:()=>{nextDialogue=true},endDialogue:()=>{nextDialogue=false},isDialogue:()=>nextDialogue||runningDialogue,enabled:()=>enabled};
+  return {enable,disable,suspend,resume,continueDialogue:()=>{nextDialogue=!musicPlaying()},endDialogue:()=>{nextDialogue=false},isDialogue:()=>!musicPlaying()&&(nextDialogue||runningDialogue),enabled:()=>enabled};
  }
  function transfer(profile,enabled){try{if(enabled)sessionStorage.setItem('tessWakeTransfer',JSON.stringify({profile,until:Date.now()+300000}));else sessionStorage.removeItem('tessWakeTransfer')}catch{}}
  function takeTransfer(profile){try{const v=JSON.parse(sessionStorage.getItem('tessWakeTransfer')||'null');sessionStorage.removeItem('tessWakeTransfer');return !!(v&&v.profile===profile&&v.until>Date.now())}catch{return false}}
@@ -159,6 +178,6 @@ const tessWake=(()=>{
  function preference(profile){try{return localStorage.getItem('stitch-wake-opt-in:'+profile)==='1'}catch{return false}}
  function transferDialogue(profile,active){try{if(active)sessionStorage.setItem('stitchDialogueTransfer',JSON.stringify({profile,until:Date.now()+30000}));else sessionStorage.removeItem('stitchDialogueTransfer')}catch{}}
  function takeDialogueTransfer(profile){try{const v=JSON.parse(sessionStorage.getItem('stitchDialogueTransfer')||'null');sessionStorage.removeItem('stitchDialogueTransfer');return !!(v&&v.profile===profile&&v.until>Date.now())}catch{return false}}
- return {create,match,control,dialogueControl,exerciseControl,transfer,takeTransfer,remember,preference,transferDialogue,takeDialogueTransfer};
+ return {create,match,matchMusic,control,dialogueControl,exerciseControl,transfer,takeTransfer,remember,preference,transferDialogue,takeDialogueTransfer};
 })();
 
