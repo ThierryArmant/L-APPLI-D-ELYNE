@@ -5118,6 +5118,554 @@ L’apartheid|En Afrique du Sud, des lois séparaient les gens selon leur couleu
 27 ans de prison|Condamné pour son combat, il est libéré en 1990.
 Président|En 1994, lors des premières élections ouvertes à tous, il est élu président.
 Réconcilier|Il choisit le dialogue plutôt que la vengeance. Il avait reçu le prix Nobel de la paix en 1993.
+# La démocratie à Athènes
+Le pouvoir du peuple|Au 5e siècle avant Jésus-Christ, les citoyens athéniens votent eux-mêmes les lois, à main levée, sur la colline de la Pnyx.
+Le tirage au sort|Beaucoup de magistrats et les 500 membres du conseil, la Boulè, sont tirés au sort. On pense que chaque citoyen peut servir la cité.
+Qui n’est pas citoyen ?|Les femmes, les esclaves et les étrangers, appelés métèques. Seule une minorité des habitants peut donc voter.
+L’ostracisme|Les citoyens pouvaient exiler pour dix ans un homme jugé dangereux, en écrivant son nom sur un morceau de poterie, un ostrakon.
+# Alexandre le Grand
+Un élève célèbre|Fils du roi de Macédoine Philippe II, il a pour professeur le philosophe Aristote.
+Un empire immense|Roi à 20 ans, en 336 avant Jésus-Christ, il bat l’Empire perse et va jusqu’à l’Indus.
+Alexandrie|Il fonde plusieurs villes à son nom. Celle d’Égypte deviendra célèbre pour son phare et sa bibliothèque.
+Bucéphale|Son cheval avait peur de son ombre. Alexandre le comprend et le tourne vers le Soleil pour le calmer, selon la légende.
+Après lui|Il meurt à Babylone en 323 avant Jésus-Christ, à 32 ans. Ses généraux se partagent l’empire.
+# Carthage et Hannibal
+Une rivale de Rome|Carthage, dans l’actuelle Tunisie, a été fondée par les Phéniciens. Elle dominait le commerce en Méditerranée.
+Les éléphants|En 218 avant Jésus-Christ, Hannibal traverse les Alpes avec son armée et des éléphants. Peu d’entre eux survivent.
+Cannes|En 216 avant Jésus-Christ, il écrase une armée romaine plus nombreuse en l’encerclant.
+La fin|Scipion le bat à Zama en 202 avant Jésus-Christ. Rome détruit Carthage en 146 avant Jésus-Christ.
+# Pompéi
+L’éruption|En 79, le Vésuve recouvre la ville de pierres ponces, puis de nuées brûlantes.
+Une ville figée|Rues, boulangeries, peintures et graffitis sont restés sous la cendre. On y voit la vie des Romains comme nulle part ailleurs.
+Les moulages|Les corps ont laissé des vides dans la cendre. Au 19e siècle, l’archéologue Fiorelli y coule du plâtre et retrouve leur forme.
+Encore des surprises|Environ un tiers de la ville n’est pas encore fouillé.
+Le témoin|Pline le Jeune a raconté l’éruption dans deux lettres. Les savants appellent « plinienne » ce type d’éruption.
+# Les Gaulois
+Des peuples nombreux|Il n’y avait pas un pays gaulois, mais des dizaines de peuples : Arvernes, Éduens, Voconces…
+Des artisans habiles|Ils travaillaient très bien le fer, l’or et le bois. Les Romains leur ont emprunté le tonneau.
+Pas de huttes perdues|Ils vivaient dans des fermes, des villages et de grandes villes fortifiées, les oppida.
+Astérix, vrai ou faux ?|Le menhir d’Obélix est bien plus ancien : on en dressait des milliers d’années avant les Gaulois.
+# Attila et les Huns
+D’où viennent-ils ?|Les Huns sont des cavaliers venus d’Asie. Ils tirent à l’arc au galop.
+Un chef redouté|Attila dirige les Huns de 434 à 453, d’abord avec son frère Bleda. L’Empire romain lui verse de l’or pour avoir la paix.
+En Gaule|En 451, il est arrêté aux champs Catalauniques par Aetius et ses alliés, dont les Wisigoths.
+Geneviève|Selon la tradition, elle persuade les Parisiens de ne pas fuir. Elle devient la patronne de Paris.
+# Clovis
+Roi des Francs|Il devient roi vers 481, à 15 ans environ, et agrandit son royaume par la guerre.
+Tolbiac|Selon l’évêque Grégoire de Tours, il promet de devenir chrétien s’il gagne une bataille contre les Alamans.
+Le baptême|L’évêque Remi le baptise à Reims, vers l’an 500. Plus tard, presque tous les rois de France s’y feront sacrer.
+Paris|Il en fait sa capitale. À sa mort, en 511, ses fils partagent le royaume.
+# La naissance de l’islam
+Mahomet|Né à La Mecque vers 570, il est pour les musulmans le prophète qui a reçu la parole de Dieu.
+L’Hégire|En 622, il part à Médine. Cette année est le début du calendrier musulman.
+Le Coran|C’est le livre sacré des musulmans, écrit en arabe.
+Les cinq piliers|La profession de foi, la prière, l’aumône, le jeûne du ramadan et le pèlerinage à La Mecque.
+Des villes de savoir|Bagdad, Damas et Cordoue deviennent de grands centres de science, de médecine et de mathématiques.
+# La peste noire
+Son arrivée|Elle atteint Marseille à la fin de 1347, avec des bateaux de commerce.
+La maladie|Une bactérie la transmet, surtout par les puces. À l’époque, on n’en connaît pas la cause.
+Un désastre|Entre 1347 et 1352, elle tue environ un tiers des Européens, peut-être davantage.
+Les boucs émissaires|On accuse injustement les Juifs d’empoisonner les puits, et beaucoup sont massacrés.
+Et aujourd’hui ?|La peste existe encore dans quelques pays, mais on la soigne avec des antibiotiques.
+# La guerre de Cent Ans
+Pourquoi ?|En 1328, le roi de France meurt sans fils. Le roi d’Angleterre, son neveu, finit par réclamer la couronne.
+Plus de cent ans|Elle dure de 1337 à 1453, avec de longues trêves.
+L’arc long|À Crécy et à Azincourt, les archers anglais battent les chevaliers français.
+Le retournement|Après Jeanne d’Arc, Charles VII reprend presque tout. Les Anglais ne gardent que Calais.
+# Guillaume le Conquérant
+Duc à 7 ou 8 ans|Il devient duc de Normandie très jeune et doit se battre pour garder son pouvoir.
+Hastings|Le 14 octobre 1066, il bat le roi Harold et devient roi d’Angleterre.
+La tapisserie de Bayeux|Longue d’environ 70 mètres, cette broderie raconte sa conquête comme une bande dessinée.
+Des mots français|Après lui, la cour d’Angleterre parle français. L’anglais en garde des milliers de mots.
+# Aliénor d’Aquitaine
+Deux fois reine|Elle épouse Louis VII, roi de France, puis Henri Plantagenêt, futur roi d’Angleterre.
+Un enjeu énorme|Elle apporte en mariage l’Aquitaine, un immense territoire. L’Angleterre possède alors une grande partie de la France.
+Mère de rois|Richard Cœur de Lion et Jean sans Terre sont ses fils.
+Prisonnière|Elle soutient ses fils contre leur père, qui l’enferme pendant une quinzaine d’années.
+Fontevraud|Elle meurt en 1204, vers 80 ans. Son gisant la montre un livre à la main.
+# Les villes et les cathédrales du Moyen Âge
+Roman ou gothique ?|Une église romane a des murs épais et des arcs ronds. Une cathédrale gothique est plus haute, avec des arcs brisés et de grands vitraux.
+Le secret des hauteurs|Les arcs-boutants soutiennent les murs de l’extérieur. On peut alors ouvrir d’immenses fenêtres.
+Un chantier très long|Il dure souvent des dizaines d’années, parfois des siècles.
+La vie en ville|Les métiers se regroupent par rues. Beaucoup de noms sont restés, comme la rue de la Boucherie.
+# François Ier
+Marignan|Roi en 1515, il gagne cette bataille en Italie la même année.
+Prisonnier|Battu à Pavie en 1525 par l’empereur Charles Quint, il passe environ un an en captivité.
+L’ami des artistes|Il invite Léonard de Vinci et fait construire Chambord.
+La langue|En 1539, l’ordonnance de Villers-Cotterêts impose le français dans les textes de justice et d’administration.
+# Catherine de Médicis
+De Florence à la France|Née dans une grande famille italienne, elle épouse en 1533 le futur Henri II.
+Mère de trois rois|François II, Charles IX et Henri III. Elle gouverne souvent avec eux.
+Entre deux camps|Elle cherche d’abord la paix entre catholiques et protestants, avant le massacre de la Saint-Barthélemy, en 1572. Son rôle exact est encore discuté.
+Une amie des arts|Elle fait construire les Tuileries et aime les ballets et les grandes fêtes.
+# Henri IV
+De Navarre|Chef des protestants, il hérite du trône en 1589, mais beaucoup de catholiques le refusent.
+Sa conversion|Il devient catholique en 1593. La phrase « Paris vaut bien une messe » n’est sans doute pas de lui.
+L’édit de Nantes|En 1598, il permet aux protestants de pratiquer leur religion dans certains lieux.
+Reconstruire|Avec Sully, il aide l’agriculture et fait faire des routes. À Paris, il termine le Pont-Neuf.
+Sa mort|Ravaillac l’assassine le 14 mai 1610.
+# Richelieu et les mousquetaires
+L’homme de Louis XIII|Ce cardinal est le principal ministre du roi de 1624 à sa mort, en 1642.
+La Rochelle|En 1627 et 1628, il assiège cette ville protestante, qui finit par se rendre.
+L’Académie française|Il la fonde en 1635 pour s’occuper de la langue. Elle rédige toujours un dictionnaire.
+D’Artagnan a existé|Alexandre Dumas s’est inspiré d’un vrai mousquetaire, Charles de Batz de Castelmore, mort au combat en 1673.
+# Les philosophes des Lumières
+Oser réfléchir|Au 18e siècle, ils veulent que l’on se serve de sa raison plutôt que de croire sans discuter.
+Voltaire|Il défend la tolérance, par exemple dans l’affaire Calas, un protestant condamné à tort.
+Montesquieu|Il veut séparer les pouvoirs : celui qui fait la loi ne doit pas aussi juger.
+Rousseau|Il pense que le pouvoir doit venir du peuple.
+L’Encyclopédie|Diderot et d’Alembert la dirigent. Publiée à partir de 1751, elle réunit les savoirs et les métiers de l’époque.
+# La traite et l’esclavage
+Un commerce d’êtres humains|Du 16e au 19e siècle, des Européens déportent plus de 12 millions d’Africains vers l’Amérique.
+La traversée|Enchaînés et entassés dans les cales, beaucoup meurent en mer.
+Le travail forcé|Dans les plantations, ils produisent du sucre, du coton et du café. La loi les considère comme des biens.
+Résister|Révoltes, fuites, chants, langues gardées en secret : les esclaves n’ont jamais accepté leur sort.
+L’abolition|La France l’abolit en 1794, Napoléon le rétablit en 1802, et Victor Schœlcher obtient l’abolition définitive le 27 avril 1848.
+# Toussaint Louverture
+Né esclave|Il naît à Saint-Domingue, l’actuelle Haïti, vers 1743, puis devient libre.
+Un chef militaire|Il rejoint la révolte des esclaves de 1791 et bat des armées espagnoles et britanniques.
+Gouverneur|En 1801, il donne à l’île une constitution qui interdit l’esclavage.
+Au fort de Joux|Bonaparte le fait arrêter. Il meurt de froid et de maladie dans une prison du Jura, en 1803.
+Haïti|En 1804, l’île devient indépendante : c’est le premier État né d’une révolte d’esclaves.
+# Olympe de Gouges
+Une femme de lettres|Née à Montauban en 1748, elle écrit des pièces de théâtre, dont une contre l’esclavage.
+Sa Déclaration|En 1791, elle écrit la Déclaration des droits de la femme et de la citoyenne.
+Son idée|Puisque les femmes peuvent être condamnées comme les hommes, elles doivent aussi pouvoir parler en public et voter.
+Sa mort|Elle critique Robespierre et la Terreur. Elle est guillotinée en novembre 1793.
+# Marie-Antoinette
+Une Autrichienne à Versailles|Fille de l’impératrice Marie-Thérèse, elle se marie à 14 ans avec le futur Louis XVI, en 1770.
+Le hameau|Elle fait construire un petit village à Versailles, pour fuir les règles de la cour.
+Une phrase inventée|« Qu’ils mangent de la brioche ! » : rien ne prouve qu’elle l’ait dit.
+Sa fin|Après la fuite manquée à Varennes, en 1791, elle est emprisonnée, puis guillotinée le 16 octobre 1793.
+# La Terreur, Robespierre et Danton
+Un pays menacé|En 1793, la France est en guerre contre plusieurs rois et connaît des révoltes à l’intérieur.
+Le Comité de salut public|Un petit groupe prend des pouvoirs énormes. Robespierre en est la figure la plus connue.
+Danton|Il demande plus de clémence. Il est guillotiné en avril 1794.
+La fin|Le 9 thermidor, c’est-à-dire le 27 juillet 1794, Robespierre est arrêté. Il est exécuté le lendemain.
+# Napoléon III
+Neveu de Napoléon Ier|Élu président en décembre 1848, il prend tout le pouvoir par un coup d’État le 2 décembre 1851.
+Empereur|Il règne de 1852 à 1870 : c’est le Second Empire.
+Un pays qui change|Chemins de fer, banques, grands magasins : la France devient industrielle. Haussmann transforme Paris.
+Droits et libertés|Au début, il surveille la presse et les opposants. En 1864, il accorde le droit de grève.
+La défaite|Prisonnier des Prussiens à Sedan en septembre 1870, il perd son trône.
+# Jules Ferry
+L’école pour tous|Ministre, il rend l’école primaire publique gratuite en 1881, puis l’instruction obligatoire et l’école publique laïque en 1882.
+De 6 à 13 ans|C’est l’âge de l’instruction obligatoire à l’époque. Aujourd’hui, elle va de 3 à 16 ans.
+Et les filles ?|Les mêmes lois s’appliquent à elles. Camille Sée fait créer les lycées de jeunes filles en 1880.
+Un côté critiqué|Il a défendu la colonisation avec des idées racistes, déjà contestées par Clemenceau.
+# L’affaire Dreyfus
+Une injustice|En 1894, le capitaine Alfred Dreyfus, juif, est condamné pour espionnage. Il est innocent.
+L’île du Diable|On l’envoie au bagne en Guyane, où il reste plus de quatre ans.
+« J’accuse… ! »|En janvier 1898, Émile Zola accuse des chefs de l’armée dans un journal. Il est condamné et doit s’exiler un temps.
+La vérité|Dreyfus est gracié en 1899 et reconnu innocent en 1906. L’affaire a montré la force de l’antisémitisme en France.
+# Verdun et la guerre des tranchées
+Le 21 février 1916|L’armée allemande attaque par un énorme bombardement. La bataille dure jusqu’en décembre.
+La Voie sacrée|Une seule route amène hommes et munitions. Des camions y passent jour et nuit.
+La vie des poilus|Boue, rats, froid, bruit, attente : ils écrivent beaucoup de lettres pour tenir.
+Le bilan|Plus de 300 000 soldats français et allemands sont morts ou disparus, pour un front presque inchangé.
+Se souvenir|L’ossuaire de Douaumont garde les restes d’environ 130 000 soldats inconnus.
+# Le Front populaire
+Une alliance|En mai 1936, les partis de gauche gagnent ensemble les élections. Léon Blum dirige le gouvernement.
+Une grève joyeuse|Des millions d’ouvriers occupent leurs usines, parfois avec des bals et de la musique.
+Les congés payés|Les salariés obtiennent deux semaines de vacances payées et la semaine de 40 heures.
+Des femmes au gouvernement|Trois femmes y entrent, dont Irène Joliot-Curie, alors qu’elles n’ont pas encore le droit de vote.
+# Charles de Gaulle
+L’appel du 18 juin|En 1940, depuis Londres, il demande à la radio de continuer le combat contre l’Allemagne nazie.
+La France libre|Il réunit des combattants en Angleterre et dans les colonies, puis fait unir la Résistance.
+La Ve République|Il revient au pouvoir en 1958 et devient président en janvier 1959.
+Il démissionne|En avril 1969, les Français votent non à son référendum, et il part aussitôt. Il meurt en 1970.
+# Jean Moulin
+Un préfet qui dit non|En juin 1940, il refuse de signer un texte allemand qui accuse à tort des soldats africains de l’armée française.
+Unir la Résistance|Envoyé par de Gaulle, il réunit les mouvements dans le Conseil national de la Résistance, en mai 1943.
+Une galerie d’art|À Nice, il ouvre une galerie pour cacher son activité secrète. Il dessinait très bien.
+Son courage|Arrêté à Caluire en juin 1943, il ne livre aucun secret et meurt en juillet.
+Au Panthéon|Il y entre en 1964, avec un discours célèbre d’André Malraux.
+# Le Débarquement et la Libération
+Le 6 juin 1944|Environ 156 000 soldats alliés arrivent en Normandie, par la mer et par les airs.
+Cinq plages|Utah, Omaha, Gold, Juno et Sword : ces noms de code servent encore aujourd’hui.
+En Provence aussi|Le 15 août 1944, un autre débarquement a lieu dans le Var, avec beaucoup de soldats venus d’Afrique.
+Paris libéré|Le 25 août 1944, la 2e division blindée du général Leclerc et les résistants libèrent la ville.
+# Le droit de vote des femmes
+Une longue lutte|Au début du 20e siècle, Hubertine Auclert et bien d’autres le réclament. Le Sénat bloque la loi plusieurs fois.
+1944|Le 21 avril, le gouvernement provisoire du général de Gaulle donne enfin ce droit aux Françaises.
+Le premier vote|Elles votent pour la première fois le 29 avril 1945, aux élections municipales.
+Ailleurs|La Nouvelle-Zélande l’accorde dès 1893. En Suisse, les femmes attendent 1971 pour les votes nationaux.
+# Le mur de Berlin
+Une nuit d’août|Dans la nuit du 12 au 13 août 1961, l’Allemagne de l’Est ferme la frontière avec Berlin-Ouest.
+Pourquoi ?|Des millions d’habitants avaient fui vers l’Ouest. Le régime communiste veut les en empêcher.
+Vivre séparés|Des familles sont coupées en deux. Au moins 140 personnes meurent en lien avec le Mur.
+Le 9 novembre 1989|Le Mur s’ouvre, et les Berlinois fêtent leur liberté. L’Allemagne est réunie le 3 octobre 1990.
+# La guerre d’Algérie
+Pourquoi ?|L’Algérie est colonisée depuis 1830. La plupart des Algériens musulmans n’ont pas les mêmes droits que les Européens.
+Huit ans de guerre|Elle commence le 1er novembre 1954 avec le FLN, qui veut l’indépendance.
+Des violences|L’armée française pratique la torture, et le FLN commet des attentats. Plusieurs centaines de milliers de personnes meurent, en grande majorité des Algériens.
+1962|Les accords d’Évian sont signés en mars. L’Algérie devient indépendante en juillet.
+Après|Près d’un million de pieds-noirs, et une partie des harkis, doivent quitter le pays.
+# La construction de l’Europe
+Après la guerre|En 1950, Robert Schuman propose de partager le charbon et l’acier, pour rendre la guerre impossible.
+Six pays|En 1957, le traité de Rome réunit la France, l’Allemagne de l’Ouest, l’Italie, la Belgique, les Pays-Bas et le Luxembourg.
+L’Union européenne|Elle naît avec le traité de Maastricht, signé en 1992.
+Aujourd’hui|Elle compte 27 pays depuis le départ du Royaume-Uni, en 2020.
+Dans ta vie|On passe beaucoup de frontières sans contrôle, et les étudiants partent avec Erasmus.
+# Gandhi
+Un avocat|Né en 1869, il travaille d’abord en Afrique du Sud, où il découvre le racisme contre les Indiens.
+La non-violence|Il refuse d’obéir aux lois injustes, mais sans jamais frapper.
+La marche du sel|En 1930, il parcourt près de 390 kilomètres à pied pour protester contre l’impôt sur le sel.
+L’indépendance|L’Inde devient libre en 1947, mais se sépare du Pakistan dans la violence.
+Sa mort|Un extrémiste hindou l’assassine en janvier 1948.
+# Marco Polo et Magellan
+Un très long voyage|Marco Polo quitte Venise à 17 ans, en 1271, et rentre 24 ans plus tard.
+Le Livre des merveilles|En prison à Gênes, il raconte la Chine à un compagnon, Rustichello, qui écrit le livre.
+Magellan|En 1519, il part vers l’ouest avec cinq bateaux et trouve un passage au sud de l’Amérique.
+Le premier tour du monde|Magellan meurt aux Philippines en 1521. Elcano ramène un seul bateau, avec 18 hommes, en 1522.
+# Les pirates et les corsaires
+La différence|Le corsaire attaque les ennemis avec l’autorisation de son roi. Le pirate vole pour lui-même.
+Des corsaires français|Jean Bart à Dunkerque, Surcouf et Duguay-Trouin à Saint-Malo.
+Des femmes pirates|Anne Bonny et Mary Read ont navigué avec Jack Rackham, dans les Caraïbes, vers 1720.
+Les cartes au trésor|Elles viennent surtout du roman L’Île au trésor, de Stevenson. Les pirates dépensaient vite leur butin.
+# Les Mayas
+Des cités dans la forêt|Tikal, Palenque ou Chichén Itzá, au Mexique et en Amérique centrale, ont de hautes pyramides.
+Compter|Ils utilisaient le zéro et comptaient de vingt en vingt.
+Le ciel|Leurs calendriers étaient très précis. Ils n’ont jamais annoncé la fin du monde pour 2012.
+Toujours là|Des millions de Mayas vivent encore aujourd’hui et parlent des langues mayas.
+# Les Aztèques
+Tenochtitlan|Leur capitale, bâtie sur un lac, était l’une des plus grandes villes du monde. Mexico est construite dessus.
+Des jardins sur l’eau|Ils cultivaient des îlots artificiels, les chinampas.
+Des mots à nous|Chocolat, tomate et avocat viennent de leur langue, le nahuatl.
+La conquête|L’Espagnol Cortés prend la ville en 1521, aidé par des peuples ennemis des Aztèques et par la variole.
+# Les Incas et le Machu Picchu
+Un empire en montagne|Il s’étirait sur plus de 4 000 kilomètres, dans les Andes.
+Des messagers|Des coureurs se relayaient sur un réseau de 30 000 kilomètres de chemins environ.
+Écrire avec des nœuds|Les quipus, des cordelettes nouées, servaient à compter.
+Le Machu Picchu|Bâtie au 15e siècle, cette cité est perchée à environ 2 400 mètres. Les pierres s’emboîtent sans mortier.
+La fin|Pizarro capture l’empereur Atahualpa en 1532.
+# La Grande Muraille de Chine
+Plusieurs murs|Ce n’est pas un seul mur, mais de nombreux morceaux, bâtis pendant près de 2 000 ans.
+Sa longueur|En comptant toutes les parties, elle dépasse 21 000 kilomètres.
+La plus connue|Les murs de pierre et de brique que l’on visite datent surtout des Ming, entre le 14e et le 17e siècle.
+Vue de la Lune ?|C’est faux : elle est longue, mais bien trop étroite.
+# La statue de la Liberté
+Un cadeau français|Auguste Bartholdi l’a sculptée. Gustave Eiffel a conçu sa structure en métal.
+En morceaux|Elle traverse l’Atlantique dans plus de 200 caisses, puis elle est inaugurée en 1886.
+Pourquoi elle est verte|Elle est en cuivre. L’air l’a recouverte d’une couche verte, la patine, qui la protège.
+Des petites sœurs|Il y a plusieurs copies à Paris, dont une sur l’île aux Cygnes.
+# Notre-Dame de Paris
+Deux siècles|Le chantier commence en 1163 et se termine au 14e siècle.
+Sauvée par un roman|En 1831, Victor Hugo publie Notre-Dame de Paris. Le public découvre qu’elle est en mauvais état.
+Viollet-le-Duc|Cet architecte la restaure au 19e siècle. Il ajoute les chimères et une nouvelle flèche.
+L’incendie|Le 15 avril 2019, le toit et la flèche brûlent. Elle rouvre en décembre 2024, après cinq ans de travaux.
+# Les sept merveilles du monde antique
+La liste|La pyramide de Khéops, les jardins de Babylone, la statue de Zeus, le temple d’Artémis, le mausolée d’Halicarnasse, le colosse de Rhodes et le phare d’Alexandrie.
+Une seule debout|Il ne reste que la pyramide de Khéops, qui est aussi la plus ancienne.
+Un mystère|On n’a jamais trouvé de trace sûre des jardins suspendus de Babylone.
+Des mots restés|Le mot « phare » vient de l’île de Pharos, et « mausolée » du roi Mausole.
+# Lucy l’australopithèque
+La découverte|Donald Johanson et son équipe la trouvent en Éthiopie le 24 novembre 1974. Le Français Yves Coppens faisait partie de l’expédition.
+Son prénom|Il vient d’une chanson des Beatles que l’équipe écoutait au campement.
+Son corps|Elle mesurait environ 1,10 mètre. Elle marchait debout, mais grimpait encore aux arbres.
+Son âge|Elle a vécu il y a environ 3,2 millions d’années. On a retrouvé à peu près 40 % de son squelette.
+# L’homme de Néandertal
+Un corps solide|Trapu et musclé, il supportait bien le froid. Son cerveau était aussi gros que le nôtre.
+Pas une brute|Il fabriquait des outils fins, enterrait certains de ses morts et utilisait des pigments.
+En nous|La plupart des humains, hors d’Afrique, portent environ 2 % de son ADN : nos ancêtres ont eu des enfants avec lui.
+Sa disparition|Il s’éteint il y a environ 40 000 ans, peu après l’arrivée de Sapiens en Europe. On ne sait pas exactement pourquoi.
+# Homo sapiens et Cro-Magnon
+Notre espèce|Les plus anciens fossiles connus, au Maroc, ont environ 300 000 ans.
+Le grand voyage|Sapiens quitte l’Afrique, puis peuple peu à peu tous les continents.
+Cro-Magnon|C’est le nom d’un abri, en Dordogne, où l’on a trouvé des squelettes en 1868. C’étaient des Homo sapiens comme nous.
+Des artistes|Ils peignent des grottes, sculptent des statuettes et fabriquent des flûtes en os.
+# Menhirs et dolmens
+Deux mots bretons|Un menhir est une pierre dressée. Un dolmen est une tombe, faite de dalles posées comme une table.
+Carnac|En Bretagne, environ 3 000 menhirs sont alignés sur plusieurs kilomètres.
+Comment les dresser ?|Sans doute avec des cordes, des rondins, des leviers et beaucoup de monde.
+Pourquoi ?|On ne sait pas vraiment : cérémonies, calendrier, frontière ? Plusieurs idées sont étudiées.
+# Le tricératops
+Trois cornes|Les deux cornes au-dessus des yeux pouvaient atteindre environ un mètre.
+La collerette|Elle servait à se défendre, mais aussi à se montrer aux autres. Des traces de coups prouvent que ces animaux se battaient entre eux.
+Un bec|Il coupait les plantes dures, puis les tranchait avec des centaines de petites dents serrées.
+Son époque|Il a croisé le tyrannosaure, il y a environ 68 à 66 millions d’années, en Amérique du Nord.
+# Le vélociraptor
+Pas comme au cinéma|Il avait la taille d’une dinde ! Celui des films ressemble plutôt au Deinonychus.
+Des plumes|On a trouvé sur son bras des points d’attache de plumes. Il ne volait pas.
+La griffe|Il levait une grande griffe à chaque pied pour ne pas l’user en marchant.
+Un combat figé|En Mongolie, on a découvert un vélociraptor et un protocératops morts en plein combat.
+# Le stégosaure
+Ses plaques|Elles servaient peut-être à se montrer ou à régler sa température. Elles étaient trop fragiles pour une armure.
+La queue|Ses quatre grandes piques étaient une arme : un os d’allosaure porte la trace d’un coup.
+Un petit cerveau|Il pesait moins de cent grammes, pour un animal de plusieurs tonnes.
+Son époque|Il vivait au Jurassique, il y a environ 150 millions d’années, donc très longtemps avant le tyrannosaure.
+# Le diplodocus
+Très long|Il mesurait environ 25 mètres, surtout grâce à son cou et à sa queue.
+Des dents en peigne|Elles arrachaient les feuilles. Il avalait sans mâcher, et les dents usées repoussaient vite.
+Un fouet ?|Sa queue très fine servait peut-être à faire du bruit ou à se défendre.
+Au musée|Un moulage de diplodocus est exposé à Paris depuis 1908.
+# Pourquoi les dinosaures ont disparu
+Un choc géant|Il y a 66 millions d’années, un astéroïde d’une dizaine de kilomètres frappe le Mexique actuel, à Chicxulub.
+Un hiver sans soleil|Poussières et fumées cachent la lumière. Les plantes meurent, puis les herbivores, puis les carnivores.
+Les volcans|En Inde, d’immenses éruptions avaient déjà perturbé le climat.
+Les survivants|Des oiseaux, des petits mammifères, des tortues et des crocodiles ont résisté. Environ trois espèces sur quatre ont disparu.
+# Les chauves-souris
+Des mammifères volants|Ce sont les seuls à voler vraiment. Leurs ailes sont une peau tendue entre des doigts très longs.
+Voir avec les oreilles|Elles poussent des cris trop aigus pour nous et écoutent l’écho.
+Très utiles|Une petite chauve-souris peut manger plus de mille moustiques et moucherons en une nuit.
+L’hiver|Celles de France dorment la tête en bas, dans une grotte ou un grenier. Il ne faut pas les réveiller.
+La rage|Elles la portent rarement, mais on ne touche jamais une chauve-souris à mains nues.
+# Les araignées
+Pas des insectes|Elles ont huit pattes, et les insectes en ont six. Elles sont cousines des scorpions.
+La soie|À grosseur égale, certains fils sont aussi résistants que l’acier, et beaucoup plus légers.
+Chasser sans toile|Beaucoup d’araignées bondissent, courent ou attendent cachées dans une fleur.
+Faut-il en avoir peur ?|En France, presque toutes sont inoffensives. Elles nous débarrassent de beaucoup d’insectes.
+# La chouette et le hibou
+Les reconnaître|Le hibou a des aigrettes, deux touffes de plumes sur la tête. La chouette n’en a pas.
+Un vol silencieux|Le bord de leurs plumes est frangé : l’air glisse sans bruit.
+Une tête qui tourne|Leurs yeux ne bougent pas, mais leur tête pivote jusqu’à 270 degrés.
+Les pelotes|Elles recrachent les os et les poils. En les ouvrant, on découvre ce qu’elles ont mangé.
+# L’orque et le cachalot
+L’orque|C’est le plus grand des dauphins. Chaque famille a ses propres cris et ses façons de chasser.
+Des grands-mères utiles|Les vieilles femelles guident le groupe vers la nourriture.
+Le cachalot|Il peut plonger à plus de 1 000 mètres pour chasser le calmar, et rester sous l’eau une heure.
+Le plus gros cerveau|Celui du cachalot pèse environ 8 kilos : c’est le record du monde animal.
+# Le manchot empereur
+Pas un pingouin|Le manchot ne vole pas et vit surtout dans l’hémisphère Sud. Le pingouin vole et vit au Nord.
+Un papa au froid|Le mâle garde l’œuf sur ses pattes pendant environ deux mois, en plein hiver, sans manger.
+La tortue humaine|Ils se serrent les uns contre les autres et chacun passe à son tour au milieu, au chaud.
+Un plongeur|Il peut descendre à plus de 500 mètres.
+# L’ornithorynque
+Un drôle de mélange|Un bec, une queue de castor, des pattes palmées : les savants ont d’abord cru à une farce.
+Il pond !|C’est l’un des rares mammifères qui pondent des œufs. La mère nourrit ensuite ses petits de lait.
+Un bec électrique|Il sent le courant minuscule des muscles de ses proies, les yeux fermés sous l’eau.
+Du venin|Le mâle a un éperon venimeux aux pattes arrière.
+# Le castor
+Un bâtisseur|Il coupe des arbres avec ses dents, qui poussent toute sa vie, et construit des barrages.
+Sa hutte|L’entrée est sous l’eau, pour échapper aux prédateurs.
+Utile à tous|Ses barrages créent des mares pour les grenouilles, les poissons et les oiseaux.
+Revenu en France|Il avait presque disparu, chassé pour sa fourrure. Il restait dans la basse vallée du Rhône, d’où il s’est répandu à nouveau.
+# Le caméléon
+Pourquoi il change|Surtout pour montrer son humeur, attirer une femelle ou régler sa température, et pas seulement pour se cacher.
+Des cristaux|Sa peau contient de minuscules cristaux. En s’écartant, ils renvoient d’autres couleurs.
+Une langue catapulte|Elle peut être plus longue que son corps et part en une fraction de seconde.
+Des yeux à part|Chaque œil bouge seul : il regarde devant et derrière en même temps.
+# La méduse
+Presque de l’eau|Son corps en contient environ 95 %. Elle n’a ni cerveau, ni cœur, ni os.
+Des harpons|Ses tentacules portent des cellules qui piquent, même quand elle est échouée.
+Si elle te pique|Sors de l’eau, préviens un adulte et rince à l’eau de mer, pas à l’eau douce. Ne frotte pas.
+Très ancienne|Les méduses existaient bien avant les dinosaures.
+# Le corail
+Un animal|Le corail est formé de petits polypes. Beaucoup bâtissent un squelette de calcaire.
+Une équipe|Des algues minuscules vivent dans ses tissus. Elles lui donnent de la nourriture et ses couleurs.
+Le blanchissement|Quand l’eau est trop chaude, il perd ses algues et devient blanc. Il peut en mourir.
+Un trésor|Les récifs couvrent moins de 1 % du fond des mers, mais abritent environ un quart des espèces marines.
+# La migration des oiseaux
+Pourquoi partir ?|Surtout pour trouver à manger. En hiver, les insectes manquent.
+Trouver son chemin|Ils se guident avec le Soleil, les étoiles, le paysage et le champ magnétique de la Terre.
+Le champion|La sterne arctique va presque d’un pôle à l’autre et revient, chaque année.
+Voler en V|Les grues et les oies profitent de l’air soulevé par l’oiseau de devant. Elles se relaient en tête.
+# Les champignons
+Ni plante ni animal|Ils forment un groupe à part. Ils ne font pas de photosynthèse.
+La partie cachée|Le champignon que tu vois porte les spores. Dessous, un réseau de fils, le mycélium, court dans le sol.
+Amis des arbres|Beaucoup échangent avec les racines : de l’eau et des minéraux contre du sucre.
+Prudence|Certains sont mortels, comme l’amanite phalloïde. N’en mange jamais sans l’avis d’un spécialiste.
+# Les plantes carnivores
+Pourquoi des insectes ?|Leur sol est trop pauvre. L’insecte leur apporte de l’azote ; l’énergie vient toujours du Soleil.
+La dionée|Son piège se ferme si l’on touche ses poils deux fois en une vingtaine de secondes.
+D’autres pièges|Le droséra colle ses proies, et le népenthès les fait glisser dans une urne.
+En France|On trouve des droséras dans les tourbières. Ils sont protégés.
+# Le réchauffement climatique
+La couverture de la Terre|L’effet de serre est naturel et utile. Le problème, c’est que nous l’augmentons.
+Les causes|Charbon, pétrole, gaz, forêts coupées et élevage : ils ajoutent du gaz carbonique et du méthane.
+Déjà visible|La Terre s’est réchauffée d’environ 1,3 degré depuis la fin du 19e siècle. Les glaciers reculent et les canicules augmentent.
+La mer monte|Les glaces fondent sur les continents, et l’eau chaude prend plus de place.
+Agir|En 2015, l’accord de Paris vise à rester bien en dessous de 2 degrés. Les choix des États et des entreprises comptent, et les nôtres aussi.
+# Le Big Bang
+Le début|Il y a 13,8 milliards d’années, l’Univers était très chaud, très dense, et il s’est mis à grandir.
+Pas une explosion|Rien n’a explosé dans un espace vide : c’est l’espace lui-même qui s’étire.
+Une preuve|En 1965, on découvre une faible lueur qui vient de partout, le fond diffus. C’est la plus vieille lumière connue.
+Un prêtre savant|Le Belge Georges Lemaître propose l’idée vers 1930.
+Et avant ?|Personne ne le sait.
+# La Voie lactée
+Notre galaxie|C’est une spirale d’environ 100 000 années-lumière de large, avec au moins 100 milliards d’étoiles.
+Où sommes-nous ?|Loin du centre, dans un petit bras. Le Soleil met plus de 200 millions d’années à en faire le tour.
+La voir|Dans une nuit très noire, c’est une bande pâle qui traverse le ciel.
+Sa voisine|La galaxie d’Andromède se voit à l’œil nu, à 2,5 millions d’années-lumière.
+# Les éclipses
+Éclipse de Soleil|La Lune passe devant le Soleil. Elle n’est totale que dans une bande étroite de la Terre.
+Une coïncidence|Le Soleil est 400 fois plus large que la Lune, mais aussi 400 fois plus loin. Ils ont donc la même taille dans le ciel.
+Éclipse de Lune|La Lune traverse l’ombre de la Terre et devient souvent rouge. On la regarde sans danger.
+Attention aux yeux|Ne regarde jamais le Soleil sans lunettes spéciales pour éclipse, même s’il est presque caché.
+# Les premiers pas sur la Lune
+Apollo 11|La fusée Saturn V décolle le 16 juillet 1969. Elle mesurait 110 mètres.
+Neil Armstrong|Il pose le pied sur la Lune le 21 juillet, à l’heure française. Buzz Aldrin le rejoint.
+Le troisième homme|Michael Collins reste seul en orbite pour ramener tout le monde.
+Une femme derrière|Margaret Hamilton dirigeait l’équipe qui a écrit le programme de l’ordinateur de bord.
+Une preuve|Des miroirs posés là-haut renvoient encore des lasers tirés depuis la Terre.
+# Isaac Newton
+La pomme|Il a raconté qu’une pomme qui tombait l’avait fait réfléchir. Rien ne dit qu’elle lui soit tombée sur la tête !
+La gravitation|La même force fait tomber la pomme et retient la Lune autour de la Terre.
+Les couleurs|Avec un prisme, il montre que la lumière blanche contient toutes les couleurs.
+Confiné|En 1665, la peste ferme son université. Il fait chez lui une partie de ses découvertes.
+# Charles Darwin
+Le Beagle|À 22 ans, il part pour presque cinq ans autour du monde et observe plantes, fossiles et animaux.
+Les Galápagos|D’une île à l’autre, des oiseaux proches ont des becs différents, adaptés à leur nourriture.
+La sélection naturelle|Les individus les mieux adaptés à leur milieu ont plus de petits. Peu à peu, l’espèce change.
+Une idée discutée|Il publie son livre en 1859. L’Homme ne « descend pas du singe » d’aujourd’hui : ils ont un ancêtre commun.
+# Ada Lovelace
+Fille de poète|Son père est Lord Byron. Sa mère lui fait apprendre les mathématiques.
+La machine de Babbage|Charles Babbage imagine une grande machine à calculer, jamais terminée.
+Le premier programme|En 1843, elle publie des notes avec une suite d’instructions pour cette machine.
+Une vision|Elle comprend qu’une telle machine pourrait traiter autre chose que des nombres, comme la musique.
+# Louis Braille
+L’accident|À 3 ans, il se blesse avec un outil de son père, bourrelier, et devient aveugle.
+L’écriture de nuit|À l’école, il découvre un code en relief inventé par Charles Barbier. Il le simplifie, vers 15 ans.
+Six points|Chaque lettre se lit du bout du doigt, avec un à six points.
+La musique aussi|Organiste, il invente un braille pour les partitions. Il repose au Panthéon depuis 1952.
+# Les vaccins
+Un entraînement|Le vaccin montre à ton corps un microbe affaibli, tué, ou un petit morceau de lui. Tes défenses apprennent à le reconnaître.
+Une vache au départ|En 1796, Edward Jenner protège un enfant de la variole avec la vaccine, une maladie des vaches. Le mot « vaccin » vient de là.
+Une victoire|La variole a disparu du monde : c’est annoncé en 1980.
+Protéger les autres|Quand presque tout le monde est vacciné, le microbe circule mal. Les bébés et les malades sont protégés aussi.
+# Les os
+206 os|C’est le nombre chez l’adulte. Un bébé en a beaucoup plus, car certains se soudent en grandissant.
+Vivants|Un os cassé se répare en quelques semaines ou quelques mois. Le corps le renouvelle sans cesse.
+La moelle|À l’intérieur de certains os, elle fabrique les globules du sang.
+Records|Le plus long est le fémur, dans la cuisse. Le plus petit est l’étrier, dans l’oreille : environ 3 millimètres.
+# Les rêves
+Quand rêve-t-on ?|Surtout pendant le sommeil paradoxal. Les yeux bougent vite, et les muscles sont presque bloqués.
+Tout le monde rêve|Même ceux qui ne s’en souviennent pas. On oublie la plupart des rêves en se levant.
+À quoi ça sert ?|On ne le sait pas encore bien. Rêver aide peut-être à trier les souvenirs et les émotions.
+Les cauchemars|C’est courant quand on est inquiet. En parler le lendemain fait du bien.
+# Le son
+Une vibration|Un objet qui vibre fait bouger l’air, de proche en proche, jusqu’à ton oreille.
+Le vide est muet|Sans air ni matière, le son ne voyage pas. Dans l’espace, une explosion ne ferait aucun bruit.
+Aigu ou grave|Plus la vibration est rapide, plus le son est aigu. On la mesure en hertz : le la du diapason vibre 440 fois par seconde.
+Protéger ses oreilles|À partir de 85 décibels, écouter longtemps peut les abîmer pour toujours. Baisse le casque et fais des pauses.
+# Les aimants
+Deux pôles|Nord et sud s’attirent ; deux pôles pareils se repoussent.
+Jamais seul|Si tu coupes un aimant en deux, chaque morceau a encore deux pôles.
+La Terre aussi|Notre planète est comme un grand aimant. C’est ce qui oriente la boussole.
+Partout autour de toi|Haut-parleurs, moteurs électriques, éoliennes : ils ont besoin d’aimants. Ne les avale jamais, c’est très dangereux.
+# Comment vole un avion
+Quatre forces|Le poids tire vers le bas, la portance vers le haut. Le moteur pousse, l’air freine.
+L’aile|Par sa forme et son inclinaison, elle dévie l’air vers le bas. En retour, l’air la pousse vers le haut.
+La vitesse|Sans vitesse, pas de portance : il faut donc une longue piste.
+Une forme utile|Les avions de ligne volent vers 10 000 mètres. L’air plus mince freine moins.
+# L’intelligence artificielle
+Apprendre avec des exemples|On montre à un programme des millions d’images ou de textes. Il y repère des régularités.
+Elle ne comprend pas comme toi|Elle calcule la réponse la plus probable. Elle n’a ni expérience ni sentiments.
+Elle se trompe|Elle peut inventer une réponse avec assurance. Vérifie toujours avec une autre source.
+De quoi réfléchir|Elle consomme de l’énergie, et on peut fabriquer de fausses images avec elle. D’où l’importance de l’esprit critique.
+# Bach, Vivaldi et Chopin
+Bach|Organiste et maître de musique, il a eu 20 enfants. Plusieurs sont devenus compositeurs.
+Un trésor retrouvé|Après sa mort, en 1750, on l’oublie un peu. En 1829, Mendelssohn fait rejouer sa Passion selon saint Matthieu.
+Vivaldi|Ce prêtre roux de Venise enseignait le violon à des orphelines, qui formaient un orchestre célèbre.
+Les Quatre Saisons|Écoute bien : on y entend des oiseaux, un orage, un chien qui aboie et des pas sur la glace.
+Chopin|Né en Pologne, il compose presque uniquement pour le piano : valses, nocturnes, mazurkas.
+# Tchaïkovski
+Trois ballets|Le Lac des cygnes, La Belle au bois dormant et Casse-Noisette.
+Un son magique|Dans la danse de la fée Dragée, on entend un célesta, un instrument alors tout nouveau.
+Un échec, puis un triomphe|Le Lac des cygnes est mal accueilli en 1877. Une nouvelle chorégraphie le rend célèbre en 1895, après sa mort.
+De vrais canons|Son Ouverture 1812 prévoit des coups de canon.
+# L’opéra et le ballet
+L’opéra|Il naît en Italie vers 1600. L’histoire est chantée, avec un orchestre dans la fosse.
+Les voix|Soprano, mezzo et alto chez les femmes ; ténor, baryton et basse chez les hommes. Tout se chante sans micro.
+Le ballet|L’histoire est dansée. Les danseuses montent sur les pointes à partir du 19e siècle.
+Pour commencer|La Flûte enchantée, Carmen et Casse-Noisette sont faciles à aimer.
+# L’orchestre symphonique
+Quatre familles|Les cordes, les bois, les cuivres et les percussions : jusqu’à une centaine de musiciens.
+Le la du hautbois|Avant le concert, il donne la note, et tout le monde s’accorde.
+Le premier violon|Il aide à coordonner les cordes. Le chef lui serre la main au début et à la fin.
+Le chef|Sa baguette montre la mesure. Son autre main montre les nuances et les entrées.
+# Jazz, blues, rock et rap
+Le blues|Il naît chez les Noirs du sud des États-Unis, à la fin du 19e siècle. Il chante la tristesse et l’espoir.
+Le jazz|Il apparaît à La Nouvelle-Orléans, vers 1900. On y improvise. Louis Armstrong et Ella Fitzgerald en sont des stars.
+Le rock|Dans les années 1950, il mélange blues et country. Chuck Berry et Elvis Presley le font connaître.
+Le rap|Il naît à New York, dans les années 1970 : des paroles rythmées sur une musique, souvent faite d’extraits.
+# Michel-Ange et la sculpture
+Le David|Il le sculpte entre 1501 et 1504 dans un bloc de marbre abandonné. La statue dépasse 5 mètres.
+La chapelle Sixtine|Il peint le plafond en quatre ans environ, debout sur un échafaudage, la tête en arrière.
+Libérer la forme|Il disait voir la figure déjà présente dans la pierre.
+Architecte aussi|Il dessine la coupole de Saint-Pierre de Rome, terminée après sa mort.
+# Frida Kahlo
+Une peintre mexicaine|Elle naît en 1907 près de Mexico, dans une maison bleue devenue un musée.
+L’accident|À 18 ans, un accident de bus la blesse gravement. Elle commence à peindre dans son lit, avec un miroir.
+Se peindre|Environ un tiers de ses tableaux sont des autoportraits. Elle y montre sa douleur et sa force.
+Fière de son pays|Vêtements traditionnels, fleurs, singes et perroquets remplissent ses toiles.
+# Le musée du Louvre
+D’abord une forteresse|Philippe Auguste la fait construire vers 1190. On en voit encore les murs au sous-sol.
+Un palais, puis un musée|Il ouvre au public en août 1793, pendant la Révolution.
+La pyramide|L’architecte Ieoh Ming Pei la crée. Inaugurée en 1989, elle a d’abord fait polémique.
+Trois vedettes|La Joconde, la Vénus de Milo et la Victoire de Samothrace.
+Immense|Environ 35 000 œuvres sont exposées. Il faudrait des semaines pour tout voir.
+# William Shakespeare
+Stratford|Il naît dans cette petite ville anglaise en 1564 et fait carrière à Londres.
+Le Globe|Ce théâtre rond n’avait pas de toit au centre. Les plus pauvres regardaient debout.
+Ses pièces|Roméo et Juliette, Hamlet, Macbeth, Le Songe d’une nuit d’été : près de 40 en tout.
+Des garçons pour Juliette|Les femmes n’avaient pas le droit de jouer. De jeunes acteurs tenaient leurs rôles.
+# Jean de La Fontaine
+Un observateur|Il s’occupait des eaux et forêts à Château-Thierry, dans l’Aisne.
+Des emprunts|Beaucoup de ses fables viennent d’Ésope, un Grec, et de Pilpay, un auteur indien. Il les transforme en petites comédies.
+Critiquer sans danger|Le lion, c’est souvent le roi. Avec des animaux, il pouvait se moquer des puissants.
+En nombre|Il a publié plus de 240 fables, entre 1668 et 1694.
+# Les États-Unis
+Cinquante États|Le drapeau a 50 étoiles, une par État, et 13 bandes pour les premières colonies.
+Les premiers habitants|Les peuples amérindiens y vivaient depuis plus de 15 000 ans. Les colons leur ont pris leurs terres.
+L’indépendance|Elle est déclarée le 4 juillet 1776. C’est la fête nationale.
+Des paysages géants|Le Grand Canyon, les Rocheuses, les geysers de Yellowstone, les plages de Floride.
+# La Chine
+Très peuplée|Elle compte environ 1,4 milliard d’habitants. L’Inde l’a dépassée en 2023.
+De grandes inventions|Le papier, la boussole, la poudre et l’imprimerie y sont nés.
+Une écriture en caractères|Il faut en connaître environ 3 000 pour lire un journal.
+Le Nouvel An|Il tombe entre fin janvier et fin février. Chaque année porte le nom d’un animal.
+# L’Inde
+Le pays le plus peuplé|Il dépasse la Chine depuis 2023.
+Des langues par dizaines|L’hindi et l’anglais servent à l’administration, mais 22 langues sont reconnues par la Constitution.
+Le Gange|Pour les hindous, ce fleuve est sacré. Beaucoup viennent s’y baigner.
+La mousson|De juin à septembre, elle apporte l’essentiel de la pluie, dont dépendent les récoltes.
+# L’Australie
+Un pays-continent|Il est 14 fois plus grand que la France métropolitaine, mais deux fois et demie moins peuplé environ.
+Les Aborigènes|Ils y vivent depuis au moins 50 000 ans. Leurs peintures racontent le Temps du rêve.
+Des animaux uniques|Kangourous, koalas, ornithorynques : l’île est restée isolée très longtemps.
+Uluru|Ce grand rocher rouge est sacré pour les Anangu. On n’a plus le droit de l’escalader depuis 2019.
+# L’Islande
+Feu et glace|Le pays est posé entre deux plaques qui s’écartent. Il a des volcans et de grands glaciers.
+Se chauffer avec la Terre|L’eau chaude du sous-sol chauffe la plupart des maisons.
+Soleil de minuit|En juin, il ne fait presque pas nuit. En décembre, le jour dure à peine quelques heures.
+Drôles de noms|On porte souvent le prénom de son père ou de sa mère, suivi de « son » ou « dóttir », fils ou fille.
+# La Grèce
+Terre et mer|Le pays compte des milliers d’îles, mais environ 230 seulement sont habitées.
+L’Acropole|Le Parthénon, à Athènes, était dédié à la déesse Athéna. Il date du 5e siècle avant Jésus-Christ.
+Dans tes mots|Géographie, téléphone, bibliothèque, démocratie : tous viennent du grec.
+L’indépendance|Longtemps dirigée par l’Empire ottoman, elle se libère au 19e siècle.
+# Le Brésil
+Un géant|Il occupe presque la moitié de l’Amérique du Sud. On y parle portugais.
+Brasilia|Cette capitale moderne, construite en moins de cinq ans, a été inaugurée en 1960.
+Le carnaval|À Rio, des écoles de samba défilent avec des costumes préparés pendant des mois.
+Cinq étoiles|Son équipe masculine de football a gagné cinq Coupes du monde.
+# Londres
+Une ville romaine|Les Romains fondent Londinium vers l’an 47 ou 50.
+Le grand incendie|En 1666, il détruit une grande partie de la ville. On la reconstruit en brique et en pierre.
+Big Ben|C’est d’abord le nom de la grosse cloche, pas de la tour.
+Le métro|Ouvert en 1863, c’est le plus ancien du monde. On l’appelle le Tube.
+# New York
+La Nouvelle-Amsterdam|Les Hollandais la fondent au 17e siècle. Les Anglais la prennent et la rebaptisent en 1664.
+Cinq quartiers|Manhattan, Brooklyn, le Queens, le Bronx et Staten Island.
+La porte de l’Amérique|Plus de 12 millions d’immigrés sont passés par Ellis Island, entre 1892 et 1954.
+Vers le ciel|L’Empire State Building, terminé en 1931, a été le plus haut du monde pendant une quarantaine d’années.
+# Marseille
+La plus ancienne|Des marins grecs venus de Phocée la fondent vers 600 avant Jésus-Christ.
+Gyptis et Protis|La légende raconte qu’une princesse de la région choisit pour mari le chef des Grecs.
+La Marseillaise|Elle est née à Strasbourg, mais des volontaires marseillais l’ont chantée en montant à Paris en 1792.
+Les calanques|Ces petites vallées envahies par la mer forment un parc national depuis 2012.
+# Les échecs
+Venus d’Inde|Le jeu naît vers le 6e siècle, puis passe par la Perse et le monde arabe.
+Échec et mat|L’expression vient du persan et de l’arabe. On la traduit souvent par « le roi est mort ».
+Un nombre fou|Après quatre coups de chaque joueur, il existe déjà des milliards de parties possibles.
+Contre la machine|En 1997, l’ordinateur Deep Blue bat le champion du monde Garry Kasparov.
+# D’où vient le français
+Le latin d’abord|Après la conquête romaine, les Gaulois adoptent peu à peu le latin parlé.
+Quelques mots gaulois|Chêne, mouton, char, chemin… il en reste une centaine environ.
+Les Francs|Ils ont laissé « guerre », « jardin », « bleu » et le nom du pays.
+Le premier texte|Les Serments de Strasbourg, en 842, sont le plus ancien texte connu dans une langue qui deviendra le français.
+Des voyageurs|Algèbre, sucre et chiffre viennent de l’arabe, piano de l’italien, week-end de l’anglais.
 `;const nn=t=>String(t||'').toLowerCase().replace(/œ/g,'oe').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim(),M=new Map,N=[];
  for(const b of B.split(/\n# /).slice(1)){const [t,...L]=b.trim().split('\n'),n=t.split(';').map(s=>s.trim()),P=L.map(l=>{const i=l.indexOf('|');return [l.slice(0,i),l.slice(i+1)]});N.push(n);for(const k of n)M.set(nn(k),P)}
  const pour=c=>c&&M.get(nn(c.title))||[];
