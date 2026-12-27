@@ -6,6 +6,43 @@ const tessSound=(()=>{
  const root=new URL('./',location.href).href,base=root+'tess-local/',cacheName='tess-b3:'+root;
  const indicator=phase=>{if(typeof tessIndicator!=='undefined')tessIndicator.setSpeech(phase)};
  let worker=null,context=null,sequence=0,active=null,inFlight=null,pending=null,warmed=false;
+ // The bundled game vocabulary is already spoken at build time. No inference,
+ // model switch or cache-pack check is required to play a known word.
+ const gameBase=root+'lang-game-audio/',clipCache=new Map();let clipBytes=0,manifestPromise=null;
+ const nativeClips=new URL(root).origin==='https://appassets.androidplatform.net';
+ function gameManifest(){
+  if(!nativeClips)return Promise.resolve(null);
+  return manifestPromise??=Promise.resolve().then(()=>fetch(gameBase+'manifest.json')).then(r=>r.ok?r.json():null).then(m=>m?.version===1&&m.clips&&typeof m.clips==='object'?m.clips:null).catch(()=>null);
+ }
+ if(nativeClips)gameManifest(); // only the tiny authored index, never a microphone or network request
+ const clipKey=p=>JSON.stringify([p.locale,!!p.slow,String(p.text).normalize('NFC').trim().replace(/\s+/gu,' ')]);
+ async function decodedClip(name){
+  if(clipCache.has(name)){const hit=clipCache.get(name);clipCache.delete(name);clipCache.set(name,hit);return hit}
+  const r=await fetch(gameBase+name);if(!r.ok)throw Error('Clip absent');
+  const bytes=await r.arrayBuffer();if(bytes.byteLength>4*1024*1024)throw Error('Clip trop long');
+  const buffer=await context.decodeAudioData(bytes),size=buffer.length*buffer.numberOfChannels*4;
+  if(size<=8*1024*1024){
+   if(!clipCache.has(name)){clipCache.set(name,buffer);clipBytes+=size}
+   while(clipBytes>8*1024*1024||clipCache.size>64){const key=clipCache.keys().next().value,old=clipCache.get(key);clipBytes-=old.length*old.numberOfChannels*4;clipCache.delete(key)}
+  }
+  return buffer;
+ }
+ async function playGameClips(job){
+  if(!nativeClips||!context)return false;
+  const manifest=await gameManifest();
+  if(active!==job)return true;
+  if(!manifest)return false;
+  const parts=job.parts||[{locale:job.locale,slow:job.slow,text:job.text}];
+  const names=parts.map(p=>manifest[clipKey(p)]);
+  if(!names.length||names.some(n=>typeof n!=='string'||!/^([a-f0-9]{24})\.wav$/.test(n)))return false;
+  let buffers;
+  try{buffers=await Promise.all(names.map(decodedClip))}catch{return active!==job}
+  if(active!==job||document.hidden)return true;
+  // All segments are ready before starting: corrections/consignes stay ordered.
+  for(const buffer of buffers){if(active!==job)return true;playBuffer(job,buffer,'Voix du jeu · hors connexion')}
+  if(active===job){job.rendered=true;maybeEnd(job)}
+  return true;
+ }
  const notify=()=>document.dispatchEvent(new Event('tess-b3-change'));
  async function installed(){try{const c=await caches.open(cacheName);return !!(await c.match(base+'ready'))&&!!(await c.match(base+'voice.onnx'))}catch{return false}}
  async function install(file,progress=()=>{}){
@@ -41,11 +78,17 @@ const tessSound=(()=>{
   try{
    const input=new Float32Array(data.pcm);if(!input.length)return;
    const buffer=context.createBuffer(1,input.length,data.sampleRate);buffer.copyToChannel(input,0);
+   playBuffer(job,buffer,'Voix locale · hors connexion');
+  }catch{end(job,'La lecture audio a échoué.')}
+ }
+ function playBuffer(job,buffer,message){
+  if(active!==job)return;
+  try{
    const node=context.createBufferSource();node.buffer=buffer;
    const gain=context.createGain();gain.gain.value=.8;node.connect(gain);gain.connect(context.destination);
    node.playbackRate.value=1;const at=Math.max(context.currentTime+.012,job.endAt||0);job.endAt=at+buffer.duration;
    job.nodes.add(node);node.onended=()=>{job.nodes.delete(node);maybeEnd(job)};
-   node.start(at);if(!job.started){job.started=true;console.info('StitchVoice: première phrase prête après '+Math.round(performance.now()-job.startTime)+' ms');indicator('replying');job.status?.('Voix locale · hors connexion')}
+   node.start(at);if(!job.started){job.started=true;console.info('StitchVoice: première phrase prête après '+Math.round(performance.now()-job.startTime)+' ms');indicator('replying');job.status?.(message)}
   }catch{end(job,'La lecture audio a échoué.')}
  }
  // Précharge uniquement les modèles locaux déjà installés, sans requête de parole.
@@ -63,7 +106,7 @@ const tessSound=(()=>{
    if(job){if(d.error){end(job,'La voix B3 n’a pas pu lire ce message. Lis-le à l’écran.');worker?.terminate();worker=null;warmed=false}else{job.rendered=true;maybeEnd(job)}}
    dispatch();
   };
-  worker.onerror=()=>{worker?.terminate();worker=null;warmed=false;inFlight=null;const job=active;pending=null;if(job)end(job,'Moteur B3 indisponible. Réessaie après avoir rouvert le carnet.')};
+  worker.onerror=()=>{worker?.terminate();worker=null;warmed=false;const id=inFlight;inFlight=null;const job=active;const affected=job&&(job.id===id||pending===job);pending=null;if(affected)end(job,'Moteur B3 indisponible. Réessaie après avoir rouvert le carnet.')};
  }
  function prepare(){unlock();installed().then(ok=>{if(!ok||document.hidden)return;try{ensureWorker();if(!warmed){warmed=true;worker.postMessage({type:'warmup'})}}catch{}})}
  function dispatch(){
@@ -74,11 +117,13 @@ const tessSound=(()=>{
  }
  function speak(text,done,status,options={}){
   stop();unlock();const job={id:++sequence,locale:options.locale||'fr-FR',slow:!!options.slow,parts:options.parts,text:String(text||'').trim().slice(0,2000),done,status,nodes:new Set(),rendered:false,started:false,endAt:0,startTime:performance.now()};active=job;indicator('thinking');
-  installed().then(ok=>{
+  const synthesize=()=>installed().then(ok=>{
    if(active!==job)return;if(!ok){end(job,'Installe la voix B3 pour écouter Lilo.');return}
    if(!context){end(job,'Audio local indisponible.');return}
    status?.('Lilo prépare sa réponse…');pending=job;dispatch();
   });
+  if(options.gameClip===true)playGameClips(job).then(played=>{if(!played&&active===job)synthesize()}).catch(()=>{if(active===job&&!job.started)synthesize();else if(active===job)end(job,'La lecture audio a échoué.')});
+  else synthesize();
  }
  function setup(button,status){
   const update=()=>installed().then(ok=>{button.textContent=ok?'✓ Voix B3 installée':'Installer la voix B3';button.disabled=ok});

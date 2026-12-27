@@ -32,10 +32,10 @@ function languageVoiceOptions(locale,slow=false){
 // A generated question carries the exact visible foreign model in metadata.
 // Do not guess from the text and never reveal a concealed listening answer.
 function languageGameOptions(detail){
- if(!Array.isArray(detail?.parts))return languageVoiceOptions(detail?.langue,detail?.lent);
+ if(!Array.isArray(detail?.parts)){const options=languageVoiceOptions(detail?.langue,detail?.lent);return options?{...options,gameClip:true}:null}
  const valid=['fr-FR','en-GB','en-US','es-ES','es-MX'],parts=detail.parts;
  if(!parts.length||parts.length>5||parts.some(p=>!p||!valid.includes(p.locale)||typeof p.text!=='string'||!p.text.trim()||p.text.length>500))return null;
- return {parts:parts.map(p=>({text:p.text.trim(),locale:p.locale,slow:p.slow===true}))};
+ return {gameClip:true,parts:parts.map(p=>({text:p.text.trim(),locale:p.locale,slow:p.slow===true}))};
 }
 function languageSpeechParts(text,meta){
  text=String(text);const lang=meta?.lang,word=meta?.audio;

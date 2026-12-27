@@ -194,6 +194,11 @@ download_voice en-US en/en_US/amy/medium en_US-amy-medium
 download_voice es-ES es/es_ES/sharvard/medium es_ES-sharvard-medium
 download_voice es-MX es/es_MX/ald/medium es_MX-ald-medium
 printf '%s\n' 'Piper voice models: https://huggingface.co/rhasspy/piper-voices (v1.0.0), model cards in each locale directory. SIWIS French candidate (dataset CC-BY 4.0, model card included); female speaker F selected for sharvard.' > "$VOICE_ROOT/NOTICE.txt"
+# Fixed game pronunciations: pre-render on the build machine, never on a child's tap.
+python3 -m venv /tmp/lilo-game-voice
+/tmp/lilo-game-voice/bin/python -m pip install --disable-pip-version-check --only-binary=:all: piper-tts==1.6.1
+/tmp/lilo-game-voice/bin/python "$ROOT/tests-sherpa/make-game-audio.py" "$(pwd)/app/src/main/assets/carnet"
+node "$ROOT/tests-sherpa/test-game-audio.cjs" "$(pwd)/app/src/main/assets/carnet"
 for file in app/src/main/assets/carnet/*.js; do node --check "$file"; done
 node "$ROOT/tests-sherpa/test-remediation.cjs" "$(pwd)/app/src/main/assets/carnet"
 node "$ROOT/tests-sherpa/test-lilo-visuals.cjs" "$(pwd)/app/src/main/assets/carnet"
@@ -231,6 +236,11 @@ with zipfile.ZipFile(sys.argv[1]) as apk:
     assert "assets/sherpa-onnx-streaming-zipformer-fr-2023-04-14/lilo-wake-hotwords.txt" in apk.namelist(), "Missing wake hotwords in APK"
     assert not any(n.startswith('assets/estelle-') or 'liblilo_estelle.so' in n for n in apk.namelist()), 'Unexpected Estelle assets'
     assert apk.getinfo('assets/carnet/language-voices/fr-FR/voice.onnx').file_size > 10000000
+    import json
+    manifest=json.loads(apk.read('assets/carnet/lang-game-audio/manifest.json'))
+    assert manifest['version']==1 and len(manifest['clips'])>=200
+    assert all(apk.getinfo('assets/carnet/lang-game-audio/'+name).file_size>44 for name in manifest['clips'].values())
+
     assert apk.getinfo('assets/carnet/vikidia-fiches.json').file_size > 500000
     assert apk.getinfo('assets/carnet/vikidia-LICENCE.txt').file_size > 0
     assert b'globalThis.StitchVoice' not in apk.read('assets/carnet/tess-sound.js')
