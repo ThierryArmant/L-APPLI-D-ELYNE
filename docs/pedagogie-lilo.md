@@ -259,3 +259,4 @@ Contrôle : `node tests-sherpa/test-piano.cjs`. Rien n'a été essayé sur la ta
 - `python3 outils/ranger-images.py <dossier>` recadre, allège et inscrit les images reçues. Options `--type photo` et `--credit "…"`.
 - Images réalistes générées : animaux disparus seulement, signalées comme reconstitutions. Pour ce qui existe (animaux, monuments, personnes, planètes), de vraies photos libres, avec leur crédit.
 - À prévoir dans la compilation Android : copier le dossier `cartes`.
+- **Promenade dans l'album** : bloc « Je me promène dans l'album » sur les deux accueils (`lilo-home-v20.js`), recherche, carte surprise (`liloAlbum.surprise()`), et « À voir aussi » sur chaque carte, d'après les sujets cités dans son texte.
