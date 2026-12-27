@@ -724,7 +724,7 @@ const stitchKnowledge=(()=>{
   {"id":"savoir-histoire-la-resistance-et-le-maquis","g":"CM,6e,5e,4e,3e","s":"Histoire","title":"La Résistance et le maquis","rule":"Des femmes et des hommes risquent leur vie : journaux secrets, sabotages, faux papiers, évasions. Les maquisards se cachent dans les bois et les montagnes, comme au Vercors. Missak Manouchian, résistant arménien, est au Panthéon depuis 2024 ; l’historien Marc Bloch y est entré en 2026.","ex":"","qa":[["Comment appelle-t-on les résistants cachés dans les bois ?","les maquisards"]],"src":"Savoirs Lilo V16","alias":"resistance interieure|maquis|resistant|lucie aubrac|marc bloch|manouchian|affiche rouge|vercors|sabotage"},
   {"id":"savoir-histoire-la-ive-republique-et-la-reconstruction","g":"CM,6e,5e,4e,3e","s":"Histoire","title":"La IVe République et la reconstruction","rule":"Après la guerre, on reconstruit. La Sécurité sociale est créée en 1945, la IVe République en 1946. Pendant environ trente ans, l’économie grandit vite : on achète voitures, réfrigérateurs, télévisions. Ce sont les Trente Glorieuses.","ex":"","qa":[["En quelle année est créée la Sécurité sociale ?","1945"]],"src":"Savoirs Lilo V16","alias":"ive republique|quatrieme republique|reconstruction|securite sociale|trente glorieuses|plan marshall|baby boom|1946"},
   {"id":"savoir-histoire-la-construction-de-l-europe","g":"CM,6e,5e,4e,3e","s":"Histoire","title":"La construction de l’Europe","rule":"En 1950, Robert Schuman propose de mettre en commun charbon et acier. En 1957, six pays signent le traité de Rome. Celui de Maastricht, en 1992, crée l’Union européenne. Les pièces et billets en euros arrivent en 2002. Le Royaume-Uni quitte l’Union en 2020.","ex":"","qa":[["Combien de pays signent le traité de Rome ?","6"]],"src":"Savoirs Lilo V16","alias":"construction europeenne|traite de rome|robert schuman|jean monnet|traite de maastricht|euro 2002|brexit"},
-  {"id":"savoir-histoire-la-guerre-d-algerie","g":"CM,6e,5e,4e,3e","s":"Histoire","title":"La guerre d’Algérie","rule":"De 1954 à 1962, le FLN se bat pour l’indépendance de l’Algérie, colonie française. Attentats, torture et répression font beaucoup de victimes, surtout algériennes. Les accords d’Évian, en mars 1962, mettent fin aux combats. Des pieds-noirs et des harkis quittent alors le pays.","ex":"","qa":[["Quels accords mettent fin aux combats en 1962 ?","les accords d’Évian"]],"src":"Savoirs Lilo V16","alias":"guerre d algerie|fln|accords d evian|harkis|pieds noirs|1962|oas|torture algerie"},
+  {"id":"savoir-histoire-la-guerre-d-algerie","g":"CM,6e,5e,4e,3e","s":"Histoire","title":"La guerre d’Algérie","rule":"L’Algérie est colonisée par la France depuis 1830, et la plupart de ses habitants n’ont pas les mêmes droits que les Européens. De 1954 à 1962, le FLN se bat pour l’indépendance. La guerre fait des centaines de milliers de morts, surtout algériens. Les accords d’Évian, en mars 1962, ouvrent la voie à l’indépendance.","ex":"","qa":[["Quels accords sont signés en mars 1962 ?","les accords d’Évian"]],"src":"Savoirs Lilo V16","alias":"guerre d algerie|guerre d independance algerienne|guerre de liberation algerienne|revolution algerienne|setif|17 octobre 1961|fln|accords d evian|harkis|pieds noirs|1962|oas|torture algerie"},
   {"id":"savoir-histoire-mai-1968","g":"CM,6e,5e,4e,3e","s":"Histoire","title":"Mai 1968","rule":"En mai 1968, des étudiants manifestent à Paris, puis des millions de salariés font grève. On obtient des hausses de salaires et de nouveaux droits syndicaux. Les rapports entre jeunes et adultes, hommes et femmes, changent.","ex":"","qa":[["En quelle année ont lieu ces grandes grèves ?","1968"]],"src":"Savoirs Lilo V16","alias":"mai 68|mai 1968|paves|greve generale 1968"},
   {"id":"savoir-histoire-les-droits-conquis-par-les-femmes","g":"CM,6e,5e,4e,3e","s":"Histoire","title":"Les droits conquis par les femmes","rule":"Vote en 1944. Droit de travailler et d’ouvrir un compte sans l’accord du mari en 1965. Contraception autorisée en 1967. Interruption de grossesse en 1975, liberté inscrite dans la Constitution en 2024. L’égalité des salaires est dans la loi depuis 1972, mais pas encore dans les faits.","ex":"","qa":[["En quelle année une femme peut-elle ouvrir un compte sans l’accord de son mari ?","1965"]],"src":"Savoirs Lilo V16","alias":"droits des femmes|loi veil|contraception loi|compte en banque femme|simone de beauvoir|parite|gisele halimi"},
   {"id":"savoir-histoire-l-abolition-de-la-peine-de-mort","g":"CM,6e,5e,4e,3e","s":"Histoire","title":"L’abolition de la peine de mort","rule":"Robert Badinter, ministre de la Justice, la fait abolir en 1981, sous François Mitterrand. L’abolition est dans la Constitution depuis 2007. Badinter est entré au Panthéon en 2025.","ex":"","qa":[["Quel ministre fait abolir la peine de mort ?","Badinter"]],"src":"Savoirs Lilo V16","alias":"peine de mort|badinter|abolition de la peine de mort|derniere execution"},
@@ -1416,6 +1416,18 @@ const stitchKnowledge=(()=>{
   {"id":"savoir-culture-generale-la-petite-sirene","g":"CM,6e,5e,4e,3e","s":"Culture générale","title":"La Petite Sirène","rule":"La Petite Sirène est un conte du Danois Hans Christian Andersen, publié en 1837. Par amour pour un prince, une sirène échange sa voix contre des jambes. La fin est bien plus triste que dans le film de Disney. Sa statue est à Copenhague.","ex":"","qa":[["Qui a écrit La Petite Sirène ?","Andersen"]],"src":"Savoirs Lilo V16","alias":"petite sirene|ariel|andersen|hans christian andersen"},
   {"id":"savoir-culture-generale-la-reine-des-neiges","g":"CM,6e,5e,4e,3e","s":"Culture générale","title":"La Reine des neiges","rule":"C’est un film de Disney sorti en 2013. Il est librement inspiré d’un conte d’Andersen. Elsa a le pouvoir de créer la glace, et sa sœur Anna part la retrouver.","ex":"","qa":[["Comment s’appelle la sœur d’Elsa ?","Anna"]],"src":"Savoirs Lilo V16","alias":"reine des neiges|elsa et anna|olaf"},
   {"id":"savoir-culture-generale-les-super-heros","g":"CM,6e,5e,4e,3e","s":"Culture générale","title":"Les super-héros","rule":"Les super-héros sont nés dans les bandes dessinées américaines. Superman apparaît en 1938 et Batman en 1939. Spider-Man, créé en 1962 par Stan Lee et Steve Ditko, est un lycéen piqué par une araignée.","ex":"","qa":[["Quel super-héros est un lycéen piqué par une araignée ?","Spider-Man"]],"src":"Savoirs Lilo V16","alias":"super heros|superheros|spiderman|spider man|batman|iron man|avengers|marvel"},
+  {"id":"savoir-culture-generale-toutankhamon","g":"CM,6e,5e,4e,3e","s":"Culture générale","title":"Toutânkhamon","rule":"Toutânkhamon est un pharaon d’Égypte qui a régné très jeune, il y a environ 3 300 ans. Il est devenu célèbre grâce à son tombeau, découvert presque intact en 1922.","ex":"","qa":[["Qui a découvert le tombeau de Toutânkhamon ?","Howard Carter"]],"src":"Savoirs Lilo V16","alias":"toutankhamon|tombeau de toutankhamon|masque de toutankhamon"},
+  {"id":"savoir-culture-generale-les-gladiateurs","g":"CM,6e,5e,4e,3e","s":"Culture générale","title":"Les gladiateurs","rule":"Les gladiateurs étaient des combattants de la Rome antique. Ils s’affrontaient dans l’arène, devant des milliers de spectateurs, avec des armes différentes selon leur spécialité.","ex":"","qa":[["Où combattaient les gladiateurs ?","dans l’arène"]],"src":"Savoirs Lilo V16","alias":"gladiateur|gladiateurs|combats de gladiateurs|retiaire"},
+  {"id":"savoir-culture-generale-le-chateau-de-versailles","g":"CM,6e,5e,4e,3e","s":"Culture générale","title":"Le château de Versailles","rule":"Le château de Versailles, près de Paris, a été agrandi par Louis XIV pour y installer sa cour. Il est connu pour sa galerie des Glaces et ses immenses jardins.","ex":"","qa":[["Quel roi a installé la cour à Versailles ?","Louis XIV"]],"src":"Savoirs Lilo V16","alias":"chateau de versailles|versailles|galerie des glaces"},
+  {"id":"savoir-culture-generale-zeus","g":"CM,6e,5e,4e,3e","s":"Culture générale","title":"Zeus","rule":"Dans la mythologie grecque, Zeus est le roi des dieux et le maître du ciel et de la foudre. Il vit sur le mont Olympe.","ex":"","qa":[["Quelle est l’arme de Zeus ?","la foudre"]],"src":"Savoirs Lilo V16","alias":"zeus|jupiter dieu|roi des dieux"},
+  {"id":"savoir-culture-generale-hercule","g":"CM,6e,5e,4e,3e","s":"Culture générale","title":"Hercule","rule":"Hercule, Héraclès en grec, est un héros de la mythologie, fils de Zeus et d’une mortelle. Très fort, il doit accomplir douze travaux presque impossibles.","ex":"","qa":[["Combien de travaux Hercule doit-il accomplir ?","douze"]],"src":"Savoirs Lilo V16","alias":"hercule|heracles|douze travaux|travaux d hercule"},
+  {"id":"savoir-culture-generale-ulysse","g":"CM,6e,5e,4e,3e","s":"Culture générale","title":"Ulysse","rule":"Ulysse est le héros de l’Odyssée, un long poème attribué à Homère. Ce roi d’Ithaque, très rusé, met dix ans à rentrer chez lui après la guerre de Troie.","ex":"","qa":[["Quel poème raconte le retour d’Ulysse ?","l’Odyssée"]],"src":"Savoirs Lilo V16","alias":"ulysse|odyssee|l odyssee"},
+  {"id":"savoir-culture-generale-la-licorne","g":"CM,6e,5e,4e,3e","s":"Culture générale","title":"La licorne","rule":"La licorne est un animal imaginaire qui ressemble à un cheval blanc, avec une longue corne torsadée sur le front.","ex":"","qa":[["La licorne existe-t-elle vraiment ?","non"]],"src":"Savoirs Lilo V16","alias":"licorne|licornes"},
+  {"id":"savoir-culture-generale-le-dragon","g":"CM,6e,5e,4e,3e","s":"Culture générale","title":"Le dragon","rule":"Le dragon est une créature imaginaire présente dans les légendes du monde entier. En Europe, il crache du feu ; en Asie, il porte chance.","ex":"","qa":[["Dans quelle région du monde le dragon porte-t-il chance ?","en Asie"]],"src":"Savoirs Lilo V16","alias":"dragon|dragons"},
+  {"id":"savoir-culture-generale-le-minotaure","g":"CM,6e,5e,4e,3e","s":"Culture générale","title":"Le Minotaure","rule":"Dans la mythologie grecque, le Minotaure est un monstre à corps d’homme et tête de taureau, enfermé dans un labyrinthe en Crète. Thésée parvient à le tuer.","ex":"","qa":[["Qui a tué le Minotaure ?","Thésée"]],"src":"Savoirs Lilo V16","alias":"minotaure|thesee|labyrinthe du minotaure|fil d ariane"},
+  {"id":"savoir-culture-generale-rosa-parks","g":"CM,6e,5e,4e,3e","s":"Culture générale","title":"Rosa Parks","rule":"Rosa Parks est une couturière américaine. En 1955, elle refuse de céder sa place à un Blanc dans un bus. Son courage lance une grande lutte contre le racisme.","ex":"","qa":[["Dans quel lieu Rosa Parks a-t-elle refusé de céder sa place ?","dans un bus"]],"src":"Savoirs Lilo V16","alias":"rosa parks"},
+  {"id":"savoir-culture-generale-martin-luther-king","g":"CM,6e,5e,4e,3e","s":"Culture générale","title":"Martin Luther King","rule":"Martin Luther King est un pasteur américain. Dans les années 1950 et 1960, il lutte sans violence pour que les Noirs aient les mêmes droits que les Blancs.","ex":"","qa":[["Quel prix Martin Luther King a-t-il reçu en 1964 ?","le prix Nobel de la paix"]],"src":"Savoirs Lilo V16","alias":"martin luther king|luther king|i have a dream"},
+  {"id":"savoir-culture-generale-le-hip-hop","g":"CM,6e,5e,4e,3e","s":"Culture générale","title":"Le hip-hop","rule":"Le hip-hop est un mouvement artistique né dans les années 1970 à New York. Il réunit une musique, le rap, une danse, le breaking, et un art mural, le graffiti.","ex":"","qa":[["Dans quelle ville le hip-hop est-il né ?","New York"]],"src":"Savoirs Lilo V16","alias":"hip hop|hiphop|breakdance|culture hip hop"},
   {"id":"savoir-dinosaures-et-vie-ancienne-le-velociraptor","g":"CM,6e,5e,4e,3e","s":"Dinosaures et vie ancienne","title":"Le vélociraptor","rule":"Le vélociraptor mesurait environ deux mètres de long, mais il n’était pas plus haut qu’une dinde. Il portait des plumes et avait une grande griffe recourbée à chaque pied. Il vivait en Asie, il y a environ 75 millions d’années. Au cinéma, on l’a beaucoup agrandi.","ex":"","qa":[["Le vélociraptor était-il couvert de plumes ou d’écailles ?","de plumes"]],"src":"Savoirs Lilo V16","alias":"velociraptor|raptor|raptors"},
   {"id":"savoir-dinosaures-et-vie-ancienne-le-spinosaure","g":"CM,6e,5e,4e,3e","s":"Dinosaures et vie ancienne","title":"Le spinosaure","rule":"Le spinosaure pouvait atteindre 14 mètres : il était plus long que le tyrannosaure. Il portait une grande voile sur le dos. Son long museau de crocodile lui servait à attraper des poissons. Il vivait en Afrique du Nord, il y a environ 95 millions d’années.","ex":"","qa":[["Que mangeait surtout le spinosaure ?","des poissons"]],"src":"Savoirs Lilo V16","alias":"spinosaure|spinosaurus|dinosaure avec une voile"},
   {"id":"savoir-dinosaures-et-vie-ancienne-l-allosaure","g":"CM,6e,5e,4e,3e","s":"Dinosaures et vie ancienne","title":"L’allosaure","rule":"L’allosaure était un grand chasseur du Jurassique, environ 80 millions d’années avant le tyrannosaure. Il mesurait à peu près 9 mètres. Il avait trois doigts griffus à chaque main et deux petites crêtes au-dessus des yeux. On a trouvé beaucoup de ses os aux États-Unis.","ex":"","qa":[["L’allosaure a-t-il pu rencontrer le tyrannosaure ?","non"]],"src":"Savoirs Lilo V16","alias":"allosaure|allosaurus"},
@@ -1604,7 +1616,7 @@ const stitchKnowledge=(()=>{
  const words=v=>[...new Set(norm(v).split(' ').filter(x=>x&&!stops.has(x)).map(stem))];
  const entries=cards.map(c=>({c,title:norm(c.title),alias:norm(c.alias),tokens:words(c.title+' '+c.alias)}));
  const qa=new Map();
- for(const c of cards)for(const [q,a] of c.qa){if(q&&a){const key=strip(q);const rows=qa.get(key)||[];rows.push({c,a});qa.set(key,rows)}}
+ for(const c of cards.filter(c=>c.s!=='Allemand'))for(const [q,a] of c.qa){if(q&&a){const key=strip(q);const rows=qa.get(key)||[];rows.push({c,a});qa.set(key,rows)}}
 
  // Identifiants stables : lisibles, dérivés du niveau, de la matière et du titre ; suffixe pour les homonymes.
  {const vus=new Map();for(const c of cards){const b=[c.g.replace(/,/g,'-'),c.s,c.title].map(v=>norm(v).replace(/ /g,'-')).join('-').slice(0,110);const n=(vus.get(b)||0)+1;vus.set(b,n);c.id=n===1?b:b+'-'+n}}
@@ -1665,7 +1677,7 @@ const stitchKnowledge=(()=>{
   if(!tokens.length)return null;
   let candidates=[];
   for(const entry of entries){
-   if(entry.c.conjugation)continue;
+   if(entry.c.conjugation||entry.c.s==='Allemand')continue;
    const overlap=entry.tokens.filter(t=>qt.has(t));
    if(!overlap.length)continue;
    const explicit=contains(q,entry.title)||entry.alias&&contains(q,entry.alias);
@@ -1702,7 +1714,7 @@ const stitchKnowledge=(()=>{
  // Recherches telles que les enfants les tapent : « dauphin », « cherche les loups sur Vikidia », « je veux des infos sur le judo ».
  const SING=v=>v.split(' ').map(w=>/^(?:chevaux|animaux|journaux|hopitaux|cristaux|metaux|canaux|tribunaux|generaux|vegetaux|mineraux|coraux|bocaux)$/.test(w)?({coraux:'corail'}[w]||w.replace(/aux$/,'al')):w.length>3?w.replace(/[sx]$/,''):w).join(' ');
  const ARTS=v=>v.replace(/^(?:(?:le|la|les|l|un|une|des|du|de|d|sur|mon|ma|mes)\s+)+(?=\S)/,'');
- let NOMS=null;const nomsFiches=()=>{if(!NOMS){NOMS=new Map;const met=(k,c)=>{if(k&&k.length>1&&!NOMS.has(k))NOMS.set(k,c)};for(const c of cards)met(ARTS(norm(c.title)),c);for(const c of cards)met(SING(ARTS(norm(c.title))),c);for(const c of cards)for(const a of String(c.alias||'').split('|'))met(SING(ARTS(norm(a))),c)}return NOMS};
+ let NOMS=null;const nomsFiches=()=>{if(!NOMS){NOMS=new Map;const met=(k,c)=>{if(c.s!=='Allemand'&&k&&k.length>1&&!NOMS.has(k))NOMS.set(k,c)};for(const c of cards)met(ARTS(norm(c.title)),c);for(const c of cards)met(SING(ARTS(norm(c.title))),c);for(const c of cards)for(const a of String(c.alias||'').split('|'))met(SING(ARTS(norm(a))),c)}return NOMS};
  // Mots seuls qui commandent l'appli, ou qui répondent à une question : on n'y touche pas.
  const MOTS_APPLI=/^(?:oui|non|stop|pause|aide|merci|bonjour|bonsoir|salut|encore|suivante?|precedente?|retour|accueil|menu|quitter|fermer|lecture|lectures|lire|livre|livres|histoire|histoires|devoirs?|agenda|musiques?|chansons?|chanson|album|albums|artistes?|titres?|favoris|radio|playlist|volume|son|jeux?|jouer|jeu|dictees?|exercices?|lecons?|maths?|mathematiques|francais|anglais|espagnol|allemand|sciences?|geographie|histoire geo|svt|emc|eps|physique|chimie|technologie|sport|arts?|arts plastiques|calcul|tables?|multiplications?|carnet|journal|famille|dodo|veille|silence|calme|triste|joyeux|energie|relax|cartes?|videos?|films?|dessins?|dessin anime|college|primaire|reglages?|parents?|micro|voix|[a-z]|\d+)$/;
  // Une fiche qui porte exactement ce nom passe avant une fiche qui en parle seulement : « les loups » ouvre « Le loup ».
@@ -1733,7 +1745,7 @@ const stitchKnowledge=(()=>{
   if(/^quelle? (?:heure|date|jour|temps) (?:est|il est|on est|sommes|fait|fera)\b/.test(q))return out;
   for(const i of candidatsParTitre(qt)){
    const e=index[i];
-   if(seulementNeuf&&!e.neuf)continue;
+   if(e.c.s==='Allemand'||seulementNeuf&&!e.neuf)continue;
    const n=note(e,q,qt,qw);
    if(!(n.titre>=0.6||n.titre>=0.4&&n.corps>=0.85))continue;
    const ok=!grade||gmatch(e.c,grade);
@@ -1772,7 +1784,7 @@ const stitchKnowledge=(()=>{
   return out;
  }
  // Les fiches V16 rejoignent les questions-réponses exactes et les statistiques, sans changer l'ordre des 530 premières.
- for(const c of savoirs){for(const [k,a] of c.qa){const key=strip(k);if(!qa.has(key))qa.set(key,[{c,a}])}}
+ for(const c of savoirs.filter(c=>c.s!=='Allemand')){for(const [k,a] of c.qa){const key=strip(k);if(!qa.has(key))qa.set(key,[{c,a}])}}
  cards.push(...savoirs);
  for(const c of cards)if(Object.prototype.hasOwnProperty.call(recits,c.title))c.recit=recits[c.title];
 
@@ -1857,7 +1869,7 @@ const stitchKnowledge=(()=>{
    if(pendingReview&&reviewFollow(q)){
     const r=pendingReview;pendingReview=null;
     if(/exercice|entrainement/.test(q))return {text:'On va travailler '+r.topic+'.',studyText:'je veux travailler '+r.topic};
-    const c=cards.find(x=>gmatch(x,grade)&&norm(x.title)===norm(r.topic))||find(r.topic,grade,r.subject);
+    const c=cards.find(x=>x.s!=='Allemand'&&gmatch(x,grade)&&norm(x.title)===norm(r.topic))||find(r.topic,grade,r.subject);
     if(c){last=c;return {text:c.rule+(c.ex&&c.ex.length<260?' Par exemple : '+c.ex:''),card:c}}
     return {text:'Je peux ouvrir la leçon de ton carnet sur '+r.topic+'.',studyText:'ouvre la leçon '+r.topic};
    }
@@ -1931,13 +1943,17 @@ const stitchKnowledge=(()=>{
    return {text:((!c.id.startsWith('savoir-')&&/^(?:qui |quand |pourquoi |combien |comment )/.test(q)&&!contains(q,norm(c.title)))?'Je peux te rappeler cette notion. ':'')+dire(c,q),card:c};
   }
   function accepts(raw,grade,profile){
+   if(typeof liloLongs!=='undefined'&&!quiz&&last&&owner===profile&&liloLongs.demande(raw))return true;
    raw=relance(raw);if(besoin(strip(raw)))return true;if(proposee&&owner===profile&&(OUI.test(strip(raw))||NON.test(strip(raw))))return true;
    if(typeof stitchDialogue==='undefined')return false;
    const context=owner===profile&&lastGrade===grade&&(last||quiz||pendingReview);
    return !!(context&&(stitchDialogue.intent(raw)||stitchDialogue.contextual(raw))||stitchDialogue.schoolQuestion(raw));
   }
   let suivi='',demandee='',proposee=null;const OUI=/^(?:oui|ouais|ok|d accord|vas y|je veux bien|avec plaisir)(?: (?:lilo|merci|s il te plait|stp|raconte|vas y|je veux bien))*$/,NON=/^(?:non|nan|pas maintenant)(?: (?:merci|lilo|pas ca))*$/;
+  let plusT='',plusN=0;
   function answer(raw,grade='CM2',profile='default'){
+   // « Dis-m’en plus » : la partie suivante du dernier sujet.
+   if(typeof liloLongs!=='undefined'&&!quiz&&liloLongs.demande(raw)&&last&&owner===profile){const P=liloLongs.pour(last);if(plusT!==last.title){plusT=last.title;plusN=0}if(!P.length)return {text:'C’est tout ce que je sais pour l’instant sur « '+last.title+' ». Tu peux chercher un sujet voisin dans l’album.',card:last};if(plusN>=P.length){plusN=0;return {text:'Je t’ai tout raconté sur ce sujet ! Veux-tu un autre sujet ?',card:last,suite:true}}const [t,x]=P[plusN++];return {text:t+(/[?!.…»]$/.test(t)?' ':'. ')+x,card:last,suite:true}}
    const r0=relance(raw),R=besoin(strip(r0))?null:recherche(r0);if(!R||quiz&&owner===profile&&!/\b(?:vikidia|cherche)\b/.test(strip(raw)))return repond(raw,grade,profile);
    if(R.vide)return {text:'Quel sujet veux-tu chercher ? Écris par exemple : le dauphin.',sansFiche:true};
    const f=liloVikidia.sujet(R.q)?liloVikidia.proche(R.s):null,r=repond(R.q,grade,profile);if(r&&(r.card||r.reserve||r.besoin||r.calcul||r.jeu||proposee))return r;
@@ -2013,7 +2029,7 @@ const stitchKnowledge=(()=>{
   if(!host||typeof document==='undefined')return;
   host.replaceChildren();host.hidden=true;if(!res)return;
   // Grande image réaliste de la carte, quand elle existe.
-  if(res.card&&!res.quiz&&typeof liloAlbum!=='undefined'&&liloAlbum.charge){const cle=host._photo={};liloAlbum.charge().then(()=>{if(host._photo!==cle)return;const p=liloAlbum.photo(res.card,true);if(!p)return;p.style.maxWidth='640px';p.style.margin='0 auto 10px';host.hidden=false;if(p.legende){const a=el('small',p.legende);a.style.cssText='display:block;max-width:640px;margin:0 auto 10px;color:#5b6078;font-size:12px;overflow-wrap:anywhere';host.prepend(p,a)}else host.prepend(p)})}else host._photo=null;
+  if(res.card&&!res.quiz&&typeof liloAlbum!=='undefined'&&liloAlbum.charge){const cle=host._photo={};liloAlbum.charge().then(()=>{if(host._photo!==cle)return;const p=liloAlbum.photo(res.card,true);if(!p)return;p.style.maxWidth='640px';p.style.margin='0 auto 10px';host.hidden=false;if(p.legende){const a=el('small',p.legende);a.style.cssText='display:block;max-width:640px;margin:0 auto 10px;color:#5b6078;font-size:12px;overflow-wrap:anywhere';host.prepend(p,a)}else host.prepend(p);if(p.dataset.type!=='reconstitution'&&liloAlbum.photoSuffit(res.card))for(const n of [...host.children])if(n!==p&&(n.matches('svg,img')||n.matches('button')&&/Voir en grand/.test(n.textContent)))n.remove()})}else host._photo=null;
   const jeu=typeof liloJeux!=='undefined'&&!res.quiz&&(res.jeu||liloCartes.pourFiche(res.card)||liloJeux.pourFiche(res.card));
   // Vikidia : l'article entier à lire, avec sa source, qu'il y ait une image ou non.
   if(res.card?.s==='Vikidia'&&!res.quiz){host.hidden=false;const a=el('div');a.dataset.vikidia='1';a.style.cssText='max-width:640px;margin:10px auto;padding:14px 18px;border-radius:16px;background:#fff;color:#1d2145;text-align:left;box-shadow:0 2px 10px rgba(20,30,60,.12)';const t=el('h3',res.card.title),s=el('small',res.card.src);t.style.cssText='margin:0 0 8px;font:800 22px system-ui,sans-serif;color:#1d2145';s.style.cssText='display:block;margin-top:10px;color:#5b6078';a.append(t);for(const p of String(res.card.rule).split(/(?<=[.!?…])\s+(?=[A-ZÀ-ÝŒ«])/).reduce((L,x)=>{const d=L.length-1;if(d>=0&&(L[d]+x).length<190)L[d]+=' '+x;else L.push(x);return L},[])){const q=el('p',p);q.style.cssText='margin:0 0 8px;font:500 19px/1.55 system-ui,sans-serif';a.append(q)}a.append(s);host.append(a)}
@@ -2041,6 +2057,8 @@ const stitchKnowledge=(()=>{
   }
   if(res.card?.visual&&!res.quiz){host.hidden=false;art(res.card.visual,host)}
   illustrer();
+  if(typeof liloLongs!=='undefined'&&res.card&&!res.quiz){const b=liloLongs.bloc(res.card,{ouvert:!!res.suite});if(b){host.hidden=false;const im=host.querySelector('svg,img,picture');let pos=im;while(pos&&pos.parentNode!==host)pos=pos.parentNode;pos?pos.after(b):host.prepend(b)}}
+  if(typeof liloLivret!=='undefined'&&res.card&&!res.quiz){const v=liloLivret.vitrine(res.card);if(v){host.hidden=false;v.addEventListener('photos',()=>{for(const n of [...host.children])if(n!==v&&(n.matches('svg,img')||n.matches('button')&&/Voir en grand/.test(n.textContent)))n.remove()});host.prepend(v)}}
  }
  return {createMemory,progress,createSession,fiches:()=>cards,find,search,besoin:raw=>!!besoin(strip(raw)),show,isRequest:raw=>{const q=strip(relance(raw));return !!recherche(relance(raw))||!!jeuCarte(q)||typeof liloOutils!=='undefined'&&(!!liloOutils.demande(raw)||liloGeo.demande(raw)!==null)||typeof liloSuites!=='undefined'&&(!!liloSuites.lire(q)||liloSuites.vague(q))||!!calcule(raw)?.texte||isQuestion(q)&&!nav(q)},stats:()=>({cards:cards.length,questions:cards.reduce((n,c)=>n+c.qa.length+(c.quiz?.length||0),0),verbs:cards.filter(c=>c.conjugation).length,subjects:[...new Set(cards.map(c=>c.s))]})};
 })();
@@ -2474,7 +2492,7 @@ const liloDessins=(()=>{
   'Angles et droites parallèles':angles,'Tracer une perpendiculaire ou une parallèle':angles,'Droites parallèles et perpendiculaires':angles,'L’inégalité triangulaire':triangles,'Démontrer en géométrie':()=>cartementale('Démontrer',['1 On sait que…','2 Or…','3 Donc…','les données','la propriété','la conclusion'],'📐'),'Priorités opératoires':()=>duo([['1er','( )  les parenthèses'],['2e','²  les puissances'],['3e','×  et  ÷'],['4e','+  et  −','2 + 3 × 4 = 14']],'Dans quel ordre ?'),'Doubles et moitiés':()=>duo([['double','× 2','45 → 90'],['triple','× 3','20 → 60'],['moitié','÷ 2','70 → 35'],['quart','÷ 4','80 → 20']]),'Fractions : quatre opérations':()=>duo([['+  −','même dénominateur','1/4 + 2/4 = 3/4'],['×','haut × haut, bas × bas','2/3 × 4/5 = 8/15'],['÷','× par l’inverse','2/3 ÷ 4/5 = 2/3 × 5/4']]),'Multiplier et diviser des fractions':()=>duo([['×','haut × haut, bas × bas','2/3 × 4/5 = 8/15'],['÷','× par l’inverse','2/3 ÷ 4/5 = 2/3 × 5/4']]),'Le vocabulaire des opérations':()=>duo([['+','la somme','des termes'],['−','la différence','des termes'],['×','le produit','des facteurs'],['÷','le quotient','dividende et diviseur']]),'Distance, vitesse, temps':()=>duo([['vitesse','distance ÷ temps','150 km ÷ 2 h = 75 km/h'],['distance','vitesse × temps','75 × 2 = 150 km'],['temps','distance ÷ vitesse','150 ÷ 75 = 2 h']]),'Vitesse moyenne':()=>duo([['vitesse','distance ÷ temps','150 km ÷ 2 h = 75 km/h'],['distance','vitesse × temps','75 × 2 = 150 km'],['temps','distance ÷ vitesse','150 ÷ 75 = 2 h']]),'Le pluriel des noms':()=>duo([['+ s','un chat → des chats'],['+ x','un gâteau → des gâteaux'],['-aux','un cheval → des chevaux'],['pareil','un nez → des nez']]),'Pluriel des noms en AL':()=>duo([['-aux','un cheval → des chevaux','la règle'],['-als','des bals, des festivals','les exceptions']]),'Pluriel des noms en OU':()=>duo([['-ous','un clou → des clous','la règle'],['-oux','bijou, caillou, chou, genou','hibou, joujou, pou']]),'Le féminin des noms et des adjectifs':()=>duo([['+ e','grand → grande'],['-euse','heureux → heureuse'],['-ive','sportif → sportive'],['-ère','boulanger → boulangère']]),'L’impératif':()=>duo([['tu','Mange !','pas de s'],['nous','Mangeons !'],['vous','Mangez !']]),'Le subjonctif : quand l’employer':()=>duo([['il faut que','tu viennes'],['je veux que','tu fasses','astuce : dis « fasse »'],['bien que','il soit tard']]),'Subjonctif présent':()=>duo([['il faut que','je chante, tu chantes'],['il faut que','nous chantions'],['il faut que','ils chantent']]),'Conditionnel présent':()=>duo([['radical','chanter','du futur'],['+ fin','-ais, -ais, -ait, -ions, -iez, -aient','de l’imparfait'],['=','je chanterais']]),'Les types et formes de phrases':()=>duo([['.','Il pleut.','déclarative : je raconte'],['?','Pleut-il ?','interrogative : je demande'],['!','Ferme la porte !','injonctive : j’ordonne']]),'Phrase interrogative et négation':()=>duo([['?','Viens-tu ?','je demande'],['ne… pas','Tu ne viens pas.','je nie']]),'Poser une question correctement':()=>duo([['familier','Tu viens ?'],['courant','Est-ce que tu viens ?'],['soutenu','Viens-tu ?']]),'Les registres de langue':()=>duo([['familier','une bagnole','avec les copains'],['courant','une voiture','partout'],['soutenu','une automobile','à l’écrit']]),'Synonymes antonymes':()=>duo([['synonymes','beau = joli','même sens'],['antonymes','grand ≠ petit','sens contraire']]),'Le contraire d’un mot':()=>duo([['rapide','lent'],['possible','impossible','avec un préfixe'],['heureux','malheureux']]),'Préfixe radical suffixe':()=>phrase([['im','det','préfixe'],['prévis','nom','radical'],['ible','verbe','suffixe']],'Un mot en morceaux','qu’on ne peut pas prévoir'),'Radical et terminaison du verbe':()=>phrase([['chant','sujet','radical'],['er','det','futur'],['i','adj','imparfait'],['ons','verbe','nous']],'nous chanterions'),'Familles de mots, sens propre et figuré':()=>cartementale('terre',['terrain','terrasse','enterrer','atterrir','souterrain','territoire'],'🌍'),'Nom commun et nom propre':()=>duo([['commun','une ville, un chien','minuscule'],['propre','Paris, Léa, la Loire','Majuscule']]),'Pronom personnel':()=>phrase([['Léa','sujet','nom'],['→','autre',''],['elle','det','pronom']],'Le pronom remplace le nom','Léa dort. Elle dort.'),'Passé composé':()=>phrase([['j’','autre',''],['ai','det','auxiliaire'],['mangé','verbe','participe passé']],'Deux mots pour un temps'),'Participe passé avec être':()=>phrase([['Elles','sujet','féminin pluriel'],['sont','det','être'],['parties','verbe','-es']],'Avec être : accord avec le sujet'),'Participe passé avec avoir':()=>duo([['COD après','J’ai mangé les pommes.','pas d’accord'],['COD avant','Les pommes que j’ai mangées','accord : -es']]),'Les accents':()=>duo([['é','école','accent aigu'],['è','mère','accent grave'],['ê','fête','circonflexe'],['ç','leçon','cédille']]),'La ponctuation':()=>duo([['.','fin de phrase'],[',','petite pause'],[':','j’annonce'],['« »','quelqu’un parle']]),'Les mots interrogatifs en anglais':()=>vocab([['👤','who','qui'],['📦','what','quoi'],['📍','where','où'],['🕒','when','quand'],['🤔','why','pourquoi'],['🛠️','how','comment'],['🔀','which','lequel'],['🔢','how many','combien']],'Questions'),'Saluer en espagnol':()=>vocab([['👋','hola','salut'],['🌅','buenos días','bonjour'],['🌇','buenas tardes','bon après-midi'],['🌙','buenas noches','bonne nuit'],['🚪','adiós','au revoir'],['🙏','gracias','merci'],['😊','por favor','s’il te plaît'],['🤗','¿qué tal?','ça va ?']],'¡Hola!'),'Saluer et se présenter en allemand':()=>vocab([['👋','hallo','salut'],['🌅','guten Morgen','bonjour'],['🚪','tschüss','au revoir'],['🙏','danke','merci'],['😊','bitte','s’il te plaît'],['🙋','ich heiße','je m’appelle'],['✅','ja','oui'],['❌','nein','non']],'Hallo!'),'Les nombres en espagnol':()=>vocab([['1️⃣','uno','un'],['2️⃣','dos','deux'],['3️⃣','tres','trois'],['4️⃣','cuatro','quatre'],['5️⃣','cinco','cinq'],['6️⃣','seis','six'],['7️⃣','siete','sept'],['8️⃣','ocho','huit']],'Los números'),'Les nombres et les couleurs en allemand':()=>vocab([['1️⃣','eins','un'],['2️⃣','zwei','deux'],['3️⃣','drei','trois'],['4️⃣','vier','quatre'],['🔴','rot','rouge'],['🔵','blau','bleu'],['🟢','grün','vert'],['🟡','gelb','jaune']],'Zahlen und Farben'),'Nombres, âge et quantités':()=>vocab([['1️⃣','one','un'],['2️⃣','two','deux'],['3️⃣','three','trois'],['4️⃣','four','quatre'],['5️⃣','five','cinq'],['6️⃣','six','six'],['7️⃣','seven','sept'],['8️⃣','eight','huit']],'Numbers'),
   'Animaux et mots courants en anglais':()=>vocab([['🐱','cat','chat'],['🐶','dog','chien'],['🐴','horse','cheval'],['🐦','bird','oiseau'],['🐟','fish','poisson'],['🏠','house','maison'],['🏫','school','école'],['📖','book','livre']],'Mots en anglais'),'Animaux et nature':()=>vocab([['🐱','cat','chat'],['🐶','dog','chien'],['🐮','cow','vache'],['🐷','pig','cochon'],['🌳','tree','arbre'],['🌸','flower','fleur'],['☀️','sun','soleil'],['🌧️','rain','pluie']],'Animals and nature'),'Aliments, boissons et goûts':()=>vocab([['🍎','apple','pomme'],['🍞','bread','pain'],['🧀','cheese','fromage'],['🥛','milk','lait'],['🥕','carrot','carotte'],['🍗','chicken','poulet'],['💧','water','eau'],['🍰','cake','gâteau']],'Food'),'Couleurs et formes':()=>vocab([['🔴','red','rouge'],['🔵','blue','bleu'],['🟢','green','vert'],['🟡','yellow','jaune'],['⚫','black','noir'],['⚪','white','blanc'],['🟠','orange','orange'],['🟣','purple','violet']],'Colours'),'Jours, mois et couleurs en espagnol':()=>vocab([['🔴','rojo','rouge'],['🔵','azul','bleu'],['🟢','verde','vert'],['🟡','amarillo','jaune'],['⚫','negro','noir'],['⚪','blanco','blanc'],['🟠','naranja','orange'],['🟣','morado','violet']],'Los colores'),'La famille et la maison en espagnol':()=>vocab([['👩','madre','mère'],['👨','padre','père'],['👧','hermana','sœur'],['👦','hermano','frère'],['👵','abuela','grand-mère'],['👴','abuelo','grand-père'],['🏠','casa','maison'],['🛏️','dormitorio','chambre']],'La familia'),'Famille et personnes':()=>vocab([['👩','mother','mère'],['👨','father','père'],['👧','sister','sœur'],['👦','brother','frère'],['👵','grandmother','grand-mère'],['👴','grandfather','grand-père'],['👶','baby','bébé'],['🧑‍🤝‍🧑','friends','amis']],'Family'),'Les prépositions en anglais':()=>vocab([['📦','in','dans'],['🔝','on','sur'],['⬇️','under','sous'],['➡️','next to','à côté'],['🔙','behind','derrière'],['↔️','between','entre'],['⬆️','above','au-dessus'],['🧭','near','près']],'Où est-ce ?')};
  const SAISI=/^\d{4}|siecles?|siècles?/;
- const EMO={"Le renard":"🦊","Le koala":"🐨","Le kangourou":"🦘","Le hérisson":"🦔","L’éléphant":"🐘","Le lion":"🦁","Le tigre":"🐅","L’ours brun":"🐻","L’ours polaire":"🐻‍❄️","Le panda géant":"🐼","Le loup":"🐺","Les singes":"🐒","Le cheval":"🐎","La vache":"🐄","Le cochon":"🐖","Le mouton":"🐑","Le lapin et le lièvre":"🐇","L’écureuil":"🐿️","Le cerf":"🦌","Le sanglier":"🐗","Le castor":"🦫","La loutre":"🦦","Le blaireau":"🦡","Le paresseux":"🦥","L’ornithorynque":"🦆","Le chameau et le dromadaire":"🐪","Le rhinocéros":"🦏","L’hippopotame":"🦛","Le dauphin":"🐬","L’orque et le cachalot":"🐋","Le phoque et l’otarie":"🦭","La tortue":"🐢","Les serpents":"🐍","La grenouille":"🐸","Le lézard et le gecko":"🦎","La chouette et le hibou":"🦉","L’aigle royal":"🦅","Le manchot empereur":"🐧","Le paon":"🦚","La poule et le coq":"🐔","Le perroquet":"🦜","Le rouge-gorge et la mésange":"🐦","L’hippocampe":"🐟","Le saumon":"🐠","La méduse":"🪼","Le corail":"🪸","Le crabe":"🦀","L’escargot":"🐌","La coccinelle":"🐞","Le grillon, la cigale et la sauterelle":"🦗","La mouche et la libellule":"🪰","Le ver de terre":"🪱","Le scorpion":"🦂","Le rat et la souris":"🐀","Le hamster et le cochon d’Inde":"🐹","Les animaux de la ferme":"🦃","La chèvre et le bouquetin":"🐐","Le lama":"🦙","Le léopard, la panthère et le jaguar":"🐆","Le raton laveur et la mouffette":"🦝","Les félins":"🐾","Le chat":"🐈","Le chien":"🐕","Le chêne et les arbres de France":"🌳","Le tournesol":"🌻","Les parties d’une fleur":"🌹","Le cactus":"🌵","Les champignons":"🍄","Les plantes carnivores":"🪴","Le blé et les céréales":"🌾","Les animaux disparus":"🦣","La forêt":"🌲","Prédateur et proie":"🔗","Les articulations":"💪","L’oreille et l’audition":"👂","Le goût et l’odorat":"👅","Le pouls":"🫀","Les reins et l’urine":"🫘","Le foie":"🟤","Pourquoi on ressemble à ses parents":"🧬","Le rhume et la grippe":"🤧","Les allergies":"🌸","Se brosser les dents":"🦷","Bien dormir":"😴","Le soleil et la peau":"☀️","Les vitamines":"🍊","Pourquoi on saigne":"🩸","Les émotions":"🧠","Le handicap":"♿","Les empreintes digitales":"🤲","Comment on grandit":"📏","L’or":"🥇","Le fer et l’acier":"🔩","L’argent, le cuivre et l’aluminium":"🪙","L’hydrogène et l’hélium":"🎈","L’air et l’oxygène":"💨","Le carbone et le diamant":"✏️","Le sel":"🧂","Le tableau périodique":"📊","L’eau, H₂O":"💧","La température et le thermomètre":"🌡️","La loupe et le microscope":"🔍","Le miroir et le reflet":"🪞","La boussole":"🧲","Les centrales électriques":"☢️","L’horloge et la montre":"⏰","L’invention de l’écriture":"📜","La voiture":"🚗","La radio":"📻","Les satellites artificiels":"🛰️","Les robots":"🤖","Un programme informatique":"💻","Les engrenages, le levier et la poulie":"🚲","Les ponts":"🌉","Le textile : coton, laine et soie":"🧵","Le verre":"🪟","Le téléphone portable":"🔋","Couleurs chaudes et froides":"🔥","La Joconde":"🖼️","Michel-Ange et la sculpture":"🗿","Le musée du Louvre":"🏛️","L’art abstrait":"🟦","Frida Kahlo":"🌸","La perspective":"📐","Les notes de musique":"🎼","Le rythme : noire, blanche, croche":"⏱️","Le piano":"🎹","La voix":"🎤","L’orchestre symphonique":"🎶","L’opéra et le ballet":"🎭","Bach, Vivaldi et Chopin":"🎵","Voter":"🗳️","La justice":"🧑‍⚖️","La laïcité":"🤝","Le harcèlement":"🚫","L’égalité filles-garçons":"👧","Le racisme et les discriminations":"🌈","Le conseil d’élèves et le délégué":"🏫","Le développement durable au quotidien":"🌍","Le gaspillage alimentaire":"🍎","Les réseaux sociaux":"📱","Le journal et le journaliste":"🗞️","La natation":"🏊","Le basket":"🏀","Le handball et le volley":"🤾","Le rugby":"🏉","Le tennis":"🎾","L’escalade":"🧗","S’échauffer":"🤸","Le judo":"🥋","Le Tour de France":"🚴","D’où viennent les noms des jours":"📅","D’où viennent les noms des mois":"🗓️","Le drapeau français":"🏳️","Les sept merveilles du monde antique":"🧱","Les frères Lumière et le cinéma":"🎬","Louis Braille":"🧑‍🏫","La langue des signes":"🤟","Les plus hauts sommets":"🏔️","La fosse des Mariannes":"🌊","Les contes de Perrault et de Grimm":"👑","Les créatures légendaires":"🐉","La cuisine française et du monde":"🥖","Les merveilles de Provence":"🧳","L’euro":"💶","La Poste et le timbre":"✉️","Les points cardinaux":"🧭","Le hasard et les jeux":"🎲","Le lynx":"🐈","La girafe":"🦒","Le homard et la langouste":"🦞","La fourmilière":"🐜","Un trou de ver":"🕳️","Les volcans sous-marins":"🌋","Les geysers":"♨️","Les grottes":"🪨","Pourquoi on rougit":"😊","Pourquoi on transpire":"💦","Pourquoi on a faim et le ventre gargouille":"🍽️","Pourquoi l’eau mouille":"💧","Le diabète":"🩺","L’asthme":"🌬️","Le cancer":"🎗️","Une île, une presqu’île, un archipel":"🏝️","Un lac, un étang, un barrage":"🏞️","Delta, estuaire et confluent":"🗺️","Lyon":"🌉","Marseille":"⛵","Paris":"🗼","Londres":"🎡","New York":"🗽","Le Taj Mahal":"🕌","Les Incas et le Machu Picchu":"🦙","Les Mayas":"🌽","Les Aztèques":"🦅","Le Colisée de Rome":"🏟️","Une guerre civile":"⚔️","Winston Churchill":"🎩","Georges Clemenceau":"🐯","Le roi du Royaume-Uni":"👑","Jean Giono":"📕","Marcel Pagnol":"📗","Antoine de Saint-Exupéry":"🛩️","Roald Dahl":"🍫","Agatha Christie":"🔎","Émile Zola":"⛏️","Guy de Maupassant":"🌙","Charles Baudelaire":"🥀","Arthur Rimbaud":"🚶","Voltaire":"✒️","Jean-Jacques Rousseau":"🌿","Zinédine Zidane":"⚽","Kylian Mbappé":"🥅","Minecraft":"🎮","Devenir médecin":"🩺","Le métier de vétérinaire":"🐶","Devenir professeur":"👩‍🏫","Le métier d’architecte":"📐","La gymnastique":"🤸","La danse":"💃","L’équitation":"🐴","Le surf":"🏄","Le ski et les sports d’hiver":"⛷️","Le beurre et la crème":"🧈","Comment on fait le pain":"🍞","La philosophie":"💭","L’inflation":"📈","Les syndicats et la grève":"🪧","Couplet et refrain":"🎶","Un virus informatique":"🦠","Le sous-marin":"🚢","L’hélicoptère":"🚁","Le TGV":"🚄","Le moteur":"⚙️","Tchaïkovski":"🦢","Grieg":"🌅","Georges Bizet":"💃","Offenbach":"🎩","Johann Strauss":"🩰","Camille Saint-Saëns":"🐘","Haendel":"👑","Johannes Brahms":"🍼","Giuseppe Verdi":"🎭","Rossini":"🏹","Joseph Haydn":"😲","Antonín Dvořák":"🗽","Le violon et sa famille":"🎻","Flûte, clarinette, hautbois et basson":"🪈","Trompette, cor, trombone et tuba":"🎺","Les percussions":"🥁","Piano, clavecin et orgue":"🎹","Aigu, grave, fort et doux":"🎚️","Mode majeur et mode mineur":"🌗","Baroque, classique, romantique":"🕰️","La guitare":"🎸","La batterie":"🥁","Les crêpes":"🥞","La pizza":"🍕","Le slime":"🟢","Le smartphone":"📱","La K-pop":"🎤","Naruto":"🍥","Les animes japonais":"🎞️","Diana, princesse de Galles":"👸","Beyoncé":"🎶","Les bonbons":"🍬","La fraise":"🍓","Le skateboard":"🛹","Les Lego":"🧱","Barbie":"👱‍♀️","Disneyland Paris":"🏰","Miraculous":"🐞","Instagram, Snapchat et WhatsApp":"📸","Les émojis":"😀","Les montagnes russes":"🎢","Le hamburger":"🍔","Les sushis":"🍣","Les poupées et les peluches":"🎀","Les races de chevaux":"🐎","La selle et l’équipement du cheval":"🏇","La Petite Sirène":"🧜‍♀️","La Reine des neiges":"❄️","Les super-héros":"🕷️"},LIEU={"L’Afghanistan": "AFG", "L’Afrique du Sud": "ZAF", "L’Albanie": "ALB", "L’Algérie": "DZA", "L’Allemagne": "DEU", "Andorre": "AND", "L’Angola": "AGO", "Antigua-et-Barbuda": "ATG", "L’Arabie saoudite": "SAU", "L’Argentine": "ARG", "L’Arménie": "ARM", "L’Australie": "AUS", "L’Autriche": "AUT", "L’Azerbaïdjan": "AZE", "Les Bahamas": "BHS", "Bahreïn": "BHR", "Le Bangladesh": "BGD", "La Barbade": "BRB", "La Belgique": "BEL", "Le Belize": "BLZ", "Le Bhoutan": "BTN", "La Birmanie": "MMR", "La Biélorussie": "BLR", "La Bolivie": "BOL", "La Bosnie-Herzégovine": "BIH", "Le Botswana": "BWA", "Le Brunei": "BRN", "Le Brésil": "BRA", "La Bulgarie": "BGR", "Le Burkina Faso": "BFA", "Le Burundi": "BDI", "Le Bénin": "BEN", "Le Cambodge": "KHM", "Le Cameroun": "CMR", "Le Canada": "CAN", "Le Cap-Vert": "CPV", "Le Chili": "CHL", "Chypre": "CYP", "La Colombie": "COL", "Les Comores": "COM", "La Corée du Nord": "PRK", "La Corée du Sud": "KOR", "Le Costa Rica": "CRI", "La Croatie": "HRV", "Cuba": "CUB", "La Côte d’Ivoire": "CIV", "Le Danemark": "DNK", "Djibouti": "DJI", "La Dominique": "DMA", "L’Espagne": "ESP", "L’Estonie": "EST", "L’Eswatini": "SWZ", "Les Fidji": "FJI", "La Finlande": "FIN", "Le Gabon": "GAB", "La Gambie": "GMB", "Le Ghana": "GHA", "La Grenade": "GRD", "La Grèce": "GRC", "Le Guatemala": "GTM", "La Guinée": "GIN", "La Guinée équatoriale": "GNQ", "La Guinée-Bissau": "GNB", "Le Guyana": "GUY", "La Géorgie": "GEO", "Haïti": "HTI", "Le Honduras": "HND", "La Hongrie": "HUN", "L’Inde": "IND", "L’Indonésie": "IDN", "L’Irak": "IRQ", "L’Iran": "IRN", "L’Irlande": "IRL", "L’Islande": "ISL", "L’Italie": "ITA", "La Jamaïque": "JAM", "Le Japon": "JPN", "La Jordanie": "JOR", "Le Kazakhstan": "KAZ", "Le Kenya": "KEN", "Le Kirghizistan": "KGZ", "Les Kiribati": "KIR", "Le Koweït": "KWT", "Le Laos": "LAO", "Le Lesotho": "LSO", "La Lettonie": "LVA", "Le Liban": "LBN", "Le Liberia": "LBR", "La Libye": "LBY", "Le Liechtenstein": "LIE", "La Lituanie": "LTU", "Le Luxembourg": "LUX", "La Macédoine du Nord": "MKD", "Madagascar": "MDG", "La Malaisie": "MYS", "Le Malawi": "MWI", "Les Maldives": "MDV", "Le Mali": "MLI", "Malte": "MLT", "Le Maroc": "MAR", "Maurice": "MUS", "La Mauritanie": "MRT", "Le Mexique": "MEX", "La Moldavie": "MDA", "Monaco": "MCO", "La Mongolie": "MNG", "Le Monténégro": "MNE", "Le Mozambique": "MOZ", "La Namibie": "NAM", "Nauru": "NRU", "Le Nicaragua": "NIC", "Le Niger": "NER", "Le Nigeria": "NGA", "La Norvège": "NOR", "La Nouvelle-Zélande": "NZL", "Le Népal": "NPL", "Oman": "OMN", "L’Ouganda": "UGA", "L’Ouzbékistan": "UZB", "Le Pakistan": "PAK", "Les Palaos": "PLW", "Le Panama": "PAN", "La Papouasie-Nouvelle-Guinée": "PNG", "Le Paraguay": "PRY", "Les Pays-Bas": "NLD", "Les Philippines": "PHL", "La Pologne": "POL", "Le Portugal": "PRT", "Le Pérou": "PER", "Le Qatar": "QAT", "La Roumanie": "ROU", "Le Royaume-Uni": "GBR", "La Russie": "RUS", "Le Rwanda": "RWA", "La République centrafricaine": "CAF", "La République dominicaine": "DOM", "La République du Congo": "COG", "La République démocratique du Congo": "COD", "La Chine": "CHN", "Saint-Christophe-et-Niévès": "KNA", "Saint-Marin": "SMR", "Saint-Vincent-et-les-Grenadines": "VCT", "Sainte-Lucie": "LCA", "Le Salvador": "SLV", "Les Samoa": "WSM", "Sao Tomé-et-Principe": "STP", "La Serbie": "SRB", "Les Seychelles": "SYC", "La Sierra Leone": "SLE", "Singapour": "SGP", "La Slovaquie": "SVK", "La Slovénie": "SVN", "La Somalie": "SOM", "Le Soudan": "SDN", "Le Soudan du Sud": "SDS", "Le Sri Lanka": "LKA", "La Suisse": "CHE", "Le Suriname": "SUR", "La Suède": "SWE", "La Syrie": "SYR", "Le Sénégal": "SEN", "Le Tadjikistan": "TJK", "La Tanzanie": "TZA", "Le Tchad": "TCD", "La Tchéquie": "CZE", "La Thaïlande": "THA", "Le Timor oriental": "TLS", "Le Togo": "TGO", "Les Tonga": "TON", "Trinité-et-Tobago": "TTO", "La Tunisie": "TUN", "Le Turkménistan": "TKM", "La Turquie": "TUR", "Les Tuvalu": "TUV", "L’Ukraine": "UKR", "L’Uruguay": "URY", "Le Vanuatu": "VUT", "Le Venezuela": "VEN", "Le Vietnam": "VNM", "Le Yémen": "YEM", "La Zambie": "ZMB", "Le Zimbabwe": "ZWE", "L’Égypte": "EGY", "Les Émirats arabes unis": "ARE", "L’Équateur": "ECU", "L’Érythrée": "ERI", "Les États fédérés de Micronésie": "FSM", "Les États-Unis": "USA", "L’Éthiopie": "ETH", "Les Îles Marshall": "MHL", "Les Îles Salomon": "SLB", "Département : Ain": "01", "Département : Aisne": "02", "Département : Allier": "03", "Département : Alpes-de-Haute-Provence": "04", "Département : Hautes-Alpes": "05", "Département : Alpes-Maritimes": "06", "Département : Ardèche": "07", "Département : Ardennes": "08", "Département : Ariège": "09", "Département : Aube": "10", "Département : Aude": "11", "Département : Aveyron": "12", "Département : Bouches-du-Rhône": "13", "Département : Calvados": "14", "Département : Cantal": "15", "Département : Charente": "16", "Département : Charente-Maritime": "17", "Département : Cher": "18", "Département : Corrèze": "19", "Département : Corse-du-Sud": "2A", "Département : Haute-Corse": "2B", "Département : Côte-d’Or": "21", "Département : Côtes-d’Armor": "22", "Département : Creuse": "23", "Département : Dordogne": "24", "Département : Doubs": "25", "Département : Drôme": "26", "Département : Eure": "27", "Département : Eure-et-Loir": "28", "Département : Finistère": "29", "Département : Gard": "30", "Département : Haute-Garonne": "31", "Département : Gers": "32", "Département : Gironde": "33", "Département : Hérault": "34", "Département : Ille-et-Vilaine": "35", "Département : Indre": "36", "Département : Indre-et-Loire": "37", "Département : Isère": "38", "Département : Jura": "39", "Département : Landes": "40", "Département : Loir-et-Cher": "41", "Département : Loire": "42", "Département : Haute-Loire": "43", "Département : Loire-Atlantique": "44", "Département : Loiret": "45", "Département : Lot": "46", "Département : Lot-et-Garonne": "47", "Département : Lozère": "48", "Département : Maine-et-Loire": "49", "Département : Manche": "50", "Département : Marne": "51", "Département : Haute-Marne": "52", "Département : Mayenne": "53", "Département : Meurthe-et-Moselle": "54", "Département : Meuse": "55", "Département : Morbihan": "56", "Département : Moselle": "57", "Département : Nièvre": "58", "Département : Nord": "59", "Département : Oise": "60", "Département : Orne": "61", "Département : Pas-de-Calais": "62", "Département : Puy-de-Dôme": "63", "Département : Pyrénées-Atlantiques": "64", "Département : Hautes-Pyrénées": "65", "Département : Pyrénées-Orientales": "66", "Département : Bas-Rhin": "67", "Département : Haut-Rhin": "68", "Département : Rhône": "69", "Département : Haute-Saône": "70", "Département : Saône-et-Loire": "71", "Département : Sarthe": "72", "Département : Savoie": "73", "Département : Haute-Savoie": "74", "Département : Seine-Maritime": "76", "Département : Seine-et-Marne": "77", "Département : Yvelines": "78", "Département : Deux-Sèvres": "79", "Département : Somme": "80", "Département : Tarn": "81", "Département : Tarn-et-Garonne": "82", "Département : Var": "83", "Département : Vaucluse": "84", "Département : Vendée": "85", "Département : Vienne": "86", "Département : Haute-Vienne": "87", "Département : Vosges": "88", "Département : Yonne": "89", "Département : Territoire de Belfort": "90", "Département : Essonne": "91", "Département : Hauts-de-Seine": "92", "Département : Seine-Saint-Denis": "93", "Département : Val-de-Marne": "94", "Département : Val-d’Oise": "95", "La Palestine": "PSX", "Israël": "ISR", "Le Kosovo": "KOS", "Taïwan": "TWN", "Le Groenland": "GRL"};
+ const EMO={"Le renard":"🦊","Le koala":"🐨","Le kangourou":"🦘","Le hérisson":"🦔","L’éléphant":"🐘","Le lion":"🦁","Le tigre":"🐅","L’ours brun":"🐻","L’ours polaire":"🐻‍❄️","Le panda géant":"🐼","Le loup":"🐺","Les singes":"🐒","Le cheval":"🐎","La vache":"🐄","Le cochon":"🐖","Le mouton":"🐑","Le lapin et le lièvre":"🐇","L’écureuil":"🐿️","Le cerf":"🦌","Le sanglier":"🐗","Le castor":"🦫","La loutre":"🦦","Le blaireau":"🦡","Le paresseux":"🦥","L’ornithorynque":"🦆","Le chameau et le dromadaire":"🐪","Le rhinocéros":"🦏","L’hippopotame":"🦛","Le dauphin":"🐬","L’orque et le cachalot":"🐋","Le phoque et l’otarie":"🦭","La tortue":"🐢","Les serpents":"🐍","La grenouille":"🐸","Le lézard et le gecko":"🦎","La chouette et le hibou":"🦉","L’aigle royal":"🦅","Le manchot empereur":"🐧","Le paon":"🦚","La poule et le coq":"🐔","Le perroquet":"🦜","Le rouge-gorge et la mésange":"🐦","L’hippocampe":"🐟","Le saumon":"🐠","La méduse":"🪼","Le corail":"🪸","Le crabe":"🦀","L’escargot":"🐌","La coccinelle":"🐞","Le grillon, la cigale et la sauterelle":"🦗","La mouche et la libellule":"🪰","Le ver de terre":"🪱","Le scorpion":"🦂","Le rat et la souris":"🐀","Le hamster et le cochon d’Inde":"🐹","Les animaux de la ferme":"🦃","La chèvre et le bouquetin":"🐐","Le lama":"🦙","Le léopard, la panthère et le jaguar":"🐆","Le raton laveur et la mouffette":"🦝","Les félins":"🐾","Le chat":"🐈","Le chien":"🐕","Le chêne et les arbres de France":"🌳","Le tournesol":"🌻","Les parties d’une fleur":"🌹","Le cactus":"🌵","Les champignons":"🍄","Les plantes carnivores":"🪴","Le blé et les céréales":"🌾","Les animaux disparus":"🦣","La forêt":"🌲","Prédateur et proie":"🔗","Les articulations":"💪","L’oreille et l’audition":"👂","Le goût et l’odorat":"👅","Le pouls":"🫀","Les reins et l’urine":"🫘","Le foie":"🟤","Pourquoi on ressemble à ses parents":"🧬","Le rhume et la grippe":"🤧","Les allergies":"🌸","Se brosser les dents":"🦷","Bien dormir":"😴","Le soleil et la peau":"☀️","Les vitamines":"🍊","Pourquoi on saigne":"🩸","Les émotions":"🧠","Le handicap":"♿","Les empreintes digitales":"🤲","Comment on grandit":"📏","L’or":"🥇","Le fer et l’acier":"🔩","L’argent, le cuivre et l’aluminium":"🪙","L’hydrogène et l’hélium":"🎈","L’air et l’oxygène":"💨","Le carbone et le diamant":"✏️","Le sel":"🧂","Le tableau périodique":"📊","L’eau, H₂O":"💧","La température et le thermomètre":"🌡️","La loupe et le microscope":"🔍","Le miroir et le reflet":"🪞","La boussole":"🧲","Les centrales électriques":"☢️","L’horloge et la montre":"⏰","L’invention de l’écriture":"📜","La voiture":"🚗","La radio":"📻","Les satellites artificiels":"🛰️","Les robots":"🤖","Un programme informatique":"💻","Les engrenages, le levier et la poulie":"🚲","Les ponts":"🌉","Le textile : coton, laine et soie":"🧵","Le verre":"🪟","Le téléphone portable":"🔋","Couleurs chaudes et froides":"🔥","La Joconde":"🖼️","Michel-Ange et la sculpture":"🗿","Le musée du Louvre":"🏛️","L’art abstrait":"🟦","Frida Kahlo":"🌸","La perspective":"📐","Les notes de musique":"🎼","Le rythme : noire, blanche, croche":"⏱️","Le piano":"🎹","La voix":"🎤","L’orchestre symphonique":"🎶","L’opéra et le ballet":"🎭","Bach, Vivaldi et Chopin":"🎵","Voter":"🗳️","La justice":"🧑‍⚖️","La laïcité":"🤝","Le harcèlement":"🚫","L’égalité filles-garçons":"👧","Le racisme et les discriminations":"🌈","Le conseil d’élèves et le délégué":"🏫","Le développement durable au quotidien":"🌍","Le gaspillage alimentaire":"🍎","Les réseaux sociaux":"📱","Le journal et le journaliste":"🗞️","La natation":"🏊","Le basket":"🏀","Le handball et le volley":"🤾","Le rugby":"🏉","Le tennis":"🎾","L’escalade":"🧗","S’échauffer":"🤸","Le judo":"🥋","Le Tour de France":"🚴","D’où viennent les noms des jours":"📅","D’où viennent les noms des mois":"🗓️","Le drapeau français":"🏳️","Les sept merveilles du monde antique":"🧱","Les frères Lumière et le cinéma":"🎬","Louis Braille":"🧑‍🏫","La langue des signes":"🤟","Les plus hauts sommets":"🏔️","La fosse des Mariannes":"🌊","Les contes de Perrault et de Grimm":"👑","Les créatures légendaires":"🐉","La cuisine française et du monde":"🥖","Les merveilles de Provence":"🧳","L’euro":"💶","La Poste et le timbre":"✉️","Les points cardinaux":"🧭","Le hasard et les jeux":"🎲","Le lynx":"🐈","La girafe":"🦒","Le homard et la langouste":"🦞","La fourmilière":"🐜","Un trou de ver":"🕳️","Les volcans sous-marins":"🌋","Les geysers":"♨️","Les grottes":"🪨","Pourquoi on rougit":"😊","Pourquoi on transpire":"💦","Pourquoi on a faim et le ventre gargouille":"🍽️","Pourquoi l’eau mouille":"💧","Le diabète":"🩺","L’asthme":"🌬️","Le cancer":"🎗️","Une île, une presqu’île, un archipel":"🏝️","Un lac, un étang, un barrage":"🏞️","Delta, estuaire et confluent":"🗺️","Lyon":"🌉","Marseille":"⛵","Paris":"🗼","Londres":"🎡","New York":"🗽","Le Taj Mahal":"🕌","Les Incas et le Machu Picchu":"🦙","Les Mayas":"🌽","Les Aztèques":"🦅","Le Colisée de Rome":"🏟️","Une guerre civile":"⚔️","Winston Churchill":"🎩","Georges Clemenceau":"🐯","Le roi du Royaume-Uni":"👑","Jean Giono":"📕","Marcel Pagnol":"📗","Antoine de Saint-Exupéry":"🛩️","Roald Dahl":"🍫","Agatha Christie":"🔎","Émile Zola":"⛏️","Guy de Maupassant":"🌙","Charles Baudelaire":"🥀","Arthur Rimbaud":"🚶","Voltaire":"✒️","Jean-Jacques Rousseau":"🌿","Zinédine Zidane":"⚽","Kylian Mbappé":"🥅","Minecraft":"🎮","Devenir médecin":"🩺","Le métier de vétérinaire":"🐶","Devenir professeur":"👩‍🏫","Le métier d’architecte":"📐","La gymnastique":"🤸","La danse":"💃","L’équitation":"🐴","Le surf":"🏄","Le ski et les sports d’hiver":"⛷️","Le beurre et la crème":"🧈","Comment on fait le pain":"🍞","La philosophie":"💭","L’inflation":"📈","Les syndicats et la grève":"🪧","Couplet et refrain":"🎶","Un virus informatique":"🦠","Le sous-marin":"🚢","L’hélicoptère":"🚁","Le TGV":"🚄","Le moteur":"⚙️","Tchaïkovski":"🦢","Grieg":"🌅","Georges Bizet":"💃","Offenbach":"🎩","Johann Strauss":"🩰","Camille Saint-Saëns":"🐘","Haendel":"👑","Johannes Brahms":"🍼","Giuseppe Verdi":"🎭","Rossini":"🏹","Joseph Haydn":"😲","Antonín Dvořák":"🗽","Le violon et sa famille":"🎻","Flûte, clarinette, hautbois et basson":"🪈","Trompette, cor, trombone et tuba":"🎺","Les percussions":"🥁","Piano, clavecin et orgue":"🎹","Aigu, grave, fort et doux":"🎚️","Mode majeur et mode mineur":"🌗","Baroque, classique, romantique":"🕰️","La guitare":"🎸","La batterie":"🥁","Les crêpes":"🥞","La pizza":"🍕","Le slime":"🟢","Le smartphone":"📱","La K-pop":"🎤","Naruto":"🍥","Les animes japonais":"🎞️","Diana, princesse de Galles":"👸","Beyoncé":"🎶","Les bonbons":"🍬","La fraise":"🍓","Le skateboard":"🛹","Les Lego":"🧱","Barbie":"👱‍♀️","Disneyland Paris":"🏰","Miraculous":"🐞","Instagram, Snapchat et WhatsApp":"📸","Les émojis":"😀","Les montagnes russes":"🎢","Le hamburger":"🍔","Les sushis":"🍣","Les poupées et les peluches":"🎀","Les races de chevaux":"🐎","La selle et l’équipement du cheval":"🏇","La Petite Sirène":"🧜‍♀️","La Reine des neiges":"❄️","Les super-héros":"🕷️","Toutânkhamon":"🏺","Les gladiateurs":"⚔️","Le château de Versailles":"🏰","Zeus":"⚡","Hercule":"🦁","Ulysse":"⛵","La licorne":"🦄","Le dragon":"🐉","Le Minotaure":"🐂","Rosa Parks":"🚌","Martin Luther King":"✊","Le hip-hop":"🎤"},LIEU={"L’Afghanistan": "AFG", "L’Afrique du Sud": "ZAF", "L’Albanie": "ALB", "L’Algérie": "DZA", "L’Allemagne": "DEU", "Andorre": "AND", "L’Angola": "AGO", "Antigua-et-Barbuda": "ATG", "L’Arabie saoudite": "SAU", "L’Argentine": "ARG", "L’Arménie": "ARM", "L’Australie": "AUS", "L’Autriche": "AUT", "L’Azerbaïdjan": "AZE", "Les Bahamas": "BHS", "Bahreïn": "BHR", "Le Bangladesh": "BGD", "La Barbade": "BRB", "La Belgique": "BEL", "Le Belize": "BLZ", "Le Bhoutan": "BTN", "La Birmanie": "MMR", "La Biélorussie": "BLR", "La Bolivie": "BOL", "La Bosnie-Herzégovine": "BIH", "Le Botswana": "BWA", "Le Brunei": "BRN", "Le Brésil": "BRA", "La Bulgarie": "BGR", "Le Burkina Faso": "BFA", "Le Burundi": "BDI", "Le Bénin": "BEN", "Le Cambodge": "KHM", "Le Cameroun": "CMR", "Le Canada": "CAN", "Le Cap-Vert": "CPV", "Le Chili": "CHL", "Chypre": "CYP", "La Colombie": "COL", "Les Comores": "COM", "La Corée du Nord": "PRK", "La Corée du Sud": "KOR", "Le Costa Rica": "CRI", "La Croatie": "HRV", "Cuba": "CUB", "La Côte d’Ivoire": "CIV", "Le Danemark": "DNK", "Djibouti": "DJI", "La Dominique": "DMA", "L’Espagne": "ESP", "L’Estonie": "EST", "L’Eswatini": "SWZ", "Les Fidji": "FJI", "La Finlande": "FIN", "Le Gabon": "GAB", "La Gambie": "GMB", "Le Ghana": "GHA", "La Grenade": "GRD", "La Grèce": "GRC", "Le Guatemala": "GTM", "La Guinée": "GIN", "La Guinée équatoriale": "GNQ", "La Guinée-Bissau": "GNB", "Le Guyana": "GUY", "La Géorgie": "GEO", "Haïti": "HTI", "Le Honduras": "HND", "La Hongrie": "HUN", "L’Inde": "IND", "L’Indonésie": "IDN", "L’Irak": "IRQ", "L’Iran": "IRN", "L’Irlande": "IRL", "L’Islande": "ISL", "L’Italie": "ITA", "La Jamaïque": "JAM", "Le Japon": "JPN", "La Jordanie": "JOR", "Le Kazakhstan": "KAZ", "Le Kenya": "KEN", "Le Kirghizistan": "KGZ", "Les Kiribati": "KIR", "Le Koweït": "KWT", "Le Laos": "LAO", "Le Lesotho": "LSO", "La Lettonie": "LVA", "Le Liban": "LBN", "Le Liberia": "LBR", "La Libye": "LBY", "Le Liechtenstein": "LIE", "La Lituanie": "LTU", "Le Luxembourg": "LUX", "La Macédoine du Nord": "MKD", "Madagascar": "MDG", "La Malaisie": "MYS", "Le Malawi": "MWI", "Les Maldives": "MDV", "Le Mali": "MLI", "Malte": "MLT", "Le Maroc": "MAR", "Maurice": "MUS", "La Mauritanie": "MRT", "Le Mexique": "MEX", "La Moldavie": "MDA", "Monaco": "MCO", "La Mongolie": "MNG", "Le Monténégro": "MNE", "Le Mozambique": "MOZ", "La Namibie": "NAM", "Nauru": "NRU", "Le Nicaragua": "NIC", "Le Niger": "NER", "Le Nigeria": "NGA", "La Norvège": "NOR", "La Nouvelle-Zélande": "NZL", "Le Népal": "NPL", "Oman": "OMN", "L’Ouganda": "UGA", "L’Ouzbékistan": "UZB", "Le Pakistan": "PAK", "Les Palaos": "PLW", "Le Panama": "PAN", "La Papouasie-Nouvelle-Guinée": "PNG", "Le Paraguay": "PRY", "Les Pays-Bas": "NLD", "Les Philippines": "PHL", "La Pologne": "POL", "Le Portugal": "PRT", "Le Pérou": "PER", "Le Qatar": "QAT", "La Roumanie": "ROU", "Le Royaume-Uni": "GBR", "La Russie": "RUS", "Le Rwanda": "RWA", "La République centrafricaine": "CAF", "La République dominicaine": "DOM", "La République du Congo": "COG", "La République démocratique du Congo": "COD", "La Chine": "CHN", "Saint-Christophe-et-Niévès": "KNA", "Saint-Marin": "SMR", "Saint-Vincent-et-les-Grenadines": "VCT", "Sainte-Lucie": "LCA", "Le Salvador": "SLV", "Les Samoa": "WSM", "Sao Tomé-et-Principe": "STP", "La Serbie": "SRB", "Les Seychelles": "SYC", "La Sierra Leone": "SLE", "Singapour": "SGP", "La Slovaquie": "SVK", "La Slovénie": "SVN", "La Somalie": "SOM", "Le Soudan": "SDN", "Le Soudan du Sud": "SDS", "Le Sri Lanka": "LKA", "La Suisse": "CHE", "Le Suriname": "SUR", "La Suède": "SWE", "La Syrie": "SYR", "Le Sénégal": "SEN", "Le Tadjikistan": "TJK", "La Tanzanie": "TZA", "Le Tchad": "TCD", "La Tchéquie": "CZE", "La Thaïlande": "THA", "Le Timor oriental": "TLS", "Le Togo": "TGO", "Les Tonga": "TON", "Trinité-et-Tobago": "TTO", "La Tunisie": "TUN", "Le Turkménistan": "TKM", "La Turquie": "TUR", "Les Tuvalu": "TUV", "L’Ukraine": "UKR", "L’Uruguay": "URY", "Le Vanuatu": "VUT", "Le Venezuela": "VEN", "Le Vietnam": "VNM", "Le Yémen": "YEM", "La Zambie": "ZMB", "Le Zimbabwe": "ZWE", "L’Égypte": "EGY", "Les Émirats arabes unis": "ARE", "L’Équateur": "ECU", "L’Érythrée": "ERI", "Les États fédérés de Micronésie": "FSM", "Les États-Unis": "USA", "L’Éthiopie": "ETH", "Les Îles Marshall": "MHL", "Les Îles Salomon": "SLB", "Département : Ain": "01", "Département : Aisne": "02", "Département : Allier": "03", "Département : Alpes-de-Haute-Provence": "04", "Département : Hautes-Alpes": "05", "Département : Alpes-Maritimes": "06", "Département : Ardèche": "07", "Département : Ardennes": "08", "Département : Ariège": "09", "Département : Aube": "10", "Département : Aude": "11", "Département : Aveyron": "12", "Département : Bouches-du-Rhône": "13", "Département : Calvados": "14", "Département : Cantal": "15", "Département : Charente": "16", "Département : Charente-Maritime": "17", "Département : Cher": "18", "Département : Corrèze": "19", "Département : Corse-du-Sud": "2A", "Département : Haute-Corse": "2B", "Département : Côte-d’Or": "21", "Département : Côtes-d’Armor": "22", "Département : Creuse": "23", "Département : Dordogne": "24", "Département : Doubs": "25", "Département : Drôme": "26", "Département : Eure": "27", "Département : Eure-et-Loir": "28", "Département : Finistère": "29", "Département : Gard": "30", "Département : Haute-Garonne": "31", "Département : Gers": "32", "Département : Gironde": "33", "Département : Hérault": "34", "Département : Ille-et-Vilaine": "35", "Département : Indre": "36", "Département : Indre-et-Loire": "37", "Département : Isère": "38", "Département : Jura": "39", "Département : Landes": "40", "Département : Loir-et-Cher": "41", "Département : Loire": "42", "Département : Haute-Loire": "43", "Département : Loire-Atlantique": "44", "Département : Loiret": "45", "Département : Lot": "46", "Département : Lot-et-Garonne": "47", "Département : Lozère": "48", "Département : Maine-et-Loire": "49", "Département : Manche": "50", "Département : Marne": "51", "Département : Haute-Marne": "52", "Département : Mayenne": "53", "Département : Meurthe-et-Moselle": "54", "Département : Meuse": "55", "Département : Morbihan": "56", "Département : Moselle": "57", "Département : Nièvre": "58", "Département : Nord": "59", "Département : Oise": "60", "Département : Orne": "61", "Département : Pas-de-Calais": "62", "Département : Puy-de-Dôme": "63", "Département : Pyrénées-Atlantiques": "64", "Département : Hautes-Pyrénées": "65", "Département : Pyrénées-Orientales": "66", "Département : Bas-Rhin": "67", "Département : Haut-Rhin": "68", "Département : Rhône": "69", "Département : Haute-Saône": "70", "Département : Saône-et-Loire": "71", "Département : Sarthe": "72", "Département : Savoie": "73", "Département : Haute-Savoie": "74", "Département : Seine-Maritime": "76", "Département : Seine-et-Marne": "77", "Département : Yvelines": "78", "Département : Deux-Sèvres": "79", "Département : Somme": "80", "Département : Tarn": "81", "Département : Tarn-et-Garonne": "82", "Département : Var": "83", "Département : Vaucluse": "84", "Département : Vendée": "85", "Département : Vienne": "86", "Département : Haute-Vienne": "87", "Département : Vosges": "88", "Département : Yonne": "89", "Département : Territoire de Belfort": "90", "Département : Essonne": "91", "Département : Hauts-de-Seine": "92", "Département : Seine-Saint-Denis": "93", "Département : Val-de-Marne": "94", "Département : Val-d’Oise": "95", "La Palestine": "PSX", "Israël": "ISR", "Le Kosovo": "KOS", "Taïwan": "TWN", "Le Groenland": "GRL"};
   /* ---------- Images des articles de Vikidia : carte, frise de vie ou symbole tirés du texte. Rien si le texte ne dit pas quoi montrer. ---------- */
  const LIEUX='ville|commune|village|municipalite|capitale|quartier|arrondissement|fleuve|riviere|affluent|cours d eau|lac|ile|iles|archipel|atoll|montagne|montagnes|sommet|massif|volcan|chaine de montagnes|region|province|district|etat|canton|comte|pays|monument|chateau|cathedrale|eglise|basilique|abbaye|pont|phare|musee|palais|temple|stade|parc|port|aeroport|gare|desert|vallee|plage|golfe|cascade|chute|grotte|barrage|localite|bourg|aqueduc|col|sanctuaire|pyramide|metropole|mont|mosquee|forteresse|cite|station|site archeologique|gratte ciel|tour';
  const OBJ=Object.fromEntries('phare=🗼🌊,chateau=🏰,chateau fort=🏰,eglise=⛪,cathedrale=⛪,mosquee=🕌,ville=🏙️,village=🏘️,ferme=🚜🐄,foret=🌲🌳,riviere=🏞️,fleuve=🏞️,mer=🌊,ocean=🌊,planete=🪐,pantalon=👖,chemise=👕,robe=👗,manteau=🧥,echarpe=🧣,gant=🧤,chaussette=🧦,chaussure=👞,basket=👟,botte=🥾,chapeau=🎩,casquette=🧢,lunettes=👓,couronne=👑,bague=💍,montre=⌚,parapluie=☂️,sac=👜,cartable=🎒,valise=🧳,lit=🛏️,chaise=🪑,canape=🛋️,porte=🚪,miroir=🪞,brosse a dents=🪥,savon=🧼,balai=🧹,seau=🪣,cle=🔑,cadenas=🔒,marteau=🔨,scie=🪚,tournevis=🪛,clou=🔩,vis=🔩,hache=🪓,echelle=🪜,corde=🪢,aimant=🧲,ampoule=💡,bougie=🕯️,lampe de poche=🔦,pile=🔋,horloge=🕰️,sablier=⏳,calendrier=📅,crayon=✏️,stylo=🖊️,gomme=🧽,ciseaux=✂️,regle=📏,trombone=📎,trousse a crayons=✏️,cahier=📓,livre=📖,journal=📰,enveloppe=✉️,timbre=📮,ordinateur=💻,souris=🐁,clavier=⌨️,imprimante=🖨️,telephone=☎️,television=📺,radio=📻,microphone=🎤,casque=🎧,appareil photo=📷,jumelles=🔭,microscope=🔬,telescope=🔭,thermometre=🌡️,balance=⚖️,loupe=🔍,boussole=🧭,ballon=⚽,raquette=🎾,skateboard=🛹,trottinette=🛴,velo=🚲,moto=🏍️,voiture=🚗,bus=🚌,autobus=🚌,camion=🚚,tracteur=🚜,ambulance=🚑,taxi=🚕,train=🚆,metro=🚇,tramway=🚊,avion=✈️,helicoptere=🚁,fusee=🚀,bateau=⛵,voilier=⛵,sous marin=🚢,canoe=🛶,ancre=⚓,tente=⛺,igloo=🛖,maison=🏠,immeuble=🏢,hopital=🏥,ecole=🏫,hotel=🏨,banque=🏦,usine=🏭,pont=🌉,fontaine=⛲,moulin=🌾,piano=🎹,guitare=🎸,violon=🎻,trompette=🎺,tuba=🎺,saxophone=🎷,tambour=🥁,accordeon=🪗,flute=🪈,banjo=🪕,ukulele=🎸,pomme=🍎,poire=🍐,banane=🍌,orange=🍊,citron=🍋,fraise=🍓,cerise=🍒,raisin=🍇,peche=🍑,ananas=🍍,mangue=🥭,kiwi=🥝,melon=🍈,pasteque=🍉,noix de coco=🥥,avocat=🥑,tomate=🍅,carotte=🥕,pomme de terre=🥔,aubergine=🍆,poivron=🫑,concombre=🥒,salade=🥬,brocoli=🥦,ail=🧄,oignon=🧅,mais=🌽,champignon=🍄,cacahuete=🥜,chataigne=🌰,olive=🫒,pain=🥖,croissant=🥐,brioche=🍞,bretzel=🥨,fromage=🧀,oeuf=🥚,lait=🥛,beurre=🧈,miel=🍯,sel=🧂,riz=🍚,pizza=🍕,hamburger=🍔,frite=🍟,frites=🍟,hot dog=🌭,sandwich=🥪,crepe=🥞,gaufre=🧇,sushi=🍣,glace=🍦,gateau=🍰,chocolat=🍫,bonbon=🍬,sucette=🍭,biscuit=🍪,the=🍵,cafe=☕,eau=💧,feu=🔥,neige=❄️,pluie=🌧️,nuage=☁️,vent=🌬️,orage=⛈️,foudre=⚡,arc en ciel=🌈,tornade=🌪️,vague=🌊,soleil=☀️,lune=🌙,etoile=⭐,canicule=🥵🌡️,glaciation=🧊,banquise=🧊,iceberg=🧊,coeur=🫀,cerveau=🧠,poumon=🫁,oeil=👁️,oreille=👂,nez=👃,bouche=👄,dent=🦷,main=✋,pied=🦶,os=🦴,muscle=💪,sang=🩸,bebe=👶,chat=🐈,chien=🐕,cheval=🐎,vache=🐄,cochon=🐖,mouton=🐑,chevre=🐐,poule=🐔,coq=🐓,canard=🦆,dinde=🦃,lapin=🐇,hamster=🐹,ecureuil=🐿️,herisson=🦔,renard=🦊,loup=🐺,ours=🐻,panda geant=🐼,koala=🐨,tigre=🐅,lion=🦁,leopard=🐆,singe=🐒,gorille=🦍,orang outan=🦧,elephant=🐘,rhinoceros=🦏,hippopotame=🦛,girafe=🦒,zebre=🦓,chameau=🐫,dromadaire=🐪,lama=🦙,kangourou=🦘,cerf=🦌,bison=🦬,mammouth=🦣,paresseux=🦥,loutre=🦦,castor=🦫,blaireau=🦡,mouffette=🦨,chauve souris=🦇,aigle=🦅,hibou=🦉,chouette=🦉,manchot=🐧,pingouin=🐧,flamant rose=🦩,paon=🦚,perroquet=🦜,cygne=🦢,colombe=🕊️,crocodile=🐊,serpent=🐍,lezard=🦎,tortue=🐢,grenouille=🐸,baleine=🐋,dauphin=🐬,phoque=🦭,requin=🦈,poisson=🐟,pieuvre=🐙,crabe=🦀,homard=🦞,crevette=🦐,huitre=🦪,escargot=🐌,papillon=🦋,abeille=🐝,fourmi=🐜,coccinelle=🐞,criquet=🦗,scorpion=🦂,araignee=🕷️,moustique=🦟,mouche=🪰,rose=🌹,tulipe=🌷,tournesol=🌻,cactus=🌵,palmier=🌴,sapin=🌲,arbre=🌳,trefle=🍀,dragon=🐉,licorne=🦄,sirene=🧜\u200d♀️,fee=🧚,vampire=🧛,robot=🤖,fantome=👻,clown=🤡,pirate=🏴\u200d☠️,pompier=🧑\u200d🚒,policier=👮,medecin=🧑\u200d⚕️,cuisinier=🧑\u200d🍳,professeur=🧑\u200d🏫,agriculteur=🧑\u200d🌾,danse=💃,football=⚽,tennis=🎾,rugby=🏉,basket ball=🏀,volley ball=🏐,golf=⛳,natation=🏊,ski=⛷️,surf=🏄,escalade=🧗,judo=🥋,boxe=🥊,escrime=🤺,echecs=♟️,puzzle=🧩,yoyo=🪀,yo yo=🪀,cerf volant=🪁,poupee=🪆,anniversaire=🎂,mariage=💒,carnaval=🎭,feu d artifice=🎆,laboratoire=🔬🧪,etable=🐄🏠,aquarium=🐠,zoo=🦁🐘,cirque=🎪,bibliotheque=📚,cinema=🎬,musee=🏛️,marche=🛒,plage=🏖️,desert=🏜️,ile=🏝️,volcan=🌋,montagne=⛰️'.split(',').map(z=>z.split('=')));
@@ -5704,15 +5722,15 @@ La libellule|1|Elle chasse en vol d’autres insectes.
  const sansArt=v=>nn(v).replace(/^(?:(?:le|la|les|l|un|une|des|du|de|d|au|aux|a)\s+)+(?=\S)/,'');let NOMS=null;
  const noms=()=>NOMS||(NOMS=[...JEUX.map(j=>[j.id,j.titre]),...(typeof liloCartes!=='undefined'?liloCartes.jeux().map(j=>[j.id,j.titre]):[]),['geometrie','atelier de géométrie'],['outils','outils de maths']].map(([id,t])=>[id,son(sansArt(t)),nn(sansArt(t))]));
  function proche(s){const k=son(sansArt(s));if(k.length<4)return null;const L=noms().map(([id,z])=>[lev(k,z)/Math.max(k.length,z.length),id]).sort((a,b)=>a[0]-b[0]);return L[0][0]<=.26&&L[1][0]-L[0][0]>=.08?L[0][1]:null}
- function demande(raw){if(typeof liloAlbum!=='undefined'){const a=liloAlbum.demande(raw);if(a!==null)return 'album:'+a}if(typeof liloPiano!=='undefined'){const p=liloPiano.demande(raw);if(p!==null)return 'piano:'+p}if(typeof liloProblemes!=='undefined'&&liloProblemes.demande(raw))return 'problemes';const q=nn(raw).replace(/\s+(?:s il te plait|stp|merci|lilo|maintenant|avec toi)$/,'').replace(/^(?:(?:coucou|salut|lilo|lilou|stitch|alors|bon|allez)\s+)+(?=\S)/,'');if(/^(?:(?:je (?:veux|voudrais)|j aimerais|on peut|tu peux|peux tu|fais moi|mets|mets moi|joue|joue moi) )?(?:(?:ecouter|entendre|mettre|jouer) )?(?:(?:de la|la|une|des|un|les) )?(?:musique classique|boite a musique|grands airs classiques|air classique|airs classiques)$/.test(q))return 'x-ecouter';{const t=sansArt(q),e=t.split(' ').length>2&&!/^(?:quel|quelle|combien|qui|a qui|qui a|matin|presque)\b/.test(q)&&noms().find(z=>z[2]===t);if(e)return e[0]}if(/^(?:j ai (?:trop )?envie de|je veux|je voudrais|on peut|on va|viens on(?: va)?|on) (?:jouer|joue)$/.test(q))return 'menu';for(const z of accueil())if(z.id!=='menu'&&nn(z.titre)===q.replace(/^(?:je veux|ouvre|lance|montre moi)(?: aller a| faire)? /,''))return z.id;const geo=typeof liloCartes!=='undefined'?liloCartes.demande(raw):null;if(geo&&geo!=='menu')return geo;
+ function demande(raw){if(typeof liloAlbum!=='undefined'){const a=liloAlbum.demande(raw);if(a!==null)return 'album:'+a}if(typeof liloLivret!=='undefined'){const l=liloLivret.demande(raw);if(l!==null)return 'livret:'+l}if(typeof liloPiano!=='undefined'){const p=liloPiano.demande(raw);if(p!==null)return 'piano:'+p}if(typeof liloProblemes!=='undefined'&&liloProblemes.demande(raw))return 'problemes';const q=nn(raw).replace(/\s+(?:s il te plait|stp|merci|lilo|maintenant|avec toi)$/,'').replace(/^(?:(?:coucou|salut|lilo|lilou|stitch|alors|bon|allez)\s+)+(?=\S)/,'');if(/^(?:(?:je (?:veux|voudrais)|j aimerais|on peut|tu peux|peux tu|fais moi|mets|mets moi|joue|joue moi) )?(?:(?:ecouter|entendre|mettre|jouer) )?(?:(?:de la|la|une|des|un|les) )?(?:musique classique|boite a musique|grands airs classiques|air classique|airs classiques)$/.test(q))return 'x-ecouter';{const t=sansArt(q),e=t.split(' ').length>2&&!/^(?:quel|quelle|combien|qui|a qui|qui a|matin|presque)\b/.test(q)&&noms().find(z=>z[2]===t);if(e)return e[0]}if(/^(?:j ai (?:trop )?envie de|je veux|je voudrais|on peut|on va|viens on(?: va)?|on) (?:jouer|joue)$/.test(q))return 'menu';for(const z of accueil())if(z.id!=='menu'&&nn(z.titre)===q.replace(/^(?:je veux|ouvre|lance|montre moi)(?: aller a| faire)? /,''))return z.id;const geo=typeof liloCartes!=='undefined'?liloCartes.demande(raw):null;if(geo&&geo!=='menu')return geo;
   const m=q.match(/^(?:(?:je veux|je voudrais|j aimerais|tu peux|peux tu|est ce qu on peut|est ce que je peux|j ai envie de|on peut|on va|viens on|fais moi|donne moi|lance|ouvre|montre moi|on fait)(?: bien| faire| lancer| ouvrir| mettre| me lancer| m ouvrir| lancer moi)* )?(?:(?:jouer|joue|on joue)(?: a| au| aux| avec| en| sur)|(?:un |le |les |des |tes )?(?:jeu|jeux)(?: de| d| des| du| sur| en)?)(?: (?:la |le |les |l |un |une )?(?:jeux? (?:de |d |des |du )?)?(.*))?$/);if(!m){const v=q.match(/^(?:je (?:veux|voudrais)|on peut|tu peux|lance|ouvre|viens on)(?: \w+)? (?:jouer|joue|lance|ouvre) (.+)$/)||q.match(/^(?:lance|ouvre|jouer|on joue) (.+)$/);return v?proche(v[1]):null}const s=(m[1]||'').trim();
   if(!s)return /\bjeux?$/.test(q)?'menu':null;for(const [id,r] of MOTS)if(new RegExp('^(?:'+r+')$').test(s))return id;for(const [t,r] of SUJ)if(new RegExp('^(?:'+r+')$').test(s)&&!(t==='Arts et musique'&&!/\bjeux?\b/.test(q)))return 'menu:'+t;return proche(s)}
  /* Du jeu à la leçon : la fiche s'ouvre sur place, avec son dessin, puis on revient jouer. */
  const LECON={'m-horloge':'heures, minutes et secondes','m-lire':'heures, minutes et secondes','m-minutes':'heures, minutes et secondes','m-24h':'heures, minutes et secondes','m-durees':'les durées','m-conv':'heures, minutes et secondes','h-frise':'les cinq grandes périodes','h-periodes':'les cinq grandes périodes','h-chateau':'les chevaliers et les châteaux forts','h-siecles':'compter les siècles','p-molecules':'atomes molécules ions','p-equations':'équilibrer une équation chimique','p-circuit':'circuit en série et en dérivation','p-etats':'les états de la matière','p-conducteurs':'électricité et circuit','p-ph':'l’échelle de pH','p-symboles':'atomes molécules ions','p-energies':'les énergies renouvelables','p-temperatures':'la température','s-cellule':'la cellule','s-corps':'le cœur','s-fleur':'la fleur','s-volcan':'les volcans','s-planetes':'les huit planètes','s-animaux':'classer les animaux','s-regime':'chaîne alimentaire','s-tri':'le tri des déchets','f-natures':'la nature des mots','f-phrases':'la phrase','f-contraires':'les contraires','f-synonymes':'les synonymes','f-homophones':'les homophones','f-fonctions':'sujet verbe complément','f-figures':'les figures de style','f-theatre':'le vocabulaire du théâtre','a-animaux':'les animaux en anglais','a-irreguliers':'les verbes irréguliers anglais','m-droite':'les nombres décimaux','m-fractions':'les fractions','m-tables':'les tables de multiplication','m-paires':'pourcentage et fraction','m-nombres':'critères de divisibilité','m-angles':'les angles','x-couleurs':'les couleurs primaires','x-instruments':'les familles d’instruments','x-timbre':'les familles d’instruments','x-familleson':'les familles d’instruments','x-rythme':'le rythme','x-frappe':'le rythme','x-portee':'les notes de musique','x-nuances':'aigu grave fort et doux','x-hauteur':'aigu grave fort et doux','x-majeur':'mode majeur et mode mineur','x-epoques':'baroque classique romantique','x-droits':'les droits et les devoirs','x-numeros':'les numéros d’urgence','m-monnaie':'la monnaie','m-rectangles':'aire et périmètre','m-symetrie':'la symétrie axiale','m-ouvre':'les angles','m-regle':'les conversions de longueurs','m-rapporteur':'utiliser le rapporteur','m-comparer':'comparer des nombres décimaux','m-unites':'les conversions de longueurs','m-geometrie':'reconnaître les quadrilatères','m-priorites':'les priorités opératoires','m-premiers':'les nombres premiers','m-relatifs':'la règle des signes','m-puissances':'les puissances','m-equations':'résoudre une équation','m-litteral':'développer','m-pythagore':'le théorème de Pythagore','m-proportion':'la proportionnalité','e-mots':'jours, mois et couleurs en espagnol','a-maison':'la maison en anglais','a-phrases':'construire une phrase en anglais'};
  const fiche=q=>{try{const r=stitchKnowledge.createSession().answer(/^comment/.test(q)?q:'explique moi '+q,'CM2',0);return r?.card&&!r.jeu&&!r.quiz?r:null}catch{return null}};
  function lecon(j){const r=fiche(LECON[j.id]);if(!r)return;const d=boite(),c=r.card,b=h('div','height:100%;overflow:auto;box-sizing:border-box;padding:14px 20px 26px;display:flex;flex-direction:column;align-items:center;gap:12px'),im=h('div','width:100%;max-width:620px'),t=h('div','width:100%;display:flex;justify-content:space-between;gap:10px');t.append(bt('‹ Jeux',()=>menu(j.mat)),bt('✕ Fermer',fermer));b.append(t,h('h2','margin:0;font-size:28px;text-align:center',c.title),im,h('p','margin:0;font-size:21px;line-height:1.5;max-width:720px;text-align:center;user-select:text',c.rule||r.text));if(c.ex)b.append(h('p',`margin:0;font-size:20px;line-height:1.45;max-width:720px;text-align:center;background:#fff;border-radius:16px;padding:12px 18px`,c.ex));const o=typeof liloOutils!=='undefined'&&liloOutils.pourFiche(c),l=h('div','display:flex;gap:12px;flex-wrap:wrap;justify-content:center');if(o)l.append(bt('👀 Manipuler',()=>{fermer();liloOutils.ouvrir(o)}));l.append(bt('Je rejoue',()=>partie(j),`background:${MAT[j.mat]};color:#fff`));b.append(l);d.append(b);liloDessins.render(im,c);dire(c.rule||r.text)}
- function ouvrir(id='menu'){if(typeof document==='undefined')return;if(typeof liloAlbum!=='undefined')liloAlbum.fermer();if(typeof liloPiano!=='undefined'){if(id==='x-grand'?(id='piano:grand',true):id==='piano'||id==='x-piano'||id.startsWith('piano:')){fermer();return liloPiano.ouvrir(id.startsWith('piano:')?id.slice(6):'')}liloPiano.fermer()}if(id==='album'||id.startsWith('album:')){fermer();return liloAlbum.ouvrir(id.slice(6))}if(id.startsWith('problemes')){fermer();const n=id.split(':')[1];return liloProblemes.ouvrir(n===undefined?undefined:+n-1)}if(id==='geometrie'){fermer();return liloGeo.ouvrir('menu')}if(id==='outils'||id.startsWith('outil:')){fermer();return liloOutils.ouvrir(id.split(':')[1]||'menu')}if(id.startsWith('menu')){fermer();return menu(id.split(':')[1])}if(typeof liloCartes!=='undefined'&&liloCartes.jeu(id)){fermer();return liloCartes.ouvrir(id)}const j=jeu(id);if(j)partie(j)}
- const titre=id=>id.startsWith('piano')?'Mon atelier de piano':id.startsWith('album')?(id.slice(6)?'L’album : '+id.slice(6):'L’album de Lilo'):id.startsWith('problemes')?'Le voyage des problèmes':id==='geometrie'?'Mon atelier de géométrie':id==='outils'?'Mes outils de maths':id.startsWith('outil:')?liloOutils.titre(id.split(':')[1]):id.startsWith('menu')?(id.split(':')[1]?'Les jeux : '+id.split(':')[1]:'Tous les jeux'):(jeu(id)||(typeof liloCartes!=='undefined'&&liloCartes.jeu(id))||{}).titre||'';
+ function ouvrir(id='menu'){if(typeof document==='undefined')return;if(typeof liloAlbum!=='undefined')liloAlbum.fermer();if(typeof liloPiano!=='undefined'){if(id==='x-grand'?(id='piano:grand',true):id==='piano'||id==='x-piano'||id.startsWith('piano:')){fermer();return liloPiano.ouvrir(id.startsWith('piano:')?id.slice(6):'')}liloPiano.fermer()}if(id==='livret'||id.startsWith('livret:')){fermer();return liloLivret.ouvrir(id.slice(7))}if(id==='album'||id.startsWith('album:')){fermer();return liloAlbum.ouvrir(id.slice(6))}if(id.startsWith('problemes')){fermer();const n=id.split(':')[1];return liloProblemes.ouvrir(n===undefined?undefined:+n-1)}if(id==='geometrie'){fermer();return liloGeo.ouvrir('menu')}if(id==='outils'||id.startsWith('outil:')){fermer();return liloOutils.ouvrir(id.split(':')[1]||'menu')}if(id.startsWith('menu')){fermer();return menu(id.split(':')[1])}if(typeof liloCartes!=='undefined'&&liloCartes.jeu(id)){fermer();return liloCartes.ouvrir(id)}const j=jeu(id);if(j)partie(j)}
+ const titre=id=>id.startsWith('livret')?(id.slice(7)?'Le livret : '+liloLivret.themes()[id.slice(7)].titre:'Les livrets d’images'):id.startsWith('piano')?'Mon atelier de piano':id.startsWith('album')?(id.slice(6)?'L’album : '+id.slice(6):'L’album de Lilo'):id.startsWith('problemes')?'Le voyage des problèmes':id==='geometrie'?'Mon atelier de géométrie':id==='outils'?'Mes outils de maths':id.startsWith('outil:')?liloOutils.titre(id.split(':')[1]):id.startsWith('menu')?(id.split(':')[1]?'Les jeux : '+id.split(':')[1]:'Tous les jeux'):(jeu(id)||(typeof liloCartes!=='undefined'&&liloCartes.jeu(id))||{}).titre||'';
  const FI={'Mathématiques':1,'Français':1,Histoire:1,'Physique-chimie':1,Sciences:1,SVT:'Sciences',Anglais:1,Espagnol:1,Musique:'Arts et musique','Arts plastiques':'Arts et musique','Espace et astronomie':'s-planetes',EMC:'Vivre ensemble'};
  const pourFiche=c=>{if(!c)return null;const t=nn(c.title);for(const [r,id] of [['chateaux? forts?|chevaliers','h-chateau'],['volcan','s-volcan'],['fleur','s-fleur'],['cellule','s-cellule'],['atomes molecules|formules chimiques','p-molecules'],['circuit|electricite','p-circuit'],['ph$','p-ph'],['fraction','m-fractions'],['tables de multiplication','m-tables'],['heures minutes|lecture de l heure','m-horloge'],['symetrie axiale','m-symetrie'],['homophones a|homophones et','f-homophones'],['nature des mots|classes de mots','f-natures'],['figures de style|comparaison et metaphore','f-figures'],['verbes irreguliers anglais','a-irreguliers'],['etats','p-etats'],['organes|corps','s-corps']])if(new RegExp('\\b(?:'+r+')').test(t))return id;const f=FI[c.s];return !f?null:f===1?'menu:'+c.s:jeu(f)?f:'menu:'+f};
  // Tuiles prêtes pour la page d'accueil : au toucher, liloJeux.ouvrir(tuile.id).
@@ -5721,6 +5739,1139 @@ La libellule|1|Elle chasse en vol d’autres insectes.
  const consigne=()=>dlg?._A?.dit?.textContent||'';
  return {son:SON,airs:()=>AIRS,lecon:id=>LECON[id]||'',fiche,consigne,accueil,ouvrir,fermer:()=>{fermer();if(typeof liloAlbum!=='undefined')liloAlbum.fermer();if(typeof liloPiano!=='undefined')liloPiano.fermer()},menu,demande,titre,pourFiche,niveaux:id=>NIV[id]?.map(z=>z[0])||null,donnees:(id,n)=>donneesN(jeu(id),n),niveau:id=>NIV[id]?niveauDe(id)+1:0,lier:l=>{lienN=l},jeux:()=>JEUX,jeu,dessins:()=>DESSINS,etat:()=>dlg?._A||null,ouvert:()=>!!dlg};
 })();
+
+/* ========== DIS-M'EN PLUS : la suite d'un sujet, en courtes parties ==========
+   liloLongs.pour(carte) → [[titre, texte], …] ou []. Textes écrits et relus pour Lilo ; ce ne sont pas des extraits de Vikidia. */
+const liloLongs=(()=>{const B=`
+# Le cheval;Cheval
+Son corps|Le cheval marche sur un seul doigt, protégé par le sabot. Il dort souvent debout, grâce à un système qui bloque ses jambes, mais il doit s’allonger un peu pour bien rêver.
+Ses robes|La couleur du cheval s’appelle la robe. L’alezan est roux partout, le bai est brun avec la crinière et la queue noires, et le cheval gris naît souvent foncé avant de blanchir.
+Comment il parle|Ses oreilles disent son humeur : vers l’avant, il est curieux ; couchées en arrière, il est fâché. Il hennit, souffle, et sent les autres avec ses naseaux.
+Cheval ou poney ?|En France, un équidé adulte de 1,48 mètre au garrot ou moins est classé parmi les poneys. Le garrot est la bosse entre l’encolure et le dos.
+Avec les humains|Le cheval a été domestiqué il y a plus de 4 000 ans dans les steppes d’Asie et d’Europe de l’Est. Il a changé les voyages, les champs et les guerres.
+# Le dauphin;Dauphin
+Un mammifère|Le dauphin respire de l’air par un évent, au sommet de la tête. La mère nourrit son petit avec son lait, sous l’eau.
+Voir avec ses oreilles|Il envoie des clics et écoute leur écho : c’est l’écholocation. Il repère ainsi un poisson, même dans une eau trouble.
+La vie en groupe|Chaque grand dauphin a son propre sifflement, un peu comme un prénom. Le groupe chasse ensemble et aide parfois un blessé à remonter respirer.
+Dormir sans se noyer|Une moitié de son cerveau se repose pendant que l’autre surveille et pense à respirer.
+Les dangers|Les filets de pêche, la pollution et le bruit des bateaux le menacent. En France, il est interdit de le capturer ou de le déranger volontairement.
+# Le loup;Loup
+La meute|Une meute est le plus souvent une famille : les parents et leurs petits de l’année et de l’année d’avant.
+Pourquoi il hurle|Le hurlement rassemble la meute et prévient les autres loups que le territoire est occupé. Il porte à plusieurs kilomètres.
+Son retour en France|Disparu dans les années 1930, le loup est revenu tout seul d’Italie. On l’a de nouveau observé dans le Mercantour en 1992.
+Un sujet qui divise|Il attaque parfois des troupeaux, et les bergers doivent se protéger avec des chiens et des clôtures. D’autres rappellent qu’il est utile, car il régule les cerfs et les sangliers.
+# Le chien;Chien
+D’où il vient|Le chien descend du loup. Il vit avec les humains depuis au moins 15 000 ans : c’est le premier animal domestiqué.
+Un nez extraordinaire|Son museau compte bien plus de cellules pour sentir que le nôtre. Il peut suivre une trace vieille de plusieurs heures.
+Des métiers|Chien guide, de berger, d’avalanche, de police : on lui apprend un travail comme un jeu, avec des récompenses.
+Comprendre un chien|Une queue qui remue ne veut pas toujours dire qu’il est content : regarde tout son corps. Demande toujours à son maître avant de le caresser.
+# Le chat;Chat
+Un chasseur|Le chat bondit sur ses proies grâce à ses pattes arrière puissantes. Ses griffes rentrent quand il marche, pour rester pointues.
+Voir la nuit|Une couche au fond de ses yeux renvoie la lumière. Il voit bien quand il fait sombre, mais pas dans le noir complet.
+Ses moustaches|Elles sentent les mouvements d’air et l’aident à savoir s’il passe dans un trou. Il ne faut jamais les couper.
+Son histoire|Les chats se sont approchés des premiers villages, où les réserves de grain attiraient les souris. En Égypte antique, on les respectait beaucoup.
+# Le lion;Lion
+La troupe|Les lions vivent en groupe, ce qui est rare chez les félins. Les lionnes, souvent sœurs ou cousines, chassent et élèvent les petits ensemble.
+La crinière|Seul le mâle en porte une. Plus elle est sombre et fournie, plus elle impressionne ses rivaux.
+Le rugissement|Il s’entend jusqu’à environ 8 kilomètres. Il sert à garder le contact et à défendre le territoire.
+Où il vit|Presque tous les lions sauvages vivent dans les savanes d’Afrique. Il en reste un petit groupe en Inde, dans la forêt de Gir.
+# Le tigre;Tigre
+Des rayures uniques|Chaque tigre a ses propres rayures, comme nos empreintes. Elles le cachent dans les hautes herbes, et même sa peau est rayée.
+Un nageur|Contrairement à beaucoup de félins, le tigre aime l’eau. Il traverse des rivières et s’y rafraîchit.
+Un solitaire|Il vit et chasse seul, surtout la nuit, sur un grand territoire. Il s’approche sans bruit, puis bondit.
+Un animal menacé|Il n’en reste que quelques milliers dans la nature, à cause du braconnage et des forêts détruites. Leur nombre remonte un peu en Inde.
+# L’éléphant;Éléphant
+La trompe|C’est un nez et une lèvre réunis. Avec ses milliers de petits muscles, elle ramasse une cacahuète ou arrache une branche.
+Afrique ou Asie ?|L’éléphant d’Afrique a de grandes oreilles et le dos creux. Celui d’Asie est plus petit, avec de petites oreilles et le dos arrondi.
+La famille|Le groupe est guidé par une femelle âgée, la matriarche. Elle se souvient des points d’eau pendant les sécheresses.
+Le bébé|Il naît après environ 22 mois de grossesse et pèse déjà une centaine de kilos.
+Les défenses|Ce sont des dents très longues. On a tué beaucoup d’éléphants pour leur ivoire, et ce commerce est presque partout interdit.
+# Le panda géant;Panda géant
+Son repas|Le panda mange surtout du bambou, une dizaine d’heures par jour ou plus. C’est peu nourrissant, alors il en avale de grandes quantités.
+Un faux pouce|Un os de son poignet s’est allongé : il lui sert de pouce pour tenir les tiges.
+Le bébé|À la naissance, il est rose et ne pèse qu’une centaine de grammes, environ 900 fois moins que sa mère.
+Une bonne nouvelle|Protégé en Chine avec ses forêts, il n’est plus classé « en danger » depuis 2016, mais il reste vulnérable.
+# Les requins;Requin
+Un squelette souple|Le squelette du requin est en cartilage, comme le bout de ton nez. Les raies sont ses cousines.
+Des dents à volonté|Ses dents poussent en rangées. Quand l’une tombe, une autre avance : il en use des milliers dans sa vie.
+Très anciens|Les premiers requins nageaient il y a plus de 400 millions d’années, bien avant les dinosaures.
+Dangereux ?|Les attaques mortelles sont très rares, moins de dix par an en moyenne dans le monde. Les humains, eux, tuent des dizaines de millions de requins chaque année.
+Le plus grand|Le requin-baleine peut dépasser 12 mètres. Il est inoffensif : il filtre le plancton.
+# La pieuvre;Pieuvre
+Trois cœurs|Deux cœurs envoient le sang vers les branchies, et le troisième vers le reste du corps. Son sang est bleu, à cause du cuivre.
+Très intelligente|Elle ouvre des bocaux, résout des labyrinthes et reconnaît certaines personnes. Une grande partie de ses neurones se trouve dans ses bras.
+Le camouflage|Elle change de couleur et même de relief en un instant. Si on l’attaque, elle lâche un nuage d’encre.
+Une vie courte|Beaucoup de pieuvres ne vivent qu’un ou deux ans. La mère garde ses œufs sans manger, puis meurt après leur éclosion.
+# Les abeilles et le miel;Abeille à miel
+La ruche|Une colonie compte une reine, des dizaines de milliers d’ouvrières et quelques centaines de mâles, les faux bourdons.
+La danse|De retour à la ruche, l’ouvrière danse en huit. Elle indique ainsi la direction et la distance des fleurs.
+Du nectar au miel|Les abeilles se passent le nectar de bouche en bouche, puis le ventilent avec leurs ailes. L’eau s’évapore et le miel épaissit.
+Pourquoi elles comptent|En portant le pollen de fleur en fleur, elles permettent à beaucoup de fruits et de légumes de se former.
+Les dangers|Les pesticides, les maladies, le manque de fleurs et le frelon asiatique les affaiblissent.
+# Les fourmis;Fourmi
+Une société|La reine pond, les ouvrières nourrissent, nettoient, creusent et défendent. Chacune change de travail en vieillissant.
+Parler avec des odeurs|Une fourmi qui trouve à manger dépose une trace odorante. Les autres la suivent, et la file se forme.
+Des éleveuses|Certaines fourmis protègent des pucerons et récoltent leur liquide sucré, le miellat. D’autres cultivent des champignons.
+Très fortes|Beaucoup de fourmis portent plusieurs dizaines de fois leur propre poids.
+# De la chenille au papillon;Papillon
+La métamorphose|L’œuf donne une chenille, qui mange sans arrêt. Elle devient chrysalide, puis son corps se transforme entièrement en papillon.
+Des ailes en écailles|Les couleurs viennent de minuscules écailles. Si tu touches ses ailes, elles se détachent comme une poudre.
+Goûter avec les pattes|Beaucoup de papillons goûtent les plantes avec leurs pattes. Ils boivent le nectar avec une trompe enroulée.
+Un grand voyageur|Le papillon monarque d’Amérique du Nord parcourt jusqu’à 4 000 kilomètres pour passer l’hiver au Mexique.
+# Le hérisson;Hérisson
+Ses piquants|Un adulte en porte environ 5 000 à 7 000. Quand il a peur, il se roule en boule et les dresse.
+L’hiver|Il hiberne sous un tas de feuilles, de novembre à mars environ. Son cœur ralentit et son corps se refroidit.
+Comment l’aider|Laisse un coin de jardin sauvage et un passage sous la clôture. Donne-lui de l’eau, jamais de lait : il le digère mal.
+Un ami du jardinier|Il mange des insectes, des vers et des limaces, surtout la nuit.
+# Le renard;Renard roux
+Un chasseur malin|Il entend une souris sous la neige et plonge dessus, le museau le premier.
+Il mange de tout|Campagnols, insectes, fruits, vers de terre, restes : il s’adapte partout, même en ville.
+La famille|Les renardeaux naissent au printemps, dans un terrier. Le père apporte à manger à la mère.
+Dans les histoires|On le dit rusé, comme dans Le Roman de Renart, écrit au Moyen Âge. Avant, on appelait cet animal un goupil !
+# L’ours polaire;Ours blanc
+Pas si blanc|Ses poils sont transparents et sa peau est noire. C’est la lumière qui le fait paraître blanc.
+Chasser sur la glace|Il attend un phoque près de son trou de respiration. Sans banquise, il a du mal à se nourrir.
+Un grand nageur|Il peut nager pendant des dizaines de kilomètres, avec ses larges pattes avant.
+Le climat|La banquise d’été rétrécit à cause du réchauffement. C’est la principale menace pour lui.
+# La girafe;Girafe
+Un long cou|Son cou n’a que sept vertèbres, comme le nôtre, mais chacune est très longue.
+Un cœur puissant|Pour envoyer le sang jusqu’à la tête, son cœur pèse une dizaine de kilos et bat très fort.
+Boire, c’est risqué|Elle doit écarter les pattes avant pour atteindre l’eau. Un lion peut alors la surprendre.
+Dormir peu|Dans la nature, elle dort souvent moins de deux heures par jour, par petits moments.
+# La tortue;Tortue
+Sa carapace|Elle est soudée à sa colonne vertébrale et à ses côtes. Une tortue ne peut donc jamais en sortir.
+Terre ou mer ?|La tortue terrestre a de grosses pattes ; la tortue marine a des nageoires et passe presque toute sa vie dans l’eau.
+Des œufs dans le sable|La tortue marine revient pondre sur une plage. Chez beaucoup d’espèces, la chaleur du nid décide si les petits seront mâles ou femelles.
+Très vieilles|Certaines tortues géantes dépassent cent ans.
+# Les dinosaures;Dinosaure
+Reconnaître un dinosaure|Ses pattes sont sous son corps, et non sur les côtés comme un lézard. Les reptiles volants et marins n’étaient pas des dinosaures.
+Trois périodes|Ils apparaissent au Trias, il y a plus de 230 millions d’années, deviennent géants au Jurassique et très variés au Crétacé.
+Des plumes|On a trouvé en Chine de nombreux dinosaures à plumes. Elles servaient à tenir chaud ou à séduire, avant de servir à voler.
+Ils sont toujours là|Les oiseaux descendent de petits dinosaures carnivores. Une poule est donc une lointaine cousine du tyrannosaure !
+Comment on sait|Les scientifiques étudient les os, les dents, les œufs, les traces de pas et même les crottes fossilisées.
+# Le tyrannosaure;Tyrannosaurus rex
+Une mâchoire terrible|Sa morsure était l’une des plus puissantes de tous les animaux terrestres : elle broyait les os.
+De si petits bras|Ils n’avaient que deux doigts, mais ils étaient musclés. On ne sait pas encore bien à quoi ils servaient.
+Chasseur ou charognard ?|Sûrement les deux : on a trouvé des os d’herbivores guéris après une morsure de tyrannosaure.
+Son époque|Il vivait en Amérique du Nord, il y a environ 68 à 66 millions d’années. Il est donc plus proche de nous que du stégosaure !
+# Les fossiles;Fossile
+Comment il se forme|Un animal mort est vite recouvert de boue ou de sable. Peu à peu, des minéraux remplacent ses os.
+Pas seulement des os|Une feuille, une empreinte de pas ou un insecte pris dans l’ambre sont aussi des fossiles.
+Rares|Presque tous les êtres vivants disparaissent sans laisser de trace. Chaque fossile est donc précieux.
+Le chercheur|Le paléontologue creuse avec des outils fins, note tout, puis protège l’os avec du plâtre pour le transporter.
+# Les mammouths et l’âge de glace;Mammouth
+Équipé pour le froid|De longs poils, un duvet épais, une couche de graisse et de petites oreilles gardaient sa chaleur.
+Des corps gelés|En Sibérie, on a retrouvé des bébés mammouths presque intacts, comme Liouba, morte il y a environ 40 000 ans.
+Sa disparition|Le climat s’est réchauffé, et les humains le chassaient. Les derniers vivaient sur l’île Wrangel il y a environ 4 000 ans.
+Un cousin|Son plus proche parent vivant est l’éléphant d’Asie.
+# Les volcans;Volcan
+D’où vient le magma|En profondeur, la roche fond en partie. Plus légère, elle remonte et s’accumule sous le volcan.
+Deux grands types|Les volcans effusifs laissent couler une lave fluide, comme à La Réunion. Les volcans explosifs projettent des cendres et des blocs.
+Le plus dangereux|Une nuée ardente est un nuage brûlant de gaz et de cendres qui dévale la pente à grande vitesse. En 1902, elle a détruit la ville de Saint-Pierre, en Martinique.
+En France|La chaîne des Puys, en Auvergne, est endormie. Le piton de la Fournaise, à La Réunion, est l’un des plus actifs du monde.
+Les surveiller|Les scientifiques mesurent les petits séismes, les gaz et le gonflement du sol pour prévenir la population.
+# Les séismes;Séisme
+Pourquoi la terre tremble|Les plaques de la croûte terrestre bougent lentement et se bloquent. Quand la roche casse, l’énergie part en ondes.
+Foyer et épicentre|Le foyer est l’endroit de la cassure, en profondeur. L’épicentre est juste au-dessus, à la surface.
+La magnitude|Elle mesure l’énergie libérée. Un degré de plus représente environ 32 fois plus d’énergie.
+Que faire ?|À l’intérieur, abrite-toi sous une table solide, loin des fenêtres. Dehors, éloigne-toi des bâtiments.
+# Les tsunamis;Tsunami
+Sa naissance|Un séisme sous la mer soulève d’un coup une énorme masse d’eau. Un glissement de terrain ou un volcan peut aussi en créer un.
+Presque invisible au large|En pleine mer, la vague est basse mais file à la vitesse d’un avion. Elle grandit en arrivant près de la côte.
+Un signe à connaître|Parfois, la mer se retire très loin avant la vague. Il faut alors courir aussitôt vers un endroit élevé.
+Les alertes|Des capteurs au fond des océans préviennent les pays menacés, surtout autour du Pacifique.
+# L’orage, l’éclair et le tonnerre;Orage
+L’électricité du nuage|Dans un cumulonimbus, les cristaux de glace se frottent et se chargent d’électricité. L’éclair est une décharge géante.
+Pourquoi le tonnerre|L’éclair chauffe l’air d’un seul coup. L’air se dilate brutalement et fait ce grand bruit.
+À quelle distance ?|Compte les secondes entre l’éclair et le tonnerre, puis divise par trois : tu obtiens les kilomètres.
+Se protéger|Ne reste pas sous un arbre isolé ni dans l’eau. Une voiture fermée ou une maison est un bon abri.
+# L’arc-en-ciel;Arc-en-ciel
+La recette|Il faut du soleil dans ton dos et de la pluie devant toi. Chaque goutte sépare la lumière blanche en couleurs.
+L’ordre des couleurs|De l’extérieur vers l’intérieur : rouge, orange, jaune, vert, bleu, indigo, violet.
+Un cercle entier|Depuis un avion, on peut parfois voir l’arc-en-ciel en cercle complet. Au sol, l’horizon en cache une partie.
+Le double|Un second arc, plus pâle, apparaît parfois au-dessus. Ses couleurs sont dans l’ordre inverse.
+# Les nuages;Nuage
+De quoi il est fait|Un nuage est formé de minuscules gouttes d’eau ou de cristaux de glace, si légers qu’ils flottent.
+Trois familles faciles|Le cumulus ressemble à du coton. Le stratus est une couche grise. Le cirrus dessine de fins filaments, très haut.
+Très lourd|Un beau cumulus peut contenir plusieurs centaines de tonnes d’eau, bien étalées dans l’air.
+Le brouillard|C’est un nuage posé au sol.
+# L’eau, H₂O;L’eau;Eau
+Trois états|Solide, liquide ou gaz : l’eau est la seule substance que l’on voit couramment sous ces trois formes.
+La glace flotte|En gelant, l’eau prend plus de place et devient moins dense. C’est pourquoi un lac gèle par le dessus, et les poissons survivent.
+Peu d’eau douce|Environ 97 % de l’eau de la Terre est salée. La plus grande partie de l’eau douce est prise dans les glaces.
+Toujours la même|L’eau que tu bois tourne depuis des milliards d’années entre la mer, les nuages et la terre.
+# La forêt;Forêt
+Des étages|Mousses, herbes, arbustes, grands arbres : chaque niveau abrite ses propres animaux.
+Un sol vivant|Les champignons et les vers transforment les feuilles mortes en nourriture pour les plantes.
+La plus grande|L’Amazonie est la plus vaste forêt tropicale. Elle abrite environ un dixième des espèces connues.
+La forêt en France|Elle couvre près d’un tiers du pays et s’étend depuis deux siècles. L’été, le feu reste son grand danger, surtout dans le Sud.
+# Les déserts;Désert
+Un manque d’eau|Un désert reçoit très peu de pluie, moins de 250 millimètres par an en général. L’Antarctique est donc aussi un désert !
+Chaud le jour, froid la nuit|Sans nuages pour garder la chaleur, la température chute dès le coucher du soleil.
+Pas que du sable|Le Sahara est surtout couvert de cailloux et de roches. Les dunes n’en occupent qu’une petite partie.
+Bien adaptés|Le fennec rafraîchit son sang dans ses grandes oreilles. Le cactus garde l’eau dans sa tige.
+# Le Soleil;Soleil
+Une étoile|Le Soleil contient plus de 99 % de la masse du système solaire. On pourrait y ranger plus d’un million de Terres.
+Son énergie|Dans son cœur, à 15 millions de degrés, l’hydrogène se transforme en hélium : c’est la fusion nucléaire.
+Huit minutes|Sa lumière met un peu plus de 8 minutes à nous parvenir.
+Ses taches|Des zones sombres, un peu moins chaudes, apparaissent selon un cycle d’environ onze ans.
+Sa vie|Il a 4,6 milliards d’années et brillera encore environ cinq milliards d’années.
+# La Lune;Lune
+Sa naissance|L’hypothèse la plus solide : une planète de la taille de Mars a percuté la jeune Terre, et les débris ont formé la Lune.
+Toujours la même face|Elle tourne sur elle-même en autant de temps qu’autour de nous. On ne voit donc jamais l’autre côté depuis la Terre.
+Les marées|Son attraction soulève l’eau des océans : c’est elle, avec le Soleil, qui fait les marées.
+Les visiteurs|Douze hommes ont marché sur la Lune, entre 1969 et 1972. Leurs traces y sont encore, car il n’y a pas de vent.
+# Mars
+La planète rouge|Sa couleur vient de la rouille : son sol contient beaucoup de fer.
+Des records|Olympus Mons est le plus haut volcan connu du système solaire, avec plus de 20 kilomètres.
+De l’eau|On y voit d’anciens lits de rivières, et il reste de la glace aux pôles et sous le sol.
+Les robots|Curiosity et Perseverance explorent sa surface. Ils cherchent si une vie microscopique a pu y exister.
+Vivre là-bas ?|L’air y est très mince et irrespirable, et il fait environ −60 degrés en moyenne.
+# Jupiter
+La géante|Jupiter est plus massive que toutes les autres planètes réunies. Elle n’a pas de sol dur : c’est une boule de gaz.
+La Grande Tache rouge|C’est une tempête plus large que la Terre, observée depuis au moins 150 ans.
+Ses lunes|Galilée en découvre quatre en 1610 : Io, Europe, Ganymède et Callisto. Sous la glace d’Europe se cache sans doute un océan.
+Une journée courte|Elle tourne sur elle-même en moins de dix heures.
+# Saturne
+Les anneaux|Ils sont faits de milliards de morceaux de glace et de roche. Très larges, ils n’ont souvent que quelques dizaines de mètres d’épaisseur.
+Une planète légère|Sa densité est plus faible que celle de l’eau.
+Titan|Sa plus grande lune a une atmosphère épaisse, et des lacs de méthane liquide.
+La sonde Cassini|Elle a tourné autour de Saturne de 2004 à 2017 et envoyé des images magnifiques.
+# Les trous noirs;Trou noir
+Rien ne s’échappe|Sa gravité est si forte que même la lumière ne peut plus en sortir, une fois passé son bord, l’horizon.
+Sa naissance|Certains se forment quand une étoile très massive s’effondre à la fin de sa vie.
+Au centre de la galaxie|Un trou noir géant, Sagittarius A*, se trouve au cœur de la Voie lactée. Il est bien trop loin pour nous menacer.
+La première image|En 2019, des télescopes du monde entier, reliés ensemble, ont montré l’ombre du trou noir de la galaxie M87.
+# Les étoiles;Étoile
+Leur couleur|Les étoiles bleues sont les plus chaudes, les rouges les plus froides. Le Soleil est entre les deux.
+Leur vie|Elles naissent dans des nuages de gaz, brillent très longtemps, puis s’éteignent. Les plus grosses explosent en supernova.
+Nous venons d’elles|Le fer de ton sang et le calcium de tes os se sont formés dans des étoiles anciennes.
+Voir le passé|La lumière de certaines étoiles voyage pendant des siècles. On les voit telles qu’elles étaient autrefois.
+# Vivre dans la Station spatiale;Station spatiale internationale
+Un laboratoire|La station tourne à environ 400 kilomètres au-dessus de nous. Elle est habitée sans interruption depuis novembre 2000.
+Seize levers de soleil|Elle fait le tour de la Terre en 90 minutes. L’équipage voit donc le Soleil se lever 16 fois par jour.
+Faire du sport|En apesanteur, les muscles et les os s’affaiblissent. Les astronautes s’entraînent environ deux heures par jour.
+Des Français à bord|Thomas Pesquet y a passé plus d’un an au total, en deux missions, dont une comme commandant.
+# Le cœur;Cœur
+Une double pompe|Le côté droit envoie le sang aux poumons, le côté gauche vers tout le corps. Une cloison les sépare.
+Cent mille fois par jour|Au repos, le cœur bat environ 70 fois par minute chez l’adulte, un peu plus chez l’enfant.
+Le bruit du cœur|Le « boum-boum » vient des valves qui se ferment. Elles empêchent le sang de repartir en arrière.
+En prendre soin|Bouger chaque jour, bien dormir et ne pas fumer le protègent.
+# Le cerveau;Cerveau
+Un réseau géant|Il contient environ 86 milliards de neurones. Ils s’envoient des messages électriques et chimiques.
+Très gourmand|Il pèse à peu près 2 % du corps, mais utilise environ 20 % de son énergie.
+Apprendre|Quand tu répètes, les liens entre les neurones se renforcent. Le sommeil aide ensuite à garder le souvenir.
+Une idée fausse|On n’utilise pas « 10 % de son cerveau » : toutes ses parties servent.
+# Le sang;Sang
+De quoi il est fait|Les globules rouges portent l’oxygène, les globules blancs défendent le corps, les plaquettes bouchent les blessures. Tout flotte dans le plasma.
+Pourquoi rouge ?|À cause du fer de l’hémoglobine, la protéine qui transporte l’oxygène.
+Les groupes|A, B, AB et O : on les vérifie avant une transfusion, pour ne pas mélanger des sangs incompatibles.
+Donner son sang|En France, on peut le donner à partir de 18 ans. Un don peut sauver des vies.
+# La digestion;Digestion
+Le trajet|Bouche, œsophage, estomac, intestin grêle, gros intestin : le repas voyage pendant un à trois jours.
+Des ciseaux chimiques|Les enzymes découpent les aliments en morceaux minuscules, que le sang peut transporter.
+Le plus long|L’intestin grêle mesure environ 6 mètres. Ses replis augmentent sa surface pour mieux absorber.
+Des milliards d’aides|Les bactéries du microbiote terminent le travail et protègent l’intestin. Les fibres des fruits et légumes les nourrissent.
+# Préhistoire;La Préhistoire en bref
+Deux grandes périodes|Au Paléolithique, on vit de chasse et de cueillette, en se déplaçant. Au Néolithique, on cultive, on élève et on s’installe.
+Le feu|Il éclaire, réchauffe, cuit et éloigne les animaux. Les humains le maîtrisent depuis au moins 400 000 ans.
+L’art des grottes|À Chauvet, en Ardèche, des lions et des chevaux ont été dessinés il y a environ 36 000 ans.
+La fin|La Préhistoire s’arrête avec l’invention de l’écriture, vers 3300 avant Jésus-Christ en Mésopotamie.
+# L’Égypte des pharaons;L’Égypte antique;Égypte antique
+Le Nil|Chaque été, sa crue laissait une boue fertile. Sans lui, l’Égypte ne serait qu’un désert.
+Le pharaon|On le considérait comme le représentant des dieux sur terre. Ramsès II a régné environ 66 ans.
+Les hiéroglyphes|Jean-François Champollion les a déchiffrés en 1822, grâce à la pierre de Rosette.
+La vie après la mort|On momifiait les corps pour qu’ils voyagent dans l’au-delà. On déposait près d’eux des objets et de la nourriture.
+# Les pyramides d’Égypte;Pyramide égyptienne
+Des tombeaux|Les grandes pyramides de Gizeh ont été bâties pour Khéops, Khéphren et Mykérinos, il y a environ 4 500 ans.
+Un chantier immense|Celle de Khéops compte environ 2,3 millions de blocs. Elle mesurait près de 146 mètres.
+Qui les a construites ?|Pas des esclaves enchaînés, comme dans les films, mais des milliers d’ouvriers nourris et logés sur place.
+Et les pharaons d’après ?|Pour éviter les voleurs, ils se faisaient enterrer dans des tombes cachées, dans la Vallée des Rois.
+# Cléopâtre;Cléopâtre VII
+Une reine instruite|Elle parlait plusieurs langues et serait la première de sa famille, d’origine grecque, à avoir appris l’égyptien.
+Avec Rome|Elle s’allie à Jules César, puis à Marc Antoine, pour garder son royaume.
+La défaite|En 31 avant Jésus-Christ, leur flotte est battue à Actium par Octave, le futur empereur Auguste.
+Après elle|Elle meurt en 30 avant Jésus-Christ. L’Égypte devient alors une province romaine.
+# Toutânkhamon
+Un pharaon très jeune|Il monte sur le trône vers 8 ou 9 ans et meurt vers 18 ou 19 ans.
+Une découverte|En 1922, l’archéologue Howard Carter trouve son tombeau presque intact, avec plus de 5 000 objets.
+Son masque|En or massif, il pèse environ 10 kilos.
+La malédiction ?|Les journaux en ont beaucoup parlé, mais la plupart des membres de l’équipe ont vécu longtemps.
+# La fondation de Rome;Vivre à Rome;Rome antique
+Trois époques|Des rois, puis la République, puis l’Empire à partir d’Auguste, en 27 avant Jésus-Christ.
+Des bâtisseurs|Routes, aqueducs, thermes, amphithéâtres : beaucoup tiennent encore debout.
+La langue|Le français, l’italien, l’espagnol et le portugais viennent du latin, parlé par les Romains.
+La fin|L’Empire d’Occident tombe en 476. Celui d’Orient, autour de Constantinople, dure jusqu’en 1453.
+# Les gladiateurs;Gladiateur
+Qui étaient-ils ?|Souvent des esclaves ou des prisonniers, parfois des volontaires attirés par la gloire et l’argent.
+Des spécialités|Le rétiaire combattait avec un filet et un trident, le mirmillon avec un grand bouclier et une épée.
+Pas toujours la mort|Un gladiateur coûtait cher à former. Beaucoup de combats finissaient sans mort.
+Spartacus|En 73 avant Jésus-Christ, il mène une grande révolte d’esclaves contre Rome.
+# Jules César
+Le conquérant|Il conquiert la Gaule entre 58 et 50 avant Jésus-Christ, et raconte la guerre à sa manière dans un livre.
+Le Rubicon|En franchissant cette rivière avec son armée, il déclenche une guerre civile.
+Sa mort|Nommé dictateur à vie, il est assassiné par des sénateurs le 15 mars 44 avant Jésus-Christ.
+Dans notre calendrier|Le mois de juillet porte son nom, et il a mis en place les années bissextiles.
+# Vercingétorix
+L’union|En 52 avant Jésus-Christ, ce jeune chef arverne rassemble de nombreux peuples gaulois contre César.
+Gergovie|Il y bat les Romains, sur un plateau d’Auvergne.
+Alésia|Encerclé par les fortifications de César, il se rend pour épargner les siens.
+Sa fin|Emmené à Rome, il est exécuté en 46 avant Jésus-Christ, après six ans de prison.
+# Les Vikings et la Normandie;Les vikings;Viking
+Des marins|Leurs bateaux légers, les langskips, naviguaient en mer comme sur les rivières.
+Pas de casques à cornes|C’est une invention du 19e siècle, pour l’opéra. Leurs casques étaient simples et ronds.
+Commerçants et pillards|Ils attaquent des villes et des monastères, mais vendent aussi des fourrures jusqu’à Constantinople.
+En Normandie|En 911, le roi de France donne des terres au chef Rollon. Les « hommes du Nord » ont laissé leur nom à la région.
+Avant Colomb|Vers l’an 1000, des Vikings ont atteint l’Amérique du Nord.
+# Les chevaliers et les châteaux forts;Château fort
+Se défendre|Fossé, pont-levis, herse, créneaux et meurtrières : tout sert à arrêter l’ennemi.
+Le donjon|C’est la plus haute tour, le dernier refuge. Les premiers châteaux étaient en bois, sur une butte.
+Devenir chevalier|Page vers 7 ans, écuyer vers 14 ans, puis chevalier lors de l’adoubement, souvent vers 18 ou 20 ans.
+La fin des châteaux forts|Au 15e siècle, les canons percent leurs murs. On construit alors des palais, plus agréables à vivre.
+# Jeanne d’Arc
+Une jeune paysanne|Née vers 1412 à Domrémy, elle dit entendre des voix qui lui demandent de sauver le royaume.
+Orléans|En mai 1429, l’armée qu’elle accompagne libère la ville, assiégée par les Anglais.
+Le sacre|Elle conduit Charles VII à Reims, où il est sacré roi en juillet 1429.
+Le procès|Capturée puis vendue aux Anglais, elle est condamnée et brûlée à Rouen en 1431. Un second procès l’innocente en 1456.
+# Charlemagne;L’empire de Charlemagne
+Un très grand roi|Roi des Francs en 768, il réunit une grande partie de l’Europe de l’Ouest.
+Empereur|Le pape le couronne à Rome, le jour de Noël de l’an 800.
+Les écoles|Il n’a pas inventé l’école, qui existait depuis longtemps, mais il a demandé d’en ouvrir pour former des gens instruits.
+Après lui|En 843, ses petits-fils partagent l’empire à Verdun. La partie ouest deviendra la France.
+# Louis XIV
+Roi à 4 ans|Il devient roi en 1643 et règne 72 ans, un record en France. Sa mère gouverne d’abord avec Mazarin.
+Le Roi-Soleil|Il décide seul : c’est la monarchie absolue. Le Soleil est son emblème.
+Les arts|Molière, Lully et Racine travaillent pour lui, et il aime danser lui-même.
+L’envers du décor|Les guerres et Versailles coûtent très cher. En 1685, il interdit aux protestants de pratiquer leur religion, et beaucoup s’enfuient.
+# Le château de Versailles;Château de Versailles
+D’un pavillon à un palais|Louis XIII y possédait un petit château de chasse. Louis XIV le transforme et s’y installe avec la cour en 1682.
+La galerie des Glaces|Longue de 73 mètres, elle compte 357 miroirs, un luxe immense à l’époque.
+Les jardins|André Le Nôtre dessine des allées, des bassins et des centaines de jets d’eau.
+Deux grands jours|Les femmes de Paris y viennent réclamer du pain en octobre 1789. La paix de la Première Guerre mondiale y est signée en 1919.
+# Léonard de Vinci
+Curieux de tout|Peintre, ingénieur, anatomiste : il remplit des milliers de pages de dessins et de notes.
+L’écriture en miroir|Gaucher, il écrivait de droite à gauche. Il faut un miroir pour le lire facilement.
+Ses machines|Il imagine des machines volantes, un char et un scaphandre. La plupart n’ont pas été construites à son époque.
+En France|Invité par François Ier, il finit sa vie à Amboise, où il meurt en 1519.
+# La Joconde
+Qui est-elle ?|Sans doute Lisa Gherardini, la femme d’un marchand de Florence.
+Le sourire|Léonard a fondu les ombres sans contour net : c’est le sfumato. Le sourire semble changer quand on bouge les yeux.
+Le vol|En 1911, un ouvrier italien l’emporte sous sa blouse. On la retrouve deux ans plus tard à Florence.
+Petite et célèbre|Elle ne mesure que 77 centimètres sur 53. Au Louvre, elle est protégée par une vitre.
+# Christophe Colomb
+Son idée|Il veut rejoindre l’Asie en partant vers l’ouest. Il croit la Terre plus petite qu’elle ne l’est.
+12 octobre 1492|Il débarque aux Bahamas et pense être arrivé près des Indes. Il appelle donc les habitants « Indiens ».
+Il n’était pas le premier|Des peuples y vivaient depuis des milliers d’années, et des Vikings étaient déjà venus au Nord.
+Les conséquences|Pour les peuples d’Amérique, c’est une catastrophe : maladies, violences et esclavage tuent des millions de personnes.
+# La Révolution française;Révolution française
+Pourquoi 1789 ?|Le royaume est ruiné, le pain est cher, et le peuple paie presque tous les impôts.
+14 juillet|Les Parisiens prennent la Bastille, une prison qui représentait le pouvoir du roi.
+26 août|La Déclaration des droits de l’homme et du citoyen affirme que les hommes naissent libres et égaux en droits.
+La République|Elle est proclamée en septembre 1792. Louis XVI est exécuté en janvier 1793.
+La Terreur|De 1793 à 1794, des milliers de personnes sont condamnées à mort. Les femmes, elles, n’obtiennent pas le droit de vote.
+# Napoléon Ier
+Un général|Né en Corse en 1769, il devient célèbre par ses victoires, puis prend le pouvoir en 1799.
+Empereur|Il se fait couronner à Notre-Dame en décembre 1804.
+Ce qui reste|Le Code civil, les lycées, les préfets et la Légion d’honneur datent de lui.
+Le côté sombre|Il rétablit l’esclavage en 1802, et ses guerres font des millions de morts en Europe.
+La chute|Battu à Waterloo en 1815, il est exilé à Sainte-Hélène, où il meurt en 1821.
+# La Première Guerre mondiale;Première Guerre mondiale
+Le début|L’assassinat de l’archiduc François-Ferdinand, en juin 1914, déclenche la guerre par le jeu des alliances.
+Les tranchées|Les soldats vivent dans la boue, le froid et la peur. À Verdun, en 1916, la bataille dure dix mois.
+À l’arrière|Les femmes travaillent dans les usines, les champs et les hôpitaux.
+Le bilan|L’armistice est signé le 11 novembre 1918. Environ 10 millions de soldats sont morts, dont 1,4 million de Français.
+# Anne Frank
+Une enfant cachée|Juive, elle se réfugie avec sa famille dans une annexe secrète, à Amsterdam, en juillet 1942.
+Son journal|Elle y raconte la peur, l’ennui, les disputes et ses rêves. Elle voulait devenir écrivaine.
+Arrêtée|En août 1944, les huit personnes cachées sont arrêtées et déportées. Anne meurt au camp de Bergen-Belsen au début de 1945, à 15 ans.
+Son père|Otto Frank, seul survivant, fait publier le journal en 1947. Il est traduit dans plus de 70 langues.
+# Le Titanic;Titanic
+Un géant|Long de 269 mètres, il part de Southampton le 10 avril 1912 vers New York.
+La nuit du 14 avril|Il heurte un iceberg peu avant minuit et coule en moins de trois heures.
+Trop peu de canots|Il n’y avait de la place que pour la moitié des passagers environ. Plus de 1 400 personnes meurent.
+Ce qui a changé|On impose ensuite assez de canots pour tous, et une surveillance des glaces.
+L’épave|Elle est retrouvée en 1985, à environ 3 800 mètres de profondeur.
+# Zeus
+Le roi des dieux|Il règne sur l’Olympe et lance la foudre. Les Romains l’appellent Jupiter.
+Une enfance cachée|Son père Cronos avalait ses enfants. Sa mère le cache en Crète et donne une pierre à Cronos.
+Le partage|Zeus reçoit le ciel, Poséidon la mer et Hadès le monde des morts.
+Olympie|Sa statue géante, en or et en ivoire, était l’une des sept merveilles du monde. Les Jeux olympiques étaient organisés en son honneur.
+# Hercule;Les douze travaux d’Hercule
+Un héros très fort|Fils de Zeus et d’une mortelle, il s’appelle Héraclès en grec. Bébé, il étrangle deux serpents dans son berceau.
+Les douze travaux|Il doit vaincre le lion de Némée, l’hydre de Lerne, nettoyer les écuries d’Augias, ramener Cerbère…
+La ruse aussi|Pour nettoyer les écuries, il détourne deux rivières.
+Une expression|« Un travail d’Hercule » est une tâche énorme.
+# Ulysse;Ulysse et l’Odyssée
+Le cheval de Troie|Ulysse a l’idée du cheval de bois où se cachent des soldats grecs.
+Dix ans de voyage|L’Odyssée raconte son retour vers Ithaque, avec le Cyclope, Circé, les sirènes et Calypso.
+Les sirènes|Pour les écouter sans danger, il se fait attacher au mât. Ses marins ont de la cire dans les oreilles.
+Pénélope|Sa femme l’attend. Elle défait la nuit le tissu qu’elle tisse le jour, pour repousser ses prétendants.
+# La licorne;Licorne
+Une légende|Au Moyen Âge, on y croyait vraiment. On disait que seule une jeune fille pouvait l’approcher.
+La fausse corne|On vendait très cher des « cornes de licorne » : c’étaient des dents de narval, une baleine de l’Arctique.
+Au musée|La Dame à la licorne est une série de six tapisseries, exposée au musée de Cluny, à Paris.
+L’animal de l’Écosse|La licorne est l’emblème de ce pays.
+# Le dragon;Dragon
+En Europe|Il crache du feu, garde un trésor, et un héros doit le vaincre, comme saint Georges.
+En Asie|Le dragon chinois est long, sans ailes, et porte chance. Il commande la pluie et les rivières.
+D’où vient l’idée ?|Peut-être de grands serpents, de crocodiles, ou de fossiles que l’on ne savait pas expliquer.
+Un vrai dragon|Le dragon de Komodo est un lézard d’Indonésie. Il peut mesurer 3 mètres.
+# Le Minotaure;Minotaure;Thésée et le Minotaure
+Le monstre|Corps d’homme et tête de taureau, il est enfermé dans un labyrinthe, en Crète.
+Le fil d’Ariane|Thésée déroule un fil donné par Ariane. Il tue le Minotaure, puis retrouve la sortie.
+Une fin triste|Il oublie de hisser une voile blanche. Son père Égée le croit mort et se jette dans la mer, qui porte depuis son nom.
+Une expression|« Suivre le fil d’Ariane », c’est se laisser guider pour ne pas se perdre.
+# Le Japon;Japon
+Des îles|Le Japon compte plus de 14 000 îles, dont quatre grandes : Hokkaido, Honshu, Shikoku et Kyushu.
+La terre qui bouge|Les séismes sont très fréquents. On apprend aux élèves à réagir, et les immeubles sont conçus pour résister.
+À l’école|Les élèves nettoient souvent leur classe eux-mêmes. Ils changent de chaussures à l’entrée.
+Trois écritures|Le japonais mélange les kanjis, venus de Chine, et deux alphabets de syllabes : hiragana et katakana.
+Le printemps|On pique-nique sous les cerisiers en fleurs : cette fête s’appelle hanami.
+# Paris
+Lutèce|C’est le nom romain de la ville. Elle vient ensuite du peuple gaulois des Parisii.
+Vingt arrondissements|Ils s’enroulent comme un escargot, à partir du centre.
+Les grands travaux|Au 19e siècle, le préfet Haussmann perce de larges avenues et fait construire les immeubles en pierre que l’on voit partout.
+Les monuments|Notre-Dame, abîmée par un incendie en 2019, a rouvert en décembre 2024.
+# L’Italie;Italie
+Une botte|Sa forme est facile à reconnaître. La Sicile et la Sardaigne sont ses deux grandes îles.
+Un pays jeune|L’Italie n’est unie que depuis 1861. Avant, elle était partagée en plusieurs États.
+Des volcans|L’Etna et le Stromboli sont actifs. Le Vésuve, près de Naples, est très surveillé.
+Un pays d’art|Rome, Florence et Venise ont vu naître la Renaissance et l’opéra.
+# L’Espagne;Espagne
+Plusieurs langues|On parle espagnol partout, mais aussi catalan, basque et galicien selon les régions.
+Al-Andalus|Au Moyen Âge, une grande partie du pays est musulmane pendant des siècles. L’Alhambra de Grenade en est un trésor.
+Des horaires tardifs|On déjeune souvent vers 14 ou 15 heures et on dîne après 21 heures.
+Le flamenco|Chant, danse et guitare : cet art est né en Andalousie.
+# Avignon;Le palais des Papes d’Avignon
+La cité des papes|Au 14e siècle, sept papes s’y installent à la place de Rome.
+Le palais|C’est l’un des plus grands palais gothiques d’Europe. Il a été construit en moins de vingt ans.
+Le pont|Le pont Saint-Bénezet, celui de la chanson, avait 22 arches. Le Rhône en a emporté la plupart : il en reste quatre.
+Le festival|Créé en 1947 par Jean Vilar, c’est l’un des plus grands rendez-vous de théâtre du monde.
+# La tour Eiffel;Tour Eiffel
+Une fête|Elle est construite pour l’Exposition universelle de 1889, cent ans après la Révolution.
+Détestée puis aimée|Des artistes protestent contre elle. On devait la démonter au bout de vingt ans, mais la radio l’a sauvée.
+Elle grandit l’été|Le fer se dilate avec la chaleur : elle gagne quelques centimètres.
+Ses chiffres|Avec ses antennes, elle atteint 330 mètres. On la repeint environ tous les sept ans.
+# Le Colisée de Rome;Colisée
+Un amphithéâtre|Inauguré en 80, il pouvait accueillir au moins 50 000 spectateurs.
+Des entrées bien pensées|Quatre-vingts arches permettaient de sortir en quelques minutes.
+Sous la piste|Des couloirs, des cages et des monte-charges faisaient surgir animaux et décors.
+Pourquoi il est abîmé|Des séismes l’ont endommagé, et on a longtemps pris ses pierres pour bâtir ailleurs.
+# Mozart;Wolfgang Amadeus Mozart
+L’enfant prodige|Il compose dès 5 ans et joue dans toute l’Europe avec sa sœur Nannerl, très bonne musicienne elle aussi.
+Plus de 600 œuvres|Opéras, symphonies, concertos, sonates : il réussit dans tous les genres.
+Libre à Vienne|Il quitte le service de l’archevêque de Salzbourg pour vivre de ses concerts et de ses leçons.
+Le Requiem|Il meurt à 35 ans, en 1791, sans l’avoir terminé. Son élève Süssmayr l’achève.
+À écouter|La Petite Musique de nuit, La Flûte enchantée, la Marche turque.
+# Beethoven;Ludwig van Beethoven
+Une enfance dure|Né à Bonn en 1770, il travaille très jeune, poussé par un père sévère.
+La surdité|Il commence à perdre l’ouïe avant 30 ans. Il compose pourtant jusqu’à la fin de sa vie.
+La Neuvième|Quand on la joue pour la première fois, en 1824, on doit le tourner vers le public pour qu’il voie les applaudissements.
+À écouter|La Lettre à Élise, la Cinquième Symphonie, la Sonate au clair de lune.
+# Le piano;Piano
+Comment ça marche|La touche lance un petit marteau de feutre contre des cordes. Dès qu’on la relâche, un étouffoir arrête le son.
+Son inventeur|L’Italien Bartolomeo Cristofori le met au point vers 1700. Contrairement au clavecin, on peut jouer doux ou fort.
+88 touches|52 blanches et 36 noires. Un grand piano contient plus de 200 cordes.
+Les pédales|Celle de droite laisse résonner les notes. Celle de gauche adoucit le son.
+# Le violon et sa famille;Le violon;Violon
+Quatre cordes|Sol, ré, la, mi. On les frotte avec un archet tendu de crin de cheval.
+Trouver la note|Il n’y a pas de repères sur le manche : le violoniste place ses doigts à l’oreille.
+Stradivarius|Ce luthier de Crémone, mort en 1737, a fabriqué des violons encore joués aujourd’hui.
+Pizzicato|C’est quand on pince les cordes au lieu de les frotter.
+# La danse;Danse
+Très ancienne|On danse pour fêter, prier ou raconter, depuis la Préhistoire sans doute.
+Le ballet|Il se développe à la cour de Louis XIV. C’est pourquoi les pas ont des noms français dans le monde entier : plié, jeté, entrechat.
+Mille styles|Classique, hip-hop, jazz, flamenco, contemporaine, danses traditionnelles…
+Un sport et un art|Elle demande de la force, de l’équilibre, de la mémoire et de l’oreille.
+# Le hip-hop;Hip-hop
+Sa naissance|Il apparaît dans le Bronx, à New York, en 1973, lors de fêtes de quartier.
+Quatre disciplines|Le rap, le DJ, le graffiti et la danse, avec le breakdance.
+En France|Il arrive au début des années 1980. L’émission H.I.P. H.O.P., en 1984, le fait connaître partout.
+Aux Jeux|Le breaking a été présent aux Jeux olympiques de Paris, en 2024.
+# Manga
+Lire à l’envers|On commence par la fin du livre, et on lit les cases de droite à gauche.
+Des publics|Le shonen vise plutôt les garçons, le shojo plutôt les filles, le seinen les adultes. Mais chacun lit ce qu’il aime.
+Osamu Tezuka|L’auteur d’Astro Boy a créé, après la guerre, le style moderne avec ses grands yeux expressifs.
+Un travail rapide|Beaucoup de séries paraissent chaque semaine dans un magazine, avant d’être réunies en volumes.
+Et l’anime ?|C’est un dessin animé japonais, souvent tiré d’un manga.
+# La bande dessinée;Bande dessinée
+Ses mots|Une planche est une page, une case est une image, et le blanc entre deux cases laisse imaginer la suite.
+Les bulles|Leur forme compte : des pointes pour un cri, des petits ronds pour une pensée.
+Un pionnier|Le Suisse Rodolphe Töpffer publie des histoires en images dans les années 1830.
+Une fête|Le festival d’Angoulême, créé en 1974, est le plus connu en France.
+# La photographie et le cinéma;Le cinéma;Cinéma
+La première séance|Les frères Lumière projettent leurs films à Paris le 28 décembre 1895, devant un public payant.
+L’illusion|Le film montre 24 images par seconde. Ton cerveau croit voir un mouvement.
+Georges Méliès|Il invente des trucages et réalise Le Voyage dans la Lune en 1902.
+Muet, puis parlant|Les films parlent à partir de 1927. Avant, un pianiste jouait souvent dans la salle.
+# Victor Hugo
+Un écrivain complet|Poèmes, théâtre, romans : on lui doit Notre-Dame de Paris et Les Misérables.
+Un homme engagé|Il se bat contre la peine de mort et contre la misère, et défend l’école pour tous.
+L’exil|Opposé à Napoléon III, il vit presque vingt ans loin de France, surtout à Guernesey.
+Léopoldine|Sa fille se noie à 19 ans, en 1843. Il lui consacre des poèmes parmi les plus beaux.
+Ses funérailles|En 1885, une foule immense le suit jusqu’au Panthéon.
+# Molière
+Un nom de scène|Il s’appelle Jean-Baptiste Poquelin. Son père fournissait les tapis et les meubles du roi.
+Sur les routes|Sa troupe voyage pendant treize ans en province avant de réussir à Paris.
+Rire pour critiquer|Il se moque des avares, des faux dévots, des médecins et des prétentieux.
+Sa mort|En février 1673, il se sent mal en jouant Le Malade imaginaire et meurt chez lui quelques heures plus tard.
+La langue de Molière|C’est ainsi qu’on appelle parfois le français.
+# Jules Verne
+Voyager dans un livre|Vingt Mille Lieues sous les mers, Le Tour du monde en 80 jours, Voyage au centre de la Terre…
+Un auteur bien informé|Il lisait des revues de science et imaginait des machines presque possibles, comme le sous-marin Nautilus.
+Très traduit|Il est l’un des auteurs les plus traduits au monde.
+Un défi réel|Partie en 1889, la journaliste américaine Nellie Bly fait le tour du monde en 72 jours, plus vite que son héros !
+# Pablo Picasso;Pablo Picasso et le cubisme
+Des périodes|La période bleue est triste et froide, la période rose plus douce, avec des gens du cirque.
+Le cubisme|Avec Georges Braque, il montre un objet de plusieurs côtés à la fois.
+Guernica|Cette immense toile de 1937 dénonce le bombardement d’une ville espagnole.
+Infatigable|Peintures, sculptures, céramiques, gravures : il a laissé des dizaines de milliers d’œuvres.
+# Vincent van Gogh
+Une courte carrière|Il ne peint que pendant dix ans environ, mais réalise à peu près 900 tableaux.
+En Provence|À Arles puis à Saint-Rémy, il peint les tournesols, les cyprès et La Nuit étoilée.
+Sa touche|Il pose la couleur en traits épais, que l’on voit très bien de près.
+Théo|Son frère l’a aidé toute sa vie. Leurs lettres nous apprennent comment il travaillait.
+Reconnu trop tard|Il a vendu très peu de toiles de son vivant.
+# Claude Monet;Claude Monet et l’impressionnisme
+Un nom moqueur|Un critique se moque de son tableau Impression, soleil levant, en 1874. Le mot « impressionnisme » reste.
+Peindre dehors|Il cherche à saisir la lumière du moment, avec de petites touches de couleur.
+Les séries|Il peint le même sujet à des heures différentes, comme la cathédrale de Rouen.
+Giverny|Il y crée son jardin et son étang, et peint les nymphéas pendant près de trente ans.
+# Internet;Internet et le Web
+Un réseau de réseaux|Des millions d’ordinateurs s’échangent des petits paquets de données, surtout par des câbles, même au fond des océans.
+Internet ou Web ?|Internet est le réseau. Le Web, inventé par Tim Berners-Lee en 1989, est l’ensemble des pages que l’on visite.
+Ses débuts|L’ancêtre d’Internet, Arpanet, relie quatre universités américaines en 1969.
+Rester prudent|Ne donne pas ton adresse ni tes mots de passe. Si un message te met mal à l’aise, parles-en à un adulte.
+# Les robots;Robot
+Le mot|Il vient d’une pièce de théâtre tchèque de 1920. « Robota » veut dire travail forcé.
+Trois éléments|Des capteurs pour percevoir, un programme pour décider, des moteurs pour agir.
+Où sont-ils ?|Dans les usines, les hôpitaux, l’espace, le fond des mers, et même au salon avec les aspirateurs.
+Ce qu’ils ne font pas|Un robot suit des calculs. Il n’a ni sentiments ni envies.
+# Le chocolat et le pain;Le chocolat;Chocolat
+La fève|Le cacaoyer donne de gros fruits, les cabosses. On fait fermenter, sécher, puis griller leurs graines.
+Une boisson|Les Mayas et les Aztèques le buvaient amer et épicé. L’Europe y a ajouté du sucre.
+Noir, lait, blanc|Le chocolat blanc ne contient que le beurre du cacao, pas la partie brune.
+Un commerce à améliorer|La Côte d’Ivoire est le premier producteur. Beaucoup de planteurs restent pauvres, et des enfants travaillent encore dans les plantations.
+Attention|Il est toxique pour les chiens et les chats.
+# Le football;Football
+Des règles communes|Elles sont écrites à Londres en 1863. Avant, chacun jouait à sa façon.
+Onze contre onze|Un match dure deux fois 45 minutes. Seul le gardien peut utiliser ses mains, dans sa surface.
+Les Bleus|La France a gagné la Coupe du monde masculine en 1998 et en 2018.
+Au féminin|La première Coupe du monde des femmes date de 1991. L’Angleterre avait interdit ses terrains aux joueuses de 1921 à 1970 environ.
+# Les Jeux olympiques;Jeux olympiques
+Dans l’Antiquité|Ils commencent à Olympie en 776 avant Jésus-Christ, selon la tradition. Seuls les hommes grecs libres y participent.
+Le retour|Pierre de Coubertin les relance. Les premiers Jeux modernes ont lieu à Athènes en 1896.
+Les anneaux|Cinq anneaux pour cinq continents réunis.
+Les femmes|Elles participent pour la première fois à Paris, en 1900. En 2024, à Paris aussi, il y avait autant de places pour elles que pour les hommes.
+Les Jeux paralympiques|Ils réunissent des athlètes en situation de handicap, depuis 1960.
+# Marie Curie
+Étudier malgré tout|En Pologne, l’université était interdite aux femmes. Elle vient donc étudier à Paris en 1891.
+Deux éléments|Avec son mari Pierre, elle découvre le polonium et le radium en 1898.
+Deux prix Nobel|Physique en 1903 et chimie en 1911. Personne d’autre n’a reçu le Nobel dans deux sciences différentes.
+Pendant la guerre|Elle crée des voitures de radiographie, les « petites Curies », pour soigner les blessés.
+Le danger|On connaissait mal la radioactivité. Elle meurt en 1934 d’une maladie du sang sans doute due aux rayons.
+# Albert Einstein
+Un élève curieux|Il n’était pas mauvais en maths, contrairement à la légende. Il aimait surtout comprendre par lui-même.
+La relativité|Il montre que le temps ne s’écoule pas pareil pour tout le monde : il dépend de la vitesse et de la gravité.
+E = mc²|Cette formule dit que la matière et l’énergie sont deux formes d’une même chose.
+Un réfugié|Juif, il quitte l’Allemagne quand Hitler arrive au pouvoir, en 1933.
+Dans ton téléphone|Le GPS doit tenir compte de la relativité pour être précis.
+# Galilée
+Regarder le ciel|En 1609, il construit une lunette et la tourne vers la Lune, qu’il voit couverte de montagnes.
+Des preuves|Il découvre quatre lunes autour de Jupiter : tout ne tourne donc pas autour de la Terre.
+Le procès|En 1633, l’Église l’oblige à renier ses idées et l’enferme chez lui jusqu’à sa mort.
+« Et pourtant, elle tourne ! »|Il n’a sans doute jamais prononcé cette phrase, mais elle résume bien son histoire.
+# Louis Pasteur
+Les microbes|Il montre que des êtres minuscules causent des maladies et font tourner le lait ou le vin.
+La pasteurisation|On chauffe un liquide, puis on le refroidit vite : presque tous les microbes meurent.
+La rage|En 1885, il fait vacciner Joseph Meister, un garçon de 9 ans mordu par un chien. L’enfant survit.
+L’Institut Pasteur|Ouvert en 1888, il fait toujours de la recherche dans le monde entier.
+# Simone Veil
+Survivante|Juive, elle est déportée à Auschwitz à 16 ans, en 1944, avec sa mère et une sœur. Sa mère meurt au camp.
+Ministre de la Santé|En 1975, elle fait voter une grande loi pour les droits des femmes, malgré des insultes très dures.
+L’Europe|Elle devient en 1979 la première présidente du Parlement européen élu par les citoyens.
+Au Panthéon|Elle y repose depuis 2018, avec son mari.
+# Rosa Parks
+La ségrégation|En Alabama, la loi séparait les Noirs et les Blancs dans les bus, les écoles et les restaurants.
+1er décembre 1955|À Montgomery, elle refuse de laisser sa place à un Blanc. Elle est arrêtée.
+Le boycott|Pendant 381 jours, les habitants noirs marchent au lieu de prendre le bus. La loi finit par changer.
+Pas un hasard|Elle militait déjà depuis des années pour l’égalité.
+# Martin Luther King
+La non-violence|Pasteur, il lutte contre le racisme par des marches et des boycotts, en refusant de rendre les coups.
+Un rêve|Le 28 août 1963, à Washington, il parle devant environ 250 000 personnes.
+Des lois|Les lois de 1964 et 1965 interdisent la ségrégation et protègent le droit de vote.
+Sa mort|Prix Nobel de la paix en 1964, il est assassiné à Memphis le 4 avril 1968.
+# Nelson Mandela
+L’apartheid|En Afrique du Sud, des lois séparaient les gens selon leur couleur de peau et privaient les Noirs de leurs droits.
+27 ans de prison|Condamné pour son combat, il est libéré en 1990.
+Président|En 1994, lors des premières élections ouvertes à tous, il est élu président.
+Réconcilier|Il choisit le dialogue plutôt que la vengeance. Il avait reçu le prix Nobel de la paix en 1993.
+# La démocratie à Athènes
+Le pouvoir du peuple|Au 5e siècle avant Jésus-Christ, les citoyens athéniens votent eux-mêmes les lois, à main levée, sur la colline de la Pnyx.
+Le tirage au sort|Beaucoup de magistrats et les 500 membres du conseil, la Boulè, sont tirés au sort. On pense que chaque citoyen peut servir la cité.
+Qui n’est pas citoyen ?|Les femmes, les esclaves et les étrangers, appelés métèques. Seule une minorité des habitants peut donc voter.
+L’ostracisme|Les citoyens pouvaient exiler pour dix ans un homme jugé dangereux, en écrivant son nom sur un morceau de poterie, un ostrakon.
+# Alexandre le Grand
+Un élève célèbre|Fils du roi de Macédoine Philippe II, il a pour professeur le philosophe Aristote.
+Un empire immense|Roi à 20 ans, en 336 avant Jésus-Christ, il bat l’Empire perse et va jusqu’à l’Indus.
+Alexandrie|Il fonde plusieurs villes à son nom. Celle d’Égypte deviendra célèbre pour son phare et sa bibliothèque.
+Bucéphale|Son cheval avait peur de son ombre. Alexandre le comprend et le tourne vers le Soleil pour le calmer, selon la légende.
+Après lui|Il meurt à Babylone en 323 avant Jésus-Christ, à 32 ans. Ses généraux se partagent l’empire.
+# Carthage et Hannibal
+Une rivale de Rome|Carthage, dans l’actuelle Tunisie, a été fondée par les Phéniciens. Elle dominait le commerce en Méditerranée.
+Les éléphants|En 218 avant Jésus-Christ, Hannibal traverse les Alpes avec son armée et des éléphants. Peu d’entre eux survivent.
+Cannes|En 216 avant Jésus-Christ, il écrase une armée romaine plus nombreuse en l’encerclant.
+La fin|Scipion le bat à Zama en 202 avant Jésus-Christ. Rome détruit Carthage en 146 avant Jésus-Christ.
+# Pompéi
+L’éruption|En 79, le Vésuve recouvre la ville de pierres ponces, puis de nuées brûlantes.
+Une ville figée|Rues, boulangeries, peintures et graffitis sont restés sous la cendre. On y voit la vie des Romains comme nulle part ailleurs.
+Les moulages|Les corps ont laissé des vides dans la cendre. Au 19e siècle, l’archéologue Fiorelli y coule du plâtre et retrouve leur forme.
+Encore des surprises|Environ un tiers de la ville n’est pas encore fouillé.
+Le témoin|Pline le Jeune a raconté l’éruption dans deux lettres. Les savants appellent « plinienne » ce type d’éruption.
+# Les Gaulois
+Des peuples nombreux|Il n’y avait pas un pays gaulois, mais des dizaines de peuples : Arvernes, Éduens, Voconces…
+Des artisans habiles|Ils travaillaient très bien le fer, l’or et le bois. Les Romains leur ont emprunté le tonneau.
+Pas de huttes perdues|Ils vivaient dans des fermes, des villages et de grandes villes fortifiées, les oppida.
+Astérix, vrai ou faux ?|Le menhir d’Obélix est bien plus ancien : on en dressait des milliers d’années avant les Gaulois.
+# Attila et les Huns
+D’où viennent-ils ?|Les Huns sont des cavaliers venus d’Asie. Ils tirent à l’arc au galop.
+Un chef redouté|Attila dirige les Huns de 434 à 453, d’abord avec son frère Bleda. L’Empire romain lui verse de l’or pour avoir la paix.
+En Gaule|En 451, il est arrêté aux champs Catalauniques par Aetius et ses alliés, dont les Wisigoths.
+Geneviève|Selon la tradition, elle persuade les Parisiens de ne pas fuir. Elle devient la patronne de Paris.
+# Clovis
+Roi des Francs|Il devient roi vers 481, à 15 ans environ, et agrandit son royaume par la guerre.
+Tolbiac|Selon l’évêque Grégoire de Tours, il promet de devenir chrétien s’il gagne une bataille contre les Alamans.
+Le baptême|L’évêque Remi le baptise à Reims, vers l’an 500. Plus tard, presque tous les rois de France s’y feront sacrer.
+Paris|Il en fait sa capitale. À sa mort, en 511, ses fils partagent le royaume.
+# La naissance de l’islam
+Mahomet|Né à La Mecque vers 570, il est pour les musulmans le prophète qui a reçu la parole de Dieu.
+L’Hégire|En 622, il part à Médine. Cette année est le début du calendrier musulman.
+Le Coran|C’est le livre sacré des musulmans, écrit en arabe.
+Les cinq piliers|La profession de foi, la prière, l’aumône, le jeûne du ramadan et le pèlerinage à La Mecque.
+Des villes de savoir|Bagdad, Damas et Cordoue deviennent de grands centres de science, de médecine et de mathématiques.
+# La peste noire
+Son arrivée|Elle atteint Marseille à la fin de 1347, avec des bateaux de commerce.
+La maladie|Une bactérie la transmet, surtout par les puces. À l’époque, on n’en connaît pas la cause.
+Un désastre|Entre 1347 et 1352, elle tue environ un tiers des Européens, peut-être davantage.
+Les boucs émissaires|On accuse injustement les Juifs d’empoisonner les puits, et beaucoup sont massacrés.
+Et aujourd’hui ?|La peste existe encore dans quelques pays, mais on la soigne avec des antibiotiques.
+# La guerre de Cent Ans
+Pourquoi ?|En 1328, le roi de France meurt sans fils. Le roi d’Angleterre, son neveu, finit par réclamer la couronne.
+Plus de cent ans|Elle dure de 1337 à 1453, avec de longues trêves.
+L’arc long|À Crécy et à Azincourt, les archers anglais battent les chevaliers français.
+Le retournement|Après Jeanne d’Arc, Charles VII reprend presque tout. Les Anglais ne gardent que Calais.
+# Guillaume le Conquérant
+Duc à 7 ou 8 ans|Il devient duc de Normandie très jeune et doit se battre pour garder son pouvoir.
+Hastings|Le 14 octobre 1066, il bat le roi Harold et devient roi d’Angleterre.
+La tapisserie de Bayeux|Longue d’environ 70 mètres, cette broderie raconte sa conquête comme une bande dessinée.
+Des mots français|Après lui, la cour d’Angleterre parle français. L’anglais en garde des milliers de mots.
+# Aliénor d’Aquitaine
+Deux fois reine|Elle épouse Louis VII, roi de France, puis Henri Plantagenêt, futur roi d’Angleterre.
+Un enjeu énorme|Elle apporte en mariage l’Aquitaine, un immense territoire. L’Angleterre possède alors une grande partie de la France.
+Mère de rois|Richard Cœur de Lion et Jean sans Terre sont ses fils.
+Prisonnière|Elle soutient ses fils contre leur père, qui l’enferme pendant une quinzaine d’années.
+Fontevraud|Elle meurt en 1204, vers 80 ans. Son gisant la montre un livre à la main.
+# Les villes et les cathédrales du Moyen Âge
+Roman ou gothique ?|Une église romane a des murs épais et des arcs ronds. Une cathédrale gothique est plus haute, avec des arcs brisés et de grands vitraux.
+Le secret des hauteurs|Les arcs-boutants soutiennent les murs de l’extérieur. On peut alors ouvrir d’immenses fenêtres.
+Un chantier très long|Il dure souvent des dizaines d’années, parfois des siècles.
+La vie en ville|Les métiers se regroupent par rues. Beaucoup de noms sont restés, comme la rue de la Boucherie.
+# François Ier
+Marignan|Roi en 1515, il gagne cette bataille en Italie la même année.
+Prisonnier|Battu à Pavie en 1525 par l’empereur Charles Quint, il passe environ un an en captivité.
+L’ami des artistes|Il invite Léonard de Vinci et fait construire Chambord.
+La langue|En 1539, l’ordonnance de Villers-Cotterêts impose le français dans les textes de justice et d’administration.
+# Catherine de Médicis
+De Florence à la France|Née dans une grande famille italienne, elle épouse en 1533 le futur Henri II.
+Mère de trois rois|François II, Charles IX et Henri III. Elle gouverne souvent avec eux.
+Entre deux camps|Elle cherche d’abord la paix entre catholiques et protestants, avant le massacre de la Saint-Barthélemy, en 1572. Son rôle exact est encore discuté.
+Une amie des arts|Elle fait construire les Tuileries et aime les ballets et les grandes fêtes.
+# Henri IV
+De Navarre|Chef des protestants, il hérite du trône en 1589, mais beaucoup de catholiques le refusent.
+Sa conversion|Il devient catholique en 1593. La phrase « Paris vaut bien une messe » n’est sans doute pas de lui.
+L’édit de Nantes|En 1598, il permet aux protestants de pratiquer leur religion dans certains lieux.
+Reconstruire|Avec Sully, il aide l’agriculture et fait faire des routes. À Paris, il termine le Pont-Neuf.
+Sa mort|Ravaillac l’assassine le 14 mai 1610.
+# Richelieu et les mousquetaires
+L’homme de Louis XIII|Ce cardinal est le principal ministre du roi de 1624 à sa mort, en 1642.
+La Rochelle|En 1627 et 1628, il assiège cette ville protestante, qui finit par se rendre.
+L’Académie française|Il la fonde en 1635 pour s’occuper de la langue. Elle rédige toujours un dictionnaire.
+D’Artagnan a existé|Alexandre Dumas s’est inspiré d’un vrai mousquetaire, Charles de Batz de Castelmore, mort au combat en 1673.
+# Les philosophes des Lumières
+Oser réfléchir|Au 18e siècle, ils veulent que l’on se serve de sa raison plutôt que de croire sans discuter.
+Voltaire|Il défend la tolérance, par exemple dans l’affaire Calas, un protestant condamné à tort.
+Montesquieu|Il veut séparer les pouvoirs : celui qui fait la loi ne doit pas aussi juger.
+Rousseau|Il pense que le pouvoir doit venir du peuple.
+L’Encyclopédie|Diderot et d’Alembert la dirigent. Publiée à partir de 1751, elle réunit les savoirs et les métiers de l’époque.
+# La traite et l’esclavage
+Un commerce d’êtres humains|Du 16e au 19e siècle, des Européens déportent plus de 12 millions d’Africains vers l’Amérique.
+La traversée|Enchaînés et entassés dans les cales, beaucoup meurent en mer.
+Le travail forcé|Dans les plantations, ils produisent du sucre, du coton et du café. La loi les considère comme des biens.
+Résister|Révoltes, fuites, chants, langues gardées en secret : les esclaves n’ont jamais accepté leur sort.
+L’abolition|La France l’abolit en 1794, Napoléon le rétablit en 1802, et Victor Schœlcher obtient l’abolition définitive le 27 avril 1848.
+# Toussaint Louverture
+Né esclave|Il naît à Saint-Domingue, l’actuelle Haïti, vers 1743, puis devient libre.
+Un chef militaire|Il rejoint la révolte des esclaves de 1791 et bat des armées espagnoles et britanniques.
+Gouverneur|En 1801, il donne à l’île une constitution qui interdit l’esclavage.
+Au fort de Joux|Bonaparte le fait arrêter. Il meurt de froid et de maladie dans une prison du Jura, en 1803.
+Haïti|En 1804, l’île devient indépendante : c’est le premier État né d’une révolte d’esclaves.
+# Olympe de Gouges
+Une femme de lettres|Née à Montauban en 1748, elle écrit des pièces de théâtre, dont une contre l’esclavage.
+Sa Déclaration|En 1791, elle écrit la Déclaration des droits de la femme et de la citoyenne.
+Son idée|Puisque les femmes peuvent être condamnées comme les hommes, elles doivent aussi pouvoir parler en public et voter.
+Sa mort|Elle critique Robespierre et la Terreur. Elle est guillotinée en novembre 1793.
+# Marie-Antoinette
+Une Autrichienne à Versailles|Fille de l’impératrice Marie-Thérèse, elle se marie à 14 ans avec le futur Louis XVI, en 1770.
+Le hameau|Elle fait construire un petit village à Versailles, pour fuir les règles de la cour.
+Une phrase inventée|« Qu’ils mangent de la brioche ! » : rien ne prouve qu’elle l’ait dit.
+Sa fin|Après la fuite manquée à Varennes, en 1791, elle est emprisonnée, puis guillotinée le 16 octobre 1793.
+# La Terreur, Robespierre et Danton
+Un pays menacé|En 1793, la France est en guerre contre plusieurs rois et connaît des révoltes à l’intérieur.
+Le Comité de salut public|Un petit groupe prend des pouvoirs énormes. Robespierre en est la figure la plus connue.
+Danton|Il demande plus de clémence. Il est guillotiné en avril 1794.
+La fin|Le 9 thermidor, c’est-à-dire le 27 juillet 1794, Robespierre est arrêté. Il est exécuté le lendemain.
+# Napoléon III
+Neveu de Napoléon Ier|Élu président en décembre 1848, il prend tout le pouvoir par un coup d’État le 2 décembre 1851.
+Empereur|Il règne de 1852 à 1870 : c’est le Second Empire.
+Un pays qui change|Chemins de fer, banques, grands magasins : la France devient industrielle. Haussmann transforme Paris.
+Droits et libertés|Au début, il surveille la presse et les opposants. En 1864, il accorde le droit de grève.
+La défaite|Prisonnier des Prussiens à Sedan en septembre 1870, il perd son trône.
+# Jules Ferry
+L’école pour tous|Ministre, il rend l’école primaire publique gratuite en 1881, puis l’instruction obligatoire et l’école publique laïque en 1882.
+De 6 à 13 ans|C’est l’âge de l’instruction obligatoire à l’époque. Aujourd’hui, elle va de 3 à 16 ans.
+Et les filles ?|Les mêmes lois s’appliquent à elles. Camille Sée fait créer les lycées de jeunes filles en 1880.
+Un côté critiqué|Il a défendu la colonisation avec des idées racistes, déjà contestées par Clemenceau.
+# L’affaire Dreyfus
+Une injustice|En 1894, le capitaine Alfred Dreyfus, juif, est condamné pour espionnage. Il est innocent.
+L’île du Diable|On l’envoie au bagne en Guyane, où il reste plus de quatre ans.
+« J’accuse… ! »|En janvier 1898, Émile Zola accuse des chefs de l’armée dans un journal. Il est condamné et doit s’exiler un temps.
+La vérité|Dreyfus est gracié en 1899 et reconnu innocent en 1906. L’affaire a montré la force de l’antisémitisme en France.
+# Verdun et la guerre des tranchées
+Le 21 février 1916|L’armée allemande attaque par un énorme bombardement. La bataille dure jusqu’en décembre.
+La Voie sacrée|Une seule route amène hommes et munitions. Des camions y passent jour et nuit.
+La vie des poilus|Boue, rats, froid, bruit, attente : ils écrivent beaucoup de lettres pour tenir.
+Le bilan|Plus de 300 000 soldats français et allemands sont morts ou disparus, pour un front presque inchangé.
+Se souvenir|L’ossuaire de Douaumont garde les restes d’environ 130 000 soldats inconnus.
+# Le Front populaire
+Une alliance|En mai 1936, les partis de gauche gagnent ensemble les élections. Léon Blum dirige le gouvernement.
+Une grève joyeuse|Des millions d’ouvriers occupent leurs usines, parfois avec des bals et de la musique.
+Les congés payés|Les salariés obtiennent deux semaines de vacances payées et la semaine de 40 heures.
+Des femmes au gouvernement|Trois femmes y entrent, dont Irène Joliot-Curie, alors qu’elles n’ont pas encore le droit de vote.
+# Charles de Gaulle
+L’appel du 18 juin|En 1940, depuis Londres, il demande à la radio de continuer le combat contre l’Allemagne nazie.
+La France libre|Il réunit des combattants en Angleterre et dans les colonies, puis fait unir la Résistance.
+La Ve République|Il revient au pouvoir en 1958 et devient président en janvier 1959.
+Il démissionne|En avril 1969, les Français votent non à son référendum, et il part aussitôt. Il meurt en 1970.
+# Jean Moulin
+Un préfet qui dit non|En juin 1940, il refuse de signer un texte allemand qui accuse à tort des soldats africains de l’armée française.
+Unir la Résistance|Envoyé par de Gaulle, il réunit les mouvements dans le Conseil national de la Résistance, en mai 1943.
+Une galerie d’art|À Nice, il ouvre une galerie pour cacher son activité secrète. Il dessinait très bien.
+Son courage|Arrêté à Caluire en juin 1943, il ne livre aucun secret et meurt en juillet.
+Au Panthéon|Il y entre en 1964, avec un discours célèbre d’André Malraux.
+# Le Débarquement et la Libération
+Le 6 juin 1944|Environ 156 000 soldats alliés arrivent en Normandie, par la mer et par les airs.
+Cinq plages|Utah, Omaha, Gold, Juno et Sword : ces noms de code servent encore aujourd’hui.
+En Provence aussi|Le 15 août 1944, un autre débarquement a lieu dans le Var, avec beaucoup de soldats venus d’Afrique.
+Paris libéré|Le 25 août 1944, la 2e division blindée du général Leclerc et les résistants libèrent la ville.
+# Le droit de vote des femmes
+Une longue lutte|Au début du 20e siècle, Hubertine Auclert et bien d’autres le réclament. Le Sénat bloque la loi plusieurs fois.
+1944|Le 21 avril, le gouvernement provisoire du général de Gaulle donne enfin ce droit aux Françaises.
+Le premier vote|Elles votent pour la première fois le 29 avril 1945, aux élections municipales.
+Ailleurs|La Nouvelle-Zélande l’accorde dès 1893. En Suisse, les femmes attendent 1971 pour les votes nationaux.
+# Le mur de Berlin
+Une nuit d’août|Dans la nuit du 12 au 13 août 1961, l’Allemagne de l’Est ferme la frontière avec Berlin-Ouest.
+Pourquoi ?|Des millions d’habitants avaient fui vers l’Ouest. Le régime communiste veut les en empêcher.
+Vivre séparés|Des familles sont coupées en deux. Au moins 140 personnes meurent en lien avec le Mur.
+Le 9 novembre 1989|Le Mur s’ouvre, et les Berlinois fêtent leur liberté. L’Allemagne est réunie le 3 octobre 1990.
+# La guerre d’Algérie
+Plusieurs noms|En France, on a longtemps parlé des « événements ». La loi ne dit « guerre d’Algérie » que depuis 1999. En Algérie, on parle de guerre de libération ou de révolution.
+Avant la guerre|La France conquiert l’Algérie à partir de 1830, avec une grande violence. Des terres sont prises aux habitants et données à des colons.
+Une société inégale|En 1954, il y a près d’un million d’Européens et plus de huit millions d’Algériens musulmans. Ces derniers ont moins de droits, moins d’écoles, et leur vote compte beaucoup moins.
+Le 8 mai 1945|À Sétif, des Algériens réclament la liberté. La manifestation tourne au drame : une centaine d’Européens sont tués, puis l’armée et des milices tuent des milliers d’Algériens. Le nombre exact est discuté.
+Le 1er novembre 1954|Le FLN, Front de libération nationale, lance des attaques dans tout le pays. Le gouvernement français répond que l’Algérie, c’est la France, et envoie l’armée.
+Les appelés|Plus d’un million de jeunes Français y font leur service militaire. Beaucoup en reviennent marqués et n’osent pas en parler.
+La violence|L’armée française pratique la torture et déplace plus de deux millions de villageois dans des camps. Le FLN commet des attentats contre des civils et tue aussi des Algériens qui s’opposent à lui.
+En France|Des intellectuels, des soldats et des journaux dénoncent la torture. Le 17 octobre 1961, à Paris, la police tue des Algériens qui manifestaient sans armes.
+Vers l’indépendance|De Gaulle, revenu au pouvoir en 1958, finit par négocier. L’OAS, qui refuse l’indépendance, commet des attentats. Les accords d’Évian sont signés le 18 mars 1962, et l’Algérie est indépendante en juillet.
+Les pieds-noirs et les harkis|Des centaines de milliers d’Européens quittent leur pays natal en 1962. Des harkis, Algériens employés par l’armée française, sont abandonnés et massacrés. D’autres sont logés en France dans des camps.
+Le bilan|Les historiens l’estiment à plusieurs centaines de milliers de morts, surtout des Algériens. L’Algérie parle d’un million et demi. Environ 25 000 à 30 000 soldats français sont morts.
+Une mémoire partagée|Chaque famille a son histoire : appelés, pieds-noirs, harkis, immigrés, indépendantistes. L’historien écoute tous ces récits et les compare aux documents.
+# La construction de l’Europe
+Après la guerre|En 1950, Robert Schuman propose de partager le charbon et l’acier, pour rendre la guerre impossible.
+Six pays|En 1957, le traité de Rome réunit la France, l’Allemagne de l’Ouest, l’Italie, la Belgique, les Pays-Bas et le Luxembourg.
+L’Union européenne|Elle naît avec le traité de Maastricht, signé en 1992.
+Aujourd’hui|Elle compte 27 pays depuis le départ du Royaume-Uni, en 2020.
+Dans ta vie|On passe beaucoup de frontières sans contrôle, et les étudiants partent avec Erasmus.
+# Gandhi
+Un avocat|Né en 1869, il travaille d’abord en Afrique du Sud, où il découvre le racisme contre les Indiens.
+La non-violence|Il refuse d’obéir aux lois injustes, mais sans jamais frapper.
+La marche du sel|En 1930, il parcourt près de 390 kilomètres à pied pour protester contre l’impôt sur le sel.
+L’indépendance|L’Inde devient libre en 1947, mais se sépare du Pakistan dans la violence.
+Sa mort|Un extrémiste hindou l’assassine en janvier 1948.
+# Marco Polo et Magellan
+Un très long voyage|Marco Polo quitte Venise à 17 ans, en 1271, et rentre 24 ans plus tard.
+Le Livre des merveilles|En prison à Gênes, il raconte la Chine à un compagnon, Rustichello, qui écrit le livre.
+Magellan|En 1519, il part vers l’ouest avec cinq bateaux et trouve un passage au sud de l’Amérique.
+Le premier tour du monde|Magellan meurt aux Philippines en 1521. Elcano ramène un seul bateau, avec 18 hommes, en 1522.
+# Les pirates et les corsaires
+La différence|Le corsaire attaque les ennemis avec l’autorisation de son roi. Le pirate vole pour lui-même.
+Des corsaires français|Jean Bart à Dunkerque, Surcouf et Duguay-Trouin à Saint-Malo.
+Des femmes pirates|Anne Bonny et Mary Read ont navigué avec Jack Rackham, dans les Caraïbes, vers 1720.
+Les cartes au trésor|Elles viennent surtout du roman L’Île au trésor, de Stevenson. Les pirates dépensaient vite leur butin.
+# Les Mayas
+Des cités dans la forêt|Tikal, Palenque ou Chichén Itzá, au Mexique et en Amérique centrale, ont de hautes pyramides.
+Compter|Ils utilisaient le zéro et comptaient de vingt en vingt.
+Le ciel|Leurs calendriers étaient très précis. Ils n’ont jamais annoncé la fin du monde pour 2012.
+Toujours là|Des millions de Mayas vivent encore aujourd’hui et parlent des langues mayas.
+# Les Aztèques
+Tenochtitlan|Leur capitale, bâtie sur un lac, était l’une des plus grandes villes du monde. Mexico est construite dessus.
+Des jardins sur l’eau|Ils cultivaient des îlots artificiels, les chinampas.
+Des mots à nous|Chocolat, tomate et avocat viennent de leur langue, le nahuatl.
+La conquête|L’Espagnol Cortés prend la ville en 1521, aidé par des peuples ennemis des Aztèques et par la variole.
+# Les Incas et le Machu Picchu
+Un empire en montagne|Il s’étirait sur plus de 4 000 kilomètres, dans les Andes.
+Des messagers|Des coureurs se relayaient sur un réseau de 30 000 kilomètres de chemins environ.
+Écrire avec des nœuds|Les quipus, des cordelettes nouées, servaient à compter.
+Le Machu Picchu|Bâtie au 15e siècle, cette cité est perchée à environ 2 400 mètres. Les pierres s’emboîtent sans mortier.
+La fin|Pizarro capture l’empereur Atahualpa en 1532.
+# La Grande Muraille de Chine
+Plusieurs murs|Ce n’est pas un seul mur, mais de nombreux morceaux, bâtis pendant près de 2 000 ans.
+Sa longueur|En comptant toutes les parties, elle dépasse 21 000 kilomètres.
+La plus connue|Les murs de pierre et de brique que l’on visite datent surtout des Ming, entre le 14e et le 17e siècle.
+Vue de la Lune ?|C’est faux : elle est longue, mais bien trop étroite.
+# La statue de la Liberté
+Un cadeau français|Auguste Bartholdi l’a sculptée. Gustave Eiffel a conçu sa structure en métal.
+En morceaux|Elle traverse l’Atlantique dans plus de 200 caisses, puis elle est inaugurée en 1886.
+Pourquoi elle est verte|Elle est en cuivre. L’air l’a recouverte d’une couche verte, la patine, qui la protège.
+Des petites sœurs|Il y a plusieurs copies à Paris, dont une sur l’île aux Cygnes.
+# Notre-Dame de Paris
+Deux siècles|Le chantier commence en 1163 et se termine au 14e siècle.
+Sauvée par un roman|En 1831, Victor Hugo publie Notre-Dame de Paris. Le public découvre qu’elle est en mauvais état.
+Viollet-le-Duc|Cet architecte la restaure au 19e siècle. Il ajoute les chimères et une nouvelle flèche.
+L’incendie|Le 15 avril 2019, le toit et la flèche brûlent. Elle rouvre en décembre 2024, après cinq ans de travaux.
+# Les sept merveilles du monde antique
+La liste|La pyramide de Khéops, les jardins de Babylone, la statue de Zeus, le temple d’Artémis, le mausolée d’Halicarnasse, le colosse de Rhodes et le phare d’Alexandrie.
+Une seule debout|Il ne reste que la pyramide de Khéops, qui est aussi la plus ancienne.
+Un mystère|On n’a jamais trouvé de trace sûre des jardins suspendus de Babylone.
+Des mots restés|Le mot « phare » vient de l’île de Pharos, et « mausolée » du roi Mausole.
+# Lucy l’australopithèque
+La découverte|Donald Johanson et son équipe la trouvent en Éthiopie le 24 novembre 1974. Le Français Yves Coppens faisait partie de l’expédition.
+Son prénom|Il vient d’une chanson des Beatles que l’équipe écoutait au campement.
+Son corps|Elle mesurait environ 1,10 mètre. Elle marchait debout, mais grimpait encore aux arbres.
+Son âge|Elle a vécu il y a environ 3,2 millions d’années. On a retrouvé à peu près 40 % de son squelette.
+# L’homme de Néandertal
+Un corps solide|Trapu et musclé, il supportait bien le froid. Son cerveau était aussi gros que le nôtre.
+Pas une brute|Il fabriquait des outils fins, enterrait certains de ses morts et utilisait des pigments.
+En nous|La plupart des humains, hors d’Afrique, portent environ 2 % de son ADN : nos ancêtres ont eu des enfants avec lui.
+Sa disparition|Il s’éteint il y a environ 40 000 ans, peu après l’arrivée de Sapiens en Europe. On ne sait pas exactement pourquoi.
+# Homo sapiens et Cro-Magnon
+Notre espèce|Les plus anciens fossiles connus, au Maroc, ont environ 300 000 ans.
+Le grand voyage|Sapiens quitte l’Afrique, puis peuple peu à peu tous les continents.
+Cro-Magnon|C’est le nom d’un abri, en Dordogne, où l’on a trouvé des squelettes en 1868. C’étaient des Homo sapiens comme nous.
+Des artistes|Ils peignent des grottes, sculptent des statuettes et fabriquent des flûtes en os.
+# Menhirs et dolmens
+Deux mots bretons|Un menhir est une pierre dressée. Un dolmen est une tombe, faite de dalles posées comme une table.
+Carnac|En Bretagne, environ 3 000 menhirs sont alignés sur plusieurs kilomètres.
+Comment les dresser ?|Sans doute avec des cordes, des rondins, des leviers et beaucoup de monde.
+Pourquoi ?|On ne sait pas vraiment : cérémonies, calendrier, frontière ? Plusieurs idées sont étudiées.
+# Le tricératops
+Trois cornes|Les deux cornes au-dessus des yeux pouvaient atteindre environ un mètre.
+La collerette|Elle servait à se défendre, mais aussi à se montrer aux autres. Des traces de coups prouvent que ces animaux se battaient entre eux.
+Un bec|Il coupait les plantes dures, puis les tranchait avec des centaines de petites dents serrées.
+Son époque|Il a croisé le tyrannosaure, il y a environ 68 à 66 millions d’années, en Amérique du Nord.
+# Le vélociraptor
+Pas comme au cinéma|Il avait la taille d’une dinde ! Celui des films ressemble plutôt au Deinonychus.
+Des plumes|On a trouvé sur son bras des points d’attache de plumes. Il ne volait pas.
+La griffe|Il levait une grande griffe à chaque pied pour ne pas l’user en marchant.
+Un combat figé|En Mongolie, on a découvert un vélociraptor et un protocératops morts en plein combat.
+# Le stégosaure
+Ses plaques|Elles servaient peut-être à se montrer ou à régler sa température. Elles étaient trop fragiles pour une armure.
+La queue|Ses quatre grandes piques étaient une arme : un os d’allosaure porte la trace d’un coup.
+Un petit cerveau|Il pesait moins de cent grammes, pour un animal de plusieurs tonnes.
+Son époque|Il vivait au Jurassique, il y a environ 150 millions d’années, donc très longtemps avant le tyrannosaure.
+# Le diplodocus
+Très long|Il mesurait environ 25 mètres, surtout grâce à son cou et à sa queue.
+Des dents en peigne|Elles arrachaient les feuilles. Il avalait sans mâcher, et les dents usées repoussaient vite.
+Un fouet ?|Sa queue très fine servait peut-être à faire du bruit ou à se défendre.
+Au musée|Un moulage de diplodocus est exposé à Paris depuis 1908.
+# Pourquoi les dinosaures ont disparu
+Un choc géant|Il y a 66 millions d’années, un astéroïde d’une dizaine de kilomètres frappe le Mexique actuel, à Chicxulub.
+Un hiver sans soleil|Poussières et fumées cachent la lumière. Les plantes meurent, puis les herbivores, puis les carnivores.
+Les volcans|En Inde, d’immenses éruptions avaient déjà perturbé le climat.
+Les survivants|Des oiseaux, des petits mammifères, des tortues et des crocodiles ont résisté. Environ trois espèces sur quatre ont disparu.
+# Les chauves-souris
+Des mammifères volants|Ce sont les seuls à voler vraiment. Leurs ailes sont une peau tendue entre des doigts très longs.
+Voir avec les oreilles|Elles poussent des cris trop aigus pour nous et écoutent l’écho.
+Très utiles|Une petite chauve-souris peut manger plus de mille moustiques et moucherons en une nuit.
+L’hiver|Celles de France dorment la tête en bas, dans une grotte ou un grenier. Il ne faut pas les réveiller.
+La rage|Elles la portent rarement, mais on ne touche jamais une chauve-souris à mains nues.
+# Les araignées
+Pas des insectes|Elles ont huit pattes, et les insectes en ont six. Elles sont cousines des scorpions.
+La soie|À grosseur égale, certains fils sont aussi résistants que l’acier, et beaucoup plus légers.
+Chasser sans toile|Beaucoup d’araignées bondissent, courent ou attendent cachées dans une fleur.
+Faut-il en avoir peur ?|En France, presque toutes sont inoffensives. Elles nous débarrassent de beaucoup d’insectes.
+# La chouette et le hibou
+Les reconnaître|Le hibou a des aigrettes, deux touffes de plumes sur la tête. La chouette n’en a pas.
+Un vol silencieux|Le bord de leurs plumes est frangé : l’air glisse sans bruit.
+Une tête qui tourne|Leurs yeux ne bougent pas, mais leur tête pivote jusqu’à 270 degrés.
+Les pelotes|Elles recrachent les os et les poils. En les ouvrant, on découvre ce qu’elles ont mangé.
+# L’orque et le cachalot
+L’orque|C’est le plus grand des dauphins. Chaque famille a ses propres cris et ses façons de chasser.
+Des grands-mères utiles|Les vieilles femelles guident le groupe vers la nourriture.
+Le cachalot|Il peut plonger à plus de 1 000 mètres pour chasser le calmar, et rester sous l’eau une heure.
+Le plus gros cerveau|Celui du cachalot pèse environ 8 kilos : c’est le record du monde animal.
+# Le manchot empereur
+Pas un pingouin|Le manchot ne vole pas et vit surtout dans l’hémisphère Sud. Le pingouin vole et vit au Nord.
+Un papa au froid|Le mâle garde l’œuf sur ses pattes pendant environ deux mois, en plein hiver, sans manger.
+La tortue humaine|Ils se serrent les uns contre les autres et chacun passe à son tour au milieu, au chaud.
+Un plongeur|Il peut descendre à plus de 500 mètres.
+# L’ornithorynque
+Un drôle de mélange|Un bec, une queue de castor, des pattes palmées : les savants ont d’abord cru à une farce.
+Il pond !|C’est l’un des rares mammifères qui pondent des œufs. La mère nourrit ensuite ses petits de lait.
+Un bec électrique|Il sent le courant minuscule des muscles de ses proies, les yeux fermés sous l’eau.
+Du venin|Le mâle a un éperon venimeux aux pattes arrière.
+# Le castor
+Un bâtisseur|Il coupe des arbres avec ses dents, qui poussent toute sa vie, et construit des barrages.
+Sa hutte|L’entrée est sous l’eau, pour échapper aux prédateurs.
+Utile à tous|Ses barrages créent des mares pour les grenouilles, les poissons et les oiseaux.
+Revenu en France|Il avait presque disparu, chassé pour sa fourrure. Il restait dans la basse vallée du Rhône, d’où il s’est répandu à nouveau.
+# Le caméléon
+Pourquoi il change|Surtout pour montrer son humeur, attirer une femelle ou régler sa température, et pas seulement pour se cacher.
+Des cristaux|Sa peau contient de minuscules cristaux. En s’écartant, ils renvoient d’autres couleurs.
+Une langue catapulte|Elle peut être plus longue que son corps et part en une fraction de seconde.
+Des yeux à part|Chaque œil bouge seul : il regarde devant et derrière en même temps.
+# La méduse
+Presque de l’eau|Son corps en contient environ 95 %. Elle n’a ni cerveau, ni cœur, ni os.
+Des harpons|Ses tentacules portent des cellules qui piquent, même quand elle est échouée.
+Si elle te pique|Sors de l’eau, préviens un adulte et rince à l’eau de mer, pas à l’eau douce. Ne frotte pas.
+Très ancienne|Les méduses existaient bien avant les dinosaures.
+# Le corail
+Un animal|Le corail est formé de petits polypes. Beaucoup bâtissent un squelette de calcaire.
+Une équipe|Des algues minuscules vivent dans ses tissus. Elles lui donnent de la nourriture et ses couleurs.
+Le blanchissement|Quand l’eau est trop chaude, il perd ses algues et devient blanc. Il peut en mourir.
+Un trésor|Les récifs couvrent moins de 1 % du fond des mers, mais abritent environ un quart des espèces marines.
+# La migration des oiseaux
+Pourquoi partir ?|Surtout pour trouver à manger. En hiver, les insectes manquent.
+Trouver son chemin|Ils se guident avec le Soleil, les étoiles, le paysage et le champ magnétique de la Terre.
+Le champion|La sterne arctique va presque d’un pôle à l’autre et revient, chaque année.
+Voler en V|Les grues et les oies profitent de l’air soulevé par l’oiseau de devant. Elles se relaient en tête.
+# Les champignons
+Ni plante ni animal|Ils forment un groupe à part. Ils ne font pas de photosynthèse.
+La partie cachée|Le champignon que tu vois porte les spores. Dessous, un réseau de fils, le mycélium, court dans le sol.
+Amis des arbres|Beaucoup échangent avec les racines : de l’eau et des minéraux contre du sucre.
+Prudence|Certains sont mortels, comme l’amanite phalloïde. N’en mange jamais sans l’avis d’un spécialiste.
+# Les plantes carnivores
+Pourquoi des insectes ?|Leur sol est trop pauvre. L’insecte leur apporte de l’azote ; l’énergie vient toujours du Soleil.
+La dionée|Son piège se ferme si l’on touche ses poils deux fois en une vingtaine de secondes.
+D’autres pièges|Le droséra colle ses proies, et le népenthès les fait glisser dans une urne.
+En France|On trouve des droséras dans les tourbières. Ils sont protégés.
+# Le réchauffement climatique
+La couverture de la Terre|L’effet de serre est naturel et utile. Le problème, c’est que nous l’augmentons.
+Les causes|Charbon, pétrole, gaz, forêts coupées et élevage : ils ajoutent du gaz carbonique et du méthane.
+Déjà visible|La Terre s’est réchauffée d’environ 1,3 degré depuis la fin du 19e siècle. Les glaciers reculent et les canicules augmentent.
+La mer monte|Les glaces fondent sur les continents, et l’eau chaude prend plus de place.
+Agir|En 2015, l’accord de Paris vise à rester bien en dessous de 2 degrés. Les choix des États et des entreprises comptent, et les nôtres aussi.
+# Le Big Bang
+Le début|Il y a 13,8 milliards d’années, l’Univers était très chaud, très dense, et il s’est mis à grandir.
+Pas une explosion|Rien n’a explosé dans un espace vide : c’est l’espace lui-même qui s’étire.
+Une preuve|En 1965, on découvre une faible lueur qui vient de partout, le fond diffus. C’est la plus vieille lumière connue.
+Un prêtre savant|Le Belge Georges Lemaître propose l’idée vers 1930.
+Et avant ?|Personne ne le sait.
+# La Voie lactée
+Notre galaxie|C’est une spirale d’environ 100 000 années-lumière de large, avec au moins 100 milliards d’étoiles.
+Où sommes-nous ?|Loin du centre, dans un petit bras. Le Soleil met plus de 200 millions d’années à en faire le tour.
+La voir|Dans une nuit très noire, c’est une bande pâle qui traverse le ciel.
+Sa voisine|La galaxie d’Andromède se voit à l’œil nu, à 2,5 millions d’années-lumière.
+# Les éclipses
+Éclipse de Soleil|La Lune passe devant le Soleil. Elle n’est totale que dans une bande étroite de la Terre.
+Une coïncidence|Le Soleil est 400 fois plus large que la Lune, mais aussi 400 fois plus loin. Ils ont donc la même taille dans le ciel.
+Éclipse de Lune|La Lune traverse l’ombre de la Terre et devient souvent rouge. On la regarde sans danger.
+Attention aux yeux|Ne regarde jamais le Soleil sans lunettes spéciales pour éclipse, même s’il est presque caché.
+# Les premiers pas sur la Lune
+Apollo 11|La fusée Saturn V décolle le 16 juillet 1969. Elle mesurait 110 mètres.
+Neil Armstrong|Il pose le pied sur la Lune le 21 juillet, à l’heure française. Buzz Aldrin le rejoint.
+Le troisième homme|Michael Collins reste seul en orbite pour ramener tout le monde.
+Une femme derrière|Margaret Hamilton dirigeait l’équipe qui a écrit le programme de l’ordinateur de bord.
+Une preuve|Des miroirs posés là-haut renvoient encore des lasers tirés depuis la Terre.
+# Isaac Newton
+La pomme|Il a raconté qu’une pomme qui tombait l’avait fait réfléchir. Rien ne dit qu’elle lui soit tombée sur la tête !
+La gravitation|La même force fait tomber la pomme et retient la Lune autour de la Terre.
+Les couleurs|Avec un prisme, il montre que la lumière blanche contient toutes les couleurs.
+Confiné|En 1665, la peste ferme son université. Il fait chez lui une partie de ses découvertes.
+# Charles Darwin
+Le Beagle|À 22 ans, il part pour presque cinq ans autour du monde et observe plantes, fossiles et animaux.
+Les Galápagos|D’une île à l’autre, des oiseaux proches ont des becs différents, adaptés à leur nourriture.
+La sélection naturelle|Les individus les mieux adaptés à leur milieu ont plus de petits. Peu à peu, l’espèce change.
+Une idée discutée|Il publie son livre en 1859. L’Homme ne « descend pas du singe » d’aujourd’hui : ils ont un ancêtre commun.
+# Ada Lovelace
+Fille de poète|Son père est Lord Byron. Sa mère lui fait apprendre les mathématiques.
+La machine de Babbage|Charles Babbage imagine une grande machine à calculer, jamais terminée.
+Le premier programme|En 1843, elle publie des notes avec une suite d’instructions pour cette machine.
+Une vision|Elle comprend qu’une telle machine pourrait traiter autre chose que des nombres, comme la musique.
+# Louis Braille
+L’accident|À 3 ans, il se blesse avec un outil de son père, bourrelier, et devient aveugle.
+L’écriture de nuit|À l’école, il découvre un code en relief inventé par Charles Barbier. Il le simplifie, vers 15 ans.
+Six points|Chaque lettre se lit du bout du doigt, avec un à six points.
+La musique aussi|Organiste, il invente un braille pour les partitions. Il repose au Panthéon depuis 1952.
+# Les vaccins
+Un entraînement|Le vaccin montre à ton corps un microbe affaibli, tué, ou un petit morceau de lui. Tes défenses apprennent à le reconnaître.
+Une vache au départ|En 1796, Edward Jenner protège un enfant de la variole avec la vaccine, une maladie des vaches. Le mot « vaccin » vient de là.
+Une victoire|La variole a disparu du monde : c’est annoncé en 1980.
+Protéger les autres|Quand presque tout le monde est vacciné, le microbe circule mal. Les bébés et les malades sont protégés aussi.
+# Les os
+206 os|C’est le nombre chez l’adulte. Un bébé en a beaucoup plus, car certains se soudent en grandissant.
+Vivants|Un os cassé se répare en quelques semaines ou quelques mois. Le corps le renouvelle sans cesse.
+La moelle|À l’intérieur de certains os, elle fabrique les globules du sang.
+Records|Le plus long est le fémur, dans la cuisse. Le plus petit est l’étrier, dans l’oreille : environ 3 millimètres.
+# Les rêves
+Quand rêve-t-on ?|Surtout pendant le sommeil paradoxal. Les yeux bougent vite, et les muscles sont presque bloqués.
+Tout le monde rêve|Même ceux qui ne s’en souviennent pas. On oublie la plupart des rêves en se levant.
+À quoi ça sert ?|On ne le sait pas encore bien. Rêver aide peut-être à trier les souvenirs et les émotions.
+Les cauchemars|C’est courant quand on est inquiet. En parler le lendemain fait du bien.
+# Le son
+Une vibration|Un objet qui vibre fait bouger l’air, de proche en proche, jusqu’à ton oreille.
+Le vide est muet|Sans air ni matière, le son ne voyage pas. Dans l’espace, une explosion ne ferait aucun bruit.
+Aigu ou grave|Plus la vibration est rapide, plus le son est aigu. On la mesure en hertz : le la du diapason vibre 440 fois par seconde.
+Protéger ses oreilles|À partir de 85 décibels, écouter longtemps peut les abîmer pour toujours. Baisse le casque et fais des pauses.
+# Les aimants
+Deux pôles|Nord et sud s’attirent ; deux pôles pareils se repoussent.
+Jamais seul|Si tu coupes un aimant en deux, chaque morceau a encore deux pôles.
+La Terre aussi|Notre planète est comme un grand aimant. C’est ce qui oriente la boussole.
+Partout autour de toi|Haut-parleurs, moteurs électriques, éoliennes : ils ont besoin d’aimants. Ne les avale jamais, c’est très dangereux.
+# Comment vole un avion
+Quatre forces|Le poids tire vers le bas, la portance vers le haut. Le moteur pousse, l’air freine.
+L’aile|Par sa forme et son inclinaison, elle dévie l’air vers le bas. En retour, l’air la pousse vers le haut.
+La vitesse|Sans vitesse, pas de portance : il faut donc une longue piste.
+Une forme utile|Les avions de ligne volent vers 10 000 mètres. L’air plus mince freine moins.
+# L’intelligence artificielle
+Apprendre avec des exemples|On montre à un programme des millions d’images ou de textes. Il y repère des régularités.
+Elle ne comprend pas comme toi|Elle calcule la réponse la plus probable. Elle n’a ni expérience ni sentiments.
+Elle se trompe|Elle peut inventer une réponse avec assurance. Vérifie toujours avec une autre source.
+De quoi réfléchir|Elle consomme de l’énergie, et on peut fabriquer de fausses images avec elle. D’où l’importance de l’esprit critique.
+# Bach, Vivaldi et Chopin
+Bach|Organiste et maître de musique, il a eu 20 enfants. Plusieurs sont devenus compositeurs.
+Un trésor retrouvé|Après sa mort, en 1750, on l’oublie un peu. En 1829, Mendelssohn fait rejouer sa Passion selon saint Matthieu.
+Vivaldi|Ce prêtre roux de Venise enseignait le violon à des orphelines, qui formaient un orchestre célèbre.
+Les Quatre Saisons|Écoute bien : on y entend des oiseaux, un orage, un chien qui aboie et des pas sur la glace.
+Chopin|Né en Pologne, il compose presque uniquement pour le piano : valses, nocturnes, mazurkas.
+# Tchaïkovski
+Trois ballets|Le Lac des cygnes, La Belle au bois dormant et Casse-Noisette.
+Un son magique|Dans la danse de la fée Dragée, on entend un célesta, un instrument alors tout nouveau.
+Un échec, puis un triomphe|Le Lac des cygnes est mal accueilli en 1877. Une nouvelle chorégraphie le rend célèbre en 1895, après sa mort.
+De vrais canons|Son Ouverture 1812 prévoit des coups de canon.
+# L’opéra et le ballet
+L’opéra|Il naît en Italie vers 1600. L’histoire est chantée, avec un orchestre dans la fosse.
+Les voix|Soprano, mezzo et alto chez les femmes ; ténor, baryton et basse chez les hommes. Tout se chante sans micro.
+Le ballet|L’histoire est dansée. Les danseuses montent sur les pointes à partir du 19e siècle.
+Pour commencer|La Flûte enchantée, Carmen et Casse-Noisette sont faciles à aimer.
+# L’orchestre symphonique
+Quatre familles|Les cordes, les bois, les cuivres et les percussions : jusqu’à une centaine de musiciens.
+Le la du hautbois|Avant le concert, il donne la note, et tout le monde s’accorde.
+Le premier violon|Il aide à coordonner les cordes. Le chef lui serre la main au début et à la fin.
+Le chef|Sa baguette montre la mesure. Son autre main montre les nuances et les entrées.
+# Jazz, blues, rock et rap
+Le blues|Il naît chez les Noirs du sud des États-Unis, à la fin du 19e siècle. Il chante la tristesse et l’espoir.
+Le jazz|Il apparaît à La Nouvelle-Orléans, vers 1900. On y improvise. Louis Armstrong et Ella Fitzgerald en sont des stars.
+Le rock|Dans les années 1950, il mélange blues et country. Chuck Berry et Elvis Presley le font connaître.
+Le rap|Il naît à New York, dans les années 1970 : des paroles rythmées sur une musique, souvent faite d’extraits.
+# Michel-Ange et la sculpture
+Le David|Il le sculpte entre 1501 et 1504 dans un bloc de marbre abandonné. La statue dépasse 5 mètres.
+La chapelle Sixtine|Il peint le plafond en quatre ans environ, debout sur un échafaudage, la tête en arrière.
+Libérer la forme|Il disait voir la figure déjà présente dans la pierre.
+Architecte aussi|Il dessine la coupole de Saint-Pierre de Rome, terminée après sa mort.
+# Frida Kahlo
+Une peintre mexicaine|Elle naît en 1907 près de Mexico, dans une maison bleue devenue un musée.
+L’accident|À 18 ans, un accident de bus la blesse gravement. Elle commence à peindre dans son lit, avec un miroir.
+Se peindre|Environ un tiers de ses tableaux sont des autoportraits. Elle y montre sa douleur et sa force.
+Fière de son pays|Vêtements traditionnels, fleurs, singes et perroquets remplissent ses toiles.
+# Le musée du Louvre
+D’abord une forteresse|Philippe Auguste la fait construire vers 1190. On en voit encore les murs au sous-sol.
+Un palais, puis un musée|Il ouvre au public en août 1793, pendant la Révolution.
+La pyramide|L’architecte Ieoh Ming Pei la crée. Inaugurée en 1989, elle a d’abord fait polémique.
+Trois vedettes|La Joconde, la Vénus de Milo et la Victoire de Samothrace.
+Immense|Environ 35 000 œuvres sont exposées. Il faudrait des semaines pour tout voir.
+# William Shakespeare
+Stratford|Il naît dans cette petite ville anglaise en 1564 et fait carrière à Londres.
+Le Globe|Ce théâtre rond n’avait pas de toit au centre. Les plus pauvres regardaient debout.
+Ses pièces|Roméo et Juliette, Hamlet, Macbeth, Le Songe d’une nuit d’été : près de 40 en tout.
+Des garçons pour Juliette|Les femmes n’avaient pas le droit de jouer. De jeunes acteurs tenaient leurs rôles.
+# Jean de La Fontaine
+Un observateur|Il s’occupait des eaux et forêts à Château-Thierry, dans l’Aisne.
+Des emprunts|Beaucoup de ses fables viennent d’Ésope, un Grec, et de Pilpay, un auteur indien. Il les transforme en petites comédies.
+Critiquer sans danger|Le lion, c’est souvent le roi. Avec des animaux, il pouvait se moquer des puissants.
+En nombre|Il a publié plus de 240 fables, entre 1668 et 1694.
+# Les États-Unis
+Cinquante États|Le drapeau a 50 étoiles, une par État, et 13 bandes pour les premières colonies.
+Les premiers habitants|Les peuples amérindiens y vivaient depuis plus de 15 000 ans. Les colons leur ont pris leurs terres.
+L’indépendance|Elle est déclarée le 4 juillet 1776. C’est la fête nationale.
+Des paysages géants|Le Grand Canyon, les Rocheuses, les geysers de Yellowstone, les plages de Floride.
+# La Chine
+Très peuplée|Elle compte environ 1,4 milliard d’habitants. L’Inde l’a dépassée en 2023.
+De grandes inventions|Le papier, la boussole, la poudre et l’imprimerie y sont nés.
+Une écriture en caractères|Il faut en connaître environ 3 000 pour lire un journal.
+Le Nouvel An|Il tombe entre fin janvier et fin février. Chaque année porte le nom d’un animal.
+# L’Inde
+Le pays le plus peuplé|Il dépasse la Chine depuis 2023.
+Des langues par dizaines|L’hindi et l’anglais servent à l’administration, mais 22 langues sont reconnues par la Constitution.
+Le Gange|Pour les hindous, ce fleuve est sacré. Beaucoup viennent s’y baigner.
+La mousson|De juin à septembre, elle apporte l’essentiel de la pluie, dont dépendent les récoltes.
+# L’Australie
+Un pays-continent|Il est 14 fois plus grand que la France métropolitaine, mais deux fois et demie moins peuplé environ.
+Les Aborigènes|Ils y vivent depuis au moins 50 000 ans. Leurs peintures racontent le Temps du rêve.
+Des animaux uniques|Kangourous, koalas, ornithorynques : l’île est restée isolée très longtemps.
+Uluru|Ce grand rocher rouge est sacré pour les Anangu. On n’a plus le droit de l’escalader depuis 2019.
+# L’Islande
+Feu et glace|Le pays est posé entre deux plaques qui s’écartent. Il a des volcans et de grands glaciers.
+Se chauffer avec la Terre|L’eau chaude du sous-sol chauffe la plupart des maisons.
+Soleil de minuit|En juin, il ne fait presque pas nuit. En décembre, le jour dure à peine quelques heures.
+Drôles de noms|On porte souvent le prénom de son père ou de sa mère, suivi de « son » ou « dóttir », fils ou fille.
+# La Grèce
+Terre et mer|Le pays compte des milliers d’îles, mais environ 230 seulement sont habitées.
+L’Acropole|Le Parthénon, à Athènes, était dédié à la déesse Athéna. Il date du 5e siècle avant Jésus-Christ.
+Dans tes mots|Géographie, téléphone, bibliothèque, démocratie : tous viennent du grec.
+L’indépendance|Longtemps dirigée par l’Empire ottoman, elle se libère au 19e siècle.
+# Le Brésil
+Un géant|Il occupe presque la moitié de l’Amérique du Sud. On y parle portugais.
+Brasilia|Cette capitale moderne, construite en moins de cinq ans, a été inaugurée en 1960.
+Le carnaval|À Rio, des écoles de samba défilent avec des costumes préparés pendant des mois.
+Cinq étoiles|Son équipe masculine de football a gagné cinq Coupes du monde.
+# Londres
+Une ville romaine|Les Romains fondent Londinium vers l’an 47 ou 50.
+Le grand incendie|En 1666, il détruit une grande partie de la ville. On la reconstruit en brique et en pierre.
+Big Ben|C’est d’abord le nom de la grosse cloche, pas de la tour.
+Le métro|Ouvert en 1863, c’est le plus ancien du monde. On l’appelle le Tube.
+# New York
+La Nouvelle-Amsterdam|Les Hollandais la fondent au 17e siècle. Les Anglais la prennent et la rebaptisent en 1664.
+Cinq quartiers|Manhattan, Brooklyn, le Queens, le Bronx et Staten Island.
+La porte de l’Amérique|Plus de 12 millions d’immigrés sont passés par Ellis Island, entre 1892 et 1954.
+Vers le ciel|L’Empire State Building, terminé en 1931, a été le plus haut du monde pendant une quarantaine d’années.
+# Marseille
+La plus ancienne|Des marins grecs venus de Phocée la fondent vers 600 avant Jésus-Christ.
+Gyptis et Protis|La légende raconte qu’une princesse de la région choisit pour mari le chef des Grecs.
+La Marseillaise|Elle est née à Strasbourg, mais des volontaires marseillais l’ont chantée en montant à Paris en 1792.
+Les calanques|Ces petites vallées envahies par la mer forment un parc national depuis 2012.
+# Les échecs
+Venus d’Inde|Le jeu naît vers le 6e siècle, puis passe par la Perse et le monde arabe.
+Échec et mat|L’expression vient du persan et de l’arabe. On la traduit souvent par « le roi est mort ».
+Un nombre fou|Après quatre coups de chaque joueur, il existe déjà des milliards de parties possibles.
+Contre la machine|En 1997, l’ordinateur Deep Blue bat le champion du monde Garry Kasparov.
+# D’où vient le français
+Le latin d’abord|Après la conquête romaine, les Gaulois adoptent peu à peu le latin parlé.
+Quelques mots gaulois|Chêne, mouton, char, chemin… il en reste une centaine environ.
+Les Francs|Ils ont laissé « guerre », « jardin », « bleu » et le nom du pays.
+Le premier texte|Les Serments de Strasbourg, en 842, sont le plus ancien texte connu dans une langue qui deviendra le français.
+Des voyageurs|Algèbre, sucre et chiffre viennent de l’arabe, piano de l’italien, week-end de l’anglais.
+`;const nn=t=>String(t||'').toLowerCase().replace(/œ/g,'oe').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim(),M=new Map,N=[];
+ for(const b of B.split(/\n# /).slice(1)){const [t,...L]=b.trim().split('\n'),n=t.split(';').map(s=>s.trim()),P=L.map(l=>{const i=l.indexOf('|');return [l.slice(0,i),l.slice(i+1)]});N.push(n);for(const k of n)M.set(nn(k),P)}
+ const pour=c=>c&&M.get(nn(c.title))||[];
+ const DEMANDE=/^(?:(?:oui|ok|lilo|et|alors|s il te plait|stp|allez)\s+)*(?:(?:dis|raconte|explique|donne|parle)(?:\s+(?:moi|m|nous))?\s+(?:en\s+)?(?:plus|encore|davantage|la suite)(?:\s+(?:de choses|encore|sur (?:ca|lui|elle|ce sujet)))?|(?:je (?:veux|voudrais) |j aimerais )?(?:en )?savoir plus(?:\s+(?:sur (?:ca|ce sujet)))?|(?:et )?(?:la suite|quoi d autre|quoi encore)|tu (?:en )?sais (?:plus|autre chose))(?:\s+(?:lilo|s il te plait|stp))?$/;
+ const demande=q=>DEMANDE.test(nn(q));
+ // Affichage : un bouton, puis toutes les parties, chacune avec sa lecture à voix haute.
+ const lis=t=>{try{document.dispatchEvent(new CustomEvent('lilo-jeu-parole',{cancelable:true,detail:{texte:t}}))}catch{}};
+ function bloc(c,{ouvert=false,coul='#235a91'}={}){const P=pour(c);if(!P.length)return null;const el=(t,css,x)=>{const n=document.createElement(t);n.style.cssText=css||'';if(x!==undefined)n.textContent=x;return n},d=el('div','max-width:640px;margin:12px auto;text-align:left;font-family:system-ui,-apple-system,sans-serif'),b=el('button',`display:block;margin:0 auto;min-height:52px;padding:8px 24px;border:0;border-radius:26px;background:${coul};color:#fff;font:800 19px system-ui,sans-serif;cursor:pointer`,'📖 Dis-m’en plus');b.type='button';d.dataset.longs=c.title;
+  const ouvre=()=>{b.remove();for(const [h,x] of P){const s=el('section','background:#fff;color:#1d2145;border-radius:16px;padding:12px 16px;margin:10px 0;box-shadow:0 2px 9px rgba(20,30,60,.12)'),l=el('div','display:flex;align-items:center;gap:10px'),t=el('h4','flex:1;margin:0;font-size:20px;font-weight:800;line-height:1.25',h),v=el('button','min-width:48px;min-height:48px;border:0;border-radius:24px;background:#ffe27a;font-size:20px;cursor:pointer','🔊');v.type='button';v.setAttribute('aria-label','Lis-moi : '+h);v.onclick=()=>lis(h+'. '+x);l.append(t,v);s.append(l,el('p','margin:6px 0 0;font-size:19px;line-height:1.5;font-weight:500',x));d.append(s)}};
+  b.onclick=ouvre;d.append(b);if(ouvert)ouvre();return d}
+ return {pour,demande,bloc,noms:()=>N,taille:()=>N.length}})();
 
 /* ========== ALBUM : feuilleter toutes les cartes de Lilo ==========
    liloAlbum.ouvrir()                    → toutes les collections
@@ -5791,6 +6942,8 @@ const liloAlbum=(()=>{
    CG.set(groupKey(g.fichier),{...g,elements:g.elements.map(e=>({...e,ressource:exact.get(e.fichier)}))});
   }
  }).catch(()=>{PH=new Map;CG=new Map}):Promise.resolve((PH=new Map,CG=new Map)));
+ // Légende courte sous chaque vignette, comme dans un livret documentaire.
+ const legende=c=>{let r='';for(const p of String(c.rule||'').split(/(?<=[.!?…])\s+(?=[A-ZÀ-ÝŒ«])/)){if(r&&(r+' '+p).length>150)break;r+=(r?' ':'')+p}return r.length>230?r.slice(0,r.lastIndexOf(' ',220))+' …':r};
  const PCK=new Map();
  const lirePack=nom=>{if(!/^[a-z0-9-]+\.json$/.test(nom))return Promise.reject(Error('pack invalide'));if(PCK.has(nom))return PCK.get(nom);const p=fetch('cartes/packs/'+nom).then(r=>{if(!r.ok)throw Error('pack absent');return r.json()}).then(j=>{if(j.version!==1||!j.images)throw Error('pack invalide');return j.images}).catch(e=>{PCK.delete(nom);throw e});PCK.set(nom,p);while(PCK.size>6)PCK.delete(PCK.keys().next().value);return p};
  const imageLocale=(z,c,grand,nom=c.title,groupe=false)=>{
@@ -5824,7 +6977,7 @@ const liloAlbum=(()=>{
  let dlg=null;function fermer(){if(dlg){const d=dlg;dlg=null;try{d.close()}catch{}d.remove()}}
  function boite(){fermer();const d=h('dialog',`position:fixed;inset:0;width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#eef1fb;color:#1d2145;font:600 18px ${F};overflow:hidden`);d.className='liloJeux liloAlbum';d.setAttribute('aria-label','L’album de Lilo');d.addEventListener('close',()=>{d.remove();if(dlg===d)dlg=null});document.body.append(d);d.showModal();dlg=d;return d}
  const cadre=(titre,coul,retour)=>{const d=boite(),m=h('div','height:100%;display:flex;flex-direction:column'),b=h('div',`display:flex;align-items:center;gap:10px;padding:7px 12px;background:${coul};color:#fff`),x=bt('✕',fermer);x.setAttribute('aria-label','Fermer');b.append(retour?bt('‹ '+retour[0],retour[1]):h('span','width:50px'),h('h2','flex:1;margin:0;text-align:center;font-size:clamp(19px,3vw,26px);font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis',titre),x);const z=h('div','flex:1;min-height:0;overflow:auto;padding:14px 16px 26px;box-sizing:border-box');m.append(b,z);d.append(m);return {d,m,b,z}};
- function accueil(){const {z}=cadre('L’album de Lilo','#1d2145'),n=stitchKnowledge.fiches().length+viki().length,g=h('div','display:grid;grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:12px;max-width:1200px;margin:0 auto');z.append(h('p','margin:0 0 12px;text-align:center;font-size:19px',`${n.toLocaleString('fr-FR')} cartes à feuilleter. Que veux-tu regarder ?`));const bar=h('form','display:flex;gap:10px;max-width:760px;margin:0 auto 14px'),ch=h('input','flex:1;min-width:0;min-height:54px;border:2px solid #b9c3dd;border-radius:27px;padding:0 20px;font:600 19px '+F+';box-sizing:border-box;background:#fff;color:#1d2145'),res=h('div','display:flex;gap:8px;flex-wrap:wrap;justify-content:center;max-width:1100px;margin:0 auto 14px');ch.type='search';ch.maxLength=60;ch.placeholder='Cherche une carte : volcan, licorne, Mozart…';ch.setAttribute('aria-label','Chercher une carte');ch.className='liloSaisie';const cherche=()=>{const q=ch.value.trim(),L=trouve(q);res.replaceChildren(...L.map(c=>{const b=bt(c.title,()=>va1(c),'font-size:17px');b.dataset.trouve=c.title;return b}),...(q.length>1&&!L.length?[h('p','margin:4px;font-size:18px','Pas de carte à ce nom. Essaie un autre mot.')]:[]))};ch.oninput=cherche;bar.onsubmit=e=>{e.preventDefault();ch.blur();const L=trouve(ch.value);if(L.length===1)va1(L[0]);else cherche()};const su=bt('🎲 Surprise !',surprise,'background:#ffd23c;white-space:nowrap');su.type='button';su.dataset.surprise=1;bar.append(ch,su);z.append(bar,res,g);
+ function accueil(){const {z}=cadre('L’album de Lilo','#1d2145'),n=stitchKnowledge.fiches().filter(c=>c.s!=='Allemand').length+viki().length,g=h('div','display:grid;grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:12px;max-width:1200px;margin:0 auto');z.append(h('p','margin:0 0 12px;text-align:center;font-size:19px',`${n.toLocaleString('fr-FR')} cartes à feuilleter. Que veux-tu regarder ?`));const bar=h('form','display:flex;gap:10px;max-width:760px;margin:0 auto 14px'),ch=h('input','flex:1;min-width:0;min-height:54px;border:2px solid #b9c3dd;border-radius:27px;padding:0 20px;font:600 19px '+F+';box-sizing:border-box;background:#fff;color:#1d2145'),res=h('div','display:flex;gap:8px;flex-wrap:wrap;justify-content:center;max-width:1100px;margin:0 auto 14px');ch.type='search';ch.maxLength=60;ch.placeholder='Cherche une carte : volcan, licorne, Mozart…';ch.setAttribute('aria-label','Chercher une carte');ch.className='liloSaisie';const cherche=()=>{const q=ch.value.trim(),L=trouve(q);res.replaceChildren(...L.map(c=>{const b=bt(c.title,()=>va1(c),'font-size:17px');b.dataset.trouve=c.title;return b}),...(q.length>1&&!L.length?[h('p','margin:4px;font-size:18px','Pas de carte à ce nom. Essaie un autre mot.')]:[]))};ch.oninput=cherche;bar.onsubmit=e=>{e.preventDefault();ch.blur();const L=trouve(ch.value);if(L.length===1)va1(L[0]);else cherche()};const su=bt('🎲 Surprise !',surprise,'background:#ffd23c;white-space:nowrap');su.type='button';su.dataset.surprise=1;bar.append(ch,su);if(typeof liloLivret!=='undefined'){const li=bt('📚 Livrets',()=>liloLivret.ouvrir(),'background:#1f6f9c;color:#fff;white-space:nowrap');li.type='button';bar.append(li)}z.append(bar,res,g);
   for(const nom of noms()){const {ic,coul}=infos(nom),L=cartes(nom);if(!L.length)continue;const b=bt('',()=>collection(nom),`border-radius:18px;min-height:128px;padding:10px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;line-height:1.2;color:#fff;background:${coul}`);b.dataset.collection=nom;b.append(h('span','font-size:44px;line-height:1.1',ic),h('span','',nom),h('span','font-size:14px;background:rgba(255,255,255,.24);border-radius:9px;padding:1px 9px',L.length.toLocaleString('fr-FR')+' cartes'));g.append(b)}}
  // Promenade : recherche, carte au hasard, et cartes dont le nom figure dans le texte de celle-ci.
  let CLE=null;const sg=w=>w.length>3?w.replace(/(?:s|x)$/,''):w,cl=t=>nn(t).replace(/^(?:le |la |les |l |un |une |des )+/,'').split(' ').map(sg).join(' '),VAGUES=new Set('france ville annee monde nom homme femme enfant personne partie mot vie jour temps chose exemple pay region commune grand premier siecle histoire francai europe eau terre guerre roi football sport film livre'.split(' '));
@@ -5841,13 +6994,15 @@ const liloAlbum=(()=>{
   const lettre=c=>nn(c.title).replace(/^(?:le |la |les |l |departement |capitale (?:de la |de l |du |des |de |d ))/,'')[0]?.toUpperCase().replace(/\d/,'0-9')||'#',parLettre=L.length>45;if(parLettre&&!F0&&nom===VK)F0='A';
   const obs=typeof IntersectionObserver==='function'?new IntersectionObserver(E=>{for(const e of E)if(e.isIntersecting){obs.unobserve(e.target);e.target._im?.()}},{root:z,rootMargin:'300px'}):null;
   const dessine=()=>{g.replaceChildren();if(parLettre){const A=[...new Set(L.map(lettre))].sort();o.replaceChildren(...[...(nom===VK?[]:['']),...A].map(a=>{const b=bt(a||'Tout',()=>{F0=a;dessine();z.scrollTop=0},`min-height:44px;min-width:44px;padding:4px 10px;font-size:17px;${a===F0?`background:${coul};color:#fff`:''}`);b.setAttribute('aria-pressed',a===F0);return b}))}
-   const V=L.filter(c=>!F0||lettre(c)===F0);for(const c of V){const b=bt('',()=>{place={nom,f:F0,y:z.scrollTop};carte(nom,V,V.indexOf(c))},'border-radius:16px;padding:8px 8px 11px;display:flex;flex-direction:column;gap:7px;align-items:stretch;justify-content:flex-start;line-height:1.2');b.dataset.carte=c.title;const v=h('div','width:100%;aspect-ratio:8/5;border-radius:12px;background:#f4f6fd');b._im=()=>{const i=photo(c)||image(c);if(i)return v.replaceWith(i);v.style.cssText+=`;display:flex;align-items:center;justify-content:center;font-size:52px;font-weight:800;color:#fff;background:${coul}`;v.textContent=c.title.replace(/^(?:L[’']|L[ea]s? )/,'')[0].toUpperCase()};b.append(v,h('span','font-size:17px',c.title.replace(/^Département : /,'')));g.append(b);obs?obs.observe(b):b._im()}
+   const V=L.filter(c=>!F0||lettre(c)===F0);for(const c of V){const b=bt('',()=>{place={nom,f:F0,y:z.scrollTop};carte(nom,V,V.indexOf(c))},'border-radius:16px;padding:8px 8px 11px;display:flex;flex-direction:column;gap:7px;align-items:stretch;justify-content:flex-start;line-height:1.2');b.dataset.carte=c.title;const v=h('div','width:100%;aspect-ratio:8/5;border-radius:12px;background:#f4f6fd');b._im=()=>{const i=photo(c)||image(c);if(i)return v.replaceWith(i);v.style.cssText+=`;display:flex;align-items:center;justify-content:center;font-size:52px;font-weight:800;color:#fff;background:${coul}`;v.textContent=c.title.replace(/^(?:L[’']|L[ea]s? )/,'')[0].toUpperCase()};b.append(v,h('span','font-size:18px;line-height:1.2',c.title.replace(/^Département : /,'')));const lg=legende(c);if(lg)b.append(h('span','font-size:15px;line-height:1.35;font-weight:500;text-align:left',lg));g.append(b);obs?obs.observe(b):b._im()}
    if(garde&&place.nom===nom){z.scrollTop=place.y;garde=false}};dessine()}
  function carte(nom,V,k){const c=V[k],{ic,coul}=infos(nom),{z,m}=cadre(`${ic} ${nom}   ${k+1} / ${V.length}`,coul,[nom==='Tout sur l’histoire'?'Histoire':nom.split(/[ ,]/)[0],()=>collection(nom,true)]);
   const deux=h('div','display:flex;flex-wrap:wrap;gap:18px;justify-content:center;align-items:flex-start;max-width:1180px;margin:0 auto'),a=h('div','flex:1 1 400px;max-width:620px'),t=h('div','flex:1 1 360px;max-width:620px;background:#fff;border-radius:18px;padding:16px 20px;box-sizing:border-box;text-align:left'),ph=photo(c,true),im=(!ph||ph.dataset.type==='reconstitution')?image(c):c.s==='Géographie'?image(c,true):null;if(ph){if(!ph.dataset.comparaison){ph.style.cursor='zoom-in';ph.onclick=()=>plein(ph.src,c.title)}a.append(ph);if(ph.legende)a.append(h('small','display:block;margin:6px 4px 0;color:#5b6078;font-size:14px',ph.legende))}if(im){im.alt='Dessin : '+c.title;if(ph){im.style.marginTop='12px';a.append(h('p','margin:14px 4px 0;font-size:17px',ph.dataset.type==='reconstitution'?'Sa taille et son époque':'Où se trouve ce lieu ?'));a.style.maxWidth='720px'}a.append(im)}
   const texte=c.s==='Vikidia'?c.rule:(c.recit||c.rule);t.append(h('h3','margin:0 0 10px;font-size:26px;line-height:1.2',c.title));for(const p of String(texte).split(/(?<=[.!?…])\s+(?=[A-ZÀ-ÝŒ«])/).reduce((L,x)=>{const d=L.length-1;if(d>=0&&(L[d]+x).length<170)L[d]+=' '+x;else L.push(x);return L},[]))t.append(h('p','margin:0 0 9px;font-size:20px;line-height:1.5;font-weight:500',p));if(c.ex)t.append(h('p','margin:10px 0 0;font-size:18px;line-height:1.45;background:#fff6d9;border-radius:12px;padding:10px 14px;font-weight:500',c.ex));
   if(c.nv==='a')t.append(h('p','margin:10px 0 0;font-size:17px;color:#7a2f1b',liloVikidia.ADULTE));if(c.s==='Vikidia')t.append(h('small','color:#5b6078',c.src));
   const q=c.s!=='Vikidia'&&c.qa?.find(q=>typeof q[1]==='string'&&q[0]);if(q){const r=bt('🤔 '+q[0],()=>{r.textContent='✓ '+q[1].charAt(0).toUpperCase()+q[1].slice(1);r.style.background='#d7f5e1'},'margin-top:12px;border-radius:14px;width:100%;text-align:left;background:#eef1fb;line-height:1.3;white-space:normal');t.append(r)}
+  const lv=typeof liloLivret!=='undefined'&&liloLivret.vitrine(c);if(lv){t.append(lv);lv.style.marginTop='14px';lv.addEventListener('photos',()=>{if(im&&!ph){im.remove();a.prepend(lv)}})}
+  const plus=typeof liloLongs!=='undefined'&&liloLongs.bloc(c,{coul});if(plus)t.append(plus);
   deux.append(a,t);z.append(deux);const LI=liens(c);if(LI.length){const p=h('div','max-width:1180px;margin:18px auto 0;display:flex;gap:9px;flex-wrap:wrap;justify-content:center;align-items:center');p.append(h('strong','font-size:18px','À voir aussi :'),...LI.map(x=>{const b=bt(x.title,()=>va1(x),'font-size:17px;box-shadow:0 1px 6px rgba(20,30,60,.14)');b.dataset.lien=x.title;return b}));z.append(p)}
   const bas=h('div','background:#fff;padding:9px 12px 12px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap;box-shadow:0 -2px 10px rgba(20,30,60,.08)'),va=d=>carte(nom,V,(k+d+V.length)%V.length),av=bt('◀',()=>va(-1),'font-size:24px;min-width:84px'),ap=bt('▶',()=>va(1),`font-size:24px;min-width:84px;background:${coul};color:#fff`);av.setAttribute('aria-label','Carte précédente');ap.setAttribute('aria-label','Carte suivante');
   bas.append(av,bt('🔊 Lis-moi la carte',()=>parle((c.title+'. '+(c.s==='Vikidia'?liloVikidia.oral(c.rule):texte)).slice(0,1200)),'background:#ffd23c'));const jeu=typeof liloJeux!=='undefined'&&c.s!=='Vikidia'&&(typeof liloCartes!=='undefined'&&liloCartes.pourFiche(c)||liloJeux.pourFiche(c));if(jeu)bas.append(bt('🎮 Jouer',()=>{fermer();liloJeux.ouvrir(jeu)}));bas.append(ap,bt('🎲',surprise,'min-width:60px;font-size:22px'));bas.lastChild.setAttribute('aria-label','Carte surprise');m.append(bas);
@@ -5863,9 +7018,262 @@ const liloAlbum=(()=>{
   // Sans le mot « carte » ou « album », « ouvre les maths » reste une commande du carnet, et « montre-moi les… » ne vaut que pour les thèmes à regarder.
   const W='(?:montrer?|montre|fais voir|faire voir|voir|regarder|regarde)(?: moi| nous)?',ECOLE=/^(?:Mathématiques|Français|Géographie|Sciences|Physique-chimie|Langues|Tout sur l’histoire|Vivre ensemble|Méthodes|Musique et instruments|Sport|Curiosités)$/;
   m=v.match(new RegExp(`^${W} (?:tous |toutes |tout )?(?:les |des |tes )(.+)$`))||v.match(/^(?:tous|toutes) (?:les |tes )(.+)$/);if(m){const n=theme(m[1]);if(n&&!ECOLE.test(n))return n}return null}
+ // La vraie photo remplace le dessin, sauf quand le dessin est un schéma utile (sciences, corps humain, cartes de pays…).
+ const photoSuffit=c=>c.s==='Vikidia'||/Animaux|Personnages|Monuments|Musique|Arts|Sport|Histoire/i.test(pourFiche(c)||'');
  const pourFiche=c=>{if(!c||c.s==='Vikidia')return null;for(const n of indexe().keys())if(n!=='Curiosités'&&indexe().get(n).includes(c))return n;return null};
- return {ouvrir,fermer,demande,surprise,liens:(n,t)=>{const c=cartes(n).find(c=>c.title===t);return c?liens(c).map(x=>x.title):[]},trouve:q=>trouve(q).map(c=>c.title),slug,photo,charge,images:()=>PH?.size||0,pourFiche,collections:()=>noms().map(n=>({nom:n,ic:infos(n).ic,nombre:cartes(n).length})),cartes:n=>cartes(n).map(c=>c.title),ouvert:()=>!!dlg};
+ return {ouvrir,fermer,demande,surprise,liens:(n,t)=>{const c=cartes(n).find(c=>c.title===t);return c?liens(c).map(x=>x.title):[]},trouve:q=>trouve(q).map(c=>c.title),slug,photo,photoSuffit,charge,images:()=>PH?.size||0,pourFiche,collections:()=>noms().map(n=>({nom:n,ic:infos(n).ic,nombre:cartes(n).length})),cartes:n=>cartes(n).map(c=>c.title),ouvert:()=>!!dlg};
 })();
+
+/* ========== LIVRETS D'IMAGES : un thème, des vignettes légendées, comme les livrets documentaires d'école ==========
+   Photos : « cartes/livret-<theme>-<nom>.webp », inscrites dans cartes/index.json. Sans photo, la légende reste lisible. */
+const liloLivret=(()=>{
+ const TH={};
+ // Une ligne « ! » par livret (titre, couleur, fiches reliées), « @ » par partie, puis titre|nom du fichier|légende|photo déjà présente dans l'album.
+ {let id='',g='';for(const l of `
+!egypte|L’Égypte des pharaons|#1f6f9c|L’Égypte des pharaons;Toutânkhamon;Les pyramides d’Égypte;Cléopâtre;Champollion et les hiéroglyphes
+@Écrire
+Les hiéroglyphes|hieroglyphes|Cette écriture compte plusieurs centaines de signes, puis des milliers à la fin. Certains notent un son, d’autres une idée. On les lit en allant vers le visage des animaux et des personnages.
+Le scribe accroupi|scribe-accroupi|Cette statue de calcaire peint a plus de 4 300 ans. Ses yeux brillent grâce au cristal de roche. Peu d’Égyptiens savaient écrire : le scribe était un personnage important. Musée du Louvre, Paris.
+Le papyrus|papyrus|On coupait la tige de cette plante du Nil en fines bandes, croisées puis pressées. On obtenait une feuille solide, que l’on enroulait. Notre mot « papier » vient de là.
+La pierre de Rosette|pierre-de-rosette|Trouvée en 1799, elle porte le même texte en hiéroglyphes, en démotique et en grec. Elle a aidé Champollion à déchiffrer les hiéroglyphes en 1822. British Museum, Londres.
+@Les pharaons
+La palette de Narmer|palette-de-narmer|Cette pierre sculptée a environ 5 000 ans. On y voit le roi Narmer avec les couronnes du Sud et du Nord : il aurait réuni les deux pays. Musée égyptien du Caire.
+Khéphren|khephren|Le faucon Horus protège la tête du roi avec ses ailes. Khéphren a fait bâtir la deuxième pyramide de Gizeh, vers 2500 avant Jésus-Christ. Musée égyptien du Caire.
+Hatchepsout|hatchepsout|Cette reine s’est fait couronner pharaon et a régné une vingtaine d’années. On la représente souvent avec la fausse barbe des rois. Son successeur a fait effacer beaucoup de ses images.
+Akhenaton|akhenaton|Ce roi a imposé le culte d’un dieu principal, Aton, le disque du Soleil. Il a bâti une nouvelle capitale, Amarna. Après sa mort, les Égyptiens sont revenus à leurs anciens dieux.
+Néfertiti|nefertiti|Grande épouse d’Akhenaton. Son buste peint, trouvé en 1912 dans l’atelier du sculpteur Thoutmosis, est l’un des visages les plus célèbres de l’Antiquité. Neues Museum, Berlin.
+Le masque de Toutânkhamon|masque-de-toutankhamon|En or, avec du verre et des pierres de couleur, il couvrait le visage de la momie. Il pèse environ 10 kilos. Howard Carter a découvert le tombeau en 1922.
+Ramsès II|ramses-ii|Il a régné environ 66 ans et fait construire dans tout le pays. Après la bataille de Qadesh, il conclut avec les Hittites l’un des plus anciens traités de paix connus.
+Cléopâtre VII|cleopatre|Dernière reine d’Égypte, elle descend d’un général grec d’Alexandre. Après sa mort, en 30 avant Jésus-Christ, le pays devient romain.|cleopatre
+@Les dieux
+Rê, le Soleil|re|Il porte le disque du Soleil sur une tête de faucon. Le jour, il traverse le ciel en barque ; la nuit, il voyage sous la terre et combat le serpent Apophis.
+Osiris|osiris|Dieu des morts, il a la peau verte ou noire, comme les plantes et la terre fertile. Son frère Seth le tue, mais Isis lui rend la vie.
+Isis|isis|Épouse d’Osiris et mère d’Horus, c’est une grande magicienne. Elle étend souvent ses ailes pour protéger les morts. On l’a priée jusque dans l’Empire romain.
+Horus|horus|Fils d’Isis et d’Osiris, il a une tête de faucon. Chaque pharaon était considéré comme Horus vivant. Son œil, l’oudjat, servait d’amulette.
+Anubis|anubis|Ce dieu à tête de chacal veille sur les momies et guide les morts. On le voit souvent penché sur un corps, pendant l’embaumement.
+Thot|thot|Dieu de l’écriture et du savoir, il a une tête d’ibis. Il note le résultat quand on pèse le cœur du mort. Le babouin est aussi son animal.
+Hathor|hathor|Déesse de la musique, de la joie et de l’amour. Elle a des oreilles de vache, ou porte un disque entre deux cornes. Son grand temple est à Dendérah.
+Bastet|bastet|Cette déesse à tête de chatte protège la maison. Les Égyptiens aimaient les chats, et on a retrouvé de très nombreux chats momifiés.
+@La vie au bord du Nil
+Le Nil|nil|Chaque été, le fleuve débordait et laissait une boue noire et fertile. Les Égyptiens appelaient leur pays Kemet, « la terre noire ».
+La moisson|moisson|On coupait le blé et l’orge à la faucille. Le pain et la bière étaient la base des repas. Une partie de la récolte était versée en impôt.
+Le chadouf|chadouf|Un seau d’un côté, un contrepoids de l’autre : cette balance de bois aide à puiser l’eau pour arroser les champs. On s’en est servi jusqu’au 20e siècle.
+Les musiciennes|musiciennes|Harpe, luth et double flûte accompagnaient les fêtes. Cette scène vient de la tombe de Nakht, à Thèbes.
+Le jeu de senet|senet|Deux joueurs avançaient des pions sur trente cases. On en a trouvé dans la tombe de Toutânkhamon. Les règles exactes sont perdues.
+La barque de Khéops|barque-de-kheops|Longue d’environ 43 mètres, elle était démontée en plus de 1 200 morceaux, au pied de la grande pyramide. On l’a découverte en 1954.
+@Temples et pyramides
+La pyramide de Djéser|pyramide-de-djeser|C’est la première grande pyramide, à degrés, bâtie à Saqqarah vers 2650 avant Jésus-Christ. Son architecte, Imhotep, fut plus tard honoré comme un dieu.
+Les pyramides de Gizeh|pyramides-de-gizeh|Khéops, Khéphren et Mykérinos y avaient leur tombeau. Le calcaire blanc et lisse qui les couvrait a presque entièrement disparu.|pyramides-d-egypte
+Le Sphinx de Gizeh|sphinx|Corps de lion et tête de roi, il est taillé dans la roche. Il mesure environ 73 mètres de long et 20 mètres de haut. Ce n’est pas Napoléon qui a cassé son nez !
+Le temple de Karnak|karnak|Agrandi pendant près de 2 000 ans, il était dédié surtout au dieu Amon. Sa grande salle compte 134 colonnes ; les plus hautes dépassent 20 mètres.
+Le temple de Louxor|louxor|Deux obélisques se dressaient à l’entrée. L’un y est toujours. L’autre, offert à la France, est à Paris, place de la Concorde, depuis 1836.
+Le temple d’Hatchepsout|temple-hatchepsout|Ses terrasses s’appuient sur une falaise, à Deir el-Bahari. Des reliefs y racontent un voyage par mer vers le pays de Pount, riche en encens.
+Abou Simbel|abou-simbel|Quatre statues géantes de Ramsès II gardent l’entrée. Dans les années 1960, on a découpé puis remonté le temple plus haut, pour le sauver des eaux du barrage d’Assouan.
+La Vallée des Rois|vallee-des-rois|On y a creusé plus de 60 tombes dans la montagne, face à Thèbes. Les voleurs en ont pillé presque toutes dès l’Antiquité.
+@La vie après la mort
+La momie|momie|Le corps était vidé, séché dans un sel, le natron, puis entouré de bandelettes. Tout durait environ 70 jours. Il devait rester intact pour l’au-delà.
+Les vases canopes|vases-canopes|Ils gardaient le foie, les poumons, l’estomac et les intestins. Le cœur, lui, restait dans le corps. Les couvercles représentent souvent les quatre fils d’Horus.
+Le sarcophage|sarcophage|Souvent, on emboîtait plusieurs cercueils peints. Des yeux dessinés sur le côté permettaient au mort de voir le lever du Soleil.
+Les ouchebtis|ouchebtis|Ces petites statues devaient travailler à la place du mort dans l’au-delà. Certaines tombes en contiennent des centaines.
+La pesée du cœur|pesee-du-coeur|Le cœur du mort est posé sur une balance, face à la plume de Maât, la vérité. S’il est trop lourd de fautes, la « Dévoreuse » l’avale.
+!gaulois|Les Gaulois|#4b7f52|Les Gaulois;Les druides;La guerre des Gaules;Vercingétorix;Les Gallo-Romains
+@Des artisans habiles
+Le torque|torque|Ce collier rigide, en or ou en bronze, montrait le rang de celui ou celle qui le portait. Les artisans gaulois étaient d’excellents orfèvres.
+Le casque d’Agris|casque-d-agris|Couvert d’or et décoré de corail, il a plus de 2 300 ans. On l’a découvert dans une grotte de Charente en 1981. Musée d’Angoulême.
+La fibule|fibule|Cette sorte d’épingle de sûreté fermait les manteaux et les tuniques. Les archéologues s’en servent pour dater un site, car sa forme change avec la mode.
+Le tonneau|tonneau|Plus solide qu’une amphore et facile à rouler, il a peu à peu été adopté par les Romains. On le voit sur des sculptures de l’époque gallo-romaine.
+Les monnaies|monnaies|Beaucoup de peuples gaulois frappaient leurs propres pièces. Sur celles des Parisii, en or, on voit un visage et un cheval très stylisés.
+Le vase de Vix|vase-de-vix|Ce vase de bronze mesure 1,64 mètre et pouvait contenir 1 100 litres. Fabriqué par des Grecs, il était dans la tombe d’une grande dame, en Bourgogne.
+@Vivre en Gaule
+La maison gauloise|maison|Murs de bois et de terre, toit de paille : elle était souvent rectangulaire. Une ferme réunissait la maison, les greniers et les enclos.
+L’oppidum|oppidum|Cette ville fortifiée était souvent bâtie sur une hauteur. Bibracte, en Bourgogne, était la capitale des Éduens : on y trouvait des quartiers d’artisans et un marché.
+Le rempart|rempart|César l’appelle « mur gaulois ». Des poutres croisées, clouées avec du fer, étaient remplies de terre et couvertes de pierres.
+Le char|char|Les Gaulois étaient réputés pour leurs chars. Notre mot « char » vient de leur langue, comme « chemin », « mouton » et « chêne ».
+Le sanglier-enseigne|sanglier|Le sanglier représentait la force au combat. Mais à table, les Gaulois mangeaient surtout du porc, du bœuf et du mouton d’élevage.
+@Croire
+Le chaudron de Gundestrup|chaudron|Ce grand chaudron d’argent, trouvé au Danemark, montre des dieux et des guerriers celtes. L’un d’eux porte des bois de cerf : on pense que c’est Cernunnos.
+Le calendrier de Coligny|calendrier|Cette plaque de bronze brisée, trouvée dans l’Ain en 1897, est l’un des plus longs textes en langue gauloise. Elle date de l’époque romaine. Musée de Lyon.
+Le carnyx|carnyx|Cette longue trompette de guerre se terminait par une tête d’animal. On la tenait debout pour que le son passe au-dessus des soldats.
+Le héros de Glanum|glanum|À Glanum, près de Saint-Rémy-de-Provence, vivaient des Gaulois du Sud, les Salyens. Leurs sculpteurs représentaient des hommes assis en tailleur.
+@Face à Rome
+Vercingétorix|vercingetorix|Ce chef arverne rassemble de nombreux peuples en 52 avant Jésus-Christ. Aucun portrait sûr ne nous est parvenu : son visage sur les monnaies est sans doute imaginaire.|vercingetorix
+Jules César|jules-cesar|Il conquiert la Gaule entre 58 et 50 avant Jésus-Christ. Son livre, La Guerre des Gaules, est notre principale source, mais il y raconte sa propre version.|jules-cesar
+Alésia|alesia|César encercle la ville avec deux lignes de fossés, de tours et de pièges. La plupart des spécialistes situent Alésia à Alise-Sainte-Reine, en Bourgogne.
+La statue d’Alise|statue-alise|Napoléon III la fait dresser en 1865. Ses longues moustaches et sa cuirasse montrent surtout l’image que le 19e siècle avait des Gaulois.
+@Devenir gallo-romain
+La Maison carrée|maison-carree|Ce temple de Nîmes, très bien conservé, a environ 2 000 ans. Il était dédié à deux petits-fils de l’empereur Auguste, qu’il avait adoptés.
+Le théâtre d’Orange|theatre-orange|Son mur de scène, haut de 37 mètres, est l’un des mieux conservés du monde romain. On y donne encore des opéras.
+Le pilier des Nautes|pilier-des-nautes|Des bateliers de Lutèce l’offrent à Jupiter. Dieux romains et gaulois y sont côte à côte. On l’a trouvé sous Notre-Dame de Paris en 1711.
+La moissonneuse|moissonneuse|Poussée par un animal, cette caisse à dents arrachait les épis. Les Gallo-Romains du Nord l’utilisaient déjà, bien avant nos machines.
+!rome|La Rome antique|#a63d2f|Vivre à Rome;La fondation de Rome;L’Empire romain et ses empereurs;Les gladiateurs;Le Colisée de Rome;Jules César;Pompéi;Les aqueducs romains;Le pont du Gard et le Colisée
+@Naissance et pouvoir
+La louve|louve|Selon la légende, elle a nourri les jumeaux Romulus et Remus. Romulus aurait fondé Rome en 753 avant Jésus-Christ. Les enfants de cette statue ont été ajoutés bien plus tard.
+Le Forum|forum|C’était la grande place de Rome. On y trouvait des temples, des tribunaux, des marchés et le Sénat.
+Jules César|jules-cesar|Général et homme politique, il devient dictateur à vie. Des sénateurs l’assassinent le 15 mars 44 avant Jésus-Christ.|jules-cesar
+Auguste|auguste|Petit-neveu de César, il devient le premier empereur en 27 avant Jésus-Christ. Il apporte une longue période de paix à l’intérieur de l’Empire.
+SPQR|spqr|Ces lettres veulent dire « le Sénat et le peuple romain ». On les gravait sur les monuments. Rome les utilise encore, même sur ses plaques d’égout !
+@L’armée
+Le légionnaire|legionnaire|Casque, cuirasse, bouclier et épée courte : il marchait longtemps avec un lourd équipement. Une légion comptait environ 5 000 hommes.
+La colonne Trajane|colonne-trajane|Une longue frise s’enroule autour de cette colonne d’environ 30 mètres. Elle raconte la guerre de l’empereur Trajan contre les Daces.
+Le mur d’Hadrien|mur-d-hadrien|Long d’environ 117 kilomètres, il marquait la frontière nord, dans l’actuelle Angleterre. Des forts et des tours le surveillaient.
+@Bâtir
+Le Colisée|colisee|Inauguré en 80, il accueillait au moins 50 000 spectateurs pour les combats de gladiateurs et les chasses.|colisee-de-rome
+Le pont du Gard|pont-du-gard|Haut d’environ 49 mètres, ce pont portait un aqueduc de 50 kilomètres jusqu’à Nîmes. L’eau coulait tout en haut.
+Le Panthéon|pantheon|Sa coupole de béton, large de 43 mètres, a presque 1 900 ans. Un trou au sommet laisse entrer la lumière, et la pluie !
+La voie Appienne|voie-appienne|Commencée en 312 avant Jésus-Christ, cette route pavée reliait Rome au sud de l’Italie. Les légions et les marchands pouvaient ainsi avancer vite.
+Les thermes|thermes|Bains chauds, tièdes et froids, sport et bavardage : on y allait presque chaque jour. L’air chaud circulait sous le sol, c’est l’hypocauste.
+@La vie de tous les jours
+Pompéi|pompei|Le Vésuve recouvre la ville en 79. Ses rues, ses maisons et ses boutiques sont restées sous la cendre.|pompei
+Le thermopolium|thermopolium|On y achetait un plat chaud à emporter, servi dans de grandes jarres prises dans le comptoir. Pompéi en comptait beaucoup.
+Le chien de Pompéi|cave-canem|« Cave canem » veut dire « Attention au chien ». Cette mosaïque se trouvait à l’entrée d’une maison.
+La femme au stylet|femme-au-stylet|Elle tient des tablettes de cire et un stylet pour écrire. On effaçait en lissant la cire avec le bout plat. Musée de Naples.
+La toge|toge|Ce grand tissu de laine de plusieurs mètres se drapait autour du corps. Seuls les citoyens avaient le droit de la porter.
+La mosaïque|mosaique|De petits cubes de pierre ou de verre formaient des images sur les sols. Animaux marins, dieux et chasses étaient des sujets courants.
+@Les spectacles
+Les gladiateurs|gladiateurs|Chacun avait ses armes. Le rétiaire se battait avec un filet et un trident. Beaucoup étaient esclaves ou prisonniers.
+Le casque de gladiateur|casque-de-gladiateur|Lourd et très décoré, il protégeait tout le visage. Plusieurs ont été retrouvés dans la caserne des gladiateurs de Pompéi.
+La course de chars|course-de-chars|Quatre chevaux par char, sept tours de piste : c’était le spectacle préféré des Romains. Le Circus Maximus accueillait une foule immense.
+@Les dieux
+Jupiter|jupiter|Roi des dieux, il tient la foudre et l’aigle est son animal. Les Grecs l’appellent Zeus.
+Neptune|neptune|Dieu de la mer, il porte un trident. Son équivalent grec est Poséidon.
+Le laraire|laraire|Dans ce petit autel à la maison, la famille honorait les Lares, qui protégeaient le foyer.
+!grece|La Grèce antique|#2f6bb0|La mythologie grecque;La démocratie à Athènes;L’Odyssée et la guerre de Troie;Le monde grec et Rome;Zeus;Ulysse;Hercule;Le Minotaure
+@La cité
+L’Acropole|acropole|Cette colline fortifiée domine Athènes. On y célébrait la déesse Athéna, protectrice de la ville.
+Le Parthénon|parthenon|Bâti entre 447 et 432 avant Jésus-Christ, ce temple de marbre abritait une statue géante d’Athéna. Il était peint de couleurs vives.
+La Pnyx|pnyx|Sur cette colline, les citoyens d’Athènes se réunissaient pour débattre et voter les lois. Les femmes, les esclaves et les étrangers en étaient exclus.
+Les ostraka|ostraka|Sur ces morceaux de poterie, on écrivait le nom d’un homme à exiler pour dix ans. C’est l’origine du mot « ostracisme ».
+Périclès|pericles|Il dirige longtemps Athènes au 5e siècle avant Jésus-Christ et fait construire le Parthénon. On le représente avec un casque.
+La chouette d’Athènes|chouette|Cet oiseau d’Athéna figure sur les pièces d’argent de la cité, utilisées dans toute la région. On le retrouve sur la pièce grecque d’un euro.
+@La guerre
+L’hoplite|hoplite|Ce soldat citoyen portait un casque, une lance et un grand bouclier rond. Il combattait serré contre les autres, dans une phalange.
+La trière|triere|Ce navire de guerre avait trois rangs de rameurs, environ 170 en tout. Un éperon de bronze perçait les bateaux ennemis.
+Le casque corinthien|casque-corinthien|Forgé dans une seule feuille de bronze, il protégeait bien le visage, mais on entendait mal avec.
+@Les dieux
+Zeus|zeus|Roi des dieux, il lance la foudre depuis l’Olympe. Cette grande statue de bronze le montre peut-être, mais certains y voient Poséidon.
+Athéna|athena|Déesse de la sagesse et de la guerre réfléchie, elle porte un casque et une lance. Elle a offert l’olivier à Athènes, dit la légende.
+Poséidon|poseidon|Dieu de la mer, il tient un trident. On le croyait responsable des tempêtes et des tremblements de terre.
+Apollon|apollon|Dieu de la musique, de la lumière et des oracles, il joue de la lyre. Son grand sanctuaire est à Delphes.
+Artémis|artemis|Sœur jumelle d’Apollon, elle chasse avec un arc et protège les animaux sauvages. La biche l’accompagne souvent.
+@Les héros
+Héraclès|heracles|Hercule en latin. Ici, il porte la peau du lion de Némée, son premier travail.
+Thésée et le Minotaure|thesee|Au fond du labyrinthe de Crète, Thésée tue le monstre à tête de taureau. Le fil d’Ariane l’aide à retrouver la sortie.
+Ulysse et les sirènes|ulysse|Attaché au mât, Ulysse écoute le chant sans pouvoir les rejoindre. Pour les Grecs, les sirènes avaient un corps d’oiseau !
+Le cheval de Troie|cheval-de-troie|Ce vase, vieux d’environ 2 700 ans, est l’une des plus anciennes images du cheval. On voit les soldats cachés par des fenêtres. Musée de Mykonos.
+Méduse|meduse|Des serpents lui servent de cheveux, et son regard change en pierre. Persée la vainc en regardant son reflet dans un bouclier.
+@Vivre et créer
+Le théâtre d’Épidaure|epidaure|Il pouvait accueillir plus de 10 000 personnes. Du dernier rang, on entend très bien ce qui se passe sur la scène.
+Le masque de théâtre|masque|Tous les acteurs étaient des hommes. Le masque montrait le personnage et se voyait de loin.
+Les Jeux olympiques|jeux-olympiques|Ils avaient lieu tous les quatre ans à Olympie, en l’honneur de Zeus. Les athlètes couraient nus.
+Le Discobole|discobole|Le bronze du sculpteur Myron est perdu. Nous connaissons le lanceur de disque grâce à des copies romaines en marbre.
+L’école|ecole|Les garçons apprenaient à lire, à compter, à jouer de la lyre et à faire du sport. Les filles restaient le plus souvent à la maison.
+Delphes|delphes|On venait de loin interroger la Pythie, la prêtresse d’Apollon. Ses réponses étaient souvent mystérieuses.|v-delphes
+!moyenage|Le Moyen Âge|#7b4a78|Le Moyen Âge en bref;Les chevaliers et les châteaux forts;Seigneurs, vassaux et fiefs;Les paysans au Moyen Âge;Les moines et les abbayes;Les villes et les cathédrales du Moyen Âge;Les Templiers;La guerre de Cent Ans;Charlemagne;Jeanne d’Arc
+@Rois et reines
+Le baptême de Clovis|clovis|Le roi des Francs est baptisé à Reims par l’évêque Remi, vers l’an 500. Cet ivoire du 9e siècle est l’une des plus anciennes images de la scène.
+Charlemagne|charlemagne|Roi des Francs, il est couronné empereur à Rome le jour de Noël de l’an 800.|charlemagne
+La statuette équestre|statuette|Ce petit roi à cheval, en bronze, représente sans doute Charlemagne ou son petit-fils Charles le Chauve. Musée du Louvre.
+Saint Louis|saint-louis|Louis IX règne de 1226 à 1270. Il fait bâtir la Sainte-Chapelle, à Paris, et part deux fois en croisade.
+Aliénor d’Aquitaine|alienor|Reine de France, puis d’Angleterre. Sur son tombeau, à Fontevraud, elle tient un livre ouvert.
+Jeanne d’Arc|jeanne-d-arc|Elle libère Orléans en 1429. Ce petit dessin en marge d’un registre a été fait de son vivant, par un homme qui ne l’avait jamais vue.|jeanne-d-arc
+@Le château fort
+Carcassonne|carcassonne|Deux enceintes et une cinquantaine de tours entourent la cité. Viollet-le-Duc l’a beaucoup restaurée au 19e siècle.
+La motte castrale|motte-castrale|Les premiers châteaux étaient une tour de bois sur une butte de terre. On en voit sur la tapisserie de Bayeux.
+Le donjon|donjon|C’était la tour la plus haute, le logis du seigneur et le dernier refuge. Celui de Vincennes dépasse 50 mètres.
+Le pont-levis|pont-levis|Relevé, il bloquait l’entrée au-dessus du fossé. Une lourde grille, la herse, tombait derrière lui.
+Guédelon|guedelon|Dans l’Yonne, on construit un château avec les techniques du 13e siècle, depuis 1997. C’est une façon de comprendre le travail des bâtisseurs.
+@Chevaliers et guerres
+L’adoubement|adoubement|Le jeune noble reçoit ses armes et promet de servir son seigneur. Il devient chevalier.
+Le tournoi|tournoi|Les chevaliers s’affrontaient pour s’entraîner et pour la gloire. C’était dangereux, et l’Église essayait de l’interdire.
+La tapisserie de Bayeux|bayeux|Brodée au 11e siècle, elle raconte en près de 70 mètres la conquête de l’Angleterre par Guillaume. On y voit aussi une comète !
+Le blason|blason|Chaque famille avait ses couleurs et ses dessins. On reconnaissait ainsi un chevalier, même casque fermé.
+Les archers|archers|À Crécy, en 1346, les archers anglais battent les chevaliers français. Un grand arc tirait plusieurs flèches par minute.
+@À la campagne
+Les labours|labours|La charrue à roues retourne mieux la terre lourde que l’ancien araire. Cette image vient des Très Riches Heures du duc de Berry.
+La moisson|moisson|On coupait le blé à la faucille. Le paysan devait donner une partie de sa récolte ou de son travail au seigneur.
+Le moulin|moulin|Le seigneur possédait souvent le moulin, et les paysans payaient pour moudre leur grain.
+@La foi et les livres
+Le moine copiste|copiste|Avant l’imprimerie, on recopiait chaque livre à la main. Il fallait parfois plus d’un an pour une Bible.
+L’enluminure|enluminure|Ces images peintes décorent les manuscrits. L’or les fait briller. La grande lettre du début s’appelle une lettrine.
+L’abbaye du Mont-Saint-Michel|mont-saint-michel|Bâtie sur un rocher entouré par la mer, elle attirait des pèlerins de toute l’Europe.
+Notre-Dame de Paris|notre-dame|Le chantier commence en 1163. Avec ses arcs-boutants et ses grandes roses, c’est un chef-d’œuvre gothique.|notre-dame-de-paris
+Les vitraux de Chartres|chartres|Ils racontent des histoires en images. Leur bleu est célèbre dans le monde entier.
+Le palais des Papes|palais-des-papes|Au 14e siècle, sept papes s’installent à Avignon, dans cette forteresse gothique.|palais-des-papes-d-avignon
+@En ville
+Une rue marchande|rue|Les boutiques s’ouvraient sur la rue : tailleur, barbier, apothicaire. Les artisans d’un même métier se regroupaient.
+Les maisons à pans de bois|pans-de-bois|Le bois forme le squelette, et de la terre et de la paille remplissent les murs. On en voit encore à Troyes ou à Rouen.
+!volcans|Les volcans|#b5451f|Les volcans;Les volcans sous-marins;Les geysers
+@Comment ça marche
+Le cratère|cratere|C’est l’ouverture par où sortent la lave, les cendres et les gaz. Il peut être au sommet ou sur le côté du volcan.
+Le lac de lave|lac-de-lave|Quelques rares volcans gardent de la lave liquide dans leur cratère. Celui d’Erta Ale est en Éthiopie.
+La coulée de lave|coulee|La lave sort entre 700 et 1 200 degrés environ. Elle avance souvent plus lentement qu’une personne qui marche, mais elle brûle tout.
+Les bombes volcaniques|bombe|Un morceau de lave lancé en l’air refroidit en tombant. Il prend une forme de fuseau ou de croûte de pain.
+Le panache de cendres|panache|Il peut monter à plus de 20 kilomètres. Les cendres abîment les moteurs des avions : en 2010, un volcan islandais a bloqué le ciel d’Europe.
+La nuée ardente|nuee-ardente|Ce nuage de gaz et de débris brûlants dévale la pente à plus de 100 kilomètres par heure. C’est le plus grand danger des volcans explosifs.
+@Les roches
+Le basalte|basalte|Cette roche noire est de la lave refroidie. En se contractant, elle forme parfois des colonnes à six côtés, les orgues.
+La pierre ponce|ponce|Pleine de bulles de gaz, elle est si légère qu’elle flotte sur l’eau !
+L’obsidienne|obsidienne|C’est du verre naturel : la lave a refroidi trop vite pour former des cristaux. Les hommes préhistoriques en faisaient des lames.
+Le soufre|soufre|Ces cristaux jaunes se déposent là où sortent des gaz. Ils sentent l’œuf pourri.
+@Volcans de France
+Le piton de la Fournaise|fournaise|À La Réunion, c’est l’un des volcans les plus actifs du monde. Ses coulées atteignent parfois la mer.|v-piton-de-la-fournaise
+Le puy de Dôme|puy-de-dome|Il culmine à 1 465 mètres, en Auvergne. Sa dernière éruption remonte à environ 11 000 ans.
+La montagne Pelée|montagne-pelee|Le 8 mai 1902, elle détruit Saint-Pierre, en Martinique, en quelques minutes. Environ 28 000 personnes meurent.
+La Soufrière|soufriere|C’est le plus haut sommet de la Guadeloupe, avec 1 467 mètres. Elle fume et reste sous surveillance.
+@Volcans célèbres
+Le Vésuve|vesuve|Il a enseveli Pompéi en 79. Il domine aujourd’hui la baie de Naples, où vivent des centaines de milliers de personnes.
+L’Etna|etna|En Sicile, ce volcan d’environ 3 300 mètres est l’un des plus actifs d’Europe. Des vignes poussent sur ses pentes fertiles.
+Le Stromboli|stromboli|Depuis des siècles, il lance de petits jets de lave plusieurs fois par heure. On l’appelle le phare de la Méditerranée.
+Le mont Fuji|fuji|Plus haut sommet du Japon, avec 3 776 mètres, il est sacré. Sa dernière éruption date de 1707.
+Le Kilimandjaro|kilimandjaro|Ce géant de Tanzanie est le plus haut sommet d’Afrique, à 5 895 mètres. Ses glaciers fondent rapidement.
+Le Krakatoa|krakatoa|En 1883, son explosion s’entend à des milliers de kilomètres. Elle provoque un terrible tsunami en Indonésie.
+Le mont Saint Helens|saint-helens|Le 18 mai 1980, aux États-Unis, tout un flanc de la montagne s’effondre. Le volcan perd environ 400 mètres de hauteur.
+@Autour des volcans
+Les geysers|geyser|L’eau chauffée sous terre jaillit d’un coup. À Yellowstone, Old Faithful le fait environ toutes les heures et demie.
+Une île qui naît|surtsey|En 1963, l’île de Surtsey sort de la mer, près de l’Islande. Les scientifiques y observent l’arrivée de la vie.
+Les fumeurs noirs|fumeurs-noirs|Au fond des océans, une eau brûlante et chargée de minéraux jaillit de cheminées. Des vers géants vivent autour, sans lumière.
+Le volcanologue|volcanologue|Il mesure la chaleur, les gaz, les séismes et la forme du volcan. Une combinaison argentée le protège de la chaleur.
+Olympus Mons|olympus-mons|Le plus haut volcan connu n’est pas sur Terre, mais sur Mars. Il dépasse 20 kilomètres de haut.
+`.trim().split('\n')){if(l[0]==='!'){const [k,t,c,s]=l.slice(1).split('|');id=k;TH[k]={titre:t,coul:c,sujets:s.split(';'),V:[]};continue}if(l[0]==='@'){g=l.slice(1);continue}const [t,n,x,a]=l.split('|');TH[id].V.push({t,n,x,g,id,a})}}
+ const FOND=['#c8402f','#2f8fb8','#d9a21b','#7b4a78','#4b7f52','#b8682a'];
+ const el=(t,css,x)=>{const n=document.createElement(t);if(css)n.style.cssText=css;if(x!==undefined)n.textContent=x;return n};
+ const bt=(x,f,css)=>{const b=el('button','min-height:52px;min-width:52px;border:0;border-radius:26px;padding:0 20px;background:#fff;color:#1d2145;font:800 18px system-ui,sans-serif;cursor:pointer;'+(css||''),x);b.type='button';b.onclick=f;return b};
+ const ph=v=>liloAlbum.photo({s:'',title:v.a||'livret-'+v.id+'-'+v.n},true);
+ const lis=t=>{try{document.dispatchEvent(new CustomEvent('lilo-jeu-parole',{cancelable:true,detail:{texte:t}}))}catch{}};
+ const image=(v,k,css)=>{const b=el('div','position:relative;overflow:hidden;background:'+FOND[k%6]+';'+css),i=ph(v);if(i){i.removeAttribute('style');i.style.cssText='position:absolute;inset:0;width:100%;height:100%;object-fit:cover';i.alt=v.t;const o=i.onerror;i.onerror=()=>{o?.();if(!i.isConnected)vide()};b.append(i)}else vide();function vide(){b.append(el('span','position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:10px;color:#fff;font:700 16px system-ui,sans-serif','Photo à venir'))}return b};
+ // Carte dessinée d'après les coordonnées des lieux (longitude, latitude).
+ function carte(){const X=n=>(n-24.4)*30,Y=n=>(32.3-n)*33,P=s=>s.split(' ').map(z=>{const [a,b]=z.split(',').map(Number);return X(a).toFixed(1)+','+Y(b).toFixed(1)}).join(' ');
+  const cote='24.4,31.7 25,31.6 26,31.5 27.2,31.35 28.5,31.05 29.2,30.85 29.9,31.2 30.4,31.45 31,31.6 31.8,31.5 32.3,31.25 33.1,31.1 34.2,31.3 34.9,32.3 37.4,32.3 37.4,28 35.5,28 34.95,29.5 34.65,28.9 34.45,28.2 34.25,27.75 33.6,28.3 33.2,28.9 32.7,29.8 32.55,29.95 32.4,29.6 32.7,29 33.2,28.3 33.6,27.8 33.85,27.2 34.3,26.1 34.9,25.1 35.5,23.95 35.6,23 36.9,22 36.9,21.5 24.4,21.5',nil='31.3,21.5 31.62,22.34 32.5,23.2 32.9,24.09 32.87,24.98 32.55,25.3 32.64,25.7 32.72,26.16 32.24,26.05 31.7,26.56 31.18,27.18 30.9,27.65 30.75,28.1 31.1,29.07 31.25,29.85 31.2,30.15';
+  const L=[['Gizeh',31.13,29.98,-1],['Saqqarah',31.22,29.55,1],['Amarna',30.9,27.65,-1],['Vallée des Rois',32.6,25.74,-1],['Louxor et Karnak',32.66,25.66,1],['Assouan',32.9,24.09,1],['Abou Simbel',31.62,22.34,-1],['Alexandrie',29.9,31.08,0]];
+  const d=el('div','');d.innerHTML=`<svg viewBox="0 0 390 356" role="img" aria-label="Carte de l’Égypte et du Nil" style="display:block;width:100%;height:auto;border:2px solid #1f6f9c"><rect width="390" height="356" fill="#a9d3e6"/><polygon points="${P(cote)}" fill="#efc84a"/><polygon points="${P('31.2,30.15 30.4,31.42 31,31.58 31.8,31.48')}" fill="#7fae5a"/><g fill="none" stroke="#1f6f9c" stroke-linecap="round" stroke-linejoin="round"><polyline points="${P(nil)}" stroke="#7fae5a" stroke-width="11"/><polyline points="${P(nil)}" stroke-width="4"/><polyline points="${P('31.2,30.15 30.8,30.8 30.4,31.42')}" stroke-width="3"/><polyline points="${P('31.2,30.15 31.5,30.9 31.8,31.48')}" stroke-width="3"/></g><g font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#1d2145">${L.map(([t,a,b,s])=>`<circle cx="${X(a)}" cy="${Y(b)}" r="4" fill="#c8402f"/><text x="${X(a)+(s||-1)*9}" y="${Y(b)+(s?4:16)}" text-anchor="${s>0?'start':'end'}">${t}</text>`).join('')}</g><g font-family="system-ui,sans-serif" font-size="13" font-style="italic" fill="#17405a"><text x="12" y="16">Mer Méditerranée</text><text x="325" y="170">Mer</text><text x="325" y="185">Rouge</text><text x="30" y="190" fill="#7a5a10">Désert</text><text x="30" y="205" fill="#7a5a10">de Libye</text></g></svg>`;return d}
+ // Page de garde : le schéma du volcan, sinon la première photo disponible.
+ const couverture=T=>{const d=el('div');if(T===TH.volcans){const f=stitchKnowledge.fiches().find(c=>c.title==='Les volcans');if(f&&typeof liloDessins!=='undefined'){liloDessins.render(d,f);if(d.firstChild)return d}}const v=T.V.find(v=>ph(v));return v?(d.append(image(v,0,'width:100%;aspect-ratio:4/3')),d):null};
+ let D=null;const ferme=()=>{lis('');D?.close()};
+ const cadre=T=>{if(!D){D=el('dialog','position:fixed;inset:0;width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#e9eef2;color:#1d2145;font-family:system-ui,sans-serif');D.className='liloLivret';D.addEventListener('close',()=>{D.remove();D=null});document.body.append(D);D.showModal()}
+  const h=el('div',`display:flex;align-items:center;gap:12px;padding:8px 12px;box-sizing:border-box;height:68px;background:${T.coul};color:#fff`),z=el('div','height:calc(100dvh - 68px);overflow:auto;box-sizing:border-box;padding:16px');D.replaceChildren(h,z);return {h,z}};
+ const titreBarre=t=>el('strong','flex:1;text-align:center;font-size:23px;line-height:1.15',t);
+ function ouvrir(id='',n){const T=TH[id];if(!T){liloAlbum.charge().then(etagere);return true}liloAlbum.charge().then(()=>{const k=n?T.V.findIndex(v=>v.n===n):-1;k>=0?vue(T,k):pages(T)});return true}
+ function etagere(){const {h,z}=cadre({coul:'#1d2145'}),x=bt('✕',ferme);x.setAttribute('aria-label','Fermer les livrets');h.append(el('span','width:52px'),titreBarre('Les livrets d’images'),x);const g=el('div','max-width:1120px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:20px');for(const id of Object.keys(TH)){const T=TH[id],k=Math.max(0,T.V.findIndex(v=>ph(v))),b=el('button','display:block;align-self:start;border:2px solid '+T.coul+';padding:0;background:#fff;color:#1d2145;text-align:left;cursor:pointer;font:800 21px/1.2 system-ui,sans-serif');b.type='button';b.dataset.theme=id;b.onclick=()=>pages(T);b.append(image(T.V[k],k,'width:100%;aspect-ratio:8/5'),el('span','display:block;padding:12px 14px 2px',T.titre),el('span','display:block;padding:0 14px 12px;font-size:16px;font-weight:500',T.V.length+' vignettes'));g.append(b)}z.append(g)}
+ function pages(T,k0){const {h,z}=cadre(T),x=bt('✕',ferme);x.setAttribute('aria-label','Fermer le livret');h.append(bt('‹ Livrets',etagere),titreBarre(T.titre),x);
+  const p=el('div','max-width:1120px;margin:0 auto;background:#fff;border:2px solid '+T.coul+';padding:18px;box-sizing:border-box'),c=el('div','display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:22px;margin-bottom:22px'),liste=el('div','columns:2 170px;column-gap:18px');
+  T.V.forEach((v,k)=>{const b=bt(v.t,()=>vue(T,k),'display:block;width:100%;min-height:44px;padding:4px 6px;border-radius:8px;background:none;text-align:left;font-size:16px;font-weight:600;line-height:1.2;break-inside:avoid');liste.append(b)});const im=T===TH.egypte?carte():couverture(T);im?c.append(im,liste):(c.style.gridTemplateColumns='1fr',liste.style.columns='4 200px',c.append(liste));p.append(c);
+  let g='',G;T.V.forEach((v,k)=>{if(v.g!==g){g=v.g;p.append(el('h3','margin:22px 0 10px;font-size:24px;color:'+T.coul,g));G=el('div','display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,235px),1fr));gap:18px');p.append(G)}
+   const b=el('button','display:block;align-self:start;width:100%;border:0;padding:0;background:none;color:inherit;text-align:left;cursor:pointer;font:inherit');b.type='button';b.dataset.vignette=v.n;b.onclick=()=>vue(T,k);b.append(image(v,k,'width:100%;aspect-ratio:1/1'),el('strong','display:block;margin:8px 0 3px;font-size:17px;line-height:1.2',v.t),el('span','display:block;font-size:16px;line-height:1.4',v.x));G.append(b)});
+  z.append(p);if(k0>=0)p.querySelectorAll('[data-vignette]')[k0]?.scrollIntoView({block:'center'})}
+ function vue(T,k){const v=T.V[k],{h,z}=cadre(T),x=bt('✕',ferme);x.setAttribute('aria-label','Fermer le livret');h.append(bt('‹ Livret',()=>pages(T,k)),titreBarre(`${v.g}   ${k+1} / ${T.V.length}`),x);
+  const d=el('div','max-width:1120px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:22px;align-items:start'),t=el('div','background:#fff;padding:18px 22px;border:2px solid '+T.coul),g=el('div',''),i=ph(v);
+  if(i){i.style.cssText='display:block;width:100%;max-height:calc(100dvh - 190px);object-fit:contain;background:#20242f';g.append(i);if(i.legende)g.append(el('small','display:block;margin-top:6px;color:#4d5468;font-size:13px;overflow-wrap:anywhere',i.legende))}else g.append(image(v,k,'width:100%;aspect-ratio:8/6'));
+  const s=bt('🔊 Lis-moi',()=>lis(v.t+'. '+v.x),'background:#ffe27a'),r=el('div','display:flex;gap:10px;flex-wrap:wrap;margin-top:18px'),a=bt('◀',()=>vue(T,(k+T.V.length-1)%T.V.length),'background:#e9eef2'),b=bt('▶',()=>vue(T,(k+1)%T.V.length),'background:'+T.coul+';color:#fff');a.setAttribute('aria-label','Image précédente');b.setAttribute('aria-label','Image suivante');r.append(a,s,b);
+  t.append(el('h3','margin:0 0 10px;font-size:28px;line-height:1.15',v.t),el('p','margin:0;font-size:21px;line-height:1.5',v.x),r);d.append(g,t);z.append(d)}
+ const pour=c=>c?Object.keys(TH).find(k=>TH[k].sujets.includes(c.title))||'':'';
+ // Sous une réponse ou une carte : six vignettes, puis le livret entier. « principal » : elles remplacent le dessin.
+ function vitrine(c){const id=pour(c);if(!id)return null;const T=TH[id],d=el('div','max-width:640px;margin:0 auto 12px;background:#fff;color:#1d2145;border:2px solid '+T.coul+';padding:12px;box-sizing:border-box;font-family:system-ui,sans-serif'),g=el('div','display:grid;grid-template-columns:repeat(3,1fr);gap:10px');d.dataset.livret=id;d.principal=c.title===T.sujets[0]&&id!=='volcans';
+  const b=bt('📚 '+T.titre+' : '+T.V.length+' vignettes',()=>ouvrir(id),'display:block;width:100%;margin-top:12px;white-space:normal;background:'+T.coul+';color:#fff');d.append(g,b);
+  liloAlbum.charge().then(()=>{const avec=T.V.filter(v=>ph(v)),S=avec.slice(0,6);if(!S.length){g.remove();b.style.marginTop='0';return}g.style.gridTemplateColumns=`repeat(${Math.min(S.length,3)},1fr)`;for(const v of S){const k=T.V.indexOf(v),q=el('button','display:block;align-self:start;width:100%;min-width:0;border:0;padding:0;background:none;color:inherit;text-align:left;cursor:pointer;font:700 15px/1.2 system-ui,sans-serif');q.type='button';q.onclick=()=>ouvrir(id,v.n);q.append(image(v,k,'width:100%;margin-bottom:5px;aspect-ratio:'+(S.length===1?'8/5':'1/1')),v.t);g.append(q)}if(d.principal)d.dispatchEvent(new CustomEvent('photos'))});return d}
+ // « ouvre le livret des Gaulois », « les livrets ».
+ const MOTS={egypte:/egypt|pharaon/,gaulois:/gaul/,rome:/rom[ae]/,grece:/gre(?:ce|c)/,moyenage:/moyen age|chevalier|chateau/,volcans:/volcan/};
+ const demande=q=>{const t=String(q).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z]+/g,' ').trim();if(!/\blivrets?\b/.test(t)||/piano|musique|note/.test(t))return null;const k=Object.keys(MOTS).find(k=>MOTS[k].test(t.replace(/^.*?livrets?/,'')));return k||(/^(?:lilo )?(?:(?:ouvre|montre|voir|donne)(?: moi)? )?(?:les |mes |le |des )?livrets?(?: d images)?$/.test(t)?'':null)};
+ return {ouvrir,demande,ferme,pour,vitrine,themes:()=>TH}})();
 
 /* ========== ATELIER DE PIANO ==========
    liloPiano.ouvrir(ecran='')   ecran : libre | notes | seance | exo:<id> | carte | lecons | morceaux | morceau:<id> | composer | creations

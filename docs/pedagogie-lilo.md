@@ -260,3 +260,20 @@ Contrôle : `node tests-sherpa/test-piano.cjs`. Rien n'a été essayé sur la ta
 - Images réalistes générées : animaux disparus seulement, signalées comme reconstitutions. Pour ce qui existe (animaux, monuments, personnes, planètes), de vraies photos libres, avec leur crédit.
 - À prévoir dans la compilation Android : copier le dossier `cartes`.
 - **Promenade dans l'album** : bloc « Je me promène dans l'album » sur les deux accueils (`lilo-home-v20.js`), recherche, carte surprise (`liloAlbum.surprise()`), et « À voir aussi » sur chaque carte, d'après les sujets cités dans son texte.
+
+## Lot V28 : « Dis-m'en plus »
+
+- 213 sujets ont une suite de trois à cinq courtes parties (douze pour la guerre d’Algérie). Bouton **Dis-m'en plus** sous la réponse de Lilo et sur la carte de l'album ; chaque partie a son bouton de lecture (événement `lilo-jeu-parole`).
+- À la voix ou au clavier : « dis-m'en plus », « la suite », « raconte-moi la suite », « je veux en savoir plus ». Lilo donne une partie à la fois, sur le dernier sujet, sans mélanger les profils.
+- Textes écrits pour Lilo, pas recopiés de Vikidia. Tout est dans `stitch-knowledge.js` (`liloLongs`), hors ligne : aucun fichier nouveau à copier dans l'APK.
+- Douze fiches de plus : Zeus, Hercule, Ulysse, Minotaure, Toutânkhamon, gladiateurs, Versailles, licorne, dragon, Rosa Parks, Martin Luther King, hip-hop.
+- Contrôle : `node tests-sherpa/test-suite.cjs`.
+- Relecture : 493 dates et nombres comparés aux articles de Vikidia ; 346 retrouvés, 147 absents de ces articles et seulement relus.
+
+## Lot V28 : livrets d'images
+
+- Demande : la présentation des livrets documentaires d'école, avec de vraies images et une légende précise. Textes originaux ; aucune image ni légende de ces livrets n'est reprise.
+- `liloLivret.ouvrir()` : l'étagère des six livrets (Égypte, Gaulois, Rome, Grèce, Moyen Âge, volcans). `liloLivret.ouvrir('egypte')` : carte, sommaire, vignettes par parties, vue en grand avec lecture à voix haute. À la voix : « ouvre le livret des Gaulois », « les livrets ». Six vignettes remplacent le dessin dans la réponse « L'Égypte des pharaons ».
+- Photos attendues : `cartes/livret-<theme>-<nom>.webp`, inscrites dans `cartes/index.json`. Liste et recherches dans `outils/livret-<theme>.json`. Sans photo, la case de couleur et la légende restent.
+- Album : chaque vignette a maintenant une légende courte. Dans les réponses, la vraie photo remplace le dessin, sauf pour les schémas utiles et les reconstitutions.
+- Contrôle : `node tests-sherpa/test-livret.cjs`.

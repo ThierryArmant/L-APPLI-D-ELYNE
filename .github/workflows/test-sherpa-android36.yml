@@ -1,7 +1,7 @@
 name: Mon carnet - Stitch pilote natif
 on:
   push:
-    branches: [migration-android-stitch, developpement-lilou-v12, gpt-native-lilo-v16, integration-lilo-v16, integration-lilo-v17, gpt-native-reveil-lilo-v18, gpt-native-audio-lilo-v18-lab, integration-lilo-v18, integration-lilo-v19, integration-lilo-v20, integration-lilo-v21, integration-lilo-v22-journal, integration-lilo-v23, integration-lilo-v23-famille, integration-lilo-v24-recette, integration-lilo-v25-recette, integration-lilo-v26-recette, integration-lilo-v27-recette]
+    branches: [migration-android-stitch, developpement-lilou-v12, gpt-native-lilo-v16, integration-lilo-v16, integration-lilo-v17, gpt-native-reveil-lilo-v18, gpt-native-audio-lilo-v18-lab, integration-lilo-v18, integration-lilo-v19, integration-lilo-v20, integration-lilo-v21, integration-lilo-v22-journal, integration-lilo-v23, integration-lilo-v23-famille, integration-lilo-v24-recette, integration-lilo-v25-recette, integration-lilo-v26-recette, integration-lilo-v27-recette, integration-lilo-v28-intermediaire]
   workflow_dispatch:
 permissions:
   contents: read
@@ -14,6 +14,16 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
+      - name: Préflight album, livrets et migration V28
+        if: github.ref_name == 'integration-lilo-v28-intermediaire'
+        run: |
+          node tests-sherpa/test-album-langues.cjs
+          node tests-sherpa/test-album-methodes-emc.cjs
+          node tests-sherpa/test-album-italien-latin.cjs
+          node tests-sherpa/test-livret.cjs
+          node tests-sherpa/test-suite.cjs
+          node tests-sherpa/test-plan-album.cjs
+          node tests-sherpa/test-native-update.cjs "$PWD"
       - name: Tester les dialogues PIN, la récupération et la géométrie
         run: |
           cd tests-sherpa
@@ -63,7 +73,7 @@ jobs:
         run: bash famille/integration/build-family-pair.sh
       - uses: actions/upload-artifact@v4
         with:
-          name: ${{ github.ref_name == 'integration-lilo-v27-recette' && 'V27-Carnet-CANDIDAT-R2' || github.ref_name == 'integration-lilo-v26-recette' && 'V26-Carnet-CANDIDAT' || github.ref_name == 'integration-lilo-v25-recette' && 'V25-Carnet-CANDIDAT' || github.ref_name == 'integration-lilo-v24-recette' && 'V24-Famille-CANDIDAT' || github.ref_name == 'integration-lilo-v23-famille' && 'V23-Famille-CANDIDAT' || 'Mon-Carnet-Elyne-Natif' }}
+          name: ${{ github.ref_name == 'integration-lilo-v28-intermediaire' && 'V28-Carnet-CANDIDAT' || github.ref_name == 'integration-lilo-v27-recette' && 'V27-Carnet-CANDIDAT-R2' || github.ref_name == 'integration-lilo-v26-recette' && 'V26-Carnet-CANDIDAT' || github.ref_name == 'integration-lilo-v25-recette' && 'V25-Carnet-CANDIDAT' || github.ref_name == 'integration-lilo-v24-recette' && 'V24-Famille-CANDIDAT' || github.ref_name == 'integration-lilo-v23-famille' && 'V23-Famille-CANDIDAT' || 'Mon-Carnet-Elyne-Natif' }}
           path: out/*
           if-no-files-found: error
           retention-days: 7

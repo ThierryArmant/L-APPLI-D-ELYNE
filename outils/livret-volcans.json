@@ -1,0 +1,155 @@
+{
+ "consigne": "Vraies photos libres (objets de musée, monuments, œuvres anciennes). Vignette affichée en carré : centrer le sujet, sans couper la tête ni le sommet. Vérifier que l'image montre bien ce que dit la légende, musée compris ; sinon, le signaler. Aucune image générée, aucun visage de momie à découvert. Une reconstruction d'archéologues (maison, fortification) doit être signalée dans le crédit.",
+ "images": [
+  {
+   "sujet": "Le cratère",
+   "fichier": "livret-volcans-cratere.webp",
+   "recherche": "Volcano crater aerial Etna OR Vulcano",
+   "legende_affichee": "C’est l’ouverture par où sortent la lave, les cendres et les gaz. Il peut être au sommet ou sur le côté du volcan."
+  },
+  {
+   "sujet": "Le lac de lave",
+   "fichier": "livret-volcans-lac-de-lave.webp",
+   "recherche": "Erta Ale lava lake",
+   "legende_affichee": "Quelques rares volcans gardent de la lave liquide dans leur cratère. Celui d’Erta Ale est en Éthiopie."
+  },
+  {
+   "sujet": "La coulée de lave",
+   "fichier": "livret-volcans-coulee.webp",
+   "recherche": "Lava flow Kilauea",
+   "legende_affichee": "La lave sort entre 700 et 1 200 degrés environ. Elle avance souvent plus lentement qu’une personne qui marche, mais elle brûle tout."
+  },
+  {
+   "sujet": "Les bombes volcaniques",
+   "fichier": "livret-volcans-bombe.webp",
+   "recherche": "Volcanic bomb",
+   "legende_affichee": "Un morceau de lave lancé en l’air refroidit en tombant. Il prend une forme de fuseau ou de croûte de pain."
+  },
+  {
+   "sujet": "Le panache de cendres",
+   "fichier": "livret-volcans-panache.webp",
+   "recherche": "Ash plume eruption Eyjafjallajökull OR Pinatubo",
+   "legende_affichee": "Il peut monter à plus de 20 kilomètres. Les cendres abîment les moteurs des avions : en 2010, un volcan islandais a bloqué le ciel d’Europe."
+  },
+  {
+   "sujet": "La nuée ardente",
+   "fichier": "livret-volcans-nuee-ardente.webp",
+   "recherche": "Pyroclastic flow Mayon OR Merapi",
+   "legende_affichee": "Ce nuage de gaz et de débris brûlants dévale la pente à plus de 100 kilomètres par heure. C’est le plus grand danger des volcans explosifs."
+  },
+  {
+   "sujet": "Le basalte",
+   "fichier": "livret-volcans-basalte.webp",
+   "recherche": "Giant's Causeway OR orgues basaltiques",
+   "legende_affichee": "Cette roche noire est de la lave refroidie. En se contractant, elle forme parfois des colonnes à six côtés, les orgues."
+  },
+  {
+   "sujet": "La pierre ponce",
+   "fichier": "livret-volcans-ponce.webp",
+   "recherche": "Pumice stone",
+   "legende_affichee": "Pleine de bulles de gaz, elle est si légère qu’elle flotte sur l’eau !"
+  },
+  {
+   "sujet": "L’obsidienne",
+   "fichier": "livret-volcans-obsidienne.webp",
+   "recherche": "Obsidian",
+   "legende_affichee": "C’est du verre naturel : la lave a refroidi trop vite pour former des cristaux. Les hommes préhistoriques en faisaient des lames."
+  },
+  {
+   "sujet": "Le soufre",
+   "fichier": "livret-volcans-soufre.webp",
+   "recherche": "Sulfur crystals fumarole Vulcano",
+   "legende_affichee": "Ces cristaux jaunes se déposent là où sortent des gaz. Ils sentent l’œuf pourri."
+  },
+  {
+   "sujet": "Le puy de Dôme",
+   "fichier": "livret-volcans-puy-de-dome.webp",
+   "recherche": "Puy de Dôme Chaîne des Puys aerial",
+   "legende_affichee": "Il culmine à 1 465 mètres, en Auvergne. Sa dernière éruption remonte à environ 11 000 ans."
+  },
+  {
+   "sujet": "La montagne Pelée",
+   "fichier": "livret-volcans-montagne-pelee.webp",
+   "recherche": "Montagne Pelée Martinique Saint-Pierre",
+   "legende_affichee": "Le 8 mai 1902, elle détruit Saint-Pierre, en Martinique, en quelques minutes. Environ 28 000 personnes meurent."
+  },
+  {
+   "sujet": "La Soufrière",
+   "fichier": "livret-volcans-soufriere.webp",
+   "recherche": "La Soufrière Guadeloupe volcano",
+   "legende_affichee": "C’est le plus haut sommet de la Guadeloupe, avec 1 467 mètres. Elle fume et reste sous surveillance."
+  },
+  {
+   "sujet": "Le Vésuve",
+   "fichier": "livret-volcans-vesuve.webp",
+   "recherche": "Mount Vesuvius Naples",
+   "legende_affichee": "Il a enseveli Pompéi en 79. Il domine aujourd’hui la baie de Naples, où vivent des centaines de milliers de personnes."
+  },
+  {
+   "sujet": "L’Etna",
+   "fichier": "livret-volcans-etna.webp",
+   "recherche": "Mount Etna",
+   "legende_affichee": "En Sicile, ce volcan d’environ 3 300 mètres est l’un des plus actifs d’Europe. Des vignes poussent sur ses pentes fertiles."
+  },
+  {
+   "sujet": "Le Stromboli",
+   "fichier": "livret-volcans-stromboli.webp",
+   "recherche": "Stromboli eruption night",
+   "legende_affichee": "Depuis des siècles, il lance de petits jets de lave plusieurs fois par heure. On l’appelle le phare de la Méditerranée."
+  },
+  {
+   "sujet": "Le mont Fuji",
+   "fichier": "livret-volcans-fuji.webp",
+   "recherche": "Mount Fuji",
+   "legende_affichee": "Plus haut sommet du Japon, avec 3 776 mètres, il est sacré. Sa dernière éruption date de 1707."
+  },
+  {
+   "sujet": "Le Kilimandjaro",
+   "fichier": "livret-volcans-kilimandjaro.webp",
+   "recherche": "Kilimanjaro",
+   "legende_affichee": "Ce géant de Tanzanie est le plus haut sommet d’Afrique, à 5 895 mètres. Ses glaciers fondent rapidement."
+  },
+  {
+   "sujet": "Le Krakatoa",
+   "fichier": "livret-volcans-krakatoa.webp",
+   "recherche": "Anak Krakatau",
+   "legende_affichee": "En 1883, son explosion s’entend à des milliers de kilomètres. Elle provoque un terrible tsunami en Indonésie."
+  },
+  {
+   "sujet": "Le mont Saint Helens",
+   "fichier": "livret-volcans-saint-helens.webp",
+   "recherche": "Mount St. Helens crater",
+   "legende_affichee": "Le 18 mai 1980, aux États-Unis, tout un flanc de la montagne s’effondre. Le volcan perd environ 400 mètres de hauteur."
+  },
+  {
+   "sujet": "Les geysers",
+   "fichier": "livret-volcans-geyser.webp",
+   "recherche": "Old Faithful geyser",
+   "legende_affichee": "L’eau chauffée sous terre jaillit d’un coup. À Yellowstone, Old Faithful le fait environ toutes les heures et demie."
+  },
+  {
+   "sujet": "Une île qui naît",
+   "fichier": "livret-volcans-surtsey.webp",
+   "recherche": "Surtsey island",
+   "legende_affichee": "En 1963, l’île de Surtsey sort de la mer, près de l’Islande. Les scientifiques y observent l’arrivée de la vie."
+  },
+  {
+   "sujet": "Les fumeurs noirs",
+   "fichier": "livret-volcans-fumeurs-noirs.webp",
+   "recherche": "Black smoker hydrothermal vent",
+   "legende_affichee": "Au fond des océans, une eau brûlante et chargée de minéraux jaillit de cheminées. Des vers géants vivent autour, sans lumière."
+  },
+  {
+   "sujet": "Le volcanologue",
+   "fichier": "livret-volcans-volcanologue.webp",
+   "recherche": "Volcanologist heat suit lava sampling",
+   "legende_affichee": "Il mesure la chaleur, les gaz, les séismes et la forme du volcan. Une combinaison argentée le protège de la chaleur."
+  },
+  {
+   "sujet": "Olympus Mons",
+   "fichier": "livret-volcans-olympus-mons.webp",
+   "recherche": "Olympus Mons Viking",
+   "legende_affichee": "Le plus haut volcan connu n’est pas sur Terre, mais sur Mars. Il dépasse 20 kilomètres de haut."
+  }
+ ]
+}
