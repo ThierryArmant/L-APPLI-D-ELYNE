@@ -10,7 +10,7 @@ assert.doesNotMatch(js,/localStorage|indexedDB|fetch\(|console\.log/);
 assert.match(html,/max-height:calc\(100dvh/);
 class El{
  constructor(tag='DIV'){this.tagName=tag.toUpperCase();this.value='';this.type='text';this.hidden=false;this.children=[];this.textContent='';this.style={setProperty(){}};this.classList={toggle(){}};this.attrs={};this.clientHeight=450}
- setAttribute(k,v){this.attrs[k]=v} addEventListener(){} append(...a){this.children.push(...a)} replaceChildren(...a){this.children=a} querySelectorAll(){return this.children} blur(){} focus(){} getContext(){return {clearRect(){}}}
+ setAttribute(k,v){this.attrs[k]=v} addEventListener(){} append(...a){this.children.push(...a)} replaceChildren(...a){this.children=a} querySelector(selector){if(selector==='.dialog')return this.dialog??(this.dialog=new El());return null} querySelectorAll(){return this.children} blur(){} focus(){} getContext(){return {clearRect(){}}}
 }
 const els=new Map();
 for(const m of html.matchAll(/<([a-z][a-z0-9]*)\b[^>]*\bid="([^"]+)"[^>]*>/gi)){
@@ -49,7 +49,7 @@ const fill=(id,v)=>{$(id).value=v;$(id).oninput?.()};
 const enter=async pin=>{fill('pin',pin);await click('validate')};
 const reset=async pin=>{await click('validate');await enter(pin);await enter(pin)};
 (async()=>{
- await click('openBtn');await click('forgot');
+ $('auth').querySelector('.dialog').scrollTop=500;await click('openBtn');assert.equal($('auth').querySelector('.dialog').scrollTop,0);await click('forgot');
  assert.equal($('pinArea').hidden,true);assert.equal($('credentialArea').hidden,false);
  await click('pasteRecovery');assert.equal($('recoveryLength').textContent,'43 / 43');
  await click('showRecovery');assert.equal($('recoveryInput').type,'text');
