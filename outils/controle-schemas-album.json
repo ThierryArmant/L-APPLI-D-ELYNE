@@ -8476,5 +8476,113 @@
     "signatureSchema": "414de462f705b3c65b33215e73ba1a60adb14355e07177eacd7e0c71701af405",
     "decision": "schéma pédagogique validé",
     "note": "Tableau pédagogique avec situation, repères et exemple ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Italien",
+    "titre": "Saluer en italien",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "ddc788ec184d00f3a00b8ab6a0bb7e961c23f638073db643d2efb54fd128e83b",
+    "signatureSchema": "6e41c9a5a8ba61227d90bc324cc3fa6392ee8b6106190d2403ad996b414a70b5",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en italien, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Italien",
+    "titre": "Se présenter en italien",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "beeaa9c041a43a69f3607cc8842baf738fe8817f61b008cae6051199cb1ffc7b",
+    "signatureSchema": "f14235d3477a22672eaaca55c66541219d45b587b7fb0ee65505c1afcbbdadbb",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en italien, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Italien",
+    "titre": "Les nombres en italien",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "6ad9138c55e90b809fac62903b453857552e979489bf05a3828d4d2772242c46",
+    "signatureSchema": "74aef6196579dca3e4553fc005204fea8a12d9790ba5ea34db75545b4abff21f",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en italien, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Italien",
+    "titre": "Animaux et couleurs en italien",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "0a27afa308d493295e71c72ccb9886c0db75405f7e50b95faa4977bdb9c23e70",
+    "signatureSchema": "9f18993f74ff84e4c7968cde6e46f6da40730e9118884dd1b0f8dee7a4aaa240",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en italien, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Italien",
+    "titre": "Être et avoir en italien",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "1fbf6482ce41a1b9e5092015c18e68b67ac9ce6128ba6607ed5e666d672bd33e",
+    "signatureSchema": "fb673cfdabd9d4ebb650f7eb5032b91c9e4efed5d53775a8a6882f82c54c80c5",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en italien, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Italien",
+    "titre": "Dire ses goûts en italien",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "5cdd156b1274c2dcb0726cca30459a3a587ee6e5414875bc4807a2ff483de5e9",
+    "signatureSchema": "a52ef6925958b1271962dfa5b2ad3edda591db6f29e75decba2dbc11812cc14a",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en italien, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Latin",
+    "titre": "Découvrir la langue latine",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "9cb862a4155cc0aab6e97000840911804a619cb2ad3ce015e3743903c5770608",
+    "signatureSchema": "03376218f95d53bef28652ea3fdacd6dde5ab85c3283d007ad5c5531bc6032b7",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en latin, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Latin",
+    "titre": "Saluer en latin",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "fd37e2551eb256b0c4f79f2e4c9045e86729c0e1f0d50a28345a1c76632fea42",
+    "signatureSchema": "3d208a286d59d4977d2a839313d9d46d5f75d4249ef331bbbb16d80685c8ea67",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en latin, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Latin",
+    "titre": "Les nombres en latin",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "400b5c17ba43b6fdbe67fd481bbd55ce9ddae6d727dcd65432b77f13daa01d77",
+    "signatureSchema": "b3d692f19060c5e40ee4bab221d18ddf4f172b71fc265220d65b306c9bbfd279",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en latin, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Latin",
+    "titre": "Les racines latines des mots",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "c590dbd8faa54a6ab663caf95a9196beef57d437d26243410b2929b98232ef7e",
+    "signatureSchema": "a78e710ea1cd35644c5f590246172db83dc3e03ddedaeae01dd7135c786a4e06",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en latin, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Latin",
+    "titre": "Le verbe être en latin",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "8c0e17813aa002181b6faae6c354b2ca9fa00165133254761784b791ee1a458e",
+    "signatureSchema": "572d4f044602b2e9ee85adfdce04ab454bb69839d4b6b5eade7e8b33d067b0ee",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en latin, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Latin",
+    "titre": "Sujet et complément en latin",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "edd74a6929318ac7321fab83dee74223598f78614491002e58f029cff2b8c870",
+    "signatureSchema": "a6d9975c410fedfedc4739d0d01cdb00563a293d46bfdaef788db3ac72f0980a",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en latin, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
   }
 ]
