@@ -10,6 +10,7 @@ const verifie=(ok,msg)=>{if(!ok)erreurs.push(msg)};
 const ids=K.toutes.map(c=>c.id);assert.equal(new Set(ids).size,ids.length,'identifiants uniques');assert.ok(ids.every(Boolean));
 assert.ok(K.toutes.length>=1000);
 for(const c of K.toutes.slice(530)){
+ if(c.s==='Allemand')continue; // retiré du catalogue actif, fiches conservées
  verifie(c.rule.length<=420,'trop long : '+c.title);verifie(!/[<>]/.test(c.rule+c.ex),'balise : '+c.title);
  for(const [q,a] of c.qa)verifie(q&&a&&a.length<=80,'question : '+c.title);
  // Chaque fiche doit se retrouver par son propre titre.
@@ -35,7 +36,7 @@ for(const [q,n] of S.confidences){const r=K.createSession().answer(q,'CM2',1);ve
 {const s=K.createSession();s.answer('interroge moi sur le vent','CM2',1);const r=s.answer('l’air qui se déplace','CM2',1);assert.match(r.text,/Bravo/)}
 {const s=K.createSession();s.answer('interroge moi sur les araignées','CM2',1);assert.doesNotMatch(s.answer('neuf','CM2',1).text,/Bravo/)}
 // Toute réponse de référence est acceptée dans son propre quiz, sans être prise pour une question.
-{let n=0;for(const c of K.toutes.slice(530)){if(!c.qa.length||env.X.themes().some(x=>x.t===c.title))continue;const g=c.g.split(',').pop().replace('CM','CM2'),s=K.createSession();let r=s.answer('interroge moi sur '+c.title,g,1);if(r?.card!==c){verifie(false,'quiz : '+c.title+' → '+r?.card?.title);continue}
+{let n=0;for(const c of K.toutes.slice(530)){if(c.s==='Allemand'||!c.qa.length||env.X.themes().some(x=>x.t===c.title))continue;const g=c.g.split(',').pop().replace('CM','CM2'),s=K.createSession();let r=s.answer('interroge moi sur '+c.title,g,1);if(r?.card!==c){verifie(false,'quiz : '+c.title+' → '+r?.card?.title);continue}
  for(let i=0;i<c.qa.length;i++){const x=c.qa.find(([q])=>r.text.endsWith(q));if(!x){verifie(false,'question perdue : '+c.title);break}r=s.answer(x[1],g,1);n++;verifie(/^Bravo/.test(r?.text||''),'réponse juste refusée : '+c.title+' / '+x[0]+' / '+x[1]+' → '+(r?.text||'').slice(0,80));if(!/^Bravo/.test(r?.text||''))break}}
  assert.ok(n>500)}
 // Entraîneur : tous les exercices, à tous les niveaux, avec des nombres tirés au hasard (tirage reproductible).
