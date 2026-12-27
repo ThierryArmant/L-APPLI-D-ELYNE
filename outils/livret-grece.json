@@ -1,0 +1,149 @@
+{
+ "consigne": "Vraies photos libres (objets de musée, monuments, œuvres anciennes). Vignette affichée en carré : centrer le sujet, sans couper la tête ni le sommet. Vérifier que l'image montre bien ce que dit la légende, musée compris ; sinon, le signaler. Aucune image générée, aucun visage de momie à découvert. Une reconstruction d'archéologues (maison, fortification) doit être signalée dans le crédit.",
+ "images": [
+  {
+   "sujet": "L’Acropole",
+   "fichier": "livret-grece-acropole.webp",
+   "recherche": "Acropolis of Athens view",
+   "legende_affichee": "Cette colline fortifiée domine Athènes. On y célébrait la déesse Athéna, protectrice de la ville."
+  },
+  {
+   "sujet": "Le Parthénon",
+   "fichier": "livret-grece-parthenon.webp",
+   "recherche": "Parthenon Athens",
+   "legende_affichee": "Bâti entre 447 et 432 avant Jésus-Christ, ce temple de marbre abritait une statue géante d’Athéna. Il était peint de couleurs vives."
+  },
+  {
+   "sujet": "La Pnyx",
+   "fichier": "livret-grece-pnyx.webp",
+   "recherche": "Pnyx Athens speaker's platform",
+   "legende_affichee": "Sur cette colline, les citoyens d’Athènes se réunissaient pour débattre et voter les lois. Les femmes, les esclaves et les étrangers en étaient exclus."
+  },
+  {
+   "sujet": "Les ostraka",
+   "fichier": "livret-grece-ostraka.webp",
+   "recherche": "Ostraka Themistocles Agora Museum",
+   "legende_affichee": "Sur ces morceaux de poterie, on écrivait le nom d’un homme à exiler pour dix ans. C’est l’origine du mot « ostracisme »."
+  },
+  {
+   "sujet": "Périclès",
+   "fichier": "livret-grece-pericles.webp",
+   "recherche": "Bust of Pericles Vatican OR British Museum",
+   "legende_affichee": "Il dirige longtemps Athènes au 5e siècle avant Jésus-Christ et fait construire le Parthénon. On le représente avec un casque."
+  },
+  {
+   "sujet": "La chouette d’Athènes",
+   "fichier": "livret-grece-chouette.webp",
+   "recherche": "Athenian tetradrachm owl",
+   "legende_affichee": "Cet oiseau d’Athéna figure sur les pièces d’argent de la cité, utilisées dans toute la région. On le retrouve sur la pièce grecque d’un euro."
+  },
+  {
+   "sujet": "L’hoplite",
+   "fichier": "livret-grece-hoplite.webp",
+   "recherche": "Hoplites phalanx Chigi vase OR hoplite vase painting",
+   "legende_affichee": "Ce soldat citoyen portait un casque, une lance et un grand bouclier rond. Il combattait serré contre les autres, dans une phalange."
+  },
+  {
+   "sujet": "La trière",
+   "fichier": "livret-grece-triere.webp",
+   "recherche": "Lenormant relief trireme OR Olympias trireme",
+   "legende_affichee": "Ce navire de guerre avait trois rangs de rameurs, environ 170 en tout. Un éperon de bronze perçait les bateaux ennemis."
+  },
+  {
+   "sujet": "Le casque corinthien",
+   "fichier": "livret-grece-casque-corinthien.webp",
+   "recherche": "Corinthian helmet Staatliche Antikensammlungen OR Louvre",
+   "legende_affichee": "Forgé dans une seule feuille de bronze, il protégeait bien le visage, mais on entendait mal avec."
+  },
+  {
+   "sujet": "Zeus",
+   "fichier": "livret-grece-zeus.webp",
+   "recherche": "Artemision Bronze",
+   "legende_affichee": "Roi des dieux, il lance la foudre depuis l’Olympe. Cette grande statue de bronze le montre peut-être, mais certains y voient Poséidon."
+  },
+  {
+   "sujet": "Athéna",
+   "fichier": "livret-grece-athena.webp",
+   "recherche": "Athena statue Varvakeion OR Mattei Athena Louvre",
+   "legende_affichee": "Déesse de la sagesse et de la guerre réfléchie, elle porte un casque et une lance. Elle a offert l’olivier à Athènes, dit la légende."
+  },
+  {
+   "sujet": "Poséidon",
+   "fichier": "livret-grece-poseidon.webp",
+   "recherche": "Poseidon statue Milos Athens OR vase",
+   "legende_affichee": "Dieu de la mer, il tient un trident. On le croyait responsable des tempêtes et des tremblements de terre."
+  },
+  {
+   "sujet": "Apollon",
+   "fichier": "livret-grece-apollon.webp",
+   "recherche": "Apollo lyre kylix Delphi",
+   "legende_affichee": "Dieu de la musique, de la lumière et des oracles, il joue de la lyre. Son grand sanctuaire est à Delphes."
+  },
+  {
+   "sujet": "Artémis",
+   "fichier": "livret-grece-artemis.webp",
+   "recherche": "Diana of Versailles Louvre",
+   "legende_affichee": "Sœur jumelle d’Apollon, elle chasse avec un arc et protège les animaux sauvages. La biche l’accompagne souvent."
+  },
+  {
+   "sujet": "Héraclès",
+   "fichier": "livret-grece-heracles.webp",
+   "recherche": "Heracles Nemean lion black-figure vase",
+   "legende_affichee": "Hercule en latin. Ici, il porte la peau du lion de Némée, son premier travail."
+  },
+  {
+   "sujet": "Thésée et le Minotaure",
+   "fichier": "livret-grece-thesee.webp",
+   "recherche": "Theseus Minotaur vase painting",
+   "legende_affichee": "Au fond du labyrinthe de Crète, Thésée tue le monstre à tête de taureau. Le fil d’Ariane l’aide à retrouver la sortie."
+  },
+  {
+   "sujet": "Ulysse et les sirènes",
+   "fichier": "livret-grece-ulysse.webp",
+   "recherche": "Siren Vase British Museum",
+   "legende_affichee": "Attaché au mât, Ulysse écoute le chant sans pouvoir les rejoindre. Pour les Grecs, les sirènes avaient un corps d’oiseau !"
+  },
+  {
+   "sujet": "Le cheval de Troie",
+   "fichier": "livret-grece-cheval-de-troie.webp",
+   "recherche": "Mykonos vase Trojan Horse",
+   "legende_affichee": "Ce vase, vieux d’environ 2 700 ans, est l’une des plus anciennes images du cheval. On voit les soldats cachés par des fenêtres. Musée de Mykonos."
+  },
+  {
+   "sujet": "Méduse",
+   "fichier": "livret-grece-meduse.webp",
+   "recherche": "Medusa Gorgon relief Corfu OR vase",
+   "legende_affichee": "Des serpents lui servent de cheveux, et son regard change en pierre. Persée la vainc en regardant son reflet dans un bouclier."
+  },
+  {
+   "sujet": "Le théâtre d’Épidaure",
+   "fichier": "livret-grece-epidaure.webp",
+   "recherche": "Theatre of Epidaurus",
+   "legende_affichee": "Il pouvait accueillir plus de 10 000 personnes. Du dernier rang, on entend très bien ce qui se passe sur la scène."
+  },
+  {
+   "sujet": "Le masque de théâtre",
+   "fichier": "livret-grece-masque.webp",
+   "recherche": "Greek theatre mask marble OR terracotta comic mask",
+   "legende_affichee": "Tous les acteurs étaient des hommes. Le masque montrait le personnage et se voyait de loin."
+  },
+  {
+   "sujet": "Les Jeux olympiques",
+   "fichier": "livret-grece-jeux-olympiques.webp",
+   "recherche": "Runners Panathenaic amphora",
+   "legende_affichee": "Ils avaient lieu tous les quatre ans à Olympie, en l’honneur de Zeus. Les athlètes couraient nus."
+  },
+  {
+   "sujet": "Le Discobole",
+   "fichier": "livret-grece-discobole.webp",
+   "recherche": "Discobolus Lancellotti OR Townley",
+   "legende_affichee": "Le bronze du sculpteur Myron est perdu. Nous connaissons le lanceur de disque grâce à des copies romaines en marbre."
+  },
+  {
+   "sujet": "L’école",
+   "fichier": "livret-grece-ecole.webp",
+   "recherche": "Douris school cup Berlin",
+   "legende_affichee": "Les garçons apprenaient à lire, à compter, à jouer de la lyre et à faire du sport. Les filles restaient le plus souvent à la maison."
+  }
+ ]
+}
