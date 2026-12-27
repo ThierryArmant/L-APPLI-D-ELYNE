@@ -1,7 +1,7 @@
 name: Validation V20 sans tablette
 on:
   push:
-    branches: [integration-lilo-v20, integration-lilo-v21, integration-lilo-v22-journal, integration-lilo-v23, integration-lilo-v23-famille, integration-lilo-v24-recette]
+    branches: [integration-lilo-v20, integration-lilo-v21, integration-lilo-v22-journal, integration-lilo-v23, integration-lilo-v23-famille, integration-lilo-v24-recette, integration-lilo-v25-recette]
   workflow_dispatch:
 permissions:
   contents: read
@@ -19,6 +19,11 @@ jobs:
           for test in test-lilo-home-v20 test-lilo-v19 test-lilo-visuals test-outils test-jeux test-cartes test-dialogue test-native-update test-lilo-persistence test-lilo-conversation test-lilo-learning test-lilo-series test-lilo-guided test-savoirs test-vikidia test-problemes test-language-voices test-game-design-logic test-music-multi-import test-journal-static test-piano test-game-audio; do
             node "tests-sherpa/$test.cjs" "$PWD" || exit 1
           done
+      - name: Veille musicale (V25)
+        if: github.ref_name == 'integration-lilo-v25-recette'
+        run: |
+          node tests-sherpa/test-music-wake-v25.cjs "$PWD"
+          node tests-sherpa/test-music-volume-v25.cjs "$PWD"
       - name: Pont Android simulé (ressources natives)
         run: |
           stage="$(mktemp -d)"
@@ -50,7 +55,7 @@ jobs:
           node tests-sherpa/test-journal-ui.cjs
           node tests-sherpa/test-saisie.cjs
       - name: Téléphonie familiale — sécurité et flux audio
-        if: github.ref_name == 'integration-lilo-v23-famille' || github.ref_name == 'integration-lilo-v24-recette'
+        if: github.ref_name == 'integration-lilo-v23-famille' || github.ref_name == 'integration-lilo-v24-recette' || github.ref_name == 'integration-lilo-v25-recette'
         run: |
           python3 famille/integration/test-handoff.py "$PWD"
           node famille/server/test-family-server.mjs
