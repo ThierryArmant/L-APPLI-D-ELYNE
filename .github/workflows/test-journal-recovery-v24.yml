@@ -1,7 +1,7 @@
 name: Journal V24 — secours parent (candidat)
 on:
   push:
-    branches: [gpt-pro-journal-secours-v24]
+    branches: [gpt-pro-journal-secours-v24, integration-lilo-v24-recette]
 permissions:
   contents: read
 jobs:

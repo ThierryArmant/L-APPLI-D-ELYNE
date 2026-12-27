@@ -1,7 +1,7 @@
 name: Lilo Famille — écran d'appel V24
 on:
   push:
-    branches: [gpt-pro-famille-appels-v24]
+    branches: [gpt-pro-famille-appels-v24, integration-lilo-v24-recette]
 permissions:
   contents: read
 jobs:

@@ -1,7 +1,7 @@
 name: Carnet — dialogue PIN et clavier V24
 on:
   push:
-    branches: [gpt-pro-pin-affichage-v24]
+    branches: [gpt-pro-pin-affichage-v24, integration-lilo-v24-recette]
 permissions:
   contents: read
 jobs:

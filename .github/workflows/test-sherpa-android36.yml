@@ -1,7 +1,7 @@
 name: Mon carnet - Stitch pilote natif
 on:
   push:
-    branches: [migration-android-stitch, developpement-lilou-v12, gpt-native-lilo-v16, integration-lilo-v16, integration-lilo-v17, gpt-native-reveil-lilo-v18, gpt-native-audio-lilo-v18-lab, integration-lilo-v18, integration-lilo-v19, integration-lilo-v20, integration-lilo-v21, integration-lilo-v22-journal, integration-lilo-v23, integration-lilo-v23-famille]
+    branches: [migration-android-stitch, developpement-lilou-v12, gpt-native-lilo-v16, integration-lilo-v16, integration-lilo-v17, gpt-native-reveil-lilo-v18, gpt-native-audio-lilo-v18-lab, integration-lilo-v18, integration-lilo-v19, integration-lilo-v20, integration-lilo-v21, integration-lilo-v22-journal, integration-lilo-v23, integration-lilo-v23-famille, integration-lilo-v24-recette]
   workflow_dispatch:
 permissions:
   contents: read
@@ -32,8 +32,8 @@ jobs:
         run: |
           sdkmanager "platforms;android-36" "build-tools;35.0.0" "ndk;27.2.12479018"
           bash tests-sherpa/build-android36.sh
-      - name: Compiler et vérifier le compagnon (candidat famille V23)
-        if: github.ref_name == 'integration-lilo-v23-famille'
+      - name: Compiler et vérifier le compagnon (candidat famille V23/V24)
+        if: github.ref_name == 'integration-lilo-v23-famille' || github.ref_name == 'integration-lilo-v24-recette'
         env:
           FAMILY_SERVER_URL: ${{ vars.LILO_FAMILY_SERVER_URL }}
           FAMILY_FIREBASE_CONFIG_B64: ${{ secrets.LILO_FAMILY_FIREBASE_CONFIG_B64 }}
@@ -45,7 +45,7 @@ jobs:
         run: bash famille/integration/build-family-pair.sh
       - uses: actions/upload-artifact@v4
         with:
-          name: ${{ github.ref_name == 'integration-lilo-v23-famille' && 'V23-Famille-CANDIDAT' || 'Mon-Carnet-Elyne-Natif' }}
+          name: ${{ github.ref_name == 'integration-lilo-v24-recette' && 'V24-Famille-CANDIDAT' || github.ref_name == 'integration-lilo-v23-famille' && 'V23-Famille-CANDIDAT' || 'Mon-Carnet-Elyne-Natif' }}
           path: out/*
           if-no-files-found: error
           retention-days: 7
