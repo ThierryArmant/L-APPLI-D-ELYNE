@@ -247,3 +247,6 @@ Contrôle : `node tests-sherpa/test-piano.cjs`. Rien n'a été essayé sur la ta
 - **Travail guidé** : dans les morceaux à deux mains, quatre mesures à la fois, main droite, puis gauche, puis les deux. La reprise se fait au passage où l'on s'est arrêté.
 - **Mes deux mains** (`liloPiano.ouvrir('mains')`) : frapper deux rythmes ensemble sur deux grandes zones. Un retard constant (écran, haut-parleur) est retiré avant de juger.
 - Le déchiffrage alterne main droite et main gauche.
+
+- **Gymnastique des doigts** (`liloPiano.ouvrir('doigts')`) : sept formules courantes (notes par deux, cinq doigts, tierces, gamme, accords, arpège, basse d'Alberti) en six tonalités, main droite, main gauche, puis ensemble. Exercices écrits pour Lilo.
+- **Voisine ou saut ?** (`liloPiano.ouvrir('voisins')`) : lire l'écart entre deux notes, en clé de sol et en clé de fa.
