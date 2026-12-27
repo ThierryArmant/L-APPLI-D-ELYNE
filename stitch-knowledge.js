@@ -2987,7 +2987,67 @@ const liloDessins=(()=>{
    default:return '';
   }
  }
- function choix(c){const maths=mathIllustration(c);if(maths)return maths;const science=scienceIllustration(c);if(science)return science;const espace=scienceSpaceIllustration(c);if(espace)return espace;const paleo=paleoIllustration(c);if(paleo)return paleo;if(c.s==='Vikidia'){const q=scene(c.title);return q||vikimage(c)}if(LIEU[c.title]&&typeof liloCartes!=='undefined'){const v=liloCartes.vignette(LIEU[c.title],c.title.replace(/^Département : /,''));if(v)return v}if(EMO[c.title])return affiche(c,EMO[c.title]);if(ETAPES[c.title])return etapes(c.title,ETAPES[c.title]);if(DUOS[c.title])return duo(DUOS[c.title],c.title.replace(/^Ne plus confondre (.)/,(m,a)=>a.toUpperCase()));
+ function historyIllustration(c){
+  if(c.s!=='Histoire')return '';
+  const hue=[C.bleu,C.vert,C.orange,C.violet,C.rose,C.gris];
+  const base=t=>papier()+titre(t);
+  const line=(x,y,t,size=15,f=C.encre,w=400)=>T(x,y,t,Math.min(size,430/Math.max(1,t.length)/.57),{f,w});
+  const foot=(a,b='')=>line(240,b?267:282,a,14)+(b?line(240,286,b,13):'');
+  // Chronological cards, deliberately not a proportional time axis.
+  const steps=(t,rows,foot1='Repères dans l’ordre ; espacements non proportionnels.',foot2='')=>{
+   let s=base(t),cols=rows.length<=4?2:3,n=Math.ceil(rows.length/cols),w=(444-12*(cols-1))/cols,h=n===1?150:n===2?78:60,top=n===1?84:n===2?61:53;
+   rows.forEach(([a,...lines],i)=>{let x=18+(i%cols)*(w+12),y=top+Math.floor(i/cols)*(h+10),col=hue[i%hue.length],fs=Math.min(17,(w-12)/Math.max(1,a.length)/.57);
+    s+=R(x,y,w,h,'#fff','rx="9" stroke="'+col+'" stroke-width="2"')+R(x+1,y+1,w-2,24,col,'rx="7"')+T(x+w/2,y+18,a,fs,{f:'#fff',w:700});
+    lines.forEach((v,j)=>{s+=T(x+w/2,y+(n===3?39:43)+j*(n===3?14:16),v,Math.min(14,(w-10)/Math.max(1,v.length)/.57),{f:C.encre,w:j===0?700:400})});
+   });
+   return s+foot(foot1,foot2);
+  };
+  const periods=[['Préhistoire','Avant l’écriture'],['Antiquité','Écriture → 476'],['Moyen Âge','476 → 1492'],['Temps modernes','1492 → 1789'],['Époque contemporaine','Depuis 1789']];
+  const rev=[['1789','Fin des privilèges'],['1791','Monarchie','constitutionnelle'],['1792','Première République'],['1793–1794','Période de la Terreur'],['1795','Directoire'],['1799','Consulat']];
+  const republics=[['Ire','1792–1804'],['IIe','1848–1852'],['IIIe','1870–1940'],['IVe','1946–1958'],['Ve','Depuis 1958']];
+  const regimes=[['1815–1830','Restauration'],['1830–1848','Monarchie de Juillet'],['1848–1852','IIe République'],['1852–1870','Second Empire'],['1870–1940','IIIe République']];
+  const ww=[['1914–1918','Première Guerre','mondiale'],['1939–1945','Seconde Guerre','mondiale']];
+  const neolith=[['Paléolithique','Chasse, pêche','cueillette'],['Néolithique','Agriculture, élevage','villages durables']];
+  switch(c.title){
+   case 'Les grandes périodes historiques':case 'Les cinq grandes périodes':return steps('Les cinq grandes périodes',periods,'Repères usuels de l’histoire de France.','Les limites varient selon les régions.');
+   case 'Révolution':case 'Révolution française et République':return steps('De la monarchie à la République',[['1789','Révolution','fin des privilèges'],['1791','Constitution','monarchie limitée'],['1792','Abolition','de la monarchie'],['1792','Première République']]);
+   case 'Les étapes de la Révolution française':return steps('Les grandes étapes de la Révolution',rev);
+   case 'Les régimes du XIXe siècle':return steps('Les régimes depuis 1815',regimes);
+   case 'La France au XIXe siècle':return steps('La France au XIXe siècle',[['1815','Retour des rois'],['1830','Monarchie de Juillet'],['1848','IIe République','suffrage masculin'],['1852','Second Empire'],['1870','IIIe République'],['1882','Instruction obligatoire']]);
+   case 'Les cinq républiques':return steps('Les cinq républiques françaises',republics,'Des monarchies ou empires séparent les premières.','1940–1944 : régime de Vichy.');
+   case 'La République française depuis 1944':return steps('La République depuis la Libération',[['1944','Rétablissement','de la République'],['1945','Femmes électrices','premiers votes'],['1946','IVe République'],['1958','Ve République']]);
+   case 'Les dynasties des rois de France':return steps('Les dynasties royales françaises',[['Vers 500–751','Mérovingiens'],['751–987','Carolingiens'],['987–1328','Capétiens directs'],['1328–1589','Valois'],['1589–1792','Bourbons'],['1814–1848','Bourbons puis Orléans']],'La Révolution et les Empires interrompent la monarchie.','1815 : interruption des Cent-Jours.');
+   case 'Guerres et Europe':return steps('Construire la paix en Europe',[['1945','Fin de la Seconde','Guerre mondiale'],['1951','Communauté du','charbon et de l’acier'],['1957','Traités de Rome'],['1993','Union européenne']]);
+   case 'Le monde depuis 1945':return steps('Le monde après 1945',[['1945','Fondation de l’ONU'],['1947–1991','Guerre froide'],['Après 1945','Décolonisations'],['1957–1993','Construction','européenne']],'Des événements se déroulent en parallèle.');
+   case 'Repères de la Révolution à 1914':return steps('Repères de 1789 à 1914',[['1789','Révolution'],['1792','Ire République'],['1804','Premier Empire'],['1815','Fin de l’Empire'],['1848','Abolition de','l’esclavage'],['1882','Instruction obligatoire'],['1905','Laïcité : loi'],['1914','Première Guerre','mondiale']]);
+   case 'Repères du XXe siècle':return steps('Huit repères du XXe siècle',[['1914–1918','Première Guerre','mondiale'],['1939–1945','Seconde Guerre','mondiale'],['1944','Droit de vote','des femmes'],['1945','ONU'],['1957','Traités de Rome'],['1958','Ve République'],['1989','Chute du mur','de Berlin'],['1992','Traité de Maastricht']]);
+   case 'Les guerres mondiales en bref':return steps('Les deux guerres mondiales',ww,'Deux conflits distincts, à l’échelle mondiale.','La Shoah a lieu pendant la Seconde Guerre mondiale.');
+   case 'Guerres mondiales et régimes totalitaires':return steps('Guerres et totalitarismes',[...ww,['Totalitarisme','Contrôle de la société','et des libertés'],['Shoah','Génocide des Juifs','d’Europe']],'Les deux guerres, les dictatures et le génocide sont des notions distinctes.');
+   case 'Paléolithique et Néolithique':return steps('Deux modes de vie',neolith,'Les transitions varient selon les régions.','Des modes de vie différents peuvent coexister.');
+   case 'La Préhistoire en bref':return steps('La Préhistoire',[...neolith,['Fin de la Préhistoire','Premières écritures'],['Âges des métaux','Cuivre, bronze, fer']],'Les premières écritures apparaissent à des dates différentes.','Les âges des métaux chevauchent parfois cette limite.');
+   case 'Préhistoire et premiers États':return steps('Des sociétés qui se transforment',[['Chasse et cueillette','Groupes mobiles'],['Néolithique','Cultures et élevage'],['Villages puis villes','Organisation sociale'],['Premiers États','Écritures et administration']],'Exemple : le Proche-Orient ancien.','Ces transformations ne suivent pas partout le même ordre.');
+   case 'Dinosaures et préhistoire humaine':return paleoIllustration({s:'Dinosaures et vie ancienne',title:'Les humains ont-ils connu les dinosaures ?'});
+   case 'Les différents humains de la Préhistoire':return steps('Des branches de l’évolution humaine',[['≈ 7 Ma','Toumaï'],['≈ 3,2 Ma','Lucy (individu)'],['Plus de 2 Ma','Homo habilis'],['≈ 2 Ma','Homo erectus'],['≈ 400 000 ans','Néandertal'],['≈ 300 000 ans','Homo sapiens']],'Ma = millions d’années. Apparitions ou fossiles connus.','Plusieurs espèces coexistent : ce n’est pas une filiation linéaire.');
+   case 'Le Moyen Âge en bref':return steps('Le Moyen Âge en Occident',[['476','Fin de l’Empire','romain d’Occident'],['800','Charlemagne'],['XIe–XIIIe siècles','Essor des villes','et cathédrales'],['1492','Repère de fin']],'Dates conventionnelles, non universelles.');
+   case 'Les grandes invasions et la fin de Rome':return steps('La fin de l’Empire romain d’Occident',[['IIIe–Ve siècles','Crises et mouvements','de populations'],['Ve siècle','Installations de','peuples germaniques'],['476','Fin de l’Empire','d’Occident'],['En Orient','Empire maintenu']],'L’Empire romain d’Orient se poursuit après 476.');
+   case 'Avant et après Jésus-Christ':{
+    let s=base('Se repérer avant et après J.-C.')+fleche(35,145,445,145,C.encre,2.4);
+    [['3 av. J.-C.',65],['2 av. J.-C.',135],['1 av. J.-C.',205],['1 ap. J.-C.',275],['2 ap. J.-C.',345],['3 ap. J.-C.',415]].forEach(([t,x],i)=>s+=L(x,131,x,161,C.encre,2)+O(x,145,5,i<3?C.bleu:C.vert)+T(x,181,t,11,{f:i<3?C.bleu:C.vert,w:700}));
+    s+=L(240,85,240,125,C.rose,2)+line(240,70,'Pas d’année zéro',17,C.rose,700)+line(135,221,'Avant : nombres décroissants',13,C.bleu,700)+line(345,221,'Après : nombres croissants',13,C.vert,700);
+    return s+foot('Le passage se fait directement de 1 av. J.-C. à 1 ap. J.-C.');
+   }
+   case 'Ne plus confondre siècle et année':return steps('Années et siècles',[['1401–1500','XVe siècle'],['1501–1600','XVIe siècle'],['1601–1700','XVIIe siècle'],['1515','1515 est dans','le XVIe siècle']],'L’an 1500 termine le XVe siècle.','L’an 1501 commence le XVIe siècle.');
+   case 'Seigneurs, vassaux et fiefs':{
+    let s=base('Le lien entre seigneur et vassal')+R(40,76,160,63,'#e1e9fa','rx="10"')+line(120,113,'Seigneur',20,C.bleu,700)+R(280,76,160,63,'#d9efdf','rx="10"')+line(360,113,'Vassal',20,C.vert,700)+fleche(120,151,360,151,C.bleu,2.4)+line(240,179,'Un fief (souvent une terre)',16,C.bleu,700)+fleche(360,198,120,198,C.vert,2.4)+line(240,229,'Fidélité et services',16,C.vert,700);
+    return s+foot('Schéma simplifié : les liens féodaux peuvent être multiples.');
+   }
+   case 'La République':return steps('Les citoyens et leurs représentants',[['Citoyens','Votent aux élections'],['Représentants','Exercent un mandat'],['Institutions','Agissent selon la loi'],['Droits','Libertés protégées']],'Exemple : la République démocratique française.');
+   case 'La société d’Ancien Régime':return steps('La société en trois ordres',[['Clergé','Fonctions religieuses','privilèges'],['Noblesse','Privilèges'],['Tiers état','Grande majorité','de la population']],'Les ordres n’ont pas les mêmes droits ni les mêmes obligations.');
+   case 'Pourquoi la Révolution a éclaté':return steps('Des causes multiples en 1789',[['Finances','Dette du royaume'],['Récoltes','Pain plus cher'],['Inégalités','Privilèges et impôts'],['Lumières','Idées de liberté']],'Ces facteurs se combinent ; aucune cause n’explique tout.');
+   default:return '';
+  }
+ }
+ function choix(c){const maths=mathIllustration(c);if(maths)return maths;const science=scienceIllustration(c);if(science)return science;const espace=scienceSpaceIllustration(c);if(espace)return espace;const paleo=paleoIllustration(c);if(paleo)return paleo;const hist=historyIllustration(c);if(hist)return hist;if(c.s==='Vikidia'){const q=scene(c.title);return q||vikimage(c)}if(LIEU[c.title]&&typeof liloCartes!=='undefined'){const v=liloCartes.vignette(LIEU[c.title],c.title.replace(/^Département : /,''));if(v)return v}if(EMO[c.title])return affiche(c,EMO[c.title]);if(ETAPES[c.title])return etapes(c.title,ETAPES[c.title]);if(DUOS[c.title])return duo(DUOS[c.title],c.title.replace(/^Ne plus confondre (.)/,(m,a)=>a.toUpperCase()));
   const sc=scene(c.title);if(sc)return sc;
   const x=Object.prototype.hasOwnProperty.call(EXACT,c.title)?EXACT[c.title]:null;if(x)return x();
   if(c.conjugation)return conjugaison(c);

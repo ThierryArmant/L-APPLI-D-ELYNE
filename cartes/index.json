@@ -23,6 +23,17 @@
       "pack": "lot-18-008.json"
     },
     {
+      "fichier": "1939-1945-occupation-persecutions-et-resistance.webp",
+      "titre": "1939 – 1945 – Occupation, persécutions et Résistance",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Le_Mus%C3%A9e_de_la_R%C3%A9sistance_nationale_%C3%A0_Champigny-sur-Marne.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Palikao28",
+      "credit": "Sujet : Photographie du Musée de la Résistance nationale à Champigny-sur-Marne : lieu actuel de conservation et de transmission de la mémoire de l’Occupation. — Palikao28 — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Le_Mus%C3%A9e_de_la_R%C3%A9sistance_nationale_%C3%A0_Champigny-sur-Marne.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "8d14698b38460e3ff72a204f5310af7dc5ad009beba7490883757110267bc5fe",
+      "pack": "lot-19-001.json"
+    },
+    {
       "fichier": "ada-lovelace.webp",
       "titre": "Ada Lovelace",
       "type": "photo",
@@ -52,6 +63,20 @@
       "credit": "Sujet : Afrique du Sud — Le Cap vu depuis Lion’s Head — Diego Delso — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Ciudad_del_Cabo_desde_Cabeza_de_Le%C3%B3n,_Sud%C3%A1frica,_2018-07-22,_DD_34.jpg — Image redimensionnée / recadrée",
       "sha256": "653529980f25976798c91cbb3eb5b1081b9d3b299d44145602f8c6816bf8a88b",
       "pack": "lot-08-geo-008.json"
+    },
+    {
+      "fichier": "age-industriel.webp",
+      "titre": "Âge industriel",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Standard_Oil_Company_1889_CP04381_-_DPLA_-_032e381bb16b1a45abecfd1a6a86ae3a_(cropped).jpg",
+      "licence": "Public domain",
+      "auteur": "",
+      "credit": "Sujet : Photographie historique de la raffinerie Standard Oil en 1889, à Cleveland (États-Unis) : exemple de paysage industriel. — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Standard_Oil_Company_1889_CP04381_-_DPLA_-_032e381bb16b1a45abecfd1a6a86ae3a_(cropped).jpg — Image redimensionnée, sans recadrage",
+      "alias": [
+        "revolution-industrielle"
+      ],
+      "sha256": "2e815a976135c53051c8ae27669a934753db6fb379fffee0a96d7d681807ad41",
+      "pack": "lot-19-001.json"
     },
     {
       "fichier": "aigle-royal.webp",
@@ -176,6 +201,17 @@
       "credit": "Sujet : Anne Frank — Photographe inconnu; Collectie Anne Frank Stichting Amsterdam — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:AnneFrankSchoolPhoto.jpg — Image redimensionnée / recadrée"
     },
     {
+      "fichier": "apotres-et-la-bible.webp",
+      "titre": "Les apôtres et la Bible",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Codex_Sinaiticus_Matthew_6,4-32.JPG",
+      "licence": "Public domain",
+      "auteur": "Auteur inconnu Unknown author",
+      "credit": "Sujet : Page du Codex Sinaiticus, manuscrit grec ancien : passage de l’Évangile de Matthieu, British Library. — Auteur inconnu Unknown author — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Codex_Sinaiticus_Matthew_6,4-32.JPG — Image redimensionnée, sans recadrage",
+      "sha256": "2ea59afc7dba0c01777fb1905bcbfd57f71b0ee74725b9c6f8af8910f9589570",
+      "pack": "lot-19-005.json"
+    },
+    {
       "fichier": "arc-en-ciel.webp",
       "titre": "L’arc-en-ciel",
       "type": "photo",
@@ -252,6 +288,17 @@
       "credit": "Sujet : The aurora borealis blankets the Earth — Aurore boréale vue de l’ISS au-dessus du Canada, 30 octobre 2024. — NASA — NASA Image and Video Library, iss072e159172 — https://www.nasa.gov/nasa-brand-center/images-and-media/ — Image redimensionnée, éventuellement sur fond uni.",
       "sha256": "af4673682cb19605c83eea6860d0c4a27fc36f9f4c1f444b925571ce08ffac89",
       "pack": "lot-05-nasa-002.json"
+    },
+    {
+      "fichier": "azteques.webp",
+      "titre": "Les Aztèques",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Templo_Mayor_50.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "GAED",
+      "credit": "Sujet : Vestiges du Templo Mayor, ancien centre religieux de Tenochtitlan (Mexico), civilisation aztèque. — GAED — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Templo_Mayor_50.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "949ae434264d622e154cf037721a637559b245a69c5712a7c58faf01106b476d",
+      "pack": "lot-19-009.json"
     },
     {
       "fichier": "bahrein.webp",
@@ -1282,6 +1329,17 @@
       "credit": ""
     },
     {
+      "fichier": "carthage-et-hannibal.webp",
+      "titre": "Carthage et Hannibal",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Carthage_sud_urbanisation.jpg",
+      "licence": "Public domain",
+      "auteur": "Profburp",
+      "credit": "Sujet : Vestiges archéologiques de Carthage, en Tunisie, dans leur environnement urbain actuel. — Profburp — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Carthage_sud_urbanisation.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "61e26237e0b0c6d2721816e1b83dfad93b6a4b7296163653db6cf13dbb1a9156",
+      "pack": "lot-19-006.json"
+    },
+    {
       "fichier": "castor.webp",
       "titre": "Le castor",
       "type": "photo",
@@ -1300,6 +1358,17 @@
       "credit": "Sujet : Catherine de Médicis — Miniature de Catherine de Médicis attribuée à François Clouet — attribué à François Clouet — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Catherine-de-medici.jpg — Image redimensionnée / recadrée",
       "sha256": "31db587305d409932491da711240bf67ebfca9e757ae9be19b36e46b8c28d44a",
       "pack": "lot-10-002.json"
+    },
+    {
+      "fichier": "ce-que-la-revolution-a-laisse.webp",
+      "titre": "Ce que la Révolution a laissé",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Declaration_of_the_Rights_of_Man_and_of_the_Citizen_in_1789.jpg",
+      "licence": "Public domain",
+      "auteur": "",
+      "credit": "Sujet : Représentation peinte de la Déclaration des droits de l’homme et du citoyen de 1789 : document historique. — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Declaration_of_the_Rights_of_Man_and_of_the_Citizen_in_1789.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "cd6743f25e38ca9626971a7c8f4b8b2e34cdc3a6dc0caef909ec79802daceda8",
+      "pack": "lot-19-008.json"
     },
     {
       "fichier": "centrales-electriques.webp",
@@ -1922,6 +1991,17 @@
       "credit": "Sujet photographié : Colisée — FeaturedPics — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg — Image redimensionnée / recadrée"
     },
     {
+      "fichier": "colonisation.webp",
+      "titre": "La colonisation",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Chemins_de_Fer_Fran%C3%A7ais._Visitez_l%27Exposition_coloniale_internationale_-_Paris,_mai-novembre_1931._Billets_%C3%A0_prix_r%C3%A9duits_-_Trains_directs_affiche,_Dransy.jpg",
+      "licence": "CC0",
+      "auteur": "Dransy (1883-1945). Illustrateur",
+      "credit": "Sujet : Affiche de propagande de l’Exposition coloniale de Paris de 1931, par Dransy. Elle reflète le discours colonial de l’époque, et non une description neutre des peuples colonisés. — Dransy (1883-1945). Illustrateur — CC0 — http://creativecommons.org/publicdomain/zero/1.0/deed.en — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Chemins_de_Fer_Fran%C3%A7ais._Visitez_l%27Exposition_coloniale_internationale_-_Paris,_mai-novembre_1931._Billets_%C3%A0_prix_r%C3%A9duits_-_Trains_directs_affiche,_Dransy.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "ae7d106be4f61042b00855a5c4e258a1441acc150f437103b425edc2074a62f8",
+      "pack": "lot-19-003.json"
+    },
+    {
       "fichier": "combien-y-a-t-il-d-etoiles.webp",
       "titre": "Combien y a-t-il d’étoiles ?",
       "type": "document",
@@ -1962,6 +2042,17 @@
       "titre": "Le compsognathe",
       "type": "reconstitution",
       "credit": ""
+    },
+    {
+      "fichier": "construction-de-l-europe.webp",
+      "titre": "La construction de l’Europe",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Salon_de_l%27Horloge.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "User:EU",
+      "credit": "Sujet : Salon de l’Horloge au Quai d’Orsay, lieu de la présentation de la déclaration Schuman de 1950. Photographie actuelle du lieu, pas de l’événement. — User:EU — CC BY-SA 3.0 — http://creativecommons.org/licenses/by-sa/3.0/ — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Salon_de_l%27Horloge.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "53954ad24c5cb88329965096e8fed405b02250885eee9bda909311dd5cc7b1e2",
+      "pack": "lot-19-008.json"
     },
     {
       "fichier": "corail.webp",
@@ -2037,6 +2128,17 @@
       "credit": "Sujet : Earth observations taken by the Expedition Seven crew — L’œil du cyclone tropical Isabel, photographié depuis la Station spatiale internationale. — NASA — NASA Image and Video Library, iss007e14883 — https://www.nasa.gov/nasa-brand-center/images-and-media/ — Image redimensionnée, éventuellement sur fond uni.",
       "sha256": "942ecd6dd49e8b8d268f02594c227819ede20938519c50d8fc3accb56d90f6c5",
       "pack": "lot-05-nasa-terre-001.json"
+    },
+    {
+      "fichier": "dagobert-ier.webp",
+      "titre": "Dagobert Ier",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Tiers_de_sous_d%27or_de_Dagobert_Ier.png",
+      "licence": "Public domain",
+      "auteur": "Tiers_de_sous_d'or_de_Dagobert_Ier.jpg : Eligius derivative work: Leovilok ( talk )",
+      "credit": "Sujet : Tiers de sou d’or de Dagobert Ier, avers et revers de la même monnaie ancienne. — Tiers_de_sous_d'or_de_Dagobert_Ier.jpg : Eligius derivative work: Leovilok ( talk ) — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Tiers_de_sous_d%27or_de_Dagobert_Ier.png — Image redimensionnée, sans recadrage",
+      "sha256": "4071007ae41777c277bf5b5e0201b49e904ad55579d37c44393a66423c827968",
+      "pack": "lot-19-007.json"
     },
     {
       "fichier": "dauphin.webp",
@@ -3094,7 +3196,11 @@
       "auteur": "Achoury, Robert",
       "credit": "Sujet : Affiche commémorative de 1994 produite pour le Service des droits des femmes, citant l’ordonnance du 21 avril 1944. — Achoury, Robert — CC0 — http://creativecommons.org/publicdomain/zero/1.0/deed.en — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Les_femmes_sont_%C3%A9lectrices_et_%C3%A9ligibles_dans_les_m%C3%AAmes_conditions_que_les_hommes_d%C3%A8s_les_premi%C3%A8res_%C3%A9lections_apr%C3%A8s_la_lib%C3%A9ration._De_Gaulle._Ordonnance_du_21_avril_1944_droits_politiques_des_femmes,_a.jpg — Image redimensionnée, sans recadrage",
       "sha256": "680d150e6619ce8792c89f3aede5f771e2013beaa242226b7ff585080c579f5e",
-      "pack": "lot-18-009.json"
+      "pack": "lot-18-009.json",
+      "alias": [
+        "1944-1945-un-bulletin-dans-l-urne",
+        "droits-conquis-par-les-femmes"
+      ]
     },
     {
       "fichier": "eclipses.webp",
@@ -3153,6 +3259,28 @@
       "pack": "lot-18-002.json"
     },
     {
+      "fichier": "empire-de-charlemagne.webp",
+      "titre": "L’empire de Charlemagne",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Aachener_Dom_Oktogon.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Lokilech",
+      "credit": "Sujet : Photographie de la cathédrale d’Aix-la-Chapelle, comprenant la chapelle palatine carolingienne. — Lokilech — CC BY-SA 3.0 — http://creativecommons.org/licenses/by-sa/3.0/ — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Aachener_Dom_Oktogon.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "ffd6e2a5ee569dea099c69e91e01d0880f0be759f7078f46a240897720cfe21b",
+      "pack": "lot-19-007.json"
+    },
+    {
+      "fichier": "empire-romain-et-ses-empereurs.webp",
+      "titre": "L’Empire romain et ses empereurs",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Glyptothek_M%C3%BCnchen_%E2%80%93_18.04.2022_%E2%80%93_Augustus_Bevilacqua_(4).jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Dan Mihai Pitea",
+      "credit": "Sujet : Buste antique d’Auguste, dit Bevilacqua, conservé à la Glyptothèque de Munich. — Dan Mihai Pitea — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Glyptothek_M%C3%BCnchen_%E2%80%93_18.04.2022_%E2%80%93_Augustus_Bevilacqua_(4).jpg — Image redimensionnée, sans recadrage",
+      "sha256": "78aa6f1e53a242cdd3fe0a0904a2b8131f4c7432dc61d615363de03419c0a0ab",
+      "pack": "lot-19-005.json"
+    },
+    {
       "fichier": "empreintes-digitales.webp",
       "titre": "Les empreintes digitales",
       "type": "photo",
@@ -3195,6 +3323,17 @@
       "credit": "Sujet : Image composite d’observation ESO : objet bleu 2M1207 et exoplanète rouge 2M1207 b, en bas à gauche ; couleurs de représentation. — ESO — CC BY 4.0 — https://creativecommons.org/licenses/by/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:2M1207b_-_First_image_of_an_exoplanet.jpg — Image redimensionnée, sans recadrage",
       "sha256": "37c9f52568aa74713fe6b9479b97171250545acd7d9af9ee50567a93932082ef",
       "pack": "lot-16-001.json"
+    },
+    {
+      "fichier": "explorations.webp",
+      "titre": "Explorations",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Doncker_sea_atlas_world_map.jpg",
+      "licence": "Public domain",
+      "auteur": "Cl.J. Visscher",
+      "credit": "Sujet : Mappemonde de l’atlas maritime de Hendrick Doncker, édition de 1659, conservée à la Bibliothèque nationale d’Australie : cartographie après les grandes explorations. — Cl.J. Visscher — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Doncker_sea_atlas_world_map.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "a90645b43092094a77a92d4f6bca221e2343cdadd5bef69a8a7b284ab4600a31",
+      "pack": "lot-19-001.json"
     },
     {
       "fichier": "felins.webp",
@@ -3365,6 +3504,17 @@
       "pack": "lot-18-009.json"
     },
     {
+      "fichier": "genocide-des-armeniens.webp",
+      "titre": "Le génocide des Arméniens",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Armenian_Genocide_Memorial_in_Der_Zor,_Syria.jpg",
+      "licence": "CC BY-SA 2.0",
+      "auteur": "Ashnag",
+      "credit": "Sujet : Photographie historique du mémorial du génocide arménien à Deir ez-Zor, Syrie. — Ashnag — CC BY-SA 2.0 — https://creativecommons.org/licenses/by-sa/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Armenian_Genocide_Memorial_in_Der_Zor,_Syria.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "6ae9ff2fe2134923a9658643f4bc30fee64f4f514027631fded7779f51957434",
+      "pack": "lot-19-003.json"
+    },
+    {
       "fichier": "georges-clemenceau.webp",
       "titre": "Georges Clemenceau",
       "type": "document",
@@ -3500,6 +3650,28 @@
       "pack": "lot-18-009.json"
     },
     {
+      "fichier": "guerre-des-gaules.webp",
+      "titre": "La guerre des Gaules",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Vercing%C3%A9torix_stat%C3%A8re_Gallica_avers.jpg",
+      "licence": "Public domain",
+      "auteur": "Auteur inconnu Unknown author",
+      "credit": "Sujet : Statère arverne au nom de Vercingétorix, vers 60 av. J.-C., collection de la BnF. Effigie stylisée, pas portrait certain. — Auteur inconnu Unknown author — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Vercing%C3%A9torix_stat%C3%A8re_Gallica_avers.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "572d1cdc7e9c0d4970b452eae95ca74c0bacbe0b1ec5aaec34d5a8f44623c6d4",
+      "pack": "lot-19-005.json"
+    },
+    {
+      "fichier": "guerre-froide.webp",
+      "titre": "Guerre froide",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Yalta_Conference_1945_Churchill,_Stalin,_Roosevelt.jpg",
+      "licence": "Public domain",
+      "auteur": "U.S. Army Signal Corps Collection",
+      "credit": "Sujet : Conférence de Yalta, février 1945 : photographie des dirigeants alliés avant la fin de la guerre, prélude à la réorganisation internationale. — U.S. Army Signal Corps Collection — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Yalta_Conference_1945_Churchill,_Stalin,_Roosevelt.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "44ef1b10cec072fc8ef9e95f71f4b7572c20f171dbf62e03b3a440fe8b700b92",
+      "pack": "lot-19-002.json"
+    },
+    {
       "fichier": "guerres-de-religion-et-l-edit-de-nantes.webp",
       "titre": "Les guerres de Religion et l’édit de Nantes",
       "type": "document",
@@ -3531,6 +3703,17 @@
       "credit": "Sujet : Portrait historique du baron Haussmann, document de la BnF. — Inconnu Unknown . Upload, stitch and restoration by Jebulon — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Haussmann_BNF_Gallica.jpg — Image redimensionnée, sans recadrage",
       "sha256": "c6e86ff9ed3c923d8f82e1c2ec59b8e5fbf3f49098f82fdccb946642c5c8d02d",
       "pack": "lot-18-006.json"
+    },
+    {
+      "fichier": "hebreux-et-le-judaisme.webp",
+      "titre": "Les Hébreux et le judaïsme",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Torah_and_jad.jpg",
+      "licence": "CC BY 2.5",
+      "auteur": "L’auteur n’a pas pu être identifié automatiquement. Il est supposé qu'il s'agit de : Merlin (étant donné la revendication de droit d’auteur).",
+      "credit": "Sujet : Rouleaux de la Torah et pointeur de lecture, exposés au musée de la Grande Synagogue de Włodawa (Pologne), exemple de tradition religieuse juive. — L’auteur n’a pas pu être identifié automatiquement. Il est supposé qu'il s'agit de : Merlin (étant donné la revendication de droit d’auteur). — CC BY 2.5 — https://creativecommons.org/licenses/by/2.5 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Torah_and_jad.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "5053f2250cf2501f1f2feb4aa9542da039e7cec4910dd41383fff5d9d8ba82a6",
+      "pack": "lot-19-002.json"
     },
     {
       "fichier": "helicoptere.webp",
@@ -3617,6 +3800,17 @@
       "licence": "CC BY-SA 4.0",
       "auteur": "Diego Delso",
       "credit": "Sujet photographié : Hippopotamus amphibius — Diego Delso — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Hipop%C3%B3tamos_(Hippopotamus_amphibius),_parque_nacional_de_Chobe,_Botsuana,_2018-07-28,_DD_81.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "hiroshima-et-la-bombe-atomique.webp",
+      "titre": "Hiroshima et la bombe atomique",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Gambaku_Dome_of_Hiroshima.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "SElefant",
+      "credit": "Sujet : Le dôme de Genbaku à Hiroshima, conservé en tant que mémorial pour la paix. — SElefant — CC BY-SA 3.0 — http://creativecommons.org/licenses/by-sa/3.0/ — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Gambaku_Dome_of_Hiroshima.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "9ac3c9e2d1ab66e5befa6e2fffd4baf3e57abcb1c797c374e53b50ee44cbabaf",
+      "pack": "lot-19-003.json"
     },
     {
       "fichier": "homme-de-neandertal.webp",
@@ -3779,6 +3973,17 @@
       "credit": "Sujet : Israël — La tour de l’horloge de Jaffa — vivali — CC BY 3.0 — https://creativecommons.org/licenses/by/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:%D0%A7%D0%B0%D1%81%D0%BE%D0%B2%D0%B0%D1%8F_%D0%B1%D0%B0%D1%88%D0%BD%D1%8F_%D1%81%D1%83%D0%BB%D1%82%D0%B0%D0%BD%D0%B0_%D0%90%D0%B1%D0%B4%D1%83%D0%BB_%D0%A5%D0%B0%D0%BC%D0%B8%D0%B4%D0%B0_II_-_panoramio.jpg — Image redimensionnée / recadrée",
       "sha256": "f38238c1e7f27eeed772aa0abd58ba56dd847603a30c4d6f9d7cd2ad5be4fa09",
       "pack": "lot-08-geo-032.json"
+    },
+    {
+      "fichier": "ive-republique-et-la-reconstruction.webp",
+      "titre": "La IVe République et la reconstruction",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Le_Havre_hiver_1944-1945.JPG",
+      "licence": "CC BY-SA 1.0",
+      "auteur": "My father",
+      "credit": "Sujet : Photographie du quartier Saint-Joseph du Havre en 1944–1945 : les destructions qui expliquent les besoins de reconstruction. — My father — CC BY-SA 1.0 — https://creativecommons.org/licenses/by-sa/1.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Le_Havre_hiver_1944-1945.JPG — Image redimensionnée, sans recadrage",
+      "sha256": "3642770d814d44d3decb384fbc7449e10d122c126bbcad8184b5de329b18ef96",
+      "pack": "lot-19-008.json"
     },
     {
       "fichier": "jacques-cartier-et-la-nouvelle-france.webp",
@@ -4244,6 +4449,17 @@
       "pack": "lot-08-geo-062.json"
     },
     {
+      "fichier": "mai-1968.webp",
+      "titre": "Mai 1968",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Mai_1968._Mai_68_d%C3%A9but_d%27une_lutte_prolong%C3%A9e,_Atelier_populaire_-_affiche_-_non_identifi%C3%A9_-_btv1b9018074c.jpg",
+      "licence": "Public domain",
+      "auteur": "",
+      "credit": "Sujet : Affiche historique de Mai 1968, conservée à la Bibliothèque nationale de France. — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Mai_1968._Mai_68_d%C3%A9but_d%27une_lutte_prolong%C3%A9e,_Atelier_populaire_-_affiche_-_non_identifi%C3%A9_-_btv1b9018074c.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "93fd2d74542bcab0d114b8ece79eb5be77da78ace94a6cc5e231798be190f0c1",
+      "pack": "lot-19-008.json"
+    },
+    {
       "fichier": "maiasaura.webp",
       "titre": "Le maiasaura",
       "type": "reconstitution",
@@ -4346,6 +4562,20 @@
       "pack": "lot-08-geo-020.json"
     },
     {
+      "fichier": "mayas.webp",
+      "titre": "Les Mayas",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:El_Castillo_Stitch_2008_Edit_1.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Fcb981",
+      "credit": "Sujet : Temple de Kukulcán, site maya de Chichén Itzá, Mexique. — Fcb981 — CC BY-SA 3.0 — http://creativecommons.org/licenses/by-sa/3.0/ — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:El_Castillo_Stitch_2008_Edit_1.jpg — Image redimensionnée, sans recadrage",
+      "alias": [
+        "1492-des-continents-deja-habites"
+      ],
+      "sha256": "ab6eb1bda64815e812287640245a6c03f59a6b862992df6fc7a2779e259e716e",
+      "pack": "lot-19-009.json"
+    },
+    {
       "fichier": "mazarin-et-la-fronde.webp",
       "titre": "Mazarin et la Fronde",
       "type": "document",
@@ -4406,7 +4636,10 @@
       "auteur": "Greudin",
       "credit": "Sujet : Abbaye cistercienne de Sénanque à Gordes, Vaucluse. — Greudin — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Abbaye-senanque-gordes-iso.jpg — Image redimensionnée, sans recadrage",
       "sha256": "673c004ca316df4b8948af05bd1d660168a56c85c97da51c0265d0f53a90c4b9",
-      "pack": "lot-18-005.json"
+      "pack": "lot-18-005.json",
+      "alias": [
+        "eglise-au-moyen-age"
+      ]
     },
     {
       "fichier": "moliere.webp",
@@ -4427,6 +4660,17 @@
       "credit": "Sujet : Monaco — Monaco vu depuis La Turbie — Tobi 87 — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Panorama_von_Monaco-La_Turbie.jpg — Image redimensionnée / recadrée",
       "sha256": "667afb652b816ee8640025ecea3ef029949f3d7364d7f356c9d4ad4cf8e35c97",
       "pack": "lot-08-geo-021.json"
+    },
+    {
+      "fichier": "monarchie.webp",
+      "titre": "Monarchie",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Crown_of_Louis_XV_(after_Claude_Ronde),_1722,_at_the_Louvre,_Paris.jpg",
+      "licence": "CC0",
+      "auteur": "Wilfredo Rodríguez (Wilfredor)",
+      "credit": "Sujet : Couronne de Louis XV, réalisée en 1722, exposée au Louvre : objet historique symbolisant le pouvoir royal. — Wilfredo Rodríguez (Wilfredor) — CC0 — http://creativecommons.org/publicdomain/zero/1.0/deed.en — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Crown_of_Louis_XV_(after_Claude_Ronde),_1722,_at_the_Louvre,_Paris.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "c36519f03e0d415721baa15ce31f1c21a1fb0adc8a63649709b8f4b6759d7428",
+      "pack": "lot-19-001.json"
     },
     {
       "fichier": "montenegro.webp",
@@ -4478,6 +4722,17 @@
       ]
     },
     {
+      "fichier": "mur-de-berlin.webp",
+      "titre": "Le mur de Berlin",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Berlinermauer.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Noir",
+      "credit": "Sujet : Photographie du mur de Berlin en 1986, par Thierry Noir. — Noir — CC BY-SA 3.0 — http://creativecommons.org/licenses/by-sa/3.0/ — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Berlinermauer.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "be1cefacc166ff9c77b963f69a53bfdc072aa4dd2038124dc4e13a6bb8ed0055",
+      "pack": "lot-19-003.json"
+    },
+    {
       "fichier": "naissance-de-l-ecriture-en-mesopotamie.webp",
       "titre": "La naissance de l’écriture en Mésopotamie",
       "type": "document",
@@ -4487,6 +4742,17 @@
       "credit": "Sujet : Tablette proto-cunéiforme de Jemdet Nasr, vers 3200–3000 av. J.-C., collection de l’Oriental Institute Museum. — Original: Daderot Derivative work : Zunkir — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Proto_cuneiform_tablet_OIM_A02516.jpg — Image redimensionnée, sans recadrage",
       "sha256": "532863d805412877d6c3e58f484b350b01b2a92d0637fe378b7c220b2d3a0349",
       "pack": "lot-18-008.json"
+    },
+    {
+      "fichier": "naissance-de-l-islam.webp",
+      "titre": "La naissance de l’islam",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Great_Mosque_of_Kairouan_Panorama_-_Grande_Mosqu%C3%A9e_de_Kairouan_Panorama.jpg",
+      "licence": "CC BY-SA 2.0",
+      "auteur": "MAREK SZAREJKO from CLONMEL, IRELAND - POLAND",
+      "credit": "Sujet : Grande Mosquée de Kairouan en Tunisie, fondée au VIIe siècle et largement reconstruite au IXe siècle : architecture historique du monde musulman. — MAREK SZAREJKO from CLONMEL, IRELAND - POLAND — CC BY-SA 2.0 — https://creativecommons.org/licenses/by-sa/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Great_Mosque_of_Kairouan_Panorama_-_Grande_Mosqu%C3%A9e_de_Kairouan_Panorama.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "65fe3e635cf264be2ef6501cc38a9ad5b241e7edce013440964870376270d3d5",
+      "pack": "lot-19-002.json"
     },
     {
       "fichier": "namibie.webp",
@@ -4539,6 +4805,17 @@
       "licence": "CC BY-SA 2.0",
       "auteur": "Kingkongphoto & www.celebrity-photos.com from Laurel",
       "credit": "Sujet : Nelson Mandela — Kingkongphoto & www.celebrity-photos.com from Laurel — CC BY-SA 2.0 — https://creativecommons.org/licenses/by-sa/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Nelson_Mandela_1994.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "neolithique-les-premiers-villages.webp",
+      "titre": "Le Néolithique : les premiers villages",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:%C3%87atalh%C3%B6y%C3%BCk,_7400_BC,_Konya,_Turkey_-_UNESCO_World_Heritage_Site,_08.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Murat Özsoy 1958",
+      "credit": "Sujet : Vestiges des habitations néolithiques de Çatalhöyük, Turquie, photographiés sur le site archéologique. — Murat Özsoy 1958 — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:%C3%87atalh%C3%B6y%C3%BCk,_7400_BC,_Konya,_Turkey_-_UNESCO_World_Heritage_Site,_08.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "2ffe58683c82111a81a77d94ba669ccf8f12cb221fbce1dacc036d69a6ec789a",
+      "pack": "lot-19-004.json"
     },
     {
       "fichier": "neptune.webp",
@@ -4603,6 +4880,17 @@
       "pack": "lot-05-nasa-terre-001.json"
     },
     {
+      "fichier": "odyssee-et-la-guerre-de-troie.webp",
+      "titre": "L’Odyssée et la guerre de Troie",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Walls_of_Troy_(2).jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "CherryX",
+      "credit": "Sujet : Vestiges des remparts de Troie, site archéologique de Hisarlık (Turquie) ; ils ne prouvent pas tous les événements racontés dans les épopées. — CherryX — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Walls_of_Troy_(2).jpg — Image redimensionnée, sans recadrage",
+      "sha256": "ff5b63b602385696709c081e48417fca656f176678784191e9646120083f8488",
+      "pack": "lot-19-006.json"
+    },
+    {
       "fichier": "olympe-de-gouges.webp",
       "titre": "Olympe de Gouges",
       "type": "document",
@@ -4652,6 +4940,17 @@
       "credit": "Sujet : Photographie d’une reproduction matérielle de la hache en cuivre d’Ötzi ; document de technologie ancienne, pas la hache originale. — Bullenwächter — CC BY 3.0 — https://creativecommons.org/licenses/by/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:ReconstructedOetziAxe.jpg — Image redimensionnée, sans recadrage",
       "sha256": "c05e1b85449030487ac439e332953be276f0c7afb6c2a6480d25e30a10aea3d1",
       "pack": "lot-18-009.json"
+    },
+    {
+      "fichier": "ou-vivaient-les-rois-de-france.webp",
+      "titre": "Où vivaient les rois de France",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Chambord_Castle_Northwest_facade.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Benh LIEU SONG",
+      "credit": "Sujet : Photographie de la façade du château royal de Chambord, construit à partir du règne de François Ier. — Benh LIEU SONG — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Chambord_Castle_Northwest_facade.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "0153105c7219bb8c309092361bd51ec5aa6e5c226fd057b26dff341de44b50aa",
+      "pack": "lot-19-009.json"
     },
     {
       "fichier": "ours-brun.webp",
@@ -4829,6 +5128,17 @@
       "credit": "Sujet : Philippe V le Long — Sacre de Philippe V, Grandes Chroniques de France (BnF) — Grandes Chroniques de France — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Sacre_Philippe5_France_01_(cropped).jpg — Image redimensionnée / recadrée",
       "sha256": "8b890433af74b18cc3e62e70796d3a5944ad27c3773b4737b455620bd84a99c7",
       "pack": "lot-10-004.json"
+    },
+    {
+      "fichier": "philosophes-des-lumieres.webp",
+      "titre": "Les philosophes des Lumières",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Atelier_de_Nicolas_de_Largilli%C3%A8re,_portrait_de_Voltaire,_d%C3%A9tail_(mus%C3%A9e_Carnavalet)_-002.jpg",
+      "licence": "Public domain",
+      "auteur": "Nicolas de Largillierre",
+      "credit": "Sujet : Portrait peint de Voltaire, atelier de Nicolas de Largillière, musée Carnavalet. Œuvre historique, pas photographie. — Nicolas de Largillierre — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Atelier_de_Nicolas_de_Largilli%C3%A8re,_portrait_de_Voltaire,_d%C3%A9tail_(mus%C3%A9e_Carnavalet)_-002.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "5c2b51b162a4edb3cb029246ca985713892fb8c1d999355164b456b80557eda2",
+      "pack": "lot-19-003.json"
     },
     {
       "fichier": "plantes-carnivores.webp",
@@ -5057,6 +5367,17 @@
       "credit": "Sujet photographié : Renard roux — ClaudiaTen — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Portrait_of_a_red_fox_in_Rautas_fj%C3%A4llurskog_(4%C3%973).jpg — Image redimensionnée / recadrée"
     },
     {
+      "fichier": "resistance-et-le-maquis.webp",
+      "titre": "La Résistance et le maquis",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Vassieux-en-Vercors_Memorial_de_la_Resistance_img_5626.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "David Monniaux",
+      "credit": "Sujet : Nécropole et mémorial de la Résistance à Vassieux-en-Vercors : lieu de mémoire des résistants. — David Monniaux — CC BY-SA 3.0 — http://creativecommons.org/licenses/by-sa/3.0/ — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Vassieux-en-Vercors_Memorial_de_la_Resistance_img_5626.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "99b9cb06f143bdafd4bd6fc5fb93bd94b0a14cbcbd941404b78f591b0c576351",
+      "pack": "lot-19-008.json"
+    },
+    {
       "fichier": "retour-vers-la-lune.webp",
       "titre": "Le retour vers la Lune",
       "type": "photo",
@@ -5069,6 +5390,17 @@
       "alias": [
         "distance-de-la-terre-a-la-lune"
       ]
+    },
+    {
+      "fichier": "revocation-de-l-edit-de-nantes.webp",
+      "titre": "La révocation de l’édit de Nantes",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:%C3%89dit_de_Fontainebleau._Page_1_-_Archives_Nationales_-_AE-II-887.jpg",
+      "licence": "Public domain",
+      "auteur": "",
+      "credit": "Sujet : Première page de l’édit de Fontainebleau de 1685, révoquant l’édit de Nantes, Archives nationales. — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:%C3%89dit_de_Fontainebleau._Page_1_-_Archives_Nationales_-_AE-II-887.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "12552b61c9196d573faa2ae706170f34108f69a186b1c3c04c7b5247d36321e0",
+      "pack": "lot-19-008.json"
     },
     {
       "fichier": "rhinoceros.webp",
@@ -5243,6 +5575,20 @@
       "credit": "Sujet : Brossage des dents — Personne se brossant les dents devant un miroir ; photographie documentaire — Bill Branson (Photographer) — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Woman_brushing_teeth.jpg — Image redimensionnée / recadrée",
       "sha256": "21a7b0295164a3c1eb44980cdc54972fb250552df47d40b914400fea6c66963f",
       "pack": "lot-13-003.json"
+    },
+    {
+      "fichier": "seconde-guerre-mondiale.webp",
+      "titre": "Seconde Guerre mondiale",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Crowds_of_French_patriots_line_the_Champs_Elysees-edit2.jpg",
+      "licence": "Public domain",
+      "auteur": "Jack Downey, U.S. Office of War Information",
+      "credit": "Sujet : Photographie d’époque de la foule célébrant la Libération de Paris sur les Champs-Élysées en août 1944, par Jack Downey (Office of War Information). — Jack Downey, U.S. Office of War Information — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Crowds_of_French_patriots_line_the_Champs_Elysees-edit2.jpg — Image redimensionnée, sans recadrage",
+      "alias": [
+        "debarquement-et-la-liberation"
+      ],
+      "sha256": "e8ed768f4412a6abe43a74adf0051a2a6bee66032fb61381c05399be8e907b9a",
+      "pack": "lot-19-002.json"
     },
     {
       "fichier": "sel.webp",
@@ -5527,6 +5873,17 @@
       "credit": "Sujet : Photographie historique de la signature du traité de Versailles dans la galerie des Glaces en 1919. — Helen Johns Kirtland (1890-1979) and Lucian Swift Kirtland (died 1965) — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Treaty_of_Versailles_Signing,_Hall_of_Mirrors.jpg — Image redimensionnée, sans recadrage",
       "sha256": "a5f3ace01611be2762c6a1986f65f7eaa68c13e1193510dee9b96fc9586c2187",
       "pack": "lot-18-006.json"
+    },
+    {
+      "fichier": "traite-et-l-esclavage.webp",
+      "titre": "La traite et l’esclavage",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:D%C3%A9cret_d%27abolition_de_l%27esclavage-Archives_nationales-BB-30-1125-A-296.jpg",
+      "licence": "Public domain",
+      "auteur": "",
+      "credit": "Sujet : Première page du décret français d’abolition définitive de l’esclavage en 1848, Archives nationales. — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:D%C3%A9cret_d%27abolition_de_l%27esclavage-Archives_nationales-BB-30-1125-A-296.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "af10a74f37347c74d10b5997fe853546ccbfe03be4eb78cbfd2b9bd2385bfa38",
+      "pack": "lot-19-003.json"
     },
     {
       "fichier": "triceratops.webp",
@@ -9455,6 +9812,17 @@
       "pack": "lot-08-geo-033.json"
     },
     {
+      "fichier": "ve-republique.webp",
+      "titre": "La Ve République",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Constitution_sceau.jpg",
+      "licence": "CC BY 1.0",
+      "auteur": "Original uploader was Erasoft24 at fr.wikipedia",
+      "credit": "Sujet : Photographie d’un exemplaire de la Constitution française de la Ve République, avec le sceau de la République. — Original uploader was Erasoft24 at fr.wikipedia — CC BY 1.0 — https://creativecommons.org/licenses/by/1.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Constitution_sceau.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "09497a27a903c648913ff2a65535825ac5ae36c0a1fc9df1fc5a41d3556520c4",
+      "pack": "lot-19-003.json"
+    },
+    {
       "fichier": "velociraptor.webp",
       "titre": "Le vélociraptor",
       "type": "reconstitution",
@@ -9561,6 +9929,39 @@
       "credit": "Sujet : Vincent van Gogh — Autoportrait au chapeau de paille, peinture. — Vincent van Gogh — CC0 — http://creativecommons.org/publicdomain/zero/1.0/deed.en — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Self-Portrait_with_a_Straw_Hat_(obverse-_The_Potato_Peeler)_MET_DT1502_cropped2.jpg — Image redimensionnée / recadrée"
     },
     {
+      "fichier": "vivre-a-la-cour-de-versailles.webp",
+      "titre": "Vivre à la cour de Versailles",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Chateau_Versailles_Galerie_des_Glaces.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Myrabella",
+      "credit": "Sujet : Photographie actuelle de la galerie des Glaces du château de Versailles. — Myrabella — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Chateau_Versailles_Galerie_des_Glaces.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "7bcafef4f5a06e5e069957821a99a05d18db485e06b3e5eda0a5c597240bb507",
+      "pack": "lot-19-007.json"
+    },
+    {
+      "fichier": "vivre-a-rome.webp",
+      "titre": "Vivre à Rome",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Pompeii_(4873744179).jpg",
+      "licence": "CC BY 2.0",
+      "auteur": "Glen Scarborough from The Central Coast, Australia",
+      "credit": "Sujet : Vestiges de Pompéi, exemple de ville romaine antique (et non de la ville de Rome elle-même). — Glen Scarborough from The Central Coast, Australia — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Pompeii_(4873744179).jpg — Image redimensionnée, sans recadrage",
+      "sha256": "695a123e8bef76799a4de4c7985f4457fd24bf79e8e8c482ebe9d8024a28a1c8",
+      "pack": "lot-19-005.json"
+    },
+    {
+      "fichier": "vivre-au-paleolithique.webp",
+      "titre": "Vivre au Paléolithique",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Nucleus_Brassempouy_Global_fond.jpg",
+      "licence": "CC BY 3.0",
+      "auteur": "Didier Descouens",
+      "credit": "Sujet : Nucléus de Brassempouy, support de débitage de pierre du Paléolithique : trois faces du même objet archéologique. — Didier Descouens — CC BY 3.0 — https://creativecommons.org/licenses/by/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Nucleus_Brassempouy_Global_fond.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "b46959bad7d3efe291f929752edd61617c183bcd2832594e227d450313735fda",
+      "pack": "lot-19-004.json"
+    },
+    {
       "fichier": "vivre-dans-la-station-spatiale.webp",
       "titre": "Vivre dans la Station spatiale",
       "type": "photo",
@@ -9611,7 +10012,10 @@
       "auteur": "Jebulon",
       "credit": "Sujet : Vestiges du village troglodytique médiéval de la Madeleine, en Dordogne. — Jebulon — CC0 — http://creativecommons.org/publicdomain/zero/1.0/deed.en — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:La_Madeleine_Dordogne_1.jpg — Image redimensionnée, sans recadrage",
       "sha256": "2be3209f9e39a25e45d439cfdc8db6e7545acc27f86abd5aadefaacff5ee97d3",
-      "pack": "lot-18-007.json"
+      "pack": "lot-18-007.json",
+      "alias": [
+        "vie-au-moyen-age"
+      ]
     },
     {
       "fichier": "xix-siecle-du-charbon-aux-chemins-de-fer.webp",

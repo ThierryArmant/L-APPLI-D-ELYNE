@@ -2770,5 +2770,266 @@
     "signatureSchema": "4cc248a2ffd41795a8943bf7caed5ccc2a225991c7d5fd91623061fcc7eb1476",
     "decision": "schéma pédagogique validé",
     "note": "Comparaison de l’étalement sur un support mouillable et d’une goutte sur un support ciré."
+  },
+  {
+    "theme": "Histoire",
+    "titre": "La République",
+    "niveau": "CM",
+    "signatureFiche": "4fa53c3473c8a799d5cd55e7dadd5de9aaeb7027f39c17bd0b3a8943573d901c",
+    "signatureSchema": "f3e28f931dfe4c6064d08db815e8c7ae4e089cce5ccd92d2e3d00d7d3e648134",
+    "decision": "schéma pédagogique validé",
+    "note": "Institutions et mandat des représentants ; exemple de République démocratique."
+  },
+  {
+    "theme": "Histoire",
+    "titre": "Guerres et Europe",
+    "niveau": "CM",
+    "signatureFiche": "e1ac733f054c099d1dca10af5312c804ba95a45912d7ed956be92f869e3b2f3c",
+    "signatureSchema": "a164ebeb58db1e12a381318c0c6658646b3198f6e00a0f6b23ffc76a9f83186e",
+    "decision": "schéma pédagogique validé",
+    "note": "Repères 1945, 1951, 1957 et 1993 ; espacement non proportionnel."
+  },
+  {
+    "theme": "Histoire",
+    "titre": "Révolution",
+    "niveau": "CM",
+    "signatureFiche": "e6d6ab444df1c9a9e2bcdb03b2f44960f52ceeb64e7b8cb3dbaf759384d674fa",
+    "signatureSchema": "8e4a160d422d73831324c1b688e5ad70272fdc180ef9c937121e19a51c9056a1",
+    "decision": "schéma pédagogique validé",
+    "note": "Transition du régime monarchique à la Première République, 1789–1792."
+  },
+  {
+    "theme": "Histoire",
+    "titre": "Préhistoire et premiers États",
+    "niveau": "6e",
+    "signatureFiche": "478df047ec5a91e8923eb19beb25c286350d5a93d5079e1ecd224d77f8978296",
+    "signatureSchema": "af0dfb9aa7e419424b45186ad06b49f125549e709cdc37d141bf5d6c5d19376d",
+    "decision": "schéma pédagogique validé",
+    "note": "Transformations de la sédentarisation et des premiers États, exemple non universel."
+  },
+  {
+    "theme": "Histoire",
+    "titre": "La France au XIXe siècle",
+    "niveau": "4e",
+    "signatureFiche": "095fd40f6f1200f9dedb1dee401181153057df4d9776ba38b802ff95c08f78af",
+    "signatureSchema": "431dac3d10b20012503541a0e39e4be07acc16ffe67255b95f91e27bd6ccc0fb",
+    "decision": "schéma pédagogique validé",
+    "note": "Régimes du XIXe siècle et instruction obligatoire de 1882."
+  },
+  {
+    "theme": "Histoire",
+    "titre": "Guerres mondiales et régimes totalitaires",
+    "niveau": "3e",
+    "signatureFiche": "f3b7ff75188d9331bd58dd4e5663c21e510bd80027d4b399366e28576e5e466c",
+    "signatureSchema": "e16af70677fd5b7909f1cddfa95c37758b880020d1ef8a0e5998249fbd48682b",
+    "decision": "schéma pédagogique validé",
+    "note": "Les deux guerres, le totalitarisme et la Shoah distingués sans image éprouvante."
+  },
+  {
+    "theme": "Histoire",
+    "titre": "Le monde depuis 1945",
+    "niveau": "3e",
+    "signatureFiche": "8f1fd00f6d6f8ef24dba100b59e7690f302fc86f8f8adcf612c9b99e53a45d72",
+    "signatureSchema": "265c428a0b62046c5a04af9070a2eef41523854f5ecebd33e6c0ec8379fc7cee",
+    "decision": "schéma pédagogique validé",
+    "note": "ONU, guerre froide, décolonisations et construction européenne : événements concomitants."
+  },
+  {
+    "theme": "Histoire",
+    "titre": "La République française depuis 1944",
+    "niveau": "3e",
+    "signatureFiche": "09f3405ad6b4e8493e3631a152854ad3df0bddfde6ed51967b61dcd2895a7bd5",
+    "signatureSchema": "7532d471542f8748ae6187cab048b1dcc56261daf4c57ad482ff1796a39dbfaf",
+    "decision": "schéma pédagogique validé",
+    "note": "Libération, droits électoraux des femmes et IVe/Ve Républiques."
+  },
+  {
+    "theme": "Histoire",
+    "titre": "Révolution française et République",
+    "niveau": "CM,6e",
+    "signatureFiche": "84424d57892feac64847cfaa13f9edab3644003eabc013c785df18fd44bd5445",
+    "signatureSchema": "bd2c02e7fa03ff68ce56ef7fb5562913cd825c3259fb9aa2fd521fa95475e97d",
+    "decision": "schéma pédagogique validé",
+    "note": "Chronologie constitutionnelle de la Révolution et de la Première République."
+  },
+  {
+    "theme": "Histoire",
+    "titre": "Dinosaures et préhistoire humaine",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "b6045c81500a1b17e4b013efabd401a6da5acd5a88fb4deb136699510bf16e80",
+    "signatureSchema": "5c1adcc1ab0283a3e8e5dfe757db40a7ec6168f9f9d969400c7ae695946d2d6f",
+    "decision": "schéma pédagogique validé",
+    "note": "Frise proportionnelle dinosaures non aviens et apparition tardive de Homo sapiens ; Ma."
+  },
+  {
+    "theme": "Histoire",
+    "titre": "Paléolithique et Néolithique",
+    "niveau": "CM,6e",
+    "signatureFiche": "60ff9d8003125ca33e7e0295448722b30757225a7a75760e03d35f451212a46b",
+    "signatureSchema": "a76d81f9a68a49acc96d35b173b021c67af2f3004e0260682f1218e6f4d64e7a",
+    "decision": "schéma pédagogique validé",
+    "note": "Comparaison des modes de vie, transitions non synchrones."
+  },
+  {
+    "theme": "Histoire",
+    "titre": "Les grandes périodes historiques",
+    "niveau": "CM,6e",
+    "signatureFiche": "b5614072c95c6ad37ea8906735915e1b55b7466250060c888ad9aa4289fb0b34",
+    "signatureSchema": "b74997faddfac9e7c9eeb5106b639275834da82861b47ae023007f998d1a7d7f",
+    "decision": "schéma pédagogique validé",
+    "note": "Cinq périodes historiques usuelles, limites conventionnelles et régionales."
+  },
+  {
+    "theme": "Histoire",
+    "titre": "Les étapes de la Révolution française",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "689359b2feec04885dd5bf07c59c1291a881111cfb14af4a177577ff9ac8eb62",
+    "signatureSchema": "4fa73b58d530d7befa82aba50f29496069d0fc6d6bf420ae754e521ebd672649",
+    "decision": "schéma pédagogique validé",
+    "note": "Six étapes de 1789 à 1799, repères non proportionnels."
+  },
+  {
+    "theme": "Histoire",
+    "titre": "Les régimes du XIXe siècle",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "e6a345244d0e4d50324859b6da7a5b202602f73f59d431bfdaf5ba949144f887",
+    "signatureSchema": "b9b616b4da6f84e407f0d72604db316266eb22c71f705a6bd2425ae4a7553994",
+    "decision": "schéma pédagogique validé",
+    "note": "Succession des régimes depuis 1815, avec les bornes principales."
+  },
+  {
+    "theme": "Histoire",
+    "titre": "La Préhistoire en bref",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "c038b4f732bfd0b9aac4dbe15254028674568d2359b14fee2caae254048992ad",
+    "signatureSchema": "7e4f4b5fd042a0bfb8bf0cabf74bb5e8e03e132be50ae497e8efa04f89189910",
+    "decision": "schéma pédagogique validé",
+    "note": "Modes de vie préhistoriques et limites variables de l’écriture/âges des métaux."
+  },
+  {
+    "theme": "Histoire",
+    "titre": "Les différents humains de la Préhistoire",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "e5af67020de018a240c62ed5304472df51719e4b749e83e4c2c72ae6c416f38a",
+    "signatureSchema": "7dbf3a450293addea489c9f82694c25dc9c5b0245d2f99eb5e12c23bc0e439ed",
+    "decision": "schéma pédagogique validé",
+    "note": "Datations approximatives et coexistence de plusieurs espèces ; pas de filiation linéaire."
+  },
+  {
+    "theme": "Histoire",
+    "titre": "Avant et après Jésus-Christ",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "7c22be3ae0107f2b583a058445697d348f88d0f5ba5e5ac57441bc0c12cb7a41",
+    "signatureSchema": "070f1117a156e5f9a96ba3e974e8e54d75413adb68f9bd341640885e0ad33a83",
+    "decision": "schéma pédagogique validé",
+    "note": "Passage sans année zéro ; sens opposés de numérotation."
+  },
+  {
+    "theme": "Histoire",
+    "titre": "Les cinq grandes périodes",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "7304c2da4f81f042858f6b935b48098495b90574d86004097eebdedac638a448",
+    "signatureSchema": "101d0c14302fb77c981dce3590d737a7dd489de63c170e634928f941b3fb6da6",
+    "decision": "schéma pédagogique validé",
+    "note": "Cinq périodes avec repères conventionnels de l’histoire de France."
+  },
+  {
+    "theme": "Histoire",
+    "titre": "Les grandes invasions et la fin de Rome",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "0b70558150ba620bcd6abd799123a637536f227574bab5ea2cefa265ed34b8d5",
+    "signatureSchema": "3ed184985a276c16103515c55bd8d2291e1e06e5cc292dbf824d488ef188adc3",
+    "decision": "schéma pédagogique validé",
+    "note": "Crises, installations de populations et fin de l’Empire occidental, Orient distingué."
+  },
+  {
+    "theme": "Histoire",
+    "titre": "Le Moyen Âge en bref",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "c690021ab2872f115879d0191a9c451897a220d287f5f7b562d607677c47b839",
+    "signatureSchema": "8fa96f071c52dd8c494d63b4adb595128c6b9fe9b8172813f1f8d459fb382115",
+    "decision": "schéma pédagogique validé",
+    "note": "Repères médiévaux occidentaux, Charlemagne et urbanisation."
+  },
+  {
+    "theme": "Histoire",
+    "titre": "Seigneurs, vassaux et fiefs",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "be2fab027fac6665510133182dcfbe6d180d5aef3369060a12ecdc3a1dc420bd",
+    "signatureSchema": "b6a18c2bcfad3c148e44d7bb8a50bd3e4ad7ef2c564a24d8a45917e5245aad61",
+    "decision": "schéma pédagogique validé",
+    "note": "Échange fief contre fidélité et services ; flèches dans les deux sens."
+  },
+  {
+    "theme": "Histoire",
+    "titre": "La société d’Ancien Régime",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "ba60007dde583934a48ae0f11d22249ce7bd866879588ce7ac51e1859e6769fb",
+    "signatureSchema": "2daa7ec51181715e370a7d514c547a7893d52112ef05864caec78ac0aa385eba",
+    "decision": "schéma pédagogique validé",
+    "note": "Trois ordres sociaux et inégalités des droits, sans fausse proportion."
+  },
+  {
+    "theme": "Histoire",
+    "titre": "Pourquoi la Révolution a éclaté",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "b2ddae54df9f04626d1ec06d4ac464c2e57137116d338fd7a2ad37b75d5e3718",
+    "signatureSchema": "b3af77d56cda084b3a7e8be18458e3142617b681997116ab886d8e9870fa58c5",
+    "decision": "schéma pédagogique validé",
+    "note": "Causes économiques, sociales et intellectuelles combinées."
+  },
+  {
+    "theme": "Histoire",
+    "titre": "Les cinq républiques",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "01bde8f23e083cce3ad94f289da0a0f5a4621d8cd1636fbc9ace23180f666367",
+    "signatureSchema": "03dcfe4488c79c99b6cf49e1a9f4fd48d142513d6c478c047be6d78a7f762fea",
+    "decision": "schéma pédagogique validé",
+    "note": "Cinq Républiques, bornes principales et interruptions."
+  },
+  {
+    "theme": "Histoire",
+    "titre": "Les dynasties des rois de France",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "299243a486a25b188f28d9e8ded84fe45b18128eabf2b4c431563bfa72a95a67",
+    "signatureSchema": "3a1b987bbb49e9fc7b8e4b901c05fc1fbc14f2db48110f2502f85a549037c14d",
+    "decision": "schéma pédagogique validé",
+    "note": "Dynasties royales : repères et interruption de 1815."
+  },
+  {
+    "theme": "Histoire",
+    "titre": "Ne plus confondre siècle et année",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "a40c4557741673fac3ea2f54be935f8de8ba6b2d10620d78f435266d1697ebc1",
+    "signatureSchema": "ca5bf035304755d1cc7592643af9fab74745268d17357015c21e4a87d09b7fbf",
+    "decision": "schéma pédagogique validé",
+    "note": "Intervalles des siècles et exemple 1515, traitement des années rondes."
+  },
+  {
+    "theme": "Histoire",
+    "titre": "Repères de la Révolution à 1914",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "23d1457b6bb4d3f39866240d6c427a7df72b66bdeedced977c5a6e16797199c5",
+    "signatureSchema": "21092fc55c0d155e6d0193923aa200cb90180f8cdc1a07e28492e1d1aa149f50",
+    "decision": "schéma pédagogique validé",
+    "note": "Huit dates de 1789 à 1914 ; lisibilité vérifiée après correction."
+  },
+  {
+    "theme": "Histoire",
+    "titre": "Repères du XXe siècle",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "c61a99227ddfb83b4ee7f76f7b67230b94952232ad768f9f175c888738ab4e9e",
+    "signatureSchema": "8fe1a3a6ab2d8bc85cb75320d5ebeec886214182fe874d429b69afef5e0aca54",
+    "decision": "schéma pédagogique validé",
+    "note": "Huit repères du XXe siècle ; lisibilité vérifiée après correction."
+  },
+  {
+    "theme": "Histoire",
+    "titre": "Les guerres mondiales en bref",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "1aed3c0ca0b48745e33b532cf2d054f5195999e24cc97cf2e9cc67f2e7277ab2",
+    "signatureSchema": "3035bd4ac412988f541b6aedc9ccf7949e9f982c7b18f9c64e06b12bc343458d",
+    "decision": "schéma pédagogique validé",
+    "note": "Dates des deux guerres mondiales et distinction de la Shoah."
   }
 ]
