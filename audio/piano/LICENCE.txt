@@ -1,0 +1,8 @@
+SONS DU PIANO DE LILO
+
+Enregistrements d'un vrai piano à queue Yamaha C5 : « Salamander Grand Piano V3 », par Alexander Holm.
+Licence Creative Commons Attribution 3.0 : https://creativecommons.org/licenses/by/3.0/
+Source : https://github.com/sfzinstruments/SalamanderGrandPiano
+
+Modifications pour Lilo : 21 notes sur 88, une seule nuance (couche 8 sur 16), passage en mono, notes raccourcies, niveaux ajustés, conversion en mp3.
+Fichiers pNN.mp3 : NN est le numéro MIDI de la note (60 = do du milieu). Les autres notes sont obtenues en décalant d'un demi-ton la plus proche.
