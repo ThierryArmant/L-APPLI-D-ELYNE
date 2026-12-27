@@ -8584,5 +8584,266 @@
     "signatureSchema": "a6d9975c410fedfedc4739d0d01cdb00563a293d46bfdaef788db3ac72f0980a",
     "decision": "schéma pédagogique validé",
     "note": "Tableau inédit de repères et exemples ciblés en latin, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Les étoiles filantes",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "817bc1313ff1ff477ec85f5fb0aa8793ed8f349df86873382bbed450871293ec",
+    "signatureSchema": "061731211561dbbca533d2560bdcc76539282486ff072998e274cdc6a7fd3356",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma explicatif original du phénomène ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Pourquoi les astronautes flottent",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "73e1a122206a01a43fe80fa9df36e4425cbec0701ee714fb5247ffa74403829e",
+    "signatureSchema": "12343476c79ee4445374c0871842dff14cfd1e465df255c8180ac8193943ae7b",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma explicatif original du phénomène ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Les extraterrestres",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "773c86adb5e6da3a72e3be4a2505ee7c0ada4be61567a650a09c0673a6686c0f",
+    "signatureSchema": "833dbbefd08ee486e7f3422606adb041aaf2bb2036cf7884a54752b4b4ebe919",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma explicatif original du phénomène ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Les tsunamis",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "8d662da643c9597346364f3f4851169a6d96ca75d2962920b4baa5a6fcd840b9",
+    "signatureSchema": "ec8754d2ad11ee48dd6aa37df9f2b6a3341c43c0e7c5eefc76d528a6fca74f70",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma explicatif original du phénomène ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Comment les poissons respirent",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "dfbcd3aa1efedec391faef72dfcb63147cd94a7748b52a45ea5dd2e2395b8254",
+    "signatureSchema": "a3ad04b459b8e46a445cfa2a5076cb1fd8ed4d99303f70dac07babd8634fd8bc",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma explicatif original du phénomène ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "L’œuf ou la poule",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "4a1c3de9afa1cc67c49940a8f61b5cc9bf10d566839f2697acd19a3e209a1f5a",
+    "signatureSchema": "a3e9c3656705147e448aaae579fdfe289a5474140e6d09e604c50651d054d683",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma explicatif original du phénomène ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Les abeilles et le miel",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "5c5eb0d5599d442efd6fb9b2409c6550cee7b02d58817e2afb6386d0ee7288a8",
+    "signatureSchema": "76af1479c80adef6a10325fb991e907d5a194d6dbdb3e1cfa99615fc374fb41c",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma explicatif original du phénomène ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "De la chenille au papillon",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "67cfa9855a90b6f3928045ea7bd09ea81a240556a376d291b910dcb08ed919a2",
+    "signatureSchema": "e1d46f5f0fc57e35a0cf0ce3a35cc80abd3c62dc31ebd1e6172835f7240a59f9",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma explicatif original du phénomène ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Vertébrés et invertébrés",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "658a775f0ebaead86c2fe808018aca58d7b50b2d07d6f1d7c050d7e4f182a810",
+    "signatureSchema": "f3a5e1e42b9887f7d8a16b157b12ff258a56697c988a2365013d8b60783cab48",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma explicatif original du phénomène ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "La montgolfière",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "4517249d78bbc8bd5783f5239d9608716b5dcdd65bbc5acfba4a45241a495253",
+    "signatureSchema": "550db566d82fb545b322d8b5a0620ecc0b5fa42fdd4a2cd62b64e97e01876016",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma explicatif original du phénomène ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "L’ordinateur",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "19b2c4507a3aabaa6709334f78af697f12c89daa2b6e9becb78208529b7892c7",
+    "signatureSchema": "f5729d5139ab9687ee99588263d5a72974bfa9a6f4fbd46c39490f0ca6845cc8",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma explicatif original du phénomène ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "L’intelligence artificielle",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "4d5f0e08a49723237b3388137e2185114ae5d988ee489a6e119a44ef362883c2",
+    "signatureSchema": "eb9d2bbc00894475f9235c8ff359d18b5b375aa0a06f3a1f3c409bebaea7750f",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma explicatif original du phénomène ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Le GPS",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "a330670d1709815cac40c7ea083943ef0a0f39d3829d15cae073b9605cbb09b4",
+    "signatureSchema": "dd0403eedb0e60559a3f06d397be1de58ac1efa2ec161a3288879daf1f7a3e5c",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma explicatif original du phénomène ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Le réfrigérateur",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "373dc7c4252969066a16bf4c15af8adfdee9713ac649e1d4b3e49cfe6dd3b89b",
+    "signatureSchema": "931bc2ddb27f654273a72e81d6d811ce60f43327d64b98b9f5a9ebe726cb2208",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma explicatif original du phénomène ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Les aimants",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "fb7fb7492471d27dbb17d55cb61ac66c32bedd1cdbbc7686a5039d8735230bce",
+    "signatureSchema": "2bdf0d4584d0e9ff3f55af3fede8d53bc22f074bccbde1253fdb69cb108140de",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma explicatif original du phénomène ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Le savon",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "59f36f4027918d4d7ad143474d6b204559cea1e152ec8f91583096eca8ef9299",
+    "signatureSchema": "3465fda35976e3b490c4fa2a999c51d27d5fd44ba3d97db008d84d68d05b0f1a",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma explicatif original du phénomène ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Le papier",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "1828f2b8c7cbb573b5fee754faae0d065b53026766591972a27de42ca7b95fae",
+    "signatureSchema": "06e1da29890784925c39c8dc3d6891c38c059c8ed59c9b3073c8b2abad08e777",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma explicatif original du phénomène ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Le recyclage",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "91a968f23692290d92736531aa94f4a567572c1a88ea04410b0d4a5704029351",
+    "signatureSchema": "446f3d92122d3404e775d2a49b8e9a89deb1f708382bf2794b879810457bccb0",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma explicatif original du phénomène ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "La vitesse de la lumière et du son",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "2a518477a235bc6d7ad20f855b8cae586cb77517157faf76fbb702f25ff99a7a",
+    "signatureSchema": "4cfbe24a3a634b6a8c74096d7a11e8170951fd16f849d2b8711d89afefa6550e",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma explicatif original du phénomène ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Les fuseaux horaires",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "e8544c18f7d2c2731fc9fdd787b7b7307a60006a9c81f8d485f2025c6709b7b3",
+    "signatureSchema": "6fc2f688300f0280e8bcf0c78be82eb641644f18576868b27eae7db03fc23e93",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma explicatif original du phénomène ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "La tomate est un fruit",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "8a435fc4f818106cc677f5402d2c7a5e0470e68a7e01382041cc40e4b00fd95d",
+    "signatureSchema": "556429e383ae0474efe9fc60eacdd2ea75ba398f1eedc6f9753b7eff50730e38",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma explicatif original du phénomène ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Pourquoi les feuilles tombent en automne",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "fd96222cc1bc892ff23ffd2f76a0f42e7801a286e4cd7f2299772d80afe47ada",
+    "signatureSchema": "d63b34f9f028bbd7694c79e024dfc6ea696cf63a613eb0c4d1d3ecf2859fbe35",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma explicatif original du phénomène ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "L’âge des arbres",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "95edb039222d4b7427d84ef7c735d4cbb2b069862b8356a433d33fa241d0ee65",
+    "signatureSchema": "5191ceb5196387db25e9454276b5bc5a4463ecd7bd0da055f47231bbfd43d9e2",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma explicatif original du phénomène ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "L’infini et les très grands nombres",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "ae868550b82e7de1e04ac96156ca233c9ee7a6661db7e5f4814f2ad496d2a273",
+    "signatureSchema": "6c56d8377594ab2934c5dd6499faa9f9735e6ee304dfc879548859743eb995cf",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma explicatif original du phénomène ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "La télévision et les écrans",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "0d3a45e7527eb6f650f86ef4035bf5fc19d27d557d9fa4e6584c2ad608fa0ae5",
+    "signatureSchema": "7949861a26e9749232db28953b4e57fc6f80ed597462f1753c5a8869b8706d55",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma explicatif original du phénomène ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Les piles et les batteries",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "daf06ade36f5b545fd4f3ae29d8702b0f412de9d9f083a505eda486c910f52f4",
+    "signatureSchema": "2ac84b5d65e89aed711f55b1b1e50bc8c82a71f367fcea37b74bd34888c26e1f",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma explicatif original du phénomène ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "L’eau du robinet",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "5670b6209cb1cf5e2c3e928c39b7bcde550d247672b143f78f17c6b9b6bcb1d9",
+    "signatureSchema": "ec89053a8907b01e8ca1686e7f5a48edd8e646bdc8317091597676e92b560636",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma explicatif original du phénomène ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Le plastique et la mer",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "6dfc6f769d5a0bbb4c6477b0aa11053d206b91c854aff07055cf73cb9b199fc5",
+    "signatureSchema": "df1d16930953ae750b4c68a70151139ba0bc6abeddbfc4af458e4577f9e4af29",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma explicatif original du phénomène ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Pourquoi on a deux yeux",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "92de6b5d93ca9690511a13ea09e04c2b074a9407e026c040c60371125b657e4a",
+    "signatureSchema": "c7d3a22c5d03d17e888a0aa43d1f39a37d06f320be377e6ed8bdefbc58b89d0b",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma explicatif original du phénomène ; rendu 480 × 300 vérifié."
   }
 ]
