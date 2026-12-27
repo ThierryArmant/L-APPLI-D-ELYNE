@@ -240,3 +240,10 @@ Contrôle : `node tests-sherpa/test-piano.cjs`. Rien n'a été essayé sur la ta
 - « Passage » : travailler quatre mesures (huit dans les longues pièces).
 - Le clavier glisse tout seul quand la suite sort des blocs affichés.
 - `liloPiano.ouvrir('dechiffre')` : quatre mesures surprise, sans aide.
+
+## Lot V26 : mon livre de piano, travail guidé, deux mains (27 décembre)
+
+- **Mon livre de piano** (`liloPiano.ouvrir('livre')`, `'livre:0'` à `'livre:12'`) : 13 séances qui suivent les notions d'une méthode de 3e année. Seules les notions sont reprises ; aucun morceau, texte ni enregistrement du livre n'est copié.
+- **Travail guidé** : dans les morceaux à deux mains, quatre mesures à la fois, main droite, puis gauche, puis les deux. La reprise se fait au passage où l'on s'est arrêté.
+- **Mes deux mains** (`liloPiano.ouvrir('mains')`) : frapper deux rythmes ensemble sur deux grandes zones. Un retard constant (écran, haut-parleur) est retiré avant de juger.
+- Le déchiffrage alterne main droite et main gauche.
