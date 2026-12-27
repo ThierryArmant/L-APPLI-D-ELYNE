@@ -68,12 +68,6 @@
    "legende_affichee": "Il culmine à 1 465 mètres, en Auvergne. Sa dernière éruption remonte à environ 11 000 ans."
   },
   {
-   "sujet": "La montagne Pelée",
-   "fichier": "livret-volcans-montagne-pelee.webp",
-   "recherche": "Montagne Pelée Martinique Saint-Pierre",
-   "legende_affichee": "Le 8 mai 1902, elle détruit Saint-Pierre, en Martinique, en quelques minutes. Environ 28 000 personnes meurent."
-  },
-  {
    "sujet": "La Soufrière",
    "fichier": "livret-volcans-soufriere.webp",
    "recherche": "La Soufrière Guadeloupe volcano",
@@ -104,12 +98,6 @@
    "legende_affichee": "Plus haut sommet du Japon, avec 3 776 mètres, il est sacré. Sa dernière éruption date de 1707."
   },
   {
-   "sujet": "Le Kilimandjaro",
-   "fichier": "livret-volcans-kilimandjaro.webp",
-   "recherche": "Kilimanjaro",
-   "legende_affichee": "Ce géant de Tanzanie est le plus haut sommet d’Afrique, à 5 895 mètres. Ses glaciers fondent rapidement."
-  },
-  {
    "sujet": "Le Krakatoa",
    "fichier": "livret-volcans-krakatoa.webp",
    "recherche": "Anak Krakatau",
@@ -120,12 +108,6 @@
    "fichier": "livret-volcans-saint-helens.webp",
    "recherche": "Mount St. Helens crater",
    "legende_affichee": "Le 18 mai 1980, aux États-Unis, tout un flanc de la montagne s’effondre. Le volcan perd environ 400 mètres de hauteur."
-  },
-  {
-   "sujet": "Les geysers",
-   "fichier": "livret-volcans-geyser.webp",
-   "recherche": "Old Faithful geyser",
-   "legende_affichee": "L’eau chauffée sous terre jaillit d’un coup. À Yellowstone, Old Faithful le fait environ toutes les heures et demie."
   },
   {
    "sujet": "Une île qui naît",

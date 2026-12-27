@@ -2,22 +2,10 @@
  "consigne": "Vraies photos libres (objets de musée, monuments, œuvres anciennes). Vignette affichée en carré : centrer le sujet, sans couper la tête ni le sommet. Vérifier que l'image montre bien ce que dit la légende, musée compris ; sinon, le signaler. Aucune image générée, aucun visage de momie à découvert. Une reconstruction d'archéologues (maison, fortification) doit être signalée dans le crédit.",
  "images": [
   {
-   "sujet": "La louve",
-   "fichier": "livret-rome-louve.webp",
-   "recherche": "Capitoline Wolf",
-   "legende_affichee": "Selon la légende, elle a nourri les jumeaux Romulus et Remus. Romulus aurait fondé Rome en 753 avant Jésus-Christ. Les enfants de cette statue ont été ajoutés bien plus tard."
-  },
-  {
    "sujet": "Le Forum",
    "fichier": "livret-rome-forum.webp",
    "recherche": "Roman Forum panorama",
    "legende_affichee": "C’était la grande place de Rome. On y trouvait des temples, des tribunaux, des marchés et le Sénat."
-  },
-  {
-   "sujet": "Auguste",
-   "fichier": "livret-rome-auguste.webp",
-   "recherche": "Augustus of Prima Porta",
-   "legende_affichee": "Petit-neveu de César, il devient le premier empereur en 27 avant Jésus-Christ. Il apporte une longue période de paix à l’intérieur de l’Empire."
   },
   {
    "sujet": "SPQR",
@@ -42,12 +30,6 @@
    "fichier": "livret-rome-mur-d-hadrien.webp",
    "recherche": "Hadrian's Wall",
    "legende_affichee": "Long d’environ 117 kilomètres, il marquait la frontière nord, dans l’actuelle Angleterre. Des forts et des tours le surveillaient."
-  },
-  {
-   "sujet": "Le pont du Gard",
-   "fichier": "livret-rome-pont-du-gard.webp",
-   "recherche": "Pont du Gard",
-   "legende_affichee": "Haut d’environ 49 mètres, ce pont portait un aqueduc de 50 kilomètres jusqu’à Nîmes. L’eau coulait tout en haut."
   },
   {
    "sujet": "Le Panthéon",

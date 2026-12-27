@@ -6377,11 +6377,17 @@ Tolbiac|Selon l’évêque Grégoire de Tours, il promet de devenir chrétien s�
 Le baptême|L’évêque Remi le baptise à Reims, vers l’an 500. Plus tard, presque tous les rois de France s’y feront sacrer.
 Paris|Il en fait sa capitale. À sa mort, en 511, ses fils partagent le royaume.
 # La naissance de l’islam
-Mahomet|Né à La Mecque vers 570, il est pour les musulmans le prophète qui a reçu la parole de Dieu.
-L’Hégire|En 622, il part à Médine. Cette année est le début du calendrier musulman.
-Le Coran|C’est le livre sacré des musulmans, écrit en arabe.
-Les cinq piliers|La profession de foi, la prière, l’aumône, le jeûne du ramadan et le pèlerinage à La Mecque.
-Des villes de savoir|Bagdad, Damas et Cordoue deviennent de grands centres de science, de médecine et de mathématiques.
+L’Arabie avant l’islam|C’est un pays de déserts, d’oasis et de caravanes. La plupart des habitants croient en plusieurs dieux, mais des juifs et des chrétiens y vivent aussi.
+Mahomet|Né à La Mecque vers 570, il est marchand. Vers 610, selon la tradition musulmane, il reçoit la parole de Dieu. Les musulmans voient en lui le dernier des prophètes.
+L’Hégire|Rejeté par une partie des habitants, il part à Médine en 622. Cette année est le début du calendrier musulman.
+Les sources|On connaît sa vie surtout par des textes de croyants, écrits longtemps après. L’historien les compare aux objets, aux inscriptions et aux récits d’autres peuples.
+Le Coran|C’est le livre sacré des musulmans, écrit en arabe. Il parle aussi d’Abraham, de Moïse et de Jésus, que l’islam reconnaît comme prophètes.
+Les cinq piliers|La profession de foi, la prière, l’aumône, le jeûne du ramadan et le pèlerinage à La Mecque pour ceux qui le peuvent.
+Des conquêtes rapides|Mahomet meurt en 632. En un siècle environ, ses successeurs, les califes, dominent un empire qui va de l’Espagne aux portes de l’Inde.
+Sunnites et chiites|Les musulmans se divisent sur une question : qui doit diriger après Mahomet ? Cette séparation existe toujours.
+Vivre ensemble|Juifs et chrétiens peuvent garder leur religion, mais ils paient un impôt particulier et n’ont pas les mêmes droits. Selon les lieux et les époques, la vie commune est paisible ou difficile.
+Des villes de savoir|Damas, Bagdad et Cordoue deviennent de grandes capitales. On y traduit les savants grecs, et on fait avancer les mathématiques, l’astronomie et la médecine.
+Aujourd’hui|L’islam est la deuxième religion du monde par le nombre de croyants. La plupart ne vivent pas dans les pays arabes, mais surtout en Asie.
 # La peste noire
 Son arrivée|Elle atteint Marseille à la fin de 1347, avec des bateaux de commerce.
 La maladie|Une bactérie la transmet, surtout par les puces. À l’époque, on n’en connaît pas la cause.
@@ -6437,11 +6443,18 @@ Montesquieu|Il veut séparer les pouvoirs : celui qui fait la loi ne doit pas au
 Rousseau|Il pense que le pouvoir doit venir du peuple.
 L’Encyclopédie|Diderot et d’Alembert la dirigent. Publiée à partir de 1751, elle réunit les savoirs et les métiers de l’époque.
 # La traite et l’esclavage
-Un commerce d’êtres humains|Du 16e au 19e siècle, des Européens déportent plus de 12 millions d’Africains vers l’Amérique.
-La traversée|Enchaînés et entassés dans les cales, beaucoup meurent en mer.
-Le travail forcé|Dans les plantations, ils produisent du sucre, du coton et du café. La loi les considère comme des biens.
-Résister|Révoltes, fuites, chants, langues gardées en secret : les esclaves n’ont jamais accepté leur sort.
-L’abolition|La France l’abolit en 1794, Napoléon le rétablit en 1802, et Victor Schœlcher obtient l’abolition définitive le 27 avril 1848.
+Très ancien|L’esclavage a existé dans beaucoup de sociétés, comme en Grèce et à Rome. Un esclave appartient à un maître et n’est pas libre de sa vie.
+Plusieurs traites|Il y a eu des traites à l’intérieur de l’Afrique, vers l’Afrique du Nord et l’Orient, et à travers l’océan Atlantique. Chacune a fait des millions de victimes.
+La traite atlantique|Du 16e au 19e siècle, des Européens embarquent de force environ 12,5 millions d’Africains vers l’Amérique. Des marchands et des chefs africains leur vendent des captifs.
+Le trajet des navires|Des ports comme Nantes, Bordeaux, La Rochelle ou Liverpool s’enrichissent. Les bateaux emportent des marchandises, puis des captifs, et reviennent avec du sucre, du café ou du coton.
+La traversée|Elle dure souvent plus d’un mois. Enchaînés et entassés, plus d’un million et demi de captifs meurent en mer.
+Le Code noir|Ce texte royal de 1685 fixe les règles dans les colonies françaises. Il traite les esclaves comme des biens que l’on peut acheter et vendre.
+La plantation|On y travaille du lever au coucher du soleil, sous la menace de punitions. Des familles sont séparées. Pour justifier cela, on répand des idées racistes.
+Résister|Certains s’enfuient : on les appelle les marrons. D’autres se révoltent, ou gardent en secret leurs langues, leurs chants et leurs croyances.
+Haïti|En 1791, les esclaves de Saint-Domingue se soulèvent. L’île devient indépendante en 1804, sous le nom d’Haïti.
+Les abolitions|La France abolit l’esclavage en 1794, le rétablit en 1802, puis l’abolit pour toujours le 27 avril 1848, avec Victor Schœlcher. Les anciens maîtres sont indemnisés, pas les anciens esclaves.
+Se souvenir|Depuis 2001, une loi française, dite loi Taubira, reconnaît la traite et l’esclavage comme des crimes contre l’humanité. Le 10 mai est une journée nationale de mémoire.
+Et aujourd’hui ?|L’esclavage est interdit partout, mais des millions de personnes sont encore forcées de travailler. Des associations se battent pour les libérer.
 # Toussaint Louverture
 Né esclave|Il naît à Saint-Domingue, l’actuelle Haïti, vers 1743, puis devient libre.
 Un chef militaire|Il rejoint la révolte des esclaves de 1791 et bat des armées espagnoles et britanniques.
@@ -6587,6 +6600,20 @@ La liste|La pyramide de Khéops, les jardins de Babylone, la statue de Zeus, le 
 Une seule debout|Il ne reste que la pyramide de Khéops, qui est aussi la plus ancienne.
 Un mystère|On n’a jamais trouvé de trace sûre des jardins suspendus de Babylone.
 Des mots restés|Le mot « phare » vient de l’île de Pharos, et « mausolée » du roi Mausole.
+# La colonisation
+De quoi parle-t-on ?|Coloniser, c’est prendre le contrôle d’un territoire et de ses habitants, pour en tirer des richesses et du pouvoir.
+Un premier temps|À partir du 16e siècle, l’Espagne, le Portugal, la France, l’Angleterre et les Pays-Bas s’installent surtout en Amérique. Les peuples amérindiens sont décimés par les maladies et les violences.
+Un second temps|Au 19e siècle, l’Europe industrielle conquiert presque toute l’Afrique et une grande partie de l’Asie. La France commence par l’Algérie, en 1830.
+Pourquoi ?|Pour des matières premières, des ports, de nouveaux clients et du prestige. Beaucoup prétendent aussi « civiliser » d’autres peuples, une idée raciste qui les juge inférieurs.
+La conférence de Berlin|En 1884 et 1885, des pays européens fixent les règles du partage de l’Afrique. Aucun représentant africain n’est invité à décider.
+En 1914|Le Royaume-Uni a le plus grand empire colonial, et la France le deuxième.
+La vie des colonisés|Dans une grande partie de l’empire français, le régime de l’indigénat permet de punir sans procès. Les habitants ont peu de droits, et beaucoup subissent le travail forcé.
+Le Congo|Le roi des Belges Léopold II en fait sa propriété en 1885. La récolte forcée du caoutchouc et les violences y causent un très grand nombre de morts.
+Routes, écoles, hôpitaux|On en construit, mais surtout pour les besoins des colons et du commerce. Peu d’enfants colonisés vont à l’école.
+Résister|Abd el-Kader en Algérie, Samory Touré en Afrique de l’Ouest et bien d’autres combattent la conquête. Plus tard, des partis et des syndicats réclament l’égalité, puis l’indépendance.
+Des critiques en Europe|En 1885, Clemenceau s’oppose à Jules Ferry et refuse l’idée de « races inférieures ». Au 20e siècle, des écrivains comme Aimé Césaire dénoncent le colonialisme.
+Les indépendances|Après 1945, les colonies deviennent libres, parfois par la négociation, parfois par la guerre, comme en Indochine et en Algérie.
+Un héritage discuté|Frontières, langues, inégalités, œuvres d’art emportées : la colonisation a laissé des traces que les pays étudient et discutent encore.
 # Lucy l’australopithèque
 La découverte|Donald Johanson et son équipe la trouvent en Éthiopie le 24 novembre 1974. Le Français Yves Coppens faisait partie de l’expédition.
 Son prénom|Il vient d’une chanson des Beatles que l’équipe écoutait au campement.
@@ -7085,6 +7112,43 @@ const liloLivret=(()=>{
  const TH={};
  // Une ligne « ! » par livret (titre, couleur, fiches reliées), « @ » par partie, puis titre|nom du fichier|légende|photo déjà présente dans l'album.
  {let id='',g='';for(const l of `
+!prehistoire|La Préhistoire|#8a5a2b|La Préhistoire en bref;Vivre au Paléolithique;Lascaux, Chauvet et l’art des cavernes;Le Néolithique : les premiers villages;Menhirs et dolmens;Lucy l’australopithèque;L’homme de Néandertal;Homo sapiens et Cro-Magnon;Toumaï, Orrorin et les premiers ancêtres;Homo habilis;Ötzi et les âges des métaux;Les différents humains de la Préhistoire
+@Nos lointains parents
+Toumaï|toumai|Découvert au Tchad en 2001, ce crâne a environ 7 millions d’années. C’est peut-être l’un des plus anciens représentants de notre lignée. Les spécialistes en discutent encore.|cmp-toumai
+Lucy|lucy|Elle vivait en Éthiopie il y a environ 3,2 millions d’années. Elle mesurait à peu près 1,10 mètre, marchait debout et grimpait aux arbres.|lucy-l-australopitheque
+Homo habilis|habilis|Son nom veut dire « homme habile ». Il vivait en Afrique il y a environ 2 millions d’années et taillait des outils simples.|homo-habilis
+L’homme de Néandertal|neandertal|Ce crâne a été trouvé en Corrèze en 1908. Néandertal enterrait certains de ses morts et supportait bien le froid.|homme-de-neandertal
+Homo sapiens|sapiens|C’est nous ! Ce crâne vient de l’abri de Cro-Magnon, en Dordogne, découvert en 1868. Les plus anciens fossiles de notre espèce ont environ 300 000 ans.|homo-sapiens-et-cro-magnon
+L’homme de Florès|flores|Sur une île d’Indonésie vivait un humain d’environ un mètre de haut. On l’a surnommé le « hobbit ».|cmp-homme-de-flores
+@Les outils
+Le biface|biface|Taillé sur ses deux faces, il servait à couper, racler et percer. Les humains en ont fabriqué pendant plus d’un million d’années.
+La pierre à éclats|nucleus|On frappe un bloc de silex, le nucléus, pour en détacher des lames. Celui-ci vient de Brassempouy, dans les Landes.|vivre-au-paleolithique
+Le feu|feu|On l’allumait en frottant du bois, ou en frappant un silex contre une pierre de fer. Il chauffe, éclaire, cuit et rassemble.
+L’aiguille à chas|aiguille|Fine et percée d’un trou, elle est en os ou en ivoire. On cousait des peaux avec des tendons d’animaux.
+Le propulseur|propulseur|Ce bâton à crochet allonge le bras et lance la sagaie plus loin et plus fort. Certains sont sculptés d’animaux.
+Le harpon|harpon|Taillé dans un bois de renne, il porte des pointes qui retiennent le poisson.
+@L’art
+Lascaux|lascaux|Taureaux, chevaux et cerfs ont été peints il y a environ 20 000 ans, en Dordogne. Des adolescents ont découvert la grotte en 1940. Ici, c’est une copie.|cmp-lascaux
+La grotte Chauvet|chauvet|En Ardèche, ces lions ont environ 36 000 ans. La grotte est fermée pour la protéger : on visite une copie. Cette image vient de la copie.|prehistoire-peindre-une-grotte
+La grotte Cosquer|cosquer|Près de Marseille, son entrée se trouve à 37 mètres sous la mer. À l’époque, le rivage était à plusieurs kilomètres. On y voit même des pingouins.
+La main négative|main|L’artiste pose sa main sur la roche et souffle de la peinture autour. C’est comme une signature vieille de milliers d’années.
+La Dame de Brassempouy|dame|Ce visage d’ivoire tient dans la main : il mesure moins de 4 centimètres. Il a environ 25 000 ans. Musée de Saint-Germain-en-Laye.
+La flûte|flute|Taillée dans un os de vautour, elle a environ 40 000 ans. On faisait donc déjà de la musique !
+@Les animaux du froid
+Le mammouth|mammouth|De longs poils et une épaisse graisse le protégeaient du froid. Les humains utilisaient sa viande, sa peau, ses os et son ivoire.|mammouths-et-l-age-de-glace
+Le rhinocéros laineux|rhinoceros|Il portait une épaisse fourrure et une grande corne. Les artistes de Chauvet l’ont dessiné de nombreuses fois.
+L’ours des cavernes|ours|Plus gros que l’ours brun, il mangeait surtout des plantes. Il passait l’hiver dans les grottes, où l’on trouve ses os et ses griffures.
+@Les premiers villages
+Çatalhöyük|catalhoyuk|Dans ce grand village de Turquie, vieux d’environ 9 000 ans, on entrait dans les maisons par le toit.|neolithique-les-premiers-villages
+La hache polie|hache-polie|On frottait la pierre pendant des heures pour la rendre lisse et solide. Elle servait à couper les arbres et à ouvrir des champs.
+La meule|meule|En écrasant le blé entre deux pierres, on obtenait de la farine. C’était un travail long et fatigant.
+La poterie|poterie|Grâce à l’argile cuite, on pouvait garder le grain, porter l’eau et faire mijoter les repas.
+Les menhirs de Carnac|carnac|Environ 3 000 pierres dressées sont alignées en Bretagne. Personne ne sait exactement pourquoi.|menhirs-et-dolmens
+Le dolmen|dolmen|Ces grandes dalles formaient une tombe pour plusieurs personnes. Souvent, une colline de terre ou de pierres les recouvrait.
+Stonehenge|stonehenge|En Angleterre, ce cercle de pierres est aligné sur le lever du Soleil au début de l’été. Certaines pierres viennent de plus de 200 kilomètres.
+@Vers l’Histoire
+La hache d’Ötzi|otzi|Ötzi vivait dans les Alpes il y a environ 5 300 ans. On l’a retrouvé dans la glace en 1991, avec une hache en cuivre. Ici, c’est une copie.|otzi-et-les-ages-des-metaux
+La première écriture|ecriture|En Mésopotamie, vers 3300 avant Jésus-Christ, on dessine des signes dans l’argile pour compter les biens. La Préhistoire se termine.|naissance-de-l-ecriture-en-mesopotamie
 !egypte|L’Égypte des pharaons|#1f6f9c|L’Égypte des pharaons;Toutânkhamon;Les pyramides d’Égypte;Cléopâtre;Champollion et les hiéroglyphes
 @Écrire
 Les hiéroglyphes|hieroglyphes|Cette écriture compte plusieurs centaines de signes, puis des milliers à la fin. Certains notent un son, d’autres une idée. On les lit en allant vers le visage des animaux et des personnages.
@@ -7092,6 +7156,7 @@ Le scribe accroupi|scribe-accroupi|Cette statue de calcaire peint a plus de 4 30
 Le papyrus|papyrus|On coupait la tige de cette plante du Nil en fines bandes, croisées puis pressées. On obtenait une feuille solide, que l’on enroulait. Notre mot « papier » vient de là.
 La pierre de Rosette|pierre-de-rosette|Trouvée en 1799, elle porte le même texte en hiéroglyphes, en démotique et en grec. Elle a aidé Champollion à déchiffrer les hiéroglyphes en 1822. British Museum, Londres.
 @Les pharaons
+Khéops|kheops|Il a fait construire la plus grande des pyramides. Pourtant, cette statuette d’ivoire, haute de quelques centimètres, est son seul portrait complet connu. Musée du Caire.|egypte-des-pharaons
 La palette de Narmer|palette-de-narmer|Cette pierre sculptée a environ 5 000 ans. On y voit le roi Narmer avec les couronnes du Sud et du Nord : il aurait réuni les deux pays. Musée égyptien du Caire.
 Khéphren|khephren|Le faucon Horus protège la tête du roi avec ses ailes. Khéphren a fait bâtir la deuxième pyramide de Gizeh, vers 2500 avant Jésus-Christ. Musée égyptien du Caire.
 Hatchepsout|hatchepsout|Cette reine s’est fait couronner pharaon et a régné une vingtaine d’années. On la représente souvent avec la fausse barbe des rois. Son successeur a fait effacer beaucoup de ses images.
@@ -7137,7 +7202,7 @@ Le torque|torque|Ce collier rigide, en or ou en bronze, montrait le rang de celu
 Le casque d’Agris|casque-d-agris|Couvert d’or et décoré de corail, il a plus de 2 300 ans. On l’a découvert dans une grotte de Charente en 1981. Musée d’Angoulême.
 La fibule|fibule|Cette sorte d’épingle de sûreté fermait les manteaux et les tuniques. Les archéologues s’en servent pour dater un site, car sa forme change avec la mode.
 Le tonneau|tonneau|Plus solide qu’une amphore et facile à rouler, il a peu à peu été adopté par les Romains. On le voit sur des sculptures de l’époque gallo-romaine.
-Les monnaies|monnaies|Beaucoup de peuples gaulois frappaient leurs propres pièces. Sur celles des Parisii, en or, on voit un visage et un cheval très stylisés.
+Les monnaies|monnaies|Beaucoup de peuples gaulois frappaient leurs propres pièces. Celle-ci vient d’Auvergne. Les personnages et les chevaux y sont souvent dessinés de façon étonnante.|gaulois
 Le vase de Vix|vase-de-vix|Ce vase de bronze mesure 1,64 mètre et pouvait contenir 1 100 litres. Fabriqué par des Grecs, il était dans la tombe d’une grande dame, en Bourgogne.
 @Vivre en Gaule
 La maison gauloise|maison|Murs de bois et de terre, toit de paille : elle était souvent rectangulaire. Une ferme réunissait la maison, les greniers et les enclos.
@@ -7157,15 +7222,15 @@ Alésia|alesia|César encercle la ville avec deux lignes de fossés, de tours et
 La statue d’Alise|statue-alise|Napoléon III la fait dresser en 1865. Ses longues moustaches et sa cuirasse montrent surtout l’image que le 19e siècle avait des Gaulois.
 @Devenir gallo-romain
 La Maison carrée|maison-carree|Ce temple de Nîmes, très bien conservé, a environ 2 000 ans. Il était dédié à deux petits-fils de l’empereur Auguste, qu’il avait adoptés.
-Le théâtre d’Orange|theatre-orange|Son mur de scène, haut de 37 mètres, est l’un des mieux conservés du monde romain. On y donne encore des opéras.
+Le théâtre d’Orange|theatre-orange|Son mur de scène, haut de 37 mètres, est l’un des mieux conservés du monde romain. On y donne encore des opéras.|i-siecle-orange-une-ville-romaine
 Le pilier des Nautes|pilier-des-nautes|Des bateliers de Lutèce l’offrent à Jupiter. Dieux romains et gaulois y sont côte à côte. On l’a trouvé sous Notre-Dame de Paris en 1711.
 La moissonneuse|moissonneuse|Poussée par un animal, cette caisse à dents arrachait les épis. Les Gallo-Romains du Nord l’utilisaient déjà, bien avant nos machines.
 !rome|La Rome antique|#a63d2f|Vivre à Rome;La fondation de Rome;L’Empire romain et ses empereurs;Les gladiateurs;Le Colisée de Rome;Jules César;Pompéi;Les aqueducs romains;Le pont du Gard et le Colisée
 @Naissance et pouvoir
-La louve|louve|Selon la légende, elle a nourri les jumeaux Romulus et Remus. Romulus aurait fondé Rome en 753 avant Jésus-Christ. Les enfants de cette statue ont été ajoutés bien plus tard.
+La louve|louve|Selon la légende, elle a nourri les jumeaux Romulus et Remus. Romulus aurait fondé Rome en 753 avant Jésus-Christ. Les enfants de cette statue ont été ajoutés bien plus tard.|fondation-de-rome
 Le Forum|forum|C’était la grande place de Rome. On y trouvait des temples, des tribunaux, des marchés et le Sénat.
 Jules César|jules-cesar|Général et homme politique, il devient dictateur à vie. Des sénateurs l’assassinent le 15 mars 44 avant Jésus-Christ.|jules-cesar
-Auguste|auguste|Petit-neveu de César, il devient le premier empereur en 27 avant Jésus-Christ. Il apporte une longue période de paix à l’intérieur de l’Empire.
+Auguste|auguste|Petit-neveu de César, il devient le premier empereur en 27 avant Jésus-Christ. Il apporte une longue période de paix à l’intérieur de l’Empire.|empire-romain-et-ses-empereurs
 SPQR|spqr|Ces lettres veulent dire « le Sénat et le peuple romain ». On les gravait sur les monuments. Rome les utilise encore, même sur ses plaques d’égout !
 @L’armée
 Le légionnaire|legionnaire|Casque, cuirasse, bouclier et épée courte : il marchait longtemps avec un lourd équipement. Une légion comptait environ 5 000 hommes.
@@ -7173,7 +7238,7 @@ La colonne Trajane|colonne-trajane|Une longue frise s’enroule autour de cette 
 Le mur d’Hadrien|mur-d-hadrien|Long d’environ 117 kilomètres, il marquait la frontière nord, dans l’actuelle Angleterre. Des forts et des tours le surveillaient.
 @Bâtir
 Le Colisée|colisee|Inauguré en 80, il accueillait au moins 50 000 spectateurs pour les combats de gladiateurs et les chasses.|colisee-de-rome
-Le pont du Gard|pont-du-gard|Haut d’environ 49 mètres, ce pont portait un aqueduc de 50 kilomètres jusqu’à Nîmes. L’eau coulait tout en haut.
+Le pont du Gard|pont-du-gard|Haut d’environ 49 mètres, ce pont portait un aqueduc de 50 kilomètres jusqu’à Nîmes. L’eau coulait tout en haut.|gallo-romains
 Le Panthéon|pantheon|Sa coupole de béton, large de 43 mètres, a presque 1 900 ans. Un trou au sommet laisse entrer la lumière, et la pluie !
 La voie Appienne|voie-appienne|Commencée en 312 avant Jésus-Christ, cette route pavée reliait Rome au sud de l’Italie. Les légions et les marchands pouvaient ainsi avancer vite.
 Les thermes|thermes|Bains chauds, tièdes et froids, sport et bavardage : on y allait presque chaque jour. L’air chaud circulait sous le sol, c’est l’hypocauste.
@@ -7194,9 +7259,9 @@ Neptune|neptune|Dieu de la mer, il porte un trident. Son équivalent grec est Po
 Le laraire|laraire|Dans ce petit autel à la maison, la famille honorait les Lares, qui protégeaient le foyer.
 !grece|La Grèce antique|#2f6bb0|La mythologie grecque;La démocratie à Athènes;L’Odyssée et la guerre de Troie;Le monde grec et Rome;Zeus;Ulysse;Hercule;Le Minotaure
 @La cité
-L’Acropole|acropole|Cette colline fortifiée domine Athènes. On y célébrait la déesse Athéna, protectrice de la ville.
+L’Acropole|acropole|Cette colline fortifiée domine Athènes. On y célébrait la déesse Athéna, protectrice de la ville.|grece
 Le Parthénon|parthenon|Bâti entre 447 et 432 avant Jésus-Christ, ce temple de marbre abritait une statue géante d’Athéna. Il était peint de couleurs vives.
-La Pnyx|pnyx|Sur cette colline, les citoyens d’Athènes se réunissaient pour débattre et voter les lois. Les femmes, les esclaves et les étrangers en étaient exclus.
+La Pnyx|pnyx|Sur cette colline, les citoyens d’Athènes se réunissaient pour débattre et voter les lois. Les femmes, les esclaves et les étrangers en étaient exclus.|democratie-a-athenes
 Les ostraka|ostraka|Sur ces morceaux de poterie, on écrivait le nom d’un homme à exiler pour dix ans. C’est l’origine du mot « ostracisme ».
 Périclès|pericles|Il dirige longtemps Athènes au 5e siècle avant Jésus-Christ et fait construire le Parthénon. On le représente avec un casque.
 La chouette d’Athènes|chouette|Cet oiseau d’Athéna figure sur les pièces d’argent de la cité, utilisées dans toute la région. On le retrouve sur la pièce grecque d’un euro.
@@ -7213,6 +7278,7 @@ Artémis|artemis|Sœur jumelle d’Apollon, elle chasse avec un arc et protège 
 @Les héros
 Héraclès|heracles|Hercule en latin. Ici, il porte la peau du lion de Némée, son premier travail.
 Thésée et le Minotaure|thesee|Au fond du labyrinthe de Crète, Thésée tue le monstre à tête de taureau. Le fil d’Ariane l’aide à retrouver la sortie.
+Les murs de Troie|murs-de-troie|Ces remparts se trouvent à Hisarlik, en Turquie. Ils appartiennent à la ville que l’on pense être Troie, mais ne prouvent pas que l’histoire du cheval est vraie.|odyssee-et-la-guerre-de-troie
 Ulysse et les sirènes|ulysse|Attaché au mât, Ulysse écoute le chant sans pouvoir les rejoindre. Pour les Grecs, les sirènes avaient un corps d’oiseau !
 Le cheval de Troie|cheval-de-troie|Ce vase, vieux d’environ 2 700 ans, est l’une des plus anciennes images du cheval. On voit les soldats cachés par des fenêtres. Musée de Mykonos.
 Méduse|meduse|Des serpents lui servent de cheveux, et son regard change en pierre. Persée la vainc en regardant son reflet dans un bouclier.
@@ -7228,35 +7294,102 @@ Delphes|delphes|On venait de loin interroger la Pythie, la prêtresse d’Apollo
 Le baptême de Clovis|clovis|Le roi des Francs est baptisé à Reims par l’évêque Remi, vers l’an 500. Cet ivoire du 9e siècle est l’une des plus anciennes images de la scène.
 Charlemagne|charlemagne|Roi des Francs, il est couronné empereur à Rome le jour de Noël de l’an 800.|charlemagne
 La statuette équestre|statuette|Ce petit roi à cheval, en bronze, représente sans doute Charlemagne ou son petit-fils Charles le Chauve. Musée du Louvre.
-Saint Louis|saint-louis|Louis IX règne de 1226 à 1270. Il fait bâtir la Sainte-Chapelle, à Paris, et part deux fois en croisade.
-Aliénor d’Aquitaine|alienor|Reine de France, puis d’Angleterre. Sur son tombeau, à Fontevraud, elle tient un livre ouvert.
+Saint Louis|saint-louis|Louis IX règne de 1226 à 1270. Il fait bâtir la Sainte-Chapelle, à Paris, et part deux fois en croisade.|louis-ix-ou-saint-louis
+Aliénor d’Aquitaine|alienor|Reine de France, puis d’Angleterre. Sur son tombeau, à Fontevraud, elle tient un livre ouvert.|alienor-d-aquitaine
 Jeanne d’Arc|jeanne-d-arc|Elle libère Orléans en 1429. Ce petit dessin en marge d’un registre a été fait de son vivant, par un homme qui ne l’avait jamais vue.|jeanne-d-arc
 @Le château fort
-Carcassonne|carcassonne|Deux enceintes et une cinquantaine de tours entourent la cité. Viollet-le-Duc l’a beaucoup restaurée au 19e siècle.
+Carcassonne|carcassonne|Deux enceintes et une cinquantaine de tours entourent la cité. Viollet-le-Duc l’a beaucoup restaurée au 19e siècle.|departement-aude
 La motte castrale|motte-castrale|Les premiers châteaux étaient une tour de bois sur une butte de terre. On en voit sur la tapisserie de Bayeux.
-Le donjon|donjon|C’était la tour la plus haute, le logis du seigneur et le dernier refuge. Celui de Vincennes dépasse 50 mètres.
+Le donjon|donjon|C’était la tour la plus haute, le logis du seigneur et le dernier refuge. Celui de Vincennes dépasse 50 mètres.|departement-val-de-marne
 Le pont-levis|pont-levis|Relevé, il bloquait l’entrée au-dessus du fossé. Une lourde grille, la herse, tombait derrière lui.
 Guédelon|guedelon|Dans l’Yonne, on construit un château avec les techniques du 13e siècle, depuis 1997. C’est une façon de comprendre le travail des bâtisseurs.
 @Chevaliers et guerres
 L’adoubement|adoubement|Le jeune noble reçoit ses armes et promet de servir son seigneur. Il devient chevalier.
 Le tournoi|tournoi|Les chevaliers s’affrontaient pour s’entraîner et pour la gloire. C’était dangereux, et l’Église essayait de l’interdire.
-La tapisserie de Bayeux|bayeux|Brodée au 11e siècle, elle raconte en près de 70 mètres la conquête de l’Angleterre par Guillaume. On y voit aussi une comète !
+La tapisserie de Bayeux|bayeux|Brodée au 11e siècle, elle raconte en près de 70 mètres la conquête de l’Angleterre par Guillaume. On y voit même une comète ! Ici, c’est Guillaume.|guillaume-le-conquerant
 Le blason|blason|Chaque famille avait ses couleurs et ses dessins. On reconnaissait ainsi un chevalier, même casque fermé.
-Les archers|archers|À Crécy, en 1346, les archers anglais battent les chevaliers français. Un grand arc tirait plusieurs flèches par minute.
+Les archers|archers|À Crécy, en 1346, les archers anglais battent les chevaliers français. Un grand arc tirait plusieurs flèches par minute.|guerre-de-cent-ans
 @À la campagne
 Les labours|labours|La charrue à roues retourne mieux la terre lourde que l’ancien araire. Cette image vient des Très Riches Heures du duc de Berry.
-La moisson|moisson|On coupait le blé à la faucille. Le paysan devait donner une partie de sa récolte ou de son travail au seigneur.
+Les foins|moisson|En juin, on fauche l’herbe pour nourrir les animaux l’hiver. Cette image vient des Très Riches Heures du duc de Berry.|paysans-au-moyen-age
 Le moulin|moulin|Le seigneur possédait souvent le moulin, et les paysans payaient pour moudre leur grain.
 @La foi et les livres
 Le moine copiste|copiste|Avant l’imprimerie, on recopiait chaque livre à la main. Il fallait parfois plus d’un an pour une Bible.
 L’enluminure|enluminure|Ces images peintes décorent les manuscrits. L’or les fait briller. La grande lettre du début s’appelle une lettrine.
+L’abbaye de Sénanque|senanque|Près de Gordes, dans le Vaucluse, des moines cisterciens la bâtissent à partir de 1148. Tout y est simple et sans décor.|moines-et-les-abbayes
+La cathédrale d’Amiens|amiens|C’est l’une des plus grandes cathédrales gothiques de France. Au Moyen Âge, ses statues étaient peintes de couleurs vives.|villes-et-les-cathedrales-du-moyen-age
+Les Templiers|templiers|Ces moines-soldats protégeaient les pèlerins. La Couvertoirade, en Aveyron, était l’un de leurs villages.|templiers
 L’abbaye du Mont-Saint-Michel|mont-saint-michel|Bâtie sur un rocher entouré par la mer, elle attirait des pèlerins de toute l’Europe.
 Notre-Dame de Paris|notre-dame|Le chantier commence en 1163. Avec ses arcs-boutants et ses grandes roses, c’est un chef-d’œuvre gothique.|notre-dame-de-paris
 Les vitraux de Chartres|chartres|Ils racontent des histoires en images. Leur bleu est célèbre dans le monde entier.
 Le palais des Papes|palais-des-papes|Au 14e siècle, sept papes s’installent à Avignon, dans cette forteresse gothique.|palais-des-papes-d-avignon
 @En ville
 Une rue marchande|rue|Les boutiques s’ouvraient sur la rue : tailleur, barbier, apothicaire. Les artisans d’un même métier se regroupaient.
-Les maisons à pans de bois|pans-de-bois|Le bois forme le squelette, et de la terre et de la paille remplissent les murs. On en voit encore à Troyes ou à Rouen.
+Les maisons à pans de bois|pans-de-bois|Le bois forme le squelette, et de la terre et de la paille remplissent les murs. On en voit encore à Troyes ou à Rouen.|departement-aube
+!revolution|La Révolution française|#1f4e9c|Révolution française et République;Pourquoi la Révolution a éclaté;Les étapes de la Révolution française;1789 – Une année révolutionnaire;Louis XVI;Marie-Antoinette;La fuite à Varennes et la chute du roi;La Terreur, Robespierre et Danton;Ce que la Révolution a laissé;Olympe de Gouges
+@Un royaume en crise
+Louis XVI|louis-xvi|Roi à 19 ans, en 1774, il hérite d’un royaume très endetté. Il hésite souvent devant les réformes.|louis-xvi
+Marie-Antoinette|marie-antoinette|Reine de France née à Vienne, elle est critiquée pour ses dépenses. Cette peinture est d’Élisabeth Vigée Le Brun.|marie-antoinette
+Les trois ordres|trois-ordres|Sur cette caricature, un paysan porte sur son dos un prêtre et un noble. Le tiers état payait l’essentiel des impôts.
+Jacques Necker|necker|Ce ministre des Finances est populaire. Quand le roi le renvoie, en juillet 1789, la colère monte à Paris.|v-jacques-necker
+Les cahiers de doléances|doleances|Au printemps 1789, les habitants écrivent leurs plaintes et leurs souhaits pour le roi. On en garde des dizaines de milliers.
+@1789
+Le serment du Jeu de paume|jeu-de-paume|Le 20 juin, des députés jurent de ne pas se séparer avant d’avoir donné une constitution à la France.
+La prise de la Bastille|bastille|Le 14 juillet, les Parisiens prennent cette prison pour y trouver de la poudre. Elle ne contenait que sept prisonniers.|1789-une-annee-revolutionnaire
+La nuit du 4 août|quatre-aout|Les députés suppriment les privilèges : la noblesse et le clergé perdent leurs droits particuliers.
+La Déclaration des droits|declaration|Votée le 26 août 1789, elle commence par une idée forte : les hommes naissent et demeurent libres et égaux en droits.|ce-que-la-revolution-a-laisse
+La marche des femmes|marche-des-femmes|Le 5 octobre, des milliers de Parisiennes marchent jusqu’à Versailles pour réclamer du pain. Le roi doit venir vivre à Paris.
+La Fayette|la-fayette|Héros de l’indépendance américaine, il commande la garde nationale. Il propose la cocarde bleu, blanc, rouge.|v-gilbert-du-motier-de-la-fayette
+@La chute du roi
+La fuite à Varennes|varennes|En juin 1791, la famille royale tente de quitter le pays. Elle est reconnue et arrêtée à Varennes.|fuite-a-varennes-et-la-chute-du-roi
+La prise des Tuileries|tuileries|Le 10 août 1792, le peuple attaque le palais du roi. Louis XVI est emprisonné peu après.
+Valmy|valmy|Le 20 septembre 1792, l’armée française arrête les Prussiens. Le lendemain, la royauté est abolie.
+@La République en danger
+Robespierre|robespierre|Avocat d’Arras, il veut une République juste, mais il défend aussi la Terreur. Il est exécuté en juillet 1794.|cmp-robespierre
+Danton|danton|Grand orateur, il appelle à défendre le pays. Il demande ensuite plus de clémence et il est exécuté en avril 1794.|cmp-danton
+Olympe de Gouges|olympe|Elle réclame l’égalité des femmes et des hommes, et l’abolition de l’esclavage. Elle meurt guillotinée en 1793.|olympe-de-gouges
+Condorcet|condorcet|Ce savant défend l’école pour tous et le vote des femmes. Poursuivi pendant la Terreur, il meurt en prison en 1794.|v-nicolas-de-condorcet
+La guerre de Vendée|vendee|À partir de 1793, dans l’Ouest, des paysans se soulèvent contre la République. Cette guerre civile fait des dizaines de milliers de morts, au moins.
+@Les symboles
+La cocarde|cocarde|Le bleu et le rouge sont les couleurs de Paris, et le blanc celle du roi. Elles donnent ensuite le drapeau français.
+Le bonnet phrygien|bonnet|Ce bonnet rouge rappelle celui des esclaves libérés dans l’Antiquité. Marianne le porte encore.
+Le sans-culotte|sans-culotte|Il porte un pantalon rayé, et non la culotte courte des nobles. D’où son nom !
+La Marseillaise|marseillaise|Rouget de Lisle l’écrit à Strasbourg en avril 1792. Des volontaires de Marseille la chantent à Paris, et elle garde leur nom.
+L’assignat|assignat|Ce papier-monnaie est imprimé en trop grand nombre. Il perd presque toute sa valeur.
+@Ce qui reste
+Le mètre|metre|La même mesure pour tous : le mètre et le kilogramme naissent sous la Révolution. Un mètre étalon en marbre se voit encore à Paris, rue de Vaugirard.
+Le calendrier républicain|calendrier|Les mois prennent des noms de saison : brumaire, nivôse, germinal, thermidor… Il est abandonné en 1806.
+Bonaparte|bonaparte|Ce général prend le pouvoir en novembre 1799. Beaucoup d’historiens y voient la fin de la Révolution. Ce tableau le montre plus tard, devenu empereur.|napoleon-bonaparte
+!guerre14|La Grande Guerre|#55606b|Première Guerre mondiale;Pourquoi la guerre de 1914 a commencé;Verdun et la guerre des tranchées;1914 – 1918 – Une lettre du front;Le traité de Versailles et l’entre-deux-guerres
+@Le début
+L’affiche de mobilisation|mobilisation|Le 1er août 1914, elle est collée dans toutes les communes. Des millions d’hommes doivent rejoindre l’armée.
+Les taxis de la Marne|taxis|En septembre 1914, environ 600 taxis parisiens emmènent des soldats vers le front. Leur rôle militaire est modeste, mais leur image est restée.
+Le général Joffre|joffre|Il commande l’armée française au début de la guerre. Il arrête l’armée allemande sur la Marne.|v-joseph-joffre
+@Dans les tranchées
+La tranchée|tranchee|Les soldats vivent dans ces fossés, dans la boue, le froid et le bruit. Entre les deux camps s’étend le no man’s land.
+Le casque Adrian|casque|Au début, les soldats français n’avaient qu’un képi en tissu. Ce casque d’acier arrive en 1915 et sauve des vies.
+Le masque à gaz|masque|Des gaz de combat sont utilisés à grande échelle à partir d’avril 1915. Chacun doit garder un masque près de lui.
+Le canon de 75|canon|Rapide et précis, il est célèbre dans l’armée française. L’artillerie cause la plupart des pertes de cette guerre.
+Le char Renault|char|Petit et léger, avec une tourelle qui tourne, le FT de 1917 a servi de modèle à de nombreux chars.
+L’avion|avion|D’abord utilisé pour observer, l’avion devient une arme. Georges Guynemer est l’un des pilotes français les plus connus.
+Le pigeon Vaillant|pigeon|En juin 1916, il porte le dernier message du fort de Vaux, près de Verdun. Quand les téléphones sont coupés, les pigeons sont précieux.
+Les objets des poilus|artisanat|Pour s’occuper, des soldats fabriquent des bagues, des vases ou des briquets avec des douilles d’obus.
+@Écrire et tenir
+La carte postale|lettre|Le soldat Maurice Izambard écrit à son épouse le 6 avril 1915. Les lettres étaient souvent lues par la censure.|1914-1918-une-lettre-du-front
+Les femmes à l’usine|femmes|Elles fabriquent des munitions, conduisent des tramways et tiennent les fermes. Cette photo a été prise à Londres.|vie-pendant-la-grande-guerre
+Marie Curie|marie-curie|Elle équipe des voitures d’appareils à rayons X, les « petites Curies ». Les médecins trouvent plus vite les éclats dans les blessures.|marie-curie
+Les soldats des colonies|tirailleurs|Des centaines de milliers d’hommes venus d’Afrique, d’Indochine et de Madagascar servent la France. Beaucoup ont été recrutés de force.
+@La fin
+Georges Clemenceau|clemenceau|Chef du gouvernement à partir de novembre 1917, il refuse d’abandonner. On le surnomme « le Tigre ».|georges-clemenceau
+Le maréchal Foch|foch|En 1918, il coordonne toutes les armées alliées et reçoit la demande d’armistice des Allemands.|v-ferdinand-foch
+L’armistice|armistice|Il est signé dans un wagon, près de Compiègne, le 11 novembre 1918. À 11 heures, les combats cessent.|premiere-guerre-mondiale
+Le traité de Versailles|versailles|Signé le 28 juin 1919 dans la galerie des Glaces, il juge l’Allemagne responsable et lui impose de lourdes sanctions.|traite-de-versailles-et-l-entre-deux-guerres
+@Se souvenir
+L’ossuaire de Douaumont|douaumont|Près de Verdun, il abrite les restes d’environ 130 000 soldats inconnus, français et allemands.|verdun-et-la-guerre-des-tranchees
+Le Soldat inconnu|soldat-inconnu|Depuis 1920, il repose sous l’Arc de triomphe et représente tous les morts sans nom. La flamme est ranimée chaque soir.
+Le monument aux morts|monument|Presque toutes les communes de France en ont un. Lis les noms de celui de ton village : on y voit souvent plusieurs frères.
+Les villages détruits|villages|Autour de Verdun, neuf villages ont été rayés de la carte. Certains ont encore un maire, pour garder leur mémoire.
+Le bleuet|bleuet|Cette fleur bleue poussait encore dans les champs de bataille. C’est le symbole français du souvenir, comme le coquelicot pour les Britanniques.
 !volcans|Les volcans|#b5451f|Les volcans;Les volcans sous-marins;Les geysers
 @Comment ça marche
 Le cratère|cratere|C’est l’ouverture par où sortent la lave, les cendres et les gaz. Il peut être au sommet ou sur le côté du volcan.
@@ -7273,29 +7406,65 @@ Le soufre|soufre|Ces cristaux jaunes se déposent là où sortent des gaz. Ils s
 @Volcans de France
 Le piton de la Fournaise|fournaise|À La Réunion, c’est l’un des volcans les plus actifs du monde. Ses coulées atteignent parfois la mer.|v-piton-de-la-fournaise
 Le puy de Dôme|puy-de-dome|Il culmine à 1 465 mètres, en Auvergne. Sa dernière éruption remonte à environ 11 000 ans.
-La montagne Pelée|montagne-pelee|Le 8 mai 1902, elle détruit Saint-Pierre, en Martinique, en quelques minutes. Environ 28 000 personnes meurent.
+La montagne Pelée|montagne-pelee|Le 8 mai 1902, elle détruit Saint-Pierre, en Martinique, en quelques minutes. Environ 28 000 personnes meurent.|departement-martinique
 La Soufrière|soufriere|C’est le plus haut sommet de la Guadeloupe, avec 1 467 mètres. Elle fume et reste sous surveillance.
 @Volcans célèbres
 Le Vésuve|vesuve|Il a enseveli Pompéi en 79. Il domine aujourd’hui la baie de Naples, où vivent des centaines de milliers de personnes.
 L’Etna|etna|En Sicile, ce volcan d’environ 3 300 mètres est l’un des plus actifs d’Europe. Des vignes poussent sur ses pentes fertiles.
 Le Stromboli|stromboli|Depuis des siècles, il lance de petits jets de lave plusieurs fois par heure. On l’appelle le phare de la Méditerranée.
 Le mont Fuji|fuji|Plus haut sommet du Japon, avec 3 776 mètres, il est sacré. Sa dernière éruption date de 1707.
-Le Kilimandjaro|kilimandjaro|Ce géant de Tanzanie est le plus haut sommet d’Afrique, à 5 895 mètres. Ses glaciers fondent rapidement.
+Le Kilimandjaro|kilimandjaro|Ce géant de Tanzanie est le plus haut sommet d’Afrique, à 5 895 mètres. Ses glaciers fondent rapidement.|tanzanie
 Le Krakatoa|krakatoa|En 1883, son explosion s’entend à des milliers de kilomètres. Elle provoque un terrible tsunami en Indonésie.
+Santorin|santorin|Cette île grecque en forme de croissant est le bord d’un immense cratère envahi par la mer. L’éruption date d’environ 3 600 ans.|v-santorin
+Le Yasur|yasur|Au Vanuatu, dans le Pacifique, ce volcan lance des gerbes de lave plusieurs fois par heure.|vanuatu
 Le mont Saint Helens|saint-helens|Le 18 mai 1980, aux États-Unis, tout un flanc de la montagne s’effondre. Le volcan perd environ 400 mètres de hauteur.
 @Autour des volcans
-Les geysers|geyser|L’eau chauffée sous terre jaillit d’un coup. À Yellowstone, Old Faithful le fait environ toutes les heures et demie.
+Les geysers|geyser|L’eau chauffée sous terre jaillit d’un coup. À Yellowstone, Old Faithful le fait environ toutes les heures et demie.|geysers
 Une île qui naît|surtsey|En 1963, l’île de Surtsey sort de la mer, près de l’Islande. Les scientifiques y observent l’arrivée de la vie.
 Les fumeurs noirs|fumeurs-noirs|Au fond des océans, une eau brûlante et chargée de minéraux jaillit de cheminées. Des vers géants vivent autour, sans lumière.
+La lave en coussins|laves-en-coussins|Quand la lave sort sous l’eau, elle refroidit d’un coup et forme des boules, comme des oreillers. Photo prise au fond du Pacifique.|volcans-sous-marins
 Le volcanologue|volcanologue|Il mesure la chaleur, les gaz, les séismes et la forme du volcan. Une combinaison argentée le protège de la chaleur.
 Olympus Mons|olympus-mons|Le plus haut volcan connu n’est pas sur Terre, mais sur Mars. Il dépasse 20 kilomètres de haut.
+!corps|Le corps humain|#b23a5b|Le corps et la reproduction;Le cœur;Le sang;Le cerveau;Les os;Les muscles et les courbatures;Les dents;La peau;Digestion;Respiration;Les organes de la digestion;Poumons et respiration;L’oreille et l’audition;La circulation du sang
+@Se tenir et bouger
+Le squelette|squelette|Il compte 206 os chez l’adulte. Il soutient le corps et protège les organes, comme le crâne autour du cerveau.|~Les os
+La radiographie|radio|Les rayons X traversent la peau et les muscles, mais moins bien les os, qui apparaissent en blanc. On peut ainsi voir une fracture.
+La première radio|premiere-radio|En décembre 1895, le savant Röntgen photographie les os de la main de sa femme. On voit même sa bague !
+Les muscles|muscles|Ils sont plus de 600. Un muscle tire, mais ne pousse jamais : c’est pourquoi ils travaillent souvent par deux.|~Les muscles et les courbatures
+L’articulation|articulation|Au genou, au coude ou à l’épaule, deux os se rencontrent. Du cartilage lisse leur permet de glisser.
+@Le sang et l’air
+Le cœur|coeur|Ce muscle est à peu près gros comme ton poing. Il envoie le sang aux poumons, puis dans tout le corps.|~Le cœur
+Les globules rouges|globules|Vus au microscope, ils ressemblent à de petits disques creux. Une goutte de sang en contient des millions.
+Les vaisseaux|vaisseaux|Les artères partent du cœur, les veines y reviennent. Entre les deux, les capillaires sont plus fins qu’un cheveu.|~La circulation du sang
+Les poumons|poumons|L’air descend dans des tubes de plus en plus fins, jusqu’à des millions de petits sacs, les alvéoles.|~Poumons et respiration
+@Penser et sentir
+Le cerveau|cerveau|Ses replis permettent de loger beaucoup de neurones dans un petit espace. Il commande le corps, même quand tu dors.|~Le cerveau
+Le neurone|neurone|Cette cellule a de longues branches. Elle envoie des messages électriques à des milliers d’autres neurones.
+L’iris de l’œil|iris|C’est la partie colorée. Elle ouvre ou ferme la pupille pour laisser passer plus ou moins de lumière. Chaque iris est unique.
+L’oreille|oreille|Le son fait vibrer le tympan, puis trois petits os. Dans l’oreille interne, des cellules transforment ces vibrations en messages.|~L’oreille et l’audition
+La langue|langue|Ses papilles reconnaissent le sucré, le salé, l’acide, l’amer et l’umami. Toutes les zones de la langue sentent tous les goûts.
+@La peau et les cheveux
+La peau|peau|C’est le plus grand organe du corps. Elle protège des microbes, garde l’eau et sent le chaud, le froid et le toucher.|~La peau
+L’empreinte digitale|empreinte|Les petites lignes au bout des doigts sont uniques, même chez de vrais jumeaux. Elles se forment avant la naissance.
+Le cheveu|cheveu|Il pousse d’environ un centimètre par mois. Au microscope, on voit qu’il est couvert d’écailles.
+@Manger
+Les dents|dents|Vingt dents de lait, puis jusqu’à 32 dents définitives. L’émail est la matière la plus dure du corps, mais les acides l’abîment.|~Les dents
+L’estomac|estomac|Il brasse les aliments avec un liquide très acide. Une couche protectrice l’empêche de se digérer lui-même !|~Les organes de la digestion
+L’intestin grêle|intestin|Il mesure environ 6 mètres. De minuscules poils, les villosités, font passer les aliments digérés dans le sang.
+@Se défendre et se soigner
+Le globule blanc|globule-blanc|Il patrouille dans le sang et attaque les microbes. Certains les avalent, d’autres fabriquent des anticorps.
+La bactérie|bacterie|Elle est si petite qu’on peut en aligner des centaines sur un millimètre. Beaucoup sont utiles, quelques-unes rendent malade.
+Le stéthoscope|stethoscope|Le médecin français René Laennec l’invente en 1816, avec un simple rouleau de papier. Il permet d’écouter le cœur et les poumons.
+André Vésale|vesale|En 1543, ce médecin publie un livre d’anatomie aux dessins superbes. Il corrige de vieilles erreurs en observant de vrais corps.
 `.trim().split('\n')){if(l[0]==='!'){const [k,t,c,s]=l.slice(1).split('|');id=k;TH[k]={titre:t,coul:c,sujets:s.split(';'),V:[]};continue}if(l[0]==='@'){g=l.slice(1);continue}const [t,n,x,a]=l.split('|');TH[id].V.push({t,n,x,g,id,a})}}
  const FOND=['#c8402f','#2f8fb8','#d9a21b','#7b4a78','#4b7f52','#b8682a'];
  const el=(t,css,x)=>{const n=document.createElement(t);if(css)n.style.cssText=css;if(x!==undefined)n.textContent=x;return n};
  const bt=(x,f,css)=>{const b=el('button','min-height:52px;min-width:52px;border:0;border-radius:26px;padding:0 20px;background:#fff;color:#1d2145;font:800 18px system-ui,sans-serif;cursor:pointer;'+(css||''),x);b.type='button';b.onclick=f;return b};
- const ph=v=>liloAlbum.photo({s:'',title:v.a||'livret-'+v.id+'-'+v.n},true);
+ const ph=v=>liloAlbum.photo({s:'',title:v.a&&v.a[0]!=='~'?v.a:'livret-'+v.id+'-'+v.n},true);
  const lis=t=>{try{document.dispatchEvent(new CustomEvent('lilo-jeu-parole',{cancelable:true,detail:{texte:t}}))}catch{}};
- const image=(v,k,css)=>{const b=el('div','position:relative;overflow:hidden;background:'+FOND[k%6]+';'+css),i=ph(v);if(i){i.removeAttribute('style');i.style.cssText='position:absolute;inset:0;width:100%;height:100%;object-fit:cover';i.alt=v.t;const o=i.onerror;i.onerror=()=>{o?.();if(!i.isConnected)vide()};b.append(i)}else vide();function vide(){b.append(el('span','position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:10px;color:#fff;font:700 16px system-ui,sans-serif','Photo à venir'))}return b};
+ // « ~Titre » : en attendant la photo, le schéma de cette fiche de Lilo.
+ const schema=v=>{if(!v.a||v.a[0]!=='~'||typeof liloDessins==='undefined')return null;const c=stitchKnowledge.fiches().find(c=>c.title===v.a.slice(1)),d=c&&liloDessins.draw(c);if(!d)return null;const e=el('div');e.innerHTML=d;const g=e.querySelector('svg');if(!g)return null;g.style.cssText='display:block;width:100%;height:auto';return e};
+ const image=(v,k,css)=>{const b=el('div','position:relative;overflow:hidden;background:'+FOND[k%6]+';'+css),i=ph(v);if(i){i.removeAttribute('style');i.style.cssText='position:absolute;inset:0;width:100%;height:100%;object-fit:cover';i.alt=v.t;const o=i.onerror;i.onerror=()=>{o?.();if(!i.isConnected)vide()};b.append(i)}else vide();function vide(){const f=schema(v);if(f){f.style.cssText='position:absolute;inset:0;display:flex;align-items:center;background:#fff';b.append(f);return}b.append(el('span','position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:10px;color:#fff;font:700 16px system-ui,sans-serif','Photo à venir'))}return b};
  // Carte dessinée d'après les coordonnées des lieux (longitude, latitude).
  function carte(){const X=n=>(n-24.4)*30,Y=n=>(32.3-n)*33,P=s=>s.split(' ').map(z=>{const [a,b]=z.split(',').map(Number);return X(a).toFixed(1)+','+Y(b).toFixed(1)}).join(' ');
   const cote='24.4,31.7 25,31.6 26,31.5 27.2,31.35 28.5,31.05 29.2,30.85 29.9,31.2 30.4,31.45 31,31.6 31.8,31.5 32.3,31.25 33.1,31.1 34.2,31.3 34.9,32.3 37.4,32.3 37.4,28 35.5,28 34.95,29.5 34.65,28.9 34.45,28.2 34.25,27.75 33.6,28.3 33.2,28.9 32.7,29.8 32.55,29.95 32.4,29.6 32.7,29 33.2,28.3 33.6,27.8 33.85,27.2 34.3,26.1 34.9,25.1 35.5,23.95 35.6,23 36.9,22 36.9,21.5 24.4,21.5',nil='31.3,21.5 31.62,22.34 32.5,23.2 32.9,24.09 32.87,24.98 32.55,25.3 32.64,25.7 32.72,26.16 32.24,26.05 31.7,26.56 31.18,27.18 30.9,27.65 30.75,28.1 31.1,29.07 31.25,29.85 31.2,30.15';
@@ -7317,7 +7486,7 @@ Olympus Mons|olympus-mons|Le plus haut volcan connu n’est pas sur Terre, mais 
   z.append(p);if(k0>=0)p.querySelectorAll('[data-vignette]')[k0]?.scrollIntoView({block:'center'})}
  function vue(T,k){const v=T.V[k],{h,z}=cadre(T),x=bt('✕',ferme);x.setAttribute('aria-label','Fermer le livret');h.append(bt('‹ Livret',()=>pages(T,k)),titreBarre(`${v.g}   ${k+1} / ${T.V.length}`),x);
   const d=el('div','max-width:1120px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:22px;align-items:start'),t=el('div','background:#fff;padding:18px 22px;border:2px solid '+T.coul),g=el('div',''),i=ph(v);
-  if(i){i.style.cssText='display:block;width:100%;max-height:calc(100dvh - 190px);object-fit:contain;background:#20242f';g.append(i);if(i.legende)g.append(el('small','display:block;margin-top:6px;color:#4d5468;font-size:13px;overflow-wrap:anywhere',i.legende))}else g.append(image(v,k,'width:100%;aspect-ratio:8/6'));
+  if(i){i.style.cssText='display:block;width:100%;max-height:calc(100dvh - 190px);object-fit:contain;background:#20242f';g.append(i);if(i.legende)g.append(el('small','display:block;margin-top:6px;color:#4d5468;font-size:13px;overflow-wrap:anywhere',i.legende))}else{const f=schema(v);g.append(f||image(v,k,'width:100%;aspect-ratio:8/6'))}
   const s=bt('🔊 Lis-moi',()=>lis(v.t+'. '+v.x),'background:#ffe27a'),r=el('div','display:flex;gap:10px;flex-wrap:wrap;margin-top:18px'),a=bt('◀',()=>vue(T,(k+T.V.length-1)%T.V.length),'background:#e9eef2'),b=bt('▶',()=>vue(T,(k+1)%T.V.length),'background:'+T.coul+';color:#fff');a.setAttribute('aria-label','Image précédente');b.setAttribute('aria-label','Image suivante');r.append(a,s,b);
   t.append(el('h3','margin:0 0 10px;font-size:28px;line-height:1.15',v.t),el('p','margin:0;font-size:21px;line-height:1.5',v.x),r);d.append(g,t);z.append(d)}
  const pour=c=>c?Object.keys(TH).find(k=>TH[k].sujets.includes(c.title))||'':'';
@@ -7326,7 +7495,7 @@ Olympus Mons|olympus-mons|Le plus haut volcan connu n’est pas sur Terre, mais 
   const b=bt('📚 '+T.titre+' : '+T.V.length+' vignettes',()=>ouvrir(id),'display:block;width:100%;margin-top:12px;white-space:normal;background:'+T.coul+';color:#fff');d.append(g,b);
   liloAlbum.charge().then(()=>{const avec=T.V.filter(v=>ph(v)),S=avec.slice(0,6);if(!S.length){g.remove();b.style.marginTop='0';return}g.style.gridTemplateColumns=`repeat(${Math.min(S.length,3)},1fr)`;for(const v of S){const k=T.V.indexOf(v),q=el('button','display:block;align-self:start;width:100%;min-width:0;border:0;padding:0;background:none;color:inherit;text-align:left;cursor:pointer;font:700 15px/1.2 system-ui,sans-serif');q.type='button';q.onclick=()=>ouvrir(id,v.n);q.append(image(v,k,'width:100%;margin-bottom:5px;aspect-ratio:'+(S.length===1?'8/5':'1/1')),v.t);g.append(q)}if(d.principal)d.dispatchEvent(new CustomEvent('photos'))});return d}
  // « ouvre le livret des Gaulois », « les livrets ».
- const MOTS={egypte:/egypt|pharaon/,gaulois:/gaul/,rome:/rom[ae]/,grece:/gre(?:ce|c)/,moyenage:/moyen age|chevalier|chateau/,volcans:/volcan/};
+ const MOTS={egypte:/egypt|pharaon/,gaulois:/gaul/,rome:/rom[ae]/,grece:/gre(?:ce|c)/,moyenage:/moyen age|chevalier|chateau/,volcans:/volcan/,prehistoire:/prehist|grotte/,revolution:/revolution/,guerre14:/grande guerre|premiere guerre|quatorze|tranchee/,corps:/corps/};
  const demande=q=>{const t=String(q).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z]+/g,' ').trim();if(!/\blivrets?\b/.test(t)||/piano|musique|note/.test(t))return null;const k=Object.keys(MOTS).find(k=>MOTS[k].test(t.replace(/^.*?livrets?/,'')));return k||(/^(?:lilo )?(?:(?:ouvre|montre|voir|donne)(?: moi)? )?(?:les |mes |le |des )?livrets?(?: d images)?$/.test(t)?'':null)};
  return {ouvrir,demande,ferme,pour,vitrine,themes:()=>TH}})();
 
