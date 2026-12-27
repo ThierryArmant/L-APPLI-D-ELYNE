@@ -1304,6 +1304,17 @@
       "pack": "lot-04-nature-005.json"
     },
     {
+      "fichier": "v-albert-camus.webp",
+      "titre": "Albert Camus",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Albert_Camus,_gagnant_de_prix_Nobel,_portrait_en_buste,_pos%C3%A9_au_bureau,_faisant_face_%C3%A0_gauche,_cigarette_de_tabagisme.jpg",
+      "licence": "Public domain",
+      "auteur": "Photograph by United Press International",
+      "credit": "Sujet : Albert Camus — Photograph by United Press International — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Albert_Camus,_gagnant_de_prix_Nobel,_portrait_en_buste,_pos%C3%A9_au_bureau,_faisant_face_%C3%A0_gauche,_cigarette_de_tabagisme.jpg — Image redimensionnée / recadrée",
+      "sha256": "0495b698d6643c2aa9dace34bb2ab75c9c4ab4c68b2791f3ca1171df1ad3eb32",
+      "pack": "lot-06-personnages-001.json"
+    },
+    {
       "fichier": "v-alexandre-dumas.webp",
       "titre": "Alexandre Dumas",
       "type": "photo",
@@ -1313,6 +1324,17 @@
       "credit": "Sujet : Alexandre Dumas — Nadar — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Nadar_-_Alexander_Dumas_p%C3%A8re_(1802-1870)_-_Google_Art_Project_2.jpg — Image redimensionnée / recadrée",
       "sha256": "c0af3588e9f39172991f3f53cf9a696e8a1133275b769635a695a55a80bf58d8",
       "pack": "lot-04-personnages-004.json"
+    },
+    {
+      "fichier": "v-andre-hercule-de-fleury.webp",
+      "titre": "André Hercule de Fleury",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Cardinal_de_Fleury_by_Rigaud.jpg",
+      "licence": "Public domain",
+      "auteur": "Atelier de Hyacinthe Rigaud",
+      "credit": "Sujet : André Hercule de Fleury — Portrait historique, œuvre non photographique. — Atelier de Hyacinthe Rigaud — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Cardinal_de_Fleury_by_Rigaud.jpg — Image redimensionnée / recadrée",
+      "sha256": "90af54a2f9fe062b065d02340fe97b5bd69cfaa5721ff8b370eb364d27a78b4a",
+      "pack": "lot-06-personnages-002.json"
     },
     {
       "fichier": "v-anguille-electrique.webp",
@@ -1326,6 +1348,17 @@
       "pack": "lot-04-nature-013.json"
     },
     {
+      "fichier": "v-anne-de-beaujeu.webp",
+      "titre": "Anne de Beaujeu",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Anne_Beaujeu.jpg",
+      "licence": "Public domain",
+      "auteur": "Jean Hey",
+      "credit": "Sujet : Anne de France — Portrait historique, œuvre non photographique. — Jean Hey — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Anne_Beaujeu.jpg — Image redimensionnée / recadrée",
+      "sha256": "f601595f0e13b4417a73aa0b454a844deb9eda2d5d05f6cef9a8315e82da6a34",
+      "pack": "lot-06-personnages-003.json"
+    },
+    {
       "fichier": "v-antibes.webp",
       "titre": "Antibes",
       "type": "photo",
@@ -1333,6 +1366,17 @@
       "licence": "CC BY-SA 4.0",
       "auteur": "Sukkoria",
       "credit": "Sujet : Antibes — Sukkoria — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Fort_Carr%C3%A9_-_Antibes_-_01.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "v-antonio-de-oliveira-salazar.webp",
+      "titre": "António de Oliveira Salazar",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Ant%C3%B3nio_de_Oliveira_Salazar_portrait_(by_Manuel_Alves_San_Payo)_%E2%80%93_Lisboa.jpg",
+      "licence": "Public domain",
+      "auteur": "Manuel Alves de San Payo",
+      "credit": "Sujet : António de Oliveira Salazar — Manuel Alves de San Payo — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Ant%C3%B3nio_de_Oliveira_Salazar_portrait_(by_Manuel_Alves_San_Payo)_%E2%80%93_Lisboa.jpg — Image redimensionnée / recadrée",
+      "sha256": "e4903250444555eb04b11afc41f3b81c0d0944efdffe4c20df53a30e79a27907",
+      "pack": "lot-06-personnages-001.json"
     },
     {
       "fichier": "v-ara-hyacinthe.webp",
@@ -1364,6 +1408,17 @@
       "licence": "CC BY-SA 4.0",
       "auteur": "Chensiyuan",
       "credit": "Sujet : Arles — Chensiyuan — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:1_arles_france_2016.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "v-armand-guillaumin.webp",
+      "titre": "Armand Guillaumin",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Armand_Guillaumin,_selfportrait,_1878.jpg",
+      "licence": "Public domain",
+      "auteur": "Armand Guillaumin",
+      "credit": "Sujet : Armand Guillaumin — Autoportrait d’Armand Guillaumin, 1878. — Armand Guillaumin — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Armand_Guillaumin,_selfportrait,_1878.jpg — Image redimensionnée / recadrée",
+      "sha256": "05cbe5d0b9fe327ee4565a44cbfb8da7cb2442ef466eebbf63ad73a0c480636f",
+      "pack": "lot-06-personnages-003.json"
     },
     {
       "fichier": "v-australian-mist.webp",
@@ -1577,6 +1632,17 @@
       "pack": "lot-04-nature-006.json"
     },
     {
+      "fichier": "v-buzz-aldrin.webp",
+      "titre": "Buzz Aldrin",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Buzz_Aldrin.jpg",
+      "licence": "Public domain",
+      "auteur": "NASA",
+      "credit": "Sujet : Buzz Aldrin — NASA — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Buzz_Aldrin.jpg — Image redimensionnée / recadrée",
+      "sha256": "2f879e9db8ecf83c43165a59f28b97fb59e40323f216ca1bd6de78eea658c73b",
+      "pack": "lot-06-personnages-002.json"
+    },
+    {
       "fichier": "v-cacatoes-a-huppe-jaune.webp",
       "titre": "Cacatoès à huppe jaune",
       "type": "photo",
@@ -1604,6 +1670,17 @@
       "licence": "CC BY-SA 3.0",
       "auteur": "Paul Hermans",
       "credit": "Sujet : Hydrochoerus hydrochaeris — Paul Hermans — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Familiepark_Harry_Malter_-_Capibara_-_13-07-2010_11-15-57.JPG — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "v-carl-friedrich-gauss.webp",
+      "titre": "Carl Friedrich Gauss",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Carl_Friedrich_Gauss.jpg",
+      "licence": "Public domain",
+      "auteur": "Gottlieb Biermann / D’après Christian Albrecht Jensen",
+      "credit": "Sujet : Carl Friedrich Gauss — Portrait historique, œuvre non photographique. — Gottlieb Biermann / D’après Christian Albrecht Jensen — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Carl_Friedrich_Gauss.jpg — Image redimensionnée / recadrée",
+      "sha256": "420ca84abbb5bf84e5661f585b6ad982d48c090f13d97f95d3cc12ba1a0f2dfd",
+      "pack": "lot-06-personnages-001.json"
     },
     {
       "fichier": "v-carl-von-linne.webp",
@@ -1807,6 +1884,17 @@
       "credit": "Sujet : Classification phylogénétique — Schéma de classification phylogénétique. — Maisrimer — CC0 — http://creativecommons.org/publicdomain/zero/1.0/deed.en — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Cladogram_Amniota_B.jpg — Image redimensionnée / recadrée",
       "sha256": "c3bce9d4b27920fd6f5db79eafbcfd55b45ef5e5cf6046eaeb494215bb852958",
       "pack": "lot-04-nature-002.json"
+    },
+    {
+      "fichier": "v-claude-nicolas-ledoux.webp",
+      "titre": "Claude Nicolas Ledoux",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Claude_Nicolas_Ledoux.jpg",
+      "licence": "Public domain",
+      "auteur": "Antoine-François Callet",
+      "credit": "Sujet : Claude-Nicolas Ledoux — Portrait historique, œuvre non photographique. — Antoine-François Callet — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Claude_Nicolas_Ledoux.jpg — Image redimensionnée / recadrée",
+      "sha256": "f90619500b9355d85bd6ec79ed476ad9b6a554e7b2b5b19ccbcad0822fa790e3",
+      "pack": "lot-06-personnages-003.json"
     },
     {
       "fichier": "v-clement-vii-pape.webp",
@@ -2210,6 +2298,28 @@
       "credit": "Sujet : Fennec — Drew Avery — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Fennec_Fox_Vulpes_zerda.jpg — Image redimensionnée / recadrée"
     },
     {
+      "fichier": "v-ferdinand-foch.webp",
+      "titre": "Ferdinand Foch",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Ferdinand_Foch_by_Melcy,_1921.png",
+      "licence": "Public domain",
+      "auteur": "R. Melcy",
+      "credit": "Sujet : Ferdinand Foch — R. Melcy — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Ferdinand_Foch_by_Melcy,_1921.png — Image redimensionnée / recadrée",
+      "sha256": "91e6f00ee849d93ddd783f265c9fab2282968d33ee0f4975ce20162715b204b1",
+      "pack": "lot-06-personnages-002.json"
+    },
+    {
+      "fichier": "v-ferdinand-iii-du-saint-empire.webp",
+      "titre": "Ferdinand III du Saint-Empire",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Frans_Luycx_002_-_Emperor_Ferdinand_III.jpg",
+      "licence": "Public domain",
+      "auteur": "Frans Luycx",
+      "credit": "Sujet : Ferdinand III (empereur du Saint-Empire) — Portrait historique, œuvre non photographique. — Frans Luycx — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Frans_Luycx_002_-_Emperor_Ferdinand_III.jpg — Image redimensionnée / recadrée",
+      "sha256": "b2536b0675d4c17159d86aade6d798727f5a1d1e0d9a600de7c73853dda27bbb",
+      "pack": "lot-06-personnages-001.json"
+    },
+    {
       "fichier": "v-ferdinand-vii.webp",
       "titre": "Ferdinand VII",
       "type": "document",
@@ -2318,6 +2428,17 @@
       "pack": "lot-04-personnages-001.json"
     },
     {
+      "fichier": "v-franz-schubert.webp",
+      "titre": "Franz Schubert",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Franz_Schubert_by_Wilhelm_August_Rieder_1875.jpg",
+      "licence": "Public domain",
+      "auteur": "Wilhelm August Rieder",
+      "credit": "Sujet : Franz Schubert — Portrait historique, œuvre non photographique. — Wilhelm August Rieder — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Franz_Schubert_by_Wilhelm_August_Rieder_1875.jpg — Image redimensionnée / recadrée",
+      "sha256": "c159f9996281a3992f65d8ef771b776f545eb58cd8bb9a63a81caf723865b921",
+      "pack": "lot-06-personnages-003.json"
+    },
+    {
       "fichier": "v-frederic-chopin.webp",
       "titre": "Frédéric Chopin",
       "type": "photo",
@@ -2409,6 +2530,17 @@
       "pack": "lot-04-personnages-007.json"
     },
     {
+      "fichier": "v-george-v.webp",
+      "titre": "George V",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:King_George_1923_LCCN2014715558_(cropped).jpg",
+      "licence": "Public domain",
+      "auteur": "Bassano Ltd",
+      "credit": "Sujet : George V — Bassano Ltd — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:King_George_1923_LCCN2014715558_(cropped).jpg — Image redimensionnée / recadrée",
+      "sha256": "959f4448a8dcfce52d904fbb8a63289c62271ed1c516dfaba9191cbb164c0834",
+      "pack": "lot-06-personnages-001.json"
+    },
+    {
       "fichier": "v-george-vi.webp",
       "titre": "George VI",
       "type": "photo",
@@ -2429,6 +2561,53 @@
       "credit": "Sujet : George Washington — Portrait historique peint de George Washington. — Gilbert Stuart — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Gilbert_Stuart_Williamstown_Portrait_of_George_Washington.jpg — Image redimensionnée / recadrée",
       "sha256": "e7150601399b2a96f43608aaaa63001b3d02befb2c00961ad74382ae1a7c9632",
       "pack": "lot-04-nature-001.json"
+    },
+    {
+      "fichier": "v-georges-bizet.webp",
+      "titre": "Georges Bizet",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Georges_bizet.jpg",
+      "licence": "Public domain",
+      "auteur": "Étienne Carjat",
+      "credit": "Sujet : Georges Bizet — Étienne Carjat — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Georges_bizet.jpg — Image redimensionnée / recadrée",
+      "sha256": "f1a902e2d103bb28f3dc629b34b9c1e7002977829594ae997c02629800f37a6b",
+      "pack": "lot-06-personnages-002.json",
+      "alias": [
+        "georges-bizet"
+      ]
+    },
+    {
+      "fichier": "v-georges-de-la-tour.webp",
+      "titre": "Georges de la Tour",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Saint_Joseph_charpentier_(La_Tour).jpg",
+      "licence": "Public domain",
+      "auteur": "Georges de La Tour",
+      "credit": "Sujet : Georges de La Tour — Le tableau Saint Joseph charpentier, œuvre authentique de Georges de La Tour (pas un portrait du peintre). — Georges de La Tour — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Saint_Joseph_charpentier_(La_Tour).jpg — Image redimensionnée / recadrée",
+      "sha256": "1bdbfa437890d7768577199047da8ef2eb4cd9901886fb20287280ac6a4dfe79",
+      "pack": "lot-06-personnages-002.json"
+    },
+    {
+      "fichier": "v-georges-louis-leclerc-de-buffon.webp",
+      "titre": "Georges-Louis Leclerc de Buffon",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Hubert_Drouais_-_Portrait_of_Buffon.jpg",
+      "licence": "Public domain",
+      "auteur": "François-Hubert Drouais",
+      "credit": "Sujet : Georges-Louis Leclerc de Buffon — Portrait historique, œuvre non photographique. — François-Hubert Drouais — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Hubert_Drouais_-_Portrait_of_Buffon.jpg — Image redimensionnée / recadrée",
+      "sha256": "da12d25fb0762a05b96d19aba62c8658660fba1dd9daf496ead04feb11364bf8",
+      "pack": "lot-06-personnages-001.json"
+    },
+    {
+      "fichier": "v-gerard-collomb.webp",
+      "titre": "Gérard Collomb",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:G%C3%A9rard_Collomb_%C3%A0_La_Confluence_(Lyon)_(cropped).jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Arthur Empereur",
+      "credit": "Sujet : Gérard Collomb — Arthur Empereur — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:G%C3%A9rard_Collomb_%C3%A0_La_Confluence_(Lyon)_(cropped).jpg — Image redimensionnée / recadrée",
+      "sha256": "8861466fee930450dfc0e8c1a8df480a159b948ddc0f835415839921966f1930",
+      "pack": "lot-06-personnages-003.json"
     },
     {
       "fichier": "v-gilbert-du-motier-de-la-fayette.webp",
@@ -2515,6 +2694,17 @@
       "pack": "lot-04-nature-009.json"
     },
     {
+      "fichier": "v-habib-bourguiba.webp",
+      "titre": "Habib Bourguiba",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Habib_Bourguiba_portrait4.jpg",
+      "licence": "Public domain",
+      "auteur": "Habib Osman",
+      "credit": "Sujet : Habib Bourguiba — Habib Osman — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Habib_Bourguiba_portrait4.jpg — Image redimensionnée / recadrée",
+      "sha256": "719ac2d7976994c1f2259e204f7b51126a71557bdb50739a2063ba4174e5ef09",
+      "pack": "lot-06-personnages-001.json"
+    },
+    {
       "fichier": "v-hans-christian-andersen.webp",
       "titre": "Hans Christian Andersen",
       "type": "photo",
@@ -2526,6 +2716,17 @@
       "pack": "lot-04-personnages-008.json"
     },
     {
+      "fichier": "v-hector-berlioz.webp",
+      "titre": "Hector Berlioz",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Berlioz_d%E2%80%99apr%C3%A8s_Pierre_Petit.png",
+      "licence": "CC0",
+      "auteur": "Pierre Petit",
+      "credit": "Sujet : Hector Berlioz — Pierre Petit — CC0 — http://creativecommons.org/publicdomain/zero/1.0/deed.en — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Berlioz_d%E2%80%99apr%C3%A8s_Pierre_Petit.png — Image redimensionnée / recadrée",
+      "sha256": "6b0dbe3de93b76b44fa20729f242f86c7f4d024d7cf866c92497371818a36440",
+      "pack": "lot-06-personnages-002.json"
+    },
+    {
       "fichier": "v-henri-matisse.webp",
       "titre": "Henri Matisse",
       "type": "photo",
@@ -2535,6 +2736,17 @@
       "credit": "Sujet : Henri Matisse — Carl Van Vechten — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Portrait_of_Henri_Matisse_1933_May_20.jpg — Image redimensionnée / recadrée",
       "sha256": "7315048dbb68c2319d950776d755e3ddc7dce8c6b5869c7e956a9753865c37b5",
       "pack": "lot-04-personnages-003.json"
+    },
+    {
+      "fichier": "v-henri-vii-d-angleterre.webp",
+      "titre": "Henri VII d'Angleterre",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Enrique_VII_de_Inglaterra,_por_un_artista_an%C3%B3nimo.jpg",
+      "licence": "Public domain",
+      "auteur": "anonyme",
+      "credit": "Sujet : Henri VII (roi d'Angleterre) — Portrait historique, œuvre non photographique. — anonyme — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Enrique_VII_de_Inglaterra,_por_un_artista_an%C3%B3nimo.jpg — Image redimensionnée / recadrée",
+      "sha256": "b5ab94d2be989b2adeac59ec5ffb70201b39d95c81ca24287150917d417ae63b",
+      "pack": "lot-06-personnages-001.json"
     },
     {
       "fichier": "v-henriette-de-france-1609-1669.webp",
@@ -2647,6 +2859,17 @@
       "pack": "lot-04-nature-005.json"
     },
     {
+      "fichier": "v-hyacinthe-rigaud.webp",
+      "titre": "Hyacinthe Rigaud",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Hyacinthe_Rigaud_-_Autoportrait.jpg",
+      "licence": "Public domain",
+      "auteur": "Hyacinthe Rigaud",
+      "credit": "Sujet : Hyacinthe Rigaud — Portrait historique, œuvre non photographique. — Hyacinthe Rigaud — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Hyacinthe_Rigaud_-_Autoportrait.jpg — Image redimensionnée / recadrée",
+      "sha256": "9c336adff04bb9d6859219db1e2f2cc59f691f96b6aa2341dc5462b455164d7d",
+      "pack": "lot-06-personnages-003.json"
+    },
+    {
       "fichier": "v-ile-de-paques.webp",
       "titre": "Île de Pâques",
       "type": "photo",
@@ -2731,6 +2954,17 @@
       "pack": "lot-04-personnages-006.json"
     },
     {
+      "fichier": "v-jean-jacques-regis-de-cambaceres.webp",
+      "titre": "Jean-Jacques-Régis de Cambacérès",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Maurin_-_Cambaceres.png",
+      "licence": "Public domain",
+      "auteur": "François-Séraphin Delpech / D’après Nicolas-Eustache Maurin",
+      "credit": "Sujet : Jean-Jacques-Régis de Cambacérès — Portrait historique, œuvre non photographique. — François-Séraphin Delpech / D’après Nicolas-Eustache Maurin — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Maurin_-_Cambaceres.png — Image redimensionnée / recadrée",
+      "sha256": "968a728ac5595dc8938d855fc25bf47783528c6371576df2622fdb78ab42f970",
+      "pack": "lot-06-personnages-002.json"
+    },
+    {
       "fichier": "v-jean-paul-ier.webp",
       "titre": "Jean-Paul Ier",
       "type": "photo",
@@ -2751,6 +2985,17 @@
       "credit": "Sujet : Jean-Paul Sartre — Moshe Milner — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_Jean_Paul_Sartre_and_Simone_De_Beauvoir_welcomed_by_Avraham_Shlonsky_and_Leah_Goldberg_(cropped).jpg — Image redimensionnée / recadrée",
       "sha256": "7e40c61047defde903bf8c21d0248b2e2270fd4ae4950a98ed68e2e02f8d8904",
       "pack": "lot-04-personnages-006.json"
+    },
+    {
+      "fichier": "v-jean-renoir.webp",
+      "titre": "Jean Renoir",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:JeanRenoir-StudioHarcourt-1955.png",
+      "licence": "Public domain",
+      "auteur": "Studio Harcourt",
+      "credit": "Sujet : Jean Renoir — Studio Harcourt — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:JeanRenoir-StudioHarcourt-1955.png — Image redimensionnée / recadrée",
+      "sha256": "7dca210fd204c4716f11d972f38d38008e0c1f57fc2742f2d58ac5ea40e472a3",
+      "pack": "lot-06-personnages-002.json"
     },
     {
       "fichier": "v-joe-biden.webp",
@@ -2905,6 +3150,17 @@
       "pack": "lot-04-personnages-005.json"
     },
     {
+      "fichier": "v-lewis-carroll.webp",
+      "titre": "Lewis Carroll",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:LewisCarrollSelfPhoto.jpg",
+      "licence": "Public domain",
+      "auteur": "Lewis Carroll",
+      "credit": "Sujet : Lewis Carroll — Lewis Carroll — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:LewisCarrollSelfPhoto.jpg — Image redimensionnée / recadrée",
+      "sha256": "4aad8be1545fc28373913ce3f3fb21f5eddad2993a5abfa367dd578ec6dab827",
+      "pack": "lot-06-personnages-001.json"
+    },
+    {
       "fichier": "v-liege-ville.webp",
       "titre": "Liège (ville)",
       "type": "photo",
@@ -2943,6 +3199,28 @@
       "licence": "CC BY-SA 2.5",
       "auteur": "Original téléversé par Jackmame sur Wikipédia français .",
       "credit": "Sujet : Lorient — Original téléversé par Jackmame sur Wikipédia français . — CC BY-SA 2.5 — https://creativecommons.org/licenses/by-sa/2.5 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Lorient.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "v-louis-de-france-1661-1711.webp",
+      "titre": "Louis de France (1661-1711)",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Hyacinthe_Rigaud_-_Louis_de_France,_Dauphin_(1661-1711),_dit_le_Grand_Dauphin_-_Google_Art_Project.jpg",
+      "licence": "Public domain",
+      "auteur": "D’après Joseph Parrocel / Atelier de Hyacinthe Rigaud",
+      "credit": "Sujet : Louis de France (1661-1711) — Portrait historique, œuvre non photographique. — D’après Joseph Parrocel / Atelier de Hyacinthe Rigaud — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Hyacinthe_Rigaud_-_Louis_de_France,_Dauphin_(1661-1711),_dit_le_Grand_Dauphin_-_Google_Art_Project.jpg — Image redimensionnée / recadrée",
+      "sha256": "5122724b0c4bb2f754f991e8584ff6dc1e822de7c0dbb951f2ce19f46f6e04c9",
+      "pack": "lot-06-personnages-003.json"
+    },
+    {
+      "fichier": "v-louis-de-france-1729-1765.webp",
+      "titre": "Louis de France (1729-1765)",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Anne-Baptiste_Nivelon,_Louis_de_France,_dauphin_(1764).jpg",
+      "licence": "Public domain",
+      "auteur": "Anne Baptiste Nivelon / D’après Maurice-Quentin de La Tour",
+      "credit": "Sujet : Louis de France (1729-1765) — Portrait historique, œuvre non photographique. — Anne Baptiste Nivelon / D’après Maurice-Quentin de La Tour — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Anne-Baptiste_Nivelon,_Louis_de_France,_dauphin_(1764).jpg — Image redimensionnée / recadrée",
+      "sha256": "6325a4621dd7d8afbc5c04fced5c3ddf3331e77513fdb50d6b4e47bf33d49d0b",
+      "pack": "lot-06-personnages-002.json"
     },
     {
       "fichier": "v-loup-des-abruzzes.webp",
@@ -3027,6 +3305,28 @@
       "pack": "lot-04-nature-023.json"
     },
     {
+      "fichier": "v-madame-de-maintenon.webp",
+      "titre": "Madame de Maintenon",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Pierre_Mignard_-_Fran%C3%A7oise_d%27Aubign%C3%A9,_marquise_de_Maintenon_(1694).jpg",
+      "licence": "Public domain",
+      "auteur": "Pierre Mignard",
+      "credit": "Sujet : Madame de Maintenon — Portrait historique, œuvre non photographique. — Pierre Mignard — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Pierre_Mignard_-_Fran%C3%A7oise_d%27Aubign%C3%A9,_marquise_de_Maintenon_(1694).jpg — Image redimensionnée / recadrée",
+      "sha256": "60656636900b25d45453eb686452efcbb7c74da0678d35619f7adb2bb6a46610",
+      "pack": "lot-06-personnages-002.json"
+    },
+    {
+      "fichier": "v-madame-de-pompadour.webp",
+      "titre": "Madame de Pompadour",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Madame_de_Pompadour_by_Fran%C3%A7ois_Boucher.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "François Boucher",
+      "credit": "Sujet : Madame de Pompadour — Portrait historique, œuvre non photographique. — François Boucher — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Madame_de_Pompadour_by_Fran%C3%A7ois_Boucher.jpg — Image redimensionnée / recadrée",
+      "sha256": "36d73fe6fde71580263d6ea515a867c8c9d70429d0dc88ad08aa7399f3120bfd",
+      "pack": "lot-06-personnages-002.json"
+    },
+    {
       "fichier": "v-maquereau-commun.webp",
       "titre": "Maquereau commun",
       "type": "photo",
@@ -3034,6 +3334,28 @@
       "licence": "CC BY-SA 4.0",
       "auteur": "Hans Hillewaert",
       "credit": "Sujet : Scomber scombrus — Hans Hillewaert — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Scomber_scombrus.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "v-marcel-carne.webp",
+      "titre": "Marcel Carné",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Marcel_Carn%C3%A9_1950.jpg",
+      "licence": "Public domain",
+      "auteur": "Studio Harcourt",
+      "credit": "Sujet : Marcel Carné — Studio Harcourt — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Marcel_Carn%C3%A9_1950.jpg — Image redimensionnée / recadrée",
+      "sha256": "308997ee55780dbb160f1a4b4ed9890b144e5461b55d21dc34780bb10a0a8efa",
+      "pack": "lot-06-personnages-003.json"
+    },
+    {
+      "fichier": "v-marie-ire-d-angleterre.webp",
+      "titre": "Marie Ire d'Angleterre",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Anthonis_Mor_001.jpg",
+      "licence": "Public domain",
+      "auteur": "Antonio Moro",
+      "credit": "Sujet : Marie Ire (reine d'Angleterre) — Portrait historique, œuvre non photographique. — Antonio Moro — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Anthonis_Mor_001.jpg — Image redimensionnée / recadrée",
+      "sha256": "989ff52d722450b7895a8d99506b409911b2bc99b7ca4687bacc11ed3ce6cd5a",
+      "pack": "lot-06-personnages-001.json"
     },
     {
       "fichier": "v-marie-ire-d-ecosse.webp",
@@ -3069,6 +3391,17 @@
       "pack": "lot-04-personnages-002.json"
     },
     {
+      "fichier": "v-mary-cassatt.webp",
+      "titre": "Mary Cassatt",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Mary_Cassatt_1910.jpg",
+      "licence": "Public domain",
+      "auteur": "Joseph Durand-Ruel (1862-1928)",
+      "credit": "Sujet : Mary Cassatt — Mary Cassatt, de face, avec Mme J. Durand-Ruel, 1910. — Joseph Durand-Ruel (1862-1928) — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Mary_Cassatt_1910.jpg — Image redimensionnée / recadrée",
+      "sha256": "bc73b261b60a37f44b500426aa9bedbe839b41327688f56082a6b2f0fa5cbd90",
+      "pack": "lot-06-personnages-001.json"
+    },
+    {
       "fichier": "v-mary-de-teck.webp",
       "titre": "Mary de Teck",
       "type": "photo",
@@ -3078,6 +3411,17 @@
       "credit": "Sujet : Mary de Teck — Bain News Service ; edited by Fir0002 — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Queenmaryformalportrait_edit3.jpg — Image redimensionnée / recadrée",
       "sha256": "fd68c15ed49a1ac24fead1376a862de9179debf465e5063700860cee7044492d",
       "pack": "lot-04-personnages-007.json"
+    },
+    {
+      "fichier": "v-maurice-leblanc.webp",
+      "titre": "Maurice Leblanc",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Maurice_Leblanc.jpg",
+      "licence": "Public domain",
+      "auteur": "Anonyme Unknown author",
+      "credit": "Sujet : Maurice Leblanc — Anonyme Unknown author — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Maurice_Leblanc.jpg — Image redimensionnée / recadrée",
+      "sha256": "e4d13e3993ddafe483070e5577f45ca123d6cd93c75fc13e7ce891f9b00fca78",
+      "pack": "lot-06-personnages-003.json"
     },
     {
       "fichier": "v-maurice-ravel.webp",
@@ -3306,6 +3650,28 @@
       "pack": "lot-05-nasa-003.json"
     },
     {
+      "fichier": "v-nicolas-de-condorcet.webp",
+      "titre": "Nicolas de Condorcet",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Nicolas_de_Condorcet.PNG",
+      "licence": "Public domain",
+      "auteur": "Peintre non identifié / anciennement attribué à Jean-Baptiste Greuze",
+      "credit": "Sujet : Nicolas de Condorcet — Portrait historique, œuvre non photographique. — Peintre non identifié / anciennement attribué à Jean-Baptiste Greuze — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Nicolas_de_Condorcet.PNG — Image redimensionnée / recadrée",
+      "sha256": "214473bf62cf3c7a9f88086d908314be6b4728e777ab9e2f6412ab5c0788f3fa",
+      "pack": "lot-06-personnages-003.json"
+    },
+    {
+      "fichier": "v-nicolas-ier-de-russie.webp",
+      "titre": "Nicolas Ier de Russie",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Franz_Kr%C3%BCger_-_Portr%C3%A4t_Nikolaus_I._von_Russland.jpg",
+      "licence": "Public domain",
+      "auteur": "Franz Krüger",
+      "credit": "Sujet : Nicolas Ier (empereur de Russie) — Portrait historique, œuvre non photographique. — Franz Krüger — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Franz_Kr%C3%BCger_-_Portr%C3%A4t_Nikolaus_I._von_Russland.jpg — Image redimensionnée / recadrée",
+      "sha256": "5b5b3c327068cec57d27fd21af437da5a1e3c83290a352a6f2fec0f163afd3ad",
+      "pack": "lot-06-personnages-002.json"
+    },
+    {
       "fichier": "v-nicolas-ii.webp",
       "titre": "Nicolas II",
       "type": "photo",
@@ -3362,6 +3728,39 @@
       "licence": "CC BY 2.0",
       "auteur": "kellinahandbasket from San Diego, USA",
       "credit": "Sujet : Panthère nébuleuse — kellinahandbasket from San Diego, USA — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Clouded_Leopard_SanDiegoZoo.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "v-paul-eluard.webp",
+      "titre": "Paul Éluard",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Eluard_Harcourt_1945.jpg",
+      "licence": "Public domain",
+      "auteur": "Studio Harcourt",
+      "credit": "Sujet : Paul Éluard — Studio Harcourt — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Eluard_Harcourt_1945.jpg — Image redimensionnée / recadrée",
+      "sha256": "945ca30c9b529cec17e6cd1603dcaa78d895b8fa35ecb4b0266845d36bca4329",
+      "pack": "lot-06-personnages-002.json"
+    },
+    {
+      "fichier": "v-paul-valery.webp",
+      "titre": "Paul Valéry",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Paul_Val%C3%A9ry_-_photo_Henri_Manuel.jpg",
+      "licence": "Public domain",
+      "auteur": "Henri Manuel",
+      "credit": "Sujet : Paul Valéry — Henri Manuel — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Paul_Val%C3%A9ry_-_photo_Henri_Manuel.jpg — Image redimensionnée / recadrée",
+      "sha256": "4eef523b309380732cb2385c151c608c24bd5b39ddcc74c769b2581ee4ea6a67",
+      "pack": "lot-06-personnages-003.json"
+    },
+    {
+      "fichier": "v-paul-verlaine.webp",
+      "titre": "Paul Verlaine",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Paul_Verlaine.jpeg",
+      "licence": "Public domain",
+      "auteur": "Otto Wegener",
+      "credit": "Sujet : Paul Verlaine — Otto Wegener — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Paul_Verlaine.jpeg — Image redimensionnée / recadrée",
+      "sha256": "8d4d16d61c4ae8065a6bc84da9a0dda62b16fa74ccc6f4369ba29055d4d9a22f",
+      "pack": "lot-06-personnages-001.json"
     },
     {
       "fichier": "v-peche-fruit.webp",
@@ -3766,6 +4165,39 @@
       "credit": "Sujet : Richard Wagner — Franz Hanfstaengl — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:RichardWagner.jpg — Image redimensionnée / recadrée",
       "sha256": "15ee886fa805934c16bde5e60a316ba932bb3cc09e69c28a33f68777577da2d1",
       "pack": "lot-04-personnages-005.json"
+    },
+    {
+      "fichier": "v-robert-louis-stevenson.webp",
+      "titre": "Robert Louis Stevenson",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Robert_Louis_Stevenson_Knox_Series.jpg",
+      "licence": "Public domain",
+      "auteur": "Rls-pc1.jpg : Knox Series derivative work: Bea o",
+      "credit": "Sujet : Robert Louis Stevenson — Rls-pc1.jpg : Knox Series derivative work: Bea o — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Robert_Louis_Stevenson_Knox_Series.jpg — Image redimensionnée / recadrée",
+      "sha256": "aece2fd285b173d53e1edd241e8489bdb32b4bf39d1ace2280cfa9a33c4822ec",
+      "pack": "lot-06-personnages-001.json"
+    },
+    {
+      "fichier": "v-rudolf-noureev.webp",
+      "titre": "Rudolf Noureev",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Nureyev_Allan_Warren.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Allan warren",
+      "credit": "Sujet : Rudolf Noureev — Allan warren — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Nureyev_Allan_Warren.jpg — Image redimensionnée / recadrée",
+      "sha256": "2eaaf03afd32675e3ead55aae0ec607465adfa5de36f5f2f0d13d14a597af270",
+      "pack": "lot-06-personnages-003.json"
+    },
+    {
+      "fichier": "v-rudyard-kipling.webp",
+      "titre": "Rudyard Kipling",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Kipling_nd.jpg",
+      "licence": "Public domain",
+      "auteur": "Bain News Service, publisher",
+      "credit": "Sujet : Rudyard Kipling — Bain News Service, publisher — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Kipling_nd.jpg — Image redimensionnée / recadrée",
+      "sha256": "92790f69f46adc9f1298cccbdcf06acfd7f56fa9f23c7c3ac5d28e1f0c18cfe7",
+      "pack": "lot-06-personnages-003.json"
     },
     {
       "fichier": "v-sables-d-olonne.webp",
