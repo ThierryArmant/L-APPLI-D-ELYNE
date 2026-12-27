@@ -4,7 +4,8 @@ Usage : python3 outils/collecter-images-commons.py liste.json dossier-candidats
 Liste : [{titre, fichier, wiki, type}]. wiki = titre exact d'un article Wikipédia FR.
 Aucune modification de cartes/index.json ; seules les candidatures sont téléchargées.
 """
-import argparse, concurrent.futures, html, io, json, re, time
+import argparse, concurrent.futures, html, io, json, re, time, hashlib, threading, email.utils
+from urllib.error import HTTPError
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlencode, urlsplit, urlunsplit
@@ -16,18 +17,51 @@ class Text(HTMLParser):
     def handle_data(self, data): self.parts.append(data)
 def plain(s):
     p=Text();p.feed(s or '');return ' '.join(' '.join(p.parts).split())
+# Un processus, une cadence commune par hôte ; cache des réponses de métadonnées.
+CACHE=Path(__file__).resolve().parents[1]/'photos'/'.cache-commons'
+LOCK=threading.Lock(); NEXT={}; BLOCK={}
+def attendre(host):
+    while True:
+        with LOCK:
+            wait=max(NEXT.get(host,0),BLOCK.get(host,0))-time.monotonic()
+            if wait<=0:
+                NEXT[host]=time.monotonic()+1.5
+                return
+        time.sleep(min(wait,2))
 def get(url, params=None, limit=30_000_000):
-    if params: url += '?' + urlencode(params)
+    cache=None
+    if params:
+        url += '?' + urlencode(params)
+        CACHE.mkdir(parents=True,exist_ok=True)
+        cache=CACHE/(hashlib.sha256(url.encode()).hexdigest()+'.json')
+        if cache.exists():return cache.read_bytes()
     req=Request(url, headers={'User-Agent':'LiloAlbum/1.0 (educational offline album; attribution retained)'})
-    for i in range(2):
+    host=urlsplit(url).netloc
+    for i in range(3):
+        attendre(host)
         try:
             with urlopen(req, timeout=30) as r:
                 data=r.read(limit+1)
                 if len(data)>limit: raise ValueError('fichier trop volumineux')
+                if cache:
+                    tmp=cache.with_suffix('.tmp');tmp.write_bytes(data);tmp.replace(cache)
                 return data
+        except HTTPError as e:
+            if e.code in (429,503):
+                raw=e.headers.get('Retry-After','')
+                try: delay=max(10,int(raw))
+                except ValueError:
+                    try:delay=max(10,email.utils.parsedate_to_datetime(raw).timestamp()-time.time())
+                    except Exception:delay=60*(i+1)
+                with LOCK:BLOCK[host]=max(BLOCK.get(host,0),time.monotonic()+delay)
+                print(f'{host}: HTTP {e.code}, pause {int(delay)} s (Retry-After)',flush=True)
+                if i==2:raise
+                continue
+            if i==2 or e.code in (403,404):raise
+            time.sleep(3)
         except Exception:
-            if i: raise
-            time.sleep(2)
+            if i==2:raise
+            time.sleep(3)
 def api(host, **params):
     return json.loads(get('https://'+host+'/w/api.php', {'format':'json','formatversion':2, **params}))
 def groups(l,n):
@@ -40,8 +74,12 @@ def collect(plan, folder):
     folder.mkdir(parents=True,exist_ok=True)
     titles=list(dict.fromkeys(x['wiki'] for x in plan if not x.get('commons')))
     pages={}
-    for group in groups(titles,25):
-        q=api('fr.wikipedia.org',action='query',titles='|'.join(group),redirects=1,prop='pageimages|pageprops',piprop='name|original',pilicense='free')['query']
+    def wp(group):
+        try:return group,api('fr.wikipedia.org',action='query',titles='|'.join(group),redirects=1,prop='pageimages|pageprops',piprop='name|original',pilicense='free')['query']
+        except Exception as e: print('Wikipedia lot indisponible:',str(e),flush=True);return group,{'pages':[]}
+    with concurrent.futures.ThreadPoolExecutor(max_workers=2) as pool:
+        wp_results=list(pool.map(wp,groups(titles,25)))
+    for group,q in wp_results:
         alias={norm(z['from']):norm(z['to']) for z in q.get('normalized',[])+q.get('redirects',[])}
         data={norm(z['title']):z for z in q['pages']}
         for t in group:
@@ -53,10 +91,15 @@ def collect(plan, folder):
             if 'disambiguation' not in p.get('pageprops',{}) and p.get('pageimage'): pages[t]=p
     files=list(dict.fromkeys(['File:'+norm(p['pageimage']) for p in pages.values()]+['File:'+norm(x['commons'].removeprefix('File:')) for x in plan if x.get('commons')]))
     meta={}
-    for group in groups(files,15):
-        q=api('commons.wikimedia.org',action='query',titles='|'.join(group),prop='imageinfo',
+    print('Pages exactes avec image :',len(pages),'; sources Commons :',len(files),flush=True)
+    def cm(group):
+        try:return api('commons.wikimedia.org',action='query',titles='|'.join(group),prop='imageinfo',
           iiprop='url|size|mime|extmetadata',iiextmetadatafilter='Artist|LicenseShortName|LicenseUrl|AttributionRequired|ObjectName|ImageDescription|Credit|Copyrighted',
-          iiurlwidth=1280, iiextmetadatalanguage='fr',redirects=1)['query']
+          iiurlwidth=1280,iiextmetadatalanguage='fr',redirects=1)['query']
+        except Exception as e: print('Commons lot indisponible :',str(e),flush=True);return {'pages':[]}
+    with concurrent.futures.ThreadPoolExecutor(max_workers=2) as pool:
+        cm_results=list(pool.map(cm,groups(files,15)))
+    for q in cm_results:
         for p in q['pages']:
             if p.get('imageinfo'): meta[norm(p['title'])]=p['imageinfo'][0]
     def one(x):
@@ -80,8 +123,11 @@ def collect(plan, folder):
             # Une photo entière est préservée avec un fond sobre plutôt que de rogner un portrait.
             url=v.get('thumburl') or v['url']
             try: raw=get(nocampaign(url))
+            except HTTPError as err:
+                if err.code in (429,503) or url==v['url']:raise
+                raw=get(nocampaign(v['url']))
             except Exception:
-                if url==v['url']: raise
+                if url==v['url']:raise
                 raw=get(nocampaign(v['url']))
             img=ImageOps.exif_transpose(Image.open(io.BytesIO(raw))).convert('RGB')
             if min(img.size)<400: raise ValueError('résolution insuffisante')
@@ -90,17 +136,22 @@ def collect(plan, folder):
             else:
                 img.thumbnail((1280,800),Image.Resampling.LANCZOS)
                 output=Image.new('RGB',(1280,800),(32,36,47)); output.paste(img,((1280-img.width)//2,(800-img.height)//2))
-            output.save(folder/x['fichier'],quality=82,method=4)
+            output.save(folder/x['fichier'],quality=76,method=4)
             src=v['descriptionurl']
             credit=' — '.join(s for s in (artist,license,lurl,'Wikimedia Commons : '+src,'Image redimensionnée / recadrée') if s)
-            return {**x,'article':p['title'],'source':src,'licence':license,'auteur':artist,'credit':credit,'description':em('ImageDescription')[:500], 'etat':'à contrôler'}
+            return {**x,'article':p['title'],'source':src,'licence':license,'auteur':artist,'credit':credit,'nom_source':f,'description':em('ImageDescription')[:500], 'etat':'à contrôler'}
         except Exception as e: return {**x,'etat':'à rechercher','motif':str(e)}
     results=[]
-    with concurrent.futures.ThreadPoolExecutor(max_workers=4) as ex:
-        for i,r in enumerate(ex.map(one,plan),1):
+    prior={}
+    if (folder/'candidats.json').exists():
+        prior={x['fichier']:x for x in json.load(open(folder/'candidats.json')) if x['etat']=='à contrôler' and (folder/x['fichier']).exists()}
+    def resume(x):return prior.get(x['fichier']) or one(x)
+    with concurrent.futures.ThreadPoolExecutor(max_workers=3) as ex:
+        for i,r in enumerate(ex.map(resume,plan),1):
             results.append(r)
             if i%10==0 or i==len(plan): print(f'{i}/{len(plan)} traitées ; {sum(z["etat"]=="à contrôler" for z in results)} candidates',flush=True)
-            (folder/'candidats.json').write_text(json.dumps(results,ensure_ascii=False,indent=2),encoding='utf-8')
+            if i%10==0 or i==len(plan):
+                tmp=folder/'candidats.tmp';tmp.write_text(json.dumps(results,ensure_ascii=False,indent=2),encoding='utf-8');tmp.replace(folder/'candidats.json')
     return results
 
 if __name__=='__main__':
