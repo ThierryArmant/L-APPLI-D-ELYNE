@@ -1,7 +1,7 @@
 name: Lilo Famille — serveur Cloudflare
 on:
   push:
-    branches: [gpt-pro-famille-serveur-v23]
+    branches: [gpt-pro-famille-serveur-v23, gpt-pro-famille-reprise-admin-v24]
   workflow_dispatch:
 permissions:
   contents: read
@@ -19,6 +19,8 @@ jobs:
           cd famille/server
           node test-family-server.mjs
           node cloudflare/test-adapter.mjs
+          if [ -f test-owner-recovery.mjs ]; then node test-owner-recovery.mjs; fi
+          if [ -f test-missed-calls.mjs ]; then node test-missed-calls.mjs; fi
       - name: Compiler puis tester le Worker local (aucun service externe)
         run: |
           cd famille/server/cloudflare
