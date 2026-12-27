@@ -165,3 +165,10 @@ Pas de validation sur tablette ni de compilation V28 à ce stade. Ne pas modifie
 - 2 064 / 4 816 fiches validées (42,9 %), 2 752 restantes, sur le périmètre historique. 888 schémas signés et 1 176 ressources documentaires attribuées à des fiches.
 - Décision éditoriale : plus de nouveaux contenus d’apprentissage de l’allemand. La collection Langues de l’album exclut désormais les fiches allemandes et accepte les catégories Italien et Latin quand elles seront créées. Prévoir le retrait transversal des autres entrées allemandes visibles et privilégier italien et latin lors de l’évolution du catalogue ; le décompte sera recalculé alors. Préserver les données existantes et l’histoire.
 - Contrôles effectués : comparaison des schémas signés antérieurs, génération des 75 SVG, rendu local et contrôle visuel. Le test Android reste à faire ; pas de modification des données personnelles.
+
+
+## Lot 25 – EMC, EMI et méthodes scolaires (27 décembre 2026)
+- 54 tableaux pédagogiques originaux, 24 EMC, 6 EMI, 24 Méthodes : ces trois collections du plan historique sont entièrement traitées. Situations concrètes, repères brefs et exemples ; lecture des énoncés, mémorisation, organisation, protection des données, respect et citoyenneté. Aucune nouvelle fiche allemande.
+- 54 SVG rendus à 480 × 300, relus visuellement sur planches ; signatures uniques ajoutées au registre. 888 schémas antérieurs comparés : aucune modification. Aucun fichier documentaire modifié.
+- **2 118 / 4 816 fiches validées (44,0 %), 2 698 restantes**, sur le périmètre historique. 942 schémas pédagogiques et 1 176 fiches avec ressource documentaire. Le dénominateur sera recalculé après retrait transversal de l’allemand et introduction de l’italien/latin.
+- Contrôles de rendu et signatures locaux ; pas de compilation ni d’essai tablette. Suite : compléter la culture générale et les supports documentaires en attente, puis l’encyclopédie ; coordonner les nouveaux contenus italien/latin et leurs parcours avec les autres branches.
