@@ -9277,5 +9277,338 @@
     "signatureSchema": "150ded643ebebabb38491c09f6bb75f20f97a4f46704401cc0df3e0e7b0b40b3",
     "decision": "schéma pédagogique validé",
     "note": "Schéma original relu après rendu GitHub Actions à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "La Voie lactée",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "4e97604e80892a8f754b20a332a7169d9780ee0057f550e071d8da5f2e2623dc",
+    "signatureSchema": "afcf1464fcabc0b088c0938e6e6fe654bd0211cf0669fc869c886c2948e729b6",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu GitHub Actions à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Le plus long fleuve",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "6f36bb9847f698b99ead8fe2935ff8fc081bf70e910294354625da0e09b8118e",
+    "signatureSchema": "9b7e288a67a223d4c2b5a67ff6d6e79d70849610969ca40eef24465993af0bb7",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu GitHub Actions à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Le plus grand océan",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "48afe8abbb0e869ae1aefca4f075b0c72c3a534e73dbbc1cba002c42a982226e",
+    "signatureSchema": "d00232b807d86bc5a653e9b0bd9838c29f4fd17253912b9d7a4b8b17ced8f3d0",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu GitHub Actions à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Le plus grand pays",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "0950e29b894bfd07a5fb35077f4b0120844f6050ca27b8ea7ab7f95aec144e92",
+    "signatureSchema": "c01394bb0953f9d557f17b8d6c1b48ec36026cd28bfc4e86d7f9fea9af3b941b",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu GitHub Actions à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Combien de pays dans le monde",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "eaa9e212e06ce31a952685966d4ea492804edbc1ce99471c31efbf9d470b163e",
+    "signatureSchema": "04d3eb677e216a5fdc7d5fb3d6acfe028ea1467019c8ccacf1e51ca8ff44f14a",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu GitHub Actions à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "La forêt amazonienne",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "0c619529972d36e0f1c47385d554159458c0c9719ca91be2c41f081c1e8270df",
+    "signatureSchema": "cde36f07401b5e1113250c1f8a5f1b247de71f37586751fe7e6d1410aa2dc782",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu GitHub Actions à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "L’animal le plus rapide",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "3d2c1430d453bd156040912e47cc253a52b96d8b412ab27c2cb4c2ac7b8fa3c2",
+    "signatureSchema": "9fbc9d98cb0f3aef3d102d1a7d8ceb7a80c7358292aa30a8952d2f413300c4ba",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu GitHub Actions à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Le plus gros animal",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "924f90d517fe3e373aaa0ef12c5542662f37fb29faa6479f443f7d353f064fff",
+    "signatureSchema": "a0c10b71c654d3b109b33df8bfa9a3b5e8fa53a47abb4466a1b954299f64381d",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu GitHub Actions à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "L’animal qui vit le plus longtemps",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "d4beddb41334abf12fe1c1d73c5c3deb3fd704a42fd5e78b4217aa60da807f55",
+    "signatureSchema": "31c19806b0a0af8d2727467304d5586dabaea586779c04522df160dbb9dc0996",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu GitHub Actions à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Les rêves",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "9994ba2b2935f96fb76f59f30b8643cad0abb064f12babf48c2f344a048c08b7",
+    "signatureSchema": "240c200a9557f92db893d0b2739112caab658f46928f56023978b40bb331fb42",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu GitHub Actions à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Le hoquet",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "2aba5af5b4425681b087a7ea2a4d66c1130fa1ffa2925ff53b10245898bc2267",
+    "signatureSchema": "5891d76dbd610f2416f57194b55385bce9dd8ffaeae02d47f3e92edee7946e70",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu GitHub Actions à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Pourquoi on éternue",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "5ad46894fb7e63370285c5fc4ddac41f0ac5320cde6975182558f670bdd5769f",
+    "signatureSchema": "201d6b2f1e33283399af18b141b770eaafa70228c7dedaf3ad06ab5d480eb3c6",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu GitHub Actions à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Pourquoi on bâille",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "67f5d59198acdcc518bb8655fc02932761bcd3c2ca7bc31ef6850ff6f3e1feb8",
+    "signatureSchema": "36b9f8e040142c420fd31e8a64176a165f7a74b346ff4149a8d39c85adff2ffc",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu GitHub Actions à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Pourquoi on pleure",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "188ce35d4a4b94b71ca099a1e9383858d19f4998bf8dbd065efe2a7955c8ad40",
+    "signatureSchema": "332c9b1d945697510b872181d4e932e4eec5d0eddea0d6ed7979fab251e340fe",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu GitHub Actions à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Les dents",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "10202f3110a1923bc93d006d43c550293f7a2b88169052bcb132d0956a9efffc",
+    "signatureSchema": "36d21f4a987058951d17a5a3ead28c7ad805533848fc7d492d9bf63895727d0f",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu GitHub Actions à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "La vue et les lunettes",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "fd36465764d03b62a5e85ac2d3229d418ef42f1c60d5f52d8bb413f65a11adb7",
+    "signatureSchema": "f2bd6874c80de14c17e6177fdd7c5508dc6bb43408d3598a84e03486e1d8e648",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu GitHub Actions à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Gauchers et droitiers",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "0f36701747365c2141b1b6b13bb80718fd726049f79c9c03bdef0f9847f9d696",
+    "signatureSchema": "1568a04670af47c90687e7237326c65d95d0f54cde1e2809108d92de26eb6570",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu GitHub Actions à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "La chair de poule",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "dc9cb59a6479beff46af037f956947bd87d075381aa0136917361ea501e33f0f",
+    "signatureSchema": "a9db36624fb3106acb757320bd52acd60db00fa8c1a53222d7b6501e9304e1af",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu GitHub Actions à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Les cheveux",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "3c09a435e95aaa3f224e7c44728e05d55542183b79914928c3ea6a78f880e721",
+    "signatureSchema": "2e6000f261f2948c78b5775e21ad62e56b0eeafab5642536463fd2e8760ec0fd",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu GitHub Actions à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Les Jeux olympiques",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "0eafb9ee48011d0c82db39e450c8a5c7547bf689bdd4cc7bbb40a16040128660",
+    "signatureSchema": "cc2395c02d717623ce138f6e933395a2a4e443fbeb5fffa965e1595e2e766136",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu GitHub Actions à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Le marathon",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "45dd928d0679f23d5ba7305aca6ee6982259c5f4996849fdaddb541d3f8ac4a8",
+    "signatureSchema": "f59a07b794d92921ac2e1305bc0663a73f1fdafad85e55fe55123fc1bc9caf0e",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu GitHub Actions à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Les échecs",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "4ac68462a8591ddf01b29a7f079f9e7ac5f863398397b1ed52a60f4967b40958",
+    "signatureSchema": "92e979e874920e0b4800ef629bc3e90e49d6b53470a6a17f361fb1e74b009c1c",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu GitHub Actions à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Le football",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "1d1a6655118053ea73c1569088ddc5a3769488a88cd3811131fc72758ac8b296",
+    "signatureSchema": "a06ac3b612cb2f470a270a8e291a24b228c824aaaee76a1e403c009a875b94d3",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu GitHub Actions à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "D’où vient le français",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "3a43979abb73d840e311e23d672cbdbc802126348ac70c44b35353a24a5ad784",
+    "signatureSchema": "810933f233d005961a317c6a3e5fc98f7105a77cdf1968a8de2fafc9e4c32758",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu GitHub Actions à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "L’origine de l’alphabet",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "62b448594dc0a969fce8b8a91c86fedc6e270db85c1ade6f701996fc6cab467b",
+    "signatureSchema": "dc570234554a1c40bf5b7e09f29967fdd250f8a81f20d67420c56bd793f05f82",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu GitHub Actions à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Les langues les plus parlées",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "bb271f0504ec626da5ebd27a327f849529fee439a7f47dcc2840d0d1ad39b347",
+    "signatureSchema": "a4397c701987686d85228b26667fd262427d75aac481612e8be7c47fa724ebce",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu GitHub Actions à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Le mot le plus long",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "4f301d49f6e1cf34d8fcadb6b43f5e2df283e897d298ddcb89c5937d72b54f82",
+    "signatureSchema": "5aa18c95dc051faa5160840f8e4a6fa1e01345ce9cd066ca43661ce4275966a3",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu GitHub Actions à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Des expressions imagées",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "5141e42f401b2ae0d7d27fa23dac3c22217a7cb2ff55cb3789811273de047dab",
+    "signatureSchema": "4c54f1ff252dcd95b57521c07ac5b911f6e7384cdeba616c3d6f42a55d30cb68",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu GitHub Actions à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Les poils du corps",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "fa3c0618d40c96a5ca67a9f8e95d4b9b9bb6361fd030b4490eb1f9c43548ef81",
+    "signatureSchema": "45f4378cce25b9a9e77cd42a8401d647319dedb80e9645493f33c474b9237e72",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu GitHub Actions à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "D’où viennent les noms des jours",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "c664d0f45547b22bd08978771779cc28e5e8f5e380e5dc15238f57e9c9abdfb2",
+    "signatureSchema": "324d2c1d28a6d4b1414026055c0a90bc8852d8fd54147049388f824cb8c8a459",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu GitHub Actions à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "D’où viennent les noms des mois",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "0c1f6ea6838e684825608d60ec47907302b7b6e5cc7a5be2e046af7e902b6ef3",
+    "signatureSchema": "9329a90d314717389d15b20dcb13d32d494b37b56c4ee2e1811642741e6f577d",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu GitHub Actions à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Les plus hauts sommets",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "e2b28fac6a659f2834c3d79f55d77473d1e1fbf1e2fbd9da697327c2cbceb473",
+    "signatureSchema": "a007e22a32a2cd504985a340d29c34f04676b9f12e2133b838d7e96ee577f0c1",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu GitHub Actions à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "La fosse des Mariannes",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "0b675a94e00049dab05c696a2dc6854bd310ee7db8e414d54a28d2f658b06636",
+    "signatureSchema": "c41205b929d1ea4698e073c5a5b5a0f893955099923d2be6bb3f4820fb2d1d01",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu GitHub Actions à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Le métier d’architecte",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "986eb499c197bedde054c155c64515a968f7bf6116f8e6599c763ccb41e4c954",
+    "signatureSchema": "404571fb8d74629477cf1299571d8d0aee9a6b67ccb376f2f33687cf45441d7c",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu GitHub Actions à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "La gymnastique",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "6ea6c28252f1d51b5bde6d1f3fb6ce8de88b93c61337fce28ccc323af6276ad6",
+    "signatureSchema": "47643ae1ff714f2aeb16d028eb49628c1a7a7387bfffff835e0a9d2b162a3de9",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu GitHub Actions à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "La danse",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "69c2842dd72c7834c37b2d793314e0bb9fcd2739e9702ed48651d76303c01656",
+    "signatureSchema": "2163f5cf18394e2daaa218c5ff317e9505106c6e7cfcdf4cdc10a150d6d05b58",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu GitHub Actions à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "L’inflation",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "8306459673883b3f500c04e79a29a1e4f74019bd389c04d04c858a79c7947195",
+    "signatureSchema": "bbf27cdc90be9f6142ae3f15b445909993490d28e6ec3c141fd88b6debafa2d7",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu GitHub Actions à 480 × 300 ; aucun fichier externe."
   }
 ]
