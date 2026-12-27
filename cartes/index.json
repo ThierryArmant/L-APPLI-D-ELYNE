@@ -1,6 +1,28 @@
 {
   "images": [
     {
+      "fichier": "1789-une-annee-revolutionnaire.webp",
+      "titre": "1789 – Une année révolutionnaire",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Prise_de_la_Bastille.jpg",
+      "licence": "Public domain",
+      "auteur": "Jean-Pierre Houël",
+      "credit": "Sujet : Prise de la Bastille, œuvre historique de Jean-Pierre Houël ; représentation peinte, pas photographie. — Jean-Pierre Houël — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Prise_de_la_Bastille.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "1333d1b2280874062859e51ec6b16651165f6c342fa0e4d194a662e9657d83b5",
+      "pack": "lot-18-001.json"
+    },
+    {
+      "fichier": "1870-1905-l-ecole-de-la-republique.webp",
+      "titre": "1870 – 1905 – L’école de la République",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Classe_r%C3%A9gion_de_Nancy_vers_1890.jpg",
+      "licence": "Public domain",
+      "auteur": "Nicolas Dominger",
+      "credit": "Sujet : Photographie d’un groupe d’écoliers vers 1890, cliché du photographe Nicolas Dominger ; lieu précis non déterminé. — Nicolas Dominger — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Classe_r%C3%A9gion_de_Nancy_vers_1890.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "5276961fb55346fb2ced7eaa02563cfd3d6b3a16f8ae8bf21069d31c2e39934c",
+      "pack": "lot-18-008.json"
+    },
+    {
       "fichier": "ada-lovelace.webp",
       "titre": "Ada Lovelace",
       "type": "photo",
@@ -8,6 +30,17 @@
       "licence": "Public domain",
       "auteur": "Antoine Claudet",
       "credit": "Sujet : Ada Lovelace — Daguerréotype par Antoine Claudet (1843). — Antoine Claudet — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Ada_Lovelace_daguerreotype_by_Antoine_Claudet_1843_-_cropped.png — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "affaire-dreyfus.webp",
+      "titre": "L’affaire Dreyfus",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Alfred-Dreyfus.jpg",
+      "licence": "Public domain",
+      "auteur": "Henri Roger-Viollet",
+      "credit": "Sujet : Portrait photographique en noir et blanc d’Alfred Dreyfus. — Henri Roger-Viollet — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Alfred-Dreyfus.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "5ec22430672cb8f9af64b4e71990faf025b105b8bb231f74d9ccaf5e74e71547",
+      "pack": "lot-18-009.json"
     },
     {
       "fichier": "afrique-du-sud.webp",
@@ -48,6 +81,17 @@
       "credit": "Sujet : Alexandre le Grand — Buste antique d’Alexandre le Grand, IIIe siècle av. J.-C., Ny Carlsberg Glyptotek ; représentation sculptée — Richard Mortel from Riyadh, Saudi Arabia — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Alexander_the_Great,_from_Alexandria,_Egypt,_3rd_cent._BCE,_Ny_Carlsberg_Glyptotek,_Copenhagen_(5)_(36375553176).jpg — Image redimensionnée / recadrée",
       "sha256": "ac104cd073b4360fd2433b15e22add1ec6419576bf5eaf8306061fe3566df1ef",
       "pack": "lot-10-001.json"
+    },
+    {
+      "fichier": "alienor-d-aquitaine.webp",
+      "titre": "Aliénor d’Aquitaine",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Gisant_d%27Ali%C3%A9nor_d%27Aquitaine_%C3%A0_l%27abbaye_de_Fontevraud.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "ElanorGamgee",
+      "credit": "Sujet : Gisant polychrome d’Aliénor d’Aquitaine à Fontevraud, représentation funéraire historique, pas portrait photographique. — ElanorGamgee — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Gisant_d%27Ali%C3%A9nor_d%27Aquitaine_%C3%A0_l%27abbaye_de_Fontevraud.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "7b256a1468be3200b0022ba08c45403563b2a7dbb0c59b7858012bb7513829fc",
+      "pack": "lot-18-006.json"
     },
     {
       "fichier": "allemagne.webp",
@@ -256,6 +300,17 @@
       "credit": "Sujet : Belgique — Grand-Place de Bruxelles — EmDee — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Belgique_-_Bruxelles_-_Grand-Place_-_C%C3%B4t%C3%A9_nord-est.jpg — Image redimensionnée / recadrée",
       "sha256": "28a967c260445a11540263c1c2e48896c02c74061f9bfaaff3a4a516d89a5ef4",
       "pack": "lot-08-geo-010.json"
+    },
+    {
+      "fichier": "belle-epoque.webp",
+      "titre": "La Belle Époque",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:L%27Exposition_de_Paris,_LDUT1210(3)(3).jpg",
+      "licence": "CC0",
+      "auteur": "Luigi Loir, La Librairie Illustrée, editeur",
+      "credit": "Sujet : Couverture lithographiée de Luigi Loir (1899), préparant l’Exposition de Paris de 1900. — Luigi Loir, La Librairie Illustrée, editeur — CC0 — http://creativecommons.org/publicdomain/zero/1.0/deed.en — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:L%27Exposition_de_Paris,_LDUT1210(3)(3).jpg — Image redimensionnée, sans recadrage",
+      "sha256": "8518aa33ff3271fa4853e9d1cf6a3067e4335f9c979970c26830fdd59528ec18",
+      "pack": "lot-18-006.json"
     },
     {
       "fichier": "blaireau.webp",
@@ -1500,6 +1555,337 @@
       "pack": "lot-10-001.json"
     },
     {
+      "fichier": "cmp-bouquetin-alpes.webp",
+      "titre": "Bouquetin des alpes",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:003_Wild_Alpine_Ibex_Sunset_Creux_du_Van_Mont_Racine_Photo_by_Giles_Laurent.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Giles Laurent",
+      "credit": "Sujet : Bouquetin des Alpes sauvage au Creux du Van. — Giles Laurent — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:003_Wild_Alpine_Ibex_Sunset_Creux_du_Van_Mont_Racine_Photo_by_Giles_Laurent.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "ef69daee53ebbab012458e882ca6fc3493811c5c3b471e76a4dab6eb0b1eb4d6",
+      "pack": "lot-17-005.json"
+    },
+    {
+      "fichier": "cmp-cachalot.webp",
+      "titre": "Grand cachalot",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:0b4a8510_by_vitaly_sokol-dbw12sol.jpg",
+      "licence": "CC BY 4.0",
+      "auteur": "Will Falcon aka Vitaly Sokol",
+      "credit": "Sujet : Groupe de grands cachalots en mer, photographie sous-marine. — Will Falcon aka Vitaly Sokol — CC BY 4.0 — https://creativecommons.org/licenses/by/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:0b4a8510_by_vitaly_sokol-dbw12sol.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "0538ce4e6f54e95705a6713cf80dfc1a399eb26f167d863018a7886f814561f5",
+      "pack": "lot-17-002.json"
+    },
+    {
+      "fichier": "cmp-chameau-bactriane.webp",
+      "titre": "Chameau de bactriane",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Camel_seitlich_trabend.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "de:Benutzer:BS Thurner Hof",
+      "credit": "Sujet : Chameau de Bactriane à deux bosses, zoo de Cologne. — de:Benutzer:BS Thurner Hof — CC BY-SA 3.0 — http://creativecommons.org/licenses/by-sa/3.0/ — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Camel_seitlich_trabend.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "e4887a0ef40da031f2437a1e7205c784638b17a6f8e233df9b9ecdff9188edad",
+      "pack": "lot-17-001.json"
+    },
+    {
+      "fichier": "cmp-chevre-domestique.webp",
+      "titre": "Chèvre domestique",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:She-goat_J1.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Jamain",
+      "credit": "Sujet : Chèvre domestique photographiée à Mouscron. — Jamain — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:She-goat_J1.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "44945574fa5fe0c428e235789105579c4cba3529ab88c010185e20ef3a3c467d",
+      "pack": "lot-17-005.json"
+    },
+    {
+      "fichier": "cmp-cigale-grise.webp",
+      "titre": "Cigale grise",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Cicada_orni_(Marseille).jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "MickaëlG",
+      "credit": "Sujet : Cigale grise (Cicada orni) à Marseille. — MickaëlG — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Cicada_orni_(Marseille).jpg — Image redimensionnée, sans recadrage",
+      "sha256": "7fefc384841bed1defa478ed569337aa7ff7f1a57e6618dfa6c0c105aab9f4ba",
+      "pack": "lot-17-009.json",
+      "alias": [
+        "v-cigale-grise.webp"
+      ]
+    },
+    {
+      "fichier": "cmp-cochon-inde.webp",
+      "titre": "Cochon d’inde",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:An_orange_American_guinea_pig.jpg",
+      "licence": "CC0",
+      "auteur": "Sk5555544",
+      "credit": "Sujet : Cochon d’Inde domestique à pelage orangé (Cavia porcellus). — Sk5555544 — CC0 — http://creativecommons.org/publicdomain/zero/1.0/deed.en — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:An_orange_American_guinea_pig.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "8ae5477b393ae658fc2b36f8654637611d1e16fd6eb1f3b666d9a8cbee383343",
+      "pack": "lot-17-009.json"
+    },
+    {
+      "fichier": "cmp-dromadaire.webp",
+      "titre": "Dromadaire",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Camels_near_Lake_Natron_(7)_(28507868971).jpg",
+      "licence": "CC BY 2.0",
+      "auteur": "Richard Mortel from Riyadh, Saudi Arabia",
+      "credit": "Sujet : Dromadaire à une bosse près du lac Natron. — Richard Mortel from Riyadh, Saudi Arabia — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Camels_near_Lake_Natron_(7)_(28507868971).jpg — Image redimensionnée, sans recadrage",
+      "sha256": "f9153ed60876d546ca80fdf1c658ba44813be92cd863900d1907816756016ca6",
+      "pack": "lot-17-001.json"
+    },
+    {
+      "fichier": "cmp-gecko-tarente.webp",
+      "titre": "Tarente de maurétanie",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Tarentola_mauritanica_near_Entella_river_14.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Mariomassone",
+      "credit": "Sujet : Tarente de Maurétanie (gecko) près du fleuve Entella. — Mariomassone — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Tarentola_mauritanica_near_Entella_river_14.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "b14a6de3b45d0292b6ec4cba6a2392979bd89a6b801278f24552b357aa879175",
+      "pack": "lot-17-003.json"
+    },
+    {
+      "fichier": "cmp-grillon-champetre.webp",
+      "titre": "Grillon champêtre",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Feldgrille_Gryllus_campestris.jpg",
+      "licence": "CC BY 3.0",
+      "auteur": "Holger Krisp",
+      "credit": "Sujet : Grillon champêtre (Gryllus campestris), Allemagne. — Holger Krisp — CC BY 3.0 — https://creativecommons.org/licenses/by/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Feldgrille_Gryllus_campestris.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "efb297a5c2517b696d3dde144d1155fbf08e56260b5c89b2ff6044eae98e0957",
+      "pack": "lot-17-007.json"
+    },
+    {
+      "fichier": "cmp-hamster-dore.webp",
+      "titre": "Hamster doré",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Mesocricetus_auratus_-pet_hamster-8a.jpg",
+      "licence": "CC BY-SA 2.0",
+      "auteur": "Dennis Blöte",
+      "credit": "Sujet : Hamster doré domestique (Mesocricetus auratus). — Dennis Blöte — CC BY-SA 2.0 — https://creativecommons.org/licenses/by-sa/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Mesocricetus_auratus_-pet_hamster-8a.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "e74722aa2e7e852f739fdecdbe851a50e31453b730fb5a2d12625a0661efe023",
+      "pack": "lot-17-008.json"
+    },
+    {
+      "fichier": "cmp-hibou-grand-duc.webp",
+      "titre": "Hibou grand-duc",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Bubo_bubo_portrait.jpg",
+      "licence": "CC BY 2.0",
+      "auteur": "Flickr user indygnome",
+      "credit": "Sujet : Portrait d’un hibou grand-duc (Bubo bubo), aigrettes visibles. — Flickr user indygnome — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Bubo_bubo_portrait.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "c286745ec060408a3e9ad65f442897c342258184ddc8db22e8704b57bc9b4c47",
+      "pack": "lot-17-008.json"
+    },
+    {
+      "fichier": "cmp-homard-europeen.webp",
+      "titre": "Homard européen",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:KreeftbijDenOsse.jpg",
+      "licence": "Public domain",
+      "auteur": "Bart Braun",
+      "credit": "Sujet : Homard européen vivant (Homarus gammarus), photographie sous-marine. — Bart Braun — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:KreeftbijDenOsse.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "c008c9eef183ded21c676eccb16bf73ad9d7c2cc289f1a86093389ff2fc0ff63",
+      "pack": "lot-17-007.json"
+    },
+    {
+      "fichier": "cmp-jaguar.webp",
+      "titre": "Jaguar",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Jaguar_full.jpg",
+      "licence": "CC BY 2.0",
+      "auteur": "Hafiz Issadeen from Dharga Town, Sri Lanka",
+      "credit": "Sujet : Jaguar (Panthera onca) au zoo de Dehiwala. — Hafiz Issadeen from Dharga Town, Sri Lanka — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Jaguar_full.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "cfd39f92db273aff4b9c70accbbcb1e1f6988f7c5a150c32a1e08be016308234",
+      "pack": "lot-17-006.json"
+    },
+    {
+      "fichier": "cmp-langouste-rouge.webp",
+      "titre": "Langouste rouge",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Grand_aquarium_Saint-Malo_011.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Arnaud 25",
+      "credit": "Sujet : Langoustes rouges au Grand Aquarium de Saint-Malo. — Arnaud 25 — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Grand_aquarium_Saint-Malo_011.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "1895dcb6f6126a4df33e9f86e889cd6fb8feef3f2182e820de9b00dc2d7e746d",
+      "pack": "lot-17-007.json"
+    },
+    {
+      "fichier": "cmp-leopard.webp",
+      "titre": "Léopard",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Namibie_Etosha_Leopard_01edit.jpg",
+      "licence": "CC BY 2.5",
+      "auteur": "Patrick Giraud (edited to fix white balance)",
+      "credit": "Sujet : Léopard au parc national d’Etosha en Namibie. — Patrick Giraud (edited to fix white balance) — CC BY 2.5 — https://creativecommons.org/licenses/by/2.5 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Namibie_Etosha_Leopard_01edit.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "899267ced5f510fd4c7da365318d9acb8e4da3958e6de67560cd4d395ff520d9",
+      "pack": "lot-17-006.json"
+    },
+    {
+      "fichier": "cmp-lezard-murailles.webp",
+      "titre": "Lézard des murailles",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Podarcis_muralis,_Livorno.JPG",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Lucarelli",
+      "credit": "Sujet : Lézard des murailles photographié près de Livourne. — Lucarelli — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Podarcis_muralis,_Livorno.JPG — Image redimensionnée, sans recadrage",
+      "sha256": "847d41b16f129baf33959182f4419db412b6f78bffc49ad32a4718d8c93e8bc2",
+      "pack": "lot-17-002.json"
+    },
+    {
+      "fichier": "cmp-libellule-anax.webp",
+      "titre": "Anax empereur",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Emperor_dragonfly_(Anax_imperator),_Le_Cour%C3%A9gant,_Brittany,_France_(19651212169).jpg",
+      "licence": "CC BY 2.0",
+      "auteur": "Frank Vassen from Brussels, Belgium",
+      "credit": "Sujet : Anax empereur (Anax imperator), libellule à quatre ailes, Bretagne. — Frank Vassen from Brussels, Belgium — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Emperor_dragonfly_(Anax_imperator),_Le_Cour%C3%A9gant,_Brittany,_France_(19651212169).jpg — Image redimensionnée, sans recadrage",
+      "sha256": "d0e48442d2591ae3f2a1f9226a4f9f0b62bce2e1d74ecd14c70e580367318ebf",
+      "pack": "lot-17-003.json"
+    },
+    {
+      "fichier": "cmp-lievre-europe.webp",
+      "titre": "Lièvre d’europe",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:European_hare_(Lepus_europaeus)_Marken.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Charles J. Sharp",
+      "credit": "Sujet : Lièvre d’Europe (Lepus europaeus) adulte, Marken, Pays-Bas. — Charles J. Sharp — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:European_hare_(Lepus_europaeus)_Marken.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "3c875cff7eeb880d7f69466bfdc93f1ec671e772a236b1447b6bdf35c2d8e0bd",
+      "pack": "lot-17-008.json"
+    },
+    {
+      "fichier": "cmp-mesange-charbonniere.webp",
+      "titre": "Mésange charbonnière",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Parus_major_2_Luc_Viatour.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Luc Viatour",
+      "credit": "Sujet : Mésange charbonnière (Parus major) perchée sur une branche. — Luc Viatour — CC BY-SA 3.0 — http://creativecommons.org/licenses/by-sa/3.0/ — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Parus_major_2_Luc_Viatour.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "b409a4ef804dc9f0c3b8a654f842a266cbdf77ae1bbb489ac092586358fe3d7a",
+      "pack": "lot-17-003.json",
+      "alias": [
+        "v-mesange-charbonniere.webp"
+      ]
+    },
+    {
+      "fichier": "cmp-mouche-domestique.webp",
+      "titre": "Mouche domestique",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Common_Housefly_Musca_domestica_Male_8354.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Paul Harrison",
+      "credit": "Sujet : Mouche domestique (Musca domestica) mâle, photographie rapprochée. — Paul Harrison — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Common_Housefly_Musca_domestica_Male_8354.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "5d2f9951d661d22a68277561cdf3dd5080fbbc9858517a67987fd4c7b62055f0",
+      "pack": "lot-17-009.json"
+    },
+    {
+      "fichier": "cmp-mouffette-rayee.webp",
+      "titre": "Mouffette rayée",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Skunk_about_to_spray.jpg",
+      "licence": "Public domain",
+      "auteur": "Wallace Keck",
+      "credit": "Sujet : Mouffette rayée (Mephitis mephitis) en posture défensive. — Wallace Keck — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Skunk_about_to_spray.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "99950c5a5ff727f88327217e64b073a9c97346d48e2f863332cbcdc6029962ac",
+      "pack": "lot-17-006.json"
+    },
+    {
+      "fichier": "cmp-orque.webp",
+      "titre": "Orque",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Killerwhales_jumping.jpg",
+      "licence": "Public domain",
+      "auteur": "Robert Pittman",
+      "credit": "Sujet : Deux orques au large de l’île Unimak, Alaska. — Robert Pittman — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Killerwhales_jumping.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "e85da5b39d6f692c36dffcdeff6dc16f8b5da9c130c06b8a99400698a23464a8",
+      "pack": "lot-17-001.json"
+    },
+    {
+      "fichier": "cmp-otarie-californie.webp",
+      "titre": "Otarie de californie",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Zalophus_californianus_-_Morro_Bay.jpg",
+      "licence": "CC BY 2.0",
+      "auteur": "Mike Baird from Morro Bay, USA",
+      "credit": "Sujet : Otarie de Californie sur la plage de Morro Bay. — Mike Baird from Morro Bay, USA — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Zalophus_californianus_-_Morro_Bay.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "9963ff0c62ea48a45a36d4a0ff25d5d3a1db710471938287a664920ba8882735",
+      "pack": "lot-17-002.json",
+      "alias": [
+        "v-otarie-de-californie.webp"
+      ]
+    },
+    {
+      "fichier": "cmp-panthere-noire.webp",
+      "titre": "Panthère noire",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Black_panther_India.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Davidvraju",
+      "credit": "Sujet : Léopard mélanique (Panthera pardus), parc national de Nagarhole, Inde. — Davidvraju — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Black_panther_India.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "545a5031802a78b128bf2947e25772c00b54f49b2a7cc9d09b8bc60e11696c9a",
+      "pack": "lot-17-009.json"
+    },
+    {
+      "fichier": "cmp-phoque-veau-marin.webp",
+      "titre": "Phoque veau-marin",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Phoca_vitulina_he.jpg",
+      "licence": "CC BY-SA 2.5",
+      "auteur": "Andreas Trepte",
+      "credit": "Sujet : Phoques veaux-marins (Phoca vitulina) au repos. — Andreas Trepte — CC BY-SA 2.5 — https://creativecommons.org/licenses/by-sa/2.5 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Phoca_vitulina_he.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "73be86619570d8efc7bf53485cdcd09ca23cfaf20f5ad38af4291800bc8e7e28",
+      "pack": "lot-17-002.json"
+    },
+    {
+      "fichier": "cmp-rat-brun.webp",
+      "titre": "Rat brun",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:WildRat.jpg",
+      "licence": "CC BY 2.0",
+      "auteur": "Reg Mckenna",
+      "credit": "Sujet : Rat sauvage photographié dans l’herbe. — Reg Mckenna — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:WildRat.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "ef8b1510d2837830ec26279c360fb01338a1b296b8d4980d68f850eb2a09e7a4",
+      "pack": "lot-17-004.json"
+    },
+    {
+      "fichier": "cmp-rouge-gorge.webp",
+      "titre": "Rouge-gorge familier",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:030_European_robin_in_the_Camargue_Photo_by_Giles_Laurent.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Giles Laurent",
+      "credit": "Sujet : Rouge-gorge familier en Camargue. — Giles Laurent — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:030_European_robin_in_the_Camargue_Photo_by_Giles_Laurent.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "ebce281d08682e321ebbf72b7b09de3b0fa9a3f07f0b4c4593da5a1a9f205417",
+      "pack": "lot-17-003.json"
+    },
+    {
+      "fichier": "cmp-sauterelle-verte.webp",
+      "titre": "Grande sauterelle verte",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Heupferd_schraeg_von_hinten.jpg",
+      "licence": "CC BY 2.5",
+      "auteur": "Daniel Ruprecht ( User:daniel.ruprecht )",
+      "credit": "Sujet : Grande sauterelle verte (Tettigonia viridissima) sur une tige. — Daniel Ruprecht ( User:daniel.ruprecht ) — CC BY 2.5 — https://creativecommons.org/licenses/by/2.5 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Heupferd_schraeg_von_hinten.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "6a61e577354018b2360e70b0457073c3313c5e61a1d4883ee475166edf2ca030",
+      "pack": "lot-17-003.json"
+    },
+    {
+      "fichier": "cmp-souris-grise.webp",
+      "titre": "Souris grise",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Farbmaeuse.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Whitesky",
+      "credit": "Sujet : Deux souris domestiques (Mus musculus forma domestica). — Whitesky — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Farbmaeuse.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "06261c1297f4aebae9fdfaa1cf40ed5115e83a1d2571143fdf62b56e45f4ad0b",
+      "pack": "lot-17-004.json",
+      "alias": [
+        "v-souris-animal.webp"
+      ]
+    },
+    {
       "fichier": "coccinelle.webp",
       "titre": "La coccinelle",
       "type": "photo",
@@ -1559,6 +1945,17 @@
       "credit": "Sujet : Les comètes — Comète NEOWISE photographiée dans le ciel de l’Utah avant l’aube le 9 juillet 2020. — NASA/Bill Dunford — https://science.nasa.gov/resource/comet-c2020-f3-neowise-over-utah/ — https://www.nasa.gov/nasa-brand-center/images-and-media/ — Image redimensionnée.",
       "sha256": "934fecfcde6d4a4263c5961b7252740e564fb33644029d9aba5a898c00c477b3",
       "pack": "lot-05-nasa-pages-001.json"
+    },
+    {
+      "fichier": "commune-de-paris.webp",
+      "titre": "La Commune de Paris",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Destruction_de_la_colonne_vendome_1.jpg",
+      "licence": "Public domain",
+      "auteur": "Bruno Braquehais",
+      "credit": "Sujet : Photographie historique de la colonne Vendôme renversée pendant la Commune, en mai 1871. — Bruno Braquehais — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Destruction_de_la_colonne_vendome_1.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "71be0278cda906949e567e2fe20db15484890964bdf221fb0da947acd00ba21e",
+      "pack": "lot-18-003.json"
     },
     {
       "fichier": "compsognathe.webp",
@@ -1649,6 +2046,17 @@
       "licence": "Public domain",
       "auteur": "NASA",
       "credit": "Sujet photographié : Tursiops truncatus — NASA — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Tursiops_truncatus_01-cropped.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "democratie-a-athenes.webp",
+      "titre": "La démocratie à Athènes",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Pnyx,_Athens.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Mirjanamimi",
+      "credit": "Sujet : Pnyx à Athènes : site des assemblées de citoyens de la démocratie athénienne. — Mirjanamimi — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Pnyx,_Athens.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "376b18938f87e20a4708af625561ac08be4ea0c9010fdd7064562e6b43b46006",
+      "pack": "lot-18-008.json"
     },
     {
       "fichier": "departement-ain.webp",
@@ -2638,7 +3046,10 @@
       "auteur": "ToucanWings",
       "credit": "Sujet : Château de Versailles — Vue aérienne du château et du domaine de Versailles — ToucanWings — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Vue_a%C3%A9rienne_du_domaine_de_Versailles_par_ToucanWings_-_Creative_Commons_By_Sa_3.0_-_083.jpg — Image redimensionnée / recadrée",
       "sha256": "be5393b9ad24d7582949962076994ee23c730ca16c288942b143b56a9c0ff2a3",
-      "pack": "lot-09-014.json"
+      "pack": "lot-09-014.json",
+      "alias": [
+        "1682-la-cour-a-versailles.webp"
+      ]
     },
     {
       "fichier": "deserts.webp",
@@ -2675,6 +3086,17 @@
       "credit": ""
     },
     {
+      "fichier": "droit-de-vote-des-femmes.webp",
+      "titre": "Le droit de vote des femmes",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Les_femmes_sont_%C3%A9lectrices_et_%C3%A9ligibles_dans_les_m%C3%AAmes_conditions_que_les_hommes_d%C3%A8s_les_premi%C3%A8res_%C3%A9lections_apr%C3%A8s_la_lib%C3%A9ration._De_Gaulle._Ordonnance_du_21_avril_1944_droits_politiques_des_femmes,_a.jpg",
+      "licence": "CC0",
+      "auteur": "Achoury, Robert",
+      "credit": "Sujet : Affiche commémorative de 1994 produite pour le Service des droits des femmes, citant l’ordonnance du 21 avril 1944. — Achoury, Robert — CC0 — http://creativecommons.org/publicdomain/zero/1.0/deed.en — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Les_femmes_sont_%C3%A9lectrices_et_%C3%A9ligibles_dans_les_m%C3%AAmes_conditions_que_les_hommes_d%C3%A8s_les_premi%C3%A8res_%C3%A9lections_apr%C3%A8s_la_lib%C3%A9ration._De_Gaulle._Ordonnance_du_21_avril_1944_droits_politiques_des_femmes,_a.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "680d150e6619ce8792c89f3aede5f771e2013beaa242226b7ff585080c579f5e",
+      "pack": "lot-18-009.json"
+    },
+    {
       "fichier": "eclipses.webp",
       "titre": "Les éclipses",
       "type": "photo",
@@ -2697,6 +3119,17 @@
       "pack": "lot-13-001.json"
     },
     {
+      "fichier": "egypte-des-pharaons.webp",
+      "titre": "L’Égypte des pharaons",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Kairo_Museum_Statuette_Cheops_03_(cropped).jpg",
+      "licence": "CC BY 3.0",
+      "auteur": "Olaf Tausch",
+      "credit": "Sujet : Statuette antique du pharaon Khéops, IVe dynastie, conservée au musée du Caire. — Olaf Tausch — CC BY 3.0 — https://creativecommons.org/licenses/by/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Kairo_Museum_Statuette_Cheops_03_(cropped).jpg — Image redimensionnée, sans recadrage",
+      "sha256": "7d16619bd92caee661b5ca7bb659864dd826645098e51d69cb984f10a2149182",
+      "pack": "lot-18-001.json"
+    },
+    {
       "fichier": "elephant.webp",
       "titre": "L’éléphant",
       "type": "photo",
@@ -2707,6 +3140,17 @@
       "alias": [
         "v-elephant-d-afrique"
       ]
+    },
+    {
+      "fichier": "empire-byzantin.webp",
+      "titre": "L’Empire byzantin",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Mosaic_of_Justinianus_I_-_Basilica_San_Vitale_(Ravenna).jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Petar Milošević",
+      "credit": "Sujet : Mosaïque de Justinien à la basilique Saint-Vital de Ravenne, document artistique historique. — Petar Milošević — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Mosaic_of_Justinianus_I_-_Basilica_San_Vitale_(Ravenna).jpg — Image redimensionnée, sans recadrage",
+      "sha256": "7b2f73887224467bf1c7609d277f31c466f827a6452e37b8a207f8c5c00c8e52",
+      "pack": "lot-18-002.json"
     },
     {
       "fichier": "empreintes-digitales.webp",
@@ -2773,6 +3217,28 @@
       "credit": "Sujet : Acier — Bobines de tôle d’acier laminé à froid dans un entrepôt — Stahl-Zentrum/ThyssenKrupp Steel Europe — CC BY-SA 3.0 de — https://creativecommons.org/licenses/by-sa/3.0/de/deed.en — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Kaltbandcoils.jpg — Image redimensionnée / recadrée",
       "sha256": "412aeb599bb143f078f9daa4d04c4a56ded2742813b79b8825e244ee8e19680d",
       "pack": "lot-14-002.json"
+    },
+    {
+      "fichier": "fondation-de-marseille.webp",
+      "titre": "La fondation de Marseille",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Massalia_large_coin_5th_1st_century_BCE.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "PHGCOM",
+      "credit": "Sujet : Drachme antique de Massalia, 375–200 av. J.-C., témoignage de la cité grecque postérieur à sa fondation. — PHGCOM — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Massalia_large_coin_5th_1st_century_BCE.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "3aea88bd6d1933846941a50f0c4336a8ff1537157670e3488ab628b362637b45",
+      "pack": "lot-18-009.json"
+    },
+    {
+      "fichier": "fondation-de-rome.webp",
+      "titre": "La fondation de Rome",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Lupa_Capitolina,_Rome.jpg",
+      "licence": "CC0",
+      "auteur": "",
+      "credit": "Sujet : Louve capitoline, sculpture représentant la légende de Romulus et Rémus, non preuve de l’événement. — CC0 — http://creativecommons.org/publicdomain/zero/1.0/deed.en — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Lupa_Capitolina,_Rome.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "b189fef784ab5a28cd0d88cad9ab31e50c12d938b773bed55a35044acd02d2af",
+      "pack": "lot-18-001.json"
     },
     {
       "fichier": "foret.webp",
@@ -2868,6 +3334,17 @@
       "credit": ""
     },
     {
+      "fichier": "gallo-romains.webp",
+      "titre": "Les Gallo-Romains",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Pont_du_Gard_BLS.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Benh LIEU SONG ( Flickr )",
+      "credit": "Sujet : Photographie du pont du Gard, aqueduc romain. — Benh LIEU SONG ( Flickr ) — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Pont_du_Gard_BLS.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "d157154955d3261130b7386bfddc7c9d79e44d9fdf4585084e3dc53a1bc7eea4",
+      "pack": "lot-18-004.json"
+    },
+    {
       "fichier": "gandhi.webp",
       "titre": "Gandhi",
       "type": "photo",
@@ -2875,6 +3352,28 @@
       "licence": "Public domain",
       "auteur": "Elliott & Fry",
       "credit": "Sujet : Mohandas Karamchand Gandhi — Elliott & Fry — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Mahatma-Gandhi,_studio,_1931.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "gaulois.webp",
+      "titre": "Les Gaulois",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Auvergne_Gaul_coin_CdM.jpg",
+      "licence": "Public domain",
+      "auteur": "Artiste inconnu Unknown artist",
+      "credit": "Sujet : Monnaie gauloise d’Auvergne, conservée au musée de la BnF. — Artiste inconnu Unknown artist — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Auvergne_Gaul_coin_CdM.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "da2c89dfc0d99d2c1caef420a054496dbaec483f0d9cd70b21acf40470e82178",
+      "pack": "lot-18-009.json"
+    },
+    {
+      "fichier": "georges-clemenceau.webp",
+      "titre": "Georges Clemenceau",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Georges_Clemenceau_Nadar.jpg",
+      "licence": "Public domain",
+      "auteur": "Nadar",
+      "credit": "Sujet : Véritable portrait photographique de Georges Clemenceau par Nadar, conservé dans Gallica. — Nadar — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Georges_Clemenceau_Nadar.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "34cb5f03e0e34acde860839fa00624bedf454f085cb3d6c9125f3c9bd541c503",
+      "pack": "lot-18-010.json"
     },
     {
       "fichier": "georges-pompidou.webp",
@@ -2990,6 +3489,28 @@
       "pack": "lot-13-006.json"
     },
     {
+      "fichier": "guerre-de-cent-ans.webp",
+      "titre": "La guerre de Cent Ans",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Battle_of_crecy_froissart.jpg",
+      "licence": "Public domain",
+      "auteur": "Loyset Liédet",
+      "credit": "Sujet : Enluminure attribuée à Loyset Liédet, dans les Chroniques de Froissart : représentation de Crécy, 1346, réalisée ultérieurement. — Loyset Liédet — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Battle_of_crecy_froissart.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "5108eec6dbe289b11bac68b23e2a2ef6ece08d0650d3f58dcec9323cd24340bb",
+      "pack": "lot-18-009.json"
+    },
+    {
+      "fichier": "guerres-de-religion-et-l-edit-de-nantes.webp",
+      "titre": "Les guerres de Religion et l’édit de Nantes",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:%C3%89dit_de_Nantes._Page_24_-_Archives_Nationales_-_AE-II-763.jpg",
+      "licence": "Public domain",
+      "auteur": "",
+      "credit": "Sujet : Première page de la version de l’édit de Nantes présentée pour enregistrement au Parlement de Paris, Archives nationales. — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:%C3%89dit_de_Nantes._Page_24_-_Archives_Nationales_-_AE-II-763.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "a9841515ce0cab1ad6ec2ad4140d56da093435a7753eb7c05efa645264fa5235",
+      "pack": "lot-18-002.json"
+    },
+    {
       "fichier": "guillaume-le-conquerant.webp",
       "titre": "Guillaume le Conquérant",
       "type": "document",
@@ -2999,6 +3520,17 @@
       "credit": "Sujet : Guillaume le Conquérant — Guillaume le Conquérant, détail de la tapisserie de Bayeux, scène 23 — Myrabella — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Bayeux_Tapestry_William.jpg — Image redimensionnée / recadrée",
       "sha256": "ea263c18968d4aee46b59b93c2ef620c90d26a208171a35fc4b770a23ed9efc9",
       "pack": "lot-10-002.json"
+    },
+    {
+      "fichier": "haussmann-et-le-paris-du-second-empire.webp",
+      "titre": "Haussmann et le Paris du Second Empire",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Haussmann_BNF_Gallica.jpg",
+      "licence": "Public domain",
+      "auteur": "Inconnu Unknown . Upload, stitch and restoration by Jebulon",
+      "credit": "Sujet : Portrait historique du baron Haussmann, document de la BnF. — Inconnu Unknown . Upload, stitch and restoration by Jebulon — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Haussmann_BNF_Gallica.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "c6e86ff9ed3c923d8f82e1c2ec59b8e5fbf3f49098f82fdccb946642c5c8d02d",
+      "pack": "lot-18-006.json"
     },
     {
       "fichier": "helicoptere.webp",
@@ -3087,6 +3619,50 @@
       "credit": "Sujet photographié : Hippopotamus amphibius — Diego Delso — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Hipop%C3%B3tamos_(Hippopotamus_amphibius),_parque_nacional_de_Chobe,_Botsuana,_2018-07-28,_DD_81.jpg — Image redimensionnée / recadrée"
     },
     {
+      "fichier": "homme-de-neandertal.webp",
+      "titre": "L’homme de Néandertal",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Homo_sapiens_neanderthalensis.jpg",
+      "licence": "CC BY 2.5",
+      "auteur": "Luna04",
+      "credit": "Sujet : Crâne du spécimen néandertalien de La Chapelle-aux-Saints (France), découvert en 1908 ; photographie du spécimen présenté. — Luna04 — CC BY 2.5 — https://creativecommons.org/licenses/by/2.5 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Homo_sapiens_neanderthalensis.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "ad9b03f20a4b931c7b4a4a6b48be282029f06707cb00880bea2979df1238ddbf",
+      "pack": "lot-18-003.json"
+    },
+    {
+      "fichier": "homo-erectus.webp",
+      "titre": "Homo erectus",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Sinathropus_pekinensis.jpg",
+      "licence": "Public domain",
+      "auteur": "José-Manuel Benito Álvarez (España) —> Locutus Borg",
+      "credit": "Sujet : Moulage du premier crâne de Homo erectus pekinensis découvert en 1929, original aujourd’hui disparu. — José-Manuel Benito Álvarez (España) —> Locutus Borg — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Sinathropus_pekinensis.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "51b26933f1a8728b798934f2731b222c11a1c5267c1b2ec6d226754c2c508c6d",
+      "pack": "lot-18-003.json"
+    },
+    {
+      "fichier": "homo-habilis.webp",
+      "titre": "Homo habilis",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Homo_habilis-KNM_ER_1813.jpg",
+      "licence": "Public domain",
+      "auteur": "José-Manuel Benito Álvarez (España) —> Locutus Borg",
+      "credit": "Sujet : Moulage du crâne KNM-ER 1813, découvert à Koobi Fora, attribué à Homo habilis. — José-Manuel Benito Álvarez (España) —> Locutus Borg — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Homo_habilis-KNM_ER_1813.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "33744fd91aabf47f4779b4ef77bfc67ce4ec00b598509b2767ec66f7c45fa145",
+      "pack": "lot-18-003.json"
+    },
+    {
+      "fichier": "homo-sapiens-et-cro-magnon.webp",
+      "titre": "Homo sapiens et Cro-Magnon",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Cr%C3%A2ne_de_l%E2%80%99Homme_de_Cro-Magnon.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Zpanpana",
+      "credit": "Sujet : Crâne de Cro-Magnon 1 conservé au Muséum national d’Histoire naturelle, photographié en exposition en 2019. — Zpanpana — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Cr%C3%A2ne_de_l%E2%80%99Homme_de_Cro-Magnon.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "192b74da82492accb1315d8d631ced02cda27ffc0668e352070aee08d93272ec",
+      "pack": "lot-18-003.json"
+    },
+    {
       "fichier": "honduras.webp",
       "titre": "Le Honduras",
       "type": "photo",
@@ -3129,6 +3705,17 @@
       "credit": "Sujet : Hugues Capet — Couronnement de Hugues Capet, enluminure du XIIIe siècle ; représentation postérieure à 987 — Auteur inconnu Unknown author — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Coronation_of_Hugues_Capet_2.jpg — Image redimensionnée / recadrée",
       "sha256": "1e1cd5b12ce86133533708d542dedf24cf959af433c71c2d8dddf90efde36744",
       "pack": "lot-10-002.json"
+    },
+    {
+      "fichier": "i-siecle-orange-une-ville-romaine.webp",
+      "titre": "Iᵉʳ siècle – Orange, une ville romaine",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Roman_Theatre_in_Orange_2008.jpg",
+      "licence": "CC BY-SA 2.0",
+      "auteur": "Benh LIEU SONG ( Flickr )",
+      "credit": "Sujet : Théâtre antique d’Orange, vue réelle des gradins et du mur de scène (2008). — Benh LIEU SONG ( Flickr ) — CC BY-SA 2.0 — https://creativecommons.org/licenses/by-sa/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Roman_Theatre_in_Orange_2008.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "49b9ca57df55fc8a4fad60a64bce39e19738e22e89fc7aa42a53749229e6ff7e",
+      "pack": "lot-18-001.json"
     },
     {
       "fichier": "ichtyosaure.webp",
@@ -3392,6 +3979,28 @@
       "credit": "Sujet photographié : Lion — Giles Laurent — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:011_The_lion_king_Tryggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg — Image redimensionnée / recadrée"
     },
     {
+      "fichier": "loi-de-1905.webp",
+      "titre": "La loi de 1905",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Loi_de_s%C3%A9paration_des_%C3%A9glises_et_de_l%E2%80%99%C3%89tat._Page_1_-_Archives_Nationales_-_AE-II-2991.jpg",
+      "licence": "Public domain",
+      "auteur": "",
+      "credit": "Sujet : Photographie numérisée de la première page de la loi de séparation des Églises et de l’État, Archives nationales. — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Loi_de_s%C3%A9paration_des_%C3%A9glises_et_de_l%E2%80%99%C3%89tat._Page_1_-_Archives_Nationales_-_AE-II-2991.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "083d586c2960ffa2803e9de970c3464d5767f64aae89769f01b677347990ba7e",
+      "pack": "lot-18-003.json"
+    },
+    {
+      "fichier": "loi-salique.webp",
+      "titre": "La loi salique",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Lex_Salica_Wandalgarius_01.jpg",
+      "licence": "Public domain",
+      "auteur": "Bibliothèque de l'abbaye de Saint-Gall",
+      "credit": "Sujet : Manuscrit ancien de la Lex Salica, document historique. — Bibliothèque de l'abbaye de Saint-Gall — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Lex_Salica_Wandalgarius_01.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "8860c26b242d8d84aec6f3647b3e3f752d14779e04632daef796bbae11453ad6",
+      "pack": "lot-18-006.json"
+    },
+    {
       "fichier": "louis-braille.webp",
       "titre": "Louis Braille",
       "type": "document",
@@ -3593,6 +4202,17 @@
       "credit": "Sujet photographié : Lutra lutra — Bernard Landgraf — CC BY-SA 3.0 — http://creativecommons.org/licenses/by-sa/3.0/ — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Fischotter,_Lutra_Lutra.JPG — Image redimensionnée / recadrée"
     },
     {
+      "fichier": "lucy-l-australopitheque.webp",
+      "titre": "Lucy l’australopithèque",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Reconstruction_of_the_fossil_skeleton_of_%22Lucy%22_the_Australopithecus_afarensis.jpg",
+      "licence": "CC BY 2.5",
+      "auteur": "120",
+      "credit": "Sujet : Moulage des restes du squelette de Lucy (AL 288-1), Australopithecus afarensis. — 120 — CC BY 2.5 — https://creativecommons.org/licenses/by/2.5 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Reconstruction_of_the_fossil_skeleton_of_%22Lucy%22_the_Australopithecus_afarensis.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "967d919526e842f6477b972600976314fb7202b8bc57518a410c5844944e82e3",
+      "pack": "lot-18-003.json"
+    },
+    {
       "fichier": "lune.webp",
       "titre": "La Lune",
       "type": "photo",
@@ -3752,6 +4372,17 @@
       "credit": ""
     },
     {
+      "fichier": "menhirs-et-dolmens.webp",
+      "titre": "Menhirs et dolmens",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:France-Carnac-Alignement_de_Kermario.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "-- Pinpin 17:43, 1 August 2006 (UTC)",
+      "credit": "Sujet : Exemple de mégalithes : alignements de menhirs de Kermario à Carnac, Morbihan. — -- Pinpin 17:43, 1 August 2006 (UTC) — CC BY-SA 3.0 — http://creativecommons.org/licenses/by-sa/3.0/ — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:France-Carnac-Alignement_de_Kermario.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "dbc064dd115a9f0a543b90118f4abc307958dea350a3caafd42ee82c10476e51",
+      "pack": "lot-18-004.json"
+    },
+    {
       "fichier": "mercure.webp",
       "titre": "Mercure",
       "type": "photo",
@@ -3765,6 +4396,17 @@
       "titre": "Le microraptor",
       "type": "reconstitution",
       "credit": ""
+    },
+    {
+      "fichier": "moines-et-les-abbayes.webp",
+      "titre": "Les moines et les abbayes",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Abbaye-senanque-gordes-iso.jpg",
+      "licence": "Public domain",
+      "auteur": "Greudin",
+      "credit": "Sujet : Abbaye cistercienne de Sénanque à Gordes, Vaucluse. — Greudin — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Abbaye-senanque-gordes-iso.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "673c004ca316df4b8948af05bd1d660168a56c85c97da51c0265d0f53a90c4b9",
+      "pack": "lot-18-005.json"
     },
     {
       "fichier": "moliere.webp",
@@ -3834,6 +4476,17 @@
       "alias": [
         "v-wolfgang-amadeus-mozart"
       ]
+    },
+    {
+      "fichier": "naissance-de-l-ecriture-en-mesopotamie.webp",
+      "titre": "La naissance de l’écriture en Mésopotamie",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Proto_cuneiform_tablet_OIM_A02516.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Original: Daderot Derivative work : Zunkir",
+      "credit": "Sujet : Tablette proto-cunéiforme de Jemdet Nasr, vers 3200–3000 av. J.-C., collection de l’Oriental Institute Museum. — Original: Daderot Derivative work : Zunkir — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Proto_cuneiform_tablet_OIM_A02516.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "532863d805412877d6c3e58f484b350b01b2a92d0637fe378b7c220b2d3a0349",
+      "pack": "lot-18-008.json"
     },
     {
       "fichier": "namibie.webp",
@@ -3990,6 +4643,17 @@
       "credit": "Sujet photographié : Ornithorynque — Dr. Philip Bethge — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Ornithorhynchus.jpg — Image redimensionnée / recadrée"
     },
     {
+      "fichier": "otzi-et-les-ages-des-metaux.webp",
+      "titre": "Ötzi et les âges des métaux",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:ReconstructedOetziAxe.jpg",
+      "licence": "CC BY 3.0",
+      "auteur": "Bullenwächter",
+      "credit": "Sujet : Photographie d’une reproduction matérielle de la hache en cuivre d’Ötzi ; document de technologie ancienne, pas la hache originale. — Bullenwächter — CC BY 3.0 — https://creativecommons.org/licenses/by/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:ReconstructedOetziAxe.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "c05e1b85449030487ac439e332953be276f0c7afb6c2a6480d25e30a10aea3d1",
+      "pack": "lot-18-009.json"
+    },
+    {
       "fichier": "ours-brun.webp",
       "titre": "L’ours brun",
       "type": "photo",
@@ -4037,7 +4701,10 @@
       "source": "https://commons.wikimedia.org/wiki/File:MK53831-32_Palais_des_Papes_d%27Avignon.jpg",
       "licence": "CC BY-SA 3.0",
       "auteur": "Martin Kraft",
-      "credit": "Sujet photographié : Palais des papes d'Avignon — Martin Kraft — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:MK53831-32_Palais_des_Papes_d%27Avignon.jpg — Image redimensionnée / recadrée"
+      "credit": "Sujet photographié : Palais des papes d'Avignon — Martin Kraft — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:MK53831-32_Palais_des_Papes_d%27Avignon.jpg — Image redimensionnée / recadrée",
+      "alias": [
+        "papes-a-avignon.webp"
+      ]
     },
     {
       "fichier": "panda-geant.webp",
@@ -4096,6 +4763,28 @@
       "credit": "Sujet : Ara bleu et jaune (Ara ararauna), photographie à Parrot World. — Clément Bardot — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Ara_bleu_(Ara_ararauna).jpg — Image redimensionnée, sans recadrage",
       "sha256": "fa36f6d871e31735ad6097022681d59d5ede8424edbb62bc069135e10b4298fd",
       "pack": "lot-16-002.json"
+    },
+    {
+      "fichier": "peste-de-1720-en-provence.webp",
+      "titre": "La peste de 1720 en Provence",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Cabri%C3%A8res-d%27Avignon_902.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Michel wal",
+      "credit": "Sujet : Mur de la peste construit en 1721, vestige réel à Cabrières-d’Avignon, Vaucluse. — Michel wal — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Cabri%C3%A8res-d%27Avignon_902.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "79bd21e06b41a65b1ca284fe20c8ef9332ad6a88f9476359b68b6e9f575c8488",
+      "pack": "lot-18-010.json"
+    },
+    {
+      "fichier": "peste-noire.webp",
+      "titre": "La peste noire",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Doutielt3.jpg",
+      "licence": "Public domain",
+      "auteur": "Pierart dou Tielt (fl. 1340-1360)",
+      "credit": "Sujet : Enluminure médiévale de Pierart dou Tielt sur les inhumations pendant la peste noire, vers 1353. — Pierart dou Tielt (fl. 1340-1360) — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Doutielt3.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "0ccb00c77006e6c46f0d41a1fadd87b8033a09cbabfb2ee34e182bd02198572a",
+      "pack": "lot-18-002.json"
     },
     {
       "fichier": "philippe-auguste.webp",
@@ -4241,6 +4930,17 @@
       "pack": "lot-16-003.json"
     },
     {
+      "fichier": "prehistoire-peindre-une-grotte.webp",
+      "titre": "Préhistoire – Peindre une grotte",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:15_PanneauDesLion(PartieGauche).jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Claude Valette",
+      "credit": "Sujet : Panneau des lions, photographie de la copie physique de la grotte Chauvet (Caverne du Pont d’Arc). — Claude Valette — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:15_PanneauDesLion(PartieGauche).jpg — Image redimensionnée, sans recadrage",
+      "sha256": "fa30866aff213f858a9c1cfabe5cb7dd77b821280e09c2513bc5790b275f1541",
+      "pack": "lot-18-007.json"
+    },
+    {
       "fichier": "premier-animal-dans-l-espace.webp",
       "titre": "Le premier animal dans l’espace",
       "type": "document",
@@ -4335,6 +5035,17 @@
       "credit": "Sujet : Récepteur radio multibande JRC NRD-525, appareil réel. — Fil22plm — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Communication_multi-bands_receiver_JRC_NRD-525.jpg — Image redimensionnée / recadrée",
       "sha256": "2a5fcf6670f0f57a8f4badca3750aa78405bbddc9d08254afd7cc9e40e3c7d83",
       "pack": "lot-15-001.json"
+    },
+    {
+      "fichier": "renaissance.webp",
+      "titre": "La Renaissance",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:%27David%27_by_Michelangelo_Fir_JBU004.jpg",
+      "licence": "CC BY 3.0",
+      "auteur": "Jörg Bittner Unna",
+      "credit": "Sujet : David de Michel-Ange (1501–1504), sculpture historique en marbre, galerie de l’Académie à Florence. — Jörg Bittner Unna — CC BY 3.0 — https://creativecommons.org/licenses/by/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:%27David%27_by_Michelangelo_Fir_JBU004.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "ac688e4906ac6a73f9e1576e4fdd02641df57e75dc0a98a5780c9b8a9d2f4459",
+      "pack": "lot-18-006.json"
     },
     {
       "fichier": "renard.webp",
@@ -4805,6 +5516,17 @@
       "licence": "CC BY-SA 3.0",
       "auteur": "H. Zell",
       "credit": "Sujet photographié : Tournesol — H. Zell — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Helianthus_annuus_0001.JPG — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "traite-de-versailles-et-l-entre-deux-guerres.webp",
+      "titre": "Le traité de Versailles et l’entre-deux-guerres",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Treaty_of_Versailles_Signing,_Hall_of_Mirrors.jpg",
+      "licence": "Public domain",
+      "auteur": "Helen Johns Kirtland (1890-1979) and Lucian Swift Kirtland (died 1965)",
+      "credit": "Sujet : Photographie historique de la signature du traité de Versailles dans la galerie des Glaces en 1919. — Helen Johns Kirtland (1890-1979) and Lucian Swift Kirtland (died 1965) — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Treaty_of_Versailles_Signing,_Hall_of_Mirrors.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "a5f3ace01611be2762c6a1986f65f7eaa68c13e1193510dee9b96fc9586c2187",
+      "pack": "lot-18-006.json"
     },
     {
       "fichier": "triceratops.webp",
@@ -8819,6 +9541,17 @@
       "pack": "lot-08-geo-031.json"
     },
     {
+      "fichier": "villes-et-les-cathedrales-du-moyen-age.webp",
+      "titre": "Les villes et les cathédrales du Moyen Âge",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Fa%C3%A7ade_Ouest_Cath%C3%A9drale_Notre_Dame_-_Amiens_(FR80)_-_2021-05-30_-_14.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Chabe01",
+      "credit": "Sujet : Façade ouest de Notre-Dame d’Amiens, exemple de cathédrale gothique. — Chabe01 — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Fa%C3%A7ade_Ouest_Cath%C3%A9drale_Notre_Dame_-_Amiens_(FR80)_-_2021-05-30_-_14.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "ea8a4aa62992856e7b683c4cac01b0cba8decc8fe5f21109715500edbff2da04",
+      "pack": "lot-18-005.json"
+    },
+    {
       "fichier": "vincent-van-gogh.webp",
       "titre": "Vincent van Gogh",
       "type": "document",
@@ -8870,6 +9603,28 @@
       "credit": "Sujet : Winston Churchill — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Sir_Winston_Churchill_-_19086236948_(restored).jpg — Image redimensionnée / recadrée"
     },
     {
+      "fichier": "xi-xiii-siecles-au-village-medieval.webp",
+      "titre": "XIᵉ – XIIIᵉ siècles – Au village médiéval",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:La_Madeleine_Dordogne_1.jpg",
+      "licence": "CC0",
+      "auteur": "Jebulon",
+      "credit": "Sujet : Vestiges du village troglodytique médiéval de la Madeleine, en Dordogne. — Jebulon — CC0 — http://creativecommons.org/publicdomain/zero/1.0/deed.en — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:La_Madeleine_Dordogne_1.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "2be3209f9e39a25e45d439cfdc8db6e7545acc27f86abd5aadefaacff5ee97d3",
+      "pack": "lot-18-007.json"
+    },
+    {
+      "fichier": "xix-siecle-du-charbon-aux-chemins-de-fer.webp",
+      "titre": "XIXᵉ siècle – Du charbon aux chemins de fer",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Stephenson_-_The_Rocket.JPG",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Colindla",
+      "credit": "Sujet : Rocket de Stephenson, locomotive conservée et exposée au Science Museum de Londres. — Colindla — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Stephenson_-_The_Rocket.JPG — Image redimensionnée, sans recadrage",
+      "sha256": "2c80a1fc4120aed75027df821ff1053a0bab386ca69081f3ff7cb49bfb9fd90f",
+      "pack": "lot-18-008.json"
+    },
+    {
       "fichier": "yemen.webp",
       "titre": "Le Yémen",
       "type": "photo",
@@ -8888,6 +9643,343 @@
       "licence": "CC BY 4.0",
       "auteur": "Hadi Abyar",
       "credit": "Sujet : Zinédine Zidane — Hadi Abyar — CC BY 4.0 — https://creativecommons.org/licenses/by/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Zinedine_Zidane_by_Tasnim_03.jpg — Image redimensionnée / recadrée"
+    }
+  ],
+  "comparaisons": [
+    {
+      "fichier": "triceratops-stegosaure-et-ankylosaure.webp",
+      "titre": "Tricératops, stégosaure et ankylosaure",
+      "elements": [
+        {
+          "fichier": "triceratops.webp",
+          "nom": "Tricératops",
+          "detail": "Trois cornes et collerette"
+        },
+        {
+          "fichier": "stegosaure.webp",
+          "nom": "Stégosaure",
+          "detail": "Plaques sur le dos et pointes à la queue"
+        },
+        {
+          "fichier": "ankylosaure.webp",
+          "nom": "Ankylosaure",
+          "detail": "Armure osseuse et massue à la queue"
+        }
+      ]
+    },
+    {
+      "fichier": "dinosaures-au-long-cou.webp",
+      "titre": "Les dinosaures au long cou",
+      "elements": [
+        {
+          "fichier": "diplodocus.webp",
+          "nom": "Diplodocus",
+          "detail": "Très long cou et longue queue"
+        },
+        {
+          "fichier": "brachiosaure.webp",
+          "nom": "Brachiosaure",
+          "detail": "Pattes avant plus longues que les arrière"
+        },
+        {
+          "fichier": "argentinosaure.webp",
+          "nom": "Argentinosaure",
+          "detail": "Un sauropode géant"
+        }
+      ]
+    },
+    {
+      "fichier": "velociraptor-et-spinosaure.webp",
+      "titre": "Vélociraptor et spinosaure",
+      "elements": [
+        {
+          "fichier": "velociraptor.webp",
+          "nom": "Vélociraptor",
+          "detail": "Petit dinosaure à plumes"
+        },
+        {
+          "fichier": "spinosaure.webp",
+          "nom": "Spinosaure",
+          "detail": "Grande voile dorsale"
+        }
+      ]
+    },
+    {
+      "fichier": "pterosaures-et-reptiles-marins.webp",
+      "titre": "Ptérosaures et reptiles marins",
+      "elements": [
+        {
+          "fichier": "pteranodon.webp",
+          "nom": "Ptéranodon",
+          "detail": "Reptile volant"
+        },
+        {
+          "fichier": "mosasaure.webp",
+          "nom": "Mosasaure",
+          "detail": "Reptile marin"
+        },
+        {
+          "fichier": "plesiosaure.webp",
+          "nom": "Plésiosaure",
+          "detail": "Reptile marin à long cou"
+        }
+      ],
+      "note": "Ces trois reptiles ne sont pas des dinosaures."
+    },
+    {
+      "fichier": "lapin-et-le-lievre.webp",
+      "titre": "Le lapin et le lièvre",
+      "elements": [
+        {
+          "fichier": "v-lapin-de-garenne.webp",
+          "nom": "Lapin de garenne",
+          "detail": "Oreilles plus courtes"
+        },
+        {
+          "fichier": "cmp-lievre-europe.webp",
+          "nom": "Lièvre d’Europe",
+          "detail": "Longues oreilles, grandes pattes arrière"
+        }
+      ]
+    },
+    {
+      "fichier": "chameau-et-le-dromadaire.webp",
+      "titre": "Le chameau et le dromadaire",
+      "elements": [
+        {
+          "fichier": "cmp-chameau-bactriane.webp",
+          "nom": "Chameau de Bactriane",
+          "detail": "Deux bosses"
+        },
+        {
+          "fichier": "cmp-dromadaire.webp",
+          "nom": "Dromadaire",
+          "detail": "Une bosse"
+        }
+      ],
+      "note": "Les bosses contiennent une réserve de graisse, pas d’eau."
+    },
+    {
+      "fichier": "orque-et-le-cachalot.webp",
+      "titre": "L’orque et le cachalot",
+      "elements": [
+        {
+          "fichier": "cmp-orque.webp",
+          "nom": "Orque",
+          "detail": "Peau noire et blanche"
+        },
+        {
+          "fichier": "cmp-cachalot.webp",
+          "nom": "Grand cachalot",
+          "detail": "Tête volumineuse et carrée"
+        }
+      ]
+    },
+    {
+      "fichier": "phoque-et-l-otarie.webp",
+      "titre": "Le phoque et l’otarie",
+      "elements": [
+        {
+          "fichier": "cmp-phoque-veau-marin.webp",
+          "nom": "Phoque veau-marin",
+          "detail": "Pas de pavillons d’oreilles visibles"
+        },
+        {
+          "fichier": "cmp-otarie-californie.webp",
+          "nom": "Otarie de Californie",
+          "detail": "Petits pavillons d’oreilles et nageoires soutenant le corps"
+        }
+      ]
+    },
+    {
+      "fichier": "lezard-et-le-gecko.webp",
+      "titre": "Le lézard et le gecko",
+      "elements": [
+        {
+          "fichier": "cmp-lezard-murailles.webp",
+          "nom": "Lézard des murailles",
+          "detail": "Corps allongé et doigts fins"
+        },
+        {
+          "fichier": "cmp-gecko-tarente.webp",
+          "nom": "Gecko : tarente",
+          "detail": "Doigts élargis et adhérents"
+        }
+      ],
+      "note": "Un gecko est aussi un lézard."
+    },
+    {
+      "fichier": "chouette-et-le-hibou.webp",
+      "titre": "La chouette et le hibou",
+      "elements": [
+        {
+          "fichier": "v-chouette-hulotte.webp",
+          "nom": "Chouette hulotte",
+          "detail": "Sans aigrettes"
+        },
+        {
+          "fichier": "cmp-hibou-grand-duc.webp",
+          "nom": "Hibou grand-duc",
+          "detail": "Touffes de plumes : aigrettes"
+        }
+      ],
+      "note": "Les aigrettes sont des plumes, pas les oreilles."
+    },
+    {
+      "fichier": "rouge-gorge-et-la-mesange.webp",
+      "titre": "Le rouge-gorge et la mésange",
+      "elements": [
+        {
+          "fichier": "cmp-rouge-gorge.webp",
+          "nom": "Rouge-gorge familier",
+          "detail": "Face et poitrine orangées"
+        },
+        {
+          "fichier": "cmp-mesange-charbonniere.webp",
+          "nom": "Mésange charbonnière",
+          "detail": "Joues blanches, ventre jaune"
+        }
+      ]
+    },
+    {
+      "fichier": "grillon-la-cigale-et-la-sauterelle.webp",
+      "titre": "Le grillon, la cigale et la sauterelle",
+      "elements": [
+        {
+          "fichier": "cmp-grillon-champetre.webp",
+          "nom": "Grillon champêtre",
+          "detail": "Longues antennes, corps trapu"
+        },
+        {
+          "fichier": "cmp-cigale-grise.webp",
+          "nom": "Cigale grise",
+          "detail": "Ailes transparentes repliées sur le dos"
+        },
+        {
+          "fichier": "cmp-sauterelle-verte.webp",
+          "nom": "Grande sauterelle verte",
+          "detail": "Longues antennes, pattes sauteuses"
+        }
+      ]
+    },
+    {
+      "fichier": "mouche-et-la-libellule.webp",
+      "titre": "La mouche et la libellule",
+      "elements": [
+        {
+          "fichier": "cmp-mouche-domestique.webp",
+          "nom": "Mouche domestique",
+          "detail": "Deux ailes"
+        },
+        {
+          "fichier": "cmp-libellule-anax.webp",
+          "nom": "Libellule : anax empereur",
+          "detail": "Quatre ailes"
+        }
+      ]
+    },
+    {
+      "fichier": "rat-et-la-souris.webp",
+      "titre": "Le rat et la souris",
+      "elements": [
+        {
+          "fichier": "cmp-rat-brun.webp",
+          "nom": "Rat brun",
+          "detail": "Corps trapu, museau moins pointu"
+        },
+        {
+          "fichier": "cmp-souris-grise.webp",
+          "nom": "Souris domestique",
+          "detail": "Oreilles proportionnellement grandes"
+        }
+      ],
+      "note": "La souris est habituellement bien plus petite que le rat."
+    },
+    {
+      "fichier": "hamster-et-le-cochon-d-inde.webp",
+      "titre": "Le hamster et le cochon d’Inde",
+      "elements": [
+        {
+          "fichier": "cmp-hamster-dore.webp",
+          "nom": "Hamster doré",
+          "detail": "Joues pouvant stocker de la nourriture"
+        },
+        {
+          "fichier": "cmp-cochon-inde.webp",
+          "nom": "Cochon d’Inde",
+          "detail": "Corps trapu, sans queue visible"
+        }
+      ]
+    },
+    {
+      "fichier": "chevre-et-le-bouquetin.webp",
+      "titre": "La chèvre et le bouquetin",
+      "elements": [
+        {
+          "fichier": "cmp-chevre-domestique.webp",
+          "nom": "Chèvre domestique",
+          "detail": "Animal d’élevage"
+        },
+        {
+          "fichier": "cmp-bouquetin-alpes.webp",
+          "nom": "Bouquetin des Alpes",
+          "detail": "Grandes cornes recourbées chez le mâle"
+        }
+      ]
+    },
+    {
+      "fichier": "leopard-la-panthere-et-le-jaguar.webp",
+      "titre": "Le léopard, la panthère et le jaguar",
+      "elements": [
+        {
+          "fichier": "cmp-leopard.webp",
+          "nom": "Léopard",
+          "detail": "Rosettes souvent sans point central"
+        },
+        {
+          "fichier": "cmp-panthere-noire.webp",
+          "nom": "Panthère noire",
+          "detail": "Ici un léopard au pelage sombre"
+        },
+        {
+          "fichier": "cmp-jaguar.webp",
+          "nom": "Jaguar",
+          "detail": "Rosettes souvent avec point central"
+        }
+      ],
+      "note": "Léopard et panthère désignent le même félin ; la forme noire peut être un léopard ou un jaguar."
+    },
+    {
+      "fichier": "raton-laveur-et-la-mouffette.webp",
+      "titre": "Le raton laveur et la mouffette",
+      "elements": [
+        {
+          "fichier": "v-raton-laveur-commun.webp",
+          "nom": "Raton laveur",
+          "detail": "Masque noir et queue annelée"
+        },
+        {
+          "fichier": "cmp-mouffette-rayee.webp",
+          "nom": "Mouffette rayée",
+          "detail": "Bandes noires et blanches"
+        }
+      ]
+    },
+    {
+      "fichier": "homard-et-la-langouste.webp",
+      "titre": "Le homard et la langouste",
+      "elements": [
+        {
+          "fichier": "cmp-homard-europeen.webp",
+          "nom": "Homard européen",
+          "detail": "Deux grosses pinces"
+        },
+        {
+          "fichier": "cmp-langouste-rouge.webp",
+          "nom": "Langouste rouge",
+          "detail": "Très longues antennes, sans grosses pinces"
+        }
+      ]
     }
   ]
 }

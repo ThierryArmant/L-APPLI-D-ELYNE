@@ -5172,10 +5172,46 @@ const liloAlbum=(()=>{
  const cartes=n=>n===VK?viki():indexe().get(n)||[],noms=()=>[...COLL.map(c=>c[0]),...(viki().length?[VK]:[])],infos=n=>{const c=COLL.find(z=>z[0]===n);return c?{ic:c[1],coul:c[2]}:{ic:'📚',coul:'#8a3f6a'}};
  // Grandes images : « cartes/index.json » donne la liste des fichiers présents. Sans image, la carte garde son dessin.
  const slug=t=>String(t).toLowerCase().replace(/œ/g,'oe').replace(/’/g,' ').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/^(?:le|la|les|l) /,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
- let PH=null,phP=null,att='';const charge=()=>phP||(phP=typeof fetch==='function'?fetch('cartes/index.json').then(r=>r.ok?r.json():null).then(j=>{PH=new Map;for(const z of j?.images||[]){PH.set(String(z.fichier).replace(/\.webp$/,''),z);for(const alias of z.alias||[])PH.set(String(alias).replace(/\.webp$/,''),z)}}).catch(()=>{PH=new Map}):Promise.resolve(PH=new Map));
+ let PH=null,CG=null,phP=null,att='';
+ const groupKey=f=>String(f||'').replace(/\.webp$/,'');
+ const validFile=f=>typeof f==='string'&&/^[a-z0-9-]+\.webp$/.test(f);
+ const charge=()=>phP||(phP=typeof fetch==='function'?fetch('cartes/index.json').then(r=>r.ok?r.json():null).then(j=>{
+  PH=new Map;CG=new Map;
+  const exact=new Map;
+  for(const z of j?.images||[]){PH.set(groupKey(z.fichier),z);exact.set(z.fichier,z);for(const alias of z.alias||[])PH.set(groupKey(alias),z)}
+  for(const g of j?.comparaisons||[]){
+   if(!validFile(g.fichier)||PH.has(groupKey(g.fichier))||CG.has(groupKey(g.fichier))||!Array.isArray(g.elements)||g.elements.length<2||g.elements.length>3)continue;
+   if(g.elements.some(e=>!validFile(e.fichier)||!exact.has(e.fichier)||!['photo','reconstitution','document'].includes(exact.get(e.fichier).type)||typeof e.nom!=='string'||!e.nom.trim()||typeof e.detail!=='string'||!e.detail.trim())||new Set(g.elements.map(e=>e.fichier)).size!==g.elements.length)continue;
+   CG.set(groupKey(g.fichier),{...g,elements:g.elements.map(e=>({...e,ressource:exact.get(e.fichier)}))});
+  }
+ }).catch(()=>{PH=new Map;CG=new Map}):Promise.resolve((PH=new Map,CG=new Map)));
  const PCK=new Map();
  const lirePack=nom=>{if(!/^[a-z0-9-]+\.json$/.test(nom))return Promise.reject(Error('pack invalide'));if(PCK.has(nom))return PCK.get(nom);const p=fetch('cartes/packs/'+nom).then(r=>{if(!r.ok)throw Error('pack absent');return r.json()}).then(j=>{if(j.version!==1||!j.images)throw Error('pack invalide');return j.images}).catch(e=>{PCK.delete(nom);throw e});PCK.set(nom,p);while(PCK.size>6)PCK.delete(PCK.keys().next().value);return p};
- const photo=(c,grand)=>{const z=PH?.get((c.s==='Vikidia'?'v-':'')+slug(c.title));if(!z)return null;const i=h('img',`display:block;width:100%;aspect-ratio:8/5;object-fit:cover;border-radius:${grand?18:12}px;background:#20242f`);i.alt=c.title;i.decoding='async';i.loading=grand?'eager':'lazy';i.dataset.photo=1;i.dataset.type=z.type;const repli=()=>{const d=image(c);d?i.replaceWith(d):i.remove()};let essaiPack=false;i.onerror=()=>{if(!z.pack||essaiPack){repli();return}essaiPack=true;lirePack(z.pack).then(p=>{const b=p[z.fichier];if(typeof b!=='string'||!b.startsWith('UklGR'))throw Error('image absente');i.src='data:image/webp;base64,'+b}).catch(repli)};i.src='cartes/'+z.fichier;i.legende=[z.type==='reconstitution'?'Reconstitution : personne n’a vu cet animal vivant. Les couleurs sont imaginées.':'',z.credit||''].filter(Boolean).join(' ');return i};
+ const imageLocale=(z,c,grand,nom=c.title,groupe=false)=>{
+  const i=h('img',`display:block;width:100%;aspect-ratio:8/5;object-fit:${groupe?'contain':'cover'};border-radius:${grand?18:12}px;background:#20242f`);
+  i.alt=nom;i.decoding='async';i.loading=grand?'eager':'lazy';i.dataset.photo=1;i.dataset.type=z.type;
+  const repli=()=>{if(groupe){const a=h('span','display:grid;place-items:center;aspect-ratio:8/5;background:#f4f6fd;color:#5b6078;border-radius:12px;font-size:12px','Image indisponible');a.setAttribute('role','status');i.replaceWith(a)}else{const d=image(c);d?i.replaceWith(d):i.remove()}};
+  let essaiPack=false;i.onerror=()=>{if(!z.pack||essaiPack){repli();return}essaiPack=true;lirePack(z.pack).then(p=>{const b=p[z.fichier];if(typeof b!=='string'||!b.startsWith('UklGR'))throw Error('image absente');i.src='data:image/webp;base64,'+b}).catch(repli)};
+  i.src='cartes/'+z.fichier;
+  i.legende=[z.type==='reconstitution'?'Reconstitution : personne n’a vu cet animal vivant. Les couleurs sont imaginées.':'',z.credit||''].filter(Boolean).join(' ');
+  return i
+ };
+ const comparer=(g,c,grand)=>{
+  const b=h('div',`display:grid;grid-template-columns:${grand?'repeat(auto-fit,minmax(min(150px,100%),1fr))':'repeat('+g.elements.length+',minmax(0,1fr))'};gap:${grand?10:4}px;width:100%;box-sizing:border-box;${grand?'':'aspect-ratio:8/5;align-content:center;'}`);
+  b.dataset.comparaison='1';b.dataset.type='comparaison';b.setAttribute('role','group');b.setAttribute('aria-label','Comparaison : '+c.title);
+  const rec=g.elements.some(e=>e.ressource.type==='reconstitution');
+  for(const e of g.elements){
+   const f=h('div','min-width:0;background:#f4f6fd;border-radius:12px;padding:'+(grand?6:3)+'px;box-sizing:border-box;text-align:center');
+   const i=imageLocale(e.ressource,c,grand,e.nom,true);
+   if(grand){i.style.cursor='zoom-in';i.tabIndex=0;i.setAttribute('role','button');i.setAttribute('aria-label','Agrandir : '+e.nom);const zoom=()=>{if(i.complete&&i.naturalWidth>0)plein(i.src,e.nom)};i.onclick=zoom;i.onkeydown=ev=>{if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();zoom()}}}
+   f.append(i,h('div',`font-size:${grand?17:11}px;font-weight:800;line-height:1.2;padding:4px 1px;color:#1d2145;overflow-wrap:anywhere`,e.nom));
+   if(grand)f.append(h('div','font-size:14px;line-height:1.3;color:#4c5470;overflow-wrap:anywhere',e.detail));
+   b.append(f)
+  }
+  b.legende=[rec?'Reconstitutions d’animaux disparus : aspect et couleurs hypothétiques. Visuels non à l’échelle.':'Photographies documentaires. Les animaux ne sont pas représentés à la même échelle.',g.note||'',...g.elements.map(e=>e.nom+' : '+(e.ressource.credit||'Reconstitution pédagogique originale'))].filter(Boolean).join(' • ');
+  return b
+ };
+ const photo=(c,grand)=>{const k=(c.s==='Vikidia'?'v-':'')+slug(c.title),g=CG?.get(k);if(g)return comparer(g,c,grand);const z=PH?.get(k);return z?imageLocale(z,c,grand):null};
  const plein=(src,t)=>{const d=h('dialog','position:fixed;inset:0;width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#000'),i=h('img','width:100%;height:100%;object-fit:contain;display:block'),x=bt('✕',()=>d.close(),'position:absolute;top:12px;right:12px');i.src=src;i.alt=t;x.setAttribute('aria-label','Fermer l’image');d.className='liloPlein';d.append(i,x);d.onclick=e=>{if(e.target!==x)d.close()};d.addEventListener('close',()=>d.remove());document.body.append(d);d.showModal()};
  const image=(c,cartographie=false)=>{const s=typeof liloDessins!=='undefined'?liloDessins.draw(c,cartographie):'';if(!s)return null;const i=h('img','display:block;width:100%;aspect-ratio:8/5;object-fit:contain;border-radius:12px;background:#f4f6fd');i.alt='';i.decoding='async';i.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(s);return i};
  const parle=(t,cb)=>{try{if(document.dispatchEvent(new CustomEvent('lilo-jeu-parole',{cancelable:true,detail:{texte:t}})))return false;return true}catch{return false}};
@@ -5202,7 +5238,7 @@ const liloAlbum=(()=>{
    const V=L.filter(c=>!F0||lettre(c)===F0);for(const c of V){const b=bt('',()=>{place={nom,f:F0,y:z.scrollTop};carte(nom,V,V.indexOf(c))},'border-radius:16px;padding:8px 8px 11px;display:flex;flex-direction:column;gap:7px;align-items:stretch;justify-content:flex-start;line-height:1.2');b.dataset.carte=c.title;const v=h('div','width:100%;aspect-ratio:8/5;border-radius:12px;background:#f4f6fd');b._im=()=>{const i=photo(c)||image(c);if(i)return v.replaceWith(i);v.style.cssText+=`;display:flex;align-items:center;justify-content:center;font-size:52px;font-weight:800;color:#fff;background:${coul}`;v.textContent=c.title.replace(/^(?:L[’']|L[ea]s? )/,'')[0].toUpperCase()};b.append(v,h('span','font-size:17px',c.title.replace(/^Département : /,'')));g.append(b);obs?obs.observe(b):b._im()}
    if(garde&&place.nom===nom){z.scrollTop=place.y;garde=false}};dessine()}
  function carte(nom,V,k){const c=V[k],{ic,coul}=infos(nom),{z,m}=cadre(`${ic} ${nom}   ${k+1} / ${V.length}`,coul,[nom==='Tout sur l’histoire'?'Histoire':nom.split(/[ ,]/)[0],()=>collection(nom,true)]);
-  const deux=h('div','display:flex;flex-wrap:wrap;gap:18px;justify-content:center;align-items:flex-start;max-width:1180px;margin:0 auto'),a=h('div','flex:1 1 400px;max-width:620px'),t=h('div','flex:1 1 360px;max-width:620px;background:#fff;border-radius:18px;padding:16px 20px;box-sizing:border-box;text-align:left'),ph=photo(c,true),im=(!ph||ph.dataset.type==='reconstitution')?image(c):c.s==='Géographie'?image(c,true):null;if(ph){ph.style.cursor='zoom-in';ph.onclick=()=>plein(ph.src,c.title);a.append(ph);if(ph.legende)a.append(h('small','display:block;margin:6px 4px 0;color:#5b6078;font-size:14px',ph.legende))}if(im){im.alt='Dessin : '+c.title;if(ph){im.style.marginTop='12px';a.append(h('p','margin:14px 4px 0;font-size:17px',ph.dataset.type==='reconstitution'?'Sa taille et son époque':'Où se trouve ce lieu ?'));a.style.maxWidth='720px'}a.append(im)}
+  const deux=h('div','display:flex;flex-wrap:wrap;gap:18px;justify-content:center;align-items:flex-start;max-width:1180px;margin:0 auto'),a=h('div','flex:1 1 400px;max-width:620px'),t=h('div','flex:1 1 360px;max-width:620px;background:#fff;border-radius:18px;padding:16px 20px;box-sizing:border-box;text-align:left'),ph=photo(c,true),im=(!ph||ph.dataset.type==='reconstitution')?image(c):c.s==='Géographie'?image(c,true):null;if(ph){if(!ph.dataset.comparaison){ph.style.cursor='zoom-in';ph.onclick=()=>plein(ph.src,c.title)}a.append(ph);if(ph.legende)a.append(h('small','display:block;margin:6px 4px 0;color:#5b6078;font-size:14px',ph.legende))}if(im){im.alt='Dessin : '+c.title;if(ph){im.style.marginTop='12px';a.append(h('p','margin:14px 4px 0;font-size:17px',ph.dataset.type==='reconstitution'?'Sa taille et son époque':'Où se trouve ce lieu ?'));a.style.maxWidth='720px'}a.append(im)}
   const texte=c.s==='Vikidia'?c.rule:(c.recit||c.rule);t.append(h('h3','margin:0 0 10px;font-size:26px;line-height:1.2',c.title));for(const p of String(texte).split(/(?<=[.!?…])\s+(?=[A-ZÀ-ÝŒ«])/).reduce((L,x)=>{const d=L.length-1;if(d>=0&&(L[d]+x).length<170)L[d]+=' '+x;else L.push(x);return L},[]))t.append(h('p','margin:0 0 9px;font-size:20px;line-height:1.5;font-weight:500',p));if(c.ex)t.append(h('p','margin:10px 0 0;font-size:18px;line-height:1.45;background:#fff6d9;border-radius:12px;padding:10px 14px;font-weight:500',c.ex));
   if(c.nv==='a')t.append(h('p','margin:10px 0 0;font-size:17px;color:#7a2f1b',liloVikidia.ADULTE));if(c.s==='Vikidia')t.append(h('small','color:#5b6078',c.src));
   const q=c.s!=='Vikidia'&&c.qa?.find(q=>typeof q[1]==='string'&&q[0]);if(q){const r=bt('🤔 '+q[0],()=>{r.textContent='✓ '+q[1].charAt(0).toUpperCase()+q[1].slice(1);r.style.background='#d7f5e1'},'margin-top:12px;border-radius:14px;width:100%;text-align:left;background:#eef1fb;line-height:1.3;white-space:normal');t.append(r)}

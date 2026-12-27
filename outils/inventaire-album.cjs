@@ -14,8 +14,16 @@ const vk=JSON.parse(fs.readFileSync(path.join(root,'vikidia-fiches.json'),'utf8'
 const slug=t=>String(t).toLowerCase().replace(/œ/g,'oe').replace(/’/g,' ').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/^(?:le|la|les|l) /,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 const cards=lists.flat().map(c=>({titre:c.title,theme:c.s,fichier:slug(c.title)+'.webp'})).concat(vk.map(c=>({titre:c[0],theme:'Vikidia',fichier:'v-'+slug(c[0])+'.webp'})));
 const p=path.join(root,'cartes','index.json');
-const idx=fs.existsSync(p)?JSON.parse(fs.readFileSync(p,'utf8')).images:[];
+const manifest=fs.existsSync(p)?JSON.parse(fs.readFileSync(p,'utf8')):{images:[]};
+const idx=manifest.images||[];
 const have=new Set(idx.flatMap(z=>[z.fichier,...(z.alias||[]).map(a=>a.endsWith('.webp')?a:a+'.webp')]));
+const exact=new Map(idx.map(z=>[z.fichier,z]));
+const validFile=f=>typeof f==='string'&&/^[a-z0-9-]+\.webp$/.test(f);
+for(const g of manifest.comparaisons||[]){
+ if(!validFile(g.fichier)||have.has(g.fichier)||!Array.isArray(g.elements)||g.elements.length<2||g.elements.length>3)continue;
+ if(g.elements.some(e=>!validFile(e.fichier)||!exact.has(e.fichier)||!['photo','reconstitution','document'].includes(exact.get(e.fichier).type)||typeof e.nom!=='string'||!e.nom.trim()||typeof e.detail!=='string'||!e.detail.trim())||new Set(g.elements.map(e=>e.fichier)).size!==g.elements.length)continue;
+ have.add(g.fichier);
+}
 const diagrammes=new Set(['Mathématiques','Français','Anglais','Espagnol','Allemand','Méthodes']);
 for(const c of cards){
  c.etat=have.has(c.fichier)?'image validée':'à examiner';
