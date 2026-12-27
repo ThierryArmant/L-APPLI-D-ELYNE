@@ -7315,5 +7315,680 @@
     "signatureSchema": "8ff78149688b933651d67e063b9df3e15ec61513785c9dd71b2001b270e5cfc9",
     "decision": "schéma pédagogique validé",
     "note": "Exemples originaux relus : Synonymes : beau / joli : sens proche ; Antonymes : beau / laid : sens opposé ; Homophones : mer / mère : même son. Repère : Les homonymes ont la même forme sonore ou écrite."
+  },
+  {
+    "theme": "Anglais",
+    "titre": "English",
+    "niveau": "CM",
+    "signatureFiche": "cf2048ac53bd5a12bb4c626c641b57e8d8e41b8db09719aef2337ca0c701f863",
+    "signatureSchema": "e34c92fa0f88aa4ea4c29e3059b8f621b493001bf8fb53b1fe18a0a7df4ee1b9",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en anglais, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Anglais",
+    "titre": "Se présenter et décrire",
+    "niveau": "6e",
+    "signatureFiche": "c43b0e0b784664e972400029e06e67bbac9a09eb80f1a56767a0f76ea7dcc01b",
+    "signatureSchema": "376f478f756e414555062f3319242b645aab0361fc93a7bb400d359181269ef9",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en anglais, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Anglais",
+    "titre": "Routines et passé",
+    "niveau": "5e",
+    "signatureFiche": "92095c1740fe7945d471bd47f692f1ca472335157f8fbeb3f61a9a6eb0f74254",
+    "signatureSchema": "d5890f8c47fb0179ae5ba7cf34cdd785e2c812b5931b77dce2b16957d39a542b",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en anglais, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Anglais",
+    "titre": "Raconter et comparer",
+    "niveau": "4e",
+    "signatureFiche": "9c32fd4bbf3a5f71fb46fc690adf8f613e92ade45ea633545591bd12c17ea43e",
+    "signatureSchema": "61bdfb1edcd72030390555dd7cd2d09f8aefe39be29ed3221e7bb22f9a842fb1",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en anglais, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Anglais",
+    "titre": "Expression, hypothèses et opinion",
+    "niveau": "3e",
+    "signatureFiche": "cbf1b48ae42c01b57d63eeb89c4a2cb9a70223a38ac5ec664ca2912ff61ce92b",
+    "signatureSchema": "12f8d47fb52c8c3e8ed8f9646c06f1ff42d487ac4b9fc78565fe9086ed3e5a37",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en anglais, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Espagnol",
+    "titre": "Se présenter",
+    "niveau": "5e",
+    "signatureFiche": "5fb817fd5decd6c06db58d346c47fde748de3862ea40823d4e8b0df846b03f7b",
+    "signatureSchema": "396dd9c57ddfa873c15c490f0d310b341edcc5e425721cdfa82642c52e9be6d0",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en espagnol, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Espagnol",
+    "titre": "Décrire et raconter",
+    "niveau": "4e",
+    "signatureFiche": "2869d39149d85cee2657db5b118ad688a2bfc1d3365b89bb9a59291aa3d882b1",
+    "signatureSchema": "3134eb0d8ad0d40bed0f98624f6e9d00eebb8c3e42d4aa2e52bda9b33e8795bc",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en espagnol, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Espagnol",
+    "titre": "Exprimer un avis",
+    "niveau": "3e",
+    "signatureFiche": "7d77f0405fedaca47e65310ea53e9e70600c31fc7727c44e4403322ade5309ba",
+    "signatureSchema": "f1b477e63032454f71d668656b7c7d1891b8841c8cbfa9c0dd0491f815df4861",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en espagnol, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Anglais",
+    "titre": "Saluer et se présenter",
+    "niveau": "CM",
+    "signatureFiche": "76a6a20864ab24cbbe7bb8d1c10ac15ec1e3ca14831784e5b1f6e88f36ba08e6",
+    "signatureSchema": "3c75654d24167daad62ce9595e476dd4327e03ce7205f24393e45f3666d47e39",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en anglais, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Anglais",
+    "titre": "Nombres, âge et quantités",
+    "niveau": "CM",
+    "signatureFiche": "94ee8958745eda27406c1f0a7b2c8c3a03c23fd9dd7eda491486cd5d9fb03ae9",
+    "signatureSchema": "860f1424080139f4519f8995851c1d0a225b388c9110468318f4157e5c486f8a",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en anglais, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Anglais",
+    "titre": "Jours, mois et dates",
+    "niveau": "CM",
+    "signatureFiche": "945e256646a4ce2a699b19ee563064e82d20127229bb8d67c148d61a20462bc4",
+    "signatureSchema": "48680a2754d11e7f3874b5971ef0d765e6a7d0c1188fe9639b5ee75080c10d1a",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en anglais, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Anglais",
+    "titre": "Lire l'heure et parler de sa journée",
+    "niveau": "CM",
+    "signatureFiche": "c267aea1b18ed65f0f69e2005225dd3122070584c4102d083573b4a26693684d",
+    "signatureSchema": "3fb352b01b807f4b1e80905d4027e72277b0995ac32d566cd155b297fe1771ae",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en anglais, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Anglais",
+    "titre": "Couleurs et formes",
+    "niveau": "CM",
+    "signatureFiche": "6fb36338a2195f6978f8afd866a3b2daeb80beebe2514cdea5a7189894669509",
+    "signatureSchema": "f5ff0290071c10c4e05498481a3041463dffe49b183e434f40c6e835651b3ff3",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en anglais, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Anglais",
+    "titre": "Famille et personnes",
+    "niveau": "CM",
+    "signatureFiche": "d443ba9fe8946e37ab7f837b680b58e4ca77b1df2764a8355d3271702114c0db",
+    "signatureSchema": "4bfd1d2932f99d545ccca6d9f4e07018030077e577532392101fb6b6627d3319",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en anglais, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Anglais",
+    "titre": "École et consignes de classe",
+    "niveau": "CM",
+    "signatureFiche": "28f995515c89c8aced61510b4d152c305ca66af8c777a391f5a68ab07427f778",
+    "signatureSchema": "4b7782caec8990f10a162e4c475b9e6adfd7621d6c782cd03b6361b01262d45e",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en anglais, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Anglais",
+    "titre": "Animaux et nature",
+    "niveau": "CM",
+    "signatureFiche": "be7a34fe0bc83efb14d0e1f48dd900dcdf61e190e552484675045a51a998ff66",
+    "signatureSchema": "e1352f4923bad1af1da4fb7f1930e1a7d79ba2f8352230d2fea9782a1164b41c",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en anglais, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Anglais",
+    "titre": "Corps, vêtements et description",
+    "niveau": "CM",
+    "signatureFiche": "c10c3046f5eb30c1ad0233d8bfcccae4472c49bfbc098dce22224f4c64a36ac5",
+    "signatureSchema": "49a3d138c05f043092b7b94fbd8b79727e0286e4bae26cf5d519cc293b57215f",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en anglais, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Anglais",
+    "titre": "Aliments, boissons et goûts",
+    "niveau": "CM",
+    "signatureFiche": "392ecff369c155f76cc1b56214404559e737ec11ad89d861c3d4ddf15bb699eb",
+    "signatureSchema": "91cb05e23046243d85844df9324ebb3ad4bae37d5c8bc58374bb15f76eb7c0aa",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en anglais, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Anglais",
+    "titre": "Météo et saisons",
+    "niveau": "CM",
+    "signatureFiche": "80ee0c21130c6c028727de92fa96d145e3fde34d3f201e65a6b3725994fc2a22",
+    "signatureSchema": "29a5f12881a839014eedc4fe93663b0d5096cc89fdbabf33cddd618a7d85d2dd",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en anglais, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Anglais",
+    "titre": "Sports, loisirs et capacités",
+    "niveau": "CM",
+    "signatureFiche": "bee0eeb9dee03eaa3ee191710e2717f84baff4b9d1e9705f69e8996b64a7019a",
+    "signatureSchema": "7f272a863c1017e0a094dda671d89b694130886bd977b2a3ba06c059f419001f",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en anglais, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Anglais",
+    "titre": "Maison, ville et déplacements",
+    "niveau": "CM",
+    "signatureFiche": "7740a5e491bcc92e19fb20d0cfa57c70581f3e6662400f02fd9bdd67a60d9062",
+    "signatureSchema": "888196ca01d6ffd441a5c697af894b7c98b024d20234e9aa6d54e29805ad6436",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en anglais, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Anglais",
+    "titre": "Construire des phrases : be, have et présent",
+    "niveau": "CM",
+    "signatureFiche": "e2a4496abfe70e70f06208d3f21c071bd21c71ae7b4d5007ae2e5e790fc41242",
+    "signatureSchema": "58402ecfae63ee658b9edd29c3a23a64725f1aa7be1a50d510769c43641841cb",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en anglais, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Anglais",
+    "titre": "Poser des questions et dialoguer",
+    "niveau": "CM",
+    "signatureFiche": "67c3393c318e99eb7f57c784a96997bf177f38dfa549fa483322a2568d204067",
+    "signatureSchema": "c9ed9c14649968225e82a135f9fb9be251b236f4d2d8b06d1c2a0915a6ef1da1",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en anglais, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Anglais",
+    "titre": "Découvrir le monde anglophone",
+    "niveau": "CM",
+    "signatureFiche": "d54b33d21350b1b9aa1fb477b98b2063d8aabd2feca2ccf74ceced8e840174b9",
+    "signatureSchema": "6281738c066657a623a19004ddea10335405e50abbc04bb0a1a68f2b2f85ecd1",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en anglais, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Anglais",
+    "titre": "Lire et comprendre de courts messages",
+    "niveau": "CM",
+    "signatureFiche": "f23741a29f380aea4d8f98cb24b7c921a1edb63807c94bc173c7880fdf990e50",
+    "signatureSchema": "22a1e56d1885034432c89d1e9a78099b36d3afb841958890c4b8f96c897fd1a6",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en anglais, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Anglais",
+    "titre": "Identité, famille et description",
+    "niveau": "6e",
+    "signatureFiche": "bb5a643c998104e04113264ccb0650820a7fc1cd4a97d8d9e2daa1d2629b5e5b",
+    "signatureSchema": "55693f32aa657adafc54d3c9fe1c66d5efeddf83d8f0aba0f398af01d7fb12da",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en anglais, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Anglais",
+    "titre": "Routines et présent simple",
+    "niveau": "6e",
+    "signatureFiche": "1dc2b63899f9d981f2c85003eab186347b998ff584734b894cd6fc20a1f6d5b7",
+    "signatureSchema": "6251bca72cb3d75148bdc0d817ee3ae3c0b83900f35d810446e226644a5b6320",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en anglais, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Anglais",
+    "titre": "École, consignes et emploi du temps",
+    "niveau": "6e",
+    "signatureFiche": "8eefeac7e0b87c84f750bde2c3e24ffb5d155f04315a5ceed0d64c2482d5b485",
+    "signatureSchema": "de21444b6d88da09d5168395010caca556c2b72250e6401b219eb91bd2db3a5c",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en anglais, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Anglais",
+    "titre": "Se repérer et décrire un lieu",
+    "niveau": "6e",
+    "signatureFiche": "6000951428c602f8b8448d7153725e2e7e6c084084038ba97849b9b2bee1e577",
+    "signatureSchema": "c65e662c812cfcb7ce69cd0cd57066a191c3804c981f5559c40fb32bb185355b",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en anglais, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Anglais",
+    "titre": "Manger et faire des achats",
+    "niveau": "6e",
+    "signatureFiche": "7b112a834067b91dc17148d3d84d86146dd5f82597b999223e14ad814f3d9d3c",
+    "signatureSchema": "abdf19f811ecfcc31b13a24958dc15bfdb4b0a7b91c9bd3512f94400c4732c8d",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en anglais, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Anglais",
+    "titre": "Actions en cours et loisirs",
+    "niveau": "6e",
+    "signatureFiche": "64b3da05c8057ff28b2a0c3577ee2044d807ca19fc34829d0017430038f77ec3",
+    "signatureSchema": "6c2bf82ee6452283c2d727a24602de17b6cb831a3183cd2270892c202bf72a00",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en anglais, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Anglais",
+    "titre": "Pays, traditions et récits simples",
+    "niveau": "6e",
+    "signatureFiche": "811b4f088c322b51cfa552937e5ab2dacc01826037179908d4234e77c8754994",
+    "signatureSchema": "1e4a83d3b419ced8a8ba2f198407e97f3b5a3dcbf851730541b8ec95b1112ef9",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en anglais, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Anglais",
+    "titre": "Récits au prétérit",
+    "niveau": "5e",
+    "signatureFiche": "cb8e93243c3d038fed78dc41eca89dc46f4495a6d16ab489e0b8382752e31b14",
+    "signatureSchema": "c5bdf1a62e2816e73739ae7a06188342383565561df15a7c279f4b46d47075a6",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en anglais, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Anglais",
+    "titre": "Projets et futur",
+    "niveau": "5e",
+    "signatureFiche": "17b349758e2456b296a90cf564ae42c2bb3925d45d344da63abe2b5b6f11213f",
+    "signatureSchema": "a6cf32906a9ab94bab6a26b74f9574c071096fa4ba801202a4a47ad3c465c6bd",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en anglais, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Anglais",
+    "titre": "Comparer et décrire",
+    "niveau": "5e",
+    "signatureFiche": "0dec499d5c9d65c746215296a9c99f950f40fb85f4da563058496129dedc356b",
+    "signatureSchema": "d3c7f5076569c3b884e7b28b5d2aeac6a224196bc674a36a54c65a483e8be4dd",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en anglais, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Anglais",
+    "titre": "Règles, conseils et obligations",
+    "niveau": "5e",
+    "signatureFiche": "f7cce30267f20c36d2ade747b23c8e94be680b64200f9339bfea2a147016fe64",
+    "signatureSchema": "7e52e2dfdd6ed20a3c6ec698673048ef4a7554dac60d7077ae6f7eab9f05d20f",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en anglais, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Anglais",
+    "titre": "Voyager et échanger",
+    "niveau": "5e",
+    "signatureFiche": "db52e020daa741409cac78be9c1693767dd405799289db3d687cf33d4200b39a",
+    "signatureSchema": "72ceba76f3e4a2623db27b2ca82bbe7aec458bde9e87fc05e6d9a953d2f9afe1",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en anglais, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Anglais",
+    "titre": "Quantités, achats et alimentation",
+    "niveau": "5e",
+    "signatureFiche": "2c62dfdf0d5940ccbba3debc6ddb3c977b1517b30408be5a2e84768323267e45",
+    "signatureSchema": "ae00e7d3032cdef270221aa5ddedee4d28084e261ed3588ffb91f4d3ef8c676f",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en anglais, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Anglais",
+    "titre": "Récits et cultures anglophones",
+    "niveau": "5e",
+    "signatureFiche": "17b90c6dbfecc4bde4bd3982f8844ade4251c18d46f5dd7193147bee6054d884",
+    "signatureSchema": "0cc57737080973d1246449296e1d105b1172f8c34160a4b63b930d884f2b9ee7",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en anglais, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Anglais",
+    "titre": "Raconter : prétérit simple et be + -ing",
+    "niveau": "4e",
+    "signatureFiche": "393025618e1b34ae538ac764394e1e0e4926aceea65d0ea05d5aa65801d01c17",
+    "signatureSchema": "d0a92d748b23273d8a5b8797c56eba581d6a10cd9bd940e2bd37e67c5c638c4f",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en anglais, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Anglais",
+    "titre": "Expériences et present perfect",
+    "niveau": "4e",
+    "signatureFiche": "53bbc89e461c400ab03cfaff5fc1ccd193e48c5a9c4126983d8044d8161a5b3a",
+    "signatureSchema": "86428cefc126f38b950402a4452bc74af3716220b15ed05cfe9860050f35471c",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en anglais, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Anglais",
+    "titre": "Donner et défendre son opinion",
+    "niveau": "4e",
+    "signatureFiche": "1e6e7cb6bfb5c802c27b602505f36e53d95f39f4c5562f983f5c2c1281bf8044",
+    "signatureSchema": "dc75c0b355fbb79bd1fd85ed259ee6afb1d0c1e11ab9347901ed9773a625606a",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en anglais, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Anglais",
+    "titre": "Futur et conditions réelles",
+    "niveau": "4e",
+    "signatureFiche": "25096217fa596ff4cbfd84b8636ceb912fa017a4ba091db67dae944c6a54fa38",
+    "signatureSchema": "ee06865926ebb90c0b9c8fe864a7d805548406c9d850c915c25cb947c9afeeb6",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en anglais, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Anglais",
+    "titre": "Descriptions et relatives",
+    "niveau": "4e",
+    "signatureFiche": "d6c83a3a52b5152797d5696e27e3bfcf16cba1489440a1ef2b450a1c1a4e2f28",
+    "signatureSchema": "e95ca27a34493098d6752f5d280e9a6e8bb5495fce330ef72dac99f721deabe1",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en anglais, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Anglais",
+    "titre": "Médias, information et numérique",
+    "niveau": "4e",
+    "signatureFiche": "9b9324eca244c6d45b88e2b9a1bc46ba9017a0b7839085f35d8de6e0cd8ab7c4",
+    "signatureSchema": "bd3f97bff56464ca6cd7152aba0f6a550c482a2cc593cedf7daacd52fd1f4d6e",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en anglais, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Anglais",
+    "titre": "Sociétés, voyages et environnement",
+    "niveau": "4e",
+    "signatureFiche": "6beafd8d3f4b9c89ca94a98e6e544987eed7675934e02266afd44597b7337afc",
+    "signatureSchema": "d546f51e581905f8f65a9cd4dad4a33e4679c2432407b098f458644071320291",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en anglais, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Anglais",
+    "titre": "Present perfect, since et for",
+    "niveau": "3e",
+    "signatureFiche": "ffe49cece5c74fbec6644253a3211203f9628393a37a5eef773a4579bbe89857",
+    "signatureSchema": "59bf5b49f715eded420378ddc5c28745e5b9eda20b7505e1c4db64a7bf0a23ab",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en anglais, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Anglais",
+    "titre": "Hypothèses et conditionnel",
+    "niveau": "3e",
+    "signatureFiche": "907515b4becd2dcda45abdce39924076346a9ddd8ee2432b880d7b4d9261a423",
+    "signatureSchema": "209a42e54a19ceb882fd4b319b50ee755acd54dbcc26727d82ecbb16a0b85265",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en anglais, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Anglais",
+    "titre": "Voix passive et faits",
+    "niveau": "3e",
+    "signatureFiche": "4b5d7e743e2a29a3d92dbdae5f9b1ca5ad002ab4f40727d001cfbdcdf4ed1677",
+    "signatureSchema": "2a25cdf34df6035cbdc1ad772430e46e6c19697dec7f120d138c773e3fe5acbe",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en anglais, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Anglais",
+    "titre": "Argumenter et nuancer",
+    "niveau": "3e",
+    "signatureFiche": "7d02c2b6e4fa4e9b28e3301199ccb9bb16b7a6bf7d1e7edeb95ad0273d8bd997",
+    "signatureSchema": "8728d15e71ecbf2375a537e4c5a0c9cc4ddc8b6e3d0e3a63774e743e4735301c",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en anglais, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Anglais",
+    "titre": "Rapporter des paroles",
+    "niveau": "3e",
+    "signatureFiche": "59902a974c0ead1b7167b4a2b21c2da9a333efc30d58d9ae5ca8713fd7f29443",
+    "signatureSchema": "31b7ae4ee080491ce263021402fb149bbeae8ec24344e35f3e28e6da6ee0ff66",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en anglais, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Anglais",
+    "titre": "Études, projets et engagement",
+    "niveau": "3e",
+    "signatureFiche": "1af7a7706f663e48d4396da1f05a818cad13467a7c41e93f27303ab8472c9a8f",
+    "signatureSchema": "fd777ead8411362612e0ede63d905d4f6f2da4b4a67b5cd38466353e38cbefa7",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en anglais, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Anglais",
+    "titre": "Culture, mémoire et lire des documents",
+    "niveau": "3e",
+    "signatureFiche": "914408a23d22cbadd4215ff344cfc442519ac7422ae251c00d6f71ae705b2cad",
+    "signatureSchema": "0c419c5f800ad2af8cf928cf142e6828ce5225432ee5281816f20372680c91c3",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en anglais, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Anglais",
+    "titre": "Alphabet et épeler",
+    "niveau": "CM",
+    "signatureFiche": "98e4dc157e2000a26c13fc26d1bad5ec030e836931b4e5367897a62245566114",
+    "signatureSchema": "9a38bc3e5806b5ef043c69616e8b872dc319489a8de6f3a3cad1b77da3507c59",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en anglais, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Anglais",
+    "titre": "Sons de l’anglais et écoute attentive",
+    "niveau": "CM",
+    "signatureFiche": "cef77985126ba4ddb77d027e76181ffb6d79728760a0df74f5c03bcae39035c1",
+    "signatureSchema": "53ceca68f15457b6b2ab18bf61eb36a7cc02c06392c80b060a6fa075ded89ca3",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en anglais, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Anglais",
+    "titre": "A ou an, some ou any",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "6ebc26a8c4ed3d02156ec71ee929e3b728581b3d4e7be2a4f70d47da863bc492",
+    "signatureSchema": "656c6192cbc90a76273f1c101fc14cec46365bc9b476f8b81420f585511fb0a9",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en anglais, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Anglais",
+    "titre": "Les mots interrogatifs en anglais",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "47ce3ab688a9de2bc9356d67b10268748d83c7a10d5f63652bfd6a367b98ae58",
+    "signatureSchema": "a648845fde8d20ca766c19253548f5dd3910ec09900aa8a64f1d33098ed3b01d",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en anglais, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Anglais",
+    "titre": "Le pluriel en anglais",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "c6d234fb217a99bcf05951b4e56402553a262f442809572ad4109a450510e3e4",
+    "signatureSchema": "898dc596e38eb1b220f81ed667c73f484882dae22e0f9bbfc814dac62675a681",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en anglais, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Anglais",
+    "titre": "Le possessif en anglais",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "794f8ee996222d2ee324bd1e297eb55f3bb03f1b2b3bcc0ab513553fa0096a4b",
+    "signatureSchema": "b4805cb335248c1c1a21f0c7c4e201e7f2b9eb90ab483687072043f7b1d464d2",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en anglais, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Anglais",
+    "titre": "Les verbes irréguliers anglais",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "2924e865c224409a2f591c6ebf5c44e37df810e2774da6da2865534887098ce6",
+    "signatureSchema": "6d6ef4eb15720d0cf18cf8777923e91c42f10981cd1bf7a7377cae73aebe6a97",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en anglais, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Anglais",
+    "titre": "Must, can, should",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "20d0ba3b866db592bfd1f8808a71d6f16d546599b92753d50d2c37646799130c",
+    "signatureSchema": "9f3f6390116b28c6032c721f950a167d200c150ab1e6e8df6d71b34847029708",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en anglais, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Anglais",
+    "titre": "Faux amis anglais",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "7009ea5f40eca5dfd413dae688a67fd1be071613eb10188127ac037a03e0544e",
+    "signatureSchema": "1a73664815a002611101c1e9c2801e82b1b210d1c49b50fe2fb9c70d079014fe",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en anglais, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Anglais",
+    "titre": "Les prépositions en anglais",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "c9c5643835a197f3b9de86d8db14127355fecf0d3c4db1f619697abf0e590a26",
+    "signatureSchema": "f8c8e42dd082be596ba3002c1f807dc19cbe6d137c268abb833a342822f1e2cb",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en anglais, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Espagnol",
+    "titre": "Saluer en espagnol",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "245b57e39298ff796729d2cb876860642e25c0eb0a911ba885f160f1c5b3473c",
+    "signatureSchema": "833f9ffadb7b13d51dfd31bd05f2c34de836fc8b3636743ab0ed8429738a712d",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en espagnol, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Espagnol",
+    "titre": "Le présent en espagnol",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "c9710a48e0884a1cead3945dde69b9c272321381d8b31ec18258c9b7b84d18c6",
+    "signatureSchema": "fcdab10cedd828363c4dc4525faad86bbb037c64a4eca6206cb348cc42a4f39d",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en espagnol, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Espagnol",
+    "titre": "Ser et estar",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "0ee486b3fabff81f52b31b71dbace65c5f423cc1c4c4b8472348509d2a85af7a",
+    "signatureSchema": "eab8414c740325e7fc030dbe67d9af6addb4b254aacf34578cceb8a9a1aab15e",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en espagnol, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Espagnol",
+    "titre": "Les nombres en espagnol",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "52b964a48f9251b2d05f9ff24b1383cc157b42e9e0d09e90948604529c4ceeba",
+    "signatureSchema": "94a424cd61bff5bd67f85afd9aa81d0ccf0f595be656fb88658740ca152dc179",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en espagnol, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Espagnol",
+    "titre": "Jours, mois et couleurs en espagnol",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "d181cca59ec665992fd0d53153f0fd5b6d363fd96ac3bb97a9636c6c0dcd054c",
+    "signatureSchema": "f9e8326e3ff5db1f692d8efaf323f18d48f20095af9b984bc7f277a156616a2e",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en espagnol, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Espagnol",
+    "titre": "Me gusta : dire ses goûts",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "c269d0fa279c496d89048cee064ae326eaa46c71219691048c0024593d49af51",
+    "signatureSchema": "75be4cab49c489625842ad82d8c57853d8c212c2ae7495d8e764a9962d4b4eeb",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en espagnol, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Espagnol",
+    "titre": "Avoir et futur proche en espagnol",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "513d82f4819ddc0daa7710d310ae3b39cc19e59f0c4374a994e330ee16d9c275",
+    "signatureSchema": "37c55fbb3397d85e545192f866110d9a863361854787f86d69699155d66ac176",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en espagnol, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Espagnol",
+    "titre": "Le passé en espagnol",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "8b7e6e808823818cffde8915d1b89b61e987310e1ace339e86deaf8b156446db",
+    "signatureSchema": "f357fd1e403395a770a604ea8c4f3048ff8636c3467441eb13e2b1a982452cc1",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en espagnol, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Espagnol",
+    "titre": "La famille et la maison en espagnol",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "0b5660fd30521f3646b8d81555f3cec15e22a88f35a67a2e95a6e57602d79fef",
+    "signatureSchema": "7fcea63cdcb124251391210e4837c6a5a5009b47c97ad6c442973e113e43a33e",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en espagnol, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Espagnol",
+    "titre": "Les questions en espagnol",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "645c3a3df069e777e93b48cf9bdb5b6afdaa0809d66b24f705bc03df2586eee9",
+    "signatureSchema": "0b02ceff672575e0b5bcf1c3652994c4cbd9b451a98eac47f4119fe49b6613b5",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en espagnol, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Espagnol",
+    "titre": "Le monde hispanophone",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "db13dea926aacb112070b4d275fb269fe441cff833ac79feb4e3485e38dd88ee",
+    "signatureSchema": "fbcf6cf2cd28c264d508f1c82d384ccffaa068458dc4ede63a49fe7214046a7f",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en espagnol, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Anglais",
+    "titre": "Animaux et mots courants en anglais",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "3541a358ca52143a0b6bc32b630e5c550c9ae7e7a8da43a55c7da477a93d0727",
+    "signatureSchema": "68b8b539a95f7a926f3c060c98e024e58493802d6bdd39f1efe40d89c3a1eb1d",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau inédit de repères et exemples ciblés en anglais, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
   }
 ]
