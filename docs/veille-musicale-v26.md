@@ -1,0 +1,11 @@
+# V26 — relance vocale pendant la musique (lot candidat)
+
+Base : V25 intégrée, 6154a97. La veille hors musique est opérationnelle ; pendant le morceau, les appels directs n'aboutissent pas en recette matérielle. L'absence de réponse peut venir d'un résultat final qui ne se termine jamais ou de la transcription du prénom dans le bruit ; la cause acoustique exacte reste à mesurer.
+
+- En mode chanson uniquement, une hypothèse principale explicitement adressée qui persiste 450 ms déclenche une atténuation bornée du seul lecteur (18 % maximum). Une hypothèse contradictoire annule l'atténuation.
+- Seule une commande finale explicite peut être traitée directement. À défaut de résultat final après 900 ms d'atténuation, ouverture d'une nouvelle capture volontaire et mise en sourdine de la chanson (8 s maximum, mécanisme V25). Aucun texte provisoire n'est exécuté. Un mot isolé ambigu ou une alternative secondaire ne déclenche pas la veille. Une formulation "écoute Lilo" ou une salutation + prénom autorise la demande de nouvelle écoute même après un préfixe de bruit transcrit, sans traiter ce préfixe. Homophones autorisés seulement avec salutation ou commande explicite du lecteur.
+- Annulation, fin du morceau, suspension de la veille ou redémarrage du micro libèrent l'atténuation ; temporisation anti-répétition. Pas de dialogue automatique après une chanson. "Arrête de jouer [nom]" est compris comme arrêt du lecteur dans le contexte musical.
+- Plafond de 70 %, voix scolaire, piano, appels et coffre du journal inchangés. Aucun réseau ni conservation de la parole.
+- Tests déterministes : absence de résultat final, contradiction, commande finale, désactivation, fin de lecture, bruit avant une salutation, retour au dialogue normal. Tests logiciels uniquement : vérifier sur tablette à 20 %, 50 % et 70 %, haut-parleur puis enceinte externe, que le prénom provoque la baisse, que le bouton Parler fonctionne, et qu'une chanson seule ne provoque pas de relances. Ne pas augmenter le niveau pour forcer le test.
+
+Ce lot ne compile ni ne déploie une nouvelle application. Fusionner avec les autres lots V26 après recette ; préserver la version de piano la plus récente et les données locales.

@@ -1,0 +1,7 @@
+# V26 — fenêtres de code recentrées
+
+Le correctif V24 compensait le viewport visuel Android par des coordonnées calculées ; la recette matérielle indique que la saisie est toujours décalée. V26 retire ce suivi dynamique du dialogue du profil et utilise un pavé numérique intégré (champs en lecture seule vis-à-vis du clavier logiciel, validation explicite identique). La fenêtre est centrée par le navigateur, et seule son propre contenu défile si l'écran est très court. En paysage, le champ et le pavé sont côte à côte. Le clavier physique reste utilisable ; sélectionner le champ voulu lors d'une modification de plusieurs codes.
+
+Le journal privé avait déjà un pavé numérique : sa carte est centrée par flexbox, avec un seul conteneur défilant, pavé latéral en paysage et remise du défilement à zéro lors des réouvertures. Les champs de secours alphanumériques conservent le clavier et le collage. Aucun changement de PIN, de dérivation, délai de tentatives, fichiers chiffrés, clé de secours ou stockage natif. Ni changement de signature ni désinstallation.
+
+Recette automatisée : réouvertures, changements de dimensions, pavé, validation bouton et clavier physique, mauvais PIN, codes parent/enfant, formulaires multichamps, récupération du journal et données intactes. Les tests navigateur sont un complément : il faut encore vérifier sur la Lenovo, notamment en paysage, ouverture/annulation répétées et après avoir utilisé le clavier de rédaction du journal.

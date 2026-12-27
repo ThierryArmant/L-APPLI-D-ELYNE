@@ -14,7 +14,7 @@ const server=http.createServer(async(req,res)=>{
 server.listen(0,'127.0.0.1');await once(server,'listening');
 let browser;
 try{
- browser=await chromium.launch({headless:true});
+ browser=await chromium.launch({headless:true,...(process.env.CHROMIUM_PATH?{executablePath:process.env.CHROMIUM_PATH}:{})});
  const key='Abc_-'.repeat(8)+'abc';
  for(const viewport of [{width:360,height:640},{width:640,height:360},{width:1024,height:600}]){
   const page=await browser.newPage({viewport});
@@ -33,7 +33,14 @@ try{
    }};
   },{key});
   await page.goto('http://127.0.0.1:'+server.address().port+'/journal.html?p=0');
-  await page.locator('#openBtn').click();await page.locator('#forgot').click();
+  await page.locator('#openBtn').click();
+  const pinDialog=page.locator('#auth .dialog');
+  for(let n=0;n<3;n++){
+   const b=await pinDialog.boundingBox();assert.ok(b&&Math.abs(b.x+b.width/2-viewport.width/2)<2&&Math.abs(b.y+b.height/2-viewport.height/2)<2,'dialogue centré '+JSON.stringify({b,viewport}));
+   for(const selector of ['#pin','#validate','#keypad']){const k=await page.locator(selector).boundingBox();assert.ok(k&&k.y>=b.y&&k.y+k.height<=b.y+b.height+1,selector+' clipped '+JSON.stringify({k,b,viewport}));}
+   await page.locator('#cancel').click();await page.locator('#openBtn').click();
+  }
+  await page.locator('#forgot').click();
   assert.equal(await page.locator('#pinArea').isVisible(),false);
   const eye=await page.locator('#showRecovery').boundingBox();
   assert.ok(eye&&eye.width>=44&&eye.y>=0&&eye.y+eye.height<=viewport.height,'visible eye in '+JSON.stringify(viewport));

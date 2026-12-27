@@ -30,6 +30,41 @@ function lab(){
  emit(normal,'Lilo explique les fractions');assert.equal(ctl.isDialogue(),true);await ctl.resume();const dialogue=recognizers.at(-1);assert.equal(dialogue.wakeKeyword,undefined);
  emit(dialogue,'les demis');assert.deepEqual(heard,['change de chanson','','explique les fractions','les demis']);ctl.disable();
 
+ // V26: musical background may never produce a final endpoint.
+ const probe=lab(),requests=[],duck=[],g=probe.env.w;let wanted=true,allowed=true;
+ const candidate=g.create({allowed:()=>allowed,musicPlaying:()=>wanted,onWake:t=>requests.push(t),onMusicProbe:v=>duck.push(v)});
+ assert.equal(g.matchMusicAddress('Écoute Lilo'),'');
+ assert.equal(g.matchMusicAddress('L’îlot arrête la musique'),'arrete la musique');
+ assert.equal(g.matchMusicAddress('l’îlot'),null);
+ assert.equal(g.matchMusicAddress('je vois Lilo'),null);
+ candidate.enable();await new Promise(setImmediate);let stream=probe.recognizers.at(-1);
+ probe.emit(stream,'Lilo',false);probe.advance(449);assert.deepEqual(duck,[]);
+ probe.emit(stream,'Lilo chante bien',false);probe.advance(2000);assert.deepEqual(duck,[]);assert.deepEqual(requests,[]);
+ // A candidate is first attenuated, not treated as a finished command.
+ probe.emit(stream,'Lilo arrête de jouer Santa',false);probe.advance(450);
+ assert.deepEqual(duck,[true]);assert.deepEqual(requests,[]);
+ probe.emit(stream,'Lilo arrête de jouer Santa',true);
+ assert.deepEqual(duck,[true,false]);assert.deepEqual(requests,['arrete de jouer Santa']);
+ await candidate.resume();stream=probe.recognizers.at(-1);probe.advance(1600);
+ probe.emit(stream,'Lilo',false);probe.advance(450);assert.equal(duck.at(-1),true);
+ probe.advance(899);assert.equal(requests.length,1);probe.advance(1);
+ assert.deepEqual(requests,['arrete de jouer Santa','']);assert.equal(duck.at(-1),false);
+ // No partial lyrics or commands are executed. Test cancellation on playback end.
+ await candidate.resume();stream=probe.recognizers.at(-1);probe.advance(4100);
+ probe.emit(stream,'Lilo',false);probe.advance(450);assert.equal(duck.at(-1),true);
+ wanted=false;candidate.suspend();probe.advance(1000);assert.equal(duck.at(-1),false);assert.equal(requests.length,2);
+ wanted=true;await candidate.resume();stream=probe.recognizers.at(-1);probe.advance(1600);
+ probe.emit(stream,'Lilo',false);probe.advance(450);assert.equal(duck.at(-1),true);
+ allowed=false;probe.advance(900);assert.equal(duck.at(-1),false);assert.equal(requests.length,2);
+ candidate.disable();
+ // Continuous recognition can contain preceding ambient words. An explicit
+ // cue can open a fresh capture, but ambient sentences are never dispatched.
+ const suffix=lab(),suffixRequests=[];
+ const suffixWake=suffix.env.w.create({allowed:()=>true,musicPlaying:()=>true,onWake:t=>suffixRequests.push(t)});
+ suffixWake.enable();await new Promise(setImmediate);const suffixStream=suffix.recognizers.at(-1);
+ suffix.emit(suffixStream,'des paroles Lilo chante bien');assert.deepEqual(suffixRequests,[]);
+ suffix.emit(suffixStream,'des paroles écoute Lilo');assert.deepEqual(suffixRequests,['']);suffixWake.disable();
+
  const x=lab(),listen=[],commands=[];let song=true;
  const el=()=>({setAttribute(){},textContent:'',hidden:false,disabled:false});
  const voice=x.env.m.create({button:el(),setup:el(),status:el(),allowed:()=>true,oneShot:()=>song,onListening:v=>listen.push(v),onCommand:(t,o)=>commands.push([t,o.oneShot])});
@@ -48,14 +83,15 @@ function lab(){
  const normalRec=new R();normalRec.musicPlayback=true;normalRec.start();assert.equal(sent.at(-1).musicWake,undefined);normalRec.abort();
  const kotlin=read('tests-sherpa/PilotActivity.kt');assert.match(kotlin,/lang == "fr" && wake && obj\.optBoolean\("musicWake",false\)/);assert.match(kotlin,/LiloAudioLab\.attach\(if \(s\.musicWake\) LiloAudioProfile\.ECHO else profile/);
 
- const html=read('index.html');assert.match(html,/musicPlaying:songIsPlaying/);assert.match(html,/oneShot:songIsPlaying/);assert.match(html,/conversationSpoken=spoken&&!single&&!songIsPlaying\(\)/);assert.match(html,/if\(playing\)\{conversationSpoken=false;wake\.endDialogue\(\);if\(micActive\)voice\.cancel\(\)\}/);assert.match(html,/if\(!state\)\{songLevel\.restore\(\);scheduleWake\(\)\}/);assert.match(html,/audio\.muted=state/);
+ const html=read('index.html');assert.match(html,/musicPlaying:songIsPlaying/);assert.match(html,/onMusicProbe:active=>/);assert.match(html,/if\(!musicProbeDucked&&!micActive/);assert.match(html,/oneShot:songIsPlaying/);assert.match(html,/conversationSpoken=spoken&&!single&&!songIsPlaying\(\)/);assert.match(html,/if\(playing\)\{conversationSpoken=false;wake\.endDialogue\(\);if\(micActive\)voice\.cancel\(\)\}/);assert.match(html,/if\(!state\)\{songLevel\.restore\(\);scheduleWake\(\)\}/);assert.match(html,/audio\.muted=state/);
  // Execute the actual player handlers with a simulated audio element.
  const calls=[],uiElements={voiceStatus:{},voiceSpoken:{checked:true},tessVoiceInfo:{}};
  const ctx=vm.createContext({playing:true,conversationSpoken:true,commandActive:true,replyActive:false,replyToken:0,box:{open:true},owner:0,active:0,busy:false,backgroundPlan:null,micActive:true,musicWakeMode:false,document:{hidden:false},profileLock:{canEdit:()=>true},ui:id=>uiElements[id],songIsPlaying:()=>ctx.playing,stopTess:()=>{},suspendWake:()=>calls.push('suspend'),scheduleWake:()=>calls.push('schedule'),songLevel:{restore:()=>calls.push('restore'),duck:()=>calls.push('duck'),isDucked:()=>false},voice:{start:()=>calls.push('listen'),cancel:()=>calls.push('cancel')},wake:{endDialogue:()=>calls.push('endDialogue')},tessSound:{speak:(t,end,progress)=>{progress('Voix B3 · hors connexion');end()}},finishBackground:()=>calls.push('background')});
  const extract=(a,b)=>{const start=html.indexOf(a);assert(start>=0);const end=html.indexOf(b,start);assert(end>start);return html.slice(start,end)};
- vm.runInContext(extract(' function syncMusicWake(){',' for(const event of')+extract(' function tessReply(text,after,options={}){',' tessSound.setup('),ctx);
+ vm.runInContext(extract(' function musicStopCommand(text){',' async function routeCommand(')+extract(' function syncMusicWake(){',' for(const event of')+extract(' function tessReply(text,after,options={}){',' tessSound.setup('),ctx);
+ assert.equal(vm.runInContext('musicStopCommand("arrête de jouer Santa")',ctx),'arrête la musique');
  vm.runInContext('syncMusicWake();tessReply("C’est parti !")',ctx);
  assert.deepEqual(calls,['endDialogue','cancel','suspend','schedule','suspend','duck','restore','schedule']);assert.equal(ctx.conversationSpoken,false);
  calls.length=0;ctx.playing=false;ctx.conversationSpoken=true;vm.runInContext('syncMusicWake();tessReply("Explique les fractions.")',ctx);assert.equal(calls.at(-1),'listen');
- console.log('OK: final strict, alias/lyrics rejected, one command, hard 8s bound, normal dialogue unchanged, native AEC flag, player wiring.');
+ console.log('OK: musical cue probe and attenuation, cancellation, no partial command, fresh capture, confirmed commands, 8s bound, normal dialogue and native AEC preserved.');
 })().catch(err=>{console.error(err);process.exitCode=1});
