@@ -1,0 +1,23 @@
+name: V25 — limite musicale 70 %
+on:
+  push:
+    branches: [gpt-pro-musique-volume-v25]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  volume:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          node tests-sherpa/test-music-volume-v25.cjs .
+          node tests-sherpa/test-music-multi-import.cjs .
+      - run: |
+          npm install --no-save playwright@1.58.2
+          npx playwright install --with-deps chromium
+          node tests-sherpa/test-music-volume-browser-v25.cjs
