@@ -9025,5 +9025,257 @@
     "signatureSchema": "c7537c2e314b95e22bff63b348556f59cc8d22ec61b1de56a13f5ba523041192",
     "decision": "schéma pédagogique validé",
     "note": "Schéma explicatif original du phénomène ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Les premiers avions",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "976b243c17ddd039086a800410e7349b3bb2706b9b74e1d64fb9cb140b46592d",
+    "signatureSchema": "8284efea09c105b556cb220ee6e58f1c210d346e276f1e2eb348a5ebd051c6f7",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu GitHub Actions à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "L’ampoule électrique",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "1ae60fe7d362e8d7cb58ab66044ec770bc59c401d297ec12d7e3eee9387c37f8",
+    "signatureSchema": "d125d2ddee1565ce880e79b77fa1acc1f837ae5e2bd684e5a609139fa07c2f74",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu GitHub Actions à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Le téléphone",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "a79af790463cc6b5078cc7333e1985a60aa0bc5b5bcdc9247ec12b9d089cf8ba",
+    "signatureSchema": "d987c92bbf656f797786b3af0736194be2dc04aea4ef222453c7f259d6924f27",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu GitHub Actions à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "La photographie et le cinéma",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "d1101805043d46ff2518732495cb3f5eb36e94d1c7fb30a63f3e24183c869c07",
+    "signatureSchema": "2db32dc4ed8de0807d304a30c41798f85c4e4ac2536107423907b89dac672806",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu GitHub Actions à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "La roue",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "8987d3e686906ede3376f40c5ce1dee900993a820e7532942bd64ae128c7f765",
+    "signatureSchema": "7199b014fb23ee41c921233088c890649fd89d79fcb4f9dee162c92a4ae689a6",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu GitHub Actions à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Le train et la machine à vapeur",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "b98682221b273c50816d80656ea3ecba2d12c71751274d30deb3c97801c38ecf",
+    "signatureSchema": "2760456dafd2c2a9e464135be67aa634c9a3a579d65281f94104a88800787569",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu GitHub Actions à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Le vélo",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "4432243608a181aea547e94ded94ebb3b4ce0820c3d0fe50d0550e21ef606004",
+    "signatureSchema": "0c404248ce6756445db1f692a27cc0077eb53c26ae62fe4d67eb814e3b3ef8af",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu GitHub Actions à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Le four à micro-ondes",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "cd6e1057e07f8b7c42df9ce33fe3d80a41e468bf30f33ff745ebf967c11e04cd",
+    "signatureSchema": "72e773253387aaa82ec1a21dab14605904998a628c5d75e71d1eebe74b96c1ee",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu GitHub Actions à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Le chocolat et le pain",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "f1e0812f36053f72a25ee72740d9464747082272c533f026d56e01b194cdcf02",
+    "signatureSchema": "4accdecbba1e6314237f9bb538974b426f70a98fe129d2f0dae5f7f22f2eb578",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu GitHub Actions à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Le fromage et le yaourt",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "0ae87bff807c16a57008dad66665f89badc11f3f0aff04dffabcd1fd1dac7b95",
+    "signatureSchema": "bac7a86db349aeac94b7fda94622d826cf9ea0498c011822812cd730adf143ea",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu GitHub Actions à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Les frères Lumière et le cinéma",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "10ffedf6f38d1895c8eb12af4a1144b32d95b19214c21e1727bc6a04654e481c",
+    "signatureSchema": "d6ac8f85abebd77431f85e2112dc468667bf5d3cd869367e3fe56f0ed80d920a",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu GitHub Actions à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "La langue des signes",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "e8b39b3ed57daf791ebd887f86c8bfb28182d746006277a7a9e4235ecdee994d",
+    "signatureSchema": "192c5a66db50f77448d198beef68102cabebe0a8e8dfb288cb6c058f34d8723c",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu GitHub Actions à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Le beurre et la crème",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "e04bfbac8c4ad313a10e3c7239392f9f40976c1e3f0e1bfd46edac421cc6efae",
+    "signatureSchema": "6a5d8325c0c2f805a5f3f5d1b7946baa09feb87aab95b8f2bf4915066cd3d4e6",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu GitHub Actions à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Comment on fait le pain",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "f8ec966614ae421af3c180969b3d9a185a647b9259b61d66218a80d5cdc69032",
+    "signatureSchema": "9824f7108acf8c7c29240a3cd0a55a0fc6b9a31fa42153a8b201be15f6eee8ad",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu GitHub Actions à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "La guitare",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "6ec76dd2b61a688b32175b5baa576fc2b4bda3810d6ae30c8b94d97dfbbd70db",
+    "signatureSchema": "8bf306bd143c78fe9c7a3a879c3c64effe28ab0d60c5aeaba8bcf38ead609e7d",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu GitHub Actions à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "La batterie",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "78bc1d61a4ac47beeacd062b64927982e61d378a014f9e888a94e2f843a7c3d8",
+    "signatureSchema": "6338bca1f0bd582860a631c76dd6b7b73f76785c6b8407307aed1b702bceeacf",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu GitHub Actions à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Les crêpes",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "7fda33a869b2de6f7b1b523a730ea6445e12d9d8ab4f29ef8f0f04f32bb30783",
+    "signatureSchema": "511d1400bac2e0960a6672d282da1b621ad5f724fe28a373654ac47446cb69d2",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu GitHub Actions à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "La pizza",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "598b485649c0ee41a20643981ea6a81c697ece8183eb71b437515ed682671c94",
+    "signatureSchema": "6644a79e8d67dd437f07848918d0da6a76f88f7d4d34eb9ac1cda95734aacaef",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu GitHub Actions à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Le slime",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "c8ed96008ee0916ad541e5a8f40cbfb42fed24f91d2521dc4ba868c9f11bd461",
+    "signatureSchema": "76cd1bfc673bdfac1e939d28d6d5d71ae4dc24324b2e94127b7bd04ea6c1d9f6",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu GitHub Actions à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Le smartphone",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "ded0d55807b50ba40e43038e8d5a88d450659786bca2ff7c4d51ed4a4767ad4e",
+    "signatureSchema": "5190f8a34f828c5b2106ec9c80ee0e808fc94be4765e0cf53969a575ec927651",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu GitHub Actions à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Les bonbons",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "89313adfe6d5331b4902404b6f3ee380e341c32af4925a7c0c70058c07bbd905",
+    "signatureSchema": "caa2f296da0e48d533f61860e26a431493e8af9763561fe7fd61c913641cf366",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu GitHub Actions à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "La fraise",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "fb954a6f2e0c3c12d7da27f673b3749ffb8a31ae2d0f76db3ce425cb8397bb20",
+    "signatureSchema": "f525449f74f8cf48886f355b0a572aa372bfb1690543846d4370a8de30a909b3",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu GitHub Actions à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Le skateboard",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "45716b667533e731bd0848300149b29c17c2e595736c7ffd729df754fdb5bcdd",
+    "signatureSchema": "675dbf1fbe8ddf1954911893af649c1f7aceb2168fc06aa7a03347f4a1b516bb",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu GitHub Actions à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Les émojis",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "eaa23d67f6a8c19dfe461250ef1a4cc446dc0240fd13cf450032342b52dcb114",
+    "signatureSchema": "9da4f9f6f685fbe72049ae70a5b98e274a98de9045b48d6ea136b95132be9741",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu GitHub Actions à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Les montagnes russes",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "e76fdccfb04831b8e5005b4b6e3f56fe823f7456d174d73e1501b49cfb3c84df",
+    "signatureSchema": "983db3ac526a9254c38ec86db5b0f3f9bf9b1969e31f876928647c449da954b0",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu GitHub Actions à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Le hamburger",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "2e9bf5ce4c88af6ca8a67e8acd33e49447f7fc248245ac2f9a9d2512bea4d479",
+    "signatureSchema": "1046059cacb6a9bedc0301ce2dc908bb0e0a3edc2a36fca9e304ab1bfe147a7d",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu GitHub Actions à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Les sushis",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "48ae1d51e640755bd97ca070b4b34c1f1a45d8a6e0c6e9535a1a288e90e90166",
+    "signatureSchema": "0b9ea51daff11e40135eccf434b6a3729e04e67880644cfb4b9398a2ef839e47",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu GitHub Actions à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "La selle et l’équipement du cheval",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "2279ee94bca13e637ddbdfb438bdb36efd54e5e1f7e1ce979c5af96160b83dc8",
+    "signatureSchema": "150ded643ebebabb38491c09f6bb75f20f97a4f46704401cc0df3e0e7b0b40b3",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu GitHub Actions à 480 × 300 ; aucun fichier externe."
   }
 ]
