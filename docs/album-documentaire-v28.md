@@ -158,3 +158,10 @@ Pas de validation sur tablette ni de compilation V28 à ce stade. Ne pas modifie
 - **1 989 / 4 816 fiches validées (41,3 %), 2 827 restantes.** 1 176 fiches avec ressource documentaire, 813 avec schéma pédagogique principal validé ; 1 085 ressources distinctes (800 photographies, 249 documents, 35 reconstitutions, 1 schéma) et 36 groupes. 11 collections intégralement achevées.
 - Tests logiciels : plan exhaustif et signatures, 1 085 ressources locales, 157 verbes et 151 exemples ciblés (nouveau test `tests-sherpa/test-album-francais.cjs`), géographie, illustrations de référence, maths, comparaisons en DOM simulé et catalogue musique. V27 et réponses Vikidia inchangées. Android/tablette et navigateur réel non testés.
 - Suite : collections scolaires restantes (anglais, espagnol, allemand, EMC, EMI, méthodes), puis culture générale et fiches Vikidia non couvertes ; portraits et autres documents authentiques restent prioritaires dès rétablissement de l'accès.
+
+
+## Lot 24 – Anglais et espagnol (27 décembre 2026)
+- 61 fiches d’anglais et 14 d’espagnol disposent de nouveaux tableaux d’exemples originaux, avec repères courts et traductions lorsque pertinentes. Les 75 rendus ont été examinés sur planches à partir des SVG 480 × 300. Les 813 schémas déjà signés restent identiques.
+- 2 064 / 4 816 fiches validées (42,9 %), 2 752 restantes, sur le périmètre historique. 888 schémas signés et 1 176 ressources documentaires attribuées à des fiches.
+- Décision éditoriale : plus de nouveaux contenus d’apprentissage de l’allemand. La collection Langues de l’album exclut désormais les fiches allemandes et accepte les catégories Italien et Latin quand elles seront créées. Prévoir le retrait transversal des autres entrées allemandes visibles et privilégier italien et latin lors de l’évolution du catalogue ; le décompte sera recalculé alors. Préserver les données existantes et l’histoire.
+- Contrôles effectués : comparaison des schémas signés antérieurs, génération des 75 SVG, rendu local et contrôle visuel. Le test Android reste à faire ; pas de modification des données personnelles.
