@@ -116,8 +116,11 @@ for p in root.iterdir():
         shutil.copy2(p,assets/p.name)
 for name in ('vikidia-fiches.json','vikidia-LICENCE.txt'):
     shutil.copy2(root/name,assets/name)
-for folder in ('audio','bd','classics'):
+for folder in ('audio','bd','classics','cartes'):
     shutil.copytree(root/folder,assets/folder,dirs_exist_ok=True)
+# Les packs sont un format de stockage du dépôt ; le carnet natif reçoit uniquement les WebP.
+import subprocess, sys
+subprocess.run([sys.executable,str(root/'outils/deployer-packs-album.py'),str(assets/'cartes')],check=True)
 # Le nom visible change, mais pas les identifiants de données ni les noms de packs.
 for p in assets.iterdir():
     if p.suffix in ('.js','.html') and p.name!='sw.js':
@@ -204,6 +207,7 @@ node "$ROOT/tests-sherpa/test-remediation.cjs" "$(pwd)/app/src/main/assets/carne
 node "$ROOT/tests-sherpa/test-lilo-visuals.cjs" "$(pwd)/app/src/main/assets/carnet"
 node "$ROOT/tests-sherpa/test-savoirs.cjs" "$(pwd)/app/src/main/assets/carnet"
 node "$ROOT/tests-sherpa/test-cartes.cjs" "$(pwd)/app/src/main/assets/carnet"
+node "$ROOT/tests-sherpa/test-album-images.cjs" "$(pwd)/app/src/main/assets/carnet"
 node "$ROOT/tests-sherpa/test-jeux.cjs"
 node "$ROOT/tests-sherpa/test-vikidia.cjs"
 node "$ROOT/tests-sherpa/test-piano.cjs"

@@ -1,0 +1,2917 @@
+[
+  {
+    "titre": "Capitale de l’Espagne",
+    "theme": "Géographie",
+    "fichier": "capitale-de-l-espagne.webp",
+    "wiki": "Madrid",
+    "type": "photo",
+    "precision": "Vue de Madrid"
+  },
+  {
+    "titre": "Capitale de l’Italie",
+    "theme": "Géographie",
+    "fichier": "capitale-de-l-italie.webp",
+    "wiki": "Rome",
+    "type": "photo",
+    "precision": "Vue de Rome"
+  },
+  {
+    "titre": "Capitale de l’Allemagne",
+    "theme": "Géographie",
+    "fichier": "capitale-de-l-allemagne.webp",
+    "wiki": "Berlin",
+    "type": "photo",
+    "precision": "Vue de Berlin"
+  },
+  {
+    "titre": "Capitale du Portugal",
+    "theme": "Géographie",
+    "fichier": "capitale-du-portugal.webp",
+    "wiki": "Lisbonne",
+    "type": "photo",
+    "precision": "Vue de Lisbonne"
+  },
+  {
+    "titre": "Capitale de la Belgique",
+    "theme": "Géographie",
+    "fichier": "capitale-de-la-belgique.webp",
+    "wiki": "Bruxelles",
+    "type": "photo",
+    "precision": "Vue de Bruxelles"
+  },
+  {
+    "titre": "Capitale de la Suisse",
+    "theme": "Géographie",
+    "fichier": "capitale-de-la-suisse.webp",
+    "wiki": "Berne",
+    "type": "photo",
+    "precision": "Vue de Berne"
+  },
+  {
+    "titre": "Capitale du Luxembourg",
+    "theme": "Géographie",
+    "fichier": "capitale-du-luxembourg.webp",
+    "wiki": "Luxembourg (ville)",
+    "type": "photo",
+    "precision": "Vue de Luxembourg"
+  },
+  {
+    "titre": "Capitale du Royaume-Uni",
+    "theme": "Géographie",
+    "fichier": "capitale-du-royaume-uni.webp",
+    "wiki": "Londres",
+    "type": "photo",
+    "precision": "Vue de Londres"
+  },
+  {
+    "titre": "Capitale de l’Angleterre",
+    "theme": "Géographie",
+    "fichier": "capitale-de-l-angleterre.webp",
+    "wiki": "Londres",
+    "type": "photo",
+    "precision": "Vue de Londres"
+  },
+  {
+    "titre": "Capitale de l’Écosse",
+    "theme": "Géographie",
+    "fichier": "capitale-de-l-ecosse.webp",
+    "wiki": "Édimbourg",
+    "type": "photo",
+    "precision": "Vue de Édimbourg"
+  },
+  {
+    "titre": "Capitale de l’Irlande",
+    "theme": "Géographie",
+    "fichier": "capitale-de-l-irlande.webp",
+    "wiki": "Dublin",
+    "type": "photo",
+    "precision": "Vue de Dublin"
+  },
+  {
+    "titre": "Capitale des Pays-Bas",
+    "theme": "Géographie",
+    "fichier": "capitale-des-pays-bas.webp",
+    "wiki": "Amsterdam",
+    "type": "photo",
+    "precision": "Vue de Amsterdam"
+  },
+  {
+    "titre": "Capitale de l’Autriche",
+    "theme": "Géographie",
+    "fichier": "capitale-de-l-autriche.webp",
+    "wiki": "Vienne",
+    "type": "photo",
+    "precision": "Vue de Vienne"
+  },
+  {
+    "titre": "Capitale de la Pologne",
+    "theme": "Géographie",
+    "fichier": "capitale-de-la-pologne.webp",
+    "wiki": "Varsovie",
+    "type": "photo",
+    "precision": "Vue de Varsovie"
+  },
+  {
+    "titre": "Capitale de la République tchèque",
+    "theme": "Géographie",
+    "fichier": "capitale-de-la-republique-tcheque.webp",
+    "wiki": "Prague",
+    "type": "photo",
+    "precision": "Vue de Prague"
+  },
+  {
+    "titre": "Capitale de la Slovaquie",
+    "theme": "Géographie",
+    "fichier": "capitale-de-la-slovaquie.webp",
+    "wiki": "Bratislava",
+    "type": "photo",
+    "precision": "Vue de Bratislava"
+  },
+  {
+    "titre": "Capitale de la Hongrie",
+    "theme": "Géographie",
+    "fichier": "capitale-de-la-hongrie.webp",
+    "wiki": "Budapest",
+    "type": "photo",
+    "precision": "Vue de Budapest"
+  },
+  {
+    "titre": "Capitale de la Roumanie",
+    "theme": "Géographie",
+    "fichier": "capitale-de-la-roumanie.webp",
+    "wiki": "Bucarest",
+    "type": "photo",
+    "precision": "Vue de Bucarest"
+  },
+  {
+    "titre": "Capitale de la Bulgarie",
+    "theme": "Géographie",
+    "fichier": "capitale-de-la-bulgarie.webp",
+    "wiki": "Sofia",
+    "type": "photo",
+    "precision": "Vue de Sofia"
+  },
+  {
+    "titre": "Capitale de la Grèce",
+    "theme": "Géographie",
+    "fichier": "capitale-de-la-grece.webp",
+    "wiki": "Athènes",
+    "type": "photo",
+    "precision": "Vue de Athènes"
+  },
+  {
+    "titre": "Capitale de la Croatie",
+    "theme": "Géographie",
+    "fichier": "capitale-de-la-croatie.webp",
+    "wiki": "Zagreb",
+    "type": "photo",
+    "precision": "Vue de Zagreb"
+  },
+  {
+    "titre": "Capitale de la Slovénie",
+    "theme": "Géographie",
+    "fichier": "capitale-de-la-slovenie.webp",
+    "wiki": "Ljubljana",
+    "type": "photo",
+    "precision": "Vue de Ljubljana"
+  },
+  {
+    "titre": "Capitale de la Serbie",
+    "theme": "Géographie",
+    "fichier": "capitale-de-la-serbie.webp",
+    "wiki": "Belgrade",
+    "type": "photo",
+    "precision": "Vue de Belgrade"
+  },
+  {
+    "titre": "Capitale de l’Albanie",
+    "theme": "Géographie",
+    "fichier": "capitale-de-l-albanie.webp",
+    "wiki": "Tirana",
+    "type": "photo",
+    "precision": "Vue de Tirana"
+  },
+  {
+    "titre": "Capitale de l’Ukraine",
+    "theme": "Géographie",
+    "fichier": "capitale-de-l-ukraine.webp",
+    "wiki": "Kiev",
+    "type": "photo",
+    "precision": "Vue de Kiev"
+  },
+  {
+    "titre": "Capitale de la Suède",
+    "theme": "Géographie",
+    "fichier": "capitale-de-la-suede.webp",
+    "wiki": "Stockholm",
+    "type": "photo",
+    "precision": "Vue de Stockholm"
+  },
+  {
+    "titre": "Capitale de la Norvège",
+    "theme": "Géographie",
+    "fichier": "capitale-de-la-norvege.webp",
+    "wiki": "Oslo",
+    "type": "photo",
+    "precision": "Vue de Oslo"
+  },
+  {
+    "titre": "Capitale du Danemark",
+    "theme": "Géographie",
+    "fichier": "capitale-du-danemark.webp",
+    "wiki": "Copenhague",
+    "type": "photo",
+    "precision": "Vue de Copenhague"
+  },
+  {
+    "titre": "Capitale de la Finlande",
+    "theme": "Géographie",
+    "fichier": "capitale-de-la-finlande.webp",
+    "wiki": "Helsinki",
+    "type": "photo",
+    "precision": "Vue de Helsinki"
+  },
+  {
+    "titre": "Capitale de l’Islande",
+    "theme": "Géographie",
+    "fichier": "capitale-de-l-islande.webp",
+    "wiki": "Reykjavik",
+    "type": "photo",
+    "precision": "Vue de Reykjavik"
+  },
+  {
+    "titre": "Capitale de l’Estonie",
+    "theme": "Géographie",
+    "fichier": "capitale-de-l-estonie.webp",
+    "wiki": "Tallinn",
+    "type": "photo",
+    "precision": "Vue de Tallinn"
+  },
+  {
+    "titre": "Capitale de la Lettonie",
+    "theme": "Géographie",
+    "fichier": "capitale-de-la-lettonie.webp",
+    "wiki": "Riga",
+    "type": "photo",
+    "precision": "Vue de Riga"
+  },
+  {
+    "titre": "Capitale de la Lituanie",
+    "theme": "Géographie",
+    "fichier": "capitale-de-la-lituanie.webp",
+    "wiki": "Vilnius",
+    "type": "photo",
+    "precision": "Vue de Vilnius"
+  },
+  {
+    "titre": "Capitale de Malte",
+    "theme": "Géographie",
+    "fichier": "capitale-de-malte.webp",
+    "wiki": "La Valette",
+    "type": "photo",
+    "precision": "Vue de La Valette"
+  },
+  {
+    "titre": "Capitale de Chypre",
+    "theme": "Géographie",
+    "fichier": "capitale-de-chypre.webp",
+    "wiki": "Nicosie",
+    "type": "photo",
+    "precision": "Vue de Nicosie"
+  },
+  {
+    "titre": "Capitale de la Russie",
+    "theme": "Géographie",
+    "fichier": "capitale-de-la-russie.webp",
+    "wiki": "Moscou",
+    "type": "photo",
+    "precision": "Vue de Moscou"
+  },
+  {
+    "titre": "Capitale de la Turquie",
+    "theme": "Géographie",
+    "fichier": "capitale-de-la-turquie.webp",
+    "wiki": "Ankara",
+    "type": "photo",
+    "precision": "Vue de Ankara"
+  },
+  {
+    "titre": "Capitale du Maroc",
+    "theme": "Géographie",
+    "fichier": "capitale-du-maroc.webp",
+    "wiki": "Rabat",
+    "type": "photo",
+    "precision": "Vue de Rabat"
+  },
+  {
+    "titre": "Capitale de l’Algérie",
+    "theme": "Géographie",
+    "fichier": "capitale-de-l-algerie.webp",
+    "wiki": "Alger",
+    "type": "photo",
+    "precision": "Vue de Alger"
+  },
+  {
+    "titre": "Capitale de la Tunisie",
+    "theme": "Géographie",
+    "fichier": "capitale-de-la-tunisie.webp",
+    "wiki": "Tunis",
+    "type": "photo",
+    "precision": "Vue de Tunis"
+  },
+  {
+    "titre": "Capitale de l’Égypte",
+    "theme": "Géographie",
+    "fichier": "capitale-de-l-egypte.webp",
+    "wiki": "Le Caire",
+    "type": "photo",
+    "precision": "Vue de Le Caire"
+  },
+  {
+    "titre": "Capitale du Sénégal",
+    "theme": "Géographie",
+    "fichier": "capitale-du-senegal.webp",
+    "wiki": "Dakar",
+    "type": "photo",
+    "precision": "Vue de Dakar"
+  },
+  {
+    "titre": "Capitale du Mali",
+    "theme": "Géographie",
+    "fichier": "capitale-du-mali.webp",
+    "wiki": "Bamako",
+    "type": "photo",
+    "precision": "Vue de Bamako"
+  },
+  {
+    "titre": "Capitale du Cameroun",
+    "theme": "Géographie",
+    "fichier": "capitale-du-cameroun.webp",
+    "wiki": "Yaoundé",
+    "type": "photo",
+    "precision": "Vue de Yaoundé"
+  },
+  {
+    "titre": "Capitale de la Côte d’Ivoire",
+    "theme": "Géographie",
+    "fichier": "capitale-de-la-cote-d-ivoire.webp",
+    "wiki": "Yamoussoukro",
+    "type": "photo",
+    "precision": "Vue de Yamoussoukro"
+  },
+  {
+    "titre": "Capitale du Nigeria",
+    "theme": "Géographie",
+    "fichier": "capitale-du-nigeria.webp",
+    "wiki": "Abuja",
+    "type": "photo",
+    "precision": "Vue de Abuja"
+  },
+  {
+    "titre": "Capitale du Kenya",
+    "theme": "Géographie",
+    "fichier": "capitale-du-kenya.webp",
+    "wiki": "Nairobi",
+    "type": "photo",
+    "precision": "Vue de Nairobi"
+  },
+  {
+    "titre": "Capitale de l’Éthiopie",
+    "theme": "Géographie",
+    "fichier": "capitale-de-l-ethiopie.webp",
+    "wiki": "Addis-Abeba",
+    "type": "photo",
+    "precision": "Vue de Addis-Abeba"
+  },
+  {
+    "titre": "Capitale de Madagascar",
+    "theme": "Géographie",
+    "fichier": "capitale-de-madagascar.webp",
+    "wiki": "Antananarivo",
+    "type": "photo",
+    "precision": "Vue de Antananarivo"
+  },
+  {
+    "titre": "Capitale de la République démocratique du Congo",
+    "theme": "Géographie",
+    "fichier": "capitale-de-la-republique-democratique-du-congo.webp",
+    "wiki": "Kinshasa",
+    "type": "photo",
+    "precision": "Vue de Kinshasa"
+  },
+  {
+    "titre": "Capitale des Comores",
+    "theme": "Géographie",
+    "fichier": "capitale-des-comores.webp",
+    "wiki": "Moroni",
+    "type": "photo",
+    "precision": "Vue de Moroni"
+  },
+  {
+    "titre": "Capitale des États-Unis",
+    "theme": "Géographie",
+    "fichier": "capitale-des-etats-unis.webp",
+    "wiki": "Washington (district de Columbia)",
+    "type": "photo",
+    "precision": "Vue de Washington"
+  },
+  {
+    "titre": "Capitale du Canada",
+    "theme": "Géographie",
+    "fichier": "capitale-du-canada.webp",
+    "wiki": "Ottawa",
+    "type": "photo",
+    "precision": "Vue de Ottawa"
+  },
+  {
+    "titre": "Capitale du Mexique",
+    "theme": "Géographie",
+    "fichier": "capitale-du-mexique.webp",
+    "wiki": "Mexico",
+    "type": "photo",
+    "precision": "Vue de Mexico"
+  },
+  {
+    "titre": "Capitale de Cuba",
+    "theme": "Géographie",
+    "fichier": "capitale-de-cuba.webp",
+    "wiki": "La Havane",
+    "type": "photo",
+    "precision": "Vue de La Havane"
+  },
+  {
+    "titre": "Capitale d’Haïti",
+    "theme": "Géographie",
+    "fichier": "capitale-d-haiti.webp",
+    "wiki": "Port-au-Prince",
+    "type": "photo",
+    "precision": "Vue de Port-au-Prince"
+  },
+  {
+    "titre": "Capitale du Brésil",
+    "theme": "Géographie",
+    "fichier": "capitale-du-bresil.webp",
+    "wiki": "Brasilia",
+    "type": "photo",
+    "precision": "Vue de Brasilia"
+  },
+  {
+    "titre": "Capitale de l’Argentine",
+    "theme": "Géographie",
+    "fichier": "capitale-de-l-argentine.webp",
+    "wiki": "Buenos Aires",
+    "type": "photo",
+    "precision": "Vue de Buenos Aires"
+  },
+  {
+    "titre": "Capitale du Chili",
+    "theme": "Géographie",
+    "fichier": "capitale-du-chili.webp",
+    "wiki": "Santiago",
+    "type": "photo",
+    "precision": "Vue de Santiago"
+  },
+  {
+    "titre": "Capitale du Pérou",
+    "theme": "Géographie",
+    "fichier": "capitale-du-perou.webp",
+    "wiki": "Lima",
+    "type": "photo",
+    "precision": "Vue de Lima"
+  },
+  {
+    "titre": "Capitale de la Colombie",
+    "theme": "Géographie",
+    "fichier": "capitale-de-la-colombie.webp",
+    "wiki": "Bogota",
+    "type": "photo",
+    "precision": "Vue de Bogota"
+  },
+  {
+    "titre": "Capitale du Venezuela",
+    "theme": "Géographie",
+    "fichier": "capitale-du-venezuela.webp",
+    "wiki": "Caracas",
+    "type": "photo",
+    "precision": "Vue de Caracas"
+  },
+  {
+    "titre": "Capitale de la Chine",
+    "theme": "Géographie",
+    "fichier": "capitale-de-la-chine.webp",
+    "wiki": "Pékin",
+    "type": "photo",
+    "precision": "Vue de Pékin"
+  },
+  {
+    "titre": "Capitale du Japon",
+    "theme": "Géographie",
+    "fichier": "capitale-du-japon.webp",
+    "wiki": "Tokyo",
+    "type": "photo",
+    "precision": "Vue de Tokyo"
+  },
+  {
+    "titre": "Capitale de l’Inde",
+    "theme": "Géographie",
+    "fichier": "capitale-de-l-inde.webp",
+    "wiki": "New Delhi",
+    "type": "photo",
+    "precision": "Vue de New Delhi"
+  },
+  {
+    "titre": "Capitale de la Corée du Sud",
+    "theme": "Géographie",
+    "fichier": "capitale-de-la-coree-du-sud.webp",
+    "wiki": "Séoul",
+    "type": "photo",
+    "precision": "Vue de Séoul"
+  },
+  {
+    "titre": "Capitale de la Corée du Nord",
+    "theme": "Géographie",
+    "fichier": "capitale-de-la-coree-du-nord.webp",
+    "wiki": "Pyongyang",
+    "type": "photo",
+    "precision": "Vue de Pyongyang"
+  },
+  {
+    "titre": "Capitale de la Thaïlande",
+    "theme": "Géographie",
+    "fichier": "capitale-de-la-thailande.webp",
+    "wiki": "Bangkok",
+    "type": "photo",
+    "precision": "Vue de Bangkok"
+  },
+  {
+    "titre": "Capitale du Vietnam",
+    "theme": "Géographie",
+    "fichier": "capitale-du-vietnam.webp",
+    "wiki": "Hanoï",
+    "type": "photo",
+    "precision": "Vue de Hanoï"
+  },
+  {
+    "titre": "Capitale de l’Indonésie",
+    "theme": "Géographie",
+    "fichier": "capitale-de-l-indonesie.webp",
+    "wiki": "Jakarta",
+    "type": "photo",
+    "precision": "Vue de Jakarta"
+  },
+  {
+    "titre": "Capitale du Pakistan",
+    "theme": "Géographie",
+    "fichier": "capitale-du-pakistan.webp",
+    "wiki": "Islamabad",
+    "type": "photo",
+    "precision": "Vue de Islamabad"
+  },
+  {
+    "titre": "Capitale de l’Afghanistan",
+    "theme": "Géographie",
+    "fichier": "capitale-de-l-afghanistan.webp",
+    "wiki": "Kaboul",
+    "type": "photo",
+    "precision": "Vue de Kaboul"
+  },
+  {
+    "titre": "Capitale de l’Iran",
+    "theme": "Géographie",
+    "fichier": "capitale-de-l-iran.webp",
+    "wiki": "Téhéran",
+    "type": "photo",
+    "precision": "Vue de Téhéran"
+  },
+  {
+    "titre": "Capitale de l’Irak",
+    "theme": "Géographie",
+    "fichier": "capitale-de-l-irak.webp",
+    "wiki": "Bagdad",
+    "type": "photo",
+    "precision": "Vue de Bagdad"
+  },
+  {
+    "titre": "Capitale de l’Arabie saoudite",
+    "theme": "Géographie",
+    "fichier": "capitale-de-l-arabie-saoudite.webp",
+    "wiki": "Riyad",
+    "type": "photo",
+    "precision": "Vue de Riyad"
+  },
+  {
+    "titre": "Capitale du Liban",
+    "theme": "Géographie",
+    "fichier": "capitale-du-liban.webp",
+    "wiki": "Beyrouth",
+    "type": "photo",
+    "precision": "Vue de Beyrouth"
+  },
+  {
+    "titre": "Capitale de la Syrie",
+    "theme": "Géographie",
+    "fichier": "capitale-de-la-syrie.webp",
+    "wiki": "Damas",
+    "type": "photo",
+    "precision": "Vue de Damas"
+  },
+  {
+    "titre": "Capitale de l’Australie",
+    "theme": "Géographie",
+    "fichier": "capitale-de-l-australie.webp",
+    "wiki": "Canberra",
+    "type": "photo",
+    "precision": "Vue de Canberra"
+  },
+  {
+    "titre": "Capitale de la Nouvelle-Zélande",
+    "theme": "Géographie",
+    "fichier": "capitale-de-la-nouvelle-zelande.webp",
+    "wiki": "Wellington",
+    "type": "photo",
+    "precision": "Vue de Wellington"
+  },
+  {
+    "titre": "Capitale de la France",
+    "theme": "Géographie",
+    "fichier": "capitale-de-la-france.webp",
+    "wiki": "Paris",
+    "type": "photo",
+    "precision": "Vue de Paris"
+  },
+  {
+    "titre": "Capitale de l’Afrique du Sud",
+    "theme": "Géographie",
+    "fichier": "capitale-de-l-afrique-du-sud.webp",
+    "wiki": "Pretoria",
+    "type": "photo",
+    "precision": "Vue de Pretoria"
+  },
+  {
+    "titre": "L’Afghanistan",
+    "theme": "Géographie",
+    "fichier": "afghanistan.webp",
+    "wiki": "Afghanistan",
+    "type": "photo",
+    "precision": "Pays : Afghanistan"
+  },
+  {
+    "titre": "L’Afrique du Sud",
+    "theme": "Géographie",
+    "fichier": "afrique-du-sud.webp",
+    "wiki": "Afrique du Sud",
+    "type": "photo",
+    "precision": "Pays : Afrique du Sud"
+  },
+  {
+    "titre": "L’Albanie",
+    "theme": "Géographie",
+    "fichier": "albanie.webp",
+    "wiki": "Albanie",
+    "type": "photo",
+    "precision": "Pays : Albanie"
+  },
+  {
+    "titre": "L’Algérie",
+    "theme": "Géographie",
+    "fichier": "algerie.webp",
+    "wiki": "Algérie",
+    "type": "photo",
+    "precision": "Pays : Algérie"
+  },
+  {
+    "titre": "L’Allemagne",
+    "theme": "Géographie",
+    "fichier": "allemagne.webp",
+    "wiki": "Allemagne",
+    "type": "photo",
+    "precision": "Pays : Allemagne"
+  },
+  {
+    "titre": "Andorre",
+    "theme": "Géographie",
+    "fichier": "andorre.webp",
+    "wiki": "Andorre",
+    "type": "photo",
+    "precision": "Pays : Andorre"
+  },
+  {
+    "titre": "L’Angola",
+    "theme": "Géographie",
+    "fichier": "angola.webp",
+    "wiki": "Angola",
+    "type": "photo",
+    "precision": "Pays : Angola"
+  },
+  {
+    "titre": "Antigua-et-Barbuda",
+    "theme": "Géographie",
+    "fichier": "antigua-et-barbuda.webp",
+    "wiki": "Antigua-et-Barbuda",
+    "type": "photo",
+    "precision": "Pays : Antigua-et-Barbuda"
+  },
+  {
+    "titre": "L’Arabie saoudite",
+    "theme": "Géographie",
+    "fichier": "arabie-saoudite.webp",
+    "wiki": "Arabie saoudite",
+    "type": "photo",
+    "precision": "Pays : Arabie saoudite"
+  },
+  {
+    "titre": "L’Argentine",
+    "theme": "Géographie",
+    "fichier": "argentine.webp",
+    "wiki": "Argentine",
+    "type": "photo",
+    "precision": "Pays : Argentine"
+  },
+  {
+    "titre": "L’Arménie",
+    "theme": "Géographie",
+    "fichier": "armenie.webp",
+    "wiki": "Arménie",
+    "type": "photo",
+    "precision": "Pays : Arménie"
+  },
+  {
+    "titre": "L’Australie",
+    "theme": "Géographie",
+    "fichier": "australie.webp",
+    "wiki": "Australie",
+    "type": "photo",
+    "precision": "Pays : Australie"
+  },
+  {
+    "titre": "L’Autriche",
+    "theme": "Géographie",
+    "fichier": "autriche.webp",
+    "wiki": "Autriche",
+    "type": "photo",
+    "precision": "Pays : Autriche"
+  },
+  {
+    "titre": "L’Azerbaïdjan",
+    "theme": "Géographie",
+    "fichier": "azerbaidjan.webp",
+    "wiki": "Azerbaïdjan",
+    "type": "photo",
+    "precision": "Pays : Azerbaïdjan"
+  },
+  {
+    "titre": "Bahreïn",
+    "theme": "Géographie",
+    "fichier": "bahrein.webp",
+    "wiki": "Bahreïn",
+    "type": "photo",
+    "precision": "Pays : Bahreïn"
+  },
+  {
+    "titre": "Le Bangladesh",
+    "theme": "Géographie",
+    "fichier": "bangladesh.webp",
+    "wiki": "Bangladesh",
+    "type": "photo",
+    "precision": "Pays : Bangladesh"
+  },
+  {
+    "titre": "La Barbade",
+    "theme": "Géographie",
+    "fichier": "barbade.webp",
+    "wiki": "Barbade",
+    "type": "photo",
+    "precision": "Pays : Barbade"
+  },
+  {
+    "titre": "La Belgique",
+    "theme": "Géographie",
+    "fichier": "belgique.webp",
+    "wiki": "Belgique",
+    "type": "photo",
+    "precision": "Pays : Belgique"
+  },
+  {
+    "titre": "Le Belize",
+    "theme": "Géographie",
+    "fichier": "belize.webp",
+    "wiki": "Belize",
+    "type": "photo",
+    "precision": "Pays : Belize"
+  },
+  {
+    "titre": "Le Bhoutan",
+    "theme": "Géographie",
+    "fichier": "bhoutan.webp",
+    "wiki": "Bhoutan",
+    "type": "photo",
+    "precision": "Pays : Bhoutan"
+  },
+  {
+    "titre": "La Birmanie",
+    "theme": "Géographie",
+    "fichier": "birmanie.webp",
+    "wiki": "Birmanie",
+    "type": "photo",
+    "precision": "Pays : Birmanie"
+  },
+  {
+    "titre": "La Biélorussie",
+    "theme": "Géographie",
+    "fichier": "bielorussie.webp",
+    "wiki": "Biélorussie",
+    "type": "photo",
+    "precision": "Pays : Biélorussie"
+  },
+  {
+    "titre": "La Bolivie",
+    "theme": "Géographie",
+    "fichier": "bolivie.webp",
+    "wiki": "Bolivie",
+    "type": "photo",
+    "precision": "Pays : Bolivie"
+  },
+  {
+    "titre": "La Bosnie-Herzégovine",
+    "theme": "Géographie",
+    "fichier": "bosnie-herzegovine.webp",
+    "wiki": "Bosnie-Herzégovine",
+    "type": "photo",
+    "precision": "Pays : Bosnie-Herzégovine"
+  },
+  {
+    "titre": "Le Botswana",
+    "theme": "Géographie",
+    "fichier": "botswana.webp",
+    "wiki": "Botswana",
+    "type": "photo",
+    "precision": "Pays : Botswana"
+  },
+  {
+    "titre": "Le Brunei",
+    "theme": "Géographie",
+    "fichier": "brunei.webp",
+    "wiki": "Brunei",
+    "type": "photo",
+    "precision": "Pays : Brunei"
+  },
+  {
+    "titre": "Le Brésil",
+    "theme": "Géographie",
+    "fichier": "bresil.webp",
+    "wiki": "Brésil",
+    "type": "photo",
+    "precision": "Pays : Brésil"
+  },
+  {
+    "titre": "La Bulgarie",
+    "theme": "Géographie",
+    "fichier": "bulgarie.webp",
+    "wiki": "Bulgarie",
+    "type": "photo",
+    "precision": "Pays : Bulgarie"
+  },
+  {
+    "titre": "Le Burkina Faso",
+    "theme": "Géographie",
+    "fichier": "burkina-faso.webp",
+    "wiki": "Burkina Faso",
+    "type": "photo",
+    "precision": "Pays : Burkina Faso"
+  },
+  {
+    "titre": "Le Burundi",
+    "theme": "Géographie",
+    "fichier": "burundi.webp",
+    "wiki": "Burundi",
+    "type": "photo",
+    "precision": "Pays : Burundi"
+  },
+  {
+    "titre": "Le Bénin",
+    "theme": "Géographie",
+    "fichier": "benin.webp",
+    "wiki": "Bénin",
+    "type": "photo",
+    "precision": "Pays : Bénin"
+  },
+  {
+    "titre": "Le Cambodge",
+    "theme": "Géographie",
+    "fichier": "cambodge.webp",
+    "wiki": "Cambodge",
+    "type": "photo",
+    "precision": "Pays : Cambodge"
+  },
+  {
+    "titre": "Le Cameroun",
+    "theme": "Géographie",
+    "fichier": "cameroun.webp",
+    "wiki": "Cameroun",
+    "type": "photo",
+    "precision": "Pays : Cameroun"
+  },
+  {
+    "titre": "Le Canada",
+    "theme": "Géographie",
+    "fichier": "canada.webp",
+    "wiki": "Canada",
+    "type": "photo",
+    "precision": "Pays : Canada"
+  },
+  {
+    "titre": "Le Cap-Vert",
+    "theme": "Géographie",
+    "fichier": "cap-vert.webp",
+    "wiki": "Cap-Vert",
+    "type": "photo",
+    "precision": "Pays : Cap-Vert"
+  },
+  {
+    "titre": "Le Chili",
+    "theme": "Géographie",
+    "fichier": "chili.webp",
+    "wiki": "Chili",
+    "type": "photo",
+    "precision": "Pays : Chili"
+  },
+  {
+    "titre": "Chypre",
+    "theme": "Géographie",
+    "fichier": "chypre.webp",
+    "wiki": "Chypre (pays)",
+    "type": "photo",
+    "precision": "Pays : Chypre"
+  },
+  {
+    "titre": "La Colombie",
+    "theme": "Géographie",
+    "fichier": "colombie.webp",
+    "wiki": "Colombie",
+    "type": "photo",
+    "precision": "Pays : Colombie"
+  },
+  {
+    "titre": "La Corée du Nord",
+    "theme": "Géographie",
+    "fichier": "coree-du-nord.webp",
+    "wiki": "Corée du Nord",
+    "type": "photo",
+    "precision": "Pays : Corée du Nord"
+  },
+  {
+    "titre": "La Corée du Sud",
+    "theme": "Géographie",
+    "fichier": "coree-du-sud.webp",
+    "wiki": "Corée du Sud",
+    "type": "photo",
+    "precision": "Pays : Corée du Sud"
+  },
+  {
+    "titre": "Le Costa Rica",
+    "theme": "Géographie",
+    "fichier": "costa-rica.webp",
+    "wiki": "Costa Rica",
+    "type": "photo",
+    "precision": "Pays : Costa Rica"
+  },
+  {
+    "titre": "La Croatie",
+    "theme": "Géographie",
+    "fichier": "croatie.webp",
+    "wiki": "Croatie",
+    "type": "photo",
+    "precision": "Pays : Croatie"
+  },
+  {
+    "titre": "Cuba",
+    "theme": "Géographie",
+    "fichier": "cuba.webp",
+    "wiki": "Cuba",
+    "type": "photo",
+    "precision": "Pays : Cuba"
+  },
+  {
+    "titre": "La Côte d’Ivoire",
+    "theme": "Géographie",
+    "fichier": "cote-d-ivoire.webp",
+    "wiki": "Côte d’Ivoire",
+    "type": "photo",
+    "precision": "Pays : Côte d’Ivoire"
+  },
+  {
+    "titre": "Le Danemark",
+    "theme": "Géographie",
+    "fichier": "danemark.webp",
+    "wiki": "Danemark",
+    "type": "photo",
+    "precision": "Pays : Danemark"
+  },
+  {
+    "titre": "Djibouti",
+    "theme": "Géographie",
+    "fichier": "djibouti.webp",
+    "wiki": "Djibouti (pays)",
+    "type": "photo",
+    "precision": "Pays : Djibouti"
+  },
+  {
+    "titre": "La Dominique",
+    "theme": "Géographie",
+    "fichier": "dominique.webp",
+    "wiki": "Dominique (pays)",
+    "type": "photo",
+    "precision": "Pays : Dominique"
+  },
+  {
+    "titre": "L’Espagne",
+    "theme": "Géographie",
+    "fichier": "espagne.webp",
+    "wiki": "Espagne",
+    "type": "photo",
+    "precision": "Pays : Espagne"
+  },
+  {
+    "titre": "L’Estonie",
+    "theme": "Géographie",
+    "fichier": "estonie.webp",
+    "wiki": "Estonie",
+    "type": "photo",
+    "precision": "Pays : Estonie"
+  },
+  {
+    "titre": "L’Eswatini",
+    "theme": "Géographie",
+    "fichier": "eswatini.webp",
+    "wiki": "Eswatini",
+    "type": "photo",
+    "precision": "Pays : Eswatini"
+  },
+  {
+    "titre": "La Finlande",
+    "theme": "Géographie",
+    "fichier": "finlande.webp",
+    "wiki": "Finlande",
+    "type": "photo",
+    "precision": "Pays : Finlande"
+  },
+  {
+    "titre": "Le Gabon",
+    "theme": "Géographie",
+    "fichier": "gabon.webp",
+    "wiki": "Gabon",
+    "type": "photo",
+    "precision": "Pays : Gabon"
+  },
+  {
+    "titre": "La Gambie",
+    "theme": "Géographie",
+    "fichier": "gambie.webp",
+    "wiki": "Gambie",
+    "type": "photo",
+    "precision": "Pays : Gambie"
+  },
+  {
+    "titre": "Le Ghana",
+    "theme": "Géographie",
+    "fichier": "ghana.webp",
+    "wiki": "Ghana",
+    "type": "photo",
+    "precision": "Pays : Ghana"
+  },
+  {
+    "titre": "La Grenade",
+    "theme": "Géographie",
+    "fichier": "grenade.webp",
+    "wiki": "Grenade (pays)",
+    "type": "photo",
+    "precision": "Pays : Grenade"
+  },
+  {
+    "titre": "La Grèce",
+    "theme": "Géographie",
+    "fichier": "grece.webp",
+    "wiki": "Grèce",
+    "type": "photo",
+    "precision": "Pays : Grèce"
+  },
+  {
+    "titre": "Le Guatemala",
+    "theme": "Géographie",
+    "fichier": "guatemala.webp",
+    "wiki": "Guatemala",
+    "type": "photo",
+    "precision": "Pays : Guatemala"
+  },
+  {
+    "titre": "La Guinée",
+    "theme": "Géographie",
+    "fichier": "guinee.webp",
+    "wiki": "Guinée",
+    "type": "photo",
+    "precision": "Pays : Guinée"
+  },
+  {
+    "titre": "La Guinée équatoriale",
+    "theme": "Géographie",
+    "fichier": "guinee-equatoriale.webp",
+    "wiki": "Guinée équatoriale",
+    "type": "photo",
+    "precision": "Pays : Guinée équatoriale"
+  },
+  {
+    "titre": "La Guinée-Bissau",
+    "theme": "Géographie",
+    "fichier": "guinee-bissau.webp",
+    "wiki": "Guinée-Bissau",
+    "type": "photo",
+    "precision": "Pays : Guinée-Bissau"
+  },
+  {
+    "titre": "Le Guyana",
+    "theme": "Géographie",
+    "fichier": "guyana.webp",
+    "wiki": "Guyana",
+    "type": "photo",
+    "precision": "Pays : Guyana"
+  },
+  {
+    "titre": "La Géorgie",
+    "theme": "Géographie",
+    "fichier": "georgie.webp",
+    "wiki": "Géorgie (pays)",
+    "type": "photo",
+    "precision": "Pays : Géorgie"
+  },
+  {
+    "titre": "Haïti",
+    "theme": "Géographie",
+    "fichier": "haiti.webp",
+    "wiki": "Haïti",
+    "type": "photo",
+    "precision": "Pays : Haïti"
+  },
+  {
+    "titre": "Le Honduras",
+    "theme": "Géographie",
+    "fichier": "honduras.webp",
+    "wiki": "Honduras",
+    "type": "photo",
+    "precision": "Pays : Honduras"
+  },
+  {
+    "titre": "La Hongrie",
+    "theme": "Géographie",
+    "fichier": "hongrie.webp",
+    "wiki": "Hongrie",
+    "type": "photo",
+    "precision": "Pays : Hongrie"
+  },
+  {
+    "titre": "L’Inde",
+    "theme": "Géographie",
+    "fichier": "inde.webp",
+    "wiki": "Inde",
+    "type": "photo",
+    "precision": "Pays : Inde"
+  },
+  {
+    "titre": "L’Indonésie",
+    "theme": "Géographie",
+    "fichier": "indonesie.webp",
+    "wiki": "Indonésie",
+    "type": "photo",
+    "precision": "Pays : Indonésie"
+  },
+  {
+    "titre": "L’Irak",
+    "theme": "Géographie",
+    "fichier": "irak.webp",
+    "wiki": "Irak",
+    "type": "photo",
+    "precision": "Pays : Irak"
+  },
+  {
+    "titre": "L’Iran",
+    "theme": "Géographie",
+    "fichier": "iran.webp",
+    "wiki": "Iran",
+    "type": "photo",
+    "precision": "Pays : Iran"
+  },
+  {
+    "titre": "L’Irlande",
+    "theme": "Géographie",
+    "fichier": "irlande.webp",
+    "wiki": "Irlande (pays)",
+    "type": "photo",
+    "precision": "Pays : Irlande"
+  },
+  {
+    "titre": "L’Islande",
+    "theme": "Géographie",
+    "fichier": "islande.webp",
+    "wiki": "Islande",
+    "type": "photo",
+    "precision": "Pays : Islande"
+  },
+  {
+    "titre": "L’Italie",
+    "theme": "Géographie",
+    "fichier": "italie.webp",
+    "wiki": "Italie",
+    "type": "photo",
+    "precision": "Pays : Italie"
+  },
+  {
+    "titre": "La Jamaïque",
+    "theme": "Géographie",
+    "fichier": "jamaique.webp",
+    "wiki": "Jamaïque",
+    "type": "photo",
+    "precision": "Pays : Jamaïque"
+  },
+  {
+    "titre": "Le Japon",
+    "theme": "Géographie",
+    "fichier": "japon.webp",
+    "wiki": "Japon",
+    "type": "photo",
+    "precision": "Pays : Japon"
+  },
+  {
+    "titre": "La Jordanie",
+    "theme": "Géographie",
+    "fichier": "jordanie.webp",
+    "wiki": "Jordanie",
+    "type": "photo",
+    "precision": "Pays : Jordanie"
+  },
+  {
+    "titre": "Le Kazakhstan",
+    "theme": "Géographie",
+    "fichier": "kazakhstan.webp",
+    "wiki": "Kazakhstan",
+    "type": "photo",
+    "precision": "Pays : Kazakhstan"
+  },
+  {
+    "titre": "Le Kenya",
+    "theme": "Géographie",
+    "fichier": "kenya.webp",
+    "wiki": "Kenya",
+    "type": "photo",
+    "precision": "Pays : Kenya"
+  },
+  {
+    "titre": "Le Kirghizistan",
+    "theme": "Géographie",
+    "fichier": "kirghizistan.webp",
+    "wiki": "Kirghizistan",
+    "type": "photo",
+    "precision": "Pays : Kirghizistan"
+  },
+  {
+    "titre": "Le Koweït",
+    "theme": "Géographie",
+    "fichier": "koweit.webp",
+    "wiki": "Koweït",
+    "type": "photo",
+    "precision": "Pays : Koweït"
+  },
+  {
+    "titre": "Le Laos",
+    "theme": "Géographie",
+    "fichier": "laos.webp",
+    "wiki": "Laos",
+    "type": "photo",
+    "precision": "Pays : Laos"
+  },
+  {
+    "titre": "Le Lesotho",
+    "theme": "Géographie",
+    "fichier": "lesotho.webp",
+    "wiki": "Lesotho",
+    "type": "photo",
+    "precision": "Pays : Lesotho"
+  },
+  {
+    "titre": "La Lettonie",
+    "theme": "Géographie",
+    "fichier": "lettonie.webp",
+    "wiki": "Lettonie",
+    "type": "photo",
+    "precision": "Pays : Lettonie"
+  },
+  {
+    "titre": "Le Liban",
+    "theme": "Géographie",
+    "fichier": "liban.webp",
+    "wiki": "Liban",
+    "type": "photo",
+    "precision": "Pays : Liban"
+  },
+  {
+    "titre": "Le Liberia",
+    "theme": "Géographie",
+    "fichier": "liberia.webp",
+    "wiki": "Liberia",
+    "type": "photo",
+    "precision": "Pays : Liberia"
+  },
+  {
+    "titre": "La Libye",
+    "theme": "Géographie",
+    "fichier": "libye.webp",
+    "wiki": "Libye",
+    "type": "photo",
+    "precision": "Pays : Libye"
+  },
+  {
+    "titre": "Le Liechtenstein",
+    "theme": "Géographie",
+    "fichier": "liechtenstein.webp",
+    "wiki": "Liechtenstein",
+    "type": "photo",
+    "precision": "Pays : Liechtenstein"
+  },
+  {
+    "titre": "La Lituanie",
+    "theme": "Géographie",
+    "fichier": "lituanie.webp",
+    "wiki": "Lituanie",
+    "type": "photo",
+    "precision": "Pays : Lituanie"
+  },
+  {
+    "titre": "Le Luxembourg",
+    "theme": "Géographie",
+    "fichier": "luxembourg.webp",
+    "wiki": "Luxembourg",
+    "type": "photo",
+    "precision": "Pays : Luxembourg"
+  },
+  {
+    "titre": "La Macédoine du Nord",
+    "theme": "Géographie",
+    "fichier": "macedoine-du-nord.webp",
+    "wiki": "Macédoine du Nord",
+    "type": "photo",
+    "precision": "Pays : Macédoine du Nord"
+  },
+  {
+    "titre": "Madagascar",
+    "theme": "Géographie",
+    "fichier": "madagascar.webp",
+    "wiki": "Madagascar",
+    "type": "photo",
+    "precision": "Pays : Madagascar"
+  },
+  {
+    "titre": "La Malaisie",
+    "theme": "Géographie",
+    "fichier": "malaisie.webp",
+    "wiki": "Malaisie",
+    "type": "photo",
+    "precision": "Pays : Malaisie"
+  },
+  {
+    "titre": "Le Malawi",
+    "theme": "Géographie",
+    "fichier": "malawi.webp",
+    "wiki": "Malawi",
+    "type": "photo",
+    "precision": "Pays : Malawi"
+  },
+  {
+    "titre": "Le Mali",
+    "theme": "Géographie",
+    "fichier": "mali.webp",
+    "wiki": "Mali",
+    "type": "photo",
+    "precision": "Pays : Mali"
+  },
+  {
+    "titre": "Malte",
+    "theme": "Géographie",
+    "fichier": "malte.webp",
+    "wiki": "Malte",
+    "type": "photo",
+    "precision": "Pays : Malte"
+  },
+  {
+    "titre": "Le Maroc",
+    "theme": "Géographie",
+    "fichier": "maroc.webp",
+    "wiki": "Maroc",
+    "type": "photo",
+    "precision": "Pays : Maroc"
+  },
+  {
+    "titre": "Maurice",
+    "theme": "Géographie",
+    "fichier": "maurice.webp",
+    "wiki": "Maurice (pays)",
+    "type": "photo",
+    "precision": "Pays : Maurice"
+  },
+  {
+    "titre": "La Mauritanie",
+    "theme": "Géographie",
+    "fichier": "mauritanie.webp",
+    "wiki": "Mauritanie",
+    "type": "photo",
+    "precision": "Pays : Mauritanie"
+  },
+  {
+    "titre": "Le Mexique",
+    "theme": "Géographie",
+    "fichier": "mexique.webp",
+    "wiki": "Mexique",
+    "type": "photo",
+    "precision": "Pays : Mexique"
+  },
+  {
+    "titre": "La Moldavie",
+    "theme": "Géographie",
+    "fichier": "moldavie.webp",
+    "wiki": "Moldavie",
+    "type": "photo",
+    "precision": "Pays : Moldavie"
+  },
+  {
+    "titre": "Monaco",
+    "theme": "Géographie",
+    "fichier": "monaco.webp",
+    "wiki": "Monaco",
+    "type": "photo",
+    "precision": "Pays : Monaco"
+  },
+  {
+    "titre": "La Mongolie",
+    "theme": "Géographie",
+    "fichier": "mongolie.webp",
+    "wiki": "Mongolie",
+    "type": "photo",
+    "precision": "Pays : Mongolie"
+  },
+  {
+    "titre": "Le Monténégro",
+    "theme": "Géographie",
+    "fichier": "montenegro.webp",
+    "wiki": "Monténégro",
+    "type": "photo",
+    "precision": "Pays : Monténégro"
+  },
+  {
+    "titre": "Le Mozambique",
+    "theme": "Géographie",
+    "fichier": "mozambique.webp",
+    "wiki": "Mozambique",
+    "type": "photo",
+    "precision": "Pays : Mozambique"
+  },
+  {
+    "titre": "La Namibie",
+    "theme": "Géographie",
+    "fichier": "namibie.webp",
+    "wiki": "Namibie",
+    "type": "photo",
+    "precision": "Pays : Namibie"
+  },
+  {
+    "titre": "Le Nicaragua",
+    "theme": "Géographie",
+    "fichier": "nicaragua.webp",
+    "wiki": "Nicaragua",
+    "type": "photo",
+    "precision": "Pays : Nicaragua"
+  },
+  {
+    "titre": "Le Niger",
+    "theme": "Géographie",
+    "fichier": "niger.webp",
+    "wiki": "Niger",
+    "type": "photo",
+    "precision": "Pays : Niger"
+  },
+  {
+    "titre": "Le Nigeria",
+    "theme": "Géographie",
+    "fichier": "nigeria.webp",
+    "wiki": "Nigeria",
+    "type": "photo",
+    "precision": "Pays : Nigeria"
+  },
+  {
+    "titre": "La Norvège",
+    "theme": "Géographie",
+    "fichier": "norvege.webp",
+    "wiki": "Norvège",
+    "type": "photo",
+    "precision": "Pays : Norvège"
+  },
+  {
+    "titre": "La Nouvelle-Zélande",
+    "theme": "Géographie",
+    "fichier": "nouvelle-zelande.webp",
+    "wiki": "Nouvelle-Zélande",
+    "type": "photo",
+    "precision": "Pays : Nouvelle-Zélande"
+  },
+  {
+    "titre": "Le Népal",
+    "theme": "Géographie",
+    "fichier": "nepal.webp",
+    "wiki": "Népal",
+    "type": "photo",
+    "precision": "Pays : Népal"
+  },
+  {
+    "titre": "Oman",
+    "theme": "Géographie",
+    "fichier": "oman.webp",
+    "wiki": "Oman",
+    "type": "photo",
+    "precision": "Pays : Oman"
+  },
+  {
+    "titre": "L’Ouganda",
+    "theme": "Géographie",
+    "fichier": "ouganda.webp",
+    "wiki": "Ouganda",
+    "type": "photo",
+    "precision": "Pays : Ouganda"
+  },
+  {
+    "titre": "L’Ouzbékistan",
+    "theme": "Géographie",
+    "fichier": "ouzbekistan.webp",
+    "wiki": "Ouzbékistan",
+    "type": "photo",
+    "precision": "Pays : Ouzbékistan"
+  },
+  {
+    "titre": "Le Pakistan",
+    "theme": "Géographie",
+    "fichier": "pakistan.webp",
+    "wiki": "Pakistan",
+    "type": "photo",
+    "precision": "Pays : Pakistan"
+  },
+  {
+    "titre": "Le Panama",
+    "theme": "Géographie",
+    "fichier": "panama.webp",
+    "wiki": "Panama",
+    "type": "photo",
+    "precision": "Pays : Panama"
+  },
+  {
+    "titre": "La Papouasie-Nouvelle-Guinée",
+    "theme": "Géographie",
+    "fichier": "papouasie-nouvelle-guinee.webp",
+    "wiki": "Papouasie-Nouvelle-Guinée",
+    "type": "photo",
+    "precision": "Pays : Papouasie-Nouvelle-Guinée"
+  },
+  {
+    "titre": "Le Paraguay",
+    "theme": "Géographie",
+    "fichier": "paraguay.webp",
+    "wiki": "Paraguay",
+    "type": "photo",
+    "precision": "Pays : Paraguay"
+  },
+  {
+    "titre": "La Pologne",
+    "theme": "Géographie",
+    "fichier": "pologne.webp",
+    "wiki": "Pologne",
+    "type": "photo",
+    "precision": "Pays : Pologne"
+  },
+  {
+    "titre": "Le Portugal",
+    "theme": "Géographie",
+    "fichier": "portugal.webp",
+    "wiki": "Portugal",
+    "type": "photo",
+    "precision": "Pays : Portugal"
+  },
+  {
+    "titre": "Le Pérou",
+    "theme": "Géographie",
+    "fichier": "perou.webp",
+    "wiki": "Pérou",
+    "type": "photo",
+    "precision": "Pays : Pérou"
+  },
+  {
+    "titre": "Le Qatar",
+    "theme": "Géographie",
+    "fichier": "qatar.webp",
+    "wiki": "Qatar",
+    "type": "photo",
+    "precision": "Pays : Qatar"
+  },
+  {
+    "titre": "La Roumanie",
+    "theme": "Géographie",
+    "fichier": "roumanie.webp",
+    "wiki": "Roumanie",
+    "type": "photo",
+    "precision": "Pays : Roumanie"
+  },
+  {
+    "titre": "Le Royaume-Uni",
+    "theme": "Géographie",
+    "fichier": "royaume-uni.webp",
+    "wiki": "Royaume-Uni",
+    "type": "photo",
+    "precision": "Pays : Royaume-Uni"
+  },
+  {
+    "titre": "La Russie",
+    "theme": "Géographie",
+    "fichier": "russie.webp",
+    "wiki": "Russie",
+    "type": "photo",
+    "precision": "Pays : Russie"
+  },
+  {
+    "titre": "Le Rwanda",
+    "theme": "Géographie",
+    "fichier": "rwanda.webp",
+    "wiki": "Rwanda",
+    "type": "photo",
+    "precision": "Pays : Rwanda"
+  },
+  {
+    "titre": "La République centrafricaine",
+    "theme": "Géographie",
+    "fichier": "republique-centrafricaine.webp",
+    "wiki": "République centrafricaine",
+    "type": "photo",
+    "precision": "Pays : République centrafricaine"
+  },
+  {
+    "titre": "La République dominicaine",
+    "theme": "Géographie",
+    "fichier": "republique-dominicaine.webp",
+    "wiki": "République dominicaine",
+    "type": "photo",
+    "precision": "Pays : République dominicaine"
+  },
+  {
+    "titre": "La République du Congo",
+    "theme": "Géographie",
+    "fichier": "republique-du-congo.webp",
+    "wiki": "République du Congo",
+    "type": "photo",
+    "precision": "Pays : République du Congo"
+  },
+  {
+    "titre": "La République démocratique du Congo",
+    "theme": "Géographie",
+    "fichier": "republique-democratique-du-congo.webp",
+    "wiki": "République démocratique du Congo",
+    "type": "photo",
+    "precision": "Pays : République démocratique du Congo"
+  },
+  {
+    "titre": "La Chine",
+    "theme": "Géographie",
+    "fichier": "chine.webp",
+    "wiki": "Chine",
+    "type": "photo",
+    "precision": "Pays : Chine"
+  },
+  {
+    "titre": "Saint-Christophe-et-Niévès",
+    "theme": "Géographie",
+    "fichier": "saint-christophe-et-nieves.webp",
+    "wiki": "Saint-Christophe-et-Niévès",
+    "type": "photo",
+    "precision": "Pays : Saint-Christophe-et-Niévès"
+  },
+  {
+    "titre": "Saint-Marin",
+    "theme": "Géographie",
+    "fichier": "saint-marin.webp",
+    "wiki": "Saint-Marin",
+    "type": "photo",
+    "precision": "Pays : Saint-Marin"
+  },
+  {
+    "titre": "Saint-Vincent-et-les-Grenadines",
+    "theme": "Géographie",
+    "fichier": "saint-vincent-et-les-grenadines.webp",
+    "wiki": "Saint-Vincent-et-les-Grenadines",
+    "type": "photo",
+    "precision": "Pays : Saint-Vincent-et-les-Grenadines"
+  },
+  {
+    "titre": "Sainte-Lucie",
+    "theme": "Géographie",
+    "fichier": "sainte-lucie.webp",
+    "wiki": "Sainte-Lucie",
+    "type": "photo",
+    "precision": "Pays : Sainte-Lucie"
+  },
+  {
+    "titre": "Le Salvador",
+    "theme": "Géographie",
+    "fichier": "salvador.webp",
+    "wiki": "Salvador",
+    "type": "photo",
+    "precision": "Pays : Salvador"
+  },
+  {
+    "titre": "Sao Tomé-et-Principe",
+    "theme": "Géographie",
+    "fichier": "sao-tome-et-principe.webp",
+    "wiki": "Sao Tomé-et-Principe",
+    "type": "photo",
+    "precision": "Pays : Sao Tomé-et-Principe"
+  },
+  {
+    "titre": "La Serbie",
+    "theme": "Géographie",
+    "fichier": "serbie.webp",
+    "wiki": "Serbie",
+    "type": "photo",
+    "precision": "Pays : Serbie"
+  },
+  {
+    "titre": "La Sierra Leone",
+    "theme": "Géographie",
+    "fichier": "sierra-leone.webp",
+    "wiki": "Sierra Leone",
+    "type": "photo",
+    "precision": "Pays : Sierra Leone"
+  },
+  {
+    "titre": "Singapour",
+    "theme": "Géographie",
+    "fichier": "singapour.webp",
+    "wiki": "Singapour",
+    "type": "photo",
+    "precision": "Pays : Singapour"
+  },
+  {
+    "titre": "La Slovaquie",
+    "theme": "Géographie",
+    "fichier": "slovaquie.webp",
+    "wiki": "Slovaquie",
+    "type": "photo",
+    "precision": "Pays : Slovaquie"
+  },
+  {
+    "titre": "La Slovénie",
+    "theme": "Géographie",
+    "fichier": "slovenie.webp",
+    "wiki": "Slovénie",
+    "type": "photo",
+    "precision": "Pays : Slovénie"
+  },
+  {
+    "titre": "La Somalie",
+    "theme": "Géographie",
+    "fichier": "somalie.webp",
+    "wiki": "Somalie",
+    "type": "photo",
+    "precision": "Pays : Somalie"
+  },
+  {
+    "titre": "Le Soudan",
+    "theme": "Géographie",
+    "fichier": "soudan.webp",
+    "wiki": "Soudan",
+    "type": "photo",
+    "precision": "Pays : Soudan"
+  },
+  {
+    "titre": "Le Soudan du Sud",
+    "theme": "Géographie",
+    "fichier": "soudan-du-sud.webp",
+    "wiki": "Soudan du Sud",
+    "type": "photo",
+    "precision": "Pays : Soudan du Sud"
+  },
+  {
+    "titre": "Le Sri Lanka",
+    "theme": "Géographie",
+    "fichier": "sri-lanka.webp",
+    "wiki": "Sri Lanka",
+    "type": "photo",
+    "precision": "Pays : Sri Lanka"
+  },
+  {
+    "titre": "La Suisse",
+    "theme": "Géographie",
+    "fichier": "suisse.webp",
+    "wiki": "Suisse",
+    "type": "photo",
+    "precision": "Pays : Suisse"
+  },
+  {
+    "titre": "Le Suriname",
+    "theme": "Géographie",
+    "fichier": "suriname.webp",
+    "wiki": "Suriname",
+    "type": "photo",
+    "precision": "Pays : Suriname"
+  },
+  {
+    "titre": "La Suède",
+    "theme": "Géographie",
+    "fichier": "suede.webp",
+    "wiki": "Suède",
+    "type": "photo",
+    "precision": "Pays : Suède"
+  },
+  {
+    "titre": "La Syrie",
+    "theme": "Géographie",
+    "fichier": "syrie.webp",
+    "wiki": "Syrie",
+    "type": "photo",
+    "precision": "Pays : Syrie"
+  },
+  {
+    "titre": "Le Sénégal",
+    "theme": "Géographie",
+    "fichier": "senegal.webp",
+    "wiki": "Sénégal",
+    "type": "photo",
+    "precision": "Pays : Sénégal"
+  },
+  {
+    "titre": "Le Tadjikistan",
+    "theme": "Géographie",
+    "fichier": "tadjikistan.webp",
+    "wiki": "Tadjikistan",
+    "type": "photo",
+    "precision": "Pays : Tadjikistan"
+  },
+  {
+    "titre": "La Tanzanie",
+    "theme": "Géographie",
+    "fichier": "tanzanie.webp",
+    "wiki": "Tanzanie",
+    "type": "photo",
+    "precision": "Pays : Tanzanie"
+  },
+  {
+    "titre": "Le Tchad",
+    "theme": "Géographie",
+    "fichier": "tchad.webp",
+    "wiki": "Tchad",
+    "type": "photo",
+    "precision": "Pays : Tchad"
+  },
+  {
+    "titre": "La Tchéquie",
+    "theme": "Géographie",
+    "fichier": "tchequie.webp",
+    "wiki": "Tchéquie",
+    "type": "photo",
+    "precision": "Pays : Tchéquie"
+  },
+  {
+    "titre": "La Thaïlande",
+    "theme": "Géographie",
+    "fichier": "thailande.webp",
+    "wiki": "Thaïlande",
+    "type": "photo",
+    "precision": "Pays : Thaïlande"
+  },
+  {
+    "titre": "Le Timor oriental",
+    "theme": "Géographie",
+    "fichier": "timor-oriental.webp",
+    "wiki": "Timor oriental",
+    "type": "photo",
+    "precision": "Pays : Timor oriental"
+  },
+  {
+    "titre": "Le Togo",
+    "theme": "Géographie",
+    "fichier": "togo.webp",
+    "wiki": "Togo",
+    "type": "photo",
+    "precision": "Pays : Togo"
+  },
+  {
+    "titre": "Trinité-et-Tobago",
+    "theme": "Géographie",
+    "fichier": "trinite-et-tobago.webp",
+    "wiki": "Trinité-et-Tobago",
+    "type": "photo",
+    "precision": "Pays : Trinité-et-Tobago"
+  },
+  {
+    "titre": "La Tunisie",
+    "theme": "Géographie",
+    "fichier": "tunisie.webp",
+    "wiki": "Tunisie",
+    "type": "photo",
+    "precision": "Pays : Tunisie"
+  },
+  {
+    "titre": "Le Turkménistan",
+    "theme": "Géographie",
+    "fichier": "turkmenistan.webp",
+    "wiki": "Turkménistan",
+    "type": "photo",
+    "precision": "Pays : Turkménistan"
+  },
+  {
+    "titre": "La Turquie",
+    "theme": "Géographie",
+    "fichier": "turquie.webp",
+    "wiki": "Turquie",
+    "type": "photo",
+    "precision": "Pays : Turquie"
+  },
+  {
+    "titre": "L’Ukraine",
+    "theme": "Géographie",
+    "fichier": "ukraine.webp",
+    "wiki": "Ukraine",
+    "type": "photo",
+    "precision": "Pays : Ukraine"
+  },
+  {
+    "titre": "L’Uruguay",
+    "theme": "Géographie",
+    "fichier": "uruguay.webp",
+    "wiki": "Uruguay",
+    "type": "photo",
+    "precision": "Pays : Uruguay"
+  },
+  {
+    "titre": "Le Vanuatu",
+    "theme": "Géographie",
+    "fichier": "vanuatu.webp",
+    "wiki": "Vanuatu",
+    "type": "photo",
+    "precision": "Pays : Vanuatu"
+  },
+  {
+    "titre": "Le Venezuela",
+    "theme": "Géographie",
+    "fichier": "venezuela.webp",
+    "wiki": "Venezuela",
+    "type": "photo",
+    "precision": "Pays : Venezuela"
+  },
+  {
+    "titre": "Le Vietnam",
+    "theme": "Géographie",
+    "fichier": "vietnam.webp",
+    "wiki": "Vietnam",
+    "type": "photo",
+    "precision": "Pays : Vietnam"
+  },
+  {
+    "titre": "Le Yémen",
+    "theme": "Géographie",
+    "fichier": "yemen.webp",
+    "wiki": "Yémen",
+    "type": "photo",
+    "precision": "Pays : Yémen"
+  },
+  {
+    "titre": "La Zambie",
+    "theme": "Géographie",
+    "fichier": "zambie.webp",
+    "wiki": "Zambie",
+    "type": "photo",
+    "precision": "Pays : Zambie"
+  },
+  {
+    "titre": "Le Zimbabwe",
+    "theme": "Géographie",
+    "fichier": "zimbabwe.webp",
+    "wiki": "Zimbabwe",
+    "type": "photo",
+    "precision": "Pays : Zimbabwe"
+  },
+  {
+    "titre": "L’Égypte",
+    "theme": "Géographie",
+    "fichier": "egypte.webp",
+    "wiki": "Égypte",
+    "type": "photo",
+    "precision": "Pays : Égypte"
+  },
+  {
+    "titre": "L’Équateur",
+    "theme": "Géographie",
+    "fichier": "equateur.webp",
+    "wiki": "Équateur",
+    "type": "photo",
+    "precision": "Pays : Équateur"
+  },
+  {
+    "titre": "L’Érythrée",
+    "theme": "Géographie",
+    "fichier": "erythree.webp",
+    "wiki": "Érythrée",
+    "type": "photo",
+    "precision": "Pays : Érythrée"
+  },
+  {
+    "titre": "L’Éthiopie",
+    "theme": "Géographie",
+    "fichier": "ethiopie.webp",
+    "wiki": "Éthiopie",
+    "type": "photo",
+    "precision": "Pays : Éthiopie"
+  },
+  {
+    "titre": "Israël",
+    "theme": "Géographie",
+    "fichier": "israel.webp",
+    "wiki": "Israël",
+    "type": "photo",
+    "precision": "Pays : Israël"
+  },
+  {
+    "titre": "La Palestine",
+    "theme": "Géographie",
+    "fichier": "palestine.webp",
+    "wiki": "Palestine (État)",
+    "type": "photo",
+    "precision": "Pays : Palestine"
+  },
+  {
+    "titre": "Le Kosovo",
+    "theme": "Géographie",
+    "fichier": "kosovo.webp",
+    "wiki": "Kosovo",
+    "type": "photo",
+    "precision": "Pays : Kosovo"
+  },
+  {
+    "titre": "Taïwan",
+    "theme": "Géographie",
+    "fichier": "taiwan.webp",
+    "wiki": "Taïwan",
+    "type": "photo",
+    "precision": "Pays : Taïwan"
+  },
+  {
+    "titre": "Le Vatican",
+    "theme": "Géographie",
+    "fichier": "vatican.webp",
+    "wiki": "Vatican",
+    "type": "photo",
+    "precision": "Pays : Vatican"
+  },
+  {
+    "titre": "Le Groenland",
+    "theme": "Géographie",
+    "fichier": "groenland.webp",
+    "wiki": "Groenland",
+    "type": "photo",
+    "precision": "Pays : Groenland"
+  },
+  {
+    "titre": "Département : Ain",
+    "theme": "Géographie",
+    "fichier": "departement-ain.webp",
+    "wiki": "Ain (département)",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Aisne",
+    "theme": "Géographie",
+    "fichier": "departement-aisne.webp",
+    "wiki": "Aisne",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Allier",
+    "theme": "Géographie",
+    "fichier": "departement-allier.webp",
+    "wiki": "Allier",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Alpes-de-Haute-Provence",
+    "theme": "Géographie",
+    "fichier": "departement-alpes-de-haute-provence.webp",
+    "wiki": "Alpes-de-Haute-Provence",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Hautes-Alpes",
+    "theme": "Géographie",
+    "fichier": "departement-hautes-alpes.webp",
+    "wiki": "Hautes-Alpes",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Alpes-Maritimes",
+    "theme": "Géographie",
+    "fichier": "departement-alpes-maritimes.webp",
+    "wiki": "Alpes-Maritimes",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Ardèche",
+    "theme": "Géographie",
+    "fichier": "departement-ardeche.webp",
+    "wiki": "Ardèche",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Ardennes",
+    "theme": "Géographie",
+    "fichier": "departement-ardennes.webp",
+    "wiki": "Ardennes",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Ariège",
+    "theme": "Géographie",
+    "fichier": "departement-ariege.webp",
+    "wiki": "Ariège",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Aube",
+    "theme": "Géographie",
+    "fichier": "departement-aube.webp",
+    "wiki": "Aube",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Aude",
+    "theme": "Géographie",
+    "fichier": "departement-aude.webp",
+    "wiki": "Aude",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Aveyron",
+    "theme": "Géographie",
+    "fichier": "departement-aveyron.webp",
+    "wiki": "Aveyron",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Bouches-du-Rhône",
+    "theme": "Géographie",
+    "fichier": "departement-bouches-du-rhone.webp",
+    "wiki": "Bouches-du-Rhône",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Calvados",
+    "theme": "Géographie",
+    "fichier": "departement-calvados.webp",
+    "wiki": "Calvados",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Cantal",
+    "theme": "Géographie",
+    "fichier": "departement-cantal.webp",
+    "wiki": "Cantal",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Charente",
+    "theme": "Géographie",
+    "fichier": "departement-charente.webp",
+    "wiki": "Charente",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Charente-Maritime",
+    "theme": "Géographie",
+    "fichier": "departement-charente-maritime.webp",
+    "wiki": "Charente-Maritime",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Cher",
+    "theme": "Géographie",
+    "fichier": "departement-cher.webp",
+    "wiki": "Cher (département)",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Corrèze",
+    "theme": "Géographie",
+    "fichier": "departement-correze.webp",
+    "wiki": "Corrèze (département)",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Corse-du-Sud",
+    "theme": "Géographie",
+    "fichier": "departement-corse-du-sud.webp",
+    "wiki": "Corse-du-Sud",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Haute-Corse",
+    "theme": "Géographie",
+    "fichier": "departement-haute-corse.webp",
+    "wiki": "Haute-Corse",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Côte-d’Or",
+    "theme": "Géographie",
+    "fichier": "departement-cote-d-or.webp",
+    "wiki": "Côte-d'Or",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Côtes-d’Armor",
+    "theme": "Géographie",
+    "fichier": "departement-cotes-d-armor.webp",
+    "wiki": "Côtes-d'Armor",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Creuse",
+    "theme": "Géographie",
+    "fichier": "departement-creuse.webp",
+    "wiki": "Creuse (département)",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Dordogne",
+    "theme": "Géographie",
+    "fichier": "departement-dordogne.webp",
+    "wiki": "Dordogne",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Doubs",
+    "theme": "Géographie",
+    "fichier": "departement-doubs.webp",
+    "wiki": "Doubs (département)",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Drôme",
+    "theme": "Géographie",
+    "fichier": "departement-drome.webp",
+    "wiki": "Drôme",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Eure",
+    "theme": "Géographie",
+    "fichier": "departement-eure.webp",
+    "wiki": "Eure (département)",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Eure-et-Loir",
+    "theme": "Géographie",
+    "fichier": "departement-eure-et-loir.webp",
+    "wiki": "Eure-et-Loir",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Finistère",
+    "theme": "Géographie",
+    "fichier": "departement-finistere.webp",
+    "wiki": "Finistère",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Gard",
+    "theme": "Géographie",
+    "fichier": "departement-gard.webp",
+    "wiki": "Gard",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Haute-Garonne",
+    "theme": "Géographie",
+    "fichier": "departement-haute-garonne.webp",
+    "wiki": "Haute-Garonne",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Gers",
+    "theme": "Géographie",
+    "fichier": "departement-gers.webp",
+    "wiki": "Gers",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Gironde",
+    "theme": "Géographie",
+    "fichier": "departement-gironde.webp",
+    "wiki": "Gironde",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Hérault",
+    "theme": "Géographie",
+    "fichier": "departement-herault.webp",
+    "wiki": "Hérault",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Ille-et-Vilaine",
+    "theme": "Géographie",
+    "fichier": "departement-ille-et-vilaine.webp",
+    "wiki": "Ille-et-Vilaine",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Indre",
+    "theme": "Géographie",
+    "fichier": "departement-indre.webp",
+    "wiki": "Indre (département)",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Indre-et-Loire",
+    "theme": "Géographie",
+    "fichier": "departement-indre-et-loire.webp",
+    "wiki": "Indre-et-Loire",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Isère",
+    "theme": "Géographie",
+    "fichier": "departement-isere.webp",
+    "wiki": "Isère (département)",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Jura",
+    "theme": "Géographie",
+    "fichier": "departement-jura.webp",
+    "wiki": "Jura (département)",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Landes",
+    "theme": "Géographie",
+    "fichier": "departement-landes.webp",
+    "wiki": "Landes (département)",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Loir-et-Cher",
+    "theme": "Géographie",
+    "fichier": "departement-loir-et-cher.webp",
+    "wiki": "Loir-et-Cher",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Loire",
+    "theme": "Géographie",
+    "fichier": "departement-loire.webp",
+    "wiki": "Loire (département)",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Haute-Loire",
+    "theme": "Géographie",
+    "fichier": "departement-haute-loire.webp",
+    "wiki": "Haute-Loire",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Loire-Atlantique",
+    "theme": "Géographie",
+    "fichier": "departement-loire-atlantique.webp",
+    "wiki": "Loire-Atlantique",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Loiret",
+    "theme": "Géographie",
+    "fichier": "departement-loiret.webp",
+    "wiki": "Loiret",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Lot",
+    "theme": "Géographie",
+    "fichier": "departement-lot.webp",
+    "wiki": "Lot (département)",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Lot-et-Garonne",
+    "theme": "Géographie",
+    "fichier": "departement-lot-et-garonne.webp",
+    "wiki": "Lot-et-Garonne",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Lozère",
+    "theme": "Géographie",
+    "fichier": "departement-lozere.webp",
+    "wiki": "Lozère",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Maine-et-Loire",
+    "theme": "Géographie",
+    "fichier": "departement-maine-et-loire.webp",
+    "wiki": "Maine-et-Loire",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Manche",
+    "theme": "Géographie",
+    "fichier": "departement-manche.webp",
+    "wiki": "Manche (département)",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Marne",
+    "theme": "Géographie",
+    "fichier": "departement-marne.webp",
+    "wiki": "Marne (département)",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Haute-Marne",
+    "theme": "Géographie",
+    "fichier": "departement-haute-marne.webp",
+    "wiki": "Haute-Marne",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Mayenne",
+    "theme": "Géographie",
+    "fichier": "departement-mayenne.webp",
+    "wiki": "Mayenne (département)",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Meurthe-et-Moselle",
+    "theme": "Géographie",
+    "fichier": "departement-meurthe-et-moselle.webp",
+    "wiki": "Meurthe-et-Moselle",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Meuse",
+    "theme": "Géographie",
+    "fichier": "departement-meuse.webp",
+    "wiki": "Meuse (département)",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Morbihan",
+    "theme": "Géographie",
+    "fichier": "departement-morbihan.webp",
+    "wiki": "Morbihan",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Moselle",
+    "theme": "Géographie",
+    "fichier": "departement-moselle.webp",
+    "wiki": "Moselle (département)",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Nièvre",
+    "theme": "Géographie",
+    "fichier": "departement-nievre.webp",
+    "wiki": "Nièvre",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Nord",
+    "theme": "Géographie",
+    "fichier": "departement-nord.webp",
+    "wiki": "Nord (département)",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Oise",
+    "theme": "Géographie",
+    "fichier": "departement-oise.webp",
+    "wiki": "Oise (département)",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Orne",
+    "theme": "Géographie",
+    "fichier": "departement-orne.webp",
+    "wiki": "Orne (département)",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Pas-de-Calais",
+    "theme": "Géographie",
+    "fichier": "departement-pas-de-calais.webp",
+    "wiki": "Pas-de-Calais",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Puy-de-Dôme",
+    "theme": "Géographie",
+    "fichier": "departement-puy-de-dome.webp",
+    "wiki": "Puy-de-Dôme",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Pyrénées-Atlantiques",
+    "theme": "Géographie",
+    "fichier": "departement-pyrenees-atlantiques.webp",
+    "wiki": "Pyrénées-Atlantiques",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Hautes-Pyrénées",
+    "theme": "Géographie",
+    "fichier": "departement-hautes-pyrenees.webp",
+    "wiki": "Hautes-Pyrénées",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Pyrénées-Orientales",
+    "theme": "Géographie",
+    "fichier": "departement-pyrenees-orientales.webp",
+    "wiki": "Pyrénées-Orientales",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Bas-Rhin",
+    "theme": "Géographie",
+    "fichier": "departement-bas-rhin.webp",
+    "wiki": "Bas-Rhin",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Haut-Rhin",
+    "theme": "Géographie",
+    "fichier": "departement-haut-rhin.webp",
+    "wiki": "Haut-Rhin",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Rhône",
+    "theme": "Géographie",
+    "fichier": "departement-rhone.webp",
+    "wiki": "Rhône (département)",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Haute-Saône",
+    "theme": "Géographie",
+    "fichier": "departement-haute-saone.webp",
+    "wiki": "Haute-Saône",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Saône-et-Loire",
+    "theme": "Géographie",
+    "fichier": "departement-saone-et-loire.webp",
+    "wiki": "Saône-et-Loire",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Sarthe",
+    "theme": "Géographie",
+    "fichier": "departement-sarthe.webp",
+    "wiki": "Sarthe (département)",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Savoie",
+    "theme": "Géographie",
+    "fichier": "departement-savoie.webp",
+    "wiki": "Savoie (département)",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Haute-Savoie",
+    "theme": "Géographie",
+    "fichier": "departement-haute-savoie.webp",
+    "wiki": "Haute-Savoie",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Seine-Maritime",
+    "theme": "Géographie",
+    "fichier": "departement-seine-maritime.webp",
+    "wiki": "Seine-Maritime",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Seine-et-Marne",
+    "theme": "Géographie",
+    "fichier": "departement-seine-et-marne.webp",
+    "wiki": "Seine-et-Marne",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Yvelines",
+    "theme": "Géographie",
+    "fichier": "departement-yvelines.webp",
+    "wiki": "Yvelines",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Deux-Sèvres",
+    "theme": "Géographie",
+    "fichier": "departement-deux-sevres.webp",
+    "wiki": "Deux-Sèvres",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Somme",
+    "theme": "Géographie",
+    "fichier": "departement-somme.webp",
+    "wiki": "Somme (département)",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Tarn",
+    "theme": "Géographie",
+    "fichier": "departement-tarn.webp",
+    "wiki": "Tarn (département)",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Tarn-et-Garonne",
+    "theme": "Géographie",
+    "fichier": "departement-tarn-et-garonne.webp",
+    "wiki": "Tarn-et-Garonne",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Var",
+    "theme": "Géographie",
+    "fichier": "departement-var.webp",
+    "wiki": "Var (département)",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Vaucluse",
+    "theme": "Géographie",
+    "fichier": "departement-vaucluse.webp",
+    "wiki": "Vaucluse",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Vendée",
+    "theme": "Géographie",
+    "fichier": "departement-vendee.webp",
+    "wiki": "Vendée",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Vienne",
+    "theme": "Géographie",
+    "fichier": "departement-vienne.webp",
+    "wiki": "Vienne (département)",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Haute-Vienne",
+    "theme": "Géographie",
+    "fichier": "departement-haute-vienne.webp",
+    "wiki": "Haute-Vienne",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Vosges",
+    "theme": "Géographie",
+    "fichier": "departement-vosges.webp",
+    "wiki": "Vosges (département)",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Yonne",
+    "theme": "Géographie",
+    "fichier": "departement-yonne.webp",
+    "wiki": "Yonne (département)",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Territoire de Belfort",
+    "theme": "Géographie",
+    "fichier": "departement-territoire-de-belfort.webp",
+    "wiki": "Territoire de Belfort",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Essonne",
+    "theme": "Géographie",
+    "fichier": "departement-essonne.webp",
+    "wiki": "Essonne",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Hauts-de-Seine",
+    "theme": "Géographie",
+    "fichier": "departement-hauts-de-seine.webp",
+    "wiki": "Hauts-de-Seine",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Seine-Saint-Denis",
+    "theme": "Géographie",
+    "fichier": "departement-seine-saint-denis.webp",
+    "wiki": "Seine-Saint-Denis",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Val-de-Marne",
+    "theme": "Géographie",
+    "fichier": "departement-val-de-marne.webp",
+    "wiki": "Val-de-Marne",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Val-d’Oise",
+    "theme": "Géographie",
+    "fichier": "departement-val-d-oise.webp",
+    "wiki": "Val-d'Oise",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Guadeloupe",
+    "theme": "Géographie",
+    "fichier": "departement-guadeloupe.webp",
+    "wiki": "Guadeloupe",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Martinique",
+    "theme": "Géographie",
+    "fichier": "departement-martinique.webp",
+    "wiki": "Martinique",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Guyane",
+    "theme": "Géographie",
+    "fichier": "departement-guyane.webp",
+    "wiki": "Guyane",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : La Réunion",
+    "theme": "Géographie",
+    "fichier": "departement-la-reunion.webp",
+    "wiki": "La Réunion",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Département : Mayotte",
+    "theme": "Géographie",
+    "fichier": "departement-mayotte.webp",
+    "wiki": "Mayotte",
+    "type": "photo",
+    "precision": "Vue du département ou de son patrimoine"
+  },
+  {
+    "titre": "Lyon",
+    "theme": "Géographie",
+    "fichier": "lyon.webp",
+    "wiki": "Lyon",
+    "type": "photo"
+  },
+  {
+    "titre": "Marseille",
+    "theme": "Géographie",
+    "fichier": "marseille.webp",
+    "wiki": "Marseille",
+    "type": "photo"
+  },
+  {
+    "titre": "Paris",
+    "theme": "Géographie",
+    "fichier": "paris.webp",
+    "wiki": "Paris",
+    "type": "photo"
+  },
+  {
+    "titre": "Londres",
+    "theme": "Géographie",
+    "fichier": "londres.webp",
+    "wiki": "Londres",
+    "type": "photo"
+  },
+  {
+    "titre": "New York",
+    "theme": "Géographie",
+    "fichier": "new-york.webp",
+    "wiki": "New York",
+    "type": "photo"
+  }
+]
