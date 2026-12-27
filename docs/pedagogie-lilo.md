@@ -250,3 +250,4 @@ Contrôle : `node tests-sherpa/test-piano.cjs`. Rien n'a été essayé sur la ta
 
 - **Gymnastique des doigts** (`liloPiano.ouvrir('doigts')`) : sept formules courantes (notes par deux, cinq doigts, tierces, gamme, accords, arpège, basse d'Alberti) en six tonalités, main droite, main gauche, puis ensemble. Exercices écrits pour Lilo.
 - **Voisine ou saut ?** (`liloPiano.ouvrir('voisins')`) : lire l'écart entre deux notes, en clé de sol et en clé de fa.
+- Quatre chants de Noël traditionnels de plus (accompagnements écrits pour Lilo).
