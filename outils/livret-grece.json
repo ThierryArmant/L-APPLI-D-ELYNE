@@ -2,22 +2,10 @@
  "consigne": "Vraies photos libres (objets de musée, monuments, œuvres anciennes). Vignette affichée en carré : centrer le sujet, sans couper la tête ni le sommet. Vérifier que l'image montre bien ce que dit la légende, musée compris ; sinon, le signaler. Aucune image générée, aucun visage de momie à découvert. Une reconstruction d'archéologues (maison, fortification) doit être signalée dans le crédit.",
  "images": [
   {
-   "sujet": "L’Acropole",
-   "fichier": "livret-grece-acropole.webp",
-   "recherche": "Acropolis of Athens view",
-   "legende_affichee": "Cette colline fortifiée domine Athènes. On y célébrait la déesse Athéna, protectrice de la ville."
-  },
-  {
    "sujet": "Le Parthénon",
    "fichier": "livret-grece-parthenon.webp",
    "recherche": "Parthenon Athens",
    "legende_affichee": "Bâti entre 447 et 432 avant Jésus-Christ, ce temple de marbre abritait une statue géante d’Athéna. Il était peint de couleurs vives."
-  },
-  {
-   "sujet": "La Pnyx",
-   "fichier": "livret-grece-pnyx.webp",
-   "recherche": "Pnyx Athens speaker's platform",
-   "legende_affichee": "Sur cette colline, les citoyens d’Athènes se réunissaient pour débattre et voter les lois. Les femmes, les esclaves et les étrangers en étaient exclus."
   },
   {
    "sujet": "Les ostraka",

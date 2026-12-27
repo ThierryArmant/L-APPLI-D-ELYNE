@@ -1,0 +1,101 @@
+{
+ "consigne": "Vraies photos libres (objets de musée, monuments, œuvres anciennes). Vignette affichée en carré : centrer le sujet, sans couper la tête ni le sommet. Vérifier que l'image montre bien ce que dit la légende, musée compris ; sinon, le signaler. Aucune image générée, aucun visage de momie à découvert. Une reconstruction d'archéologues (maison, fortification) doit être signalée dans le crédit.",
+ "images": [
+  {
+   "sujet": "Le biface",
+   "fichier": "livret-prehistoire-biface.webp",
+   "recherche": "Biface acheuléen Saint-Acheul",
+   "legende_affichee": "Taillé sur ses deux faces, il servait à couper, racler et percer. Les humains en ont fabriqué pendant plus d’un million d’années."
+  },
+  {
+   "sujet": "Le feu",
+   "fichier": "livret-prehistoire-feu.webp",
+   "recherche": "Briquet à pyrite silex marcassite démonstration allumage feu",
+   "legende_affichee": "On l’allumait en frottant du bois, ou en frappant un silex contre une pierre de fer. Il chauffe, éclaire, cuit et rassemble."
+  },
+  {
+   "sujet": "L’aiguille à chas",
+   "fichier": "livret-prehistoire-aiguille.webp",
+   "recherche": "Aiguille à chas os Magdalénien OR Solutréen",
+   "legende_affichee": "Fine et percée d’un trou, elle est en os ou en ivoire. On cousait des peaux avec des tendons d’animaux."
+  },
+  {
+   "sujet": "Le propulseur",
+   "fichier": "livret-prehistoire-propulseur.webp",
+   "recherche": "Propulseur au bison se léchant OR faon aux oiseaux Mas-d'Azil",
+   "legende_affichee": "Ce bâton à crochet allonge le bras et lance la sagaie plus loin et plus fort. Certains sont sculptés d’animaux."
+  },
+  {
+   "sujet": "Le harpon",
+   "fichier": "livret-prehistoire-harpon.webp",
+   "recherche": "Harpon magdalénien bois de renne",
+   "legende_affichee": "Taillé dans un bois de renne, il porte des pointes qui retiennent le poisson."
+  },
+  {
+   "sujet": "La grotte Cosquer",
+   "fichier": "livret-prehistoire-cosquer.webp",
+   "recherche": "Grotte Cosquer pingouins (réplique) OR cheval",
+   "legende_affichee": "Près de Marseille, son entrée se trouve à 37 mètres sous la mer. À l’époque, le rivage était à plusieurs kilomètres. On y voit même des pingouins."
+  },
+  {
+   "sujet": "La main négative",
+   "fichier": "livret-prehistoire-main.webp",
+   "recherche": "Main négative Pech Merle OR Gargas",
+   "legende_affichee": "L’artiste pose sa main sur la roche et souffle de la peinture autour. C’est comme une signature vieille de milliers d’années."
+  },
+  {
+   "sujet": "La Dame de Brassempouy",
+   "fichier": "livret-prehistoire-dame.webp",
+   "recherche": "Dame de Brassempouy",
+   "legende_affichee": "Ce visage d’ivoire tient dans la main : il mesure moins de 4 centimètres. Il a environ 25 000 ans. Musée de Saint-Germain-en-Laye."
+  },
+  {
+   "sujet": "La flûte",
+   "fichier": "livret-prehistoire-flute.webp",
+   "recherche": "Hohle Fels flute OR Geissenklösterle",
+   "legende_affichee": "Taillée dans un os de vautour, elle a environ 40 000 ans. On faisait donc déjà de la musique !"
+  },
+  {
+   "sujet": "Le rhinocéros laineux",
+   "fichier": "livret-prehistoire-rhinoceros.webp",
+   "recherche": "Woolly rhinoceros skeleton museum OR Chauvet replica rhino",
+   "legende_affichee": "Il portait une épaisse fourrure et une grande corne. Les artistes de Chauvet l’ont dessiné de nombreuses fois."
+  },
+  {
+   "sujet": "L’ours des cavernes",
+   "fichier": "livret-prehistoire-ours.webp",
+   "recherche": "Ursus spelaeus skeleton",
+   "legende_affichee": "Plus gros que l’ours brun, il mangeait surtout des plantes. Il passait l’hiver dans les grottes, où l’on trouve ses os et ses griffures."
+  },
+  {
+   "sujet": "La hache polie",
+   "fichier": "livret-prehistoire-hache-polie.webp",
+   "recherche": "Hache polie néolithique jadéite Musée",
+   "legende_affichee": "On frottait la pierre pendant des heures pour la rendre lisse et solide. Elle servait à couper les arbres et à ouvrir des champs."
+  },
+  {
+   "sujet": "La meule",
+   "fichier": "livret-prehistoire-meule.webp",
+   "recherche": "Meule néolithique saddle quern",
+   "legende_affichee": "En écrasant le blé entre deux pierres, on obtenait de la farine. C’était un travail long et fatigant."
+  },
+  {
+   "sujet": "La poterie",
+   "fichier": "livret-prehistoire-poterie.webp",
+   "recherche": "Poterie néolithique cardiale OR rubanée",
+   "legende_affichee": "Grâce à l’argile cuite, on pouvait garder le grain, porter l’eau et faire mijoter les repas."
+  },
+  {
+   "sujet": "Le dolmen",
+   "fichier": "livret-prehistoire-dolmen.webp",
+   "recherche": "Dolmen France Table des Marchands OR Pentre Ifan",
+   "legende_affichee": "Ces grandes dalles formaient une tombe pour plusieurs personnes. Souvent, une colline de terre ou de pierres les recouvrait."
+  },
+  {
+   "sujet": "Stonehenge",
+   "fichier": "livret-prehistoire-stonehenge.webp",
+   "recherche": "Stonehenge",
+   "legende_affichee": "En Angleterre, ce cercle de pierres est aligné sur le lever du Soleil au début de l’été. Certaines pierres viennent de plus de 200 kilomètres."
+  }
+ ]
+}

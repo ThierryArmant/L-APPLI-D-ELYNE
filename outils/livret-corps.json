@@ -1,0 +1,149 @@
+{
+ "consigne": "Vraies photos libres (objets de musée, monuments, œuvres anciennes). Vignette affichée en carré : centrer le sujet, sans couper la tête ni le sommet. Vérifier que l'image montre bien ce que dit la légende, musée compris ; sinon, le signaler. Aucune image générée, aucun visage de momie à découvert. Une reconstruction d'archéologues (maison, fortification) doit être signalée dans le crédit.",
+ "images": [
+  {
+   "sujet": "Le squelette",
+   "fichier": "livret-corps-squelette.webp",
+   "recherche": "Squelette humain musée ou modèle",
+   "legende_affichee": "Il compte 206 os chez l’adulte. Il soutient le corps et protège les organes, comme le crâne autour du cerveau."
+  },
+  {
+   "sujet": "La radiographie",
+   "fichier": "livret-corps-radio.webp",
+   "recherche": "Radiographie main normale",
+   "legende_affichee": "Les rayons X traversent la peau et les muscles, mais moins bien les os, qui apparaissent en blanc. On peut ainsi voir une fracture."
+  },
+  {
+   "sujet": "La première radio",
+   "fichier": "livret-corps-premiere-radio.webp",
+   "recherche": "Röntgen hand X-ray Anna Bertha 1895",
+   "legende_affichee": "En décembre 1895, le savant Röntgen photographie les os de la main de sa femme. On voit même sa bague !"
+  },
+  {
+   "sujet": "Les muscles",
+   "fichier": "livret-corps-muscles.webp",
+   "recherche": "Écorché muscles modèle anatomique OR planche Gray",
+   "legende_affichee": "Ils sont plus de 600. Un muscle tire, mais ne pousse jamais : c’est pourquoi ils travaillent souvent par deux."
+  },
+  {
+   "sujet": "L’articulation",
+   "fichier": "livret-corps-articulation.webp",
+   "recherche": "Genou articulation modèle anatomique",
+   "legende_affichee": "Au genou, au coude ou à l’épaule, deux os se rencontrent. Du cartilage lisse leur permet de glisser."
+  },
+  {
+   "sujet": "Le cœur",
+   "fichier": "livret-corps-coeur.webp",
+   "recherche": "Modèle anatomique coeur humain",
+   "legende_affichee": "Ce muscle est à peu près gros comme ton poing. Il envoie le sang aux poumons, puis dans tout le corps."
+  },
+  {
+   "sujet": "Les globules rouges",
+   "fichier": "livret-corps-globules.webp",
+   "recherche": "Red blood cells scanning electron microscope",
+   "legende_affichee": "Vus au microscope, ils ressemblent à de petits disques creux. Une goutte de sang en contient des millions."
+  },
+  {
+   "sujet": "Les vaisseaux",
+   "fichier": "livret-corps-vaisseaux.webp",
+   "recherche": "Circulatory system diagram",
+   "legende_affichee": "Les artères partent du cœur, les veines y reviennent. Entre les deux, les capillaires sont plus fins qu’un cheveu."
+  },
+  {
+   "sujet": "Les poumons",
+   "fichier": "livret-corps-poumons.webp",
+   "recherche": "Modèle anatomique poumons",
+   "legende_affichee": "L’air descend dans des tubes de plus en plus fins, jusqu’à des millions de petits sacs, les alvéoles."
+  },
+  {
+   "sujet": "Le cerveau",
+   "fichier": "livret-corps-cerveau.webp",
+   "recherche": "IRM cerveau humain normal",
+   "legende_affichee": "Ses replis permettent de loger beaucoup de neurones dans un petit espace. Il commande le corps, même quand tu dors."
+  },
+  {
+   "sujet": "Le neurone",
+   "fichier": "livret-corps-neurone.webp",
+   "recherche": "Neuron microscope Cajal drawing OR fluorescence",
+   "legende_affichee": "Cette cellule a de longues branches. Elle envoie des messages électriques à des milliers d’autres neurones."
+  },
+  {
+   "sujet": "L’iris de l’œil",
+   "fichier": "livret-corps-iris.webp",
+   "recherche": "Human iris macro",
+   "legende_affichee": "C’est la partie colorée. Elle ouvre ou ferme la pupille pour laisser passer plus ou moins de lumière. Chaque iris est unique."
+  },
+  {
+   "sujet": "L’oreille",
+   "fichier": "livret-corps-oreille.webp",
+   "recherche": "Ear anatomy model",
+   "legende_affichee": "Le son fait vibrer le tympan, puis trois petits os. Dans l’oreille interne, des cellules transforment ces vibrations en messages."
+  },
+  {
+   "sujet": "La langue",
+   "fichier": "livret-corps-langue.webp",
+   "recherche": "Tongue papillae macro",
+   "legende_affichee": "Ses papilles reconnaissent le sucré, le salé, l’acide, l’amer et l’umami. Toutes les zones de la langue sentent tous les goûts."
+  },
+  {
+   "sujet": "La peau",
+   "fichier": "livret-corps-peau.webp",
+   "recherche": "Skin cross section model",
+   "legende_affichee": "C’est le plus grand organe du corps. Elle protège des microbes, garde l’eau et sent le chaud, le froid et le toucher."
+  },
+  {
+   "sujet": "L’empreinte digitale",
+   "fichier": "livret-corps-empreinte.webp",
+   "recherche": "Fingerprint",
+   "legende_affichee": "Les petites lignes au bout des doigts sont uniques, même chez de vrais jumeaux. Elles se forment avant la naissance."
+  },
+  {
+   "sujet": "Le cheveu",
+   "fichier": "livret-corps-cheveu.webp",
+   "recherche": "Human hair scanning electron microscope",
+   "legende_affichee": "Il pousse d’environ un centimètre par mois. Au microscope, on voit qu’il est couvert d’écailles."
+  },
+  {
+   "sujet": "Les dents",
+   "fichier": "livret-corps-dents.webp",
+   "recherche": "Dental panoramic radiograph OR teeth model",
+   "legende_affichee": "Vingt dents de lait, puis jusqu’à 32 dents définitives. L’émail est la matière la plus dure du corps, mais les acides l’abîment."
+  },
+  {
+   "sujet": "L’estomac",
+   "fichier": "livret-corps-estomac.webp",
+   "recherche": "Stomach anatomical model",
+   "legende_affichee": "Il brasse les aliments avec un liquide très acide. Une couche protectrice l’empêche de se digérer lui-même !"
+  },
+  {
+   "sujet": "L’intestin grêle",
+   "fichier": "livret-corps-intestin.webp",
+   "recherche": "Intestinal villi microscope",
+   "legende_affichee": "Il mesure environ 6 mètres. De minuscules poils, les villosités, font passer les aliments digérés dans le sang."
+  },
+  {
+   "sujet": "Le globule blanc",
+   "fichier": "livret-corps-globule-blanc.webp",
+   "recherche": "White blood cell scanning electron microscope",
+   "legende_affichee": "Il patrouille dans le sang et attaque les microbes. Certains les avalent, d’autres fabriquent des anticorps."
+  },
+  {
+   "sujet": "La bactérie",
+   "fichier": "livret-corps-bacterie.webp",
+   "recherche": "Escherichia coli scanning electron microscope",
+   "legende_affichee": "Elle est si petite qu’on peut en aligner des centaines sur un millimètre. Beaucoup sont utiles, quelques-unes rendent malade."
+  },
+  {
+   "sujet": "Le stéthoscope",
+   "fichier": "livret-corps-stethoscope.webp",
+   "recherche": "Laennec stethoscope wood OR modern stethoscope",
+   "legende_affichee": "Le médecin français René Laennec l’invente en 1816, avec un simple rouleau de papier. Il permet d’écouter le cœur et les poumons."
+  },
+  {
+   "sujet": "André Vésale",
+   "fichier": "livret-corps-vesale.webp",
+   "recherche": "Vesalius Fabrica skeleton OR muscle plate",
+   "legende_affichee": "En 1543, ce médecin publie un livre d’anatomie aux dessins superbes. Il corrige de vieilles erreurs en observant de vrais corps."
+  }
+ ]
+}
