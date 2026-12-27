@@ -1,0 +1,17 @@
+# Journal privé — récupération parentale V24 (candidat)
+
+**Base** : V23 Famille réellement testée, `bad8c36`. Aucun changement du carnet installé, de la téléphonie, de la signature ni du contenu du journal. À intégrer avec les lots V24 après recette.
+
+## Pour la famille
+- Le code enfant reste à quatre chiffres. Les champs ont un œil visible à côté du champ, y compris le secours ; le formulaire se lit sur écran court, avec défilement et saisie par étapes.
+- Si l'enfant se rappelle son code, il ouvre lui-même le journal, puis choisit **Configurer le secours parent**. Le parent saisit deux fois son propre code à six chiffres (pas de suite ni de répétition évidente ; éviter une date de naissance). Il reste distinct du code parental du carnet.
+- Si le code enfant est oublié avant cette configuration : **Code oublié ?**, ancienne clé à 43 caractères, puis nouveau code enfant deux fois. Les espaces de mise en forme sont ignorés, mais le tiret et l'underscore sont des caractères du code. L'œil, le compteur et le collage aident à la saisie. Juste après, le parent peut configurer son code court avant de revenir au carnet fermé.
+- Une fois enregistré : **Code oublié ?** → code parent → nouveau code enfant confirmé. Les pages ne s'ouvrent pas après le secours ; l'enfant entre son nouveau code pour ouvrir le journal. Pas d'affichage du code oublié ni de code maître.
+- Le parent doit garder le code pour lui. La clé longue reste valable et doit être conservée hors tablette en cas de perte du code parent. Le code court dépend du coffre et du Keystore de cette installation ; il n'est pas une sauvegarde inter-appareils.
+- Le changement d'un secours parent existant exige le code parent actuel ou la clé longue, en plus d'une session du journal ouverte. Le premier paramétrage exige déjà le code enfant ou la clé longue légitime ; le parent doit le faire lui-même. Aucun mécanisme ne peut retrouver un coffre si tous les moyens de récupération sont perdus.
+
+## Technique / sécurité
+La dérivation PIN V23 et le chemin `journal-private-v1` sont conservés à l'identique. La clé AES-GCM des pages reste inchangée. Nouveau champ optionnel `parent` : la même clé de données enveloppée avec HMAC Android Keystore (domaine séparé), sel aléatoire et AES-GCM ; aucune valeur PIN stockée en clair. Métadonnées modifiées atomiquement, pas de réécriture des pages ni de modification de la clé longue. Les tentatives de chaque mode (enfant, clé longue, parent) sont comptabilisées séparément, de manière persistante ; après cinq échecs, délais croissants. Le code parent ne déverrouille pas la lecture native : il permet de modifier l'enveloppe du code enfant, puis retour au journal fermé. Pas de réseau, d'export des pages, ni de secret transmis au journal de coordination.
+
+## Recette
+Tests Node statiques et parcours simulé exécutés localement. CI dédiée : test réel des opérations AES-GCM/HMAC sur un coffre fictif V23 (JVM, stubs Android et clé HMAC synthétique, sans clé réelle de la tablette), test Chromium en trois tailles d'écran. La compilation Android complète avec le SDK et les vrais Android Keystore/AtomicFile reste à réaliser par l'intégrateur. Tester sur une tablette de recette avant de toucher celle d'Élyne : ancien PIN, clé longue, sauvegarde de pages texte/stylet, configuration parent, mauvais code, code modifié, redémarrage, chacun des quatre profils. Mise à jour uniquement par-dessus l'APK avec la signature historique ; jamais de désinstallation ni d'effacement des données.
