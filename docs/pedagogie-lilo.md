@@ -251,3 +251,11 @@ Contrôle : `node tests-sherpa/test-piano.cjs`. Rien n'a été essayé sur la ta
 - **Gymnastique des doigts** (`liloPiano.ouvrir('doigts')`) : sept formules courantes (notes par deux, cinq doigts, tierces, gamme, accords, arpège, basse d'Alberti) en six tonalités, main droite, main gauche, puis ensemble. Exercices écrits pour Lilo.
 - **Voisine ou saut ?** (`liloPiano.ouvrir('voisins')`) : lire l'écart entre deux notes, en clé de sol et en clé de fa.
 - Quatre chants de Noël traditionnels de plus (accompagnements écrits pour Lilo).
+
+## Lot V28 : de vraies images sur les cartes
+
+- Une carte affiche `cartes/<nom>.webp` (1280 x 800) si le fichier figure dans `cartes/index.json`. Sinon elle garde son dessin. L'image s'ouvre en plein écran ; le dessin reste dessous pour la taille et l'époque. Même image dans les réponses de Lilo.
+- `outils/images-dinosaures.json` : les 35 images à produire, avec la commande et les points anatomiques à contrôler.
+- `python3 outils/ranger-images.py <dossier>` recadre, allège et inscrit les images reçues. Options `--type photo` et `--credit "…"`.
+- Images réalistes générées : animaux disparus seulement, signalées comme reconstitutions. Pour ce qui existe (animaux, monuments, personnes, planètes), de vraies photos libres, avec leur crédit.
+- À prévoir dans la compilation Android : copier le dossier `cartes`.
