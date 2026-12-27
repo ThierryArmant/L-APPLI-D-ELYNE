@@ -1,0 +1,13 @@
+name: Album documents scolaires - essai
+on:
+  push:
+    branches: [gpt-album-docs-scolaires-candidat]
+permissions:
+  contents: read
+jobs:
+  documents:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Documents du domaine public
+        run: python3 outils/album-docs-scolaires-candidat.py

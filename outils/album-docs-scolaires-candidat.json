@@ -1,0 +1,56 @@
+[
+  {
+    "titre": "Émile Zola",
+    "fichier": "emile-zola.webp",
+    "commons": "Portrait_of_Emile_Zola_by_Nadar.jpg",
+    "auteur": "Nadar",
+    "description": "Portrait photographique antérieur à 1895.",
+    "licence": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Emile_Zola_by_Nadar.jpg"
+  },
+  {
+    "titre": "Jean-Jacques Rousseau",
+    "fichier": "jean-jacques-rousseau.webp",
+    "commons": "Maurice_Quentin_de_La_Tour_-_Portrait_of_Jean-Jacques_Rousseau_-_adjusted.jpg",
+    "auteur": "Maurice Quentin de La Tour",
+    "description": "Portrait peint, 1753.",
+    "licence": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Maurice_Quentin_de_La_Tour_-_Portrait_of_Jean-Jacques_Rousseau_-_adjusted.jpg"
+  },
+  {
+    "titre": "Guy de Maupassant",
+    "fichier": "guy-de-maupassant.webp",
+    "commons": "Maupassant_par_Nadar.jpg",
+    "auteur": "Nadar",
+    "description": "Portrait photographique vers 1888, fonds Gallica.",
+    "licence": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Maupassant_par_Nadar.jpg"
+  },
+  {
+    "titre": "Charles Baudelaire",
+    "fichier": "charles-baudelaire.webp",
+    "commons": "Portrait_of_Charles_Baudelaire_by_Nadar.jpg",
+    "auteur": "Nadar",
+    "description": "Portrait photographique vers 1855.",
+    "licence": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Charles_Baudelaire_by_Nadar.jpg"
+  },
+  {
+    "titre": "Arthur Rimbaud",
+    "fichier": "arthur-rimbaud.webp",
+    "commons": "Carjat_Arthur_Rimbaud_1872.jpg",
+    "auteur": "Étienne Carjat",
+    "description": "Portrait photographique vers 1872.",
+    "licence": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Carjat_Arthur_Rimbaud_1872.jpg"
+  },
+  {
+    "titre": "La Joconde",
+    "fichier": "joconde.webp",
+    "commons": "Leonardo_da_Vinci_-_Mona_Lisa_(Louvre).jpg",
+    "auteur": "Léonard de Vinci",
+    "description": "Reproduction fidèle du tableau du Louvre, début du XVIe siècle.",
+    "licence": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_-_Mona_Lisa_(Louvre).jpg"
+  }
+]
