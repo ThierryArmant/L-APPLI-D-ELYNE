@@ -52,6 +52,24 @@ try{
  await digits('0000');await page.locator('.go').click();await page.waitForFunction(()=>document.querySelector('#pinPanel [role=alert]').textContent.includes('incorrect'));assert.equal(await page.evaluate(()=>openedCount),0);
  await page.locator('#access').focus();for(let i=0;i<4;i++)await page.keyboard.press('Backspace');await digits('2468');await page.locator('.go').click();await dialog.waitFor({state:'hidden'});assert.equal(await page.evaluate(()=>openedCount),1);
  await open();await page.locator('#access').focus();await page.keyboard.type('638251');await page.keyboard.press('Enter');await dialog.waitFor({state:'hidden'});assert.equal(await page.evaluate(()=>openedCount),2);
+ // In-memory return is available ONLY for a previously authenticated profile.
+ const begin=()=>page.evaluate(()=>profileLockTest.beginFamily());
+ const end=verified=>page.evaluate(verified=>profileLockTest.endFamily(verified),verified);
+ const visibility=hidden=>page.evaluate(hidden=>{
+  Object.defineProperty(document,'hidden',{value:hidden,configurable:true});
+  document.dispatchEvent(new Event('visibilitychange'));
+ },hidden);
+ const reopen=async()=>{await digits('2468');await page.locator('.go').click();await dialog.waitFor({state:'hidden'})};
+ assert.equal(await begin(),true);await visibility(true);await dialog.waitFor();await visibility(false);
+ assert.equal(await end(true),true);await dialog.waitFor({state:'hidden'});assert.equal(await page.evaluate(()=>profileLockTest.canEdit(active)),true);
+ // Ordinary exit/Recents, manual lock and expiry cannot be bypassed.
+ assert.equal(await begin(),true);await visibility(true);await visibility(false);assert.equal(await end(false),false);
+ await dialog.waitFor();assert.equal(await begin(),false);assert.equal(await end(true),false);await reopen();
+ assert.equal(await begin(),true);await page.evaluate(()=>profileLockTest.lock());assert.equal(await end(true),false);await dialog.waitFor();await reopen();
+ assert.equal(await begin(),true);await visibility(true);await visibility(false);
+ await page.evaluate(()=>{window.realDateNow=Date.now;Date.now=()=>realDateNow()+31*60*1000});
+ assert.equal(await end(true),false);await page.evaluate(()=>{Date.now=realDateNow;delete window.realDateNow});await dialog.waitFor();await reopen();
+ await visibility(true);await visibility(false);assert.equal(await end(true),false);await dialog.waitFor();await reopen();
  // Multiple fields are selectable independently; cancel preserves all verifier data.
  await page.evaluate(()=>profileLockTest.manage(0));await dialog.waitFor();await geom(1024,600,false);
  await page.locator('#parent').click();await digits('638251');await page.locator('#next').click();await digits('3579');await page.locator('#confirm').click();await digits('3579');
@@ -59,5 +77,5 @@ try{
  await cancel();
  assert.equal(await page.evaluate(()=>localStorage.getItem('carnetCM2.locks.v1')),JSON.stringify(config));
  assert.deepEqual(errors,[]);
- console.log('OK: dialogue PIN centré sur cinq réouvertures, pavé intégré, clavier physique, PIN incorrect/refusé, enfant/parent acceptés, champs multiples et métadonnées inchangées.');
+ console.log('OK: dialogue PIN centré sur cinq réouvertures, pavé intégré, clavier physique, PIN incorrect/refusé, enfant/parent acceptés, champs multiples, retour famille authentifié, refus après sortie ordinaire, verrou manuel et expiration, métadonnées inchangées.');
 }finally{if(browser)await browser.close();await new Promise(r=>server.close(r))}

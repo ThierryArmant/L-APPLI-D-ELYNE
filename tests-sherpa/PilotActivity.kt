@@ -3,6 +3,9 @@ package com.k2fsa.sherpa.onnx
 import android.Manifest
 import android.app.Activity
 import android.content.Intent
+import android.content.BroadcastReceiver
+import android.content.Context
+import android.content.IntentFilter
 import android.content.pm.PackageManager
 import android.media.AudioFormat
 import android.media.AudioRecord
@@ -34,6 +37,8 @@ private const val MIC = 200
 private const val PICK = 201
 private const val AI_PICK = 202
 private const val EXPORT_PICK = 203
+private const val FAMILY_CALLS = 204
+private const val FAMILY_RETURN_MS = 30 * 60 * 1000L
 private const val AI_SHA256 = "9ed150d4367e68df0ac8e1540f6ddc65b42d0ee26378329d1ecbca60f93fc5f8"
 
 class MainActivity : AppCompatActivity() {
@@ -66,6 +71,27 @@ class MainActivity : AppCompatActivity() {
     private var current: Session? = null
     @Volatile private var foreground = false
     private var familyOpening = false // Lilo family-calls
+    private var familyReturnPending = false
+    private var familyReturnAuthorized = false
+    private var familyReturnDeadline = 0L
+    private var familyReturnResult: Boolean? = null
+    private val familyScreenOff = object : BroadcastReceiver() {
+        override fun onReceive(context: Context?, intent: Intent?) {
+            if (intent?.action == Intent.ACTION_SCREEN_OFF) {
+                familyReturnAuthorized = false
+                if (familyReturnResult != null) familyReturnResult = false
+            }
+        }
+    }
+    private fun carnetPage(): Boolean =
+        ::web.isInitialized && Uri.parse(web.url ?: "").path == "/assets/carnet/index.html"
+    private fun deviceLocked(): Boolean =
+        (getSystemService(Context.KEYGUARD_SERVICE) as? android.app.KeyguardManager)?.isKeyguardLocked != false
+    private fun finishFamilyReturn(allowed: Boolean) {
+        if (!carnetPage()) return
+        val result = if (allowed) "true" else "false"
+        web.evaluateJavascript("(function(){try{if(typeof profileLock!=='undefined'&&profileLock.endFamily($result)&&!document.hidden)document.dispatchEvent(new Event('visibilitychange'))}catch(e){}})()", null)
+    }
     private class Session(val id: String, val reply: JavaScriptReplyProxy, val language: String = "fr", val wake: Boolean = false, val bridge: String = "legacy", val musicWake: Boolean = false) {
         val requestedAt = SystemClock.elapsedRealtime()
         @Volatile var stop = false
@@ -80,6 +106,8 @@ class MainActivity : AppCompatActivity() {
     override fun onCreate(state: Bundle?) {
         super.onCreate(state)
         supportActionBar?.hide()
+        androidx.core.content.ContextCompat.registerReceiver(this, familyScreenOff,
+            IntentFilter(Intent.ACTION_SCREEN_OFF), androidx.core.content.ContextCompat.RECEIVER_NOT_EXPORTED)
         androidx.core.view.WindowCompat.setDecorFitsSystemWindows(window, false)
         // Request IME insets instead of letting Android pan the entire WebView.
         // Frame padding below already consumes the visible IME/system-bar intersection.
@@ -139,6 +167,8 @@ class MainActivity : AppCompatActivity() {
             override fun shouldOverrideUrlLoading(view: WebView, request: WebResourceRequest): Boolean =
                 !local(request.url)
             override fun onPageStarted(view: WebView, url: String, favicon: android.graphics.Bitmap?) {
+                familyReturnAuthorized = false
+                familyReturnResult = null
                 closeJournal()
                 if(Uri.parse(url).path=="/assets/carnet/journal.html") window.addFlags(android.view.WindowManager.LayoutParams.FLAG_SECURE)
                 else window.clearFlags(android.view.WindowManager.LayoutParams.FLAG_SECURE)
@@ -265,6 +295,14 @@ class MainActivity : AppCompatActivity() {
     @Deprecated("Compatibility with the file picker")
     override fun onActivityResult(requestCode: Int, resultCode: Int, data: Intent?) {
         super.onActivityResult(requestCode, resultCode, data)
+        if (requestCode == FAMILY_CALLS) {
+            familyReturnResult = familyReturnPending && familyReturnAuthorized &&
+                resultCode == Activity.RESULT_OK && SystemClock.elapsedRealtime() <= familyReturnDeadline &&
+                !deviceLocked() && carnetPage()
+            familyReturnPending = false
+            familyReturnAuthorized = false
+            return
+        }
         if (requestCode == EXPORT_PICK) {
             val request=exportRequest;exportRequest=null
             if(request!=null){
@@ -488,28 +526,50 @@ class MainActivity : AppCompatActivity() {
         cancelAll()
         aiCancelled=true; resident.cancel(); aiProcess?.destroyForcibly()
         var launched=false
-        fun open() {
+        fun open(prepared: Boolean) {
             if(launched)return
             launched=true
             if(!foreground){familyOpening=false;return}
-            try{startActivity(Intent(this,LiloFamilyActivity::class.java))}
-            catch(_:Exception){familyOpening=false}
+            familyReturnPending = true
+            familyReturnAuthorized = prepared && carnetPage() && !deviceLocked()
+            familyReturnDeadline = SystemClock.elapsedRealtime() + FAMILY_RETURN_MS
+            familyReturnResult = null
+            try{startActivityForResult(Intent(this,LiloFamilyActivity::class.java), FAMILY_CALLS)}
+            catch(_:Exception){
+                familyOpening=false
+                familyReturnPending=false
+                familyReturnAuthorized=false
+                finishFamilyReturn(false)
+            }
         }
         // Pause explicit music and speech; the native onPause stops Sherpa.
         val js = "(function(){try{if(typeof leisure!=='undefined')leisure.pause()}catch(e){};" +
             "try{if(typeof silence==='function')silence()}catch(e){};" +
             "try{if(typeof stopVoice==='function')stopVoice()}catch(e){};" +
             "try{if(window.speechSynthesis)window.speechSynthesis.cancel()}catch(e){};" +
-            "document.querySelectorAll('audio,video').forEach(function(m){try{m.pause()}catch(e){}})})()"
-        web.evaluateJavascript(js){open()}
-        web.postDelayed({open()}, 400)
+            "document.querySelectorAll('audio,video').forEach(function(m){try{m.pause()}catch(e){}});" +
+            "try{return typeof profileLock!=='undefined'&&profileLock.beginFamily()}catch(e){return false}})()"
+        web.evaluateJavascript(js){result->open(result=="true")}
+        web.postDelayed({open(false)}, 400)
     }
 
     override fun onResume() {
         super.onResume()
         foreground = true
+        val returning = familyOpening || familyReturnPending || familyReturnResult != null
+        // Resuming without the requested activity result (e.g. Recents) is
+        // not an authorized return. Revoke the grant even if a result arrives later.
+        val allowFamilyReturn = familyReturnResult == true && !deviceLocked()
+        familyReturnPending = false
+        familyReturnAuthorized = false
+        familyReturnResult = null
         familyOpening = false
-        if (::web.isInitialized) web.post { if (foreground) web.evaluateJavascript("document.dispatchEvent(new Event('stitchNativeResume'))", null) }
+        if (::web.isInitialized) web.post {
+            if (foreground) {
+                if (returning) finishFamilyReturn(allowFamilyReturn)
+                web.evaluateJavascript("document.dispatchEvent(new Event('stitchNativeResume'))", null)
+            }
+        }
         val s = pending
         if (s != null && ActivityCompat.checkSelfPermission(this,Manifest.permission.RECORD_AUDIO) == PackageManager.PERMISSION_GRANTED) {
             pending = null; launch(s)
@@ -528,6 +588,7 @@ class MainActivity : AppCompatActivity() {
         super.onStop()
     }
     override fun onDestroy() {
+        unregisterReceiver(familyScreenOff)
         closeJournal();journalWorker.shutdown()
         cancelAll()
         picker?.onReceiveValue(null)

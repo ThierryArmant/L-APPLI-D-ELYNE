@@ -1,0 +1,7 @@
+# V27 deuxième candidat — retour au carnet après l'appel famille
+
+Depuis le bouton natif Ma famille et SOS, le carnet lance un relais interne qui vérifie toujours la signature de Lilo Famille. Le relais utilise un résultat d'activité et reste dans la pile de navigation. Après avoir raccroché, le geste/bouton Android Retour depuis les contacts termine le compagnon, puis le relais rend la main au carnet sur la page en cours.
+
+Le carnet conserve le verrouillage automatique pendant qu'il est masqué. Seul un retour correspondant à l'aller-retour authentifié peut refermer le verrou automatique du même profil déjà ouvert (jeton en mémoire, une seule utilisation, 30 min maximum). L'accès après verrou manuel, sortie ordinaire depuis les applications récentes, extinction de l'écran, changement de profil, navigation du WebView ou redémarrage ne bénéficie pas de cette exception. Les codes de profil, les codes du coffre journal et les fichiers de données restent inchangés. Le coffre journal se ferme toujours ; l'exception ne concerne que le carnet déjà ouvert.
+
+Recette navigateur : retour autorisé, retour absent/refusé, verrou manuel, expiration et sortie ordinaire. Contrôles natifs statiques puis compilation Android. À essayer physiquement : ouvrir le carnet avec un code, lancer la famille, appeler, raccrocher, Retour Android ; contrôler le maintien de la page, et vérifier que le verrouillage ordinaire et le journal privé restent actifs. Aucun renouvellement du compagnon n'est nécessaire.

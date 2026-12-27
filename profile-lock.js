@@ -2,7 +2,7 @@
 // Le contenu du carnet n'est pas chiffré. Aucun secret dans les exports.
 const profileLock=(()=>{
  const key='carnetCM2.locks.v1',attemptKey=key+'.attempts'
- let config=null,box=null,epoch=0,locked=false,ready=false
+ let config=null,box=null,epoch=0,locked=false,ready=false,familyTrip=null
  const encode=a=>Array.from(new Uint8Array(a),v=>v.toString(16).padStart(2,'0')).join('')
  async function verifier(pin,salt=encode(crypto.getRandomValues(new Uint8Array(16)))){
   const bytes=new TextEncoder()
@@ -59,7 +59,7 @@ const profileLock=(()=>{
   installPanelStyle()
   ready=true
   window.addEventListener('storage',e=>{if(e.key===key||e.key===null)location.reload()})
-  document.addEventListener('visibilitychange',()=>{if(document.hidden)lock()})
+  document.addEventListener('visibilitychange',()=>{if(document.hidden)hiddenLock()})
   window.addEventListener('pagehide',lock)
   refresh()
  }
@@ -149,7 +149,35 @@ const profileLock=(()=>{
    locked=false;dismiss();onSuccess()
   },onCancel)
  }
- function lock(){
+ // The native carnet opens the verified family activity for a result.
+ // Keep the ordinary automatic lock while away. Only a verified return may
+ // dismiss that exact automatically-created lock, never a manual one.
+ function beginFamily(){
+  if(!ready||!opened||locked||box||!has(active)||document.hidden)return false
+  familyTrip={profile:active,deadline:Date.now()+30*60*1000,phase:'armed',lockEpoch:null}
+  return true
+ }
+ function hiddenLock(){
+  const trip=familyTrip
+  if(trip&&trip.profile===active&&trip.phase==='armed'&&Date.now()<=trip.deadline&&!locked&&!box){
+   lockCore();trip.phase='locked';trip.lockEpoch=epoch;return
+  }
+  lock()
+ }
+ function endFamily(verified){
+  const trip=familyTrip;familyTrip=null
+  if(!trip)return false
+  if(verified!==true||active!==trip.profile||Date.now()>trip.deadline||!opened){
+   if(!locked&&opened&&has(active))lockCore()
+   return false
+  }
+  if(trip.phase==='locked'&&locked&&box&&epoch===trip.lockEpoch){
+   locked=false;dismiss();refresh();return true
+  }
+  return trip.phase==='armed'&&!locked&&!box
+ }
+ function lock(){familyTrip=null;lockCore()}
+ function lockCore(){
   if(!ready)return
   if(!has(active)||!opened){dismiss();return}
   stopPen();silence();leisure.pause()
@@ -212,7 +240,7 @@ const profileLock=(()=>{
  function controls(i){
   return btn(has(i)?'Changer le code':'Protéger ce profil','profileLock.manage('+i+')')+(has(i)?' '+btn('Retirer le verrou','profileLock.remove('+i+')'):'')
  }
- return {install,enter,lock,has,manage,remove,tile,controls,configured:()=>!!config,canEdit:i=>!has(i)||opened&&active===i&&!locked}
+ return {install,enter,lock,beginFamily,endFamily,has,manage,remove,tile,controls,configured:()=>!!config,canEdit:i=>!has(i)||opened&&active===i&&!locked}
 })()
 
 
