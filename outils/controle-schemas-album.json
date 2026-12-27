@@ -322,5 +322,1166 @@
     "signatureSchema": "06a9a0800b54a4c80e5fc76be56b8a67fbb327eaf6984320c0ef58239c643496",
     "decision": "schéma pédagogique validé",
     "note": "Répétition de quatre déplacements et quarts de tour pour un carré."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Calcul avec les relatifs",
+    "niveau": "4e",
+    "signatureFiche": "05501f6211a5ea2b0c4f4464e816a242ef6ae63b3757840fa35d7165b4caf03b",
+    "signatureSchema": "a6b337f868f82de3f2741d74ce2726cea1ba2525563adec614d66bf6aa19284a",
+    "decision": "schéma pédagogique validé",
+    "note": "Table des signes d’un produit, les quatre cas sont exacts."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Fractions : quatre opérations",
+    "niveau": "4e",
+    "signatureFiche": "3240abe772fa4504d7430c50459282ad51079ecd3748ec3c7fb64311f6f06170",
+    "signatureSchema": "bff6f680ec33ad6fd4aa61bb7ef785a59f8e07776a55a367de4397b2efcf33c7",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples des opérations sur fractions, dénominateur commun et inverse."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Puissances et notation scientifique",
+    "niveau": "4e",
+    "signatureFiche": "864b4c304a6cc0f7586cb7476bdfe86f26b537d042e4f88a09b7fc7be5268418",
+    "signatureSchema": "036cfd7812e47ef23e0326504ddda69ab21acbf0915409be01e6132543bfa425",
+    "decision": "schéma pédagogique validé",
+    "note": "Notation scientifique positive et négative, coefficient entre 1 et 10."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Calcul littéral et équations",
+    "niveau": "4e",
+    "signatureFiche": "2b8b304b498e336c79d6787cd2b5de580f8cd572ab6b6f47e183b63570693094",
+    "signatureSchema": "e7365c3eeed48e98b8ca475e269789a58a567262904d0cffceca195170734964",
+    "decision": "schéma pédagogique validé",
+    "note": "Équilibre d’une équation 2x+3=11, solution 4."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Proportionnalité, vitesse",
+    "niveau": "4e",
+    "signatureFiche": "f1c1a4ea80baef538aa147c090980b7cb672749d5a8ccd2432e4772d0c0bff18",
+    "signatureSchema": "1344cc80e9659292ce4319b2d0d16ee203902436862de4d2201861c899ba49c3",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau vitesse constante et calcul de la vitesse moyenne."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Statistiques et probabilités",
+    "niveau": "4e",
+    "signatureFiche": "99d71393efea640eab5e0bd1ca17a7df71a4bdcde48715a7c51f13a8a6d9e1c2",
+    "signatureSchema": "72a51df17c1b6d3379f0efcba16fc7c307ae003e23b4cf2d9653e4c4bbe41917",
+    "decision": "schéma pédagogique validé",
+    "note": "Moyenne de trois valeurs et fréquence de trois sur huit."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Théorème de Pythagore",
+    "niveau": "4e",
+    "signatureFiche": "7cc2485d4acc83cf2f472fef76fa06ea35ddb8482e9673415f5c3ec42cec956d",
+    "signatureSchema": "53ad46f6f0e1d5384bbc2405494350fd8b1f65b1be2f0beb2b14322d329bddc7",
+    "decision": "schéma pédagogique validé",
+    "note": "Carrés sur les côtés du triangle 3-4-5, égalité pythagoricienne."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Triangles, parallèles et agrandissement",
+    "niveau": "4e",
+    "signatureFiche": "b3c35bb0bed25b5df6a77de35a7376a71468e3f63e6b30cbda23dbd6e2c9d8d9",
+    "signatureSchema": "009e1afc6d8c5104ce6d9ceae34e91b5fb7e75171be720a07b0d402fed4d85b6",
+    "decision": "schéma pédagogique validé",
+    "note": "Triangles emboîtés avec parallèles, égalités des rapports de Thalès."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Cosinus dans le triangle rectangle",
+    "niveau": "4e",
+    "signatureFiche": "90b4d3b61d4678559dca3b6c7eaa3f06f1e362e537f7bfbbe4ac329a72304f4b",
+    "signatureSchema": "6ca975eb37d98e3c5b10645dfb135cbffb436f034f8b974c6db14d691f3e4240",
+    "decision": "schéma pédagogique validé",
+    "note": "Triangle rectangle 3-4-5 et trois rapports trigonométriques exacts."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Translations et volumes",
+    "niveau": "4e",
+    "signatureFiche": "fabfccbc41ae97c2a4e2094c0dbd33407ed0b3f1003b02f2c70aa09561c4b76c",
+    "signatureSchema": "da784a671308f44866110600248b81fe6d6a80838e28057ecf0090d3a053938d",
+    "decision": "schéma pédagogique validé",
+    "note": "Translation sans déformation et hauteur perpendiculaire d’une pyramide."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Algorithmique et conditions",
+    "niveau": "4e",
+    "signatureFiche": "e08e0bc028647fc43f5539820d47e6190aa31eb9d6bc3263ca058fd1c679ff24",
+    "signatureSchema": "bb7e36b8197fb953b20abe028d949232aadf087202ecf9c703228cf47607640d",
+    "decision": "schéma pédagogique validé",
+    "note": "Organigramme de condition, branche vraie pour score 7."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Arithmétique et divisibilité",
+    "niveau": "3e",
+    "signatureFiche": "0eac22781318dea2d65ad8a8057d9340d999bf7e700d35c1771d6c67f7602f01",
+    "signatureSchema": "a8f7415a9442e3812b4d1eeed49aa438c02249ca90a6f6db03de5731f9a6a383",
+    "decision": "schéma pédagogique validé",
+    "note": "Repérage correct des nombres premiers de 1 à 40."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Puissances et racines carrées",
+    "niveau": "3e",
+    "signatureFiche": "8c4103959c71d63f0bf270e43ff77b42f4a4407c7a71146097b0c5bfe283edd2",
+    "signatureSchema": "96a8b016b50314293884dfd36037558620ac3bc7f446bc23159868b4b479419a",
+    "decision": "schéma pédagogique validé",
+    "note": "Carrés de côtés 2, 3 et 4, racines positives correspondantes."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Développer et factoriser",
+    "niveau": "3e",
+    "signatureFiche": "1bb9a2e1e8de612b536ef6c95d1c338cc096dd6fcebd06e22cc2481ff2a5f77f",
+    "signatureSchema": "568b410680dce9e68b44a3e6c4b1198635b1f084de5b37ea9cf36c3b11b34428",
+    "decision": "schéma pédagogique validé",
+    "note": "Aire additive : 3(x+5)=3x+15."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Équations et problèmes",
+    "niveau": "3e",
+    "signatureFiche": "0eabf2d262e2deb32d8dc1095c9e3be6680f853744b22e1786d993b01ae5cb5e",
+    "signatureSchema": "c9e100a2865ee26ea1ba2638e51c4961a8e68ffad792b879a25a737abe9aa91b",
+    "decision": "schéma pédagogique validé",
+    "note": "Équation modélisée par une balance, x=4."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Fonctions affines et linéaires",
+    "niveau": "3e",
+    "signatureFiche": "f981e6a5279e9dcf5157c52cd8c41f3636a98882dc71868f5049b48794eb9b7a",
+    "signatureSchema": "6ca1956b3601ad633518530c31984a196f71e0761e543d26111f9b10683a6fb6",
+    "decision": "schéma pédagogique validé",
+    "note": "Graphiques affines et linéaires, points et ordonnée à l’origine exacts."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Pourcentages et évolution",
+    "niveau": "3e",
+    "signatureFiche": "aedb6a13a3f7d6095a02f03efa3a4a670a5b77f655dfec4b181175fd59aceb4d",
+    "signatureSchema": "38cb7a89168bf4a26ab3be3c4d0a52ded4172c7c9d38ab47ec56e8082d135b87",
+    "decision": "schéma pédagogique validé",
+    "note": "Hausse puis baisse de 20 %, bilan −4 %."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Statistiques et probabilités",
+    "niveau": "3e",
+    "signatureFiche": "e5f9acd8aad2dfd99d5cfe2e11dd715920385c8f6811bf355e02636bb2cf212c",
+    "signatureSchema": "72a51df17c1b6d3379f0efcba16fc7c307ae003e23b4cf2d9653e4c4bbe41917",
+    "decision": "schéma pédagogique validé",
+    "note": "Moyenne de trois valeurs et fréquence de trois sur huit."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Pythagore et réciproque",
+    "niveau": "3e",
+    "signatureFiche": "fd11c6750487a7482d583a78ad24b13352937da0abc0607e9bff8d7f5147be4e",
+    "signatureSchema": "0b7c28879d917260ad396aeda30397aae37e063f8c303fbdff3c65f98d30a1b0",
+    "decision": "schéma pédagogique validé",
+    "note": "Réciproque de Pythagore appliquée aux côtés 3, 4, 5."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Thalès et homothéties",
+    "niveau": "3e",
+    "signatureFiche": "d946a9a96a58b1c9e94f1e4c65dfb8d0f10dcb480ca1dc0787d6ebd78e2543bc",
+    "signatureSchema": "6304d6e7626b9c580bf3efa564b7c41b76460124801ab3a53005dce1b7a89c74",
+    "decision": "schéma pédagogique validé",
+    "note": "Thalès illustré par triangles emboîtés avec côtés parallèles."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Trigonométrie",
+    "niveau": "3e",
+    "signatureFiche": "56df3129cd3128cc3b072dfaf9cf7785a65e51010e36eb9f74a335db6a6720a8",
+    "signatureSchema": "593c8811dc0b55c03eebbbc3c6a8179ca72c81304df78f80717274eb50ce3713",
+    "decision": "schéma pédagogique validé",
+    "note": "Rapports trigonométriques d’un triangle rectangle 3-4-5."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Volumes et transformations",
+    "niveau": "3e",
+    "signatureFiche": "ad74b9b99cafcb0213b852d7e85b9943df074a0637583b1bb863cb2d9c7e52d1",
+    "signatureSchema": "3c8177445bd307b9f39254856eb455d4b20c8488a0a3ebd481fda157221cdb55",
+    "decision": "schéma pédagogique validé",
+    "note": "Agrandissement de rapport 2 : longueurs ×2, aires ×4, volumes ×8."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Programmation",
+    "niveau": "3e",
+    "signatureFiche": "03c05abe65291007d6c088f727af7d12d42a0b275ae74749d249ea4d1afe0f54",
+    "signatureSchema": "370dd3833b6521fe3d54a66767385d132df5ccbb7c7cf26e89c338e6a3799ab3",
+    "decision": "schéma pédagogique validé",
+    "note": "Organigramme de condition vraie et fausse, exemple score 7."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Nombres relatifs",
+    "niveau": "5e,4e",
+    "signatureFiche": "570e4ae5f6611697eae9c44df5a4f92ba0db9329ff4d20affa7e6c1a75d30f8c",
+    "signatureSchema": "a1acc318dc25b4a7b913f874b865f059a9e4fcff2554dbdf1290f89bd3ec0a6f",
+    "decision": "schéma pédagogique validé",
+    "note": "Addition de relatifs représentée sur la droite graduée."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Fractions et nombres rationnels",
+    "niveau": "5e",
+    "signatureFiche": "5347c20f63de1d1d2444acb3e34c566b9c802486f12a171dda3eccdee680e576",
+    "signatureSchema": "c87de56d6014d3e5d085996363b245715393e1a891230d98ea51c394f6deeae8",
+    "decision": "schéma pédagogique validé",
+    "note": "Fractions mises au même dénominateur, addition exacte."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Priorités opératoires",
+    "niveau": "5e",
+    "signatureFiche": "deb378ec43711e84eb24318bad5091328265acfd7b62767480b029e9b3c3d63d",
+    "signatureSchema": "f368b11688273c6e84e3c5cdd9ce9959728fef6e29d4068578ab061d91eba4ad",
+    "decision": "schéma pédagogique validé",
+    "note": "Priorités opératoires, exemple et ordre à priorité égale."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Divisibilité et nombres premiers",
+    "niveau": "5e",
+    "signatureFiche": "27cd4fdd2b5450e8a8951f0cfadf509537dcfe188f380618c2eb8e76cd4fe999",
+    "signatureSchema": "1fb0a69eac657b5b28654227ca346ecc86cc6db7a2a0fa1e25eb6896ce080d3f",
+    "decision": "schéma pédagogique validé",
+    "note": "Nombres premiers de 1 à 40 correctement repérés."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Calcul littéral",
+    "niveau": "5e,3e",
+    "signatureFiche": "1a8e40e79465bd8843a743408bdaebba80fc7a4222f84b56ef4bdaead3f6f3f2",
+    "signatureSchema": "33ba4797da8070cabfddbf4041af98ea8cf5fb14db2ca9d63de5f666528fe023",
+    "decision": "schéma pédagogique validé",
+    "note": "Distributivité simple modélisée par les aires."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Proportionnalité et échelles",
+    "niveau": "5e,4e",
+    "signatureFiche": "298654f3982950dca6696eb5d79a3fdf36dd80641a14f35f53d3505e8f21c95e",
+    "signatureSchema": "97d23d98e6151745d7c9d5645472e0758bd83eb9fdc4b8918b0316140ce17216",
+    "decision": "schéma pédagogique validé",
+    "note": "Échelle 1:100 et conversion en mètres ; dessin non proportionnel signalé."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Statistiques et probabilités",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "c27dd6d103873845791f8f8b76778e1a0fa96fd59e068c8c37a7c4203bca13dc",
+    "signatureSchema": "72a51df17c1b6d3379f0efcba16fc7c307ae003e23b4cf2d9653e4c4bbe41917",
+    "decision": "schéma pédagogique validé",
+    "note": "Moyenne et fréquence, exemples et résultats exacts."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Triangles et parallélogrammes",
+    "niveau": "5e",
+    "signatureFiche": "98c61ee59d63fff1f8ba94cb82b23e25cb6b153555f15f13cfa196d528ec0c17",
+    "signatureSchema": "8411b805155104cb203436cec7271e4e115098f54e0551e6680ba4a1f865fe06",
+    "decision": "schéma pédagogique validé",
+    "note": "Angles du triangle et côtés opposés du parallélogramme."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Symétrie centrale",
+    "niveau": "5e",
+    "signatureFiche": "1f4cc11a3a79a1cac04256d744681f39b23d64c53349f1571d94a47a88dca3b8",
+    "signatureSchema": "916cec3f0fade2d92cc6def9bde234fcd5228d20b28830f8de8527d5746ae20d",
+    "decision": "schéma pédagogique validé",
+    "note": "Demi-tour autour du centre, figures symétriques."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Aires et volumes",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "b7a62d1bea76a8485a39de8eeacb94687380506c4af4a401c41bb283c3d9f937",
+    "signatureSchema": "e10b5d31912d4712b8dbd8063fca61182593b5de1c786578436cd293705d9e35",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples de volumes usuels et formules ; la base désigne son aire."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Algorithmique",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "fde4ee04c013da1394e716fc04086176936295a5fae6183cc71ca8913477f092",
+    "signatureSchema": "06a9a0800b54a4c80e5fc76be56b8a67fbb327eaf6984320c0ef58239c643496",
+    "decision": "schéma pédagogique validé",
+    "note": "Programme de répétition pour tracer un carré."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Calcul littéral et équations",
+    "niveau": "4e,3e",
+    "signatureFiche": "4e811997aa19b8e1cfdcf1198d3ff4c091ef7239ddb4dee4f63b706be86b7445",
+    "signatureSchema": "e7365c3eeed48e98b8ca475e269789a58a567262904d0cffceca195170734964",
+    "decision": "schéma pédagogique validé",
+    "note": "Balance et résolution d’une équation de degré un."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Fractions : quatre opérations",
+    "niveau": "4e",
+    "signatureFiche": "49dbcadcaf4357efa8b73e13d96f2e36fae4461c8a5b32f3badd64fc40ca6a94",
+    "signatureSchema": "bff6f680ec33ad6fd4aa61bb7ef785a59f8e07776a55a367de4397b2efcf33c7",
+    "decision": "schéma pédagogique validé",
+    "note": "Opérations sur fractions : exemples cohérents et inverse."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Puissances et notation scientifique",
+    "niveau": "4e,3e",
+    "signatureFiche": "49fe44d4c02429bfd6436acc11bbc95c4c73e282776d4ef6d7c22a2c41013187",
+    "signatureSchema": "036cfd7812e47ef23e0326504ddda69ab21acbf0915409be01e6132543bfa425",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples positifs et négatifs de notation scientifique."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Proportionnalité, vitesse",
+    "niveau": "4e",
+    "signatureFiche": "28f6fb267d2ee3e8026bdd88b65f9510cd81e116cbf6e62cc5b8b560a6ca8a3f",
+    "signatureSchema": "1344cc80e9659292ce4319b2d0d16ee203902436862de4d2201861c899ba49c3",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau de proportionnalité à vitesse constante, calcul exact."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Théorème de Pythagore",
+    "niveau": "4e,3e",
+    "signatureFiche": "18ddb5f56b2f7eb788f416984a58bfd084b47ced8fb0342010a1bcf4688ed3fb",
+    "signatureSchema": "53ad46f6f0e1d5384bbc2405494350fd8b1f65b1be2f0beb2b14322d329bddc7",
+    "decision": "schéma pédagogique validé",
+    "note": "Carrés des côtés et égalité de Pythagore 9+16=25."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Cosinus dans le triangle rectangle",
+    "niveau": "4e,3e",
+    "signatureFiche": "9927ab414370efe0a61cdb07d9f0f0a6388ffde5a6a7297f0b0f3257c4e4f8b4",
+    "signatureSchema": "6ca975eb37d98e3c5b10645dfb135cbffb436f034f8b974c6db14d691f3e4240",
+    "decision": "schéma pédagogique validé",
+    "note": "Cosinus, sinus et tangente sur un triangle 3-4-5."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Arithmétique et divisibilité",
+    "niveau": "3e",
+    "signatureFiche": "d6f9ad7095cc08a47b73726b5c38e75deb087f9a1ee6299f5c1951ab839bc5e7",
+    "signatureSchema": "a8f7415a9442e3812b4d1eeed49aa438c02249ca90a6f6db03de5731f9a6a383",
+    "decision": "schéma pédagogique validé",
+    "note": "Nombres premiers de 1 à 40 et exclusions correctes."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Fonctions affines et linéaires",
+    "niveau": "3e",
+    "signatureFiche": "b548d6e3570d564d8f48ed74260dcbc7ed9d65e0570879d124928d26a5055282",
+    "signatureSchema": "6ca1956b3601ad633518530c31984a196f71e0761e543d26111f9b10683a6fb6",
+    "decision": "schéma pédagogique validé",
+    "note": "Graphique de f(x)=2x+1 et g(x)=2x, calculs et lecture exacts."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Pourcentages et évolution",
+    "niveau": "3e",
+    "signatureFiche": "0bf55d0666a0ea650f5e947b7e8f648c7e6e67753cc045dd5cce2b25ffec2ba1",
+    "signatureSchema": "38cb7a89168bf4a26ab3be3c4d0a52ded4172c7c9d38ab47ec56e8082d135b87",
+    "decision": "schéma pédagogique validé",
+    "note": "Coefficients multiplicateurs pour deux évolutions successives."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Thalès et homothéties",
+    "niveau": "3e",
+    "signatureFiche": "8fed7f95c8d41eb9ece0910cdf67ffb59fabd8ac0f4c2fadf467215d1cc525f1",
+    "signatureSchema": "6304d6e7626b9c580bf3efa564b7c41b76460124801ab3a53005dce1b7a89c74",
+    "decision": "schéma pédagogique validé",
+    "note": "Triangles emboîtés avec parallèles et rapports égaux."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Même forme, taille différente",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "5dbacc1c22b27f7078648f5d203937daae04e4bb4dd51af3b9f4ad36b49b6bf7",
+    "signatureSchema": "fa9fd91f846970391c54251f15c7e5b925d7d28ce1586811ee803d60fc27a581",
+    "decision": "schéma pédagogique validé",
+    "note": "Triangles semblables de tailles différentes illustrés par Thalès."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Numération et valeur des chiffres",
+    "niveau": "CM,6e",
+    "signatureFiche": "1562d60817a9279f7d7b631147159ab29e52399bb170e7d6b3bada6773ebff68",
+    "signatureSchema": "a48430b820ee9c3a8ff0583bfb3ad4b22b06a018eb9e8c7cd10d0f25868a7a94",
+    "decision": "schéma pédagogique validé",
+    "note": "Table de rangs de 3 046,25, chiffres correctement placés."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Arrondir un nombre",
+    "niveau": "CM,6e",
+    "signatureFiche": "9e9369997b7d94d8403288c661d81fb4be66753283fea585a238bbcde99998f5",
+    "signatureSchema": "7743ed36b4b8ca04eca3ababc89d7fbacba8a557427a528de183f6d813ee1e94",
+    "decision": "schéma pédagogique validé",
+    "note": "Droite graduée, 7,36 plus proche de 7,4."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Droites parallèles et perpendiculaires",
+    "niveau": "CM,6e",
+    "signatureFiche": "8e4d273a68024317503f8459e91d4a24e0be21f7890946dfa8a33a04c52e9161",
+    "signatureSchema": "fd34c1b54dfd5034b24f49cea0c41b1b8c389190f58ef010ea3259d5ce167706",
+    "decision": "schéma pédagogique validé",
+    "note": "Parallèles et perpendiculaires nettement différenciées."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Angles",
+    "niveau": "CM,6e",
+    "signatureFiche": "d0a7da783f8099de5cc252246703bac54cf9c2449d3a54686d863dc2f68e739f",
+    "signatureSchema": "ccaf4f136dc46068a3fa76bab7199cdb777eb698b143f5076867ae97277596d2",
+    "decision": "schéma pédagogique validé",
+    "note": "Angles aigu, droit et obtus représentés correctement."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Symétrie axiale",
+    "niveau": "CM,6e",
+    "signatureFiche": "38a86d075c98036607a30b430c1c679602b6d83d8243b08f6c8bd2e98df91a31",
+    "signatureSchema": "706fd7264e571e8ec007ecdb30082f0159d5c19357f362a567c4be56e1d54d1a",
+    "decision": "schéma pédagogique validé",
+    "note": "Figures en miroir de part et d’autre de l’axe."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Conversions de longueurs",
+    "niveau": "CM,6e",
+    "signatureFiche": "1801a01b3b8ee258f295ccb547c107fb6a060b486617ca2f47d4c3055f5c0e63",
+    "signatureSchema": "a59bb653e8881ed35e6a05805c64e2f1001565bfb5c06b3a7b5b0615b49b86a0",
+    "decision": "schéma pédagogique validé",
+    "note": "Échelle des unités de longueur et facteurs de conversion."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Conversions de masses et contenances",
+    "niveau": "CM,6e",
+    "signatureFiche": "9cfb1100f171410732cfa5644d451b20fad50f1061881979f42e83859ead3a48",
+    "signatureSchema": "97896d5a13bd610d9a331ef431fe500f49b5b0a0d2524acfb6666e15aa72f8f2",
+    "decision": "schéma pédagogique validé",
+    "note": "Conversions de masses et de contenances, facteurs corrects."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Périmètre du carré et du rectangle",
+    "niveau": "CM,6e",
+    "signatureFiche": "4879801759310ce22264a7c419ceff88aed609d3c89c3ef5d9751b55cc4a39e2",
+    "signatureSchema": "36648bf6bc92b6f4823f925ce37a33d24ab2265653751911e7c5c4057a09de9e",
+    "decision": "schéma pédagogique validé",
+    "note": "Contour du rectangle 5×3, périmètre 16 cm."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Aire du carré et du rectangle",
+    "niveau": "CM,6e",
+    "signatureFiche": "31236dbef74cddfce1e328fed055d62a0b8e40fc0b7286881263bd952beb8aee",
+    "signatureSchema": "4d9b74348817be9f54e309a11730115d58d0bd2b70a54d4d7116e2be98b04231",
+    "decision": "schéma pédagogique validé",
+    "note": "Carreaux du rectangle 5×3, aire 15 cm²."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Lecture de l’heure",
+    "niveau": "CM,6e",
+    "signatureFiche": "45866e65f29b04c3e22dd8f404dad8e252a5e89058e5542e513d59dfae91349d",
+    "signatureSchema": "afcd2e7604f9284bdeed23582ae6fbcdc003e11f7f4399e74ffe7ad06dae850e",
+    "decision": "schéma pédagogique validé",
+    "note": "Horloge 10 h 10, deux aiguilles correctement placées."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Fractions comparées",
+    "niveau": "CM,6e",
+    "signatureFiche": "b6b834bc3c481f647b51909fd92ef002dd076aa613a2ced0a1964146c2a69ba6",
+    "signatureSchema": "0d75a567a8068516235c073039d6ea648a24a589968bab8cdf1949d44755927e",
+    "decision": "schéma pédagogique validé",
+    "note": "Barres de même longueur, 2/4 inférieur à 3/4."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Pourcentage et fraction",
+    "niveau": "CM,6e",
+    "signatureFiche": "5012798d6a782c42c10696b569a6e2953c1618269058e909113bc7982794300f",
+    "signatureSchema": "5f36a3cb30837e1865bd61ba08499d9b2c746da8c829850a6d270c48bdd4cfe5",
+    "decision": "schéma pédagogique validé",
+    "note": "25 cases sur 100 et équivalence au quart."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Théorème de Pythagore",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "3f6b4aeb530a612f5827825d29f3a2ce8bcb1a81c11d9053f31262882265b576",
+    "signatureSchema": "53ad46f6f0e1d5384bbc2405494350fd8b1f65b1be2f0beb2b14322d329bddc7",
+    "decision": "schéma pédagogique validé",
+    "note": "Théorème de Pythagore, carrés 9, 16, 25."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Théorème de Thalès",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "6f166be49640eb3ca8e6dd29f4536c2fd47be35bbde4444e1c37af91ede1c19d",
+    "signatureSchema": "ee40d61ce24b6474bda48767a7c66523a042755c31053733c1cf5238d65dd506",
+    "decision": "schéma pédagogique validé",
+    "note": "Thalès : triangles, alignements et parallélisme corrects."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Équation du premier degré",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "369dcbb3d5a036fd8ca52bad7cba5229032eedd06f365381c461e1928e6b2aac",
+    "signatureSchema": "e0759d98a99516cb1cd8b69e3e59325990569ac5bd5ead4a4a5a64580e495254",
+    "decision": "schéma pédagogique validé",
+    "note": "Balance, 2x+3=11, solution 4."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Moyenne médiane étendue",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "a2018c9552263c1e59eb287eb3f5672e34e9cb1ab21927b179f11963b717e10a",
+    "signatureSchema": "afa7a1f5132d9890b477d45b92419088fa07f944d26e18878a21efd67bb39c17",
+    "decision": "schéma pédagogique validé",
+    "note": "Série triée, médiane 16, étendue 10, moyenne 14."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Heures, minutes et secondes",
+    "niveau": "CM,6e",
+    "signatureFiche": "a4f023514969001e3fbbf76a68ada29eab2b1002df5071f55bba88a31d9b9f3c",
+    "signatureSchema": "0e26db0430a7fc48afd13be81c89934dee8c753eeac575b360fd24b434f1d689",
+    "decision": "schéma pédagogique validé",
+    "note": "Conversion des heures, minutes et secondes avec exemple."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Multiplier ou diviser par 10, 100, 1 000",
+    "niveau": "CM,6e",
+    "signatureFiche": "815d858dd79d3ed988fcadd789ba26925818c0de0e8927b7f7e2618234b3fa68",
+    "signatureSchema": "32af7444f367d93cbafa3dbd1eabb82c04b378c0276a90a70c25b9d150361e20",
+    "decision": "schéma pédagogique validé",
+    "note": "Déplacements de rangs, 3,46×10 et division par 100."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Retenir les tables de multiplication",
+    "niveau": "CM,6e",
+    "signatureFiche": "fed3a7dbbc0db8470913019c16f4b97908445129de5f6753dd8e53570041c1af",
+    "signatureSchema": "9d496c23d916b8ebdb5777dbf58e02f2380c18c8c8964b2ba18f1b05839c9122",
+    "decision": "schéma pédagogique validé",
+    "note": "Produit 6×7 retrouvé à partir de 5×7."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Doubles et moitiés",
+    "niveau": "CM,6e",
+    "signatureFiche": "ce81bf6e79d22a012d7086560454057462964280b012b8e2e4dbdf32674f7926",
+    "signatureSchema": "b832bc786212bc655b0d8c6c8512bdd5339d0e2e3c255518d604753b6eacda64",
+    "decision": "schéma pédagogique validé",
+    "note": "Doubles, triples, moitiés et quarts, calculs exacts."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Critères de divisibilité",
+    "niveau": "CM,6e",
+    "signatureFiche": "e35e3279560812f431f982b6e7d5b2f387e881d074cf7c3c7084e9fb1d82bfc0",
+    "signatureSchema": "184f10ce3d9b182d004fa2407deb87443e5bb597aa7cd39656cf9b49aa556cfc",
+    "decision": "schéma pédagogique validé",
+    "note": "Critères de divisibilité par 2, 3, 5, 9 et 10."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Prendre une fraction d’une quantité",
+    "niveau": "CM,6e",
+    "signatureFiche": "4810e43c7e0f728e0be355f9ce2571f183924d0e7c79a15ece348d571138b50e",
+    "signatureSchema": "26c89634760986fcb40c21cbca0d8443b4b1967856402b544f73a4fea204d097",
+    "decision": "schéma pédagogique validé",
+    "note": "Trois quarts de vingt, décomposition en quatre groupes."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Placer une fraction sur une droite",
+    "niveau": "CM,6e",
+    "signatureFiche": "74df01b633c8f6882b938a604dec51d6c36ff0f2aa977cac84993c276fb3a08f",
+    "signatureSchema": "e39403683c8a90a30ea50f3d2d24f2b9802dfd6f8d9bef640008445ab854fe5c",
+    "decision": "schéma pédagogique validé",
+    "note": "Position de 7/4 sur une droite graduée en quarts."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Additionner des nombres décimaux",
+    "niveau": "CM,6e",
+    "signatureFiche": "40e4b8728970c17908248d07d18f6a32a88a9be3b967e013db28be193acb6638",
+    "signatureSchema": "07a8cd16cf29c6eab095b34dd660bb6b132660262f19703003311a28cf7bafef",
+    "decision": "schéma pédagogique validé",
+    "note": "Addition décimale, chiffres et virgules alignés."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Multiplier des nombres décimaux",
+    "niveau": "CM,6e",
+    "signatureFiche": "90ad9bf237fabbbda6b4f1531775c3b156128e645c648c1bcd2a83b2d2722372",
+    "signatureSchema": "381e5b2611411e9ad1f2f87847bcd6dcac1412f6be7fd0bd4451a5512a1f5bba",
+    "decision": "schéma pédagogique validé",
+    "note": "Produit 2,4×1,3, placement de la virgule et estimation."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Division avec un quotient décimal",
+    "niveau": "CM,6e",
+    "signatureFiche": "70a0e99e5ad5199b5019c85d8cb5f3bb5ab884673d0fe0d3f5a04b9a0924c07f",
+    "signatureSchema": "1d207131c7cd2dba0bda99424b53bc805250edda3ab60abbe7a7333d436e53f2",
+    "decision": "schéma pédagogique validé",
+    "note": "Division 7÷4 poursuivie en dixièmes et centièmes, 1,75."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "L’ordre de grandeur",
+    "niveau": "CM,6e",
+    "signatureFiche": "78241e604b09024f2d01084b929947e2abfc42f118ee63f1cac27ad9546b1d6c",
+    "signatureSchema": "58537ced9a8f829582197809d27dbc5bb448e11338d57f67cdd07a089f85f764",
+    "decision": "schéma pédagogique validé",
+    "note": "Arrondis pour estimer 198+304 et contrôle de plausibilité."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Le vocabulaire des opérations",
+    "niveau": "CM,6e",
+    "signatureFiche": "f5c377fbba3c3bee468b5319ca25e5a530da8e9532c794860a688a6efc9b83d7",
+    "signatureSchema": "a4d2382bdf63bc2569e7fc0311a1ba4d7c4a89ad978ba189183ee605d4921c1a",
+    "decision": "schéma pédagogique validé",
+    "note": "Vocabulaire de la somme, différence, produit et quotient."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Reconnaître les quadrilatères",
+    "niveau": "CM,6e",
+    "signatureFiche": "56be33edbdea9cfeb48ec0da4bfe3e9d50f21df1c980225a2c5742fc9075b54f",
+    "signatureSchema": "96eb2d786d80ea1b7fbaf1bd2f46e3dcd3043a52a34e466af3882bf10ddace67",
+    "decision": "schéma pédagogique validé",
+    "note": "Quadrilatères et propriété d’inclusion du carré."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Reconnaître les triangles",
+    "niveau": "CM,6e",
+    "signatureFiche": "fa7cd528d67883387e1ed879a6d5c43e963a42ac2087cb9fac200d076e791283",
+    "signatureSchema": "860bf29663ac1428755e742772f7eb4c0e56bfc851d23c7a797b359370d26c32",
+    "decision": "schéma pédagogique validé",
+    "note": "Triangles équilatéral, isocèle et rectangle, marques cohérentes."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Le cercle : rayon et diamètre",
+    "niveau": "CM,6e",
+    "signatureFiche": "c45d019cacae9a6bb6db7d42840ed56cd01947dfbea106e26584a7f58c76f672",
+    "signatureSchema": "6d8b68594ee1c62db5837c753bf1a91544d6d6241b1d0f4b491669ae5a105bce",
+    "decision": "schéma pédagogique validé",
+    "note": "Cercle avec rayon, diamètre et formules exactes."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Utiliser l’équerre et le rapporteur",
+    "niveau": "CM,6e",
+    "signatureFiche": "b62ccc3299346f02a25edbdc8cdc21ae9ba46f90913f8dd0e04e6dd15fb16ab3",
+    "signatureSchema": "0ffa30794e830185bea81823b0ef1903208b2a67d9872931820d79a5e0ecd046",
+    "decision": "schéma pédagogique validé",
+    "note": "Équerre et vrai principe du rapporteur, lecture de 60°."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Les solides et les patrons",
+    "niveau": "CM,6e",
+    "signatureFiche": "423b8f1fefbde55cd1100df34a81c6f1bcb4f8762a227266189e6d0561d5ddbe",
+    "signatureSchema": "d8770dee526f7016f107e8935e9f3e8f939428788c96fed45c3eacfaa3ecc0a6",
+    "decision": "schéma pédagogique validé",
+    "note": "Patron valide du cube, six faces, douze arêtes, huit sommets."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Lire un tableau et un graphique",
+    "niveau": "CM,6e",
+    "signatureFiche": "a7a35d63694d425e29a8a1594e61974d4fa53e6ff1d90a5a12507a1875fb0d01",
+    "signatureSchema": "2a865e97fa4ccd608a141369b23fb7b37eefc1b2481824cd473d4e60fe6bdc2b",
+    "decision": "schéma pédagogique validé",
+    "note": "Même série de données présentée en tableau et diagramme."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Calculer un pourcentage",
+    "niveau": "CM,6e",
+    "signatureFiche": "e431d59fc904e20e3958cdbd093c57a7ef8b907f9c9095dee7e1c8252f64bec3",
+    "signatureSchema": "404068fd39f3e5bef72480a62054c881df881895f372f83bd14a5e1ac747e318",
+    "decision": "schéma pédagogique validé",
+    "note": "Grille centésimale, 25% et équivalences correctes."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Aire du triangle",
+    "niveau": "CM,6e",
+    "signatureFiche": "2d09e77130c204e92d8943d4464c4f0d13c3d2cf002a2e59da2c7dfd5732bf9a",
+    "signatureSchema": "9ea46d67e6e7fb769a66f427c6b6b3ce6b36f725b4a5ebe6237d0c9a7daac94f",
+    "decision": "schéma pédagogique validé",
+    "note": "Triangle rectangle de base 5 et hauteur 3, aire 7,5 cm²."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Les unités d’aire et de volume",
+    "niveau": "CM,6e",
+    "signatureFiche": "3835018a74d8f97a4b39157206efe8fb72d7cbfc9b7bf7d1d093bbb3afc4f4fc",
+    "signatureSchema": "ae116d9e36c58d977df6bb4d9fc490c674aac66a8907291ee4b90aa0ea903480",
+    "decision": "schéma pédagogique validé",
+    "note": "Conversions d’aires et volumes, 1 dm³ = 1 L."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Programmer un déplacement",
+    "niveau": "CM,6e",
+    "signatureFiche": "813c98e174b593f2e940bf751528a661d37351f6d1c6f80dd09c96e00cad7438",
+    "signatureSchema": "db009376926d66d0509f448c8a1ef869a51ba24606046627daaad3cd15217e19",
+    "decision": "schéma pédagogique validé",
+    "note": "Programme de quatre déplacements et quarts de tour."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "La règle des signes",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "36c1dbd9bcdaa84096e3105a7490999a5e38b21eab1da155f6b12ebc2669adae",
+    "signatureSchema": "92467c37b996f13df126c404ef7b851ab3b422a2da1c4d9abf4a019a44ec5d4b",
+    "decision": "schéma pédagogique validé",
+    "note": "Quatre cas des signes d’un produit."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Additionner et soustraire des relatifs",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "dbb7ffefcf0493975ba972463fd533fb34c04e3d0a5fd8c7af64764f3644640c",
+    "signatureSchema": "d29deb10f24b1650d8e88da3bde044c194b81ea6b1b2d4ad5be96a4c97c6649a",
+    "decision": "schéma pédagogique validé",
+    "note": "Soustraction d’un relatif transformée en addition, droite graduée."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Additionner des fractions",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "db6b92fab85606505ac5c12d4e438da71fd8e4255eaec4ee40f93315a8bd4f8e",
+    "signatureSchema": "d855b9ae8569be4cd9322f1c467c1d8e06301ff05b73fea8c69a094c87b274a4",
+    "decision": "schéma pédagogique validé",
+    "note": "Dénominateur commun, 1/2+1/4=3/4."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Multiplier et diviser des fractions",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "f811b9aba7f24ec671d24691a068b9db584069c7084348d32dd30595df29fd48",
+    "signatureSchema": "03af1c5702439c90235fa588ada25a0a1cb3b1a3b2b3ba0c8151125855325de6",
+    "decision": "schéma pédagogique validé",
+    "note": "Multiplication de fractions et division par inversion."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Simplifier une fraction",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "8d33d0b9c3de048efe1e3e3fa518693d12c904734724e1a8b6522552ebe235e6",
+    "signatureSchema": "97bbb116d1982923a3c410e48e2f595cfe5be2283a3d129612a1fc8154a83edc",
+    "decision": "schéma pédagogique validé",
+    "note": "Barres équivalentes 6/8 et 3/4, simplification par deux."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Les nombres premiers",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "3b0d437ba7a4310d3d725ec611e24b467cfcfae64334f42076e2dadd76abd511",
+    "signatureSchema": "cda6a35168f73671ae08c8f6d7c69009b305cd9e01436abe6d47ef12f26113a0",
+    "decision": "schéma pédagogique validé",
+    "note": "Nombres premiers jusqu’à 40 correctement surlignés."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "PGCD et PPCM",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "04317d108c3abd1cd6e91c420e0c2dffbf449b8fa342e208bb98a0f4fc5ba8e7",
+    "signatureSchema": "e98aa08c3cc690c3065b5b1ef855a81c841ae7cbfe503bd026a3f87d6f41af39",
+    "decision": "schéma pédagogique validé",
+    "note": "PGCD de 12 et 18 =6, PPCM =36."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "La distributivité",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "332220f882bf626357825c84cf2b039405f75acf81a5508c7b4d6845e56c0581",
+    "signatureSchema": "2a4409b4c99771a84937622fdd4c3177fbae8af1b4104ec64231a0b6637e8701",
+    "decision": "schéma pédagogique validé",
+    "note": "Aire additive correspondant à 3(x+5)=3x+15."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Factoriser une expression",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "f2d917978d33dc0d37ae935895282b7e977deef8289c8d4b07fef29664f163f9",
+    "signatureSchema": "a9622d163485b99dbd6b54965b651ed81982a31cf49760269602400e6a22db17",
+    "decision": "schéma pédagogique validé",
+    "note": "Factorisation de 3x+15, mise en évidence du 3."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Réduire une expression",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "340d285a0b3840b7bcc4bc2dfb5993ceb8246a5c9fbbf70f5f97c708e8d84b5e",
+    "signatureSchema": "660364b04550a65d68a09513e4fc6d5496fc534c5a764f14c98bd1131d9bf64e",
+    "decision": "schéma pédagogique validé",
+    "note": "Regroupement des termes de même nature, 8x+6."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Les identités remarquables",
+    "niveau": "3e",
+    "signatureFiche": "10af361c654fdd9d9ef8e63740394193bc75413b7673813adb9ed5d5a54a43ab",
+    "signatureSchema": "c883b206f743a394b1e8f769bfc5c8ae9035d55910e99b92dede34b74d749b57",
+    "decision": "schéma pédagogique validé",
+    "note": "Carré d’une somme décomposé en quatre aires, identités exactes."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "L’équation produit nul",
+    "niveau": "3e",
+    "signatureFiche": "7be00f579c91a2dfe6635ca00369608316da342be3426577fe5c4974a76bf6c2",
+    "signatureSchema": "a63b7f548016f492b14a6b6eecc7658a0fb1415f5d76a5696bd2f3093ff7d659",
+    "decision": "schéma pédagogique validé",
+    "note": "Condition de produit nul et deux solutions exactes."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "La racine carrée",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "5c9f1e3adba023131381be24063e42c91d686d3158f2c78d9698f0db600f7206",
+    "signatureSchema": "404d1690255b760ed8201bba2ec02efe6bdcdba6ecb315ce1cc331133cf8f4c6",
+    "decision": "schéma pédagogique validé",
+    "note": "Carrés de côtés 2, 3, 4, racines associées."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Les puissances de 10",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "e78e1992bbf7b085835d591a487228554bd1bc0c1b67eb2b6dcb34ba3cfa9434",
+    "signatureSchema": "a3501387433326e7d1427a8d949c241f0f1fe1bf36c24f32130e2a6087e2085e",
+    "decision": "schéma pédagogique validé",
+    "note": "Puissances de dix, exposants positifs, zéro et négatifs."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Périmètre du cercle et aire du disque",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "eec33b922bb3342bcb28eb74b18220eb278aea57afa6b8fc1e16120ea50833bd",
+    "signatureSchema": "12ea865e0c1776c71916260949c127858fd66ac98c4b0794c36305e73d082c6a",
+    "decision": "schéma pédagogique validé",
+    "note": "Rayon, diamètre, périmètre du cercle et aire du disque."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Les volumes à connaître",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "2a5c5d9a06040edba1b91052116da849a6db9a36227e2ac2ab6e8a21a6cb6753",
+    "signatureSchema": "64ba0cf5168dcb3ad597519fa2fcc364551d539249dc428420fed1789035595d",
+    "decision": "schéma pédagogique validé",
+    "note": "Solides usuels et formules ; la base désigne son aire."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Somme des angles d’un triangle",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "2d76bc84c9098881c501456b07c3e56b9072a74221bb0994986208d95bbfb26e",
+    "signatureSchema": "73d24aa3525e4e86e5c2538ba28d2120b6c78ecf31b15fa5eef67d6a16fad0b5",
+    "decision": "schéma pédagogique validé",
+    "note": "Somme des angles d’un triangle, exemple 72+63+45=180."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "L’inégalité triangulaire",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "f3657d0558d9a7a72f7477037f6ef83ec812360e0bafac71b5bb1e82f01f2561",
+    "signatureSchema": "a8d2eff5b89465c66124137d8ca6c670d5d692304fce3f50eb5e45c83fd146a8",
+    "decision": "schéma pédagogique validé",
+    "note": "Triangle possible 3-4-5 et inégalité impossible 2+3<6."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Angles et droites parallèles",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "0f3df94802d6ee6c17e93044706725813563be77436805c6869a1d5c44409720",
+    "signatureSchema": "7cfc2157c325bd3b9a978cc25157a0b7377697f303cb95d742e4623d4ab0370a",
+    "decision": "schéma pédagogique validé",
+    "note": "Deux angles alternes-internes de 55° entre parallèles."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Médiatrice, hauteur, médiane, bissectrice",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "3d48d56c8f307443e51a3b6e3cf0852abc639588c4b7148817c7836234be33c0",
+    "signatureSchema": "5d3a01b6f0183869a61e803e819692023d552d1d2594a6bbc968ca496ebad9ef",
+    "decision": "schéma pédagogique validé",
+    "note": "Quatre constructions distinguées : médiatrice, hauteur, médiane, bissectrice."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Cosinus, sinus et tangente",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "509bc1bee249232136a3bcbf4d5d36b5e3d20e2cb7631ff766abfb54ff954d8e",
+    "signatureSchema": "993a3407042f25c6a0fc67b28c0ea2eb22f03628521c0ad4ccaab1a72f93d86e",
+    "decision": "schéma pédagogique validé",
+    "note": "Triangle rectangle 3-4-5 et trois rapports trigonométriques."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Image et antécédent d’une fonction",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "c66eed319b277386f6876558bfe85b8532281ebd70647ee1ee3156690976a883",
+    "signatureSchema": "d8deab1296fda7f163d60c44c509045d4b9aeac89de85742b2bcaa8c786599b6",
+    "decision": "schéma pédagogique validé",
+    "note": "Image et antécédent de f(x)=2x+1, projection sur axes."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Coefficient directeur et ordonnée à l’origine",
+    "niveau": "3e",
+    "signatureFiche": "fa88cc57497afa74f9cdb94740008ed2ca7ed5b66c52c51fb3ba01f048c96f7a",
+    "signatureSchema": "1a4fcc79b203eec59e744a814d5b9b16981082f46a464daa27c33b306ac9d88d",
+    "decision": "schéma pédagogique validé",
+    "note": "Droite affine avec pente +2 et ordonnée à l’origine 1."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Augmenter ou baisser de tant pour cent",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "8d932b9e57d61ecb5c55e878a21b48c31b31ffd14a3ee5cf26dc31a80cd3e750",
+    "signatureSchema": "7d1a6739918ae40020b66981c84137d20fd51c033d108567514dbe4b0f02950f",
+    "decision": "schéma pédagogique validé",
+    "note": "Évolutions de +20% puis −20%, résultat 96 sur 100."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Produit en croix et quatrième proportionnelle",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "8899e2be6ba847ea70afc44c7b09226c848a8aeb86c56627918ef9fb384af756",
+    "signatureSchema": "2d0be2518d2992c481075122795e4116e18b045c01aa98a8e93cfdd679e877ab",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau proportionnel et calcul 5×6÷3=10."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Distance, vitesse, temps",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "c7e1e3b93cbd44b6928a67dbfc0f987aee4891710ab64a554eeb30ffaa0742d2",
+    "signatureSchema": "de4041fc41d29398e64e92aeb1dfeebf14ac9d415202b2459a0cadb9fa9014ed",
+    "decision": "schéma pédagogique validé",
+    "note": "Trois relations distance-vitesse-temps, unités et exemples."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Calculer une probabilité",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "8479e97bf0ee261a1e2888ab3b33fd44e54acda39410028013254244f576f12a",
+    "signatureSchema": "c74e1efb201a48e02e0516ee7b3453640a0c300c2f66aa8a0895507450e374e5",
+    "decision": "schéma pédagogique validé",
+    "note": "Dé équilibré, trois issues paires sur six, probabilité 1/2."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Moyenne pondérée, médiane, étendue",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "cb79887c31a7a29a16937cf9546e568c73bf9eaaf7dc82c668691f1586ecf56e",
+    "signatureSchema": "3f7af32e790e22e1e7e432b2f64a2d931ad8dc9739415335202bbd957ee4df97",
+    "decision": "schéma pédagogique validé",
+    "note": "Médiane, étendue, moyenne simple et pondérée, calculs exacts."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Démontrer en géométrie",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "85a19ec5c310558e83d0b7289b8f3f999527194e439214394aa6c3c575587e04",
+    "signatureSchema": "9e21146d3226972f6d8c88c89f700891b0c2bfd5762425301efbad67485c3559",
+    "decision": "schéma pédagogique validé",
+    "note": "Démonstration en trois étapes, données, propriété, conclusion."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Variables et conditions dans Scratch",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "a201166754a69fefdf2e07cacf30565b477d8efe1efc49369c2c2e7e42f58640",
+    "signatureSchema": "35ad0459fe3fd514d854a55a92e71e8c69dd6c5f6c0d8f18099bb886a834ed50",
+    "decision": "schéma pédagogique validé",
+    "note": "Organigramme variable et condition, branche vraie pour 7."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Se repérer dans le plan",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "f84bdd9199e1a5cc9c0e4c8badd4c220d58c225030ae99a21040767d8b906ef7",
+    "signatureSchema": "eecc85036f6ddc3dc86e1a35259e6459262e07a2a9d6e7d6f0e03ad1337bde7a",
+    "decision": "schéma pédagogique validé",
+    "note": "Coordonnées A(3;−2), déplacements horizontaux et verticaux."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Translation et vecteurs",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "81bca1814672e949c0dd402234c7189309c4704b667ce99036304ffd60ebc361",
+    "signatureSchema": "dccb0adbe05a4a2b688e8c182169fbbf35366e15656eca770d14a7783aa78ba9",
+    "decision": "schéma pédagogique validé",
+    "note": "Translation, figures congruentes et déplacement commun."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Rotation et symétrie centrale",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "a3ae17be917e05111802bcd16be142eaff9672d1957efb26b855d9e143609ff5",
+    "signatureSchema": "28603fdc6f458be6e6c5e648da6c8a816394650c4a41044700f9d703cae861a1",
+    "decision": "schéma pédagogique validé",
+    "note": "Symétrie centrale comme rotation d’un demi-tour."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Homothétie et agrandissement",
+    "niveau": "3e",
+    "signatureFiche": "63082e83affc5a704571e1bb1f099fecb50eceb79c88f997c5653edf06e0219d",
+    "signatureSchema": "b0e2a7f1273f4d3e0566cbed495de0a32bcc7588e1da88cc9f4bbee6c153c8d3",
+    "decision": "schéma pédagogique validé",
+    "note": "Rapport 2, effets sur longueurs, aires et volumes."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Les sections de solides",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "7dd1b4fa5507c8581f4b32886a4193d60b6b41ada9cca641b74f121fda3f9383",
+    "signatureSchema": "7ad56960bb6bd91304d67e1ae98e6ae6f4fa55b57839e59f8aff5a88e95c8fcc",
+    "decision": "schéma pédagogique validé",
+    "note": "Sections parallèles à la base : rectangle et disque."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Résoudre une équation pas à pas",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "4c332dc2617c53bf4b8f5d50979d897318a2e06ef1cf864f59b3c1809b1f0cb1",
+    "signatureSchema": "71d8f6ba1bc474858600189a6a33cf4b733067b9554f4c2a34c1a3e3c7484742",
+    "decision": "schéma pédagogique validé",
+    "note": "Balance, résolution par opérations identiques des deux côtés."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Convertir des longueurs",
+    "niveau": "CM,6e",
+    "signatureFiche": "978a0307ba7e5c9e4991f4f0e9f08dc7f8d71a48d611e816e5d1db6413e1c071",
+    "signatureSchema": "0a63ea52083b5ed8a5b8811e03aadd73fbc2a13623209df7721611153a2c980d",
+    "decision": "schéma pédagogique validé",
+    "note": "Échelle km à mm, changement d’unité par facteur dix."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Tracer une perpendiculaire ou une parallèle",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "62924682c05c761c370853749da3abbc3da772da34345d412a2019a63433bea0",
+    "signatureSchema": "7242236ea2b1b7b3875b99c7219b20945df02c4e6d503b67d4ffd503a6db9148",
+    "decision": "schéma pédagogique validé",
+    "note": "Parallèles et perpendiculaires, indication de l’usage de l’équerre."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Ne plus confondre aire et périmètre",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "707ba420be966e203ea32317e1bc75eede8b733732cea0e011f1beb4d3b1ab35",
+    "signatureSchema": "06d3f9476eddfc97b0996b93eeb9476d57760a6ec07c34698edb5f904213a3a8",
+    "decision": "schéma pédagogique validé",
+    "note": "Différence périmètre/aire illustrée par clôture et surface."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Ne plus confondre chiffre et nombre",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "758f177ddc5c88ac0bb80ffcd005608d84de4b9467c0fa9d2e0152f713ed5bff",
+    "signatureSchema": "8754426db33d94b90e56ef1ee196f1f7d09f894373a23843483cffa0aa618f3c",
+    "decision": "schéma pédagogique validé",
+    "note": "Dix chiffres et nombres formés avec ces signes."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Ne plus confondre numérateur et dénominateur",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "75c4b414c502d474c8362e549bcf232e87608d430c2c5fd531d19376535c9387",
+    "signatureSchema": "4dc5b5b673ae07bcddf2ed2e051ed89dd8a4b060fc574514328054b98285f5b3",
+    "decision": "schéma pédagogique validé",
+    "note": "Numérateur et dénominateur distingués dans 3/8."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Ne plus confondre rayon et diamètre",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "aa1097fa6cbbeb5c9311d10c40a123d60a86e7e61e03cea1eaeb797fe6b76e6d",
+    "signatureSchema": "1bb9b310ef9badb7f4ef58d6e0c732e85ae4898a5482c619ec36dc849de9db50",
+    "decision": "schéma pédagogique validé",
+    "note": "Rayon 4 cm, diamètre 8 cm passant par le centre."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Ne plus confondre double et carré",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "834741c8cc7601f1dd3c2294cd11c99764185e9a61fd24f5290cc1455f4262d3",
+    "signatureSchema": "348f1ce4be9500c349cfd0ea74a93571d2a4d3fbc28a34c06a8433df43801af1",
+    "decision": "schéma pédagogique validé",
+    "note": "Double 2x et carré x², comparaison pour x=5."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Ne plus confondre parallèle et perpendiculaire",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "e9686747c3e64c30c509006ef7e2a807f5c17a1a214a4cb132b734fc8b18a948",
+    "signatureSchema": "b6d1497529bd048bd760e892d093a3e285d03e5f44bf3ef80159bdd0963fc261",
+    "decision": "schéma pédagogique validé",
+    "note": "Parallèles versus perpendiculaires, deux exemples distincts."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Problèmes de 6e et 5e",
+    "niveau": "6e,5e",
+    "signatureFiche": "f9f28a78363b1246d6b84f00c565987b92cdefd3118b65dd6f569bcdcf19dc2c",
+    "signatureSchema": "d7a46a3b7901b262d514fe37adc70b99f5327f6a89ed3a31cb9aa95de1044a9c",
+    "decision": "schéma pédagogique validé",
+    "note": "Problème de prix proportionnels, 7 cahiers pour 21 €."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Problèmes de 4e et 3e",
+    "niveau": "4e,3e",
+    "signatureFiche": "7665d727a52bfa643d218fb38252c49668285b60222fff2531af0b7950584c34",
+    "signatureSchema": "a07f86e28830c4d5b42c09f6834823d0d95844990af4a02cff63941e51aca4c6",
+    "decision": "schéma pédagogique validé",
+    "note": "Mise en équation 3x+6=30, x=8 et vérification."
   }
 ]
