@@ -8845,5 +8845,185 @@
     "signatureSchema": "c7d3a22c5d03d17e888a0aa43d1f39a37d06f320be377e6ed8bdefbc58b89d0b",
     "decision": "schéma pédagogique validé",
     "note": "Schéma explicatif original du phénomène ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Les araignées",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "28b9aae1ddf343687823bd654944e4daa602dfd969f559b0de8c377c7efac4f5",
+    "signatureSchema": "4291f805357a303dd4dd3add546717b410daec6270538bd818f07be22cad46c6",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma explicatif original du phénomène ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Pourquoi les chats ronronnent",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "d5d7157065d57a2aaa697a92c5efad15192aaa9193dbeb07c1d9c45fc37ed091",
+    "signatureSchema": "73e07f5b507e536d0d30d1bae36a2174f0cf51734ae4395f69d31c3a70af8bea",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma explicatif original du phénomène ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Pourquoi le chien halète",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "50e2b04b3d7ecdbd993e2a72fe00973f27b3a180292c57bb31b1bf3dc9b41642",
+    "signatureSchema": "84177d0c7316899bb6095c494a055f9881d0ba8d42753b8598979f7d384aaa65",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma explicatif original du phénomène ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "L’hibernation",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "227a4b45a00054d6eb4c9a2a0716f7e746d4bbf4c8465577e740d82cffe933e5",
+    "signatureSchema": "25fae86d8819039dc36d0f7a58f78a60408362fc57bade00b16277f75846705b",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma explicatif original du phénomène ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "La migration des oiseaux",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "616a3313f4c90566f5805d9d84bc4dbb1e9db0c3e9266c68dec9c87fcf3972e4",
+    "signatureSchema": "34d02560fb96dcf70096bfbe0d323329d96ff98362109ab652eb8d20830eb3db",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma explicatif original du phénomène ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Comment les oiseaux volent",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "add5e0bcc44b80e7c3eec9d4b7945f800bee6c7f47dd0b1c3eb74b67e9cbccd1",
+    "signatureSchema": "b65f5805b05eb7820ca20095cf0e9468595abce41c8120cfd5ebc493cbb3a1dd",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma explicatif original du phénomène ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Le caméléon",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "c9cd0b944c1d6bebc28aeffbd8a9c5c2af84645f9b1bcdcfaabd214c8dc3ff0b",
+    "signatureSchema": "3ace7478049845c79c02dcf77bd2ef20da2295dba8613e3c76c5c3447debd73b",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma explicatif original du phénomène ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Les chauves-souris",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "6ff01343eecdc26055cd06180cdc26bb2fbfa5e4b37055a0e4802925d1832252",
+    "signatureSchema": "f7d79725434c53eb488fbf733d003b2c55c17ffe2092dbdb24e09cc070df2341",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma explicatif original du phénomène ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "La pieuvre",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "aaf1dacfde2b429dba84ac59e338858c72d36b8c184bc059d53b0bc9cbff98e9",
+    "signatureSchema": "0fea0d5a0a8250cbac9e9b1434c3cb97de3d9cf6617366445b3c1c2842a2453a",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma explicatif original du phénomène ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Le moustique",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "815612621fdb26cb58015b9658ba12e5ff7ac3dc59d4ba2ca9bf0f002606b8bd",
+    "signatureSchema": "2ce5b856d0f53fd0f880d634fccda9957987c1fe60e9cbd108243e0dff9c9317",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma explicatif original du phénomène ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Les fourmis",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "29ffe06d926e0acdab2671b16815ba214761dbb7550288f90c4976e4306ec0b8",
+    "signatureSchema": "da5ae01b262ede9170e86c9744365714c69b58b43ac7697d83945755bd04cced",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma explicatif original du phénomène ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Les espèces menacées",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "09653b1b3ed5413f997125364fd85ada7fad246c01b37b30c2ec1332b7ddfa87",
+    "signatureSchema": "ec5e2f641af4b0e012b95d747d50d2924a8a9abfda7e6fe96bbaadd9aef7a8cc",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma explicatif original du phénomène ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Pourquoi les flamants sont roses",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "0b632dafe639a01eaac6ad2367428cced9149e6af6efceb9219582b1ccb971fb",
+    "signatureSchema": "cd2b2368e5a19b259780e5b8ed4800471729e7c9d4ebff91e5d164cc114e9938",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma explicatif original du phénomène ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Crocodile et alligator",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "0cb9bec819061d5e19b9d157b318a9cd84048649d29d7d06491caf9b37bd2fac",
+    "signatureSchema": "160ef1fe46f9e9e6b66df8164de41a79a4c92b616152cb3bcce2313d9fc59903",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma explicatif original du phénomène ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Pingouin et manchot",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "f5c93fc7825535512237f2400cfbebf9f7e06577bb533a5e4c5283a212e8d5c8",
+    "signatureSchema": "55b7a46ca27a147fd438f7fbaf588dcab453d3bdf8cdb30ae2537f4aca7e6c2c",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma explicatif original du phénomène ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Pourquoi le chien remue la queue",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "4a1f7efeb5e69829dd721b6d82b5f9ab0a8df294f4844276c695e88bb1c894d6",
+    "signatureSchema": "0adfe0acecd0cd4fd759e3eeafdb3c5a34201360cd4812d07fc5c65dd5253645",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma explicatif original du phénomène ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Les petits des animaux",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "267b1adb241d4dba6ee664425938a150b607fc9919745b893019a171647a056c",
+    "signatureSchema": "f3bb1bf81de7538c0d8b16c4c141da31a500ff58042616afd6ac27fdb4552c3e",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma explicatif original du phénomène ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Les cris des animaux",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "02d8dd47c2ecd561e5cb8b18668e686e4cd66e6ee0bcda322b9c9f5653c76d42",
+    "signatureSchema": "3a77b53d45cfff1ae431a4d08149906c4db138eb2f53e91e8860c2e1e912f114",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma explicatif original du phénomène ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Les rayures du zèbre",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "b2b7bca019af5d47d810b6757dfaebef59af05b5ee5450ea01332a2797312b4f",
+    "signatureSchema": "c9767bab5cf706ed5d73ff1dc375852407e870a9bec80536204a59ffa439b639",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma explicatif original du phénomène ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Pourquoi les oiseaux chantent",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "9e7d39f493c51a6985899f7506284346d1f8f66307141bf8b88d548992ce3c39",
+    "signatureSchema": "c7537c2e314b95e22bff63b348556f59cc8d22ec61b1de56a13f5ba523041192",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma explicatif original du phénomène ; rendu 480 × 300 vérifié."
   }
 ]
