@@ -5,7 +5,7 @@ function catalog(root){
  const source=fs.readFileSync(path.join(root,'stitch-knowledge.js'),'utf8');
  const start=source.indexOf('const liloJeux=(()=>{'),end=source.indexOf('\n})();',start);
  assert(start>=0&&end>start,'liloJeux introuvable');
- const block=source.slice(start,end+6),anchor='\n return {son:SON,lecon:';
+ const block=source.slice(start,end+6),anchor='\n return {son:SON,';
  assert(block.includes(anchor),'Catalogue des jeux modifié : adapter l’extracteur');
  const env={};
  vm.runInNewContext(block.replace(anchor,'\n globalThis.catalogue={jeux:JEUX,intros:INTRO_LANG,propre};'+anchor),env,{timeout:5000});
