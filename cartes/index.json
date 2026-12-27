@@ -11740,6 +11740,50 @@
       "licence": "CC BY 4.0",
       "auteur": "Hadi Abyar",
       "credit": "Sujet : Zinédine Zidane — Hadi Abyar — CC BY 4.0 — https://creativecommons.org/licenses/by/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Zinedine_Zidane_by_Tasnim_03.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "emile-zola.webp",
+      "titre": "Émile Zola",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Emile_Zola_by_Nadar.jpg",
+      "licence": "Public domain",
+      "auteur": "Nadar",
+      "credit": "Sujet : Émile Zola — Portrait photographique antérieur à 1895. — Nadar — Domaine public — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Portrait_of_Emile_Zola_by_Nadar.jpg — Image redimensionnée sans recadrage",
+      "sha256": "8d842525bb2392734e9fff3cb7faad2c841347f615e690c9ae766e4de09d9000",
+      "pack": "lot-30-docs-001.json"
+    },
+    {
+      "fichier": "jean-jacques-rousseau.webp",
+      "titre": "Jean-Jacques Rousseau",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Maurice_Quentin_de_La_Tour_-_Portrait_of_Jean-Jacques_Rousseau_-_adjusted.jpg",
+      "licence": "Public domain",
+      "auteur": "Maurice Quentin de La Tour",
+      "credit": "Sujet : Jean-Jacques Rousseau — Portrait peint, 1753. — Maurice Quentin de La Tour — Domaine public — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Maurice_Quentin_de_La_Tour_-_Portrait_of_Jean-Jacques_Rousseau_-_adjusted.jpg — Image redimensionnée sans recadrage",
+      "sha256": "97c28c22ca6810f0cfb4f4d623df1d8b8f8e4fc37ba70f1908c3a039e8b1ef10",
+      "pack": "lot-30-docs-001.json"
+    },
+    {
+      "fichier": "guy-de-maupassant.webp",
+      "titre": "Guy de Maupassant",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Maupassant_par_Nadar.jpg",
+      "licence": "Public domain",
+      "auteur": "Nadar",
+      "credit": "Sujet : Guy de Maupassant — Portrait photographique vers 1888, fonds Gallica. — Nadar — Domaine public — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Maupassant_par_Nadar.jpg — Image redimensionnée sans recadrage",
+      "sha256": "e84d447c544ce44bebddef2171734ead0b3f3ba719847a59a96de6ec7d3f5b44",
+      "pack": "lot-30-docs-001.json"
+    },
+    {
+      "fichier": "joconde.webp",
+      "titre": "La Joconde",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_-_Mona_Lisa_(Louvre).jpg",
+      "licence": "Public domain",
+      "auteur": "Léonard de Vinci",
+      "credit": "Sujet : La Joconde — Reproduction fidèle du tableau du Louvre, début du XVIe siècle. — Léonard de Vinci — Domaine public — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_-_Mona_Lisa_(Louvre).jpg — Image redimensionnée sans recadrage",
+      "sha256": "baf140baf10dd06b5400c10989a90f4c52d4b79f183ed3ad60a19b0dad18a010",
+      "pack": "lot-30-docs-001.json"
     }
   ],
   "comparaisons": [
