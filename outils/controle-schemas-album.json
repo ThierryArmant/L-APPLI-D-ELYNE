@@ -3508,5 +3508,1040 @@
     "signatureSchema": "d325bd53dfeb9f4f29a7c5f9adbc217a169ad1232a875a442aecf57ff502a159",
     "decision": "schéma pédagogique validé",
     "note": "Trois formes distinctes : delta, estuaire et confluent."
+  },
+  {
+    "theme": "Arts et EPS",
+    "titre": "Arts et mouvement",
+    "niveau": "CM",
+    "signatureFiche": "a040971ed0ae7d988a3eea35ab2643d428467c8d2116091993b9e8d9ad4e79f7",
+    "signatureSchema": "ccb0e0456ff6cfccd9d4d3a398f3cf2a12a99adbe722f439974050ce5af875eb",
+    "decision": "schéma pédagogique validé",
+    "note": "Séquence de quatre gestes symboliques, unisson et canon avec décalage d’un temps."
+  },
+  {
+    "theme": "Arts plastiques",
+    "titre": "Arts visuels",
+    "niveau": "CM",
+    "signatureFiche": "07e0b24f0960c6e6f270f8f2b60986c7b3641f571aba8c2ec3f82dc79e6432b4",
+    "signatureSchema": "ec228ce88734d9ddfbe3ac23e91459ea238329e2ca170628b324e0294e8faa38",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemple géométrique de trois plans ; aucune œuvre réelle inventée."
+  },
+  {
+    "theme": "Musique",
+    "titre": "Musique",
+    "niveau": "CM",
+    "signatureFiche": "926010942479962d052d8800bbab2968c0ab7264cd6a93402a036e8ce778e96e",
+    "signatureSchema": "a973304679f123bc993eabc35c2d75f5d01a1a067852a905d2466b41fedd3057",
+    "decision": "schéma pédagogique validé",
+    "note": "Battements réguliers, deux tempos et deux intensités distinctes."
+  },
+  {
+    "theme": "EPS",
+    "titre": "EPS et coopération",
+    "niveau": "CM",
+    "signatureFiche": "6a2691bacaa2a9f5b28005e967b75ef17b4f49c292419b290120fad4a4330623",
+    "signatureSchema": "288c9e52d32c7ac201eb899aedf40f15be2df1dd481d61f5f2f11f07fa70c2d1",
+    "decision": "schéma pédagogique validé",
+    "note": "Relais : rôles donneur/receveur, zone de transmission schématique."
+  },
+  {
+    "theme": "Arts plastiques",
+    "titre": "Couleurs et composition",
+    "niveau": "6e",
+    "signatureFiche": "233e486ef3b2fa00e66f6f24c7c9297c94dca91e7b455f0c9008c4dea2208e42",
+    "signatureSchema": "17b072384291df1ca0211495c212483a6e0fc4c5388d2cc4ba87b48fdc679aaf",
+    "decision": "schéma pédagogique validé",
+    "note": "Même forme sur deux fonds de contrastes différents."
+  },
+  {
+    "theme": "Arts plastiques",
+    "titre": "Point de vue et profondeur",
+    "niveau": "5e",
+    "signatureFiche": "7c20dfec296703ce97a44fe72b8209e35efcb0d5b8f373b8d6a684aa75be7bd9",
+    "signatureSchema": "21630499d06196e0047fe2ea2dc6bd20bf52c7f7b76094e3002b67e5bd0d2e82",
+    "decision": "schéma pédagogique validé",
+    "note": "Deux plans de profondeur et masquage, composition fictive."
+  },
+  {
+    "theme": "Arts plastiques",
+    "titre": "Image, cadrage et intention",
+    "niveau": "4e",
+    "signatureFiche": "82d7ed303f85343d13b435ed792104894ee04a386886066ccf9e67aff9673d9b",
+    "signatureSchema": "33ca5258b09c7a9278ca62721e95ee5b4a29e486d98e5a6cbd2969f8bf5b5af5",
+    "decision": "schéma pédagogique validé",
+    "note": "Cadrage : grossissement de la même zone dans une scène géométrique."
+  },
+  {
+    "theme": "Arts plastiques",
+    "titre": "Œuvre et engagement",
+    "niveau": "3e",
+    "signatureFiche": "aedf059a40c0d8fc747bc5d0d86de4fe7614efaf79b7bb9c401ff9a948f6c4f7",
+    "signatureSchema": "e94dbeefda956e611688dac75ca135125933d302ad855fdd2ed5e300fca05776",
+    "decision": "schéma pédagogique validé",
+    "note": "Affiche fictive de préservation de l’eau, texte, symbole et composition."
+  },
+  {
+    "theme": "Musique",
+    "titre": "Pulsation, tempo et timbre",
+    "niveau": "6e",
+    "signatureFiche": "a3d38bfd04a0c2a43cfcf367c5ac6eeb0498a1029e9ad71d2400924b57bd18a5",
+    "signatureSchema": "a9969fdcc20cfb30b19f64b1eb837ae2bbd96e7ffdaef64b015903ce739f7876",
+    "decision": "schéma pédagogique validé",
+    "note": "Battements réguliers à deux vitesses, deux formes d’onde illustrant le timbre."
+  },
+  {
+    "theme": "Musique",
+    "titre": "Rythme et organisation",
+    "niveau": "5e",
+    "signatureFiche": "56bc94ec0284db5134104eb4ab854100a4f524c6747d40337bf07b20f983da88",
+    "signatureSchema": "d74369105dc18a515a15f290046790dbb2da2266105a372020c232413ffc3a64",
+    "decision": "schéma pédagogique validé",
+    "note": "Motif graphique fictif de quatre temps répété ; aucune mélodie."
+  },
+  {
+    "theme": "Musique",
+    "titre": "Forme, voix et écoute",
+    "niveau": "4e",
+    "signatureFiche": "fddb5d9029e9715233c89000046a6e2764a82f5061f1d45955a2a9e84fba3e0b",
+    "signatureSchema": "b5b78db11d167afaab03eaced7c460e1bed127e1959accf10c6ffbd05a490474",
+    "decision": "schéma pédagogique validé",
+    "note": "Structure couplet–refrain, retour d’une partie identique."
+  },
+  {
+    "theme": "Musique",
+    "titre": "Œuvres et cultures",
+    "niveau": "3e",
+    "signatureFiche": "12d519310df15bc1c6f7deac72aab77bc22ba2097010539df2141d0e6d63d375",
+    "signatureSchema": "02bdf98bd9972c974eee23cfd4959381dc395ac373b67ad95118adcbbceb4b5a",
+    "decision": "schéma pédagogique validé",
+    "note": "Contexte historique, lieu, usage et message d’une œuvre."
+  },
+  {
+    "theme": "EPS",
+    "titre": "S’échauffer et coopérer",
+    "niveau": "6e",
+    "signatureFiche": "2ddf459c1ffba843215573805b5866efaa34cddbe292a8a2c2a91f90ebc60b74",
+    "signatureSchema": "d62d002f7d4a16c8bf0590f6e65f064753e3df9d1472e73b90a13c215b39756c",
+    "decision": "schéma pédagogique validé",
+    "note": "Échauffement général, spécifique et coopération avec consignes."
+  },
+  {
+    "theme": "EPS",
+    "titre": "Gérer son effort",
+    "niveau": "5e",
+    "signatureFiche": "bece3d6768730598cde0ff765da8dfea264b969acd896b273817c4a56d7a9aa1",
+    "signatureSchema": "91e5935c7e742c9f6697d819f9ea606cec5533f0d82468a0f81296581f7c0f84",
+    "decision": "schéma pédagogique validé",
+    "note": "Comparaison fictive d’allures, sans intensité d’effort prescrite."
+  },
+  {
+    "theme": "EPS",
+    "titre": "Stratégie et observation",
+    "niveau": "4e",
+    "signatureFiche": "1608cdf2b5b26d600ed863889a1ebc94699889ba0d084a6d9317ebbdfcff0549",
+    "signatureSchema": "3c8b8109d0b20e29c0a4c3a1fa11881d34b0b4a2aef3bc61ae00b6e604fad258",
+    "decision": "schéma pédagogique validé",
+    "note": "Terrain schématique de démarquage, espace libre et trajectoire de passe."
+  },
+  {
+    "theme": "EPS",
+    "titre": "Projet de performance et sécurité",
+    "niveau": "3e",
+    "signatureFiche": "6ce65c4d15cb2084257cc1ef0083df0bd2b44165ec69eca01a294161b61c89fd",
+    "signatureSchema": "6b92d4b393336427c370b156166fedc9afa2ba13614838c50b74501d79c0d942",
+    "decision": "schéma pédagogique validé",
+    "note": "Objectif, essai, bilan, ajustement ; sécurité prioritaire."
+  },
+  {
+    "theme": "Arts plastiques",
+    "titre": "Couleurs et contrastes",
+    "niveau": "CM,6e",
+    "signatureFiche": "97003179f373c7cf3fea867503196c4526021efb7c23f0f245efa59191bd829d",
+    "signatureSchema": "4f8dc4dc52bdd5cec1035225f5bbf9371cd9ee7d96c58c0ad96a9c910fd3b00f",
+    "decision": "schéma pédagogique validé",
+    "note": "Contrastes comparés sur forme identique."
+  },
+  {
+    "theme": "Musique",
+    "titre": "Pulsation tempo rythme",
+    "niveau": "CM,6e",
+    "signatureFiche": "b37b1bceebb9b7aeee2a1712d29c1a57395b4c4696d5406554cf187033f69597",
+    "signatureSchema": "fa9bc58538e9212e5074509aeed4db3fbf40811186851dc9c2e3af117a11c1bc",
+    "decision": "schéma pédagogique validé",
+    "note": "Battements réguliers, tempo et blocs de durées variées."
+  },
+  {
+    "theme": "EPS",
+    "titre": "Échauffement",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "b79892c212649f0bb57d0180234ca2aae04373d81a4c0937399181412ec056b3",
+    "signatureSchema": "2739116c201a3f13d78e4dda95a923a4fc09a7ab310db4642db86d50c75f1cbb",
+    "decision": "schéma pédagogique validé",
+    "note": "Progressivité de l’échauffement, avertissement en cas de malaise."
+  },
+  {
+    "theme": "Histoire des arts",
+    "titre": "Lire une œuvre",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "7768283992fe3422f5d210142e41e1549af879128e895f9a351e9296ae191a11",
+    "signatureSchema": "1f787f54443b132cbedda659b1dd3608b92d24e288535034ee96bdc26b3b863e",
+    "decision": "schéma pédagogique validé",
+    "note": "Nature, matériaux, composition et contexte : observer puis interpréter."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Pourquoi le ciel est bleu",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "8fb578133b020f0e7dfb74bb535cd4cb693b03769465348abada79fce1607a36",
+    "signatureSchema": "29c8d7fbd152dadff00d7cb0121a663cda1f9fb73b69638920cdb4fead94d5e8",
+    "decision": "schéma pédagogique validé",
+    "note": "Diffusion de la lumière bleue dans l’atmosphère ; modèle visuel."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Pourquoi le ciel est rouge au coucher du soleil",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "d1399f13efbeb5a1d03ad139f9abae35dc903dc006d34d0516165c6c9254aba9",
+    "signatureSchema": "4584e6c6000cb20e85f40ec0343d3b3e511af343151fdafc6492259d4bba089d",
+    "decision": "schéma pédagogique validé",
+    "note": "Trajet plus long au coucher du Soleil, diffusion du bleu et rouge."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "La pluie",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "9c54fa6300bf5fdcf5afe9909042c15409d856d7fa2c24509f4daae02ed5b676",
+    "signatureSchema": "baf87c86e530149dba05145018100dff73195418896e464b016b5b5e184fa75e",
+    "decision": "schéma pédagogique validé",
+    "note": "Cycle de l’eau validé en Sciences : condensation, précipitation, évaporation, ruissellement."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "La neige",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "fe74ac4862e11e4485ef6e862d82773b0c02b51dd5aff8db63daa05bc601f184",
+    "signatureSchema": "f08eac29199abf0abac5cff7401e48a935a56c1ceff8cdcc7752785144c30f06",
+    "decision": "schéma pédagogique validé",
+    "note": "Cristaux de glace puis flocons, formation en nuage froid."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "La grêle",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "bd9dd4341740a681199ddf594ee575ef913ba0aa5863cfcbf8ba4f759cecae6f",
+    "signatureSchema": "d47c4c10c5659faced377a40446e8ce38dc05eb6f4733157d47f11e074ebe876",
+    "decision": "schéma pédagogique validé",
+    "note": "Formation des grêlons dans les courants ascendants d’orage."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "L’orage, l’éclair et le tonnerre",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "4fe082f798ca1add1251ed800a2d1dfe4d28807484c9553a4b9cf2f0caf5dd8d",
+    "signatureSchema": "3b83aa4378b3639b558046fb7a7a07020fe72b9cf61cf576b7928fcf88de5f00",
+    "decision": "schéma pédagogique validé",
+    "note": "Éclair lumineux et onde sonore du tonnerre distincts."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Le vent",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "ae633edb4007a7f8e24bb2b1119c293838561fb1085541d99160fdd3dcb49891",
+    "signatureSchema": "3b683519aff03c931cc5c8d8382c88280c6b2ad63876e07ffddf4a5893a69c37",
+    "decision": "schéma pédagogique validé",
+    "note": "Gradient de pression et déplacement de l’air, modèle simplifié."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Le brouillard",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "bdffc126bb58b6004e824e7cd33350a8710e5ce8e42c598ee80e4677cb45dba7",
+    "signatureSchema": "d1bff448e0a6a5f2cdeedf2b15b107635dc8b641dafae4e890627aa9c927f935",
+    "decision": "schéma pédagogique validé",
+    "note": "Gouttelettes près du sol par refroidissement d’air humide."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Les saisons",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "1d1d1d2f940799f623e2e143866b1f8bf550a4842e6079082ba4fd3051b20c2d",
+    "signatureSchema": "5deb4c2cc8bac47883714bac911f9435eb059635ab101f4660087b54847e1805",
+    "decision": "schéma pédagogique validé",
+    "note": "Axe du pôle Nord de même inclinaison durant l’orbite, saisons hémisphère Nord."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Pourquoi la mer est salée",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "0778db6e43ce199fcf749aba6b5af4eac85b41f1858fed7b11a1c98a1eb3b0de",
+    "signatureSchema": "ee7fa934b52c3ae2822c21826f754aecf460cf6477baf11433fc03cfe872da9f",
+    "decision": "schéma pédagogique validé",
+    "note": "Altération des roches, sels dissous, rivières, océan et évaporation."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Pourquoi la mer est bleue",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "ed3b456c9e88b70dc7314a4f1229748025adfe2a147e709eeb048a54b5ea87d4",
+    "signatureSchema": "11926f5edc6d7e1460a98f86c2115bd445b9dd2560cf0e78c6a382b2feca91c9",
+    "decision": "schéma pédagogique validé",
+    "note": "Absorption sélective et retour de la lumière bleue."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Le réchauffement climatique",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "7c47ed63a98459a12e14220be016b1880fe71805f8b0a96c9ce916a99a38dbaf",
+    "signatureSchema": "585af661663cf50db97e3c3cd04dda1ad40936d9ecf6ea46bd938b3fc2f309ca",
+    "decision": "schéma pédagogique validé",
+    "note": "Effet de serre, rayonnement infrarouge et concentration de gaz."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Pourquoi la Lune brille",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "a7e3411c6533f78ffe6347f6a415ca4577bef9ec58d237557c1cbaad00cded9a",
+    "signatureSchema": "5c8a503a6c2d8550b61a84282aad5ffb680343a2dc94d6a6da160f9110c33955",
+    "decision": "schéma pédagogique validé",
+    "note": "Lumière du Soleil réfléchie par la Lune ; tailles et distances non à l’échelle."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Le Big Bang",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "d2d642633f6b2ec8422903bd60c9300bcab2305449b7e19f9d1e32e55c594331",
+    "signatureSchema": "3a9229c98bb619ce3dfccdc590ab6b59338b8993a55b81e9e410368feaeb94bc",
+    "decision": "schéma pédagogique validé",
+    "note": "Expansion des distances entre points, pas explosion dans un espace vide."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "La gravité",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "b41f2e33c9209bd8e99d355e901ec6e78c38258f5f5893235cd81463f0a694ae",
+    "signatureSchema": "b11cd9f74bde0b53804cf3ccc20bb0e3f98c3cf32cabb0de02122edabffa7703",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma validé en Physique-chimie : masse égale, poids différent Terre/Lune."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "L’intérieur de la Terre",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "7d5a8ff9e8d838212e72f08f76d13f787b2787ea7f416c2ec981084e53ceaecc",
+    "signatureSchema": "ac0d4947b744cc6e986498b74ca6c3a4b2284eb814379333da537b7cf0699cf9",
+    "decision": "schéma pédagogique validé",
+    "note": "Crôute, manteau, noyaux externe/interne, coupe schématique."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Les volcans",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "8042926c9995be032299a9a9d67412f55ddd039e2a8960ac933f91083e150246",
+    "signatureSchema": "0584a9902faf7d33d09dc3a7d57d04d399057d387019c5a8f0b6e03afa487ba7",
+    "decision": "schéma pédagogique validé",
+    "note": "Magma, cheminée, cratère, lave, gaz et cendres : coupe du volcan."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Les séismes",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "13bf937738b4ac223658d3c3250ce867f7976a65b650c95860cd68c11be3400e",
+    "signatureSchema": "899abb78a87c3b001305be8733fadf3ebf609672132cf599fd73f741bfa5ed00",
+    "decision": "schéma pédagogique validé",
+    "note": "Faille, foyer et ondes sismiques, schéma de principe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Banquise et glacier",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "dbc337187a464fc883837a5100e8f9456a815da91595f8b0d12df16cbb03107f",
+    "signatureSchema": "e0366e0391a683ad4a144a290af89d328d17eb8b844a467f74e4dc383e6d7b49",
+    "decision": "schéma pédagogique validé",
+    "note": "Banquise flottante et glacier continental, formation distincte."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Pourquoi la glace flotte",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "f0fc682699d0fec78922bf28889340fe9102c3aa94d43d802b329cda59f7080c",
+    "signatureSchema": "106e92871d31bc5dbc97014ab41711a36507119cffa6a219cffe5357f73ce7e8",
+    "decision": "schéma pédagogique validé",
+    "note": "Glace flottant, densité inférieure à l’eau liquide."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Le pétrole",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "0309760590b5e93208409ef691bd35872278ce4809c680a21222dbb203f3ffba",
+    "signatureSchema": "1bfdb715590d62a03988c231a6edd42759cad6013f1d42f41afc471be3fb03e6",
+    "decision": "schéma pédagogique validé",
+    "note": "Formation du pétrole, enfouissement, temps, transformation et extraction."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Le cœur",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "116fad027da0dd0cb56a8ef508ecc8b062a0dd805bc4ad737c974584e03d6b98",
+    "signatureSchema": "5e6da1f5a0008ce39104c3b0c6a88bda2fbbdfdb4064622c77b68dcf3c503c67",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma validé de double circulation sanguine, poumons/cœur/organes."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Le sang",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "f7604f3c42b7f57c8f7b8c8f17852a7d05d03aa34c1266b99ed80208e756e3b5",
+    "signatureSchema": "d28eea4321a64edddcd7f1072f4c894d8e404c8bd3f50ea7853c653f833a5a19",
+    "decision": "schéma pédagogique validé",
+    "note": "Plasma, globules rouges, blancs et plaquettes identifiés, tailles indicatives."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Le cerveau",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "26baf5585ad0aa88857ac5471ee00bad677deb8efcd4c84027440be7ce3a7d4a",
+    "signatureSchema": "1ca759114c740fb53ab529d095ec0dc16d03da57fb24aab77d53746fec30f65d",
+    "decision": "schéma pédagogique validé",
+    "note": "Circuit fonctionnel cerveau : recevoir, traiter, commander."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Pourquoi on dort",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "0c951c3e6e15bc57148f7bdc2d4e09cb11ce2eb0343723c54aba80f5a983ca07",
+    "signatureSchema": "db0e903d51f2a34907006c4d5720c57221c8a5115e23df4febf76f9b12b3a97a",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma SVT validé du rôle du sommeil : mémoire, récupération, croissance."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Les os",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "4bbcd6269cffc0e8aab26fa3fbffad60b32037944fc420e682e4ee9bc5b214a5",
+    "signatureSchema": "1137e4d016d3fa147f38097d2f61a88dbd6b718863eb610a6c51ef35a8ba95a0",
+    "decision": "schéma pédagogique validé",
+    "note": "Squelette schématique, crâne, avant-bras et fémur identifiés."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Les muscles et les courbatures",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "ff65b8b2a596aa9fe036db8ac0e48a8eb92d9c08b2a49efadd4b48ff7a88350d",
+    "signatureSchema": "56c8a53fa3d22185d385bdfda8ba8e5bfd94d0fe3517bef9cedcf5664c6b6af9",
+    "decision": "schéma pédagogique validé",
+    "note": "Muscle et articulation en deux positions ; pas d’illustration médicale réaliste."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "La peau",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "1a9685fd5a6cfbeff3f335116e3e99193c845819f6e63b5023a4ece8d2426515",
+    "signatureSchema": "68097aa660bbce5fe6ae178e789cce1ede691401373cfc07b7a3a3837baf79be",
+    "decision": "schéma pédagogique validé",
+    "note": "Peau en coupe, épiderme, derme et tissu sous-cutané."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Virus et bactéries",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "72d20f307cd12123be09fdabc3f9b843b6de16516eea52db356ff9cc64c4d47e",
+    "signatureSchema": "93211006d401a2171e4857c6bacddb8cc3b610634ff83ade1fcbd0441465e0c3",
+    "decision": "schéma pédagogique validé",
+    "note": "Virus et bactérie : formes schématiques, tailles non comparables."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Les vaccins",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "78278d1dc94c4fefd15451f3c689140db205dcd3241ad825ed6e81978c381426",
+    "signatureSchema": "3269a34464003495a271facd6e85ca33f95564d4da24042cc1aeb6b4565a2906",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma SVT validé du principe de mémoire immunitaire."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Les cinq sens",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "4d2e4ad477fa2bfcfd892603fb7daa7817df0f6c055ab76da53064caa6052188",
+    "signatureSchema": "45c324e9828267a88dd6d9ea64b3740bf0073b0ded7155bd2f4dca58512f26c7",
+    "decision": "schéma pédagogique validé",
+    "note": "Cinq organes sensoriels et transmission au cerveau, pictogrammes vectoriels."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "L’électricité",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "fe389f25a0bf6e5b24f2af6d1769df9419266222fdea06dbf2ffcd9b38fe3cd6",
+    "signatureSchema": "65c4a630c5555ecc0f167879043febbd7fa446c8c6c6c46f609efe3105b34624",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma validé du circuit ouvert et fermé."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Pourquoi un bateau flotte",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "3d44ab70a964107c41ebb3623a19a55a883ba49cc2f8cf6de48bbfcaf3efed44",
+    "signatureSchema": "7495ca20b584c5eff6a1f3f5222b652e31c61e1391ffaa92a5b9cde390c04246",
+    "decision": "schéma pédagogique validé",
+    "note": "Poussée de l’eau et poids équilibrés, bateau schématique."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Comment vole un avion",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "93161fa70cf91995a82b621b58201b6ebd7e44819f456284a9ee4dbe70f59ace",
+    "signatureSchema": "794bba898a093a4cf92a52c037d32dd4863b7dacffeb8ea373d93c748aae6ca5",
+    "decision": "schéma pédagogique validé",
+    "note": "Portance : déviation de l’air, profil d’aile simplifié."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "L’imprimerie",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "c2472ae9d25f8710746231f1c261cdcec0760ba4af23820a0cbaf3eb717a835e",
+    "signatureSchema": "117b763f91960cacdd16421aab36fc3d040490cdeac05838321b7564f9463f3c",
+    "decision": "schéma pédagogique validé",
+    "note": "Imprimerie à caractères mobiles : composer, encrer, presser, répéter."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Internet et le Web",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "b5fe572a5d7b396e54831b3fd24d9c5ae59efc32f791faa03669a1fac6519421",
+    "signatureSchema": "5d4fe6abda50d6a13e2468291e65306db4884083dde1daed35614a512ae9f21d",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma géographique validé : appareil, Internet, serveur, recherche."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Les aqueducs romains",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "339519d7110ecaae8ed353a3d0d42ee662040b782e71b16557a239763f958a15",
+    "signatureSchema": "ce0f825dffdc310db1ba7406da4004312b398c5fc0777206316d0e28e2bfdde6",
+    "decision": "schéma pédagogique validé",
+    "note": "Aqueduc : pente du canal et transport gravitaire ; pas de monument inventé."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Les symboles de la République",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "4792e2fc601619b04a93fec273e308219b1a6365a443d7fd9860d16d633928a6",
+    "signatureSchema": "1fad76222df5ec827a21b7d097adbba679e59f8906dd28dd730119e77c348fcb",
+    "decision": "schéma pédagogique validé",
+    "note": "Drapeau, devise et hymne distingués ; pas de reproduction musicale."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Le 14 juillet",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "70c8c242a16df7997547649d5df540c056fa7ac686c57d81f48c1bb577aead08",
+    "signatureSchema": "c3bb3c600491b9e8860b3884ecd869a6c613f0bc99096949b1c1dfde515a675b",
+    "decision": "schéma pédagogique validé",
+    "note": "14 juillet : repères 1789, 1790, 1880."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Le 11 novembre et le 8 mai",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "731ce83d9cdf07d14b5c16dc66eced14e8db7072f78f6ca0b1faf83c5ebddf36",
+    "signatureSchema": "a76457ccdc280ca1876726370ebd2db07838920db538e226b729f9b3d28a3896",
+    "decision": "schéma pédagogique validé",
+    "note": "Armistice de 1918 et fin de guerre en Europe en 1945 distincts."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "L’Union européenne",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "c0172c7b2f4012e3c67bb7d90b6558e9fe413e7d96ba920fa8f40c6032094fe7",
+    "signatureSchema": "800245829cc4c53b46eed3e812c6cf114359a9b87473e6d1726f59efcbcbb225",
+    "decision": "schéma pédagogique validé",
+    "note": "Frise historique validée CEE et UE : 1957, 1958, 1992, 1993."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "L’ONU",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "56eb0d0a74df4d544a2a8dac7b5a9704e566e860e71f1bdeba346f91aa2d22db",
+    "signatureSchema": "1d8ae5e181cdd61155beaf352c31cd46abd7419e20aa5188c31f2b3375767d9a",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples des missions de l’ONU fondée en 1945."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Les droits de l’enfant",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "08bbac8a0067660241b4356fe3c2dab82bc4eca137c6530b28885e40a81771b7",
+    "signatureSchema": "cbf917450967b3577f754ddc16a3a45d52703f35d64a01f0f260e4b358acc2fb",
+    "decision": "schéma pédagogique validé",
+    "note": "Protection, éducation, santé et expression : droits de l’enfant."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Le président de la République",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "738e9d7fe78e207b9f21393f5532b6e1a8e6cb8ff4d6e2d78df9460a611d1bb2",
+    "signatureSchema": "92df354c885680dd0f0259ec28d0f4cf393482e4f2d875465f5cb810dadf6178",
+    "decision": "schéma pédagogique validé",
+    "note": "Fonction présidentielle, mandat, élection, nomination et Constitution."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Le maire et la commune",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "0d08b6fdfd0d168e53bac1cf86be5b0f8a4aa52ed293b971687bc3411a26d1a5",
+    "signatureSchema": "f9e9ee8d8b6c8a540addbc10967b1e7eebcd134412e9b428957ba2d06e96eaf6",
+    "decision": "schéma pédagogique validé",
+    "note": "Commune, maire, état civil, équipements et services."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Les impôts",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "c4afe678e394fd1ea3e89e9b2d9962270cf2ef818e80815500bc9f1bb53dc74a",
+    "signatureSchema": "35134a01da25a9d7e174ece1e8d0bd013caec4cdec828fc3609e0c7141dfef88",
+    "decision": "schéma pédagogique validé",
+    "note": "Contributions, budget et services publics ; rôle collectif."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "L’argent et les banques",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "3eb32d8ea2bb9e18e230eb5c62e89edbe650d9571ab2a2e409054f9c2f52dfeb",
+    "signatureSchema": "6ccbd5a9f03214bcd614054d196b1a6a4b5995595377fe51b24ab82d307192bf",
+    "decision": "schéma pédagogique validé",
+    "note": "Usages simples de l’argent, sans conseil financier."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "L’année bissextile",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "db5ff0ea42e139367ac02399f4280d925efa4906e50d755ea59a27d9385f5fee",
+    "signatureSchema": "7212f63e24a6943c6e76992f7725e8478e69adedde7fe45edfa6e2d9c67f6a7c",
+    "decision": "schéma pédagogique validé",
+    "note": "Calendriers de février de 28 et 29 jours, règle avec exceptions."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Les siècles et les millénaires",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "82f485dd437542f490df6a1b3bbbb63d18f2d42210c44dffcef68eae0bd6bd5f",
+    "signatureSchema": "ce88172fc63b8c9a64a1803e47a1d991d81fd3ce47a8407e76e70470fa38db20",
+    "decision": "schéma pédagogique validé",
+    "note": "Année, siècle, millénaire et dates du XXIe siècle."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Les chiffres romains",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "43d03f4608e6ec73f2cdca67062f92231bc5e45861c1e21c2facbcbc882a9d36",
+    "signatureSchema": "b726e838098f79969c27166e77d342087514d9dbd800fa1e1b0b442c40e18937",
+    "decision": "schéma pédagogique validé",
+    "note": "I, V, X, L, C, D, M ; exemples VI, IV, XII."
+  },
+  {
+    "theme": "Arts plastiques",
+    "titre": "Mélanger les couleurs",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "e8783dd6df9e55d8bc66cc728d9c82d0fa8659cc13879f6bd12f95cdc5a95c8c",
+    "signatureSchema": "3cb64e6c5185d1cf8adf261277b3575c91b17ddadcdf9ee8682c83a878ab4952",
+    "decision": "schéma pédagogique validé",
+    "note": "Mélanges de pigments bleu/jaune, jaune/rouge, rouge/bleu ; résultats variables."
+  },
+  {
+    "theme": "Histoire des arts",
+    "titre": "Les grands courants de peinture",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "4aabc3d50ad76711777fa73420485b439e9a49ed49fa35742e43a3ea6a342b43",
+    "signatureSchema": "7ab2118d31fba048deee8b8839935e40703c2b448b419a0ebacfaaaf26518d07",
+    "decision": "schéma pédagogique validé",
+    "note": "Six courants et caractéristiques, sans faux tableau attribué à un artiste."
+  },
+  {
+    "theme": "Musique",
+    "titre": "Les notes et les figures de rythme",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "20627066806b92b84e98ea30fcb455251628d10aaabca78a24d7998d450a9206",
+    "signatureSchema": "779ad2ee12e9d440d24253d15c5915831e524b6d1e20cd52296bcceed9744ccb",
+    "decision": "schéma pédagogique validé",
+    "note": "Figures isolées et durées relatives ; noms des sept notes."
+  },
+  {
+    "theme": "Musique",
+    "titre": "Les familles d’instruments",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "8f6bc39a10695646d27211627ccd2bc9da0368608a02f1382a3fedbcebaa2ce5",
+    "signatureSchema": "0500fbc88320348d0a4737fe6ca84992b59ab27648463ae3692e0a270170f852",
+    "decision": "schéma pédagogique validé",
+    "note": "Cordes, bois/cuivres, percussions et voix, mode de production."
+  },
+  {
+    "theme": "Musique",
+    "titre": "Jazz, blues, rock et rap",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "f927d09ec81ebe3870e7b77e632be9443802c0de4c00d27e787b6e19a28db71c",
+    "signatureSchema": "d6506e2ea19a0aba902c27869bb401cdfa8a8a1b7dbb56c204a01c46ebdb89ab",
+    "decision": "schéma pédagogique validé",
+    "note": "Quatre repères musicaux et culturels, sans extrait."
+  },
+  {
+    "theme": "EPS",
+    "titre": "Règles du handball, du basket et du volley",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "0b7fb0a08ec5b531f4a7082b5f3d12633dd84ca763d587eec0106a8c01cab56a",
+    "signatureSchema": "3c0b2df5e6ba272468370cd24d359cad5a680af65716fb00b7816f23a2a699fc",
+    "decision": "schéma pédagogique validé",
+    "note": "Effectifs et règles usuelles de handball, basket et volley ; terrains schématiques."
+  },
+  {
+    "theme": "EPS",
+    "titre": "L’escalade en sécurité",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "362426eae84655fee828d5649d57a06bc1efe716020c35d697d67b7b9fc2809f",
+    "signatureSchema": "c6bfe64b040b1c22bc8105df8a9c519f405d43b669eec2bfa0bdb6ca061a3f42",
+    "decision": "schéma pédagogique validé",
+    "note": "Contrôle adulte et matériel, schéma de vigilance non technique."
+  },
+  {
+    "theme": "EPS",
+    "titre": "La natation et la sécurité dans l’eau",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "3f7871cbbc8767d78b3deaab4ffd0e4d669d7790b79f6c4de417530338841da5",
+    "signatureSchema": "ea6079b1d596b07a946e2d691cf724146cd161a77390c11c2f4435afffe1165b",
+    "decision": "schéma pédagogique validé",
+    "note": "Zone surveillée, adulte attentif et appel à l’aide ; pas de tutoriel de sauvetage."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Pourquoi il fait noir la nuit",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "aa8472088072d67fba5306d82a8ef48725b1309728316a82d6cd3677f2be893e",
+    "signatureSchema": "00ca9e7d4418917e4b7dffcc581e907fc72978aa55172d117bcf46d9192317d1",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma Sciences validé du jour et de la nuit par rotation."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Pourquoi l’eau bout",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "62b44817f4a6b0c8a1b6b3f354ccf0fddc804e653e3e6812e46df37af7bccc2d",
+    "signatureSchema": "eec986d189b0037d9a785ae9ec3450c378fa00a7ef5aeb841edfa3c948c7e996",
+    "decision": "schéma pédagogique validé",
+    "note": "Vaporisation lors de l’ébullition, vers 100 °C à pression normale."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Le feu",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "1685493394abb48ec34ee7ae9ba36bac74e7d5484bc8e88230b9d3bb1b5cb855",
+    "signatureSchema": "50cb8a77e6a194dc5c5b37a9e95a9fdc71f7ae55a6d3825f8fb69e34667cc36a",
+    "decision": "schéma pédagogique validé",
+    "note": "Triangle de combustion, message général de sécurité."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Pourquoi la Lune change de forme",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "bf13427903169bfe5cdd438c4e7d12d89d144a44140bafc20eef1caff1627b3c",
+    "signatureSchema": "3c7938b1fe053b74b8068177136d73cd337db269c8e980bf5e7e5c2b8f75162f",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma validé des huit phases visibles de la Lune."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Un pays, une région, une province",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "4d88ebc401ad8801732eb2215d8f1748ccdaf1b32f91967144a5c518bcac89d7",
+    "signatureSchema": "87d96a1eeb43dc2c547966693e330c90d7fb70928ed2682de3ce26f5bc65eb9a",
+    "decision": "schéma pédagogique validé",
+    "note": "Pays, région, province : distinctions administratives et exemple PACA."
+  },
+  {
+    "theme": "Arts plastiques",
+    "titre": "Couleurs chaudes et froides",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "7a1ecc85f2c39e2e35d25a61a7e2dc43ff92b8d3e6b18d676ade23565423d1c2",
+    "signatureSchema": "f458cbc7378b8b9745ec3ad4770e46022cbb9a7cbc12eb3d7b79a6d4ee91ffaa",
+    "decision": "schéma pédagogique validé",
+    "note": "Couleurs chaudes/froides, contexte des perceptions."
+  },
+  {
+    "theme": "Arts plastiques",
+    "titre": "L’art abstrait",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "cfd1fba5ccccfaed17aa85eeff59b59219c9e3dd9ee49aa1e3234751e14dcf4f",
+    "signatureSchema": "06c1c76096a4fa60423af3a1fd20b054fe744423ab7b6ed93cf82df650c38d65",
+    "decision": "schéma pédagogique validé",
+    "note": "Deux compositions géométriques originales et non attribuées."
+  },
+  {
+    "theme": "Arts plastiques",
+    "titre": "La perspective",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "dba3a62512fa645d709d5a3c843b997d3ae4e7d11073a8c90515b78271d23176",
+    "signatureSchema": "464a65e4d1e905783a74a91067e699622fbbaf75391d33f026be616f96e298c6",
+    "decision": "schéma pédagogique validé",
+    "note": "Lignes convergentes et diminution des tailles ; point de fuite."
+  },
+  {
+    "theme": "Musique",
+    "titre": "Les notes de musique",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "e61ca9ccb7240550fd5abf947cb4ee9897760d05b8e6b3b634e46f7f2eaf3223",
+    "signatureSchema": "ee4f4607928c5667d790647a8197558494c039510ad0b0c0d034bbb4745252bb",
+    "decision": "schéma pédagogique validé",
+    "note": "Portée de cinq lignes en clé de sol, notes isolées ascendantes."
+  },
+  {
+    "theme": "Musique",
+    "titre": "Le rythme : noire, blanche, croche",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "ac13023ef3c47d39a61b4e8ca28be1b2759b2252ccfa044bfa26d8b51a05c7ed",
+    "signatureSchema": "49842c28890590dc969953b640c6f0ab42ac372cfa3263a52a2590223ef5bc50",
+    "decision": "schéma pédagogique validé",
+    "note": "Ronde, blanche, noire, croche, durées relatives et symboles corrects."
+  },
+  {
+    "theme": "Musique",
+    "titre": "Le piano",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "9f9692b0e6831111d53b4a7f066e94be2b2e43bf3586f99f8e0a7fe4618a6db6",
+    "signatureSchema": "164a935d57ce0bd134fc130216bbb4d54aad78dfb59c10de92fd690203dfd56e",
+    "decision": "schéma pédagogique validé",
+    "note": "Clavier, marteau, corde : schéma du mécanisme, non photographie."
+  },
+  {
+    "theme": "Musique",
+    "titre": "La voix",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "82110d540915c3bf770c55126268cc1a12f3e74298f2055cf6dc277d134cade2",
+    "signatureSchema": "c2ab2213dbb5b9021b4588ab3e008643fa882a23add63ab394cdab53c39655a0",
+    "decision": "schéma pédagogique validé",
+    "note": "Air, poumons, plis vocaux et articulation : schéma simplifié."
+  },
+  {
+    "theme": "Musique",
+    "titre": "L’orchestre symphonique",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "c4e20ffec8ece09684e1f51666774c00d18878921c6f0b63ae32eac233c20ef0",
+    "signatureSchema": "846a6a8f26c3727e79f88cf5de88eebbcab1aa27de7320f9028dda305f51ad14",
+    "decision": "schéma pédagogique validé",
+    "note": "Plan possible des familles de l’orchestre, vu du public."
+  },
+  {
+    "theme": "Musique",
+    "titre": "L’opéra et le ballet",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "4e7077f25019686564ad33867694c1681d43042f78a442aa710ded83450bca1e",
+    "signatureSchema": "c235cf1469bce540515003eb52864db978c633e2e26df64afa7537bfb9546059",
+    "decision": "schéma pédagogique validé",
+    "note": "Opéra chanté et ballet dansé, orchestre et scène."
+  },
+  {
+    "theme": "EPS",
+    "titre": "La natation",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "1d633ae29f764b240195dbc6c44dfef7b469b4e903a0316cdddd23fa829877eb",
+    "signatureSchema": "110420d7079908d70a3939b644d87cff354d9fcf751734736051b05422d9cab5",
+    "decision": "schéma pédagogique validé",
+    "note": "Quatre nages nommées et gestuelle générale ; supervision."
+  },
+  {
+    "theme": "EPS",
+    "titre": "Le basket",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "2cc4ae4114f8a56c9c55dd7c230bd28dee89ac7823ee25dcb3c0604256324a74",
+    "signatureSchema": "c390d938510ec811f06c3b6de2d9972acbb6fd620a546945267c85a3d4aa518a",
+    "decision": "schéma pédagogique validé",
+    "note": "Arc à trois points, panier à deux et lancer franc ; terrain indicatif."
+  },
+  {
+    "theme": "EPS",
+    "titre": "Le handball et le volley",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "e142fe5440906a4a9245c422012d89dacd6b6f52a9646617eafbae183ec62772",
+    "signatureSchema": "842ad6778418c08802261883d6884d285ea5afc9cb8069b2a82e33072b6d8245",
+    "decision": "schéma pédagogique validé",
+    "note": "Effectifs et règles du handball et volley."
+  },
+  {
+    "theme": "EPS",
+    "titre": "Le rugby",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "93f5aba163682e12bd2d41323f1838f34a4a336693a0cdaba46ffa864d4a3e64",
+    "signatureSchema": "2f8c7b22bc74f1578f1c6c213fbe8cdc27fd68e01d3726bbd7bff68c73721f55",
+    "decision": "schéma pédagogique validé",
+    "note": "Passer vers l’arrière et avancer ; points et sécurité."
+  },
+  {
+    "theme": "EPS",
+    "titre": "Le tennis",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "b9a078c61aa34e7f2122d5320cbdb6d078ca5370c338764393a8660b50065b6d",
+    "signatureSchema": "dcd872bc65ff9849a9ee1a07a5409d5fc43bf5cfe440a16b57b48a9bef000f1a",
+    "decision": "schéma pédagogique validé",
+    "note": "Terrain de tennis et score 0, 15, 30, 40, jeu."
+  },
+  {
+    "theme": "EPS",
+    "titre": "L’escalade",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "39d8e5b5fb71f2ee99fa213d717c7dc9b08f74b4675a810995bfcd700e297a8c",
+    "signatureSchema": "44674c654b7d8c7542c85532d9f4d2119360a939cf4eeb5f57a23c5f6d379873",
+    "decision": "schéma pédagogique validé",
+    "note": "Vigilance en escalade sous adulte formé, non tutoriel d’assurage."
+  },
+  {
+    "theme": "EPS",
+    "titre": "S’échauffer",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "520de4bb8c6c2f158b8b80baacd346a59a0f4debb3995db429718f4eba19069e",
+    "signatureSchema": "a1ddebeda55194732f87ec5a3832ffdef9b84354a355cadd71502e7af210c9d7",
+    "decision": "schéma pédagogique validé",
+    "note": "Progressivité en échauffement adaptée à l’activité."
+  },
+  {
+    "theme": "EPS",
+    "titre": "Le judo",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "3df18ee896591ca83431b5fae6a8eb64985a24051b4f3aee4cd7cc797efcfbc6",
+    "signatureSchema": "f0bae225ad0cf5ddc56e28f78be9770423272f4fdcb1c7e568b07d562b017a42",
+    "decision": "schéma pédagogique validé",
+    "note": "Salut, respect, technique et encadrement du judo."
+  },
+  {
+    "theme": "EPS",
+    "titre": "Le Tour de France",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "c0742fc609689761784761981d9462468916f3e8dee36e6d00bc1f47fb286a3c",
+    "signatureSchema": "e6b1f914e3a49e95f27a5ed2be75bad5a61ace4d8cca2436fc9c76b9a03da599",
+    "decision": "schéma pédagogique validé",
+    "note": "Maillots jaune et à pois, représentations schématiques sans marque."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Le drapeau français",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "d632a24e1b4e6279dfd4ea1c969bac38b94eed1802c9d31711f833595e3b53ec",
+    "signatureSchema": "d4e1f734c6052d88caffb31193089372a786cc20bd085eed9f4bb3449fcf08a1",
+    "decision": "schéma pédagogique validé",
+    "note": "Trois bandes du drapeau français, ordre côté hampe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "L’euro",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "2ab24158d37ceea7d0a1867a01284cdf82c18732f913043b271acc87ffa0f2b7",
+    "signatureSchema": "53d57a96a3b14a2af156dd00a676901c21f444ec597f91c559ae1554d1fd5d04",
+    "decision": "schéma pédagogique validé",
+    "note": "Valeurs abstraites de monnaie et conversion euros/centimes, non reproduction."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "La Poste et le timbre",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "0cb5f41b0097b003bf89d93434d5ed3dc354d22eeb610794f456f60acee56cee",
+    "signatureSchema": "8024f1d242ad67d63236f5b4a437894f4a44a5c8c68b65d34bf101214a1458df",
+    "decision": "schéma pédagogique validé",
+    "note": "Circuit d’un courrier affranchi, tri et distribution."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Les points cardinaux",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "d3f9fb831749b8875fa084cf16b30e78d9961b4aded488f851d04309924560ff",
+    "signatureSchema": "2f0b3fefb570f476e1a55603e5d1a71e938fa722a3ab1c143e2f8bbf384cf4e7",
+    "decision": "schéma pédagogique validé",
+    "note": "Rose des quatre points cardinaux, Nord en haut."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Le hasard et les jeux",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "da4e833fad9122471cca153e21f7639a9e3eae29175330884d24be23937e5944",
+    "signatureSchema": "be184906b2bd7199d72e4519b67fff8e7d7635726bab731e84459aaf5db5d3a8",
+    "decision": "schéma pédagogique validé",
+    "note": "Dé équilibré : six faces distinctes, probabilité 1/6 chacune."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Couplet et refrain",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "eb9a7981494e7c4727359861a0cca3ed37a26b6bc4ffbcbb86ba8dec92ab6cc3",
+    "signatureSchema": "1e18f71d0226eedf219447ea5c702e9349d5150f0552cb0047c4657beb03d686",
+    "decision": "schéma pédagogique validé",
+    "note": "Structure de couplet–refrain, sans paroles ni extrait protégé."
+  },
+  {
+    "theme": "Musique",
+    "titre": "Le violon et sa famille",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "06b8e352718103c658ac090152e0eb2164a0adba34239a81faf6d1ec7fa98fbf",
+    "signatureSchema": "6d0850c5bea98d72d74a3df8ee4a63f8c8db6105bf0d594281564bb3c675d20f",
+    "decision": "schéma pédagogique validé",
+    "note": "Comparaison schématique des cordes frottées du violon à la contrebasse."
+  },
+  {
+    "theme": "Musique",
+    "titre": "Flûte, clarinette, hautbois et basson",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "431688d91809aa09ee241752021ac3e072b4c37ae8415cbbb01d82c5e8287d4b",
+    "signatureSchema": "93880af9ae52f1f65299235a7c988232fc7ab0011f39b18e5fbae2f3ae4838cc",
+    "decision": "schéma pédagogique validé",
+    "note": "Bois : anche simple, double ou absence d’anche."
+  },
+  {
+    "theme": "Musique",
+    "titre": "Trompette, cor, trombone et tuba",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "46cd0870a672a05de16166c314c6c2c1f64dfe70b12ea74851e19d7d369c0acd",
+    "signatureSchema": "41e24502bd178262645df5f9939872e08d8c6092228490b0448b2607f0864594",
+    "decision": "schéma pédagogique validé",
+    "note": "Cuivres : embouchure commune et mécanismes distincts."
+  },
+  {
+    "theme": "Musique",
+    "titre": "Les percussions",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "7b76b82d181f51c6d899e665ae781de44946f8d31b6565856fc8f26cc60d56a0",
+    "signatureSchema": "f0ac867b3d1e0d94bc90b4ed863203a12c4b8863b771055149d2994b39a471ca",
+    "decision": "schéma pédagogique validé",
+    "note": "Modes de production des sons de percussion et hauteur déterminée ou non."
+  },
+  {
+    "theme": "Musique",
+    "titre": "Piano, clavecin et orgue",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "0e02e6d0aac7e92ca3a08d068d3d9a6c1216450f7d91b2293bf9a5a6eebaba4b",
+    "signatureSchema": "4b4f8fd7e6c671f1b6400bfa714074ead292f7c74f518615e09c70807fe095c9",
+    "decision": "schéma pédagogique validé",
+    "note": "Claviers : corde frappée, corde pincée, air dans un tuyau."
+  },
+  {
+    "theme": "Musique",
+    "titre": "Aigu, grave, fort et doux",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "eb7c0eb5f3c9174a51a7991610b5a44e4665d43494d4150229cbdc50a056549f",
+    "signatureSchema": "48915f7fa1c17c2cc248feea3cd221e52877ac335b7e31d4dbe84d05d631ecb6",
+    "decision": "schéma pédagogique validé",
+    "note": "Deux fréquences et deux amplitudes ; schémas de vibrations."
+  },
+  {
+    "theme": "Musique",
+    "titre": "Mode majeur et mode mineur",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "c96bdebbedd4e98cd14cb1454b98727e738f3cc9addf54e1eab7dfe95f3847ff",
+    "signatureSchema": "35165a701e503a41777b7a8e0489a0b6bcb16df9bbfb2cebada2f62d8de0aadf",
+    "decision": "schéma pédagogique validé",
+    "note": "Do majeur et do mineur : tierces distinctes, accords isolés."
+  },
+  {
+    "theme": "Musique",
+    "titre": "Baroque, classique, romantique",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "6661a5c59ae8684c64667a3af669c26b9340e4db96ab026ee9b93c0e35ce0908",
+    "signatureSchema": "222d909e467bab64518a213406040535ee11ea3588afb373fed4cc20fc3c609e",
+    "decision": "schéma pédagogique validé",
+    "note": "Trois périodes musicales, dates indicatives et compositeurs."
   }
 ]

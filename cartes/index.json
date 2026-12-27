@@ -2009,7 +2009,10 @@
       "auteur": "Jean Du Tillet http://mandragore.bnf.fr/",
       "credit": "Sujet : Clovis Ier — Miniature du Recueil des rois de France de Jean du Tillet, BnF ; représentation postérieure de Clovis — Jean Du Tillet http://mandragore.bnf.fr/ — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Jean_de_Tillet_-_Clovis_Ier_roy_crestien_-_Recueil_des_rois_de_France.jpg — Image redimensionnée / recadrée",
       "sha256": "2516a718069bf4e0003a530960c374c9bb53bc56033aea8688b652c93c945530",
-      "pack": "lot-10-001.json"
+      "pack": "lot-10-001.json",
+      "alias": [
+        "clovis"
+      ]
     },
     {
       "fichier": "cmp-bouquetin-alpes.webp",
@@ -5119,6 +5122,17 @@
       "credit": "Sujet photographié : Koala — Diliff — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Koala_climbing_tree.jpg — Image redimensionnée / recadrée"
     },
     {
+      "fichier": "kosovo.webp",
+      "titre": "Le Kosovo",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Geb%C3%A4ude_der_UNMIK_NEW_BORN_SIGN_PRISTINA_KOSOVO_Giv_Owned_Image_23_August_2008.jpg",
+      "licence": "CC BY-SA 2.0",
+      "auteur": "qiv",
+      "credit": "Sujet : Vue nocturne de Pristina en 2008, avec le monument NEWBORN photographié de dos. — qiv — CC BY-SA 2.0 — https://creativecommons.org/licenses/by-sa/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Geb%C3%A4ude_der_UNMIK_NEW_BORN_SIGN_PRISTINA_KOSOVO_Giv_Owned_Image_23_August_2008.jpg — Image redimensionnée / recadrée",
+      "sha256": "f82015a2b485e9ba063dc8d324199445a383ac8f2c1f5114d407c9f836b5d949",
+      "pack": "lot-22-001.json"
+    },
+    {
       "fichier": "koweit.webp",
       "titre": "Le Koweït",
       "type": "photo",
@@ -5390,7 +5404,10 @@
       "auteur": "Hyacinthe Rigaud",
       "credit": "Sujet : Louis XIV — Portrait d’apparat de Louis XIV par Hyacinthe Rigaud — Hyacinthe Rigaud — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Louis_XIV_of_France.jpg — Image redimensionnée / recadrée",
       "sha256": "4d6664e7085a60c854f5d5019a75a9e1d68f249dd7fb18e3f14529ad90699d17",
-      "pack": "lot-10-001.json"
+      "pack": "lot-10-001.json",
+      "alias": [
+        "roi-soleil"
+      ]
     },
     {
       "fichier": "louis-xv.webp",
@@ -6661,7 +6678,10 @@
       "auteur": "Event Horizon Telescope",
       "credit": "Sujet : Image issue des observations radio de l’Event Horizon Telescope en 2019 : ombre de M87* et émission autour ; pas une vue de l’intérieur. — Event Horizon Telescope — CC BY 4.0 — https://creativecommons.org/licenses/by/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Black_hole_-_Messier_87.jpg — Image redimensionnée, sans recadrage",
       "sha256": "b56e69aabd91ed1ae6ba9b11d62294db23b32912b0b0add366a543fbfce2fd2b",
-      "pack": "lot-16-001.json"
+      "pack": "lot-16-001.json",
+      "alias": [
+        "trous-noirs"
+      ]
     },
     {
       "fichier": "quetzalcoatlus.webp",
@@ -6689,7 +6709,10 @@
       "auteur": "Jörg Bittner Unna",
       "credit": "Sujet : David de Michel-Ange (1501–1504), sculpture historique en marbre, galerie de l’Académie à Florence. — Jörg Bittner Unna — CC BY 3.0 — https://creativecommons.org/licenses/by/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:%27David%27_by_Michelangelo_Fir_JBU004.jpg — Image redimensionnée, sans recadrage",
       "sha256": "ac688e4906ac6a73f9e1576e4fdd02641df57e75dc0a98a5780c9b8a9d2f4459",
-      "pack": "lot-18-006.json"
+      "pack": "lot-18-006.json",
+      "alias": [
+        "michel-ange-et-la-sculpture"
+      ]
     },
     {
       "fichier": "renard.webp",
@@ -7465,7 +7488,10 @@
       "auteur": "Taxon34",
       "credit": "Sujet : Trois vertèbres dorsales fossiles de l’holotype d’Ampelosaurus atacis, découvertes à Campagne-sur-Aude, exposées au musée Dinosauria. — Taxon34 — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Ampelosaurus_atacis_holotype.jpg — Image redimensionnée, sans recadrage",
       "sha256": "09435cadabf84eb99c06c40ea1dc7c34f54a6520fb216095234675d1ce5704cf",
-      "pack": "lot-16-005.json"
+      "pack": "lot-16-005.json",
+      "alias": [
+        "fossiles"
+      ]
     },
     {
       "fichier": "tunisie.webp",
@@ -11526,7 +11552,10 @@
       "auteur": "Anonyme Unknown author",
       "credit": "Sujet : Enluminure du XIVe siècle des Grandes Chroniques de Saint-Denis, représentant une rencontre avec Rollon, chef des Normands (Bibliothèque municipale de Toulouse). Représentation postérieure. — Anonyme Unknown author — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Gui,_archev%C3%AAque_de_Rouen,_traitant_avec_Rollon.jpg — Image redimensionnée, sans recadrage",
       "sha256": "bf5314f61980e69b74cfa0578b555675826b2f7222e055c5bb7036ec84c8ca93",
-      "pack": "lot-20-003.json"
+      "pack": "lot-20-003.json",
+      "alias": [
+        "vikings"
+      ]
     },
     {
       "fichier": "villes-et-les-cathedrales-du-moyen-age.webp",
@@ -12296,6 +12325,67 @@
           "fichier": "cmp-emmanuel-macron.webp",
           "nom": "Emmanuel Macron",
           "detail": "Élu en 2017 et réélu en 2022 ; photographie de 2025."
+        }
+      ]
+    },
+    {
+      "fichier": "dinosaures.webp",
+      "titre": "Les dinosaures",
+      "note": "Trois espèces disparues : reconstitutions pédagogiques, pas des photographies d’animaux vivants. Les proportions ne sont pas comparées.",
+      "elements": [
+        {
+          "fichier": "triceratops.webp",
+          "nom": "Tricératops",
+          "detail": "Reconstitution : herbivore à trois cornes, Crétacé final."
+        },
+        {
+          "fichier": "diplodocus.webp",
+          "nom": "Diplodocus",
+          "detail": "Reconstitution : très long cou et longue queue, Jurassique supérieur."
+        },
+        {
+          "fichier": "tyrannosaure.webp",
+          "nom": "Tyrannosaure",
+          "detail": "Reconstitution : grand théropode carnivore, Crétacé final."
+        }
+      ]
+    },
+    {
+      "fichier": "requins.webp",
+      "titre": "Les requins",
+      "note": "Photographies de trois espèces différentes, pas des images synthétiques.",
+      "elements": [
+        {
+          "fichier": "v-grand-requin-blanc.webp",
+          "nom": "Grand requin blanc",
+          "detail": "Photographie réelle du grand requin blanc."
+        },
+        {
+          "fichier": "v-requin-bleu.webp",
+          "nom": "Requin bleu",
+          "detail": "Photographie réelle du requin bleu."
+        },
+        {
+          "fichier": "v-requin-tigre.webp",
+          "nom": "Requin-tigre",
+          "detail": "Photographie authentique du requin-tigre."
+        }
+      ]
+    },
+    {
+      "fichier": "chien-et-le-loup.webp",
+      "titre": "Le chien et le loup",
+      "note": "Le chien domestique et le loup gris sont apparentés. Le montage de chiens et la photographie du loup sont documentaires.",
+      "elements": [
+        {
+          "fichier": "chien.webp",
+          "nom": "Chiens domestiques",
+          "detail": "Montage de véritables photographies de différentes races."
+        },
+        {
+          "fichier": "loup.webp",
+          "nom": "Loup gris",
+          "detail": "Photographie de Canis lupus."
         }
       ]
     }

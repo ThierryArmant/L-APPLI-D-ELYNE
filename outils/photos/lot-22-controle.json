@@ -1,0 +1,131 @@
+[
+  {
+    "titre": "Le Kosovo",
+    "theme": "Géographie",
+    "fichier": "kosovo.webp",
+    "wiki": "Kosovo",
+    "type": "photo",
+    "precision": "Photographie de Pristina : lieu et date identifiés ; image authentique.",
+    "commons": "Gebäude der UNMIK NEW BORN SIGN PRISTINA KOSOVO Giv Owned Image 23 August 2008.jpg",
+    "article": "Vue nocturne de Pristina en 2008, avec le monument NEWBORN photographié de dos.",
+    "source": "https://commons.wikimedia.org/wiki/File:Geb%C3%A4ude_der_UNMIK_NEW_BORN_SIGN_PRISTINA_KOSOVO_Giv_Owned_Image_23_August_2008.jpg",
+    "licence": "CC BY-SA 2.0",
+    "auteur": "qiv",
+    "credit": "qiv — CC BY-SA 2.0 — https://creativecommons.org/licenses/by-sa/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Geb%C3%A4ude_der_UNMIK_NEW_BORN_SIGN_PRISTINA_KOSOVO_Giv_Owned_Image_23_August_2008.jpg — Image redimensionnée / recadrée",
+    "nom_source": "File:Gebäude der UNMIK NEW BORN SIGN PRISTINA KOSOVO Giv Owned Image 23 August 2008.jpg",
+    "description": "New Born sign in Pristina Kosovo.",
+    "etat": "validée visuellement"
+  },
+  {
+    "titre": "Michel-Ange et la sculpture",
+    "fichier": "michel-ange-et-la-sculpture.webp",
+    "ressource": "renaissance.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:%27David%27_by_Michelangelo_Fir_JBU004.jpg",
+    "etat": "réutilisation validée",
+    "precision": "Sujet : David de Michel-Ange (1501–1504), sculpture historique en marbre, galerie de l’Académie à Florence."
+  },
+  {
+    "titre": "Les trous noirs",
+    "fichier": "trous-noirs.webp",
+    "ressource": "que-se-passe-t-il-dans-un-trou-noir.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Black_hole_-_Messier_87.jpg",
+    "etat": "réutilisation validée",
+    "precision": "Sujet : Image issue des observations radio de l’Event Horizon Telescope en 2019 : ombre de M87* et émission autour ; pas une vue de l’intérieur."
+  },
+  {
+    "titre": "Les fossiles",
+    "fichier": "fossiles.webp",
+    "ressource": "trouver-des-dinosaures-en-france.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Ampelosaurus_atacis_holotype.jpg",
+    "etat": "réutilisation validée",
+    "precision": "Sujet : Trois vertèbres dorsales fossiles de l’holotype d’Ampelosaurus atacis, découvertes à Campagne-sur-Aude, exposées au musée Dinosauria."
+  },
+  {
+    "titre": "Clovis",
+    "fichier": "clovis.webp",
+    "ressource": "clovis-et-le-vase-de-soissons.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Jean_de_Tillet_-_Clovis_Ier_roy_crestien_-_Recueil_des_rois_de_France.jpg",
+    "etat": "réutilisation validée",
+    "precision": "Sujet : Clovis Ier"
+  },
+  {
+    "titre": "Les vikings",
+    "fichier": "vikings.webp",
+    "ressource": "vikings-et-la-normandie.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Gui,_archev%C3%AAque_de_Rouen,_traitant_avec_Rollon.jpg",
+    "etat": "réutilisation validée",
+    "precision": "Sujet : Enluminure du XIVe siècle des Grandes Chroniques de Saint-Denis, représentant une rencontre avec Rollon, chef des Normands (Bibliothèque municipale de Toulouse). Représentation postérieure."
+  },
+  {
+    "titre": "Le Roi-Soleil",
+    "fichier": "roi-soleil.webp",
+    "ressource": "louis-xiv.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Louis_XIV_of_France.jpg",
+    "etat": "réutilisation validée",
+    "precision": "Sujet : Louis XIV"
+  },
+  {
+    "titre": "Les dinosaures",
+    "fichier": "dinosaures.webp",
+    "etat": "groupe documentaire validé",
+    "precision": "Trois espèces disparues : reconstitutions pédagogiques, pas des photographies d’animaux vivants. Les proportions ne sont pas comparées.",
+    "elements": [
+      {
+        "fichier": "triceratops.webp",
+        "nom": "Tricératops",
+        "detail": "Reconstitution : herbivore à trois cornes, Crétacé final."
+      },
+      {
+        "fichier": "diplodocus.webp",
+        "nom": "Diplodocus",
+        "detail": "Reconstitution : très long cou et longue queue, Jurassique supérieur."
+      },
+      {
+        "fichier": "tyrannosaure.webp",
+        "nom": "Tyrannosaure",
+        "detail": "Reconstitution : grand théropode carnivore, Crétacé final."
+      }
+    ]
+  },
+  {
+    "titre": "Les requins",
+    "fichier": "requins.webp",
+    "etat": "groupe documentaire validé",
+    "precision": "Photographies de trois espèces différentes, pas des images synthétiques.",
+    "elements": [
+      {
+        "fichier": "v-grand-requin-blanc.webp",
+        "nom": "Grand requin blanc",
+        "detail": "Photographie réelle du grand requin blanc."
+      },
+      {
+        "fichier": "v-requin-bleu.webp",
+        "nom": "Requin bleu",
+        "detail": "Photographie réelle du requin bleu."
+      },
+      {
+        "fichier": "v-requin-tigre.webp",
+        "nom": "Requin-tigre",
+        "detail": "Photographie authentique du requin-tigre."
+      }
+    ]
+  },
+  {
+    "titre": "Le chien et le loup",
+    "fichier": "chien-et-le-loup.webp",
+    "etat": "groupe documentaire validé",
+    "precision": "Le chien domestique et le loup gris sont apparentés. Le montage de chiens et la photographie du loup sont documentaires.",
+    "elements": [
+      {
+        "fichier": "chien.webp",
+        "nom": "Chiens domestiques",
+        "detail": "Montage de véritables photographies de différentes races."
+      },
+      {
+        "fichier": "loup.webp",
+        "nom": "Loup gris",
+        "detail": "Photographie de Canis lupus."
+      }
+    ]
+  }
+]
