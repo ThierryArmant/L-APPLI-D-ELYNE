@@ -7990,5 +7990,491 @@
     "signatureSchema": "68b8b539a95f7a926f3c060c98e024e58493802d6bdd39f1efe40d89c3a1eb1d",
     "decision": "schéma pédagogique validé",
     "note": "Tableau inédit de repères et exemples ciblés en anglais, avec traduction ou règle courte ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "EMC",
+    "titre": "Vivre ensemble",
+    "niveau": "CM",
+    "signatureFiche": "bee353bc4ed5e8a60c849fbf1f72da4f5f1ed5860f463c3f82ada5bc4cc06e17",
+    "signatureSchema": "4437a4a3ce15c29d2bb9ec63c1f0cdeaa6fe083e81cf5e8e802f100932426ab5",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau pédagogique avec situation, repères et exemple ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "EMC",
+    "titre": "Respect, règles et coopération",
+    "niveau": "6e",
+    "signatureFiche": "daccb703a6faa5c1b5a894925764a5f17487f1fec18e5c50c458094312131047",
+    "signatureSchema": "c929d88a6ff0577ad84194f24fa38550aec0be37341898f71a2e94fad1f06a4d",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau pédagogique avec situation, repères et exemple ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "EMC",
+    "titre": "Égalité et solidarité",
+    "niveau": "5e",
+    "signatureFiche": "6753ecdde92e412d62b4a0c53272956cb4da562d4b62b2258e1a5d2f3156c1a4",
+    "signatureSchema": "a8b86c795e0825ce5afca8605c79c945068c196258e1f7c607d9bda530324473",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau pédagogique avec situation, repères et exemple ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "EMC",
+    "titre": "Libertés, médias et justice",
+    "niveau": "4e",
+    "signatureFiche": "caa83aa1a03fbbfe28bce0e5d65eda136b162580e175a83819626f3537ded2e5",
+    "signatureSchema": "be7e967625259785d1f87d537289c074ad8b84709abc8302d82c4949a6e3d7a5",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau pédagogique avec situation, repères et exemple ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "EMC",
+    "titre": "Démocratie et engagement",
+    "niveau": "3e",
+    "signatureFiche": "19f973a86297e8a85e3f3c2b7e868d36113143f91b5364d56696baef335ffd2b",
+    "signatureSchema": "9e657193a31e6129558072c6c331b56f548e4fea742da184c04229d258246896",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau pédagogique avec situation, repères et exemple ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "EMC",
+    "titre": "Liberté égalité fraternité",
+    "niveau": "CM,6e",
+    "signatureFiche": "5903b1490a9f9a4563b0e33b18309ab559eff132def762ae50e3107e12f9370e",
+    "signatureSchema": "55148292afc908288b33c91db5b255c75e3f5b138e115b420b415f54cef97df5",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau pédagogique avec situation, repères et exemple ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "EMC",
+    "titre": "Laïcité",
+    "niveau": "CM,6e",
+    "signatureFiche": "911b93f8c92b356e682725a21a1b5089048648ecf8796fc7a30755798bb6411b",
+    "signatureSchema": "7fca640c2502efd3aef4cab7bfddeabe9fd6dabad358e2fd461ce6b1deeeed8d",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau pédagogique avec situation, repères et exemple ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "EMI",
+    "titre": "Vérifier une information",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "0eda8eb630b1f184f3b96ea9b704b71003f5ec1903ee77efa711ca55a449f498",
+    "signatureSchema": "abc6fac538a4b865f9aec6e59783b530d051a6052c3d55c796f28f69c8a96da3",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau pédagogique avec situation, repères et exemple ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "EMC",
+    "titre": "Institutions de la République",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "bd1a093c8c2949f59e86dd9c2f6f81f69d1c4096d5e9ce8c464bbf18b47f07c2",
+    "signatureSchema": "d26dabc2bcb02e02c80e2552b1f310a39deec334536b12e5f8c3f527a8debcf7",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau pédagogique avec situation, repères et exemple ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "EMC",
+    "titre": "Harcèlement et respect",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "01b5fcd48ba4f5ec755875e68069624c941a4feca4d020b75c3c7c4e619377b5",
+    "signatureSchema": "cc13d60b69c302741d38e3a2070eb4ff84944d1f5e9c0a09d787d89e58c52ae0",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau pédagogique avec situation, repères et exemple ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "EMI",
+    "titre": "Repérer une fausse information",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "3d4a035fa1feb1608291782d7676237b6b2814181dee41ddc28b397e19555717",
+    "signatureSchema": "99c0bfd7cd22d7b4a305edd6e1cc1bb2e0a8e9f7b33eab33d315af6673a62ce2",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau pédagogique avec situation, repères et exemple ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "EMI",
+    "titre": "Droit à l’image et données personnelles",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "aac9451f3aac39a1a1ac754dd95263cb32038b9142cbdb2a0eac8119d80094ef",
+    "signatureSchema": "b80ff9ffb9c2c5b880f0efa62a56b1c6b6ce189df98520a0b6b1d6bec6834851",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau pédagogique avec situation, repères et exemple ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "EMI",
+    "titre": "Le droit d’auteur",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "7449b06cb3487f2e47ed6fc2042e558982b879899820e74252892a96c306f7dc",
+    "signatureSchema": "62da7f6323a6942885cdf6c8342d6dcede3142b38237c63c75bdc4587f574853",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau pédagogique avec situation, repères et exemple ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "EMC",
+    "titre": "Qui fait les lois ?",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "60405d5807ec15bd741173050651fa36726e14cb7dab0b83e99aead60aa775b0",
+    "signatureSchema": "78b8d41ffce2038f66315231107ef0dbb3ec208a67d3a44bbcabcfb90d6b3acb",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau pédagogique avec situation, repères et exemple ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "EMC",
+    "titre": "Voter et être citoyen",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "329b9ff39bf0326c637d9260aac0ebc3319d939170d3a46369fc9bc7192228ba",
+    "signatureSchema": "571a18ee8497d5749701d357124cdee188e87922f5f048acc09ba6bd804ef39a",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau pédagogique avec situation, repères et exemple ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "EMC",
+    "titre": "Discrimination et racisme",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "3d90915bf7c3699d466c05eedcfb1d14c087f079c7309b9e386250a5d8f6194f",
+    "signatureSchema": "ed56062f29338f923a145581ece0513ec25d4d571e8f7e22ea83f23317f3059c",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau pédagogique avec situation, repères et exemple ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "EMC",
+    "titre": "La justice des mineurs",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "2d8fc7b70c5868fbe3245021fd1874b5c389a241e673af4fdeb7043158723cdb",
+    "signatureSchema": "88ddff537eef26a8aeeb73fe018486fc2746efb286be094b03431060622b20cd",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau pédagogique avec situation, repères et exemple ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "EMC",
+    "titre": "Droits, devoirs et règles à l’école",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "8e68b93dadb79c62b28046239e49be87844b03a7aeef165b858696a1f4a29732",
+    "signatureSchema": "aef8dda97171d16a2380147bc80c3698a81b7cd823052f416b59cffd6e0d7b2b",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau pédagogique avec situation, repères et exemple ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "EMC",
+    "titre": "L’amitié et les disputes",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "5e5b0d1441bf5ba35aaa978558678f22fb5216ff4f8bea680779f72dd413bcc9",
+    "signatureSchema": "dfb70eb63193da52f4af4da5c15ede3e057a869b18a9afb196554e33375985b5",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau pédagogique avec situation, repères et exemple ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Méthodes",
+    "titre": "Apprendre une leçon",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "72f512074e44a08f58ee1a6e90bd8a7a1ce87dda6a24680e9f2157fd808e98e9",
+    "signatureSchema": "e433a231e2cf95101b3c2146f7a0caaf48698c7d22967d3078e908a35c1959bc",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau pédagogique avec situation, repères et exemple ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Méthodes",
+    "titre": "S’organiser dans ses devoirs",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "892723944e9542b9a25f40b0d2af4e530fa82518290af66df31e2a56620845b2",
+    "signatureSchema": "8ee4a8938b8c53b2cebe426fa822c8659f6b6c03b2f72ed4c7b14aedb078bd5e",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau pédagogique avec situation, repères et exemple ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Méthodes",
+    "titre": "Préparer un exposé",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "40aadc156d8557a345f0d9a6a735a4ea8f06c77a8eaadb5244ea9569960580ef",
+    "signatureSchema": "a7604335fa410088def9e773d15d403fba979dfab3617a937833eb349effa4ac",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau pédagogique avec situation, repères et exemple ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Méthodes",
+    "titre": "Gérer le stress avant un contrôle",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "9e94f62fd27a8df3a653bad2ecdd0d67a337ea1e488a36b6b4089d964509dfbf",
+    "signatureSchema": "5e4c5687078315fb986abefad58acd427da8cbe88f1b7aef1be445263adb8d70",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau pédagogique avec situation, repères et exemple ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Méthodes",
+    "titre": "Le brevet des collèges",
+    "niveau": "3e",
+    "signatureFiche": "c002badaccee635bfea995ade651ff680e882f5f1ec2aa8dd2a0491aaf41131d",
+    "signatureSchema": "dd740d45677cdbc60c47de34914ac55bae1e6d14b3974af0ba08fc854e5eb898",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau pédagogique avec situation, repères et exemple ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Méthodes",
+    "titre": "À quoi sert l’école",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "b4b1dae0659f9608fc7bbb332212df98c543c1183047b3fa60a7eb166e111073",
+    "signatureSchema": "f3115e54d00101ef59da8a3280af3f0c811d53128ba12cf54fe110ffae6fbc26",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau pédagogique avec situation, repères et exemple ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Méthodes",
+    "titre": "Réviser pour un contrôle",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "eaa30334634f5c935ae5a100fab207dba847fce77fc35d259ba1d3f05369fff2",
+    "signatureSchema": "f4027edf9f860482778faf8a1a884572119e8f19b14654736eba18caa1c8df08",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau pédagogique avec situation, repères et exemple ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Méthodes",
+    "titre": "Faire une carte mentale",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "60b5d8e06b1eb21fb52cd124e68d4b27fb6bec5496aba0a2de17f212def28725",
+    "signatureSchema": "9796072b80cc7736b66f873d4d3078b1c27c75bf8ee48745618aaffb03fbcfd8",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau pédagogique avec situation, repères et exemple ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Méthodes",
+    "titre": "Prendre des notes",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "20196c0be823a6b5215e14e7c0129c44558c5b1d0c83850c4d223b9a7baadc40",
+    "signatureSchema": "77c01627413013db21d138742d52eed5c9d8e1067a15653bfcaec0051bcc4864",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau pédagogique avec situation, repères et exemple ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Méthodes",
+    "titre": "Lire un énoncé de problème",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "298240939b092c4f4fd62e597fc1245164963b7b0b1cdd0405ad69ff362a0f89",
+    "signatureSchema": "34c46fe0fea384c21a8262f6a9c739e86aaa941bb790a4ca56be9cd29d14f268",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau pédagogique avec situation, repères et exemple ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Méthodes",
+    "titre": "Réussir une dictée",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "7b86493b5874b1880f4572b345f7a42a9523abb71002024fbb4f472053d7e424",
+    "signatureSchema": "d4853582153ba6509c56da0937a2236967da6d1978a5bef611cda2ebc1de6c72",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau pédagogique avec situation, repères et exemple ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Méthodes",
+    "titre": "Apprendre du vocabulaire étranger",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "75a6172407cc9bc57a8eb4a51028a2b2efea6f6f29491476ba29274584709d05",
+    "signatureSchema": "6d65e0b735ed7b34923a4237e7e639e223a7621106c81ebbd3453f41f89d83d2",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau pédagogique avec situation, repères et exemple ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Méthodes",
+    "titre": "Apprendre une poésie par cœur",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "08ff1067e80db5b8520cc80c8cf3b9678817ba66e0a2c2657fa3d2168cae46b9",
+    "signatureSchema": "04f842f32068e60902ec51ee133cee26b792cdb56fa962a01c393d72d0144e66",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau pédagogique avec situation, repères et exemple ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Méthodes",
+    "titre": "Retenir des dates",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "8e973465f8b07e251b72ee13c8d3eee1acd4d67a3a71e08c38000564a4f8b7a6",
+    "signatureSchema": "c9c179e2d876782341ff7d16b0388958ea6bdb7b316bdec13002a633a6f7bf4b",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau pédagogique avec situation, repères et exemple ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Méthodes",
+    "titre": "Se concentrer pour travailler",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "290ee76a134b2fe7c0a5dcb7c38f36c375c0ecbc07a6045b738f2e1fee2b87b6",
+    "signatureSchema": "eb6d9b19e93e3a24e1fda3fabdd7b4f1404a04db13ea1c228d7605af973da879",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau pédagogique avec situation, repères et exemple ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Méthodes",
+    "titre": "Par où commencer un exercice",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "e0fd1e99e64fd845c51e248e05c1e6096e9a24b29c15b3bc45d67a9471847be3",
+    "signatureSchema": "97e17b2741af0a52626eadf2788239aee781a14f762f1365a6d4e2fe7a8b5698",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau pédagogique avec situation, repères et exemple ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Méthodes",
+    "titre": "Utiliser un dictionnaire",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "0645db4e964bb3e64ecdc5d8ec35989f8b4d3d89719a909b6621836978959ea9",
+    "signatureSchema": "5ec82c0f7eb21e36810df010b6ce0ee004c3191b91e4ec012e3a37dee9bf2ac6",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau pédagogique avec situation, repères et exemple ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Méthodes",
+    "titre": "Lire un livre en entier",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "6816e986fc7d37b7e43975477ad57f72dc698a8262d371906d32c823db08982d",
+    "signatureSchema": "1a66af2c35a5ee26b2f8ffdd29600e88dca654fa2641194b287f3a636f682d3e",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau pédagogique avec situation, repères et exemple ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Méthodes",
+    "titre": "Analyser un document en histoire",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "e00cdfcb94ea81e4309413a79ed2e73cd11d4f16ca07d70162e858ad722d3932",
+    "signatureSchema": "d1a45438d34fe33ecfc9cdc8ef6fb4cb2ac0bbd8df222af523ebcee17552d230",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau pédagogique avec situation, repères et exemple ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Méthodes",
+    "titre": "Faire un croquis de géographie",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "991f4f412c54c3144e74ef98c16639697675dcfc67fe102e7c9a30ce543b7325",
+    "signatureSchema": "ea65e386f0dce559bdf325adc284945dcb7a10c6be85f965c09e6de1d8699cda",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau pédagogique avec situation, repères et exemple ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Méthodes",
+    "titre": "Écrire une réponse complète",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "94e0597cccac280bdd472d004f30d1e4231e49b01406ef7e8c5e7a5600862a65",
+    "signatureSchema": "3b8b49ae943c03a1dcdf95e868c7f7404245ec5a4846e7187005939a3dea31b6",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau pédagogique avec situation, repères et exemple ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Méthodes",
+    "titre": "Vérifier son travail",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "72e594fff82fae588b78f51dcb0d83f7e6366607347f6ef954db5b8c9be15240",
+    "signatureSchema": "140a734594f6b7118f0ce352aadd0ab4e6557073ae3e05491cd527cba6918a77",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau pédagogique avec situation, repères et exemple ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Méthodes",
+    "titre": "Mieux mémoriser",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "83f17b613e939e1e2541857270f5f8d30bdbc4ebf5696b04aace131b9d478ed6",
+    "signatureSchema": "2af6d5f31a4801cd0d2ee8d5757078b8ec16354608f4a5ce6ec3a1d08b26639e",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau pédagogique avec situation, repères et exemple ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "Méthodes",
+    "titre": "Travailler avec Lilo sans tricher",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "13d3cccf0863e71556a6cc5cc8d7ef18298d0bc3e3d983ed26a910f87278ee34",
+    "signatureSchema": "2834dce770e02480f6d2ecf7f3b9797e81a9e3bdeee58ba940cac796a105e0e3",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau pédagogique avec situation, repères et exemple ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "EMC",
+    "titre": "Voter",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "ce120dba122523da011d1b8c8d80df5099029e0e60cabbe178e7ffaac7b96d59",
+    "signatureSchema": "2d15a3c9b25f7d5085b209f4b739a54e62f24d0e37f4d64d7ef8121f742638ab",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau pédagogique avec situation, repères et exemple ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "EMC",
+    "titre": "La justice",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "8faeead65aabfc5e1269252bcfba8a7aed47dae29033e14857cb46399e248322",
+    "signatureSchema": "b89f9e128c4e5da9db7f562eaffadb225977b676f155a707222a053ea4e1654a",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau pédagogique avec situation, repères et exemple ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "EMC",
+    "titre": "La laïcité",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "e619b67b853a8e53c4008100f14e2cd2c3c88c12d8c533a23b83d9b6d804b281",
+    "signatureSchema": "f01582a4b5dfad3a7b8ee1d6aff96894bc3ffec4460965ce6db44bbd0f10c2d5",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau pédagogique avec situation, repères et exemple ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "EMC",
+    "titre": "Le harcèlement",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "b840492b9eb71997b4021a49e5feeeb8d5774389558092736f891adeefd502f8",
+    "signatureSchema": "3b26307d9629959843f56a29b91ee8dd1dca1c9a1f822d790af88adfa1e62479",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau pédagogique avec situation, repères et exemple ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "EMC",
+    "titre": "L’égalité filles-garçons",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "ba61060196ccb0db26f99de0572d9dfafb48d7edacaea0fcf09db8bed80f5514",
+    "signatureSchema": "632f75871874f88ea7123946fc75cc33f03415653b3dda797850dcd310292889",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau pédagogique avec situation, repères et exemple ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "EMC",
+    "titre": "Le racisme et les discriminations",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "bd2cf23f5066d325ce47e0395a13ab97365e4e869eab2a870507b3607286aa93",
+    "signatureSchema": "22e9a8dd591783d248e2137bfcd663a1c3dbeaa0b99e5da8726e7dcbda7c4c7d",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau pédagogique avec situation, repères et exemple ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "EMC",
+    "titre": "Le conseil d’élèves et le délégué",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "6b9cd5e7b8cee103b5ccf622e3dfcc68e4ed3288183bb0195f51dd9e0eb0ffde",
+    "signatureSchema": "9586ca15af351227c8d403cda4e938434bab23f7f956bdbfd682b0ff9c67af3f",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau pédagogique avec situation, repères et exemple ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "EMC",
+    "titre": "Le développement durable au quotidien",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "df6a1c9755b6a3196cf439d03cb14ac73b5e53e0e3af4f33275b365320e2c600",
+    "signatureSchema": "53ecf60b99d2f9e1c944caf2c2dc1bcfa4cc356a1e9a93692f5d9c3b7546d80e",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau pédagogique avec situation, repères et exemple ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "EMC",
+    "titre": "Le gaspillage alimentaire",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "0918def32f2eff6efc14614efb694979d039be5f754c2feb16bbbcba887dd1b4",
+    "signatureSchema": "6d9ff4a8aceb64b3b43c3064aa079701b18c5ca0b382c6151bad593d2f4ca9a3",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau pédagogique avec situation, repères et exemple ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "EMI",
+    "titre": "Les réseaux sociaux",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "02b177587b0f273989f46537e8c53068aea1b9a492a375d621a77c50b93d3c2b",
+    "signatureSchema": "5c7178c2115d03d1402cc7ec5761c4783dba85b6e1908fc0ebcfcba8b4e786ca",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau pédagogique avec situation, repères et exemple ; rendu 480 × 300 vérifié."
+  },
+  {
+    "theme": "EMI",
+    "titre": "Le journal et le journaliste",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "12eaabae280e24d176ee7f862b7b1c0d7ac233e1e2809ee13bbaa2320c618e76",
+    "signatureSchema": "414de462f705b3c65b33215e73ba1a60adb14355e07177eacd7e0c71701af405",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau pédagogique avec situation, repères et exemple ; rendu 480 × 300 vérifié."
   }
 ]
