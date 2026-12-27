@@ -42,3 +42,6 @@ Branche séparée, base V22. Le patch est volontairement non appliqué aux sourc
 - Tester notifications (si FCM configuré) téléphone verrouillé/veille, application fermée, mode économie, redémarrage et restrictions Family Link. Vérifier comportement hors connexion et expiration.
 - Tester retour au carnet (audio de Lilo arrêté/repris proprement), absence d'accès navigateur, consommation batterie et sécurité de la signature.
 - Aucun appel test vers les services d'urgence.
+
+## Candidat V24 confort
+Voir [V24-CONFORT.md](V24-CONFORT.md) pour les changements de rétention des appels manqués, les tests et la migration de signature. Ces changements ne sont pas déployés.

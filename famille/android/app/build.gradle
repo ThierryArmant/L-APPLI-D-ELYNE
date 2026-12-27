@@ -11,8 +11,8 @@ android {
         applicationId 'fr.carnet.famille'
         minSdk 26
         targetSdk 36
-        versionCode 20261242
-        versionName '1.0-v23-candidat'
+        versionCode 20261243
+        versionName '1.1-v24-confort-candidat'
         buildConfigField 'String', 'SERVER_URL', '"' + endpoint + '"'
     }
     buildFeatures { buildConfig true }
