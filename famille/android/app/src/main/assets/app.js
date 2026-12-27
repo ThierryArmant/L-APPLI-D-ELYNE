@@ -33,9 +33,11 @@
   $('micSetup').addEventListener('click',()=>act(async()=>{await ensureMic();msg('Microphone autorisé. Aucun son n’est enregistré.')}));
   $('notificationSettings').addEventListener('click',()=>api('openNotificationSettings').catch(e=>msg(e.message)));
   $('appSettings').addEventListener('click',()=>api('openAppSettings').catch(e=>msg(e.message)));
-  $('testPush').addEventListener('click',()=>act(async()=>{
-    const r=await api('push/test');msg(r.status==='accepted'?'Notification envoyée à Android. Vérifie sa réception.':r.status==='unconfigured'?'Serveur de notifications non configuré.':'Envoi refusé par le service de notifications.');
-  }));
+  $('testPush').addEventListener('click',async()=>{
+    const button=$('testPush');if(button.disabled||call||busy)return;button.disabled=true;
+    try{const r=await api('push/test');msg(r.status==='accepted'?'Notification envoyée à Android. Vérifie sa réception.':r.status==='unconfigured'?'Serveur de notifications non configuré.':'Envoi refusé par le service de notifications.')}
+    catch(e){msg(e.message)}finally{button.disabled=false}
+  });
   async function dialContact(c){if(call)return;await ensureMic();if(call)return;const x=await api('dial',{to:c.id});engine.consent(x.call.id);await updateCall(x.call)}
   const ring=on=>api('ring',{on}).catch(()=>{});
   function status(s,online){$('network').textContent=s;$('network').dataset.online=online?'yes':'no'}
@@ -147,6 +149,7 @@
         await api('hangup',{call:next.id}).catch(()=>{});call=null;engine.end('Relance l’appel pour utiliser le micro.',false);return;
       }
       try{await engine.apply(next)}catch(e){
+        if(call?.id!==next.id)return;
         const id=call?.id;call=null;const micFailure=['NotAllowedError','PermissionDeniedError','NotFoundError','NotReadableError'].includes(e?.name);engine.end(micFailure?'Microphone indisponible. Vérifie son autorisation.':'Impossible de joindre le correspondant. Vérifie le réseau.',false);
         if(id)api('hangup',{call:id}).catch(()=>{});ring(false);
       }
@@ -181,6 +184,8 @@
       const data=await api('state');
       if(!running)return;
       status('Connecté',true);lastGood=Date.now();disconnectAt=0;const previous=profile?.id;profile=data.self;contacts=data.contacts||[];missed=data.missed||[];serverDelivery=data.delivery||null;renderCapabilities();if(previous!==profile.id)readCapabilities();
+      // Stop any pending microphone request and tracks even if WebRTC is in progress.
+      if(call&&(!data.call||data.call.id!==call.id)){call=null;engine.end('Appel terminé',false);ring(false)}
       // Keep heartbeats flowing even while WebRTC/Android permission is awaiting a response.
       if(!busy&&!applying){applying=true;updateCall(data.call).catch(e=>msg(e.message||'Connexion interrompue')).finally(()=>{applying=false})}
     }catch(e){

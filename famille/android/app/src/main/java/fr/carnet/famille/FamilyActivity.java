@@ -152,6 +152,13 @@ public final class FamilyActivity extends Activity {
                     if(b.optBoolean("on")&&"ringing".equals(activeState)&&"callee".equals(activeRole))startRing();else stopRing();
                     send(reply,id,new FamilyApi.Result(200,new JSONObject()));return;
                 }
+                if("push/test".equals(op)){
+                    final JSONObject body=b;
+                    PUSH_IO.execute(()->{
+                        FamilyApi.Result result=new FamilyApi(getApplicationContext()).request(op,body);
+                        runOnUiThread(()->{if(web==view)send(reply,id,result);});
+                    });return;
+                }
                 io.execute(()->{
                     FamilyApi.Result result=new FamilyApi(this).request(op,b);
                     JSONObject received=result.ok()?result.data.optJSONObject("call"):null;

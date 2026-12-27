@@ -69,6 +69,7 @@ try{
   await page.locator('#contactName').fill('Proche test');
   await page.locator('#inviteContact button').click();
   await page.locator('#copyInvite').click();
+  await page.waitForFunction(()=>document.querySelector('#copyFeedback').textContent.includes('Code copié'));
   assert.equal(await page.evaluate(()=>fixture.copied),code);
   await page.locator('#backDirectory').click();
   const before=await page.evaluate(()=>fixture.polls);
