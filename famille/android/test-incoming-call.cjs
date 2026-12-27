@@ -1,0 +1,25 @@
+/* Targeted structural guards. Real Android lockscreen acceptance is a manual recipe. */
+const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
+const root=path.join(__dirname,'app/src/main'),dir=path.join(root,'java/fr/carnet/famille');
+const read=f=>fs.readFileSync(path.join(dir,f),'utf8'),push=read('FamilyPushService.java'),activity=read('IncomingCallActivity.java'),main=read('FamilyActivity.java'),manifest=fs.readFileSync(path.join(root,'AndroidManifest.xml'),'utf8');
+assert(manifest.includes('android.permission.USE_FULL_SCREEN_INTENT'));
+assert.match(manifest,/<activity android:name="\.IncomingCallActivity" android:exported="false"/);
+assert(push.includes('notifyPending(this,id,true)'));
+assert(push.includes('notifyPending(context,id,false)'));
+assert(push.includes('nm.canUseFullScreenIntent()'));
+assert(push.includes('NotificationManager.INTERRUPTION_FILTER_ALL'));
+assert(push.includes('PendingIntent.FLAG_IMMUTABLE'));
+assert(push.includes('addAction(new Notification.Action.Builder'));
+assert(push.includes('builder.setFullScreenIntent(screen,true)'));
+assert(push.includes('nm.notify(id,CALL_NOTIFICATION,builder.build())'));
+const generic=push.slice(push.indexOf('private static void notifyGeneric'));
+assert(!generic.includes('setFullScreenIntent'),'never for test or missed calls');
+assert(!/WebView|RECORD_AUDIO|\.request\("accept"|getUserMedia|peer\.name/.test(activity.replace(/\/\*[^]*?\*\//g,'')),'lock screen not a call or contact surface');
+assert(activity.includes('requestDismissKeyguard'));
+assert(activity.includes('onDismissSucceeded'));
+assert(activity.includes('FLAG_SECURE'));
+assert(activity.includes('api.request("hangup"'));
+assert(activity.includes('IncomingCallPolicy.fresh'));
+assert(main.includes('Settings.ACTION_MANAGE_APP_USE_FULL_SCREEN_INTENT'));
+assert(main.includes('FamilyPushService.cancelIncoming(this)'));
+console.log('Native notification: private immutable intent, incoming-only, permission, no automatic answer, unlock and expiry guards OK');

@@ -33,6 +33,13 @@
   $('micSetup').addEventListener('click',()=>act(async()=>{await ensureMic();msg('Microphone autorisé. Aucun son n’est enregistré.')}));
   $('notificationSettings').addEventListener('click',()=>api('openNotificationSettings').catch(e=>msg(e.message)));
   $('appSettings').addEventListener('click',()=>api('openAppSettings').catch(e=>msg(e.message)));
+  $('incomingScreen').addEventListener('change',async()=>{
+    const control=$('incomingScreen');control.disabled=true;
+    try{capabilities=await api('setIncomingScreen',{enabled:control.checked})}
+    catch(e){msg(e.message)}finally{control.disabled=false;renderCapabilities()}
+  });
+  $('incomingScreenSettings').addEventListener('click',()=>api('openIncomingScreenSettings').catch(e=>msg(e.message)));
+
   $('testPush').addEventListener('click',async()=>{
     const button=$('testPush');if(button.disabled||call||busy)return;button.disabled=true;
     try{const r=await api('push/test');msg(r.status==='accepted'?'Notification envoyée à Android. Vérifie sa réception.':r.status==='unconfigured'?'Serveur de notifications non configuré.':'Envoi refusé par le service de notifications.')}
@@ -72,6 +79,11 @@
     $('enableNotifications').hidden=!capabilities.pushConfigured||capabilities.notifications||!profile;
     $('micSetup').hidden=capabilities.microphone||!profile;
     $('testPush').hidden=!profile||!capabilities.pushConfigured||!capabilities.notifications||serverDelivery?.registered!==true;
+    $('incomingScreenPanel').hidden=!profile||typeof capabilities.incomingScreenEnabled!=='boolean';
+    $('incomingScreen').checked=capabilities.incomingScreenEnabled===true;
+    $('incomingScreenStatus').textContent=!capabilities.incomingScreenEnabled?'Notification classique uniquement.':capabilities.incomingScreenAllowed?'Alerte d’appel sur l’écran verrouillé, selon les réglages Android.':'Android n’autorise pas encore l’affichage plein écran. La notification classique reste disponible.';
+    $('incomingScreenSettings').hidden=!(capabilities.incomingScreenAndroidSetting&&capabilities.incomingScreenEnabled&&!capabilities.incomingScreenAllowed);
+
   }
   async function readCapabilities(){try{capabilities=await api('capabilities');renderCapabilities()}catch{}}
   $('enableNotifications').addEventListener('click',()=>api('enableNotifications').then(()=>readCapabilities()).catch(()=>{}));

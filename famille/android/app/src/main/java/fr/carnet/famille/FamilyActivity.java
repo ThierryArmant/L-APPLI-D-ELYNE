@@ -75,7 +75,7 @@ public final class FamilyActivity extends Activity {
     private WebResourceResponse denied(){return new WebResourceResponse("text/plain","UTF-8",403,"Forbidden",Collections.emptyMap(),new ByteArrayInputStream(new byte[0]));}
     @Override public void onStart(){
         super.onStart();visible=true;if(web==null)setupWeb();
-        NotificationManager nm=getSystemService(NotificationManager.class);if(nm!=null)nm.cancel(FamilyPushService.CALL_NOTIFICATION);
+        FamilyPushService.cancelIncoming(this);
         maybePush(false);
     }
     private void setupWeb(){
@@ -139,6 +139,20 @@ public final class FamilyActivity extends Activity {
                     PersistableBundle extras=new PersistableBundle();extras.putBoolean("android.content.extra.IS_SENSITIVE",true);clip.getDescription().setExtras(extras);
                     clipboard.setPrimaryClip(clip);send(reply,id,new FamilyApi.Result(200,new JSONObject()));return;
                 }
+                if("setIncomingScreen".equals(op)){
+                    if(!visible||!new FamilyApi(this).hasToken()){send(reply,id,failure(401,"Appareil non autorisé"));return;}
+                    if(!(b.opt("enabled") instanceof Boolean)){send(reply,id,failure(400,"Préférence invalide"));return;}
+                    FamilyPushService.setFullScreenEnabled(this,b.optBoolean("enabled"));
+                    send(reply,id,new FamilyApi.Result(200,capabilities()));return;
+                }
+                if("openIncomingScreenSettings".equals(op)){
+                    if(!visible||!new FamilyApi(this).hasToken()){send(reply,id,failure(401,"Appareil non autorisé"));return;}
+                    if(Build.VERSION.SDK_INT<34){send(reply,id,failure(400,"Ce réglage Android n’est pas nécessaire."));return;}
+                    try{
+                        Intent settings=new Intent(Settings.ACTION_MANAGE_APP_USE_FULL_SCREEN_INTENT,Uri.parse("package:"+getPackageName()));
+                        startActivity(settings);send(reply,id,new FamilyApi.Result(200,new JSONObject()));return;
+                    }catch(Exception e){send(reply,id,failure(503,"Ouvre les paramètres Android des autorisations spéciales."));return;}
+                }
                 if("openNotificationSettings".equals(op)||"openAppSettings".equals(op)){
                     if(!visible||!new FamilyApi(this).hasToken()){send(reply,id,failure(401,"Appareil non autorisé"));return;}
                     Intent intent="openNotificationSettings".equals(op)?new Intent(Settings.ACTION_APP_NOTIFICATION_SETTINGS).putExtra(Settings.EXTRA_APP_PACKAGE,getPackageName()):new Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS,Uri.parse("package:"+getPackageName()));
@@ -201,7 +215,10 @@ public final class FamilyActivity extends Activity {
     private JSONObject capabilities() throws org.json.JSONException{
         JSONObject caps=new JSONObject().put("configured",!BuildConfig.SERVER_URL.isEmpty())
             .put("pushConfigured",!FirebaseApp.getApps(this).isEmpty()).put("notifications",notificationsEnabled())
-            .put("microphone",checkSelfPermission(Manifest.permission.RECORD_AUDIO)==PackageManager.PERMISSION_GRANTED);
+            .put("microphone",checkSelfPermission(Manifest.permission.RECORD_AUDIO)==PackageManager.PERMISSION_GRANTED)
+            .put("incomingScreenEnabled",FamilyPushService.fullScreenEnabled(this))
+            .put("incomingScreenAllowed",FamilyPushService.fullScreenAllowed(getSystemService(NotificationManager.class)))
+            .put("incomingScreenAndroidSetting",Build.VERSION.SDK_INT>=34);
         try{
             AudioManager audio=getSystemService(AudioManager.class);
             if(audio!=null)caps.put("silent",audio.getRingerMode()==AudioManager.RINGER_MODE_SILENT||audio.getStreamVolume(AudioManager.STREAM_RING)==0)

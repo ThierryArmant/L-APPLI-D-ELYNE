@@ -19,7 +19,7 @@ try{
   const errors=[];page.on('pageerror',e=>errors.push(e.message));
   const code='Abc_-'.repeat(8)+'abc';
   await page.addInitScript(({code})=>{
-    const f=window.fixture={enrolled:false,inviteAttempts:0,mic:false,allowMic:false,missed:true,dials:0,polls:0,testPush:0,clipboard:code,copied:null,invites:0,call:null};
+    const f=window.fixture={enrolled:false,inviteAttempts:0,mic:false,allowMic:false,missed:true,dials:0,polls:0,testPush:0,clipboard:code,copied:null,invites:0,call:null,incomingScreen:true,incomingSettings:0};
     const self={id:'a'.repeat(32),role:'owner',name:'Papa'};
     const peer={id:'b'.repeat(32),role:'adult',name:'Maman'};
     window.FamilyNative={postMessage(raw){
@@ -30,7 +30,11 @@ try{
       else if(op==='enroll'){f.inviteAttempts++;if(f.inviteAttempts===1)fail(403,'Invitation invalide ou expirée');else{f.enrolled=true;result.data={self}}}
       else if(op==='pasteInvite')result.data={code:f.clipboard};
       else if(op==='copyInvite')f.copied=body.code;
-      else if(op==='capabilities')result.data={configured:true,pushConfigured:true,notifications:true,microphone:f.mic,vibrate:true};
+      else if(op==='capabilities'||op==='setIncomingScreen'){
+        if(op==='setIncomingScreen')f.incomingScreen=body.enabled;
+        result.data={configured:true,pushConfigured:true,notifications:true,microphone:f.mic,vibrate:true,incomingScreenEnabled:f.incomingScreen,incomingScreenAllowed:false,incomingScreenAndroidSetting:true};
+      }
+      else if(op==='openIncomingScreenSettings')f.incomingSettings++;
       else if(op==='prepareMicrophone'){f.mic=f.allowMic;result.data={granted:f.mic}}
       else if(op==='missed/ack')f.missed=false;
       else if(op==='push/test'){f.testPush++;result.data={status:'accepted'}}
@@ -61,6 +65,17 @@ try{
   await page.locator('#directory').waitFor();
   await page.locator('#missedPanel').waitFor();
   assert.match(await page.locator('#delivery').textContent(),/vibreur/);
+  await page.locator('#incomingScreen').waitFor();
+  assert.equal(await page.locator('#incomingScreen').isChecked(),true);
+  assert.match(await page.locator('#incomingScreenStatus').textContent(),/n’autorise pas/);
+  await page.locator('#incomingScreenSettings').click();
+  await page.waitForFunction(()=>fixture.incomingSettings===1);
+  await page.locator('#incomingScreen').uncheck();
+  await page.waitForFunction(()=>document.querySelector('#incomingScreenStatus').textContent.includes('classique uniquement'));
+  await page.locator('#incomingScreenSettings').waitFor({state:'hidden'});
+  await page.locator('#incomingScreen').check();
+  await page.locator('#incomingScreenSettings').waitFor();
+
   await page.locator('#clearMissed').click();
   await page.locator('#missedPanel').waitFor({state:'hidden'});
   await page.locator('#testPush').click();
