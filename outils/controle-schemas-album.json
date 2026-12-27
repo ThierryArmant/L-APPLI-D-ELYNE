@@ -4543,5 +4543,2777 @@
     "signatureSchema": "222d909e467bab64518a213406040535ee11ea3588afb373fed4cc20fc3c609e",
     "decision": "schéma pédagogique validé",
     "note": "Trois périodes musicales, dates indicatives et compositeurs."
+  },
+  {
+    "theme": "Français",
+    "titre": "Présent",
+    "niveau": "CM",
+    "signatureFiche": "80e70f06fa6e37b8f80ecef86178576eb88699f718dc7f165961ef1aa70b0047",
+    "signatureSchema": "316c53ddef54896eaca7e12e0f5f327161fb0c5180b8524aa7cfc338694f61df",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Sujet : je : Je joue au tennis. ; Sujet : nous : Nous jouons au tennis. ; 2e groupe : Je finis → nous finissons.. Repère : Le sujet commande la terminaison."
+  },
+  {
+    "theme": "Français",
+    "titre": "Imparfait",
+    "niveau": "CM",
+    "signatureFiche": "27f894f6e4aa45efdcf5e01ca3359588d80a07d3c3453b963bec1f2f865ba3eb",
+    "signatureSchema": "b2eceffa01305048e4c5d3a7d044cb039c4376ac3624e26132ce0a3f4453a957",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Habitude : Chaque soir, il lisait. ; Description : La mer était calme. ; Terminaisons : -ais, -ais, -ait, -ions, -iez, -aient. Repère : Un état ou une action dans le passé."
+  },
+  {
+    "theme": "Français",
+    "titre": "Futur",
+    "niveau": "CM",
+    "signatureFiche": "02a9eab81efbe1b67c46264a9b7649953a6d93fd02c33d8fd391f998fb1c4ce9",
+    "signatureSchema": "1c83cc7a9058c1f5dbc8e0ddaf3b9c34a95bf201881c7201a2427ae6c00b1b5f",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Aujourd’hui : Nous jouons. ; Demain : Nous jouerons. ; Terminaisons : -ai, -as, -a, -ons, -ez, -ont. Repère : Souvent : infinitif + terminaison."
+  },
+  {
+    "theme": "Français",
+    "titre": "Passé composé",
+    "niveau": "CM",
+    "signatureFiche": "b44d1b7e4b450669bc021a17bda4d63be8717f08fd8a95641bf2215b3204e02c",
+    "signatureSchema": "0109509eccde4ffc7a4022cff07601d538daab546abc520d5045712280fdc846",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Avoir : J’ai joué. ; Être : Elle est arrivée. ; Deux mots : auxiliaire au présent + participe passé. Repère : Une action achevée."
+  },
+  {
+    "theme": "Français",
+    "titre": "Sujet",
+    "niveau": "CM",
+    "signatureFiche": "e71273207e94b88ce2e82dcf145223885a57e735ca6458d0fa37ef97d30f8eae",
+    "signatureSchema": "1a4ada919ef1309216125e5ad967db6da9d1f1530c6cc51cd9ec79afb3be1046",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Qui court ? : Le petit chat court. ; Qui chante ? : Les enfants chantent. ; Pronom : Les enfants → ils. Repère : Le verbe s’accorde avec son sujet."
+  },
+  {
+    "theme": "Français",
+    "titre": "Verbe",
+    "niveau": "CM",
+    "signatureFiche": "ec07836f633c4fd437dc3c34f4e8353849c84c503517461d7b48a7faaf159c5e",
+    "signatureSchema": "e27796ada8c4a059f927fea573012664300ddc7b40adeec1ab300d3a80b7f8c2",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Action : Léa dessine. ; État : Léa est contente. ; Infinitif : dessine, dessinons → dessiner. Repère : Un verbe conjugué change avec le sujet ou le temps."
+  },
+  {
+    "theme": "Français",
+    "titre": "Compléments",
+    "niveau": "CM",
+    "signatureFiche": "664a1acc88d29ee16b033eb6fda70bda7b380d3eb0c593acf9c77917d0b237f8",
+    "signatureSchema": "431adea9d20eae9b9434fa28df8e80b246a92ac99850d1e050f805ea46e9a218",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Qui ? Quoi ? : Léa lit un livre. ; À qui ? : Léa parle à Tom. ; Où ? Quand ? : Léa joue dans la cour.. Repère : COD, COI, complément circonstanciel."
+  },
+  {
+    "theme": "Français",
+    "titre": "Accords",
+    "niveau": "CM",
+    "signatureFiche": "5ddf615c8a276f0071cf4f55ca1c118528b42ed005df47cad9488966988f6f16",
+    "signatureSchema": "841d7b1f0b81dd67891d2591711835c5e178886bcbcaf3c1a1c4eed0cb6b8664",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Nom masculin : Un chat noir. ; Nom féminin : Une chatte noire. ; Nom pluriel : Des chattes noires dorment.. Repère : Nom → adjectif ; sujet → verbe."
+  },
+  {
+    "theme": "Français",
+    "titre": "Homophones",
+    "niveau": "CM",
+    "signatureFiche": "b70dd985b25029a3b06afdd919000ec7a95d7f7ec64252858ce1c83e4785d487",
+    "signatureSchema": "ca91d0fb278cf8c84441d1726974cea7d32f2ad5cc7d500a66be3c249ed9ab6b",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Verbe avoir : Léa a faim → Léa avait faim. ; Préposition : Léa va à l’école. ; Test : « avait » possible ? a, sinon à.. Repère : Même son, sens et écriture différents."
+  },
+  {
+    "theme": "Français",
+    "titre": "Nature des mots",
+    "niveau": "CM",
+    "signatureFiche": "0096a8b02198d513f5e326374342ceebc9e431cfb0cdf49bb63d848c36eea26a",
+    "signatureSchema": "03f611272b5379af8f21f6fdd88e391c12aedd9377c36f7c80772c9921cb7c64",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Déterminant + nom : Le chat ; Verbe + adverbe : court vite. ; Adjectif + nom : Un petit chien. Repère : La nature indique ce qu’est le mot."
+  },
+  {
+    "theme": "Français",
+    "titre": "Vocabulaire",
+    "niveau": "CM",
+    "signatureFiche": "3da0e2efa5b7068a7874e16d4f9af454ad28d475efb62f750d746f747c8c8c78",
+    "signatureSchema": "0a1f4d4e3e124c86088922ea58cfc624c4c1d40b2d7e65aedbd6813e4457f3fe",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Sens proche : rapide / vif ; Sens opposé : chaud / froid ; En contexte : Une feuille : arbre ou cahier ?. Repère : Choisis selon le sens de la phrase."
+  },
+  {
+    "theme": "Français",
+    "titre": "Passé simple",
+    "niveau": "CM",
+    "signatureFiche": "58bbf72c1c6154539a3c39420329fe247ea296566d6bc949870384bb7de8e5fe",
+    "signatureSchema": "bc58c47e68720f0bc6f396ff06a563f2bd8f57718ee17e5a1884825989b35699",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Cadre (imparfait) : Il pleuvait. ; Événement : La porte s’ouvrit. ; Autre événement : L’enfant entra.. Repère : Temps fréquent dans les récits écrits."
+  },
+  {
+    "theme": "Français",
+    "titre": "Plus-que-parfait",
+    "niveau": "CM",
+    "signatureFiche": "e214be4781fa21ecc60f068f5cfe318a1e951695048130dc5e9ccaf90fc4b418",
+    "signatureSchema": "958759a42a823d413497d72d46daf2abca6d413d326441f2e392a25b291cf622",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Avant : Elle avait fini son exercice. ; Puis : La cloche a sonné. ; Construction : auxiliaire à l’imparfait + participe. Repère : Une action antérieure à une autre action passée."
+  },
+  {
+    "theme": "Français",
+    "titre": "Groupes",
+    "niveau": "CM",
+    "signatureFiche": "e567afaaef67cc95795ac4bb8806b745926809f1ecd59c9c9ddc09e54f28974e",
+    "signatureSchema": "f13a1b11b90c41442a696e32a1d02612405718efe9a8498ccb9f0deb50c5f079",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : 1er groupe : chanter, aimer ; 2e groupe : finir → nous finissons ; 3e groupe : aller, prendre, partir. Repère : Être et avoir sont des auxiliaires."
+  },
+  {
+    "theme": "Français",
+    "titre": "Participes passés",
+    "niveau": "CM",
+    "signatureFiche": "8214719e10fab9b3888f4b91a5e33b07f51a56d0d2a55454cbd35653da1bdab7",
+    "signatureSchema": "25d0271e9f5f78fd6bd8293f20df1745b9265da6735eafa9d07a3b51b5576b33",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : 1er groupe : chanter → chanté ; 2e groupe : finir → fini ; 3e groupe : prendre → pris ; écrire → écrit. Repère : Avec un auxiliaire, il forme les temps composés."
+  },
+  {
+    "theme": "Français",
+    "titre": "Dictées à trous",
+    "niveau": "CM",
+    "signatureFiche": "a093d1f2ac0bfe649f6575ab42cf2bdd69ca6ac99b4450556d34f2be9802e74a",
+    "signatureSchema": "656b54a015f8e79d7812f30088f22f3e1ebd5a62fc8863bd55138c826f3bcb45",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : 1. Repère le sujet : Les enfants … (jouer). ; 2. Repère le temps : Aujourd’hui : présent. ; 3. Complète : Les enfants jouent.. Repère : Relis l’accord sujet-verbe."
+  },
+  {
+    "theme": "Français",
+    "titre": "Accord avec être",
+    "niveau": "CM",
+    "signatureFiche": "ab90e0dfdbd1a08ba749a5dd1d82e7583570e8dff9b65378a824ed5bac333741",
+    "signatureSchema": "aeb84df5186e93a984ee0bfde803a3ac6a1363a063a416b98ae61ef1cd57d614",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Masculin singulier : Il est arrivé. ; Féminin singulier : Elle est arrivée. ; Féminin pluriel : Elles sont arrivées.. Repère : Avec être, le participe s’accorde avec le sujet."
+  },
+  {
+    "theme": "Français",
+    "titre": "Accord avec avoir",
+    "niveau": "CM",
+    "signatureFiche": "f894ace3c50bbf1b57e63d7c964c648b2dba994fcfd07bbfb382b05f1300e55c",
+    "signatureSchema": "d04d0024e7e205f38a405f1c766577d4438c4c330bd7c7b329c53f6ec87224b8",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : COD après : Elle a mangé des pommes. ; COD avant : Les pommes qu’elle a mangées. ; Pas de COD : Elle a dormi.. Repère : Avec avoir, accord si le COD précède."
+  },
+  {
+    "theme": "Français",
+    "titre": "É ou ER",
+    "niveau": "CM",
+    "signatureFiche": "0aaf3b46573d4e44220caf797a0a7dfbab65c1e7980ce2042eaad8c07d7e9d4d",
+    "signatureSchema": "23b17850d350683a1ef0760820dd8c381acb1d3f9fb3096e94527d4ff5967bb1",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Infinitif : Je vais chanter. → Je vais finir. ; Participe passé : J’ai chanté. → J’ai fini. ; Test : finir → er ; fini → é. Repère : Remplace par un verbe du 2e groupe."
+  },
+  {
+    "theme": "Français",
+    "titre": "Dictée mémoire",
+    "niveau": "CM",
+    "signatureFiche": "8b4b5f95fa4dcbecfb74a80de429429cbcffe727aaff61958971dd8a9ada4bc5",
+    "signatureSchema": "9d7db18ed3444f0b0a4a74e734d5d1b8d4d670194127b6b16ae12349afc5399e",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : 1. Observe : Les petits chats dorment. ; 2. Cache : Imagine plusieurs petits chats. ; 3. Écris, vérifie : petits : s ; chats : s ; dorment : ent.. Repère : Compare avec la phrase de départ."
+  },
+  {
+    "theme": "Français",
+    "titre": "Lecture",
+    "niveau": "CM",
+    "signatureFiche": "aea2593cf4bb4fa82fed65da6aa5812f529992617b86c312f31fb8d7713d3048",
+    "signatureSchema": "1dc1b8eea5842889b55997dc4d1716837eb23081cdaccf043a9c94ca0e0455ed",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Texte : Léa ouvre son parapluie. ; Information écrite : Léa a un parapluie. ; Indice + déduction : Il pleut probablement.. Repère : Justifie ta réponse par les indices du texte."
+  },
+  {
+    "theme": "Français",
+    "titre": "Classes de mots et fonctions",
+    "niveau": "6e",
+    "signatureFiche": "7b59a555da331293161a99b1663e5ad32330fd611d88944718c3725681fc4a68",
+    "signatureSchema": "b0b327053f4bbee03748f53d4f7f07b62fb39f721fc571676d8bd43c27e8b19d",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Nature : Le chat : nom. ; Fonction : sujet : Le chat dort. ; Fonction : COD : Léa caresse le chat.. Repère : Même nature, rôle différent dans la phrase."
+  },
+  {
+    "theme": "Français",
+    "titre": "Accords et conjugaison",
+    "niveau": "6e",
+    "signatureFiche": "864cadda1e198c4658ac357696a3e52ccc9d5ef541033963d5fc04b42ffc1702",
+    "signatureSchema": "a48e0246bc0e0a2067ebef6cab3c571958d8cfcc14cf324345a5ad57698fdc68",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Sujet → verbe : Les chats dorment. ; Nom → adjectif : Des chats noirs. ; Temps : Ils dorment → ils dormaient.. Repère : Repère qui fait quoi et à quel moment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Récits d’aventure et des origines",
+    "niveau": "6e",
+    "signatureFiche": "a7f86d314931040da4833cbc6c266769a5c457b3f93763e5bc23433a483d77ac",
+    "signatureSchema": "0477a0f1df5c9d04c003bb402d37ed600810f6ef77cde01b528bbebb1153ae44",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Cadre : Une île, un soir de tempête. ; Personnage + action : Lina cherche un trésor. ; Récit des origines : Un conte imagine la naissance des étoiles.. Repère : Le narrateur relie personnages et événements."
+  },
+  {
+    "theme": "Français",
+    "titre": "Poésie et ruse au théâtre",
+    "niveau": "6e",
+    "signatureFiche": "a3df55d767e83346aab3cecff406fe91351dec4a18f9c7b5489a6831f3d7e989",
+    "signatureSchema": "7d2cf0783e135d3fa77dc37f3f21ed6cebb0b098b46eba86816ae9ecbbd43c51",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Comparaison : Il bondit comme un chat. ; Didascalie : (en chuchotant) ; Ruse au théâtre : Tromper un personnage pour le déjouer.. Repère : La comparaison crée une image ; la scène se joue."
+  },
+  {
+    "theme": "Français",
+    "titre": "Phrase simple et complexe",
+    "niveau": "5e",
+    "signatureFiche": "e172bcfe1b2830e69c908b6b57c4eaddf78f7e0b769e8b2a31376e996c949d43",
+    "signatureSchema": "c36b2fe08edef8b8ef2c7a628016b1030fa40f9e5137015a7ce6ba4a13691d22",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Simple : Léa lit. (1 verbe conjugué) ; Complexe : Léa lit et Tom dessine. ; Subordination : Léa lit quand Tom dessine.. Repère : Repère les verbes conjugués et les propositions."
+  },
+  {
+    "theme": "Français",
+    "titre": "Temps du récit et accords",
+    "niveau": "5e",
+    "signatureFiche": "29af25844954aed8887d240f3e4f420ca1f5a2ab397a4591fca4263d247e87a5",
+    "signatureSchema": "c5144348e637c0e33e9132165a0a3211bf39b0554613a2b09794347c3f3820dd",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Cadre : La pluie tombait. ; Événement : Le vent se leva. ; Accord : Elles sont rentrées.. Repère : Imparfait : cadre ; passé simple : événements."
+  },
+  {
+    "theme": "Français",
+    "titre": "Héroïsme et voyage poétique",
+    "niveau": "5e",
+    "signatureFiche": "e82fe240d217974e1d2215013198f8da9ab7ed0e914c0a577f5da8d908a3d554",
+    "signatureSchema": "b803dd5d01180791a788b0ad0721e86bc0982e9f2cd643147d4217d9cb7eef06",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Héros : Lina aide ses amis malgré la peur. ; Image poétique : La mer est un miroir. ; Sensations : Le vent doux, le sel, la lumière.. Repère : La métaphore crée une image sans « comme »."
+  },
+  {
+    "theme": "Français",
+    "titre": "Théâtre et regard sur la société",
+    "niveau": "5e",
+    "signatureFiche": "2c4869aff09066ed0136f339c97724ee1310fe15327a04fd11e0d38f90805a28",
+    "signatureSchema": "32e5e04edbecce17dc522807c6f6519b1d1cb666c5f6c277f321888c6dd0ed27",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Comédie : Le vaniteux se croit génial. ; Quiproquo : Deux personnes se trompent d’identité. ; Critique : Le rire montre son ridicule.. Repère : Le dialogue et les gestes font agir les personnages."
+  },
+  {
+    "theme": "Français",
+    "titre": "Subordination et discours rapporté",
+    "niveau": "4e",
+    "signatureFiche": "ac404b164f7110302f12f9e0d2710c5b88d3b21069dc8861605b5e5af30920aa",
+    "signatureSchema": "99f8f2eebfa169ce5b64b60246264ee283014da873b7a53b116cc9eae95b2ef4",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Direct : Léa dit : « Je viens. » ; Indirect : Léa dit qu’elle vient. ; Relative : L’amie qui vient est Léa.. Repère : La relative complète un nom."
+  },
+  {
+    "theme": "Français",
+    "titre": "Accords complexes et modes",
+    "niveau": "4e",
+    "signatureFiche": "fb5abc7e9d9efeff35d8a145d338cba7fd688b2c79aba3ccbc116229dd7e9745",
+    "signatureSchema": "64cbad2bba3fe054134031fc0ea53a4072b6b498ee1af8793c4ccb187382dbc3",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : COD avant : Les lettres qu’il a écrites. ; Nécessité : Il faut qu’il écrive. ; Volonté : Je veux qu’il vienne.. Repère : Accord du participe et emploi du subjonctif."
+  },
+  {
+    "theme": "Français",
+    "titre": "Fiction, réel et fantastique",
+    "niveau": "4e",
+    "signatureFiche": "08570ed242d848d6f91b0d15aceb4f1b6ba78d91343d7fd1954924c3d6b60f5b",
+    "signatureSchema": "e581d75e66e5029f1e1a725bd35cdbda7b5e6cee5d754b732a030e045e6af194",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Réaliste : Le train traverse la ville. ; Fantastique : Le portrait semble bouger… ; Hésitation : Illusion ou phénomène surnaturel ?. Repère : Le fantastique laisse planer un doute."
+  },
+  {
+    "theme": "Français",
+    "titre": "Argumentation et presse",
+    "niveau": "4e",
+    "signatureFiche": "66308c538fc4e0ec1ccea3f048755641eccf8ebd3c11c09320a931ab051a93eb",
+    "signatureSchema": "712180556016036a938774dece16a205396c2b42afe6e26e2d8d6937005d668f",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Fait : La réunion a lieu lundi. ; Opinion : Cette réunion est utile. ; Argument : Elle permet à tous de donner leur avis.. Repère : Vérifie la source ; distingue fait et opinion."
+  },
+  {
+    "theme": "Français",
+    "titre": "Analyse de phrase et accords",
+    "niveau": "3e",
+    "signatureFiche": "6939faf3017cdf69a2c51892fef19c4bf40975349528152be3beb61c8eac7072",
+    "signatureSchema": "8729b5d524e3e91d0b12f61f6384b8a473cd543c220476f9577f07796b671380",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Juxtaposition : Il lit, elle écrit. ; Coordination : Il lit et elle écrit. ; Subordination : Il lit quand elle écrit.. Repère : COD avant : les lettres qu’elle a écrites."
+  },
+  {
+    "theme": "Français",
+    "titre": "Autobiographie et poésie engagée",
+    "niveau": "3e",
+    "signatureFiche": "581ff7e06ab70912dd583d1e725612341d9ed1255ffeaeb3614c1299a9dfa013",
+    "signatureSchema": "7dd4328e8ce96faa8290e5768eb79d2945dc93e6975c51ba5a18d4eb62919f2b",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Auteur = narrateur : Je raconte un souvenir réel. ; Poésie engagée : Des vers pour défendre la liberté. ; But : Témoigner, convaincre, émouvoir.. Repère : Le « je » n’est pas toujours l’auteur : vérifie le genre."
+  },
+  {
+    "theme": "Français",
+    "titre": "Dénoncer, argumenter, interpréter",
+    "niveau": "3e",
+    "signatureFiche": "1722468d406c131405d4ca334bfe946c22ae24bd4a3e4215b0e38300296b41b3",
+    "signatureSchema": "9c7874a35c2f5d959bcd91e8871f586e1c9de912ffb72fc3f8880d68d1205f11",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Citation courte : « Il tremble » (exemple inventé). ; Interprétation : Ce verbe suggère la peur. ; Argument : Une raison + un exemple précis.. Repère : Explique comment l’indice produit cet effet."
+  },
+  {
+    "theme": "Français",
+    "titre": "Méthode du brevet",
+    "niveau": "3e",
+    "signatureFiche": "119bf7e97ce89f5936c45f3406f018bee431f6938acaf493f04710709f63635f",
+    "signatureSchema": "e229ac6785040950775093899795036acef95e0d1de7c7c775990e5bfb8c1188",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Lecture : Lire le texte et les questions. ; Réponse : Idée + citation courte + explication. ; Rédaction : Plan en paragraphes, puis relecture.. Repère : Vérifie accords, ponctuation et consignes."
+  },
+  {
+    "theme": "Français",
+    "titre": "Nom commun et nom propre",
+    "niveau": "CM,6e",
+    "signatureFiche": "1a1304c49469d06ef03ee797ceac427f81fc70690c6529a37425117782ff0819",
+    "signatureSchema": "2447b5a70a9f3e9e1e6f78f32bea50f6c41369005b2f32dd86cdedf99acf76ff",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Nom commun : une ville ; Nom propre : Marseille ; Dans la phrase : La ville de Marseille est un port.. Repère : Le nom propre prend une majuscule."
+  },
+  {
+    "theme": "Français",
+    "titre": "Déterminants",
+    "niveau": "CM,6e",
+    "signatureFiche": "633f1aa6c08138dcc0ec76ace8771ae958f2cba7aae41fccea8eccc4216bcaa7",
+    "signatureSchema": "096d9e94fec0e8c6e85b32563f7d6491b5323a07d91a7d20b6d3e4503db9fff0",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Article : un chat, le chat ; Possessif : mon chat, mes chats ; Démonstratif : ce chat, ces chats. Repère : Ils accompagnent le nom."
+  },
+  {
+    "theme": "Français",
+    "titre": "Adjectif qualificatif",
+    "niveau": "CM,6e",
+    "signatureFiche": "f853d84a76df7c4f0c582045c05b50d702205eeefe3042a628a7bdeaf5e8fed8",
+    "signatureSchema": "a6020be834f8b487e819eb02196c798ddbf3ce713160c27954b016e896f7a85d",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Nom : un chat ; Adjectif : un chat noir ; Accord : une chatte noire ; des chats noirs. Repère : Il décrit le nom et s’accorde avec lui."
+  },
+  {
+    "theme": "Français",
+    "titre": "Pronom personnel",
+    "niveau": "CM,6e",
+    "signatureFiche": "9f95e09f3892af2b7301716416d4ab7945c5e04affd68a7c007672a4b20e0aef",
+    "signatureSchema": "97cbd3a17a32d201c1096e10e7132156ba7f9086aed36a11c4a47c6a9cd53a74",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Sujet : Léa dessine → Elle dessine. ; COD : Je vois Tom → Je le vois. ; COI : Je parle à Tom → Je lui parle.. Repère : Le pronom peut remplacer un groupe nominal."
+  },
+  {
+    "theme": "Français",
+    "titre": "COD et COI",
+    "niveau": "CM,6e",
+    "signatureFiche": "cef3567a03b6ab42b9d9543cf2116a00fcb3344d3859573bfdd62028afb14497",
+    "signatureSchema": "95eda6e9957fee05ba101aacbe83f63b766ef4cff94a2ac62c273d9b2f206cb7",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : COD : Je regarde le film. ; COI : Je parle à mon ami. ; Question : Regarde quoi ? Parle à qui ?. Repère : COD : direct ; COI : souvent avec préposition."
+  },
+  {
+    "theme": "Français",
+    "titre": "Synonymes antonymes",
+    "niveau": "CM,6e",
+    "signatureFiche": "0c99379bbf2426326b14671c4f38de851a330f45b6179d58cc7a572ad05e94ae",
+    "signatureSchema": "4aa4cc947272b5d793bb6b8f59752af1db74eae020c6d5131c4b3cdb413e1b84",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Synonymes : joli / beau ; Antonymes : beau / laid ; En contexte : Un beau paysage = un joli paysage.. Repère : Sens proche ou sens opposé."
+  },
+  {
+    "theme": "Français",
+    "titre": "Préfixe radical suffixe",
+    "niveau": "CM,6e",
+    "signatureFiche": "5cc015ede5bf044d809827949841ddb9e7e1d6adc1316ca7c604e94a7c8173c6",
+    "signatureSchema": "c12de73f08c4e30e289a70f725b7347eb0b0f759e1c99884d33869a75f669023",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Préfixe : refaire : faire de nouveau ; Radical : faire : base du mot refaire ; Suffixe : lavable : qui peut être lavé. Repère : On construit des mots à partir d’une base."
+  },
+  {
+    "theme": "Français",
+    "titre": "Phrase interrogative et négation",
+    "niveau": "CM,6e",
+    "signatureFiche": "b35d641a6b098444eab5e41902f67a0ccaeab2ef12c6f7ec1853fba6fcfdf355",
+    "signatureSchema": "c730ea1a6bd4c85dbf14d21e794833eba200488ec5e0062076de0dc4a01b7dde",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Affirmation : Tu joues. ; Question : Est-ce que tu joues ? ; Négation : Tu ne joues pas.. Repère : La question interroge ; la négation refuse ou nie."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conditionnel présent",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "6378457098b8bc9042eb94c6c198eac460323425774e0bd823c298e8c276681a",
+    "signatureSchema": "e2c7cd6aa3080ffb109ee40b3a9f8f6ee7abfc6c4e7cd942fb8689bc92fa389d",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Souhait : Je voudrais un livre. ; Hypothèse : Si j’avais le temps, je lirais. ; Formation : radical du futur + terminaisons de l’imparfait. Repère : Je lir[ais] / nous lir[ions]."
+  },
+  {
+    "theme": "Français",
+    "titre": "Subjonctif présent",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "0cc57ddca32370f4109cc44f04fdc202b8ff91e1eacdb05e89fdc15218cb2b22",
+    "signatureSchema": "ec72bf9c023e23cd8f3d182d976491a100a3c4493886ff366a27d659379947cc",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Nécessité : Il faut que tu viennes. ; Volonté : Je veux qu’elle parte. ; Doute : Je doute qu’il sache.. Repère : Il exprime notamment volonté, nécessité, doute."
+  },
+  {
+    "theme": "Français",
+    "titre": "Proposition subordonnée relative",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "079c509bce31dbc4d78f2ce7e0e75016e247b777401a6954da9ce16af1d927f8",
+    "signatureSchema": "2e4ea739f367351d10a0a60d3c8a1bac24c21af58d48b62f84377bca7a7785dc",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Nom antécédent : Le chat ; Relative : qui dort sur le tapis ; Phrase : Le chat qui dort est gris.. Repère : Elle précise le nom ; « qui » est pronom relatif."
+  },
+  {
+    "theme": "Français",
+    "titre": "Figures de style",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "16d820f4e9147b3ad99eee857d32cde7d8707b3744b5b1b4599083b0d86c45d0",
+    "signatureSchema": "ee9c6a4984a0290eee77172201653e94ac5489466812e0d93da402c3e7bb1a63",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Comparaison : Il court comme le vent. ; Métaphore : Son rire est un soleil. ; Hyperbole : J’ai attendu mille ans !. Repère : Des images ou des effets pour enrichir le texte."
+  },
+  {
+    "theme": "Français",
+    "titre": "Argumentation",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "d4b9df50aa277ca1e2e8af041cd27203d6081c8563c5e73d3465d6ebc459b245",
+    "signatureSchema": "622c88e062d3a5cdb16197c7682613231598a82301ee24f9d5156d05044b296a",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Thèse : Il faut protéger les arbres. ; Argument : Ils abritent des animaux. ; Exemple : Des oiseaux nichent dans leurs branches.. Repère : Une idée défendue par des raisons et des exemples."
+  },
+  {
+    "theme": "Français",
+    "titre": "Voix active passive",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "299597227fb85abb7a5b0af584a2aac1da531862c6004cc5d3ebd860f5ad7b8f",
+    "signatureSchema": "739ea036161ba4ae973bca1fcdb8f4cb5f3f2a151aeb5587d2b4c647a1ead2bb",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Active : Le chat attrape la souris. ; Passive : La souris est attrapée par le chat. ; Transformation : COD actif → sujet passif.. Repère : Le participe passif s’accorde avec le sujet."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : crier",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "a3f376401b290b1fd1a3d17912599c2e373ed2bc6d6f676ad178a9a5e1d3fe89",
+    "signatureSchema": "4c20f82ff15c5dd594c2a64f80f4ed7ad7ba46bd7cda212e9a0288481804ae33",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de crier : présent, imparfait, futur simple et passé simple ; participe passé crié, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : étudier",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "726d9603650ed28f4939adbae1688b3a505cb347ddc84151e2721fbca4a1effa",
+    "signatureSchema": "e5698676e4ddac8e7563d96d355242f58354ec9fbf58aea45e1db0e163850dbf",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de étudier : présent, imparfait, futur simple et passé simple ; participe passé étudié, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : chanter",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "431c592800ac183ff0141ce3b11fee3b5a0adf7059bc8c006e1da20aee2550a8",
+    "signatureSchema": "11f07425a98d64726d4483af9b12313de423701cadfa787ee3f11d2c2ad3a970",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de chanter : présent, imparfait, futur simple et passé simple ; participe passé chanté, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : aimer",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "573778e621a54d6909f829936d3a4e972070e21007d96a2673b2b622825c02ce",
+    "signatureSchema": "a1b8e8f2d603a31cffbe3eedd39d0c3e3b91b686851b8a2ee6da3116937fcfbf",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de aimer : présent, imparfait, futur simple et passé simple ; participe passé aimé, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : regarder",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "8b5c8366989b0090736c9424518d643a56d54cfc7eaf2a31856b6bad73fe62af",
+    "signatureSchema": "ca99d0eafbbfe17bc3b2649099fe1418a3f2dcf47f846f82c276f99eadcf722c",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de regarder : présent, imparfait, futur simple et passé simple ; participe passé regardé, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : jouer",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "fefe69799bd15b25e1a8c6305008c7bfdcbf74b8e5360ebf28f3c9392d2c1d02",
+    "signatureSchema": "cc0f422c947417e3b6da239a641e7a7f947818ca604c4d7cb8f3ba19328f0850",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de jouer : présent, imparfait, futur simple et passé simple ; participe passé joué, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : parler",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "51b1dadbf7ad316bdb28f69df155e5545b242872a8271491808cf2cdf853b1e8",
+    "signatureSchema": "b25f7688a46b2dcf6b5b738b83b65a432dba0bf05742117319b00f3ec05bdbcb",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de parler : présent, imparfait, futur simple et passé simple ; participe passé parlé, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : marcher",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "c5e96fd954563982100088779c012dbdbae2b2f512d0eca360f59e1f0a989da0",
+    "signatureSchema": "ef13206ec2dbf6d4bc1ce0c75c7a6754ee6519e20f1a2a0b27aee0c5fe2a20ac",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de marcher : présent, imparfait, futur simple et passé simple ; participe passé marché, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : dessiner",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "0855e2f2bb60036c8929495f76944dd11038e75197405cbe298848c141df75b8",
+    "signatureSchema": "b0f303e0d039fda2e48d966ee42390b5277f2f332ff697f14f3fa89a3bfa67c5",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de dessiner : présent, imparfait, futur simple et passé simple ; participe passé dessiné, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : sauter",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "9e966d13bb59eab9002b7f778e0bfa43e4cb1f2fa86280a7969bdf761147c32a",
+    "signatureSchema": "c5a8bca06247aae1bca0a7e670a74f5d6b5760defe8db04d880f2ac9884e0745",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de sauter : présent, imparfait, futur simple et passé simple ; participe passé sauté, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : écouter",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "06d6ed323b30377de5ad4de399ffb6d8a16afc87680d3dde5d1fd4e9d044cf51",
+    "signatureSchema": "49e4e8b6104a1ce544cc5a0282a21d5ca9fd97f6797f946f113e1d8b1e71428f",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de écouter : présent, imparfait, futur simple et passé simple ; participe passé écouté, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : travailler",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "cebb8d85852b306c338c263f03b6a27a9d62e4b8f53b516b27423bd06f9ab124",
+    "signatureSchema": "a68d2b678e08d6980b2790ed6b02ca1b69cb55a9aceb4716d2bd94d40d4e259a",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de travailler : présent, imparfait, futur simple et passé simple ; participe passé travaillé, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : tomber",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "91fca6feb49e25bbbf5a1a1ab8edd21518d294bb883f74e03fa28075ed690fb4",
+    "signatureSchema": "b27604b42a4c2d3542f11c282bb3518b73c1b809d731b259fc3385ce32480242",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de tomber : présent, imparfait, futur simple et passé simple ; participe passé tombé, auxiliaire usuel être. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : arriver",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "e212574d96f35ff4d0a21ad4626aa8477e51d5837f9bb770926f91361459272b",
+    "signatureSchema": "520598fd8c210b141b2f020e14bbf855494b9f41a0f37ed0cdebd8fa1cdac6c6",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de arriver : présent, imparfait, futur simple et passé simple ; participe passé arrivé, auxiliaire usuel être. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : aider",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "46be1e03908d7f230d1c75c7bd30e2b4829d7d52933bbfe1fb4ec89d76765fde",
+    "signatureSchema": "1f2a891903c747462aa1fa74a9bcdcadc975c0a82686985bd71734ab8ae884f6",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de aider : présent, imparfait, futur simple et passé simple ; participe passé aidé, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : préparer",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "43f43bb90c025704a617c57e7b6eb6529a08ab2a8bc64bb9b462df9c6fe6262d",
+    "signatureSchema": "31e67c9fb58b50a943994d0e4ba20d33c81383e3deb97a2ac78a381dba71ddab",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de préparer : présent, imparfait, futur simple et passé simple ; participe passé préparé, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : observer",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "01aa619fbbc25c7fbc875294a0eaa98dfcf4f36c2076a7115453738aee47807a",
+    "signatureSchema": "8680b5385db63733263e15a2a7ff7fbfc9df9d6da868ed16dc1e3b27f7ec1463",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de observer : présent, imparfait, futur simple et passé simple ; participe passé observé, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : finir",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "4f7ad019b7075268fe7cbda5a0ef47d986034b5c9aec34a7ae43fb2f72bcd61c",
+    "signatureSchema": "2bf0cf15843a15b24810240648d08e3c450a27a1ceda8e69417e5d86e29126ad",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de finir : présent, imparfait, futur simple et passé simple ; participe passé fini, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : choisir",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "f9f161035fba9e5a393ababcd8f55cd10971adae5e2b086592a7681b541e82e4",
+    "signatureSchema": "0c401ebf4fa68335ce3368e18351203724edf4ba67d18242971a6d09f398743e",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de choisir : présent, imparfait, futur simple et passé simple ; participe passé choisi, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : grandir",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "899a5a18001fd6940ac8e0408a43843a8067b90f751d363890b4da74e2bcd890",
+    "signatureSchema": "7acf9379a82791e5a5ef928591a3720a9b7b0895a904efddbb9e0e4537af4e44",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de grandir : présent, imparfait, futur simple et passé simple ; participe passé grandi, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : réussir",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "48b48d83f050dbac194f144d10122a9711eabe9ef1b61c4a4576aefc6c42cc58",
+    "signatureSchema": "5374a0f4a2d209478e86d3f8d881b882f53428a24e3bcd8f11109cc13b223a93",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de réussir : présent, imparfait, futur simple et passé simple ; participe passé réussi, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : rougir",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "55b1790cdb1f19226242cbee6875c868bf25b35b52ed815a35707b1bfe427d74",
+    "signatureSchema": "808a2b0c9a45e12d322155a611e9f2364cf57b89f033f98498af258fb2086cc8",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de rougir : présent, imparfait, futur simple et passé simple ; participe passé rougi, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : réfléchir",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "8c1e1de2b59d9a2c6efa197eeb01a9ede0e241e636fc9f02341762b58c370cd2",
+    "signatureSchema": "61693c13b908455e4628e2e59ab5c7f9846272d3befd53b239019beefccf1db4",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de réfléchir : présent, imparfait, futur simple et passé simple ; participe passé réfléchi, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : bâtir",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "b8d7ee1e662a1d2c5e7c975e59f510c39516f02dc30367d7f47bc6b5d7761cbb",
+    "signatureSchema": "0938cc6d9aa5721ea2ae750fc7b625385abe3c32e78dcd2a30d71b7b091bf6b1",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de bâtir : présent, imparfait, futur simple et passé simple ; participe passé bâti, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : remplir",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "4984c5caa59150f77e57d50430e678ed0577cf713f538bc2574095c21fc1622a",
+    "signatureSchema": "e696922b2b5f808a66f956986f9d6cce5f88fac8e193f7e542f97b87eb4dade4",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de remplir : présent, imparfait, futur simple et passé simple ; participe passé rempli, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : applaudir",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "4cc9a4745aeff5e413a37c44123f84fa324c398cf233e93a6460666bfdd04e87",
+    "signatureSchema": "5663dd270629f1044a6cede56ff1ada73147452569e8fbf1a6c3336d2ac92194",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de applaudir : présent, imparfait, futur simple et passé simple ; participe passé applaudi, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : bondir",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "2e857ea9ff386f712c031d4fbc65cc5fbc08bbf959116237f310e178d061528b",
+    "signatureSchema": "7a7374bffed8d8e6f297d4a544ac3ba66984ef39b74aed84ff829b9de7e87002",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de bondir : présent, imparfait, futur simple et passé simple ; participe passé bondi, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : ralentir",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "1f08cf1b4ebb4e9511a0a62b4ad76ad795118a6859929cfce3b7d9e922490194",
+    "signatureSchema": "cb65c969284b075e3b8c257a3f9eeef8b29a3676e98088e29176e35acd7e27c0",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de ralentir : présent, imparfait, futur simple et passé simple ; participe passé ralenti, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : nourrir",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "ae4ee05da49c79030097553268eeaeb31471292d635b466bd47150e745658a5d",
+    "signatureSchema": "aad4729b281c41da7dd31e54e7b081a17f157f72dacb41a761974cdeeddf3055",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de nourrir : présent, imparfait, futur simple et passé simple ; participe passé nourri, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : être",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "59edd85e753dc37fb22dedb22774e89c262f2670e6a86e9ec2a39f36103004b7",
+    "signatureSchema": "01331dd3aec96b98f29016a0858dd5d9b112123f2ba05edddff2751a8ac3d14a",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de être : présent, imparfait, futur simple et passé simple ; participe passé été, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : avoir",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "d2852af0d35badb25e8f548d12b5ee308e969861c7edccc165ac19e9d480c59e",
+    "signatureSchema": "f10ba41a141ddc26b4d2823558b2cc18f970414c645b98568103340d650d1b75",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de avoir : présent, imparfait, futur simple et passé simple ; participe passé eu, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : aller",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "1d529a90387df38d825deec4ec6c1e999d2a769ff91e4b6d3b797e0b6af46ab9",
+    "signatureSchema": "36680d4a901219d62e8e71bb9f70bdc6b919e72bd02105710856b19b70e0be85",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de aller : présent, imparfait, futur simple et passé simple ; participe passé allé, auxiliaire usuel être. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : faire",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "c4c0a9302637d60463120fbb6397f05034a72b7cdcce6853e5c7f986a2f93f45",
+    "signatureSchema": "a8d386f312488a2f1a497bd6a0982b201ccaafa1d89e7912132465cbc50d5214",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de faire : présent, imparfait, futur simple et passé simple ; participe passé fait, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : dire",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "d5aebd176ae98c2da148fb32483456b7fe277521394d50e1a9acb3bf4bfcba2f",
+    "signatureSchema": "47eb0cf996e30eec02cd1fbcefec61f869d579d07a5d0dd5afd54ac05c00536f",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de dire : présent, imparfait, futur simple et passé simple ; participe passé dit, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : voir",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "20e60da2dced26e3b6b9a17c0a95ac95b21254a08832fc0c2ed04d4ebf5da66c",
+    "signatureSchema": "caa5dd1a308f804268198637e0350b7630c3e76860ebbd5fed7f20fd4d15774c",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de voir : présent, imparfait, futur simple et passé simple ; participe passé vu, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : prendre",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "12eff37adbd3ebdde9be51f95020328c83c3d6ca33d538873d74dab7ebea5692",
+    "signatureSchema": "a8895d00a471992c4fd30069831398226fd18644ab9b40686847f76eea1e98e7",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de prendre : présent, imparfait, futur simple et passé simple ; participe passé pris, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : venir",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "9b8f1424c98dea380a48bcd57dc644fed45c7bb4787733dfee64c69586915bb9",
+    "signatureSchema": "992e619f940741b22ad25a6cc111a708e87975aa0cc9ae32012e08a98e9ac720",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de venir : présent, imparfait, futur simple et passé simple ; participe passé venu, auxiliaire usuel être. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : pouvoir",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "c643c992b3f37ce7af3062af67b67e3e509fdf912ee500fab3bee6eba2507889",
+    "signatureSchema": "21fd2b4311aa5c504d74873bee13a55f69983840968cbbbb3662fc0420858ff0",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de pouvoir : présent, imparfait, futur simple et passé simple ; participe passé pu, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : vouloir",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "bc9f73bf35a6b3cb06d1dd273043c4991298d73a3d9ac4a3c84f07e66d394c43",
+    "signatureSchema": "6aa46f2b7c5665629e285dc2c763ae7c8db7b2c090bc05fe1b44dd5dc1f91de5",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de vouloir : présent, imparfait, futur simple et passé simple ; participe passé voulu, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : partir",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "2a3fbdb6fe32947dfcaddc94dcba083740da73a0c1b8650d663a21c1f6a44dbb",
+    "signatureSchema": "2099edc8ae1dc2c7b445513d6db7f62404585dc6a8014e9515250f8d5a7448db",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de partir : présent, imparfait, futur simple et passé simple ; participe passé parti, auxiliaire usuel être. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : lire",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "c3c2c0a10d8b6f4373133ac8ef3a35bb4200d3c0883a925e950dd84e975fbcdc",
+    "signatureSchema": "9e0c69ab132e7c1c593f726b3491d53c0c05ba46b481c950f2163c75b0f94f4e",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de lire : présent, imparfait, futur simple et passé simple ; participe passé lu, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : écrire",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "52cdc35e02a42f9275c6afd35a6f3cd10200c2fe1a181d5b960ae89b03330abf",
+    "signatureSchema": "f9ebab45ff60014845852d2ac9d92a353b019a96ef5031b53c69630741a7fe72",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de écrire : présent, imparfait, futur simple et passé simple ; participe passé écrit, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : mettre",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "b2e3e0355ae40ab699fe2dfe44a641ba6da71d07e6210f2ca2aedc3be2d9c566",
+    "signatureSchema": "7787dd100a93a33ed87bf8761d9553a2bed26da26898d792bad1afc85c4e32ec",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de mettre : présent, imparfait, futur simple et passé simple ; participe passé mis, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : devoir",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "57d649aa31f043e39090c446cd61e67f8f058854c2ec89fe316209bd4c2875e4",
+    "signatureSchema": "e88abcfd9ab43ae024b572c86d0ff2e24e4951dc1bebfb2cd9a0a8db499c710c",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de devoir : présent, imparfait, futur simple et passé simple ; participe passé dû, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : manger",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "c7dd3b8673d91afc08e64ec1a3b1a1ae3e30ef7f2cb53d44343cadc36e21cbec",
+    "signatureSchema": "596b9d3af89e0f2c4d65c40231f6f0a31c50d8540700de0f8e85cdd76737fb60",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de manger : présent, imparfait, futur simple et passé simple ; participe passé mangé, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : nager",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "967f72879f9fd2d13692d34a64cf1f3160e725674e9dd9b00aea55f13d4c5d1e",
+    "signatureSchema": "a5eb0f07a745a1d14251eb9504ad6258609fc40c2106839f45c3e6b3fe3aa2fc",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de nager : présent, imparfait, futur simple et passé simple ; participe passé nagé, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : placer",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "7bacd789b836eff264ee24571676bcee3484f5d1992b9c164dd67e6132b3d83c",
+    "signatureSchema": "eae21a7f31d140bf8b13216d730503675533a2abbb95d3bf439d155c804fb86a",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de placer : présent, imparfait, futur simple et passé simple ; participe passé placé, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : commencer",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "e2db0c7822ac7e43c27464ba8709e1dd5df38cbc88231fbe13e8386ee5adf668",
+    "signatureSchema": "039738bfe63dedd18473da9ddbf361a09679d2512856528167fb6c3a77d6971e",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de commencer : présent, imparfait, futur simple et passé simple ; participe passé commencé, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Accord sujet verbe",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "e22a9a929b05a2b658a7925dfc4a83f88fcef42b78bfafa869b15721e5dd2b75",
+    "signatureSchema": "5d1a65b7ab81cbf053e8156a937fad25ce5df100220e2e945338da851a80e024",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Singulier : Le chien aboie. ; Pluriel : Les chiens aboient. ; Sujet éloigné : Les chiens de Léa aboient.. Repère : Repère le vrai sujet, pas le mot le plus proche."
+  },
+  {
+    "theme": "Français",
+    "titre": "Genre nombre et accords",
+    "niveau": "CM,6e",
+    "signatureFiche": "086b3c18b0f97e01031ca4037b00575f166463d8859fb08652b709f3198010d9",
+    "signatureSchema": "4bc2349cbd1c1db826034fc8b9c79692beb27c1a09f6f45fc70f9ac1a49b97b3",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Masculin singulier : un petit lapin ; Féminin singulier : une petite lapine ; Féminin pluriel : des petites lapines. Repère : Le déterminant et l’adjectif s’accordent avec le nom."
+  },
+  {
+    "theme": "Français",
+    "titre": "Homophones a et à",
+    "niveau": "CM,6e",
+    "signatureFiche": "79c76f092991b0c6b20e1a388adf1ad9801f6153a88df16f6d5fb6ae5538bb82",
+    "signatureSchema": "f94864af3baff6dd10888c0304b4423f1b8cc00c943cf4c013605be2c6d6e893",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Avoir : Il a un livre → Il avait un livre. ; Préposition : Il va à la bibliothèque. ; Test : Remplace par « avait ».. Repère : Si « avait » convient : a sans accent."
+  },
+  {
+    "theme": "Français",
+    "titre": "Homophones et est",
+    "niveau": "CM,6e",
+    "signatureFiche": "ec3b7c32b0c4cd886a2bd1c0777243911a44122f41801739d2893224383035df",
+    "signatureSchema": "d29f24bbc956f40d695bf3944d9e0b8ac726e4ded9aab24f572e3c1ffdd9fa57",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Conjonction : Léa et Tom → et puis ; Verbe être : Léa est là → était ; Test : « était » possible ? est.. Repère : Et relie ; est vient d’être."
+  },
+  {
+    "theme": "Français",
+    "titre": "Homophones son et sont",
+    "niveau": "CM,6e",
+    "signatureFiche": "8226b056bb0c9da148187c3b70ce5d0234ecffed7d35ec07dc6769feb4d93bf0",
+    "signatureSchema": "6b20317f326abed5fda5a0e8ee148f5350c3641fc5d27c89d1db10b2cde1c213",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Possessif : Son livre → mon livre ; Verbe être : Ils sont prêts → étaient ; Test : « étaient » possible ? sont.. Repère : Son accompagne le nom."
+  },
+  {
+    "theme": "Français",
+    "titre": "Homophones ces et ses",
+    "niveau": "CM,6e",
+    "signatureFiche": "1faf772d943657992b4adbdd5001a09ee1645582f16c3262148c38cacf8d4bd6",
+    "signatureSchema": "e699f1dddd28bba0abc16c1c77047f44f74a1d220d6cd197d30e402625a21e1e",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Démonstratif : Ces livres-ci → ceux que je montre. ; Possessif : Ses livres → les siens. ; Test : ce livre / son livre. Repère : Ces montre ; ses indique la possession."
+  },
+  {
+    "theme": "Français",
+    "titre": "Homophones on et ont",
+    "niveau": "CM,6e",
+    "signatureFiche": "6c7c58ec359ba9a3f18552e890abb0eb0ffda5cf967e7b5d47126cec775c316f",
+    "signatureSchema": "d48bbe81ebd2a282e2b355e15a2b2d860a678067e4c2c59ad98a1d967ae4923b",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Pronom : On chante → Il chante. ; Verbe avoir : Ils ont chanté → avaient. ; Test : « avaient » possible ? ont.. Repère : On est un pronom sujet."
+  },
+  {
+    "theme": "Français",
+    "titre": "Homophones ou et où",
+    "niveau": "CM,6e",
+    "signatureFiche": "2b1da66fe0bc6aba95056d7855894598ae7e77d18cb253dcb88055cdf2a66ef6",
+    "signatureSchema": "d76d57ed7c628537316024a15463f78b00347ad47e0be12ceabccbb1cb8e7d86",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Choix : Pomme ou poire ? → ou bien ; Lieu : Où vas-tu ? ; Test : « ou bien » possible ? ou.. Repère : Où indique notamment un lieu."
+  },
+  {
+    "theme": "Français",
+    "titre": "Infinitif et participe en ER ou É",
+    "niveau": "CM,6e",
+    "signatureFiche": "a80738c3019b77c18b2fb902063a48871ad6467d03b838872cd05d2d79416a9c",
+    "signatureSchema": "caed474bd3be7daece9dfeb0968c92be342404a501dd212f8f8417c61d88680f",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Infinitif : Je vais chanter. → Je vais finir. ; Participe passé : J’ai chanté. → J’ai fini. ; Test : finir → er ; fini → é. Repère : Remplace par un verbe du 2e groupe."
+  },
+  {
+    "theme": "Français",
+    "titre": "Passé composé",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "afd3bd8e598bf4ae7c834c3998270f3f7e125fcb06c5ae4545c502e0e0dc411e",
+    "signatureSchema": "0109509eccde4ffc7a4022cff07601d538daab546abc520d5045712280fdc846",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Avoir : J’ai joué. ; Être : Elle est arrivée. ; Deux mots : auxiliaire au présent + participe passé. Repère : Une action achevée."
+  },
+  {
+    "theme": "Français",
+    "titre": "Plus-que-parfait",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "a73f66969c3e4370f6ade54ddeff69a800375a38320c4af86ad36584e3be19ac",
+    "signatureSchema": "958759a42a823d413497d72d46daf2abca6d413d326441f2e392a25b291cf622",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Avant : Elle avait fini son exercice. ; Puis : La cloche a sonné. ; Construction : auxiliaire à l’imparfait + participe. Repère : Une action antérieure à une autre action passée."
+  },
+  {
+    "theme": "Français",
+    "titre": "Participe passé avec avoir",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "92e82d8a7895df03010cf135ae48456869e92880cead197bd41d0ce6f04c13bc",
+    "signatureSchema": "694a67e8c5246e177c715d7baa3073a4876811bf24cbea6bfc8dc26b4b3e4a81",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : COD après : Elle a mangé des pommes. ; COD avant : Les pommes qu’elle a mangées. ; Pas de COD : Elle a dormi.. Repère : Avec avoir, accord si le COD précède."
+  },
+  {
+    "theme": "Français",
+    "titre": "Participe passé avec être",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "e1b5d6d513778d35ae5df8d62f5825e946aad05d8d1d687cdea42b75c8138434",
+    "signatureSchema": "03a7f98bd74b65f26f1dc9b423250cb376bb18a34ab419e291f92d55d15b76b1",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Masculin singulier : Il est arrivé. ; Féminin singulier : Elle est arrivée. ; Féminin pluriel : Elles sont arrivées.. Repère : Avec être, le participe s’accorde avec le sujet."
+  },
+  {
+    "theme": "Français",
+    "titre": "Participe passé des verbes pronominaux",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "d8f88cf0bb4a262a45fdf6d54c49c63bd5d0b2f460ffc50b72d5138fd214e146",
+    "signatureSchema": "cf8374aaeabe45e4719eabe7eb5c1600af2af824349e2e8041b1760dc72bbc3e",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : COD avant : Elles se sont lavées. ; COD après : Elles se sont lavé les mains. ; COI : Elles se sont parlé.. Repère : Verbe essentiel : elles se sont souvenues."
+  },
+  {
+    "theme": "Français",
+    "titre": "Pluriel des noms en AL",
+    "niveau": "CM,6e",
+    "signatureFiche": "1854800b1240ff156add8512034385b3482c02a39793421455844050aa682f79",
+    "signatureSchema": "ab80cf1b2959ec54182b1f63596bea498b8d95e5b0058d97a4651a00c93a6d77",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Règle générale : un cheval → des chevaux ; Autre exemple : un journal → des journaux ; Exceptions : un bal → des bals ; un festival → des festivals. Repère : La plupart des noms en -al font -aux."
+  },
+  {
+    "theme": "Français",
+    "titre": "Pluriel des noms en OU",
+    "niveau": "CM,6e",
+    "signatureFiche": "27808660c280a499089526597823e4101d0e55d0d2dcc30b47cb83979250297a",
+    "signatureSchema": "1c08fde6fa9716bf51df2f64924d5f8af31c150b309f4afccd25e10276730020",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Règle générale : un clou → des clous ; Exceptions en -oux : bijoux, cailloux, choux, genoux ; Suite des exceptions : hiboux, joujoux, poux. Repère : Sept noms prennent x au pluriel."
+  },
+  {
+    "theme": "Français",
+    "titre": "Adverbe",
+    "niveau": "CM,6e",
+    "signatureFiche": "6d1881ac9dda111d24b7bd74f02ef80b4c6b0ba66f65f0c714a349b20961245f",
+    "signatureSchema": "21291ea4546c5217a94c42011f58d8f41ef9176bf35dc01a4177ef6964516597",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Manière : Elle court vite. ; Temps : Elle viendra demain. ; Intensité : Il est très grand.. Repère : L’adverbe est invariable."
+  },
+  {
+    "theme": "Français",
+    "titre": "Préposition",
+    "niveau": "CM,6e",
+    "signatureFiche": "26eeceabeec0a38f35f6c1258049a3d860c3947e11008eadceefff07a361be34",
+    "signatureSchema": "b4ac663547405b9dded980013e82ec5f9a4aaeac2bcba39ab0b57ef93790acf1",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Lieu : dans la maison ; Destination : Il va à l’école. ; Relation : Le livre de Léa.. Repère : Elle introduit un complément."
+  },
+  {
+    "theme": "Français",
+    "titre": "Compléments circonstanciels",
+    "niveau": "CM,6e",
+    "signatureFiche": "1831b9c48cba424b85717dd92716e9931480b6598b9ec1dc98ad9f02870ac4ab",
+    "signatureSchema": "d12839a5ca3bb86ce04d227d9a88f177952ba728cb1996d6a48cd2a781f2b8b7",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Quand ? : Demain, Léa part. ; Où ? : Léa joue dans le jardin. ; Comment ? : Elle danse avec grâce.. Repère : Ils précisent les circonstances."
+  },
+  {
+    "theme": "Français",
+    "titre": "Phrase simple et complexe",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "410bb30009942e3b8d16a2a2cb53a98a30cd53aa462de652000cb9c3c734911c",
+    "signatureSchema": "c36b2fe08edef8b8ef2c7a628016b1030fa40f9e5137015a7ce6ba4a13691d22",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Simple : Léa lit. (1 verbe conjugué) ; Complexe : Léa lit et Tom dessine. ; Subordination : Léa lit quand Tom dessine.. Repère : Repère les verbes conjugués et les propositions."
+  },
+  {
+    "theme": "Français",
+    "titre": "Discours direct et indirect",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "73b64ba802f16b6c623fd9b5669d344c7de94a9819c1c06baf82a24759680d83",
+    "signatureSchema": "71eaa228a347f3a06a83c90e8e1b16cc48c43afa1bf84d78e9209ea2dfadb464",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Paroles directes : Léa dit : « Je pars. » ; Paroles indirectes : Léa dit qu’elle part. ; Changements : je → elle ; guillemets retirés. Repère : Le discours indirect intègre les paroles."
+  },
+  {
+    "theme": "Français",
+    "titre": "Valeurs du présent",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "2b28b50d148d62211e4b4965353e72386e0b2f0bbc3735b396d164033f5aab91",
+    "signatureSchema": "d67f719175ccb85239a00d767c90d0bdde97910607bffd03dd8d8203ab8281a1",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Énonciation : En ce moment, je lis. ; Habitude : Chaque soir, je lis. ; Vérité générale : La Terre tourne autour du Soleil.. Repère : Un même temps peut exprimer plusieurs valeurs."
+  },
+  {
+    "theme": "Français",
+    "titre": "Valeurs de l’imparfait et passé simple",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "92c3a4fe77581ca4a25545d289adc9a6278c1eca2ee14b178d49d7c0f5c5f70e",
+    "signatureSchema": "a4aff7acc95565748b127782a395e746899922aaa8d1d27292046f19806566ab",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Imparfait : décor : La pluie tombait. ; Imparfait : habitude : Chaque soir, il lisait. ; Passé simple : action : Soudain, la porte s’ouvrit.. Repère : Les deux temps se complètent dans un récit."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : abandonner",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "b1fb0fec285ea36671e22b57554d7a5c9e0b4383a901d4c75cc9729ebe53285c",
+    "signatureSchema": "8fce093ced1383d731ed07e7e63766b64c0e716aba6375e07d3558a3a8bf1351",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de abandonner : présent, imparfait, futur simple et passé simple ; participe passé abandonné, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : accepter",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "ef5e083dc38ff42db38b72d8f9ea2b367c0536ba40f4ea4fb5acc2bca2d5dc83",
+    "signatureSchema": "e86a8c9f2f82bea08f2feabe6d55eeb9065c851c213965dc0d450271e524faa3",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de accepter : présent, imparfait, futur simple et passé simple ; participe passé accepté, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : accompagner",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "79ed977cebed4e2906b3bfe3dee65910766f815bca5a07570f7b076eaf071bef",
+    "signatureSchema": "b61b11c3c4d5c86e22343dcd51c1d8d15421a5cec168f9aa135c7e989e29255d",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de accompagner : présent, imparfait, futur simple et passé simple ; participe passé accompagné, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : accorder",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "37c4da7a51a45787a81bac7e1a90130f0bacba4baff12c472dab4f8b26acbf10",
+    "signatureSchema": "5ff7456d606dc1f716057c5ee64281d0c165b3643a8cd91935897c4521d33d94",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de accorder : présent, imparfait, futur simple et passé simple ; participe passé accordé, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : admirer",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "cafdeba361c3fd50d100cd22570801b8eaf14f829e716edf7f3b12e41730c248",
+    "signatureSchema": "9c13a77067a995b88cc04ab3d295336a60c78e32510b73a6e0b51a3916bece7a",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de admirer : présent, imparfait, futur simple et passé simple ; participe passé admiré, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : adorer",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "2cd8d92e1c475a1e4c5225072b88f9295b570c6bb42f58fc487439672cccaf78",
+    "signatureSchema": "fafaf42b0aaac3eb66b626fdd152490f346188459de369167d9fb2cbfd91ec31",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de adorer : présent, imparfait, futur simple et passé simple ; participe passé adoré, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : apporter",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "be6fea09ce46ceda0299cb4b043377f08c517b9e2c58b1a6b4e2a5a89079144e",
+    "signatureSchema": "3d6aa8376d2764e3fecb598fd4eb289cf7e0361e7f611c9033ee14dfaac5c6a7",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de apporter : présent, imparfait, futur simple et passé simple ; participe passé apporté, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : approcher",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "c520166b9997bc81c8caab420ef39931dcc570094ddf94422099354b1662ba35",
+    "signatureSchema": "4405b10bcaff3cf1fd7f14849d04e4d7c09707159d78c006f3b0ec5e32b0d43f",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de approcher : présent, imparfait, futur simple et passé simple ; participe passé approché, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : arroser",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "d716e79f1120a638f1d99012f13d6b9fd61b1c4e80a063b1f7799dcd60fa12a2",
+    "signatureSchema": "5d2537c0b665a21501443d9f9f51cd7ce8457f686cb008af3413f67a844a6059",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de arroser : présent, imparfait, futur simple et passé simple ; participe passé arrosé, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : assurer",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "6ffaf1a5126a0f367ef193bd1fb9a3b48509893d78f78f3fe70ae17674d58ca9",
+    "signatureSchema": "34c717483e72bd0cadb9a76cc1a39019e787a61e627fdffbf15103908874e320",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de assurer : présent, imparfait, futur simple et passé simple ; participe passé assuré, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : attraper",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "7f2a1e06e66342c7032722f8835237b8f0e666953bb2d19a54de6704bc393a04",
+    "signatureSchema": "321344debd0b55ffcaa90426050986ed2b3d220bda93dd6d8a80ba502d23feb8",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de attraper : présent, imparfait, futur simple et passé simple ; participe passé attrapé, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : augmenter",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "e946c3a9139269f8dfd903815018ca37b0f475705fc94ad66754005bf805b3e1",
+    "signatureSchema": "060ec008d4a855fd067db21c0f5805f27f2dec57b07eabb7d476ddcf1c02578f",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de augmenter : présent, imparfait, futur simple et passé simple ; participe passé augmenté, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : bavarder",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "faf66d1728a81b29cd993651c084c20e1d9fa4355ea72b40ef9ef80aae6a4b4d",
+    "signatureSchema": "b947c55ead96d3bbc77fe9987d0777df028a9dd5809cc5d754049fe0f73c057d",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de bavarder : présent, imparfait, futur simple et passé simple ; participe passé bavardé, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : blesser",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "fc87237fd134cbcbd48a9535aa25c67b58adae6845dcb28e85f86f1c92e428a0",
+    "signatureSchema": "4887eaa0d8fb83ac6e90a6eedeb0b9b245fe25e5b4038cf74d959f30029b877f",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de blesser : présent, imparfait, futur simple et passé simple ; participe passé blessé, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : bricoler",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "b5e263d74324bc34a9dc9f1d1ac369aaa6e1277e0b28b7a2fa60332e0cb5b084",
+    "signatureSchema": "61809181bd5debd995b1a116dea7831e1db85374f6065953e578c83f0b0e541b",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de bricoler : présent, imparfait, futur simple et passé simple ; participe passé bricolé, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : cacher",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "c56f2287e0cc0f6a770c00a3298665537c16e05a49b762f6cd8ed1c2de56d3db",
+    "signatureSchema": "727eb68e76066c59ec5ef564e1db680067afb3e1f204beff6f0011dee092028e",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de cacher : présent, imparfait, futur simple et passé simple ; participe passé caché, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : calculer",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "76367ac3bd7ac6c9b62f657863c05d8ac302d92336164b875b8a8d196882b534",
+    "signatureSchema": "948eb29436deffa3122325316c2451ed90f8144375a76be9bef529b43990b928",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de calculer : présent, imparfait, futur simple et passé simple ; participe passé calculé, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : calmer",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "215871d8e70cf7f568c7246088c94390117a5c525cff181812c019be92d31844",
+    "signatureSchema": "a1041b64812278be36d8acdb940502d4214cb1c5459a1b458a70139e0dddcdf3",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de calmer : présent, imparfait, futur simple et passé simple ; participe passé calmé, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : camper",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "8a82aef94244053802bfe3d56ddd4131db232ddae13422384612d3dda4432270",
+    "signatureSchema": "0c08334c203611d04f1705e73f11d5d6a45c535d0622b57a1e91e17a70180ccb",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de camper : présent, imparfait, futur simple et passé simple ; participe passé campé, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : casser",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "9e7799f8cb383a194dcf0667d042016f686ee4ca6139f2f2e9d532163ac9dc1a",
+    "signatureSchema": "614ae8fae027cb36aec28cf708e5d921cdce6d63c0e7fe1aedf7c1a813cd1137",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de casser : présent, imparfait, futur simple et passé simple ; participe passé cassé, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : causer",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "f72842877f12cbb70816b751a7fcd876b3bbe5cbf1803cee66f72526c46c1a6e",
+    "signatureSchema": "4035d0efb9783d3f8a4d86d207c9aac507e897a0eb5df92f0404a53d6e309792",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de causer : présent, imparfait, futur simple et passé simple ; participe passé causé, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : chercher",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "b3958288423e789fb71714c66c7abd9d442a69aa5e656eafebddc07b4aeeca6c",
+    "signatureSchema": "e536f866b1e8dc8ec1a3dcfa1f88d1e98e8449e01168c407c4548005514d27ca",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de chercher : présent, imparfait, futur simple et passé simple ; participe passé cherché, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : classer",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "e84f767cab46357cf925e34a5de9c8de0e7d03529c44ffa408c70ea2dabc909f",
+    "signatureSchema": "55d6fc69fd90057661fd37bbf54fe2fb08a4da2335795f1b5ea970bec8a945d5",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de classer : présent, imparfait, futur simple et passé simple ; participe passé classé, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : coller",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "76d55bb1c3bd5c38a6d9e0a9559c80ec4b285a6320a732938a24d791999f53fe",
+    "signatureSchema": "eacb9ce65e11409250e4429460e403c27e082632c794e9652788ce264912bcd7",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de coller : présent, imparfait, futur simple et passé simple ; participe passé collé, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : comparer",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "71dd66a755767328752b2fd5f387c27e7a98991f70d722f3d99b5821e2a34dd0",
+    "signatureSchema": "e8a2229967b3aa31098cb4a3dd69482e687b06d10f7f41679e6e31e3e100d736",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de comparer : présent, imparfait, futur simple et passé simple ; participe passé comparé, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : compter",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "a401b4a4b40655d1b3784fea6e06af6b258503113ab5cffd528dd4e1628fa213",
+    "signatureSchema": "f32ccaa71528ead671481eb97a4cbb2307ef38d196966d24d411ddbbfe62811b",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de compter : présent, imparfait, futur simple et passé simple ; participe passé compté, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : conserver",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "e501ae5799041ca483a8952d597f357f68b7da083aeb28f39574e60a4727da4a",
+    "signatureSchema": "936e4b53317189c1eb09d3c19c5772654465d6b66c061b99c62a0e383fc34fb9",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de conserver : présent, imparfait, futur simple et passé simple ; participe passé conservé, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : continuer",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "2f06e5deb339b5a9220414b4192b2501a84f62e4a9c6f7cd0beb21d08d12ef6c",
+    "signatureSchema": "fe48ad307c285e958d49e83db137231960e536a5958c6c39019564bbe183016b",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de continuer : présent, imparfait, futur simple et passé simple ; participe passé continué, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : couper",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "14656b8131b81ccf975e05870063c341a9f7e99e6996f15956ac7079505d4e74",
+    "signatureSchema": "cc0c9c7a19446b53421ddc7b7346c8c3d9d3ce501496f6cf69063eaf191af3a2",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de couper : présent, imparfait, futur simple et passé simple ; participe passé coupé, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : cuisiner",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "ce4ad8cdbaa06d15b1553714b949fce15c6e21bfbe8215930cee4e0837eb30e4",
+    "signatureSchema": "83d7b8076dfeac6c03dee83184fca21e8b3b192bcf2e052bce7cf11a38281ae7",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de cuisiner : présent, imparfait, futur simple et passé simple ; participe passé cuisiné, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : danser",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "355bc9a6a5e3d131312abde6e75ca3fa498f9ca0945c80a89f346850987ede03",
+    "signatureSchema": "2cc720aebf1d2c1e970ec0d8265bbaa6d99ca786650dca32a620f04ce3478f92",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de danser : présent, imparfait, futur simple et passé simple ; participe passé dansé, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : demander",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "8da1ef2bc0861c98754bf976e3624488fe2d0a9d0f22d29a799e31766f403dfe",
+    "signatureSchema": "0198d8605c1b3c59d863ee29c3e70eb1985012d8e03961ed58721f13dd93eb59",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de demander : présent, imparfait, futur simple et passé simple ; participe passé demandé, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : deviner",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "17562332bbc3bf5adf566fb8ae9268e7cd01760290d594ebf7c2e2f87f640d42",
+    "signatureSchema": "ddb4f501b63af56cf6dd44ba7d112a30ee3acb615ce312032c29c78332918c3e",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de deviner : présent, imparfait, futur simple et passé simple ; participe passé deviné, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : distribuer",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "3ddba61bc5a8bfbffa1798e19d52e2966737d11758a6a628b671884423230db2",
+    "signatureSchema": "3dc894c51bd31742f53d891e0468ca485a363357b544ff1388a4c73e8204ab7a",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de distribuer : présent, imparfait, futur simple et passé simple ; participe passé distribué, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : donner",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "d21fe4e73ab6687f8f62133ccdce7ff0f2321acea0fe5ca06aac39b729b57ef1",
+    "signatureSchema": "94649da29993c73faaffb168cdc51251ee60d9ddd21f68800d89894bf178bd5d",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de donner : présent, imparfait, futur simple et passé simple ; participe passé donné, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : douter",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "08b7415c2df2e4b813d7dd243c34e50cbd49860cc9f7af940f0a65f88911078e",
+    "signatureSchema": "1b419aa88de47b2021c563dd4bb5182a3dd6e67d7b180f4cc68a868a3508a188",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de douter : présent, imparfait, futur simple et passé simple ; participe passé douté, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : économiser",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "fbc603e2634167aaf68c357ff9feb408e0844c37914897b3c1e505873432cee0",
+    "signatureSchema": "89d7a42e263ef77cd585baa532ad7b608e1478784f5d801fdffbdab199ef9fbf",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de économiser : présent, imparfait, futur simple et passé simple ; participe passé économisé, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : emporter",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "e715c922c9af8581c33edd858c438c85ec19eab988e273b49d9b15934b4f86bf",
+    "signatureSchema": "9b645e92a36d3013e433d42b5cdf1d2f89a1a9185149765d323a7e8de48c2139",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de emporter : présent, imparfait, futur simple et passé simple ; participe passé emporté, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : emprunter",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "5ca875e4c5f6041fa56f49896ab3af0e05840de32a812eda291d015b63448aa0",
+    "signatureSchema": "05bb7fb2c79330aa913f2907a28025e2b1f5a01b00e99c393c124eeac41f3ff1",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de emprunter : présent, imparfait, futur simple et passé simple ; participe passé emprunté, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : expliquer",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "9b051287678cad074a2b04f134e3e1d316a23c79a80824016f18b1b95cab2f8c",
+    "signatureSchema": "0c946e9d134ec3b210466d7c07aa4383baefc835a3b1cb70678f1da9c0496174",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de expliquer : présent, imparfait, futur simple et passé simple ; participe passé expliqué, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : fabriquer",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "84f8ebfa99b7ac7dd75f91fb846c6e946ec99f7c9c59661acf455da45cf343dc",
+    "signatureSchema": "bab4979be24fe8345844697e3a27588a115eceaf0eae124c1b214a7ba5650088",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de fabriquer : présent, imparfait, futur simple et passé simple ; participe passé fabriqué, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : fermer",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "4abde2c4af5226eae08875d32658132dc676992ccfd30e6e7589960353522a80",
+    "signatureSchema": "886d2e22aedab832e675b954c26d4c6cc6ac833315d286708088ba2605019792",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de fermer : présent, imparfait, futur simple et passé simple ; participe passé fermé, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : fêter",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "1afa59709b94a479b6c607eb8770e15e93802d59b36f41a6e3edf0376fe7f2f1",
+    "signatureSchema": "ecaba1f414f3efb86bb365ba5f51dd5e2f6bbb11dc06802f0a7fc6c16103ae60",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de fêter : présent, imparfait, futur simple et passé simple ; participe passé fêté, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : filmer",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "b5a9705392b2230fc01ca1b250e6ee7a0f36f93016548d4a34bd0c932a887e66",
+    "signatureSchema": "e2da947e3275c4bb62e8cfee75819524a0e3fea937c79e63594b01630c482a22",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de filmer : présent, imparfait, futur simple et passé simple ; participe passé filmé, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : fixer",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "0106e2c7ee8e36c85fac8eabb6ffad1eb1e7fd2627175124a4607b4de4e38f0d",
+    "signatureSchema": "1475b46193a9139b8a001096600672cb46b16a1c481f0f5cb29f97c70d0a6dcc",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de fixer : présent, imparfait, futur simple et passé simple ; participe passé fixé, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : former",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "74ec3b3e7b78d8533d526d8222ff6b3b2aff56f32a59b392fc7e231d3565a530",
+    "signatureSchema": "852ced2d65a7bfc095d218de6e38f462d7ee365b63f14d20385ee73253851c77",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de former : présent, imparfait, futur simple et passé simple ; participe passé formé, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : frapper",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "6d9f25018fd59bb62903ba1119d7a83d1a61c6b6b765519f61cb5113b0257bfe",
+    "signatureSchema": "c8ed21b77b4f481a519ac6fd609073b41a268cfff5e60962aacc39523cf79226",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de frapper : présent, imparfait, futur simple et passé simple ; participe passé frappé, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : garder",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "13e574f6921d6ca1cb7196dcaf4dbcb3170fc546e4f2f759039483870fa7c63a",
+    "signatureSchema": "63cd7d04c51d95a4d8ca1b41ffb4b91e632a43d4bca5175a873b9988373d22b3",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de garder : présent, imparfait, futur simple et passé simple ; participe passé gardé, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : gagner",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "8ae000cb0e54bd3dd7cf23256f312ebc992f64c7f4bc190c318da7940a3bcb22",
+    "signatureSchema": "40ffb6f4cd30087465a451f6b76ddbf51f9ae894b0fcd58d9b8bb3bd1f552707",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de gagner : présent, imparfait, futur simple et passé simple ; participe passé gagné, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : goûter",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "8313bb27ea7031cb88134f654ead9f973b4fce46598c1108ed66f31146f2c883",
+    "signatureSchema": "cd1561d389950b35a3cf0a8a893453afc8e44aa38fc545fdcdf187a02da570dc",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de goûter : présent, imparfait, futur simple et passé simple ; participe passé goûté, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : grimper",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "62bf696d73b856f707584b8e0d5f67460753e1a840781af672fe1733baf80897",
+    "signatureSchema": "99b215b6983e677760a64911b3302da1675e0c266d7a60cc594e4af50bbc80a9",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de grimper : présent, imparfait, futur simple et passé simple ; participe passé grimpé, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : imaginer",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "e5b0dd33c82c22dcf2a7e8470591b4eab58467790037470f93be532f9a9cc008",
+    "signatureSchema": "4c4e29a2be658f7b953a069a5d7da3f30d9aa22a7aa54b0a47386bb1bb60cae8",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de imaginer : présent, imparfait, futur simple et passé simple ; participe passé imaginé, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : inviter",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "9f2be85d7d28bdc303e4afe286a8738fe23d5327cc4f5008fe7cdee03decfd89",
+    "signatureSchema": "8702703d0b8f3f84aa26875a769e3cc5a9db64cb5abee183a68a6f42b3be562d",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de inviter : présent, imparfait, futur simple et passé simple ; participe passé invité, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : laver",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "566f1251d61a37595b8719e387f644b4e0fdb2d9470f42ed3fc301d3bfe8702b",
+    "signatureSchema": "d9d670633fb5b1ba2c466c8c2456ce6bda6f6826118b873ada870b730e184fc9",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de laver : présent, imparfait, futur simple et passé simple ; participe passé lavé, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : montrer",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "2a6f9fa4017137836182dafb88dad3ee4f9d1c78b974da3577c5e94bc6bc9d5a",
+    "signatureSchema": "2d211364b19b1fa91d3210e0cf1dc22444727b0df01c539b3b871ba92d065973",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de montrer : présent, imparfait, futur simple et passé simple ; participe passé montré, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : noter",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "94335484eb49e2599017e68022b21d9c99138b15ade4ae9165bd1ec9e10e9827",
+    "signatureSchema": "a9fe4e9a199bf6b0c92b39eca4d3802c53d2ee46c9eb397b0ada5d24a851b94a",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de noter : présent, imparfait, futur simple et passé simple ; participe passé noté, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : penser",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "55670360b6945f7425041fd1bdb7556cef4e615e6ddf59839b293d03d13d1f72",
+    "signatureSchema": "3dfa056a370c2e8bfe6371d1f26b31019f3986aeb5fe7107d9848d413eed7829",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de penser : présent, imparfait, futur simple et passé simple ; participe passé pensé, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : planter",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "b1eef74f122b6b6e5fd1814f64a876ea74d131a256b90590d2c27b7d1dd16f8c",
+    "signatureSchema": "e8f762235e69377fbbf20a21c1c66f86793db061b04e6230294ae24690c429c6",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de planter : présent, imparfait, futur simple et passé simple ; participe passé planté, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : porter",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "241e281d21fabda290b1231cac8cb1af287540ec43962fe3d5dec78f3b8b217f",
+    "signatureSchema": "a27fb5088cad4cff014bfe8d8f0425a9c6af5bfde5991096c03dd5b05f149b22",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de porter : présent, imparfait, futur simple et passé simple ; participe passé porté, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : poser",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "673c2238bc6a3477a9e6d783076269978b6663852383f8e276b030a1d93e4149",
+    "signatureSchema": "05e0f2a7924fccd3fa05f3b2f5b089a9b83336e8bc9557e91a11ebb40ca2f5ce",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de poser : présent, imparfait, futur simple et passé simple ; participe passé posé, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : pratiquer",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "36d38a0b7c5e43f23d4a48e296b39114d03bcd6f621ab30d445532a79c871b17",
+    "signatureSchema": "e41bb93da6301470f646b7fa889643260468389951bbc2a35fdb918a5702a681",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de pratiquer : présent, imparfait, futur simple et passé simple ; participe passé pratiqué, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : présenter",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "705faa389191fc84efc980678e606236617b310dc3424bb1f548b64cc73cda78",
+    "signatureSchema": "1a196a0caf57e08ce29b0a4a1bb85a199e0bec5d7450347b82906a9cd2c631cc",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de présenter : présent, imparfait, futur simple et passé simple ; participe passé présenté, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : prêter",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "cbfa716532990c446457d6991a31311b166068dc1850d40767099be615766adc",
+    "signatureSchema": "b3654beacc5d888a6f8a638797bcf898237dc8ce431d26890c92c14e26994e3f",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de prêter : présent, imparfait, futur simple et passé simple ; participe passé prêté, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : quitter",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "ccd343cfce4e2e80ff3fb4f423d028a0c89737afc1f05dd7d6ee7ee15fb1b70c",
+    "signatureSchema": "560b5ddccf4e21b7bcfa91d871b2c5a1970948cf71ea66918e2cec5562f284fa",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de quitter : présent, imparfait, futur simple et passé simple ; participe passé quitté, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : raconter",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "b069cd3e5b01a1afd9a632ba2a6128ba64d92fc120f37c8c5b47a8bc19efa054",
+    "signatureSchema": "7355f74d05f931c93f1e7db378fcc2c5b9f36aac295076a5e6d0d0bb6e0b6e61",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de raconter : présent, imparfait, futur simple et passé simple ; participe passé raconté, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : ramasser",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "d92a4fe2af5979f8fadcda9b489c42af2c72717258f4da53c0cc8bea06a53216",
+    "signatureSchema": "f6af1b8e0a90ee55a36123b43ab0b63616ba15326f039b6b0ad5d7cf7310ae09",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de ramasser : présent, imparfait, futur simple et passé simple ; participe passé ramassé, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : rencontrer",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "6677cccdc8f549ecc1f83751de759cc5265382ad37f13aeadfc777a0c3a19355",
+    "signatureSchema": "c425b083418f3af2c057a82025768b5143039b61af80a3a2256a8ce5d7c6964d",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de rencontrer : présent, imparfait, futur simple et passé simple ; participe passé rencontré, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : réparer",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "0ec2131f7ca915314d9129d3086c198b6cdfef6ad76e43df80a3a7ebc6fd1b6b",
+    "signatureSchema": "23fbc7dbae4263778d93ef4070f3f1e6f078b6db185aaafa31e89720f6f8b97b",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de réparer : présent, imparfait, futur simple et passé simple ; participe passé réparé, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : retrouver",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "4288d5e25d06a7a1c676ddb8b473514f22fe54d5496552f6f0e033460fa43571",
+    "signatureSchema": "51ff7a4b42d1ddc3095c57af2b9a3a62e3a6bbea2a70f95f8da20cd5609b5b2c",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de retrouver : présent, imparfait, futur simple et passé simple ; participe passé retrouvé, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : rêver",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "a2cc2cf465006d3aa0860479fa4d3bf6a451ed0826d222524d2200144b483170",
+    "signatureSchema": "08bd64b301e4c517495018a2845fe7574791b68b1fd641ec95d13fdd736a1740",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de rêver : présent, imparfait, futur simple et passé simple ; participe passé rêvé, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : saluer",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "f223ed0776b64741bcb21e9b79e58998feffab050f509e6d39d22ac26d506329",
+    "signatureSchema": "d71ebeb21ce0a555600eacf00374da13712a5d1ea3f500fb2a7979a50c5a57d0",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de saluer : présent, imparfait, futur simple et passé simple ; participe passé salué, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : sauver",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "b4ba0e2d289021ae7ee2239a74b013924bb4f987155d7b9a733b0247582f2d2f",
+    "signatureSchema": "2c0cf02cfae7cd966b5ab24ea7f5bd2f99e06b8eba784ffb0040bc4d50b2497b",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de sauver : présent, imparfait, futur simple et passé simple ; participe passé sauvé, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : sembler",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "ce345742d52520b610e689c236dd04e712cf62243ef7e0667b62f9fee76305e3",
+    "signatureSchema": "5a49bda7f2717c6f184b8c4fc763bb9561591899010002d33a723edc9f57fde5",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de sembler : présent, imparfait, futur simple et passé simple ; participe passé semblé, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : sonner",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "d466b0fd3ea9b861804d7f004884168b0135777c8e3a0420f3c45e565f074911",
+    "signatureSchema": "963f438055bd9b35f84e9613d85f29d1c3d5423b91df054c58830b3c9d983049",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de sonner : présent, imparfait, futur simple et passé simple ; participe passé sonné, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : souhaiter",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "5e404fcaea264077e224c8299601ccf0994b8c732f29e51e471d25feb19b3eb2",
+    "signatureSchema": "aa45f05f0860b1be04dff392ab8be97323cda3215e5ccff7faf3c067d7e9d294",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de souhaiter : présent, imparfait, futur simple et passé simple ; participe passé souhaité, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : terminer",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "0951c143c48420123a187874662fb5cd453ba5c54757b39a92a26ded78b9b1c3",
+    "signatureSchema": "d28072f5d8facc9ad9a295c91823979237493270d3cfd8f2431258a4870b61eb",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de terminer : présent, imparfait, futur simple et passé simple ; participe passé terminé, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : tirer",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "b8ac808ea194823da15dad7352453a0386ec6025bc2b15c92dc1b79c369b91a5",
+    "signatureSchema": "e4fc0632e6d6e96be01598ce1c72ff75f73c375a9b534b45e0b69986b146998f",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de tirer : présent, imparfait, futur simple et passé simple ; participe passé tiré, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : toucher",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "f588f2e305064bd7031e1f6d8f46af74e4ed6bd3d7acad3e9b895e24b88cdce4",
+    "signatureSchema": "426124370d21e7505d91949ecee0c4ad5f659bf11d89404125d329c202c4b859",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de toucher : présent, imparfait, futur simple et passé simple ; participe passé touché, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : tourner",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "bc26cf3b4b1b641009b46cdba1e8bf426c366a66d824ca145e5db0231a9601d2",
+    "signatureSchema": "44676fcfccde797eae5e8f476655881d40adf3329cac1c8e965813445744cd48",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de tourner : présent, imparfait, futur simple et passé simple ; participe passé tourné, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : traverser",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "70c630ed13ffc0697ebcb4cd325934d5eb8c40594580c6afc785657748428a49",
+    "signatureSchema": "43a9745a1cba239924b17fb54e6525909ce35a21a308552492ef7296639fc98e",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de traverser : présent, imparfait, futur simple et passé simple ; participe passé traversé, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : trouver",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "e579486ba97aac89c244729584c769b76b209b699170aff32a29b672269c9b45",
+    "signatureSchema": "c3467911973f67cabbdbf9bcb381bae4d9d3265107efbd625c7eecc0a63eaf13",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de trouver : présent, imparfait, futur simple et passé simple ; participe passé trouvé, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : utiliser",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "76d0960d00c41cb42940d468fe67d1a070669d976c8da32b32f4f71117d159c6",
+    "signatureSchema": "21f7e1cbfd981c4f71a72a158421253085b69f2d040295f38bccb939f54ab45b",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de utiliser : présent, imparfait, futur simple et passé simple ; participe passé utilisé, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : visiter",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "1da47197a6cb5644d03d9db8148e1b04c4240120c7ca8c2d29b727ca3722c169",
+    "signatureSchema": "a5de16e4df1cc48bc578df4125619989c0a63f485cc6b5e54a51c979a5cc778c",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de visiter : présent, imparfait, futur simple et passé simple ; participe passé visité, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : voler",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "96aeaf6658d42512d35d97be2f054537e7a61c68f9fe94949213b08639372ba1",
+    "signatureSchema": "0bdd1eb0828f73498d7a6d24c7cd9e8f817ef500a0f069314bd02df5823d486e",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de voler : présent, imparfait, futur simple et passé simple ; participe passé volé, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : voter",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "e0a064ae45e279ef80c5eb2c57bfa6dd10077e932d03173e25a542c5db6493b6",
+    "signatureSchema": "9abc5e06925ae88def20ede6ab783f0558f44dae40ea9106884c105d6b4f1f16",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de voter : présent, imparfait, futur simple et passé simple ; participe passé voté, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : agir",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "d4948477f24714b167c5dd036b0d37f3cb6848d9e499c1f635905cc95479e6fa",
+    "signatureSchema": "32c11ce59c7b47192db3a5d7e56d89f430c54f9f4db3682cbae983f48f083132",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de agir : présent, imparfait, futur simple et passé simple ; participe passé agi, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : avertir",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "43b4372d2f67670f5cf973657be0d0725676666ad354e70d6cc6da8655ebcace",
+    "signatureSchema": "cb29e80bbc637bd5c678bc21a15ea2187ea51869b65e7f451a3a2630fbf536e4",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de avertir : présent, imparfait, futur simple et passé simple ; participe passé averti, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : blanchir",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "167c426d10a06542728b0227ad1067e3f2b0706794b341966a238e410485b6b8",
+    "signatureSchema": "d25c4f326df1f23376e1a409e7c058b230959a50bd168479f6d0dad81243d568",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de blanchir : présent, imparfait, futur simple et passé simple ; participe passé blanchi, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : brunir",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "fe3ebeec86b1d87639d4546d2135b7d3c3b27fae5c49b3717c0d5b2bd73c1e36",
+    "signatureSchema": "2f9f641d6da6d0ce7e782d58868c2ffc87980f44cc0efd5b6aaae06f2dd6621c",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de brunir : présent, imparfait, futur simple et passé simple ; participe passé bruni, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : démolir",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "3a94eab1a24e0345eaea6c4382176c9c74495808be755264a8519b256b6a578c",
+    "signatureSchema": "112d533f84bfef5adc813ca2e4f94a904a7dae644a9a670d31ea235199bfd749",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de démolir : présent, imparfait, futur simple et passé simple ; participe passé démoli, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : désobéir",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "bc7fc906ced4c2675a327bc734c51717c0595544411fa44c99f0edcb4c13e1af",
+    "signatureSchema": "6c8ea0a3e1e12cab16212ed300ea38b16612d3916fb13ca8b4fccfee9958cbcc",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de désobéir : présent, imparfait, futur simple et passé simple ; participe passé désobéi, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : établir",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "712cd1980df1bbfcfcdf0813d0d85d4232af7247008d731c7faa262c63f4642d",
+    "signatureSchema": "9a12db65ca0695dc72449aa9d72d3d9cd0deb6afa008591cd1c0f99fd19c6a76",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de établir : présent, imparfait, futur simple et passé simple ; participe passé établi, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : fleurir",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "3bb45abf5bd82d10bf647e8cce11b4ac8ad2fd0ba780b6f87762f286d892ed5f",
+    "signatureSchema": "b89224848fb9d01c36a1a9372fef0c536bd402ec41b9aa6a11e1143ac41652d1",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de fleurir : présent, imparfait, futur simple et passé simple ; participe passé fleuri, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : franchir",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "f616bb954709d8fc5db86d7909a8ed3415f4f518f1bed2291177bcb269c97aa6",
+    "signatureSchema": "291fa9699e1830c11c9019c52774b5815d096d476c871efa83e5642b69a63d98",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de franchir : présent, imparfait, futur simple et passé simple ; participe passé franchi, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : garantir",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "405f131fd0f93206dbdbfc29d82c137b7dbfe4763fc823897a2ee8de5581e671",
+    "signatureSchema": "f8a1700927b0c44bd73b04b586ce879580637d7dc901ba788ff04e628c987823",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de garantir : présent, imparfait, futur simple et passé simple ; participe passé garanti, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : gémir",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "0bcc88ecf14067b87a12bc71431f21b1cc114385784e549465e159918494e565",
+    "signatureSchema": "03a11c3652e1b16aba9f3f8f96f604f9115d81d5a16872afe1ead8e5ec2f08c7",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de gémir : présent, imparfait, futur simple et passé simple ; participe passé gémi, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : grossir",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "0de433a0f3c84229a650a29adf09ee85cbe216190b3c6f48e90e62a715861c61",
+    "signatureSchema": "6b4cac8e5c727a5d932f02cb7383f38ed25621190e205ecf7794ddabb8cec773",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de grossir : présent, imparfait, futur simple et passé simple ; participe passé grossi, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : guérir",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "dfd255593fa6165933ecb806c049ea960248aeb83395015fa9fb808ef4408ab3",
+    "signatureSchema": "59d1879917dfe8d480a6968cb197e268cee4349e32dd258070343dabd8a0c4fb",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de guérir : présent, imparfait, futur simple et passé simple ; participe passé guéri, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : jaunir",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "201c7d7952886561716150f69727f13b2e7371850299ea3d347538f9065d4525",
+    "signatureSchema": "12fb00c6b538dc8092b1972dc7134430e3663ca7d8eaee06665441729f99a67f",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de jaunir : présent, imparfait, futur simple et passé simple ; participe passé jauni, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : maigrir",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "ad499d522dbeb316f3ab73a5b4ef556b378bf674826b78d9dfaf1ed445be9c57",
+    "signatureSchema": "c756b6d9c5a6af8c07de4b1dc094189efdee7bb7326c5977b2fac7dc110d076e",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de maigrir : présent, imparfait, futur simple et passé simple ; participe passé maigri, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : mûrir",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "2121ce4968e05c4921acce55514510e9658dd918ceb924f2df938069d3d96111",
+    "signatureSchema": "1e33e403b76ebfb3635b88693576653483b29859419a0c65f7c8c8ce56dccd83",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de mûrir : présent, imparfait, futur simple et passé simple ; participe passé mûri, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : obéir",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "682216d162827fcd155811652178b897b2221f8244b10e3872b470a90686fe03",
+    "signatureSchema": "e25bb6bc5ace01abe3d26e765e72f08622acf84e7e1266968b7143064bb9e3a9",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de obéir : présent, imparfait, futur simple et passé simple ; participe passé obéi, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : pâlir",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "26b23a7e7ded460d3f1b09b34c5c129e259d77c444e769a78099670b925100b1",
+    "signatureSchema": "f6ae609d75dce0753d795f2cbf6ee1e827338288c3ec3e0aad635472cd3fa5c6",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de pâlir : présent, imparfait, futur simple et passé simple ; participe passé pâli, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : punir",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "5d116abcc7d28dee4cc32d53bb848c296c411e27889e06054cf2aac478cb6304",
+    "signatureSchema": "6e8b840b6b3e59f1474067e4c8e52e0952633db24226622c1138e2b2f1a42963",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de punir : présent, imparfait, futur simple et passé simple ; participe passé puni, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : rebondir",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "37cd9b5a07a3a1f5788d88d64c5a10576d4d695988a17bb5260bd8073f1c3d22",
+    "signatureSchema": "7e9fe296996484abd0b63778f424cd6cfface11c03d662c725316f38561bdfe6",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de rebondir : présent, imparfait, futur simple et passé simple ; participe passé rebondi, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : réunir",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "81cad1668cbe4476b5e52611f426c24f18064c09b99f63528a8ed64e52404499",
+    "signatureSchema": "5a6ed163483137beb4eaa84c580b57c0038d097f2d3ced30cc08d4ee909b6341",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de réunir : présent, imparfait, futur simple et passé simple ; participe passé réuni, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : saisir",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "834e9b6a3dce39a04038de7fa901f2b0310d800caa5707e1510083b5dbbdf59e",
+    "signatureSchema": "5647be2061f4d63f9f3a8ab905b22eaef3ae6b40975953d34ec673073f304e24",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de saisir : présent, imparfait, futur simple et passé simple ; participe passé saisi, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : salir",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "539696f4f484ced818ab9e01def97a5f06d1e04a255c0c417d7ab33ef7612bb6",
+    "signatureSchema": "556867329e7e8bf59171ecbacec5d2b2c99730cd32e1b8fb7eee63600402bd9d",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de salir : présent, imparfait, futur simple et passé simple ; participe passé sali, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "Conjugaison : vieillir",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "fb40c814e5a716b10e13d833ab64a54b6fd1c028a816fa62b5b365885152388b",
+    "signatureSchema": "33aeb85cd53c11dc79294b5f287303e1b923546db81f710d36df3b5bb8238bfc",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau des 24 formes de vieillir : présent, imparfait, futur simple et passé simple ; participe passé vieilli, auxiliaire usuel avoir. Formes contrôlées indépendamment."
+  },
+  {
+    "theme": "Français",
+    "titre": "COD",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "30208b6420c2b5e4ebd210a758213bdff07c8eddfc70990ba556282588ca4aa5",
+    "signatureSchema": "1d548a7f3c94aa7c3708156867280522bb31104834b232f3c1dfd16747705156",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Question : Léa lit quoi ? ; Réponse : Léa lit un roman. ; Pronom : Léa le lit.. Repère : COD : complément d’objet direct."
+  },
+  {
+    "theme": "Français",
+    "titre": "COI",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "4c973ee4a918b5869d2daeb93d1f9f9c3e8f30e34cd305ec099b5118b9cebdfb",
+    "signatureSchema": "514a84c3aa7345695edaff827bb826548136d9f9d9a69b57c33ed703c37fa3d3",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Question : Léa parle à qui ? ; Réponse : Léa parle à Tom. ; Pronom : Léa lui parle.. Repère : COI : complément d’objet indirect."
+  },
+  {
+    "theme": "Français",
+    "titre": "Homophones leur et leurs",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "aeb005bea80997112a2207809b3e509e0603728ad5e88bf01bc46d0bc532de0d",
+    "signatureSchema": "cf6b85da73d3d95a75e23082f3ea6a9069b1b11c874552a6c81a4e45930be91b",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Nom singulier : leur cahier ; Nom pluriel : leurs cahiers ; Pronom invariable : Je leur parle (à eux).. Repère : Devant un nom, accord avec le nom ; pronom : leur."
+  },
+  {
+    "theme": "Français",
+    "titre": "Homophones ce et se",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "29003195907c64845759dbb53cbd1517a6ef0b290f0d3ba663a5bd77cea49c68",
+    "signatureSchema": "b31e749d11c1f8ec4c753872553cf08f921b014cf0610f7176fa6f33ab30bc90",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Démonstratif : Ce chien → ce chien-ci. ; Pronom réfléchi : Il se lave → je me lave. ; Démonstratif : Ce sont mes livres.. Repère : Ce montre ; se accompagne un verbe pronominal."
+  },
+  {
+    "theme": "Français",
+    "titre": "Homophones c’est et s’est",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "07269a6cd897cbaa92ef5d6f52ff5ecbe88bc63acd5708ad3b8ff643cb58455c",
+    "signatureSchema": "76adf2c6e3b383ef0de5680233a80e12b2d27b7a05ef06a6a17b264299b1d346",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Démonstratif : C’est un chien → cela est. ; Pronominal : Elle s’est levée → je me suis levé(e). ; Test : « Cela est » possible ? c’est.. Repère : S’est fait partie d’un verbe pronominal."
+  },
+  {
+    "theme": "Français",
+    "titre": "Homophones la, là et l’a",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "6e9b5330bdf84988d8abe9267164aebfe73b2a12e6c00bff46008d29f8cd21e1",
+    "signatureSchema": "7656103c2cc231903dcee2a87e090e5ca3ebeb4c1d1bb8d52716bba0f3c4906b",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Déterminant / pronom : La pomme ; je la vois. ; Lieu : Elle est là. ; Pronom + avoir : Il l’a prise → l’avait prise.. Repère : Teste le sens ou remplace par « l’avait »."
+  },
+  {
+    "theme": "Français",
+    "titre": "Homophones quel, quelle et qu’elle",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "cbfb3dbe06dd850d7da3f2d900304d671a7950ae9f2009aa3346107e738ec218",
+    "signatureSchema": "8cd1f29e47e4fe87defc1f434d30e1e00223881e6fbeca54dd549d81e62980bd",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Masculin : Quel livre ? ; Féminin : Quelle histoire ? ; Que + elle : Je crois qu’elle arrive.. Repère : Quel s’accorde ; qu’elle = que + elle."
+  },
+  {
+    "theme": "Français",
+    "titre": "Homophones sans, s’en et sens",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "7a1c0cadde724e34b2c53b494080b3807c3fa50ba22e444523fc26a8ae3078cb",
+    "signatureSchema": "9a921d101c94d7bf81c48e16aa817b5292ec01c315111805bd18e5d9246da109",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Absence : Je pars sans sac. ; Pronominal : Il s’en va. ; Verbe sentir / nom : Je sens le vent ; le sens d’un mot.. Repère : Teste le sens grammatical."
+  },
+  {
+    "theme": "Français",
+    "titre": "Homophones peu, peut et peux",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "8e5c9619aa92178c2031f73645731e804e18d1a9d73769f3c38a9941368c1e7f",
+    "signatureSchema": "197d15480e26357923a66ed49cfed41b0932cf85466aeaa53b25f04df23636d5",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Quantité : Un peu de lait. ; Pouvoir : il : Il peut courir → pouvait. ; Pouvoir : je/tu : Je peux lire ; tu peux lire.. Repère : Peu = pas beaucoup ; peux/peut = pouvoir."
+  },
+  {
+    "theme": "Français",
+    "titre": "Homophones quand, quant et qu’en",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "80011f0ac3898a26637b4a64b65170a16bd145fb49d8a32de7d712c138538c19",
+    "signatureSchema": "5d9899ab6cc5b3c5fffb1613a80641707fa4e5dd334992bb943c7de38df2865b",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Temps : Quand viens-tu ? ; À propos de : Quant à Léa, elle vient demain. ; Que + en : Qu’en penses-tu ?. Repère : Quand = moment ; quant à = à propos de."
+  },
+  {
+    "theme": "Français",
+    "titre": "Homophones ni, n’y et mai, mais, mes",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "ca1a58c47728826b6b78f7b0b2ccb52a0086f81973d57fd4e1c023f01e8ae901",
+    "signatureSchema": "4b63d1fba05c80b8670ef8e9567d25f15770b135b2f262c3200fb9a10ba6d18d",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Ni / n’y : Ni thé ni café ; je n’y vais pas. ; Mai : Le mois de mai. ; Mais : Je viens, mais je pars tôt. ; Mes : Mes livres → mon livre.. Repère : Distingue négation, mois, opposition et possession."
+  },
+  {
+    "theme": "Français",
+    "titre": "Homophones près et prêt, plutôt et plus tôt",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "0cf95b28681e8ca970f2c03f6b03fee1a9f58cf493d293550184278e87927b69",
+    "signatureSchema": "26b131f4377589d81855110f580adcc8107e91343b6cc449784d1030ee88dffc",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Proximité : Il est près de moi. ; Préparé : Il est prêt à partir. ; Préférence : Je prends plutôt du thé. ; Moment : Arrive plus tôt demain.. Repère : Même son, sens distinct."
+  },
+  {
+    "theme": "Français",
+    "titre": "M devant m, b, p",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "e327228e117ccd7999eefa4d6dfa83471e667b0195675c7b663577fbd15452f0",
+    "signatureSchema": "f179b939e279d4261ec17dacb5207875d23417218ddb5ced842f728bad61184c",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Devant m : emmener ; Devant b : jambe ; Devant p : tempête. Repère : Exceptions : bonbon, néanmoins, embonpoint."
+  },
+  {
+    "theme": "Français",
+    "titre": "Les accents",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "0befee4b7a93af099e8364e0f4e7b9aced41aa6fb63fccc208bba0e6759ec7fa",
+    "signatureSchema": "b0d612a7d4f8d72ecec9a702b55bf31698f963da7f189abf805b22fa23eecf10",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Aigu : é : école ; Grave : è, à : mère, à ; Circonflexe : ê, ô : forêt, côte. Repère : Les accents modifient parfois le son ou le sens."
+  },
+  {
+    "theme": "Français",
+    "titre": "C ou ç, g ou ge ou gu",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "24945ecd6b70d0eb723db6b66b0a6a943c58c53eb57c07a29963bf2d8c4f5062",
+    "signatureSchema": "00af291b5068a873fdcb3c435695b5f052fd24ab67c57036163768175efc16fb",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Son s : ci, ce ; ça, leçon ; Son g dur : gare, gomme, guitare ; Son j : girafe, genou, mangeons. Repère : Ç devant a, o, u ; gu devant e, i pour le son g."
+  },
+  {
+    "theme": "Français",
+    "titre": "Le pluriel des noms",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "fef3cd77fb97a67ee2ac7e9a1280b9e171dc98aab5953892059fc388707fac0d",
+    "signatureSchema": "c61affb0e2af74c8a01e045003bedfdbda0f766955e4ff55fa2ae9ced11cadb2",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Cas courant : un chat → des chats ; Fin en -eau : un bateau → des bateaux ; Fin en -s, -x, -z : un nez → des nez. Repère : Certains pluriels changent : cheval → chevaux."
+  },
+  {
+    "theme": "Français",
+    "titre": "Le féminin des noms et des adjectifs",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "4acebb12c2e03234723f5c82c332f0c8e25c938ac63a8f13d918fd33a85713fe",
+    "signatureSchema": "ef44abbb932e98181a0f52c2421ea5e12ab72824363e66f7c71fc35b99b19994",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Ajout de -e : grand → grande ; Double consonne : bon → bonne ; Changement : acteur → actrice. Repère : Certains mots ne changent pas : calme."
+  },
+  {
+    "theme": "Français",
+    "titre": "Trouver la lettre muette à la fin d’un mot",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "f29baaa7ab8477070ec09a781b5813368626aef194cf70e8d66930767f03c146",
+    "signatureSchema": "f0bfa0b8cf0285c6540460d45f8f3ed9e580a183f027f67924008f4864899865",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Mot : grand ; Féminin : grande ; Famille : lait → laitier ; petit → petite. Repère : Cherche un mot de la même famille."
+  },
+  {
+    "theme": "Français",
+    "titre": "La ponctuation",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "2b53edb40b2a20586a142f4fb5601edd92b395884eddd21093bbb871310ae375",
+    "signatureSchema": "3e264d0fa9759d13210c367e3aa4fb3e532df6e7a2ad7b8064780739780408bb",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Point / question : Il dort. Où va-t-il ? ; Exclamation : Quel joli dessin ! ; Virgule : Léa, Tom et Lina jouent.. Repère : La ponctuation structure le texte."
+  },
+  {
+    "theme": "Français",
+    "titre": "Les majuscules",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "cde17d1f0cdb81deb4f75dd43f396a8cf3c73281062e210025b0c2fee9f70116",
+    "signatureSchema": "05f53d06e8ad7866ed5e96894e46917ba83134257f2beb507e19cab0586344af",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Début de phrase : Le chat dort. ; Nom propre : Léa vit à Marseille. ; Après un point : Le chien aboie. Il court.. Repère : Les jours et mois prennent normalement une minuscule."
+  },
+  {
+    "theme": "Français",
+    "titre": "Écrire les nombres en lettres",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "9430385dd4ed8ac793c9d33e61646cc2e910dfeaa63c463184061d363442e502",
+    "signatureSchema": "bf9384c2169163f121ef2cdb0edd9dc4f57bac0742300863d6993fa372b7bc64",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : 1000 : mille (invariable) ; 200 / 210 : deux-cents / deux-cent-dix ; 80 / 83 : quatre-vingts / quatre-vingt-trois. Repère : Vingt et cent : s si multipliés et non suivis d’un nombre."
+  },
+  {
+    "theme": "Français",
+    "titre": "Les adverbes en -ment",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "08721083a4a32d042381afc62ab0b86ab92470398d0853ed14dc42c65b9222da",
+    "signatureSchema": "4f18d44bdf37f130d7123d4b15ac2fb7a780bf25df90cc90a9c197ad73073ffd",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Féminin + ment : douce → doucement ; Voyelle + ment : vrai → vraiment ; -ant / -ent : constant → constamment ; prudent → prudemment. Repère : Attention aux exceptions."
+  },
+  {
+    "theme": "Français",
+    "titre": "Tout, tous, toute, toutes",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "e28fae8f5a85fd40fa5e235464d5ccb42314fd7baba3eaf73400ac18c5f7c6f2",
+    "signatureSchema": "b0ff03d1c83e66b5c58311e84e39b6e257dd2bc973ba329723e1f7daec76907f",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Déterminant masculin : tout le jour / tous les jours ; Déterminant féminin : toute la nuit / toutes les nuits ; Adverbe : Ils sont tout contents.. Repère : Adverbe : accord devant adjectif féminin à consonne ou h aspiré."
+  },
+  {
+    "theme": "Français",
+    "titre": "L’impératif",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "7447e92aef8c763785293e75ed498e84ae448525fbda6d219a3686e3ce7fb1fc",
+    "signatureSchema": "31a53f010ab0d22a38a922a32bb78ea3dc92ad91010060bb0c0d2e9d90a3442c",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Tu : Écoute ! ; Nous : Écoutons ! ; Vous : Écoutez !. Repère : Pas de sujet exprimé. Ordre, conseil ou invitation."
+  },
+  {
+    "theme": "Français",
+    "titre": "Le futur antérieur",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "62e1ef6e71bf882d86b2ae3d822fe00b6eb846e490ff3e299f94ef68ef675b2f",
+    "signatureSchema": "b1e008354314d593871d60a1aae38d49ee4c37c6a653ec4a8b93b2614c7d5bb2",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Avant (dans le futur) : J’aurai fini mes devoirs. ; Après : Je sortirai. ; Construction : auxiliaire au futur + participe passé. Repère : Une action future achevée avant une autre."
+  },
+  {
+    "theme": "Français",
+    "titre": "Le conditionnel passé et le si",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "542afd700a0bfa5681adb9117873645fe7b8308d95b652a82c71cc75c4a8b686",
+    "signatureSchema": "cc2bcd24eef208f777ee85f333383bab309208787c68081430294923ab0de25c",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Condition : Si j’avais su, … ; Conséquence : … je serais venu. ; Construction : auxiliaire au conditionnel + participe passé. Repère : Dans cette condition, si + plus-que-parfait."
+  },
+  {
+    "theme": "Français",
+    "titre": "Le subjonctif : quand l’employer",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "db1591d1d97b9747614d71de60c2c3eb7f3a3152d58d55e0333280713d7050dd",
+    "signatureSchema": "93acbdba5292893389d3a86e2cd06d0d5bb21e6f4b9f977dbdc1f5aa593033f7",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Volonté : Je veux que tu viennes. ; Nécessité : Il faut qu’il parte. ; Doute : Je doute qu’elle sache.. Repère : Le choix dépend du sens de la proposition."
+  },
+  {
+    "theme": "Français",
+    "titre": "Le gérondif et le participe présent",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "6dc460d42623606340526a0cfa181f92f6dca5f1b0190680d90f3e420e29a368",
+    "signatureSchema": "1293680b182e9f589c51390f7edbca6d7c1327d8aebf7899839c0b19e3279fd1",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Participe présent : marchant dans la rue ; Gérondif : en marchant, il chante. ; Adjectif verbal : des rues passantes. Repère : Les deux premiers sont invariables."
+  },
+  {
+    "theme": "Français",
+    "titre": "Mode, temps, personne",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "b7ad6825d6970f87027a17206e1d03ab48552d79b7d24bd124b359cb79ea5b44",
+    "signatureSchema": "29acedf53b4f35decb3c3c229bbfad0a2785a0f526207a5e4eaf2e0609f8a622",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Mode : Indicatif : je chante ; Temps : Futur : je chanterai ; Personne : Nous chanterons : 1re du pluriel.. Repère : Trois informations pour identifier un verbe."
+  },
+  {
+    "theme": "Français",
+    "titre": "Les trois groupes de verbes",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "afbd261e781333a765ffb6a52bdc300ae52a087333a89226821977b467669604",
+    "signatureSchema": "d2028a8b9b88c53ea21b75012e0d11c720183c8b8842b47d7ef75597b8505934",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : 1er groupe : chanter, aimer ; 2e groupe : finir → nous finissons ; 3e groupe : aller, prendre, partir. Repère : Être et avoir sont des auxiliaires."
+  },
+  {
+    "theme": "Français",
+    "titre": "L’attribut du sujet",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "11b55d3ba1e8b681ea929210b651bd2ce2b681f9ea495d7620843c2e0a205706",
+    "signatureSchema": "8d3eda794ecd69d8ac6aac298c321f62904d2c92d8611ef083ec51c5c737db6f",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Sujet : Léa est heureuse. ; Verbe d’état : Léa est heureuse. ; Attribut : Léa est heureuse.. Repère : Il donne une caractéristique du sujet."
+  },
+  {
+    "theme": "Français",
+    "titre": "Épithète et complément du nom",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "bb425ab6f914b139eea8864e7c5980fc314eb9642bf47e64251847b5208ff00c",
+    "signatureSchema": "92ee9ca677f0bd996c4bcec8bdf173ea6f5e115c5e60fe0acd8a5977e69af4f1",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Nom : un chat ; Épithète : un chat noir ; Complément du nom : un chat de gouttière. Repère : Deux façons de préciser un nom."
+  },
+  {
+    "theme": "Français",
+    "titre": "Mais ou et donc or ni car",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "8399583f7391f078d5587a5171c284bb10bde2e9b6993924ae78f034dbc31050",
+    "signatureSchema": "d1ef5ea96d35121375e74138fc42c38a117e2149dce837262a7cc0bd6474feaa",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Addition / choix : et, ou ; Opposition / explication : mais, or, car ; Négation / conséquence : ni, donc. Repère : Mémo traditionnel : mais ou et donc or ni car."
+  },
+  {
+    "theme": "Français",
+    "titre": "Les propositions subordonnées",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "8801d742ce61a1960f3d281c270e795003f0a35083006ea40d11229d398d1e9d",
+    "signatureSchema": "01fc4a017dde8beaaee7f5423c49ac32aff898195b70b0d38be6d2e198f76e93",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Relative : Le chien qui aboie est petit. ; Complétive : Je sais qu’il vient. ; Circonstancielle : Je pars quand il arrive.. Repère : Elles dépendent d’une autre proposition."
+  },
+  {
+    "theme": "Français",
+    "titre": "Les types et formes de phrases",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "a64c52033ad01b9b978eaac017d60b9e0a63c8676c4c555c1a9266b85d224659",
+    "signatureSchema": "e7c3c223d38a702aa9561199b83814555cb7b302d0eef4c1d84997f6c300fead",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Déclarative : Tu lis un livre. ; Interrogative : Lis-tu un livre ? ; Impérative : Lis ce livre ! ; Forme négative : Tu ne lis pas. ; Forme exclamative : Quel livre passionnant !. Repère : Types et formes peuvent se combiner."
+  },
+  {
+    "theme": "Français",
+    "titre": "Poser une question correctement",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "8dc73c14f3398544adfc36be9a35fce19f92693056459e7a504bf7b585b40a28",
+    "signatureSchema": "424e92f94676ecb74ac5e42111729c40b7b926914999b9f0614541ab2be80d62",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Intonation : Tu viens ? ; Est-ce que : Est-ce que tu viens ? ; Inversion : Viens-tu ?. Repère : Trois façons de former une question."
+  },
+  {
+    "theme": "Français",
+    "titre": "Les registres de langue",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "891b31becb45d34af012e83209cd828cd21aecaeecb090eb9b4623e2e1713bfe",
+    "signatureSchema": "b91d3cde2f100a2939f0af80ba817b52134ea86501e5646904ca6424aec69526",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Familier : un bouquin ; Courant : un livre ; Soutenu : un ouvrage. Repère : Adapte ton langage à la situation."
+  },
+  {
+    "theme": "Français",
+    "titre": "Familles de mots, sens propre et figuré",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "75e452c94ca4665acb8940985fc96aea81617b217c897995d8c8dd43267edf4a",
+    "signatureSchema": "3b119334c05f6c513fe2cfec8c332d85b2899a8675e76ea3c90be2c61e5deb01",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Famille : terre, terrain, terrestre ; Sens propre : Il a creusé un trou. ; Sens figuré : Il a un trou de mémoire.. Repère : Le contexte indique le sens."
+  },
+  {
+    "theme": "Français",
+    "titre": "Comparaison et métaphore",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "aaf13f2dedb254d82d344fb2549f91d2ef0d73e0fd258a405460bfb4a3dc8222",
+    "signatureSchema": "954619fe88fffde0af7833589d9fccb68a2984d7dc114245722973957680ac8c",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Comparaison : Ses yeux brillent comme des étoiles. ; Outil : comme, tel, semblable à ; Métaphore : Ses yeux sont des étoiles.. Repère : La métaphore rapproche sans outil comparatif."
+  },
+  {
+    "theme": "Français",
+    "titre": "Hyperbole, antithèse, anaphore et autres",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "05b722207dde9519f52cceaa7f1e6dcf3f27bbc26b734b42f4e63a87e7995f27",
+    "signatureSchema": "34afec42d9504b65a89343924d570f02f684d0fb2f1659aed4c7390f97acb954",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Hyperbole : J’ai attendu mille ans ! ; Antithèse : Il rit, elle pleure. ; Anaphore : Toujours avancer, toujours rêver. ; Oxymore : Un silence assourdissant.. Repère : Litote : dire moins ; euphémisme : adoucir."
+  },
+  {
+    "theme": "Français",
+    "titre": "Le schéma narratif",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "e2ed0aed33871d0813650f4f6560ef855d544263dc47746edf7e0d427fb74b4d",
+    "signatureSchema": "f4a808af03c8f969b3d2719ec50eaf55db125426c82fc72fb3be550e3792b1c1",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Situation initiale : Lina vit près d’une forêt. ; Élément perturbateur : Son chien disparaît. ; Péripéties : Elle le cherche partout. ; Résolution : Elle le retrouve. ; Situation finale : Tous rentrent à la maison.. Repère : Les cinq étapes organisent un récit."
+  },
+  {
+    "theme": "Français",
+    "titre": "Le narrateur et le point de vue",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "3a8891085bf0249d559ce5a410726c074a154f247886c14f09e6da505058021b",
+    "signatureSchema": "971aa500e81a64cbb0d98101069637f63ebe7d9ca22b8c40c896d2e40f8ba930",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Interne : Léa craint de tomber. (Ses pensées) ; Externe : Léa tremble. (Gestes seulement) ; Omniscient : Les pensées de tous sont connues.. Repère : Le lecteur sait ce que le point de vue permet."
+  },
+  {
+    "theme": "Français",
+    "titre": "Les vers, les strophes et les rimes",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "1607d5698e0120db493ad8d3df841907895aea5624ee7185a2b1d9bf5e975dd7",
+    "signatureSchema": "892f9977ab52111248092a2f41372f6f3f91f12643d1d301eafe1a826f60ae98",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Vers / strophe : Une ligne / un groupe de vers. ; Rimes plates : A A B B ; Rimes croisées : A B A B ; Rimes embrassées : A B B A. Repère : Sonnet : 14 vers ; alexandrin : 12 syllabes."
+  },
+  {
+    "theme": "Français",
+    "titre": "Le vocabulaire du théâtre",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "312009f19463f3b305cbff429f9ee6cc6dca3ff972358326f57d55593cc865da",
+    "signatureSchema": "1293cd344120c90b0196c9028072620bcf0dc2662645195e1962f7e76dfddc66",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Réplique : Une prise de parole. ; Didascalie : (Léa entre en riant.) ; Acte / scène : Les divisions d’une pièce.. Repère : Le texte théâtral est destiné à être joué."
+  },
+  {
+    "theme": "Français",
+    "titre": "Les genres littéraires",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "a2011bad5929bc2322aa004d8df2eba23c2f96199c7b5b96a17c18a0f809a998",
+    "signatureSchema": "f61d7c9a0eab6cbeb9a453099068967c348342597f730368782dbde21fefdd65",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Récit : Un narrateur raconte une histoire. ; Poésie : Joue avec les mots et les rythmes. ; Théâtre : Dialogues et indications de jeu. ; Autres genres : Essai, lettre, autobiographie…. Repère : Chaque genre a ses conventions."
+  },
+  {
+    "theme": "Français",
+    "titre": "Faire un résumé",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "7885d732e5c12106c079bee80c4048563aa05e3d66ba8d85571ad59c1b20b658",
+    "signatureSchema": "b403cfef428212e863ece053b43860220ba5ec57b65a4343dc5fe4a420b8bc6d",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : 1. Lire : Repère le sujet du texte. ; 2. Sélectionner : Garde les événements essentiels. ; 3. Reformuler : Écris plus court avec tes mots.. Repère : Conserve le sens sans ajouter ton opinion."
+  },
+  {
+    "theme": "Français",
+    "titre": "Écrire une rédaction",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "3ac42dba429c89da3e3c63b646fa6e1daaba2d72b929634f022f39a4031f59e8",
+    "signatureSchema": "7c30b4cc6b2e4e13f0917c8d5c76eb2f1ececb136a3d64a3a1373352ee26075a",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : 1. Préparer : Sujet, consigne, idées et plan. ; 2. Rédiger : Introduction, paragraphes, fin. ; 3. Relire : Sens, accords, ponctuation.. Repère : Un paragraphe développe une idée."
+  },
+  {
+    "theme": "Français",
+    "titre": "Construire un paragraphe argumenté",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "3ff94dca6e26a83e65b7803f94b6a301cfc931a135cb94158b8899fea4926234",
+    "signatureSchema": "573f7ea6b69142301c6e023d9a4613ac15025ab463f549d1f34e31be405904ec",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Idée : Les livres enrichissent le vocabulaire. ; Argument : On découvre des mots en contexte. ; Exemple : Un roman permet de rencontrer « crépuscule ».. Repère : Relie idée, raison et exemple."
+  },
+  {
+    "theme": "Français",
+    "titre": "Répondre à une question sur un texte",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "9de593dd4ad35000cdd5e2aa557d75c7e5848b42cbd255251997ab76895a5f8e",
+    "signatureSchema": "a74f550c829262318a950e2d150a55c62cd7ca926bc6bc67a3605a1126220454",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Question : Pourquoi Léa court-elle ? ; Texte inventé : « La cloche sonne. Léa court. » ; Réponse justifiée : Elle court sans doute pour arriver à temps.. Repère : Appuie-toi sur une citation ou un indice précis."
+  },
+  {
+    "theme": "Français",
+    "titre": "Le passé antérieur",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "1d77243db4057b2d92572fb2bfb2e8c1a6e7f29f2c0c6fdb0df107d175415caf",
+    "signatureSchema": "49fd4bc30facc8d444f9f0cdd1f160248c72b29edfbb25a687a5e6d141ac005b",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Action achevée : Quand il eut fini, … ; Action suivante : … il sortit. ; Construction : auxiliaire au passé simple + participe passé. Repère : Temps surtout employé dans les récits écrits."
+  },
+  {
+    "theme": "Français",
+    "titre": "Le subjonctif passé",
+    "niveau": "3e",
+    "signatureFiche": "2b8d1ad9f7edf2e576cc6e1717fabde9b80245685e779d9c1fe83baa978e30c5",
+    "signatureSchema": "bcba9335d39cca909ef0789cebebf288bc8e5156d6dc1664bd6ba79ffb37f0b4",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Souhait : Je suis ravi qu’elle soit venue. ; Doute : Je doute qu’il ait fini. ; Construction : auxiliaire au subjonctif présent + participe passé. Repère : Il marque souvent une action déjà accomplie."
+  },
+  {
+    "theme": "Français",
+    "titre": "Radical et terminaison du verbe",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "1bc5bc4dd354306f5655aaa6872d7df35c177d834cdf4b1b9b58b5d9ceab5eaf",
+    "signatureSchema": "eff71ab7b68e4a1b723b39e5a342ae17610da0025986ec9a92ad7a24a49d7d0b",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Infinitif : chanter ; Présent : chante, chantons ; Imparfait : chantais, chantions. Repère : Ici, chant- est le radical commun."
+  },
+  {
+    "theme": "Français",
+    "titre": "Futur ou conditionnel : rai ou rais",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "cf1bfb43132dc6ce8efe1c4fef9a9b95cb3e98305b0abbd9f2557f088559df19",
+    "signatureSchema": "d22a15fdfebf35034065d8afff143d92864b8087dce871fd7e9965caf937d9c2",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Futur : Demain, je partirai. ; Conditionnel : Si je pouvais, je partirais. ; Test avec nous : nous partirons / nous partirions. Repère : -rai au futur ; -rais au conditionnel (je)."
+  },
+  {
+    "theme": "Français",
+    "titre": "Racines grecques et latines",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "9d8a5c4fe34e275def0b9fb4c66ea4e73d8e0dc08d3e071331920f41e2f0cf13",
+    "signatureSchema": "ef2cb242ebf56e8eddfd903a6dcecaa3170d5187385b56d9a0489850ebc0c7fc",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Grec : bio : biologie → vie ; Grec : télé : téléphone → loin ; Latin : aqua : aquatique → eau. Repère : Une racine aide à comprendre des mots nouveaux."
+  },
+  {
+    "theme": "Français",
+    "titre": "Dénotation et connotation",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "2d8f4707b59af6d1216c436f2b4c9c13be4b48c51e141aed446dc2f216d5ebeb",
+    "signatureSchema": "af45890a94659a020b34f701b4922d2d65a9e141a4c7020765c4862997823034",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Dénotation : Une maison : lieu d’habitation. ; Connotation positive : Un foyer : chaleur, famille. ; Connotation négative : Une masure : pauvreté, délabrement.. Repère : Sens de base et associations d’idées."
+  },
+  {
+    "theme": "Français",
+    "titre": "Les connecteurs logiques",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "ea521201ad4aa265a2b6333a65e48baf8dc1d728f49d35ab7d0d25ee11326c24",
+    "signatureSchema": "00339b799a8f28171fc3da0f5684769409accf36f95085a4f0e74ae4b4f61914",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Addition : de plus, et ; Opposition : pourtant, mais ; Cause : parce que, car ; Conséquence : donc, ainsi. Repère : Ils rendent les liens entre les idées explicites."
+  },
+  {
+    "theme": "Français",
+    "titre": "Le discours indirect libre",
+    "niveau": "3e",
+    "signatureFiche": "7fb07fc4894d0ed9d8a0619f7527abfbcc03862eb73b86ba8c7c872299f7a63d",
+    "signatureSchema": "775ee46d1e07aa327bef4bee53a7934e0636eb83c8e2a12a212a1ebf13267181",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Direct : Léa pensa : « Où suis-je ? » ; Indirect : Léa se demanda où elle était. ; Indirect libre : Où était-elle ? (dans le récit). Repère : La pensée se mêle à la narration sans guillemets."
+  },
+  {
+    "theme": "Français",
+    "titre": "Mettre en valeur : l’emphase",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "2392bab9d8e95346b1d0d1becd5f36cdf753e950817ad6b9c5e9b86fcbb0c6b9",
+    "signatureSchema": "178cf789579c5c69355260578a569eddfd1c8d1e6da642a0127c3b5630c13bcc",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Ordinaire : Léa dessine un chat. ; Emphase du sujet : C’est Léa qui dessine un chat. ; Emphase du COD : C’est un chat que Léa dessine.. Repère : On met en relief un élément de la phrase."
+  },
+  {
+    "theme": "Français",
+    "titre": "Juxtaposition, coordination, subordination",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "c6aa6ab6d5b2b01235deb99bf9a4abc8f09addf39a47b4bc7ccdb11351f1eda6",
+    "signatureSchema": "500e579e19a1ce4827fe05da2dbbf8a2c92c61971f70eeb9d5d59efae055c9d2",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Juxtaposition : Il lit, elle écrit. ; Coordination : Il lit et elle écrit. ; Subordination : Il lit quand elle écrit.. Repère : Ponctuation, liaison ou dépendance."
+  },
+  {
+    "theme": "Français",
+    "titre": "L’accord avec plusieurs sujets",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "5a2e9cc276194f39ecffc906fd64f3f0fbb8dbe18dd8a870c112f6897e3a04cc",
+    "signatureSchema": "31901180d6965980093fcf79d2731ee741a5ae6c0a4aed1e21e4750f6b0bb21f",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Deux sujets : Léa et Tom lisent. ; Toi et moi : Toi et moi lisons. ; Toi et lui : Toi et lui lisez. ; Relatif qui : C’est moi qui ai raison.. Repère : Plusieurs sujets : généralement au pluriel."
+  },
+  {
+    "theme": "Français",
+    "titre": "L’accord des adjectifs de couleur",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "f9136347fcced2965dd4ccb842735d957378979064a0ff2d0fec79da21640d19",
+    "signatureSchema": "98df542c231aeadbdeb855341d23abe54b82f87e42a0cde5439284a0967fdd43",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Adjectif simple : des pulls verts, des robes roses ; Nom de couleur : des pulls orange, des yeux marron ; Couleur composée : des yeux bleu clair. Repère : Un nom de couleur est souvent invariable, avec exceptions."
+  },
+  {
+    "theme": "Français",
+    "titre": "Comédie, tragédie et drame",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "18487b547d2917aa1f4c440cd9e94a14bee39ee6777c883e25bdc7ab0e2eb985",
+    "signatureSchema": "2ad88250182e642215a2c160caace95d8cc5dca7c8333cd6524d15233c16fbda",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Comédie : Le rire critique ou divertit. ; Tragédie : Un conflit grave, souvent une issue fatale. ; Drame : Mêle des tons et des situations variés.. Repère : Ce sont trois formes du théâtre."
+  },
+  {
+    "theme": "Français",
+    "titre": "Réalisme et fantastique",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "1d36c6a53fa54c8ccd2a4121a22eb58ec437119960c03736446ee74a26425b69",
+    "signatureSchema": "a363a1a625dd5cf6918fa47cb22e1430f2dcec6a36133b676fce16b3d498eaea",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Réaliste : Un récit crédible dans la vie ordinaire. ; Fantastique : Une porte s’ouvre toute seule… ; Doute : Courant d’air ou phénomène surnaturel ?. Repère : Le fantastique entretient l’hésitation."
+  },
+  {
+    "theme": "Français",
+    "titre": "La poésie lyrique et engagée",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "c0a66cb35e414a62121ebde8ba1230c33561ce2dec7c8a1f9b71ddc2b66e162d",
+    "signatureSchema": "faec2db08b93a45783b792f3f07477e47adbabc3f2f86a2cd2ed2b37c7ca499d",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Lyrique : Je rêve de revoir la mer. ; Engagée : Défendons la paix et la liberté. ; Vers libres : Sans mètre ni rime obligatoires.. Repère : Exemples inventés : sentiment ou cause défendue."
+  },
+  {
+    "theme": "Français",
+    "titre": "L’autobiographie",
+    "niveau": "3e",
+    "signatureFiche": "0ff1f71f1e968e543c09749f185eece01382569f509dd1b5bd86c9709d4e7f97",
+    "signatureSchema": "f265f62db2ccd5838d51bac4d5a4f3e8dd2ecfedb97b3913792d2d8c938997fd",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Auteur : La personne qui écrit. ; Narrateur : La personne qui raconte au « je ». ; Personnage principal : La personne dont la vie est racontée.. Repère : Dans une autobiographie : même personne."
+  },
+  {
+    "theme": "Français",
+    "titre": "Le contraire d’un mot",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "9c98b06e2dcb3ecd0671cb37e252447214e840e5a6ce83b1db3a52edc6d0ce1a",
+    "signatureSchema": "6e0f04df8a781b9fc095dd66be3616daea53510ebdbb7595fa80baa24da2d95d",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Adjectifs : grand / petit ; Verbes : ouvrir / fermer ; Adverbes : vite / lentement. Repère : Les antonymes ont des sens opposés."
+  },
+  {
+    "theme": "Français",
+    "titre": "Ne plus confondre a et à",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "d33c7c19ecc3b26d636c4932ac0373d5d29e470fc614091fde7533b477da6e22",
+    "signatureSchema": "f856e54b19c1373b3d6344b6f3b7265b54a862540181b02e1a92dfe809b474ea",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Avoir : Il a un livre → Il avait un livre. ; Préposition : Il va à la bibliothèque. ; Test : Remplace par « avait ».. Repère : Si « avait » convient : a sans accent."
+  },
+  {
+    "theme": "Français",
+    "titre": "Ne plus confondre et et est",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "0a6aaa45d5b9e29dbf64bfca98644b0db2f1b89521be8c0867abd5f88c4185b8",
+    "signatureSchema": "f750250645251c1143b5a26195f771b4cc26dd1d2d8b7a03d476ceddf62f5b03",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Conjonction : Léa et Tom → et puis ; Verbe être : Léa est là → était ; Test : « était » possible ? est.. Repère : Et relie ; est vient d’être."
+  },
+  {
+    "theme": "Français",
+    "titre": "Ne plus confondre son et sont",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "cb50d8c02b44d0c0c442feb074c0b09519963f4d62804034e629357d8f3e547a",
+    "signatureSchema": "da59804b42e8daf7f0b7a6a3184fcfe46fe9b325bfce78f451e17f4e06f0c866",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Possessif : Son livre → mon livre ; Verbe être : Ils sont prêts → étaient ; Test : « étaient » possible ? sont.. Repère : Son accompagne le nom."
+  },
+  {
+    "theme": "Français",
+    "titre": "Ne plus confondre ces et ses",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "041088a232b694f80e769fda6d17a9e69147d1dadbed002c5aaf2ffdcdc1a52b",
+    "signatureSchema": "5f98e8efa3f8e3f04a30572a68655d0689c41f1cc88db7e94d885d4e17edcc2e",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Démonstratif : Ces livres-ci → ceux que je montre. ; Possessif : Ses livres → les siens. ; Test : ce livre / son livre. Repère : Ces montre ; ses indique la possession."
+  },
+  {
+    "theme": "Français",
+    "titre": "Ne plus confondre on et ont",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "f5df5188d506d02a160c934292b9a6081fc408a67ff1b97a56d8de069dd1b80e",
+    "signatureSchema": "aaa10fcc6bdc3318409b7c54c412cd87edba9b537aa9d62fd94c160183157890",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Pronom : On chante → Il chante. ; Verbe avoir : Ils ont chanté → avaient. ; Test : « avaient » possible ? ont.. Repère : On est un pronom sujet."
+  },
+  {
+    "theme": "Français",
+    "titre": "Ne plus confondre ou et où",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "ac0bf0c030ffd2831b194dc29e0dd11784b2f56b89b4ae9d7035a72c70b0cd03",
+    "signatureSchema": "8f3914c6485a84f8f6897498d0f3abd2f5cb85fe50299d6824a8caa469c67b98",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Choix : Pomme ou poire ? → ou bien ; Lieu : Où vas-tu ? ; Test : « ou bien » possible ? ou.. Repère : Où indique notamment un lieu."
+  },
+  {
+    "theme": "Français",
+    "titre": "Ne plus confondre imparfait et passé simple",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "21160e72e54a435e2ce85482ab4dcdb1a117bdeb0a765678ad17300da3839561",
+    "signatureSchema": "2e9b2c6bb500998b704cfb2e44297297aea67cbd716e804849a715541b2bb9a9",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Imparfait : décor : La pluie tombait. ; Imparfait : habitude : Chaque soir, il lisait. ; Passé simple : action : Soudain, la porte s’ouvrit.. Repère : Les deux temps se complètent dans un récit."
+  },
+  {
+    "theme": "Français",
+    "titre": "Ne plus confondre COD et sujet",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "06c0f8c5186357728d4ce5be9c23161aa29ffb49f4fd4ffe4d72bee0ca57967f",
+    "signatureSchema": "45bf2e1fd16af1dac0d646141d14cb0727ecf01bc71bbc537ce0d88255617ab3",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Sujet : Le chat attrape la souris. ; COD : Le chat attrape la souris. ; Test : Qui attrape ? / Attrape quoi ?. Repère : Sujet → accord du verbe ; COD → objet."
+  },
+  {
+    "theme": "Français",
+    "titre": "Ne plus confondre nature et fonction",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "89b6209d98ff667ce9d59fc938127508eda04ddfc3435001ae5f014ec03679c7",
+    "signatureSchema": "ddf4df1fe1cc7bad895f72253f5ea62493d6d9040f724316f399b480e765d640",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Nature : chat est un nom. ; Fonction sujet : Le chat dort. ; Fonction COD : Je vois le chat.. Repère : La nature est la classe ; la fonction est le rôle."
+  },
+  {
+    "theme": "Français",
+    "titre": "Ne plus confondre auteur et narrateur",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "b6c42f2f5c08a8d384d2e2b20f0fa2818e3ec7f20bcb926f5bd651ce6a8251ee",
+    "signatureSchema": "c758e085cab29d3ed1bd6b73b6637f48f0c7d4444209dd555c0abbcef1975200",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Auteur : Personne réelle qui écrit le livre. ; Narrateur : Voix qui raconte l’histoire. ; Exemple inventé : L’auteur crée un narrateur renard.. Repère : Dans une autobiographie, ils coïncident."
+  },
+  {
+    "theme": "Français",
+    "titre": "Ne plus confondre synonyme, antonyme et homonyme",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "b85ae64a3b1afa6b42c3d85680a5aa9a19aa2c33425a059b0ac0c0bd3cea90e2",
+    "signatureSchema": "8ff78149688b933651d67e063b9df3e15ec61513785c9dd71b2001b270e5cfc9",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux relus : Synonymes : beau / joli : sens proche ; Antonymes : beau / laid : sens opposé ; Homophones : mer / mère : même son. Repère : Les homonymes ont la même forme sonore ou écrite."
   }
 ]

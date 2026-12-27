@@ -6478,7 +6478,10 @@
       "auteur": "Nicolas de Largillierre",
       "credit": "Sujet : Portrait peint de Voltaire, atelier de Nicolas de Largillière, musée Carnavalet. Œuvre historique, pas photographie. — Nicolas de Largillierre — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Atelier_de_Nicolas_de_Largilli%C3%A8re,_portrait_de_Voltaire,_d%C3%A9tail_(mus%C3%A9e_Carnavalet)_-002.jpg — Image redimensionnée, sans recadrage",
       "sha256": "5c2b51b162a4edb3cb029246ca985713892fb8c1d999355164b456b80557eda2",
-      "pack": "lot-19-003.json"
+      "pack": "lot-19-003.json",
+      "alias": [
+        "voltaire"
+      ]
     },
     {
       "fichier": "plantes-carnivores.webp",
