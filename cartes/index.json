@@ -1,6 +1,15 @@
 {
   "images": [
     {
+      "fichier": "ada-lovelace.webp",
+      "titre": "Ada Lovelace",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Ada_Lovelace_daguerreotype_by_Antoine_Claudet_1843_-_cropped.png",
+      "licence": "Public domain",
+      "auteur": "Antoine Claudet",
+      "credit": "Sujet : Ada Lovelace — Daguerréotype par Antoine Claudet (1843). — Antoine Claudet — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Ada_Lovelace_daguerreotype_by_Antoine_Claudet_1843_-_cropped.png — Image redimensionnée / recadrée"
+    },
+    {
       "fichier": "aigle-royal.webp",
       "titre": "L’aigle royal",
       "type": "photo",
@@ -8,6 +17,15 @@
       "licence": "CC BY-SA 4.0",
       "auteur": "Giles Laurent",
       "credit": "Sujet photographié : Aigle royal — Giles Laurent — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:015_Wild_Golden_Eagle_in_flight_at_Pfyn-Finges_(Switzerland)_Photo_by_Giles_Laurent.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "albert-einstein.webp",
+      "titre": "Albert Einstein",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Albert_Einstein_Head_cleaned.jpg",
+      "licence": "Public domain",
+      "auteur": "Oren Jack Turner",
+      "credit": "Sujet : Albert Einstein — Oren Jack Turner — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Albert_Einstein_Head_cleaned.jpg — Image redimensionnée / recadrée"
     },
     {
       "fichier": "allosaure.webp",
@@ -25,6 +43,15 @@
       "type": "reconstitution"
     },
     {
+      "fichier": "anne-frank.webp",
+      "titre": "Anne Frank",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:AnneFrankSchoolPhoto.jpg",
+      "licence": "Public domain",
+      "auteur": "Photographe inconnu; Collectie Anne Frank Stichting Amsterdam",
+      "credit": "Sujet : Anne Frank — Photographe inconnu; Collectie Anne Frank Stichting Amsterdam — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:AnneFrankSchoolPhoto.jpg — Image redimensionnée / recadrée"
+    },
+    {
       "fichier": "archeopteryx.webp",
       "titre": "L’archéoptéryx",
       "type": "reconstitution"
@@ -38,6 +65,15 @@
       "fichier": "baryonyx.webp",
       "titre": "Le baryonyx",
       "type": "reconstitution"
+    },
+    {
+      "fichier": "beethoven.webp",
+      "titre": "Beethoven",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Beethoven.jpg",
+      "licence": "Public domain",
+      "auteur": "Joseph Karl Stieler",
+      "credit": "Sujet : Ludwig van Beethoven — Document historique. — Joseph Karl Stieler — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Beethoven.jpg — Image redimensionnée / recadrée"
     },
     {
       "fichier": "blaireau.webp",
@@ -77,6 +113,33 @@
       "credit": "Sujet photographié : Cerf élaphe — Lviatour — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Cervus_elaphus_Luc_Viatour_6.jpg — Image redimensionnée / recadrée"
     },
     {
+      "fichier": "charlemagne.webp",
+      "titre": "Charlemagne",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Charlemagne_denier_Mayence_812_814.jpg",
+      "licence": "Public domain",
+      "auteur": "Charlemagne. Autorité émettrice de monnaie indéterminé. Atelier monétaire. Émetteur",
+      "credit": "Sujet : Charlemagne — Denier de Mayence (812–814), document numismatique. — Charlemagne. Autorité émettrice de monnaie indéterminé. Atelier monétaire. Émetteur — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Charlemagne_denier_Mayence_812_814.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "charles-darwin.webp",
+      "titre": "Charles Darwin",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Charles_Darwin_portrait.jpg",
+      "licence": "Public domain",
+      "auteur": "Herbert Rose Barraud",
+      "credit": "Sujet : Charles Darwin — Herbert Rose Barraud — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Charles_Darwin_portrait.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "charles-de-gaulle.webp",
+      "titre": "Charles de Gaulle",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:De_Gaulle-OWI_(3x4_cropped)_(2).jpg",
+      "licence": "Public domain",
+      "auteur": "Office of War Information, Overseas Picture Division. [1] The image prefix (LC-USW3) at the Library of Congress image page matches that of pictures from the OWI collection (see prefix list here .",
+      "credit": "Sujet : Charles de Gaulle — Office of War Information, Overseas Picture Division. [1] The image prefix (LC-USW3) at the Library of Congress image page matches that of pictures from the OWI collection (see prefix list here . — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:De_Gaulle-OWI_(3x4_cropped)_(2).jpg — Image redimensionnée / recadrée"
+    },
+    {
       "fichier": "cheval.webp",
       "titre": "Le cheval",
       "type": "photo",
@@ -84,6 +147,24 @@
       "licence": "CC BY-SA 2.5",
       "auteur": "L’auteur n’a pas pu être identifié automatiquement. Il est supposé qu'il s'agit de : Pbicalho (étant donné la revendication de droit d’auteur).",
       "credit": "Sujet photographié : Cheval — L’auteur n’a pas pu être identifié automatiquement. Il est supposé qu'il s'agit de : Pbicalho (étant donné la revendication de droit d’auteur). — CC BY-SA 2.5 — https://creativecommons.org/licenses/by-sa/2.5 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Mangalarga_Marchador_Conforma%C3%A7%C3%A3o.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "claude-monet-et-l-impressionnisme.webp",
+      "titre": "Claude Monet et l’impressionnisme",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Claude_Monet_1899_Nadar_crop.jpg",
+      "licence": "Public domain",
+      "auteur": "Nadar",
+      "credit": "Sujet : Claude Monet — Nadar — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Claude_Monet_1899_Nadar_crop.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "cleopatre.webp",
+      "titre": "Cléopâtre",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Cleopatra_VII,_dalla_via_appia_tra_ariccia_e_genzano,_40-30_ac_ca._02.JPG",
+      "licence": "Public domain",
+      "auteur": "Sailko",
+      "credit": "Sujet : Cléopâtre VII — Buste antique attribué à Cléopâtre VII. — Sailko — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Cleopatra_VII,_dalla_via_appia_tra_ariccia_e_genzano,_40-30_ac_ca._02.JPG — Image redimensionnée / recadrée"
     },
     {
       "fichier": "coccinelle.webp",
@@ -166,9 +247,36 @@
       ]
     },
     {
+      "fichier": "francois-ier.webp",
+      "titre": "François Ier",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Ier_Louvre.jpg",
+      "licence": "Public domain",
+      "auteur": "Jean Clouet",
+      "credit": "Sujet : François Ier (roi de France) — Document historique. — Jean Clouet — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Ier_Louvre.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "galilee.webp",
+      "titre": "Galilée",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Justus_Sustermans_-_Portrait_of_Galileo_Galilei,_1636.jpg",
+      "licence": "Public domain",
+      "auteur": "Justus Sustermans",
+      "credit": "Sujet : Galilée (savant) — Document historique. — Justus Sustermans — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Justus_Sustermans_-_Portrait_of_Galileo_Galilei,_1636.jpg — Image redimensionnée / recadrée"
+    },
+    {
       "fichier": "gallimime.webp",
       "titre": "Le gallimime",
       "type": "reconstitution"
+    },
+    {
+      "fichier": "gandhi.webp",
+      "titre": "Gandhi",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Mahatma-Gandhi,_studio,_1931.jpg",
+      "licence": "Public domain",
+      "auteur": "Elliott & Fry",
+      "credit": "Sujet : Mohandas Karamchand Gandhi — Elliott & Fry — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Mahatma-Gandhi,_studio,_1931.jpg — Image redimensionnée / recadrée"
     },
     {
       "fichier": "giganotosaure.webp",
@@ -231,6 +339,60 @@
       "credit": "Sujet photographié : Machu Picchu — icelight from Boston, MA, US — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Before_Machu_Picchu.jpg — Image redimensionnée / recadrée"
     },
     {
+      "fichier": "isaac-newton.webp",
+      "titre": "Isaac Newton",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:GodfreyKneller-IsaacNewton-1689.jpg",
+      "licence": "Public domain",
+      "auteur": "Godfrey Kneller",
+      "credit": "Sujet : Isaac Newton — Portrait peint par Godfrey Kneller en 1689 (copie). — Godfrey Kneller — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:GodfreyKneller-IsaacNewton-1689.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "jean-de-la-fontaine.webp",
+      "titre": "Jean de La Fontaine",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Jean_de_La_Fontaine.PNG",
+      "licence": "Public domain",
+      "auteur": "Hyacinthe Rigaud",
+      "credit": "Sujet : Jean de La Fontaine — Document historique. — Hyacinthe Rigaud — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Jean_de_La_Fontaine.PNG — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "jean-moulin.webp",
+      "titre": "Jean Moulin",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Moulin_Harcourt_1937.jpg",
+      "licence": "Public domain",
+      "auteur": "Studio Harcourt",
+      "credit": "Sujet : Jean Moulin — Studio Harcourt — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Moulin_Harcourt_1937.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "jeanne-d-arc.webp",
+      "titre": "Jeanne d’Arc",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Contemporaine_afb_jeanne_d_arc.png",
+      "licence": "Public domain",
+      "auteur": "Clément de Fauquembergue",
+      "credit": "Sujet : Jeanne d'Arc — Dessin contemporain de Clément de Fauquembergue, daté du 10 mai 1429 ; pas un portrait d’après nature. — Clément de Fauquembergue — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Contemporaine_afb_jeanne_d_arc.png — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "jules-cesar.webp",
+      "titre": "Jules César",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Retrato_de_Julio_C%C3%A9sar_(26724093101)_(cropped).jpg",
+      "licence": "Public domain",
+      "auteur": "Ángel M. Felicísimo from Mérida, España",
+      "credit": "Sujet : Jules César — Document historique. — Ángel M. Felicísimo from Mérida, España — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Retrato_de_Julio_C%C3%A9sar_(26724093101)_(cropped).jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "jules-verne.webp",
+      "titre": "Jules Verne",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Nadar_1820-1910_portraits_Jules_Verne.jpg",
+      "licence": "Public domain",
+      "auteur": "Nadar",
+      "credit": "Sujet : Jules Verne — Nadar — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Nadar_1820-1910_portraits_Jules_Verne.jpg — Image redimensionnée / recadrée"
+    },
+    {
       "fichier": "jupiter.webp",
       "titre": "Jupiter",
       "type": "photo",
@@ -249,6 +411,15 @@
       "credit": "Sujet photographié : Koala — Diliff — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Koala_climbing_tree.jpg — Image redimensionnée / recadrée"
     },
     {
+      "fichier": "kylian-mbappe.webp",
+      "titre": "Kylian Mbappé",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Kylian_Mbappe_France_v_Senegal_16_June_2026-391_(cropped).jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Bryan Berlin",
+      "credit": "Sujet : Kylian Mbappé — Bryan Berlin — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Kylian_Mbappe_France_v_Senegal_16_June_2026-391_(cropped).jpg — Image redimensionnée / recadrée"
+    },
+    {
       "fichier": "lama.webp",
       "titre": "Le lama",
       "type": "photo",
@@ -258,6 +429,15 @@
       "credit": "Sujet photographié : Lama (animal) — Bramans — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:White_Llama_(Lama_glama).jpg — Image redimensionnée / recadrée"
     },
     {
+      "fichier": "leonard-de-vinci.webp",
+      "titre": "Léonard de Vinci",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Francesco_Melzi_-_Portrait_of_Leonardo.png",
+      "licence": "Public domain",
+      "auteur": "attribué à Francesco Virgolini",
+      "credit": "Sujet : Léonard de Vinci — Portrait par Francesco Melzi. — attribué à Francesco Virgolini — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Francesco_Melzi_-_Portrait_of_Leonardo.png — Image redimensionnée / recadrée"
+    },
+    {
       "fichier": "lion.webp",
       "titre": "Le lion",
       "type": "photo",
@@ -265,6 +445,24 @@
       "licence": "CC BY-SA 4.0",
       "auteur": "Giles Laurent",
       "credit": "Sujet photographié : Lion — Giles Laurent — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:011_The_lion_king_Tryggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "louis-braille.webp",
+      "titre": "Louis Braille",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Engraving_of_Louis_Braille_by_Henri_Thiriat_(cropped).jpg",
+      "licence": "Public domain",
+      "auteur": "Henri Amédée Thiriat",
+      "credit": "Sujet : Louis Braille — Gravure par Henri Thiriat. — Henri Amédée Thiriat — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Engraving_of_Louis_Braille_by_Henri_Thiriat_(cropped).jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "louis-pasteur.webp",
+      "titre": "Louis Pasteur",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Louis_Pasteur_(1822_-_1895),_microbiologist_and_chemist_Wellcome_V0026980.jpg",
+      "licence": "Public domain",
+      "auteur": "Paul Nadar",
+      "credit": "Sujet : Louis Pasteur — Paul Nadar — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Louis_Pasteur_(1822_-_1895),_microbiologist_and_chemist_Wellcome_V0026980.jpg — Image redimensionnée / recadrée"
     },
     {
       "fichier": "loup.webp",
@@ -308,6 +506,15 @@
       "credit": "Sujet photographié : Manchot empereur — This illustration was made by Samuel Blanc . If you plan on using it, an email to samuel @ sblanc.com would be greatly appreciated. — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Emperor_Penguin_Manchot_empereur.jpg — Image redimensionnée / recadrée"
     },
     {
+      "fichier": "marie-curie.webp",
+      "titre": "Marie Curie",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Marie_Curie_c1920.jpg",
+      "licence": "Public domain",
+      "auteur": "Henri Manuel",
+      "credit": "Sujet : Marie Curie — Henri Manuel — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Marie_Curie_c1920.jpg — Image redimensionnée / recadrée"
+    },
+    {
       "fichier": "mars.webp",
       "titre": "Mars",
       "type": "photo",
@@ -345,6 +552,15 @@
       "type": "reconstitution"
     },
     {
+      "fichier": "moliere.webp",
+      "titre": "Molière",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Moli%C3%A8re_-_Nicolas_Mignard_(1658).jpg",
+      "licence": "Public domain",
+      "auteur": "",
+      "credit": "Sujet : Molière — Document historique. — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Moli%C3%A8re_-_Nicolas_Mignard_(1658).jpg — Image redimensionnée / recadrée"
+    },
+    {
       "fichier": "mosasaure.webp",
       "titre": "Le mosasaure",
       "type": "reconstitution"
@@ -359,6 +575,24 @@
       "credit": "Sujet photographié : Mouton — Keith Weller — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Flock_of_sheep.jpg — Image redimensionnée / recadrée"
     },
     {
+      "fichier": "mozart.webp",
+      "titre": "Mozart",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Mozart_(unfinished)_by_Lange_1782.jpg",
+      "licence": "Public domain",
+      "auteur": "Joseph Lange",
+      "credit": "Sujet : Wolfgang Amadeus Mozart — Portrait inachevé de Joseph Lange (1782). — Joseph Lange — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Mozart_(unfinished)_by_Lange_1782.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "napoleon-bonaparte.webp",
+      "titre": "Napoléon Bonaparte",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project_2.jpg",
+      "licence": "Public domain",
+      "auteur": "Auteur inconnu Unknown author",
+      "credit": "Sujet : Napoléon Ier — Document historique. — Auteur inconnu Unknown author — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project_2.jpg — Image redimensionnée / recadrée"
+    },
+    {
       "fichier": "nebuleuses.webp",
       "titre": "Les nébuleuses",
       "type": "photo",
@@ -366,6 +600,15 @@
       "licence": "CC BY 4.0",
       "auteur": "ESO",
       "credit": "Sujet photographié : Nébuleuse de la Carène — ESO — CC BY 4.0 — https://creativecommons.org/licenses/by/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:The_spectacular_star-forming_Carina_Nebula_imaged_by_the_VLT_Survey_Telescope.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "nelson-mandela.webp",
+      "titre": "Nelson Mandela",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Nelson_Mandela_1994.jpg",
+      "licence": "CC BY-SA 2.0",
+      "auteur": "Kingkongphoto & www.celebrity-photos.com from Laurel",
+      "credit": "Sujet : Nelson Mandela — Kingkongphoto & www.celebrity-photos.com from Laurel — CC BY-SA 2.0 — https://creativecommons.org/licenses/by-sa/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Nelson_Mandela_1994.jpg — Image redimensionnée / recadrée"
     },
     {
       "fichier": "neptune.webp",
@@ -384,6 +627,15 @@
       "licence": "CC BY-SA 3.0",
       "auteur": "P e z i",
       "credit": "Sujet photographié : Cathédrale Notre-Dame de Paris — P e z i — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Notre-Dame_de_Paris_2013-07-24.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "olympe-de-gouges.webp",
+      "titre": "Olympe de Gouges",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Olympe_de_Gouges.png",
+      "licence": "Public domain",
+      "auteur": "Alexandre Kucharski",
+      "credit": "Sujet : Olympe de Gouges — Document historique. — Alexandre Kucharski — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Olympe_de_Gouges.png — Image redimensionnée / recadrée"
     },
     {
       "fichier": "ornithorynque.webp",
@@ -687,6 +939,609 @@
       "credit": "Sujet photographié : Uranus (planète) — NASA/JPL-Caltech — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Uranus2.jpg — Image redimensionnée / recadrée"
     },
     {
+      "fichier": "v-aigle-botte.webp",
+      "titre": "Aigle botté",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Booted_Eagle_(Hieraaetus_pennatus)_(51117848924).jpg",
+      "licence": "CC BY-SA 2.0",
+      "auteur": "Imran Shah from Islamabad, Pakistan",
+      "credit": "Sujet : Aigle botté — Imran Shah from Islamabad, Pakistan — CC BY-SA 2.0 — https://creativecommons.org/licenses/by-sa/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Booted_Eagle_(Hieraaetus_pennatus)_(51117848924).jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "v-antibes.webp",
+      "titre": "Antibes",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Fort_Carr%C3%A9_-_Antibes_-_01.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Sukkoria",
+      "credit": "Sujet : Antibes — Sukkoria — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Fort_Carr%C3%A9_-_Antibes_-_01.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "v-arles.webp",
+      "titre": "Arles",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:1_arles_france_2016.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Chensiyuan",
+      "credit": "Sujet : Arles — Chensiyuan — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:1_arles_france_2016.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "v-baleine-a-bosse.webp",
+      "titre": "Baleine à bosse",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Megaptera_novaeangliae_(15194165793).jpg",
+      "licence": "CC BY 2.0",
+      "auteur": "Christopher Michel",
+      "credit": "Sujet : Baleine à bosse — Christopher Michel — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Megaptera_novaeangliae_(15194165793).jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "v-bambou.webp",
+      "titre": "Bambou",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Phyllostachys_viridiglaucescens.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "This illustration was made by Citron You must credit this : Citron / CC-BY-SA-3.0",
+      "credit": "Sujet : Bambou — This illustration was made by Citron You must credit this : Citron / CC-BY-SA-3.0 — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Phyllostachys_viridiglaucescens.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "v-banane.webp",
+      "titre": "Banane",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Banane_(Frucht)_jm98240.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "joergens.mi",
+      "credit": "Sujet : Banane — joergens.mi — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Banane_(Frucht)_jm98240.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "v-bayonne.webp",
+      "titre": "Bayonne",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Bayonne-Centre_historique-20130811.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Daniel VILLAFRUELA",
+      "credit": "Sujet : Bayonne — Daniel VILLAFRUELA — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Bayonne-Centre_historique-20130811.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "v-bison-d-europe.webp",
+      "titre": "Bison d'Europe",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:European_Bison.JPG",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Talks Presenters 09 ( talk )",
+      "credit": "Sujet : Bison d'Europe — Talks Presenters 09 ( talk ) — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:European_Bison.JPG — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "v-bordeaux.webp",
+      "titre": "Bordeaux",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Bordeaux_Place_de_la_Bourse_de_nuit.jpg",
+      "licence": "Public domain",
+      "auteur": "Mariette",
+      "credit": "Sujet : Bordeaux — Mariette — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Bordeaux_Place_de_la_Bourse_de_nuit.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "v-canard-colvert.webp",
+      "titre": "Canard colvert",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Anas_platyrhynchos_male_female_quadrat.jpg",
+      "licence": "CC BY-SA 2.5",
+      "auteur": "This picture was realized by Richard Bartz by using a Canon EF 70-300mm f/4-5.6 IS USM Lens",
+      "credit": "Sujet : Canard colvert — This picture was realized by Richard Bartz by using a Canon EF 70-300mm f/4-5.6 IS USM Lens — CC BY-SA 2.5 — https://creativecommons.org/licenses/by-sa/2.5 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Anas_platyrhynchos_male_female_quadrat.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "v-capybara.webp",
+      "titre": "Capybara",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Familiepark_Harry_Malter_-_Capibara_-_13-07-2010_11-15-57.JPG",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Paul Hermans",
+      "credit": "Sujet : Hydrochoerus hydrochaeris — Paul Hermans — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Familiepark_Harry_Malter_-_Capibara_-_13-07-2010_11-15-57.JPG — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "v-chateau-de-saint-germain-en-laye.webp",
+      "titre": "Château de Saint-Germain-en-Laye",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Saint-Germain-en-Laye.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "EXistenZ",
+      "credit": "Sujet : Château de Saint-Germain-en-Laye — EXistenZ — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Saint-Germain-en-Laye.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "v-chouette-effraie.webp",
+      "titre": "Chouette effraie",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:20181203_-_22.11_Kerkuil_(Tyto_alba)_22.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Rolf Tuinstra",
+      "credit": "Sujet : Effraie des clochers — Rolf Tuinstra — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:20181203_-_22.11_Kerkuil_(Tyto_alba)_22.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "v-chouette-hulotte.webp",
+      "titre": "Chouette hulotte",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Tawny_wiki.jpg",
+      "licence": "CC BY-SA 2.5",
+      "auteur": "K.-M. Hansche",
+      "credit": "Sujet : Chouette hulotte — K.-M. Hansche — CC BY-SA 2.5 — https://creativecommons.org/licenses/by-sa/2.5 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Tawny_wiki.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "v-condor-des-andes.webp",
+      "titre": "Condor des Andes",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Vultur_gryphus_-Dou%C3%A9-la-Fontaine_Zoo,_France-8a.jpg",
+      "licence": "CC BY-SA 2.0",
+      "auteur": "Emilio del Prado",
+      "credit": "Sujet : Condor des Andes — Emilio del Prado — CC BY-SA 2.0 — https://creativecommons.org/licenses/by-sa/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Vultur_gryphus_-Dou%C3%A9-la-Fontaine_Zoo,_France-8a.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "v-congo-fleuve.webp",
+      "titre": "Congo (fleuve)",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Congo_River_near_Kisangani.jpg",
+      "licence": "CC BY-SA 2.0",
+      "auteur": "MONUSCO/Myriam Asmani",
+      "credit": "Sujet : Congo (fleuve) — MONUSCO/Myriam Asmani — CC BY-SA 2.0 — https://creativecommons.org/licenses/by-sa/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Congo_River_near_Kisangani.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "v-coq-domestique.webp",
+      "titre": "Coq domestique",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Male_and_female_chicken_sitting_together.jpg",
+      "licence": "CC BY-SA 2.0",
+      "auteur": "Andrei Niemimäki from Turku, Finland",
+      "credit": "Sujet : Gallus gallus domesticus — Andrei Niemimäki from Turku, Finland — CC BY-SA 2.0 — https://creativecommons.org/licenses/by-sa/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Male_and_female_chicken_sitting_together.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "v-corneille-noire.webp",
+      "titre": "Corneille noire",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Carrion_crow_2022_04_05_05_01.jpg",
+      "licence": "CC BY 4.0",
+      "auteur": "Alexis Lours",
+      "credit": "Sujet : Corneille noire — Alexis Lours — CC BY 4.0 — https://creativecommons.org/licenses/by/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Carrion_crow_2022_04_05_05_01.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "v-courgette.webp",
+      "titre": "Courgette",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Courgette_Cucurbita_pepo_2.jpg",
+      "licence": "Public domain",
+      "auteur": "Meanos",
+      "credit": "Sujet : Courgette — Meanos — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Courgette_Cucurbita_pepo_2.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "v-coyote.webp",
+      "titre": "Coyote",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Coyote_by_Rebecca_Richardson.jpg",
+      "licence": "CC BY 2.0",
+      "auteur": "Rebecca Richardson (Red~Star)",
+      "credit": "Sujet : Coyote — Rebecca Richardson (Red~Star) — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Coyote_by_Rebecca_Richardson.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "v-cygne-chanteur.webp",
+      "titre": "Cygne chanteur",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Whooper_swans_(Cygnus_cygnus)_pair_Oppdal.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Charles J. Sharp",
+      "credit": "Sujet : Cygne chanteur — Charles J. Sharp — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Whooper_swans_(Cygnus_cygnus)_pair_Oppdal.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "v-danube.webp",
+      "titre": "Danube",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Golubac.JPG",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Denis Barthel",
+      "credit": "Sujet : Danube — Denis Barthel — CC BY-SA 3.0 — http://creativecommons.org/licenses/by-sa/3.0/ — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Golubac.JPG — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "v-delphes.webp",
+      "titre": "Delphes",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Delphi_Composite.jpg",
+      "licence": "CC BY-SA 2.5",
+      "auteur": "Original téléversé par Leonidtsvetkov sur Wikipédia anglais .",
+      "credit": "Sujet : Delphes — Original téléversé par Leonidtsvetkov sur Wikipédia anglais . — CC BY-SA 2.5 — https://creativecommons.org/licenses/by-sa/2.5 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Delphi_Composite.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "v-desert-du-kalahari.webp",
+      "titre": "Désert du Kalahari",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Kalahari_PICT0036.JPG",
+      "licence": "CC BY-SA 2.5",
+      "auteur": "Winfried Bruenken ( Amrum )",
+      "credit": "Sujet : Désert du Kalahari — Winfried Bruenken ( Amrum ) — CC BY-SA 2.5 — https://creativecommons.org/licenses/by-sa/2.5 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Kalahari_PICT0036.JPG — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "v-douai.webp",
+      "titre": "Douai",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:La_Fontaine_de_la_Place_d%27Armes_de_Douai.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "JackyM59",
+      "credit": "Sujet : Douai — JackyM59 — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:La_Fontaine_de_la_Place_d%27Armes_de_Douai.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "v-dugong.webp",
+      "titre": "Dugong",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Dugong_Marsa_Alam.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Julien Willem",
+      "credit": "Sujet : Dugong — Julien Willem — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Dugong_Marsa_Alam.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "v-faucon-emerillon.webp",
+      "titre": "Faucon émerillon",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Falco_columbarius_Male.jpg",
+      "licence": "CC BY 2.0",
+      "auteur": "Raj Boora from Edmonton, Canada",
+      "credit": "Sujet : Faucon émerillon — Raj Boora from Edmonton, Canada — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Falco_columbarius_Male.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "v-fennec.webp",
+      "titre": "Fennec",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Fennec_Fox_Vulpes_zerda.jpg",
+      "licence": "CC BY 2.0",
+      "auteur": "Drew Avery",
+      "credit": "Sujet : Fennec — Drew Avery — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Fennec_Fox_Vulpes_zerda.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "v-framboise.webp",
+      "titre": "Framboise",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Himbeere_(27946958786).jpg",
+      "licence": "CC BY-SA 2.0",
+      "auteur": "Theo Crazzolara",
+      "credit": "Sujet : Framboise — Theo Crazzolara — CC BY-SA 2.0 — https://creativecommons.org/licenses/by-sa/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Himbeere_(27946958786).jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "v-grand-requin-blanc.webp",
+      "titre": "Grand requin blanc",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Great_White_Shark_(14730820387).jpg",
+      "licence": "CC BY 2.0",
+      "auteur": "Elias Levy",
+      "credit": "Sujet : Grand requin blanc — Elias Levy — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Great_White_Shark_(14730820387).jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "v-grenoble.webp",
+      "titre": "Grenoble",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Grenoble_et_les_tours_de_l%27%C3%8Ele_Verte_depuis_le_mus%C3%A9e_dauphinois.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Jean-Paul Corlin",
+      "credit": "Sujet : Grenoble — Jean-Paul Corlin — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Grenoble_et_les_tours_de_l%27%C3%8Ele_Verte_depuis_le_mus%C3%A9e_dauphinois.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "v-ile-de-paques.webp",
+      "titre": "Île de Pâques",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Amanecer_en_Tongariki,_Isla_de_Pascua_-_Flickr_-_Alanbritom.jpg",
+      "licence": "CC BY-SA 2.0",
+      "auteur": "Alanbritom",
+      "credit": "Sujet : Île de Pâques — Alanbritom — CC BY-SA 2.0 — https://creativecommons.org/licenses/by-sa/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Amanecer_en_Tongariki,_Isla_de_Pascua_-_Flickr_-_Alanbritom.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "v-irlande-ile.webp",
+      "titre": "Irlande (île)",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Ireland_(MODIS).jpg",
+      "licence": "Public domain",
+      "auteur": "Jeff Schmaltz",
+      "credit": "Sujet : Irlande (île) — Jeff Schmaltz — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Ireland_(MODIS).jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "v-lamantin.webp",
+      "titre": "Lamantin",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Manatee_photo.jpg",
+      "licence": "Public domain",
+      "auteur": "NASA",
+      "credit": "Sujet : Lamantin — NASA — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Manatee_photo.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "v-liege-ville.webp",
+      "titre": "Liège (ville)",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Prince-Bishops%27_Palace_in_Liege_(cropped_1).jpg",
+      "licence": "CC BY 2.0",
+      "auteur": "https://www.flickr.com/photos/xiquinho/",
+      "credit": "Sujet : Liège — https://www.flickr.com/photos/xiquinho/ — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Prince-Bishops%27_Palace_in_Liege_(cropped_1).jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "v-lorient.webp",
+      "titre": "Lorient",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Lorient.jpg",
+      "licence": "CC BY-SA 2.5",
+      "auteur": "Original téléversé par Jackmame sur Wikipédia français .",
+      "credit": "Sujet : Lorient — Original téléversé par Jackmame sur Wikipédia français . — CC BY-SA 2.5 — https://creativecommons.org/licenses/by-sa/2.5 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Lorient.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "v-loup-des-abruzzes.webp",
+      "titre": "Loup des Abruzzes",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:C._l._italicus_in_MNP.jpg",
+      "licence": "CC BY 2.0",
+      "auteur": " Eye Am Didier ",
+      "credit": "Sujet : Canis lupus italicus —  Eye Am Didier  — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:C._l._italicus_in_MNP.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "v-loup-iberique.webp",
+      "titre": "Loup ibérique",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Canis_lupus_signatus_(Kerkrade_Zoo)_43.jpg",
+      "licence": "CC BY 2.0",
+      "auteur": "Gérard van Drunen",
+      "credit": "Sujet : Loup ibérique — Gérard van Drunen — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Canis_lupus_signatus_(Kerkrade_Zoo)_43.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "v-lynx-pardelle.webp",
+      "titre": "Lynx pardelle",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Lince_ib%C3%A9rico_(Lynx_pardinus),_Almuradiel,_Ciudad_Real,_Espa%C3%B1a,_2021-12-19,_DD_02.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Diego Delso",
+      "credit": "Sujet : Lynx pardelle — Diego Delso — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Lince_ib%C3%A9rico_(Lynx_pardinus),_Almuradiel,_Ciudad_Real,_Espa%C3%B1a,_2021-12-19,_DD_02.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "v-maquereau-commun.webp",
+      "titre": "Maquereau commun",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Scomber_scombrus.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Hans Hillewaert",
+      "credit": "Sujet : Scomber scombrus — Hans Hillewaert — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Scomber_scombrus.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "v-montpellier.webp",
+      "titre": "Montpellier",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Place_de_la_Com%C3%A9die_(2377437375).jpg",
+      "licence": "CC BY 2.0",
+      "auteur": "Wolfgang Staudt from Saarbruecken, Germany",
+      "credit": "Sujet : Montpellier — Wolfgang Staudt from Saarbruecken, Germany — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Place_de_la_Com%C3%A9die_(2377437375).jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "v-musee-carnavalet.webp",
+      "titre": "Musée Carnavalet",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Cour_Louis_XIV_au_Mus%C3%A9e_Carnavalet_%C3%A0_Paris_le_30_septembre_2016_-_17.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Lionel Allorge",
+      "credit": "Sujet : Musée Carnavalet — Lionel Allorge — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Cour_Louis_XIV_au_Mus%C3%A9e_Carnavalet_%C3%A0_Paris_le_30_septembre_2016_-_17.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "v-nancy.webp",
+      "titre": "Nancy",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Place_Stanislas_et_ses_grilles_%C3%A0_Nancy.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Nicolas Cornet",
+      "credit": "Sujet : Nancy — Nicolas Cornet — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Place_Stanislas_et_ses_grilles_%C3%A0_Nancy.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "v-narval.webp",
+      "titre": "Narval",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Pod_Monodon_monoceros.jpg",
+      "licence": "Public domain",
+      "auteur": "Dr. Kristin Laidre, Polar Science Center, UW NOAA/OAR/OER",
+      "credit": "Sujet : Narval — Dr. Kristin Laidre, Polar Science Center, UW NOAA/OAR/OER — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Pod_Monodon_monoceros.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "v-olivier.webp",
+      "titre": "Olivier",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Lun_olive_tree_1600_years.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Palauenc05",
+      "credit": "Sujet : Olivier — Palauenc05 — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Lun_olive_tree_1600_years.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "v-orleans.webp",
+      "titre": "Orléans",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Orl%C3%A9ans_et_la_rue_jeanne_d%27arc_en_2021.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Anthony BOURGOUIN",
+      "credit": "Sujet : Orléans — Anthony BOURGOUIN — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Orl%C3%A9ans_et_la_rue_jeanne_d%27arc_en_2021.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "v-panthere-des-neiges.webp",
+      "titre": "Panthère des neiges",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Snow_leopard_in_snow,_Spiti,_India_(cropped).png",
+      "licence": "CC BY 3.0",
+      "auteur": "Snow Leopard Trust",
+      "credit": "Sujet : Panthère des neiges — Snow Leopard Trust — CC BY 3.0 — https://creativecommons.org/licenses/by/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Snow_leopard_in_snow,_Spiti,_India_(cropped).png — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "v-panthere-nebuleuse.webp",
+      "titre": "Panthère nébuleuse",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Clouded_Leopard_SanDiegoZoo.jpg",
+      "licence": "CC BY 2.0",
+      "auteur": "kellinahandbasket from San Diego, USA",
+      "credit": "Sujet : Panthère nébuleuse — kellinahandbasket from San Diego, USA — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Clouded_Leopard_SanDiegoZoo.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "v-peche-fruit.webp",
+      "titre": "Pêche (fruit)",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Flameprince_peaches.jpg",
+      "licence": "Public domain",
+      "auteur": "",
+      "credit": "Sujet : Pêche (fruit) — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Flameprince_peaches.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "v-peuplier.webp",
+      "titre": "Peuplier",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:For%C3%AAt_de_la_Robertsau-Peupliers.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Ji-Elle",
+      "credit": "Sujet : Peuplier — Ji-Elle — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:For%C3%AAt_de_la_Robertsau-Peupliers.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "v-piton-de-la-fournaise.webp",
+      "titre": "Piton de la Fournaise",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Piton_de_La_Fournaise_-_Paysage_de_l%27%C3%AEle_de_La_R%C3%A9union.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Alexandre Péribé",
+      "credit": "Sujet : Piton de la Fournaise — Alexandre Péribé — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Piton_de_La_Fournaise_-_Paysage_de_l%27%C3%AEle_de_La_R%C3%A9union.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "v-puceron.webp",
+      "titre": "Puceron",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Sa_aphid_colony_highres_dustfree.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Sanjay ach",
+      "credit": "Sujet : Aphidoidea — Sanjay ach — CC BY-SA 3.0 — http://creativecommons.org/licenses/by-sa/3.0/ — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Sa_aphid_colony_highres_dustfree.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "v-pur-sang-anglais.webp",
+      "titre": "Pur-sang anglais",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Horseracing_Churchill_Downs.jpg",
+      "licence": "CC BY-SA 2.0",
+      "auteur": "Flickr user Jeff Kubina",
+      "credit": "Sujet : Pur-sang — Flickr user Jeff Kubina — CC BY-SA 2.0 — https://creativecommons.org/licenses/by-sa/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Horseracing_Churchill_Downs.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "v-pur-sang-arabe.webp",
+      "titre": "Pur-sang arabe",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Desert_Rose_(105828989).jpeg",
+      "licence": "CC BY 3.0",
+      "auteur": "Yana B",
+      "credit": "Sujet : Arabe (cheval) — Yana B — CC BY 3.0 — https://creativecommons.org/licenses/by/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Desert_Rose_(105828989).jpeg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "v-raton-laveur-commun.webp",
+      "titre": "Raton laveur commun",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Raccoon_in_Central_Park_(35264).jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Rhododendrites",
+      "credit": "Sujet : Raton laveur — Rhododendrites — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Raccoon_in_Central_Park_(35264).jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "v-sables-d-olonne.webp",
+      "titre": "Les Sables-d'Olonne",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Les_Sables-d%27Olonne_(2010).JPG",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Florian Pépellin",
+      "credit": "Sujet : Les Sables-d'Olonne — Florian Pépellin — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Les_Sables-d%27Olonne_(2010).JPG — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "v-saint-laurent-fleuve.webp",
+      "titre": "Saint-Laurent (fleuve)",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Montr%C3%A9al_302_(35877228203).jpg",
+      "licence": "CC0",
+      "auteur": "André Chivinski from Sherbrooke (Québec), Canada",
+      "credit": "Sujet : Fleuve Saint-Laurent — André Chivinski from Sherbrooke (Québec), Canada — CC0 — http://creativecommons.org/publicdomain/zero/1.0/deed.en — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Montr%C3%A9al_302_(35877228203).jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "v-sapin.webp",
+      "titre": "Sapin",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Picea_abies.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Original téléversé par MPF sur Wikipédia anglais .",
+      "credit": "Sujet : Sapin — Original téléversé par MPF sur Wikipédia anglais . — CC BY-SA 3.0 — http://creativecommons.org/licenses/by-sa/3.0/ — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Picea_abies.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "v-saule.webp",
+      "titre": "Saule",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Salix_pentandra(01).jpg",
+      "licence": "Public domain",
+      "auteur": "Credits : This image is not copyrighted and may be freely used for any purpose. Please credit the artist, original publication if applicable, and the USDA-NRCS PLANTS Database. The following format is suggested and will be appreciated:",
+      "credit": "Sujet : Saule — Credits : This image is not copyrighted and may be freely used for any purpose. Please credit the artist, original publication if applicable, and the USDA-NRCS PLANTS Database. The following format is suggested and will be appreciated: — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Salix_pentandra(01).jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "v-sphynx.webp",
+      "titre": "Sphynx",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Sphynx3805.jpg",
+      "licence": "CC BY 4.0",
+      "auteur": "Atychat",
+      "credit": "Sujet : Sphynx — Atychat — CC BY 4.0 — https://creativecommons.org/licenses/by/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Sphynx3805.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "v-taupe.webp",
+      "titre": "Taupe",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Talpa_europaea_(Freising,_Deutschland)_1.jpg",
+      "licence": "CC BY 4.0",
+      "auteur": "Christoph Moning",
+      "credit": "Sujet : Taupe — Christoph Moning — CC BY 4.0 — https://creativecommons.org/licenses/by/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Talpa_europaea_(Freising,_Deutschland)_1.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "v-tigre-du-bengale.webp",
+      "titre": "Tigre du Bengale",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Panthera_tigris_tigris.jpg",
+      "licence": "Public domain",
+      "auteur": "Hollingsworth, John and Karen, retouched by Zwoenitzer",
+      "credit": "Sujet : Tigre du Bengale — Hollingsworth, John and Karen, retouched by Zwoenitzer — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Panthera_tigris_tigris.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "v-toulon.webp",
+      "titre": "Toulon",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Petite_rade_de_Toulon_(vue_du_Mont_Faron).jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Pierre Sénard",
+      "credit": "Sujet : Toulon — Pierre Sénard — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Petite_rade_de_Toulon_(vue_du_Mont_Faron).jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "v-vanille.webp",
+      "titre": "Vanille",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Raiatea_-_Sechage_vanille_(3).JPG",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Remi Jouan",
+      "credit": "Sujet : Vanille — Remi Jouan — CC BY-SA 3.0 — http://creativecommons.org/licenses/by-sa/3.0/ — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Raiatea_-_Sechage_vanille_(3).JPG — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "v-venise.webp",
+      "titre": "Venise",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Venezia_aerial_view.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "kallerna",
+      "credit": "Sujet : Venise — kallerna — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Venezia_aerial_view.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "v-vienne-isere.webp",
+      "titre": "Vienne (Isère)",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Vienne_-_Quai_du_Rh%C3%B4ne,_%C3%A9glise_Saint-Andr%C3%A9-le-Bas_et_chapelle_Notre-Dame-de-la-Salette,_depuis_Saint-Romain-en-Gal.jpeg",
+      "licence": "CC0",
+      "auteur": "Romainbehar",
+      "credit": "Sujet : Vienne (Isère) — Romainbehar — CC0 — http://creativecommons.org/publicdomain/zero/1.0/deed.en — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Vienne_-_Quai_du_Rh%C3%B4ne,_%C3%A9glise_Saint-Andr%C3%A9-le-Bas_et_chapelle_Notre-Dame-de-la-Salette,_depuis_Saint-Romain-en-Gal.jpeg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "v-wuhan.webp",
+      "titre": "Wuhan",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Yellow_Crane_Tower_61465-Wuhan_(49150474566).jpg",
+      "licence": "CC BY 2.0",
+      "auteur": "xiquinhosilva",
+      "credit": "Sujet : Wuhan — xiquinhosilva — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Yellow_Crane_Tower_61465-Wuhan_(49150474566).jpg — Image redimensionnée / recadrée"
+    },
+    {
       "fichier": "vache.webp",
       "titre": "La vache",
       "type": "photo",
@@ -717,6 +1572,51 @@
       "licence": "CC BY-SA 2.0",
       "auteur": "pfly",
       "credit": "Sujet photographié : Lumbricus terrestris — pfly — CC BY-SA 2.0 — https://creativecommons.org/licenses/by-sa/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Earthworm_on_earth_-_heart.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "vercingetorix.webp",
+      "titre": "Vercingétorix",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Vercing%C3%A9torix_stat%C3%A8re_Gallica_avers.jpg",
+      "licence": "Public domain",
+      "auteur": "Auteur inconnu Unknown author",
+      "credit": "Sujet : Vercingétorix — Monnaie au nom de Vercingétorix ; la tête stylisée n’est pas un portrait attesté. — Auteur inconnu Unknown author — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Vercing%C3%A9torix_stat%C3%A8re_Gallica_avers.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "victor-hugo.webp",
+      "titre": "Victor Hugo",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Victor_Hugo_001.jpg",
+      "licence": "Public domain",
+      "auteur": "Nadar",
+      "credit": "Sujet : Victor Hugo — Nadar — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Victor_Hugo_001.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "vincent-van-gogh.webp",
+      "titre": "Vincent van Gogh",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Self-Portrait_with_a_Straw_Hat_(obverse-_The_Potato_Peeler)_MET_DT1502_cropped2.jpg",
+      "licence": "CC0",
+      "auteur": "Vincent van Gogh",
+      "credit": "Sujet : Vincent van Gogh — Autoportrait au chapeau de paille, peinture. — Vincent van Gogh — CC0 — http://creativecommons.org/publicdomain/zero/1.0/deed.en — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Self-Portrait_with_a_Straw_Hat_(obverse-_The_Potato_Peeler)_MET_DT1502_cropped2.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "winston-churchill.webp",
+      "titre": "Winston Churchill",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Sir_Winston_Churchill_-_19086236948_(restored).jpg",
+      "licence": "Public domain",
+      "auteur": "",
+      "credit": "Sujet : Winston Churchill — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Sir_Winston_Churchill_-_19086236948_(restored).jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "zinedine-zidane.webp",
+      "titre": "Zinédine Zidane",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Zinedine_Zidane_by_Tasnim_03.jpg",
+      "licence": "CC BY 4.0",
+      "auteur": "Hadi Abyar",
+      "credit": "Sujet : Zinédine Zidane — Hadi Abyar — CC BY 4.0 — https://creativecommons.org/licenses/by/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Zinedine_Zidane_by_Tasnim_03.jpg — Image redimensionnée / recadrée"
     }
   ]
 }

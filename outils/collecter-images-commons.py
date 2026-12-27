@@ -38,7 +38,7 @@ def nocampaign(url):
     return urlunsplit((u.scheme,u.netloc,u.path,'',''))
 def collect(plan, folder):
     folder.mkdir(parents=True,exist_ok=True)
-    titles=list(dict.fromkeys(x['wiki'] for x in plan))
+    titles=list(dict.fromkeys(x['wiki'] for x in plan if not x.get('commons')))
     pages={}
     for group in groups(titles,25):
         q=api('fr.wikipedia.org',action='query',titles='|'.join(group),redirects=1,prop='pageimages|pageprops',piprop='name|original',pilicense='free')['query']
@@ -51,7 +51,7 @@ def collect(plan, folder):
                 k=alias[k]
             p=data.get(k,{})
             if 'disambiguation' not in p.get('pageprops',{}) and p.get('pageimage'): pages[t]=p
-    files=list(dict.fromkeys('File:'+norm(p['pageimage']) for p in pages.values()))
+    files=list(dict.fromkeys(['File:'+norm(p['pageimage']) for p in pages.values()]+['File:'+norm(x['commons'].removeprefix('File:')) for x in plan if x.get('commons')]))
     meta={}
     for group in groups(files,15):
         q=api('commons.wikimedia.org',action='query',titles='|'.join(group),prop='imageinfo',
@@ -61,11 +61,17 @@ def collect(plan, folder):
             if p.get('imageinfo'): meta[norm(p['title'])]=p['imageinfo'][0]
     def one(x):
         try:
-            p=pages[x['wiki']];f='File:'+norm(p['pageimage']);v=meta[f];e=v['extmetadata']
+            if x.get('commons'):
+                f='File:'+norm(x['commons'].removeprefix('File:'));p={'title':x['wiki']}
+            else:
+                if x['wiki'] not in pages:raise ValueError('aucune image libre principale ou sujet ambigu')
+                p=pages[x['wiki']];f='File:'+norm(p['pageimage'])
+            if f not in meta:raise ValueError('fichier absent de Commons')
+            v=meta[f];e=v['extmetadata']
             def em(k):return plain(e.get(k,{}).get('value',''))
             license=em('LicenseShortName');lurl=em('LicenseUrl');artist=em('Artist')
             # GFDL seul, fair use et licences non commerciales ne sont pas importés.
-            if not (re.fullmatch(r'CC BY(?:-SA)? [1-4]\.\d',license,re.I) or re.match(r'^(?:CC0|Public domain|Domaine public|PDM)\b',license,re.I)):
+            if not (re.fullmatch(r'CC BY(?:-SA)? [1-4]\.\d(?: [a-z]{2}(?:-[a-z]{2})?)?',license,re.I) or re.match(r'^(?:CC0|Public domain|Domaine public|PDM)\b',license,re.I)):
                 raise ValueError('licence non retenue : '+license)
             if re.match(r'^CC BY',license,re.I) and (not artist or not lurl):
                 raise ValueError('attribution incomplète')
