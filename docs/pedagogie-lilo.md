@@ -234,3 +234,9 @@ Contrôle : `node tests-sherpa/test-piano.cjs`. Rien n'a été essayé sur la ta
 - « J'étudie une œuvre » : neuf œuvres avec leur contexte, la partition qui défile et trois questions d'analyse.
 - `liloPiano.ouvrir('grand:<exercice>')` ouvre directement un exercice au niveau atteint. Les scores sont rangés avec ceux du piano.
 - Les airs sont des arrangements courts écrits pour Lilo. Ils n'ont pas été vérifiés à l'oreille.
+
+**Œuvres libres** (61 pièces, `audio/piano/PARTITIONS.txt`). Burgmüller op. 100 n° 1 à 18, danses du cahier d'Anna Magdalena Bach, Czerny op. 821, Clementi, Beethoven, Schumann, Tchaïkovski, Chopin, Satie. Notation du projet Mutopia, licence CC0. Aucune méthode récente (Carré, Hervé et Pouillard…) n'est copiée.
+- Vraie gravure : armures, changements de clé, deux voix, triolets, liaisons, doigtés d'origine.
+- « Passage » : travailler quatre mesures (huit dans les longues pièces).
+- Le clavier glisse tout seul quand la suite sort des blocs affichés.
+- `liloPiano.ouvrir('dechiffre')` : quatre mesures surprise, sans aide.

@@ -1,0 +1,69 @@
+PARTITIONS LIBRES DE L'ATELIER DE PIANO
+
+Les œuvres sont dans le domaine public (compositeurs morts depuis plus de 70 ans).
+La notation vient du projet Mutopia (https://www.mutopiaproject.org), dont les fichiers ci-dessous sont placés sous licence CC0 1.0 (domaine public volontaire).
+Elle a été convertie pour Lilo : reprises jouées une seule fois, petites notes d'ornement retirées, tempos ralentis.
+Doigtés : ceux des éditions d'origine quand elles en ont.
+Hanon n° 1 (1873) : écrit pour Lilo d'après l'exercice original.
+
+- La Candeur (Burgmüller, op. 100 n° 1) : BurgmullerJFF/O100/25EF-01/25EF-01.ly, noté par Bas Wassink
+- L’Arabesque (Burgmüller, op. 100 n° 2) : BurgmullerJFF/O100/25EF-02/25EF-02.ly, noté par Bas Wassink
+- La Pastorale (Burgmüller, op. 100 n° 3) : BurgmullerJFF/O100/25EF-03/25EF-03.ly, noté par Bas Wassink
+- La Petite Réunion (Burgmüller, op. 100 n° 4) : BurgmullerJFF/O100/25EF-04/25EF-04.ly, noté par Bas Wassink
+- Innocence (Burgmüller, op. 100 n° 5) : BurgmullerJFF/O100/25EF-05/25EF-05.ly, noté par Bas Wassink
+- Progrès (Burgmüller, op. 100 n° 6) : BurgmullerJFF/O100/25EF-06/25EF-06.ly, noté par Bas Wassink
+- Le Courant limpide (Burgmüller, op. 100 n° 7) : BurgmullerJFF/O100/25EF-07/25EF-07.ly, noté par Bas Wassink
+- La Gracieuse (Burgmüller, op. 100 n° 8) : BurgmullerJFF/O100/25EF-08/25EF-08.ly, noté par Bas Wassink
+- La Chasse (Burgmüller, op. 100 n° 9) : BurgmullerJFF/O100/25EF-09/25EF-09.ly, noté par Bas Wassink
+- Tendre Fleur (Burgmüller, op. 100 n° 10) : BurgmullerJFF/O100/25EF-10/25EF-10.ly, noté par Bas Wassink
+- La Bergeronnette (Burgmüller, op. 100 n° 11) : BurgmullerJFF/O100/25EF-11/25EF-11.ly, noté par Bas Wassink
+- L’Adieu (Burgmüller, op. 100 n° 12) : BurgmullerJFF/O100/25EF-12/25EF-12.ly, noté par Bas Wassink
+- Consolation (Burgmüller, op. 100 n° 13) : BurgmullerJFF/O100/25EF-13/25EF-13.ly, noté par Bas Wassink
+- La Styrienne (Burgmüller, op. 100 n° 14) : BurgmullerJFF/O100/25EF-14/25EF-14.ly, noté par Bas Wassink
+- Ballade (Burgmüller, op. 100 n° 15) : BurgmullerJFF/O100/25EF-15/25EF-15.ly, noté par Bas Wassink
+- Douce Plainte (Burgmüller, op. 100 n° 16) : BurgmullerJFF/O100/25EF-16/25EF-16.ly, noté par Bas Wassink
+- La Babillarde (Burgmüller, op. 100 n° 17) : BurgmullerJFF/O100/25EF-17/25EF-17.ly, noté par Bas Wassink
+- Inquiétude (Burgmüller, op. 100 n° 18) : BurgmullerJFF/O100/25EF-18/25EF-18.ly, noté par Bas Wassink
+- Menuet en sol majeur (entier) (Petzold · Cahier d’Anna Magdalena Bach) : BachJS/BWVAnh114/anna-magdalena-04/anna-magdalena-04.ly, noté par Allen Garvin
+- Menuet en sol mineur (Petzold · Cahier d’Anna Magdalena Bach) : BachJS/BWVAnh115/anna-magdalena-05/anna-magdalena-05.ly, noté par Allen Garvin
+- Menuet en fa majeur (Cahier d’Anna Magdalena Bach) : BachJS/BWVAnh113/anna-magdalena-03/anna-magdalena-03.ly, noté par Allen Garvin
+- Menuet en sol majeur, n° 7 (Cahier d’Anna Magdalena Bach) : BachJS/BWVAnh116/anna-magdalena-07/anna-magdalena-07.ly, noté par Allen Garvin
+- Menuet en si bémol majeur (Cahier d’Anna Magdalena Bach) : BachJS/BWVAnh118/BWV-118/BWV-118.ly, noté par Steven McDougall
+- Menuet en do mineur (Cahier d’Anna Magdalena Bach) : BachJS/BWVAnh121/BWV-121/BWV-121.ly, noté par Steven McDougall
+- Polonaise en sol mineur (Cahier d’Anna Magdalena Bach) : BachJS/BWVAnh119/BWV-119/BWV-119.ly, noté par Steven McDougall
+- Musette en ré majeur (Cahier d’Anna Magdalena Bach) : BachJS/BWVAnh126/anna-magdalena-22/anna-magdalena-22.ly, noté par Allen Garvin
+- Applicatio en do majeur (Bach) : BachJS/BWV994/bach-applicatio/bach-applicatio.ly, noté par Allen Garvin
+- Exercice de huit mesures n° 2 (Czerny, op. 821) : CzernyC/Op_821/Czerny_Op_821_No_002/Czerny_Op_821_No_002.ly, noté par Manuel Castejon Limas
+- Exercice de huit mesures n° 3 (Czerny, op. 821) : CzernyC/Op_821/Czerny_Op_821_No_003/Czerny_Op_821_No_003.ly, noté par Manuel Castejon Limas
+- Exercice de huit mesures n° 4 (Czerny, op. 821) : CzernyC/Op_821/Czerny_Op_821_No_004/Czerny_Op_821_No_004.ly, noté par Manuel Castejon Limas
+- Exercice de huit mesures n° 5 (Czerny, op. 821) : CzernyC/Op_821/Czerny_Op_821_No_005/Czerny_Op_821_No_005.ly, noté par Manuel Castejon Limas
+- Exercice de huit mesures n° 6 (Czerny, op. 821) : CzernyC/Op_821/Czerny_Op_821_No_006/Czerny_Op_821_No_006.ly, noté par Manuel Castejon Limas
+- Exercice de huit mesures n° 7 (Czerny, op. 821) : CzernyC/Op_821/Czerny_Op_821_No_007/Czerny_Op_821_No_007.ly, noté par Manuel Castejon Limas
+- Exercice de huit mesures n° 8 (Czerny, op. 821) : CzernyC/Op_821/Czerny_Op_821_No_008/Czerny_Op_821_No_008.ly, noté par Manuel Castejon Limas
+- Exercice de huit mesures n° 9 (Czerny, op. 821) : CzernyC/Op_821/Czerny_Op_821_No_009/Czerny_Op_821_No_009.ly, noté par Manuel Castejon Limas
+- Exercice de huit mesures n° 10 (Czerny, op. 821) : CzernyC/Op_821/Czerny_Op_821_No_010/Czerny_Op_821_No_010.ly, noté par Manuel Castejon Limas
+- Exercice de huit mesures n° 12 (Czerny, op. 821) : CzernyC/Op_821/Czerny_Op_821_No_012/Czerny_Op_821_No_012.ly, noté par Manuel Castejon Limas
+- Exercice de huit mesures n° 13 (Czerny, op. 821) : CzernyC/Op_821/Czerny_Op_821_No_013/Czerny_Op_821_No_013.ly, noté par Manuel Castejon Limas
+- Exercice de huit mesures n° 15 (Czerny, op. 821) : CzernyC/Op_821/Czerny_Op_821_No_015/Czerny_Op_821_No_015.ly, noté par Manuel Castejon Limas
+- Exercice de huit mesures n° 16 (Czerny, op. 821) : CzernyC/Op_821/Czerny_Op_821_No_016/Czerny_Op_821_No_016.ly, noté par Manuel Castejon Limas
+- Exercice de huit mesures n° 17 (Czerny, op. 821) : CzernyC/Op_821/Czerny_Op_821_No_017/Czerny_Op_821_No_017.ly, noté par Manuel Castejon Limas
+- Exercice de huit mesures n° 18 (Czerny, op. 821) : CzernyC/Op_821/Czerny_Op_821_No_018/Czerny_Op_821_No_018.ly, noté par Manuel Castejon Limas
+- Sonatine en do, Allegro (Clementi, op. 36 n° 1) : ClementiM/O36/sonatina-1/sonatina-1.ly, noté par Brian D. Rude
+- Sonatine en do, Andante (Clementi, op. 36 n° 1) : ClementiM/O36/sonatina-1/sonatina-1.ly, noté par Brian D. Rude
+- Sonatine en do, Vivace (Clementi, op. 36 n° 1) : ClementiM/O36/sonatina-1/sonatina-1.ly, noté par Brian D. Rude
+- Menuet en fa (Mozart, à 6 ans) : MozartWA/KV2/menuet_k2/menuet_k2.ly, noté par Nicolas Morant
+- Thème de la Sonate en la, K. 331 (Mozart) : MozartWA/KV331/KV331_1_1_tema/KV331_1_1_tema.ly, noté par Stelios Samelis
+- La Lettre à Élise (entière) (Beethoven) : BeethovenLv/WoO59/fur_Elise_WoO59/fur_Elise_WoO59.ly, noté par Stelios Samelis
+- Sonatine, Andante (Kuhlau, op. 20 n° 1) : KuhlauF/O20/sonatine-1-andante/sonatine-1-andante.ly, noté par Bas Wassink
+- Sonatine en si bémol (Haendel) : HandelGF/HWV585/sonatina-in-b-flat-major/sonatina-in-b-flat-major.ly, noté par David Maddock
+- L’Impertinence (Haendel) : HandelGF/Aylesford/06-impertinence/06-impertinence.ly, noté par Bas Wassink
+- Prière du matin (Tchaïkovski, Album pour enfants) : TchaikovskyPI/O39/01MorningPrayer/01MorningPrayer.ly, noté par Rem Zolotykh
+- Marche des soldats de bois (Tchaïkovski, Album pour enfants) : TchaikovskyPI/O39/05MarchOfTheWoodenSoldiers/05MarchOfTheWoodenSoldiers.ly, noté par Anonymous
+- Chanson russe (Tchaïkovski, Album pour enfants) : TchaikovskyPI/O39/11RussianSong/11RussianSong.ly, noté par Yiyu Zhou
+- Vieille chanson française (Tchaïkovski, Album pour enfants) : TchaikovskyPI/O39/16OldFrenchSong/16OldFrenchSong.ly, noté par David McNamara
+- Gens et pays étrangers (Schumann, Scènes d’enfants) : SchumannR/O15/SchumannOp15No01/SchumannOp15No01.ly, noté par Ying-Chun Liu
+- Rêverie (Schumann, Scènes d’enfants) : SchumannR/O15/SchumannOp15No07/SchumannOp15No07.ly, noté par Ying-Chun Liu
+- Prélude en mi mineur (Chopin, op. 28 n° 4) : ChopinFF/O28/Chop-28-4/Chop-28-4.ly, noté par Magnus Lewis-Smith
+- Gymnopédie n° 1 (entière) (Satie) : SatieE/gymnopedie_1/gymnopedie_1.ly, noté par Evin Robertson
+- Gymnopédie n° 2 (entière) (Satie) : SatieE/gymnopedie_2/gymnopedie_2.ly, noté par Evin Robertson
+- Gymnopédie n° 3 (entière) (Satie) : SatieE/gymnopedie_3/gymnopedie_3.ly, noté par Evin Robertson
