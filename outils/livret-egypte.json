@@ -1,0 +1,227 @@
+{
+ "consigne": "Vraies photos libres (objets de musée, monuments, peintures antiques). Vignette affichée en carré : centrer le sujet. Cadrage large sans couper la tête ni le sommet. Vérifier que l'image montre bien l'objet nommé dans la légende, musée compris ; sinon, le signaler. Aucune image générée, aucun visage de momie à découvert.",
+ "images": [
+  {
+   "sujet": "Les hiéroglyphes",
+   "fichier": "livret-egypte-hieroglyphes.webp",
+   "recherche": "Egyptian hieroglyphs relief Karnak OR Luxor, gros plan",
+   "legende_affichee": "Cette écriture compte plusieurs centaines de signes, puis des milliers à la fin. Certains notent un son, d’autres une idée. On les lit en allant vers le visage des animaux et des personnages."
+  },
+  {
+   "sujet": "Le scribe accroupi",
+   "fichier": "livret-egypte-scribe-accroupi.webp",
+   "recherche": "The Seated Scribe Louvre E3023",
+   "legende_affichee": "Cette statue de calcaire peint a plus de 4 300 ans. Ses yeux brillent grâce au cristal de roche. Peu d’Égyptiens savaient écrire : le scribe était un personnage important. Musée du Louvre, Paris."
+  },
+  {
+   "sujet": "Le papyrus",
+   "fichier": "livret-egypte-papyrus.webp",
+   "recherche": "Cyperus papyrus plante OU rouleau de papyrus égyptien",
+   "legende_affichee": "On coupait la tige de cette plante du Nil en fines bandes, croisées puis pressées. On obtenait une feuille solide, que l’on enroulait. Notre mot « papier » vient de là."
+  },
+  {
+   "sujet": "La pierre de Rosette",
+   "fichier": "livret-egypte-pierre-de-rosette.webp",
+   "recherche": "Rosetta Stone British Museum",
+   "legende_affichee": "Trouvée en 1799, elle porte le même texte en hiéroglyphes, en démotique et en grec. Elle a aidé Champollion à déchiffrer les hiéroglyphes en 1822. British Museum, Londres."
+  },
+  {
+   "sujet": "La palette de Narmer",
+   "fichier": "livret-egypte-palette-de-narmer.webp",
+   "recherche": "Narmer Palette",
+   "legende_affichee": "Cette pierre sculptée a environ 5 000 ans. On y voit le roi Narmer avec les couronnes du Sud et du Nord : il aurait réuni les deux pays. Musée égyptien du Caire."
+  },
+  {
+   "sujet": "Khéphren",
+   "fichier": "livret-egypte-khephren.webp",
+   "recherche": "Khafre enthroned statue Cairo Museum",
+   "legende_affichee": "Le faucon Horus protège la tête du roi avec ses ailes. Khéphren a fait bâtir la deuxième pyramide de Gizeh, vers 2500 avant Jésus-Christ. Musée égyptien du Caire."
+  },
+  {
+   "sujet": "Hatchepsout",
+   "fichier": "livret-egypte-hatchepsout.webp",
+   "recherche": "Hatshepsut statue Metropolitan Museum",
+   "legende_affichee": "Cette reine s’est fait couronner pharaon et a régné une vingtaine d’années. On la représente souvent avec la fausse barbe des rois. Son successeur a fait effacer beaucoup de ses images."
+  },
+  {
+   "sujet": "Akhenaton",
+   "fichier": "livret-egypte-akhenaton.webp",
+   "recherche": "Akhenaten statue Karnak Cairo OR Luxor Museum",
+   "legende_affichee": "Ce roi a imposé le culte d’un dieu principal, Aton, le disque du Soleil. Il a bâti une nouvelle capitale, Amarna. Après sa mort, les Égyptiens sont revenus à leurs anciens dieux."
+  },
+  {
+   "sujet": "Néfertiti",
+   "fichier": "livret-egypte-nefertiti.webp",
+   "recherche": "Nefertiti Bust Neues Museum",
+   "legende_affichee": "Grande épouse d’Akhenaton. Son buste peint, trouvé en 1912 dans l’atelier du sculpteur Thoutmosis, est l’un des visages les plus célèbres de l’Antiquité. Neues Museum, Berlin."
+  },
+  {
+   "sujet": "Le masque de Toutânkhamon",
+   "fichier": "livret-egypte-masque-de-toutankhamon.webp",
+   "recherche": "Tutankhamun mask",
+   "legende_affichee": "En or, avec du verre et des pierres de couleur, il couvrait le visage de la momie. Il pèse environ 10 kilos. Howard Carter a découvert le tombeau en 1922."
+  },
+  {
+   "sujet": "Ramsès II",
+   "fichier": "livret-egypte-ramses-ii.webp",
+   "recherche": "Ramesses II statue British Museum OR Luxor OR Turin",
+   "legende_affichee": "Il a régné environ 66 ans et fait construire dans tout le pays. Après la bataille de Qadesh, il conclut avec les Hittites l’un des plus anciens traités de paix connus."
+  },
+  {
+   "sujet": "Rê, le Soleil",
+   "fichier": "livret-egypte-re.webp",
+   "recherche": "Ra-Horakhty peinture tombe de Néfertari",
+   "legende_affichee": "Il porte le disque du Soleil sur une tête de faucon. Le jour, il traverse le ciel en barque ; la nuit, il voyage sous la terre et combat le serpent Apophis."
+  },
+  {
+   "sujet": "Osiris",
+   "fichier": "livret-egypte-osiris.webp",
+   "recherche": "Osiris peinture tombe de Sennedjem OR Néfertari",
+   "legende_affichee": "Dieu des morts, il a la peau verte ou noire, comme les plantes et la terre fertile. Son frère Seth le tue, mais Isis lui rend la vie."
+  },
+  {
+   "sujet": "Isis",
+   "fichier": "livret-egypte-isis.webp",
+   "recherche": "Isis winged relief OR tomb painting Egypt",
+   "legende_affichee": "Épouse d’Osiris et mère d’Horus, c’est une grande magicienne. Elle étend souvent ses ailes pour protéger les morts. On l’a priée jusque dans l’Empire romain."
+  },
+  {
+   "sujet": "Horus",
+   "fichier": "livret-egypte-horus.webp",
+   "recherche": "Horus statue Edfu temple",
+   "legende_affichee": "Fils d’Isis et d’Osiris, il a une tête de faucon. Chaque pharaon était considéré comme Horus vivant. Son œil, l’oudjat, servait d’amulette."
+  },
+  {
+   "sujet": "Anubis",
+   "fichier": "livret-egypte-anubis.webp",
+   "recherche": "Anubis Tutankhamun shrine OR Anubis Sennedjem tomb",
+   "legende_affichee": "Ce dieu à tête de chacal veille sur les momies et guide les morts. On le voit souvent penché sur un corps, pendant l’embaumement."
+  },
+  {
+   "sujet": "Thot",
+   "fichier": "livret-egypte-thot.webp",
+   "recherche": "Thoth relief Luxor OR Abydos",
+   "legende_affichee": "Dieu de l’écriture et du savoir, il a une tête d’ibis. Il note le résultat quand on pèse le cœur du mort. Le babouin est aussi son animal."
+  },
+  {
+   "sujet": "Hathor",
+   "fichier": "livret-egypte-hathor.webp",
+   "recherche": "Hathor column capital Dendera",
+   "legende_affichee": "Déesse de la musique, de la joie et de l’amour. Elle a des oreilles de vache, ou porte un disque entre deux cornes. Son grand temple est à Dendérah."
+  },
+  {
+   "sujet": "Bastet",
+   "fichier": "livret-egypte-bastet.webp",
+   "recherche": "Gayer-Anderson cat British Museum",
+   "legende_affichee": "Cette déesse à tête de chatte protège la maison. Les Égyptiens aimaient les chats, et on a retrouvé de très nombreux chats momifiés."
+  },
+  {
+   "sujet": "Le Nil",
+   "fichier": "livret-egypte-nil.webp",
+   "recherche": "Nile river Aswan OR Luxor felucca, rives vertes et désert",
+   "legende_affichee": "Chaque été, le fleuve débordait et laissait une boue noire et fertile. Les Égyptiens appelaient leur pays Kemet, « la terre noire »."
+  },
+  {
+   "sujet": "La moisson",
+   "fichier": "livret-egypte-moisson.webp",
+   "recherche": "Tomb of Sennedjem harvest OR Tomb of Menna harvest",
+   "legende_affichee": "On coupait le blé et l’orge à la faucille. Le pain et la bière étaient la base des repas. Une partie de la récolte était versée en impôt."
+  },
+  {
+   "sujet": "Le chadouf",
+   "fichier": "livret-egypte-chadouf.webp",
+   "recherche": "Shaduf Egypt photograph",
+   "legende_affichee": "Un seau d’un côté, un contrepoids de l’autre : cette balance de bois aide à puiser l’eau pour arroser les champs. On s’en est servi jusqu’au 20e siècle."
+  },
+  {
+   "sujet": "Les musiciennes",
+   "fichier": "livret-egypte-musiciennes.webp",
+   "recherche": "Tomb of Nakht musicians",
+   "legende_affichee": "Harpe, luth et double flûte accompagnaient les fêtes. Cette scène vient de la tombe de Nakht, à Thèbes."
+  },
+  {
+   "sujet": "Le jeu de senet",
+   "fichier": "livret-egypte-senet.webp",
+   "recherche": "Senet game board Amenhotep III Brooklyn OR Tutankhamun",
+   "legende_affichee": "Deux joueurs avançaient des pions sur trente cases. On en a trouvé dans la tombe de Toutânkhamon. Les règles exactes sont perdues."
+  },
+  {
+   "sujet": "La barque de Khéops",
+   "fichier": "livret-egypte-barque-de-kheops.webp",
+   "recherche": "Khufu ship",
+   "legende_affichee": "Longue d’environ 43 mètres, elle était démontée en plus de 1 200 morceaux, au pied de la grande pyramide. On l’a découverte en 1954."
+  },
+  {
+   "sujet": "La pyramide de Djéser",
+   "fichier": "livret-egypte-pyramide-de-djeser.webp",
+   "recherche": "Pyramid of Djoser Saqqara",
+   "legende_affichee": "C’est la première grande pyramide, à degrés, bâtie à Saqqarah vers 2650 avant Jésus-Christ. Son architecte, Imhotep, fut plus tard honoré comme un dieu."
+  },
+  {
+   "sujet": "Le Sphinx de Gizeh",
+   "fichier": "livret-egypte-sphinx.webp",
+   "recherche": "Great Sphinx of Giza",
+   "legende_affichee": "Corps de lion et tête de roi, il est taillé dans la roche. Il mesure environ 73 mètres de long et 20 mètres de haut. Ce n’est pas Napoléon qui a cassé son nez !"
+  },
+  {
+   "sujet": "Le temple de Karnak",
+   "fichier": "livret-egypte-karnak.webp",
+   "recherche": "Karnak hypostyle hall",
+   "legende_affichee": "Agrandi pendant près de 2 000 ans, il était dédié surtout au dieu Amon. Sa grande salle compte 134 colonnes ; les plus hautes dépassent 20 mètres."
+  },
+  {
+   "sujet": "Le temple de Louxor",
+   "fichier": "livret-egypte-louxor.webp",
+   "recherche": "Luxor Temple pylon obelisk",
+   "legende_affichee": "Deux obélisques se dressaient à l’entrée. L’un y est toujours. L’autre, offert à la France, est à Paris, place de la Concorde, depuis 1836."
+  },
+  {
+   "sujet": "Le temple d’Hatchepsout",
+   "fichier": "livret-egypte-temple-hatchepsout.webp",
+   "recherche": "Mortuary Temple of Hatshepsut",
+   "legende_affichee": "Ses terrasses s’appuient sur une falaise, à Deir el-Bahari. Des reliefs y racontent un voyage par mer vers le pays de Pount, riche en encens."
+  },
+  {
+   "sujet": "Abou Simbel",
+   "fichier": "livret-egypte-abou-simbel.webp",
+   "recherche": "Abu Simbel Great Temple facade",
+   "legende_affichee": "Quatre statues géantes de Ramsès II gardent l’entrée. Dans les années 1960, on a découpé puis remonté le temple plus haut, pour le sauver des eaux du barrage d’Assouan."
+  },
+  {
+   "sujet": "La Vallée des Rois",
+   "fichier": "livret-egypte-vallee-des-rois.webp",
+   "recherche": "Valley of the Kings panorama",
+   "legende_affichee": "On y a creusé plus de 60 tombes dans la montagne, face à Thèbes. Les voleurs en ont pillé presque toutes dès l’Antiquité."
+  },
+  {
+   "sujet": "La momie",
+   "fichier": "livret-egypte-momie.webp",
+   "recherche": "Egyptian mummy bandaged Louvre OR British Museum, corps entièrement enveloppé seulement",
+   "legende_affichee": "Le corps était vidé, séché dans un sel, le natron, puis entouré de bandelettes. Tout durait environ 70 jours. Il devait rester intact pour l’au-delà."
+  },
+  {
+   "sujet": "Les vases canopes",
+   "fichier": "livret-egypte-vases-canopes.webp",
+   "recherche": "Canopic jars set",
+   "legende_affichee": "Ils gardaient le foie, les poumons, l’estomac et les intestins. Le cœur, lui, restait dans le corps. Les couvercles représentent souvent les quatre fils d’Horus."
+  },
+  {
+   "sujet": "Le sarcophage",
+   "fichier": "livret-egypte-sarcophage.webp",
+   "recherche": "Egyptian painted coffin Louvre OR Met",
+   "legende_affichee": "Souvent, on emboîtait plusieurs cercueils peints. Des yeux dessinés sur le côté permettaient au mort de voir le lever du Soleil."
+  },
+  {
+   "sujet": "Les ouchebtis",
+   "fichier": "livret-egypte-ouchebtis.webp",
+   "recherche": "Ushabti group faience",
+   "legende_affichee": "Ces petites statues devaient travailler à la place du mort dans l’au-delà. Certaines tombes en contiennent des centaines."
+  },
+  {
+   "sujet": "La pesée du cœur",
+   "fichier": "livret-egypte-pesee-du-coeur.webp",
+   "recherche": "Weighing of the Heart Papyrus of Ani OR Hunefer",
+   "legende_affichee": "Le cœur du mort est posé sur une balance, face à la plume de Maât, la vérité. S’il est trop lourd de fautes, la « Dévoreuse » l’avale."
+  }
+ ]
+}

@@ -269,3 +269,11 @@ Contrôle : `node tests-sherpa/test-piano.cjs`. Rien n'a été essayé sur la ta
 - Douze fiches de plus : Zeus, Hercule, Ulysse, Minotaure, Toutânkhamon, gladiateurs, Versailles, licorne, dragon, Rosa Parks, Martin Luther King, hip-hop.
 - Contrôle : `node tests-sherpa/test-suite.cjs`.
 - Relecture : 493 dates et nombres comparés aux articles de Vikidia ; 346 retrouvés, 147 absents de ces articles et seulement relus.
+
+## Lot V28 : livrets d'images
+
+- Demande : la présentation des livrets documentaires d'école, avec de vraies images et une légende précise. Textes originaux ; aucune image ni légende de ces livrets n'est reprise.
+- `liloLivret.ouvrir('egypte')` : carte, sommaire, 39 vignettes en six parties, vue en grand avec lecture à voix haute. Six vignettes remplacent le dessin dans la réponse « L'Égypte des pharaons ».
+- Photos attendues : `cartes/livret-egypte-<nom>.webp`, inscrites dans `cartes/index.json`. Liste et recherches dans `outils/livret-egypte.json`. Sans photo, la case de couleur et la légende restent.
+- Album : chaque vignette a maintenant une légende courte. Dans les réponses, la vraie photo remplace le dessin, sauf pour les schémas utiles et les reconstitutions.
+- Contrôle : `node tests-sherpa/test-livret.cjs`.
