@@ -193,11 +193,38 @@ export function createFamilyRouter({store,now=()=>Date.now(),turnUrls=[],turnSec
         const token=invite(store,b.name,'owner',now(),b.phone);
         return response(res,200,{invite:token,expires:now()+15*MINUTE});
       }
+      // An explicit recovery request uses the existing offline bootstrap authority.
+      // It does not create an owner or invalidate the old device until enrollment.
+      // Keep this grant outside db.invites so older deployments cannot redeem it.
+      if(req.url==='/v1/bootstrap/recover'&&req.method==='POST'){
+        limit('owner-recovery',6,MINUTE);
+        const given=String(req.headers.authorization||'').replace(/^Bearer /,'');
+        if(!validToken(bootstrapSecret)||!validToken(given)||!crypto.timingSafeEqual(Buffer.from(given),Buffer.from(bootstrapSecret)))fail(404,'Action inconnue');
+        const b=await body(req);if(b.confirm!=='reprise-parent')fail(400,'Confirmation de reprise nécessaire');
+        const token=random(),expires=now()+15*MINUTE;
+        store.change(db=>{
+          const owners=Object.values(db.devices).filter(d=>d.role==='owner'&&!d.revoked);
+          if(owners.length!==1)fail(409,'Administrateur unique introuvable');
+          const owner=owners[0];
+          db.ownerRecovery={hash:hash(token),id:owner.id,previous:owner.tokenHash,expires};
+        });
+        return response(res,200,{invite:token,expires});
+      }
       if(req.url==='/v1/enroll'&&req.method==='POST'){
         limit('enroll-global',40,MINUTE);limit('enroll:'+address,10,MINUTE);
         const b=await body(req);if(!validToken(b.invite))fail(403,'Invitation invalide ou expirée');
         const result=store.change(db=>{
           const k=hash(b.invite),v=db.invites[k];
+          const recovery=db.ownerRecovery;
+          if(recovery?.hash===k){
+            const owner=db.devices[recovery.id];
+            if(recovery.expires<=now()||!owner||owner.revoked||owner.role!=='owner'||owner.tokenHash!==recovery.previous)fail(403,'Invitation invalide ou expirée');
+            if(activeFor(owner.id))fail(409,'Termine l’appel en cours avant la reprise');
+            const token=random();owner.tokenHash=hash(token);
+            delete owner.pushToken;delete owner.pushStatus;delete owner.pushCheckedAt;
+            delete db.ownerRecovery;
+            return {token,self:publicDevice(owner)};
+          }
           if(!v||v.expires<=now())fail(403,'Invitation invalide ou expirée');
           if(Object.values(db.devices).filter(d=>!d.revoked).length>=8)fail(409,'Famille complète');
           const token=random(),id=uid();const device={id,name:v.name,role:v.role,phone:v.phone||'',tokenHash:hash(token)};
