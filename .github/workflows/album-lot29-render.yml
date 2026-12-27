@@ -1,0 +1,35 @@
+name: Rendu isolated album lot 29
+on:
+  push:
+    branches: [gpt-album-lot29-candidat]
+permissions:
+  contents: read
+jobs:
+  visual:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        group: [0, 1, 2, 3]
+    steps:
+      - uses: actions/checkout@v4
+      - name: SVG renderer
+        run: |
+          if ! command -v rsvg-convert >/dev/null || ! command -v montage >/dev/null; then
+            sudo apt-get update -qq
+            sudo apt-get install -y -qq librsvg2-bin imagemagick fonts-dejavu-core
+          fi
+      - name: Render eight diagrams and publish contact sheet
+        env:
+          GROUP: ${{ matrix.group }}
+        run: |
+          node outils/rendu-lot29.cjs "$GROUP"
+          for f in /tmp/album29/*.svg; do rsvg-convert -w 480 -h 300 "$f" -o "${f%.svg}.png"; done
+          montage /tmp/album29/*.png -tile 2x -geometry 480x300+0+0 -background white -quality 91 /tmp/album29/sheet.jpg
+          python3 - <<'PY'
+          import base64
+          from pathlib import Path
+          s=base64.b64encode(Path('/tmp/album29/sheet.jpg').read_bytes()).decode()
+          for i in range(0,len(s),2000):
+              print('ALBUM29_SHEET:'+s[i:i+2000])
+          PY
