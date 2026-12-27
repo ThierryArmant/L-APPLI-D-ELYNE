@@ -1,0 +1,143 @@
+{
+ "consigne": "Vraies photos libres (objets de musée, monuments, œuvres anciennes). Vignette affichée en carré : centrer le sujet, sans couper la tête ni le sommet. Vérifier que l'image montre bien ce que dit la légende, musée compris ; sinon, le signaler. Aucune image générée, aucun visage de momie à découvert. Une reconstruction d'archéologues (maison, fortification) doit être signalée dans le crédit.",
+ "images": [
+  {
+   "sujet": "Le baptême de Clovis",
+   "fichier": "livret-moyenage-clovis.webp",
+   "recherche": "Baptême de Clovis ivoire Amiens",
+   "legende_affichee": "Le roi des Francs est baptisé à Reims par l’évêque Remi, vers l’an 500. Cet ivoire du 9e siècle est l’une des plus anciennes images de la scène."
+  },
+  {
+   "sujet": "La statuette équestre",
+   "fichier": "livret-moyenage-statuette.webp",
+   "recherche": "Statuette équestre dite de Charlemagne Louvre",
+   "legende_affichee": "Ce petit roi à cheval, en bronze, représente sans doute Charlemagne ou son petit-fils Charles le Chauve. Musée du Louvre."
+  },
+  {
+   "sujet": "Saint Louis",
+   "fichier": "livret-moyenage-saint-louis.webp",
+   "recherche": "Saint Louis miniature OR statue Mainneville",
+   "legende_affichee": "Louis IX règne de 1226 à 1270. Il fait bâtir la Sainte-Chapelle, à Paris, et part deux fois en croisade."
+  },
+  {
+   "sujet": "Aliénor d’Aquitaine",
+   "fichier": "livret-moyenage-alienor.webp",
+   "recherche": "Gisant Aliénor d'Aquitaine Fontevraud",
+   "legende_affichee": "Reine de France, puis d’Angleterre. Sur son tombeau, à Fontevraud, elle tient un livre ouvert."
+  },
+  {
+   "sujet": "Carcassonne",
+   "fichier": "livret-moyenage-carcassonne.webp",
+   "recherche": "Cité de Carcassonne",
+   "legende_affichee": "Deux enceintes et une cinquantaine de tours entourent la cité. Viollet-le-Duc l’a beaucoup restaurée au 19e siècle."
+  },
+  {
+   "sujet": "La motte castrale",
+   "fichier": "livret-moyenage-motte-castrale.webp",
+   "recherche": "Bayeux Tapestry motte castle Dinan",
+   "legende_affichee": "Les premiers châteaux étaient une tour de bois sur une butte de terre. On en voit sur la tapisserie de Bayeux."
+  },
+  {
+   "sujet": "Le donjon",
+   "fichier": "livret-moyenage-donjon.webp",
+   "recherche": "Donjon de Vincennes",
+   "legende_affichee": "C’était la tour la plus haute, le logis du seigneur et le dernier refuge. Celui de Vincennes dépasse 50 mètres."
+  },
+  {
+   "sujet": "Le pont-levis",
+   "fichier": "livret-moyenage-pont-levis.webp",
+   "recherche": "Pont-levis château médiéval France herse",
+   "legende_affichee": "Relevé, il bloquait l’entrée au-dessus du fossé. Une lourde grille, la herse, tombait derrière lui."
+  },
+  {
+   "sujet": "Guédelon",
+   "fichier": "livret-moyenage-guedelon.webp",
+   "recherche": "Guédelon castle construction",
+   "legende_affichee": "Dans l’Yonne, on construit un château avec les techniques du 13e siècle, depuis 1997. C’est une façon de comprendre le travail des bâtisseurs."
+  },
+  {
+   "sujet": "L’adoubement",
+   "fichier": "livret-moyenage-adoubement.webp",
+   "recherche": "Accolade knighting miniature medieval manuscript",
+   "legende_affichee": "Le jeune noble reçoit ses armes et promet de servir son seigneur. Il devient chevalier."
+  },
+  {
+   "sujet": "Le tournoi",
+   "fichier": "livret-moyenage-tournoi.webp",
+   "recherche": "Codex Manesse tournament",
+   "legende_affichee": "Les chevaliers s’affrontaient pour s’entraîner et pour la gloire. C’était dangereux, et l’Église essayait de l’interdire."
+  },
+  {
+   "sujet": "La tapisserie de Bayeux",
+   "fichier": "livret-moyenage-bayeux.webp",
+   "recherche": "Bayeux Tapestry Halley's comet OR Hastings cavalry",
+   "legende_affichee": "Brodée au 11e siècle, elle raconte en près de 70 mètres la conquête de l’Angleterre par Guillaume. On y voit aussi une comète !"
+  },
+  {
+   "sujet": "Le blason",
+   "fichier": "livret-moyenage-blason.webp",
+   "recherche": "Codex Manesse knight arms OR Armorial Gelre",
+   "legende_affichee": "Chaque famille avait ses couleurs et ses dessins. On reconnaissait ainsi un chevalier, même casque fermé."
+  },
+  {
+   "sujet": "Les archers",
+   "fichier": "livret-moyenage-archers.webp",
+   "recherche": "Battle of Crécy Froissart miniature",
+   "legende_affichee": "À Crécy, en 1346, les archers anglais battent les chevaliers français. Un grand arc tirait plusieurs flèches par minute."
+  },
+  {
+   "sujet": "Les labours",
+   "fichier": "livret-moyenage-labours.webp",
+   "recherche": "Très Riches Heures Mars labour",
+   "legende_affichee": "La charrue à roues retourne mieux la terre lourde que l’ancien araire. Cette image vient des Très Riches Heures du duc de Berry."
+  },
+  {
+   "sujet": "La moisson",
+   "fichier": "livret-moyenage-moisson.webp",
+   "recherche": "Medieval harvest miniature Queen Mary Psalter OR Très Riches Heures Juillet",
+   "legende_affichee": "On coupait le blé à la faucille. Le paysan devait donner une partie de sa récolte ou de son travail au seigneur."
+  },
+  {
+   "sujet": "Le moulin",
+   "fichier": "livret-moyenage-moulin.webp",
+   "recherche": "Medieval watermill OR windmill manuscript miniature Luttrell",
+   "legende_affichee": "Le seigneur possédait souvent le moulin, et les paysans payaient pour moudre leur grain."
+  },
+  {
+   "sujet": "Le moine copiste",
+   "fichier": "livret-moyenage-copiste.webp",
+   "recherche": "Medieval scribe miniature Jean Miélot",
+   "legende_affichee": "Avant l’imprimerie, on recopiait chaque livre à la main. Il fallait parfois plus d’un an pour une Bible."
+  },
+  {
+   "sujet": "L’enluminure",
+   "fichier": "livret-moyenage-enluminure.webp",
+   "recherche": "Illuminated initial manuscript Book of Kells OR Bible",
+   "legende_affichee": "Ces images peintes décorent les manuscrits. L’or les fait briller. La grande lettre du début s’appelle une lettrine."
+  },
+  {
+   "sujet": "L’abbaye du Mont-Saint-Michel",
+   "fichier": "livret-moyenage-mont-saint-michel.webp",
+   "recherche": "Mont Saint-Michel",
+   "legende_affichee": "Bâtie sur un rocher entouré par la mer, elle attirait des pèlerins de toute l’Europe."
+  },
+  {
+   "sujet": "Les vitraux de Chartres",
+   "fichier": "livret-moyenage-chartres.webp",
+   "recherche": "Chartres Cathedral stained glass Blue Virgin",
+   "legende_affichee": "Ils racontent des histoires en images. Leur bleu est célèbre dans le monde entier."
+  },
+  {
+   "sujet": "Une rue marchande",
+   "fichier": "livret-moyenage-rue.webp",
+   "recherche": "Medieval street shops miniature Gouvernement des princes",
+   "legende_affichee": "Les boutiques s’ouvraient sur la rue : tailleur, barbier, apothicaire. Les artisans d’un même métier se regroupaient."
+  },
+  {
+   "sujet": "Les maisons à pans de bois",
+   "fichier": "livret-moyenage-pans-de-bois.webp",
+   "recherche": "Maisons à pans de bois Troyes",
+   "legende_affichee": "Le bois forme le squelette, et de la terre et de la paille remplissent les murs. On en voit encore à Troyes ou à Rouen."
+  }
+ ]
+}

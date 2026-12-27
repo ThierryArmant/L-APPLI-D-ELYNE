@@ -31,7 +31,7 @@ const liloHomeV20=(()=>{
  const albumThemes=[['🦖','Dinosaures'],['🦊','Animaux'],['🪐','Planètes et espace'],['🌋','Terre, mer et ciel'],['🗼','Monuments et merveilles'],['🌍','Pays du monde'],['👑','Rois de France'],['🌟','Personnages célèbres'],['🎨','Arts']];
  function album(){
   if(typeof liloAlbum==='undefined')return '';
-  return '<section class="lh-section lh-album" id="lh-album" aria-labelledby="lh-album-title"><div class="lh-heading"><h2 id="lh-album-title">Je me promène dans l’album</h2><button type="button" class="lh-all" onclick="liloAlbum.ouvrir()">Tout l’album ›</button></div><div class="lh-suggestions"><button type="button" onclick="liloAlbum.surprise()">🎲 Surprise</button>'+albumThemes.map(([ic,n])=>'<button type="button" onclick="liloAlbum.ouvrir('+attr(n)+')">'+ic+' '+esc(n)+'</button>').join('')+'</div></section>';
+  return '<section class="lh-section lh-album" id="lh-album" aria-labelledby="lh-album-title"><div class="lh-heading"><h2 id="lh-album-title">Je me promène dans l’album</h2><button type="button" class="lh-all" onclick="liloAlbum.ouvrir()">Tout l’album ›</button></div><div class="lh-suggestions"><button type="button" onclick="liloAlbum.surprise()">🎲 Surprise</button><button type="button" onclick="liloLivret.ouvrir()">📚 Livrets d’images</button>'+albumThemes.map(([ic,n])=>'<button type="button" onclick="liloAlbum.ouvrir('+attr(n)+')">'+ic+' '+esc(n)+'</button>').join('')+'</div></section>';
  }
  function play(id,route){if(route==='college')return collegeTess.game(id);return leisure.game(id)}
  function ask(text,route){const q=String(text||'').trim().slice(0,160);if(!q)return;return route==='college'?collegeTess.ask(q):leisure.ask(q)}

@@ -1,0 +1,131 @@
+{
+ "consigne": "Vraies photos libres (objets de musée, monuments, œuvres anciennes). Vignette affichée en carré : centrer le sujet, sans couper la tête ni le sommet. Vérifier que l'image montre bien ce que dit la légende, musée compris ; sinon, le signaler. Aucune image générée, aucun visage de momie à découvert. Une reconstruction d'archéologues (maison, fortification) doit être signalée dans le crédit.",
+ "images": [
+  {
+   "sujet": "Le torque",
+   "fichier": "livret-gaulois-torque.webp",
+   "recherche": "Celtic gold torc France musée",
+   "legende_affichee": "Ce collier rigide, en or ou en bronze, montrait le rang de celui ou celle qui le portait. Les artisans gaulois étaient d’excellents orfèvres."
+  },
+  {
+   "sujet": "Le casque d’Agris",
+   "fichier": "livret-gaulois-casque-d-agris.webp",
+   "recherche": "Casque d'Agris",
+   "legende_affichee": "Couvert d’or et décoré de corail, il a plus de 2 300 ans. On l’a découvert dans une grotte de Charente en 1981. Musée d’Angoulême."
+  },
+  {
+   "sujet": "La fibule",
+   "fichier": "livret-gaulois-fibule.webp",
+   "recherche": "Fibule gauloise La Tène",
+   "legende_affichee": "Cette sorte d’épingle de sûreté fermait les manteaux et les tuniques. Les archéologues s’en servent pour dater un site, car sa forme change avec la mode."
+  },
+  {
+   "sujet": "Le tonneau",
+   "fichier": "livret-gaulois-tonneau.webp",
+   "recherche": "Relief gallo-romain tonneaux bateau Neumagen OR Cabrières-d'Aigues",
+   "legende_affichee": "Plus solide qu’une amphore et facile à rouler, il a peu à peu été adopté par les Romains. On le voit sur des sculptures de l’époque gallo-romaine."
+  },
+  {
+   "sujet": "Les monnaies",
+   "fichier": "livret-gaulois-monnaies.webp",
+   "recherche": "Statère or Parisii monnaie gauloise",
+   "legende_affichee": "Beaucoup de peuples gaulois frappaient leurs propres pièces. Sur celles des Parisii, en or, on voit un visage et un cheval très stylisés."
+  },
+  {
+   "sujet": "Le vase de Vix",
+   "fichier": "livret-gaulois-vase-de-vix.webp",
+   "recherche": "Cratère de Vix Châtillon-sur-Seine",
+   "legende_affichee": "Ce vase de bronze mesure 1,64 mètre et pouvait contenir 1 100 litres. Fabriqué par des Grecs, il était dans la tombe d’une grande dame, en Bourgogne."
+  },
+  {
+   "sujet": "La maison gauloise",
+   "fichier": "livret-gaulois-maison.webp",
+   "recherche": "Maison gauloise reconstitution archéosite (Archéosite Gisacum OR Samara OR village gaulois) — signaler « reconstitution »",
+   "legende_affichee": "Murs de bois et de terre, toit de paille : elle était souvent rectangulaire. Une ferme réunissait la maison, les greniers et les enclos."
+  },
+  {
+   "sujet": "L’oppidum",
+   "fichier": "livret-gaulois-oppidum.webp",
+   "recherche": "Bibracte porte du Rebout",
+   "legende_affichee": "Cette ville fortifiée était souvent bâtie sur une hauteur. Bibracte, en Bourgogne, était la capitale des Éduens : on y trouvait des quartiers d’artisans et un marché."
+  },
+  {
+   "sujet": "Le rempart",
+   "fichier": "livret-gaulois-rempart.webp",
+   "recherche": "Murus gallicus Bibracte",
+   "legende_affichee": "César l’appelle « mur gaulois ». Des poutres croisées, clouées avec du fer, étaient remplies de terre et couvertes de pierres."
+  },
+  {
+   "sujet": "Le char",
+   "fichier": "livret-gaulois-char.webp",
+   "recherche": "Char celtique tombe à char musée reconstitution",
+   "legende_affichee": "Les Gaulois étaient réputés pour leurs chars. Notre mot « char » vient de leur langue, comme « chemin », « mouton » et « chêne »."
+  },
+  {
+   "sujet": "Le sanglier-enseigne",
+   "fichier": "livret-gaulois-sanglier.webp",
+   "recherche": "Sanglier-enseigne Soulac-sur-Mer",
+   "legende_affichee": "Le sanglier représentait la force au combat. Mais à table, les Gaulois mangeaient surtout du porc, du bœuf et du mouton d’élevage."
+  },
+  {
+   "sujet": "Le chaudron de Gundestrup",
+   "fichier": "livret-gaulois-chaudron.webp",
+   "recherche": "Gundestrup cauldron",
+   "legende_affichee": "Ce grand chaudron d’argent, trouvé au Danemark, montre des dieux et des guerriers celtes. L’un d’eux porte des bois de cerf : on pense que c’est Cernunnos."
+  },
+  {
+   "sujet": "Le calendrier de Coligny",
+   "fichier": "livret-gaulois-calendrier.webp",
+   "recherche": "Calendrier de Coligny",
+   "legende_affichee": "Cette plaque de bronze brisée, trouvée dans l’Ain en 1897, est l’un des plus longs textes en langue gauloise. Elle date de l’époque romaine. Musée de Lyon."
+  },
+  {
+   "sujet": "Le carnyx",
+   "fichier": "livret-gaulois-carnyx.webp",
+   "recherche": "Carnyx Tintignac",
+   "legende_affichee": "Cette longue trompette de guerre se terminait par une tête d’animal. On la tenait debout pour que le son passe au-dessus des soldats."
+  },
+  {
+   "sujet": "Le héros de Glanum",
+   "fichier": "livret-gaulois-glanum.webp",
+   "recherche": "Statue accroupie Glanum OR Roquepertuse guerrier assis",
+   "legende_affichee": "À Glanum, près de Saint-Rémy-de-Provence, vivaient des Gaulois du Sud, les Salyens. Leurs sculpteurs représentaient des hommes assis en tailleur."
+  },
+  {
+   "sujet": "Alésia",
+   "fichier": "livret-gaulois-alesia.webp",
+   "recherche": "MuséoParc Alésia fortifications reconstitution — signaler « reconstitution »",
+   "legende_affichee": "César encercle la ville avec deux lignes de fossés, de tours et de pièges. La plupart des spécialistes situent Alésia à Alise-Sainte-Reine, en Bourgogne."
+  },
+  {
+   "sujet": "La statue d’Alise",
+   "fichier": "livret-gaulois-statue-alise.webp",
+   "recherche": "Statue Vercingétorix Alise-Sainte-Reine Millet",
+   "legende_affichee": "Napoléon III la fait dresser en 1865. Ses longues moustaches et sa cuirasse montrent surtout l’image que le 19e siècle avait des Gaulois."
+  },
+  {
+   "sujet": "La Maison carrée",
+   "fichier": "livret-gaulois-maison-carree.webp",
+   "recherche": "Maison Carrée Nîmes",
+   "legende_affichee": "Ce temple de Nîmes, très bien conservé, a environ 2 000 ans. Il était dédié à deux petits-fils de l’empereur Auguste, qu’il avait adoptés."
+  },
+  {
+   "sujet": "Le théâtre d’Orange",
+   "fichier": "livret-gaulois-theatre-orange.webp",
+   "recherche": "Théâtre antique d'Orange mur de scène",
+   "legende_affichee": "Son mur de scène, haut de 37 mètres, est l’un des mieux conservés du monde romain. On y donne encore des opéras."
+  },
+  {
+   "sujet": "Le pilier des Nautes",
+   "fichier": "livret-gaulois-pilier-des-nautes.webp",
+   "recherche": "Pilier des Nautes Cernunnos musée de Cluny",
+   "legende_affichee": "Des bateliers de Lutèce l’offrent à Jupiter. Dieux romains et gaulois y sont côte à côte. On l’a trouvé sous Notre-Dame de Paris en 1711."
+  },
+  {
+   "sujet": "La moissonneuse",
+   "fichier": "livret-gaulois-moissonneuse.webp",
+   "recherche": "Vallus moissonneuse gallo-romaine relief",
+   "legende_affichee": "Poussée par un animal, cette caisse à dents arrachait les épis. Les Gallo-Romains du Nord l’utilisaient déjà, bien avant nos machines."
+  }
+ ]
+}
