@@ -260,3 +260,11 @@ Contrôle : `node tests-sherpa/test-piano.cjs`. Rien n'a été essayé sur la ta
 - Images réalistes générées : animaux disparus seulement, signalées comme reconstitutions. Pour ce qui existe (animaux, monuments, personnes, planètes), de vraies photos libres, avec leur crédit.
 - À prévoir dans la compilation Android : copier le dossier `cartes`.
 - **Promenade dans l'album** : bloc « Je me promène dans l'album » sur les deux accueils (`lilo-home-v20.js`), recherche, carte surprise (`liloAlbum.surprise()`), et « À voir aussi » sur chaque carte, d'après les sujets cités dans son texte.
+
+## Lot V28 : « Dis-m'en plus »
+
+- 108 sujets ont une suite de quatre ou cinq courtes parties. Bouton **Dis-m'en plus** sous la réponse de Lilo et sur la carte de l'album ; chaque partie a son bouton de lecture (événement `lilo-jeu-parole`).
+- À la voix ou au clavier : « dis-m'en plus », « la suite », « raconte-moi la suite », « je veux en savoir plus ». Lilo donne une partie à la fois, sur le dernier sujet, sans mélanger les profils.
+- Textes écrits pour Lilo, pas recopiés de Vikidia. Tout est dans `stitch-knowledge.js` (`liloLongs`), hors ligne : aucun fichier nouveau à copier dans l'APK.
+- Douze fiches de plus : Zeus, Hercule, Ulysse, Minotaure, Toutânkhamon, gladiateurs, Versailles, licorne, dragon, Rosa Parks, Martin Luther King, hip-hop.
+- Contrôle : `node tests-sherpa/test-suite.cjs`.
