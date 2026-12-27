@@ -3166,5 +3166,347 @@
     "signatureSchema": "98dbf1a7bf8aa5f77b162df00f66abfd71f88e8b6da08a6ae3ff9b09c775717e",
     "decision": "schéma pédagogique validé",
     "note": "Définition et deux exemples de guerres civiles, sans données opérationnelles."
+  },
+  {
+    "theme": "Géographie",
+    "titre": "Se déplacer",
+    "niveau": "CM",
+    "signatureFiche": "9d3e38d8c54be3703dcb12cae32fb313db1fb6a410bc4c75a4ee37a208a842df",
+    "signatureSchema": "fbfe61c207cf64626964e36857e926f7901a944d3f8d68a44247161524f2a836",
+    "decision": "schéma pédagogique validé",
+    "note": "Deux itinéraires fictifs, distances et temps distincts ; comparer les modes de déplacement."
+  },
+  {
+    "theme": "Géographie",
+    "titre": "Internet",
+    "niveau": "CM",
+    "signatureFiche": "4da491778fcce77f52d4362df6340b263fa18efb2c030b5fdf441935b015deb4",
+    "signatureSchema": "89ece510735181f2ae1d7f44dc28a4bda81201784495a67b2653e30df5a48b8d",
+    "decision": "schéma pédagogique validé",
+    "note": "Appareil, réseau, serveur et moteur de recherche distingués."
+  },
+  {
+    "theme": "Géographie",
+    "titre": "Mieux habiter",
+    "niveau": "CM",
+    "signatureFiche": "c4fc323311344ec1a44c499ae74537201bf5ddf169d52cdcbc4388a935a79e25",
+    "signatureSchema": "d886280c02e53ed9e968e22a4297b5ff99d308e76d3d8ad8ae38c50e32341405",
+    "decision": "schéma pédagogique validé",
+    "note": "Quatre améliorations possibles du cadre de vie, à adapter au quartier."
+  },
+  {
+    "theme": "Géographie",
+    "titre": "Se nourrir",
+    "niveau": "CM",
+    "signatureFiche": "4fb311d069fabe3442095dea88ddd50fc23983fea00d26198e2ed51352200134",
+    "signatureSchema": "d4c872162f9bf4b16118e8a372b06da878c57a654744dfd3837aa8471aa10f0f",
+    "decision": "schéma pédagogique validé",
+    "note": "Cinq étapes possibles du parcours d’un aliment."
+  },
+  {
+    "theme": "Géographie",
+    "titre": "Inégalités dans le monde",
+    "niveau": "CM",
+    "signatureFiche": "ec8c664daf659cde94b2e4eedbd0b6c006e966621927a3eb9c638292d0b4ee9d",
+    "signatureSchema": "77caa767c91f3dc24b973f64465fdc035c74443b36c802ce230c19ce420db136",
+    "decision": "schéma pédagogique validé",
+    "note": "Quatre exemples d’inégalités d’accès aux services, entre pays et au sein d’un pays."
+  },
+  {
+    "theme": "Géographie",
+    "titre": "Habiter une métropole",
+    "niveau": "6e",
+    "signatureFiche": "453773860ea7aa5de3b3d901820532010d89d8729c899069f071703c404973c3",
+    "signatureSchema": "6d402f56c3f69e17a65e9b49b9ab569b7e73c3bd817a983bad045d83f15c3000",
+    "decision": "schéma pédagogique validé",
+    "note": "Organisation urbaine simplifiée et déplacements entre différents espaces."
+  },
+  {
+    "theme": "Géographie",
+    "titre": "Habiter les littoraux et espaces peu peuplés",
+    "niveau": "6e",
+    "signatureFiche": "a7a782de1eb9cc2bb77994f4ed6c42174432a00117215437afc368ad0617eef0",
+    "signatureSchema": "2680c6565df733aa16f472924c6bdb6a6e741e20d391c04b36ed2dea21cb1071",
+    "decision": "schéma pédagogique validé",
+    "note": "Deux exemples schématiques distincts : littoral et espace de faible densité."
+  },
+  {
+    "theme": "Géographie",
+    "titre": "Population, développement et inégalités",
+    "niveau": "5e",
+    "signatureFiche": "3da2c4a4ccf33d8ecf0e2d26294d44f802d5cf550cbc23d40d26d26f57bd763e",
+    "signatureSchema": "db6bab5319fae54cc410d33f7fb0114dca50d0ca4f614e6547e7edc02a1df3a7",
+    "decision": "schéma pédagogique validé",
+    "note": "Quatre dimensions permettant de décrire un territoire ; développement distinct de la croissance."
+  },
+  {
+    "theme": "Géographie",
+    "titre": "Ressources, environnement et risques",
+    "niveau": "5e",
+    "signatureFiche": "170a3aa5c88183b11fa51fa8c64f1094cc5b0a501558e4ae37498fd27cd2831f",
+    "signatureSchema": "32ea0060365994fc9b778bb4b06c3d4c127b754cf3a829d80d8073daf8c54eea",
+    "decision": "schéma pédagogique validé",
+    "note": "Ressources, accès, exposition et prévention : quatre notions distinctes."
+  },
+  {
+    "theme": "Géographie",
+    "titre": "Urbanisation du monde",
+    "niveau": "4e",
+    "signatureFiche": "4c3c0d3ea2029480584b2c795358deebe88e101065923d1c02ca60f44a35950e",
+    "signatureSchema": "57edfe731ac7585d5de388e39625bd4445e51741cc6c6fc948f9b35f4e6b7977",
+    "decision": "schéma pédagogique validé",
+    "note": "Deux exemples fictifs de parts de population urbaine, 40 et 60 sur 100."
+  },
+  {
+    "theme": "Géographie",
+    "titre": "Mobilités et mondialisation",
+    "niveau": "4e",
+    "signatureFiche": "cce4dd48d81ffc3053ac735e3210b843418828627c10e8ccd8098b7211e66b01",
+    "signatureSchema": "1af2d1519a4d8d9c110dd8ebe144ae1ee083929589a54e81696af281f72bfeac",
+    "decision": "schéma pédagogique validé",
+    "note": "Mobilités de personnes et échanges de marchandises entre territoires."
+  },
+  {
+    "theme": "Géographie",
+    "titre": "Aires urbaines et espaces productifs",
+    "niveau": "3e",
+    "signatureFiche": "fff72c96fd9816c56fc6e801bfcb81c69f829c2268250e85f80bd2e41a3d433d",
+    "signatureSchema": "ecd95b263ba96650f4f357a2f30e95cc033a0721a5f6481133551b2dea4f601b",
+    "decision": "schéma pédagogique validé",
+    "note": "Espaces de vie et espaces d’emploi, déplacements ; structure urbaine simplifiée."
+  },
+  {
+    "theme": "Géographie",
+    "titre": "Aménager la France et l’Union européenne",
+    "niveau": "3e",
+    "signatureFiche": "7120fb3c01cbbca4a1b66840d0b5467bcaefafeb259f8e03b37604aa6d535873",
+    "signatureSchema": "13c3194a602dfb6627ad1b3b6fe35078533acc51746e54a86a6b3ee568c4fb3a",
+    "decision": "schéma pédagogique validé",
+    "note": "Objectifs possibles d’aménagement : services, transports, activité, environnement."
+  },
+  {
+    "theme": "Géographie",
+    "titre": "Carte et orientation",
+    "niveau": "CM,6e",
+    "signatureFiche": "354bfc5b1a0aa81ecc12354bd8f98f456adaa3a7f28b5f2be5714e3e1b9ce669",
+    "signatureSchema": "019ba5130700c10f1cb9c7af55269e3efdad22ed05a317c7e7e081a9696e8a35",
+    "decision": "schéma pédagogique validé",
+    "note": "Carte fictive avec orientation, échelle, légende et repères."
+  },
+  {
+    "theme": "Géographie",
+    "titre": "Continents et océans",
+    "niveau": "CM,6e",
+    "signatureFiche": "c26b76a8c17def849f4cc06cd23ac60915dfcc102651018950de8bba48e7b92e",
+    "signatureSchema": "c7878836b46774204b9e351c1ca2c56abfe7fa31897f458507be2080e50c92af",
+    "decision": "schéma pédagogique validé",
+    "note": "Fond Natural Earth ; six continents selon la convention française, Amérique du Nord et du Sud, cinq océans."
+  },
+  {
+    "theme": "Géographie",
+    "titre": "Mondialisation",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "51add49e827fe8f473d907f76af0179a9093c5471f71a45f95d258495d221093",
+    "signatureSchema": "ae33631827d1c66093dbde888e130f4c25926986c15bdcbfa2ec8cc435db7728",
+    "decision": "schéma pédagogique validé",
+    "note": "Quatre catégories de flux mondiaux."
+  },
+  {
+    "theme": "Géographie",
+    "titre": "Urbanisation",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "24f1fd0fa39b074838b6fe9b61fa6de795aa8372dc4e5eaa9538c6e85f816d3c",
+    "signatureSchema": "e1cd456becb23c6b4ba41de14f29bcbc7d144f0f3d270eebb9c42321833e4867",
+    "decision": "schéma pédagogique validé",
+    "note": "Comparaison fictive de deux proportions urbaines, 40 % et 60 %."
+  },
+  {
+    "theme": "Géographie",
+    "titre": "Carte relief et altitude",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "0e343f1ad568d52f2cfa53edbbfa417a32994757f6492cac3fbb9411c09dd9c9",
+    "signatureSchema": "bc32fd9953c888522e828331a5d0273d859287ff21455eb50700e746f4261a58",
+    "decision": "schéma pédagogique validé",
+    "note": "Courbes de niveau, altitudes et profil correspondant au transect."
+  },
+  {
+    "theme": "Géographie",
+    "titre": "Climat et météo",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "7bb4f29c41ea5c48a9f9ed2d0f9e1d048829df4ed8f583025e7f6139d0d3b419",
+    "signatureSchema": "01c04f9b896e59e701f128993ddab89bf654cbcd52e5780ba325a225d1fdd42e",
+    "decision": "schéma pédagogique validé",
+    "note": "Distinction météo du jour et climat sur des décennies."
+  },
+  {
+    "theme": "Géographie",
+    "titre": "France métropolitaine et outre-mer",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "91bab44a2b72c797bf9c1faab6f141e43f47bafc434c66767b6f999cf3a9f812",
+    "signatureSchema": "0ce8c5c4fa94987dd7d8662027f2e8b1d7f77b9b866a144f0a165256dee413ce",
+    "decision": "schéma pédagogique validé",
+    "note": "Métropole et cinq DROM distingués ; autres collectivités signalées."
+  },
+  {
+    "theme": "Géographie",
+    "titre": "Les montagnes de France",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "0807afa06fc540fd58b640f425e61fa537015fff44dff95cc3329dd80b144257",
+    "signatureSchema": "3e40fd8c07e2e6d8b96172d4294447d35124dde61f8b52c7c5a61f412e330a3c",
+    "decision": "schéma pédagogique validé",
+    "note": "Fond Natural Earth ; six massifs ou zones de relief indicatifs."
+  },
+  {
+    "theme": "Géographie",
+    "titre": "Les grands fleuves de France",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "ae296bee9b13a4e00399ac45ba2c1c60591dec3b062cf52ad904e475e6e5032f",
+    "signatureSchema": "620c2e36e888194bd1dd89937656076c103092610d0f0b0d3a74f5a60ad0cec3",
+    "decision": "schéma pédagogique validé",
+    "note": "Fond Natural Earth ; cinq fleuves identifiés par légende et tracés simplifiés, sources et cours à l’étranger possibles."
+  },
+  {
+    "theme": "Géographie",
+    "titre": "Les régions de France",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "7e08b23f752672ffa9f59dd8b46bb1dcde4d98845dd737b3abb40ab2c2ef5bda",
+    "signatureSchema": "9acd42963d4538dd81fc207f804ee6c907a193cd028afaef6ebb5d49ccbb1a18",
+    "decision": "schéma pédagogique validé",
+    "note": "Carte des 13 régions métropolitaines ; 5 régions ultramarines rappelées. Fond Natural Earth."
+  },
+  {
+    "theme": "Géographie",
+    "titre": "Les outre-mer",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "0b1ce32f25aa72625c6afaf767341574ade31a3860181e37656843b01d184151",
+    "signatureSchema": "1e0e637bc0cebbb4a255848afc22d42abc0586a14d2a89134a7631b6b1b31e61",
+    "decision": "schéma pédagogique validé",
+    "note": "DROM et exemples de collectivités du Pacifique, statuts différents."
+  },
+  {
+    "theme": "Géographie",
+    "titre": "Les pays voisins de la France",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "62a8bd27a4b91800c9a6f07167606402dc5750c31aea59bacfd79f56d301f46a",
+    "signatureSchema": "e211bb372b5d8492e3bc64dab9815fd454d2abafc09c3e0364ee9863c1641238",
+    "decision": "schéma pédagogique validé",
+    "note": "Carte des voisins terrestres de la métropole (Monaco non représentable à cette échelle) ; voisins guyanais rappelés."
+  },
+  {
+    "theme": "Géographie",
+    "titre": "Latitude, longitude, équateur",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "b1c7ff7794318f82c03f00416d416c5a53344b5202708e339beab3cc8263fe46",
+    "signatureSchema": "cb42a5090c09199dc1e86a98d21474fc255fe7e8452d3b0e2ce8a40a9e87a445",
+    "decision": "schéma pédagogique validé",
+    "note": "Parallèles et méridiens, équateur et Greenwich ; globes simplifiés."
+  },
+  {
+    "theme": "Géographie",
+    "titre": "L’échelle d’une carte",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "7fdc890e5f57da39732e4c9301c1e524d9132a1704977088eb687a637f2e6dc4",
+    "signatureSchema": "849e2d244723b6720563a41d9a3c68150d2a1de6be56f9277b3c40d338eb7666",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemple calculé au 1/25 000 : 1 cm représente 250 m ; dimensions à l’écran symboliques."
+  },
+  {
+    "theme": "Géographie",
+    "titre": "Le développement durable",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "93ca020e8e7ade7eb5af5fe055eea3bcb933cb6537894599733ee0176972204f",
+    "signatureSchema": "dfb587b12bc88be0d8bad32fc0a9aefd1d3d6f40084c78b13581e65e51fe89ab",
+    "decision": "schéma pédagogique validé",
+    "note": "Trois dimensions du développement durable et besoins des générations futures."
+  },
+  {
+    "theme": "Géographie",
+    "titre": "Risque, aléa, enjeu",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "e879b6a086677572ef6ec017b327e7b8d091c5c880515e0938aad0a8742e6b69",
+    "signatureSchema": "d372114765702dcc2b30e4207494b177762288f05df0bfc517ced7e5132124b2",
+    "decision": "schéma pédagogique validé",
+    "note": "Aléa, enjeux, vulnérabilité et risque ; exemple non graphique."
+  },
+  {
+    "theme": "Géographie",
+    "titre": "Le développement et l’IDH",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "79851cbeda1011994fb187c5fe777338503e8b9bf41f4f01dcce89c0b0394154",
+    "signatureSchema": "1fd53f06d0b2150734b79acd2659e872e1f881dfcae72085b111d41723de3623",
+    "decision": "schéma pédagogique validé",
+    "note": "Les trois dimensions de l’IDH, indicateur entre 0 et 1."
+  },
+  {
+    "theme": "Géographie",
+    "titre": "Les migrations",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "1a341fc4b6a5e4b8eaade79c570f592dc662c85e60f1382c39983c1e6154a8d4",
+    "signatureSchema": "02a9a9dbd881b67642ad268e0eb0a101c5397c4fc86f65a8c836bf3e473134d0",
+    "decision": "schéma pédagogique validé",
+    "note": "Migration entre lieux de résidence, exemples de motifs et échelles."
+  },
+  {
+    "theme": "Géographie",
+    "titre": "Ports, conteneurs et transport maritime",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "754e6da607fbab6a45ea845737951fe1fb500d9f17c56bc3b98a51cb561401f3",
+    "signatureSchema": "6398d9c5e8bd531c0656095fa852d59b8ac813bc9cb5239d12aa801e3c0df05e",
+    "decision": "schéma pédagogique validé",
+    "note": "Chaîne de transport conteneurisé, port, navire et livraison."
+  },
+  {
+    "theme": "Géographie",
+    "titre": "Aire urbaine, périurbanisation, métropole",
+    "niveau": "3e",
+    "signatureFiche": "3723944996388f241d1e285f819fee1c4de1f15b837eda13158d46031567b43e",
+    "signatureSchema": "2061ff20a59413b6dc0fa0ff18648cc77d36000f45d6cc8f183557043715f0be",
+    "decision": "schéma pédagogique validé",
+    "note": "Centre, banlieue et périurbain ; schéma urbain simplifié."
+  },
+  {
+    "theme": "Géographie",
+    "titre": "Ne plus confondre longitude et latitude",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "9ec0fca8a49af975e9701635a8de7943e6fbbcd62bb7b1f22852dde9ec133357",
+    "signatureSchema": "b7416a0952c282cea1dfc303382dc155793f0412797d9e85552a11dd5a6fccb2",
+    "decision": "schéma pédagogique validé",
+    "note": "Deux globes comparant latitude, longitude et repères."
+  },
+  {
+    "theme": "Géographie",
+    "titre": "Ne plus confondre pays, continent et capitale",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "0d2cf9b833f8dbb47f513e3ecdd00df1ea85ca6e14ce7c27d30048e1cb557bdf",
+    "signatureSchema": "fac1d11afe695c597efd613e9e9bd682f9da3556150507859bc442525c6f0c73",
+    "decision": "schéma pédagogique validé",
+    "note": "Emboîtement continent, pays, capitale : Europe, France, Paris."
+  },
+  {
+    "theme": "Géographie",
+    "titre": "Une île, une presqu’île, un archipel",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "97f563e5d79cf87eee7db9b0573220c7594a177593ff13fc3225569ff1aec4f2",
+    "signatureSchema": "0b91a2bd50025986ac22a0ab660fc9f3f589bc630496e4c3e7b70dad015cf86b",
+    "decision": "schéma pédagogique validé",
+    "note": "Comparaison visuelle d’une île, d’une presqu’île et d’un archipel."
+  },
+  {
+    "theme": "Géographie",
+    "titre": "Un lac, un étang, un barrage",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "14665deb4862781846dd420484573b510f3114adc3a788feafa91c19434fe027",
+    "signatureSchema": "cc9eeac924852706c62e4cfccb3bf528c06510f43f1d33a10d37c70db6d484cc",
+    "decision": "schéma pédagogique validé",
+    "note": "Comparaison lac, étang, barrage et retenue, schéma non à l’échelle."
+  },
+  {
+    "theme": "Géographie",
+    "titre": "Delta, estuaire et confluent",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "98c2ce5aa835a73472ba867b989223600e5ff2de62ec33674cb6edc7e1768148",
+    "signatureSchema": "d325bd53dfeb9f4f29a7c5f9adbc217a169ad1232a875a442aecf57ff502a159",
+    "decision": "schéma pédagogique validé",
+    "note": "Trois formes distinctes : delta, estuaire et confluent."
   }
 ]

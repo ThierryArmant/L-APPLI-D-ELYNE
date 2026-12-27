@@ -3070,7 +3070,90 @@ const liloDessins=(()=>{
    default:return '';
   }
  }
- function choix(c){const maths=mathIllustration(c);if(maths)return maths;const science=scienceIllustration(c);if(science)return science;const espace=scienceSpaceIllustration(c);if(espace)return espace;const paleo=paleoIllustration(c);if(paleo)return paleo;const hist=historyIllustration(c);if(hist)return hist;if(c.s==='Vikidia'){const q=scene(c.title);return q||vikimage(c)}if(LIEU[c.title]&&typeof liloCartes!=='undefined'){const v=liloCartes.vignette(LIEU[c.title],c.title.replace(/^Département : /,''));if(v)return v}if(EMO[c.title])return affiche(c,EMO[c.title]);if(ETAPES[c.title])return etapes(c.title,ETAPES[c.title]);if(DUOS[c.title])return duo(DUOS[c.title],c.title.replace(/^Ne plus confondre (.)/,(m,a)=>a.toUpperCase()));
+ function geoIllustration(c){
+  if(c.s!=='Géographie')return '';
+  const base=t=>papier()+titre(t),label=(x,y,t,fs=16,f=C.encre)=>T(x,y,t,fs,{f,w:700});
+  const foot=(a,b='')=>T(240,b?266:282,a,Math.min(14,444/Math.max(1,a.length)/.57))+(b?T(240,286,b,Math.min(13,444/Math.max(1,b.length)/.57)):'');
+  const box=(x,y,w,h,t,u='',f=C.bleu)=>R(x,y,w,h,'#fff','rx="10" stroke="'+f+'" stroke-width="2"')+label(x+w/2,y+26,t,Math.min(17,(w-10)/Math.max(1,t.length)/.57),f)+T(x+w/2,y+48,u,Math.min(15,(w-10)/Math.max(1,u.length)/.57));
+  const arr=(x,y,X,Y,f=C.encre)=>fleche(x,y,X,Y,f,2.4);
+  const grid=(t,l,a='',b='')=>{let s=base(t);l.forEach(([n,d],i)=>s+=box(22+(i%2)*236,64+Math.floor(i/2)*94,200,77,n,d,[C.bleu,C.vert,C.orange,C.violet][i%4]));return s+foot(a,b)};
+  const chaine=(t,l,a='')=>{let s=base(t),w=(444-(l.length-1)*15)/l.length;l.forEach(([n,d],i)=>{let x=18+i*(w+15);s+=box(x,103,w,83,n,d,[C.bleu,C.vert,C.orange,C.violet,C.rose][i%5]);if(i<l.length-1)s+=arr(x+w,145,x+w+14,145)});return s+foot(a)};
+  const monde=(t,k)=>base(t)+(typeof liloCartes!=='undefined'?liloCartes.albumRepere(k):'');
+  const urb=(t,detail=false)=>{
+   let s=base(t)+R(17,58,446,193,'#d7e8cb','rx="15" stroke="#8dad7a" stroke-width="1.5"')+O(226,153,86,'#e6d6bd','stroke="#b89f74" stroke-width="2"')+O(226,153,41,'#a9c5e9','stroke="#4675ad" stroke-width="2"')+label(226,148,'Centre',17)+T(226,166,'emplois',13);
+   s+=label(226,79,'Banlieue',15)+T(226,91,'quartiers',11)+label(92,105,'Périurbain',15,C.vert)+R(45,180,43,35,'#fff','rx="6" stroke="#74965e" stroke-width="2"')+T(67,202,'Maison',11)+arr(92,194,179,164,C.bleu)+arr(358,148,274,153,C.bleu)+R(360,125,62,50,'#fff','rx="6" stroke="#74965e" stroke-width="2"')+T(391,146,detail?'Zone':'Habitat',12)+T(391,162,detail?'d’activité':'',12);
+   return s+foot(detail?'Les déplacements relient lieux de vie et espaces d’emploi.':'Les trajets relient le centre aux quartiers et aux communes voisines.','Schéma simplifié : les formes urbaines varient.');
+  };
+  const urban=(t,global=false)=>{
+   let s=base(t);
+   for(let i=0;i<2;i++){let x=25+i*240;s+=label(x+96,66,i?'Plus tard':'Au départ',17);for(let n=0;n<100;n++){let a=x+7+(n%10)*19,b=81+Math.floor(n/10)*14;s+=R(a,b,13,10,n<(i?60:40)?C.bleu:'#a9c78e','rx="2"')}s+=label(x+96,239,(i?'60':'40')+' habitants sur 100 en ville',13)}
+   return s+R(78,251,13,10,C.bleu)+T(101,260,'Ville',11,{a:'start'})+R(188,251,13,10,'#a9c78e')+T(211,260,'Hors ville',11,{a:'start'})+foot(global?'Exemple fictif ; les métropoles du monde sont reliées par des flux.':'Exemple fictif : la part urbaine passe de 40 % à 60 %.');
+  };
+  switch(c.title){
+   case 'Se déplacer':return base('Comparer deux itinéraires')+O(52,147,10,C.vert)+O(428,147,10,C.rose)+P('M63 140Q240 36 417 140','none',C.bleu,4)+P('M63 154Q240 258 417 154','none',C.orange,4)+label(52,126,'Départ',15)+label(428,126,'Arrivée',15)+box(154,58,173,63,'À pied','2 km • 30 min',C.bleu)+box(154,195,173,63,'En bus','3 km • 12 min',C.orange)+foot('Exemple fictif : le chemin le plus court n’est pas toujours le plus rapide.');
+   case 'Internet':return base('Internet relie des réseaux')+box(18,73,125,70,'Appareil','Navigateur',C.bleu)+box(178,73,125,70,'Réseau','Internet',C.vert)+box(338,73,125,70,'Serveur','Pages web',C.violet)+arr(143,102,178,102)+arr(303,102,338,102)+arr(338,131,303,131,C.bleu)+arr(178,131,143,131,C.bleu)+box(99,181,282,70,'Moteur de recherche','Aide à trouver des pages',C.orange)+foot('Navigateur, Web et Internet ne désignent pas la même chose.');
+   case 'Mieux habiter':return grid('Améliorer son quartier',[['Végétaliser','Arbres, jardins, ombre'],['Économiser l’eau','Récupérer, infiltrer'],['Se déplacer autrement','Marcher, vélo, transports'],['Réduire les déchets','Trier, réparer, réutiliser']],'Des solutions adaptées aux besoins du quartier.');
+   case 'Se nourrir':return chaine('Du producteur à l’assiette',[['Produire','Ferme'],['Transformer','Atelier'],['Transporter','Camion'],['Vendre','Marché'],['Consommer','Repas']],'Exemple : le parcours d’un aliment peut comporter plusieurs étapes.');
+   case 'Inégalités dans le monde':return grid('Des accès aux services différents',[['École','Distance et équipement'],['Soins','Accès aux soignants'],['Eau potable','Réseau et qualité'],['Internet','Connexion et coût']],'Les différences existent entre pays et à l’intérieur d’un pays.');
+   case 'Habiter une métropole':return urb('Les espaces d’une métropole');
+   case 'Habiter les littoraux et espaces peu peuplés':{
+    let s=base('Deux façons d’habiter un territoire')+R(20,65,210,165,'#aed8ec','rx="10"')+P('M20 65H122L105 105L151 134L130 169L159 230H20Z','#c5dc9a',C.vert,2)+R(85,109,24,17,'#e69958','rx="2"')+R(113,131,31,9,'#817c68')+label(122,249,'Littoral : terre et mer',14,C.bleu)+R(250,65,210,165,'#d6e8f5','rx="10"')+P('M250 215L300 118L339 164L386 93L460 215V230H250Z','#c5d5bb',C.vert,2)+R(326,195,25,20,'#b87c57')+R(416,200,19,15,'#b87c57')+label(355,249,'Espace peu peuplé',14,C.vert);return s+foot('Schéma : activités et habitat s’adaptent aux territoires.');
+   }
+   case 'Population, développement et inégalités':return grid('Décrire un territoire',[['Population','Nombre et âge'],['Santé','Espérance de vie'],['Éducation','Accès à l’école'],['Niveau de vie','Revenus et services']],'La croissance démographique ne suffit pas à mesurer le développement.');
+   case 'Ressources, environnement et risques':return grid('Ressources et prévention',[['Ressources','Eau, énergie, aliments'],['Répartition','Accès inégal'],['Risque','Aléa + exposition'],['Prévention','Réduire la vulnérabilité']],'Le risque dépend aussi de la vulnérabilité des personnes et des biens.');
+   case 'Urbanisation du monde':return urban('L’urbanisation dans le monde',true);
+   case 'Urbanisation':return urban('Comprendre l’urbanisation');
+   case 'Mobilités et mondialisation':return base('Des mobilités à plusieurs échelles')+box(27,65,180,65,'Ville A','Lieu de départ',C.bleu)+box(273,65,180,65,'Ville B','Lieu d’arrivée',C.vert)+arr(207,96,273,96,C.orange)+arr(273,115,207,115,C.bleu)+box(27,176,180,65,'Personnes','Études, famille, tourisme',C.violet)+box(273,176,180,65,'Marchandises','Ports et réseaux',C.orange)+arr(207,207,273,207)+foot('Les échanges relient des territoires ; tous ne sont pas également connectés.');
+   case 'Aires urbaines et espaces productifs':return urb('Habitat, emplois et espaces productifs',true);
+   case 'Aménager la France et l’Union européenne':return grid('Pourquoi aménager un territoire ?',[['Transports','Relier les territoires'],['Services','Faciliter l’accès'],['Activités','Soutenir les emplois'],['Environnement','Protéger les milieux']],'Les politiques publiques visent à réduire certaines inégalités.');
+   case 'Carte et orientation':{
+    let s=base('Les éléments d’une carte')+R(19,54,300,190,'#e5edc7','rx="6" stroke="#9eaf78" stroke-width="2"')+P('M19 150Q130 105 170 150T319 155','none','#4f9bd0',9)+P('M49 220L130 191L217 104L287 84','none','#d98233',4)+R(207,91,20,20,'#775f4d')+O(130,191,8,C.vert)+arr(55,105,55,67,C.encre)+label(55,64,'N',15)+L(38,223,105,223,C.encre,3)+L(38,217,38,229,C.encre,2)+L(105,217,105,229,C.encre,2)+T(71,239,'500 m',12);
+    s+=label(391,75,'Légende',17)+L(335,102,361,102,'#4f9bd0',7)+T(369,107,'Rivière',13,{a:'start'})+L(335,138,361,138,'#d98233',4)+T(369,143,'Route',13,{a:'start'})+R(338,161,20,20,'#775f4d')+T(369,177,'Bâtiment',13,{a:'start'})+O(349,205,8,C.vert)+T(369,209,'Parc',13,{a:'start'});return s+foot('Carte fictive : titre, orientation, échelle et légende.');
+   }
+   case 'Continents et océans':return monde('Les continents et les océans','monde');
+   case 'Mondialisation':return grid('Les flux de la mondialisation',[['Marchandises','Transport et commerce'],['Capitaux','Investissements'],['Personnes','Mobilités et tourisme'],['Informations','Réseaux numériques']],'Des échanges entre territoires, à l’échelle mondiale.');
+   case 'Carte relief et altitude':{
+    let s=base('Courbes de niveau et profil')+R(18,61,214,178,'#d8ecd4','rx="8"')+O(125,149,69,'#d5e0bb','stroke="#968d58" stroke-width="2"')+O(125,149,48,'#d6cc9e','stroke="#968d58" stroke-width="2"')+O(125,149,26,'#d3b88a','stroke="#968d58" stroke-width="2"')+L(32,149,218,149,C.rose,2,'stroke-dasharray="4 3"')+T(32,140,'A',13)+T(218,140,'B',13)+T(125,72,'100 m',12)+T(125,95,'200 m',12)+T(125,119,'300 m',12)+label(125,256,'Vue de dessus',14);
+    s+=L(254,225,456,225,C.encre,2)+L(254,224,254,64,C.encre,2)+[100,200,300].map((n,i)=>T(259,203-i*42,n+' m',11,{a:'start'})+L(284,197-i*42,454,197-i*42,C.gris,1,'stroke-dasharray="3 4"')).join('')+P('M284 225L305 197L326 155L347 113L370 91L392 113L414 155L435 197L454 225','#d4c197',C.orange,2)+label(355,256,'Profil A – B',14);return s+foot('Exemple fictif : courbes rapprochées = pente plus forte.');
+   }
+   case 'Climat et météo':return grid('Météo ou climat ?',[['Météo','Temps à un moment donné'],['Exemple','Aujourd’hui, pluie'],['Climat','Observations sur des décennies'],['Exemple','Saisons et moyennes']],'Les météorologues distinguent le temps présent et les tendances longues.');
+   case 'France métropolitaine et outre-mer':return grid('La France sur plusieurs océans',[['Europe','France métropolitaine, Corse'],['Antilles','Guadeloupe, Martinique'],['Amérique du Sud','Guyane'],['Océan Indien','La Réunion, Mayotte']],'Cinq DROM en plus des 13 régions métropolitaines.','D’autres collectivités et territoires sont répartis notamment dans le Pacifique.');
+   case 'Les montagnes de France':return monde('Les massifs montagneux de France','monts');
+   case 'Les grands fleuves de France':return monde('Cinq grands fleuves de France','fleuves');
+   case 'Les régions de France':return monde('Les 13 régions métropolitaines','regions');
+   case 'Les outre-mer':return grid('Les outre-mer français',[['Antilles','Guadeloupe, Martinique'],['Amérique du Sud','Guyane'],['Océan Indien','La Réunion, Mayotte'],['Pacifique (exemples)','Polynésie, Nouvelle-Calédonie']],'Les cinq DROM figurent dans les trois premiers cadres.','Les autres territoires ont des statuts différents.');
+   case 'Les pays voisins de la France':return monde('Les pays frontaliers de la France','voisins');
+   case 'Latitude, longitude, équateur':case 'Ne plus confondre longitude et latitude':{
+    let s=base('Latitude et longitude')+label(122,62,'Latitude',18,C.bleu)+label(358,62,'Longitude',18,C.vert);
+    for(let i=0;i<2;i++){let x=122+i*236;s+=O(x,157,83,'#d2e7f6','stroke="#55718d" stroke-width="2"')+P('M'+(x-83)+' 157Q'+x+' 173 '+(x+83)+' 157','none',i?C.gris:C.rose,2.6)+P('M'+x+' 74Q'+(x-50)+' 157 '+x+' 240','none',i?C.vert:C.gris,2.5)+P('M'+x+' 74Q'+(x+50)+' 157 '+x+' 240','none',C.gris,1.3)+L(x,74,x,240,i?C.vert:C.gris,2);
+     if(!i){s+=P('M'+(x-70)+' 112Q'+x+' 126 '+(x+70)+' 112','none',C.bleu,3)+P('M'+(x-70)+' 202Q'+x+' 217 '+(x+70)+' 202','none',C.bleu,3)+label(x,105,'Nord',13,C.bleu)+label(x,224,'Sud',13,C.bleu)+T(x,177,'Équateur 0°',12,{f:C.rose,w:700})}
+     else{s+=P('M'+x+' 74Q'+(x-70)+' 157 '+x+' 240','none',C.vert,2)+P('M'+x+' 74Q'+(x+70)+' 157 '+x+' 240','none',C.vert,2)+label(x-43,150,'Ouest',12,C.vert)+label(x+43,150,'Est',12,C.vert)+T(x,253,'Greenwich : 0°',13,{f:C.vert,w:700})}}
+    return s+foot('Latitude : nord/sud • Longitude : est/ouest.');
+   }
+   case 'L’échelle d’une carte':return base('De la carte au terrain')+label(240,78,'Échelle 1 / 25 000',24,C.bleu)+R(43,107,394,86,'#fff','rx="10" stroke="#aab9cf" stroke-width="2"')+L(96,147,384,147,C.bleu,6)+[96,240,384].map(x=>L(x,135,x,161,C.encre,2)).join('')+T(96,128,'0',13)+T(240,128,'1 cm',13)+T(384,128,'2 cm',13)+T(96,178,'0 m',13)+T(240,178,'250 m',13)+T(384,178,'500 m',13)+label(240,233,'1 cm × 25 000 = 250 m',20,C.vert)+foot('Les longueurs dessinées sont symboliques sur l’écran.');
+   case 'Le développement durable':return base('Trois dimensions du développement durable')+O(166,135,81,'#b4d7f0','opacity=".82" stroke="#4688c7" stroke-width="2"')+O(314,135,81,'#f3d9a1','opacity=".82" stroke="#c38e32" stroke-width="2"')+O(240,192,73,'#baddb5','opacity=".82" stroke="#4b9e62" stroke-width="2"')+label(142,118,'Société',17,C.bleu)+label(337,118,'Économie',17,C.orange)+label(240,232,'Environnement',16,C.vert)+label(240,164,'Durable',16)+foot('Répondre aux besoins présents et préserver les générations futures.');
+   case 'Risque, aléa, enjeu':return base('Comprendre ce qu’est un risque')+O(174,142,100,'#b8dbee','opacity=".86" stroke="#498ebb" stroke-width="2"')+O(306,142,100,'#eac2ac','opacity=".84" stroke="#bd7450" stroke-width="2"')+label(141,126,'Aléa',20,C.bleu)+T(141,148,'Inondation',15)+label(337,126,'Enjeux',20,C.orange)+T(337,148,'Habitants, biens',14)+label(240,163,'Risque',19,C.rose)+T(240,251,'La vulnérabilité modifie l’importance du risque.',15)+foot('Exemple : présence de maisons en zone inondable.');
+   case 'Le développement et l’IDH':return base('L’indice de développement humain')+box(25,70,130,80,'Santé','Espérance de vie',C.bleu)+box(175,70,130,80,'Éducation','Scolarisation',C.vert)+box(325,70,130,80,'Revenu','Niveau de vie',C.orange)+arr(90,150,194,193)+arr(240,150,240,193)+arr(390,150,286,193)+box(150,195,180,65,'IDH','Entre 0 et 1',C.violet)+foot('Un indicateur composite ; il ne décrit pas toutes les inégalités.');
+   case 'Les migrations':return base('Migrer : changer de lieu de vie')+box(24,92,162,87,'Lieu de départ','Résidence initiale',C.bleu)+box(294,92,162,87,'Lieu d’arrivée','Nouvelle résidence',C.vert)+arr(186,134,294,134,C.orange)+label(240,81,'Migration',17,C.orange)+label(240,221,'Travail • famille • études • sécurité',18)+foot('Les migrations peuvent être nationales ou internationales.');
+   case 'Ports, conteneurs et transport maritime':return chaine('Le transport d’un conteneur',[['Usine','Marchandise'],['Port','Conteneur'],['Navire','Traversée'],['Port','Déchargement'],['Client','Livraison']],'Schéma simplifié : ports, navires et réseaux terrestres sont reliés.');
+   case 'Aire urbaine, périurbanisation, métropole':return urb('Centre, banlieue et périurbain',true);
+   case 'Ne plus confondre pays, continent et capitale':return base('Du continent à la capitale')+R(20,61,440,187,'#d7e9f6','rx="18" stroke="#6b8eb6" stroke-width="2"')+label(240,87,'Continent : Europe',20,C.bleu)+R(75,104,330,126,'#dbedcd','rx="14" stroke="#75a861" stroke-width="2"')+label(240,130,'Pays : France',20,C.vert)+R(135,148,210,62,'#f6dfbd','rx="12" stroke="#c69244" stroke-width="2"')+label(240,185,'Capitale : Paris',19,C.orange)+foot('Exemple : Paris se trouve en France, en Europe.');
+   case 'Une île, une presqu’île, un archipel':{
+    let s=base('Trois formes de terres émergées');for(let i=0;i<3;i++){let x=17+i*150;s+=R(x,63,146,154,'#a9d8ee','rx="10"');if(i===0)s+=P('M'+(x+34)+' 140q-10 -42 37 -47q48 9 44 39q-2 42 -43 47q-37 0 -38 -39Z','#c9dda1',C.vert,2);if(i===1)s+=P('M'+x+' 63H'+(x+146)+'V99H'+(x+82)+'V132q49 16 31 52q-26 20 -64 -7q-20 -33 19 -46V99H'+x+'Z','#c9dda1',C.vert,2);if(i===2)[[38,105,18],[93,127,23],[55,177,20],[109,185,10]].forEach(([a,b,r])=>s+=O(x+a,b,r,'#c9dda1','stroke="#719757" stroke-width="2"'));s+=label(x+73,244,['Île','Presqu’île','Archipel'][i],17)}
+    return s+foot('Île : entourée d’eau • Presqu’île : reliée à la terre • Archipel : groupe d’îles.');
+   }
+   case 'Un lac, un étang, un barrage':{
+    let s=base('Lac, étang et barrage');for(let i=0;i<3;i++){let x=19+i*150;s+=R(x,65,142,155,'#e1edcb','rx="8"');if(i<2)s+=O(x+71,137,i?30:56,'#83c6e8','stroke="#5696be" stroke-width="2"');else s+=P('M'+x+' 94H'+(x+106)+'V184H'+x+'Z','#83c6e8','none',0)+R(x+100,90,17,100,'#817e75','rx="3"')+P('M'+(x+117)+' 150H'+(x+142)+'V165H'+(x+117)+'Z','#83c6e8','none',0);s+=label(x+71,247,['Lac','Étang','Barrage'][i],17)}
+    return s+foot('L’étang est souvent plus petit et peu profond.','Un barrage retient l’eau ; il peut former un lac artificiel.');
+   }
+   case 'Delta, estuaire et confluent':{
+    let s=base('Trois formes liées aux cours d’eau');for(let i=0;i<3;i++){let x=18+i*150;s+=R(x,61,144,167,'#d6e7ab','rx="10"');if(i<2)s+=R(x,61,144,43,'#a3d8ef');if(i===0)s+=P('M'+(x+77)+' 225V148L'+(x+39)+' 102M'+(x+77)+' 148L'+(x+113)+' 102M'+(x+77)+' 148V102','none','#489cd1',8);if(i===1)s+=P('M'+(x+69)+' 225L'+(x+68)+' 157L'+(x+40)+' 102H'+(x+104)+'L'+(x+82)+' 157L'+(x+79)+' 225Z','#489cd1');if(i===2)s+=P('M'+(x+76)+' 65V225M'+(x+22)+' 64L'+(x+76)+' 147','none','#489cd1',10)+O(x+76,147,6,C.orange);s+=label(x+72,249,['Delta','Estuaire','Confluent'][i],17)}
+    return s+foot('Delta : bras multiples • Estuaire : embouchure élargie.','Confluent : rencontre de deux cours d’eau.');
+   }
+   default:return '';
+  }
+ }
+ function choix(c){const maths=mathIllustration(c);if(maths)return maths;const science=scienceIllustration(c);if(science)return science;const espace=scienceSpaceIllustration(c);if(espace)return espace;const paleo=paleoIllustration(c);if(paleo)return paleo;const hist=historyIllustration(c);if(hist)return hist;const geo=geoIllustration(c);if(geo)return geo;if(c.s==='Vikidia'){const q=scene(c.title);return q||vikimage(c)}if(LIEU[c.title]&&typeof liloCartes!=='undefined'){const v=liloCartes.vignette(LIEU[c.title],c.title.replace(/^Département : /,''));if(v)return v}if(EMO[c.title])return affiche(c,EMO[c.title]);if(ETAPES[c.title])return etapes(c.title,ETAPES[c.title]);if(DUOS[c.title])return duo(DUOS[c.title],c.title.replace(/^Ne plus confondre (.)/,(m,a)=>a.toUpperCase()));
   const sc=scene(c.title);if(sc)return sc;
   const x=Object.prototype.hasOwnProperty.call(EXACT,c.title)?EXACT[c.title]:null;if(x)return x();
   if(c.conjugation)return conjugaison(c);
@@ -3789,7 +3872,54 @@ const liloCartes=(()=>{
    dire(`Tu as ${bon} bonnes réponses sur ${total}.`);try{document.dispatchEvent(new CustomEvent('lilo-jeu-fin',{detail:{jeu:j.id,titre:j.titre,bon,total}}))}catch{}}
   dlg._etat=()=>({cible,n,bon,total,bloque,zoom:W/(v.viewBox.baseVal.width||W),ecran:(x,y)=>{const m=v.getScreenCTM();return [x*m.a+m.e,y*m.d+m.f]},jalons:cible&&j.id==='fr-tracer'?jalons(cible):null});
   pose()}
- return {vignette,ouvrir,fermer,juge,demande,pourFiche,centre,anneaux,jalons,jeux:()=>JEUX,jeu,etat:()=>dlg?._etat?.()||null};
+ function albumRepere(k){
+  const esc=t=>String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'),tx=(x,y,t,sz=13,a='middle',fill='#243650')=>'<text x="'+x+'" y="'+y+'" font-size="'+sz+'" text-anchor="'+a+'" font-family="system-ui,sans-serif" font-weight="700" fill="'+fill+'">'+esc(t)+'</text>';
+  const rect=(x,y,w,h,f,r=0)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="'+r+'" fill="'+f+'"/>';
+  const path=(d,f,stroke='#fff',sw=2)=>'<path d="'+d+'" fill="'+f+'" stroke="'+stroke+'" stroke-width="'+sw+'" stroke-linejoin="round"/>';
+  const pal=['#497db7','#3a9669','#cf8038','#8e66bd','#b54f75','#627b86','#d4a84e','#688cc2','#539aa3','#a8785a','#70864e','#9a638d','#727aab'];
+  const num=(x,y,n,col='#345676')=>'<circle cx="'+x+'" cy="'+y+'" r="7.5" fill="#fff" stroke="'+col+'" stroke-width="1.5"/>'+tx(x,y+3.5,n,9,'middle',col);
+  const escLine=(t)=>tx(240,289,t,11);
+  if(k==='monde'){
+   let s=rect(10,43,460,230,'#bfe4f4',8),scale=.378,X=x=>13+x*scale,Y=y=>45+y*scale;
+   let fs={N:'#e4be84',S:'#e4be84',E:'#b3d5a5',F:'#e8bd92',A:'#d5b9e8',O:'#e9d39b',T:'#f7f8fb'};
+   s+='<g transform="translate(13 45) scale('+scale+')">'+Object.values(M.pays).map(([z,d])=>path(d,fs[z]||'#e4e6d9',fs[z]||'#e4e6d9',1)).join('')+'</g>';
+   for(let [x,y,t,sz] of [[255,142,'AMÉRIQUE',10],[255,168,'DU NORD',9],[363,373,'AMÉRIQUE',10],[363,399,'DU SUD',9],[596,95,'EUROPE',10],[631,230,'AFRIQUE',11],[890,129,'ASIE',12],[1027,420,'OCÉANIE',11],[600,574,'ANTARCTIQUE',11]])s+=tx(X(x),Y(y),t,sz);
+   for(let [x,y,t] of [[70,253,'Pacifique'],[1130,240,'Pacifique'],[474,251,'Atlantique'],[824,386,'Indien'],[543,14,'Arctique'],[615,527,'Austral']])s+=tx(X(x),Y(y),t,10,'middle','#216488');
+   return s+escLine('Six continents selon la convention française ; cinq océans. Fond Natural Earth.');
+  }
+  if(k==='voisins'){
+   const sc=.235,X=x=>12+x*sc,Y=y=>48+y*sc,ids=['BEL','LUX','DEU','CHE','ITA','ESP','AND'];
+   // Northern and western European map incl. France and immediate land neighbours.
+   let s=rect(11,47,226,217,'#c7e4f3',8)+'<svg x="11" y="47" width="226" height="217" viewBox="11 47 226 217" overflow="hidden"><g transform="translate(12 48) scale('+sc+')">'+Object.entries(E.pays).map(([a,d])=>path(d,a==='FRA'?'#417dbb':ids.includes(a)?'#f2c487':'#dbe1db','#fff',1.8)).join('')+'</g></svg>';
+   s+=tx(X(263),Y(645),'France',11,'middle','#fff'); 
+   const p={BEL:[303,537],LUX:[370,594],DEU:[465,534],CHE:[375,649],ITA:[450,745],ESP:[165,781],AND:[258,752]};
+   ids.forEach((v,i)=>{const a=p[v];s+=num(X(a[0]),Y(a[1]),i+1,'#975b26')});
+   ['Belgique','Luxembourg','Allemagne','Suisse','Italie','Espagne','Andorre','Monaco'].forEach((n,i)=>s+=num(252,60+i*20,i===7?'–':i+1,'#975b26')+tx(265,64+i*20,n,14,'start'));
+   s+=tx(252,227,'Monaco : trop petit à cette échelle.',11,'start')+tx(252,249,'En Guyane : Brésil et Suriname.',11,'start')+escLine('Pays partageant une frontière terrestre. Fond Natural Earth.');
+   return s;
+  }
+  const sc=.237,X=x=>13+x*sc,Y=y=>45+y*sc;
+  let s=rect(12,44,234,228,'#c6e4f3',8)+'<svg x="12" y="44" width="234" height="228" viewBox="12 44 234 228" overflow="hidden"><g transform="translate(13 45) scale('+sc+')">'+F.fond.map(d=>path(d,'#dfe5dc','#f8fafc',2)).join('');
+  const regions=Object.entries(F.regions);
+  // Palette and numbers are a map legend, not a hierarchy.
+  s+=regions.map(([n,d],i)=>path(d,k==='regions'?pal[i]:'#f3edc7','#fff',3)).join('');
+  if(k==='monts'){
+   const mounts=[...Object.entries(F.monts),['Corse',[878,873,13,35,-8]]];
+   s+=mounts.map(([n,[x,y,rx,ry,r]])=>'<ellipse cx="'+x+'" cy="'+y+'" rx="'+rx+'" ry="'+ry+'" transform="rotate('+r+' '+x+' '+y+')" fill="#a97745" fill-opacity=".72"/>').join('')+'</g></svg>';
+   mounts.forEach(([n,[x,y]],i)=>{s+=num(X(x),Y(y),i+1,'#9b6036')+num(264,65+i*29,i+1,'#9b6036')+tx(278,70+i*29,n.replace(/^Les |^Le /,''),15,'start')});
+   s+=escLine('Zones indicatives de relief ; fond Natural Earth.');
+  }else if(k==='fleuves'){
+   let rivers=Object.entries(F.fleuves);s+=rivers.map(([n,d],i)=>path(d,'none',pal[i],13)).join('')+'</g></svg>';
+   let pts=[[495,276],[440,412],[313,654],[670,617],[850,304]];
+   rivers.forEach(([n,d],i)=>{s+=num(X(pts[i][0]),Y(pts[i][1]),i+1,pal[i])+num(264,66+i*34,i+1,pal[i])+tx(278,71+i*34,n.replace(/^La |^Le /,''),16,'start')});
+   s+=tx(264,240,'Tracés simplifiés ; cours',10,'start')+tx(264,253,'et sources à l’étranger.',10,'start')+escLine('Cinq fleuves se jetant dans la mer. Fond Natural Earth.');
+  }else if(k==='regions'){
+   s+='</g></svg>';regions.forEach(([n,d],i)=>{const c=centre(anneaux(d));s+=num(X(c[0]),Y(c[1]),i+1,pal[i])+num(264,52+i*16.5,i+1,pal[i])+tx(277,56+i*16.5,n,Math.min(12.5,194/Math.max(1,n.length)/.57),'start')});
+   s+=escLine('13 régions en métropole + 5 outre-mer = 18. Fond Natural Earth.');
+  }else s+='</g></svg>';
+  return s;
+ }
+ return {albumRepere,vignette,ouvrir,fermer,juge,demande,pourFiche,centre,anneaux,jalons,jeux:()=>JEUX,jeu,etat:()=>dlg?._etat?.()||null};
 })();
 
 /* Atelier de géométrie : règle, équerre, rapporteur, compas et crayon, au doigt ou au stylet. 1 cm = 40 unités. */

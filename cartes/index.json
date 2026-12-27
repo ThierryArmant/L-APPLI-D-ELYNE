@@ -197,6 +197,17 @@
       "pack": "lot-08-geo-009.json"
     },
     {
+      "fichier": "angola.webp",
+      "titre": "L’Angola",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Luanda_Skyline_-_Angola_2015.jpg",
+      "licence": "CC BY 2.0",
+      "auteur": "David Stanley from Nanaimo, Canada",
+      "credit": "Sujet : Vue de la baie de Luanda depuis le fort São Miguel, en Angola. — David Stanley from Nanaimo, Canada — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Luanda_Skyline_-_Angola_2015.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "a7ac8ccc981d3f1d05afdb3a4a4583a0b0df4f5e52b77cc9282d4c74358d430f",
+      "pack": "lot-21-026.json"
+    },
+    {
       "fichier": "animaux-de-la-ferme.webp",
       "titre": "Les animaux de la ferme",
       "type": "photo",
@@ -232,6 +243,17 @@
       "licence": "Public domain",
       "auteur": "Photographe inconnu; Collectie Anne Frank Stichting Amsterdam",
       "credit": "Sujet : Anne Frank — Photographe inconnu; Collectie Anne Frank Stichting Amsterdam — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:AnneFrankSchoolPhoto.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "antigua-et-barbuda.webp",
+      "titre": "Antigua-et-Barbuda",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:English_Harbour_~_Antigua.jpg",
+      "licence": "CC BY 2.0",
+      "auteur": "Thank You (23 Millions+) views",
+      "credit": "Sujet : English Harbour vu depuis Shirley Heights, sur l’île d’Antigua. — Thank You (23 Millions+) views — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:English_Harbour_~_Antigua.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "043058728a9724b21086a43a33d59adb698bb8f789486d04f81b965fd66f73df",
+      "pack": "lot-21-027.json"
     },
     {
       "fichier": "apotres-et-la-bible.webp",
@@ -323,6 +345,17 @@
       "pack": "lot-05-nasa-002.json"
     },
     {
+      "fichier": "azerbaidjan.webp",
+      "titre": "L’Azerbaïdjan",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:The_skyline_of_Baku,_Azerbaijan.jpg",
+      "licence": "CC BY-SA 2.0",
+      "auteur": "Flickr user: Bruno Girin London https://www.flickr.com/people/brunogirin/",
+      "credit": "Sujet : Panorama de Bakou et de la mer Caspienne, en Azerbaïdjan. — Flickr user: Bruno Girin London https://www.flickr.com/people/brunogirin/ — CC BY-SA 2.0 — https://creativecommons.org/licenses/by-sa/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:The_skyline_of_Baku,_Azerbaijan.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "cb84f43ed4c61cf2dbcb3e01cf72fd9fceeefc9d7aa26040d263157e30460e53",
+      "pack": "lot-21-027.json"
+    },
+    {
       "fichier": "azteques.webp",
       "titre": "Les Aztèques",
       "type": "photo",
@@ -334,6 +367,17 @@
       "pack": "lot-19-009.json"
     },
     {
+      "fichier": "bahamas.webp",
+      "titre": "Les Bahamas",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Northern_Exuma_Islands_(Bahamas)_1.jpg",
+      "licence": "CC BY 2.0",
+      "auteur": "James St. John",
+      "credit": "Sujet : Vue aérienne des eaux et îles des Exumas, aux Bahamas. — James St. John — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Northern_Exuma_Islands_(Bahamas)_1.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "0859f87c73fdd346c206b634c49b271646229e81f192ae28f91da9b6e6b44bb5",
+      "pack": "lot-21-027.json"
+    },
+    {
       "fichier": "bahrein.webp",
       "titre": "Bahreïn",
       "type": "photo",
@@ -343,6 +387,17 @@
       "credit": "Sujet : Bahreïn — Manama, capitale de Bahreïn — Wadiia — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Manama,_Bahrain_Decembre_2014.jpg — Image redimensionnée / recadrée",
       "sha256": "41217a19dbd7c62e5fd72846619e17af85de30b23ec3a2e05c5acc60a72ee275",
       "pack": "lot-08-geo-010.json"
+    },
+    {
+      "fichier": "bangladesh.webp",
+      "titre": "Le Bangladesh",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Sundarbans.jpg",
+      "licence": "Public domain",
+      "auteur": "NASA image created by Jesse Allen, Earth Observatory, using data obtained from the University of Maryland’s Global Land Cover Facility.",
+      "credit": "Sujet : Image satellitaire de la forêt et du delta des Sundarbans, partagés entre le Bangladesh et l’Inde. — NASA image created by Jesse Allen, Earth Observatory, using data obtained from the University of Maryland’s Global Land Cover Facility. — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Sundarbans.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "2cdeeb5a82b61522fc16f0c16aab8739d13bb444409aee608fab5bcb554a8d23",
+      "pack": "lot-21-001.json"
     },
     {
       "fichier": "barbade.webp",
@@ -382,6 +437,17 @@
       "pack": "lot-08-geo-010.json"
     },
     {
+      "fichier": "belize.webp",
+      "titre": "Le Belize",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Great_Blue_Hole.jpg",
+      "licence": "Public domain",
+      "auteur": "U.S. Geological Survey (USGS)",
+      "credit": "Sujet : Vue aérienne du Grand Trou Bleu, cénote marin au large du Belize. — U.S. Geological Survey (USGS) — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Great_Blue_Hole.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "b420a706670c36b9d8a092d532fb6448ba6aef818d86fb8e16ca6bde61972311",
+      "pack": "lot-21-001.json"
+    },
+    {
       "fichier": "belle-epoque.webp",
       "titre": "La Belle Époque",
       "type": "document",
@@ -391,6 +457,50 @@
       "credit": "Sujet : Couverture lithographiée de Luigi Loir (1899), préparant l’Exposition de Paris de 1900. — Luigi Loir, La Librairie Illustrée, editeur — CC0 — http://creativecommons.org/publicdomain/zero/1.0/deed.en — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:L%27Exposition_de_Paris,_LDUT1210(3)(3).jpg — Image redimensionnée, sans recadrage",
       "sha256": "8518aa33ff3271fa4853e9d1cf6a3067e4335f9c979970c26830fdd59528ec18",
       "pack": "lot-18-006.json"
+    },
+    {
+      "fichier": "benin.webp",
+      "titre": "Le Bénin",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Shia_Mosque_at_Ganvie_(20948623844).jpg",
+      "licence": "CC BY 2.0",
+      "auteur": "David Stanley from Nanaimo, Canada",
+      "credit": "Sujet : Mosquée et maisons du village lacustre de Ganvié, sur le lac Nokoué au Bénin. — David Stanley from Nanaimo, Canada — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Shia_Mosque_at_Ganvie_(20948623844).jpg — Image redimensionnée, sans recadrage",
+      "sha256": "46b0a057a9614561de11fd940a07b0c6f05fc9982e8b9143b9104b5aa115f155",
+      "pack": "lot-21-002.json"
+    },
+    {
+      "fichier": "bhoutan.webp",
+      "titre": "Le Bhoutan",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Taktshang_cropped.jpg",
+      "licence": "CC BY 2.5",
+      "auteur": "Douglas J. McLaughlin",
+      "credit": "Sujet : Monastère de Taktshang, construit sur une falaise au Bhoutan. — Douglas J. McLaughlin — CC BY 2.5 — https://creativecommons.org/licenses/by/2.5 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Taktshang_cropped.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "3e55d6f81a040abf478ccf9e60be6e6741e76283b760011288f4a0c71f4723d3",
+      "pack": "lot-21-001.json"
+    },
+    {
+      "fichier": "bielorussie.webp",
+      "titre": "La Biélorussie",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Minsk_city_skyline.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Palsciuk",
+      "credit": "Sujet : Vue de Minsk, capitale de la Biélorussie, au bord de l’eau. — Palsciuk — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Minsk_city_skyline.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "0b3389c3fc4629cb30b26dbf26efd6ba4900e179b0864c2412a244053f98104a",
+      "pack": "lot-21-027.json"
+    },
+    {
+      "fichier": "birmanie.webp",
+      "titre": "La Birmanie",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Old_Bagan,_Myanmar,_Landscape_of_ancient_Bagan_city.jpg",
+      "licence": "CC BY 4.0",
+      "auteur": "Vyacheslav Argenberg",
+      "credit": "Sujet : Vue des temples de l’ancienne cité de Bagan, en Birmanie (Myanmar). — Vyacheslav Argenberg — CC BY 4.0 — https://creativecommons.org/licenses/by/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Old_Bagan,_Myanmar,_Landscape_of_ancient_Bagan_city.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "9dbe4d1c1d03ab55f0b30e3edb66dcb6ca5877b773547211e94668051eae8ec6",
+      "pack": "lot-21-002.json"
     },
     {
       "fichier": "blaireau.webp",
@@ -496,6 +606,28 @@
       "pack": "lot-08-geo-013.json"
     },
     {
+      "fichier": "burkina-faso.webp",
+      "titre": "Le Burkina Faso",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Place_de_la_nation.png",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Tidjanehema",
+      "credit": "Sujet : Place de la Nation à Banfora, au Burkina Faso. — Tidjanehema — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Place_de_la_nation.png — Image redimensionnée, sans recadrage",
+      "sha256": "5ac13744cd9184ef532f243f02220aeed0b0f85e370b2a079041b93f5acf7ef8",
+      "pack": "lot-21-002.json"
+    },
+    {
+      "fichier": "burundi.webp",
+      "titre": "Le Burundi",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Bujumbura_%26_Lake_Tanganyika.JPG",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Andreas31",
+      "credit": "Sujet : Bujumbura et le lac Tanganyika, au Burundi. — Andreas31 — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Bujumbura_%26_Lake_Tanganyika.JPG — Image redimensionnée, sans recadrage",
+      "sha256": "ba6decf0d280070078ee8e93bef50f274fd6e3832a5165af4037cb044cf52ec7",
+      "pack": "lot-21-027.json"
+    },
+    {
       "fichier": "cactus.webp",
       "titre": "Le cactus",
       "type": "photo",
@@ -518,6 +650,39 @@
       "pack": "lot-08-geo-014.json"
     },
     {
+      "fichier": "cap-vert.webp",
+      "titre": "Le Cap-Vert",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Mount_fogo.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "David Trainer",
+      "credit": "Sujet : Sommet volcanique du Pico do Fogo, sur l’île de Fogo au Cap-Vert. — David Trainer — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Mount_fogo.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "b02c9d7556e270eaa15343615bcd20d1817d16759be5861c2a23a473e5ffbf1c",
+      "pack": "lot-21-002.json"
+    },
+    {
+      "fichier": "capitale-d-haiti.webp",
+      "titre": "Capitale d’Haïti",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:NASA_View_over_the_city_of_Port-au-Prince.jpg",
+      "licence": "Public domain",
+      "auteur": "NASA Astronauts",
+      "credit": "Sujet : Vue depuis l’espace de Port-au-Prince, capitale d’Haïti, et de sa baie. Document NASA. — NASA Astronauts — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:NASA_View_over_the_city_of_Port-au-Prince.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "55c95a74a07366106492522a4fc16079bfdb4e3790cee6265ef2e3d69a1143a8",
+      "pack": "lot-21-025.json"
+    },
+    {
+      "fichier": "capitale-de-chypre.webp",
+      "titre": "Capitale de Chypre",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Old_Nicosia_street.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Aboy1948",
+      "credit": "Sujet : Rue ancienne de Nicosie, capitale de Chypre. — Aboy1948 — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Old_Nicosia_street.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "1a780d8461f2ced0db376cc5446fe574e95bf62b1f539e3eaa7bc23eec17e9d1",
+      "pack": "lot-21-025.json"
+    },
+    {
       "fichier": "capitale-de-cuba.webp",
       "titre": "Capitale de Cuba",
       "type": "photo",
@@ -537,7 +702,10 @@
       "auteur": "Sven Dirks, Wien",
       "credit": "Sujet : Kaboul — Vue de Kaboul — Sven Dirks, Wien — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Kabul_TV_Hill_view.jpg — Image redimensionnée / recadrée",
       "sha256": "160677dd06d852fddee45fd693042fabf3792cfd72f38bdbfb699659ac0746cc",
-      "pack": "lot-07-capitales-024.json"
+      "pack": "lot-07-capitales-024.json",
+      "alias": [
+        "afghanistan"
+      ]
     },
     {
       "fichier": "capitale-de-l-afrique-du-sud.webp",
@@ -559,7 +727,10 @@
       "auteur": "Albinfo",
       "credit": "Sujet : Tirana — Panorama de Tirana depuis le sud — Albinfo — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Tirana_from_South.jpg — Image redimensionnée / recadrée",
       "sha256": "14ebbb4d42ecfd418bdceb83da441cb8103cfc4c96839b6328bd4b0444c77af9",
-      "pack": "lot-09-002.json"
+      "pack": "lot-09-002.json",
+      "alias": [
+        "albanie"
+      ]
     },
     {
       "fichier": "capitale-de-l-algerie.webp",
@@ -570,7 +741,10 @@
       "auteur": "LBM1948",
       "credit": "Sujet : Alger — Vue de Alger — LBM1948 — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Argel_3.jpg — Image redimensionnée / recadrée",
       "sha256": "784f6fa61f7b792ec87f9b91b7eaa77a9a8d3081f6d1b401d91494520251b077",
-      "pack": "lot-07-capitales-017.json"
+      "pack": "lot-07-capitales-017.json",
+      "alias": [
+        "algerie"
+      ]
     },
     {
       "fichier": "capitale-de-l-allemagne.webp",
@@ -592,7 +766,10 @@
       "auteur": "B.alotaby",
       "credit": "Sujet : Riyad — Vue de Riyad — B.alotaby — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg — Image redimensionnée / recadrée",
       "sha256": "3bb2abdfb635a956b97276172f1e67b80b178b1c98903942f7dec675d01c28d2",
-      "pack": "lot-07-capitales-024.json"
+      "pack": "lot-07-capitales-024.json",
+      "alias": [
+        "arabie-saoudite"
+      ]
     },
     {
       "fichier": "capitale-de-l-argentine.webp",
@@ -603,7 +780,10 @@
       "auteur": "ProtoplasmaKid",
       "credit": "Sujet : Buenos Aires — Vue de Buenos Aires — ProtoplasmaKid — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Vista_a%C3%A9rea_de_la_Plaza_del_Congreso_10.jpg — Image redimensionnée / recadrée",
       "sha256": "a4b933a9a59c8c7aece7994c35fda03fea5478b6203876bf87b8d84662ad948a",
-      "pack": "lot-08-geo-004.json"
+      "pack": "lot-08-geo-004.json",
+      "alias": [
+        "argentine"
+      ]
     },
     {
       "fichier": "capitale-de-l-australie.webp",
@@ -614,7 +794,10 @@
       "auteur": "Tim J Keegan from Lake Macquarie, Australia",
       "credit": "Sujet : Canberra — Vue de Canberra — Tim J Keegan from Lake Macquarie, Australia — CC BY-SA 2.0 — https://creativecommons.org/licenses/by-sa/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Canberra_from_Mt_Ainslie_(5642431515).jpg — Image redimensionnée / recadrée",
       "sha256": "0f202c81ebd09948b27ad6161692c176d09773cb150f1351ab95922b107b279f",
-      "pack": "lot-08-geo-007.json"
+      "pack": "lot-08-geo-007.json",
+      "alias": [
+        "australie"
+      ]
     },
     {
       "fichier": "capitale-de-l-autriche.webp",
@@ -625,7 +808,10 @@
       "auteur": "Andrzej Otrębski",
       "credit": "Sujet : Vienne (Autriche) — Vienne, vue depuis la tour de la cathédrale Saint-Étienne — Andrzej Otrębski — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Wien_katedra_sw_Szczepana_widok_z_wiezy_6.jpg — Image redimensionnée / recadrée",
       "sha256": "6bfa02bc0529a462dd4c2739880702ed21792590327d3b782076d97da624832b",
-      "pack": "lot-09-002.json"
+      "pack": "lot-09-002.json",
+      "alias": [
+        "autriche"
+      ]
     },
     {
       "fichier": "capitale-de-l-ecosse.webp",
@@ -658,7 +844,10 @@
       "auteur": "Dmitry Dzhus from London",
       "credit": "Sujet : Madrid — Vue de Madrid — Dmitry Dzhus from London — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Madrid_(38624991251).jpg — Image redimensionnée / recadrée",
       "sha256": "fda1f95cb9997cee2c95cd94077a8ac71313059cb3af8f703499cde17d9ebb77",
-      "pack": "lot-07-capitales-001.json"
+      "pack": "lot-07-capitales-001.json",
+      "alias": [
+        "espagne"
+      ]
     },
     {
       "fichier": "capitale-de-l-estonie.webp",
@@ -669,7 +858,10 @@
       "auteur": "Hiiumaamudeliklubi",
       "credit": "Sujet : Tallinn — Vue de Tallinn — Hiiumaamudeliklubi — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Tallinna_vanalinn_2015.jpg — Image redimensionnée / recadrée",
       "sha256": "316b5194024281419953af267c66a8c2cd2a55904fbb0e45cc76c0e0788424b5",
-      "pack": "lot-07-capitales-012.json"
+      "pack": "lot-07-capitales-012.json",
+      "alias": [
+        "estonie"
+      ]
     },
     {
       "fichier": "capitale-de-l-ethiopie.webp",
@@ -680,7 +872,10 @@
       "auteur": "DaneyWiki",
       "credit": "Sujet : Addis-Abeba — Vue de Addis-Abeba — DaneyWiki — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:AddisView.jpg — Image redimensionnée / recadrée",
       "sha256": "202fe69033bd5599f3ca55d5991eb7070fc905dc4e1163eeda6d38281dbaa050",
-      "pack": "lot-08-geo-001.json"
+      "pack": "lot-08-geo-001.json",
+      "alias": [
+        "ethiopie"
+      ]
     },
     {
       "fichier": "capitale-de-l-inde.webp",
@@ -691,7 +886,21 @@
       "auteur": "Navonildutta4",
       "credit": "Sujet : New Delhi — Vue de New Delhi — Navonildutta4 — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:India_Gate_Legendary_Saga_Of_Supreme_Sacrifice.jpg — Image redimensionnée / recadrée",
       "sha256": "ac6a588f88b2eb82022e61c31ae03f0faa0bae5c70e4a998476bc33cd25a4e0a",
-      "pack": "lot-08-geo-006.json"
+      "pack": "lot-08-geo-006.json",
+      "alias": [
+        "inde"
+      ]
+    },
+    {
+      "fichier": "capitale-de-l-irak.webp",
+      "titre": "Capitale de l’Irak",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Tigris_in_Baghdad.jpeg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "User:Mahmoudalrawi",
+      "credit": "Sujet : Le Tigre traversant Bagdad, capitale de l’Irak. — User:Mahmoudalrawi — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Tigris_in_Baghdad.jpeg — Image redimensionnée, sans recadrage",
+      "sha256": "d5a7ce28f9c71698a5ac018c505df163b3aa74ebf7cebe347f6db0cd17c48148",
+      "pack": "lot-21-025.json"
     },
     {
       "fichier": "capitale-de-l-iran.webp",
@@ -702,7 +911,10 @@
       "auteur": "Ninara from Helsinki, Finland",
       "credit": "Sujet : Téhéran — Vue de Téhéran — Ninara from Helsinki, Finland — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:North_of_Tehran_Skyline_view.jpg — Image redimensionnée / recadrée",
       "sha256": "d50745ccf4649ed03900da02a25c622cc53c737b333cf416a481be83801c833c",
-      "pack": "lot-07-capitales-024.json"
+      "pack": "lot-07-capitales-024.json",
+      "alias": [
+        "iran"
+      ]
     },
     {
       "fichier": "capitale-de-l-irlande.webp",
@@ -713,7 +925,10 @@
       "auteur": "瑞丽江的河水",
       "credit": "Sujet : Dublin — Vue de Dublin — 瑞丽江的河水 — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Dublin_-_aerial_-_2025-07-07_01.jpg — Image redimensionnée / recadrée",
       "sha256": "ecd5039f6633f2ff5bb6489bd7eceeac48e3aaefc6c0e3c056728eb5a17855d4",
-      "pack": "lot-07-capitales-004.json"
+      "pack": "lot-07-capitales-004.json",
+      "alias": [
+        "irlande"
+      ]
     },
     {
       "fichier": "capitale-de-l-islande.webp",
@@ -724,7 +939,10 @@
       "auteur": "Hedwig Storch",
       "credit": "Sujet : Reykjavik — Vue de Reykjavik — Hedwig Storch — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Reykjav%C3%ADk_5545_(cropped).JPG — Image redimensionnée / recadrée",
       "sha256": "741faf6320e25b10c3eab1d3b20969b511198a1d739e793a4b05a323f966de5a",
-      "pack": "lot-08-geo-001.json"
+      "pack": "lot-08-geo-001.json",
+      "alias": [
+        "islande"
+      ]
     },
     {
       "fichier": "capitale-de-l-italie.webp",
@@ -735,7 +953,10 @@
       "auteur": "Bert Kaufmann from Roermond, Netherlands",
       "credit": "Sujet : Rome — Vue de Rome — Bert Kaufmann from Roermond, Netherlands — CC BY-SA 2.0 — https://creativecommons.org/licenses/by-sa/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Rome_Skyline_(8012016319).jpg — Image redimensionnée / recadrée",
       "sha256": "f963bd47014664f4b93e07fa6a8bda468cc24e3e594e287ddf43dfeeffa319c4",
-      "pack": "lot-07-capitales-001.json"
+      "pack": "lot-07-capitales-001.json",
+      "alias": [
+        "italie"
+      ]
     },
     {
       "fichier": "capitale-de-l-ukraine.webp",
@@ -790,7 +1011,10 @@
       "auteur": "Martinduquea",
       "credit": "Sujet : Bogota — Vue de Bogota — Martinduquea — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Casa_Cural_de_la_Catedral_2.jpg — Image redimensionnée / recadrée",
       "sha256": "6ad9fab04b9c1ed81fad2b7909380eebc5e22045015309078cc0f284512b8cc2",
-      "pack": "lot-07-capitales-021.json"
+      "pack": "lot-07-capitales-021.json",
+      "alias": [
+        "colombie"
+      ]
     },
     {
       "fichier": "capitale-de-la-coree-du-nord.webp",
@@ -801,7 +1025,10 @@
       "auteur": "Christophe95",
       "credit": "Sujet : Pyongyang — Vue de Pyongyang — Christophe95 — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Panoramic_view_from_Juche_Tower.jpg — Image redimensionnée / recadrée",
       "sha256": "e8319aa67e8a481e8edeb8c52f377dead13e3c3f3cb7e48db2d45f41c98e6364",
-      "pack": "lot-08-geo-006.json"
+      "pack": "lot-08-geo-006.json",
+      "alias": [
+        "coree-du-nord"
+      ]
     },
     {
       "fichier": "capitale-de-la-coree-du-sud.webp",
@@ -823,7 +1050,10 @@
       "auteur": "HONORE BOSSON",
       "credit": "Sujet : Yamoussoukro — Vue de Yamoussoukro — HONORE BOSSON — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Inphb_de_Yamoussoukro_(Bosson).jpg — Image redimensionnée / recadrée",
       "sha256": "7957ea5ffa5fc5b0a563e5f63063e968a9b2064b0efa6c7fd15c850abdc4f71e",
-      "pack": "lot-07-capitales-020.json"
+      "pack": "lot-07-capitales-020.json",
+      "alias": [
+        "cote-d-ivoire"
+      ]
     },
     {
       "fichier": "capitale-de-la-croatie.webp",
@@ -845,7 +1075,10 @@
       "auteur": "Old Pionear",
       "credit": "Sujet : Helsinki — Vue de Helsinki — Old Pionear — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Helsinki_Lutheran_Cathedral_(panoraaman%C3%A4k%C3%B6ala)-2_(s%C3%A4%C3%A4t%C3%B6).jpg — Image redimensionnée / recadrée",
       "sha256": "a4da1500ffc6c07c256b184858062be4066129442acfe714248feb6f0b9b0184",
-      "pack": "lot-07-capitales-011.json"
+      "pack": "lot-07-capitales-011.json",
+      "alias": [
+        "finlande"
+      ]
     },
     {
       "fichier": "capitale-de-la-france.webp",
@@ -892,7 +1125,10 @@
       "auteur": "Diego Delso",
       "credit": "Sujet : Riga — Vue de Riga — Diego Delso — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Vistas_desde_la_iglesia_de_San_Pedro,_Riga,_Letonia,_2012-08-07,_DD_12.JPG — Image redimensionnée / recadrée",
       "sha256": "1d446dd3f26c4f0f499379b5c256bb9c937f799071ccf2184957396eca10a96c",
-      "pack": "lot-07-capitales-013.json"
+      "pack": "lot-07-capitales-013.json",
+      "alias": [
+        "lettonie"
+      ]
     },
     {
       "fichier": "capitale-de-la-lituanie.webp",
@@ -903,7 +1139,10 @@
       "auteur": "BigHead",
       "credit": "Sujet : Vilnius — Vue de Vilnius — BigHead — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Gedimino_pilis_by_Augustas_Didzgalvis.jpg — Image redimensionnée / recadrée",
       "sha256": "a203c252446b1c54dc15b2d5c16af5292c97084d562d85f891213ce06b17cdbe",
-      "pack": "lot-07-capitales-014.json"
+      "pack": "lot-07-capitales-014.json",
+      "alias": [
+        "lituanie"
+      ]
     },
     {
       "fichier": "capitale-de-la-norvege.webp",
@@ -914,7 +1153,10 @@
       "auteur": "Sean Hayford O'Leary",
       "credit": "Sujet : Oslo — Vue de Oslo — Sean Hayford O'Leary — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:View_from_siloen.jpg — Image redimensionnée / recadrée",
       "sha256": "2817e3522347978a24f6dd57bf33d1894b46d816d6c6d0b5e5b77867bf1d734e",
-      "pack": "lot-07-capitales-010.json"
+      "pack": "lot-07-capitales-010.json",
+      "alias": [
+        "norvege"
+      ]
     },
     {
       "fichier": "capitale-de-la-nouvelle-zelande.webp",
@@ -925,7 +1167,10 @@
       "auteur": "Alexander Efimov",
       "credit": "Sujet : Wellington — Vue de Wellington — Alexander Efimov — CC BY-SA 3.0 — http://creativecommons.org/licenses/by-sa/3.0/ — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Parlamento_da_Nova_Zel%C3%A2ndia.jpg — Image redimensionnée / recadrée",
       "sha256": "50fb0109b424554a5f280286dc4f54f8de28fb3031ebbe663e49a00e8bccf3bd",
-      "pack": "lot-07-capitales-025.json"
+      "pack": "lot-07-capitales-025.json",
+      "alias": [
+        "nouvelle-zelande"
+      ]
     },
     {
       "fichier": "capitale-de-la-pologne.webp",
@@ -947,7 +1192,10 @@
       "auteur": "Garcia-Pavilion",
       "credit": "Sujet : Kinshasa — Vue de Kinshasa — Garcia-Pavilion — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Vue_Kinshasa.jpg — Image redimensionnée / recadrée",
       "sha256": "eae3dbc3fd7d1787f34165f5b41be6406a8252f8863569ad99b0781fa6771bb7",
-      "pack": "lot-07-capitales-020.json"
+      "pack": "lot-07-capitales-020.json",
+      "alias": [
+        "republique-democratique-du-congo"
+      ]
     },
     {
       "fichier": "capitale-de-la-republique-tcheque.webp",
@@ -969,7 +1217,10 @@
       "auteur": "seisdeagosto",
       "credit": "Sujet : Bucarest — Vue de Bucarest — seisdeagosto — CC BY-SA 2.0 — https://creativecommons.org/licenses/by-sa/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Bucharest-Skyline-01.jpg — Image redimensionnée / recadrée",
       "sha256": "222c25d896fd9d04445b29e065ae172eae8fc8f1fee00d41c0ea96f420f782f5",
-      "pack": "lot-07-capitales-007.json"
+      "pack": "lot-07-capitales-007.json",
+      "alias": [
+        "roumanie"
+      ]
     },
     {
       "fichier": "capitale-de-la-russie.webp",
@@ -980,7 +1231,10 @@
       "auteur": "U.S. Department of State",
       "credit": "Sujet : Moscou — Vue de Moscou — U.S. Department of State — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Saint_Basil%27s_Cathedral_and_the_Red_Square.jpg — Image redimensionnée / recadrée",
       "sha256": "3b7f2e44b92b56b9f9ab231d0d90a443d41b976cd0ed177718a49d7c143b0561",
-      "pack": "lot-07-capitales-015.json"
+      "pack": "lot-07-capitales-015.json",
+      "alias": [
+        "russie"
+      ]
     },
     {
       "fichier": "capitale-de-la-serbie.webp",
@@ -991,7 +1245,10 @@
       "auteur": "Bestalex",
       "credit": "Sujet : Belgrade — Vue de Belgrade — Bestalex — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Belgrade._National_Assembly_of_Serbia_building.jpg — Image redimensionnée / recadrée",
       "sha256": "d6d9f56313a54b5bbb71e0a812031c285c6ab04c47ac3a780c50eee6fa3254f8",
-      "pack": "lot-07-capitales-009.json"
+      "pack": "lot-07-capitales-009.json",
+      "alias": [
+        "serbie"
+      ]
     },
     {
       "fichier": "capitale-de-la-slovaquie.webp",
@@ -1002,7 +1259,10 @@
       "auteur": "Rob Hurson from Kentstown, Ireland",
       "credit": "Sujet : Bratislava — Vue de Bratislava — Rob Hurson from Kentstown, Ireland — CC BY-SA 2.0 — https://creativecommons.org/licenses/by-sa/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Hlavn%C3%A9_Namestie_(35096533142).jpg — Image redimensionnée / recadrée",
       "sha256": "2fa90a4bee8512611a80d8b6fe7b21682d5403a196a17ea0b06bc07363ba7661",
-      "pack": "lot-07-capitales-006.json"
+      "pack": "lot-07-capitales-006.json",
+      "alias": [
+        "slovaquie"
+      ]
     },
     {
       "fichier": "capitale-de-la-slovenie.webp",
@@ -1013,7 +1273,10 @@
       "auteur": "Sieglinde Hankele",
       "credit": "Sujet : Ljubljana — Vue de Ljubljana — Sieglinde Hankele — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:2021-07-28_Ljubljana-0881.jpg — Image redimensionnée / recadrée",
       "sha256": "e7ca063c1b5975f84fdec1055f15f97f12e28ee51fb0f702915f927ab43ed579",
-      "pack": "lot-07-capitales-009.json"
+      "pack": "lot-07-capitales-009.json",
+      "alias": [
+        "slovenie"
+      ]
     },
     {
       "fichier": "capitale-de-la-suede.webp",
@@ -1024,7 +1287,10 @@
       "auteur": "JZ",
       "credit": "Sujet : Stockholm — Vue de Stockholm — JZ — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Stockholm_gamlastan_etc.jpg — Image redimensionnée / recadrée",
       "sha256": "dccc775c41de293d30b9235b403e4bc6d4a3c77041cf9fa2da1fa11b3faa8417",
-      "pack": "lot-07-capitales-010.json"
+      "pack": "lot-07-capitales-010.json",
+      "alias": [
+        "suede"
+      ]
     },
     {
       "fichier": "capitale-de-la-suisse.webp",
@@ -1035,7 +1301,21 @@
       "auteur": "de:Benutzer:Reaast",
       "credit": "Sujet : Berne — Vue de Berne — de:Benutzer:Reaast — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Bern_luftaufnahme.png — Image redimensionnée / recadrée",
       "sha256": "471e1b2b38ef946dee4334b9adf88742a919998a30cc309bffd94243fe9b1de3",
-      "pack": "lot-07-capitales-002.json"
+      "pack": "lot-07-capitales-002.json",
+      "alias": [
+        "suisse"
+      ]
+    },
+    {
+      "fichier": "capitale-de-la-syrie.webp",
+      "titre": "Capitale de la Syrie",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Syria,_Panorama_of_Damascus_city.jpg",
+      "licence": "CC BY 4.0",
+      "auteur": "Vyacheslav Argenberg",
+      "credit": "Sujet : Panorama de Damas, capitale de la Syrie. — Vyacheslav Argenberg — CC BY 4.0 — https://creativecommons.org/licenses/by/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Syria,_Panorama_of_Damascus_city.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "35475db415421cea8c522c319b1cf093ff545c38b7f4124dca6b501bd6ac8cfb",
+      "pack": "lot-21-026.json"
     },
     {
       "fichier": "capitale-de-la-thailande.webp",
@@ -1082,7 +1362,10 @@
       "auteur": "Sascha Grabow www.saschagrabow.com",
       "credit": "Sujet : Antananarivo — Vue de Antananarivo — Sascha Grabow www.saschagrabow.com — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Lake_Anosy,_Central_Antananarivo,_Capital_of_Madagascar,_Photo_by_Sascha_Grabow.jpg — Image redimensionnée / recadrée",
       "sha256": "9cf6a32d652f65691fbe6054f342a803f908949e796c44d2a02c4564b238c5a0",
-      "pack": "lot-08-geo-002.json"
+      "pack": "lot-08-geo-002.json",
+      "alias": [
+        "madagascar"
+      ]
     },
     {
       "fichier": "capitale-de-malte.webp",
@@ -1107,7 +1390,10 @@
       "auteur": "Woodlouse",
       "credit": "Sujet : Moroni (Comores) — Port de Moroni — Woodlouse — CC BY-SA 2.0 — https://creativecommons.org/licenses/by-sa/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Moroni_harbour_(2).jpg — Image redimensionnée / recadrée",
       "sha256": "8ad62931386c19a96126f81d06952d4a8cde94725e4eccce7bc28aaa60935bfe",
-      "pack": "lot-09-002.json"
+      "pack": "lot-09-002.json",
+      "alias": [
+        "comores"
+      ]
     },
     {
       "fichier": "capitale-des-etats-unis.webp",
@@ -1118,7 +1404,21 @@
       "auteur": "Carol M. Highsmith",
       "credit": "Sujet : Washington (district de Columbia) — Vue de Washington — Carol M. Highsmith — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Aerial_view_of_White_House_and_downtown,_Washington,_D.C_LCCN2010630891.jpg — Image redimensionnée / recadrée",
       "sha256": "1bd2a3f0fe0bd90076ec37bda378782402bac5454e70a3e056bbb32be89e99ab",
-      "pack": "lot-08-geo-002.json"
+      "pack": "lot-08-geo-002.json",
+      "alias": [
+        "etats-unis"
+      ]
+    },
+    {
+      "fichier": "capitale-des-pays-bas.webp",
+      "titre": "Capitale des Pays-Bas",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Amsterdam_houses_2017.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Linguaddict",
+      "credit": "Sujet : Façades typiques le long d’un canal d’Amsterdam, capitale des Pays-Bas. — Linguaddict — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Amsterdam_houses_2017.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "9329e2eb6806af8092d9b5722252e525b329db794f1906d23d9f0f3b6df56bac",
+      "pack": "lot-21-025.json"
     },
     {
       "fichier": "capitale-du-bresil.webp",
@@ -1140,7 +1440,10 @@
       "auteur": "Z. NGNOGUE",
       "credit": "Sujet : Yaoundé — Vue de Yaoundé — Z. NGNOGUE — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Cath%C3%A9drale_notre_dame_de_victoire_de_Yaound%C3%A9_01.JPG — Image redimensionnée / recadrée",
       "sha256": "1718800327be574eee68583a1a341b4e90a1641ad0e8613e1244a90a01b8574a",
-      "pack": "lot-07-capitales-019.json"
+      "pack": "lot-07-capitales-019.json",
+      "alias": [
+        "cameroun"
+      ]
     },
     {
       "fichier": "capitale-du-canada.webp",
@@ -1151,7 +1454,10 @@
       "auteur": "Saffron Blaze",
       "credit": "Sujet : Ottawa — Vue de Ottawa — Saffron Blaze — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Centre_Block_-_Parliament_Hill.jpg — Image redimensionnée / recadrée",
       "sha256": "4700740d7f854073a70c67a172b4c14a58d26b3859888c86d3530bcd5ef04b40",
-      "pack": "lot-07-capitales-020.json"
+      "pack": "lot-07-capitales-020.json",
+      "alias": [
+        "canada"
+      ]
     },
     {
       "fichier": "capitale-du-chili.webp",
@@ -1173,7 +1479,10 @@
       "auteur": "Pudelek",
       "credit": "Sujet : Copenhague — Vue de Copenhague — Pudelek — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Copenhagen_-_view_from_Christiansborg_castle.jpg — Image redimensionnée / recadrée",
       "sha256": "3ea8337c376fd6d85e3ac1c9ba9571d80d9fc918faa0ba75ad477b4c413b7448",
-      "pack": "lot-07-capitales-011.json"
+      "pack": "lot-07-capitales-011.json",
+      "alias": [
+        "danemark"
+      ]
     },
     {
       "fichier": "capitale-du-japon.webp",
@@ -1184,7 +1493,10 @@
       "auteur": "David Kernan",
       "credit": "Sujet : Tokyo — Vue de Tokyo — David Kernan — CC BY 4.0 — https://creativecommons.org/licenses/by/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Tokyo_Tower,_Minato_City.jpg — Image redimensionnée / recadrée",
       "sha256": "900adde6ab7f74f8883fec4de73588cd85bd3a8e81f1b361cbe0e28c47c2e713",
-      "pack": "lot-07-capitales-021.json"
+      "pack": "lot-07-capitales-021.json",
+      "alias": [
+        "japon"
+      ]
     },
     {
       "fichier": "capitale-du-kenya.webp",
@@ -1195,7 +1507,10 @@
       "auteur": "Daryona",
       "credit": "Sujet : Nairobi — Vue de Nairobi — Daryona — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Nairobi,_view_from_KICC.JPG — Image redimensionnée / recadrée",
       "sha256": "9e62393f8e10225c7b38118abc090272bc9bbcca1ff89cb33b1fb3abac5ff319",
-      "pack": "lot-08-geo-001.json"
+      "pack": "lot-08-geo-001.json",
+      "alias": [
+        "kenya"
+      ]
     },
     {
       "fichier": "capitale-du-liban.webp",
@@ -1217,7 +1532,10 @@
       "auteur": "Streppel",
       "credit": "Sujet : Luxembourg (ville) — Vue de Luxembourg — Streppel — CC BY-SA 3.0 — http://creativecommons.org/licenses/by-sa/3.0/ — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Luxemburg.jpg — Image redimensionnée / recadrée",
       "sha256": "097e8927d96c870d596bfdeca1d240114e979516df26f44f44191cc6842087db",
-      "pack": "lot-07-capitales-003.json"
+      "pack": "lot-07-capitales-003.json",
+      "alias": [
+        "luxembourg"
+      ]
     },
     {
       "fichier": "capitale-du-mali.webp",
@@ -1228,7 +1546,10 @@
       "auteur": "Mark Fischer",
       "credit": "Sujet : Bamako — Vue de Bamako — Mark Fischer — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Bamako_ACI_2000_Aeriel.jpg — Image redimensionnée / recadrée",
       "sha256": "3f0e9edd9cad14e1d17c87a3e34abd8eba62647c563d5c3f9b1c650d2368db75",
-      "pack": "lot-07-capitales-019.json"
+      "pack": "lot-07-capitales-019.json",
+      "alias": [
+        "mali"
+      ]
     },
     {
       "fichier": "capitale-du-maroc.webp",
@@ -1250,7 +1571,10 @@
       "auteur": "Gobierno CDMX",
       "credit": "Sujet : Mexico — Vue de Mexico — Gobierno CDMX — CC0 — http://creativecommons.org/publicdomain/zero/1.0/deed.en — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Sobrevuelos_CDMX_HJ2A5091_(40386338731).jpg — Image redimensionnée / recadrée",
       "sha256": "1b3d908b6b0f30dcf201c6d2719a92c0b3785318e61f5afd7d6469777a05543d",
-      "pack": "lot-08-geo-003.json"
+      "pack": "lot-08-geo-003.json",
+      "alias": [
+        "mexique"
+      ]
     },
     {
       "fichier": "capitale-du-nigeria.webp",
@@ -1283,7 +1607,10 @@
       "auteur": "JulioKuLu",
       "credit": "Sujet : Lima — Vue de Lima — JulioKuLu — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Plaza_Mayor_de_Lima-1.jpg — Image redimensionnée / recadrée",
       "sha256": "925a2280bfbd81aaf444b55f43e08bd1e57d21bde31009178c76c94447c87c02",
-      "pack": "lot-08-geo-005.json"
+      "pack": "lot-08-geo-005.json",
+      "alias": [
+        "perou"
+      ]
     },
     {
       "fichier": "capitale-du-portugal.webp",
@@ -1294,7 +1621,10 @@
       "auteur": "Lacobrigo",
       "credit": "Sujet : Lisbonne — Vue de Lisbonne — Lacobrigo — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Lisboa837.png — Image redimensionnée / recadrée",
       "sha256": "46cc79771942f0529d2ef7cb6a4bd16dd7944f90231a28818dffb799deb7c847",
-      "pack": "lot-07-capitales-002.json"
+      "pack": "lot-07-capitales-002.json",
+      "alias": [
+        "portugal"
+      ]
     },
     {
       "fichier": "capitale-du-royaume-uni.webp",
@@ -1320,7 +1650,10 @@
       "auteur": "mostroneddo",
       "credit": "Sujet : Dakar — Vue de Dakar — mostroneddo — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Dakar-Ind%C3%A9pendance.jpg — Image redimensionnée / recadrée",
       "sha256": "89cd01daa257fc5aae8d2b67bc9308335886c6428ed87cea10cb7620a8e233ba",
-      "pack": "lot-07-capitales-018.json"
+      "pack": "lot-07-capitales-018.json",
+      "alias": [
+        "senegal"
+      ]
     },
     {
       "fichier": "capitale-du-venezuela.webp",
@@ -1634,6 +1967,17 @@
       "credit": "Sujet : Christophe Colomb — Portrait attribué à Ridolfo del Ghirlandaio, réalisé après la mort de Colomb ; les traits ne sont pas attestés — Ridolfo del Ghirlandaio — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Ridolfo_del_Ghirlandaio_-_Ritratto_di_Cristoforo_Colombo_(1520).jpg — Image redimensionnée / recadrée",
       "sha256": "1869ba6e51d1176bb955493f4d8ca1e287b40caa236d4d82a368d38f1d86cefb",
       "pack": "lot-10-001.json"
+    },
+    {
+      "fichier": "chypre.webp",
+      "titre": "Chypre",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Roca_de_Afrodita,_Chipre,_2021-12-10,_DD_73-75_HDR.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Diego Delso",
+      "credit": "Sujet : Rocher d’Aphrodite sur la côte de Chypre. — Diego Delso — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Roca_de_Afrodita,_Chipre,_2021-12-10,_DD_73-75_HDR.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "3484c666dd524c7c39457876066a5cab2bd2d4ba68a7dc423ff02ba7b31cb4c6",
+      "pack": "lot-21-003.json"
     },
     {
       "fichier": "claude-monet-et-l-impressionnisme.webp",
@@ -2264,6 +2608,17 @@
       "pack": "lot-08-geo-014.json"
     },
     {
+      "fichier": "costa-rica.webp",
+      "titre": "Le Costa Rica",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Volc%C3%A1n_Arenal_desde_el_lago_Arenal.jpeg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Andresqsz",
+      "credit": "Sujet : Volcan Arenal vu depuis le lac Arenal, au Costa Rica. — Andresqsz — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Volc%C3%A1n_Arenal_desde_el_lago_Arenal.jpeg — Image redimensionnée, sans recadrage",
+      "sha256": "446477a230d64559f22e6ed8978d379ee94b41b4eb8a1dc3c973f30536fdb38e",
+      "pack": "lot-21-003.json"
+    },
+    {
       "fichier": "couleur-des-etoiles.webp",
       "titre": "La couleur des étoiles",
       "type": "document",
@@ -2436,6 +2791,17 @@
       "pack": "lot-08-geo-035.json"
     },
     {
+      "fichier": "departement-ardeche.webp",
+      "titre": "Département : Ardèche",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Pont_d%27Arc_005.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Arnaud 25",
+      "credit": "Sujet : Pont d’Arc, arche naturelle au-dessus de l’Ardèche. — Arnaud 25 — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Pont_d%27Arc_005.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "d0b0157d8d065510d87e69b398fbfc8a9fd88144cdd37c2d11a2266f1754b5e3",
+      "pack": "lot-21-020.json"
+    },
+    {
       "fichier": "departement-ardennes.webp",
       "titre": "Département : Ardennes",
       "type": "photo",
@@ -2467,6 +2833,17 @@
       "credit": "Sujet : Troyes — Maisons à colombages de Troyes — KBWEi sur Wikipédia allemand ( Texte original : KBWEi 21:50, 14. Okt. 2007 (CEST) ) — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Troyes_centre_ville1.JPG — Image redimensionnée / recadrée",
       "sha256": "637c7ed8ea157c73b43a16410548c5e0365c08936fe426eba67754ab12ca1c61",
       "pack": "lot-09-005.json"
+    },
+    {
+      "fichier": "departement-aude.webp",
+      "titre": "Département : Aude",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:1_carcassonne_aerial_2016.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Chensiyuan",
+      "credit": "Sujet : Vue aérienne de la cité fortifiée de Carcassonne, dans l’Aude. — Chensiyuan — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:1_carcassonne_aerial_2016.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "e1fe40210df32218d6aa6cfd9abd1b42ef917b0d8aaa831c24119c1595f691f9",
+      "pack": "lot-21-021.json"
     },
     {
       "fichier": "departement-aveyron.webp",
@@ -2511,6 +2888,17 @@
       "credit": "Sujet : Honfleur — Vieux bassin de Honfleur — Pinpin — CC BY 2.5 — https://creativecommons.org/licenses/by/2.5 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:France_Calvados_Honfleur_port2.jpg — Image redimensionnée / recadrée",
       "sha256": "8d8bc3becc17f37f7ef67bc8a37d693ba94e90b98e77a599c24efa4f9c36adf8",
       "pack": "lot-09-006.json"
+    },
+    {
+      "fichier": "departement-cantal.webp",
+      "titre": "Département : Cantal",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:PuyMary-1.JPG",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "SchiDD",
+      "credit": "Sujet : Puy Mary vu du col de Serre, dans les monts du Cantal. — SchiDD — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:PuyMary-1.JPG — Image redimensionnée, sans recadrage",
+      "sha256": "40702599ee0970b95e53650479534f2e72542ab34ea6bd8e49a946ac72db4621",
+      "pack": "lot-21-022.json"
     },
     {
       "fichier": "departement-charente-maritime.webp",
@@ -2645,6 +3033,17 @@
       "pack": "lot-09-009.json"
     },
     {
+      "fichier": "departement-essonne.webp",
+      "titre": "Département : Essonne",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:France_IDF_91_Chamarande_02.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Calips",
+      "credit": "Sujet : Château de Chamarande et son parc, dans l’Essonne. — Calips — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:France_IDF_91_Chamarande_02.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "4b6dd05a606524ad6da23aafb6693a229880fdf3b906ccde376c49aa09c308cb",
+      "pack": "lot-21-024.json"
+    },
+    {
       "fichier": "departement-eure-et-loir.webp",
       "titre": "Département : Eure-et-Loir",
       "type": "photo",
@@ -2687,6 +3086,17 @@
       "credit": "Sujet : Gard — La préfecture à Nîmes — Marianne Casamance — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:N%C3%AEmes_-_Avenue_Feuch%C3%A8res_-_Pr%C3%A9fecture_1.jpg — Image redimensionnée / recadrée",
       "sha256": "a1568d85ec0df7ab910f42e6c4ff7b19acdee3907f4acd1b4d734fd08a33f7cd",
       "pack": "lot-08-geo-041.json"
+    },
+    {
+      "fichier": "departement-gers.webp",
+      "titre": "Département : Gers",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Gers_et_cath%C3%A9drale,_Auch.jpg",
+      "licence": "CC BY 4.0",
+      "auteur": "Duch",
+      "credit": "Sujet : Vue de la cathédrale Sainte-Marie d’Auch depuis les rives du Gers. — Duch — CC BY 4.0 — https://creativecommons.org/licenses/by/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Gers_et_cath%C3%A9drale,_Auch.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "5ff5f207aa43d1768424249232d758ec5607ef1ceebaeda107068bcfe3faf1c6",
+      "pack": "lot-21b-002.json"
     },
     {
       "fichier": "departement-gironde.webp",
@@ -2843,6 +3253,17 @@
       "pack": "lot-08-geo-059.json"
     },
     {
+      "fichier": "departement-herault.webp",
+      "titre": "Département : Hérault",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Pic-St-Loup--H%C3%A9rault-IMG_1877.jpg",
+      "licence": "CC BY 3.0",
+      "auteur": "Ophrys34",
+      "credit": "Sujet : Pic Saint-Loup enneigé, dans l’Hérault. — Ophrys34 — CC BY 3.0 — https://creativecommons.org/licenses/by/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Pic-St-Loup--H%C3%A9rault-IMG_1877.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "37363d867fac67bfcca04917c535bceff5bad6072e885287e56e34cf95d29756",
+      "pack": "lot-21-022.json"
+    },
+    {
       "fichier": "departement-ille-et-vilaine.webp",
       "titre": "Département : Ille-et-Vilaine",
       "type": "photo",
@@ -2852,6 +3273,28 @@
       "credit": "Sujet : Ille-et-Vilaine — La Vilaine à Rennes — User:XIIIfromTOKYO — CC BY-SA 3.0 — http://creativecommons.org/licenses/by-sa/3.0/ — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:La_Vilaine_%C3%A0_Rennes.JPG — Image redimensionnée / recadrée",
       "sha256": "87f53a1e0de126b2eb6a1fa7a3324fbbafe5f6cc2b7d913a373c0691a3f3594e",
       "pack": "lot-08-geo-042.json"
+    },
+    {
+      "fichier": "departement-indre-et-loire.webp",
+      "titre": "Département : Indre-et-Loire",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Chenonceau,_Indre-et-Loire.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Sullenski",
+      "credit": "Sujet : Château de Chenonceau, qui enjambe le Cher, en Indre-et-Loire. — Sullenski — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Chenonceau,_Indre-et-Loire.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "440eaf69dac0cbd4fda864989310c94bd5a49f904bc741c0bc5a30e925c82e27",
+      "pack": "lot-21b-002.json"
+    },
+    {
+      "fichier": "departement-indre.webp",
+      "titre": "Département : Indre",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Valancay_Ao%C3%BBt_2020.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Troubat Clémentine",
+      "credit": "Sujet : Château et jardins de Valençay, dans l’Indre. — Troubat Clémentine — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Valancay_Ao%C3%BBt_2020.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "a629ad7a349f05ae98d41703a2ec4bf401bb7d9096c51eabefcb6a4385428ca1",
+      "pack": "lot-21-023.json"
     },
     {
       "fichier": "departement-isere.webp",
@@ -3008,6 +3451,17 @@
       "pack": "lot-09-011.json"
     },
     {
+      "fichier": "departement-martinique.webp",
+      "titre": "Département : Martinique",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Ville_de_Saint-Pierre.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Rehcral",
+      "credit": "Sujet : Ville de Saint-Pierre et montagne Pelée, en Martinique. — Rehcral — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Ville_de_Saint-Pierre.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "9d2b19cdbcee9e4d68fdb7c63f5b745c13681fa99ba80539ad8606ee32b92ffc",
+      "pack": "lot-21-024.json"
+    },
+    {
       "fichier": "departement-mayenne.webp",
       "titre": "Département : Mayenne",
       "type": "photo",
@@ -3149,6 +3603,17 @@
       "credit": "Sujet : Pyrénées-Atlantiques — Le pic du Midi d’Ossau — Frank Markesteijn — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Pic_du_Midi_d%27Ossau_2.jpg — Image redimensionnée / recadrée",
       "sha256": "c1852eca81adf766b656b010d5d0b2a08a5d4d4d2c5ce895a47e09ae33df404b",
       "pack": "lot-08-geo-048.json"
+    },
+    {
+      "fichier": "departement-pyrenees-orientales.webp",
+      "titre": "Département : Pyrénées-Orientales",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Collioure_03-08_11.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Jcb-caz-11",
+      "credit": "Sujet : Vue du littoral et de Collioure, dans les Pyrénées-Orientales. — Jcb-caz-11 — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Collioure_03-08_11.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "abd60fd7bc00e3adf49ec40dc6023999b0e710664b4b62b9c16b2be587096322",
+      "pack": "lot-21-023.json"
     },
     {
       "fichier": "departement-rhone.webp",
@@ -3419,6 +3884,28 @@
       "pack": "lot-20-004.json"
     },
     {
+      "fichier": "djibouti.webp",
+      "titre": "Djibouti",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Lake_Assal_1-Djibouti.jpg",
+      "licence": "Public domain",
+      "auteur": "Fishercd",
+      "credit": "Sujet : Rives du lac Assal, à Djibouti. — Fishercd — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Lake_Assal_1-Djibouti.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "5603b4fdad630d78f57152ec979812ad84702103798ffff784de4ef377e3ba7f",
+      "pack": "lot-21-028.json"
+    },
+    {
+      "fichier": "dominique.webp",
+      "titre": "La Dominique",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Valley_of_desolation.jpg",
+      "licence": "Public domain",
+      "auteur": "Nelro ( talk )",
+      "credit": "Sujet : Vallée de la Désolation, parc national de Morne Trois Pitons, à la Dominique. — Nelro ( talk ) — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Valley_of_desolation.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "02f00a1569c0a6213518876b0606abf8d30e6a483be547594e01fc88d46059de",
+      "pack": "lot-21-003.json"
+    },
+    {
       "fichier": "droit-de-vote-des-femmes.webp",
       "titre": "Le droit de vote des femmes",
       "type": "document",
@@ -3479,6 +3966,17 @@
       ]
     },
     {
+      "fichier": "emirats-arabes-unis.webp",
+      "titre": "Les Émirats arabes unis",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Vue_du_haut_Burj.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Mguil13",
+      "credit": "Sujet : Vue de Dubaï depuis la tour Burj Khalifa, aux Émirats arabes unis. — Mguil13 — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Vue_du_haut_Burj.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "5fa4e1309cf45af6c12a1766a4a1a56e26ed92887a9c341eebb9961c85aecb03",
+      "pack": "lot-21-018.json"
+    },
+    {
       "fichier": "empire-byzantin.webp",
       "titre": "L’Empire byzantin",
       "type": "document",
@@ -3523,6 +4021,17 @@
       "pack": "lot-15-001.json"
     },
     {
+      "fichier": "equateur.webp",
+      "titre": "L’Équateur",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Quito,_Ecuador,_Panorama_urbano.jpg",
+      "licence": "CC BY 2.0",
+      "auteur": "Chimpanz APe",
+      "credit": "Sujet : Paysage urbain de Quito, capitale de l’Équateur. — Chimpanz APe — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Quito,_Ecuador,_Panorama_urbano.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "0aee5259c67e0692f16d9b39dc43d634c283f1a74536275420136bf9cb3ad9e7",
+      "pack": "lot-21b-002.json"
+    },
+    {
       "fichier": "escargot.webp",
       "titre": "L’escargot",
       "type": "photo",
@@ -3532,6 +4041,28 @@
       "credit": "Sujet : Escargot petit-gris (Cornu aspersum) sur une clôture en bois. — Waris hundal — CC0 — http://creativecommons.org/publicdomain/zero/1.0/deed.en — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Garden_snail_on_wooden_fence.jpg — Image redimensionnée, sans recadrage",
       "sha256": "1139864d47d8df485597e72ceffb4ac6543529d52913d6bb3ad738825a58480d",
       "pack": "lot-16-002.json"
+    },
+    {
+      "fichier": "eswatini.webp",
+      "titre": "L’Eswatini",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Eswatini_landscape.jpg",
+      "licence": "CC BY 2.0",
+      "auteur": "Sara Atkins",
+      "credit": "Sujet : Paysage de collines et de champs en Eswatini. — Sara Atkins — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Eswatini_landscape.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "faaf42778f9fe74b415ed22d5910ec612c667ff03e4879d0971b6a56b425545c",
+      "pack": "lot-21-028.json"
+    },
+    {
+      "fichier": "etats-federes-de-micronesie.webp",
+      "titre": "Les États fédérés de Micronésie",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Nan_Madol_2.jpg",
+      "licence": "CC BY 2.0",
+      "auteur": "CT Snow from Hsinchu, Taiwan",
+      "credit": "Sujet : Vestiges de la cité de Nan Madol, sur l’île de Pohnpei, dans les États fédérés de Micronésie. — CT Snow from Hsinchu, Taiwan — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Nan_Madol_2.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "7ffef7706b4c0fb5f2224e91b82d98200e29795c2e86582f6faeaacc6d4897bf",
+      "pack": "lot-21-018.json"
     },
     {
       "fichier": "etoiles-celebres.webp",
@@ -3587,6 +4118,17 @@
       "credit": "Sujet : Acier — Bobines de tôle d’acier laminé à froid dans un entrepôt — Stahl-Zentrum/ThyssenKrupp Steel Europe — CC BY-SA 3.0 de — https://creativecommons.org/licenses/by-sa/3.0/de/deed.en — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Kaltbandcoils.jpg — Image redimensionnée / recadrée",
       "sha256": "412aeb599bb143f078f9daa4d04c4a56ded2742813b79b8825e244ee8e19680d",
       "pack": "lot-14-002.json"
+    },
+    {
+      "fichier": "fidji.webp",
+      "titre": "Les Fidji",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Beach_on_Naviti_island,_Yasawa_Islands,_Fiji_(1)_-_August_2016.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Rickard Törnblad",
+      "credit": "Sujet : Plage de l’île de Naviti, dans les Yasawa, aux Fidji. — Rickard Törnblad — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Beach_on_Naviti_island,_Yasawa_Islands,_Fiji_(1)_-_August_2016.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "bf2d312bb4f2388545e90e428357c57dbdb33c564f8dc3122da3a19079298ae0",
+      "pack": "lot-21-028.json"
     },
     {
       "fichier": "fondation-de-marseille.webp",
@@ -3737,6 +4279,17 @@
       "pack": "lot-18-004.json"
     },
     {
+      "fichier": "gambie.webp",
+      "titre": "La Gambie",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Kunta_Kinteh_Island_seen_from_Albadar_beach.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Kenneth Aitchison",
+      "credit": "Sujet : Île de Kunta Kinteh sur le fleuve Gambie, vue depuis la rive d’Albadar. — Kenneth Aitchison — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Kunta_Kinteh_Island_seen_from_Albadar_beach.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "ac2593e18c3d22a439cb6503b52eb18c59e275d0515141f2ad42eff51529d716",
+      "pack": "lot-21-028.json"
+    },
+    {
       "fichier": "gandhi.webp",
       "titre": "Gandhi",
       "type": "photo",
@@ -3788,6 +4341,17 @@
       "credit": "Sujet : Georges Pompidou — Photographie de presse de Georges Pompidou, 1969 ; détail recadré — Farabola — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Georges_Pompidou_1969_(cropped).jpg — Image redimensionnée / recadrée",
       "sha256": "c57d77768153632518338ee5b3af5c81640dde48acb3ab189c1c32bdacdc943c",
       "pack": "lot-12-002.json"
+    },
+    {
+      "fichier": "georgie.webp",
+      "titre": "La Géorgie",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Kazbegi_-_View_on_Gergeti_Trinity_Church.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Eka Samkharadze",
+      "credit": "Sujet : Paysage montagneux de Kazbegi, en Géorgie, avec des fleurs au premier plan. — Eka Samkharadze — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Kazbegi_-_View_on_Gergeti_Trinity_Church.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "443191fc3060ca7150e9d0a1e12b5a813a43a2d6acd735b235d5083c462da765",
+      "pack": "lot-21-028.json"
     },
     {
       "fichier": "geysers.webp",
@@ -3861,6 +4425,17 @@
       "pack": "lot-08-geo-016.json"
     },
     {
+      "fichier": "grenade.webp",
+      "titre": "La Grenade",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Grenada_-_St._George.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "P. Hughes",
+      "credit": "Sujet : Panorama de Saint George’s, capitale de la Grenade. — P. Hughes — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Grenada_-_St._George.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "2f212da455a5005e273c4c9b67ef691152fe3a2a2ba880319c5969cc2d22fbd0",
+      "pack": "lot-21-004.json"
+    },
+    {
       "fichier": "grenouille.webp",
       "titre": "La grenouille",
       "type": "photo",
@@ -3890,6 +4465,17 @@
       "credit": "Sujet : Grotte — Entrée de la Baume Archée, Mouthier-Haute-Pierre, France — JYB Devot — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Baume_archee25_P1010194mod.jpg — Image redimensionnée / recadrée",
       "sha256": "e104a68ae5cebe348e119be00114064d396c5db9688668821a890f4107149241",
       "pack": "lot-13-006.json"
+    },
+    {
+      "fichier": "guatemala.webp",
+      "titre": "Le Guatemala",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Tikal_Temple1_2006_08_11.JPG",
+      "licence": "CC BY-SA 2.5",
+      "auteur": "Raymond Ostertag",
+      "credit": "Sujet : Temple I de la cité maya de Tikal, au Guatemala. — Raymond Ostertag — CC BY-SA 2.5 — https://creativecommons.org/licenses/by-sa/2.5 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Tikal_Temple1_2006_08_11.JPG — Image redimensionnée, sans recadrage",
+      "sha256": "aacb0593593fd305b7c3fd3f7998e4dc17071ef4dfd7fd3efae0380fe4fdc737",
+      "pack": "lot-21-004.json"
     },
     {
       "fichier": "guerre-d-algerie.webp",
@@ -3967,6 +4553,50 @@
       "credit": "Sujet : Guillaume le Conquérant — Guillaume le Conquérant, détail de la tapisserie de Bayeux, scène 23 — Myrabella — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Bayeux_Tapestry_William.jpg — Image redimensionnée / recadrée",
       "sha256": "ea263c18968d4aee46b59b93c2ef620c90d26a208171a35fc4b770a23ed9efc9",
       "pack": "lot-10-002.json"
+    },
+    {
+      "fichier": "guinee-bissau.webp",
+      "titre": "La Guinée-Bissau",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:CaravelaIvybeach1p.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Dietmar Pabe ( DidiPabel at de.wikipedia )",
+      "credit": "Sujet : Plage de Caravela, en Guinée-Bissau. — Dietmar Pabe ( DidiPabel at de.wikipedia ) — CC BY-SA 3.0 — http://creativecommons.org/licenses/by-sa/3.0/ — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:CaravelaIvybeach1p.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "2112199760b13bd1502fdaae433ed9d123dec79bbe00938ebebab4d804c5ac8d",
+      "pack": "lot-21-004.json"
+    },
+    {
+      "fichier": "guinee-equatoriale.webp",
+      "titre": "La Guinée équatoriale",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Malabo.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Amitsawant0812",
+      "credit": "Sujet : Panorama de Malabo, ancienne capitale de la Guinée équatoriale ; Ciudad de la Paz est capitale depuis janvier 2026. — Amitsawant0812 — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Malabo.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "52aec0bb93baa73b4b0e687a5fc6c88974be6f48e2724aba32ff726470c3a125",
+      "pack": "lot-21-028.json"
+    },
+    {
+      "fichier": "guyana.webp",
+      "titre": "Le Guyana",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Kaieteur_Falls_Guyana_(2)_2007.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Bill Cameron",
+      "credit": "Sujet : Chutes de Kaieteur, sur le fleuve Potaro, au Guyana. — Bill Cameron — CC BY-SA 3.0 — http://creativecommons.org/licenses/by-sa/3.0/ — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Kaieteur_Falls_Guyana_(2)_2007.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "6302bb23ec82ef5119d838319af91263afa2b14f5f44fa63582f8ac431518736",
+      "pack": "lot-21-004.json"
+    },
+    {
+      "fichier": "haiti.webp",
+      "titre": "Haïti",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Citadelle_Laferri%C3%A8re_Aerial_View.jpg",
+      "licence": "Public domain",
+      "auteur": "SPC Gibran Torres, United States Army",
+      "credit": "Sujet : Vue aérienne de la Citadelle Laferrière en Haïti. — SPC Gibran Torres, United States Army — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Citadelle_Laferri%C3%A8re_Aerial_View.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "78b16a694b5121b9b07a4f233eb73c16bbeacff6e201af0ddd14116708f3ff53",
+      "pack": "lot-21-005.json"
     },
     {
       "fichier": "haussmann-et-le-paris-du-second-empire.webp",
@@ -4210,6 +4840,28 @@
       "credit": ""
     },
     {
+      "fichier": "iles-marshall.webp",
+      "titre": "Les Îles Marshall",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Majuro_Satellite.PNG",
+      "licence": "Public domain",
+      "auteur": "NASA",
+      "credit": "Sujet : Image satellitaire en couleurs de l’atoll de Majuro, dans les îles Marshall. — NASA — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Majuro_Satellite.PNG — Image redimensionnée, sans recadrage",
+      "sha256": "1b2336318aa001dcf9824361cdcaa3034e5c7e1be6db0dd2c1936167bbf74c1c",
+      "pack": "lot-21-018.json"
+    },
+    {
+      "fichier": "iles-salomon.webp",
+      "titre": "Les Îles Salomon",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Honiara_View.jpg",
+      "licence": "CC BY-SA 2.0",
+      "auteur": "Kahunapule Michael Johnson from Pukalani, Hawaii, United States of America",
+      "credit": "Sujet : Vue de la ville de Honiara, capitale des îles Salomon. — Kahunapule Michael Johnson from Pukalani, Hawaii, United States of America — CC BY-SA 2.0 — https://creativecommons.org/licenses/by-sa/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Honiara_View.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "fa8cbb81b64e1b8d5c75a82989d4f3d544837382dcbee648fbd7cfec40ddfaa7",
+      "pack": "lot-21-019.json"
+    },
+    {
       "fichier": "incas-et-le-machu-picchu.webp",
       "titre": "Les Incas et le Machu Picchu",
       "type": "photo",
@@ -4217,6 +4869,17 @@
       "licence": "CC BY 2.0",
       "auteur": "icelight from Boston, MA, US",
       "credit": "Sujet photographié : Machu Picchu — icelight from Boston, MA, US — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Before_Machu_Picchu.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "indonesie.webp",
+      "titre": "L’Indonésie",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Borobudur_Northwest_View.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Gunawan Kartapranata",
+      "credit": "Sujet : Temple de Borobudur, sur l’île de Java, en Indonésie. — Gunawan Kartapranata — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Borobudur_Northwest_View.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "361555578fc00a169ad84a4a7e0abcaaa49888abe26b19a6ff0e406b512a7754",
+      "pack": "lot-21-005.json"
     },
     {
       "fichier": "industrie-et-le-travail-au-xixe-siecle.webp",
@@ -4305,6 +4968,17 @@
       "pack": "lot-12-002.json"
     },
     {
+      "fichier": "jamaique.webp",
+      "titre": "La Jamaïque",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Dunn%27s_River_Falls.jpg",
+      "licence": "CC BY 2.0",
+      "auteur": "Thank You (23 Millions+) views",
+      "credit": "Sujet : Cascades de Dunn’s River, près d’Ocho Rios, en Jamaïque. — Thank You (23 Millions+) views — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Dunn%27s_River_Falls.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "b94e291f2226c00c0a0416518badbcb488c2b694d57d848bb5bb9c7947d7b276",
+      "pack": "lot-21-029.json"
+    },
+    {
       "fichier": "jean-de-la-fontaine.webp",
       "titre": "Jean de La Fontaine",
       "type": "document",
@@ -4354,6 +5028,17 @@
       "pack": "lot-20-003.json"
     },
     {
+      "fichier": "jordanie.webp",
+      "titre": "La Jordanie",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:View_of_Petra.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Bernard Gagnon",
+      "credit": "Sujet : Vestiges de l’ancienne cité de Pétra en Jordanie. — Bernard Gagnon — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:View_of_Petra.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "c037545ce14912c6f12b070b53e4a3141a9e406dee4d566382e2451169b3a38e",
+      "pack": "lot-21-006.json"
+    },
+    {
       "fichier": "jules-cesar.webp",
       "titre": "Jules César",
       "type": "document",
@@ -4392,6 +5077,17 @@
       "pack": "lot-14-001.json"
     },
     {
+      "fichier": "kazakhstan.webp",
+      "titre": "Le Kazakhstan",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Central_Downtown_Astana_1.jpg",
+      "licence": "CC BY 2.0",
+      "auteur": "Ken and Nyetta",
+      "credit": "Sujet : Avenue et bâtiments d’Astana, capitale du Kazakhstan. — Ken and Nyetta — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Central_Downtown_Astana_1.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "d2bc11a7d19bfad377fb6f81e31ca4fd53b01480b3fb1491df5e697eed2ae42d",
+      "pack": "lot-21-029.json"
+    },
+    {
       "fichier": "kirghizistan.webp",
       "titre": "Le Kirghizistan",
       "type": "photo",
@@ -4403,6 +5099,17 @@
       "pack": "lot-08-geo-018.json"
     },
     {
+      "fichier": "kiribati.webp",
+      "titre": "Les Kiribati",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:South_Tarawa_from_the_air.jpg",
+      "licence": "CC BY 3.0",
+      "auteur": "Photo taken by Government of Kiribati employee in the course of their work",
+      "credit": "Sujet : Vue aérienne de Tarawa-Sud, bande de terre entre lagon et océan, aux Kiribati. — Photo taken by Government of Kiribati employee in the course of their work — CC BY 3.0 — https://creativecommons.org/licenses/by/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:South_Tarawa_from_the_air.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "d785f3bec4858f241ba6f83fd45a2775b57aecd3a88835cae0e8d647b47c4c1d",
+      "pack": "lot-21-029.json"
+    },
+    {
       "fichier": "koala.webp",
       "titre": "Le koala",
       "type": "photo",
@@ -4410,6 +5117,17 @@
       "licence": "CC BY-SA 3.0",
       "auteur": "Diliff",
       "credit": "Sujet photographié : Koala — Diliff — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Koala_climbing_tree.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "koweit.webp",
+      "titre": "Le Koweït",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Kuwait_towers.jpg",
+      "licence": "CC BY-SA 2.5 se",
+      "auteur": "Mikael Lindmark",
+      "credit": "Sujet : Vue du littoral de la ville de Koweït, avec les tours du Koweït à l’arrière-plan. — Mikael Lindmark — CC BY-SA 2.5 se — https://creativecommons.org/licenses/by-sa/2.5/se/deed.en — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Kuwait_towers.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "09c3127899d0f7cbf6eed83c51d143cd3abebb54b978e4b8bd33d0a43e772f9f",
+      "pack": "lot-21-006.json"
     },
     {
       "fichier": "kylian-mbappe.webp",
@@ -4450,6 +5168,17 @@
       "credit": "Sujet : Léonard de Vinci — Portrait par Francesco Melzi. — attribué à Francesco Virgolini — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Francesco_Melzi_-_Portrait_of_Leonardo.png — Image redimensionnée / recadrée"
     },
     {
+      "fichier": "lesotho.webp",
+      "titre": "Le Lesotho",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Sani_Pass_heading_into_Lesotho.jpg",
+      "licence": "CC BY 2.0",
+      "auteur": "Vaiz Ha",
+      "credit": "Sujet : Paysage du col Sani, à la frontière entre l’Afrique du Sud et le Lesotho. — Vaiz Ha — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Sani_Pass_heading_into_Lesotho.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "02cf96730c2b787ecce9b393fe5e4aa5e334bf10ef388ff78801c5c814a771bd",
+      "pack": "lot-21-007.json"
+    },
+    {
       "fichier": "liban.webp",
       "titre": "Le Liban",
       "type": "photo",
@@ -4481,6 +5210,17 @@
       "credit": "Sujet : Libye — Tripoli de nuit — Sanadalahlafi — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Tripoli_at_night.jpg — Image redimensionnée / recadrée",
       "sha256": "63c4b2ed4161c97bb58b78d7c5f121727836c2cc274dcb4f9764fe5298697cb8",
       "pack": "lot-08-geo-019.json"
+    },
+    {
+      "fichier": "liechtenstein.webp",
+      "titre": "Le Liechtenstein",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Vaduz_-_2022.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Christian David",
+      "credit": "Sujet : Château de Vaduz, au Liechtenstein. — Christian David — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Vaduz_-_2022.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "7998754aaa330f5575a7e9daec6ae50861e23797bb912079846fe66a5d66bb15",
+      "pack": "lot-21-008.json"
     },
     {
       "fichier": "lion.webp",
@@ -4757,6 +5497,17 @@
       "pack": "lot-08-geo-062.json"
     },
     {
+      "fichier": "macedoine-du-nord.webp",
+      "titre": "La Macédoine du Nord",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:03760-Ohrid_(16064511578).jpg",
+      "licence": "CC BY 2.0",
+      "auteur": "xiquinhosilva",
+      "credit": "Sujet : Ville d’Ohrid et son lac, en Macédoine du Nord. — xiquinhosilva — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:03760-Ohrid_(16064511578).jpg — Image redimensionnée, sans recadrage",
+      "sha256": "48efd36ddccb3ac441a5caee8e99a1c26514243fadefc423f7e981fbf7ce8959",
+      "pack": "lot-21-008.json"
+    },
+    {
       "fichier": "mai-1968.webp",
       "titre": "Mai 1968",
       "type": "document",
@@ -4772,6 +5523,39 @@
       "titre": "Le maiasaura",
       "type": "reconstitution",
       "credit": ""
+    },
+    {
+      "fichier": "malaisie.webp",
+      "titre": "La Malaisie",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Petronas_twin_towers.jpg",
+      "licence": "CC BY 3.0",
+      "auteur": "Honzasoukup",
+      "credit": "Sujet : Tours jumelles Petronas à Kuala Lumpur, en Malaisie. — Honzasoukup — CC BY 3.0 — https://creativecommons.org/licenses/by/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Petronas_twin_towers.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "201528fc4b46cf388b5d7fc70e65e150af42a233016417678b29385d9446b785",
+      "pack": "lot-21-030.json"
+    },
+    {
+      "fichier": "malawi.webp",
+      "titre": "Le Malawi",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Otter_Point,_Cape_Maclear_(Malawi).jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Hans Hillewaert",
+      "credit": "Sujet : Rive du lac Malawi à Otter Point, près de Cape Maclear, au Malawi. — Hans Hillewaert — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Otter_Point,_Cape_Maclear_(Malawi).jpg — Image redimensionnée, sans recadrage",
+      "sha256": "760674776d942a8923a1235c334393f91b200c79f1c3b41c5dbf3112979098a2",
+      "pack": "lot-21-008.json"
+    },
+    {
+      "fichier": "maldives.webp",
+      "titre": "Les Maldives",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Baa_atoll_islands.JPG",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Frédéric Ducarme",
+      "credit": "Sujet : Vue aérienne d’îles et de récifs dans l’atoll de Baa, aux Maldives. — Frédéric Ducarme — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Baa_atoll_islands.JPG — Image redimensionnée, sans recadrage",
+      "sha256": "4fefb920b713831b79e5bac4a571c0407a111924424580dd3178c67590fd062c",
+      "pack": "lot-21-030.json"
     },
     {
       "fichier": "mammouths-et-l-age-de-glace.webp",
@@ -4870,6 +5654,17 @@
       "pack": "lot-08-geo-020.json"
     },
     {
+      "fichier": "mauritanie.webp",
+      "titre": "La Mauritanie",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Iwik._Village_du_Banc_d%27Arguin_en_Mauritanie.jpg",
+      "licence": "CC BY 4.0",
+      "auteur": "Boada549",
+      "credit": "Sujet : Village d’Iwik, dans le parc national du Banc d’Arguin, en Mauritanie. — Boada549 — CC BY 4.0 — https://creativecommons.org/licenses/by/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Iwik._Village_du_Banc_d%27Arguin_en_Mauritanie.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "70c2af7a497fe274f8de0b1c68b8749205761f1d9da6b04f3f3a096fca6fcd22",
+      "pack": "lot-21-030.json"
+    },
+    {
       "fichier": "mayas.webp",
       "titre": "Les Mayas",
       "type": "photo",
@@ -4961,6 +5756,17 @@
       ]
     },
     {
+      "fichier": "moldavie.webp",
+      "titre": "La Moldavie",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Chiliile_manastirei_in_stanca_Butuceni.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Alex Prodan md",
+      "credit": "Sujet : Cellules creusées dans la roche, monastère de Butuceni en Moldavie. — Alex Prodan md — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Chiliile_manastirei_in_stanca_Butuceni.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "6a4305c1fb54a69e5dc5cf71a70dcb5c43c32d023dd78d3724a0a9fd3a3a971c",
+      "pack": "lot-21-009.json"
+    },
+    {
       "fichier": "moliere.webp",
       "titre": "Molière",
       "type": "document",
@@ -4990,6 +5796,17 @@
       "credit": "Sujet : Couronne de Louis XV, réalisée en 1722, exposée au Louvre : objet historique symbolisant le pouvoir royal. — Wilfredo Rodríguez (Wilfredor) — CC0 — http://creativecommons.org/publicdomain/zero/1.0/deed.en — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Crown_of_Louis_XV_(after_Claude_Ronde),_1722,_at_the_Louvre,_Paris.jpg — Image redimensionnée, sans recadrage",
       "sha256": "c36519f03e0d415721baa15ce31f1c21a1fb0adc8a63649709b8f4b6759d7428",
       "pack": "lot-19-001.json"
+    },
+    {
+      "fichier": "mongolie.webp",
+      "titre": "La Mongolie",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Khongoryn_Els_01.jpg",
+      "licence": "CC0",
+      "auteur": "Bernard Gagnon",
+      "credit": "Sujet : Paysage désertique de Khongoryn Els, dans le parc Gobi Gurvansaikhan en Mongolie. — Bernard Gagnon — CC0 — http://creativecommons.org/publicdomain/zero/1.0/deed.en — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Khongoryn_Els_01.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "4f0951e08d726f0f902c885108dd6a436095fb3e7a7ffa579b20a4b7f6e5554d",
+      "pack": "lot-21-030.json"
     },
     {
       "fichier": "montenegro.webp",
@@ -5027,6 +5844,17 @@
       "licence": "Public domain",
       "auteur": "Keith Weller",
       "credit": "Sujet photographié : Mouton — Keith Weller — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Flock_of_sheep.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "mozambique.webp",
+      "titre": "Le Mozambique",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Ilha_de_Mocambique.jpg",
+      "licence": "CC BY 2.0",
+      "auteur": "Stig Nygaard from Copenhagen, Denmark",
+      "credit": "Sujet : Île de Mozambique vue depuis le fort São Sebastião. — Stig Nygaard from Copenhagen, Denmark — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Ilha_de_Mocambique.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "e9bbd1c7db34ae1acbc25c0cd03416a9b5acd610e8b204a418f6d56679364191",
+      "pack": "lot-21-031.json"
     },
     {
       "fichier": "mozart.webp",
@@ -5108,6 +5936,17 @@
       "pack": "lot-12-002.json"
     },
     {
+      "fichier": "nauru.webp",
+      "titre": "Nauru",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:View_of_north_of_Nauru.jpg",
+      "licence": "CC BY-SA 2.0",
+      "auteur": "Cedri©",
+      "credit": "Sujet : Vue aérienne du littoral nord de l’île de Nauru. — Cedri© — CC BY-SA 2.0 — https://creativecommons.org/licenses/by-sa/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:View_of_north_of_Nauru.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "6ccb60ae68052f2012a275aee24a06d6e000515cf9daced72d9eda23a23f6206",
+      "pack": "lot-21-031.json"
+    },
+    {
       "fichier": "nebuleuses.webp",
       "titre": "Les nébuleuses",
       "type": "photo",
@@ -5135,6 +5974,17 @@
       "credit": "Sujet : Vestiges des habitations néolithiques de Çatalhöyük, Turquie, photographiés sur le site archéologique. — Murat Özsoy 1958 — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:%C3%87atalh%C3%B6y%C3%BCk,_7400_BC,_Konya,_Turkey_-_UNESCO_World_Heritage_Site,_08.jpg — Image redimensionnée, sans recadrage",
       "sha256": "2ffe58683c82111a81a77d94ba669ccf8f12cb221fbce1dacc036d69a6ec789a",
       "pack": "lot-19-004.json"
+    },
+    {
+      "fichier": "nepal.webp",
+      "titre": "Le Népal",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Annapurna_Range,_Nepal.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Haidis",
+      "credit": "Sujet : Vue des sommets de l’Annapurna, au Népal. — Haidis — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Annapurna_Range,_Nepal.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "753556c3aaf7eddbcd0446f3223eb17172826686bf1458ae1fbdf48720ea7d0d",
+      "pack": "lot-21-032.json"
     },
     {
       "fichier": "neptune.webp",
@@ -5166,6 +6016,17 @@
       "credit": "Sujet : Nicaragua — Ancienne cathédrale de Managua — Viktor Pinchuk / Виктор Пинчук — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D1%84%D0%B5%D0%B4%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80_%D0%B2_%D0%9C%D0%B0%D0%BD%D0%B0%D0%B3%D1%83%D0%B0.jpg — Image redimensionnée / recadrée",
       "sha256": "c6838148e7c0fced1c61a6ea77004da450956066ce6f40bd5b59e6cfbbf93bf6",
       "pack": "lot-08-geo-022.json"
+    },
+    {
+      "fichier": "niger.webp",
+      "titre": "Le Niger",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Grand_Mosque_Agadez.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Aminucrus",
+      "credit": "Sujet : Grande mosquée en terre d’Agadez, au Niger. — Aminucrus — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Grand_Mosque_Agadez.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "7081ebd5e74e732fb0f2a9900ea3509001933f7af678aec5272307c784dd7c9c",
+      "pack": "lot-21-031.json"
     },
     {
       "fichier": "nigeria.webp",
@@ -5272,6 +6133,17 @@
       "pack": "lot-19-009.json"
     },
     {
+      "fichier": "ouganda.webp",
+      "titre": "L’Ouganda",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Queen_Elizabeth_national_park.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Tumwinekenneth",
+      "credit": "Sujet : Paysage du parc national Queen Elizabeth, en Ouganda. — Tumwinekenneth — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Queen_Elizabeth_national_park.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "2485bc6dac04118b3b85f6eed6e7333645d2e2c1e3437376caff334c79781efa",
+      "pack": "lot-21-032.json"
+    },
+    {
       "fichier": "ours-brun.webp",
       "titre": "L’ours brun",
       "type": "photo",
@@ -5288,6 +6160,17 @@
       "licence": "CC BY-SA 3.0",
       "auteur": "Alan Wilson",
       "credit": "Sujet photographié : Ours blanc — Alan Wilson — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Polar_Bear_-_Alaska_(cropped).jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "ouzbekistan.webp",
+      "titre": "L’Ouzbékistan",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Registan-Samarkand.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Farsizabon",
+      "credit": "Sujet : Ensemble monumental du Registan à Samarcande, en Ouzbékistan. — Farsizabon — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Registan-Samarkand.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "9bd7c0fb30569da176e3103bf6b3133f2dad3e903f6d22a91a452fc69b11c81f",
+      "pack": "lot-21-032.json"
     },
     {
       "fichier": "oviraptor.webp",
@@ -5325,6 +6208,39 @@
       ]
     },
     {
+      "fichier": "palaos.webp",
+      "titre": "Les Palaos",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Jellyfish_Lake_aerial_nps.jpg",
+      "licence": "Public domain",
+      "auteur": "National Park Service",
+      "credit": "Sujet : Vue aérienne du lac aux méduses sur l’île d’Eil Malk, aux Palaos. — National Park Service — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Jellyfish_Lake_aerial_nps.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "c2a0c320f81040350f85568647beb91d8881dcef314b40c8e53c80aa9e05df1c",
+      "pack": "lot-21-009.json"
+    },
+    {
+      "fichier": "palestine.webp",
+      "titre": "La Palestine",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Bethlehem_skyline,_West_Bank.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Daniel Case",
+      "credit": "Sujet : Vue de Bethléem, en Cisjordanie. — Daniel Case — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Bethlehem_skyline,_West_Bank.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "d2b33e5d1054275fdd7ff491332c7b4351d3de4015d47d50ee50d53b54f9c396",
+      "pack": "lot-21-019.json"
+    },
+    {
+      "fichier": "panama.webp",
+      "titre": "Le Panama",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Miraflores_locks_Panama.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Saltrabook",
+      "credit": "Sujet : Écluses de Miraflores sur le canal de Panama. — Saltrabook — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Miraflores_locks_Panama.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "d318d831f53235a61ca33ca763e446f08fcc5e76349571307192eab9f9b2c3a3",
+      "pack": "lot-21-032.json"
+    },
+    {
       "fichier": "panda-geant.webp",
       "titre": "Le panda géant",
       "type": "photo",
@@ -5344,6 +6260,28 @@
       "alias": [
         "v-paon-bleu"
       ]
+    },
+    {
+      "fichier": "papouasie-nouvelle-guinee.webp",
+      "titre": "La Papouasie-Nouvelle-Guinée",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Mount_Wilhelm.jpg",
+      "licence": "CC BY-SA 2.1 au",
+      "auteur": "Nomadtales ( d · contributions )",
+      "credit": "Sujet : Sommet du mont Wilhelm, point culminant de la Papouasie-Nouvelle-Guinée. — Nomadtales ( d · contributions ) — CC BY-SA 2.1 au — https://creativecommons.org/licenses/by-sa/2.1/au/deed.en — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Mount_Wilhelm.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "7fd672d92efa1958bc928c497689025e7e659a48776709ed002a87a9b24cafba",
+      "pack": "lot-21-009.json"
+    },
+    {
+      "fichier": "paraguay.webp",
+      "titre": "Le Paraguay",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Saltos_del_Monday.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Cverascuderi",
+      "credit": "Sujet : Chutes de Saltos del Monday, au Paraguay. — Cverascuderi — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Saltos_del_Monday.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "53e6678a297cccc1db23d2d86a11bca1f1629c9960c96e1773dd81d8d9de215b",
+      "pack": "lot-21-033.json"
     },
     {
       "fichier": "parasaurolophus.webp",
@@ -5370,6 +6308,17 @@
       "credit": "Sujet : Enluminure des Grandes Chroniques de France (BnF, fr. 2610, folio 31r), représentant le mariage de Sigebert et Brunehaut. Représentation historique postérieure aux faits. — Anonyme Unknown author — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Mariage_de_Sigebert_et_Brunehaut_-_Grandes_Chroniques_de_France_BNF_Fr2610_f31r.jpg — Image redimensionnée, sans recadrage",
       "sha256": "9432e56a4708ba49b572a4fd91721d532b2d75e8bee7fb6076eda4681e92d063",
       "pack": "lot-20-006.json"
+    },
+    {
+      "fichier": "pays-bas.webp",
+      "titre": "Les Pays-Bas",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Kinderdijk11.JPG",
+      "licence": "Public domain",
+      "auteur": "Lidia125",
+      "credit": "Sujet : Moulins à vent de Kinderdijk, aux Pays-Bas. — Lidia125 — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Kinderdijk11.JPG — Image redimensionnée, sans recadrage",
+      "sha256": "6d56570eaf0ccccdffc9d5431e9adc770f48261e60affb00f3cb84fb7e180552",
+      "pack": "lot-21-009.json"
     },
     {
       "fichier": "paysans-au-moyen-age.webp",
@@ -5491,6 +6440,17 @@
       "credit": "Sujet : Enluminure historique représentant le sacre de Philippe VI en 1328. Représentation artistique, pas portrait photographique. — Unknown medieval artist — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Sacre_philippe_VI.jpg — Image redimensionnée, sans recadrage",
       "sha256": "40be9c70d37aaaf3bd3be44134879b8b9f9afe453468c8f7d7adc9385c7741e0",
       "pack": "lot-20-008.json"
+    },
+    {
+      "fichier": "philippines.webp",
+      "titre": "Les Philippines",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Nagacadan_Rice_Terraces.jpg",
+      "licence": "CC BY 2.0",
+      "auteur": "Shubert Ciencia from Nueva Ecija, Philippines",
+      "credit": "Sujet : Rizières en terrasses de Nagacadan, aux Philippines. — Shubert Ciencia from Nueva Ecija, Philippines — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Nagacadan_Rice_Terraces.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "15bee67abc641e9118e278aa769ffd65550eec7acb6a13eef458da1f41f8489f",
+      "pack": "lot-21-010.json"
     },
     {
       "fichier": "philosophes-des-lumieres.webp",
@@ -5741,6 +6701,39 @@
       "credit": "Sujet photographié : Renard roux — ClaudiaTen — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Portrait_of_a_red_fox_in_Rautas_fj%C3%A4llurskog_(4%C3%973).jpg — Image redimensionnée / recadrée"
     },
     {
+      "fichier": "republique-centrafricaine.webp",
+      "titre": "La République centrafricaine",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Bangui_city.jpg",
+      "licence": "CC BY 2.0",
+      "auteur": "Afrika Force from South Africa",
+      "credit": "Sujet : Hôtel de ville de Bangui, capitale de la République centrafricaine. — Afrika Force from South Africa — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Bangui_city.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "273417385a84d68d8df5cdf3df7849bfdd18310064b188ec16209be82fc8b268",
+      "pack": "lot-21-033.json"
+    },
+    {
+      "fichier": "republique-dominicaine.webp",
+      "titre": "La République dominicaine",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Colonial_City,_Santo_Domingo.jpg",
+      "licence": "CC0",
+      "auteur": "Desox7x",
+      "credit": "Sujet : Rue de la ville coloniale de Saint-Domingue, en République dominicaine. — Desox7x — CC0 — http://creativecommons.org/publicdomain/zero/1.0/deed.en — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Colonial_City,_Santo_Domingo.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "185a9690862abefee887f3a38fb0cb88b8feba5824008e29006552f0d521d534",
+      "pack": "lot-21-033.json"
+    },
+    {
+      "fichier": "republique-du-congo.webp",
+      "titre": "La République du Congo",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Quartier_OCH.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Prével EPOTA",
+      "credit": "Sujet : Vue du quartier OCH à Brazzaville, en République du Congo. — Prével EPOTA — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Quartier_OCH.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "bfd62f46a8298a1a0929dfda8204eaee108406df1e2738a3f8228165f311f823",
+      "pack": "lot-21-011.json"
+    },
+    {
       "fichier": "resistance-et-le-maquis.webp",
       "titre": "La Résistance et le maquis",
       "type": "photo",
@@ -5874,6 +6867,28 @@
       "pack": "lot-08-geo-027.json"
     },
     {
+      "fichier": "saint-vincent-et-les-grenadines.webp",
+      "titre": "Saint-Vincent-et-les-Grenadines",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Port_Elizabeth,_Bequia.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Joyce Hill, uploaded by en:User:John Hill",
+      "credit": "Sujet : Port Elizabeth sur l’île de Bequia, à Saint-Vincent-et-les-Grenadines. — Joyce Hill, uploaded by en:User:John Hill — CC BY-SA 3.0 — http://creativecommons.org/licenses/by-sa/3.0/ — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Port_Elizabeth,_Bequia.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "0c8a752b4dacf8e458695d779de3e69044e3d14bf7b193e16d1fbd8d249a202f",
+      "pack": "lot-21-011.json"
+    },
+    {
+      "fichier": "sainte-lucie.webp",
+      "titre": "Sainte-Lucie",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Pitons,_Soufriere_district,_Saint_Lucia.jpg",
+      "licence": "CC BY 4.0",
+      "auteur": "DavidMPyle",
+      "credit": "Sujet : Petit Piton et Gros Piton, dans le district de Soufrière à Sainte-Lucie. — DavidMPyle — CC BY 4.0 — https://creativecommons.org/licenses/by/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:The_Pitons,_Soufriere_district,_Saint_Lucia.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "34f36a94981e3057dd893a6b024adc0d9b3c92cedabb030b42677ab7ac2295e0",
+      "pack": "lot-21-033.json"
+    },
+    {
       "fichier": "salvador.webp",
       "titre": "Le Salvador",
       "type": "photo",
@@ -5885,6 +6900,17 @@
       "pack": "lot-08-geo-027.json"
     },
     {
+      "fichier": "samoa.webp",
+      "titre": "Les Samoa",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:To_Sua_Ocean_Trench_-_Lotofaga_village_-_Samoa.jpg",
+      "licence": "CC BY 2.0",
+      "auteur": "Neil",
+      "credit": "Sujet : Bassins naturels de To Sua, sur l’île d’Upolu aux Samoa. — Neil — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:To_Sua_Ocean_Trench_-_Lotofaga_village_-_Samoa.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "e5d03feec02702a05e2c4b65f9b3f80ab7934203393636dcfcd048f5889b94d8",
+      "pack": "lot-21-034.json"
+    },
+    {
       "fichier": "sanglier.webp",
       "titre": "Le sanglier",
       "type": "photo",
@@ -5892,6 +6918,17 @@
       "licence": "CC BY-SA 4.0",
       "auteur": "Klara.vic",
       "credit": "Sujet photographié : Sanglier — Klara.vic — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Bachyn%C4%9B.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "sao-tome-et-principe.webp",
+      "titre": "Sao Tomé-et-Principe",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Pico_C%C3%A3o_Grande.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Philippe Bourachot",
+      "credit": "Sujet : Pico Cão Grande, piton rocheux de l’île de São Tomé. — Philippe Bourachot — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Pico_C%C3%A3o_Grande.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "1d9357d4aa37bb19a5fdfae17a5f8b4cab2a6e479bfd9ba66dd7e683526676eb",
+      "pack": "lot-21-011.json"
     },
     {
       "fichier": "satellites.webp",
@@ -5987,6 +7024,17 @@
       "pack": "lot-16-002.json"
     },
     {
+      "fichier": "seychelles.webp",
+      "titre": "Les Seychelles",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Anse_Source_d%27Argent-La_Digue-Seychellen.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Tobias Alt, Tobi 87",
+      "credit": "Sujet : Plage d’Anse Source d’Argent, île de La Digue, aux Seychelles. — Tobias Alt, Tobi 87 — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Anse_Source_d%27Argent-La_Digue-Seychellen.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "88eb67f1947660ac625a652d2dc7531be08a68455cc00e20cb41edb28db3f73e",
+      "pack": "lot-21-012.json"
+    },
+    {
       "fichier": "shoah.webp",
       "titre": "La Shoah",
       "type": "photo",
@@ -5996,6 +7044,17 @@
       "credit": "Sujet : Mur des noms du Mémorial de la Shoah à Paris, lieu de mémoire des Juifs déportés de France. — Ninaraas — CC BY 4.0 — https://creativecommons.org/licenses/by/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Wall_of_names,_Memorial_of_the_Shoah,_Paris.jpg — Image redimensionnée, sans recadrage",
       "sha256": "b838b95c80ee2d38003e5130264a3a7745cc882c62de77d492221d3112a6075e",
       "pack": "lot-20-001.json"
+    },
+    {
+      "fichier": "sierra-leone.webp",
+      "titre": "La Sierra Leone",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Freetown-aerialview.jpg",
+      "licence": "CC BY 2.0",
+      "auteur": "David Hond",
+      "credit": "Sujet : Vue aérienne de Freetown, capitale de la Sierra Leone. — David Hond — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Freetown-aerialview.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "2429b2e00d851761e59fa2fd94e05e401a0744f8594f3073439e5f2aa6781ad3",
+      "pack": "lot-21-034.json"
     },
     {
       "fichier": "singapour.webp",
@@ -6033,6 +7092,17 @@
       ]
     },
     {
+      "fichier": "soudan-du-sud.webp",
+      "titre": "Le Soudan du Sud",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Juba_City.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Rigan123",
+      "credit": "Sujet : Vue panoramique de Juba, capitale du Soudan du Sud. — Rigan123 — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Juba_City.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "148a8e7cc425cd4388c6fd8e0360e45471a2606955dbc5165b7b0c339ca4e4cf",
+      "pack": "lot-21b-001.json"
+    },
+    {
       "fichier": "soudan.webp",
       "titre": "Le Soudan",
       "type": "photo",
@@ -6061,6 +7131,17 @@
       "credit": ""
     },
     {
+      "fichier": "sri-lanka.webp",
+      "titre": "Le Sri Lanka",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Beauty_of_Sigiriya_by_Binuka.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Binuka poojan",
+      "credit": "Sujet : Rocher et vestiges de Sigiriya, au Sri Lanka. — Binuka poojan — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Beauty_of_Sigiriya_by_Binuka.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "54bdaaf2c5b04636a47f3ea2a8d26d964cda62db90f5a178aac65ba9ebba32f3",
+      "pack": "lot-21-012.json"
+    },
+    {
       "fichier": "statue-de-la-liberte.webp",
       "titre": "La statue de la Liberté",
       "type": "photo",
@@ -6080,6 +7161,17 @@
       "titre": "Le styracosaure",
       "type": "reconstitution",
       "credit": ""
+    },
+    {
+      "fichier": "suriname.webp",
+      "titre": "Le Suriname",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:P1060656a.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Freek L. Bakker",
+      "credit": "Sujet : Temple Arya Dewaker, à Paramaribo, capitale du Suriname. — Freek L. Bakker — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:P1060656a.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "4714c7b884c6435ced5fd467e1aeece6f675d9458846366ec47013de68690d6a",
+      "pack": "lot-21-013.json"
     },
     {
       "fichier": "syrie.webp",
@@ -6108,6 +7200,17 @@
       ]
     },
     {
+      "fichier": "tadjikistan.webp",
+      "titre": "Le Tadjikistan",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Pamir_1_july_2012.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Ekrem Canli",
+      "credit": "Sujet : Paysage des monts du Pamir, le long de la route du Pamir au Tadjikistan. — Ekrem Canli — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Pamir_1_july_2012.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "36b0ac600eec1160242319a4c8e40050dfb2464b60b8679191b57a20532d8954",
+      "pack": "lot-21b-001.json"
+    },
+    {
       "fichier": "taiwan.webp",
       "titre": "Taïwan",
       "type": "photo",
@@ -6126,6 +7229,39 @@
       "licence": "CC BY-SA 3.0",
       "auteur": "Taj_Mahal,_Agra,_India_edit2.jpg : Yann ; edited by King of Hearts derivative work: Jbarta ( talk )",
       "credit": "Sujet photographié : Taj Mahal — Taj_Mahal,_Agra,_India_edit2.jpg : Yann ; edited by King of Hearts derivative work: Jbarta ( talk ) — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Taj_Mahal,_Agra,_India_edit3.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "tanzanie.webp",
+      "titre": "La Tanzanie",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Kilimanjaro_from_Amboseli.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Sergey Pesterev",
+      "credit": "Sujet : Mont Kilimandjaro en Tanzanie, photographié depuis le parc national d’Amboseli au Kenya. — Sergey Pesterev — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Kilimanjaro_from_Amboseli.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "5f08dd3a9ef640c59c968d918642336fb9b42926c6e93d40d79a9d0447a6001c",
+      "pack": "lot-21-013.json"
+    },
+    {
+      "fichier": "tchad.webp",
+      "titre": "Le Tchad",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Aloba_Arch_in_the_Ennedi_Mountains_-_northeastern_Chad_2015.jpg",
+      "licence": "CC BY 2.0",
+      "auteur": "David Stanley from Nanaimo, Canada",
+      "credit": "Sujet : Arche naturelle d’Aloba, dans le massif de l’Ennedi, au Tchad. — David Stanley from Nanaimo, Canada — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Aloba_Arch_in_the_Ennedi_Mountains_-_northeastern_Chad_2015.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "e6f1b975f388d14e04b5e7e8fba599c36c5e4dcf5ec47e729f0faef816724542",
+      "pack": "lot-21b-001.json"
+    },
+    {
+      "fichier": "tchequie.webp",
+      "titre": "La Tchéquie",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Praha_1,_Karl%C5%AFv_most_20170810_014.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Tilman2007",
+      "credit": "Sujet : Vue de Prague depuis le pont Charles, en Tchéquie. — Tilman2007 — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Praha_1,_Karl%C5%AFv_most_20170810_014.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "6a8717d397f4738daaa98d2de8c3f1aabd676208afa8a5c095d5ce307d17a60b",
+      "pack": "lot-21-013.json"
     },
     {
       "fichier": "telephone-portable.webp",
@@ -6231,6 +7367,28 @@
       "credit": "Sujet : Timor oriental — Une maison traditionnelle à Lospalos — J. Patrick Fischer — CC BY 2.5 — https://creativecommons.org/licenses/by/2.5 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Lospalos_klein.jpg — Image redimensionnée / recadrée",
       "sha256": "e0caed87b89f6c830f93a392db6f7e46bb404b456457bed05df30f33a21dae1a",
       "pack": "lot-08-geo-029.json"
+    },
+    {
+      "fichier": "togo.webp",
+      "titre": "Le Togo",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Togo_Taberma_house_02.jpg",
+      "licence": "CC BY 2.0",
+      "auteur": "Erik Kristensen",
+      "credit": "Sujet : Habitat traditionnel tammari avec greniers, au Togo. — Erik Kristensen — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Togo_Taberma_house_02.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "9ee8d8bf1387cc39f05ad7f30915f5bca9e82aead8d774f94c36a9e850e823fc",
+      "pack": "lot-21-014.json"
+    },
+    {
+      "fichier": "tonga.webp",
+      "titre": "Les Tonga",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Royal_Palace,_Nuku%27alofa,_Nov_18.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Uhooep",
+      "credit": "Sujet : Palais royal de Nuku’alofa, aux Tonga. — Uhooep — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Royal_Palace,_Nuku%27alofa,_Nov_18.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "9cc0299fd161af4224e3b4a98470affdb67cd7a188f18d9dd218dae7871af8b0",
+      "pack": "lot-21-014.json"
     },
     {
       "fichier": "tortue.webp",
@@ -6343,6 +7501,17 @@
       "pack": "lot-08-geo-030.json"
     },
     {
+      "fichier": "tuvalu.webp",
+      "titre": "Les Tuvalu",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Tuvalu_-_Funafuti_-_School.jpg",
+      "licence": "CC BY 2.0",
+      "auteur": "mrlins",
+      "credit": "Sujet : École sur l’atoll de Funafuti, aux Tuvalu. — mrlins — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Tuvalu_-_Funafuti_-_School.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "ae298a0c420bee579f94f38a523e309cbf3092c5d0fc51328405d9c384666cb8",
+      "pack": "lot-21-015.json"
+    },
+    {
       "fichier": "tyrannosaure.webp",
       "titre": "Le tyrannosaure",
       "type": "reconstitution",
@@ -6381,6 +7550,17 @@
       "licence": "Public domain",
       "auteur": "NASA/JPL-Caltech",
       "credit": "Sujet photographié : Uranus (planète) — NASA/JPL-Caltech — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Uranus2.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "uruguay.webp",
+      "titre": "L’Uruguay",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:The_City_(198895997).jpeg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Marcelo Campi",
+      "credit": "Sujet : Panorama urbain de Montevideo, capitale de l’Uruguay. — Marcelo Campi — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:The_City_(198895997).jpeg — Image redimensionnée, sans recadrage",
+      "sha256": "33b2b3118e47dcc4503eac98825e3afc3bdddde9fd79443a889dd968bc547258",
+      "pack": "lot-21-016.json"
     },
     {
       "fichier": "v-abyssin.webp",
@@ -10197,6 +11377,17 @@
       "pack": "lot-12-002.json"
     },
     {
+      "fichier": "vanuatu.webp",
+      "titre": "Le Vanuatu",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Mount_Yasur_eruption_2006,_Tanna_Island,_Vanuatu,_VAN_0516.jpg",
+      "licence": "CC BY 2.5",
+      "auteur": "Rolf Cosar",
+      "credit": "Sujet : Éruption du volcan Yasur sur l’île de Tanna, au Vanuatu. — Rolf Cosar — CC BY 2.5 — https://creativecommons.org/licenses/by/2.5 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Mount_Yasur_eruption_2006,_Tanna_Island,_Vanuatu,_VAN_0516.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "c2696d3852dace06a4aa601a687e40542993e3abdeac872ffc806543de0e1452",
+      "pack": "lot-21-016.json"
+    },
+    {
       "fichier": "vatican.webp",
       "titre": "Le Vatican",
       "type": "photo",
@@ -10467,6 +11658,28 @@
       "credit": "Sujet : Yémen — Sanaa — المصور أنس الحاج — CC BY-SA 2.0 — https://creativecommons.org/licenses/by-sa/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Sanaa_HDR_(16482367935).jpg — Image redimensionnée / recadrée",
       "sha256": "a5a003f3470126ed7608965b1a0ebd1791d2b468087776244a8ce63fa0eab9a6",
       "pack": "lot-08-geo-032.json"
+    },
+    {
+      "fichier": "zambie.webp",
+      "titre": "La Zambie",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:VictoriaFalls3.JPG",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Florence Devouard",
+      "credit": "Sujet : Chutes Victoria photographiées depuis le côté zambien. — Florence Devouard — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:VictoriaFalls3.JPG — Image redimensionnée, sans recadrage",
+      "sha256": "b6fa973475d36a557ee3ffd3eaa5f9e5a8c3db5c651496017dfab1e72a6e9fff",
+      "pack": "lot-21-017.json"
+    },
+    {
+      "fichier": "zimbabwe.webp",
+      "titre": "Le Zimbabwe",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Great-Zimbabwe.jpg",
+      "licence": "Public domain",
+      "auteur": "Image taken by Jan Derk in 1997 in Zimbabwe .",
+      "credit": "Sujet : Vestiges de la Grande Enceinte du site archéologique du Grand Zimbabwe. — Image taken by Jan Derk in 1997 in Zimbabwe . — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Great-Zimbabwe.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "859742e966602ed54c21ef3f0a459d18bee12463fefc74338003df544c50d5e7",
+      "pack": "lot-21-017.json"
     },
     {
       "fichier": "zinedine-zidane.webp",
