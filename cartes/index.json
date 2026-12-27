@@ -28,6 +28,17 @@
       "credit": "Sujet : Albert Einstein — Oren Jack Turner — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Albert_Einstein_Head_cleaned.jpg — Image redimensionnée / recadrée"
     },
     {
+      "fichier": "aller-sur-mars.webp",
+      "titre": "Aller sur Mars",
+      "type": "document",
+      "source": "https://images.nasa.gov/details/PIA24422",
+      "licence": "NASA Media Usage Guidelines (usage pédagogique)",
+      "auteur": "NASA/JPL-Caltech",
+      "credit": "Sujet : Perseverance Navcams 360-Degree Panorama — Panorama de Mars assemblé à partir de six véritables photographies de Perseverance. Aucun humain n’est encore représenté sur Mars. — NASA/JPL-Caltech — NASA Image and Video Library, PIA24422 — https://www.nasa.gov/nasa-brand-center/images-and-media/ — Image redimensionnée, éventuellement sur fond uni.",
+      "sha256": "a131b3475c7f3ac8463a2957274a04db115082fe9a79f36d5ee23dd03dac29d6",
+      "pack": "lot-05-nasa-002.json"
+    },
+    {
       "fichier": "allosaure.webp",
       "titre": "L’allosaure",
       "type": "reconstitution",
@@ -55,6 +66,17 @@
       "credit": "Sujet : Anne Frank — Photographe inconnu; Collectie Anne Frank Stichting Amsterdam — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:AnneFrankSchoolPhoto.jpg — Image redimensionnée / recadrée"
     },
     {
+      "fichier": "arc-en-ciel.webp",
+      "titre": "L’arc-en-ciel",
+      "type": "photo",
+      "source": "https://images.nasa.gov/details/KSC-20251218-PH-JBS01_0007",
+      "licence": "NASA Media Usage Guidelines (usage pédagogique)",
+      "auteur": "NASA/Ben Smegelsky",
+      "credit": "Sujet : Rainbow over VAB — Un arc-en-ciel au-dessus du centre spatial Kennedy. — NASA/Ben Smegelsky — NASA Image and Video Library, KSC-20251218-PH-JBS01_0007 — https://www.nasa.gov/nasa-brand-center/images-and-media/ — Image redimensionnée, éventuellement sur fond uni.",
+      "sha256": "8cbdcdcaf11b0855042f950f7ee4197b459c9f80657fe99101c911e70edf787b",
+      "pack": "lot-05-nasa-terre-001.json"
+    },
+    {
       "fichier": "archeopteryx.webp",
       "titre": "L’archéoptéryx",
       "type": "reconstitution",
@@ -65,6 +87,28 @@
       "titre": "L’argentinosaure",
       "type": "reconstitution",
       "credit": ""
+    },
+    {
+      "fichier": "asteroides.webp",
+      "titre": "Les astéroïdes",
+      "type": "document",
+      "source": "https://science.nasa.gov/resource/bennu-mosaic/",
+      "licence": "NASA Media Usage Guidelines (usage pédagogique)",
+      "auteur": "NASA/Goddard/University of Arizona",
+      "credit": "Sujet : Les astéroïdes — L’astéroïde Bennu observé par OSIRIS-REx : mosaïque de douze photographies prises le 2 décembre 2018. — NASA/Goddard/University of Arizona — https://science.nasa.gov/resource/bennu-mosaic/ — https://www.nasa.gov/nasa-brand-center/images-and-media/ — Image redimensionnée.",
+      "sha256": "3339e368f11f322b5ab81161386e6313a0f19df19586ab8fd6fa57c3dc853b24",
+      "pack": "lot-05-nasa-pages-001.json"
+    },
+    {
+      "fichier": "aurores-boreales.webp",
+      "titre": "Les aurores boréales",
+      "type": "photo",
+      "source": "https://images.nasa.gov/details/iss072e159172",
+      "licence": "NASA Media Usage Guidelines (usage pédagogique)",
+      "auteur": "NASA",
+      "credit": "Sujet : The aurora borealis blankets the Earth — Aurore boréale vue de l’ISS au-dessus du Canada, 30 octobre 2024. — NASA — NASA Image and Video Library, iss072e159172 — https://www.nasa.gov/nasa-brand-center/images-and-media/ — Image redimensionnée, éventuellement sur fond uni.",
+      "sha256": "af4673682cb19605c83eea6860d0c4a27fc36f9f4c1f444b925571ce08ffac89",
+      "pack": "lot-05-nasa-002.json"
     },
     {
       "fichier": "baryonyx.webp",
@@ -214,10 +258,46 @@
       "credit": "Sujet photographié : Colisée — FeaturedPics — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg — Image redimensionnée / recadrée"
     },
     {
+      "fichier": "combien-y-a-t-il-d-etoiles.webp",
+      "titre": "Combien y a-t-il d’étoiles ?",
+      "type": "document",
+      "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000191",
+      "licence": "NASA Media Usage Guidelines (usage pédagogique) ; ESA/Hubble CC BY 4.0",
+      "auteur": "ESA/Hubble & NASA",
+      "credit": "Sujet : Hubble Admires a Youthful Globular Star Cluster — L’amas globulaire NGC 362, photographié par Hubble, contient de très nombreuses étoiles. — ESA/Hubble & NASA — NASA Image and Video Library, GSFC_20171208_Archive_e000191 — https://www.nasa.gov/nasa-brand-center/images-and-media/ — Image redimensionnée, éventuellement sur fond uni.",
+      "sha256": "4a24700cd6a37bce2fe0ec12223ffa2889a7b5500a6eaf309e152ea60ce4be65",
+      "pack": "lot-05-nasa-001.json",
+      "alias": [
+        "etoiles"
+      ]
+    },
+    {
+      "fichier": "cometes.webp",
+      "titre": "Les comètes",
+      "type": "photo",
+      "source": "https://science.nasa.gov/resource/comet-c2020-f3-neowise-over-utah/",
+      "licence": "NASA Media Usage Guidelines (usage pédagogique)",
+      "auteur": "NASA/Bill Dunford",
+      "credit": "Sujet : Les comètes — Comète NEOWISE photographiée dans le ciel de l’Utah avant l’aube le 9 juillet 2020. — NASA/Bill Dunford — https://science.nasa.gov/resource/comet-c2020-f3-neowise-over-utah/ — https://www.nasa.gov/nasa-brand-center/images-and-media/ — Image redimensionnée.",
+      "sha256": "934fecfcde6d4a4263c5961b7252740e564fb33644029d9aba5a898c00c477b3",
+      "pack": "lot-05-nasa-pages-001.json"
+    },
+    {
       "fichier": "compsognathe.webp",
       "titre": "Le compsognathe",
       "type": "reconstitution",
       "credit": ""
+    },
+    {
+      "fichier": "couleur-des-etoiles.webp",
+      "titre": "La couleur des étoiles",
+      "type": "document",
+      "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001677",
+      "licence": "NASA Media Usage Guidelines (usage pédagogique) ; ESA/Hubble CC BY 4.0",
+      "auteur": "NASA, ESA, and E. Sabbi (ESA/STScI)",
+      "credit": "Sujet : Hubble Watches Star Clusters on a Collision Course — Amas d’étoiles dans la région de formation stellaire 30 Doradus, observation de Hubble. — NASA, ESA, and E. Sabbi (ESA/STScI) — NASA Image and Video Library, GSFC_20171208_Archive_e001677 — https://www.nasa.gov/nasa-brand-center/images-and-media/ — Image redimensionnée, éventuellement sur fond uni.",
+      "sha256": "19734d7d449aa679ab813b5ea879cd83375436c581b118e7f2578e07a6331003",
+      "pack": "lot-05-nasa-002.json"
     },
     {
       "fichier": "crabe.webp",
@@ -229,6 +309,17 @@
       "credit": "Sujet photographié : Carcinus maenas — Hans Hillewaert — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Carcinus_maenas.jpg — Image redimensionnée / recadrée"
     },
     {
+      "fichier": "cyclones-et-les-tornades.webp",
+      "titre": "Les cyclones et les tornades",
+      "type": "photo",
+      "source": "https://images.nasa.gov/details/iss007e14883",
+      "licence": "NASA Media Usage Guidelines (usage pédagogique)",
+      "auteur": "NASA",
+      "credit": "Sujet : Earth observations taken by the Expedition Seven crew — L’œil du cyclone tropical Isabel, photographié depuis la Station spatiale internationale. — NASA — NASA Image and Video Library, iss007e14883 — https://www.nasa.gov/nasa-brand-center/images-and-media/ — Image redimensionnée, éventuellement sur fond uni.",
+      "sha256": "942ecd6dd49e8b8d268f02594c227819ede20938519c50d8fc3accb56d90f6c5",
+      "pack": "lot-05-nasa-terre-001.json"
+    },
+    {
       "fichier": "dauphin.webp",
       "titre": "Le dauphin",
       "type": "photo",
@@ -236,6 +327,28 @@
       "licence": "Public domain",
       "auteur": "NASA",
       "credit": "Sujet photographié : Tursiops truncatus — NASA — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Tursiops_truncatus_01-cropped.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "deserts.webp",
+      "titre": "Les déserts",
+      "type": "photo",
+      "source": "https://images.nasa.gov/details/iss005e11189",
+      "licence": "NASA Media Usage Guidelines (usage pédagogique)",
+      "auteur": "NASA",
+      "credit": "Sujet : Crew Earth Observations (CEO) taken during Expedition Five on the ISS — Les dunes parallèles du désert du Sahara en Libye, photographiées depuis l’ISS. — NASA — NASA Image and Video Library, iss005e11189 — https://www.nasa.gov/nasa-brand-center/images-and-media/ — Image redimensionnée, éventuellement sur fond uni.",
+      "sha256": "3f0a9e97dee981532d18678ea276fd59025f1d5a7a2690ea8a38232229abd4e8",
+      "pack": "lot-05-nasa-terre-002.json"
+    },
+    {
+      "fichier": "devenir-astronaute.webp",
+      "titre": "Devenir astronaute",
+      "type": "photo",
+      "source": "https://images.nasa.gov/details/jsc2023e080760",
+      "licence": "NASA Media Usage Guidelines (usage pédagogique)",
+      "auteur": "NASA/Bill Stafford",
+      "credit": "Sujet : NASA astronaut Mike Fincke conducts training for a spacewalk  — Mike Fincke s’entraîne à une sortie spatiale dans un bassin. — NASA/Bill Stafford — NASA Image and Video Library, jsc2023e080760 — https://www.nasa.gov/nasa-brand-center/images-and-media/ — Image redimensionnée, éventuellement sur fond uni.",
+      "sha256": "471f2731b1692af42c4d0ad788d58fb861d74238debfa03f602e8c162cd79314",
+      "pack": "lot-05-nasa-002.json"
     },
     {
       "fichier": "dilophosaure.webp",
@@ -250,6 +363,17 @@
       "credit": ""
     },
     {
+      "fichier": "eclipses.webp",
+      "titre": "Les éclipses",
+      "type": "photo",
+      "source": "https://images.nasa.gov/details/AFRC2017-0233-009",
+      "licence": "NASA Media Usage Guidelines (usage pédagogique)",
+      "auteur": "NASA/Carla Thomas",
+      "credit": "Sujet : 2017 Total Solar Eclipse — Éclipse totale de Soleil en 2017, effet de bague de diamant lorsque la Lune masque presque entièrement le Soleil. — NASA/Carla Thomas — NASA Image and Video Library, AFRC2017-0233-009 — https://www.nasa.gov/nasa-brand-center/images-and-media/ — Image redimensionnée, éventuellement sur fond uni.",
+      "sha256": "c4b01a150ffa3801afd42f2fa1fe23f8aeb949856c46d1906ab23fc8c1347171",
+      "pack": "lot-05-nasa-2-001.json"
+    },
+    {
       "fichier": "elephant.webp",
       "titre": "L’éléphant",
       "type": "photo",
@@ -262,6 +386,17 @@
       ]
     },
     {
+      "fichier": "francais-dans-l-espace.webp",
+      "titre": "Les Français dans l’espace",
+      "type": "photo",
+      "source": "https://images.nasa.gov/details/KSC-20210423-KLS01_0072",
+      "licence": "NASA Media Usage Guidelines (usage pédagogique)",
+      "auteur": "NASA/Kim Shiflett",
+      "credit": "Sujet : SpaceX Crew-2 Astronaut Suit-Up — Thomas Pesquet avant le départ vers la Station spatiale internationale, avril 2021. — NASA/Kim Shiflett — NASA Image and Video Library, KSC-20210423-KLS01_0072 — https://www.nasa.gov/nasa-brand-center/images-and-media/ — Image redimensionnée, éventuellement sur fond uni.",
+      "sha256": "52fdd49926a782a6e374993d93e709793dcf45959c2af8110bdf4d44239c4dfe",
+      "pack": "lot-05-nasa-001.json"
+    },
+    {
       "fichier": "francois-ier.webp",
       "titre": "François Ier",
       "type": "document",
@@ -269,6 +404,20 @@
       "licence": "Public domain",
       "auteur": "Jean Clouet",
       "credit": "Sujet : François Ier (roi de France) — Document historique. — Jean Clouet — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Ier_Louvre.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "fusees-ariane-et-la-conquete-spatiale.webp",
+      "titre": "Les fusées Ariane et la conquête spatiale",
+      "type": "photo",
+      "source": "https://images.nasa.gov/details/NHQ202112250011",
+      "licence": "NASA Media Usage Guidelines (usage pédagogique)",
+      "auteur": "NASA/Bill Ingalls",
+      "credit": "Sujet : James Webb Space Telescope Launch — Lancement d’Ariane 5 emportant le télescope James Webb, Kourou, 25 décembre 2021. — NASA/Bill Ingalls — NASA Image and Video Library, NHQ202112250011 — https://www.nasa.gov/nasa-brand-center/images-and-media/ — Image redimensionnée, éventuellement sur fond uni.",
+      "sha256": "93847532279a7f8d1ea8a2b05f26d43d05d2b93ccaaf6447fec9472f96020639",
+      "pack": "lot-05-nasa-terre-002.json",
+      "alias": [
+        "comment-decolle-une-fusee"
+      ]
     },
     {
       "fichier": "galilee.webp",
@@ -320,6 +469,17 @@
       "licence": "CC0",
       "auteur": "Velatrix",
       "credit": "Sujet photographié : Grande Muraille — Velatrix — CC0 — http://creativecommons.org/publicdomain/zero/1.0/deed.en — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Great_Wall_of_China_July_2006.JPG — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "grandes-lunes-du-systeme-solaire.webp",
+      "titre": "Les grandes lunes du système solaire",
+      "type": "document",
+      "source": "https://images.nasa.gov/details/PIA01299",
+      "licence": "NASA Media Usage Guidelines (usage pédagogique)",
+      "auteur": "NASA/JPL/DLR",
+      "credit": "Sujet : The Galilean Satellites — Photomontage scientifique des quatre lunes galiléennes : Io, Europe, Ganymède, Callisto. — NASA/JPL/DLR — NASA Image and Video Library, PIA01299 — https://www.nasa.gov/nasa-brand-center/images-and-media/ — Image redimensionnée, éventuellement sur fond uni.",
+      "sha256": "79c0ffacec80d439ea23a8b5b38877c7d8b2b4e7ae394680c2d8d227bc9ee737",
+      "pack": "lot-05-nasa-002.json"
     },
     {
       "fichier": "grenouille.webp",
@@ -529,6 +689,17 @@
       "credit": "Sujet photographié : Manchot empereur — This illustration was made by Samuel Blanc . If you plan on using it, an email to samuel @ sblanc.com would be greatly appreciated. — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Emperor_Penguin_Manchot_empereur.jpg — Image redimensionnée / recadrée"
     },
     {
+      "fichier": "marees.webp",
+      "titre": "Les marées",
+      "type": "document",
+      "source": "https://images.nasa.gov/details/PIA01912",
+      "licence": "NASA Media Usage Guidelines (usage pédagogique)",
+      "auteur": "NASA/GSFC/METI/ERSDAC/JAROS, and U.S./Japan ASTER Science Team",
+      "credit": "Sujet : Bay of Fundy — Baie de Fundy au Canada, célèbre pour ses très fortes marées, vue par le satellite Terra. — NASA/GSFC/METI/ERSDAC/JAROS, and U.S./Japan ASTER Science Team — NASA Image and Video Library, PIA01912 — https://www.nasa.gov/nasa-brand-center/images-and-media/ — Image redimensionnée, éventuellement sur fond uni.",
+      "sha256": "b1d847127a0a330e6ba89254e97a5ab925796b42f2fa8401aa956e7194328713",
+      "pack": "lot-05-nasa-terre-001.json"
+    },
+    {
       "fichier": "marie-curie.webp",
       "titre": "Marie Curie",
       "type": "photo",
@@ -664,6 +835,17 @@
       "credit": "Sujet photographié : Cathédrale Notre-Dame de Paris — P e z i — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Notre-Dame_de_Paris_2013-07-24.jpg — Image redimensionnée / recadrée"
     },
     {
+      "fichier": "nuages.webp",
+      "titre": "Les nuages",
+      "type": "photo",
+      "source": "https://images.nasa.gov/details/as07-07-1825",
+      "licence": "NASA Media Usage Guidelines (usage pédagogique)",
+      "auteur": "NASA",
+      "credit": "Sujet : Apollo 7 Mission,Clouds  — Nuages de plusieurs types (cumulus, altocumulus, cirrus) photographiés depuis Apollo 7. — NASA — NASA Image and Video Library, as07-07-1825 — https://www.nasa.gov/nasa-brand-center/images-and-media/ — Image redimensionnée, éventuellement sur fond uni.",
+      "sha256": "42fa306c82b2a3d4c4e73b8f673503c1df7b22ee1cf0c4df9ad90715f91fa399",
+      "pack": "lot-05-nasa-terre-001.json"
+    },
+    {
       "fichier": "olympe-de-gouges.webp",
       "titre": "Olympe de Gouges",
       "type": "document",
@@ -769,13 +951,27 @@
       "credit": ""
     },
     {
+      "fichier": "plus-haute-montagne.webp",
+      "titre": "La plus haute montagne",
+      "type": "photo",
+      "source": "https://images.nasa.gov/details/sts066-208-025",
+      "licence": "NASA Media Usage Guidelines (usage pédagogique)",
+      "auteur": "NASA",
+      "credit": "Sujet : Mt. Everest as seen from STS-66 shuttle Atlantis — Le massif de l’Everest photographié depuis la navette spatiale Atlantis, novembre 1994. — NASA — NASA Image and Video Library, sts066-208-025 — https://www.nasa.gov/nasa-brand-center/images-and-media/ — Image redimensionnée, éventuellement sur fond uni.",
+      "sha256": "b8e72b179bc2e44d6c7d4c831582fe7e7025dcfdfccfbf95bc8f6f8077ed008d",
+      "pack": "lot-05-nasa-terre-001.json"
+    },
+    {
       "fichier": "pluton.webp",
       "titre": "Pluton",
       "type": "photo",
       "source": "https://commons.wikimedia.org/wiki/File:Pluto_in_True_Color_-_High-Res.jpg",
       "licence": "Public domain",
       "auteur": "NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute/Alex Parker",
-      "credit": "Sujet photographié : Pluton (planète naine) — NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute/Alex Parker — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Pluto_in_True_Color_-_High-Res.jpg — Image redimensionnée / recadrée"
+      "credit": "Sujet photographié : Pluton (planète naine) — NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute/Alex Parker — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Pluto_in_True_Color_-_High-Res.jpg — Image redimensionnée / recadrée",
+      "alias": [
+        "planetes-naines"
+      ]
     },
     {
       "fichier": "pompei.webp",
@@ -823,6 +1019,20 @@
       "credit": "Sujet photographié : Renard roux — ClaudiaTen — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Portrait_of_a_red_fox_in_Rautas_fj%C3%A4llurskog_(4%C3%973).jpg — Image redimensionnée / recadrée"
     },
     {
+      "fichier": "retour-vers-la-lune.webp",
+      "titre": "Le retour vers la Lune",
+      "type": "photo",
+      "source": "https://images.nasa.gov/details/art001e001713",
+      "licence": "NASA Media Usage Guidelines (usage pédagogique)",
+      "auteur": "NASA",
+      "credit": "Sujet : Flight Day 14: Orion's Solar Array Divides Earth and Moon — Vue de la Terre et de la Lune depuis Orion pendant Artemis I, 29 novembre 2022. — NASA — NASA Image and Video Library, art001e001713 — https://www.nasa.gov/nasa-brand-center/images-and-media/ — Image redimensionnée, éventuellement sur fond uni.",
+      "sha256": "2db21ff5c7e7f0672f43551b1aceaf08f5ba49921967e9b7cc0a8813cf81eb2e",
+      "pack": "lot-05-nasa-002.json",
+      "alias": [
+        "distance-de-la-terre-a-la-lune"
+      ]
+    },
+    {
       "fichier": "rhinoceros.webp",
       "titre": "Le rhinocéros",
       "type": "photo",
@@ -839,6 +1049,20 @@
       "licence": "CC BY-SA 4.0",
       "auteur": "Klara.vic",
       "credit": "Sujet photographié : Sanglier — Klara.vic — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Bachyn%C4%9B.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "satellites.webp",
+      "titre": "Les satellites",
+      "type": "photo",
+      "source": "https://images.nasa.gov/details/s125e007066",
+      "licence": "NASA Media Usage Guidelines (usage pédagogique)",
+      "auteur": "NASA",
+      "credit": "Sujet : View of the HST docked with the Space Shuttle Atlantis — Hubble, satellite scientifique artificiel, photographié dans la soute d’Atlantis en orbite. — NASA — NASA Image and Video Library, s125e007066 — https://www.nasa.gov/nasa-brand-center/images-and-media/ — Image redimensionnée, éventuellement sur fond uni.",
+      "sha256": "84dce68ef89dae176bd41f9a1e245c8d6963c925946b08a42f6c0fb7ec4cd5c7",
+      "pack": "lot-05-nasa-2-001.json",
+      "alias": [
+        "satellites-artificiels"
+      ]
     },
     {
       "fichier": "saturne.webp",
@@ -870,7 +1094,8 @@
       "auteur": "NASA Official: Michael Kirk",
       "credit": "Sujet photographié : Soleil — NASA Official: Michael Kirk — CC0 — http://creativecommons.org/publicdomain/zero/1.0/deed.en — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:FilamentEruptSun.jpg — Image redimensionnée / recadrée",
       "alias": [
-        "soleil-va-t-il-s-eteindre"
+        "soleil-va-t-il-s-eteindre",
+        "pourquoi-le-soleil-brille"
       ]
     },
     {
@@ -899,6 +1124,21 @@
       "titre": "Le styracosaure",
       "type": "reconstitution",
       "credit": ""
+    },
+    {
+      "fichier": "systeme-solaire.webp",
+      "titre": "Le système solaire",
+      "type": "document",
+      "source": "https://images.nasa.gov/details/PIA01341",
+      "licence": "NASA Media Usage Guidelines (usage pédagogique)",
+      "auteur": "NASA/JPL",
+      "credit": "Sujet : Solar System Montage Updated — Montage de véritables observations de sondes spatiales représentant les huit planètes. Distances et tailles globales non à l’échelle. — NASA/JPL — NASA Image and Video Library, PIA01341 — https://www.nasa.gov/nasa-brand-center/images-and-media/ — Image redimensionnée, éventuellement sur fond uni.",
+      "sha256": "c1c73889510ab89fa3ab760a76041e825d36a8feb434477bb91197097e607c86",
+      "pack": "lot-05-nasa-002.json",
+      "alias": [
+        "huit-planetes",
+        "planetes-rocheuses-et-planetes-geantes"
+      ]
     },
     {
       "fichier": "taj-mahal.webp",
@@ -986,6 +1226,20 @@
       "titre": "Le tyrannosaure",
       "type": "reconstitution",
       "credit": ""
+    },
+    {
+      "fichier": "univers-a-t-il-une-fin.webp",
+      "titre": "L’Univers a-t-il une fin ?",
+      "type": "document",
+      "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001651",
+      "licence": "NASA Media Usage Guidelines (usage pédagogique) ; ESA/Hubble CC BY 4.0",
+      "auteur": "NASA; ESA; G. Illingworth, D. Magee, and P. Oesch, University of California, Santa Cruz; R. Bouwens, Leiden University; and the HUDF09 Team",
+      "credit": "Sujet : Hubble Goes to the eXtreme to Assemble Farthest-Ever View of the Universe — Le champ extrêmement profond de Hubble : observations combinées sur dix ans. Ce n’est pas une photographie des limites de l’Univers. — NASA; ESA; G. Illingworth, D. Magee, and P. Oesch, University of California, Santa Cruz; R. Bouwens, Leiden University; and the HUDF09 Team — NASA Image and Video Library, GSFC_20171208_Archive_e001651 — https://www.nasa.gov/nasa-brand-center/images-and-media/ — Image redimensionnée, éventuellement sur fond uni.",
+      "sha256": "e4a0b5b136b921aff37cad1797fecba6504f5d770b17efc39270d458aeeab85c",
+      "pack": "lot-05-nasa-001.json",
+      "alias": [
+        "espace"
+      ]
     },
     {
       "fichier": "uranus.webp",
@@ -1418,6 +1672,17 @@
       "pack": "lot-04-personnages-005.json"
     },
     {
+      "fichier": "v-charon-satellite.webp",
+      "titre": "Charon (satellite)",
+      "type": "document",
+      "source": "https://images.nasa.gov/details/PIA19968",
+      "licence": "NASA Media Usage Guidelines (usage pédagogique)",
+      "auteur": "NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute",
+      "credit": "Sujet : Charon in Enhanced Color — Charon photographié par New Horizons ; couleurs rehaussées pour révéler les détails de surface. — NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute — NASA Image and Video Library, PIA19968 — https://www.nasa.gov/nasa-brand-center/images-and-media/ — Image redimensionnée, éventuellement sur fond uni.",
+      "sha256": "d8fdb2a75d5c1a16ff0cd1a51f6c91e3a3ff21c285839c4502245cf6b1a9588c",
+      "pack": "lot-05-nasa-003.json"
+    },
+    {
       "fichier": "v-chat-de-pallas.webp",
       "titre": "Chat de Pallas",
       "type": "photo",
@@ -1575,6 +1840,17 @@
       "credit": "Sujet : Clou de girofle — Brian Arthur — CC BY 2.5 — https://creativecommons.org/licenses/by/2.5 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:ClovesDried.jpg — Image redimensionnée / recadrée",
       "sha256": "79ae82515bb01878e227641799a32193fd8263bf84645b58e4f41b113b72e434",
       "pack": "lot-04-nature-003.json"
+    },
+    {
+      "fichier": "v-collision-de-galaxies.webp",
+      "titre": "Collision de galaxies",
+      "type": "document",
+      "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e002059",
+      "licence": "NASA Media Usage Guidelines (usage pédagogique) ; ESA/Hubble CC BY 4.0",
+      "auteur": "NASA, ESA, SAO, CXC, JPL-Caltech, and STScI; Acknowledgment: G. Fabbiano and Z. Wang (Harvard-Smithsonian CfA), and B. Whitmore (STScI)",
+      "credit": "Sujet : A Galactic Spectacle — Galaxies des Antennes : observation composite en couleurs attribuées, obtenue avec plusieurs télescopes. — NASA, ESA, SAO, CXC, JPL-Caltech, and STScI; Acknowledgment: G. Fabbiano and Z. Wang (Harvard-Smithsonian CfA), and B. Whitmore (STScI) — NASA Image and Video Library, GSFC_20171208_Archive_e002059 — https://www.nasa.gov/nasa-brand-center/images-and-media/ — Image redimensionnée, éventuellement sur fond uni.",
+      "sha256": "439b95f3dab1501b2e2ff54f1d98812a2c5764b488b2f0d3fe3bc103a2b38e70",
+      "pack": "lot-05-nasa-003.json"
     },
     {
       "fichier": "v-comtesse-de-segur.webp",
@@ -1828,6 +2104,17 @@
       "pack": "lot-04-nature-018.json"
     },
     {
+      "fichier": "v-encelade-satellite.webp",
+      "titre": "Encelade (satellite)",
+      "type": "document",
+      "source": "https://images.nasa.gov/details/PIA11684",
+      "licence": "NASA Media Usage Guidelines (usage pédagogique)",
+      "auteur": "NASA/JPL/Space Science Institute",
+      "credit": "Sujet : Enceladus Leading Hemisphere — Mosaïque de l’hémisphère avant d’Encelade composée de photographies de Cassini. — NASA/JPL/Space Science Institute — NASA Image and Video Library, PIA11684 — https://www.nasa.gov/nasa-brand-center/images-and-media/ — Image redimensionnée, éventuellement sur fond uni.",
+      "sha256": "5c769ba6b6d5b8c67a3b60e7a4e122e7aa6281bfae2862c63597783a92ed7fb5",
+      "pack": "lot-05-nasa-003.json"
+    },
+    {
       "fichier": "v-espece-invasive.webp",
       "titre": "Espèce invasive",
       "type": "photo",
@@ -2053,6 +2340,28 @@
       "pack": "lot-04-personnages-006.json"
     },
     {
+      "fichier": "v-galaxie-elliptique.webp",
+      "titre": "Galaxie elliptique",
+      "type": "document",
+      "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000504",
+      "licence": "NASA Media Usage Guidelines (usage pédagogique) ; ESA/Hubble CC BY 4.0",
+      "auteur": "ESA/Hubble & NASA, Acknowledgement: Judy Schmidt",
+      "credit": "Sujet : Hubble Views a Young Elliptical Galaxy — Galaxie elliptique NGC 3610 observée par Hubble. — ESA/Hubble & NASA, Acknowledgement: Judy Schmidt — NASA Image and Video Library, GSFC_20171208_Archive_e000504 — https://www.nasa.gov/nasa-brand-center/images-and-media/ — Image redimensionnée, éventuellement sur fond uni.",
+      "sha256": "4f9236f9cf6c150f8e3a120595c4c8a2293515d4fce3221a8af4691b9559f063",
+      "pack": "lot-05-nasa-003.json"
+    },
+    {
+      "fichier": "v-galileo-sonde-spatiale.webp",
+      "titre": "Galileo (sonde spatiale)",
+      "type": "photo",
+      "source": "https://images.nasa.gov/details/S89-48714",
+      "licence": "NASA Media Usage Guidelines (usage pédagogique)",
+      "auteur": "NASA",
+      "credit": "Sujet : STS-34 Galileo spacecraft / IUS deployment taken by the IMAX camera — Sonde Galileo photographiée lors du déploiement depuis Atlantis en octobre 1989. — NASA — NASA Image and Video Library, S89-48714 — https://www.nasa.gov/nasa-brand-center/images-and-media/ — Image redimensionnée, éventuellement sur fond uni.",
+      "sha256": "17b721846279d43eb3620ba129ac08f8d0110fd8c1f40c6bf86bcbb3cfc460e7",
+      "pack": "lot-05-nasa-2-001.json"
+    },
+    {
       "fichier": "v-gazelle-de-thomson.webp",
       "titre": "Gazelle de Thomson",
       "type": "photo",
@@ -2083,7 +2392,10 @@
       "auteur": "attribué à Balthasar Denner",
       "credit": "Sujet : Georg Friedrich Haendel — Portrait historique, œuvre non photographique. — attribué à Balthasar Denner — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:George_Frideric_Handel_by_Balthasar_Denner.jpg — Image redimensionnée / recadrée",
       "sha256": "131917e82bbb488da5419f4eb761e58abd887204b3a34f81de84b0a79cdd7a2a",
-      "pack": "lot-04-personnages-008.json"
+      "pack": "lot-04-personnages-008.json",
+      "alias": [
+        "haendel"
+      ]
     },
     {
       "fichier": "v-george-iv.webp",
@@ -2845,6 +3157,20 @@
       "pack": "lot-04-nature-006.json"
     },
     {
+      "fichier": "v-module-lunaire-apollo.webp",
+      "titre": "Module lunaire Apollo",
+      "type": "photo",
+      "source": "https://images.nasa.gov/details/as11-40-5866",
+      "licence": "NASA Media Usage Guidelines (usage pédagogique)",
+      "auteur": "NASA",
+      "credit": "Sujet : Apollo 11 Mission image - Astronaut Edwin Aldrin descends the Lu — Buzz Aldrin descend l’échelle du module lunaire d’Apollo 11, 1969. — NASA — NASA Image and Video Library, as11-40-5866 — https://www.nasa.gov/nasa-brand-center/images-and-media/ — Image redimensionnée, éventuellement sur fond uni.",
+      "sha256": "b105e2e61541ce7716e9715985e9fad3ee95b140fef4a25fa1029c0f4fc2ec73",
+      "pack": "lot-05-nasa-003.json",
+      "alias": [
+        "premiers-pas-sur-la-lune"
+      ]
+    },
+    {
       "fichier": "v-montpellier.webp",
       "titre": "Montpellier",
       "type": "photo",
@@ -2947,6 +3273,17 @@
       "credit": "Sujet : Narval — Dr. Kristin Laidre, Polar Science Center, UW NOAA/OAR/OER — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Pod_Monodon_monoceros.jpg — Image redimensionnée / recadrée"
     },
     {
+      "fichier": "v-navette-spatiale-atlantis.webp",
+      "titre": "Navette spatiale Atlantis",
+      "type": "photo",
+      "source": "https://images.nasa.gov/details/201107080017HQ",
+      "licence": "NASA Media Usage Guidelines (usage pédagogique)",
+      "auteur": "NASA/Bill Ingalls",
+      "credit": "Sujet : STS-135 Atlantis Launch — Atlantis lors du dernier lancement de la navette, mission STS-135. — NASA/Bill Ingalls — NASA Image and Video Library, 201107080017HQ — https://www.nasa.gov/nasa-brand-center/images-and-media/ — Image redimensionnée, éventuellement sur fond uni.",
+      "sha256": "cab86f00ac5c57ebd48c5f7e4c32e5f898e35e9b5bb59bf5aa3299004074b75d",
+      "pack": "lot-05-nasa-2-001.json"
+    },
+    {
       "fichier": "v-neuroptere.webp",
       "titre": "Neuroptère",
       "type": "photo",
@@ -2956,6 +3293,17 @@
       "credit": "Sujet : Neuroptera — Original téléversé par Gordjazzz sur Wikipédia français . — CC BY-SA 3.0 — http://creativecommons.org/licenses/by-sa/3.0/ — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Mantispapose.jpg — Image redimensionnée / recadrée",
       "sha256": "80bfcc85c3f920a3f76c1d594b1a8569b73a35eb3a94006153f0464054b3596d",
       "pack": "lot-04-nature-019.json"
+    },
+    {
+      "fichier": "v-new-horizons.webp",
+      "titre": "New Horizons",
+      "type": "document",
+      "source": "https://images.nasa.gov/details/PIA20464",
+      "licence": "NASA Media Usage Guidelines (usage pédagogique)",
+      "auteur": "NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute",
+      "credit": "Sujet : Pluto Mysterious, Floating Hills — Carte annotée et photographie de Pluton recueillies par New Horizons. — Pluton vu par New Horizons : exemple des résultats de la mission. — NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute — NASA Image and Video Library, PIA20464 — https://www.nasa.gov/nasa-brand-center/images-and-media/ — Image redimensionnée, éventuellement sur fond uni.",
+      "sha256": "7824d99002920b37bfa747ff69527228bac9d2fa2ee6af8a1481d577c781cdb2",
+      "pack": "lot-05-nasa-003.json"
     },
     {
       "fichier": "v-nicolas-ii.webp",
@@ -3274,6 +3622,17 @@
       "pack": "lot-04-nature-001.json"
     },
     {
+      "fichier": "v-programme-voyager.webp",
+      "titre": "Programme Voyager",
+      "type": "photo",
+      "source": "https://images.nasa.gov/details/PIA17464",
+      "licence": "NASA Media Usage Guidelines (usage pédagogique)",
+      "auteur": "NASA/JPL-Caltech/KSC",
+      "credit": "Sujet : Voyager 1 Launch 1977 — Lancement de Voyager 1, 5 septembre 1977. — NASA/JPL-Caltech/KSC — NASA Image and Video Library, PIA17464 — https://www.nasa.gov/nasa-brand-center/images-and-media/ — Image redimensionnée, éventuellement sur fond uni.",
+      "sha256": "5e80ca2324ddcde004df3830514916ffdfe43fb61a63f99fa7512999a47d3077",
+      "pack": "lot-05-nasa-003.json"
+    },
+    {
       "fichier": "v-puceron.webp",
       "titre": "Puceron",
       "type": "photo",
@@ -3511,6 +3870,17 @@
       "pack": "lot-04-personnages-002.json"
     },
     {
+      "fichier": "v-sonde-spatiale.webp",
+      "titre": "Sonde spatiale",
+      "type": "photo",
+      "source": "https://images.nasa.gov/details/PIA21477",
+      "licence": "NASA Media Usage Guidelines (usage pédagogique)",
+      "auteur": "NASA/JPL-Caltech",
+      "credit": "Sujet : Voyager Proof Test Model — Photographie d’un modèle d’essai de la sonde Voyager durant sa préparation technique, 1977. — NASA/JPL-Caltech — NASA Image and Video Library, PIA21477 — https://www.nasa.gov/nasa-brand-center/images-and-media/ — Image redimensionnée, éventuellement sur fond uni.",
+      "sha256": "8a8921e6df31e9d3852d5f1bfa3b62f650acc1e44ce6b59f4e7bf941eddddc00",
+      "pack": "lot-05-nasa-2-001.json"
+    },
+    {
       "fichier": "v-sphynx.webp",
       "titre": "Sphynx",
       "type": "photo",
@@ -3648,6 +4018,17 @@
       "credit": "Sujet : Tigre du Bengale — Hollingsworth, John and Karen, retouched by Zwoenitzer — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Panthera_tigris_tigris.jpg — Image redimensionnée / recadrée"
     },
     {
+      "fichier": "v-titania-satellite.webp",
+      "titre": "Titania (satellite)",
+      "type": "photo",
+      "source": "https://images.nasa.gov/details/PIA01979",
+      "licence": "NASA Media Usage Guidelines (usage pédagogique)",
+      "auteur": "NASA/JPL",
+      "credit": "Sujet : Full-disk View of Titania — Titania, lune d’Uranus, photographiée par Voyager 2 en 1986. — NASA/JPL — NASA Image and Video Library, PIA01979 — https://www.nasa.gov/nasa-brand-center/images-and-media/ — Image redimensionnée, éventuellement sur fond uni.",
+      "sha256": "628e647fc9863f3092b8c02e8425decd3597cbfb1a92ecf648bbb754fa04d0e8",
+      "pack": "lot-05-nasa-003.json"
+    },
+    {
       "fichier": "v-tortue-de-kemp.webp",
       "titre": "Tortue de Kemp",
       "type": "photo",
@@ -3699,6 +4080,17 @@
       "credit": "Sujet : Trèfle — J.F. Gaffard Jeffdelonge at fr.wikipedia — CC BY-SA 3.0 — http://creativecommons.org/licenses/by-sa/3.0/ — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Trifolium_montanum1.jpg — Image redimensionnée / recadrée",
       "sha256": "97e23c6c9cb61511beeb594e61cf1df8a5eef465f0d99ab17eb3fe0306afe4fd",
       "pack": "lot-04-nature-005.json"
+    },
+    {
+      "fichier": "v-triton-satellite.webp",
+      "titre": "Triton (satellite)",
+      "type": "document",
+      "source": "https://images.nasa.gov/details/PIA00317",
+      "licence": "NASA Media Usage Guidelines (usage pédagogique)",
+      "auteur": "NASA/JPL/USGS",
+      "credit": "Sujet : Global Color Mosaic of Triton — Mosaïque de Triton à partir d’images de Voyager 2, en couleurs synthétisées à l’aide de filtres. — NASA/JPL/USGS — NASA Image and Video Library, PIA00317 — https://www.nasa.gov/nasa-brand-center/images-and-media/ — Image redimensionnée, éventuellement sur fond uni.",
+      "sha256": "098a8e98ab7d19a5ae1ea723b93ebcc07eeabe096542ebe3acbf9b52e49c426f",
+      "pack": "lot-05-nasa-003.json"
     },
     {
       "fichier": "v-trotteur-francais.webp",
@@ -3832,6 +4224,17 @@
       "credit": "Sujet : Victor Hugo — Nadar — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Victor_Hugo_001.jpg — Image redimensionnée / recadrée"
     },
     {
+      "fichier": "vie-et-mort-des-etoiles.webp",
+      "titre": "Vie et mort des étoiles",
+      "type": "document",
+      "source": "https://images.nasa.gov/details/PIA03606",
+      "licence": "NASA Media Usage Guidelines (usage pédagogique) ; ESA/Hubble CC BY 4.0",
+      "auteur": "NASA/ESA/JPL/Arizona State Univ.",
+      "credit": "Sujet : Most Detailed Image of the Crab Nebula — Nébuleuse du Crabe : observation de Hubble, assemblage de plusieurs prises de vue. — NASA/ESA/JPL/Arizona State Univ. — NASA Image and Video Library, PIA03606 — https://www.nasa.gov/nasa-brand-center/images-and-media/ — Image redimensionnée, éventuellement sur fond uni.",
+      "sha256": "20b69dd4a7461286ee93a1252551c94aac9fe805a9b190add9c5b0305cdd37b4",
+      "pack": "lot-05-nasa-002.json"
+    },
+    {
       "fichier": "vincent-van-gogh.webp",
       "titre": "Vincent van Gogh",
       "type": "document",
@@ -3839,6 +4242,17 @@
       "licence": "CC0",
       "auteur": "Vincent van Gogh",
       "credit": "Sujet : Vincent van Gogh — Autoportrait au chapeau de paille, peinture. — Vincent van Gogh — CC0 — http://creativecommons.org/publicdomain/zero/1.0/deed.en — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Self-Portrait_with_a_Straw_Hat_(obverse-_The_Potato_Peeler)_MET_DT1502_cropped2.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "vivre-dans-la-station-spatiale.webp",
+      "titre": "Vivre dans la Station spatiale",
+      "type": "photo",
+      "source": "https://images.nasa.gov/details/iss047e044913",
+      "licence": "NASA Media Usage Guidelines (usage pédagogique)",
+      "auteur": "NASA/Jeff Williams",
+      "credit": "Sujet : Expedition 47 Crewmembers during Meal — Un repas à bord de l’ISS avec l’équipage de l’expédition 47. — NASA/Jeff Williams — NASA Image and Video Library, iss047e044913 — https://www.nasa.gov/nasa-brand-center/images-and-media/ — Image redimensionnée, éventuellement sur fond uni.",
+      "sha256": "3800e2f02bc1c8646a56f790c5c4572d46647d7d3d914d8fa4629bb1346422c1",
+      "pack": "lot-05-nasa-001.json"
     },
     {
       "fichier": "winston-churchill.webp",
