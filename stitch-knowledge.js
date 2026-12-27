@@ -1749,7 +1749,10 @@ const stitchKnowledge=(()=>{
   const qt=jetons(strip(raw)),dedans=jetons(c.title).some(t=>qt.includes(t));
   return dedans||norm(strip(raw)).includes(norm(c.alias||'—'))&&norm(c.alias).includes(' ')?c:null;
  }
+ // Correspondances explicites de l’initiation facultative : pas de collision sur le simple mot « italien » ou « latin ».
+ const initiationExacte=raw=>{const cle=t=>norm(strip(t)).replace(/\b(?:en|le|la|les)\b/g,' ').replace(/\s+/g,' ').trim(),q=cle(raw).replace(/^(?:comment (?:on dit|dire|dit on) |je veux |apprends moi )/,'');if(!q)return null;return savoirs.find(c=>['Italien','Latin'].includes(c.s)&&[c.title,...(c.alias||'').split('|')].some(t=>cle(t)===q))||null};
  function find(raw,grade='CM2',subject=''){
+  const direct=initiationExacte(raw);if(direct)return direct;
   const ancien=sansEtiquette(findBase(raw,grade,subject),raw),neuf=trouve(raw,grade,subject);
   if(!neuf)return ancien;
   if(!ancien)return /^(?:interroge|questionne|fais moi)/.test(strip(raw))||neuf.titre>=0.6?neuf.c:null;
@@ -1762,7 +1765,7 @@ const stitchKnowledge=(()=>{
  const extrait=(v,max=350)=>{v=String(v||'');if(v.length<=max)return v;const s=v.slice(0,max-1);const p=Math.max(s.lastIndexOf('. '),s.lastIndexOf('! '),s.lastIndexOf('? '));return p>max*0.5?s.slice(0,p+1):s.slice(0,s.lastIndexOf(' '))+'…'};
  function search(question,{grade='',subject='',limit=3}={}){
   if(besoin(strip(question)))return [];
-  const all=classe(question,grade,subject,false),top=all[0]?.score||0,max=Math.max(1,Math.min(10,Number(limit)||3)),pris=new Set(),out=[];
+  const direct=initiationExacte(question),all=direct?[{c:direct,score:1.5}]:classe(question,grade,subject,false),top=all[0]?.score||0,max=Math.max(1,Math.min(10,Number(limit)||3)),pris=new Set(),out=[];
   for(const x of all){if(out.length>=max||x.score<top*0.75)break;const cle=norm(x.c.s+' '+x.c.title);if(pris.has(cle))continue;pris.add(cle);
    const c=x.c,rule=extrait(c.rule),reste=350-rule.length,ex=c.ex.length<=reste?c.ex:reste>=80?extrait(c.ex,reste):'';
    out.push({id:c.id,g:c.g,s:c.s,title:c.title,rule,ex,...(c.recit?{recit:extrait(c.recit,900)}:{}),src:c.src,score:Math.round(x.score*1000)/1000})}
