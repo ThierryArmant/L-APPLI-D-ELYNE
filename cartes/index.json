@@ -1,179 +1,722 @@
 {
- "images": [
-  {
-   "fichier": "allosaure.webp",
-   "titre": "L’allosaure",
-   "type": "reconstitution"
-  },
-  {
-   "fichier": "ampelosaure.webp",
-   "titre": "L’ampélosaure",
-   "type": "reconstitution"
-  },
-  {
-   "fichier": "ankylosaure.webp",
-   "titre": "L’ankylosaure",
-   "type": "reconstitution"
-  },
-  {
-   "fichier": "archeopteryx.webp",
-   "titre": "L’archéoptéryx",
-   "type": "reconstitution"
-  },
-  {
-   "fichier": "argentinosaure.webp",
-   "titre": "L’argentinosaure",
-   "type": "reconstitution"
-  },
-  {
-   "fichier": "baryonyx.webp",
-   "titre": "Le baryonyx",
-   "type": "reconstitution"
-  },
-  {
-   "fichier": "brachiosaure.webp",
-   "titre": "Le brachiosaure",
-   "type": "reconstitution"
-  },
-  {
-   "fichier": "carnotaure.webp",
-   "titre": "Le carnotaure",
-   "type": "reconstitution"
-  },
-  {
-   "fichier": "coelophysis.webp",
-   "titre": "Le cœlophysis",
-   "type": "reconstitution"
-  },
-  {
-   "fichier": "compsognathe.webp",
-   "titre": "Le compsognathe",
-   "type": "reconstitution"
-  },
-  {
-   "fichier": "dilophosaure.webp",
-   "titre": "Le dilophosaure",
-   "type": "reconstitution"
-  },
-  {
-   "fichier": "diplodocus.webp",
-   "titre": "Le diplodocus",
-   "type": "reconstitution"
-  },
-  {
-   "fichier": "gallimime.webp",
-   "titre": "Le gallimime",
-   "type": "reconstitution"
-  },
-  {
-   "fichier": "giganotosaure.webp",
-   "titre": "Le giganotosaure",
-   "type": "reconstitution"
-  },
-  {
-   "fichier": "ichtyosaure.webp",
-   "titre": "L’ichtyosaure",
-   "type": "reconstitution"
-  },
-  {
-   "fichier": "iguanodon.webp",
-   "titre": "L’iguanodon",
-   "type": "reconstitution"
-  },
-  {
-   "fichier": "maiasaura.webp",
-   "titre": "Le maiasaura",
-   "type": "reconstitution"
-  },
-  {
-   "fichier": "megalosaure.webp",
-   "titre": "Le mégalosaure",
-   "type": "reconstitution"
-  },
-  {
-   "fichier": "microraptor.webp",
-   "titre": "Le microraptor",
-   "type": "reconstitution"
-  },
-  {
-   "fichier": "mosasaure.webp",
-   "titre": "Le mosasaure",
-   "type": "reconstitution"
-  },
-  {
-   "fichier": "oviraptor.webp",
-   "titre": "L’oviraptor",
-   "type": "reconstitution"
-  },
-  {
-   "fichier": "pachycephalosaure.webp",
-   "titre": "Le pachycéphalosaure",
-   "type": "reconstitution"
-  },
-  {
-   "fichier": "parasaurolophus.webp",
-   "titre": "Le parasaurolophus",
-   "type": "reconstitution"
-  },
-  {
-   "fichier": "plateosaure.webp",
-   "titre": "Le platéosaure",
-   "type": "reconstitution"
-  },
-  {
-   "fichier": "plesiosaure.webp",
-   "titre": "Le plésiosaure",
-   "type": "reconstitution"
-  },
-  {
-   "fichier": "protoceratops.webp",
-   "titre": "Le protocératops",
-   "type": "reconstitution"
-  },
-  {
-   "fichier": "pteranodon.webp",
-   "titre": "Le ptéranodon",
-   "type": "reconstitution"
-  },
-  {
-   "fichier": "quetzalcoatlus.webp",
-   "titre": "Le quetzalcoatlus",
-   "type": "reconstitution"
-  },
-  {
-   "fichier": "spinosaure.webp",
-   "titre": "Le spinosaure",
-   "type": "reconstitution"
-  },
-  {
-   "fichier": "stegosaure.webp",
-   "titre": "Le stégosaure",
-   "type": "reconstitution"
-  },
-  {
-   "fichier": "styracosaure.webp",
-   "titre": "Le styracosaure",
-   "type": "reconstitution"
-  },
-  {
-   "fichier": "therizinosaure.webp",
-   "titre": "Le thérizinosaure",
-   "type": "reconstitution"
-  },
-  {
-   "fichier": "triceratops.webp",
-   "titre": "Le tricératops",
-   "type": "reconstitution"
-  },
-  {
-   "fichier": "tyrannosaure.webp",
-   "titre": "Le tyrannosaure",
-   "type": "reconstitution"
-  },
-  {
-   "fichier": "velociraptor.webp",
-   "titre": "Le vélociraptor",
-   "type": "reconstitution"
-  }
- ]
+  "images": [
+    {
+      "fichier": "aigle-royal.webp",
+      "titre": "L’aigle royal",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:015_Wild_Golden_Eagle_in_flight_at_Pfyn-Finges_(Switzerland)_Photo_by_Giles_Laurent.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Giles Laurent",
+      "credit": "Sujet photographié : Aigle royal — Giles Laurent — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:015_Wild_Golden_Eagle_in_flight_at_Pfyn-Finges_(Switzerland)_Photo_by_Giles_Laurent.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "allosaure.webp",
+      "titre": "L’allosaure",
+      "type": "reconstitution"
+    },
+    {
+      "fichier": "ampelosaure.webp",
+      "titre": "L’ampélosaure",
+      "type": "reconstitution"
+    },
+    {
+      "fichier": "ankylosaure.webp",
+      "titre": "L’ankylosaure",
+      "type": "reconstitution"
+    },
+    {
+      "fichier": "archeopteryx.webp",
+      "titre": "L’archéoptéryx",
+      "type": "reconstitution"
+    },
+    {
+      "fichier": "argentinosaure.webp",
+      "titre": "L’argentinosaure",
+      "type": "reconstitution"
+    },
+    {
+      "fichier": "baryonyx.webp",
+      "titre": "Le baryonyx",
+      "type": "reconstitution"
+    },
+    {
+      "fichier": "blaireau.webp",
+      "titre": "Le blaireau",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:%27Honey%27_the_badger_in_daylight.jpg",
+      "licence": "CC BY 2.0",
+      "auteur": "Peter Trimming",
+      "credit": "Sujet photographié : Blaireau européen — Peter Trimming — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:%27Honey%27_the_badger_in_daylight.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "brachiosaure.webp",
+      "titre": "Le brachiosaure",
+      "type": "reconstitution"
+    },
+    {
+      "fichier": "carnotaure.webp",
+      "titre": "Le carnotaure",
+      "type": "reconstitution"
+    },
+    {
+      "fichier": "castor.webp",
+      "titre": "Le castor",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Beaver_pho34.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Per Harald Olsen",
+      "credit": "Sujet photographié : Castor fiber — Per Harald Olsen — CC BY-SA 3.0 — http://creativecommons.org/licenses/by-sa/3.0/ — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Beaver_pho34.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "cerf.webp",
+      "titre": "Le cerf",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Cervus_elaphus_Luc_Viatour_6.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Lviatour",
+      "credit": "Sujet photographié : Cerf élaphe — Lviatour — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Cervus_elaphus_Luc_Viatour_6.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "cheval.webp",
+      "titre": "Le cheval",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Mangalarga_Marchador_Conforma%C3%A7%C3%A3o.jpg",
+      "licence": "CC BY-SA 2.5",
+      "auteur": "L’auteur n’a pas pu être identifié automatiquement. Il est supposé qu'il s'agit de : Pbicalho (étant donné la revendication de droit d’auteur).",
+      "credit": "Sujet photographié : Cheval — L’auteur n’a pas pu être identifié automatiquement. Il est supposé qu'il s'agit de : Pbicalho (étant donné la revendication de droit d’auteur). — CC BY-SA 2.5 — https://creativecommons.org/licenses/by-sa/2.5 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Mangalarga_Marchador_Conforma%C3%A7%C3%A3o.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "coccinelle.webp",
+      "titre": "La coccinelle",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:P1170487_Coccinella_septempunctata.jpg",
+      "licence": "CC BY 3.0",
+      "auteur": "Darius Baužys",
+      "credit": "Sujet photographié : Coccinella septempunctata — Darius Baužys — CC BY 3.0 — https://creativecommons.org/licenses/by/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:P1170487_Coccinella_septempunctata.jpg — Image redimensionnée / recadrée",
+      "alias": [
+        "v-coccinelle-a-sept-points"
+      ]
+    },
+    {
+      "fichier": "cochon.webp",
+      "titre": "Le cochon",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Pigs_in_the_Altai_Mountains._Village_Ortolyk.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Alexandr frolov",
+      "credit": "Sujet photographié : Porc — Alexandr frolov — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Pigs_in_the_Altai_Mountains._Village_Ortolyk.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "coelophysis.webp",
+      "titre": "Le cœlophysis",
+      "type": "reconstitution"
+    },
+    {
+      "fichier": "colisee-de-rome.webp",
+      "titre": "Le Colisée de Rome",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "FeaturedPics",
+      "credit": "Sujet photographié : Colisée — FeaturedPics — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "compsognathe.webp",
+      "titre": "Le compsognathe",
+      "type": "reconstitution"
+    },
+    {
+      "fichier": "crabe.webp",
+      "titre": "Le crabe",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Carcinus_maenas.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Hans Hillewaert",
+      "credit": "Sujet photographié : Carcinus maenas — Hans Hillewaert — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Carcinus_maenas.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "dauphin.webp",
+      "titre": "Le dauphin",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Tursiops_truncatus_01-cropped.jpg",
+      "licence": "Public domain",
+      "auteur": "NASA",
+      "credit": "Sujet photographié : Tursiops truncatus — NASA — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Tursiops_truncatus_01-cropped.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "dilophosaure.webp",
+      "titre": "Le dilophosaure",
+      "type": "reconstitution"
+    },
+    {
+      "fichier": "diplodocus.webp",
+      "titre": "Le diplodocus",
+      "type": "reconstitution"
+    },
+    {
+      "fichier": "elephant.webp",
+      "titre": "L’éléphant",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:African_elephant.jpg",
+      "licence": "Public domain",
+      "auteur": "Gary M. Stolz/U.S. Fish and Wildlife Service",
+      "credit": "Sujet photographié : Éléphant d'Afrique — Gary M. Stolz/U.S. Fish and Wildlife Service — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:African_elephant.jpg — Image redimensionnée / recadrée",
+      "alias": [
+        "v-elephant-d-afrique"
+      ]
+    },
+    {
+      "fichier": "gallimime.webp",
+      "titre": "Le gallimime",
+      "type": "reconstitution"
+    },
+    {
+      "fichier": "giganotosaure.webp",
+      "titre": "Le giganotosaure",
+      "type": "reconstitution"
+    },
+    {
+      "fichier": "girafe.webp",
+      "titre": "La girafe",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Giraffa_camelopardalis_angolensis.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Hans Hillewaert",
+      "credit": "Sujet photographié : Girafe — Hans Hillewaert — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Giraffa_camelopardalis_angolensis.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "grande-muraille-de-chine.webp",
+      "titre": "La Grande Muraille de Chine",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Great_Wall_of_China_July_2006.JPG",
+      "licence": "CC0",
+      "auteur": "Velatrix",
+      "credit": "Sujet photographié : Grande Muraille — Velatrix — CC0 — http://creativecommons.org/publicdomain/zero/1.0/deed.en — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Great_Wall_of_China_July_2006.JPG — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "grenouille.webp",
+      "titre": "La grenouille",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Grasfrosch-Rana-temporaria-side.jpg",
+      "licence": "CC BY 3.0",
+      "auteur": "Holger Krisp",
+      "credit": "Sujet photographié : Grenouille rousse — Holger Krisp — CC BY 3.0 — https://creativecommons.org/licenses/by/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Grasfrosch-Rana-temporaria-side.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "hippopotame.webp",
+      "titre": "L’hippopotame",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Hipop%C3%B3tamos_(Hippopotamus_amphibius),_parque_nacional_de_Chobe,_Botsuana,_2018-07-28,_DD_81.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Diego Delso",
+      "credit": "Sujet photographié : Hippopotamus amphibius — Diego Delso — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Hipop%C3%B3tamos_(Hippopotamus_amphibius),_parque_nacional_de_Chobe,_Botsuana,_2018-07-28,_DD_81.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "ichtyosaure.webp",
+      "titre": "L’ichtyosaure",
+      "type": "reconstitution"
+    },
+    {
+      "fichier": "iguanodon.webp",
+      "titre": "L’iguanodon",
+      "type": "reconstitution"
+    },
+    {
+      "fichier": "incas-et-le-machu-picchu.webp",
+      "titre": "Les Incas et le Machu Picchu",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Before_Machu_Picchu.jpg",
+      "licence": "CC BY 2.0",
+      "auteur": "icelight from Boston, MA, US",
+      "credit": "Sujet photographié : Machu Picchu — icelight from Boston, MA, US — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Before_Machu_Picchu.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "jupiter.webp",
+      "titre": "Jupiter",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Hubble%E2%80%99s_observation_of_Jupiter_in_2021_(51688147562).jpg",
+      "licence": "CC BY 2.0",
+      "auteur": "European Space Agency",
+      "credit": "Sujet photographié : Jupiter (planète) — European Space Agency — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Hubble%E2%80%99s_observation_of_Jupiter_in_2021_(51688147562).jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "koala.webp",
+      "titre": "Le koala",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Koala_climbing_tree.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Diliff",
+      "credit": "Sujet photographié : Koala — Diliff — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Koala_climbing_tree.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "lama.webp",
+      "titre": "Le lama",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:White_Llama_(Lama_glama).jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Bramans",
+      "credit": "Sujet photographié : Lama (animal) — Bramans — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:White_Llama_(Lama_glama).jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "lion.webp",
+      "titre": "Le lion",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:011_The_lion_king_Tryggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Giles Laurent",
+      "credit": "Sujet photographié : Lion — Giles Laurent — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:011_The_lion_king_Tryggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "loup.webp",
+      "titre": "Le loup",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Eurasian_wolf_2.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "User:Mas3cf",
+      "credit": "Sujet photographié : Canis lupus — User:Mas3cf — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Eurasian_wolf_2.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "loutre.webp",
+      "titre": "La loutre",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Fischotter,_Lutra_Lutra.JPG",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Bernard Landgraf",
+      "credit": "Sujet photographié : Lutra lutra — Bernard Landgraf — CC BY-SA 3.0 — http://creativecommons.org/licenses/by-sa/3.0/ — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Fischotter,_Lutra_Lutra.JPG — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "lune.webp",
+      "titre": "La Lune",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:FullMoon2010.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Gregory H. Revera",
+      "credit": "Sujet photographié : Lune — Gregory H. Revera — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:FullMoon2010.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "maiasaura.webp",
+      "titre": "Le maiasaura",
+      "type": "reconstitution"
+    },
+    {
+      "fichier": "manchot-empereur.webp",
+      "titre": "Le manchot empereur",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Emperor_Penguin_Manchot_empereur.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "This illustration was made by Samuel Blanc . If you plan on using it, an email to samuel @ sblanc.com would be greatly appreciated.",
+      "credit": "Sujet photographié : Manchot empereur — This illustration was made by Samuel Blanc . If you plan on using it, an email to samuel @ sblanc.com would be greatly appreciated. — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Emperor_Penguin_Manchot_empereur.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "mars.webp",
+      "titre": "Mars",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Mars_Valles_Marineris_EDIT.jpg",
+      "licence": "Public domain",
+      "auteur": "Mars_Valles_Marineris.jpeg : NASA picture derivative work: Lošmi ( talk )",
+      "credit": "Sujet photographié : Mars (planète) — Mars_Valles_Marineris.jpeg : NASA picture derivative work: Lošmi ( talk ) — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Mars_Valles_Marineris_EDIT.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "meduse.webp",
+      "titre": "La méduse",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Moon_jelly_-_adult_(rev2).jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Dante Alighieri",
+      "credit": "Sujet photographié : Aurelia aurita — Dante Alighieri — CC BY-SA 3.0 — http://creativecommons.org/licenses/by-sa/3.0/ — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Moon_jelly_-_adult_(rev2).jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "megalosaure.webp",
+      "titre": "Le mégalosaure",
+      "type": "reconstitution"
+    },
+    {
+      "fichier": "mercure.webp",
+      "titre": "Mercure",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Mercury_in_color_-_Prockter07_centered.jpg",
+      "licence": "Public domain",
+      "auteur": "NASA / Johns Hopkins University Applied Physics Laboratory / Carnegie Institution of Washington . Edited version of Image:Mercury in color - Prockter07.jpg by Papa Lima Whiskey .",
+      "credit": "Sujet photographié : Mercure (planète) — NASA / Johns Hopkins University Applied Physics Laboratory / Carnegie Institution of Washington . Edited version of Image:Mercury in color - Prockter07.jpg by Papa Lima Whiskey . — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Mercury_in_color_-_Prockter07_centered.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "microraptor.webp",
+      "titre": "Le microraptor",
+      "type": "reconstitution"
+    },
+    {
+      "fichier": "mosasaure.webp",
+      "titre": "Le mosasaure",
+      "type": "reconstitution"
+    },
+    {
+      "fichier": "mouton.webp",
+      "titre": "Le mouton",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Flock_of_sheep.jpg",
+      "licence": "Public domain",
+      "auteur": "Keith Weller",
+      "credit": "Sujet photographié : Mouton — Keith Weller — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Flock_of_sheep.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "nebuleuses.webp",
+      "titre": "Les nébuleuses",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:The_spectacular_star-forming_Carina_Nebula_imaged_by_the_VLT_Survey_Telescope.jpg",
+      "licence": "CC BY 4.0",
+      "auteur": "ESO",
+      "credit": "Sujet photographié : Nébuleuse de la Carène — ESO — CC BY 4.0 — https://creativecommons.org/licenses/by/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:The_spectacular_star-forming_Carina_Nebula_imaged_by_the_VLT_Survey_Telescope.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "neptune.webp",
+      "titre": "Neptune",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Neptune_Voyager2_color_calibrated.png",
+      "licence": "CC0",
+      "auteur": "NASA / Voyager 2 / PDS / OPUS / Ardenau4",
+      "credit": "Sujet photographié : Neptune (planète) — NASA / Voyager 2 / PDS / OPUS / Ardenau4 — CC0 — http://creativecommons.org/publicdomain/zero/1.0/deed.en — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Neptune_Voyager2_color_calibrated.png — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "notre-dame-de-paris.webp",
+      "titre": "Notre-Dame de Paris",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Notre-Dame_de_Paris_2013-07-24.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "P e z i",
+      "credit": "Sujet photographié : Cathédrale Notre-Dame de Paris — P e z i — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Notre-Dame_de_Paris_2013-07-24.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "ornithorynque.webp",
+      "titre": "L’ornithorynque",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Ornithorhynchus.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Dr. Philip Bethge",
+      "credit": "Sujet photographié : Ornithorynque — Dr. Philip Bethge — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Ornithorhynchus.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "ours-brun.webp",
+      "titre": "L’ours brun",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Niedzwied%C5%BA_brunatny_02_(cropped).jpg",
+      "licence": "CC BY 4.0",
+      "auteur": "Aneta p",
+      "credit": "Sujet photographié : Ours brun — Aneta p — CC BY 4.0 — https://creativecommons.org/licenses/by/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Niedzwied%C5%BA_brunatny_02_(cropped).jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "ours-polaire.webp",
+      "titre": "L’ours polaire",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Polar_Bear_-_Alaska_(cropped).jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Alan Wilson",
+      "credit": "Sujet photographié : Ours blanc — Alan Wilson — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Polar_Bear_-_Alaska_(cropped).jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "oviraptor.webp",
+      "titre": "L’oviraptor",
+      "type": "reconstitution"
+    },
+    {
+      "fichier": "pachycephalosaure.webp",
+      "titre": "Le pachycéphalosaure",
+      "type": "reconstitution"
+    },
+    {
+      "fichier": "palais-des-papes-d-avignon.webp",
+      "titre": "Le palais des Papes d’Avignon",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:MK53831-32_Palais_des_Papes_d%27Avignon.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Martin Kraft",
+      "credit": "Sujet photographié : Palais des papes d'Avignon — Martin Kraft — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:MK53831-32_Palais_des_Papes_d%27Avignon.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "panda-geant.webp",
+      "titre": "Le panda géant",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Panda_at_the_Chengdu_Research_Base_of_Giant_Panda_Breeding,_Chengdu,_China_-_panoramio.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Colin W",
+      "credit": "Sujet photographié : Panda géant — Colin W — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Panda_at_the_Chengdu_Research_Base_of_Giant_Panda_Breeding,_Chengdu,_China_-_panoramio.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "paon.webp",
+      "titre": "Le paon",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:023_Indian_peafowl_in_Jim_Corbett_National_Park_Photo_by_Giles_Laurent.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Giles Laurent",
+      "credit": "Sujet photographié : Paon bleu — Giles Laurent — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:023_Indian_peafowl_in_Jim_Corbett_National_Park_Photo_by_Giles_Laurent.jpg — Image redimensionnée / recadrée",
+      "alias": [
+        "v-paon-bleu"
+      ]
+    },
+    {
+      "fichier": "parasaurolophus.webp",
+      "titre": "Le parasaurolophus",
+      "type": "reconstitution"
+    },
+    {
+      "fichier": "paresseux.webp",
+      "titre": "Le paresseux",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Bradypus.jpg",
+      "licence": "Public domain",
+      "auteur": "Stefan Laube ( Tauchgurke )",
+      "credit": "Sujet photographié : Paresseux à gorge brune — Stefan Laube ( Tauchgurke ) — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Bradypus.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "plateosaure.webp",
+      "titre": "Le platéosaure",
+      "type": "reconstitution"
+    },
+    {
+      "fichier": "plesiosaure.webp",
+      "titre": "Le plésiosaure",
+      "type": "reconstitution"
+    },
+    {
+      "fichier": "pluton.webp",
+      "titre": "Pluton",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Pluto_in_True_Color_-_High-Res.jpg",
+      "licence": "Public domain",
+      "auteur": "NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute/Alex Parker",
+      "credit": "Sujet photographié : Pluton (planète naine) — NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute/Alex Parker — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Pluto_in_True_Color_-_High-Res.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "pompei.webp",
+      "titre": "Pompéi",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Pompeii_(4873744179).jpg",
+      "licence": "CC BY 2.0",
+      "auteur": "Glen Scarborough from The Central Coast, Australia",
+      "credit": "Sujet photographié : Pompéi — Glen Scarborough from The Central Coast, Australia — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Pompeii_(4873744179).jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "protoceratops.webp",
+      "titre": "Le protocératops",
+      "type": "reconstitution"
+    },
+    {
+      "fichier": "pteranodon.webp",
+      "titre": "Le ptéranodon",
+      "type": "reconstitution"
+    },
+    {
+      "fichier": "pyramides-d-egypte.webp",
+      "titre": "Les pyramides d’Égypte",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:All_Gizah_Pyramids.jpg",
+      "licence": "CC BY-SA 2.0",
+      "auteur": "Ricardo Liberato",
+      "credit": "Sujet photographié : Pyramides de Gizeh — Ricardo Liberato — CC BY-SA 2.0 — https://creativecommons.org/licenses/by-sa/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:All_Gizah_Pyramids.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "quetzalcoatlus.webp",
+      "titre": "Le quetzalcoatlus",
+      "type": "reconstitution"
+    },
+    {
+      "fichier": "renard.webp",
+      "titre": "Le renard",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_a_red_fox_in_Rautas_fj%C3%A4llurskog_(4%C3%973).jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "ClaudiaTen",
+      "credit": "Sujet photographié : Renard roux — ClaudiaTen — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Portrait_of_a_red_fox_in_Rautas_fj%C3%A4llurskog_(4%C3%973).jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "rhinoceros.webp",
+      "titre": "Le rhinocéros",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Rhinoc%C3%A9ros_blanc_JHE.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Coralie",
+      "credit": "Sujet photographié : Rhinocéros blanc — Coralie — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Rhinoc%C3%A9ros_blanc_JHE.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "sanglier.webp",
+      "titre": "Le sanglier",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Bachyn%C4%9B.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Klara.vic",
+      "credit": "Sujet photographié : Sanglier — Klara.vic — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Bachyn%C4%9B.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "saturne.webp",
+      "titre": "Saturne",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Saturn_during_Equinox.jpg",
+      "licence": "Public domain",
+      "auteur": "NASA / JPL / Space Science Institute",
+      "credit": "Sujet photographié : Saturne (planète) — NASA / JPL / Space Science Institute — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Saturn_during_Equinox.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "saumon.webp",
+      "titre": "Le saumon",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Salmo_salar-Atlantic_Salmon-Atlanterhavsparken_Norway_(cropped).JPG",
+      "licence": "CC BY-SA 2.5",
+      "auteur": "Hans-Petter Fjeld",
+      "credit": "Sujet photographié : Salmo salar — Hans-Petter Fjeld — CC BY-SA 2.5 — https://creativecommons.org/licenses/by-sa/2.5 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Salmo_salar-Atlantic_Salmon-Atlanterhavsparken_Norway_(cropped).JPG — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "soleil.webp",
+      "titre": "Le Soleil",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:FilamentEruptSun.jpg",
+      "licence": "CC0",
+      "auteur": "NASA Official: Michael Kirk",
+      "credit": "Sujet photographié : Soleil — NASA Official: Michael Kirk — CC0 — http://creativecommons.org/publicdomain/zero/1.0/deed.en — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:FilamentEruptSun.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "spinosaure.webp",
+      "titre": "Le spinosaure",
+      "type": "reconstitution"
+    },
+    {
+      "fichier": "statue-de-la-liberte.webp",
+      "titre": "La statue de la Liberté",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Statue_of_Liberty,_statue,_Liberty_Island,_New_York.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Christian David",
+      "credit": "Sujet photographié : Statue de la Liberté — Christian David — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Statue_of_Liberty,_statue,_Liberty_Island,_New_York.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "stegosaure.webp",
+      "titre": "Le stégosaure",
+      "type": "reconstitution"
+    },
+    {
+      "fichier": "styracosaure.webp",
+      "titre": "Le styracosaure",
+      "type": "reconstitution"
+    },
+    {
+      "fichier": "taj-mahal.webp",
+      "titre": "Le Taj Mahal",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Taj_Mahal,_Agra,_India_edit3.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Taj_Mahal,_Agra,_India_edit2.jpg : Yann ; edited by King of Hearts derivative work: Jbarta ( talk )",
+      "credit": "Sujet photographié : Taj Mahal — Taj_Mahal,_Agra,_India_edit2.jpg : Yann ; edited by King of Hearts derivative work: Jbarta ( talk ) — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Taj_Mahal,_Agra,_India_edit3.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "telescopes.webp",
+      "titre": "Les télescopes",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:HST-SM4.jpeg",
+      "licence": "Public domain",
+      "auteur": "Ruffnax (Crew of STS-125)",
+      "credit": "Sujet photographié : Hubble (télescope spatial) — Ruffnax (Crew of STS-125) — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:HST-SM4.jpeg — Image redimensionnée / recadrée",
+      "alias": [
+        "v-telescope-spatial-hubble"
+      ]
+    },
+    {
+      "fichier": "terre-notre-planete.webp",
+      "titre": "La Terre, notre planète",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Blue_Marble_(remastered).jpg",
+      "licence": "Public domain",
+      "auteur": "NASA/Apollo 17 crew; taken by either Harrison Schmitt or Ron Evans",
+      "credit": "Sujet photographié : Terre — NASA/Apollo 17 crew; taken by either Harrison Schmitt or Ron Evans — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:The_Blue_Marble_(remastered).jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "therizinosaure.webp",
+      "titre": "Le thérizinosaure",
+      "type": "reconstitution"
+    },
+    {
+      "fichier": "tigre.webp",
+      "titre": "Le tigre",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Sibirischer_tiger_de_edit02.jpg",
+      "licence": "CC BY-SA 2.5",
+      "auteur": "S. Taheri , edited by Fir0002",
+      "credit": "Sujet photographié : Tigre — S. Taheri , edited by Fir0002 — CC BY-SA 2.5 — https://creativecommons.org/licenses/by-sa/2.5 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Sibirischer_tiger_de_edit02.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "tortue.webp",
+      "titre": "La tortue",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Testudo_hermanni_hermanni_Mallorca_02.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Orchi",
+      "credit": "Sujet photographié : Tortue d'Hermann — Orchi — CC BY-SA 3.0 — http://creativecommons.org/licenses/by-sa/3.0/ — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Testudo_hermanni_hermanni_Mallorca_02.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "tour-eiffel.webp",
+      "titre": "La tour Eiffel",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Tour_Eiffel_Wikimedia_Commons.jpg",
+      "licence": "Public domain",
+      "auteur": "Benh LIEU SONG",
+      "credit": "Sujet photographié : Tour Eiffel — Benh LIEU SONG — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Tour_Eiffel_Wikimedia_Commons.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "tournesol.webp",
+      "titre": "Le tournesol",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Helianthus_annuus_0001.JPG",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "H. Zell",
+      "credit": "Sujet photographié : Tournesol — H. Zell — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Helianthus_annuus_0001.JPG — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "triceratops.webp",
+      "titre": "Le tricératops",
+      "type": "reconstitution"
+    },
+    {
+      "fichier": "tyrannosaure.webp",
+      "titre": "Le tyrannosaure",
+      "type": "reconstitution"
+    },
+    {
+      "fichier": "uranus.webp",
+      "titre": "Uranus",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Uranus2.jpg",
+      "licence": "Public domain",
+      "auteur": "NASA/JPL-Caltech",
+      "credit": "Sujet photographié : Uranus (planète) — NASA/JPL-Caltech — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Uranus2.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "vache.webp",
+      "titre": "La vache",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Beautiful_Swiss_cows_-_panoramio.jpg",
+      "licence": "CC BY 3.0",
+      "auteur": "Deborah Cordwell",
+      "credit": "Sujet photographié : Vache — Deborah Cordwell — CC BY 3.0 — https://creativecommons.org/licenses/by/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Beautiful_Swiss_cows_-_panoramio.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "velociraptor.webp",
+      "titre": "Le vélociraptor",
+      "type": "reconstitution"
+    },
+    {
+      "fichier": "venus.webp",
+      "titre": "Vénus",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:PIA23791-Venus-RealAndEnhancedContrastViews-20200608_(cropped).jpg",
+      "licence": "Public domain",
+      "auteur": "NASA/JPL-Caltech",
+      "credit": "Sujet photographié : Vénus (planète) — NASA/JPL-Caltech — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:PIA23791-Venus-RealAndEnhancedContrastViews-20200608_(cropped).jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "ver-de-terre.webp",
+      "titre": "Le ver de terre",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Earthworm_on_earth_-_heart.jpg",
+      "licence": "CC BY-SA 2.0",
+      "auteur": "pfly",
+      "credit": "Sujet photographié : Lumbricus terrestris — pfly — CC BY-SA 2.0 — https://creativecommons.org/licenses/by-sa/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Earthworm_on_earth_-_heart.jpg — Image redimensionnée / recadrée"
+    }
+  ]
 }
