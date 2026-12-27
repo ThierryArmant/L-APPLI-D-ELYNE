@@ -1898,7 +1898,8 @@ const leisure=(()=>{
  // WAKE_CYCLE_51 : veille réarmée après chaque échange, y compris fenêtre Tess ouverte.
  function wakeAllowed(){return !languagePracticeBusy()&&(!tableQuizState||tableQuizState.finished||!tableQuizState.listening||!tableQuizState.host.isConnected)&&!document.hidden&&!document.querySelector('header').inert&&!document.querySelector('#pinPanel')&&!!ui('tessWakeButton')&&profileLock.canEdit(active)&&!tessTutor.busy()&&!micActive&&!replyActive&&!commandActive&&!handoff&&(!box.open||(!busy&&owner===active))}
  function suspendWake(){clearTimeout(wakeTimer);wake.suspend()}
- function scheduleWake(){if(!micActive&&!replyActive&&!commandActive&&!handoff)songLevel.restore();clearTimeout(wakeTimer);if(wake.enabled()&&!document.hidden)wakeTimer=setTimeout(()=>{if(wakeAllowed())wake.resume();else if(profileLock.canEdit(active)&&!document.querySelector('header').inert&&!document.querySelector('#pinPanel'))scheduleWake()},180)}
+ let musicProbeDucked=false;
+ function scheduleWake(){if(!musicProbeDucked&&!micActive&&!replyActive&&!commandActive&&!handoff)songLevel.restore();clearTimeout(wakeTimer);if(wake.enabled()&&!document.hidden)wakeTimer=setTimeout(()=>{if(wakeAllowed())wake.resume();else if(profileLock.canEdit(active)&&!document.querySelector('header').inert&&!document.querySelector('#pinPanel'))scheduleWake()},180)}
  function disableWake(){stitchAI?.resetChat?.();backgroundPlan=null;conversationSpoken=false;clearTimeout(wakeTimer);clearTimeout(handoffTimer);handoff=false;commandActive=false;wake.disable()}
  function endAssistantDialogue(){
   choiceEpoch++;conversationSpoken=false;backgroundPlan=null;commandActive=false;handoff=false;clearTimeout(handoffTimer);clearVoiceChoices();suggested=null;
@@ -1914,7 +1915,11 @@ const leisure=(()=>{
   tessWake.remember(active,true);if(!wake.enabled())wake.enable();scheduleWake();
  }
  function openAssistant(){if(!profileLock.canEdit(active))return;if(tableQuizState&&!tableQuizState.finished&&tableQuizState.host.isConnected){if(!replyActive){tableQuizState.paused=false;suspendWake();tableQuizState.micro.start()}return}if(tessTutor.available()&&!box.open){suspendWake();tessTutor.startVoice();scheduleWake()}else open().then(()=>{if(box.open&&owner===active&&!busy&&!micActive)voice.start()})}
- const wake=tessWake.create({allowed:wakeAllowed,musicPlaying:songIsPlaying,onState:({enabled,phase,text})=>{
+ const wake=tessWake.create({allowed:wakeAllowed,musicPlaying:songIsPlaying,onMusicProbe:active=>{
+  musicProbeDucked=active;
+  if(active&&songIsPlaying())songLevel.duck();
+  else if(!micActive&&!replyActive&&!commandActive&&!handoff)songLevel.restore();
+ },onState:({enabled,phase,text})=>{
   const b=ui('tessWakeButton'),s=ui('tessWakeStatus'),panel=ui('tessWakePanelStatus'),stop=ui('tessWakePanelStop');
   if(b){b.textContent=enabled?'■ Couper la veille Tess':'🎙 Activer « Tess »';b.setAttribute('aria-pressed',String(enabled))}if(s){s.textContent=text;s.dataset.phase=phase}
   if(panel){panel.hidden=false;panel.textContent=text}if(stop)stop.hidden=!enabled;
@@ -1954,7 +1959,7 @@ const leisure=(()=>{
   if(!confirm('Activer la veille « Tess » ? Le micro sera actif sur les pages visibles du Carnet, y compris les leçons, exercices, lectures et musiques. Il se coupe lorsque tu quittes l’application ou verrouilles le profil, puis reprend à ton retour dans ce profil jusqu’à ce que tu coupes la veille. La parole est traitée sur cet appareil, sans enregistrement ni transmission. Tu peux couper la veille à tout moment.'))return;
   if(ui('voiceSpoken').checked)tessSound.prepare();tessWake.remember(active,true);wake.enable()
  }
- function musicStopCommand(text){return /^(?:stop|stoppe|arr[eê]te|arr[eê]ter)[\s.!?]*$/i.test(String(text||'').trim())?'arrête la musique':text}
+ function musicStopCommand(text){const q=String(text||'').trim();return /^(?:stop|stoppe|arr[eê]te|arr[eê]ter)[\s.!?]*$/i.test(q)||/^(?:arr[eê]te|arr[eê]ter|stoppe) de (?:jouer|chanter)(?:\s+.+)?$/i.test(q)?'arrête la musique':text}
  async function routeCommand(text,spoken=false,single=false){if(single||songIsPlaying())text=musicStopCommand(text);if(liloV19.active()){gameCommand(text);return}if(!stitchKnowledge.besoin(text)&&!tessWake.control(text)&&!tessWake.dialogueControl(text)){const game=liloV19.gameId(text);if(game||liloV19.gameIntent(text)){openGame(text,game||"menu");return}}conversationSpoken=spoken&&!single&&!songIsPlaying();if(conversationSpoken&&!tessWake.control(text)&&!tessWake.dialogueControl(text))wake.continueDialogue();else if(single||songIsPlaying())wake.endDialogue();try{
    if(stitchKnowledge.besoin(text)||tessWake.dialogueControl(text)||tessWake.control(text)){voiceCommand(text);return}
    if(spoken&&!(typeof liloConversation!=='undefined'&&liloConversation.request(text))&&!(typeof liloConversation!=='undefined'&&stitchAI?.chatHistory('primary:'+active+':'+dailyGrade)&&liloConversation.follow(text))&&!stitchKnowledge.isRequest(text)&&!schoolSession.accepts(text,dailyGrade,active)&&!schoolSession.activeQuiz(active)&&typeof stitchAI!=='undefined'&&stitchAI&&box.open){const id=owner;commandActive=true;suspendWake();text=await voice.resolveCommand(text);if(!box.open||owner!==id||active!==id||document.hidden){commandActive=false;scheduleWake();return}}
