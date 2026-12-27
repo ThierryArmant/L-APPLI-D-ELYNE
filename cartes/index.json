@@ -39,6 +39,17 @@
       "credit": "Sujet : Albert Einstein — Oren Jack Turner — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Albert_Einstein_Head_cleaned.jpg — Image redimensionnée / recadrée"
     },
     {
+      "fichier": "alexandre-le-grand.webp",
+      "titre": "Alexandre le Grand",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Alexander_the_Great,_from_Alexandria,_Egypt,_3rd_cent._BCE,_Ny_Carlsberg_Glyptotek,_Copenhagen_(5)_(36375553176).jpg",
+      "licence": "CC BY 2.0",
+      "auteur": "Richard Mortel from Riyadh, Saudi Arabia",
+      "credit": "Sujet : Alexandre le Grand — Buste antique d’Alexandre le Grand, IIIe siècle av. J.-C., Ny Carlsberg Glyptotek ; représentation sculptée — Richard Mortel from Riyadh, Saudi Arabia — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Alexander_the_Great,_from_Alexandria,_Egypt,_3rd_cent._BCE,_Ny_Carlsberg_Glyptotek,_Copenhagen_(5)_(36375553176).jpg — Image redimensionnée / recadrée",
+      "sha256": "ac104cd073b4360fd2433b15e22add1ec6419576bf5eaf8306061fe3566df1ef",
+      "pack": "lot-10-001.json"
+    },
+    {
       "fichier": "allemagne.webp",
       "titre": "L’Allemagne",
       "type": "photo",
@@ -142,6 +153,17 @@
       "credit": "Sujet : Les astéroïdes — L’astéroïde Bennu observé par OSIRIS-REx : mosaïque de douze photographies prises le 2 décembre 2018. — NASA/Goddard/University of Arizona — https://science.nasa.gov/resource/bennu-mosaic/ — https://www.nasa.gov/nasa-brand-center/images-and-media/ — Image redimensionnée.",
       "sha256": "3339e368f11f322b5ab81161386e6313a0f19df19586ab8fd6fa57c3dc853b24",
       "pack": "lot-05-nasa-pages-001.json"
+    },
+    {
+      "fichier": "attila-et-les-huns.webp",
+      "titre": "Attila et les Huns",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Eugene_Ferdinand_Victor_Delacroix_Attila_fragment.jpg",
+      "licence": "Public domain",
+      "auteur": "Eugène Delacroix",
+      "credit": "Sujet : Attila — Détail d’une peinture d’Eugène Delacroix représentant Attila ; interprétation artistique très postérieure — Eugène Delacroix — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Eugene_Ferdinand_Victor_Delacroix_Attila_fragment.jpg — Image redimensionnée / recadrée",
+      "sha256": "6fe5102f95172897b828ffdc82391a9cbf0f79e75bbb6b9dfe6afad66e843ddd",
+      "pack": "lot-10-001.json"
     },
     {
       "fichier": "aurores-boreales.webp",
@@ -1137,6 +1159,17 @@
       "credit": "Sujet photographié : Castor fiber — Per Harald Olsen — CC BY-SA 3.0 — http://creativecommons.org/licenses/by-sa/3.0/ — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Beaver_pho34.jpg — Image redimensionnée / recadrée"
     },
     {
+      "fichier": "catherine-de-medicis.webp",
+      "titre": "Catherine de Médicis",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Catherine-de-medici.jpg",
+      "licence": "Public domain",
+      "auteur": "attribué à François Clouet",
+      "credit": "Sujet : Catherine de Médicis — Miniature de Catherine de Médicis attribuée à François Clouet — attribué à François Clouet — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Catherine-de-medici.jpg — Image redimensionnée / recadrée",
+      "sha256": "31db587305d409932491da711240bf67ebfca9e757ae9be19b36e46b8c28d44a",
+      "pack": "lot-10-002.json"
+    },
+    {
       "fichier": "cerf.webp",
       "titre": "Le cerf",
       "type": "photo",
@@ -1173,6 +1206,72 @@
       "credit": "Sujet : Charles de Gaulle — Office of War Information, Overseas Picture Division. [1] The image prefix (LC-USW3) at the Library of Congress image page matches that of pictures from the OWI collection (see prefix list here . — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:De_Gaulle-OWI_(3x4_cropped)_(2).jpg — Image redimensionnée / recadrée"
     },
     {
+      "fichier": "charles-iv-le-bel.webp",
+      "titre": "Charles IV le Bel",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Charles4_mini.jpg",
+      "licence": "CC BY 3.0",
+      "auteur": "Jean de Liège",
+      "credit": "Sujet : Charles IV le Bel — Buste sculpté de Charles IV le Bel par Jean de Liège ; photographie du document sculpté — Jean de Liège — CC BY 3.0 — https://creativecommons.org/licenses/by/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Charles4_mini.jpg — Image redimensionnée / recadrée",
+      "sha256": "5ea8972842fe77e288b0ccc8d282222d845b9b35f28522fa5230995b4ce1eec9",
+      "pack": "lot-10-004.json"
+    },
+    {
+      "fichier": "charles-martel-et-poitiers.webp",
+      "titre": "Charles Martel et Poitiers",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Charles_Martel_01.jpg",
+      "licence": "Public domain",
+      "auteur": "Arnaud 25",
+      "credit": "Sujet : Charles Martel — Statue de Charles Martel par Jean-Baptiste Debay père, Versailles ; représentation postérieure — Arnaud 25 — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Charles_Martel_01.jpg — Image redimensionnée / recadrée",
+      "sha256": "76c34da4c66f695d99757f8e5dc7cf31da3a5daada5029fd036743285ab6539d",
+      "pack": "lot-10-001.json"
+    },
+    {
+      "fichier": "charles-v-le-sage.webp",
+      "titre": "Charles V le Sage",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Saint-Denis_(93),_basilique,_gisant_de_Charles_V_sculpt%C3%A9_lorsqu%27il_avait_27_ans_2.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "P.poschadel",
+      "credit": "Sujet : Charles V le Sage — Gisant de Charles V, sculpté en 1364 par André Beauneveu, basilique de Saint-Denis — P.poschadel — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Saint-Denis_(93),_basilique,_gisant_de_Charles_V_sculpt%C3%A9_lorsqu%27il_avait_27_ans_2.jpg — Image redimensionnée / recadrée",
+      "sha256": "ca45ed308cf8287ef706560866b717729a4c1c9074a2bf0bb50afbafb7da6a0b",
+      "pack": "lot-10-004.json"
+    },
+    {
+      "fichier": "charles-vi-le-fou.webp",
+      "titre": "Charles VI le Fou",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Charles_VI_de_France_-_Dialogues_de_Pierre_Salmon_-_Bib_de_Gen%C3%A8ve_MsFr165f4.jpg",
+      "licence": "Public domain",
+      "auteur": "attribué à Maître de la Mazarine",
+      "credit": "Sujet : Charles VI (roi de France) — Charles VI, miniature des Dialogues de Pierre Salmon, attribuée au Maître de la Mazarine — attribué à Maître de la Mazarine — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Charles_VI_de_France_-_Dialogues_de_Pierre_Salmon_-_Bib_de_Gen%C3%A8ve_MsFr165f4.jpg — Image redimensionnée / recadrée",
+      "sha256": "8e6f8a65e8a9230beed983c49d6956c2a74fc37555f5996aca1efdd8f52f3cae",
+      "pack": "lot-10-004.json"
+    },
+    {
+      "fichier": "charles-vii.webp",
+      "titre": "Charles VII",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:KarlVII.jpg",
+      "licence": "Public domain",
+      "auteur": "",
+      "credit": "Sujet : Charles VII (roi de France) — Portrait peint de Charles VII ; document historique — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:KarlVII.jpg — Image redimensionnée / recadrée",
+      "sha256": "21333931af2325dc41d07c3de4b56b8e07fc772ae7a52a6d7e2ddb99f8dc6c9f",
+      "pack": "lot-10-004.json"
+    },
+    {
+      "fichier": "charles-viii.webp",
+      "titre": "Charles VIII",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Charles_VIII_Ecole_Francaise_16th_century_Musee_de_Conde_Chantilly.jpg",
+      "licence": "Public domain",
+      "auteur": "D’après Jean Perréal",
+      "credit": "Sujet : Charles VIII (roi de France) — Portrait de Charles VIII, école française du XVIe siècle, d’après Jean Perréal — D’après Jean Perréal — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Charles_VIII_Ecole_Francaise_16th_century_Musee_de_Conde_Chantilly.jpg — Image redimensionnée / recadrée",
+      "sha256": "6ccdb1b1697446280ecc48b0ccd68a089f0756a0266d0c2ed215736f94ae7263",
+      "pack": "lot-10-005.json"
+    },
+    {
       "fichier": "cheval.webp",
       "titre": "Le cheval",
       "type": "photo",
@@ -1204,6 +1303,17 @@
       "pack": "lot-08-geo-026.json"
     },
     {
+      "fichier": "christophe-colomb.webp",
+      "titre": "Christophe Colomb",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Ridolfo_del_Ghirlandaio_-_Ritratto_di_Cristoforo_Colombo_(1520).jpg",
+      "licence": "Public domain",
+      "auteur": "Ridolfo del Ghirlandaio",
+      "credit": "Sujet : Christophe Colomb — Portrait attribué à Ridolfo del Ghirlandaio, réalisé après la mort de Colomb ; les traits ne sont pas attestés — Ridolfo del Ghirlandaio — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Ridolfo_del_Ghirlandaio_-_Ritratto_di_Cristoforo_Colombo_(1520).jpg — Image redimensionnée / recadrée",
+      "sha256": "1869ba6e51d1176bb955493f4d8ca1e287b40caa236d4d82a368d38f1d86cefb",
+      "pack": "lot-10-001.json"
+    },
+    {
       "fichier": "claude-monet-et-l-impressionnisme.webp",
       "titre": "Claude Monet et l’impressionnisme",
       "type": "photo",
@@ -1223,6 +1333,17 @@
       "alias": [
         "v-cleopatre-vii"
       ]
+    },
+    {
+      "fichier": "clovis-et-le-vase-de-soissons.webp",
+      "titre": "Clovis et le vase de Soissons",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Jean_de_Tillet_-_Clovis_Ier_roy_crestien_-_Recueil_des_rois_de_France.jpg",
+      "licence": "Public domain",
+      "auteur": "Jean Du Tillet http://mandragore.bnf.fr/",
+      "credit": "Sujet : Clovis Ier — Miniature du Recueil des rois de France de Jean du Tillet, BnF ; représentation postérieure de Clovis — Jean Du Tillet http://mandragore.bnf.fr/ — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Jean_de_Tillet_-_Clovis_Ier_roy_crestien_-_Recueil_des_rois_de_France.jpg — Image redimensionnée / recadrée",
+      "sha256": "2516a718069bf4e0003a530960c374c9bb53bc56033aea8688b652c93c945530",
+      "pack": "lot-10-001.json"
     },
     {
       "fichier": "coccinelle.webp",
@@ -2550,6 +2671,39 @@
       "pack": "lot-08-geo-033.json"
     },
     {
+      "fichier": "guillaume-le-conquerant.webp",
+      "titre": "Guillaume le Conquérant",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Bayeux_Tapestry_William.jpg",
+      "licence": "Public domain",
+      "auteur": "Myrabella",
+      "credit": "Sujet : Guillaume le Conquérant — Guillaume le Conquérant, détail de la tapisserie de Bayeux, scène 23 — Myrabella — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Bayeux_Tapestry_William.jpg — Image redimensionnée / recadrée",
+      "sha256": "ea263c18968d4aee46b59b93c2ef620c90d26a208171a35fc4b770a23ed9efc9",
+      "pack": "lot-10-002.json"
+    },
+    {
+      "fichier": "henri-ier.webp",
+      "titre": "Henri Ier",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Blondel_-_Henry_I_of_France.jpg",
+      "licence": "Public domain",
+      "auteur": "Merry-Joseph Blondel",
+      "credit": "Sujet : Henri Ier (roi de France) — Portrait d’Henri Ier par Merry-Joseph Blondel, série du XIXe siècle ; traits non attestés — Merry-Joseph Blondel — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Blondel_-_Henry_I_of_France.jpg — Image redimensionnée / recadrée",
+      "sha256": "7715a17086dbe1c68a852ffe9404db0518bb58de9a09d660a569b5eacfacd046",
+      "pack": "lot-10-003.json"
+    },
+    {
+      "fichier": "henri-ii.webp",
+      "titre": "Henri II",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Henry_II_of_France-Fran%C3%A7ois_Clouet_(altered).jpg",
+      "licence": "Public domain",
+      "auteur": "Atelier de François Clouet",
+      "credit": "Sujet : Henri II (roi de France) — Portrait d’Henri II, atelier de François Clouet — Atelier de François Clouet — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Henry_II_of_France-Fran%C3%A7ois_Clouet_(altered).jpg — Image redimensionnée / recadrée",
+      "sha256": "d852fe2bf992471f0f911a49669b0a12bc21b080a35d94f8920f0df12ed6c4b0",
+      "pack": "lot-10-005.json"
+    },
+    {
       "fichier": "hippopotame.webp",
       "titre": "L’hippopotame",
       "type": "photo",
@@ -2579,6 +2733,17 @@
       "credit": "Sujet : Hongrie — Budapest et le Danube — Jakub Hałun — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:20190502_Widok_na_Budapeszt_z_G%C3%B3ry_Gellerta_1651_2150_DxO.jpg — Image redimensionnée / recadrée",
       "sha256": "f978491e6afe5fb9dfeeaef0020e6453516720c73e0088dee2431504abf9e21e",
       "pack": "lot-08-geo-017.json"
+    },
+    {
+      "fichier": "hugues-capet-et-les-capetiens.webp",
+      "titre": "Hugues Capet et les Capétiens",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Coronation_of_Hugues_Capet_2.jpg",
+      "licence": "Public domain",
+      "auteur": "Auteur inconnu Unknown author",
+      "credit": "Sujet : Hugues Capet — Couronnement de Hugues Capet, enluminure du XIIIe siècle ; représentation postérieure à 987 — Auteur inconnu Unknown author — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Coronation_of_Hugues_Capet_2.jpg — Image redimensionnée / recadrée",
+      "sha256": "1e1cd5b12ce86133533708d542dedf24cf959af433c71c2d8dddf90efde36744",
+      "pack": "lot-10-002.json"
     },
     {
       "fichier": "ichtyosaure.webp",
@@ -2633,6 +2798,17 @@
       "pack": "lot-08-geo-032.json"
     },
     {
+      "fichier": "jacques-cartier-et-la-nouvelle-france.webp",
+      "titre": "Jacques Cartier et la Nouvelle-France",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Jacques_Cartier_1851-1852.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Théophile Hamel / D’après François Riss",
+      "credit": "Sujet : Jacques Cartier — Portrait peint par Théophile Hamel, d’après François Riss ; représentation postérieure, traits non attestés — Théophile Hamel / D’après François Riss — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Jacques_Cartier_1851-1852.jpg — Image redimensionnée / recadrée",
+      "sha256": "d4668cb5ae3d0bccaca3f804a385d182a6262102a8a6961f71875e0025813a6e",
+      "pack": "lot-10-002.json"
+    },
+    {
       "fichier": "jean-de-la-fontaine.webp",
       "titre": "Jean de La Fontaine",
       "type": "document",
@@ -2640,6 +2816,17 @@
       "licence": "Public domain",
       "auteur": "Hyacinthe Rigaud",
       "credit": "Sujet : Jean de La Fontaine — Document historique. — Hyacinthe Rigaud — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Jean_de_La_Fontaine.PNG — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "jean-ii-le-bon.webp",
+      "titre": "Jean II le Bon",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:14th-century_unknown_painters_-_Portrait_of_Jean_le_Bon,_King_of_France_-_WGA23666.jpg",
+      "licence": "Public domain",
+      "auteur": "",
+      "credit": "Sujet : Jean II le Bon — Portrait peint de Jean II le Bon par un artiste anonyme du XIVe siècle — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:14th-century_unknown_painters_-_Portrait_of_Jean_le_Bon,_King_of_France_-_WGA23666.jpg — Image redimensionnée / recadrée",
+      "sha256": "99c9272fefe1459db4458c6b48fd32ba84e69700f8245cba0383a886b07594e7",
+      "pack": "lot-10-004.json"
     },
     {
       "fichier": "jean-moulin.webp",
@@ -2796,6 +2983,28 @@
       "credit": "Sujet : Louis Braille — Gravure par Henri Thiriat. — Henri Amédée Thiriat — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Engraving_of_Louis_Braille_by_Henri_Thiriat_(cropped).jpg — Image redimensionnée / recadrée"
     },
     {
+      "fichier": "louis-ix-ou-saint-louis.webp",
+      "titre": "Louis IX, ou Saint Louis",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Saintlouis.jpg",
+      "licence": "Public domain",
+      "auteur": "Anonyme Unknown author",
+      "credit": "Sujet : Louis IX — Louis IX, détail d’une miniature ancienne ; représentation historique stylisée — Anonyme Unknown author — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Saintlouis.jpg — Image redimensionnée / recadrée",
+      "sha256": "3845f2b7ae7b675695e7c28231e3d8e5e2b875bed361fb6d36fcb116f412af1e",
+      "pack": "lot-10-003.json"
+    },
+    {
+      "fichier": "louis-le-pieux-et-le-partage-de-verdun.webp",
+      "titre": "Louis le Pieux et le partage de Verdun",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Ludwik_I_Pobo%C5%BCny.jpg",
+      "licence": "Public domain",
+      "auteur": "",
+      "credit": "Sujet : Louis le Pieux — Louis le Pieux représenté dans un document enluminé ; représentation médiévale stylisée — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Ludwik_I_Pobo%C5%BCny.jpg — Image redimensionnée / recadrée",
+      "sha256": "dad6e532d027521e0798355bcc2e3b4870d78ea1b7a6172a6afd6c7a79c14568",
+      "pack": "lot-10-001.json"
+    },
+    {
       "fichier": "louis-pasteur.webp",
       "titre": "Louis Pasteur",
       "type": "photo",
@@ -2803,6 +3012,83 @@
       "licence": "Public domain",
       "auteur": "Paul Nadar",
       "credit": "Sujet : Louis Pasteur — Paul Nadar — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Louis_Pasteur_(1822_-_1895),_microbiologist_and_chemist_Wellcome_V0026980.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "louis-vi-le-gros.webp",
+      "titre": "Louis VI le Gros",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Louis_VI_le_Gros.jpg",
+      "licence": "Public domain",
+      "auteur": "",
+      "credit": "Sujet : Louis VI le Gros — Enluminure ancienne représentant Louis VI ; traits non attestés — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Louis_VI_le_Gros.jpg — Image redimensionnée / recadrée",
+      "sha256": "5ba99e40f82a6e54e279155f7e806000cff0dbae728abb6fe1675a9e54c257e9",
+      "pack": "lot-10-003.json"
+    },
+    {
+      "fichier": "louis-vii.webp",
+      "titre": "Louis VII",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Louis_VII_le_Jeune.jpg",
+      "licence": "Public domain",
+      "auteur": "",
+      "credit": "Sujet : Louis VII le Jeune — Enluminure ancienne représentant Louis VII ; traits non attestés — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Louis_VII_le_Jeune.jpg — Image redimensionnée / recadrée",
+      "sha256": "f667ddf24d8cc5eed8d84c7acb27ea02cfd4fa401b923e8eab6d36e547392344",
+      "pack": "lot-10-003.json"
+    },
+    {
+      "fichier": "louis-viii-le-lion.webp",
+      "titre": "Louis VIII le Lion",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Conquest_of_Avignon_by_Louis_VIII_(1226).jpg",
+      "licence": "Public domain",
+      "auteur": "Grandes Chroniques de France",
+      "credit": "Sujet : Louis VIII le Lion — Prise d’Avignon en 1226, miniature des Grandes Chroniques de France (BnF) ; représentation postérieure — Grandes Chroniques de France — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Conquest_of_Avignon_by_Louis_VIII_(1226).jpg — Image redimensionnée / recadrée",
+      "sha256": "a6dfd4ca830489b762b0f2d83244dd76418e1b285be910d502204a75a70613f9",
+      "pack": "lot-10-003.json"
+    },
+    {
+      "fichier": "louis-x-le-hutin.webp",
+      "titre": "Louis X le Hutin",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Ludv%C3%ADk_X.png",
+      "licence": "Public domain",
+      "auteur": "Anonyme Unknown author",
+      "credit": "Sujet : Louis X le Hutin — Louis X, miniature de la Vie de saint Louis, vers 1330–1340 — Anonyme Unknown author — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Ludv%C3%ADk_X.png — Image redimensionnée / recadrée",
+      "sha256": "db72a7116319e9d06bb51e6270c72d7b9860cfdb8f8dadd96ad8b1932ce59341",
+      "pack": "lot-10-004.json"
+    },
+    {
+      "fichier": "louis-xi.webp",
+      "titre": "Louis XI",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Louis_XI_(1423-1483).jpg",
+      "licence": "Public domain",
+      "auteur": "Jacob de Litemont",
+      "credit": "Sujet : Louis XI — Portrait de Louis XI attribué à Jacob de Litemont — Jacob de Litemont — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Louis_XI_(1423-1483).jpg — Image redimensionnée / recadrée",
+      "sha256": "32aab4390accc203522838368c3480c46ebc20025d45c8f0a72c6493cadc1851",
+      "pack": "lot-10-004.json"
+    },
+    {
+      "fichier": "louis-xii.webp",
+      "titre": "Louis XII",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Louis-xii-roi-de-france.jpg",
+      "licence": "Public domain",
+      "auteur": "Atelier de Jean Perréal",
+      "credit": "Sujet : Louis XII — Portrait de Louis XII, atelier de Jean Perréal — Atelier de Jean Perréal — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Louis-xii-roi-de-france.jpg — Image redimensionnée / recadrée",
+      "sha256": "a6d2b75c07aad8937bdc87fe8ae62929791a064f983f52ec64222c477b8dda20",
+      "pack": "lot-10-005.json"
+    },
+    {
+      "fichier": "louis-xiv.webp",
+      "titre": "Louis XIV",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Louis_XIV_of_France.jpg",
+      "licence": "Public domain",
+      "auteur": "Hyacinthe Rigaud",
+      "credit": "Sujet : Louis XIV — Portrait d’apparat de Louis XIV par Hyacinthe Rigaud — Hyacinthe Rigaud — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Louis_XIV_of_France.jpg — Image redimensionnée / recadrée",
+      "sha256": "4d6664e7085a60c854f5d5019a75a9e1d68f249dd7fb18e3f14529ad90699d17",
+      "pack": "lot-10-001.json"
     },
     {
       "fichier": "loup.webp",
@@ -2869,6 +3155,17 @@
       "pack": "lot-05-nasa-terre-001.json"
     },
     {
+      "fichier": "marie-antoinette.webp",
+      "titre": "Marie-Antoinette",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Louise_Elisabeth_Vig%C3%A9e-Lebrun_-_Marie-Antoinette_dit_%C2%AB_%C3%A0_la_Rose_%C2%BB_-_Google_Art_Project.jpg",
+      "licence": "Public domain",
+      "auteur": "Élisabeth Vigée Le Brun",
+      "credit": "Sujet : Marie-Antoinette d’Autriche — Marie-Antoinette à la rose, tableau d’Élisabeth Vigée Le Brun — Élisabeth Vigée Le Brun — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Louise_Elisabeth_Vig%C3%A9e-Lebrun_-_Marie-Antoinette_dit_%C2%AB_%C3%A0_la_Rose_%C2%BB_-_Google_Art_Project.jpg — Image redimensionnée / recadrée",
+      "sha256": "f5ab275aab9d14e19eb3f1b8ab35702f2765d334f09f0b584fcddf9872893b98",
+      "pack": "lot-10-002.json"
+    },
+    {
       "fichier": "marie-curie.webp",
       "titre": "Marie Curie",
       "type": "photo",
@@ -2921,6 +3218,17 @@
       "credit": "Sujet : Maurice (pays) — Grand Port et la réserve du Domaine du Chasseur — Simisa ( d · contributions ) — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Mauritius_23.08.2009_11-42-31.jpg — Image redimensionnée / recadrée",
       "sha256": "a1b81388586a5754e2165e425660fcfa723f1e92647b285c442e388d0e5688f8",
       "pack": "lot-08-geo-020.json"
+    },
+    {
+      "fichier": "mazarin-et-la-fronde.webp",
+      "titre": "Mazarin et la Fronde",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Cardinal_Mazarin_(Pierre_Mignard).jpg",
+      "licence": "Public domain",
+      "auteur": "Pierre Mignard",
+      "credit": "Sujet : Jules Mazarin — Portrait du cardinal Jules Mazarin par Pierre Mignard — Pierre Mignard — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Cardinal_Mazarin_(Pierre_Mignard).jpg — Image redimensionnée / recadrée",
+      "sha256": "48396f25a8ccf8478a52d9d01782e5c3a54e3d5f2cb2db7fe2958a1f8bca2d1e",
+      "pack": "lot-10-002.json"
     },
     {
       "fichier": "meduse.webp",
@@ -3229,6 +3537,61 @@
       "credit": "Sujet photographié : Paresseux à gorge brune — Stefan Laube ( Tauchgurke ) — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Bradypus.jpg — Image redimensionnée / recadrée"
     },
     {
+      "fichier": "pepin-le-bref.webp",
+      "titre": "Pépin le Bref",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Amiel_-_Pepin_the_Short.jpg",
+      "licence": "Public domain",
+      "auteur": "Louis-Félix Amiel",
+      "credit": "Sujet : Pépin le Bref — Portrait historique de Pépin par Louis-Félix Amiel ; peinture du XIXe siècle, traits non attestés — Louis-Félix Amiel — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Amiel_-_Pepin_the_Short.jpg — Image redimensionnée / recadrée",
+      "sha256": "9d69e3881de28cd4e6643c29fb0c80ff0d8b4605bb814d554ea4d5a14bbbc3e9",
+      "pack": "lot-10-001.json"
+    },
+    {
+      "fichier": "philippe-auguste.webp",
+      "titre": "Philippe Auguste",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Sceau_de_Philippe_Auguste._-_Archives_Nationales_-_SC-D157.jpg",
+      "licence": "Public domain",
+      "auteur": "",
+      "credit": "Sujet : Philippe II Auguste — Sceau de Philippe Auguste conservé aux Archives nationales, SC-D157 — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Sceau_de_Philippe_Auguste._-_Archives_Nationales_-_SC-D157.jpg — Image redimensionnée / recadrée",
+      "sha256": "cfb3db83c2c82c0ba5d4f3063bd8fca32f447b968083b6c83be890b21d5e1a47",
+      "pack": "lot-10-003.json"
+    },
+    {
+      "fichier": "philippe-ier.webp",
+      "titre": "Philippe Ier",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Philippe_Ier.jpg",
+      "licence": "Public domain",
+      "auteur": "",
+      "credit": "Sujet : Philippe Ier (roi de France) — Enluminure ancienne représentant Philippe Ier ; traits non attestés — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Philippe_Ier.jpg — Image redimensionnée / recadrée",
+      "sha256": "6f524122e3bc8e218e5ce343a8b59e57de2ffe92fa9b1db4e971d77a88e5a8b6",
+      "pack": "lot-10-003.json"
+    },
+    {
+      "fichier": "philippe-iii-le-hardi.webp",
+      "titre": "Philippe III le Hardi",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Couronnement_de_Philippe_III.jpg",
+      "licence": "Public domain",
+      "auteur": "Auteur inconnu Unknown author",
+      "credit": "Sujet : Philippe III le Hardi — Couronnement de Philippe III, miniature conservée à la BnF — Auteur inconnu Unknown author — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Couronnement_de_Philippe_III.jpg — Image redimensionnée / recadrée",
+      "sha256": "f338f9c3c123f62ac0c1d217f2e1aa1748ce8e386c2788f10951192d73052dee",
+      "pack": "lot-10-004.json"
+    },
+    {
+      "fichier": "philippe-v-le-long.webp",
+      "titre": "Philippe V le Long",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Sacre_Philippe5_France_01_(cropped).jpg",
+      "licence": "Public domain",
+      "auteur": "Grandes Chroniques de France",
+      "credit": "Sujet : Philippe V le Long — Sacre de Philippe V, Grandes Chroniques de France (BnF) — Grandes Chroniques de France — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Sacre_Philippe5_France_01_(cropped).jpg — Image redimensionnée / recadrée",
+      "sha256": "8b890433af74b18cc3e62e70796d3a5944ad27c3773b4737b455620bd84a99c7",
+      "pack": "lot-10-004.json"
+    },
+    {
       "fichier": "plateosaure.webp",
       "titre": "Le platéosaure",
       "type": "reconstitution",
@@ -3355,6 +3718,28 @@
       "licence": "CC BY-SA 3.0",
       "auteur": "Coralie",
       "credit": "Sujet photographié : Rhinocéros blanc — Coralie — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Rhinoc%C3%A9ros_blanc_JHE.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "richelieu-et-les-mousquetaires.webp",
+      "titre": "Richelieu et les mousquetaires",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Cardinal_de_Richelieu.jpg",
+      "licence": "Public domain",
+      "auteur": "Philippe de Champaigne",
+      "credit": "Sujet : Armand Jean du Plessis de Richelieu — Portrait du cardinal de Richelieu par Philippe de Champaigne — Philippe de Champaigne — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Cardinal_de_Richelieu.jpg — Image redimensionnée / recadrée",
+      "sha256": "724def4a12f39b76246e44e8dacf1bad9a44df1823396a0859d64c4ed2f26ee9",
+      "pack": "lot-10-002.json"
+    },
+    {
+      "fichier": "robert-ii-le-pieux.webp",
+      "titre": "Robert II le Pieux",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Sceau_de_Robert_II_le_pieux.jpg",
+      "licence": "Public domain",
+      "auteur": "Natalis de Wailly",
+      "credit": "Sujet : Robert II le Pieux — Sceau royal de Robert II le Pieux, reproduit par Natalis de Wailly — Natalis de Wailly — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Sceau_de_Robert_II_le_pieux.jpg — Image redimensionnée / recadrée",
+      "sha256": "da8ec224f68c99a42bc4d0885bc72ca2870aca5fa64bfede7f180c001ce46535",
+      "pack": "lot-10-003.json"
     },
     {
       "fichier": "royaume-uni.webp",

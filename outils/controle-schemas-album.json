@@ -1,0 +1,326 @@
+[
+  {
+    "theme": "Mathématiques",
+    "titre": "Addition",
+    "niveau": "CM",
+    "signatureFiche": "2a1e737860d626b2d7bd61717155e78dc904f776112897e2d5d84a1aee93fd88",
+    "signatureSchema": "27607ae1a4a3baceb13af028298f77b294e5b44736da83afbd481b65ba4376ce",
+    "decision": "schéma pédagogique validé",
+    "note": "Addition en colonnes, exemple et résultat exacts."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Soustraction",
+    "niveau": "CM",
+    "signatureFiche": "3bea17a5e0fb7ebe35a04e544d96c6edb947fb31d16ec59235084cec9c93a6c4",
+    "signatureSchema": "f70c6444f2debec1455fd862795a55bb8d223870b5faff6d51fcbdb455c94f9c",
+    "decision": "schéma pédagogique validé",
+    "note": "Soustraction en colonnes et vérification inverse exactes."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Multiplication",
+    "niveau": "CM",
+    "signatureFiche": "e49246b44d7a83401da40af83e65796a5bc263cc52169b35eaf541ef516a07c0",
+    "signatureSchema": "a488e46ef6853dbc46d22b0d0e72f82ed866b305c9c838c9940ce493dc67d8da",
+    "decision": "schéma pédagogique validé",
+    "note": "Produit représenté par 4 rangées de 6 points."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Division",
+    "niveau": "CM",
+    "signatureFiche": "7f61d891126ff93c508c4ed695b5c4ee760e14da5e6cbfaa8af2b3c8a3475925",
+    "signatureSchema": "dc21cd4020bb1e06542bf13464a7b7a341c38dc9a883f3f93e56c7b38860cc91",
+    "decision": "schéma pédagogique validé",
+    "note": "Partage de 13 objets, 3 groupes de 4 et reste 1."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Problèmes CM1",
+    "niveau": "CM",
+    "signatureFiche": "dbb65db66aaa00ce00a0b821edb69f387f9a869368dae459f8018c51aec88818",
+    "signatureSchema": "a86de6e29d5bf675860df89d3d2c361a6fc8d3aa648053045486313609e94d6f",
+    "decision": "schéma pédagogique validé",
+    "note": "Nouvel exemple à deux étapes, groupes et total distincts."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Problèmes CM2",
+    "niveau": "CM",
+    "signatureFiche": "f823f2d7ae1a51091d4fa314867a1d096c68616ed993f36036b946530402b52e",
+    "signatureSchema": "e2078d5f893cee28d27010cca35d735a5435191f7a4b3d57bc0b836083c41ca4",
+    "decision": "schéma pédagogique validé",
+    "note": "Nouveau modèle véhicules, quotient, reste et prix total corrects."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Fractions",
+    "niveau": "CM",
+    "signatureFiche": "ddfba09407d2d99fe7c4507ab6a5ce6542d4983d7b7a648c4dcb33a84695b17d",
+    "signatureSchema": "9081d223bfe449d5f53a1db85b9ace9df962930aab8771d117f5e80310d45539",
+    "decision": "schéma pédagogique validé",
+    "note": "Trois quarts d’un disque et d’une barre, même fraction."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Décimaux",
+    "niveau": "CM",
+    "signatureFiche": "3c9a1275749ef1afa565bf47fcb8ab6b49a28a036063884591baba202594b430",
+    "signatureSchema": "f7c93722d7320f79a004e245196bce2da6b70e04595a918008dd061ac5c0f46b",
+    "decision": "schéma pédagogique validé",
+    "note": "Table de numération décimale, virgule et valeur des chiffres exactes."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Géométrie",
+    "niveau": "CM",
+    "signatureFiche": "c5e3c37c1f3ed33cbecba4c61f6eb0a860d16082b020ffb92f3162455a5016d9",
+    "signatureSchema": "ba79cdeea4474e09481f293eb96b3eb44c5afd2980b25ed90b0c25912cee03a9",
+    "decision": "schéma pédagogique validé",
+    "note": "Quadrilatères et propriété d’inclusion du carré."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Mesures",
+    "niveau": "CM",
+    "signatureFiche": "d17adf4a2eb38ac621eada538ec17539be11295902a1892ab7a9b1dae291e827",
+    "signatureSchema": "ea76c19d5266a97931ca8a659cb0b07ffe5edff4de2b185031830dbb4d35c232",
+    "decision": "schéma pédagogique validé",
+    "note": "Périmètre et aire, unités et résultats corrects."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Proportionnalité",
+    "niveau": "CM",
+    "signatureFiche": "85cf5ef74399d0d2dffcb2509231cbf0753eee2e304872acc5d0d57f061a2890",
+    "signatureSchema": "b27583623cbb445d0c58ce7b2a5f18ccc65af9fe44628f4f76365a781667b839",
+    "decision": "schéma pédagogique validé",
+    "note": "Tableau de proportionnalité, coefficient et produit en croix."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Logique",
+    "niveau": "CM",
+    "signatureFiche": "8b2c340495132538e51d513708464cd0d34d354dade2d63c4bfdbc2a6493721b",
+    "signatureSchema": "cd0606c00caefceca2e38bd7b33f8d37a0e9df166fe8247c4c9afd2e8a852be0",
+    "decision": "schéma pédagogique validé",
+    "note": "Nouvelle suite multiplicative illustrée et règle explicite."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Probabilités",
+    "niveau": "CM",
+    "signatureFiche": "8fb713cf31f00d60086be29780893dfa5157836e85f01089abb422049c843cd1",
+    "signatureSchema": "3e4f4c14bcf90faceab5861fa5f466df5dc7920ea5216de97c301f994bb726c2",
+    "decision": "schéma pédagogique validé",
+    "note": "Nouveau tirage de billes, dénombrement et équiprobabilité."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Durées",
+    "niveau": "CM",
+    "signatureFiche": "40a120e9e7f26cd58ea93cc91ee0047c60b06f97ce01f33f3461eed9505618d0",
+    "signatureSchema": "605812e97f3f0fdcd3c3651097af0132e37c778ee794cc7a9ee2ee9510338ea0",
+    "decision": "schéma pédagogique validé",
+    "note": "Horloge 9 h 45, positions cohérentes et conversion 60 min."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Nombres entiers et décimaux",
+    "niveau": "6e",
+    "signatureFiche": "fd00896ce12cbeb6bad1a79821fc0846d92879013bba1f6a1374eb46bc035ed2",
+    "signatureSchema": "58d6158b17092c8f4f65431ddfec6e8f0ec38f41eab5a9a75399d0a043931805",
+    "decision": "schéma pédagogique validé",
+    "note": "Table de numération décimale correcte."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Les quatre opérations",
+    "niveau": "6e",
+    "signatureFiche": "1036e705d70b2239d1bf2c78f6e27b91b754e47e4f0aefcbc170ec6007399973",
+    "signatureSchema": "7fc425ee7039e8307a9d477761e069367086016cd777163779c95ba3301ed1f1",
+    "decision": "schéma pédagogique validé",
+    "note": "Quatre nouveaux exemples d’opérations décimales."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Division et durées",
+    "niveau": "6e",
+    "signatureFiche": "002e8ac7d265515a8318d76fc82a894e86049b28c492dd3c92de5202c57a3bb4",
+    "signatureSchema": "59a7046f03bff6ea1a6421702dd9e1e57bdee118610d1242d83eb1beaa369fe4",
+    "decision": "schéma pédagogique validé",
+    "note": "Nouvelle barre des durées : quotient et reste en minutes."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Fractions",
+    "niveau": "6e",
+    "signatureFiche": "2e45997b2f925a5ee75c4de43ff4fb7942700cb7cd1e7162216fbcb219918a7f",
+    "signatureSchema": "9081d223bfe449d5f53a1db85b9ace9df962930aab8771d117f5e80310d45539",
+    "decision": "schéma pédagogique validé",
+    "note": "Trois quarts, deux représentations cohérentes."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Proportionnalité et pourcentages",
+    "niveau": "6e",
+    "signatureFiche": "a2b3d1636a89bb04c71068e27433a32a87295bfb6b068db6d67f712b9fa14263",
+    "signatureSchema": "da9502dee54dbc669c482d1a2ca878001a3cb047c2f4b78a2ab27e1606731221",
+    "decision": "schéma pédagogique validé",
+    "note": "Grille de 100 cases, 25 colorées et équivalences correctes."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Données et probabilités",
+    "niveau": "6e",
+    "signatureFiche": "268094b56ff324ea5b9f1e17983264a153f972bda563c4a88a6eb2457f50d77b",
+    "signatureSchema": "ff93e9988daff7920d98cb8b6f6b9762bcb5cf68c84a19f9912d10128095d4f2",
+    "decision": "schéma pédagogique validé",
+    "note": "Nouveau tirage de billes, dénombrement et équiprobabilité."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Droites, distances et cercles",
+    "niveau": "6e",
+    "signatureFiche": "9633ac0e1800974418555c04a7794d434df50c29da85a786cd2d35bdf07f72c0",
+    "signatureSchema": "0675dcec7638976b439938614350107da2537bd13037e804ee2ed633cf2a14c7",
+    "decision": "schéma pédagogique validé",
+    "note": "Cercle avec rayon, diamètre, périmètre et aire ; exemple ciblé."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Angles, triangles et quadrilatères",
+    "niveau": "6e",
+    "signatureFiche": "2c2287159d51a26d044144e57155a4398ef546b22bef4b594a2543c3be1bc722",
+    "signatureSchema": "ae40c2b23e1b1dc39d457352906c6588a5411b08190077acc11e51b90cac0d16",
+    "decision": "schéma pédagogique validé",
+    "note": "Nouveau triangle rectangle, somme des angles, carré à quatre angles droits."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Symétrie axiale",
+    "niveau": "6e",
+    "signatureFiche": "c8c04b3fcfb8231da61dbf1dc2b7da8f1166b548727aecb9c1878c39dabd4bb2",
+    "signatureSchema": "706fd7264e571e8ec007ecdb30082f0159d5c19357f362a567c4be56e1d54d1a",
+    "decision": "schéma pédagogique validé",
+    "note": "Symétrie axiale, figures effectivement symétriques."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Périmètres, aires, volumes",
+    "niveau": "6e",
+    "signatureFiche": "e9d1467c81ebb8c7bcf69eff3b9e4a2407dad5d73aa899d07944205d39801734",
+    "signatureSchema": "59bdd1eaf5cb2435217692f7b67e1c2bd119c9d97d2ba314cb98adc5625a63f0",
+    "decision": "schéma pédagogique validé",
+    "note": "Nouveau comparatif contour, surface et espace ; unités distinctes."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Initiation à l’algorithmique",
+    "niveau": "6e",
+    "signatureFiche": "cdc306ca042b2e19e89f1aa0cb9c064edabf6525140a6395466370b070b42022",
+    "signatureSchema": "0c842bbe4741be9dc010ad4b0050205512b3694a8737372114490b8f53052465",
+    "decision": "schéma pédagogique validé",
+    "note": "Répétition de quatre déplacements et quarts de tour pour un carré."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Nombres relatifs",
+    "niveau": "5e",
+    "signatureFiche": "252935c35cec9aefa94e5189d808bd46cb059e35058a142651a2a8ee57380914",
+    "signatureSchema": "a1acc318dc25b4a7b913f874b865f059a9e4fcff2554dbdf1290f89bd3ec0a6f",
+    "decision": "schéma pédagogique validé",
+    "note": "Droite graduée et calcul avec relatifs corrects."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Fractions et nombres rationnels",
+    "niveau": "5e",
+    "signatureFiche": "7f02cfbaed9a53ea6a42e4d5cb126d3f9b153a39e82a8a6609058684378197a1",
+    "signatureSchema": "c87de56d6014d3e5d085996363b245715393e1a891230d98ea51c394f6deeae8",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemple d’addition de fractions mises au même dénominateur."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Priorités opératoires",
+    "niveau": "5e",
+    "signatureFiche": "09a44c95398997d8d7b1d3d8bb1a47e9fc1ca3a4a6c8bad7984288a180475b25",
+    "signatureSchema": "f368b11688273c6e84e3c5cdd9ce9959728fef6e29d4068578ab061d91eba4ad",
+    "decision": "schéma pédagogique validé",
+    "note": "Nouvel ordre des opérations incluant gauche à droite à priorité égale."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Divisibilité et nombres premiers",
+    "niveau": "5e",
+    "signatureFiche": "ea08a5e8b30332b55950fc75e54ee4efdbf83e64ad90bdb06450fd8b6e34aa05",
+    "signatureSchema": "1fb0a69eac657b5b28654227ca346ecc86cc6db7a2a0fa1e25eb6896ce080d3f",
+    "decision": "schéma pédagogique validé",
+    "note": "Nombres premiers de 1 à 40 correctement repérés."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Calcul littéral",
+    "niveau": "5e",
+    "signatureFiche": "14283474428827d62b0885ee554664f95669a33506c0ce7a03a1aed809b8f11a",
+    "signatureSchema": "33ba4797da8070cabfddbf4041af98ea8cf5fb14db2ca9d63de5f666528fe023",
+    "decision": "schéma pédagogique validé",
+    "note": "Distributivité illustrée par deux aires et formule correcte."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Proportionnalité et échelles",
+    "niveau": "5e",
+    "signatureFiche": "1b5165fef11e9975e04f233a5c7b60fd6e9587fe4edc0296197be9103e184676",
+    "signatureSchema": "97d23d98e6151745d7c9d5645472e0758bd83eb9fdc4b8918b0316140ce17216",
+    "decision": "schéma pédagogique validé",
+    "note": "Nouvel exemple d’échelle 1:100 et conversion cm/m ; schéma non proportionnel signalé."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Statistiques et probabilités",
+    "niveau": "5e",
+    "signatureFiche": "db1196c9c5ff9d075901b47b9a58d2c24050e190d59170809bd3a54f4e234450",
+    "signatureSchema": "72a51df17c1b6d3379f0efcba16fc7c307ae003e23b4cf2d9653e4c4bbe41917",
+    "decision": "schéma pédagogique validé",
+    "note": "Nouveaux exemples de moyenne et fréquence, calculs corrects."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Triangles et parallélogrammes",
+    "niveau": "5e",
+    "signatureFiche": "fef7f349410e3a147ba51cfbce6c9cf87ab42b2e118f28f08483a1a8942a104c",
+    "signatureSchema": "8411b805155104cb203436cec7271e4e115098f54e0551e6680ba4a1f865fe06",
+    "decision": "schéma pédagogique validé",
+    "note": "Nouveaux triangle et parallélogramme avec propriétés correctement indiquées."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Symétrie centrale",
+    "niveau": "5e",
+    "signatureFiche": "bcb29bc7c4bfc24552aac845c31d3dd532807057646d75908b09d3994027a718",
+    "signatureSchema": "916cec3f0fade2d92cc6def9bde234fcd5228d20b28830f8de8527d5746ae20d",
+    "decision": "schéma pédagogique validé",
+    "note": "Symétrie centrale, figures obtenues par demi-tour."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Aires et volumes",
+    "niveau": "5e",
+    "signatureFiche": "4aac18efc1442d86c3974435978a51a76637c1a8566e3b0741377c52a1c7d355",
+    "signatureSchema": "e10b5d31912d4712b8dbd8063fca61182593b5de1c786578436cd293705d9e35",
+    "decision": "schéma pédagogique validé",
+    "note": "Solides et formules de volumes corrects ; exemple ciblé."
+  },
+  {
+    "theme": "Mathématiques",
+    "titre": "Algorithmique",
+    "niveau": "5e",
+    "signatureFiche": "49684f4c6849a7644f1b6a71587c7d36df74199b7e8f3d6bd6319d9e90f28e81",
+    "signatureSchema": "06a9a0800b54a4c80e5fc76be56b8a67fbb327eaf6984320c0ef58239c643496",
+    "decision": "schéma pédagogique validé",
+    "note": "Répétition de quatre déplacements et quarts de tour pour un carré."
+  }
+]
