@@ -1483,5 +1483,554 @@
     "signatureSchema": "a07f86e28830c4d5b42c09f6834823d0d95844990af4a02cff63941e51aca4c6",
     "decision": "schéma pédagogique validé",
     "note": "Mise en équation 3x+6=30, x=8 et vérification."
+  },
+  {
+    "theme": "Sciences",
+    "titre": "Matière et énergie",
+    "niveau": "CM",
+    "signatureFiche": "612e8e27e51611436d797ac60eff6f253c17e579bc683262b5ef307fa453b89b",
+    "signatureSchema": "b7cb1756f8049ace1056e362fa5c567de09f7ab4916585c6b91b928c7e82af0e",
+    "decision": "schéma pédagogique validé",
+    "note": "Modèle des trois états : mêmes particules, organisation différente, fusion et vaporisation."
+  },
+  {
+    "theme": "Sciences",
+    "titre": "Le vivant",
+    "niveau": "CM",
+    "signatureFiche": "3d4dde2906f9c5b2d976bb7f72b1336b0dacd7738c9d4fc97ede560e8c3c4b4d",
+    "signatureSchema": "482e139d5dc41de713929394a9bb1cd0924ca05e89df1a319cb2b87c23cca39b",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemple de nutrition végétale : eau, lumière, CO₂, dégagement d’O₂ et production de sucres."
+  },
+  {
+    "theme": "Sciences",
+    "titre": "Terre et espace",
+    "niveau": "CM",
+    "signatureFiche": "19671110c54475f18f5a65ea90483a692beffbde88e3891eaaf8afe26995bde9",
+    "signatureSchema": "807a8f1727997213fd518dbb19088734c2eb86f44b9aa1ef364d216391ff87da",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemple de la rotation terrestre et de l’alternance jour-nuit, représentation de principe."
+  },
+  {
+    "theme": "Sciences",
+    "titre": "Objets et signaux",
+    "niveau": "CM",
+    "signatureFiche": "a7bac6e9fd2479f9c4674dbce59ad144a6f93cf0edc2c03a12e358f096d2260a",
+    "signatureSchema": "c3b9ca84c7cfca7c844dcf30f5d07accff0d7ffe674ef13c69a4258c3076c0e6",
+    "decision": "schéma pédagogique validé",
+    "note": "Chaîne de traitement de l’information : capteur, commande, actionneur."
+  },
+  {
+    "theme": "Sciences",
+    "titre": "Mouvement",
+    "niveau": "CM",
+    "signatureFiche": "cfb7dd40d0f48b9db142e43045bb36c27e74cb2bd37a7de7176f6444caf233e4",
+    "signatureSchema": "db9dc11b310d5a25a757914ed523ee3bc01697a47c65c54bdab975e0111e9ddd",
+    "decision": "schéma pédagogique validé",
+    "note": "Positions à temps égaux, trajectoires rectilignes et circulaire, vitesses uniforme et accélérée."
+  },
+  {
+    "theme": "Sciences",
+    "titre": "Matière, mélanges et énergie",
+    "niveau": "6e",
+    "signatureFiche": "1b04678d3e19d9855fa3cc3417526706bcf616066ed8fb24b9e1f88181d56d2d",
+    "signatureSchema": "53badfe5f8793d9ef2b7e89b99d879f16ea96b1e6b4484f5e78a21b17c723a68",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemple ciblé sur les états de la matière, conservation des particules du modèle."
+  },
+  {
+    "theme": "Sciences",
+    "titre": "Vivant, alimentation et Terre",
+    "niveau": "6e",
+    "signatureFiche": "4988db35e20db6b26c0777dc6c70b3bd2e5fbd9816d28569539ed0b6a54cd9b4",
+    "signatureSchema": "a7ed05c4cb64561744f45ee3aab8fbe7e8316e3d18abe97e1f38c44d926d57eb",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemple ciblé sur l’alternance jour-nuit liée à la rotation de la Terre."
+  },
+  {
+    "theme": "Sciences",
+    "titre": "Objets techniques et programmes",
+    "niveau": "6e",
+    "signatureFiche": "cb951e65dea46fc477a83a2cd5dbf80e3f0e3057e5a78b0310cd2af3d211a61a",
+    "signatureSchema": "c636307cc480bda2fda060d78e6f73b128ff6d82904fa88c03ef51f889ee43c8",
+    "decision": "schéma pédagogique validé",
+    "note": "Chaîne capteur, traitement et actionneur avec exemple de commande."
+  },
+  {
+    "theme": "Physique-chimie",
+    "titre": "États, mélanges et masse",
+    "niveau": "5e",
+    "signatureFiche": "c390d1085cb0a5137db3ae8883e391492970fdaf309632b97d4afea2ed9947ce",
+    "signatureSchema": "97e9d2100a7dbb14a55f0e889758efbbebea5f1ed49ad62ebdd06d9877dd0e30",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemple des trois états représentés au niveau particulaire, transitions de changement d’état."
+  },
+  {
+    "theme": "Physique-chimie",
+    "titre": "Circuits et mouvement",
+    "niveau": "5e",
+    "signatureFiche": "d43091627638d1b509aa7ac64b7a26ec370d394787b726e6fb3d709073918957",
+    "signatureSchema": "a0304773ee55bac9f874db44b5e7bea54a8b25a33a198f21905261cbba5ab3fb",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemple centré sur les circuits série et dérivation ; symboles, fils et boucles contrôlés."
+  },
+  {
+    "theme": "SVT",
+    "titre": "Nutrition et écosystèmes",
+    "niveau": "5e",
+    "signatureFiche": "6ec5c87eed7d017b944ada31ea4fa5d7e2ca7cba1111315183323ad48cdf3c0e",
+    "signatureSchema": "ea29682813bf9d6e87acbde9406dd7260fec98431a39dcf7254bbbec4d573219",
+    "decision": "schéma pédagogique validé",
+    "note": "Chaîne alimentaire herbe-lapin-renard, flèches dans le sens alimentaire exact."
+  },
+  {
+    "theme": "SVT",
+    "titre": "Le corps et la reproduction",
+    "niveau": "5e",
+    "signatureFiche": "fff541333560c3053ab397acb099735682da1cef23908793fe98e101009172c1",
+    "signatureSchema": "2bea6e339ffb06a6c9de2df121a0690f96907852b5dc0d02b5b05fa58555f4af",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemple ciblé sur l’approvisionnement des organes par la double circulation."
+  },
+  {
+    "theme": "SVT",
+    "titre": "Tectonique, risques et climat",
+    "niveau": "4e",
+    "signatureFiche": "affe8bd76ac157a94e9fd9c62182db7751c1197ef3435538eb3b293749f49757",
+    "signatureSchema": "8bfb575e38784d8c99584047dc88528f43a4041121919e4c98d339a5ee192f35",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples de divergence et subduction, directions des plaques et dorsale contrôlées."
+  },
+  {
+    "theme": "SVT",
+    "titre": "Communication nerveuse et reproduction",
+    "niveau": "4e",
+    "signatureFiche": "f61efd651e939d3baddd06190630d24d2c75951b99f1edca130438fcff82f591",
+    "signatureSchema": "8c4618ab6bcd31485054a22e7915cfa03e0c0b600de5394310654b3d8f81a2fb",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemple ciblé sur la communication nerveuse : réflexe via la moelle épinière."
+  },
+  {
+    "theme": "Physique-chimie",
+    "titre": "Ions, pH et transformations",
+    "niveau": "3e",
+    "signatureFiche": "8912949c43dfdca449b2765b2d873190b3ec029d760bda7a6b133337a9d0b6fa",
+    "signatureSchema": "3db77592a1c7f67915c1dd332893db82e3982caf61244de848c066cdab3cb96b",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemple pH : valeurs indicatives, neutralité à 25 °C et distinction acide/basique."
+  },
+  {
+    "theme": "SVT",
+    "titre": "Génétique et évolution",
+    "niveau": "3e",
+    "signatureFiche": "f4916b58aec9b1558c8e7dbe82d3ac366fe0c07b9c5580fe8cf63762cfee68e0",
+    "signatureSchema": "66ff00c73c980fd04eef276eea04dbfb95628be161803bc35f3d9f8596279897",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemple ciblé sur le support matériel de l’information génétique : cellule, noyau, chromosome, ADN."
+  },
+  {
+    "theme": "SVT",
+    "titre": "Immunité, santé et environnement",
+    "niveau": "3e",
+    "signatureFiche": "a13611650417480307ca5bf845d3a5676d7b678219fc24da1ba479fa72e17eb1",
+    "signatureSchema": "ff75f7954cb3f1ed738ebbbe9f380e8eb012cfb4c83c7b7653410b248dc4ce4d",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemple de mémoire immunitaire et principe de vaccination, sans conseil médical."
+  },
+  {
+    "theme": "Sciences",
+    "titre": "Ombres",
+    "niveau": "CM,6e",
+    "signatureFiche": "d1aca03aca09fae1a141c8d63b04a089a73a7d3f7047eb07844eae024085d64c",
+    "signatureSchema": "86f9ee12b0944d460bce9e676f98da0640c0010adce839b7425a7dd4c39a1b02",
+    "decision": "schéma pédagogique validé",
+    "note": "Source ponctuelle, objet opaque et écran : cônes d’ombre construits géométriquement."
+  },
+  {
+    "theme": "Sciences",
+    "titre": "Circuits",
+    "niveau": "CM,6e",
+    "signatureFiche": "4dbd7cb5e193d06dff09e7d789e6c59104596cc4ca3935679942eb29b053f561",
+    "signatureSchema": "b4f8aafdc41d77ab1746a2d7f56b8c988d16d98ed3011d67262f93c1cbc453f4",
+    "decision": "schéma pédagogique validé",
+    "note": "Circuit ouvert et fermé ; symboles, continuité et coupure électrique contrôlées."
+  },
+  {
+    "theme": "Sciences",
+    "titre": "Germination",
+    "niveau": "CM,6e",
+    "signatureFiche": "c3c02903b08fff384c2d7e4317ba350714e92f2da362180fa929df94324e2728",
+    "signatureSchema": "eff0d6d5db54e3be66c1b3ae7880184963989566e3ee0bc343cc5d68cd9bbe57",
+    "decision": "schéma pédagogique validé",
+    "note": "Expérience de deux lots de graines, humide et témoin sec, même température."
+  },
+  {
+    "theme": "Sciences",
+    "titre": "Mélanges",
+    "niveau": "CM,6e",
+    "signatureFiche": "0836572258bead4a0a6088584ea6b3ab582459730e569591a0251a1bb0cf8cf5",
+    "signatureSchema": "f070032b3b6e0e6c0fe2e4ee3edb904c28477c70469973755d67a224971dfc53",
+    "decision": "schéma pédagogique validé",
+    "note": "Filtration : sable retenu par le filtre, eau et sel dissous dans le filtrat."
+  },
+  {
+    "theme": "Sciences",
+    "titre": "Mouvements",
+    "niveau": "CM,6e",
+    "signatureFiche": "d00fd3fd48f6bb5351e173b1f293ce7a0eeb2da506c902014d34b8a39a1906cd",
+    "signatureSchema": "e6306f221114a3b9ec9243143838675ce33087c7af95fe120ca8e208385b2a45",
+    "decision": "schéma pédagogique validé",
+    "note": "Positions A et B toutes les secondes, distances et vitesses 1 m/s et 2 m/s exactes."
+  },
+  {
+    "theme": "Sciences",
+    "titre": "Jour et nuit",
+    "niveau": "CM,6e",
+    "signatureFiche": "d64961016b4a5b3f9ed3e15b0545f9f0adf0228059a0344dc2b15ee19a18e65d",
+    "signatureSchema": "ada334781c6a6f389d0d946ac08ac05745ef275c047f177754a2869e2815f358",
+    "decision": "schéma pédagogique validé",
+    "note": "Une moitié terrestre éclairée et rotation d’environ 24 heures."
+  },
+  {
+    "theme": "Sciences",
+    "titre": "Cycle de l’eau",
+    "niveau": "CM,6e",
+    "signatureFiche": "d6da6680c556779174927237a42a350b3146cfc6dea25e284bd8264ded46d705",
+    "signatureSchema": "e24db66d32980ddbf38d9de38ca76465eb8e2d4f05b829451cc478bbc5a9bc5e",
+    "decision": "schéma pédagogique validé",
+    "note": "Cycle de l’eau : évaporation, condensation, précipitations et retour par ruissellement."
+  },
+  {
+    "theme": "Sciences",
+    "titre": "Photosynthèse",
+    "niveau": "CM,6e",
+    "signatureFiche": "8742529282902d5d1b8567bbb68c13cb59e5c25d67ac3f423f409fe181712707",
+    "signatureSchema": "b746c38dc97ebf2f0344e4fe85900eb0fd4b328fe8ef2001fef2507bd2852dbe",
+    "decision": "schéma pédagogique validé",
+    "note": "Photosynthèse : flux d’eau, sels minéraux, lumière, CO₂ et O₂ distingués."
+  },
+  {
+    "theme": "Sciences",
+    "titre": "Chaîne alimentaire",
+    "niveau": "CM,6e",
+    "signatureFiche": "7bf199120fbe4367e9702ada66abc921b80a8f9c6bc689c4be12582db29fb3f0",
+    "signatureSchema": "7cd77901f5fda1f80f11acb4a70de435badea04efc2ba15097caba8e232299f8",
+    "decision": "schéma pédagogique validé",
+    "note": "Chaîne alimentaire herbe-lapin-renard, flèches de l’aliment au consommateur."
+  },
+  {
+    "theme": "Sciences",
+    "titre": "États et changements d’état",
+    "niveau": "CM,6e",
+    "signatureFiche": "f5f900bcde31a33d1902b0a526c2f05265a6cdbf46ed90fd4ea334b0f26ec01b",
+    "signatureSchema": "557d54da505b5f5605cfb7cbf391bff45e9a1f6d04874af5d4379cf628a91831",
+    "decision": "schéma pédagogique validé",
+    "note": "Trois états, particules identiques et changements fusion/vaporisation."
+  },
+  {
+    "theme": "Sciences",
+    "titre": "Digestion",
+    "niveau": "CM,6e",
+    "signatureFiche": "d425ddd82998467a125c5f9d2a6466f8d84a638bb6e7072109cfdb96520a9843",
+    "signatureSchema": "93fc00e6a9c8e6e025c36a05275188b26e30cf42801d4f76257bdb050383b6c8",
+    "decision": "schéma pédagogique validé",
+    "note": "Trajet digestif schématique de la bouche à l’intestin et nutriments vers le sang."
+  },
+  {
+    "theme": "Sciences",
+    "titre": "Respiration",
+    "niveau": "CM,6e",
+    "signatureFiche": "2e6ad7ef0544e23b8ff22a91107bb7413acb6fb90d04b671cad69dd002ae1475",
+    "signatureSchema": "cc61e723cac9938317921ac65848681936414aabe037bc247055d8ca28f01e57",
+    "decision": "schéma pédagogique validé",
+    "note": "Poumons, alvéole, échanges de dioxygène et dioxyde de carbone avec le sang."
+  },
+  {
+    "theme": "Physique-chimie",
+    "titre": "Vitesse moyenne",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "6aacfe836f5bb69a45c7d2c3f621d41d62f493f2ea6c55522b3ddcb59e67b56d",
+    "signatureSchema": "7021847753f090b24e8296dd73a33eb1c36e8abec315fe9f4998f47f8eb4456b",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples de calcul distance, vitesse et durée ; unités et résultats exacts."
+  },
+  {
+    "theme": "SVT",
+    "titre": "Cellule et ADN",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "31a2c4208e98a5b7475a1e0e2eebd32aaa8b59ba260b0a4cde971943a00a4245",
+    "signatureSchema": "ebc12329ae7a0ded6923e26d3bf7e5b42174db8acacc430f89931345bf2b302f",
+    "decision": "schéma pédagogique validé",
+    "note": "Relation cellule-noyau-chromosome-ADN, schéma non à l’échelle."
+  },
+  {
+    "theme": "SVT",
+    "titre": "Sélection naturelle",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "b91c7f9399bb9c7e373f7af1b9ec1ecb0c245160ed247ee93e43ed9bb7c274fd",
+    "signatureSchema": "151a60764aa16e0e0ba34fc6795d8712d5d1747d106f6bc930d173c398addfaa",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemple hypothétique de variation de fréquence d’un caractère héréditaire au fil des générations."
+  },
+  {
+    "theme": "SVT",
+    "titre": "Tectonique des plaques",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "2251884621d807cd9919da796e9d787ae9b50f226e2aa3dc60f18e5d15dbfd6c",
+    "signatureSchema": "d74f8f7ee903a96716e667c8fd1fa538a0227960bb99564a3ae062d3efef7273",
+    "decision": "schéma pédagogique validé",
+    "note": "Divergence à une dorsale et subduction d’une plaque, directions contrôlées."
+  },
+  {
+    "theme": "SVT",
+    "titre": "Immunité",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "35407becb50bf03d68e07679e73c6a1df70c70e8f039db54e44f4a5ceb7f4c6b",
+    "signatureSchema": "4cc5137238aa3e69a07a7f3cf2a8244179bd26541ebefe2e3b2628e769d50a89",
+    "decision": "schéma pédagogique validé",
+    "note": "Mémoire immunitaire : schéma du principe de vaccination, sans conseil médical."
+  },
+  {
+    "theme": "Sciences",
+    "titre": "Électricité et circuit",
+    "niveau": "CM,6e",
+    "signatureFiche": "0aeb12579091b5e8ff328843dd0856255a2b17c59e6704e2f3e7ca4f31e0c0f2",
+    "signatureSchema": "0823e9b4ccbcdcab155233e1b72c71ab55fb72ffe53a34c0cce6afb16cced8ce",
+    "decision": "schéma pédagogique validé",
+    "note": "Circuit ouvert et fermé, symboles, fils et continuité corrects."
+  },
+  {
+    "theme": "Sciences",
+    "titre": "La lune et ses phases",
+    "niveau": "CM,6e",
+    "signatureFiche": "983cbc7b2987caf05252bf6e2b4c43d9cbc69e3a337a7efaf71e4a33608689f0",
+    "signatureSchema": "349764e7932275c35e5eff9bef9d7c28643abb57cbcad239a84550f5a8b452ee",
+    "decision": "schéma pédagogique validé",
+    "note": "Suite des huit phases lunaires ; exemple vu de l’hémisphère nord, durée approximative correcte."
+  },
+  {
+    "theme": "Physique-chimie",
+    "titre": "Le poids et la masse",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "e969728678bcda02aad00f57a72f2929b9daf5330ccea90b16965aad15f8f1cb",
+    "signatureSchema": "a3627633a06fe3be105dbf10f97a6c93193f2260d69b52ea30d0c78aaa117364",
+    "decision": "schéma pédagogique validé",
+    "note": "Masse identique sur Terre et Lune, poids 9,8 N et 1,6 N, longueur des flèches proportionnelle."
+  },
+  {
+    "theme": "Physique-chimie",
+    "titre": "Les forces",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "79cf6762764e69297c65050708ca44723f4e714d6bb856007c9a50bbdf96f2ab",
+    "signatureSchema": "ad8d4951f3d2ec385c019968c2d7568f1401f4d0fbdf8244d124524e20f3bcab",
+    "decision": "schéma pédagogique validé",
+    "note": "Quatre forces sur une boîte poussée : sens, opposition du frottement et réaction du support."
+  },
+  {
+    "theme": "Physique-chimie",
+    "titre": "Circuit en série et en dérivation",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "cca02988acc02a531356028218c87344c2b2a0ab3574081a50ba955b86158125",
+    "signatureSchema": "64abe8dab4bddf02935a00592b1edc57fc978cd53830f16e057b6f4e60f1fcdc",
+    "decision": "schéma pédagogique validé",
+    "note": "Circuits série et dérivation, symboles normalisés et boucles correctes."
+  },
+  {
+    "theme": "Physique-chimie",
+    "titre": "L’échelle de pH",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "2a17657dabf4854b1f725f4252a9e9ddbd3bd49646574ce428142a30bed3da1a",
+    "signatureSchema": "13419a886745f152d75dd0bd4186d45b56353766b2cbfffb63d24b33cf1b0fd1",
+    "decision": "schéma pédagogique validé",
+    "note": "Échelle pH avec valeurs indicatives, exemples et neutralité à 25 °C."
+  },
+  {
+    "theme": "Physique-chimie",
+    "titre": "Le son",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "91b82ce26e2a60433543115e99b62060d645a7ed6f3647a97a2108bcec55a52a",
+    "signatureSchema": "4892b2eb5718c8e4ba2e49b78db0407588a0822b9fb7d4603a6027cbed71d954",
+    "decision": "schéma pédagogique validé",
+    "note": "Deux ondes à fréquences différentes à durée égale : son grave et aigu."
+  },
+  {
+    "theme": "Physique-chimie",
+    "titre": "La lumière et l’ombre",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "e4421ce6aea8bdcb5c30bc92480b7836cc75ff098de3184e4e8f088677eb6c2b",
+    "signatureSchema": "7458113519b8d23ac2603d85ff6efaa693483f335643872db2e554289eb50333",
+    "decision": "schéma pédagogique validé",
+    "note": "Source ponctuelle, objet opaque et écran : tailles des ombres construites géométriquement."
+  },
+  {
+    "theme": "Physique-chimie",
+    "titre": "Décrire un mouvement",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "f030753d14de6fc697d94f8bdd296bc6df228328a02612c3b7e37ebbfbc5bf14",
+    "signatureSchema": "d511f2f18a38c8d63fea50865fcc7959b02c9958d4042d63f1b67432e20bea38",
+    "decision": "schéma pédagogique validé",
+    "note": "Trajectoire et vitesse distinguées par positions relevées à intervalles égaux."
+  },
+  {
+    "theme": "SVT",
+    "titre": "Les organes de la digestion",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "8fe9a72e63d3f17da6387ac5a68208566f2f25b104907bf9b0937fcb815c8427",
+    "signatureSchema": "dfbf469e89e937f5025cb7d4464f30ff01185fa55ab85a4209627fbef77d67d0",
+    "decision": "schéma pédagogique validé",
+    "note": "Trajet digestif schématique, organes nommés, nutriments vers le sang."
+  },
+  {
+    "theme": "SVT",
+    "titre": "Poumons et respiration",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "17f2bbb3cae9c14d91f83374ae25e7af293489c5209c809d9060d96544155837",
+    "signatureSchema": "6283fc2d13f186bbc40b1a78b8f8567bd658a2c4442530be868ff7e47fe7eb3d",
+    "decision": "schéma pédagogique validé",
+    "note": "Échanges alvéolaires O₂ vers le sang et CO₂ vers l’air."
+  },
+  {
+    "theme": "SVT",
+    "titre": "La circulation du sang",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "d6ffa7094ae9c15e9df4a9d1a3ae2e34ac07fdd1342dde54d1634fe40381c7f3",
+    "signatureSchema": "9d2cf30628bd0f92bce36b5d17e6883f334a0a16682df3b0660198940a569fc5",
+    "decision": "schéma pédagogique validé",
+    "note": "Double circulation, sens des quatre flux et couleurs conventionnelles."
+  },
+  {
+    "theme": "SVT",
+    "titre": "Message nerveux et réflexe",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "e393b729420d6388d9838283d58339dab12b1fde704458ecee7fcd93747e38ed",
+    "signatureSchema": "423d3a7df9b9126362d5577d0bbac72bca17b623e29937ce73a1e54f957d2fca",
+    "decision": "schéma pédagogique validé",
+    "note": "Arc réflexe schématique : récepteur, nerf sensitif, moelle, nerf moteur, muscle."
+  },
+  {
+    "theme": "SVT",
+    "titre": "ADN, gènes et chromosomes",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "f4ef45bb0e57054571f644e8e1215edfe6867edfb922efc256f366d3b63b1834",
+    "signatureSchema": "35d51179e39d27c60edc69a801e7c842fee2759d8ceec98603f1895bcb3b2456",
+    "decision": "schéma pédagogique validé",
+    "note": "Organisation cellule-noyau-chromosome-ADN, gène comme portion d’ADN."
+  },
+  {
+    "theme": "SVT",
+    "titre": "Mitose, méiose et fécondation",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "e65a471306bf78f21f49c74203a2ec7bc27c75cd6e6151f326e85d4b209ee1e6",
+    "signatureSchema": "ba7948f2bbbb49bf7ca3ce04f219aec57450144dc6e679900c851a2b067aa122",
+    "decision": "schéma pédagogique validé",
+    "note": "Mitose 2 cellules à 46, méiose cellules à 23, fécondation 23+23 ; exemple humain simplifié."
+  },
+  {
+    "theme": "SVT",
+    "titre": "De la fleur au fruit",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "8184d250bccc08027362545fa9eaa894e876a1797cf85e07350537c7fb3f680f",
+    "signatureSchema": "0dc550ad77699bed24e76d3941ddad9cc4b4ee18b1cab66f02b6e8660dce0eb5",
+    "decision": "schéma pédagogique validé",
+    "note": "Pollen au pistil, fécondation puis transformation des ovules et de l’ovaire."
+  },
+  {
+    "theme": "SVT",
+    "titre": "Ce dont une plante a besoin",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "ec0d1565367cf8c52a0ae107d8ae5889dd752a854e930eb9be11523b2553f4fa",
+    "signatureSchema": "69a4c7f2b4a4af763ada316f7eb2c97acecd6b9f88b58777a254212df1f51040",
+    "decision": "schéma pédagogique validé",
+    "note": "Besoins de la plante chlorophyllienne : lumière, eau, sels minéraux et CO₂."
+  },
+  {
+    "theme": "SVT",
+    "titre": "Réseau alimentaire et décomposeurs",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "225e752273e6da5b9929e779fe9d15482bb0e73168ce21cc516b311b6f0e9fe1",
+    "signatureSchema": "15019e808a7b5c77ba724c5b5ce9f781dd8ee72e49ed8aae2338270f27054f19",
+    "decision": "schéma pédagogique validé",
+    "note": "Réseau avec deux herbivores, prédateur, décomposeurs et retour des éléments minéraux."
+  },
+  {
+    "theme": "SVT",
+    "titre": "Les plaques et les reliefs",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "7e2154b02261dec85796b43ce8136b8696ed3d6d6e40332cdfabf8ee1b38a098",
+    "signatureSchema": "8a0a6319b15d77d5d430a6b0ae0f611ed2f162800aa65492b3a704c25b192ca4",
+    "decision": "schéma pédagogique validé",
+    "note": "Divergence des plaques et subduction, schéma de principe."
+  },
+  {
+    "theme": "SVT",
+    "titre": "Anticorps, vaccin et sida",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "7ab5cd423c1ac3ad3a27fff631ba5125e216f53e4fd9aaba4c346473911826b6",
+    "signatureSchema": "ed5ddfb4337796339dcdc461e444b16da69592bb695ef0d97c11ec5f4d49a562",
+    "decision": "schéma pédagogique validé",
+    "note": "Quatre notions immunitaires clairement distinctes, VIH affaiblissant les défenses ; aucun vaccin VIH suggéré."
+  },
+  {
+    "theme": "SVT",
+    "titre": "L’effort physique et le corps",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "6752f09a1ccc20a4fe672bb3b6dbfc6494a82ef17508b339198e636e02d302d4",
+    "signatureSchema": "742c326b907c67101b4b37f57e5cf2a5677ed35d8cf9c98e713efe2f58b6f3c3",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemple d’échanges et d’apports d’oxygène pendant l’effort, sans prescription."
+  },
+  {
+    "theme": "Technologie",
+    "titre": "Capteur, actionneur et programme",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "67caef0138e12f2fa534e813a579ce6ae9e0c94b3c7a1f667d6fff36744692a9",
+    "signatureSchema": "691c4c9e4866521d69151d4708b7b0928b9b7536fe01455d04b2b88c3f8d0138",
+    "decision": "schéma pédagogique validé",
+    "note": "Capteur, commande, actionneur, exemple d’arrêt du moteur."
+  },
+  {
+    "theme": "Sciences",
+    "titre": "Ne plus confondre météo et climat",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "b95734a9b90375fda685c90fca3f7ee9c6fca4754ee707def4e1e7860335ac68",
+    "signatureSchema": "c5e3d0939f409bf32d1bd7f0a23a5467486a013b889199f0558b2f0cc20468d1",
+    "decision": "schéma pédagogique validé",
+    "note": "Comparaison météo à court terme et climat sur environ trente ans."
+  },
+  {
+    "theme": "Sciences",
+    "titre": "Ne plus confondre étoile et planète",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "85c68413b65885e246d7c90629791e1ce5bcf90bf0299d90ad79314f632827e4",
+    "signatureSchema": "1d753e66fe2a478087cc51ef7f8c756505f1f4437f014f49d015b8e05b6b550c",
+    "decision": "schéma pédagogique validé",
+    "note": "Comparaison source de lumière (Soleil) et planète qui la renvoie."
+  },
+  {
+    "theme": "Sciences",
+    "titre": "Ne plus confondre fondre et dissoudre",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "21a4d42f3147c2343591b8a4103d557cd932f8da22884082bca7dc34e414b5fe",
+    "signatureSchema": "1e093c0eba76af5c7cfa786a791f77d297ca09d68995d917ab9d26cec440d537",
+    "decision": "schéma pédagogique validé",
+    "note": "Fusion d’une matière et dissolution de deux substances, exemples exacts."
+  },
+  {
+    "theme": "Sciences",
+    "titre": "Ne plus confondre rotation et révolution",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "b94dbaefd509b1b44888b8273099a485abc9a7ded6168d971a94e5a8dc131063",
+    "signatureSchema": "430526cd1f8cea40e43cd21ead6f8eb91c678ef6bc41220d6267d8de35489092",
+    "decision": "schéma pédagogique validé",
+    "note": "Rotation sur soi-même et révolution autour du Soleil, durées approximatives correctes."
+  },
+  {
+    "theme": "SVT",
+    "titre": "Pourquoi on ressemble à ses parents",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "5e12e392778280f9fb6f0f5213b5c4cef3d4a0c0ce9bc4877d01208141ac07d6",
+    "signatureSchema": "2ed95f7a9f1076c2611de9a14edf0ce69bd5ff4df9466d2c9babe92dca724f80",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemple ciblé sur le support génétique des caractères, du noyau à l’ADN."
   }
 ]

@@ -2589,7 +2589,148 @@ const liloDessins=(()=>{
    default:return '';
   }
  }
- function choix(c){const maths=mathIllustration(c);if(maths)return maths;if(c.s==='Vikidia'){const q=scene(c.title);return q||vikimage(c)}if(LIEU[c.title]&&typeof liloCartes!=='undefined'){const v=liloCartes.vignette(LIEU[c.title],c.title.replace(/^Département : /,''));if(v)return v}if(EMO[c.title])return affiche(c,EMO[c.title]);if(ETAPES[c.title])return etapes(c.title,ETAPES[c.title]);if(DUOS[c.title])return duo(DUOS[c.title],c.title.replace(/^Ne plus confondre (.)/,(m,a)=>a.toUpperCase()));
+ function scienceIllustration(c){
+  if(!['Sciences','SVT','Physique-chimie','Technologie'].includes(c.s))return '';
+  const label=(x,y,t,s=16,f=C.encre)=>T(x,y,t,s,{f,w:700});
+  const title=t=>papier()+titre(t);
+  const box=(x,y,w,h,t,u,f=C.bleu)=>R(x,y,w,h,'#fff','rx="10" stroke="'+f+'" stroke-width="2"')+label(x+w/2,y+25,t,Math.min(17,(w-12)/Math.max(t.length,1)/.58),f)+(u?T(x+w/2,y+49,u,Math.min(16,(w-12)/Math.max(u.length,1)/.58)): '');
+  const arrow=(a,b,c,d,f=C.encre)=>fleche(a,b,c,d,f,2.7);
+  const footer=t=>T(240,277,t,Math.min(17,440/Math.max(1,t.length)/.58));
+  const flow=(heading,items,foot)=>{
+   const w=Math.min(138,(444-18*(items.length-1))/items.length),start=(480-(items.length*w+(items.length-1)*18))/2;
+   return title(heading)+items.map(([a,b,col],i)=>{const x=start+i*(w+18);return box(x,103,w,79,a,b,col)+(i<items.length-1?arrow(x+w,142,x+w+18,142):'')}).join('')+footer(foot);
+  };
+  const cell=()=>{
+   let s=title('Du noyau à l’ADN')+O(101,148,69,'#d7e8d5','stroke="#2c8a4b" stroke-width="3"')+O(101,148,28,'#d9d4f4','stroke="#7447c4" stroke-width="2"')+label(101,238,'Cellule',17)+label(101,152,'Noyau',13,C.violet)+arrow(137,148,192,148,C.violet);
+   s+=P('M209 84 L251 180 M251 84 L209 180','none',C.violet,13)+label(230,220,'Chromosome',15)+arrow(265,148,312,148,C.violet);
+   for(let j=0;j<=16;j++){let y=73+j*9,x=385+25*Math.cos(j*Math.PI/4),z=385-25*Math.cos(j*Math.PI/4);s+=L(x,y,z,y,'#b3b0d5',2);if(j<16){let yn=y+9,xn=385+25*Math.cos((j+1)*Math.PI/4),zn=385-25*Math.cos((j+1)*Math.PI/4);s+=L(x,y,xn,yn,C.bleu,3)+L(z,y,zn,yn,C.rose,3)}}
+   return s+label(385,234,'ADN',18)+footer('Un gène est une portion d’ADN. Schéma non à l’échelle.');
+  };
+  const plant=()=>{
+    let s=title('La photosynthèse')+R(15,211,450,31,'#dcc2a2')+O(73,77,25,C.jaune)+label(73,45,'Lumière',15,C.orange)+arrow(101,85,200,119,C.orange)+L(240,211,240,111,C.vert,7)+P('M240 146Q155 77 161 143Q194 185 240 146Z','#9ed39d',C.vert,2)+P('M240 128Q327 65 323 125Q293 170 240 128Z','#9ed39d',C.vert,2);
+    s+=P('M240 211L207 236M240 211L270 237M240 211V242','none','#866233',3)+T(103,201,'Eau et sels minéraux',15,{f:C.bleu})+arrow(170,207,214,222,C.bleu)+T(374,83,'CO₂ (air)',16,{f:C.bleu})+arrow(359,91,317,110,C.bleu)+T(398,164,'O₂ (air)',16,{f:C.vert})+arrow(320,130,374,151,C.vert);
+    return s+footer('La plante produit des sucres à partir d’eau et de CO₂.');
+  };
+  const state=()=>{
+   let s=title('Trois états de la matière');
+   for(let j=0;j<3;j++){const x=23+j*150;s+=R(x,76,134,119,'#fff','rx="10" stroke="#66708a" stroke-width="2"')+label(x+67,219,['Solide','Liquide','Gaz'][j],18);
+   const coords=j===0?Array.from({length:12},(_,i)=>[34+i%4*22,115+Math.floor(i/4)*22]):j===1?[[22,161],[45,167],[69,157],[87,171],[105,150],[28,139],[51,145],[78,133],[102,176],[60,180],[20,179],[88,155]]:[[22,96],[107,100],[64,104],[39,129],[96,138],[12,160],[72,164],[116,180],[44,181],[86,122],[60,143],[27,111]];
+   coords.forEach(([a,b])=>{s+=O(x+a,b,7,C.bleu)})}
+   return s+label(165,61,'fusion →',15,C.orange)+label(315,61,'vaporisation →',15,C.orange)+footer('Les mêmes molécules, organisées différemment.');
+  };
+  const day=()=>{
+   let s=title('Pourquoi le jour et la nuit ?')+O(58,145,35,'#ffd35c','stroke="#e8730c" stroke-width="2"')+label(58,205,'Soleil',16,C.orange);
+   for(let y of [94,120,146,172,198])s+=arrow(101,y,189,y,C.orange);
+   s+=O(275,146,76,'#304d82','stroke="#23304a" stroke-width="2"')+P('M275 70 A76 76 0 0 0 275 222Z','#b7dfef',C.bleu,1)+label(239,149,'Jour',17,C.encre)+label(310,149,'Nuit',17,'#fff')+L(275,57,275,235,C.gris,2,'stroke-dasharray="4 4"')+P('M225 63Q275 37 324 63','none',C.rose,2.5)+arrow(311,57,324,63,C.rose)+label(405,126,'Rotation',16,C.rose)+label(405,149,'24 h',20,C.rose);
+   return s+footer('La Terre tourne sur elle-même ; une moitié est éclairée.');
+  };
+  const circuits=(mode)=>{
+   const lamp=(x,y)=>O(x,y,15,'#fff7dd','stroke="#23304a" stroke-width="2"')+L(x-9,y-9,x+9,y+9,C.encre,1.8)+L(x+9,y-9,x-9,y+9,C.encre,1.8);
+   const battery=(x,y,col)=>L(x-20,y,x-7,y,col,3)+L(x+7,y,x+20,y,col,3)+L(x-7,y-14,x-7,y+14,C.encre,3)+L(x+7,y-9,x+7,y+9,C.encre,3)+T(x-14,y+26,'+',13)+T(x+14,y+26,'−',13);
+   if(mode==='switch'){
+    let s=title('Circuit fermé ou ouvert ?');
+    for(let i=0;i<2;i++){let x=22+230*i;let col=i?C.gris:C.vert;s+=P('M'+(x+26)+' 113V201H'+(x+174)+'V113H'+(x+124)+'M'+(x+80)+' 113H'+(x+26),'none',col,3)+O(x+80,113,3,C.encre)+O(x+124,113,3,C.encre)+L(x+80,113,x+124,i?84:113,C.encre,3)+R(x+82,192,37,18,'#fff')+battery(x+100,201,col)+R(x+164,140,20,32,'#fff')+lamp(x+174,156)+label(x+101,67,i?'Ouvert':'Fermé',19,col)+label(x+101,239,i?'Pas de courant':'Courant circule',16,col)}
+    return s+footer('Une coupure empêche le courant de circuler.');
+   }
+   let s=title('Deux montages électriques');
+   s+=P('M45 95H203V210H45Z','none',C.bleu,3)+R(105,86,38,18,'#fff')+battery(124,95,C.bleu)+R(35,137,20,35,'#fff')+lamp(45,154)+R(193,137,20,35,'#fff')+lamp(203,154)+label(124,67,'En série',19,C.bleu)+label(124,242,'Une seule boucle',16);
+   s+=P('M274 95H446V215H274Z M274 155H446','none',C.vert,3)+R(341,86,38,18,'#fff')+battery(360,95,C.vert)+R(345,145,30,20,'#fff')+lamp(360,155)+R(345,205,30,20,'#fff')+lamp(360,215)+label(360,67,'En dérivation',19,C.vert)+label(360,242,'Plusieurs boucles',16);
+   return s+footer('Les circuits sont représentés avec des symboles normalisés.');
+  };
+  const organ=(resp)=>{
+   if(resp){
+    let s=title('Échanges gazeux dans les poumons')+P('M107 53V111M107 111L70 145M107 111L145 145','none',C.bleu,8)+P('M96 98Q50 91 33 183Q28 230 86 220Q107 185 96 98Z','#f4bdc5',C.rose,2)+P('M118 98Q171 91 181 183Q187 230 132 220Q109 187 118 98Z','#f4bdc5',C.rose,2)+P('M107 53V111M107 111L70 145M107 111L145 145','none',C.bleu,6)+label(107,244,'Poumons',16)+arrow(183,160,236,160,C.gris);
+    s+=O(333,113,45,'#e1f3fc','stroke="#2f6fd6" stroke-width="2"')+label(333,109,'Air dans',15)+label(333,129,'l’alvéole',15)+R(244,192,180,37,'#fbd9e1','rx="15" stroke="#c8326e" stroke-width="2"')+label(334,216,'Sang',17,C.rose)+arrow(306,157,306,191,C.vert)+T(284,179,'O₂',15,{f:C.vert})+arrow(360,192,360,158,C.orange)+T(384,179,'CO₂',15,{f:C.orange});
+    return s+footer('Le dioxygène entre dans le sang ; le CO₂ en sort.');
+   }
+   return title('Le trajet des aliments')+P('M115 73Q83 65 85 48Q103 38 124 48L140 70L130 83H115Z','#f4ccab',C.encre,2)+P('M123 79V122','none',C.orange,10)+P('M123 121Q156 104 167 130Q180 152 140 169Q120 166 123 121Z','#efb3a5',C.rose,2)+P('M143 169L143 183','none',C.orange,6)+P('M95 185H172V253H95V185','none','#bc775e',12)+P('M143 183Q164 196 112 202Q98 211 155 219Q173 228 115 236Q105 244 140 245','none',C.orange,5)+L(140,253,140,264,'#bc775e',8)+[ [123,65,56,'Bouche'],[123,100,98,'Œsophage'],[167,143,143,'Estomac'],[153,218,191,'Intestin grêle'],[172,242,242,'Gros intestin'] ].map(([x,y,d,t])=>L(x,y,232,d,C.gris,1.6)+T(241,d+5,t,16,{a:'start'})).join('')+T(329,220,'nutriments → sang',14,{f:C.vert})+arrow(171,219,230,219,C.vert);
+  };
+  const blood=()=>{
+   let s=title('Double circulation du sang')+box(160,47,160,58,'Poumons','échanges O₂ / CO₂',C.bleu)+box(160,121,160,61,'Cœur','deux pompes',C.rose)+box(160,216,160,58,'Organes','muscles, cerveau…',C.vert);
+   s+=arrow(193,121,193,106,C.bleu)+arrow(287,106,287,121,'#c44941')+arrow(287,182,287,216,'#c44941')+arrow(193,216,193,182,C.bleu);
+   s+=label(73,82,'Pauvre en O₂',13,C.bleu)+label(405,82,'Riche en O₂',13,'#c44941')+label(72,150,'Cœur droit',14,C.bleu)+label(407,150,'Cœur gauche',14,'#c44941')+label(75,247,'Retour veineux',13,C.bleu)+label(407,247,'Vers organes',13,'#c44941');
+   return s+T(240,289,'Couleurs conventionnelles : le sang reste rouge.',13);
+  };
+  const reflex=()=>title('Du stimulus à la réponse')+box(20,65,154,65,'Récepteur','peau',C.orange)+box(305,65,154,65,'Moelle épinière','centre nerveux',C.violet)+arrow(174,100,305,100,C.bleu)+label(240,85,'nerf sensitif',14,C.bleu)+box(305,178,154,65,'Muscle','contraction',C.vert)+arrow(382,131,382,178,C.rose)+label(298,154,'nerf moteur',14,C.rose)+box(20,178,154,65,'Réponse','retrait de la main',C.vert)+arrow(305,210,174,210,C.vert)+footer('Un réflexe peut passer par la moelle sans décision consciente.');
+  const immune=()=>flow('La mémoire immunitaire',[['Vaccination','stimule les défenses',C.bleu],['Défenses','réponse adaptée',C.violet],['Mémoire','réponse plus rapide',C.vert]],'Schéma de principe : le système immunitaire se prépare.');
+  const food=()=>flow('Une chaîne alimentaire',[['Herbe','producteur',C.vert],['Lapin','herbivore',C.orange],['Renard','carnivore',C.rose]],'Les flèches vont de l’aliment à celui qui le mange.');
+  const tech=()=>flow('Information et action',[['Capteur','détecte',C.bleu],['Commande','traite',C.violet],['Actionneur','agit',C.vert]],'Exemple : détecter un obstacle, décider, arrêter le moteur.');
+  const moves=()=>{
+   let s=title('Trajectoire et vitesse')+L(30,75,210,75,C.gris,2)+[40,80,120,160,200].map(x=>O(x,75,5,C.bleu)).join('')+label(120,105,'Rectiligne : uniforme',15,C.bleu)+P('M30 168H210','none',C.gris,2)+[40,55,80,120,180].map(x=>O(x,168,5,C.orange)).join('')+label(120,197,'Rectiligne : accéléré',15,C.orange)+O(354,139,73,'none','stroke="#66708a" stroke-width="2"')+[0,60,120,180,240,300].map(a=>O(354+73*Math.cos(a*Math.PI/180),139+73*Math.sin(a*Math.PI/180),5,C.vert)).join('')+label(354,244,'Circulaire : uniforme',15,C.vert);
+   return s+footer('Positions relevées à intervalles de temps égaux.');
+  };
+  const shadow=()=>{
+   let s=title('Une ombre est plus grande près de la source');
+   for(let i=0;i<2;i++){const y=104+i*111,x=i?250:140,dy=9,high=dy*(428-45)/(x-45);
+    s+=O(45,y,9,C.jaune)+P('M45 '+y+'L'+x+' '+(y-dy)+'V'+(y+dy)+'Z','#fbecc7','none',0)+P('M'+x+' '+(y-dy)+'L428 '+(y-high)+'V'+(y+high)+'L'+x+' '+(y+dy)+'Z','#9aa4b6','none',0,'opacity=".65"')+L(45,y,428,y-high,C.orange,1.8)+L(45,y,428,y+high,C.orange,1.8)+L(x,y-dy,x,y+dy,C.encre,6)+L(428,y-44,428,y+44,C.gris,1.8)+L(428,y-high,428,y+high,C.encre,7)+label(235,y+50,i?'Objet loin : petite ombre':'Objet près : grande ombre',15);
+   }return s+T(240,289,'Source ponctuelle • objet opaque • écran',14);
+  };
+  const mixture=()=>{
+   let s=title('Séparer par filtration')+P('M94 61H230L176 131V169H148V131Z','#e7effb',C.bleu,2)+P('M105 75L162 147L220 75Z','#ffffff',C.gris,2)+P('M122 95L162 134L201 95Z','#b29170','none',0)+label(341,90,'Sable retenu',17,C.orange)+L(186,102,270,87,C.gris,1.5)+[0,1,2].map(i=>O(162,185+10*i,3,C.bleu)).join('')+P('M110 197V259H213V197','none',C.bleu,3)+R(112,229,100,28,'#c3e3fb')+L(211,240,265,215,C.gris,1.5)+label(350,211,'Eau + sel dissous',17,C.bleu)+footer('Le filtre retient les grains, pas le sel dissous.');
+   return s;
+  };
+  const tectonic=()=>title('Deux mouvements des plaques')+label(130,53,'Divergence',18,C.bleu)+label(358,53,'Subduction',18,C.rose)+R(20,122,205,91,'#f2c8a9')+R(255,122,205,91,'#f2c8a9')+P('M20 111H95L122 131L149 111H225V144H151L122 154L95 144H20Z','#7c9aaf',C.encre,1.5)+arrow(101,92,55,92,C.bleu)+arrow(143,92,190,92,C.bleu)+P('M112 200L122 150L133 200Z','#e8730c','none',0)+label(123,231,'Dorsale',15)+P('M255 112H333L416 197L392 205L320 139H255Z','#7c9aaf',C.encre,1.5)+P('M345 112L375 88L398 112H460V144H370Z','#af9b77',C.encre,1.5)+arrow(268,93,322,93,C.rose)+arrow(445,78,398,78,C.rose)+label(355,231,'Une plaque plonge',15)+footer('Schéma de principe : plaques lithosphériques en mouvement.');
+  switch(c.title){
+   case 'Cycle de l’eau':return title('Le cycle de l’eau')+R(15,191,450,58,'#b4d9f3')+P('M244 191L352 79L465 191Z','#b3c598',C.vert,2)+P('M329 103L352 79L376 105Z','#fff',C.gris,1)+O(72,81,23,C.jaune)+[0,1,2].map(i=>O(218+i*31,82+(i===1?-8:0),22,'#fff','stroke="#a6b5c5" stroke-width="1"')).join('')+arrow(98,185,173,110,C.orange)+label(82,138,'Évaporation',15,C.orange)+label(244,49,'Condensation',15,C.bleu)+arrow(289,86,347,118,C.bleu)+label(390,60,'Précipitations',15,C.bleu)+[0,1,2].map(i=>arrow(385+i*17,91,380+i*17,123,C.bleu)).join('')+arrow(353,149,270,190,C.bleu)+label(355,214,'Ruissellement',15,C.bleu)+label(110,225,'Mer, lac',16,C.bleu)+footer('L’eau circule : évaporation, condensation et précipitations.');
+   case 'Ions, pH et transformations':case 'L’échelle de pH':{
+    let s=title('L’échelle de pH (à 25 °C)');let colors=['#c72f42','#dd4250','#e96642','#ee883d','#f2ae45','#e1c451','#b6c657','#6aaf61','#4da99f','#3c99b7','#4086d9','#535dc4','#6646ad','#7b3b91','#88317c'];
+    for(let i=0;i<15;i++){let x=15+i*30;s+=R(x,120,30,45,colors[i])+label(x+15,148,String(i),16,i>3&&i<8?C.encre:'#fff')}
+    for(const [n,t] of [[2,'Citron'],[7,'Eau pure'],[9,'Savon']])s+=label(30+n*30,82,t,15)+arrow(30+n*30,91,30+n*30,120,C.gris);
+    return s+label(105,201,'Acide : pH < 7',17,'#b72538')+label(239,201,'Neutre : 7',16,C.vert)+label(375,201,'Basique : pH > 7',17,C.violet)+footer('Exemples indicatifs ; le pH des produits varie.');}
+   case 'Le poids et la masse':return title('Masse et poids : deux grandeurs')+[0,1].map(i=>{let x=120+240*i,h=i?18:108;return label(x,65,i?'Sur la Lune':'Sur Terre',20)+R(x-35,90,70,50,'#c7ddf1','rx="6" stroke="#2f6fd6" stroke-width="2"')+label(x,120,'1 kg',19,C.bleu)+arrow(x,141,x,141+h,C.rose)+label(x+41,151+h/2,i?'1,6 N':'9,8 N',17,C.rose)}).join('')+footer('Même masse, poids différent selon la gravité.');
+   case 'Les forces':return title('Une force a une direction et un sens')+R(25,231,430,10,'#b7b2aa')+R(187,151,106,80,'#d7e5f6','rx="5" stroke="#23304a" stroke-width="2"')+arrow(240,191,240,266,C.rose)+label(303,264,'Poids',15,C.rose)+arrow(240,191,240,115,C.vert)+label(240,87,'Réaction du support',16,C.vert)+arrow(240,191,370,191,C.bleu)+label(368,164,'Poussée',16,C.bleu)+arrow(240,191,151,191,C.orange)+label(117,164,'Frottement',16,C.orange)+T(240,288,'Exemple : une boîte poussée sur un sol.',15);
+   case 'Matière et énergie':case 'Matière, mélanges et énergie':case 'États et changements d’état':case 'États, mélanges et masse':return state();
+   case 'Le vivant':case 'Photosynthèse':case 'Ce dont une plante a besoin':return plant();
+   case 'Terre et espace':case 'Jour et nuit':case 'Vivant, alimentation et Terre':return day();
+   case 'Objets et signaux':case 'Objets techniques et programmes':case 'Capteur, actionneur et programme':return tech();
+   case 'Mouvement':case 'Décrire un mouvement':return moves();
+   case 'Mouvements':{
+    let s=title('Comparer deux vitesses à durée égale');
+    for(let i=0;i<2;i++){let y=106+102*i,col=i?C.orange:C.bleu,step=i?80:40;s+=label(45,y+5,i?'B':'A',19,col)+L(78,y,423,y,C.gris,2);
+     for(let j=0;j<=4;j++){let x=78+j*step;s+=O(x,y,6,col)+T(x,y-15,String(j)+' s',13,{f:col})}
+     s+=label(240,y+35,i?'8 m en 4 s = 2 m/s':'4 m en 4 s = 1 m/s',17,col);}
+    return s+footer('Le cycliste B parcourt deux fois plus de distance.');}
+   case 'Ombres':case 'La lumière et l’ombre':return shadow();
+   case 'Circuits':case 'Électricité et circuit':return circuits('switch');
+   case 'Circuit en série et en dérivation':case 'Circuits et mouvement':return circuits('series');
+   case 'Germination':{
+    let s=title('Deux lots de graines : comparer');
+    for(let i=0;i<2;i++){let x=25+i*230; s+=R(x,90,200,129,'#fff','rx="12" stroke="#66708a" stroke-width="2"')+R(x+13,180,174,28,i?'#e7d8c6':'#b5a38d')+label(x+100,68,i?'Lot sec (témoin)':'Lot humide',17,i?C.orange:C.bleu);
+    for(let j=0;j<3;j++){let a=x+52+j*48;s+=O(a,176,8,'#ad845c','stroke="#866233" stroke-width="1"');if(!i)s+=P('M'+a+' 182q10 8 3 19','none','#866233',2)+L(a,168,a,136,C.vert,2.5)+P('M'+a+' 145q-18 -14 -18 -3q8 11 18 3Z','#88c990',C.vert,1)}
+    s+=label(x+100,246,i?'Pas de germination':'Racines et pousses',15);}
+    return s+footer('Même espèce, même température ; seul l’arrosage change.');}
+   case 'Mélanges':return mixture();
+   case 'Chaîne alimentaire':case 'Nutrition et écosystèmes':return food();
+   case 'Réseau alimentaire et décomposeurs':{
+    let s=title('Réseau alimentaire et recyclage')+box(175,47,130,55,'Plantes','producteurs',C.vert)+box(15,135,125,55,'Chenille','herbivore',C.orange)+box(340,135,125,55,'Lapin','herbivore',C.orange)+box(177,134,126,56,'Oiseau','carnivore',C.rose)+box(155,221,170,54,'Décomposeurs','restes organiques',C.violet);
+    s+=arrow(189,102,87,135,C.vert)+arrow(293,102,393,135,C.vert)+arrow(140,162,177,162,C.orange)+arrow(77,190,155,242,C.gris)+arrow(403,190,325,242,C.gris)+arrow(239,190,239,221,C.gris)+P('M325 248H469V67H305','none',C.vert,2,'stroke-dasharray="5 4"')+arrow(327,67,305,67,C.vert)+T(240,292,'Pointillés : retour des éléments minéraux aux plantes.',12.5);return s;}
+   case 'Digestion':case 'Les organes de la digestion':return organ(false);
+   case 'Respiration':case 'Poumons et respiration':return organ(true);
+   case 'La circulation du sang':return blood();
+   case 'Le corps et la reproduction':return blood();
+   case 'Message nerveux et réflexe':case 'Communication nerveuse et reproduction':return reflex();
+   case 'Cellule et ADN':case 'ADN, gènes et chromosomes':case 'Génétique et évolution':case 'Pourquoi on ressemble à ses parents':return cell();
+   case 'Immunité':case 'Immunité, santé et environnement':return immune();
+   case 'Anticorps, vaccin et sida':return title('Les défenses immunitaires')+box(25,60,205,76,'Anticorps','reconnaissent un antigène',C.bleu)+box(250,60,205,76,'Globules blancs','éliminent des microbes',C.vert)+box(25,163,205,76,'Vaccination','prépare une réponse',C.violet)+box(250,163,205,76,'VIH','attaque les défenses',C.rose)+footer('Quatre notions différentes ; le VIH affaiblit l’immunité.');
+   case 'Tectonique, risques et climat':case 'Tectonique des plaques':case 'Les plaques et les reliefs':return tectonic();
+   case 'Mitose, méiose et fécondation':{
+    let s=title('Mitose, méiose et fécondation')+box(18,55,138,63,'Mitose','46 chromosomes',C.bleu)+box(171,55,138,63,'Méiose','46 chromosomes',C.violet)+box(324,55,138,63,'Fécondation','23 + 23',C.orange);
+    s+=arrow(87,118,87,146,C.bleu)+arrow(240,118,240,146,C.violet)+arrow(393,118,393,146,C.orange);
+    s+=O(57,171,24,'#dceaff','stroke="#2f6fd6" stroke-width="2"')+O(117,171,24,'#dceaff','stroke="#2f6fd6" stroke-width="2"')+label(57,176,'46',17)+label(117,176,'46',17);
+    for(let i=0;i<4;i++){let x=217+(i%2)*46,y=166+Math.floor(i/2)*45;s+=O(x,y,18,'#e9ddff','stroke="#7447c4" stroke-width="2"')+label(x,y+5,'23',15)}
+    s+=O(393,171,30,'#ffe9c2','stroke="#e8730c" stroke-width="2"')+label(393,176,'46',20)+label(87,236,'2 cellules filles',15,C.bleu)+label(240,251,'Cellules à 23 chr.',13,C.violet)+label(393,236,'Cellule-œuf',15,C.orange)+footer('Nombre de chromosomes chez l’être humain.');
+    return s;}
+   case 'Sélection naturelle':{
+    let s=title('Sélection naturelle : un exemple simplifié');
+    for(let i=0;i<2;i++){let x=25+i*235;s+=R(x,64,195,174,'#b7d2a4','rx="10" stroke="#2c8a4b" stroke-width="2"')+label(x+97,85,i?'Générations suivantes':'Population initiale',15);
+    for(let j=0;j<12;j++){let a=x+35+(j%4)*42,b=116+Math.floor(j/4)*42;let dark=i?j<9:j<6;s+=O(a,b,13,dark?'#4c6642':'#eee5c8','stroke="#23304a" stroke-width="1"')}
+    }return s+arrow(222,152,259,152,C.encre)+T(240,263,'Si une couleur héréditaire favorise la survie et la reproduction,',13)+T(240,281,'sa fréquence peut augmenter au fil des générations.',14);}
+   case 'De la fleur au fruit':return flow('De la pollinisation au fruit',[['Pollinisation','pollen → pistil',C.orange],['Fécondation','ovules fécondés',C.violet],['Fruit','ovaire et graines',C.vert]],'Les ovules deviennent des graines ; l’ovaire devient le fruit.');
+   case 'L’effort physique et le corps':return title('Des échanges accrus à l’effort')+box(147,50,186,60,'Poumons','dioxygène dans le sang',C.bleu)+box(147,134,186,60,'Cœur','débit sanguin accru',C.rose)+box(147,218,186,60,'Muscles','besoin d’O₂ et de glucose',C.vert)+arrow(240,110,240,134,C.bleu)+arrow(240,194,240,218,C.rose)+T(70,80,'Respiration',15,{f:C.bleu})+T(70,101,'accélérée',15,{f:C.bleu})+T(414,162,'Cœur',15,{f:C.rose})+T(414,183,'plus rapide',15,{f:C.rose});
+   default:return '';
+  }
+ }
+ function choix(c){const maths=mathIllustration(c);if(maths)return maths;const science=scienceIllustration(c);if(science)return science;if(c.s==='Vikidia'){const q=scene(c.title);return q||vikimage(c)}if(LIEU[c.title]&&typeof liloCartes!=='undefined'){const v=liloCartes.vignette(LIEU[c.title],c.title.replace(/^Département : /,''));if(v)return v}if(EMO[c.title])return affiche(c,EMO[c.title]);if(ETAPES[c.title])return etapes(c.title,ETAPES[c.title]);if(DUOS[c.title])return duo(DUOS[c.title],c.title.replace(/^Ne plus confondre (.)/,(m,a)=>a.toUpperCase()));
   const sc=scene(c.title);if(sc)return sc;
   const x=Object.prototype.hasOwnProperty.call(EXACT,c.title)?EXACT[c.title]:null;if(x)return x();
   if(c.conjugation)return conjugaison(c);

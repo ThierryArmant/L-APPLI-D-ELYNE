@@ -267,6 +267,17 @@
       "pack": "lot-08-geo-012.json"
     },
     {
+      "fichier": "boussole.webp",
+      "titre": "La boussole",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Plastic-compass.jpg",
+      "licence": "Public domain",
+      "auteur": "Evan-Amos",
+      "credit": "Sujet : Boussole — Boussole magnétique en plastique, photographie d’un instrument réel — Evan-Amos — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Plastic-compass.jpg — Image redimensionnée / recadrée",
+      "sha256": "fd8c752f8f202d4862ecfb09e918bad206ae5aff92fdf0a23fd28b908e2469df",
+      "pack": "lot-13-004.json"
+    },
+    {
       "fichier": "brachiosaure.webp",
       "titre": "Le brachiosaure",
       "type": "reconstitution",
@@ -1179,6 +1190,17 @@
       "credit": "Sujet photographié : Cerf élaphe — Lviatour — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Cervus_elaphus_Luc_Viatour_6.jpg — Image redimensionnée / recadrée"
     },
     {
+      "fichier": "champignons.webp",
+      "titre": "Les champignons",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:2012-10-03_Agaricus_campestris.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Andreas Kunze",
+      "credit": "Sujet : Agaricus campestris — Agaric champêtre (Agaricus campestris) ; exemple de champignon, pas un guide de cueillette — Andreas Kunze — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:2012-10-03_Agaricus_campestris.jpg — Image redimensionnée / recadrée",
+      "sha256": "dd13a411a52c8ba89347c0eafb12f03af410eca0d0d98912174d6da58f14f09b",
+      "pack": "lot-13-003.json"
+    },
+    {
       "fichier": "charlemagne.webp",
       "titre": "Charlemagne",
       "type": "document",
@@ -1301,6 +1323,17 @@
       "licence": "CC BY-SA 2.5",
       "auteur": "L’auteur n’a pas pu être identifié automatiquement. Il est supposé qu'il s'agit de : Pbicalho (étant donné la revendication de droit d’auteur).",
       "credit": "Sujet photographié : Cheval — L’auteur n’a pas pu être identifié automatiquement. Il est supposé qu'il s'agit de : Pbicalho (étant donné la revendication de droit d’auteur). — CC BY-SA 2.5 — https://creativecommons.org/licenses/by-sa/2.5 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Mangalarga_Marchador_Conforma%C3%A7%C3%A3o.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "chien.webp",
+      "titre": "Le chien",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Assemblage_chien.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "AngMoKio U.S. Navy photo by Photographer's Mate 1st Class Arlo K. Abrahamson U.S. Army photo by Russel Lee Klika Raymond Shobe",
+      "credit": "Sujet : Chien — Montage documentaire de photographies de chiens, illustrant plusieurs races et activités — AngMoKio U.S. Navy photo by Photographer's Mate 1st Class Arlo K. Abrahamson U.S. Army photo by Russel Lee Klika Raymond Shobe — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Assemblage_chien.jpg — Image redimensionnée / recadrée",
+      "sha256": "3f0440460f31a1af566f65727c553b1244e688e5ce52898cd3c9b486e2f5f577",
+      "pack": "lot-13-002.json"
     },
     {
       "fichier": "chili.webp",
@@ -1433,6 +1466,17 @@
       "titre": "Le compsognathe",
       "type": "reconstitution",
       "credit": ""
+    },
+    {
+      "fichier": "corail.webp",
+      "titre": "Le corail",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Coral_Outcrop_Flynn_Reef.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Toby Hudson",
+      "credit": "Sujet : Corail — Coraux de la Grande Barrière de corail, récif Flynn, près de Cairns (Australie) — Toby Hudson — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Coral_Outcrop_Flynn_Reef.jpg — Image redimensionnée / recadrée",
+      "sha256": "b34a98539328c3ab5d62cd32d7c4a0046a64c8293283947908c5190e7e430178",
+      "pack": "lot-13-002.json"
     },
     {
       "fichier": "coree-du-sud.webp",
@@ -2543,6 +2587,17 @@
       "pack": "lot-05-nasa-2-001.json"
     },
     {
+      "fichier": "ecureuil.webp",
+      "titre": "L’écureuil",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Eichh%C3%B6rnchen_D%C3%BCsseldorf_Hofgarten_edit.jpg",
+      "licence": "CC BY-SA 2.0 de",
+      "auteur": "Ray eye",
+      "credit": "Sujet : Écureuil roux — Écureuil roux photographié dans un parc de Düsseldorf — Ray eye — CC BY-SA 2.0 de — https://creativecommons.org/licenses/by-sa/2.0/de/deed.en — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Eichh%C3%B6rnchen_D%C3%BCsseldorf_Hofgarten_edit.jpg — Image redimensionnée / recadrée",
+      "sha256": "2cd8ea0dddb201b82c4330a134b452eb8d5d7aee420a93e56599a95b74f573e8",
+      "pack": "lot-13-001.json"
+    },
+    {
       "fichier": "elephant.webp",
       "titre": "L’éléphant",
       "type": "photo",
@@ -2553,6 +2608,28 @@
       "alias": [
         "v-elephant-d-afrique"
       ]
+    },
+    {
+      "fichier": "foret.webp",
+      "titre": "La forêt",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Pexels-photo-572937.jpg",
+      "licence": "CC0",
+      "auteur": "Daniel Frank",
+      "credit": "Sujet : Forêt — Photographie aérienne d’une forêt, par Daniel Frank — Daniel Frank — CC0 — http://creativecommons.org/publicdomain/zero/1.0/deed.en — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Pexels-photo-572937.jpg — Image redimensionnée / recadrée",
+      "sha256": "da33b963db10995ff8b4779c16c49d9165ab4af30b73b31529dc2fefee23612f",
+      "pack": "lot-13-003.json"
+    },
+    {
+      "fichier": "fourmiliere.webp",
+      "titre": "La fourmilière",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Fourmili%C3%A8re.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Original téléversé par Grain de sel sur Wikipédia français .",
+      "credit": "Sujet : Fourmilière — Photographie d’une fourmilière en sous-bois, été 2005 — Original téléversé par Grain de sel sur Wikipédia français . — CC BY-SA 3.0 — http://creativecommons.org/licenses/by-sa/3.0/ — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Fourmili%C3%A8re.jpg — Image redimensionnée / recadrée",
+      "sha256": "5684e4683cdd9900cb3335ace52161a49063c5e700e4e77233cea32810191dfd",
+      "pack": "lot-13-005.json"
     },
     {
       "fichier": "francais-dans-l-espace.webp",
@@ -2646,6 +2723,17 @@
       "pack": "lot-12-002.json"
     },
     {
+      "fichier": "geysers.webp",
+      "titre": "Les geysers",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Old_Faithfull-pdPhoto.jpg",
+      "licence": "Public domain",
+      "auteur": "Jon Sullivan",
+      "credit": "Sujet : Geyser — Geyser Old Faithful en éruption, parc national de Yellowstone, États-Unis — Jon Sullivan — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Old_Faithfull-pdPhoto.jpg — Image redimensionnée / recadrée",
+      "sha256": "63109d96eefdd02653c2c238f7739a1eb7e3f6afd3e50c6aa0a617a7c3461c35",
+      "pack": "lot-13-005.json"
+    },
+    {
       "fichier": "ghana.webp",
       "titre": "Le Ghana",
       "type": "photo",
@@ -2726,6 +2814,17 @@
       "pack": "lot-08-geo-033.json"
     },
     {
+      "fichier": "grottes.webp",
+      "titre": "Les grottes",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Baume_archee25_P1010194mod.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "JYB Devot",
+      "credit": "Sujet : Grotte — Entrée de la Baume Archée, Mouthier-Haute-Pierre, France — JYB Devot — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Baume_archee25_P1010194mod.jpg — Image redimensionnée / recadrée",
+      "sha256": "e104a68ae5cebe348e119be00114064d396c5db9688668821a890f4107149241",
+      "pack": "lot-13-006.json"
+    },
+    {
       "fichier": "guillaume-le-conquerant.webp",
       "titre": "Guillaume le Conquérant",
       "type": "document",
@@ -2735,6 +2834,17 @@
       "credit": "Sujet : Guillaume le Conquérant — Guillaume le Conquérant, détail de la tapisserie de Bayeux, scène 23 — Myrabella — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Bayeux_Tapestry_William.jpg — Image redimensionnée / recadrée",
       "sha256": "ea263c18968d4aee46b59b93c2ef620c90d26a208171a35fc4b770a23ed9efc9",
       "pack": "lot-10-002.json"
+    },
+    {
+      "fichier": "helicoptere.webp",
+      "titre": "L’hélicoptère",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:MH-139,_Eglin_Air_Force_Base,_Florida,_2019.jpg",
+      "licence": "Public domain",
+      "auteur": "Samuel King Junior, USAF",
+      "credit": "Sujet : Hélicoptère — Photographie d’un hélicoptère MH-139 au sol, en 2019 — Samuel King Junior, USAF — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:MH-139,_Eglin_Air_Force_Base,_Florida,_2019.jpg — Image redimensionnée / recadrée",
+      "sha256": "aee3dc8c756eb04a033eb8c8e5daa238a2e587290666f1b501ec69dcc58a291a",
+      "pack": "lot-13-006.json"
     },
     {
       "fichier": "henri-ier.webp",
@@ -2781,6 +2891,28 @@
       "pack": "lot-12-001.json"
     },
     {
+      "fichier": "herisson.webp",
+      "titre": "Le hérisson",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Erinaceus_europaeus_LC0119.jpg",
+      "licence": "CC BY-SA 2.0 de",
+      "auteur": "Jörg Hempel",
+      "credit": "Sujet : Erinaceus europaeus — Hérisson d’Europe (Erinaceus europaeus), photographié à Chemnitz, Allemagne — Jörg Hempel — CC BY-SA 2.0 de — https://creativecommons.org/licenses/by-sa/2.0/de/deed.en — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Erinaceus_europaeus_LC0119.jpg — Image redimensionnée / recadrée",
+      "sha256": "8964aeb9a43156e8e1b5c36dd7724d184aed0f8b56da615468607e8496078ecd",
+      "pack": "lot-13-001.json"
+    },
+    {
+      "fichier": "hippocampe.webp",
+      "titre": "L’hippocampe",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Hippocampus_barbouri_01.JPG",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "H. Zell",
+      "credit": "Sujet : Hippocampe (poisson) — Hippocampe de Barbour (Hippocampus barbouri), photographié au muséum de Karlsruhe — H. Zell — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Hippocampus_barbouri_01.JPG — Image redimensionnée / recadrée",
+      "sha256": "71f75deaeb24101cc454b59024ac0b93dd995eb8ce09168a150b55c34150a191",
+      "pack": "lot-13-001.json"
+    },
+    {
       "fichier": "hippopotame.webp",
       "titre": "L’hippopotame",
       "type": "photo",
@@ -2810,6 +2942,17 @@
       "credit": "Sujet : Hongrie — Budapest et le Danube — Jakub Hałun — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:20190502_Widok_na_Budapeszt_z_G%C3%B3ry_Gellerta_1651_2150_DxO.jpg — Image redimensionnée / recadrée",
       "sha256": "f978491e6afe5fb9dfeeaef0020e6453516720c73e0088dee2431504abf9e21e",
       "pack": "lot-08-geo-017.json"
+    },
+    {
+      "fichier": "horloge-et-la-montre.webp",
+      "titre": "L’horloge et la montre",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Pendulum_clock_by_Jacob_Kock,_antique_furniture_photography,_IMG_0931_edit.jpg",
+      "licence": "CC0",
+      "auteur": "Christoph Braun",
+      "credit": "Sujet : Horloge — Horloge à pendule de Jacob Kock, objet historique de Stockholm — Christoph Braun — CC0 — http://creativecommons.org/publicdomain/zero/1.0/deed.en — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Pendulum_clock_by_Jacob_Kock,_antique_furniture_photography,_IMG_0931_edit.jpg — Image redimensionnée / recadrée",
+      "sha256": "2d589917e7b4e547ea1e48c4ade2f690b5b450795281d120a2e56f6e9909949a",
+      "pack": "lot-13-004.json"
     },
     {
       "fichier": "hugues-capet-et-les-capetiens.webp",
@@ -3261,6 +3404,17 @@
       "credit": "Sujet photographié : Lune — Gregory H. Revera — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:FullMoon2010.jpg — Image redimensionnée / recadrée"
     },
     {
+      "fichier": "lynx.webp",
+      "titre": "Le lynx",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Lynx_lynx2.jpg",
+      "licence": "CC BY-SA 2.0 de",
+      "auteur": "mpiet ( http://www.mindbox.at/gallery/ )",
+      "credit": "Sujet : Lynx boréal — Lynx boréal (Lynx lynx), photographié au zoo de Schönbrunn à Vienne — mpiet ( http://www.mindbox.at/gallery/ ) — CC BY-SA 2.0 de — https://creativecommons.org/licenses/by-sa/2.0/de/deed.en — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Lynx_lynx2.jpg — Image redimensionnée / recadrée",
+      "sha256": "f8b7c22b75a30fe7ba455c256826c8e9cd9487d54eaf299544dd132caf4cae53",
+      "pack": "lot-13-005.json"
+    },
+    {
       "fichier": "lyon.webp",
       "titre": "Lyon",
       "type": "photo",
@@ -3441,6 +3595,17 @@
       "credit": ""
     },
     {
+      "fichier": "moteur.webp",
+      "titre": "Le moteur",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W113_230_SL_Motor_0417RM0310.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Ermell",
+      "credit": "Sujet : Moteur à combustion interne — Moteur à combustion interne d’une Mercedes-Benz 230 SL, photographié sous le capot — Ermell — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W113_230_SL_Motor_0417RM0310.jpg — Image redimensionnée / recadrée",
+      "sha256": "4b5feca00e788a1659c619b26b258320c37449bdee84499f816a8e07abd94d7f",
+      "pack": "lot-13-007.json"
+    },
+    {
       "fichier": "mouton.webp",
       "titre": "Le mouton",
       "type": "photo",
@@ -3594,6 +3759,17 @@
       "credit": "Sujet : Oman — Le fort de Nakhal et ses montagnes — Sakralamn — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Nakhal_Fort_Sultanate_of_Oman_001.jpg — Image redimensionnée / recadrée",
       "sha256": "83e3ba2c38dcafc1466262008adf6a7634e293dccc1fdf723365705bb4c45dc2",
       "pack": "lot-08-geo-022.json"
+    },
+    {
+      "fichier": "or.webp",
+      "titre": "L’or",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Gold_nugget_(placer_gold)_1_(17001285916).jpg",
+      "licence": "CC BY 2.0",
+      "auteur": "James St. John",
+      "credit": "Sujet : Or — Pépite d’or naturel d’environ 12 mm au plus large — James St. John — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Gold_nugget_(placer_gold)_1_(17001285916).jpg — Image redimensionnée / recadrée",
+      "sha256": "cb409d5a6c649aa5cf0c18fd5cc7a9d0ccc789a2147d6d21048d1b9b3a09d6c5",
+      "pack": "lot-13-004.json"
     },
     {
       "fichier": "ornithorynque.webp",
@@ -3801,6 +3977,17 @@
       "credit": "Sujet photographié : Pompéi — Glen Scarborough from The Central Coast, Australia — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Pompeii_(4873744179).jpg — Image redimensionnée / recadrée"
     },
     {
+      "fichier": "ponts.webp",
+      "titre": "Les ponts",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Metrobaan_Duikerlaan_-_panoramio.jpg",
+      "licence": "CC BY 3.0",
+      "auteur": "Peter Dorsman",
+      "credit": "Sujet : Pont — Viaduc du métro au Duikerlaan ; exemple authentique de pont à tablier — Peter Dorsman — CC BY 3.0 — https://creativecommons.org/licenses/by/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Metrobaan_Duikerlaan_-_panoramio.jpg — Image redimensionnée / recadrée",
+      "sha256": "6b9151afc3f3add09a4330c51fb3902af40f1fa29ab6ad1bca75e769d0f6075e",
+      "pack": "lot-13-005.json"
+    },
+    {
       "fichier": "protoceratops.webp",
       "titre": "Le protocératops",
       "type": "reconstitution",
@@ -4006,6 +4193,39 @@
       "credit": "Sujet photographié : Salmo salar — Hans-Petter Fjeld — CC BY-SA 2.5 — https://creativecommons.org/licenses/by-sa/2.5 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Salmo_salar-Atlantic_Salmon-Atlanterhavsparken_Norway_(cropped).JPG — Image redimensionnée / recadrée"
     },
     {
+      "fichier": "scorpion.webp",
+      "titre": "Le scorpion",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Scorpiones-01.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "MathKnight",
+      "credit": "Sujet : Scorpiones — Montage de photographies authentiques de différentes espèces de scorpions — MathKnight — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Scorpiones-01.jpg — Image redimensionnée / recadrée",
+      "sha256": "42d50c71513c927f2548e9499795cb16de420d03587cf49b1c3bfa70f0bde197",
+      "pack": "lot-13-002.json"
+    },
+    {
+      "fichier": "se-brosser-les-dents.webp",
+      "titre": "Se brosser les dents",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Woman_brushing_teeth.jpg",
+      "licence": "Public domain",
+      "auteur": "Bill Branson (Photographer)",
+      "credit": "Sujet : Brossage des dents — Personne se brossant les dents devant un miroir ; photographie documentaire — Bill Branson (Photographer) — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Woman_brushing_teeth.jpg — Image redimensionnée / recadrée",
+      "sha256": "21a7b0295164a3c1eb44980cdc54972fb250552df47d40b914400fea6c66963f",
+      "pack": "lot-13-003.json"
+    },
+    {
+      "fichier": "sel.webp",
+      "titre": "Le sel",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Selpologne.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Didier Descouens",
+      "credit": "Sujet : Chlorure de sodium — Halite (chlorure de sodium), cristal provenant des mines de Wieliczka, Pologne — Didier Descouens — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Selpologne.jpg — Image redimensionnée / recadrée",
+      "sha256": "702630505a0944fa8dc0bc00445aa6b77eed9b2b78a210d29f54da263647d833",
+      "pack": "lot-13-004.json"
+    },
+    {
       "fichier": "singapour.webp",
       "titre": "Singapour",
       "type": "photo",
@@ -4114,6 +4334,17 @@
       "credit": "Sujet photographié : Taj Mahal — Taj_Mahal,_Agra,_India_edit2.jpg : Yann ; edited by King of Hearts derivative work: Jbarta ( talk ) — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Taj_Mahal,_Agra,_India_edit3.jpg — Image redimensionnée / recadrée"
     },
     {
+      "fichier": "telephone-portable.webp",
+      "titre": "Le téléphone portable",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Mobile_phone_PHS_Japan_1997-2003.jpg",
+      "licence": "Public domain",
+      "auteur": "Marus",
+      "credit": "Sujet : Téléphone mobile — Téléphones mobiles PHS japonais de 1997 à 2003 ; exemples historiques, avant les smartphones modernes — Marus — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Mobile_phone_PHS_Japan_1997-2003.jpg — Image redimensionnée / recadrée",
+      "sha256": "ae28eeff94a385c4c406a76a4d3fef8f06a26bef94bdb3d22270fc96f98e9985",
+      "pack": "lot-13-005.json"
+    },
+    {
       "fichier": "telescopes.webp",
       "titre": "Les télescopes",
       "type": "photo",
@@ -4136,6 +4367,17 @@
       "alias": [
         "terre-est-ronde"
       ]
+    },
+    {
+      "fichier": "tgv.webp",
+      "titre": "Le TGV",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Anniversaire_40_ans_TGV.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Mohamed SY",
+      "credit": "Sujet : TGV — Rames TGV réunies pour les 40 ans du TGV à Villeneuve-Saint-Georges — Mohamed SY — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Anniversaire_40_ans_TGV.jpg — Image redimensionnée / recadrée",
+      "sha256": "00e67ad71d3073655c5f6d2f95e78c79bde9467c9e8617790d190f0754cc79f1",
+      "pack": "lot-13-007.json"
     },
     {
       "fichier": "therizinosaure.webp",
@@ -8199,6 +8441,17 @@
       "credit": "Sujet : Expedition 47 Crewmembers during Meal — Un repas à bord de l’ISS avec l’équipage de l’expédition 47. — NASA/Jeff Williams — NASA Image and Video Library, iss047e044913 — https://www.nasa.gov/nasa-brand-center/images-and-media/ — Image redimensionnée, éventuellement sur fond uni.",
       "sha256": "3800e2f02bc1c8646a56f790c5c4572d46647d7d3d914d8fa4629bb1346422c1",
       "pack": "lot-05-nasa-001.json"
+    },
+    {
+      "fichier": "voiture.webp",
+      "titre": "La voiture",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Tractionfr02.jpg",
+      "licence": "Public domain",
+      "auteur": "Traction.fr",
+      "credit": "Sujet : Automobile — Citroën Traction Avant 15 SIX D, modèle de 1951 ; photographie d’une automobile historique — Traction.fr — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Tractionfr02.jpg — Image redimensionnée / recadrée",
+      "sha256": "312c47eebefb19b5a2f2a2b09b3024ffb11e7c39fcc64fc012f168a9b3f2e6ad",
+      "pack": "lot-13-004.json"
     },
     {
       "fichier": "winston-churchill.webp",
