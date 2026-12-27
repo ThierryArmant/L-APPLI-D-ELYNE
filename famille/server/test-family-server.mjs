@@ -47,6 +47,7 @@ try{
   await req('accept',mamie.token,{call:call.id},404);
   await req('signal',elyne.token,{call:call.id,kind:'offer',value:offer},409);
   await req('accept',papa.token,{call:call.id});
+  const ice=await req('ice',papa.token);assert.equal(ice.turnConfigured,true);assert.ok(ice.iceServers[1].credential&&!JSON.stringify(ice).includes('test-only-not-real'));
   await req('signal',elyne.token,{call:call.id,kind:'offer',value:offer+'m=video 9 fake\r\n'},400);
   await req('signal',papa.token,{call:call.id,kind:'offer',value:offer},409);
   await req('signal',elyne.token,{call:call.id,kind:'offer',value:offer});
@@ -62,7 +63,7 @@ try{
   await req('hangup',papa.token,{call:call.id});assert.equal((await req('state',elyne.token)).call,null);
   const second=(await req('dial',papa.token,{to:elyne.self.id})).call;
   clock+=41000;assert.equal((await req('state',elyne.token)).call,null);await req('accept',elyne.token,{call:second.id},404);
-  const ice=await req('ice',papa.token);assert.equal(ice.turnConfigured,true);assert.ok(ice.iceServers[1].credential&&!JSON.stringify(ice).includes('test-only-not-real'));
+  await req('ice',papa.token,undefined,409);
   const third=(await req('dial',mamie.token,{to:elyne.self.id})).call;
   await req('admin/revoke',elyne.token,{id:mamie.self.id},403);
   await req('admin/revoke',papa.token,{id:papa.self.id},400);
@@ -73,5 +74,5 @@ try{
   const disk=fs.readFileSync(path.join(dir,'private.json'),'utf8');
   for(const secret of [a,b,c,d,papa.token,elyne.token,offer,answer,third.id,call.id])assert.ok(!disk.includes(secret));
   assert.equal(fs.statSync(path.join(dir,'private.json')).mode&0o777,0o600);
-  console.log('OK: 5 appareils HTTP, invitations uniques, contacts privés, appels/SDP/ICE isolés, expirations, révocation, TURN temporaire, notification minimale, stockage sans historique.');
+  console.log('OK: 5 appareils HTTP, invitations uniques, contacts privés, appels/SDP/ICE isolés, expirations, révocation, TURN temporaire, notification minimale, aucun enregistrement audio ou SDP.');
 }finally{await new Promise(r=>server.close(r));fs.rmSync(dir,{recursive:true,force:true})}

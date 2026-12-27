@@ -22,7 +22,7 @@ import java.util.Set;
 final class FamilyApi {
     private static final String KEY="lilo-family-device-v1";
     private static final Set<String> GET=new java.util.HashSet<>(java.util.Arrays.asList("state","ice","admin/state"));
-    private static final Set<String> POST=new java.util.HashSet<>(java.util.Arrays.asList("enroll","dial","accept","signal","hangup","push","admin/invite","admin/modify","admin/revoke"));
+    private static final Set<String> POST=new java.util.HashSet<>(java.util.Arrays.asList("enroll","dial","accept","signal","hangup","push","missed/ack","push/test","admin/invite","admin/modify","admin/revoke"));
     private final Context context;
     FamilyApi(Context c){context=c.getApplicationContext();}
     static final class Result {
@@ -71,7 +71,7 @@ final class FamilyApi {
             if(!"enroll".equals(action)&&t==null)return error(401,"Appareil non autorisé");
             URL url=new URL(endpoint+"/v1/"+action);
             con=(HttpsURLConnection)url.openConnection();
-            con.setConnectTimeout(5000);con.setReadTimeout(6000);con.setInstanceFollowRedirects(false);
+            con.setConnectTimeout(5000);con.setReadTimeout("push/test".equals(action)?22000:6000);con.setInstanceFollowRedirects(false);
             con.setRequestProperty("Accept","application/json");
             if(t!=null)con.setRequestProperty("Authorization","Bearer "+t);
             if(POST.contains(action)){

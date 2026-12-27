@@ -1,0 +1,52 @@
+name: Lilo Famille — écran d'appel V24
+on:
+  push:
+    branches: [gpt-pro-famille-appels-v24, integration-lilo-v24-recette]
+permissions:
+  contents: read
+jobs:
+  compile:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Gardes de sécurité et expiration
+        run: |
+          cd famille/android
+          node test-incoming-call.cjs
+          node test-call-engine.cjs
+          mkdir -p /tmp/lilo-incoming-test
+          javac -d /tmp/lilo-incoming-test app/src/main/java/fr/carnet/famille/IncomingCallPolicy.java tests/IncomingCallPolicyTest.java
+          java -cp /tmp/lilo-incoming-test fr.carnet.famille.IncomingCallPolicyTest
+      - uses: android-actions/setup-android@v3
+        with:
+          packages: 'platform-tools platforms;android-36'
+          log-accepted-android-sdk-licenses: 'false'
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.11.1'
+      - name: APK de test sans Firebase réel ni secret
+        run: |
+          cd famille/android
+          gradle :app:assembleDebug -PFAMILY_SERVER_URL=https://example.invalid
+  browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: |
+          cd famille/android
+          npm install --no-save playwright@1.62.1
+          npx playwright install --with-deps chromium
+          node test-family-ui.mjs
+          node test-webrtc-browser.mjs

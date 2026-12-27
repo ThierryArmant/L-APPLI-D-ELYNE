@@ -1303,7 +1303,7 @@ const originalSmallSteps=smallSteps;smallSteps=function(){if(cur[5]==='Fractions
 <button id=prevSong><span>⏮</span>Préc.</button><button id=toggleSong><span>▶</span>Lecture</button><button id=stopSong><span>■</span>Stop</button><button id=nextSong><span>⏭</span>Suiv.</button>
 </div>
 <div class=modes><button aria-pressed=false id=randomSong>Aléatoire</button><button aria-pressed=false id=repeatSong>Répéter la liste</button><button aria-pressed=false id=repeatTrack>Répéter ce titre</button></div>
-<label>Volume <input type=range id=songVolume min=0 max=1 step=.05 value=1 aria-label="Volume de la musique"></label></div>
+<label>Volume de la musique <output id="songVolumeValue" for="songVolume">70 %</output><input type=range id=songVolume min=0 max=.7 step=.05 value=.7 aria-label="Volume de la musique"></label><small>Maximum 70 %</small></div>
 <label class=import>＋ Ajouter des chansons<input type=file id=musicFiles multiple accept="audio/mpeg,audio/mp4,audio/wav,audio/ogg,audio/flac,audio/aac,audio/webm,.mp3,.m4a,.wav,.ogg,.flac,.aac,.opus"></label>
 <div role=status id=notice></div><small id="musicBackupStatus" role="status"></small>
 <div class="musicNav" id="musicNav" hidden><button id="musicArtists" aria-pressed="true">Artistes</button><button id="musicAlbums" aria-pressed="false">Albums</button><button id="musicTracks" aria-pressed="false">Titres</button></div>
@@ -1312,9 +1312,10 @@ const originalSmallSteps=smallSteps;smallSteps=function(){if(cur[5]==='Fractions
 <div id=songs></div>
 <p><small>Choisis des fichiers audio de cet appareil. Ils restent sur cet appareil, pour ton profil. Garde les originaux. Ne désinstalle pas le carnet et n’efface pas ses données.</small></p></div>
 </dialog>
-<script src="music-library.js?v=43"></script><script src="tess-indicator.js?v=75"></script><script src="tess-local-asr.js?v=84"></script><script src="lilo-conversation.js?v=2"></script><script src="music-voice.js?v=80"></script><script src="tess-study.js?v=67"></script><script src="lilo-visuals.js?v=2"></script><script src="lilo-game-design.js?v=1"></script><script src="stitch-knowledge.js?v=10"></script><script src="lilo-learning.js?v=1"></script><script src="lilo-classroom.js?v=1"></script><script src="lilo-math-catalog.js?v=1"></script><script src="lilo-series.js?v=1"></script><script src="tess-wake.js?v=82"></script><script src="tess-day.js?v=70"></script><script src="tess-sound.js?v=81"></script><script src="stitch-remediation.js?v=90"></script><script src="stitch-dialogue.js?v=1"></script><script src="tess-tutor.js?v=80"></script><script>
+<script src="music-library.js?v=43"></script><script src="music-volume.js?v=1"></script><script src="tess-indicator.js?v=75"></script><script src="tess-local-asr.js?v=84"></script><script src="lilo-conversation.js?v=2"></script><script src="music-voice.js?v=80"></script><script src="tess-study.js?v=67"></script><script src="lilo-visuals.js?v=2"></script><script src="lilo-game-design.js?v=1"></script><script src="stitch-knowledge.js?v=10"></script><script src="lilo-learning.js?v=1"></script><script src="lilo-classroom.js?v=1"></script><script src="lilo-math-catalog.js?v=1"></script><script src="lilo-series.js?v=1"></script><script src="tess-wake.js?v=82"></script><script src="tess-day.js?v=70"></script><script src="tess-sound.js?v=81"></script><script src="stitch-remediation.js?v=90"></script><script src="stitch-dialogue.js?v=1"></script><script src="tess-tutor.js?v=80"></script><script>
 const leisure=(()=>{
  const ui=id=>document.getElementById(id),box=ui('fun'),audio=new Audio();
+ const songLevel=musicVolume.create(audio,ui('songVolume'),ui('songVolumeValue'));
  const schoolSession=stitchKnowledge.createSession()
  let db,owner=-1,lists=[],list=0,track=-1,url='',busy=false,history=[],bag=[],view='artists',artist=null,album=null,voiceSelection=null,editFile=null,imageURLs=[]
  const current=()=>lists[list]?.songs||[],notice=t=>ui('notice').textContent=t
@@ -1488,6 +1489,7 @@ const leisure=(()=>{
    track=i;url=URL.createObjectURL(current()[i]);audio.src=url
    bag=bag.filter(j=>j!==i)
   }else if(audio.ended)audio.currentTime=0
+  if(!songLevel.beforePlay()){notice('Lecture arrêtée : le volume musical sécurisé est indisponible.');return false}
   try{const playing=audio.play();draw();await playing;return true}
   catch(e){if(e.name!=='AbortError')notice('Lecture impossible. Essaie un fichier MP3 compatible ou appuie sur Lecture.');return false}
  }
@@ -1526,8 +1528,8 @@ const leisure=(()=>{
  ui('prevSong').onclick=()=>{const ids=selected().map(x=>x.i);if(ids.length){let j=ids.indexOf(track);play(history.pop()??ids[(j<=0?ids.length:j)-1],true)}}
  ui('scrub').oninput=e=>audio.currentTime=Number(e.target.value)
  for(const id of ['randomSong','repeatSong'])ui(id).onclick=()=>{ui(id).setAttribute('aria-pressed',String(!on(id)));if(id==='randomSong'){bag=[];history=[]}}
- ui('repeatTrack').onclick=()=>{audio.loop=!audio.loop;ui('repeatTrack').setAttribute('aria-pressed',String(audio.loop))};ui('songVolume').oninput=e=>audio.volume=Number(e.target.value);audio.ontimeupdate=audio.ondurationchange=clock;audio.onplay=audio.onpause=status;audio.onended=()=>next(true)
- let pendingTitleFiles=[],suggested=null,voiceVolume=null,dailyGrade='CM2',lastChoice=null,lastMood='any',choiceEpoch=0;
+ ui('repeatTrack').onclick=()=>{audio.loop=!audio.loop;ui('repeatTrack').setAttribute('aria-pressed',String(audio.loop))};audio.ontimeupdate=audio.ondurationchange=clock;audio.onplay=audio.onpause=status;audio.onended=()=>next(true)
+ let pendingTitleFiles=[],suggested=null,dailyGrade='CM2',lastChoice=null,lastMood='any',choiceEpoch=0;
  let conversationSpoken=false,backgroundPlan=null;
  let wakeTimer=null,handoffTimer=null,micActive=false,replyActive=false,commandActive=false,handoff=false,replyToken=0;
  function refreshDaily(){const info=tessLocalDay(dailyGrade);ui('tessDayLine').textContent=tessDay.summary(info);return info}
@@ -1615,7 +1617,7 @@ const leisure=(()=>{
   if(ok)tessReply(fallback?'Je te propose ce titre.':'C’est parti !');
   else tessReply('J’ai choisi '+meta(f).title+'. Appuie sur Lecture pour démarrer la musique.');
  }
- function stopTess(){replyToken++;replyActive=false;stitchAI?.cancelChat?.();tessSound.stop();if(voiceVolume!==null){audio.volume=voiceVolume;voiceVolume=null}}
+ function stopTess(){replyToken++;replyActive=false;stitchAI?.cancelChat?.();tessSound.stop();songLevel.restore()}
  function tryResidentReply(text,school=null,fallback='Je n’ai pas trouvé une fiche suffisamment précise. Précise la notion.'){
   if(liloConversation.directRecit(text,school)){stitchAI?.rememberDirect({scope:'primary:'+active+':'+dailyGrade,text,school,grade:dailyGrade,knowledge:stitchKnowledge});schoolSession.noteReply(school.text);tessReply(school.text);return true}
   if(typeof liloConversation==='undefined'||!stitchAI?.chatAvailable||!liloConversation.eligible(text,{school,activeQuiz:schoolSession.activeQuiz(active),hasHistory:stitchAI.chatHistory('primary:'+active+':'+dailyGrade)}))return false;
@@ -1626,14 +1628,14 @@ const leisure=(()=>{
   (async()=>{
    let result={status:'fallback',text:''};
    if(await stitchAI.chatAvailable({valid,onWait:()=>{if(valid())ui('voiceStatus').textContent='Je prépare Lilo…'}})&&valid()){
-    if(ui('voiceSpoken').checked){voiceVolume=audio.volume;audio.volume=Math.min(audio.volume,.18)}
+    if(ui('voiceSpoken').checked)songLevel.duck();
     result=await stitchAI.chat({text,scope,grade,subject:school?.card?.s,topic:school?.card?.title,card:school?.card,school,knowledge:stitchKnowledge,valid,
      onText:value=>{if(valid())ui('voiceStatus').textContent=value},
      onSpeak:part=>new Promise(resolve=>{if(!valid()||!ui('voiceSpoken').checked){resolve();return}tessSound.speak(part,resolve,message=>{if(valid())ui('tessVoiceInfo').textContent=message})}),
      stopAudio:()=>tessSound.stop()});
    }
    if(!valid())return;
-   replyActive=false;commandActive=false;if(voiceVolume!==null){audio.volume=voiceVolume;voiceVolume=null}
+   replyActive=false;commandActive=false;songLevel.restore()
    if(!result.text){tessReply(fallback);return}
    schoolSession.noteReply(result.text);
    if(result.status!=='ok')ui('voiceStatus').textContent=result.text+' Je n’ai pas terminé ma réponse.';
@@ -1649,11 +1651,11 @@ const leisure=(()=>{
   const token=++replyToken;replyActive=true;
   tessSound.speak(text,error=>{
    if(token!==replyToken)return;replyActive=false;
-   if(voiceVolume!==null){audio.volume=voiceVolume;voiceVolume=null}
+   songLevel.restore()
    if(error)ui('tessVoiceInfo').textContent=error;
    // Une fois la réponse réellement terminée, réarmer le mot de réveil.
    next();
-  },message=>{if(token!==replyToken)return;ui('tessVoiceInfo').textContent=message;if(message==='Voix B3 · hors connexion'&&voiceVolume===null){voiceVolume=audio.volume;audio.volume=Math.min(audio.volume,.18)}},options);
+  },message=>{if(token!==replyToken)return;ui('tessVoiceInfo').textContent=message;if(message==='Voix B3 · hors connexion'&&!songLevel.isDucked())songLevel.duck()},options);
  }
  tessSound.setup(ui('tessVoiceInstall'),ui('tessVoiceInfo'));
 
@@ -1877,7 +1879,7 @@ const leisure=(()=>{
   if(cmd.type==='unknown'||cmd.type==='ambiguous'){reply(cmd.type==='ambiguous'?'Plusieurs titres correspondent. Quel titre ou artiste veux-tu ?':'Je n’ai pas bien compris. Peux-tu reformuler ta question ?');return}
   if(cmd.type==='pause'){audio.pause();reply('Musique en pause.');return}
   if(cmd.type==='stop'){reset();draw();reply('Musique arrêtée.');return}
-  if(cmd.type==='volume'){audio.volume=Math.max(0,Math.min(1,audio.volume+cmd.delta));ui('songVolume').value=audio.volume;reply('Volume : '+Math.round(audio.volume*100)+' %.');return}
+  if(cmd.type==='volume'){const n=songLevel.adjust(cmd.delta);reply('Volume : '+Math.round(n*100)+' %.'+(n===musicVolume.MAX&&cmd.delta>0?' C’est le maximum pour la musique.':''));return}
   if(!files.length){reply('Ajoute tes chansons pour commencer.');return}
   if(cmd.type==='resume'){if(audio.paused)play(track>=0?track:selected()[0]?.i??0);reply('Je reprends la musique.');return}
   if(cmd.type==='next'||cmd.type==='prev'){if(cmd.type==='next'&&lastChoice&&currentFile&&same(lastChoice,currentFile)){playMood(lastMood);return}ui(cmd.type==='next'?'nextSong':'prevSong').click();reply('D’accord !');return}
@@ -2026,7 +2028,7 @@ const leisure=(()=>{
   if(!('serviceWorker' in navigator)){state.textContent='Ce navigateur ne permet pas la préparation hors connexion.';bar.hidden=true;return}
   verify.disabled=true;ready=false;controls()
   const sw=navigator.serviceWorker
-  const swScript=typeof globalThis.StitchNative!=='undefined'?'./sw.js?native=23':'./sw.js';
+  const swScript=typeof globalThis.StitchNative!=='undefined'?'./sw.js?native=24':'./sw.js';
   let timer,port,closed=false,phase='Démarrage du mode hors connexion',last='',installing=true
   function display(){state.textContent=phase+'… '+last}
   bar.removeAttribute('value');details.hidden=true;details.textContent=''

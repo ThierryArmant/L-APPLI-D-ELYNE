@@ -81,6 +81,9 @@ class MainActivity : AppCompatActivity() {
         super.onCreate(state)
         supportActionBar?.hide()
         androidx.core.view.WindowCompat.setDecorFitsSystemWindows(window, false)
+        // Request IME insets instead of letting Android pan the entire WebView.
+        // Frame padding below already consumes the visible IME/system-bar intersection.
+        window.setSoftInputMode(android.view.WindowManager.LayoutParams.SOFT_INPUT_ADJUST_RESIZE)
         val frame = android.widget.FrameLayout(this)
         web = WebView(this)
         // Lilo family-calls: barre réservée, jamais au-dessus des contrôles pédagogiques.

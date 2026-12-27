@@ -1,0 +1,40 @@
+name: Journal V24 — secours parent (candidat)
+on:
+  push:
+    branches: [gpt-pro-journal-secours-v24, integration-lilo-v24-recette]
+permissions:
+  contents: read
+jobs:
+  journal:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: |
+          node tests-sherpa/test-journal-static.cjs .
+          node tests-sherpa/test-journal-recovery.cjs .
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.11.1'
+      - name: Tester migration et chiffrement du coffre sur JVM
+        run: gradle -p tests-sherpa/journal-recovery-test run
+  interface:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: |
+          cd tests-sherpa
+          npm install --no-save playwright@1.62.1
+          npx playwright install --with-deps chromium
+          node test-journal-recovery-browser.mjs
