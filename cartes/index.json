@@ -328,6 +328,17 @@
       "pack": "lot-08-geo-007.json"
     },
     {
+      "fichier": "capitale-de-l-albanie.webp",
+      "titre": "Capitale de l’Albanie",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Tirana_from_South.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Albinfo",
+      "credit": "Sujet : Tirana — Panorama de Tirana depuis le sud — Albinfo — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Tirana_from_South.jpg — Image redimensionnée / recadrée",
+      "sha256": "14ebbb4d42ecfd418bdceb83da441cb8103cfc4c96839b6328bd4b0444c77af9",
+      "pack": "lot-09-002.json"
+    },
+    {
       "fichier": "capitale-de-l-algerie.webp",
       "titre": "Capitale de l’Algérie",
       "type": "photo",
@@ -381,6 +392,17 @@
       "credit": "Sujet : Canberra — Vue de Canberra — Tim J Keegan from Lake Macquarie, Australia — CC BY-SA 2.0 — https://creativecommons.org/licenses/by-sa/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Canberra_from_Mt_Ainslie_(5642431515).jpg — Image redimensionnée / recadrée",
       "sha256": "0f202c81ebd09948b27ad6161692c176d09773cb150f1351ab95922b107b279f",
       "pack": "lot-08-geo-007.json"
+    },
+    {
+      "fichier": "capitale-de-l-autriche.webp",
+      "titre": "Capitale de l’Autriche",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Wien_katedra_sw_Szczepana_widok_z_wiezy_6.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Andrzej Otrębski",
+      "credit": "Sujet : Vienne (Autriche) — Vienne, vue depuis la tour de la cathédrale Saint-Étienne — Andrzej Otrębski — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Wien_katedra_sw_Szczepana_widok_z_wiezy_6.jpg — Image redimensionnée / recadrée",
+      "sha256": "6bfa02bc0529a462dd4c2739880702ed21792590327d3b782076d97da624832b",
+      "pack": "lot-09-002.json"
     },
     {
       "fichier": "capitale-de-l-ecosse.webp",
@@ -854,6 +876,17 @@
       ]
     },
     {
+      "fichier": "capitale-des-comores.webp",
+      "titre": "Capitale des Comores",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Moroni_harbour_(2).jpg",
+      "licence": "CC BY-SA 2.0",
+      "auteur": "Woodlouse",
+      "credit": "Sujet : Moroni (Comores) — Port de Moroni — Woodlouse — CC BY-SA 2.0 — https://creativecommons.org/licenses/by-sa/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Moroni_harbour_(2).jpg — Image redimensionnée / recadrée",
+      "sha256": "8ad62931386c19a96126f81d06952d4a8cde94725e4eccce7bc28aaa60935bfe",
+      "pack": "lot-09-002.json"
+    },
+    {
       "fichier": "capitale-des-etats-unis.webp",
       "titre": "Capitale des États-Unis",
       "type": "photo",
@@ -896,6 +929,17 @@
       "credit": "Sujet : Ottawa — Vue de Ottawa — Saffron Blaze — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Centre_Block_-_Parliament_Hill.jpg — Image redimensionnée / recadrée",
       "sha256": "4700740d7f854073a70c67a172b4c14a58d26b3859888c86d3530bcd5ef04b40",
       "pack": "lot-07-capitales-020.json"
+    },
+    {
+      "fichier": "capitale-du-chili.webp",
+      "titre": "Capitale du Chili",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Santiago_de_Chile,_Desde_Cerro_San_Crist%C3%B3bal_(cropped).jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Omnespsx ( D • ES )",
+      "credit": "Sujet : Santiago (Chili) — Panorama de Santiago depuis le cerro San Cristóbal — Omnespsx ( D • ES ) — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Santiago_de_Chile,_Desde_Cerro_San_Crist%C3%B3bal_(cropped).jpg — Image redimensionnée / recadrée",
+      "sha256": "ecda4b7fe2f2154de2a9183d533374e9294d1ad02c6c398468e0f4b851bc999c",
+      "pack": "lot-09-003.json"
     },
     {
       "fichier": "capitale-du-danemark.webp",
@@ -984,6 +1028,17 @@
       "credit": "Sujet : Mexico — Vue de Mexico — Gobierno CDMX — CC0 — http://creativecommons.org/publicdomain/zero/1.0/deed.en — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Sobrevuelos_CDMX_HJ2A5091_(40386338731).jpg — Image redimensionnée / recadrée",
       "sha256": "1b3d908b6b0f30dcf201c6d2719a92c0b3785318e61f5afd7d6469777a05543d",
       "pack": "lot-08-geo-003.json"
+    },
+    {
+      "fichier": "capitale-du-nigeria.webp",
+      "titre": "Capitale du Nigeria",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:The_National_Assembly_Globe.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Ovinuchi Prince Ejiohuo",
+      "credit": "Sujet : Abuja — Assemblée nationale à Abuja — Ovinuchi Prince Ejiohuo — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:The_National_Assembly_Globe.jpg — Image redimensionnée / recadrée",
+      "sha256": "6938398998f6a53800a79e854a7e1668fd4cf415b58a694c6531fd482087312b",
+      "pack": "lot-09-003.json"
     },
     {
       "fichier": "capitale-du-pakistan.webp",
@@ -1321,6 +1376,28 @@
       "pack": "lot-08-geo-034.json"
     },
     {
+      "fichier": "departement-aisne.webp",
+      "titre": "Département : Aisne",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:La_cath%C3%A9drale_de_Laon_DSC_0707.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Pline",
+      "credit": "Sujet : Laon — Cathédrale et ville haute de Laon — Pline — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:La_cath%C3%A9drale_de_Laon_DSC_0707.jpg — Image redimensionnée / recadrée",
+      "sha256": "d34c4c9c01ace20ba36576a5a61b03faee2932988b8c313ec4d4572dcf3fe804",
+      "pack": "lot-09-003.json"
+    },
+    {
+      "fichier": "departement-allier.webp",
+      "titre": "Département : Allier",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Cath%C3%A9drale_Notre_Dame_et_%C3%A9glise_du_Sacr%C3%A9_Coeur_de_Moulins_2006-07-24.jpg",
+      "licence": "CC BY 2.0",
+      "auteur": "jean-louis Zimmermann",
+      "credit": "Sujet : Moulins (Allier) — Moulins, cathédrale et église du Sacré-Cœur — jean-louis Zimmermann — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Cath%C3%A9drale_Notre_Dame_et_%C3%A9glise_du_Sacr%C3%A9_Coeur_de_Moulins_2006-07-24.jpg — Image redimensionnée / recadrée",
+      "sha256": "b10d2c17f95704fbdf83a9d83757eb201dc7726e4485746406b1a0ccb9c326cd",
+      "pack": "lot-09-004.json"
+    },
+    {
       "fichier": "departement-alpes-de-haute-provence.webp",
       "titre": "Département : Alpes-de-Haute-Provence",
       "type": "photo",
@@ -1341,6 +1418,50 @@
       "credit": "Sujet : Alpes-Maritimes — Nice et la baie des Anges — Tobi 87 — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Nizza-C%C3%B4te_d%27Azur.jpg — Image redimensionnée / recadrée",
       "sha256": "02b01b56cce0557c427659ec4c10d31d46a815f826782858243221dd1135042b",
       "pack": "lot-08-geo-035.json"
+    },
+    {
+      "fichier": "departement-ardennes.webp",
+      "titre": "Département : Ardennes",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Charleville_place_ducale.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Ad Meskens",
+      "credit": "Sujet : Charleville-Mézières — Place Ducale à Charleville-Mézières — Ad Meskens — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Charleville_place_ducale.jpg — Image redimensionnée / recadrée",
+      "sha256": "65e658ea4a7701dced8027133d79d1f792d20ee04cde431a02a2322f4d0d7809",
+      "pack": "lot-09-004.json"
+    },
+    {
+      "fichier": "departement-ariege.webp",
+      "titre": "Département : Ariège",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Foix_-_Ch%C3%A2teau_et_ville.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "BastienM",
+      "credit": "Sujet : Foix — Foix et son château — BastienM — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Foix_-_Ch%C3%A2teau_et_ville.jpg — Image redimensionnée / recadrée",
+      "sha256": "77a3898f5f30b2b23b4cc5d569047754c80358d4c87514a80d5ba944871cc8bd",
+      "pack": "lot-09-005.json"
+    },
+    {
+      "fichier": "departement-aube.webp",
+      "titre": "Département : Aube",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Troyes_centre_ville1.JPG",
+      "licence": "Public domain",
+      "auteur": "KBWEi sur Wikipédia allemand ( Texte original : KBWEi 21:50, 14. Okt. 2007 (CEST) )",
+      "credit": "Sujet : Troyes — Maisons à colombages de Troyes — KBWEi sur Wikipédia allemand ( Texte original : KBWEi 21:50, 14. Okt. 2007 (CEST) ) — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Troyes_centre_ville1.JPG — Image redimensionnée / recadrée",
+      "sha256": "637c7ed8ea157c73b43a16410548c5e0365c08936fe426eba67754ab12ca1c61",
+      "pack": "lot-09-005.json"
+    },
+    {
+      "fichier": "departement-aveyron.webp",
+      "titre": "Département : Aveyron",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Conques,_Aveyron,_France_-_Flickr_-_pom%27..jpg",
+      "licence": "CC BY-SA 2.0",
+      "auteur": "Pom' from France, European Union",
+      "credit": "Sujet : Conques — Village de Conques — Pom' from France, European Union — CC BY-SA 2.0 — https://creativecommons.org/licenses/by-sa/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Conques,_Aveyron,_France_-_Flickr_-_pom%27..jpg — Image redimensionnée / recadrée",
+      "sha256": "885f20c55324006e825ac80e0b17bbfa93e3c0c53536da9caa8abec3aa8c4914",
+      "pack": "lot-09-006.json"
     },
     {
       "fichier": "departement-bas-rhin.webp",
@@ -1365,6 +1486,17 @@
       "pack": "lot-08-geo-035.json"
     },
     {
+      "fichier": "departement-calvados.webp",
+      "titre": "Département : Calvados",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:France_Calvados_Honfleur_port2.jpg",
+      "licence": "CC BY 2.5",
+      "auteur": "Pinpin",
+      "credit": "Sujet : Honfleur — Vieux bassin de Honfleur — Pinpin — CC BY 2.5 — https://creativecommons.org/licenses/by/2.5 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:France_Calvados_Honfleur_port2.jpg — Image redimensionnée / recadrée",
+      "sha256": "8d8bc3becc17f37f7ef67bc8a37d693ba94e90b98e77a599c24efa4f9c36adf8",
+      "pack": "lot-09-006.json"
+    },
+    {
       "fichier": "departement-charente-maritime.webp",
       "titre": "Département : Charente-Maritime",
       "type": "photo",
@@ -1374,6 +1506,17 @@
       "credit": "Sujet : Charente-Maritime — Hôtel Poupet, préfecture à La Rochelle — Patrick Despoix — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:920_-_H%C3%B4tel_Poupet_Pr%C3%A9fecture_40_rue_R%C3%A9aumur_-_La_Rochelle.jpg — Image redimensionnée / recadrée",
       "sha256": "9ed3398dac2f4e3f89a2ca7f4d22b6d09ef0bf237232bf4adefb8be604341b65",
       "pack": "lot-08-geo-035.json"
+    },
+    {
+      "fichier": "departement-charente.webp",
+      "titre": "Département : Charente",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Angouleme.jpg",
+      "licence": "Public domain",
+      "auteur": "Jack ma",
+      "credit": "Sujet : Angoulême — Vue d’Angoulême — Jack ma — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Angouleme.jpg — Image redimensionnée / recadrée",
+      "sha256": "9912c149b3a237793aa91598f1fab3a9ae2e43a6c2d0fd06652c35f858a3b825",
+      "pack": "lot-09-007.json"
     },
     {
       "fichier": "departement-cher.webp",
@@ -1464,6 +1607,28 @@
       "pack": "lot-08-geo-039.json"
     },
     {
+      "fichier": "departement-doubs.webp",
+      "titre": "Département : Doubs",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_Citadel_of_Besan%C3%A7on_(view_from_the_southwest).jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Carsten Steger",
+      "credit": "Sujet : Citadelle de Besançon — Citadelle de Besançon et boucle du Doubs — Carsten Steger — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_Citadel_of_Besan%C3%A7on_(view_from_the_southwest).jpg — Image redimensionnée / recadrée",
+      "sha256": "d50c85340166eb0c7a39b3c49ded47a540c17f680ec893f4cdc94fec9e2729fb",
+      "pack": "lot-09-008.json"
+    },
+    {
+      "fichier": "departement-drome.webp",
+      "titre": "Département : Drôme",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Montagne_de_Glandasse.jpg",
+      "licence": "CC0",
+      "auteur": "Saruman",
+      "credit": "Sujet : Drôme (département) — Lavande et montagne de Glandasse — Saruman — CC0 — http://creativecommons.org/publicdomain/zero/1.0/deed.en — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Montagne_de_Glandasse.jpg — Image redimensionnée / recadrée",
+      "sha256": "30d92618ba663ed7916b76e5c830f99a1043e29ffa0c305d6b79b737265d0f87",
+      "pack": "lot-09-009.json"
+    },
+    {
       "fichier": "departement-eure-et-loir.webp",
       "titre": "Département : Eure-et-Loir",
       "type": "photo",
@@ -1508,6 +1673,17 @@
       "pack": "lot-08-geo-041.json"
     },
     {
+      "fichier": "departement-gironde.webp",
+      "titre": "Département : Gironde",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Sommet_de_la_Dune_du_Pilat.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Jörg Braukmann",
+      "credit": "Sujet : Dune du Pilat — Dune du Pilat — Jörg Braukmann — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Sommet_de_la_Dune_du_Pilat.jpg — Image redimensionnée / recadrée",
+      "sha256": "456059dcae3c90274f8ea168a93b0b435e48ef3079a3b28c044f4daee054a647",
+      "pack": "lot-09-009.json"
+    },
+    {
       "fichier": "departement-guadeloupe.webp",
       "titre": "Département : Guadeloupe",
       "type": "photo",
@@ -1517,6 +1693,17 @@
       "credit": "Sujet : Guadeloupe — Pointe de la Petite-Tortue, Grande-Terre — LPLT — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Pointe_de_la_Petite-Tortue.JPG — Image redimensionnée / recadrée",
       "sha256": "82a8579b2ecbe4db7e3c0d7cc508631ef8cc1b67d5b63c1e06de2b8887aa5f26",
       "pack": "lot-08-geo-061.json"
+    },
+    {
+      "fichier": "departement-guyane.webp",
+      "titre": "Département : Guyane",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Cayenne_av_G%C3%A9n%C3%A9ral-de-Gaulle.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Cayambe",
+      "credit": "Sujet : Cayenne — Avenue du Général-de-Gaulle à Cayenne — Cayambe — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Cayenne_av_G%C3%A9n%C3%A9ral-de-Gaulle.jpg — Image redimensionnée / recadrée",
+      "sha256": "9492dead4a347c118e5aaaed94867bdb8cb635aa2cf869baee1d7090cf6f0139",
+      "pack": "lot-09-009.json"
     },
     {
       "fichier": "departement-haut-rhin.webp",
@@ -1651,6 +1838,17 @@
       "pack": "lot-08-geo-042.json"
     },
     {
+      "fichier": "departement-isere.webp",
+      "titre": "Département : Isère",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Grenoble_01.JPG",
+      "licence": "Public domain",
+      "auteur": "Brücke-Osteuropa",
+      "credit": "Sujet : Grenoble — Grenoble et les montagnes — Brücke-Osteuropa — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Grenoble_01.JPG — Image redimensionnée / recadrée",
+      "sha256": "6cf038689eccdbe5d38e578c37254e7051f55ae84f1cae7e802a8fac1f3d01e8",
+      "pack": "lot-09-010.json"
+    },
+    {
       "fichier": "departement-jura.webp",
       "titre": "Département : Jura",
       "type": "photo",
@@ -1717,6 +1915,28 @@
       "pack": "lot-08-geo-043.json"
     },
     {
+      "fichier": "departement-loiret.webp",
+      "titre": "Département : Loiret",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Orl%C3%A9ans,_l%27automne_est_l%C3%A0_!.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Anthony Bourgouin",
+      "credit": "Sujet : Orléans — Cathédrale et rue Jeanne-d’Arc à Orléans — Anthony Bourgouin — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Orl%C3%A9ans,_l%27automne_est_l%C3%A0_!.jpg — Image redimensionnée / recadrée",
+      "sha256": "89f7153dbdc3d83e1793b76dd9dc83e272663779b9e39db9b0b797a8518a8c19",
+      "pack": "lot-09-010.json"
+    },
+    {
+      "fichier": "departement-lot-et-garonne.webp",
+      "titre": "Département : Lot-et-Garonne",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Agen,_Lot-et-Garonne,_France.JPG",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Florent Pécassou",
+      "credit": "Sujet : Agen — Maisons du centre d’Agen — Florent Pécassou — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Agen,_Lot-et-Garonne,_France.JPG — Image redimensionnée / recadrée",
+      "sha256": "3c181e919714b96cf33c3849b68f5594ba12aa2879ced2b5ad5baa429aec4be1",
+      "pack": "lot-09-010.json"
+    },
+    {
       "fichier": "departement-lot.webp",
       "titre": "Département : Lot",
       "type": "photo",
@@ -1726,6 +1946,28 @@
       "credit": "Sujet : Lot (département) — La préfecture à Cahors — MOSSOT — CC BY 3.0 — https://creativecommons.org/licenses/by/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Cahors_-_Pr%C3%A9fecture_du_Lot_-417.jpg — Image redimensionnée / recadrée",
       "sha256": "5ba90b37338fecf446791d430e4d1b6220e55ae7e94d2eb7503bc5dacb2c9ec9",
       "pack": "lot-08-geo-045.json"
+    },
+    {
+      "fichier": "departement-lozere.webp",
+      "titre": "Département : Lozère",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Saint_Chely_Tarn.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Benh LIEU SONG",
+      "credit": "Sujet : Gorges du Tarn — Gorges du Tarn, secteur de Saint-Chély-du-Tarn — Benh LIEU SONG — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Saint_Chely_Tarn.jpg — Image redimensionnée / recadrée",
+      "sha256": "f3a9d5b97b2a8ab5df6802e532a351d197d23dc274fd4c1ecd18894b6c67ae0d",
+      "pack": "lot-09-011.json"
+    },
+    {
+      "fichier": "departement-maine-et-loire.webp",
+      "titre": "Département : Maine-et-Loire",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_d%27Angers-2015b.JPG",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Nataloche",
+      "credit": "Sujet : Château d’Angers — Château d’Angers — Nataloche — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_d%27Angers-2015b.JPG — Image redimensionnée / recadrée",
+      "sha256": "1d3a62c682939602a18972b0319d0e1f447592a7ae1a819fd11841256825d430",
+      "pack": "lot-09-011.json"
     },
     {
       "fichier": "departement-manche.webp",
@@ -1739,6 +1981,17 @@
       "pack": "lot-08-geo-045.json"
     },
     {
+      "fichier": "departement-marne.webp",
+      "titre": "Département : Marne",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Fontaine_sube_crop_HQ_v2.jpg",
+      "licence": "CC0",
+      "auteur": "Léonard Patakreppe",
+      "credit": "Sujet : Reims — Fontaine Subé à Reims — Léonard Patakreppe — CC0 — http://creativecommons.org/publicdomain/zero/1.0/deed.en — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Fontaine_sube_crop_HQ_v2.jpg — Image redimensionnée / recadrée",
+      "sha256": "30d2ec38b6d001adff2a293762327930c03715f73829b91464aa3885f540ea5a",
+      "pack": "lot-09-011.json"
+    },
+    {
       "fichier": "departement-mayenne.webp",
       "titre": "Département : Mayenne",
       "type": "photo",
@@ -1748,6 +2001,28 @@
       "credit": "Sujet : Mayenne (département) — La préfecture à Laval — Celeste (permission given to User:Oie blanche ) — CC BY 3.0 — https://creativecommons.org/licenses/by/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Pr%C3%A9fecture_Laval.JPG — Image redimensionnée / recadrée",
       "sha256": "1f0bc1465541c718affddc4b0c9b5ce6fc8e3d5e1a19bd2ff630bfb457c02e91",
       "pack": "lot-08-geo-046.json"
+    },
+    {
+      "fichier": "departement-mayotte.webp",
+      "titre": "Département : Mayotte",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Mamoudzou_(10029936275).jpg",
+      "licence": "CC BY 2.0",
+      "auteur": "David Stanley from Nanaimo, Canada",
+      "credit": "Sujet : Mamoudzou — Port de Mamoudzou — David Stanley from Nanaimo, Canada — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Mamoudzou_(10029936275).jpg — Image redimensionnée / recadrée",
+      "sha256": "902a6be6826e14996c19c941fa755dfffd0e1367d691eed1b18bc0fd48431941",
+      "pack": "lot-09-012.json"
+    },
+    {
+      "fichier": "departement-meurthe-et-moselle.webp",
+      "titre": "Département : Meurthe-et-Moselle",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:La_Place_Stanislas_-_nancy.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Mirej",
+      "credit": "Sujet : Place Stanislas — Place Stanislas à Nancy — Mirej — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:La_Place_Stanislas_-_nancy.jpg — Image redimensionnée / recadrée",
+      "sha256": "6fda2316749e89703fc59f279d83fdc4318cb6cf2cd5f895ce5469eec41aa6d9",
+      "pack": "lot-09-012.json"
     },
     {
       "fichier": "departement-meuse.webp",
@@ -1781,6 +2056,28 @@
       "credit": "Sujet : Moselle (département) — Le Temple neuf de Metz — Original uploader was Aimelaime at fr.wikipedia — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Temple_de_Metz_mai_2009.jpg — Image redimensionnée / recadrée",
       "sha256": "20bd5acd6a9ae0371eb2621450eb5dec2d46d80d3393beb130f13be009b98d73",
       "pack": "lot-08-geo-046.json"
+    },
+    {
+      "fichier": "departement-nievre.webp",
+      "titre": "Département : Nièvre",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Nevers-Loirebr%C3%A9ck--w.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Original: Jochen Jahnke sur Wikipédia allemand Modifications: Cornischong sur Wikipédia luxembourgeois",
+      "credit": "Sujet : Nevers — Pont sur la Loire et ville de Nevers — Original: Jochen Jahnke sur Wikipédia allemand Modifications: Cornischong sur Wikipédia luxembourgeois — CC BY-SA 3.0 — http://creativecommons.org/licenses/by-sa/3.0/ — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Nevers-Loirebr%C3%A9ck--w.jpg — Image redimensionnée / recadrée",
+      "sha256": "4b1dae1284791c6ce19d094e7f06b85a4ffd61e0adc3552f669ef851355137e7",
+      "pack": "lot-09-012.json"
+    },
+    {
+      "fichier": "departement-nord.webp",
+      "titre": "Département : Nord",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Lille_vue_gd_place.JPG",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Velvet",
+      "credit": "Sujet : Lille — Grand-Place de Lille — Velvet — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Lille_vue_gd_place.JPG — Image redimensionnée / recadrée",
+      "sha256": "75ddc26543381de6e6368abf71987ddb0e918291ad8553b691875d57518a009b",
+      "pack": "lot-09-013.json"
     },
     {
       "fichier": "departement-oise.webp",
@@ -1992,6 +2289,28 @@
       "pack": "lot-08-geo-057.json"
     },
     {
+      "fichier": "departement-vaucluse.webp",
+      "titre": "Département : Vaucluse",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:0_Gordes_sur_son_piton_rocheux.jpg",
+      "licence": "CC BY 4.0",
+      "auteur": "Jean-Pol GRANDMONT",
+      "credit": "Sujet : Gordes — Gordes, village perché sur son piton rocheux — Jean-Pol GRANDMONT — CC BY 4.0 — https://creativecommons.org/licenses/by/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:0_Gordes_sur_son_piton_rocheux.jpg — Image redimensionnée / recadrée",
+      "sha256": "71e206eaed81f962166a676c7d063908e55bf8fd38476ca030b5a18e67e9b98c",
+      "pack": "lot-09-001.json"
+    },
+    {
+      "fichier": "departement-vendee.webp",
+      "titre": "Département : Vendée",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Les_Sables-d%27Olonne_(2010).JPG",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Florian Pépellin",
+      "credit": "Sujet : Les Sables-d’Olonne — Vue aérienne des Sables-d’Olonne — Florian Pépellin — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Les_Sables-d%27Olonne_(2010).JPG — Image redimensionnée / recadrée",
+      "sha256": "fe393cf61868b5f1044a5fbe85c9313e87ed1dfaabf3f80e09de3fbf844a28a4",
+      "pack": "lot-09-013.json"
+    },
+    {
       "fichier": "departement-vienne.webp",
       "titre": "Département : Vienne",
       "type": "photo",
@@ -2012,6 +2331,28 @@
       "credit": "Sujet : Vosges (département) — Route des crêtes depuis le Rainkopf — Espirat — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Chaume_Ferchmuss_et_route_des_cr%C3%AAtes,_vus_du_Rainkopf._27-06-08.jpg — Image redimensionnée / recadrée",
       "sha256": "4d70567d081fcd025ce086beb93c9176e9405b66e0eaf6831eca4e7039c2402a",
       "pack": "lot-08-geo-058.json"
+    },
+    {
+      "fichier": "departement-yonne.webp",
+      "titre": "Département : Yonne",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Village_de_V%C3%A9zelay.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Office de tourisme de Vézelay",
+      "credit": "Sujet : Vézelay — Village de Vézelay — Office de tourisme de Vézelay — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Village_de_V%C3%A9zelay.jpg — Image redimensionnée / recadrée",
+      "sha256": "0f80a47983fdb459d543a8cf716fe301bb54896bf9131e7fd65113ac61d767e8",
+      "pack": "lot-09-014.json"
+    },
+    {
+      "fichier": "departement-yvelines.webp",
+      "titre": "Département : Yvelines",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Vue_a%C3%A9rienne_du_domaine_de_Versailles_par_ToucanWings_-_Creative_Commons_By_Sa_3.0_-_083.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "ToucanWings",
+      "credit": "Sujet : Château de Versailles — Vue aérienne du château et du domaine de Versailles — ToucanWings — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Vue_a%C3%A9rienne_du_domaine_de_Versailles_par_ToucanWings_-_Creative_Commons_By_Sa_3.0_-_083.jpg — Image redimensionnée / recadrée",
+      "sha256": "be5393b9ad24d7582949962076994ee23c730ca16c288942b143b56a9c0ff2a3",
+      "pack": "lot-09-014.json"
     },
     {
       "fichier": "deserts.webp",
@@ -2558,6 +2899,17 @@
       "alias": [
         "vie-sur-mars"
       ]
+    },
+    {
+      "fichier": "marseille.webp",
+      "titre": "Marseille",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Notre_Dame_de_la_Garde.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Benh LIEU SONG",
+      "credit": "Sujet : Marseille — Basilique Notre-Dame-de-la-Garde à Marseille — Benh LIEU SONG — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Notre_Dame_de_la_Garde.jpg — Image redimensionnée / recadrée",
+      "sha256": "b68108f4ae341aa5e3bafbb92c9fb9a8002ad9a0d82e867d9fc84045cd1a3a35",
+      "pack": "lot-09-014.json"
     },
     {
       "fichier": "maurice.webp",
@@ -3454,6 +3806,17 @@
       "pack": "lot-04-personnages-004.json"
     },
     {
+      "fichier": "v-andalousie.webp",
+      "titre": "Andalousie",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:The_whole_Alhambra_Granada_Spain.jpg",
+      "licence": "CC0",
+      "auteur": "Jebulon",
+      "credit": "Sujet : Andalousie — Alhambra de Grenade — Jebulon — CC0 — http://creativecommons.org/publicdomain/zero/1.0/deed.en — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:The_whole_Alhambra_Granada_Spain.jpg — Image redimensionnée / recadrée",
+      "sha256": "9e11efa351905fa5b29490977a50675d3ec259b8d4d1b80d600e790e25345a01",
+      "pack": "lot-09-015.json"
+    },
+    {
       "fichier": "v-andre-hercule-de-fleury.webp",
       "titre": "André Hercule de Fleury",
       "type": "document",
@@ -3507,6 +3870,17 @@
       "pack": "lot-06-personnages-001.json"
     },
     {
+      "fichier": "v-antsirabe.webp",
+      "titre": "Antsirabe",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Antsirabe_-_rue_principale02.JPG",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Bernard Gagnon",
+      "credit": "Sujet : Antsirabe — Rue principale d’Antsirabe — Bernard Gagnon — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Antsirabe_-_rue_principale02.JPG — Image redimensionnée / recadrée",
+      "sha256": "fbb612fac36bb31ce5e69b7db6e25eb70aa8ba9474dedfbd2ccfcd6c5701e3c4",
+      "pack": "lot-09-015.json"
+    },
+    {
       "fichier": "v-ara-hyacinthe.webp",
       "titre": "Ara hyacinthe",
       "type": "photo",
@@ -3549,6 +3923,17 @@
       "pack": "lot-06-personnages-003.json"
     },
     {
+      "fichier": "v-attique.webp",
+      "titre": "Attique",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Temple_of_Poseidon_at_sunset_2.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Oleksandr Troitskyi",
+      "credit": "Sujet : Attique — Temple de Poséidon au cap Sounion — Oleksandr Troitskyi — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Temple_of_Poseidon_at_sunset_2.jpg — Image redimensionnée / recadrée",
+      "sha256": "0676342e5b481683c332d62bd37278711111b11d9a7ff740c313850ba1720013",
+      "pack": "lot-09-015.json"
+    },
+    {
       "fichier": "v-australian-mist.webp",
       "titre": "Australian mist",
       "type": "photo",
@@ -3569,6 +3954,17 @@
       "credit": "Sujet : Balbuzard pêcheur — lwolfartist — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Osprey_port_mahon_6.9.24_DSC_1315-topaz-denoiseraw-sharpen.jpg — Image redimensionnée / recadrée",
       "sha256": "93ef335060de26a92894ab0b4ba76fe99bcff3a51e617d3fce095fe07b51da6e",
       "pack": "lot-04-nature-015.json"
+    },
+    {
+      "fichier": "v-bale.webp",
+      "titre": "Bâle",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Rhine_Rhein_Basel_2006_871.JPG",
+      "licence": "CC BY 2.5",
+      "auteur": "Norbert Aepli, Switzerland ( User:Noebu )",
+      "credit": "Sujet : Bâle — Bâle et le Rhin — Norbert Aepli, Switzerland ( User:Noebu ) — CC BY 2.5 — https://creativecommons.org/licenses/by/2.5 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Rhine_Rhein_Basel_2006_871.JPG — Image redimensionnée / recadrée",
+      "sha256": "378741a2e7b397a9d4dfbfab11116183dc8aef62f07985a705b33cf3d66f7e8d",
+      "pack": "lot-09-017.json"
     },
     {
       "fichier": "v-baleine-a-bosse.webp",
@@ -3612,6 +4008,17 @@
       "pack": "lot-04-nature-023.json"
     },
     {
+      "fichier": "v-barcelone.webp",
+      "titre": "Barcelone",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_La_Sagrada_Familia,_Barcelona,_Spain_(51227006134).jpg",
+      "licence": "CC BY 2.0",
+      "auteur": "dronepicr",
+      "credit": "Sujet : Barcelone — Vue aérienne de Barcelone et de la Sagrada Família — dronepicr — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Aerial_view_of_La_Sagrada_Familia,_Barcelona,_Spain_(51227006134).jpg — Image redimensionnée / recadrée",
+      "sha256": "293011529bf148f9ce603313078b4d830c210ec90a01f6fca69fe4672a8161b7",
+      "pack": "lot-09-016.json"
+    },
+    {
       "fichier": "v-bayonne.webp",
       "titre": "Bayonne",
       "type": "photo",
@@ -3641,6 +4048,17 @@
       "credit": "Sujet : Benjamin Franklin — Portrait historique, œuvre non photographique. — David Martin — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Benjamin_Franklin_1767.jpg — Image redimensionnée / recadrée",
       "sha256": "d47000e91ca8b53cdd5d06f23b3e49063b8cd551dd0b0b7b48a16fd00601519c",
       "pack": "lot-04-personnages-008.json"
+    },
+    {
+      "fichier": "v-bergame.webp",
+      "titre": "Bergame",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Upper_City_of_Bergamo._View_from_Via_al_Castello._Italy.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Ввласенко",
+      "credit": "Sujet : Bergame — Ville haute de Bergame et paysage de Lombardie — Ввласенко — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:The_Upper_City_of_Bergamo._View_from_Via_al_Castello._Italy.jpg — Image redimensionnée / recadrée",
+      "sha256": "bbedff488ede8265ac8969e670133321a8b97005854d7ad7e944f5faf06ed9e9",
+      "pack": "lot-09-016.json"
     },
     {
       "fichier": "v-berger-belge-tervuren.webp",
@@ -3782,6 +4200,17 @@
       "pack": "lot-04-nature-014.json"
     },
     {
+      "fichier": "v-cadix.webp",
+      "titre": "Cadix",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Cadiz_aerea.jpg",
+      "licence": "CC BY 3.0",
+      "auteur": "fuente: COVT",
+      "credit": "Sujet : Cadix — Cadix vue du ciel — fuente: COVT — CC BY 3.0 — https://creativecommons.org/licenses/by/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Cadiz_aerea.jpg — Image redimensionnée / recadrée",
+      "sha256": "9774fbe0512a642babb0345602c76266844352618a355a6972ba68659e125025",
+      "pack": "lot-09-017.json"
+    },
+    {
       "fichier": "v-canard-colvert.webp",
       "titre": "Canard colvert",
       "type": "photo",
@@ -3842,6 +4271,39 @@
       "credit": "Sujet : Cathartidae — Tim McCormack known as Phyzome — CC BY-SA 3.0 — http://creativecommons.org/licenses/by-sa/3.0/ — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Turkey_vulture_profile.jpg — Image redimensionnée / recadrée",
       "sha256": "57f019abe4e9948b893aa58d34dd172d14046d89bba62b96116ecd94b69c2c64",
       "pack": "lot-04-nature-016.json"
+    },
+    {
+      "fichier": "v-caverne.webp",
+      "titre": "Caverne",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Cayla_P1013624mod.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "JYB Devot",
+      "credit": "Sujet : Caverne — Entrée de la grotte du Cayla (Hérault) — JYB Devot — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Cayla_P1013624mod.jpg — Image redimensionnée / recadrée",
+      "sha256": "f83db3197eae2c573d7bd966f44d1e25953f1fe922e15d8a6a4e75f64bb9dc1c",
+      "pack": "lot-09-018.json"
+    },
+    {
+      "fichier": "v-centrale-hydroelectrique.webp",
+      "titre": "Centrale hydroélectrique",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:ThreeGorgesDam-China2009.jpg",
+      "licence": "CC BY 2.0",
+      "auteur": "Source file : Le Grand Portage Derivative work: Rehman",
+      "credit": "Sujet : Centrale hydroélectrique — Barrage et centrale des Trois-Gorges, sur le Yangtsé en Chine — Source file : Le Grand Portage Derivative work: Rehman — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:ThreeGorgesDam-China2009.jpg — Image redimensionnée / recadrée",
+      "sha256": "29e30e59c78989c8cba767f7f3a1ecbec520558f31db9ad29aad5ed78b86e457",
+      "pack": "lot-09-018.json"
+    },
+    {
+      "fichier": "v-ceuta.webp",
+      "titre": "Ceuta",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Panor%C3%A1mica_de_Ceuta_desde_el_mirador_de_Isabel_II.jpg",
+      "licence": "CC BY-SA 2.0",
+      "auteur": "Mario Sánchez Bueno",
+      "credit": "Sujet : Ceuta — Panorama de Ceuta depuis le mirador Isabel II (assemblage photographique) — Mario Sánchez Bueno — CC BY-SA 2.0 — https://creativecommons.org/licenses/by-sa/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Panor%C3%A1mica_de_Ceuta_desde_el_mirador_de_Isabel_II.jpg — Image redimensionnée / recadrée",
+      "sha256": "06321bdedd351773ae10928b58420f2d20acf4640990f77c5ac0b9b96398e2bb",
+      "pack": "lot-09-019.json"
     },
     {
       "fichier": "v-charles-ii-d-angleterre.webp",
@@ -4127,6 +4589,17 @@
       "credit": "Sujet : Coquelicot — JackyM59 — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Fleur_de_Coquelicot_(Papaver_rhoeas).jpg — Image redimensionnée / recadrée",
       "sha256": "7c25e465dedcf62223b44dc0cf41f8d7af7264cdaa038a5bac35d651f8790698",
       "pack": "lot-04-nature-006.json"
+    },
+    {
+      "fichier": "v-cordillere-des-andes.webp",
+      "titre": "Cordillère des Andes",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Andes_70.30345W_42.99203S.jpg",
+      "licence": "Public domain",
+      "auteur": "Originally uploaded by JuWiki (Transferred by Grondemar )",
+      "credit": "Sujet : Cordillère des Andes — Vue satellitaire d’un secteur des Andes vers 43° S, NASA World Wind — Originally uploaded by JuWiki (Transferred by Grondemar ) — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Andes_70.30345W_42.99203S.jpg — Image redimensionnée / recadrée",
+      "sha256": "46541bd1223c25329c8690c7358594c078a5ea5a6b6d12000f9be42203166b12",
+      "pack": "lot-09-019.json"
     },
     {
       "fichier": "v-corneille-noire.webp",
@@ -4545,6 +5018,17 @@
       "pack": "lot-04-personnages-002.json"
     },
     {
+      "fichier": "v-frankfort-kentucky.webp",
+      "titre": "Frankfort (Kentucky)",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:U.S._Route_60_Frankfort,_KY_(23892062134).jpg",
+      "licence": "CC BY-SA 2.0",
+      "auteur": "Mobilus In Mobili",
+      "credit": "Sujet : Frankfort (Kentucky) — Capitole de l’État du Kentucky à Frankfort — Mobilus In Mobili — CC BY-SA 2.0 — https://creativecommons.org/licenses/by-sa/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:U.S._Route_60_Frankfort,_KY_(23892062134).jpg — Image redimensionnée / recadrée",
+      "sha256": "2e324afd6ac5b9874411d93f1587d2203ef4a2c1885d048e144a4ad8b7ac1a66",
+      "pack": "lot-09-019.json"
+    },
+    {
       "fichier": "v-franklin-delano-roosevelt.webp",
       "titre": "Franklin Delano Roosevelt",
       "type": "photo",
@@ -4888,6 +5372,17 @@
       "pack": "lot-04-personnages-006.json"
     },
     {
+      "fichier": "v-henry-purcell.webp",
+      "titre": "Henry Purcell",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Henry_Purcell_by_John_Closterman.jpg",
+      "licence": "Public domain",
+      "auteur": "anonyme",
+      "credit": "Sujet : Henry Purcell — Portrait peint de Henry Purcell conservé à la National Portrait Gallery (attribution incertaine) — anonyme — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Henry_Purcell_by_John_Closterman.jpg — Image redimensionnée / recadrée",
+      "sha256": "a5fb1a6f67fba9366b1418a6dd9cd4cda3449826477658f61f8449d44860a22b",
+      "pack": "lot-09-020.json"
+    },
+    {
       "fichier": "v-hibiscus.webp",
       "titre": "Hibiscus",
       "type": "photo",
@@ -4897,6 +5392,17 @@
       "credit": "Sujet : Hibiscus — C T Johansson — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Hibiscus_fragilis-IMG_5863.jpg — Image redimensionnée / recadrée",
       "sha256": "c04e90fec9f0b06c9edb65f4b7198ff56575cf64de894bbc416fcef1c1fbe568",
       "pack": "lot-04-nature-013.json"
+    },
+    {
+      "fichier": "v-hippocrate.webp",
+      "titre": "Hippocrate",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Hippocrates_rubens.jpg",
+      "licence": "Public domain",
+      "auteur": "Paulus Pontius / D’après Pierre Paul Rubens",
+      "credit": "Sujet : Hippocrate — Portrait gravé d’Hippocrate, d’après Rubens ; représentation postérieure à l’Antiquité, non attestée — Paulus Pontius / D’après Pierre Paul Rubens — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Hippocrates_rubens.jpg — Image redimensionnée / recadrée",
+      "sha256": "7a7e08f08f0e244660ba578b21eaccdaa2a6e93c5094e4f1720e45f02d47f828",
+      "pack": "lot-09-020.json"
     },
     {
       "fichier": "v-holothurie.webp",
@@ -5007,6 +5513,17 @@
       "credit": "Sujet : Île de Pâques — Alanbritom — CC BY-SA 2.0 — https://creativecommons.org/licenses/by-sa/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Amanecer_en_Tongariki,_Isla_de_Pascua_-_Flickr_-_Alanbritom.jpg — Image redimensionnée / recadrée"
     },
     {
+      "fichier": "v-ile-norfolk.webp",
+      "titre": "Île Norfolk",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Dusk_on_Norfolk_Island.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Peter James McNally",
+      "credit": "Sujet : Île Norfolk — Paysage de l’île Norfolk et araucarias au crépuscule — Peter James McNally — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Dusk_on_Norfolk_Island.jpg — Image redimensionnée / recadrée",
+      "sha256": "9d4e2769ef85ab534e757d189aca32f1cc9789c470967d72e6b3b8e78b5fab2b",
+      "pack": "lot-09-028.json"
+    },
+    {
       "fichier": "v-irlande-ile.webp",
       "titre": "Irlande (île)",
       "type": "photo",
@@ -5069,6 +5586,17 @@
       "credit": "Sujet : Jasmin — Didier Descouens — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:(MHNT)_Jasminum_polyanthum_%E2%80%93_flowers_and_buds.jpg — Image redimensionnée / recadrée",
       "sha256": "90bed6554116005ff38e183ef72fad5f02821cb858c51095e1365e3a4cc7c13a",
       "pack": "lot-04-nature-018.json"
+    },
+    {
+      "fichier": "v-java-ile.webp",
+      "titre": "Java (île)",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Gunung_Merapi_2006-05-14,_MODIS.jpg",
+      "licence": "Public domain",
+      "auteur": "NASA",
+      "credit": "Sujet : Java (île) — Image satellitaire de Java et du volcan Merapi (MODIS, 14 mai 2006) — NASA — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Gunung_Merapi_2006-05-14,_MODIS.jpg — Image redimensionnée / recadrée",
+      "sha256": "a60ae74c6d69d539fd37c47ac2f95370d8e83baa58317b9c9b2e7398b17fcae7",
+      "pack": "lot-09-020.json"
     },
     {
       "fichier": "v-jean-bart.webp",
@@ -5192,6 +5720,17 @@
       "pack": "lot-04-personnages-001.json"
     },
     {
+      "fichier": "v-kaliningrad.webp",
+      "titre": "Kaliningrad",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Old_cathedral_of_Kaliningrad_in_Russia.jpg",
+      "licence": "Public domain",
+      "auteur": "Gumerov Ildar",
+      "credit": "Sujet : Kaliningrad — Cathédrale de Kaliningrad — Gumerov Ildar — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Old_cathedral_of_Kaliningrad_in_Russia.jpg — Image redimensionnée / recadrée",
+      "sha256": "94b67da3711f7ba2567c14c6f0a08a058f4cf29d232dab99c8a74ebf1e324fb6",
+      "pack": "lot-09-020.json"
+    },
+    {
       "fichier": "v-kitti-a-nez-de-porc.webp",
       "titre": "Kitti à nez de porc",
       "type": "document",
@@ -5223,6 +5762,28 @@
       "credit": "Sujet : Kyūshū — Image satellitaire de Kyūshū. — Jacques Descloitres, MODIS Land Rapid Response Team, NASA/GSFC — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Kyushu-Japan_Terra2002145.jpg — Image redimensionnée / recadrée",
       "sha256": "2a376c0d95e2972c1f436719a47589cd23a5fc205bc2907b2d9c9259b8237c98",
       "pack": "lot-04-nature-001.json"
+    },
+    {
+      "fichier": "v-lac-ontario.webp",
+      "titre": "Lac Ontario",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:ISS-36_Lake_Ontario_(horizontal).jpg",
+      "licence": "Public domain",
+      "auteur": "NASA",
+      "credit": "Sujet : Lac Ontario — Lac Ontario photographié depuis la Station spatiale internationale — NASA — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:ISS-36_Lake_Ontario_(horizontal).jpg — Image redimensionnée / recadrée",
+      "sha256": "808d83f2711d49a79d895b597884d7dd130b386e96996b9033c30571b83a2474",
+      "pack": "lot-09-021.json"
+    },
+    {
+      "fichier": "v-lac-superieur.webp",
+      "titre": "Lac Supérieur",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Lake_Superior,_ISS.jpg",
+      "licence": "Public domain",
+      "auteur": "NASA",
+      "credit": "Sujet : Lac Supérieur — Lac Supérieur photographié depuis la Station spatiale internationale en 2019 — NASA — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Lake_Superior,_ISS.jpg — Image redimensionnée / recadrée",
+      "sha256": "4b917b3265fb058acf2c459896ec90ba0a79a52f791811d4a50b9b2ead19331b",
+      "pack": "lot-09-021.json"
     },
     {
       "fichier": "v-lamantin.webp",
@@ -5265,6 +5826,28 @@
       "credit": "Sujet : Larve — Bruno C. Vellutini — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Echinopluteus_larva.jpg — Image redimensionnée / recadrée",
       "sha256": "f2a127661478102567f79dcdc3630d618844340c2b49dd9785282b9d3fc74d65",
       "pack": "lot-04-nature-001.json"
+    },
+    {
+      "fichier": "v-laval-quebec.webp",
+      "titre": "Laval (Québec)",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Laval_City_Hall_(edited).jpg",
+      "licence": "CC BY 3.0",
+      "auteur": "Laval_City_Hall.JPG : Jean-Philippe Boulet derivative work: MTLskyline ( talk )",
+      "credit": "Sujet : Laval (Québec) — Hôtel de ville de Laval, au Québec — Laval_City_Hall.JPG : Jean-Philippe Boulet derivative work: MTLskyline ( talk ) — CC BY 3.0 — https://creativecommons.org/licenses/by/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Laval_City_Hall_(edited).jpg — Image redimensionnée / recadrée",
+      "sha256": "48383cfade058d7c05c70c646a5b258b121af7d4652c97f5b282c62589db13b0",
+      "pack": "lot-09-022.json"
+    },
+    {
+      "fichier": "v-leon-x.webp",
+      "titre": "Léon X",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Raffaello,_ritratto_di_papa_leone_X_tra_i_cardinali_luigi_de%27_rossi_e_giulio_de%27_medici,_1518,_03.jpg",
+      "licence": "Public domain",
+      "auteur": "Francesco Bini",
+      "credit": "Sujet : Léon X — Détail du portrait de Léon X peint par Raphaël en 1518 — Francesco Bini — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Raffaello,_ritratto_di_papa_leone_X_tra_i_cardinali_luigi_de%27_rossi_e_giulio_de%27_medici,_1518,_03.jpg — Image redimensionnée / recadrée",
+      "sha256": "8c1ce061ca41f5c34dc0132be8c9149d559a0d2c2f05cd3f76376facaaab09a0",
+      "pack": "lot-09-022.json"
     },
     {
       "fichier": "v-leopold-ier-du-saint-empire.webp",
@@ -5391,6 +5974,17 @@
       "pack": "lot-04-nature-014.json"
     },
     {
+      "fichier": "v-lucon-philippines.webp",
+      "titre": "Luçon (Philippines)",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Northern_Philippines_(Luzon).jpg",
+      "licence": "Public domain",
+      "auteur": "",
+      "credit": "Sujet : Luçon (Philippines) — Vue satellitaire du nord des Philippines, île de Luçon — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Northern_Philippines_(Luzon).jpg — Image redimensionnée / recadrée",
+      "sha256": "574195808bfed3dd4b0c3f327c0a7ef0378fb02eae3a07d7459d8d7fbb5d3484",
+      "pack": "lot-09-022.json"
+    },
+    {
       "fichier": "v-lycaon-animal.webp",
       "titre": "Lycaon (animal)",
       "type": "photo",
@@ -5453,6 +6047,17 @@
       "credit": "Sujet : Madame de Pompadour — Portrait historique, œuvre non photographique. — François Boucher — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Madame_de_Pompadour_by_Fran%C3%A7ois_Boucher.jpg — Image redimensionnée / recadrée",
       "sha256": "36d73fe6fde71580263d6ea515a867c8c9d70429d0dc88ad08aa7399f3120bfd",
       "pack": "lot-06-personnages-002.json"
+    },
+    {
+      "fichier": "v-madere-ile.webp",
+      "titre": "Madère (île)",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Madeira_OnEarth_WMS.png",
+      "licence": "Public domain",
+      "auteur": "NASA",
+      "credit": "Sujet : Madère (île) — Image satellitaire de l’île de Madère — NASA — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Madeira_OnEarth_WMS.png — Image redimensionnée / recadrée",
+      "sha256": "893c55b07a7f553f78d3dc3c1e02db7175d1340071a06af56791395f3602f885",
+      "pack": "lot-09-022.json"
     },
     {
       "fichier": "v-maquereau-commun.webp",
@@ -5585,6 +6190,17 @@
       "pack": "lot-04-personnages-006.json"
     },
     {
+      "fichier": "v-mayombe.webp",
+      "titre": "Mayombe",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Mayombe-parasolier.JPG",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "FabMoustic",
+      "credit": "Sujet : Mayombe — Parasolier (Musanga cecropioides) dans la forêt du Mayombe, au Congo — FabMoustic — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Mayombe-parasolier.JPG — Image redimensionnée / recadrée",
+      "sha256": "e83621de7434285b7ff8d656713437d604f77152d8d6251f6e0bf83d3d86569e",
+      "pack": "lot-09-022.json"
+    },
+    {
       "fichier": "v-merou.webp",
       "titre": "Mérou",
       "type": "photo",
@@ -5594,6 +6210,17 @@
       "credit": "Sujet : Mérou — albert kok — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Merou2.jpg — Image redimensionnée / recadrée",
       "sha256": "e8b8d7ea430cd9de5ed4f9465c0cd8d747d7c0db2e1818e0b584b59087317a67",
       "pack": "lot-04-nature-016.json"
+    },
+    {
+      "fichier": "v-michel-de-montaigne.webp",
+      "titre": "Michel de Montaigne",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Montaigne-Dumonstier.jpg",
+      "licence": "Public domain",
+      "auteur": "anonyme",
+      "credit": "Sujet : Michel de Montaigne — Portrait peint de Michel de Montaigne, auteur non identifié dans le crédit — anonyme — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Montaigne-Dumonstier.jpg — Image redimensionnée / recadrée",
+      "sha256": "e909635540d75b439c2930547991c55db1a319ab48c7d0565d0e74bf94d4d78e",
+      "pack": "lot-09-023.json"
     },
     {
       "fichier": "v-mikhail-gorbatchev.webp",
@@ -5641,6 +6268,17 @@
       "alias": [
         "premiers-pas-sur-la-lune"
       ]
+    },
+    {
+      "fichier": "v-mont-mckinley.webp",
+      "titre": "Mont McKinley",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Wonder_Lake_and_Denali.jpg",
+      "licence": "Public domain",
+      "auteur": "Denali National Park and Preserve",
+      "credit": "Sujet : Mont McKinley — Denali (anciennement mont McKinley) et le lac Wonder, en Alaska — Denali National Park and Preserve — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Wonder_Lake_and_Denali.jpg — Image redimensionnée / recadrée",
+      "sha256": "655e5a03fd260678be395e51cdeab4072aa88035450f039ef02fe28c83e7f843",
+      "pack": "lot-09-023.json"
     },
     {
       "fichier": "v-montpellier.webp",
@@ -5809,6 +6447,17 @@
       "credit": "Sujet : Nicolas II — Unknown author (originally uploaded to Wikimedia Commons on 22 August 2012 by Peruanec ) — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Nicholas_II,_Russian_Emperor_(cropped_2).jpg — Image redimensionnée / recadrée",
       "sha256": "0d905894fd8f07072f20615363990cea78f75a475eab2406cf6cdc5e1a32e727",
       "pack": "lot-04-personnages-001.json"
+    },
+    {
+      "fichier": "v-nouvelle-caledonie.webp",
+      "titre": "Nouvelle-Calédonie",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:%C3%8Elot_dans_le_lagon_d%27Ouv%C3%A9a.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Pacificbluefilm",
+      "credit": "Sujet : Nouvelle-Calédonie — Îlot dans le lagon d’Ouvéa, Nouvelle-Calédonie — Pacificbluefilm — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:%C3%8Elot_dans_le_lagon_d%27Ouv%C3%A9a.jpg — Image redimensionnée / recadrée",
+      "sha256": "e959970963c9aa873d476fa8a7405d3ea2cc27cd1b343587354f680acb1d0766",
+      "pack": "lot-09-024.json"
     },
     {
       "fichier": "v-oldenbourg.webp",
@@ -6160,6 +6809,61 @@
       "pack": "lot-05-nasa-003.json"
     },
     {
+      "fichier": "v-province-de-hainaut.webp",
+      "titre": "Province de Hainaut",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:0_Mons_-_Panorama_vu_du_Mont_H%C3%A9ribus_(1).JPG",
+      "licence": "CC BY 3.0",
+      "auteur": "Jean-Pol GRANDMONT",
+      "credit": "Sujet : Province de Hainaut — Panorama de Mons, dans le Hainaut — Jean-Pol GRANDMONT — CC BY 3.0 — https://creativecommons.org/licenses/by/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:0_Mons_-_Panorama_vu_du_Mont_H%C3%A9ribus_(1).JPG — Image redimensionnée / recadrée",
+      "sha256": "22ce20e0aa6de68f31a1db58425f022a71593e64dc32c8a99a9cfb266d2b375a",
+      "pack": "lot-09-024.json"
+    },
+    {
+      "fichier": "v-province-de-liege.webp",
+      "titre": "Province de Liège",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:20150529_Li%C3%A8ge_03.JPG",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "CrucialFriend",
+      "credit": "Sujet : Province de Liège — Palais des princes-évêques à Liège — CrucialFriend — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:20150529_Li%C3%A8ge_03.JPG — Image redimensionnée / recadrée",
+      "sha256": "37b4b61bcc47674028322afebace77eec8136fb99bd81dd4c120dbaccfea2c3e",
+      "pack": "lot-09-025.json"
+    },
+    {
+      "fichier": "v-province-de-luxembourg.webp",
+      "titre": "Province de Luxembourg",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Palais_provincial_d%27Arlon_06.jpg",
+      "licence": "CC0",
+      "auteur": "Hombre del rio",
+      "credit": "Sujet : Province de Luxembourg — Palais provincial d’Arlon — Hombre del rio — CC0 — http://creativecommons.org/publicdomain/zero/1.0/deed.en — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Palais_provincial_d%27Arlon_06.jpg — Image redimensionnée / recadrée",
+      "sha256": "f6f1854bd071114be5d6899abbfcbbf6110e5a3f06b99e4f3b5c698b6e81eda2",
+      "pack": "lot-09-025.json"
+    },
+    {
+      "fichier": "v-province-de-namur.webp",
+      "titre": "Province de Namur",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Vue_de_la_Meuse_depuis_la_Citadelle.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "NEW - Namur",
+      "credit": "Sujet : Province de Namur — Namur et la Meuse vus depuis la citadelle — NEW - Namur — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Vue_de_la_Meuse_depuis_la_Citadelle.jpg — Image redimensionnée / recadrée",
+      "sha256": "33744477d8d714546b3207bd5b4bd06fbdc922a92997475af5d3d4740f5a1571",
+      "pack": "lot-09-025.json"
+    },
+    {
+      "fichier": "v-province-du-brabant-wallon.webp",
+      "titre": "Province du Brabant wallon",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Station_Waver_Gebouw.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Japplemedia",
+      "credit": "Sujet : Province du Brabant wallon — Gare de Wavre, chef-lieu du Brabant wallon — Japplemedia — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Station_Waver_Gebouw.jpg — Image redimensionnée / recadrée",
+      "sha256": "69e6d2b2e0d9b8a19990a586f531b05fa83d1979cf20d2026ab9aaf4ed0b95c8",
+      "pack": "lot-09-026.json"
+    },
+    {
       "fichier": "v-puceron.webp",
       "titre": "Puceron",
       "type": "photo",
@@ -6295,6 +6999,17 @@
       "pack": "lot-04-personnages-005.json"
     },
     {
+      "fichier": "v-rio-de-la-plata.webp",
+      "titre": "Río de la Plata",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:River_Plate.jpg",
+      "licence": "Public domain",
+      "auteur": "Jacques Descloitres, MODISRapid Response Team, NASA/GSFC",
+      "credit": "Sujet : Río de la Plata — Vue satellitaire de l’estuaire du Río de la Plata — Jacques Descloitres, MODISRapid Response Team, NASA/GSFC — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:River_Plate.jpg — Image redimensionnée / recadrée",
+      "sha256": "9641090a677f0a65591344c9c4e8629dadee84d123275635daa204737ec37a77",
+      "pack": "lot-09-026.json"
+    },
+    {
       "fichier": "v-robert-louis-stevenson.webp",
       "titre": "Robert Louis Stevenson",
       "type": "photo",
@@ -6346,6 +7061,28 @@
       "credit": "Sujet : Fleuve Saint-Laurent — André Chivinski from Sherbrooke (Québec), Canada — CC0 — http://creativecommons.org/publicdomain/zero/1.0/deed.en — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Montr%C3%A9al_302_(35877228203).jpg — Image redimensionnée / recadrée"
     },
     {
+      "fichier": "v-saint-petersbourg.webp",
+      "titre": "Saint-Pétersbourg",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Peter_%26_Paul_fortress_in_SPB_03.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Florstein ( Telegram: WikiPhoto.Space )",
+      "credit": "Sujet : Saint-Pétersbourg — Forteresse Pierre-et-Paul à Saint-Pétersbourg — Florstein ( Telegram: WikiPhoto.Space ) — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Peter_%26_Paul_fortress_in_SPB_03.jpg — Image redimensionnée / recadrée",
+      "sha256": "11babc1135c43a54664373f2de00bf144f151bb01835629c0e451bf61c46bc08",
+      "pack": "lot-09-026.json"
+    },
+    {
+      "fichier": "v-saint-pierre-et-miquelon.webp",
+      "titre": "Saint-Pierre-et-Miquelon",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Saint-PierreEtMiquelonFromTheISS.jpg",
+      "licence": "Public domain",
+      "auteur": "NASA/Chris Hadfield",
+      "credit": "Sujet : Saint-Pierre-et-Miquelon — Archipel de Saint-Pierre-et-Miquelon photographié depuis la Station spatiale internationale — NASA/Chris Hadfield — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Saint-PierreEtMiquelonFromTheISS.jpg — Image redimensionnée / recadrée",
+      "sha256": "45e24788ec2ad9d5ef381ad7710b5e9203e1661cf33117769f71e287e3c459c8",
+      "pack": "lot-09-026.json"
+    },
+    {
       "fichier": "v-salvador-dali.webp",
       "titre": "Salvador Dalí",
       "type": "photo",
@@ -6355,6 +7092,17 @@
       "credit": "Sujet : Salvador Dalí — Van Vechten, Carl, 1880-1964. — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Salvador_Dal%C3%AD_1939.jpg — Image redimensionnée / recadrée",
       "sha256": "01a582c39f78b6a1f8196b2b01f81914cd0de784523053401794acc911bfa463",
       "pack": "lot-04-personnages-007.json"
+    },
+    {
+      "fichier": "v-santorin.webp",
+      "titre": "Santorin",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Santor%C3%ADni_aerial.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "kallerna",
+      "credit": "Sujet : Santorin — Vue aérienne de l’archipel volcanique de Santorin — kallerna — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Santor%C3%ADni_aerial.jpg — Image redimensionnée / recadrée",
+      "sha256": "293931f03a77f4185e87d6bb60dc6a1b6d8ad40c59ead5ae8985c81aaef96cbf",
+      "pack": "lot-09-026.json"
     },
     {
       "fichier": "v-sapin.webp",
@@ -6569,6 +7317,17 @@
       "pack": "lot-04-nature-011.json"
     },
     {
+      "fichier": "v-tian-shan.webp",
+      "titre": "Tian Shan",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Tien_shan_sat.jpg",
+      "licence": "Public domain",
+      "auteur": "NASA",
+      "credit": "Sujet : Tian Shan — Vue depuis l’espace des montagnes du Tian Shan, octobre 1997 — NASA — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Tien_shan_sat.jpg — Image redimensionnée / recadrée",
+      "sha256": "42c506b0e101e4b53e1f5593094e9dcf40bd4bc5ceb5b18a5f2704f70b06531b",
+      "pack": "lot-09-027.json"
+    },
+    {
       "fichier": "v-tigre-du-bengale.webp",
       "titre": "Tigre du Bengale",
       "type": "photo",
@@ -6587,6 +7346,17 @@
       "credit": "Sujet : Full-disk View of Titania — Titania, lune d’Uranus, photographiée par Voyager 2 en 1986. — NASA/JPL — NASA Image and Video Library, PIA01979 — https://www.nasa.gov/nasa-brand-center/images-and-media/ — Image redimensionnée, éventuellement sur fond uni.",
       "sha256": "628e647fc9863f3092b8c02e8425decd3597cbfb1a92ecf648bbb754fa04d0e8",
       "pack": "lot-05-nasa-003.json"
+    },
+    {
+      "fichier": "v-tivoli.webp",
+      "titre": "Tivoli",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Tivoli_Villa_d%27Este_2013_0920.JPG",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Retaggio",
+      "credit": "Sujet : Tivoli — Jardins de la Villa d’Este et vieille ville de Tivoli — Retaggio — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Tivoli_Villa_d%27Este_2013_0920.JPG — Image redimensionnée / recadrée",
+      "sha256": "1ed99ba0a06303c06019fded109e1876883e3c08f43c83c92b14833cabf1826b",
+      "pack": "lot-09-027.json"
     },
     {
       "fichier": "v-tortue-de-kemp.webp",
@@ -6675,6 +7445,17 @@
       "pack": "lot-04-nature-027.json"
     },
     {
+      "fichier": "v-tunnel.webp",
+      "titre": "Tunnel",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:SMP_May_2008-9a.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Alvesgaspar",
+      "credit": "Sujet : Tunnel — Tunnel à São Martinho do Porto (Portugal) — Alvesgaspar — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:SMP_May_2008-9a.jpg — Image redimensionnée / recadrée",
+      "sha256": "7aee52c56c0e234f621448ea24bb9050b173d5048aedc8a0e7ddcddc46ab81a2",
+      "pack": "lot-09-027.json"
+    },
+    {
       "fichier": "v-vanille.webp",
       "titre": "Vanille",
       "type": "photo",
@@ -6722,6 +7503,17 @@
       "credit": "Sujet : Vison d'Europe — zoofanatic - derivative work by Abujoy — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:European_Mink_at_Osnabr%C3%BCck_Zoo_02_cropped.jpg — Image redimensionnée / recadrée",
       "sha256": "6ef9f2d9c017b30dc0b7b7938d17fa78dc0839a2eb06c3d22bd71b4ce7b20d28",
       "pack": "lot-04-nature-022.json"
+    },
+    {
+      "fichier": "v-vladivostok.webp",
+      "titre": "Vladivostok",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Views_of_Vladivostok_(October_2024)-0_3.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Vyacheslav Bukharov",
+      "credit": "Sujet : Vladivostok — Vue de Vladivostok depuis la baie de la Corne d’Or — Vyacheslav Bukharov — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Views_of_Vladivostok_(October_2024)-0_3.jpg — Image redimensionnée / recadrée",
+      "sha256": "7c4387ae9d5ca94c9320111c79e79ec94124c6d1dfeb1406327d6062a567b40a",
+      "pack": "lot-09-028.json"
     },
     {
       "fichier": "v-wuhan.webp",
