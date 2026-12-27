@@ -172,3 +172,10 @@ Pas de validation sur tablette ni de compilation V28 à ce stade. Ne pas modifie
 - 54 SVG rendus à 480 × 300, relus visuellement sur planches ; signatures uniques ajoutées au registre. 888 schémas antérieurs comparés : aucune modification. Aucun fichier documentaire modifié.
 - **2 118 / 4 816 fiches validées (44,0 %), 2 698 restantes**, sur le périmètre historique. 942 schémas pédagogiques et 1 176 fiches avec ressource documentaire. Le dénominateur sera recalculé après retrait transversal de l’allemand et introduction de l’italien/latin.
 - Contrôles de rendu et signatures locaux ; pas de compilation ni d’essai tablette. Suite : compléter la culture générale et les supports documentaires en attente, puis l’encyclopédie ; coordonner les nouveaux contenus italien/latin et leurs parcours avec les autres branches.
+
+
+## Lot 26 – Initiation facultative italien et latin (27 décembre 2026)
+- 12 nouvelles fiches de connaissances, 6 Italien et 6 Latin, chacune avec deux questions de révision, un exemple et un tableau pédagogique. L’album les classe dans Langues ; recherche par titre et accès par fiche testés localement. Pas de nouvelle fiche allemande. Ces modules d’initiation ne constituent pas encore un cursus complet ni une voix dédiée.
+- 12 rendus SVG à 480 × 300 relus visuellement. Comparaison des 942 schémas déjà signés : identiques avant/après ajout des cartes.
+- **2 130 fiches validées sur 4 828 fiches dans l'inventaire technique (44,1 %)**, 2 698 encore à examiner ; l'inventaire contient toujours les 7 anciennes fiches allemandes masquées de l'album. Après leur retrait transversal, cible indicative 4 821, 2 691 restantes. Les données utilisateur ne sont pas modifiées. L’italien et le latin sont des découvertes facultatives, sans changement de LV1/LV2.
+- Pas de compilation ni de test tablette ; les autres écrans et le dialogue vocal doivent être validés à l’intégration.
