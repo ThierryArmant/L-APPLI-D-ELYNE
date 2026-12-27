@@ -1,0 +1,212 @@
+[
+ {
+  "fichier": "allosaure.webp",
+  "titre": "L’allosaure",
+  "commande": "Allosaurus, large bipedal predator about 9 m long, two short crests just in front of the eyes, three-fingered hands with big claws, palms facing inward. Setting: open fern plain with conifers, late Jurassic, no grass, no flowers. Photorealistic paleontological reconstruction, looking like a still from a high-end nature documentary. Scientifically accurate modern anatomy, not a movie monster and not based on any film design. Whole animal visible in frame, natural calm posture, horizontal back and tail held off the ground, believable skin or feather detail, soft natural light, detailed habitat of its time, shallow background blur. No humans, no text, no logo, no border, no blood, no attack scene. Landscape format 3:2, animal large and centred, some empty space around it.",
+  "verifier": "trois doigts, deux petites crêtes devant les yeux"
+ },
+ {
+  "fichier": "ampelosaure.webp",
+  "titre": "L’ampélosaure",
+  "commande": "Ampelosaurus, long-necked titanosaur sauropod about 15 m long, rows of bony plates and short spikes on the back, columnar legs. Setting: river plain with palms and conifers, late Cretaceous of southern France. Photorealistic paleontological reconstruction, looking like a still from a high-end nature documentary. Scientifically accurate modern anatomy, not a movie monster and not based on any film design. Whole animal visible in frame, natural calm posture, horizontal back and tail held off the ground, believable skin or feather detail, soft natural light, detailed habitat of its time, shallow background blur. No humans, no text, no logo, no border, no blood, no attack scene. Landscape format 3:2, animal large and centred, some empty space around it.",
+  "verifier": "plaques osseuses sur le dos, cou long"
+ },
+ {
+  "fichier": "ankylosaure.webp",
+  "titre": "L’ankylosaure",
+  "commande": "Ankylosaurus, very wide low four-legged armoured herbivore about 8 m long, flat bony plates embedded in the back, triangular head with short horns, heavy bony tail club. Setting: late Cretaceous forest edge with ferns and flowering shrubs. Photorealistic paleontological reconstruction, looking like a still from a high-end nature documentary. Scientifically accurate modern anatomy, not a movie monster and not based on any film design. Whole animal visible in frame, natural calm posture, horizontal back and tail held off the ground, believable skin or feather detail, soft natural light, detailed habitat of its time, shallow background blur. No humans, no text, no logo, no border, no blood, no attack scene. Landscape format 3:2, animal large and centred, some empty space around it.",
+  "verifier": "massue au bout de la queue, dos large et plat, sans grandes pointes"
+ },
+ {
+  "fichier": "archeopteryx.webp",
+  "titre": "L’archéoptéryx",
+  "commande": "Archaeopteryx, crow-sized feathered animal about 50 cm long, true wings with flight feathers and three small claws, toothed snout without beak, long feathered bony tail, matte black feathers. Setting: perched on a low branch beside a warm lagoon, late Jurassic of Germany. Photorealistic paleontological reconstruction, looking like a still from a high-end nature documentary. Scientifically accurate modern anatomy, not a movie monster and not based on any film design. Whole animal visible in frame, natural calm posture, horizontal back and tail held off the ground, believable skin or feather detail, soft natural light, detailed habitat of its time, shallow background blur. No humans, no text, no logo, no border, no blood, no attack scene. Landscape format 3:2, animal large and centred, some empty space around it.",
+  "verifier": "taille d’un corbeau, dents, longue queue à plumes"
+ },
+ {
+  "fichier": "argentinosaure.webp",
+  "titre": "L’argentinosaure",
+  "commande": "Argentinosaurus, colossal titanosaur sauropod about 35 m long, extremely long neck and tail, pillar legs, small head, seen from low angle to show its size. Setting: wide plain with araucaria trees far smaller than the animal, Cretaceous of Argentina. Photorealistic paleontological reconstruction, looking like a still from a high-end nature documentary. Scientifically accurate modern anatomy, not a movie monster and not based on any film design. Whole animal visible in frame, natural calm posture, horizontal back and tail held off the ground, believable skin or feather detail, soft natural light, detailed habitat of its time, shallow background blur. No humans, no text, no logo, no border, no blood, no attack scene. Landscape format 3:2, animal large and centred, some empty space around it.",
+  "verifier": "quatre pattes en colonnes, tête toute petite"
+ },
+ {
+  "fichier": "baryonyx.webp",
+  "titre": "Le baryonyx",
+  "commande": "Baryonyx, slender bipedal fish-eating theropod about 9 m long, long narrow crocodile-like snout, very large curved thumb claw, no sail on the back. Setting: standing in a shallow river, early Cretaceous, ferns and horsetails. Photorealistic paleontological reconstruction, looking like a still from a high-end nature documentary. Scientifically accurate modern anatomy, not a movie monster and not based on any film design. Whole animal visible in frame, natural calm posture, horizontal back and tail held off the ground, believable skin or feather detail, soft natural light, detailed habitat of its time, shallow background blur. No humans, no text, no logo, no border, no blood, no attack scene. Landscape format 3:2, animal large and centred, some empty space around it.",
+  "verifier": "museau de crocodile, pas de voile sur le dos"
+ },
+ {
+  "fichier": "brachiosaure.webp",
+  "titre": "Le brachiosaure",
+  "commande": "Brachiosaurus, giant sauropod about 22 m long, front legs longer than hind legs so the back slopes down to the tail, neck raised high, nostrils on the snout and not on top of the head. Setting: browsing tall conifers, late Jurassic. Photorealistic paleontological reconstruction, looking like a still from a high-end nature documentary. Scientifically accurate modern anatomy, not a movie monster and not based on any film design. Whole animal visible in frame, natural calm posture, horizontal back and tail held off the ground, believable skin or feather detail, soft natural light, detailed habitat of its time, shallow background blur. No humans, no text, no logo, no border, no blood, no attack scene. Landscape format 3:2, animal large and centred, some empty space around it.",
+  "verifier": "pattes avant plus longues, cou dressé"
+ },
+ {
+  "fichier": "carnotaure.webp",
+  "titre": "Le carnotaure",
+  "commande": "Carnotaurus, bipedal predator about 8 m long, two short thick horns above the eyes, very short deep skull, extremely tiny arms, scaly skin with rows of larger scales, no feathers. Setting: dry open floodplain, late Cretaceous of Patagonia. Photorealistic paleontological reconstruction, looking like a still from a high-end nature documentary. Scientifically accurate modern anatomy, not a movie monster and not based on any film design. Whole animal visible in frame, natural calm posture, horizontal back and tail held off the ground, believable skin or feather detail, soft natural light, detailed habitat of its time, shallow background blur. No humans, no text, no logo, no border, no blood, no attack scene. Landscape format 3:2, animal large and centred, some empty space around it.",
+  "verifier": "deux cornes, bras minuscules, pas de plumes"
+ },
+ {
+  "fichier": "coelophysis.webp",
+  "titre": "Le cœlophysis",
+  "commande": "Coelophysis, very slender small bipedal dinosaur about 3 m long, long neck, narrow head, long thin tail, light build. Setting: small group near a drying river, late Triassic, red soil, conifers and ferns. Photorealistic paleontological reconstruction, looking like a still from a high-end nature documentary. Scientifically accurate modern anatomy, not a movie monster and not based on any film design. Whole animal visible in frame, natural calm posture, horizontal back and tail held off the ground, believable skin or feather detail, soft natural light, detailed habitat of its time, shallow background blur. No humans, no text, no logo, no border, no blood, no attack scene. Landscape format 3:2, animal large and centred, some empty space around it.",
+  "verifier": "très mince, long cou"
+ },
+ {
+  "fichier": "compsognathe.webp",
+  "titre": "Le compsognathe",
+  "commande": "Compsognathus, tiny bipedal dinosaur about 1 m long, chicken-sized body, long tail, simple hair-like feathers, small arms. Setting: sandy lagoon shore with low plants, late Jurassic of Europe, close-up at ground level. Photorealistic paleontological reconstruction, looking like a still from a high-end nature documentary. Scientifically accurate modern anatomy, not a movie monster and not based on any film design. Whole animal visible in frame, natural calm posture, horizontal back and tail held off the ground, believable skin or feather detail, soft natural light, detailed habitat of its time, shallow background blur. No humans, no text, no logo, no border, no blood, no attack scene. Landscape format 3:2, animal large and centred, some empty space around it.",
+  "verifier": "taille d’une poule, longue queue"
+ },
+ {
+  "fichier": "dilophosaure.webp",
+  "titre": "Le dilophosaure",
+  "commande": "Dilophosaurus, bipedal predator about 7 m long, two thin rounded parallel crests on top of the head, slim jaws, four-fingered hands, absolutely no neck frill and no venom. Setting: early Jurassic riverside with ferns and cycads. Photorealistic paleontological reconstruction, looking like a still from a high-end nature documentary. Scientifically accurate modern anatomy, not a movie monster and not based on any film design. Whole animal visible in frame, natural calm posture, horizontal back and tail held off the ground, believable skin or feather detail, soft natural light, detailed habitat of its time, shallow background blur. No humans, no text, no logo, no border, no blood, no attack scene. Landscape format 3:2, animal large and centred, some empty space around it.",
+  "verifier": "deux crêtes, AUCUNE collerette (c’est une invention de cinéma)"
+ },
+ {
+  "fichier": "diplodocus.webp",
+  "titre": "Le diplodocus",
+  "commande": "Diplodocus, very long slender sauropod about 26 m long, neck held forward and slightly raised, very long whip-like tail, small spines along the back. Setting: herd crossing a fern plain, late Jurassic. Photorealistic paleontological reconstruction, looking like a still from a high-end nature documentary. Scientifically accurate modern anatomy, not a movie monster and not based on any film design. Whole animal visible in frame, natural calm posture, horizontal back and tail held off the ground, believable skin or feather detail, soft natural light, detailed habitat of its time, shallow background blur. No humans, no text, no logo, no border, no blood, no attack scene. Landscape format 3:2, animal large and centred, some empty space around it.",
+  "verifier": "queue en fouet, corps long et fin"
+ },
+ {
+  "fichier": "gallimime.webp",
+  "titre": "Le gallimime",
+  "commande": "Gallimimus, ostrich-like bipedal dinosaur about 6 m long, long neck, small head with toothless beak, long legs, body covered with simple feathers, short feathers on arms. Setting: running across a semi-arid plain, late Cretaceous of Mongolia. Photorealistic paleontological reconstruction, looking like a still from a high-end nature documentary. Scientifically accurate modern anatomy, not a movie monster and not based on any film design. Whole animal visible in frame, natural calm posture, horizontal back and tail held off the ground, believable skin or feather detail, soft natural light, detailed habitat of its time, shallow background blur. No humans, no text, no logo, no border, no blood, no attack scene. Landscape format 3:2, animal large and centred, some empty space around it.",
+  "verifier": "allure d’autruche, bec sans dents, plumes"
+ },
+ {
+  "fichier": "giganotosaure.webp",
+  "titre": "Le giganotosaure",
+  "commande": "Giganotosaurus, huge bipedal predator about 12 m long, long low skull with rough ridges, three-fingered hands, scaly skin. Setting: open woodland with araucarias, Cretaceous of Patagonia. Photorealistic paleontological reconstruction, looking like a still from a high-end nature documentary. Scientifically accurate modern anatomy, not a movie monster and not based on any film design. Whole animal visible in frame, natural calm posture, horizontal back and tail held off the ground, believable skin or feather detail, soft natural light, detailed habitat of its time, shallow background blur. No humans, no text, no logo, no border, no blood, no attack scene. Landscape format 3:2, animal large and centred, some empty space around it.",
+  "verifier": "trois doigts, crâne long et bas"
+ },
+ {
+  "fichier": "ichtyosaure.webp",
+  "titre": "L’ichtyosaure",
+  "commande": "Ichthyosaur (Ichthyosaurus), marine reptile about 2 m long shaped like a dolphin, long narrow toothed snout, very large eyes, four flippers, dorsal fin, vertical crescent-shaped tail fin. Setting: swimming in clear blue Jurassic sea with ammonites and belemnites, underwater light rays. Photorealistic paleontological reconstruction, looking like a still from a high-end nature documentary. Scientifically accurate modern anatomy, not a movie monster and not based on any film design. Whole animal visible in frame, natural calm posture, horizontal back and tail held off the ground, believable skin or feather detail, soft natural light, detailed habitat of its time, shallow background blur. No humans, no text, no logo, no border, no blood, no attack scene. Landscape format 3:2, animal large and centred, some empty space around it.",
+  "verifier": "queue VERTICALE comme un requin (celle du dauphin est horizontale), grands yeux"
+ },
+ {
+  "fichier": "iguanodon.webp",
+  "titre": "L’iguanodon",
+  "commande": "Iguanodon, large bulky herbivore about 10 m long walking on four legs, horse-like head with beak, conical thumb spike on each hand. Setting: early Cretaceous wetland of Belgium with ferns and conifers. Photorealistic paleontological reconstruction, looking like a still from a high-end nature documentary. Scientifically accurate modern anatomy, not a movie monster and not based on any film design. Whole animal visible in frame, natural calm posture, horizontal back and tail held off the ground, believable skin or feather detail, soft natural light, detailed habitat of its time, shallow background blur. No humans, no text, no logo, no border, no blood, no attack scene. Landscape format 3:2, animal large and centred, some empty space around it.",
+  "verifier": "pointe au pouce, marche à quatre pattes"
+ },
+ {
+  "fichier": "maiasaura.webp",
+  "titre": "Le maiasaura",
+  "commande": "Maiasaura, duck-billed herbivore about 9 m long, broad flat beak, small bony bump in front of the eyes, on four legs, beside a round earth nest with eggs and small hatchlings. Setting: late Cretaceous nesting ground, low vegetation. Photorealistic paleontological reconstruction, looking like a still from a high-end nature documentary. Scientifically accurate modern anatomy, not a movie monster and not based on any film design. Whole animal visible in frame, natural calm posture, horizontal back and tail held off the ground, believable skin or feather detail, soft natural light, detailed habitat of its time, shallow background blur. No humans, no text, no logo, no border, no blood, no attack scene. Landscape format 3:2, animal large and centred, some empty space around it.",
+  "verifier": "nid et petits, bec large"
+ },
+ {
+  "fichier": "megalosaure.webp",
+  "titre": "Le mégalosaure",
+  "commande": "Megalosaurus, robust bipedal predator about 7 m long, large head without crest or horns, strong three-fingered arms. Setting: middle Jurassic of England, coastal forest with cycads and ferns. Photorealistic paleontological reconstruction, looking like a still from a high-end nature documentary. Scientifically accurate modern anatomy, not a movie monster and not based on any film design. Whole animal visible in frame, natural calm posture, horizontal back and tail held off the ground, believable skin or feather detail, soft natural light, detailed habitat of its time, shallow background blur. No humans, no text, no logo, no border, no blood, no attack scene. Landscape format 3:2, animal large and centred, some empty space around it.",
+  "verifier": "sur deux pattes, sans crête"
+ },
+ {
+  "fichier": "microraptor.webp",
+  "titre": "Le microraptor",
+  "commande": "Microraptor, crow-sized feathered dinosaur with four wings, long flight feathers on both arms and legs, iridescent glossy black-blue feathers, long tail with a feather fan at the tip, small toothed snout. Setting: gliding between trees in an early Cretaceous forest of China. Photorealistic paleontological reconstruction, looking like a still from a high-end nature documentary. Scientifically accurate modern anatomy, not a movie monster and not based on any film design. Whole animal visible in frame, natural calm posture, horizontal back and tail held off the ground, believable skin or feather detail, soft natural light, detailed habitat of its time, shallow background blur. No humans, no text, no logo, no border, no blood, no attack scene. Landscape format 3:2, animal large and centred, some empty space around it.",
+  "verifier": "quatre ailes, plumes noires brillantes"
+ },
+ {
+  "fichier": "mosasaure.webp",
+  "titre": "Le mosasaure",
+  "commande": "Mosasaurus, giant marine reptile about 12 m long, long streamlined body, conical head like a monitor lizard, four paddle flippers, tail with a downturned shark-like fluke, dark back and pale belly, smooth fine scales, no crest on the back. Setting: swimming in open late Cretaceous sea, light from above. Photorealistic paleontological reconstruction, looking like a still from a high-end nature documentary. Scientifically accurate modern anatomy, not a movie monster and not based on any film design. Whole animal visible in frame, natural calm posture, horizontal back and tail held off the ground, believable skin or feather detail, soft natural light, detailed habitat of its time, shallow background blur. No humans, no text, no logo, no border, no blood, no attack scene. Landscape format 3:2, animal large and centred, some empty space around it.",
+  "verifier": "nageoires et queue de requin, pas de crête dorsale"
+ },
+ {
+  "fichier": "oviraptor.webp",
+  "titre": "L’oviraptor",
+  "commande": "Oviraptor, bipedal feathered dinosaur about 2 m long, short toothless parrot-like beak, wing-like feathered arms, sitting calmly on its nest of elongated eggs with arms spread over them. Setting: sandy semi-desert, late Cretaceous of Mongolia. Photorealistic paleontological reconstruction, looking like a still from a high-end nature documentary. Scientifically accurate modern anatomy, not a movie monster and not based on any film design. Whole animal visible in frame, natural calm posture, horizontal back and tail held off the ground, believable skin or feather detail, soft natural light, detailed habitat of its time, shallow background blur. No humans, no text, no logo, no border, no blood, no attack scene. Landscape format 3:2, animal large and centred, some empty space around it.",
+  "verifier": "bec, plumes, couve ses œufs"
+ },
+ {
+  "fichier": "pachycephalosaure.webp",
+  "titre": "Le pachycéphalosaure",
+  "commande": "Pachycephalosaurus, bipedal plant-eater about 4.5 m long, thick smooth rounded bony dome on the head surrounded by small knobs and short spikes, small arms. Setting: late Cretaceous woodland clearing. Photorealistic paleontological reconstruction, looking like a still from a high-end nature documentary. Scientifically accurate modern anatomy, not a movie monster and not based on any film design. Whole animal visible in frame, natural calm posture, horizontal back and tail held off the ground, believable skin or feather detail, soft natural light, detailed habitat of its time, shallow background blur. No humans, no text, no logo, no border, no blood, no attack scene. Landscape format 3:2, animal large and centred, some empty space around it.",
+  "verifier": "dôme sur la tête, deux pattes"
+ },
+ {
+  "fichier": "parasaurolophus.webp",
+  "titre": "Le parasaurolophus",
+  "commande": "Parasaurolophus, duck-billed herbivore about 9 m long, very long backward-curving tubular crest on the head, walking on four legs. Setting: small herd near a river, late Cretaceous of North America. Photorealistic paleontological reconstruction, looking like a still from a high-end nature documentary. Scientifically accurate modern anatomy, not a movie monster and not based on any film design. Whole animal visible in frame, natural calm posture, horizontal back and tail held off the ground, believable skin or feather detail, soft natural light, detailed habitat of its time, shallow background blur. No humans, no text, no logo, no border, no blood, no attack scene. Landscape format 3:2, animal large and centred, some empty space around it.",
+  "verifier": "longue crête en tube vers l’arrière"
+ },
+ {
+  "fichier": "plateosaure.webp",
+  "titre": "Le platéosaure",
+  "commande": "Plateosaurus, bipedal early long-necked herbivore about 8 m long, small head, long neck, strong clawed hands, long tail, walking on two legs. Setting: late Triassic of Europe, conifers, ferns, reddish soil. Photorealistic paleontological reconstruction, looking like a still from a high-end nature documentary. Scientifically accurate modern anatomy, not a movie monster and not based on any film design. Whole animal visible in frame, natural calm posture, horizontal back and tail held off the ground, believable skin or feather detail, soft natural light, detailed habitat of its time, shallow background blur. No humans, no text, no logo, no border, no blood, no attack scene. Landscape format 3:2, animal large and centred, some empty space around it.",
+  "verifier": "marche sur DEUX pattes"
+ },
+ {
+  "fichier": "plesiosaure.webp",
+  "titre": "Le plésiosaure",
+  "commande": "Plesiosaurus, marine reptile about 3.5 m long, small head, long fairly straight neck, broad flat body, four long flippers, short tail. Setting: swimming underwater in Jurassic sea with fish and ammonites, neck held forward and not raised like a swan. Photorealistic paleontological reconstruction, looking like a still from a high-end nature documentary. Scientifically accurate modern anatomy, not a movie monster and not based on any film design. Whole animal visible in frame, natural calm posture, horizontal back and tail held off the ground, believable skin or feather detail, soft natural light, detailed habitat of its time, shallow background blur. No humans, no text, no logo, no border, no blood, no attack scene. Landscape format 3:2, animal large and centred, some empty space around it.",
+  "verifier": "quatre nageoires, cou tendu devant"
+ },
+ {
+  "fichier": "protoceratops.webp",
+  "titre": "Le protocératops",
+  "commande": "Protoceratops, sheep-sized four-legged herbivore about 1.8 m long, parrot-like beak, bony neck frill, no horns, only a slight bump on the nose. Setting: sand dunes with sparse shrubs, late Cretaceous of Mongolia. Photorealistic paleontological reconstruction, looking like a still from a high-end nature documentary. Scientifically accurate modern anatomy, not a movie monster and not based on any film design. Whole animal visible in frame, natural calm posture, horizontal back and tail held off the ground, believable skin or feather detail, soft natural light, detailed habitat of its time, shallow background blur. No humans, no text, no logo, no border, no blood, no attack scene. Landscape format 3:2, animal large and centred, some empty space around it.",
+  "verifier": "collerette mais PAS de cornes"
+ },
+ {
+  "fichier": "pteranodon.webp",
+  "titre": "Le ptéranodon",
+  "commande": "Pteranodon, flying reptile with 6 m wingspan, long toothless pointed beak, long backward bony crest, wings of skin stretched from a single very long finger, body covered with short fuzz, very short tail. Setting: soaring above a late Cretaceous sea at golden hour. Photorealistic paleontological reconstruction, looking like a still from a high-end nature documentary. Scientifically accurate modern anatomy, not a movie monster and not based on any film design. Whole animal visible in frame, natural calm posture, horizontal back and tail held off the ground, believable skin or feather detail, soft natural light, detailed habitat of its time, shallow background blur. No humans, no text, no logo, no border, no blood, no attack scene. Landscape format 3:2, animal large and centred, some empty space around it.",
+  "verifier": "bec SANS dents, crête arrière, ailes de peau"
+ },
+ {
+  "fichier": "quetzalcoatlus.webp",
+  "titre": "Le quetzalcoatlus",
+  "commande": "Quetzalcoatlus, giant flying reptile as tall as a giraffe, standing on four limbs with folded wings, very long stiff neck, long toothless beak, small head crest, short fuzz on the body. Setting: open late Cretaceous plain, low viewpoint to show its size. Photorealistic paleontological reconstruction, looking like a still from a high-end nature documentary. Scientifically accurate modern anatomy, not a movie monster and not based on any film design. Whole animal visible in frame, natural calm posture, horizontal back and tail held off the ground, believable skin or feather detail, soft natural light, detailed habitat of its time, shallow background blur. No humans, no text, no logo, no border, no blood, no attack scene. Landscape format 3:2, animal large and centred, some empty space around it.",
+  "verifier": "debout à quatre pattes, ailes repliées"
+ },
+ {
+  "fichier": "spinosaure.webp",
+  "titre": "Le spinosaure",
+  "commande": "Spinosaurus, about 14 m long semi-aquatic predator, tall skin sail on the back, long crocodile-like snout, short hind legs, deep paddle-like tail with a tall fin. Setting: wading in a wide warm river of Cretaceous North Africa with large fish. Photorealistic paleontological reconstruction, looking like a still from a high-end nature documentary. Scientifically accurate modern anatomy, not a movie monster and not based on any film design. Whole animal visible in frame, natural calm posture, horizontal back and tail held off the ground, believable skin or feather detail, soft natural light, detailed habitat of its time, shallow background blur. No humans, no text, no logo, no border, no blood, no attack scene. Landscape format 3:2, animal large and centred, some empty space around it.",
+  "verifier": "voile, queue en pagaie, pattes arrière courtes"
+ },
+ {
+  "fichier": "stegosaure.webp",
+  "titre": "Le stégosaure",
+  "commande": "Stegosaurus, four-legged herbivore about 9 m long, two alternating rows of large pointed kite-shaped plates along the arched back, very small low head, four spikes at the end of the tail. Setting: late Jurassic fern plain with conifers. Photorealistic paleontological reconstruction, looking like a still from a high-end nature documentary. Scientifically accurate modern anatomy, not a movie monster and not based on any film design. Whole animal visible in frame, natural calm posture, horizontal back and tail held off the ground, believable skin or feather detail, soft natural light, detailed habitat of its time, shallow background blur. No humans, no text, no logo, no border, no blood, no attack scene. Landscape format 3:2, animal large and centred, some empty space around it.",
+  "verifier": "plaques en DEUX rangées décalées, quatre pointes à la queue"
+ },
+ {
+  "fichier": "styracosaure.webp",
+  "titre": "Le styracosaure",
+  "commande": "Styracosaurus, four-legged horned herbivore about 5.5 m long, one long horn on the nose, neck frill edged with six long spikes, parrot-like beak, only tiny brow bumps. Setting: late Cretaceous riverside with flowering plants. Photorealistic paleontological reconstruction, looking like a still from a high-end nature documentary. Scientifically accurate modern anatomy, not a movie monster and not based on any film design. Whole animal visible in frame, natural calm posture, horizontal back and tail held off the ground, believable skin or feather detail, soft natural light, detailed habitat of its time, shallow background blur. No humans, no text, no logo, no border, no blood, no attack scene. Landscape format 3:2, animal large and centred, some empty space around it.",
+  "verifier": "une grande corne sur le nez, collerette à longues pointes"
+ },
+ {
+  "fichier": "therizinosaure.webp",
+  "titre": "Le thérizinosaure",
+  "commande": "Therizinosaurus, tall bipedal plant-eater about 10 m long, enormous straight claws nearly one metre long on the hands, small beaked head, long neck, pot belly, shaggy feathers. Setting: browsing leaves in a late Cretaceous forest of Mongolia. Photorealistic paleontological reconstruction, looking like a still from a high-end nature documentary. Scientifically accurate modern anatomy, not a movie monster and not based on any film design. Whole animal visible in frame, natural calm posture, horizontal back and tail held off the ground, believable skin or feather detail, soft natural light, detailed habitat of its time, shallow background blur. No humans, no text, no logo, no border, no blood, no attack scene. Landscape format 3:2, animal large and centred, some empty space around it.",
+  "verifier": "griffes immenses, gros ventre, plumes"
+ },
+ {
+  "fichier": "triceratops.webp",
+  "titre": "Le tricératops",
+  "commande": "Triceratops, massive four-legged herbivore about 8 m long, two long brow horns and one short nose horn, solid bony frill with a smooth edge of small knobs, parrot-like beak, large scaly skin. Setting: late Cretaceous plain with ferns and flowering shrubs, North America. Photorealistic paleontological reconstruction, looking like a still from a high-end nature documentary. Scientifically accurate modern anatomy, not a movie monster and not based on any film design. Whole animal visible in frame, natural calm posture, horizontal back and tail held off the ground, believable skin or feather detail, soft natural light, detailed habitat of its time, shallow background blur. No humans, no text, no logo, no border, no blood, no attack scene. Landscape format 3:2, animal large and centred, some empty space around it.",
+  "verifier": "trois cornes : deux longues, une courte"
+ },
+ {
+  "fichier": "tyrannosaure.webp",
+  "titre": "Le tyrannosaure",
+  "commande": "adult Tyrannosaurus rex, about 12 m long, massive deep skull, lips covering most of the teeth, tiny two-fingered arms, powerful legs, scaly skin. Setting: edge of a late Cretaceous forest in morning mist. Photorealistic paleontological reconstruction, looking like a still from a high-end nature documentary. Scientifically accurate modern anatomy, not a movie monster and not based on any film design. Whole animal visible in frame, natural calm posture, horizontal back and tail held off the ground, believable skin or feather detail, soft natural light, detailed habitat of its time, shallow background blur. No humans, no text, no logo, no border, no blood, no attack scene. Landscape format 3:2, animal large and centred, some empty space around it.",
+  "verifier": "DEUX doigts par main, bras courts"
+ },
+ {
+  "fichier": "velociraptor.webp",
+  "titre": "Le vélociraptor",
+  "commande": "Velociraptor, turkey-sized dinosaur about 2 m long including the tail, fully covered in feathers, wing-like arms, long stiff tail, narrow low snout, one raised sickle claw on each foot. Setting: sand dunes of late Cretaceous Mongolia, view at ground level. Photorealistic paleontological reconstruction, looking like a still from a high-end nature documentary. Scientifically accurate modern anatomy, not a movie monster and not based on any film design. Whole animal visible in frame, natural calm posture, horizontal back and tail held off the ground, believable skin or feather detail, soft natural light, detailed habitat of its time, shallow background blur. No humans, no text, no logo, no border, no blood, no attack scene. Landscape format 3:2, animal large and centred, some empty space around it.",
+  "verifier": "taille d’une dinde, couvert de plumes, AUCUN rapport avec le film"
+ }
+]
