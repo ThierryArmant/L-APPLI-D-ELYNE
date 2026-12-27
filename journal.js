@@ -40,7 +40,13 @@ $('pasteRecovery').onclick=async()=>{
  catch{if(stillActive())status('Maintiens le doigt dans le champ et choisis Coller.')}
 };
 $('copyRecovery').onclick=async()=>{const v=compact($('recoveryCode').textContent);if(!v)return;try{await navigator.clipboard.writeText(v);$('copyStatus').textContent='Clé copiée. Conserve-la hors de la tablette puis efface le presse-papiers.'}catch{const sel=getSelection(),range=document.createRange();range.selectNodeContents($('recoveryCode'));sel.removeAllRanges();sel.addRange(range);$('copyStatus').textContent='Clé sélectionnée : utilise Copier, puis efface le presse-papiers.'}};
+function resetPanelScroll(id){
+ const panel=$(id);if(!panel)return;
+ const dialog=panel.querySelector('.dialog');if(dialog)dialog.scrollTop=0;
+ requestAnimationFrame(()=>{if(!panel.hidden&&dialog)dialog.scrollTop=0});
+}
 function updateRecoveryStep(){
+ if(document.activeElement===$('recoveryInput'))$('recoveryInput').blur();
  const recover=isRecovery(mode),parent=mode==='recover_parent';
  $('credentialArea').hidden=!recoveryStage;$('pinArea').hidden=recoveryStage;
  $('validate').textContent=recoveryStage?'Continuer':'Valider';
@@ -53,7 +59,7 @@ function updateRecoveryStep(){
  $('editCredential').hidden=!recover||recoveryStage;
  $('pinLabel').textContent=recover?'Nouveau code enfant (4 chiffres)':'Ton code à quatre chiffres';
  $('authHelp').textContent=mode==='create'?'Quatre chiffres que toi seule connais.':recover?(recoveryStage?'Demande de l’aide à un parent.':'Choisis un nouveau code à quatre chiffres. Les pages sont conservées.'):mode==='change'?'Saisis ton ancien code à quatre chiffres.':'';
- updateCount();hideSecrets();
+ updateCount();hideSecrets();resetPanelScroll('auth');
 }
 function authMode(m){
  mode=m;firstPin='';oldPin='';credential='';recoveryStage=isRecovery(m);
@@ -69,10 +75,12 @@ $('useParentCode').onclick=()=>{if(!busy&&parentConfigured)authMode('recover_par
 $('editCredential').onclick=()=>{if(!busy)backToCredential()};
 async function openCover(){
  if(busy)return;busy=true;const e=++epoch;
- try{const r=await request('status');if(e!==epoch)return;if(r.status!=='ok')throw Error();parentConfigured=r.parentConfigured===true;authMode(r.exists?'unlock':'create');$('auth').hidden=false}
+ try{const r=await request('status');if(e!==epoch)return;if(r.status!=='ok')throw Error();parentConfigured=r.parentConfigured===true;authMode(r.exists?'unlock':'create');$('auth').hidden=false;resetPanelScroll('auth')}
  catch{if(e===epoch)$('closedStatus').textContent='Le coffre privé est indisponible.'}
  finally{busy=false}
 }
+// The child's PIN has its own keypad; do not ask Android to open a keyboard.
+$('pin').addEventListener('pointerdown',e=>e.preventDefault());
 function key(k){
  if(busy||recoveryStage)return;const el=$('pin');
  if(k==='⌫')el.value=el.value.slice(0,-1);
@@ -132,7 +140,7 @@ function showParentSetup(continuation){
  $('parentCurrentArea').hidden=!parentConfigured;
  $('parentTitle').textContent=parentConfigured?'Changer le code de secours parent':'Code de secours parent';
  $('cancelParent').textContent=continuation==='book'?'Plus tard':continuation==='locked'?'Terminer sans code parent':'Annuler';
- $('parentSetup').hidden=false;
+ $('parentSetup').hidden=false;resetPanelScroll('parentSetup');
 }
 $('showParent').onclick=()=>{
  const shown=$('parentPin').type==='password';
@@ -244,7 +252,7 @@ function applyMode(p){p.sheet.classList.toggle('keyboard',inputMode==='keyboard'
 function tool(){$('pen').classList.toggle('activeTool',inputMode==='pen'&&!erase);$('eraser').classList.toggle('activeTool',inputMode==='pen'&&erase);$('keyboard').classList.toggle('activeTool',inputMode==='keyboard');$('finger').setAttribute('aria-pressed',String(finger));for(const p of pages)applyMode(p)}
 $('keyboard').onclick=()=>{for(const p of pages)p.finish();inputMode='keyboard';tool();pages.find(p=>p.index===selected)?.typed.focus()};
 $('finger').onclick=()=>{finger=!finger;inputMode='pen';tool()};
-$('changeCode').onclick=()=>{if(!opened||busy)return;authMode('change');$('auth').hidden=false};
+$('changeCode').onclick=()=>{if(!opened||busy)return;authMode('change');$('auth').hidden=false;resetPanelScroll('auth')};
 
 $('pen').onclick=()=>{inputMode='pen';erase=false;tool()};$('eraser').onclick=()=>{inputMode='pen';erase=true;tool()};
 $('undo').onclick=()=>{const p=pages.find(x=>x.index===selected);if(p&&p.data.strokes.length){p.finish();p.data.strokes.pop();p.dirty=true;render(p);enqueue(p)}};

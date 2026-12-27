@@ -2,7 +2,7 @@
 // Le contenu du carnet n'est pas chiffré. Aucun secret dans les exports.
 const profileLock=(()=>{
  const key='carnetCM2.locks.v1',attemptKey=key+'.attempts'
- let config=null,box=null,epoch=0,locked=false,ready=false,stopViewport=null
+ let config=null,box=null,epoch=0,locked=false,ready=false
  const encode=a=>Array.from(new Uint8Array(a),v=>v.toString(16).padStart(2,'0')).join('')
  async function verifier(pin,salt=encode(crypto.getRandomValues(new Uint8Array(16)))){
   const bytes=new TextEncoder()
@@ -18,74 +18,41 @@ const profileLock=(()=>{
   return obj
  }
  const has=i=>!!config?.children[i]
- // The IME may shrink or pan only the visual viewport on Android WebView.
- // Keep the modal within that visible rectangle; no changes to PIN verification.
+ // Native numeric keyboards can pan WebView even on readonly dialogs.
+ // A fixed, integrated keypad makes code entry independent of the Android IME.
  const panelCss=`
  dialog#pinPanel{
-  position:fixed;inset:auto;margin:0;box-sizing:border-box;
-  top:var(--pin-cy,50dvh);left:var(--pin-cx,50vw);transform:translate(-50%,-50%);
-  width:min(440px,calc(var(--pin-vw,100vw) - 16px));max-width:calc(var(--pin-vw,100vw) - 16px);
-  max-height:calc(var(--pin-vh,100dvh) - 16px);min-height:0;
-  overflow:auto;overscroll-behavior:contain;scrollbar-gutter:stable;
-  padding:clamp(14px,3vw,24px);text-align:left;
+  position:fixed;inset:0;margin:auto;transform:none;box-sizing:border-box;
+  width:min(640px,calc(100vw - 24px));max-width:calc(100vw - 24px);
+  height:max-content;max-height:calc(100vh - 24px);max-height:calc(100dvh - 24px);
+  overflow:auto;overscroll-behavior:contain;padding:16px;text-align:left;
  }
- #pinPanel #pinTitle{margin:0 0 12px;font-size:clamp(20px,3vw,26px);line-height:1.2}
- #pinPanel form{margin:0;display:block}
+ #pinPanel #pinTitle{margin:0 0 8px;font-size:clamp(20px,3vw,26px);line-height:1.2}
+ #pinPanel form{margin:0;display:grid;grid-template-columns: minmax(0,1fr) minmax(0,1fr);gap:10px 18px;align-items:center}
+ #pinPanel #pinTitle,#pinPanel [role=alert],#pinPanel .pinActions{grid-column:1/-1}
  #pinPanel .pinFields{min-width:0}
  #pinPanel .pinFields label{display:block;font-size:.95rem;line-height:1.25}
- #pinPanel .pinFields p{margin:4px 0 12px;line-height:1.35}
+ #pinPanel .pinFields p{margin:4px 0 8px;line-height:1.35}
  #pinPanel .pinFields small{display:block;line-height:1.35}
- #pinPanel input{box-sizing:border-box;min-width:0;width:100%;margin:5px 0 12px}
- #pinPanel [role=alert]{margin:8px 0;font-size:.9rem;line-height:1.3}
+ #pinPanel input{box-sizing:border-box;min-width:0;width:100%;margin:4px 0 8px;padding:8px 10px;min-height:44px}
+ #pinPanel input[data-pin-active]{outline:3px solid #6b4592;outline-offset:1px}
+ #pinPanel .pinPad{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;align-content:center}
+ #pinPanel .pinPad button{margin:0;padding:7px;min-height:44px;font-size:1.2rem}
+ #pinPanel .pinPad button:last-child{grid-column:span 2}
+ #pinPanel [role=alert]{margin:0;font-size:.9rem;line-height:1.3}
  #pinPanel [role=alert]:empty{display:none}
  #pinPanel .pinActions{justify-content:flex-end;gap:8px}
  #pinPanel .pinActions button{margin:0;min-height:44px}
- #pinPanel[data-pin-compact="yes"]{padding:10px 13px;border-radius:16px}
- #pinPanel[data-pin-compact="yes"] #pinTitle{margin:0 0 6px;font-size:20px}
- #pinPanel[data-pin-compact="yes"] .pinFields label{font-size:.88rem}
- #pinPanel[data-pin-compact="yes"] input{margin:3px 0 8px;padding:8px 10px;min-height:42px}
- #pinPanel[data-pin-compact="yes"] .pinActions button{padding:8px 12px;min-height:42px}
- #pinPanel[data-pin-compact="yes"] [role=alert]{margin:4px 0}
- #pinPanel[data-pin-compact="yes"][data-pin-wide="yes"][data-pin-single="yes"]{width:min(640px,calc(var(--pin-vw,100vw) - 16px))}
- #pinPanel[data-pin-compact="yes"][data-pin-wide="yes"][data-pin-single="yes"] form{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:5px 12px;align-items:end}
- #pinPanel[data-pin-compact="yes"][data-pin-wide="yes"][data-pin-single="yes"] #pinTitle{grid-column:1/-1;margin:0}
- #pinPanel[data-pin-compact="yes"][data-pin-wide="yes"][data-pin-single="yes"] .pinFields{grid-column:1;grid-row:2}
- #pinPanel[data-pin-compact="yes"][data-pin-wide="yes"][data-pin-single="yes"] input{margin:3px 0 0}
- #pinPanel[data-pin-compact="yes"][data-pin-wide="yes"][data-pin-single="yes"] .pinActions{grid-column:2;grid-row:2;flex-wrap:nowrap}
- #pinPanel[data-pin-compact="yes"][data-pin-wide="yes"][data-pin-single="yes"] [role=alert]{grid-column:1/-1;grid-row:3}
+ @media(max-width:540px){#pinPanel form{grid-template-columns:minmax(0,1fr);gap:8px}
+  #pinPanel .pinPad{grid-template-columns:repeat(6,minmax(0,1fr));gap:5px}
+  #pinPanel .pinPad button:last-child{grid-column:span 1}
+  #pinPanel .pinPad button{min-height:40px}
+  dialog#pinPanel{padding:12px}}
  `
  function installPanelStyle(){
   if(document.getElementById('pinViewportStyles'))return
   const style=document.createElement('style');style.id='pinViewportStyles';style.textContent=panelCss
   document.head.append(style)
- }
- function trackViewport(el){
-  const vv=window.visualViewport
-  let frame=0,disposed=false
-  const fit=()=>{
-   frame=0
-   if(disposed||box!==el||!el.open)return
-   const positive=(n,fallback)=>Number.isFinite(n)&&n>0?n:fallback
-   const width=positive(vv?.width,window.innerWidth),height=positive(vv?.height,window.innerHeight)
-   const top=Number.isFinite(vv?.offsetTop)?vv.offsetTop:0,left=Number.isFinite(vv?.offsetLeft)?vv.offsetLeft:0
-   el.style.setProperty('--pin-vw',width+'px');el.style.setProperty('--pin-vh',height+'px')
-   el.style.setProperty('--pin-cx',(left+width/2)+'px');el.style.setProperty('--pin-cy',(top+height/2)+'px')
-   el.dataset.pinCompact=height<380?'yes':'no'
-   el.dataset.pinWide=width>=580?'yes':'no'
-   // Scroll only the dialog, never the document underneath the opaque backdrop.
-   const focused=document.activeElement
-   if(focused?.tagName==='INPUT'&&el.contains(focused)){
-    const outer=el.getBoundingClientRect(),field=focused.getBoundingClientRect()
-    if(field.bottom>outer.bottom-8)el.scrollTop+=field.bottom-outer.bottom+8
-    else if(field.top<outer.top+8)el.scrollTop-=outer.top+8-field.top
-   }
-  }
-  const queue=()=>{if(!disposed&&!frame)frame=requestAnimationFrame(fit)}
-  window.addEventListener('resize',queue);window.addEventListener('orientationchange',queue)
-  vv?.addEventListener('resize',queue);vv?.addEventListener('scroll',queue)
-  el.addEventListener('focusin',queue)
-  fit()
-  return ()=>{disposed=true;if(frame)cancelAnimationFrame(frame);window.removeEventListener('resize',queue);window.removeEventListener('orientationchange',queue);vv?.removeEventListener('resize',queue);vv?.removeEventListener('scroll',queue);el.removeEventListener('focusin',queue)}
  }
  function install(){
   config=read()
@@ -99,11 +66,10 @@ const profileLock=(()=>{
  function refresh(){$('#lockNow').hidden=!has(active)}
  function dismiss(){
   epoch++
-  stopViewport?.();stopViewport=null
   if(box){box.close();box.remove();box=null}
  }
  function field(title,id,n){
-  return '<label>'+title+'<input autocomplete="off" type=password inputmode=numeric required id="'+id+'" maxlength="'+n+'" pattern="[0-9]{'+(n===0?'4,6':n)+'}"></label>'
+  return '<label>'+title+'<input autocomplete="off" type=password inputmode=none readonly required id="'+id+'" maxlength="'+n+'" pattern="[0-9]{'+(n===0?'4,6':n)+'}"></label>'
  }
  function panel(title,body,action,submit,cancel){
   dismiss()
@@ -111,25 +77,54 @@ const profileLock=(()=>{
   const el=box=document.createElement('dialog')
   el.id='pinPanel'
   el.setAttribute('aria-labelledby','pinTitle')
-  el.innerHTML='<form autocomplete=off><h2 id=pinTitle>'+title+'</h2><div class=pinFields>'+body+'</div><p role=alert></p><div class="row pinActions"><button type=submit class=go>'+action+'</button><button type=button>'+ (locked?'Changer de profil':'Annuler')+'</button></div></form>'
+  el.innerHTML='<form autocomplete=off><h2 id=pinTitle>'+title+'</h2><div class=pinFields>'+body+'</div><div class=pinPad aria-label="Pavé numérique"></div><p role=alert></p><div class="row pinActions"><button type=submit class=go>'+action+'</button><button type=button>'+ (locked?'Changer de profil':'Annuler')+'</button></div></form>'
   document.body.append(el)
   const form=el.querySelector('form'),error=el.querySelector('[role=alert]'),go=el.querySelector('.go')
   const leave=()=>{if(locked)location.reload();else{dismiss();cancel?.()}}
   el.oncancel=e=>{e.preventDefault();if(!locked)leave()}
-  el.querySelector('[type=button]').onclick=leave
+  el.querySelector('.pinActions [type=button]').onclick=leave
   form.onsubmit=async e=>{
    e.preventDefault()
    if(go.disabled)return
+   // Readonly inputs intentionally suppress the native IME; validate manually.
+   for(const input of fields){
+    if(!new RegExp('^(?:'+input.pattern+')$').test(input.value)){
+     select(input,true);error.textContent='Vérifie le nombre de chiffres du code.';return
+    }
+   }
    go.disabled=true
    error.textContent='Vérification…'
    try{await submit(id=>el.querySelector('#'+id).value,msg=>{error.textContent=msg},turn)}
    catch{error.textContent='Vérification impossible. Vérifie le stockage du navigateur et la connexion HTTPS.'}
    finally{go.disabled=false}
   }
-  el.dataset.pinSingle=el.querySelectorAll('input').length===1?'yes':'no'
-  el.showModal()
-  stopViewport=trackViewport(el)
-  el.querySelector('input')?.focus({preventScroll:true})
+  const fields=Array.from(el.querySelectorAll('input'));
+  let current=fields[0];
+  function select(input,focus=false){
+   for(const f of fields)f.toggleAttribute('data-pin-active',f===input)
+   current=input;if(focus)input.focus({preventScroll:true})
+  }
+  function digit(k){
+   if(go.disabled||!current)return
+   if(k==='⌫')current.value=current.value.slice(0,-1)
+   else if(current.value.length<current.maxLength)current.value+=k
+  }
+  for(const f of fields){f.addEventListener('focus',()=>select(f));f.addEventListener('click',()=>select(f))}
+  const pad=el.querySelector('.pinPad')
+  for(const k of ['1','2','3','4','5','6','7','8','9','0','⌫']){
+   const button=document.createElement('button');button.type='button';button.textContent=k
+   if(k==='⌫')button.setAttribute('aria-label','Effacer le dernier chiffre')
+   button.addEventListener('pointerdown',e=>e.preventDefault())
+   button.onclick=()=>digit(k);pad.append(button)
+  }
+  el.addEventListener('keydown',e=>{
+   if(/^[0-9]$/.test(e.key)){e.preventDefault();digit(e.key)}
+   else if(e.key==='Backspace'){e.preventDefault();digit('⌫')}
+   else if(e.key==='Enter'&&e.target.tagName==='INPUT'){e.preventDefault();form.requestSubmit()}
+  })
+  // Focus the first field for accessible hardware entry, but no software keyboard.
+  el.showModal();select(current,true);el.scrollTop=0
+
  }
  async function verify(pin,i,report,turn){
   const tries=JSON.parse(localStorage.getItem(attemptKey)||'{}')

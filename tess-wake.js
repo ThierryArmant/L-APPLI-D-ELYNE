@@ -22,7 +22,7 @@ const tessWake=(()=>{
   const addressed=/^(?:joue|mets|met|lance|ouvre|aide|explique|m expliquer|reste|fais|faire|donne|interroge|questionne|apprends|relis|lis|raconte|parle moi|baisse|baisser|diminue|diminuer|monte|monter|augmente|augmenter|moins fort|plus fort|arrete|arreter|stop|stoppe|pause|coupe|reprends|continue|suivant|precedent|peux tu|tu peux|tu sais|pourrais tu|est ce que|c est quoi|c est qui|qu est ce|que veut dire|que signifie|qui est|qui etait|qui a|pourquoi|comment|quel|quelle|quels|quelles|combien|ou est|ou sont|quand|retour|quitte|quitter|reviens|revenir|accueil|montre|affiche|je veux|je voudrais|j aimerais|je ne veux|je ne comprends|j ai pas compris|je n ai pas compris|j ai une question|je suis|j ai fini|je sais pas|je ne sais pas|j en ai marre|on arrete|on reprend|on continue|on passe|on peut|autre chose|ca suffit|bonne nuit|dodo)\b/.test(t);
   return addressed||control(tail)||dialogueControl(tail)?tail:null;
  };
- // Musical mode: explicit address only. A partial can open a bounded probe,
+ // V26_MUSIC_WAKE — Musical mode: explicit address only. A partial can open a bounded probe,
  // but its text is never dispatched as a command.
  const matchMusic=value=>{
   const q=folded(value).replace(/^[\s\p{P}]+/u,'');
