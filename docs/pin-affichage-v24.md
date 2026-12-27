@@ -1,0 +1,8 @@
+# Carnet V24 — dialogue de code avec clavier Android (candidat)
+
+Signalement Lenovo TB336FU, paysage : titre et champ de la fenêtre d'accès au carnet général coupés quand le clavier numérique apparaît. Base stable V23 Famille `bad8c36`.
+
+- Le dialogue `profile-lock.js` suit le rectangle visible (`visualViewport`, repli sur la fenêtre) lors du redimensionnement, de la translation IME et de la rotation. Il garde des marges, se compacte et présente côte à côte le champ et les boutons en paysage très court ; les formulaires à plusieurs champs défilent à l'intérieur de la boîte. Conservation du focus, des saisies et de la vérification PIN.
+- Le carnet Android demande explicitement `SOFT_INPUT_ADJUST_RESIZE` dans `PilotActivity.kt` pour laisser le cadre existant recevoir les insets de l'IME. La barre Ma famille et SOS reste intacte ; aucun nouveau droit.
+- Aucun changement des valeurs, du stockage, du dérivé PBKDF2, des tentatives, du verrouillage, de l'annulation ou du journal intime. Le lot secours parent du journal et le piano sont séparés. Pas de modification du script de livraison ni de signature.
+- Test Chromium avec les styles réels du carnet, rétrécissement du viewport jusqu'à 150 px, orientation portrait/paysage, visualViewport décalé simulé, formulaire multi-code, annulation et vérification de faux PIN. Vérifier également sur la Lenovo (Gboard numérique, clavier externe, rotation, retour Android, fermeture clavier, retour au profil, code parent et journal V24). La CI ne remplace pas l'essai Android physique ; intégrer avec la signature et les données de l'installation existante, sans désinstaller.
