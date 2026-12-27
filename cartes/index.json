@@ -1,6 +1,17 @@
 {
   "images": [
     {
+      "fichier": "11-septembre-2001.webp",
+      "titre": "Le 11 septembre 2001",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:National_September_11_Memorial_-_Reflecting_pool_-_2013-09-14_-_DSC00359.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Ponor",
+      "credit": "Sujet : Bassin du mémorial national du 11-Septembre à New York, lieu de recueillement et de mémoire des victimes. — Ponor — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:National_September_11_Memorial_-_Reflecting_pool_-_2013-09-14_-_DSC00359.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "dec144d4fa95889cb2f29d45c9636948c2cd1b5b4bb3479aaab828c462718ea5",
+      "pack": "lot-20-003.json"
+    },
+    {
       "fichier": "1789-une-annee-revolutionnaire.webp",
       "titre": "1789 – Une année révolutionnaire",
       "type": "document",
@@ -23,6 +34,17 @@
       "pack": "lot-18-008.json"
     },
     {
+      "fichier": "1914-1918-une-lettre-du-front.webp",
+      "titre": "1914 – 1918 – Une lettre du front",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Lettre_du_soldat_Maurice_Izambard_%C3%A0_sa_femme,_6_avril_1915_-_carte_postale_-_btv1b101000898.jpg",
+      "licence": "Public domain",
+      "auteur": "",
+      "credit": "Sujet : Carte postale manuscrite du soldat Maurice Izambard à son épouse, 6 avril 1915, conservée et numérisée par la BnF (Gallica). — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Lettre_du_soldat_Maurice_Izambard_%C3%A0_sa_femme,_6_avril_1915_-_carte_postale_-_btv1b101000898.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "51f52d596c2469a26890d97bbed6051d92e7b84df71026bc0c60fcd4def17013",
+      "pack": "lot-20-006.json"
+    },
+    {
       "fichier": "1939-1945-occupation-persecutions-et-resistance.webp",
       "titre": "1939 – 1945 – Occupation, persécutions et Résistance",
       "type": "photo",
@@ -32,6 +54,17 @@
       "credit": "Sujet : Photographie du Musée de la Résistance nationale à Champigny-sur-Marne : lieu actuel de conservation et de transmission de la mémoire de l’Occupation. — Palikao28 — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Le_Mus%C3%A9e_de_la_R%C3%A9sistance_nationale_%C3%A0_Champigny-sur-Marne.jpg — Image redimensionnée, sans recadrage",
       "sha256": "8d14698b38460e3ff72a204f5310af7dc5ad009beba7490883757110267bc5fe",
       "pack": "lot-19-001.json"
+    },
+    {
+      "fichier": "abolition-de-la-peine-de-mort.webp",
+      "titre": "L’abolition de la peine de mort",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Robert_Badinter,_2013.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "iBooCREATION",
+      "credit": "Sujet : Photographie de Robert Badinter à Poitiers en 2013, ministre de la Justice qui a porté l’abolition de la peine de mort en 1981. — iBooCREATION — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Robert_Badinter,_2013.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "40de892d71b85ee050dba7a3e71247863b608b4fff1e107d3c74707f7d3690fd",
+      "pack": "lot-20-008.json"
     },
     {
       "fichier": "ada-lovelace.webp",
@@ -1581,6 +1614,17 @@
       "pack": "lot-08-geo-026.json"
     },
     {
+      "fichier": "chretiens-persecutes-en-gaule.webp",
+      "titre": "Les chrétiens persécutés en Gaule",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Amphith%C3%A9%C3%A2tre_des_Trois_Gaules_Lyon.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Cqui",
+      "credit": "Sujet : Vestiges de l’amphithéâtre des Trois Gaules à Lyon, lieu de mémoire des martyrs chrétiens de 177. Photographie actuelle du site archéologique. — Cqui — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Amphith%C3%A9%C3%A2tre_des_Trois_Gaules_Lyon.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "5bbb15cb25b1a8d173ff261da84d6aaa21692b7f28531ccb9909cf5514bc622f",
+      "pack": "lot-20-006.json"
+    },
+    {
       "fichier": "christophe-colomb.webp",
       "titre": "Christophe Colomb",
       "type": "document",
@@ -1693,6 +1737,28 @@
       "pack": "lot-17-009.json"
     },
     {
+      "fichier": "cmp-danton.webp",
+      "titre": "Danton",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Anonyme_-_Portrait_de_Georges_Danton_(1759-1794),_orateur_et_homme_politique_-_P712_-_mus%C3%A9e_Carnavalet_-_4.jpg",
+      "licence": "CC0",
+      "auteur": "anonyme",
+      "credit": "Sujet : Portrait peint de Georges Danton, orateur et acteur politique de la Révolution, musée Carnavalet. — anonyme — CC0 — http://creativecommons.org/publicdomain/zero/1.0/deed.en — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Anonyme_-_Portrait_de_Georges_Danton_(1759-1794),_orateur_et_homme_politique_-_P712_-_mus%C3%A9e_Carnavalet_-_4.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "b0d834f2439fbf925b7239b34e088c8a8b81bbe46dbe0cf8cd69c3bcf02e49c8",
+      "pack": "lot-20-009.json"
+    },
+    {
+      "fichier": "cmp-denisova.webp",
+      "titre": "Denisova (fragment osseux)",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Denisova_Phalanx_distalis.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Thilo Parg",
+      "credit": "Sujet : Réplique d’un fragment de phalange de Denisovien découvert en 2008, Musée des Sciences naturelles de Bruxelles. — Thilo Parg — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Denisova_Phalanx_distalis.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "826cfd475fdea3e5433be8e0bed2f6e2889d7dee8c04d17232c34cdc74c503cf",
+      "pack": "lot-20-008.json"
+    },
+    {
       "fichier": "cmp-dromadaire.webp",
       "titre": "Dromadaire",
       "type": "photo",
@@ -1702,6 +1768,28 @@
       "credit": "Sujet : Dromadaire à une bosse près du lac Natron. — Richard Mortel from Riyadh, Saudi Arabia — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Camels_near_Lake_Natron_(7)_(28507868971).jpg — Image redimensionnée, sans recadrage",
       "sha256": "f9153ed60876d546ca80fdf1c658ba44813be92cd863900d1907816756016ca6",
       "pack": "lot-17-001.json"
+    },
+    {
+      "fichier": "cmp-emmanuel-macron.webp",
+      "titre": "Emmanuel Macron",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Emmanuel_Macron_2025_(cropped).jpg",
+      "licence": "Public domain",
+      "auteur": "Nebojša Tejić",
+      "credit": "Sujet : Photographie d’Emmanuel Macron en 2025, président élu en 2017 et réélu en 2022. — Nebojša Tejić — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Emmanuel_Macron_2025_(cropped).jpg — Image redimensionnée, sans recadrage",
+      "sha256": "c22a64751c40eaca4d1d5d60d3810d322e7f57ebee467d5d34c46531a97b346a",
+      "pack": "lot-20-005.json"
+    },
+    {
+      "fichier": "cmp-francois-hollande.webp",
+      "titre": "François Hollande",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Hollande_-_Ceremony_of_Honour_for_Jacques_Delors_-_2024.jpg",
+      "licence": "CC BY 4.0",
+      "auteur": "Christophe Licoppe / European Union, 2024 / EC - Audiovisual Service",
+      "credit": "Sujet : Photographie de François Hollande en 2024, ancien président de la République. — Christophe Licoppe / European Union, 2024 / EC - Audiovisual Service — CC BY 4.0 — https://creativecommons.org/licenses/by/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Hollande_-_Ceremony_of_Honour_for_Jacques_Delors_-_2024.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "51c17baf67cd4b0c01c08c7b09439239868eeff2152897ab27b7ee4f8a844d4c",
+      "pack": "lot-20-005.json"
     },
     {
       "fichier": "cmp-gecko-tarente.webp",
@@ -1759,6 +1847,17 @@
       "pack": "lot-17-007.json"
     },
     {
+      "fichier": "cmp-homme-de-flores.webp",
+      "titre": "Homo floresiensis (moulage)",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Bones_of_Homo_floresiensis_(replica).JPG",
+      "licence": "CC BY 4.0",
+      "auteur": "Gerbil",
+      "credit": "Sujet : Moulage des ossements du spécimen LB1 d’Homo floresiensis. Les os sont présentés comme une copie matérielle. — Gerbil — CC BY 4.0 — https://creativecommons.org/licenses/by/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Bones_of_Homo_floresiensis_(replica).JPG — Image redimensionnée, sans recadrage",
+      "sha256": "bada31f377962110d9a9da7232d8f38aa64e6caf4e7426fe2f78df6fef01b288",
+      "pack": "lot-20-008.json"
+    },
+    {
       "fichier": "cmp-jaguar.webp",
       "titre": "Jaguar",
       "type": "photo",
@@ -1770,6 +1869,17 @@
       "pack": "lot-17-006.json"
     },
     {
+      "fichier": "cmp-juste-alice-battenberg.webp",
+      "titre": "Arbre d’Alice de Battenberg",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Princess_Alice_of_Battenberg_Tree_in_the_Righteous_Among_the_Nations_avenue_in_Yad_Vashem,_Jerusalem.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Sf2000",
+      "credit": "Sujet : Arbre et plaque en hommage à la princesse Alice de Battenberg, reconnue Juste parmi les Nations, à Yad Vashem. Photographie d’un lieu de mémoire. — Sf2000 — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Princess_Alice_of_Battenberg_Tree_in_the_Righteous_Among_the_Nations_avenue_in_Yad_Vashem,_Jerusalem.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "6e557e74398bfb3fe2d49cacb46b55769739d460bc1d29413d4a99ba00416e42",
+      "pack": "lot-20-008.json"
+    },
+    {
       "fichier": "cmp-langouste-rouge.webp",
       "titre": "Langouste rouge",
       "type": "photo",
@@ -1779,6 +1889,17 @@
       "credit": "Sujet : Langoustes rouges au Grand Aquarium de Saint-Malo. — Arnaud 25 — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Grand_aquarium_Saint-Malo_011.jpg — Image redimensionnée, sans recadrage",
       "sha256": "1895dcb6f6126a4df33e9f86e889cd6fb8feef3f2182e820de9b00dc2d7e746d",
       "pack": "lot-17-007.json"
+    },
+    {
+      "fichier": "cmp-lascaux.webp",
+      "titre": "Lascaux (copie de la grotte)",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Lascaux,_replica_01.JPG",
+      "licence": "Public domain",
+      "auteur": "HTO",
+      "credit": "Sujet : Photographie d’une copie matérielle de peintures de Lascaux, musée Anthropos à Brno. La photographie ne montre pas la paroi originale. — HTO — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Lascaux,_replica_01.JPG — Image redimensionnée, sans recadrage",
+      "sha256": "5a35649da417e2c614cc1d67577afd472408b893bbdc3120e96fa058c6c06732",
+      "pack": "lot-20-008.json"
     },
     {
       "fichier": "cmp-leopard.webp",
@@ -1825,6 +1946,17 @@
       "pack": "lot-17-008.json"
     },
     {
+      "fichier": "cmp-martin-luther.webp",
+      "titre": "Martin Luther",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Lucas_Cranach_d.%C3%84._(Werkst.)_-_Portr%C3%A4t_des_Martin_Luther_(Lutherhaus_Wittenberg).jpg",
+      "licence": "Public domain",
+      "auteur": "Atelier de Lucas Cranach l'Ancien",
+      "credit": "Sujet : Portrait historique peint de Martin Luther, atelier de Lucas Cranach l’Ancien, conservé au Lutherhaus de Wittenberg. — Atelier de Lucas Cranach l'Ancien — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Lucas_Cranach_d.%C3%84._(Werkst.)_-_Portr%C3%A4t_des_Martin_Luther_(Lutherhaus_Wittenberg).jpg — Image redimensionnée, sans recadrage",
+      "sha256": "ca23758d4b2d6174a81d63e4c4daefd83fcfe7d61b6cb5f2f00143a12cd0e903",
+      "pack": "lot-20-009.json"
+    },
+    {
       "fichier": "cmp-mesange-charbonniere.webp",
       "titre": "Mésange charbonnière",
       "type": "photo",
@@ -1861,6 +1993,17 @@
       "pack": "lot-17-006.json"
     },
     {
+      "fichier": "cmp-nicolas-sarkozy.webp",
+      "titre": "Nicolas Sarkozy",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Nicolas_Sarkozy_20220927.jpg",
+      "licence": "CC BY 4.0",
+      "auteur": "首相官邸",
+      "credit": "Sujet : Photographie de Nicolas Sarkozy en 2022, ancien président de la République. — 首相官邸 — CC BY 4.0 — https://creativecommons.org/licenses/by/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Nicolas_Sarkozy_20220927.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "edb377339ddd7fb312a8d635b35032e03a6b74ea14f019a0484bf44b58e387b0",
+      "pack": "lot-20-005.json"
+    },
+    {
       "fichier": "cmp-orque.webp",
       "titre": "Orque",
       "type": "photo",
@@ -1870,6 +2013,17 @@
       "credit": "Sujet : Deux orques au large de l’île Unimak, Alaska. — Robert Pittman — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Killerwhales_jumping.jpg — Image redimensionnée, sans recadrage",
       "sha256": "e85da5b39d6f692c36dffcdeff6dc16f8b5da9c130c06b8a99400698a23464a8",
       "pack": "lot-17-001.json"
+    },
+    {
+      "fichier": "cmp-orrorin.webp",
+      "titre": "Orrorin (fossile ou moulage)",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Orrorin_NMNH.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Jonathan Chen",
+      "credit": "Sujet : Moulage du fémur BAR 1002’00 d’Orrorin tugenensis, exposé au National Museum of Natural History de la Smithsonian Institution. — Jonathan Chen — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Orrorin_NMNH.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "ab8d49f5c0b3d801d9ec75377a8c5224b9eb671a54ca5a3cba8ff8ad40e56bd5",
+      "pack": "lot-20-008.json"
     },
     {
       "fichier": "cmp-otarie-californie.webp",
@@ -1919,6 +2073,17 @@
       "pack": "lot-17-004.json"
     },
     {
+      "fichier": "cmp-robespierre.webp",
+      "titre": "Maximilien de Robespierre",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Robespierre.jpg",
+      "licence": "CC0",
+      "auteur": "Peintre non identifié",
+      "credit": "Sujet : Portrait peint de Maximilien de Robespierre, auteur non identifié ; document historique, pas photographie. — Peintre non identifié — CC0 — http://creativecommons.org/publicdomain/zero/1.0/deed.en — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Robespierre.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "57d445ebb421a18610cad9d5af7d9febc8db99ced13bbf2ea755ffbd7b209e51",
+      "pack": "lot-20-004.json"
+    },
+    {
       "fichier": "cmp-rouge-gorge.webp",
       "titre": "Rouge-gorge familier",
       "type": "photo",
@@ -1953,6 +2118,28 @@
       "alias": [
         "v-souris-animal.webp"
       ]
+    },
+    {
+      "fichier": "cmp-toumai.webp",
+      "titre": "Toumaï (moulage du crâne)",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Sahelanthropus_tchadensis_-_TM_266-01-060-1.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Didier Descouens",
+      "credit": "Sujet : Photographie d’un moulage du crâne de Toumaï (TM 266-01-060-1), Sahelanthropus tchadensis, exemplaire de l’Université Toulouse III. — Didier Descouens — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Sahelanthropus_tchadensis_-_TM_266-01-060-1.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "cc424eab0d269cb61b28fe5b895df8b80135210ed3bf40896f87b15755f8b2b1",
+      "pack": "lot-20-003.json"
+    },
+    {
+      "fichier": "cmp-vichy-document.webp",
+      "titre": "Ordre politique de Vichy",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Acte_constitutionnel_num%C3%A9ro_2_1_-_Archives_Nationales_-_A-1847.jpg",
+      "licence": "Public domain",
+      "auteur": "",
+      "credit": "Sujet : Acte constitutionnel numéro 2 de juillet 1940, Archives nationales : document sur les pouvoirs du chef de l’État français sous Vichy. — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Acte_constitutionnel_num%C3%A9ro_2_1_-_Archives_Nationales_-_A-1847.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "d91e6117e2b578f07fbc406573e9be9f59e1d169b97c80b799b664749e05bef1",
+      "pack": "lot-20-009.json"
     },
     {
       "fichier": "coccinelle.webp",
@@ -2108,6 +2295,17 @@
       "pack": "lot-08-geo-015.json"
     },
     {
+      "fichier": "croisades.webp",
+      "titre": "Les croisades",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Carte_des_croisades_avec_participation_des_Fran%C3%A7ais.png",
+      "licence": "Public domain",
+      "auteur": "Larousse",
+      "credit": "Sujet : Carte historique publiée dans le Larousse universel de 1922, présentant six croisades auxquelles des Français ont participé. Document ancien de cartographie, pas carte contemporaine des événements. — Larousse — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Carte_des_croisades_avec_participation_des_Fran%C3%A7ais.png — Image redimensionnée, sans recadrage",
+      "sha256": "dca9332cb4c29410547f5a492a5bfa7c53b13d958c6282c7657cd31f9e5a3dc5",
+      "pack": "lot-20-002.json"
+    },
+    {
       "fichier": "cuba.webp",
       "titre": "Cuba",
       "type": "photo",
@@ -2148,6 +2346,28 @@
       "licence": "Public domain",
       "auteur": "NASA",
       "credit": "Sujet photographié : Tursiops truncatus — NASA — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Tursiops_truncatus_01-cropped.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "debuts-du-christianisme.webp",
+      "titre": "Les débuts du christianisme",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Good_shepherd_01_small.jpg",
+      "licence": "Public domain",
+      "auteur": "Auteur inconnu Unknown author",
+      "credit": "Sujet : Fresque du Bon Pasteur dans les catacombes de Priscille à Rome, seconde moitié du IIIe siècle : symbole des premiers chrétiens. — Auteur inconnu Unknown author — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Good_shepherd_01_small.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "0faa6f13e8bba8bca0815324e248157c5d964ec95facd9a66ed2229003d3b6ca",
+      "pack": "lot-20-001.json"
+    },
+    {
+      "fichier": "decolonisation.webp",
+      "titre": "La décolonisation",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Asian%E2%80%93African_Conference_at_Bandung_April_1955.jpg",
+      "licence": "Public domain",
+      "auteur": "Auteur inconnu Unknown author",
+      "credit": "Sujet : Photographie historique de la conférence afro-asiatique de Bandung (1955), symbole de l’affirmation des États récemment indépendants. — Auteur inconnu Unknown author — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Asian%E2%80%93African_Conference_at_Bandung_April_1955.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "886e4803d390c848ce276f569e931a6f45a90fc580473e50ade6a6b58c973d35",
+      "pack": "lot-20-006.json"
     },
     {
       "fichier": "democratie-a-athenes.webp",
@@ -3188,6 +3408,17 @@
       "credit": ""
     },
     {
+      "fichier": "directoire-et-le-consulat.webp",
+      "titre": "Le Directoire et le Consulat",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Constitution_du_22_frimaire_an_VIII_(13_d%C3%A9cembre_1799)._Page_3_-_Archives_Nationales_-_AE-I-29-4.jpg",
+      "licence": "Public domain",
+      "auteur": "",
+      "credit": "Sujet : Page 3 de la Constitution de l’an VIII (1799), Archives nationales : document du Consulat. — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Constitution_du_22_frimaire_an_VIII_(13_d%C3%A9cembre_1799)._Page_3_-_Archives_Nationales_-_AE-I-29-4.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "164fdeeade27f923b477b04116badfca9cfb2d4d33a6660dd2000671f6b0ce13",
+      "pack": "lot-20-004.json"
+    },
+    {
       "fichier": "droit-de-vote-des-femmes.webp",
       "titre": "Le droit de vote des femmes",
       "type": "document",
@@ -3444,6 +3675,28 @@
       "pack": "lot-12-002.json"
     },
     {
+      "fichier": "front-populaire.webp",
+      "titre": "Le Front populaire",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Rassemblement-populaire-14-juillet-1936_cropped.png",
+      "licence": "Public domain",
+      "auteur": "Agence de presse Meurisse",
+      "credit": "Sujet : Photographie historique de la tribune du Rassemblement populaire en 1936, avec notamment Léon Blum et plusieurs dirigeants politiques. — Agence de presse Meurisse — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Rassemblement-populaire-14-juillet-1936_cropped.png — Image redimensionnée, sans recadrage",
+      "sha256": "68b0cf8262396150efffc2323b85507be0b06936812cf145df1fe38c8cf06604",
+      "pack": "lot-20-002.json"
+    },
+    {
+      "fichier": "fuite-a-varennes-et-la-chute-du-roi.webp",
+      "titre": "La fuite à Varennes et la chute du roi",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Arrestation_de_Louis_Capet_%C3%A0_Varennes,_22_juin_1791,_Mus%C3%A9e_de_la_R%C3%A9volution_fran%C3%A7aise_-_Vizille.jpg",
+      "licence": "Public domain",
+      "auteur": "Jean-Louis Prieur",
+      "credit": "Sujet : Estampe historique de Jean-Louis Prieur représentant l’arrestation de Louis XVI à Varennes en 1791, musée de la Révolution française à Vizille. — Jean-Louis Prieur — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Arrestation_de_Louis_Capet_%C3%A0_Varennes,_22_juin_1791,_Mus%C3%A9e_de_la_R%C3%A9volution_fran%C3%A7aise_-_Vizille.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "61bcc448938184bb1d4ab8ca2f4efb431a9968e17defe59d1d99635320f90dff",
+      "pack": "lot-20-004.json"
+    },
+    {
       "fichier": "fusees-ariane-et-la-conquete-spatiale.webp",
       "titre": "Les fusées Ariane et la conquête spatiale",
       "type": "photo",
@@ -3639,6 +3892,28 @@
       "pack": "lot-13-006.json"
     },
     {
+      "fichier": "guerre-d-algerie.webp",
+      "titre": "La guerre d’Algérie",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Frontignan_memorial_1962_a_(cropped).jpg",
+      "licence": "CC BY 4.0",
+      "auteur": "Gnrc",
+      "credit": "Sujet : Plaque commémorative à Frontignan-la-Peyrade, installée en 2007 en mémoire des victimes de la guerre d’Algérie et rappelant les accords d’Évian. — Gnrc — CC BY 4.0 — https://creativecommons.org/licenses/by/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Frontignan_memorial_1962_a_(cropped).jpg — Image redimensionnée, sans recadrage",
+      "sha256": "63d267514f0833f5e7e0f4e87aa8f09ecaf442f2c840d30b183c22309376f5c3",
+      "pack": "lot-20-005.json"
+    },
+    {
+      "fichier": "guerre-de-1870-et-l-alsace-lorraine.webp",
+      "titre": "La guerre de 1870 et l’Alsace-Lorraine",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:New_map_in_France_in_1871_-_shewing_the_new_Alsace-Lorraine_boundary_and_the_departements_occupied_by_the_german_armies,_during_the_armistice_-_btv1b10111203p_(1_of_2).jpg",
+      "licence": "Public domain",
+      "auteur": "Smith And Son. Cartographe",
+      "credit": "Sujet : Carte imprimée en 1871, conservée à la BNU de Strasbourg, montrant notamment la nouvelle frontière de l’Alsace-Lorraine après la guerre. — Smith And Son. Cartographe — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:New_map_in_France_in_1871_-_shewing_the_new_Alsace-Lorraine_boundary_and_the_departements_occupied_by_the_german_armies,_during_the_armistice_-_btv1b10111203p_(1_of_2).jpg — Image redimensionnée, sans recadrage",
+      "sha256": "8ef8073bd47d0d103202946eded22438b90c4e32cc9401c9fa5b50b6fb0c7399",
+      "pack": "lot-20-005.json"
+    },
+    {
       "fichier": "guerre-de-cent-ans.webp",
       "titre": "La guerre de Cent Ans",
       "type": "document",
@@ -3813,6 +4088,17 @@
       "pack": "lot-19-003.json"
     },
     {
+      "fichier": "hitler-et-le-regime-nazi.webp",
+      "titre": "Hitler et le régime nazi",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Gesetz_zur_Behebung_der_Not_von_Volk_und_Staat_1933.jpg",
+      "licence": "Public domain",
+      "auteur": "",
+      "credit": "Sujet : Page du journal officiel allemand de mars 1933 contenant la loi donnant les pleins pouvoirs au gouvernement nazi : document sur la destruction des libertés démocratiques. — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Gesetz_zur_Behebung_der_Not_von_Volk_und_Staat_1933.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "06409c44d005c2092932ff49e0ffaddc474385d3b9ceee3a3faa81e383301ec4",
+      "pack": "lot-20-006.json"
+    },
+    {
       "fichier": "homme-de-neandertal.webp",
       "titre": "L’homme de Néandertal",
       "type": "document",
@@ -3933,6 +4219,17 @@
       "credit": "Sujet photographié : Machu Picchu — icelight from Boston, MA, US — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Before_Machu_Picchu.jpg — Image redimensionnée / recadrée"
     },
     {
+      "fichier": "industrie-et-le-travail-au-xixe-siecle.webp",
+      "titre": "L’industrie et le travail au XIXe siècle",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Le_Creusot_-_Marteau_Pilon_12.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Travail personnel",
+      "credit": "Sujet : Photographie actuelle du marteau-pilon monumental du Creusot, vestige du patrimoine industriel du XIXe siècle. — Travail personnel — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Le_Creusot_-_Marteau_Pilon_12.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "5c23c342830a1a71913cb0957ff58be3a8f814975f6d3143c4a5389304efb9db",
+      "pack": "lot-20-004.json"
+    },
+    {
       "fichier": "invention-de-l-ecriture.webp",
       "titre": "L’invention de l’écriture",
       "type": "document",
@@ -4044,6 +4341,17 @@
       "licence": "Public domain",
       "auteur": "Clément de Fauquembergue",
       "credit": "Sujet : Jeanne d'Arc — Dessin contemporain de Clément de Fauquembergue, daté du 10 mai 1429 ; pas un portrait d’après nature. — Clément de Fauquembergue — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Contemporaine_afb_jeanne_d_arc.png — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "jesus-de-nazareth.webp",
+      "titre": "Jésus de Nazareth",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Manchester,_John_Rylands_Library_Ms_Greek_P_457_(Papyrus_52)_recto_John_18,_31-33.jpg",
+      "licence": "Public domain",
+      "auteur": "Auteur inconnu Unknown author",
+      "credit": "Sujet : Fragment du papyrus P52 conservé à la John Rylands Library de Manchester, ancien témoin matériel de l’Évangile selon Jean ; ce n’est ni un portrait ni une preuve directe de tous les récits religieux. — Auteur inconnu Unknown author — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Manchester,_John_Rylands_Library_Ms_Greek_P_457_(Papyrus_52)_recto_John_18,_31-33.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "df456eb071b94f1acaf7f8e4cd0301a09f6ae005dbf4469b041fbc7855599028",
+      "pack": "lot-20-003.json"
     },
     {
       "fichier": "jules-cesar.webp",
@@ -4622,6 +4930,17 @@
       "credit": "Sujet photographié : Mercure (planète) — NASA / Johns Hopkins University Applied Physics Laboratory / Carnegie Institution of Washington . Edited version of Image:Mercury in color - Prockter07.jpg by Papa Lima Whiskey . — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Mercury_in_color_-_Prockter07_centered.jpg — Image redimensionnée / recadrée"
     },
     {
+      "fichier": "merovingiens.webp",
+      "titre": "Les Mérovingiens",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Seal_of_Childeric_I_Tournai_tomb.jpg",
+      "licence": "Public domain",
+      "auteur": "PHGCOM",
+      "credit": "Sujet : Copie matérielle du sceau de Childéric Ier, issu du mobilier de sa tombe découverte à Tournai. Témoignage de l’époque mérovingienne. — PHGCOM — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Seal_of_Childeric_I_Tournai_tomb.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "01042c39bd7f5d5b14570e2f0008f190cc70b3049335fb5a8817d7634303fc0d",
+      "pack": "lot-20-006.json"
+    },
+    {
       "fichier": "microraptor.webp",
       "titre": "Le microraptor",
       "type": "reconstitution",
@@ -5042,6 +5361,28 @@
       "credit": "Sujet photographié : Paresseux à gorge brune — Stefan Laube ( Tauchgurke ) — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Bradypus.jpg — Image redimensionnée / recadrée"
     },
     {
+      "fichier": "partage-du-royaume-et-brunehaut.webp",
+      "titre": "Le partage du royaume et Brunehaut",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Mariage_de_Sigebert_et_Brunehaut_-_Grandes_Chroniques_de_France_BNF_Fr2610_f31r.jpg",
+      "licence": "Public domain",
+      "auteur": "Anonyme Unknown author",
+      "credit": "Sujet : Enluminure des Grandes Chroniques de France (BnF, fr. 2610, folio 31r), représentant le mariage de Sigebert et Brunehaut. Représentation historique postérieure aux faits. — Anonyme Unknown author — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Mariage_de_Sigebert_et_Brunehaut_-_Grandes_Chroniques_de_France_BNF_Fr2610_f31r.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "9432e56a4708ba49b572a4fd91721d532b2d75e8bee7fb6076eda4681e92d063",
+      "pack": "lot-20-006.json"
+    },
+    {
+      "fichier": "paysans-au-moyen-age.webp",
+      "titre": "Les paysans au Moyen Âge",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_juin.jpg",
+      "licence": "Public domain",
+      "auteur": "Frères de Limbourg (Herman, Paul et Jean) / Barthélemy d'Eyck / Jean Colombe",
+      "credit": "Sujet : Scène de fenaison (mois de juin), enluminure des Très Riches Heures du duc de Berry. Document authentique sur la représentation du travail agricole médiéval. — Frères de Limbourg (Herman, Paul et Jean) / Barthélemy d'Eyck / Jean Colombe — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_juin.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "a33f05f80c97e7889d1dcee1cf0314942b0e26a3b3fba02261d6b6a8427819fb",
+      "pack": "lot-20-003.json"
+    },
+    {
       "fichier": "pepin-le-bref.webp",
       "titre": "Pépin le Bref",
       "type": "document",
@@ -5119,6 +5460,17 @@
       "pack": "lot-10-004.json"
     },
     {
+      "fichier": "philippe-iv-le-bel.webp",
+      "titre": "Philippe IV le Bel",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Philippe_IV_le_Bel.jpg",
+      "licence": "Public domain",
+      "auteur": "anonyme",
+      "credit": "Sujet : Portrait historique de Philippe IV le Bel, peinture réalisée d’après l’effigie de son grand sceau ; ce n’est pas une photographie ni un portrait pris sur le vif. — anonyme — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Philippe_IV_le_Bel.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "9004d5f757927b079a497903f97aa4481cf6a46b34385def29a5cb4f597869d1",
+      "pack": "lot-20-005.json"
+    },
+    {
       "fichier": "philippe-v-le-long.webp",
       "titre": "Philippe V le Long",
       "type": "document",
@@ -5128,6 +5480,17 @@
       "credit": "Sujet : Philippe V le Long — Sacre de Philippe V, Grandes Chroniques de France (BnF) — Grandes Chroniques de France — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Sacre_Philippe5_France_01_(cropped).jpg — Image redimensionnée / recadrée",
       "sha256": "8b890433af74b18cc3e62e70796d3a5944ad27c3773b4737b455620bd84a99c7",
       "pack": "lot-10-004.json"
+    },
+    {
+      "fichier": "philippe-vi.webp",
+      "titre": "Philippe VI",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Sacre_philippe_VI.jpg",
+      "licence": "Public domain",
+      "auteur": "Unknown medieval artist",
+      "credit": "Sujet : Enluminure historique représentant le sacre de Philippe VI en 1328. Représentation artistique, pas portrait photographique. — Unknown medieval artist — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Sacre_philippe_VI.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "40be9c70d37aaaf3bd3be44134879b8b9f9afe453468c8f7d7adc9385c7741e0",
+      "pack": "lot-20-008.json"
     },
     {
       "fichier": "philosophes-des-lumieres.webp",
@@ -5271,6 +5634,17 @@
       "credit": "Sujet : Youri Gagarine, photographie de presse lors de sa visite en Finlande en 1961. — Arto Jousi / /Suomen valokuvataiteen museo / Alma Media / Uuden Suomen kokoelma — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Yuri_Gagarin_(1961).jpg — Image redimensionnée, sans recadrage",
       "sha256": "4f5f611255e714779dfdcd33f1ea50c2e6ec8dc6febc50ae928a2ed979cccc08",
       "pack": "lot-16-001.json"
+    },
+    {
+      "fichier": "premiere-guerre-mondiale.webp",
+      "titre": "Première Guerre mondiale",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Armisticetrain.jpg",
+      "licence": "Public domain",
+      "auteur": "Auteur inconnu Unknown author",
+      "credit": "Sujet : Photographie d’époque de la délégation après la signature de l’armistice de 1918 à Compiègne : fin des combats de la Première Guerre mondiale. — Auteur inconnu Unknown author — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Armisticetrain.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "7909119443ee889b944a86304b3fda0ef2d1923d7d49f6243e1aca75ab7826c4",
+      "pack": "lot-20-001.json"
     },
     {
       "fichier": "protoceratops.webp",
@@ -5613,6 +5987,17 @@
       "pack": "lot-16-002.json"
     },
     {
+      "fichier": "shoah.webp",
+      "titre": "La Shoah",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Wall_of_names,_Memorial_of_the_Shoah,_Paris.jpg",
+      "licence": "CC BY 4.0",
+      "auteur": "Ninaraas",
+      "credit": "Sujet : Mur des noms du Mémorial de la Shoah à Paris, lieu de mémoire des Juifs déportés de France. — Ninaraas — CC BY 4.0 — https://creativecommons.org/licenses/by/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Wall_of_names,_Memorial_of_the_Shoah,_Paris.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "b838b95c80ee2d38003e5130264a3a7745cc882c62de77d492221d3112a6075e",
+      "pack": "lot-20-001.json"
+    },
+    {
       "fichier": "singapour.webp",
       "titre": "Singapour",
       "type": "photo",
@@ -5775,6 +6160,17 @@
       "credit": "Sujet : Thermomètre à mercure — Thermomètre médical à liquide au mercure, exemple historique d’instrument gradué — Jacek Halicki — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:2023_Rt%C4%99ciowy_termometr_lekarski.jpg — Image redimensionnée / recadrée",
       "sha256": "db4a6e41b2d7fe3fd46d0176003a46838173f44ffba11b4e27016e69db17d51b",
       "pack": "lot-14-002.json"
+    },
+    {
+      "fichier": "templiers.webp",
+      "titre": "Les Templiers",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:La_Couvertoirade-Ch%C3%A2teau-20130516.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Daniel VILLAFRUELA .",
+      "credit": "Sujet : Photographie du château templier de La Couvertoirade, en Aveyron, vestige réel de l’ordre du Temple. — Daniel VILLAFRUELA . — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:La_Couvertoirade-Ch%C3%A2teau-20130516.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "8b88b537254697cd2ed3b54996a76cefa0e84d0b667c05619ef9b90b9e4564c7",
+      "pack": "lot-20-007.json"
     },
     {
       "fichier": "terre-notre-planete.webp",
@@ -9867,6 +10263,17 @@
       "credit": "Sujet : Vercingétorix — Monnaie au nom de Vercingétorix ; la tête stylisée n’est pas un portrait attesté. — Auteur inconnu Unknown author — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Vercing%C3%A9torix_stat%C3%A8re_Gallica_avers.jpg — Image redimensionnée / recadrée"
     },
     {
+      "fichier": "verdun-et-la-guerre-des-tranchees.webp",
+      "titre": "Verdun et la guerre des tranchées",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Verdun,_Douaumont,_Ossuaire_et_cimeti%C3%A8re_(1A).jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Franzrycou",
+      "credit": "Sujet : Photographie de l’ossuaire de Douaumont à Verdun, lieu de mémoire de la Grande Guerre. — Franzrycou — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Verdun,_Douaumont,_Ossuaire_et_cimeti%C3%A8re_(1A).jpg — Image redimensionnée, sans recadrage",
+      "sha256": "497b816e13d4535c2bbddd2a499ee250f54313a4e8d9f33d922505d041787956",
+      "pack": "lot-20-002.json"
+    },
+    {
       "fichier": "verre.webp",
       "titre": "Le verre",
       "type": "photo",
@@ -9898,6 +10305,17 @@
       "pack": "lot-05-nasa-002.json"
     },
     {
+      "fichier": "vie-pendant-la-grande-guerre.webp",
+      "titre": "La vie pendant la Grande Guerre",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Women_shell_workers_Royal_Arsenal_WWI_AWM_H08115.jpeg",
+      "licence": "Public domain",
+      "auteur": "not stated. Assumed British government",
+      "credit": "Sujet : Photographie d’époque de femmes travaillant à l’arsenal de Woolwich à Londres pendant la Grande Guerre : exemple de la mobilisation civile. — not stated. Assumed British government — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Women_shell_workers_Royal_Arsenal_WWI_AWM_H08115.jpeg — Image redimensionnée, sans recadrage",
+      "sha256": "2fa300e903ff70d13404d0841d050066bd200867485c78f50be32e1cdda7dc51",
+      "pack": "lot-20-005.json"
+    },
+    {
       "fichier": "vietnam.webp",
       "titre": "Le Vietnam",
       "type": "photo",
@@ -9907,6 +10325,17 @@
       "credit": "Sujet : Vietnam — Le fleuve Saïgon à Hô Chi Minh-Ville — Diego Delso — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:R%C3%ADo_Saig%C3%B3n,_Ciudad_Ho_Chi_Minh,_Vietnam,_2013-08-14,_DD_29.JPG — Image redimensionnée / recadrée",
       "sha256": "21e38c2fa07bc50aaf531ee0d4c5fbf83c897998745cd8ae257e5d489398d26c",
       "pack": "lot-08-geo-031.json"
+    },
+    {
+      "fichier": "vikings-et-la-normandie.webp",
+      "titre": "Les Vikings et la Normandie",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Gui,_archev%C3%AAque_de_Rouen,_traitant_avec_Rollon.jpg",
+      "licence": "Public domain",
+      "auteur": "Anonyme Unknown author",
+      "credit": "Sujet : Enluminure du XIVe siècle des Grandes Chroniques de Saint-Denis, représentant une rencontre avec Rollon, chef des Normands (Bibliothèque municipale de Toulouse). Représentation postérieure. — Anonyme Unknown author — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Gui,_archev%C3%AAque_de_Rouen,_traitant_avec_Rollon.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "bf5314f61980e69b74cfa0578b555675826b2f7222e055c5bb7036ec84c8ca93",
+      "pack": "lot-20-003.json"
     },
     {
       "fichier": "villes-et-les-cathedrales-du-moyen-age.webp",
@@ -10382,6 +10811,278 @@
           "fichier": "cmp-langouste-rouge.webp",
           "nom": "Langouste rouge",
           "detail": "Très longues antennes, sans grosses pinces"
+        }
+      ]
+    },
+    {
+      "fichier": "monde-grec-et-rome.webp",
+      "titre": "Le monde grec et Rome",
+      "genre": "histoire",
+      "note": "Deux exemples de sociétés méditerranéennes antiques, de périodes distinctes.",
+      "elements": [
+        {
+          "fichier": "democratie-a-athenes.webp",
+          "nom": "Grèce antique",
+          "detail": "La Pnyx, lieu des assemblées athéniennes."
+        },
+        {
+          "fichier": "empire-romain-et-ses-empereurs.webp",
+          "nom": "Rome impériale",
+          "detail": "Buste antique d’Auguste, premier empereur romain."
+        }
+      ]
+    },
+    {
+      "fichier": "monotheismes-et-empire-romain.webp",
+      "titre": "Monothéismes et Empire romain",
+      "genre": "histoire",
+      "note": "Deux traditions monothéistes, dont les pratiques et l’histoire sont distinctes.",
+      "elements": [
+        {
+          "fichier": "hebreux-et-le-judaisme.webp",
+          "nom": "Judaïsme",
+          "detail": "Rouleaux de la Torah exposés dans un musée."
+        },
+        {
+          "fichier": "debuts-du-christianisme.webp",
+          "nom": "Christianisme ancien",
+          "detail": "Fresque du Bon Pasteur dans les catacombes de Rome."
+        }
+      ]
+    },
+    {
+      "fichier": "chretientes-et-islam-medievaux.webp",
+      "titre": "Chrétientés et Islam médiévaux",
+      "genre": "histoire",
+      "note": "Exemples matériels et artistiques de trois ensembles médiévaux différents.",
+      "elements": [
+        {
+          "fichier": "empire-byzantin.webp",
+          "nom": "Empire byzantin",
+          "detail": "Mosaïque historique de Justinien à Ravenne."
+        },
+        {
+          "fichier": "empire-de-charlemagne.webp",
+          "nom": "Empire carolingien",
+          "detail": "Chapelle palatine d’Aix-la-Chapelle."
+        },
+        {
+          "fichier": "naissance-de-l-islam.webp",
+          "nom": "Monde musulman",
+          "detail": "Grande Mosquée de Kairouan, fondée au VIIe siècle."
+        }
+      ]
+    },
+    {
+      "fichier": "societe-feodale-et-expansion-de-l-occident.webp",
+      "titre": "Société féodale et expansion de l’Occident",
+      "genre": "histoire",
+      "note": "Habitat, agriculture et développement urbain : trois aspects complémentaires de la société médiévale.",
+      "elements": [
+        {
+          "fichier": "xi-xiii-siecles-au-village-medieval.webp",
+          "nom": "Habitat médiéval",
+          "detail": "Vestiges du village de la Madeleine."
+        },
+        {
+          "fichier": "paysans-au-moyen-age.webp",
+          "nom": "Travail rural",
+          "detail": "Fenaison dans une enluminure des Très Riches Heures."
+        },
+        {
+          "fichier": "villes-et-les-cathedrales-du-moyen-age.webp",
+          "nom": "Essor des villes",
+          "detail": "Cathédrale gothique d’Amiens."
+        }
+      ]
+    },
+    {
+      "fichier": "renaissance-et-transformations-de-l-europe.webp",
+      "titre": "Renaissance et transformations de l’Europe",
+      "genre": "histoire",
+      "note": "Trois transformations : arts et savoirs, découverte de nouvelles routes maritimes et Réforme. Les conquêtes ont aussi eu des conséquences tragiques pour les peuples autochtones.",
+      "elements": [
+        {
+          "fichier": "renaissance.webp",
+          "nom": "Arts de la Renaissance",
+          "detail": "David de Michel-Ange, sculpture historique."
+        },
+        {
+          "fichier": "explorations.webp",
+          "nom": "Explorations",
+          "detail": "Atlas maritime de 1659, postérieur aux premières explorations."
+        },
+        {
+          "fichier": "cmp-martin-luther.webp",
+          "nom": "Réforme protestante",
+          "detail": "Portrait peint de Martin Luther, atelier de Cranach."
+        }
+      ]
+    },
+    {
+      "fichier": "lumieres-et-revolution-francaise.webp",
+      "titre": "Lumières et Révolution française",
+      "genre": "histoire",
+      "note": "Des idées politiques aux transformations des institutions, avec un document de 1789.",
+      "elements": [
+        {
+          "fichier": "philosophes-des-lumieres.webp",
+          "nom": "Lumières",
+          "detail": "Portrait peint historique de Voltaire."
+        },
+        {
+          "fichier": "ce-que-la-revolution-a-laisse.webp",
+          "nom": "Révolution",
+          "detail": "Déclaration des droits de l’homme et du citoyen."
+        }
+      ]
+    },
+    {
+      "fichier": "industrialisation-et-colonisation.webp",
+      "titre": "Industrialisation et colonisation",
+      "genre": "histoire",
+      "note": "L’industrie et l’expansion coloniale sont deux phénomènes historiques distincts et liés. L’affiche est une source de propagande, non une description neutre des peuples.",
+      "elements": [
+        {
+          "fichier": "age-industriel.webp",
+          "nom": "Industrialisation",
+          "detail": "Photographie d’une raffinerie en 1889."
+        },
+        {
+          "fichier": "colonisation.webp",
+          "nom": "Colonisation",
+          "detail": "Affiche de propagande coloniale de 1931, à lire avec recul."
+        }
+      ]
+    },
+    {
+      "fichier": "vichy-collaboration-et-resistance.webp",
+      "titre": "Vichy, collaboration et Résistance",
+      "genre": "histoire",
+      "note": "Deux sources de nature différente : un document qui témoigne des institutions de Vichy et un lieu mémoriel dédié à la Résistance. Collaboration et Résistance sont des choix opposés.",
+      "elements": [
+        {
+          "fichier": "cmp-vichy-document.webp",
+          "nom": "Régime de Vichy",
+          "detail": "Acte constitutionnel de juillet 1940, document des Archives nationales."
+        },
+        {
+          "fichier": "resistance-et-le-maquis.webp",
+          "nom": "Résistance",
+          "detail": "Mémorial de Vassieux-en-Vercors, lieu de mémoire."
+        }
+      ]
+    },
+    {
+      "fichier": "toumai-orrorin-et-les-premiers-ancetres.webp",
+      "titre": "Toumaï, Orrorin et les premiers ancêtres",
+      "genre": "histoire",
+      "note": "Moulages de fossiles distincts, non représentés à la même échelle ; les relations entre ces lignées restent étudiées.",
+      "elements": [
+        {
+          "fichier": "cmp-toumai.webp",
+          "nom": "Toumaï",
+          "detail": "Moulage du crâne de Sahelanthropus tchadensis."
+        },
+        {
+          "fichier": "cmp-orrorin.webp",
+          "nom": "Orrorin",
+          "detail": "Moulage du fémur BAR 1002’00."
+        }
+      ]
+    },
+    {
+      "fichier": "denisova-et-l-homme-de-flores.webp",
+      "titre": "Denisova et l’homme de Florès",
+      "genre": "histoire",
+      "note": "Copies de fossiles : les espèces ne sont pas représentées à la même échelle.",
+      "elements": [
+        {
+          "fichier": "cmp-denisova.webp",
+          "nom": "Denisova",
+          "detail": "Réplique d’un fragment de phalange."
+        },
+        {
+          "fichier": "cmp-homme-de-flores.webp",
+          "nom": "Homme de Florès",
+          "detail": "Moulage du squelette LB1."
+        }
+      ]
+    },
+    {
+      "fichier": "lascaux-chauvet-et-l-art-des-cavernes.webp",
+      "titre": "Lascaux, Chauvet et l’art des cavernes",
+      "genre": "histoire",
+      "note": "Photographies de deux copies matérielles ; leur paroi n’est pas la paroi originale.",
+      "elements": [
+        {
+          "fichier": "cmp-lascaux.webp",
+          "nom": "Lascaux",
+          "detail": "Photographie de la copie matérielle conservée à Brno."
+        },
+        {
+          "fichier": "prehistoire-peindre-une-grotte.webp",
+          "nom": "Chauvet",
+          "detail": "Photographie de la copie physique du panneau des lions."
+        }
+      ]
+    },
+    {
+      "fichier": "terreur-robespierre-et-danton.webp",
+      "titre": "La Terreur, Robespierre et Danton",
+      "genre": "histoire",
+      "note": "Deux acteurs de la Révolution. Ces portraits ne représentent pas la répression et ne la résument pas.",
+      "elements": [
+        {
+          "fichier": "cmp-robespierre.webp",
+          "nom": "Robespierre",
+          "detail": "Portrait historique peint."
+        },
+        {
+          "fichier": "cmp-danton.webp",
+          "nom": "Danton",
+          "detail": "Portrait historique peint, musée Carnavalet."
+        }
+      ]
+    },
+    {
+      "fichier": "shoah-et-les-justes.webp",
+      "titre": "La Shoah et les Justes",
+      "genre": "histoire",
+      "note": "Deux lieux de mémoire pour comprendre le génocide et l’action des personnes qui ont aidé des Juifs persécutés.",
+      "elements": [
+        {
+          "fichier": "shoah.webp",
+          "nom": "Mémoire de la Shoah",
+          "detail": "Mur des noms du Mémorial de la Shoah à Paris."
+        },
+        {
+          "fichier": "cmp-juste-alice-battenberg.webp",
+          "nom": "Les Justes",
+          "detail": "Arbre d’hommage à Alice de Battenberg à Yad Vashem."
+        }
+      ]
+    },
+    {
+      "fichier": "sarkozy-hollande-macron.webp",
+      "titre": "Sarkozy, Hollande, Macron",
+      "genre": "histoire",
+      "note": "Portraits photographiques pris après leur première élection ; les dates de prise de vue sont indiquées.",
+      "elements": [
+        {
+          "fichier": "cmp-nicolas-sarkozy.webp",
+          "nom": "Nicolas Sarkozy",
+          "detail": "Président de 2007 à 2012 ; photographie de 2022."
+        },
+        {
+          "fichier": "cmp-francois-hollande.webp",
+          "nom": "François Hollande",
+          "detail": "Président de 2012 à 2017 ; photographie de 2024."
+        },
+        {
+          "fichier": "cmp-emmanuel-macron.webp",
+          "nom": "Emmanuel Macron",
+          "detail": "Élu en 2017 et réélu en 2022 ; photographie de 2025."
         }
       ]
     }

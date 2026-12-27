@@ -30,7 +30,7 @@ const {K,A}=new Function('document','fetch',scripts.map(f=>fs.readFileSync(path.
  for(const g of groups){
   const c=K.fiches().find(x=>x.title===g.titre);assert(c,g.titre);
   for(const grand of [false,true]){
-   const el=A.photo(c,grand);assert.equal(el.dataset.comparaison,'1');assert.equal(el.children.length,g.elements.length);assert.equal(el.attrs.role,'group');
+   const el=A.photo(c,grand);assert.equal(el.dataset.comparaison,'1');assert.equal(el.children.length,g.elements.length);assert.equal(el.attrs.role,'group');if(g.genre==='histoire'){assert(el.legende.includes('Documents historiques et photographies authentiques'));assert(!el.legende.includes('Les animaux ne sont pas représentés'));assert(el.legende.includes(g.note));}
    el.children.forEach((f,i)=>{
     const e=g.elements[i],im=f.children[0],z=idx.get(e.fichier);assert.equal(im.tagName,'IMG');assert.equal(im.src,'cartes/'+e.fichier);assert.equal(im.alt,e.nom);assert.equal(f.children[1].textContent,e.nom);assert(el.legende.includes(e.nom));
     assert.equal(f.children.length,grand?3:2);assert.equal(im.loading,grand?'eager':'lazy');

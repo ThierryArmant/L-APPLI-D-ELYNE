@@ -3031,5 +3031,140 @@
     "signatureSchema": "3035bd4ac412988f541b6aedc9ccf7949e9f982c7b18f9c64e06b12bc343458d",
     "decision": "schéma pédagogique validé",
     "note": "Dates des deux guerres mondiales et distinction de la Shoah."
+  },
+  {
+    "theme": "Histoire",
+    "titre": "1957 – 1993 – Construire la paix en Europe",
+    "niveau": "CM,6e",
+    "signatureFiche": "266a4b1868b4ac71bc7e7cc68c2a791d6529b022b72dc432ca861e8154947ec8",
+    "signatureSchema": "ea9e8058377bbaa166ca46be2ba34b09651842462aaafc716dec980276dfbbb2",
+    "decision": "schéma pédagogique validé",
+    "note": "Traités de Rome, entrée en vigueur, Maastricht et Union européenne ; EC/UE distincte du continent."
+  },
+  {
+    "theme": "Histoire",
+    "titre": "La révolution russe et Staline",
+    "niveau": "3e",
+    "signatureFiche": "90551f8cd94068a4c3d073ef35bd40f64a662ab9ccb220c7963ee62757351a25",
+    "signatureSchema": "ac94dec9282edf6fa0adaa4ccb3ace73a0926d5de3ce23faf215943103128811",
+    "decision": "schéma pédagogique validé",
+    "note": "Révolutions, URSS et pouvoir de Staline, repères non graphiques."
+  },
+  {
+    "theme": "Histoire",
+    "titre": "La découverte du feu",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "e8123c90130c6428c01a31e4df81157865fc627b80dc83727acee2b13d21dace",
+    "signatureSchema": "65862060c713aa49dedc4df60866d4570d8398e6fb9ca56f3dcbf6408f22e258",
+    "decision": "schéma pédagogique validé",
+    "note": "Usages du feu et traces archéologiques ; pas de date de découverte inventée."
+  },
+  {
+    "theme": "Histoire",
+    "titre": "L’histoire de France en bref",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "43bfe5b6bb9480927cb4a8ec4cf7b5a484d21c9afc4210aa0c271b9e271eca6f",
+    "signatureSchema": "6085a3ed6bc64da66fa62e73e2fcab6e23e6774328794cdaffda5aee9b0530a0",
+    "decision": "schéma pédagogique validé",
+    "note": "Huit grands repères de l’histoire de France ; guerres mondiales avec dates distinctes, sélection explicitement non exhaustive."
+  },
+  {
+    "theme": "Histoire",
+    "titre": "Les druides",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "6f993ee6418679d57e01c5a4a18d7a24ef4662ad00912eb6ba518314f414fd6f",
+    "signatureSchema": "998f72d21d1b9b343793917e7b3269e959ac7c6fe1b94d9031c0c38cbe5f17e4",
+    "decision": "schéma pédagogique validé",
+    "note": "Fonction des druides, transmission et lacunes des sources historiques."
+  },
+  {
+    "theme": "Histoire",
+    "titre": "Les rois fainéants et les maires du palais",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "73c808e38b57ffa78f3fab3119fa52ea48f89a378c228d578a29cb2e36bf8b91",
+    "signatureSchema": "41156085da48111dc01b9b8d83596db5b8eaddf37c3515cc5a64d59008f322ca",
+    "decision": "schéma pédagogique validé",
+    "note": "Maires du palais, pouvoir royal et changement dynastique en 751."
+  },
+  {
+    "theme": "Histoire",
+    "titre": "Crécy, Poitiers et Azincourt",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "137402d100d77221a0a1f075e1e2e08000a24f22faac274228e4020bd131908b",
+    "signatureSchema": "5bb3e9f7f3ebe8390a9a5d6d03da309e99f392b6df23d8dfde0a6d39d49df36b",
+    "decision": "schéma pédagogique validé",
+    "note": "Trois dates de la guerre de Cent Ans sans scène de combat."
+  },
+  {
+    "theme": "Histoire",
+    "titre": "Les guerres de Napoléon",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "0ab797381a0a29484cbff342b606160abc17e5dd82f4cabb97988327485557a6",
+    "signatureSchema": "0bb41fc8fb0fb2760b1f58c392253f028acc595c8a33d5f0d59f8649e24da26f",
+    "decision": "schéma pédagogique validé",
+    "note": "Repères de l’époque napoléonienne, sans représentation de combats."
+  },
+  {
+    "theme": "Histoire",
+    "titre": "La révolution de 1830 et de 1848",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "5a354ddaccc2706f315ba0ec68b922438de01106d99ffc19bc596785b8e82e84",
+    "signatureSchema": "2c73b5e57972eb69d44cc9c2087b318b99091721dd70e1972cc112b81642b1de",
+    "decision": "schéma pédagogique validé",
+    "note": "Deux révolutions séparées et droits de 1848."
+  },
+  {
+    "theme": "Histoire",
+    "titre": "Pourquoi la guerre de 1914 a commencé",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "198b4bc3d41aba8ec3c3cd2b78f8a4ac7bb4c3a3ae2e2e44eaad8249d3e28fdf",
+    "signatureSchema": "8b2fdec75014ab82bcfea88b89c89887b53a0f63460f0a03006cabbe18d16007",
+    "decision": "schéma pédagogique validé",
+    "note": "Rivalités, tensions nationalistes, alliances et crise diplomatique ; causes multiples."
+  },
+  {
+    "theme": "Histoire",
+    "titre": "Le début de la Seconde Guerre mondiale",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "a3321bd14307eb10cfd2faa789c4d1a4cd004eb991df3c8076820c9cc1e6dfcf",
+    "signatureSchema": "34a88df24e10c5cdfe9ef323bfb2f64e2e171c139a8efa4172e7046d08f8e4e4",
+    "decision": "schéma pédagogique validé",
+    "note": "Repères généraux 1939 et 1940, exode et armistice, sans représentation de combats."
+  },
+  {
+    "theme": "Histoire",
+    "titre": "La France au XXIe siècle",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "d083f9967c2a8b74f67d8fa4583f62106a5a651f4e966cb3741e35e5f5428943",
+    "signatureSchema": "cdce4f4bbbf1e7674af145b396890c4bbe0afeef6c78a3dd45538007235cd1bf",
+    "decision": "schéma pédagogique validé",
+    "note": "Cinq repères français contemporains, non exhaustifs."
+  },
+  {
+    "theme": "Histoire",
+    "titre": "Les présidents de la Ve République",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "8cd7faa67350629c97c9b118c5e989ef2544fd398f4e8458b06aa584b4011535",
+    "signatureSchema": "30e4ffe048516bd73d8b317b16e80906c0db6c5cc87d4b8cafdc9d48d25204af",
+    "decision": "schéma pédagogique validé",
+    "note": "Huit présidents de la Ve République, année du début de leur premier mandat ; réélection de 2022."
+  },
+  {
+    "theme": "Histoire",
+    "titre": "Combien de rois appelés Louis ?",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "cadf9d0c7080b1aed39f12b952793f338baa632689f40324e47f3a7d87e69f82",
+    "signatureSchema": "0398ff19de249f2ebf3d860303028248af142b433278230b049e8e977aa840ea",
+    "decision": "schéma pédagogique validé",
+    "note": "Dix-huit numéros de règne traditionnels dont Louis XVII n’a pas régné."
+  },
+  {
+    "theme": "Histoire",
+    "titre": "Une guerre civile",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "6ffaee410f6a007ac867fa990889c083e97918be0f8ce582f9200525e0d5860a",
+    "signatureSchema": "98dbf1a7bf8aa5f77b162df00f66abfd71f88e8b6da08a6ae3ff9b09c775717e",
+    "decision": "schéma pédagogique validé",
+    "note": "Définition et deux exemples de guerres civiles, sans données opérationnelles."
   }
 ]
