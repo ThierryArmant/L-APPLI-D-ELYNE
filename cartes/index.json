@@ -1,0 +1,179 @@
+{
+ "images": [
+  {
+   "fichier": "allosaure.webp",
+   "titre": "L’allosaure",
+   "type": "reconstitution"
+  },
+  {
+   "fichier": "ampelosaure.webp",
+   "titre": "L’ampélosaure",
+   "type": "reconstitution"
+  },
+  {
+   "fichier": "ankylosaure.webp",
+   "titre": "L’ankylosaure",
+   "type": "reconstitution"
+  },
+  {
+   "fichier": "archeopteryx.webp",
+   "titre": "L’archéoptéryx",
+   "type": "reconstitution"
+  },
+  {
+   "fichier": "argentinosaure.webp",
+   "titre": "L’argentinosaure",
+   "type": "reconstitution"
+  },
+  {
+   "fichier": "baryonyx.webp",
+   "titre": "Le baryonyx",
+   "type": "reconstitution"
+  },
+  {
+   "fichier": "brachiosaure.webp",
+   "titre": "Le brachiosaure",
+   "type": "reconstitution"
+  },
+  {
+   "fichier": "carnotaure.webp",
+   "titre": "Le carnotaure",
+   "type": "reconstitution"
+  },
+  {
+   "fichier": "coelophysis.webp",
+   "titre": "Le cœlophysis",
+   "type": "reconstitution"
+  },
+  {
+   "fichier": "compsognathe.webp",
+   "titre": "Le compsognathe",
+   "type": "reconstitution"
+  },
+  {
+   "fichier": "dilophosaure.webp",
+   "titre": "Le dilophosaure",
+   "type": "reconstitution"
+  },
+  {
+   "fichier": "diplodocus.webp",
+   "titre": "Le diplodocus",
+   "type": "reconstitution"
+  },
+  {
+   "fichier": "gallimime.webp",
+   "titre": "Le gallimime",
+   "type": "reconstitution"
+  },
+  {
+   "fichier": "giganotosaure.webp",
+   "titre": "Le giganotosaure",
+   "type": "reconstitution"
+  },
+  {
+   "fichier": "ichtyosaure.webp",
+   "titre": "L’ichtyosaure",
+   "type": "reconstitution"
+  },
+  {
+   "fichier": "iguanodon.webp",
+   "titre": "L’iguanodon",
+   "type": "reconstitution"
+  },
+  {
+   "fichier": "maiasaura.webp",
+   "titre": "Le maiasaura",
+   "type": "reconstitution"
+  },
+  {
+   "fichier": "megalosaure.webp",
+   "titre": "Le mégalosaure",
+   "type": "reconstitution"
+  },
+  {
+   "fichier": "microraptor.webp",
+   "titre": "Le microraptor",
+   "type": "reconstitution"
+  },
+  {
+   "fichier": "mosasaure.webp",
+   "titre": "Le mosasaure",
+   "type": "reconstitution"
+  },
+  {
+   "fichier": "oviraptor.webp",
+   "titre": "L’oviraptor",
+   "type": "reconstitution"
+  },
+  {
+   "fichier": "pachycephalosaure.webp",
+   "titre": "Le pachycéphalosaure",
+   "type": "reconstitution"
+  },
+  {
+   "fichier": "parasaurolophus.webp",
+   "titre": "Le parasaurolophus",
+   "type": "reconstitution"
+  },
+  {
+   "fichier": "plateosaure.webp",
+   "titre": "Le platéosaure",
+   "type": "reconstitution"
+  },
+  {
+   "fichier": "plesiosaure.webp",
+   "titre": "Le plésiosaure",
+   "type": "reconstitution"
+  },
+  {
+   "fichier": "protoceratops.webp",
+   "titre": "Le protocératops",
+   "type": "reconstitution"
+  },
+  {
+   "fichier": "pteranodon.webp",
+   "titre": "Le ptéranodon",
+   "type": "reconstitution"
+  },
+  {
+   "fichier": "quetzalcoatlus.webp",
+   "titre": "Le quetzalcoatlus",
+   "type": "reconstitution"
+  },
+  {
+   "fichier": "spinosaure.webp",
+   "titre": "Le spinosaure",
+   "type": "reconstitution"
+  },
+  {
+   "fichier": "stegosaure.webp",
+   "titre": "Le stégosaure",
+   "type": "reconstitution"
+  },
+  {
+   "fichier": "styracosaure.webp",
+   "titre": "Le styracosaure",
+   "type": "reconstitution"
+  },
+  {
+   "fichier": "therizinosaure.webp",
+   "titre": "Le thérizinosaure",
+   "type": "reconstitution"
+  },
+  {
+   "fichier": "triceratops.webp",
+   "titre": "Le tricératops",
+   "type": "reconstitution"
+  },
+  {
+   "fichier": "tyrannosaure.webp",
+   "titre": "Le tyrannosaure",
+   "type": "reconstitution"
+  },
+  {
+   "fichier": "velociraptor.webp",
+   "titre": "Le vélociraptor",
+   "type": "reconstitution"
+  }
+ ]
+}

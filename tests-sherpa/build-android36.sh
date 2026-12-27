@@ -116,7 +116,7 @@ for p in root.iterdir():
         shutil.copy2(p,assets/p.name)
 for name in ('vikidia-fiches.json','vikidia-LICENCE.txt'):
     shutil.copy2(root/name,assets/name)
-for folder in ('audio','bd','classics'):
+for folder in ('audio','bd','classics','cartes'):
     shutil.copytree(root/folder,assets/folder,dirs_exist_ok=True)
 # Le nom visible change, mais pas les identifiants de données ni les noms de packs.
 for p in assets.iterdir():
@@ -204,6 +204,7 @@ node "$ROOT/tests-sherpa/test-remediation.cjs" "$(pwd)/app/src/main/assets/carne
 node "$ROOT/tests-sherpa/test-lilo-visuals.cjs" "$(pwd)/app/src/main/assets/carnet"
 node "$ROOT/tests-sherpa/test-savoirs.cjs" "$(pwd)/app/src/main/assets/carnet"
 node "$ROOT/tests-sherpa/test-cartes.cjs" "$(pwd)/app/src/main/assets/carnet"
+node "$ROOT/tests-sherpa/test-album-images.cjs" "$(pwd)/app/src/main/assets/carnet"
 node "$ROOT/tests-sherpa/test-jeux.cjs"
 node "$ROOT/tests-sherpa/test-vikidia.cjs"
 node "$ROOT/tests-sherpa/test-piano.cjs"
