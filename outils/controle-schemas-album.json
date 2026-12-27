@@ -2032,5 +2032,446 @@
     "signatureSchema": "2ed95f7a9f1076c2611de9a14edf0ce69bd5ff4df9466d2c9babe92dca724f80",
     "decision": "schéma pédagogique validé",
     "note": "Exemple ciblé sur le support génétique des caractères, du noyau à l’ADN."
+  },
+  {
+    "theme": "Technologie",
+    "titre": "Conception et systèmes",
+    "niveau": "5e",
+    "signatureFiche": "e4ef76932778398234c7494a3da7cb33e987b18d3eddc70311a6265b0be60a58",
+    "signatureSchema": "6e86b5e42faaa814dc1875503fdf280a9f5cfd4cebdc26d6691eded812d46b57",
+    "decision": "schéma pédagogique validé",
+    "note": "Chaîne de conception d’un objet : besoin, critères du cahier des charges, prototype testé."
+  },
+  {
+    "theme": "Physique-chimie",
+    "titre": "Atomes, molécules et transformations",
+    "niveau": "4e",
+    "signatureFiche": "f30fd843570d932a0ae36f578d2eec53ecfa7b21c4163607c829cff07a03d609",
+    "signatureSchema": "999553b12ec446a6e1dbc2fd17c686ab8e6253e63b70cb1a50f6897557fee4c5",
+    "decision": "schéma pédagogique validé",
+    "note": "Équation de combustion du méthane équilibrée, modèles symboliques et conservation de 1 C, 4 H, 4 O."
+  },
+  {
+    "theme": "Physique-chimie",
+    "titre": "Électricité et signaux",
+    "niveau": "4e",
+    "signatureFiche": "ab6b0314c880f43a037d23008d3311b7fd19b07bb7582a18da6570fbc0d27d4c",
+    "signatureSchema": "c5f1793c89093b4ee1ffb35d51e609872c12c92190a2ef662743b9a998c2b688",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemple ciblé sur la mesure électrique ; ampèremètre en série et voltmètre en dérivation."
+  },
+  {
+    "theme": "Technologie",
+    "titre": "Réseaux, données et programmation",
+    "niveau": "4e",
+    "signatureFiche": "38c37eca5c5e0c1af9e08836264c56b4ad052860dc5a8ef24f76baff13da440b",
+    "signatureSchema": "d1ad38eb057e4682ba9b75b853490789300d248c065b71e4752ebd47fcac67fa",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemple de demande et réponse entre client, routeur et serveur, flèches différenciées."
+  },
+  {
+    "theme": "Physique-chimie",
+    "titre": "Forces, énergie et électricité",
+    "niveau": "3e",
+    "signatureFiche": "a0639edc0e939bda02921896cabfa0773d99a8c443f6b288e7a9f021aefd7433",
+    "signatureSchema": "895c761269277f83f9e3c1d3b6c81561d049b517d595281d5514420e7088590e",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemple ciblé sur la conversion de l’énergie électrique en énergie lumineuse et thermique."
+  },
+  {
+    "theme": "Technologie",
+    "titre": "Innovation, systèmes et sobriété",
+    "niveau": "3e",
+    "signatureFiche": "44a8c1e0264d4b9a28423b4591a482fd09a99e3cb38ab007ff323dfebe1456c0",
+    "signatureSchema": "8bdad99d0547fba7812441f58854c55419ab52ea6eb20bebad0ec40de07c3e0e",
+    "decision": "schéma pédagogique validé",
+    "note": "Cycle de vie de l’objet : fabrication, usage et fin de vie ; réemploi et réparation."
+  },
+  {
+    "theme": "Physique-chimie",
+    "titre": "Atomes molécules ions",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "bfd4819aa4c96cf2f19f2672b608436eb2a4963d1e5b0ddace3c10175ab3de6d",
+    "signatureSchema": "d294ef8c9be7dca4fd9059937f192616d942aef5b6b1fd2fe8ecca62ce23d7f7",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemple de l’hélium neutre, d’une molécule de dihydrogène et d’un ion He⁺ ; charges et légende vérifiées."
+  },
+  {
+    "theme": "Physique-chimie",
+    "titre": "Masse volumique",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "ac769f5e6873ef9247b85506b8640aedc36b343811b748f72347f6de42cb522c",
+    "signatureSchema": "e4df708fb65f876beb8d1ee687ba338a043f0e800a2b495311db457b56a891ab",
+    "decision": "schéma pédagogique validé",
+    "note": "Masse volumique 54 g / 20 cm³ = 2,7 g/cm³, unités correctes."
+  },
+  {
+    "theme": "Physique-chimie",
+    "titre": "Loi d’Ohm",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "d72586267de96dc04f972ae5d1643570cc9cbf685462b2a159e7662e35319ca0",
+    "signatureSchema": "85b1800a31d2048aac1026dd813ded280ef813a9ed97ffd682c94c736a4c0544",
+    "decision": "schéma pédagogique validé",
+    "note": "Graphique U=20I, valeurs 0,1 A/2 V, 0,2 A/4 V et 0,3 A/6 V."
+  },
+  {
+    "theme": "Physique-chimie",
+    "titre": "Transformation chimique",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "ad1142f18850b2c12c8240a7bd3cad667b77f76d2cc7fa48573f81d1014fc595",
+    "signatureSchema": "0fb0267a6acad980be7a566af936804a91153f4d3474e9887eee2c48e200fc75",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemple de réaction chimique équilibrée, mêmes atomes avant et après."
+  },
+  {
+    "theme": "Technologie",
+    "titre": "Algorithme et programme",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "965c6b4ef4032c1e01493f33a741cd5383724c406cd6d1e92b0358e65c814a21",
+    "signatureSchema": "5448554bdaa463592ee772657322379191657b241db008efda6a3241f9421336",
+    "decision": "schéma pédagogique validé",
+    "note": "Algorithme de répétition et programme de déplacement, quatre quarts de tour pour un carré."
+  },
+  {
+    "theme": "Technologie",
+    "titre": "Chaînes d’énergie et d’information",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "f503cd6e8637a4e8f556686272504d26d4bae30efe7f8a42ee900b56ae322261",
+    "signatureSchema": "abc1a0e67261be215d81556d468e2546557b65fa9c4277966b0867fd0f46a656",
+    "decision": "schéma pédagogique validé",
+    "note": "Chaînes d’information et d’énergie, liaison de commande vers la distribution."
+  },
+  {
+    "theme": "Physique-chimie",
+    "titre": "Tension et intensité",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "4e43d264042cea51e558a6f6abce7d52ab0df515e97fe223b2748eadbf4edbfd",
+    "signatureSchema": "83a30c0b36133c6e690fd40ad24db1d5c5c579d88de2326f915364009184d43c",
+    "decision": "schéma pédagogique validé",
+    "note": "Symboles de circuit, A en série et V en dérivation aux bornes de la résistance."
+  },
+  {
+    "theme": "Physique-chimie",
+    "titre": "Puissance et énergie électriques",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "ad3236f39e46d9ce89617778a8705cdd1c3f6ae348a1b43253fbe6feba6501ce",
+    "signatureSchema": "5815e3b47d667bdfd574c46bf897e7a0160acdf91dde6b691faf2daed4f6a67f",
+    "decision": "schéma pédagogique validé",
+    "note": "Puissance 12 V×2 A=24 W puis énergie 24 W×30 s=720 J."
+  },
+  {
+    "theme": "Physique-chimie",
+    "titre": "Les formes d’énergie",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "695b118be4fd3e88927bea6cd795c2bfd247ec2da5757103bdb9819b4b11f4fb",
+    "signatureSchema": "592790822bbbc7dd86fb5398b0a9a0fc7133264790cda7dafc7632c784267b17",
+    "decision": "schéma pédagogique validé",
+    "note": "Conversion d’énergie dans une lampe : électricité vers lumière et chaleur."
+  },
+  {
+    "theme": "Physique-chimie",
+    "titre": "Combustion et équation chimique",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "edbcfd72fdc58e46fd34e8c96823c00ef6b54efab63d09fbeffa4fedebf609c2",
+    "signatureSchema": "86b7a032aba8a03fe9af4299ad1168ae98718f979d77e5ad354972ae9ff80c60",
+    "decision": "schéma pédagogique validé",
+    "note": "Équation CH₄ + 2 O₂ → CO₂ + 2 H₂O équilibrée et comptage des atomes."
+  },
+  {
+    "theme": "Physique-chimie",
+    "titre": "Atome, noyau, électrons",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "165a5d5377defb39d7c70b310c9eadb65f3262bccc0c34c6400786fd6d83cd44",
+    "signatureSchema": "bf7a7fa87d99f2629bf75831ea7bbec099f1f87899d196160420d51c851a8586",
+    "decision": "schéma pédagogique validé",
+    "note": "Modèle comparatif de l’atome et de l’ion He⁺, protons, neutrons et électrons différenciés."
+  },
+  {
+    "theme": "Physique-chimie",
+    "titre": "Formules chimiques courantes",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "e1088800629baa20edffa5b56393bab59f27203608aa6973134df9fac005cedc",
+    "signatureSchema": "ec41988a466a65060923dc1667b4a718f2eee757a33b653378460c0b05a2722f",
+    "decision": "schéma pédagogique validé",
+    "note": "Quatre modèles moléculaires, H₂O, CO₂, O₂ et N₂ ; symboles exacts."
+  },
+  {
+    "theme": "Physique-chimie",
+    "titre": "Dissoudre et mélanger",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "cf062166c68b625d5c78952709d7388899843a78357bca4face5d121aa5660fa",
+    "signatureSchema": "8e7eb877a7d35d27bd1501cd5b72bbe6b25e548b94d7a12afc29f1eaab2a5b44",
+    "decision": "schéma pédagogique validé",
+    "note": "Dissolution représentée par le même nombre de particules de soluté avant et après."
+  },
+  {
+    "theme": "Physique-chimie",
+    "titre": "Calculer une masse volumique",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "01b7665ecf79aefd2327b3c449e0d94311f42e98edd76a587a5d2cf2ed3f30c7",
+    "signatureSchema": "48bb448923cd505af0b1eaf26cad7d2f759d6f19622f715324a7d4f11d58dfd1",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemple de masse volumique, calcul et unités cohérentes."
+  },
+  {
+    "theme": "SVT",
+    "titre": "Reproduction humaine et contraception",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "5547338198b48e024a177321730aff73214d1024777b7d7541785518e2ba8dae",
+    "signatureSchema": "4b26728afa1de529a67da37c94ea4c1619b7906753a7d8db631a7485a52c9f7f",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemple ciblé du cycle menstruel, règles et ovulation événement ponctuel ; durée variable, pas de calcul contraceptif."
+  },
+  {
+    "theme": "SVT",
+    "titre": "Bien manger",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "0d6f769073853faa01b6d4fe2db4175ed1a9e0a31cc68ce327f3e465e9c6ca53",
+    "signatureSchema": "dc95c59382bde5a47f08f388e134c842e6eefd498da8f67230d0e9d52952ceba",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples de familles d’aliments variés et eau, sans proportions imposées ni restriction."
+  },
+  {
+    "theme": "Technologie",
+    "titre": "Besoin, fonction et cahier des charges",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "eb217ab5925a6a5229dc2cfb4a28bf2640b3bdf631cb1e3e9ebd76e671a6b8c0",
+    "signatureSchema": "6c7ccb4a37b51b035bb605f685fc6c27403c4d3d284afdb1513b28a7f7ab876d",
+    "decision": "schéma pédagogique validé",
+    "note": "Besoins, critères du cahier des charges et prototype testé."
+  },
+  {
+    "theme": "Technologie",
+    "titre": "Réseau, serveur et adresse IP",
+    "niveau": "5e,4e,3e",
+    "signatureFiche": "f62803150cab2268df6c0c2051e704cdb65f349f8b5f0bc729257793fe122bf0",
+    "signatureSchema": "70f90d2894a4343eef1f529f8a1192f47a162aff1a9abc47ef9a079e0ff9a437",
+    "decision": "schéma pédagogique validé",
+    "note": "Demande et réponse client-routeur-serveur, adresses IP ; schéma de principe."
+  },
+  {
+    "theme": "SVT",
+    "titre": "Les articulations",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "62f48f84bac8a6d9ebb2029f5db2be24d8be71771826e5b6a280f97e3b2d58f9",
+    "signatureSchema": "bcff485235716f0c7ebb9cf1f7cf5551e09d44bf33ca8533950cdd12ff63adf3",
+    "decision": "schéma pédagogique validé",
+    "note": "Coupe simplifiée d’une articulation, os, cartilage, ligaments et tendon distingués."
+  },
+  {
+    "theme": "SVT",
+    "titre": "L’oreille et l’audition",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "31c47d028b270ee52a5c2f923802ba4895ca0bf34cfcb85b48900c642ae2cc66",
+    "signatureSchema": "0d3955a0430c841f3d4143d2c31a16496c5fa4ea089a76f54b4a857864820d13",
+    "decision": "schéma pédagogique validé",
+    "note": "Trajet du son, pavillon, conduit, tympan, trois osselets, cochlée et nerf auditif."
+  },
+  {
+    "theme": "SVT",
+    "titre": "Le goût et l’odorat",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "51bcd5544cf2b45344ba63d2355d0060ad453d3d84b867553df704e277a83a57",
+    "signatureSchema": "59029ae033298cc5502f6158734fd533da35369b1befafa6c85e0449eee2fa94",
+    "decision": "schéma pédagogique validé",
+    "note": "Complémentarité du goût et de l’odorat, sans carte erronée des zones de la langue."
+  },
+  {
+    "theme": "SVT",
+    "titre": "Le pouls",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "efe46542e86f3ee7407a293d60f0b7bdcb3603d19acfe1eccc9d89492785d425",
+    "signatureSchema": "cd00dfc8ea6f5fd9cefdd680c56d780d7c9c19f9eb99fe4222d31bb994da1747",
+    "decision": "schéma pédagogique validé",
+    "note": "Quatre pulsations schématiques, signification de l’onde de pression ; sans norme diagnostique."
+  },
+  {
+    "theme": "SVT",
+    "titre": "Les reins et l’urine",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "8a36f7b5e08352f2308bbb57a52f8a1a675c97e5cf3469c0575632cb513fd408",
+    "signatureSchema": "bd6a2e176837217fde689baa99514529cb751f09c79c6a48ac6e3db49ef2bf4d",
+    "decision": "schéma pédagogique validé",
+    "note": "Deux reins reliés par les uretères à la vessie, trajet de l’urine."
+  },
+  {
+    "theme": "SVT",
+    "titre": "Le foie",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "99479f7ff9759810c3a75f9ad6fd9909fb3988c5695c2c7aa4e36c8bf6f7c76b",
+    "signatureSchema": "092f3221ec9f67613ac2b3d781642f96290d1bb0770e742ee6917642368c60c9",
+    "decision": "schéma pédagogique validé",
+    "note": "Fonctions du foie : bile, réserves et transformation de substances ; représentation simplifiée."
+  },
+  {
+    "theme": "SVT",
+    "titre": "Le rhume et la grippe",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "446ec641ff6e82c1fe27d8d36923a85aca701c89a69d943184a25fa662f906e2",
+    "signatureSchema": "f27bdec17b36466907f747d7c64aebdde445c155cd9c834220295500e2c62cd0",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemple de mécanisme des infections respiratoires virales, sans prescription."
+  },
+  {
+    "theme": "SVT",
+    "titre": "Les allergies",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "2336d3c2cad563b617e2d64fd30c13bc3c9a49d48d59b3614058b4e7fdaf6011",
+    "signatureSchema": "0a9ee438dadb6ac1845fcaad09a491b3761dc4f59adc1a320580c7374e8ec6e4",
+    "decision": "schéma pédagogique validé",
+    "note": "Réaction immunitaire inadaptée chez une personne sensibilisée, exemple pollen et éternuements (Ameli)."
+  },
+  {
+    "theme": "SVT",
+    "titre": "Bien dormir",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "d0c51f7a071886f2d9655fde394d3ad9b3e287190232af50a5b7e9161e7ccadc",
+    "signatureSchema": "4aefedf25a4f015a243ea7bb77670bf0e83dca84ba50b1b9be582468c6c83097",
+    "decision": "schéma pédagogique validé",
+    "note": "Rôles du sommeil dans la mémoire, la récupération et le développement, sans prescription."
+  },
+  {
+    "theme": "SVT",
+    "titre": "Le soleil et la peau",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "9890b48cac2f03849c4d1a3a82fae0e201a8133e6b829a22a73ba28e0437261f",
+    "signatureSchema": "73af53f19f4f1de2fd81039b929a4a7888b6c5a2313e6ca8bfbc021ceca9d97d",
+    "decision": "schéma pédagogique validé",
+    "note": "Exposition aux UV et protection par une zone d’ombre, qui ne bloque pas tous les UV."
+  },
+  {
+    "theme": "SVT",
+    "titre": "Les vitamines",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "8a9eef03b712336c0d4046279fed123fb6a9d9a230f0faf79e799046d57ba3a5",
+    "signatureSchema": "2bfbac81330c3bcd9f94216cf62f5cb8c71f7fadf1ebe4e477b6a3c38da5b5c3",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples de vitamines C, D et B9, sans dosages ni supplémentation."
+  },
+  {
+    "theme": "SVT",
+    "titre": "Pourquoi on saigne",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "fd8f9463c3004f676367dced5d80d520706d1af96a2031578c2a803ccdbdaecf",
+    "signatureSchema": "90eaad4ac2ba087d432242ae89ce63dd444ad296510b31d4dc7a19c7cce06cef",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma non réaliste d’une petite plaie et formation d’un caillot, sans instruction de soin."
+  },
+  {
+    "theme": "SVT",
+    "titre": "Les émotions",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "090c1c93f82eada1dfe7f4a7867cf1f00fbebde83caf0fb6abaf768ee19363ad",
+    "signatureSchema": "224d852e808238b90bd81de9f54ac262bb22ba8c407f5f20f15e944dd732231a",
+    "decision": "schéma pédagogique validé",
+    "note": "Quatre émotions et exemples de signaux possibles, sans jugement."
+  },
+  {
+    "theme": "SVT",
+    "titre": "Le handicap",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "9fbb6dd2bafa7f3f7436aa54e22bba89ced37184575b2e82d339f70f634e9fbc",
+    "signatureSchema": "c8832c58d867ba5c6e6b261f37359e8742918fcd33f5be8cbffd5cb2dcbeecd0",
+    "decision": "schéma pédagogique validé",
+    "note": "Comparaison obstacle et aménagement d’accessibilité, schéma non à l’échelle."
+  },
+  {
+    "theme": "SVT",
+    "titre": "Comment on grandit",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "222e3c9e1435010decd66c5000f58d3035d132dd40f726fcfd497b75fe1e444c",
+    "signatureSchema": "d542bef3a251cc1a2ccf3336fa505af76da4ff04037c4f85a8012abc9c72c328",
+    "decision": "schéma pédagogique validé",
+    "note": "Croissance d’un os long, cartilages près des extrémités, exemple schématique."
+  },
+  {
+    "theme": "Physique-chimie",
+    "titre": "L’hydrogène et l’hélium",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "50bc76b128852779a80bcc509e4a5aa8e877ddf8792755e4adefbce1d5f4b898",
+    "signatureSchema": "41bc6abfca4ae1eb873859e6e4730b501e39a7a90b9a6ee06bc97770ed0e2f9e",
+    "decision": "schéma pédagogique validé",
+    "note": "Atomes neutres hydrogène et hélium, nombres de protons et d’électrons exacts."
+  },
+  {
+    "theme": "Physique-chimie",
+    "titre": "L’air et l’oxygène",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "5681ede0ccec0aee57d10c2ad13a50b007e3a41ea05c7d1ba0699396df3d0aec",
+    "signatureSchema": "c8278414e28560954b6fa1c8f091f7848dd19856826c18307ea61d977bbd17d9",
+    "decision": "schéma pédagogique validé",
+    "note": "Barre proportionnelle de la composition de l’air sec : 78 %, 21 %, 1 %."
+  },
+  {
+    "theme": "Physique-chimie",
+    "titre": "L’eau, H₂O",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "181ebdb58a08d6ce0a4df2228408b76607668a26fdf80f4f1167bc5ded800956",
+    "signatureSchema": "7faa8b22435a1965de07d770bf10ad9c2e6ca4938f0fdf7e07f15945743a97f6",
+    "decision": "schéma pédagogique validé",
+    "note": "Molécule H₂O, deux H et un O, modèle non à l’échelle."
+  },
+  {
+    "theme": "Physique-chimie",
+    "titre": "Le miroir et le reflet",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "1d57d116f64418bd059085247a4bcec77bac399b9c9296672186a0a44cb74ef9",
+    "signatureSchema": "4aa5643cf33bdbc95002d96d38a48a91313844b049cdc60e6b5f4d1577520241",
+    "decision": "schéma pédagogique validé",
+    "note": "Réflexion dans un miroir plan, angles d’incidence et de réflexion égaux à 45° par rapport à la normale."
+  },
+  {
+    "theme": "Technologie",
+    "titre": "Un programme informatique",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "7f54f97362e6743c687174bcedeb4a322aca0043d094a6481d860d2653b1d771",
+    "signatureSchema": "f48724c88791cccd9d70aca57126e2000c4f28b1976281facefc69c7112400ef",
+    "decision": "schéma pédagogique validé",
+    "note": "Algorithme traduit en instructions, trajet carré par répétition."
+  },
+  {
+    "theme": "Technologie",
+    "titre": "Les engrenages, le levier et la poulie",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "68ee3d131b4049aa0a9e9cfefe8277ce44b8caf03e27b72f0265e332356d2e3e",
+    "signatureSchema": "3dc06340ec54246768bc7a36b450617568f2e0fcd59089d553cfb84557a84876",
+    "decision": "schéma pédagogique validé",
+    "note": "Trois dispositifs mécaniques : engrenage, levier avec point d’appui, poulie fixe, forces représentées."
+  },
+  {
+    "theme": "SVT",
+    "titre": "Le diabète",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "139433a7e38635778e7add17ffbc37e15d1abddca884f665a9e4b9afc5d5a948",
+    "signatureSchema": "03b0e70c7ab738e40e548140f3273376e9ab56699fcd4294c6567527ed4e0a4b",
+    "decision": "schéma pédagogique validé",
+    "note": "Rôle de l’insuline et captation réduite du glucose par les cellules musculaires ; schéma de principe, Ameli."
+  },
+  {
+    "theme": "SVT",
+    "titre": "L’asthme",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "20347c9f7b96e25ea25beef8fbc2e1f571178db499db5dc27b066fb6bf297b78",
+    "signatureSchema": "c512d986e7088c8490692f21f56936562c94d6ede7fcf9e4d5223c52b7912050",
+    "decision": "schéma pédagogique validé",
+    "note": "Comparaison schématique d’une bronche ouverte et d’une bronche rétrécie, inflammation et gêne du passage de l’air, Ameli."
+  },
+  {
+    "theme": "SVT",
+    "titre": "Le cancer",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "db55c90a01937807b8480e4eddae539f699d13474b74a8489862401386546bf6",
+    "signatureSchema": "84a68fff2112bea73e5241dfaacc77de55ba09df8655859609e8353cc838a482",
+    "decision": "schéma pédagogique validé",
+    "note": "Comparaison division contrôlée et multiplication cellulaire incontrôlée ; schéma non diagnostique, INCa."
+  },
+  {
+    "theme": "Technologie",
+    "titre": "Un virus informatique",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "2bf3f7050a02fa0e3e57e93fa16dc614fbebb0bd33cd376b1621bf74939f862e",
+    "signatureSchema": "13354fdfa553457d4eeef658577f2a22abcba5f99244c6db7fa7993fb21f2661",
+    "decision": "schéma pédagogique validé",
+    "note": "Virus informatique : exemple conceptuel d’infection et de propagation, distinction avec microbe."
   }
 ]

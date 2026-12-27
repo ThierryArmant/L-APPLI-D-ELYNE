@@ -132,13 +132,13 @@ def collect(plan, folder):
             img=ImageOps.exif_transpose(Image.open(io.BytesIO(raw))).convert('RGB')
             if min(img.size)<400: raise ValueError('résolution insuffisante')
             ratio=img.width/img.height
-            if 1.4<=ratio<=1.85: output=ImageOps.fit(img,(1280,800),Image.Resampling.LANCZOS)
+            if 1.4<=ratio<=1.85 and not x.get('entier'): output=ImageOps.fit(img,(1280,800),Image.Resampling.LANCZOS)
             else:
                 img.thumbnail((1280,800),Image.Resampling.LANCZOS)
                 output=Image.new('RGB',(1280,800),(32,36,47)); output.paste(img,((1280-img.width)//2,(800-img.height)//2))
             output.save(folder/x['fichier'],quality=76,method=4)
             src=v['descriptionurl']
-            credit=' — '.join(s for s in (artist,license,lurl,'Wikimedia Commons : '+src,'Image redimensionnée / recadrée') if s)
+            credit=' — '.join(s for s in (artist,license,lurl,'Wikimedia Commons : '+src,'Image redimensionnée, sans recadrage' if x.get('entier') else 'Image redimensionnée / recadrée') if s)
             return {**x,'article':p['title'],'source':src,'licence':license,'auteur':artist,'credit':credit,'nom_source':f,'description':em('ImageDescription')[:500], 'etat':'à contrôler'}
         except Exception as e: return {**x,'etat':'à rechercher','motif':str(e)}
     results=[]

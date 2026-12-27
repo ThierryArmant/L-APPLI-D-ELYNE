@@ -127,6 +127,17 @@
       "credit": ""
     },
     {
+      "fichier": "argent-le-cuivre-et-l-aluminium.webp",
+      "titre": "L’argent, le cuivre et l’aluminium",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:NatCopper.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Native_Copper_Macro_Digon3.jpg : “Jonathan Zander ( Digon3 )\" derivative work: Materialscientist ( talk )",
+      "credit": "Sujet : Cuivre — Cuivre natif, spécimen minéral d’environ 4 cm ; exemple de l’un des trois métaux — Native_Copper_Macro_Digon3.jpg : “Jonathan Zander ( Digon3 )\" derivative work: Materialscientist ( talk ) — CC BY-SA 3.0 — http://creativecommons.org/licenses/by-sa/3.0/ — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:NatCopper.jpg — Image redimensionnée / recadrée",
+      "sha256": "7a5c76a5ce63046d23bcbc05aa5421a128b60634f839dff67e0c5efd3388cff2",
+      "pack": "lot-14-002.json"
+    },
+    {
       "fichier": "argentinosaure.webp",
       "titre": "L’argentinosaure",
       "type": "reconstitution",
@@ -1155,6 +1166,17 @@
       "pack": "lot-07-capitales-023.json"
     },
     {
+      "fichier": "carbone-et-le-diamant.webp",
+      "titre": "Le carbone et le diamant",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:DiamanteEZ.jpg",
+      "licence": "CC BY-SA 2.0 br",
+      "auteur": "Eurico Zimbres FGEL/UERJ",
+      "credit": "Sujet : Diamant — Diamant brut Oppenheimer ; forme cristalline du carbone — Eurico Zimbres FGEL/UERJ — CC BY-SA 2.0 br — https://creativecommons.org/licenses/by-sa/2.0/br/deed.en — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:DiamanteEZ.jpg — Image redimensionnée / recadrée",
+      "sha256": "052135fde512e51b0d9ee12036ff61a6ce69a272bcdc42c5d1cb65621d7cca2b",
+      "pack": "lot-14-002.json"
+    },
+    {
       "fichier": "carnotaure.webp",
       "titre": "Le carnotaure",
       "type": "reconstitution",
@@ -1179,6 +1201,17 @@
       "credit": "Sujet : Catherine de Médicis — Miniature de Catherine de Médicis attribuée à François Clouet — attribué à François Clouet — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Catherine-de-medici.jpg — Image redimensionnée / recadrée",
       "sha256": "31db587305d409932491da711240bf67ebfca9e757ae9be19b36e46b8c28d44a",
       "pack": "lot-10-002.json"
+    },
+    {
+      "fichier": "centrales-electriques.webp",
+      "titre": "Les centrales électriques",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Thermal_power_station_(Richemont,_France).jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "NavyEX",
+      "credit": "Sujet : Centrale électrique — Centrale thermique de Richemont, France ; exemple d’installation de production électrique — NavyEX — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Thermal_power_station_(Richemont,_France).jpg — Image redimensionnée / recadrée",
+      "sha256": "3b40d538ee8382b89a57304834428017485822c299643461a2cf819dbdbdbb4a",
+      "pack": "lot-14-002.json"
     },
     {
       "fichier": "cerf.webp",
@@ -1314,6 +1347,28 @@
       "credit": "Sujet : Charles X — Portrait de Charles X par Thomas Lawrence, Royal Collection — Thomas Lawrence — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Sir_Thomas_Lawrence_(1769-1830)_-_Charles_X_(1757-1836),_King_of_France_-_RCIN_405138_-_Royal_Collection.jpg — Image redimensionnée / recadrée",
       "sha256": "706565db0dccdc5f8ec5a3d4928a9405f8382573456b26fd2ac2c36142fb35cd",
       "pack": "lot-12-001.json"
+    },
+    {
+      "fichier": "chat.webp",
+      "titre": "Le chat",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:European-cat_show_Helsinki_2008.JPG",
+      "licence": "CC BY 3.0",
+      "auteur": "Heikki Siltala 2008",
+      "credit": "Sujet : European shorthair — Chat européen photographié lors d’une exposition féline à Helsinki en 2008 — Heikki Siltala 2008 — CC BY 3.0 — https://creativecommons.org/licenses/by/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:European-cat_show_Helsinki_2008.JPG — Image redimensionnée / recadrée",
+      "sha256": "d9f7f041fd56581bf392965f9575f9b1efdbabf2902683b9445412d7a4ff9aa8",
+      "pack": "lot-14-001.json"
+    },
+    {
+      "fichier": "chene-et-les-arbres-de-france.webp",
+      "titre": "Le chêne et les arbres de France",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Quercus_robur_JPG_(d1).jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Jean-Pol GRANDMONT",
+      "credit": "Sujet : Chêne pédonculé — Chêne pédonculé (Quercus robur), exemple d’arbre présent en France — Jean-Pol GRANDMONT — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Quercus_robur_JPG_(d1).jpg — Image redimensionnée / recadrée",
+      "sha256": "9eb40ac45583970a3c7f43e3008c65ac712c5056cfebc9249daafd61493831b2",
+      "pack": "lot-14-001.json"
     },
     {
       "fichier": "cheval.webp",
@@ -2610,6 +2665,28 @@
       ]
     },
     {
+      "fichier": "empreintes-digitales.webp",
+      "titre": "Les empreintes digitales",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Fingerprint.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Zephyris",
+      "credit": "Sujet : Photographie macro réelle : crêtes papillaires formant l’empreinte digitale. — Zephyris — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Fingerprint.jpg — Image redimensionnée / recadrée",
+      "sha256": "9b3261fa6e0352e182857db2c3f6860656ec8dffcad23b7d18a4465998f715ae",
+      "pack": "lot-15-001.json"
+    },
+    {
+      "fichier": "fer-et-l-acier.webp",
+      "titre": "Le fer et l’acier",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Kaltbandcoils.jpg",
+      "licence": "CC BY-SA 3.0 de",
+      "auteur": "Stahl-Zentrum/ThyssenKrupp Steel Europe",
+      "credit": "Sujet : Acier — Bobines de tôle d’acier laminé à froid dans un entrepôt — Stahl-Zentrum/ThyssenKrupp Steel Europe — CC BY-SA 3.0 de — https://creativecommons.org/licenses/by-sa/3.0/de/deed.en — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Kaltbandcoils.jpg — Image redimensionnée / recadrée",
+      "sha256": "412aeb599bb143f078f9daa4d04c4a56ded2742813b79b8825e244ee8e19680d",
+      "pack": "lot-14-002.json"
+    },
+    {
       "fichier": "foret.webp",
       "titre": "La forêt",
       "type": "photo",
@@ -2987,6 +3064,17 @@
       "credit": "Sujet photographié : Machu Picchu — icelight from Boston, MA, US — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Before_Machu_Picchu.jpg — Image redimensionnée / recadrée"
     },
     {
+      "fichier": "invention-de-l-ecriture.webp",
+      "titre": "L’invention de l’écriture",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Xerxes_Cuneiform_Van.JPG",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Bjørn Christian Tørrissen",
+      "credit": "Sujet : Écriture cunéiforme — Inscription cunéiforme de Xerxès près de la citadelle de Van, Turquie ; exemple historique postérieur aux origines de l’écriture — Bjørn Christian Tørrissen — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Xerxes_Cuneiform_Van.JPG — Image redimensionnée / recadrée",
+      "sha256": "5ffdfa349fe9ab714e1014135b4448b5eb183f9047b40a8ce367951984569872",
+      "pack": "lot-14-003.json"
+    },
+    {
       "fichier": "irak.webp",
       "titre": "L’Irak",
       "type": "photo",
@@ -3103,6 +3191,17 @@
       "licence": "CC BY 2.0",
       "auteur": "European Space Agency",
       "credit": "Sujet photographié : Jupiter (planète) — European Space Agency — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Hubble%E2%80%99s_observation_of_Jupiter_in_2021_(51688147562).jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "kangourou.webp",
+      "titre": "Le kangourou",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Grey_Roo_with_Joey_SMC_2006.jpg",
+      "licence": "CC BY 2.5",
+      "auteur": "SeanMack",
+      "credit": "Sujet : Kangourou gris — Kangourou gris occidental (Macropus fuliginosus) avec son petit, photographié à Donnelly Mills en Australie occidentale — SeanMack — CC BY 2.5 — https://creativecommons.org/licenses/by/2.5 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Grey_Roo_with_Joey_SMC_2006.jpg — Image redimensionnée / recadrée",
+      "sha256": "ea35bcbca62209f80c89e8a2443c449975f6515c269974818a346bb99c5f6db5",
+      "pack": "lot-14-001.json"
     },
     {
       "fichier": "kirghizistan.webp",
@@ -3384,6 +3483,17 @@
       "licence": "CC BY-SA 4.0",
       "auteur": "User:Mas3cf",
       "credit": "Sujet photographié : Canis lupus — User:Mas3cf — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Eurasian_wolf_2.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "loupe-et-le-microscope.webp",
+      "titre": "La loupe et le microscope",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Nikon_Optiphot_Phase_Contrast_Trinocular_Laboratory_Microscope_2_(15981516061).jpg",
+      "licence": "CC BY 2.0",
+      "auteur": "Kitmondo Marketplace",
+      "credit": "Sujet : Microscope optique — Microscope optique Nikon Optiphot de laboratoire, exemple d’instrument grossissant — Kitmondo Marketplace — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Nikon_Optiphot_Phase_Contrast_Trinocular_Laboratory_Microscope_2_(15981516061).jpg — Image redimensionnée / recadrée",
+      "sha256": "6948965d3a32f9e2a516c4095dedfedc870d1eb58bb453f78309efd53b70c954",
+      "pack": "lot-14-002.json"
     },
     {
       "fichier": "loutre.webp",
@@ -3988,6 +4098,17 @@
       "pack": "lot-13-005.json"
     },
     {
+      "fichier": "poule-et-le-coq.webp",
+      "titre": "La poule et le coq",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:March%C3%A9_de_Louhans_037.JPG",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Arnaud 25",
+      "credit": "Sujet : Coq — Coq photographié au marché de Louhans ; exemple de mâle de la poule domestique — Arnaud 25 — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:March%C3%A9_de_Louhans_037.JPG — Image redimensionnée / recadrée",
+      "sha256": "0f125d65faf13bcde87d071fc8ad95a608856f8a99e39e40589759f0f09aecae",
+      "pack": "lot-14-001.json"
+    },
+    {
       "fichier": "protoceratops.webp",
       "titre": "Le protocératops",
       "type": "reconstitution",
@@ -4027,6 +4148,17 @@
       "titre": "Le quetzalcoatlus",
       "type": "reconstitution",
       "credit": ""
+    },
+    {
+      "fichier": "radio.webp",
+      "titre": "La radio",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Communication_multi-bands_receiver_JRC_NRD-525.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Fil22plm",
+      "credit": "Sujet : Récepteur radio multibande JRC NRD-525, appareil réel. — Fil22plm — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Communication_multi-bands_receiver_JRC_NRD-525.jpg — Image redimensionnée / recadrée",
+      "sha256": "2a5fcf6670f0f57a8f4badca3750aa78405bbddc9d08254afd7cc9e40e3c7d83",
+      "pack": "lot-15-001.json"
     },
     {
       "fichier": "renard.webp",
@@ -4081,6 +4213,17 @@
       "credit": "Sujet : Robert II le Pieux — Sceau royal de Robert II le Pieux, reproduit par Natalis de Wailly — Natalis de Wailly — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Sceau_de_Robert_II_le_pieux.jpg — Image redimensionnée / recadrée",
       "sha256": "da8ec224f68c99a42bc4d0885bc72ca2870aca5fa64bfede7f180c001ce46535",
       "pack": "lot-10-003.json"
+    },
+    {
+      "fichier": "robots.webp",
+      "titre": "Les robots",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Bras_robotis%C3%A9s.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Gzen92",
+      "credit": "Sujet : Bras robotisés exposés au Vaisseau à Strasbourg. — Gzen92 — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Bras_robotis%C3%A9s.jpg — Image redimensionnée / recadrée",
+      "sha256": "4a3fceb4ebd19fdf6451133b51be2027d6406246398775c94ec885d03b218ea4",
+      "pack": "lot-15-001.json"
     },
     {
       "fichier": "roi-du-royaume-uni.webp",
@@ -4261,6 +4404,17 @@
       "pack": "lot-08-geo-028.json"
     },
     {
+      "fichier": "sous-marin.webp",
+      "titre": "Le sous-marin",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:FS_Redoutable.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Guillaume Rueda",
+      "credit": "Sujet : Le Redoutable (S611) — Photographie du sous-marin Le Redoutable à la surface ; exemple historique de sous-marin français — Guillaume Rueda — CC BY-SA 3.0 — http://creativecommons.org/licenses/by-sa/3.0/ — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:FS_Redoutable.jpg — Image redimensionnée / recadrée",
+      "sha256": "f56eee76300c3b862b600474e9321b7f137d9d9b68e79e887410457a7ae84c34",
+      "pack": "lot-14-004.json"
+    },
+    {
       "fichier": "spinosaure.webp",
       "titre": "Le spinosaure",
       "type": "reconstitution",
@@ -4357,6 +4511,17 @@
       ]
     },
     {
+      "fichier": "temperature-et-le-thermometre.webp",
+      "titre": "La température et le thermomètre",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:2023_Rt%C4%99ciowy_termometr_lekarski.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Jacek Halicki",
+      "credit": "Sujet : Thermomètre à mercure — Thermomètre médical à liquide au mercure, exemple historique d’instrument gradué — Jacek Halicki — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:2023_Rt%C4%99ciowy_termometr_lekarski.jpg — Image redimensionnée / recadrée",
+      "sha256": "db4a6e41b2d7fe3fd46d0176003a46838173f44ffba11b4e27016e69db17d51b",
+      "pack": "lot-14-002.json"
+    },
+    {
       "fichier": "terre-notre-planete.webp",
       "titre": "La Terre, notre planète",
       "type": "photo",
@@ -4367,6 +4532,17 @@
       "alias": [
         "terre-est-ronde"
       ]
+    },
+    {
+      "fichier": "textile-coton-laine-et-soie.webp",
+      "titre": "Le textile : coton, laine et soie",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Simple-textile-magnified.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Edal Anton Lefterov",
+      "credit": "Sujet : Textile — Photographie agrandie d’un textile tissé ; la nature des fibres n’est pas identifiée — Edal Anton Lefterov — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Simple-textile-magnified.jpg — Image redimensionnée / recadrée",
+      "sha256": "c0bf9d5ce248829907f24b627e9f48453fccc8a0f6c0b5bf9f6e2dad15fbd89b",
+      "pack": "lot-14-003.json"
     },
     {
       "fichier": "tgv.webp",
@@ -8452,6 +8628,17 @@
       "credit": "Sujet : Automobile — Citroën Traction Avant 15 SIX D, modèle de 1951 ; photographie d’une automobile historique — Traction.fr — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Tractionfr02.jpg — Image redimensionnée / recadrée",
       "sha256": "312c47eebefb19b5a2f2a2b09b3024ffb11e7c39fcc64fc012f168a9b3f2e6ad",
       "pack": "lot-13-004.json"
+    },
+    {
+      "fichier": "volcans-sous-marins.webp",
+      "titre": "Les volcans sous-marins",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Pillow_basalt_crop_l.jpg",
+      "licence": "Public domain",
+      "auteur": "National Oceanic and Atmospheric Administration",
+      "credit": "Sujet : Volcan sous-marin — Laves en coussins photographiées sur le fond du Pacifique près d’Hawaï, NOAA ; résultat du refroidissement de lave sous l’eau — National Oceanic and Atmospheric Administration — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Pillow_basalt_crop_l.jpg — Image redimensionnée / recadrée",
+      "sha256": "147e755e2d55e269da90b76205f918a673d26defc51850981149e27e6f30398c",
+      "pack": "lot-14-004.json"
     },
     {
       "fichier": "winston-churchill.webp",
