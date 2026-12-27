@@ -95,6 +95,28 @@
       "pack": "lot-08-geo-009.json"
     },
     {
+      "fichier": "animaux-de-la-ferme.webp",
+      "titre": "Les animaux de la ferme",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Sheep_and_goats_on_a_farm_in_Tarn,_France,_29_September_2012.jpg",
+      "licence": "CC BY 2.0",
+      "auteur": "Barry Lewis",
+      "credit": "Sujet : Moutons et chèvres dans une ferme du Tarn, en France. — Barry Lewis — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Sheep_and_goats_on_a_farm_in_Tarn,_France,_29_September_2012.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "cf100ad5f5f8a95824a70f43548c86a3d46f9310614e8898a4f72715b160086f",
+      "pack": "lot-16-004.json"
+    },
+    {
+      "fichier": "animaux-disparus.webp",
+      "titre": "Les animaux disparus",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Siegsdorfer_Mammut.jpg",
+      "licence": "Public domain",
+      "auteur": "Lou.gruber",
+      "credit": "Sujet : Squelette exposé de mammouth laineux à Siegsdorf (Allemagne). — Lou.gruber — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Siegsdorfer_Mammut.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "1a3645bc1688ed3b1c5cfbc481bbec9b739ebe8bc90fcae98bc924010342e04c",
+      "pack": "lot-16-001.json"
+    },
+    {
       "fichier": "ankylosaure.webp",
       "titre": "L’ankylosaure",
       "type": "reconstitution",
@@ -245,6 +267,17 @@
       "credit": "Sujet photographié : Blaireau européen — Peter Trimming — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:%27Honey%27_the_badger_in_daylight.jpg — Image redimensionnée / recadrée"
     },
     {
+      "fichier": "ble-et-les-cereales.webp",
+      "titre": "Le blé et les céréales",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:%C3%89pi_de_bl%C3%A9.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Nadja1",
+      "credit": "Sujet : Exemple de céréale : épi de blé photographié dans un champ. — Nadja1 — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:%C3%89pi_de_bl%C3%A9.jpg — Image redimensionnée / recadrée",
+      "sha256": "a6264e7efb6cd1f0c2e546a1eaad0acb9f1b3468c6a7c4bd6053609efb4f1132",
+      "pack": "lot-16-001.json"
+    },
+    {
       "fichier": "bolivie.webp",
       "titre": "La Bolivie",
       "type": "photo",
@@ -326,6 +359,17 @@
       "credit": "Sujet : Bulgarie — Le monastère de Rila — Raggatt2000 — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Rila_Monastery,_August_2013.jpg — Image redimensionnée / recadrée",
       "sha256": "4969ea3a8a5b23d47f7b8d6777d38152b4da532d76c4f2cb861f74eaf996af8f",
       "pack": "lot-08-geo-013.json"
+    },
+    {
+      "fichier": "cactus.webp",
+      "titre": "Le cactus",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Carnegiea_gigantea_or_Sahuaro_or_Saguaro.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Tomascastelazo",
+      "credit": "Sujet : Saguaro (Carnegiea gigantea) photographié dans le désert de Sonora. — Tomascastelazo — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Carnegiea_gigantea_or_Sahuaro_or_Saguaro.jpg — Image redimensionnée / recadrée",
+      "sha256": "0d44ee65fea86b8fef4325b2823eb58f02af486cfe2b9f25c99d09887d9d9d4e",
+      "pack": "lot-16-002.json"
     },
     {
       "fichier": "cambodge.webp",
@@ -2676,6 +2720,50 @@
       "pack": "lot-15-001.json"
     },
     {
+      "fichier": "escargot.webp",
+      "titre": "L’escargot",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Garden_snail_on_wooden_fence.jpg",
+      "licence": "CC0",
+      "auteur": "Waris hundal",
+      "credit": "Sujet : Escargot petit-gris (Cornu aspersum) sur une clôture en bois. — Waris hundal — CC0 — http://creativecommons.org/publicdomain/zero/1.0/deed.en — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Garden_snail_on_wooden_fence.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "1139864d47d8df485597e72ceffb4ac6543529d52913d6bb3ad738825a58480d",
+      "pack": "lot-16-002.json"
+    },
+    {
+      "fichier": "etoiles-celebres.webp",
+      "titre": "Les étoiles célèbres",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Dog_Star,_Sirius,_and_its_Tiny_Companion_(2005-36-1820).jpg",
+      "licence": "Public domain",
+      "auteur": "NASA, H.E. Bond and E. Nelan (Space Telescope Science Institute, Baltimore, Md.); M. Barstow and M. Burleigh (University of Leicester, U.K.); and J.B. Holberg (University of Arizona)",
+      "credit": "Sujet : Sirius A et sa compagne Sirius B (point en bas à gauche), observation Hubble ; aigrettes lumineuses produites par le télescope. — NASA, H.E. Bond and E. Nelan (Space Telescope Science Institute, Baltimore, Md.); M. Barstow and M. Burleigh (University of Leicester, U.K.); and J.B. Holberg (University of Arizona) — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:The_Dog_Star,_Sirius,_and_its_Tiny_Companion_(2005-36-1820).jpg — Image redimensionnée, sans recadrage",
+      "sha256": "516a09d80b0d38e6eddcd600e048b670df6abdf7108e1a02d43828c9dc159c97",
+      "pack": "lot-16-004.json"
+    },
+    {
+      "fichier": "exoplanetes.webp",
+      "titre": "Les exoplanètes",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:2M1207b_-_First_image_of_an_exoplanet.jpg",
+      "licence": "CC BY 4.0",
+      "auteur": "ESO",
+      "credit": "Sujet : Image composite d’observation ESO : objet bleu 2M1207 et exoplanète rouge 2M1207 b, en bas à gauche ; couleurs de représentation. — ESO — CC BY 4.0 — https://creativecommons.org/licenses/by/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:2M1207b_-_First_image_of_an_exoplanet.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "37c9f52568aa74713fe6b9479b97171250545acd7d9af9ee50567a93932082ef",
+      "pack": "lot-16-001.json"
+    },
+    {
+      "fichier": "felins.webp",
+      "titre": "Les félins",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Lynx_lynx2.jpg",
+      "licence": "CC BY-SA 2.0 de",
+      "auteur": "mpiet ( http://www.mindbox.at/gallery/ )",
+      "credit": "Sujet : Exemple de félin : lynx boréal photographié au zoo de Schönbrunn. — mpiet ( http://www.mindbox.at/gallery/ ) — CC BY-SA 2.0 de — https://creativecommons.org/licenses/by-sa/2.0/de/deed.en — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Lynx_lynx2.jpg — Image redimensionnée / recadrée",
+      "sha256": "f8b7c22b75a30fe7ba455c256826c8e9cd9487d54eaf299544dd132caf4cae53",
+      "pack": "lot-16-001.json"
+    },
+    {
       "fichier": "fer-et-l-acier.webp",
       "titre": "Le fer et l’acier",
       "type": "photo",
@@ -3542,6 +3630,17 @@
       "credit": ""
     },
     {
+      "fichier": "mammouths-et-l-age-de-glace.webp",
+      "titre": "Les mammouths et l’âge de glace",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Woolly_Mammoth-Field_Museum.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Jonathan Chen",
+      "credit": "Sujet : Squelette monté de mammouth laineux (Mammuthus primigenius), Field Museum, Chicago. — Jonathan Chen — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Woolly_Mammoth-Field_Museum.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "7e8cd7e9730b593d0d307cd4009a0626e8e66bd35e62c7e874d23a1bb1db49c5",
+      "pack": "lot-16-004.json"
+    },
+    {
       "fichier": "manchot-empereur.webp",
       "titre": "Le manchot empereur",
       "type": "photo",
@@ -3988,6 +4087,17 @@
       "pack": "lot-10-001.json"
     },
     {
+      "fichier": "perroquet.webp",
+      "titre": "Le perroquet",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Ara_bleu_(Ara_ararauna).jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Clément Bardot",
+      "credit": "Sujet : Ara bleu et jaune (Ara ararauna), photographie à Parrot World. — Clément Bardot — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Ara_bleu_(Ara_ararauna).jpg — Image redimensionnée, sans recadrage",
+      "sha256": "fa36f6d871e31735ad6097022681d59d5ede8424edbb62bc069135e10b4298fd",
+      "pack": "lot-16-002.json"
+    },
+    {
       "fichier": "philippe-auguste.webp",
       "titre": "Philippe Auguste",
       "type": "document",
@@ -4030,6 +4140,17 @@
       "credit": "Sujet : Philippe V le Long — Sacre de Philippe V, Grandes Chroniques de France (BnF) — Grandes Chroniques de France — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Sacre_Philippe5_France_01_(cropped).jpg — Image redimensionnée / recadrée",
       "sha256": "8b890433af74b18cc3e62e70796d3a5944ad27c3773b4737b455620bd84a99c7",
       "pack": "lot-10-004.json"
+    },
+    {
+      "fichier": "plantes-carnivores.webp",
+      "titre": "Les plantes carnivores",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Dionaea_muscipula_002.JPG",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "H. Zell",
+      "credit": "Sujet : Dionée attrape-mouche, photographiée au jardin botanique de Karlsruhe : feuilles-pièges. — H. Zell — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Dionaea_muscipula_002.JPG — Image redimensionnée, sans recadrage",
+      "sha256": "bfb2897722b336afc2ed667ab822598298f9782bd6786bf8195e8cd9485d0078",
+      "pack": "lot-16-003.json"
     },
     {
       "fichier": "plateosaure.webp",
@@ -4109,6 +4230,39 @@
       "pack": "lot-14-001.json"
     },
     {
+      "fichier": "predateur-et-proie.webp",
+      "titre": "Prédateur et proie",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Osprey_with_fish_in_talons.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Tparkslope",
+      "credit": "Sujet : Balbuzard pêcheur tenant un poisson, photographie sans blessure visible. — Tparkslope — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Osprey_with_fish_in_talons.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "d07a41d620f736a52e573c050f3de96dff59439e9c605f18cdd2a51f7cb423e3",
+      "pack": "lot-16-003.json"
+    },
+    {
+      "fichier": "premier-animal-dans-l-espace.webp",
+      "titre": "Le premier animal dans l’espace",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Laika_in_1957.jpg",
+      "licence": "CC BY 4.0",
+      "auteur": "Музей космонавтики / Главархив Москвы",
+      "credit": "Sujet : Laïka avant son vol de 1957, première mise en orbite d’un animal ; photo d’archives. — Музей космонавтики / Главархив Москвы — CC BY 4.0 — https://creativecommons.org/licenses/by/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Laika_in_1957.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "3d5950418b5aede124ed886da23f7f7d7599902277713eb026d57e6694506f3e",
+      "pack": "lot-16-001.json"
+    },
+    {
+      "fichier": "premier-humain-dans-l-espace.webp",
+      "titre": "Le premier humain dans l’espace",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Yuri_Gagarin_(1961).jpg",
+      "licence": "Public domain",
+      "auteur": "Arto Jousi / /Suomen valokuvataiteen museo / Alma Media / Uuden Suomen kokoelma",
+      "credit": "Sujet : Youri Gagarine, photographie de presse lors de sa visite en Finlande en 1961. — Arto Jousi / /Suomen valokuvataiteen museo / Alma Media / Uuden Suomen kokoelma — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Yuri_Gagarin_(1961).jpg — Image redimensionnée, sans recadrage",
+      "sha256": "4f5f611255e714779dfdcd33f1ea50c2e6ec8dc6febc50ae928a2ed979cccc08",
+      "pack": "lot-16-001.json"
+    },
+    {
       "fichier": "protoceratops.webp",
       "titre": "Le protocératops",
       "type": "reconstitution",
@@ -4142,6 +4296,28 @@
       "credit": "Sujet : Qatar — Le quartier de West Bay à Doha — Ceslou — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Skyline_of_Doha_West_Bay.jpg — Image redimensionnée / recadrée",
       "sha256": "7550a01a2b28d65e80f37b2f975e2e35646d7688df845467f37eb92714e9c1c1",
       "pack": "lot-08-geo-023.json"
+    },
+    {
+      "fichier": "quand-les-animaux-sont-sortis-de-l-eau.webp",
+      "titre": "Quand les animaux sont sortis de l’eau",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Tiktaalik_roseae_(fish_to_amphibian_transitional_fossil)_(Fram_Formation,_Upper_Devonian;_Ellesmere_Island,_Arctic_Canada)_1_(49755118288).jpg",
+      "licence": "CC BY 2.0",
+      "auteur": "James St. John",
+      "credit": "Sujet : Moulage du fossile de Tiktaalik roseae, Devonien du Canada, Field Museum ; document sur les adaptations des vertébrés. — James St. John — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Tiktaalik_roseae_(fish_to_amphibian_transitional_fossil)_(Fram_Formation,_Upper_Devonian;_Ellesmere_Island,_Arctic_Canada)_1_(49755118288).jpg — Image redimensionnée, sans recadrage",
+      "sha256": "abd180962c9ac6ba5c2c42191d305ac9aece0f56cc41b009edc6a987cff97a9d",
+      "pack": "lot-16-005.json"
+    },
+    {
+      "fichier": "que-se-passe-t-il-dans-un-trou-noir.webp",
+      "titre": "Que se passe-t-il dans un trou noir ?",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Black_hole_-_Messier_87.jpg",
+      "licence": "CC BY 4.0",
+      "auteur": "Event Horizon Telescope",
+      "credit": "Sujet : Image issue des observations radio de l’Event Horizon Telescope en 2019 : ombre de M87* et émission autour ; pas une vue de l’intérieur. — Event Horizon Telescope — CC BY 4.0 — https://creativecommons.org/licenses/by/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Black_hole_-_Messier_87.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "b56e69aabd91ed1ae6ba9b11d62294db23b32912b0b0add366a543fbfce2fd2b",
+      "pack": "lot-16-001.json"
     },
     {
       "fichier": "quetzalcoatlus.webp",
@@ -4369,6 +4545,17 @@
       "pack": "lot-13-004.json"
     },
     {
+      "fichier": "serpents.webp",
+      "titre": "Les serpents",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Barred_Grass_Snake_(Natrix_helvetica)_(6161247203).jpg",
+      "licence": "CC BY 2.0",
+      "auteur": "Thomas Brown",
+      "credit": "Sujet : Exemple de serpent : couleuvre helvétique lors d’un inventaire scientifique. Ne pas manipuler les serpents. — Thomas Brown — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Barred_Grass_Snake_(Natrix_helvetica)_(6161247203).jpg — Image redimensionnée, sans recadrage",
+      "sha256": "1d9801b158ebbbceb95dbc1de5d213251c0a0bc6426f48cb03bcf6d4834c39a3",
+      "pack": "lot-16-002.json"
+    },
+    {
       "fichier": "singapour.webp",
       "titre": "Singapour",
       "type": "photo",
@@ -4378,6 +4565,17 @@
       "credit": "Sujet : Singapour — Raffles Place à Singapour — Ramir Borja . — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Raffles_Place.jpg — Image redimensionnée / recadrée",
       "sha256": "bb8dd2b7c224bf92c4879a0c3636cbdb66332cb52b6de2b251d7ae586d7f6feb",
       "pack": "lot-08-geo-028.json"
+    },
+    {
+      "fichier": "singes.webp",
+      "titre": "Les singes",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Wildlife_primate_macaca-fuscata_family.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Alfonsopazphoto",
+      "credit": "Sujet : Exemple : famille de macaques japonais (Macaca fuscata). — Alfonsopazphoto — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Wildlife_primate_macaca-fuscata_family.jpg — Image redimensionnée / recadrée",
+      "sha256": "81e442762549552bf35e4c7134f79578387ef65b94cbd71917cc566b73f63e50",
+      "pack": "lot-16-001.json"
     },
     {
       "fichier": "soleil.webp",
@@ -4624,6 +4822,17 @@
       "credit": "Sujet : Trinité-et-Tobago — Plage de Pigeon Point, Tobago — Kp93 — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Pigeon_Point_beach.jpg — Image redimensionnée / recadrée",
       "sha256": "0f974acc2efea92267871fb5c521cb49892997020de61c8eaa7803bf1d860c5c",
       "pack": "lot-08-geo-029.json"
+    },
+    {
+      "fichier": "trouver-des-dinosaures-en-france.webp",
+      "titre": "Trouver des dinosaures en France",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Ampelosaurus_atacis_holotype.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Taxon34",
+      "credit": "Sujet : Trois vertèbres dorsales fossiles de l’holotype d’Ampelosaurus atacis, découvertes à Campagne-sur-Aude, exposées au musée Dinosauria. — Taxon34 — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Ampelosaurus_atacis_holotype.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "09435cadabf84eb99c06c40ea1dc7c34f54a6520fb216095234675d1ce5704cf",
+      "pack": "lot-16-005.json"
     },
     {
       "fichier": "tunisie.webp",
@@ -8566,6 +8775,17 @@
       "licence": "Public domain",
       "auteur": "Auteur inconnu Unknown author",
       "credit": "Sujet : Vercingétorix — Monnaie au nom de Vercingétorix ; la tête stylisée n’est pas un portrait attesté. — Auteur inconnu Unknown author — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Vercing%C3%A9torix_stat%C3%A8re_Gallica_avers.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "verre.webp",
+      "titre": "Le verre",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Cup_1_2013-09-12.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "F ASTILY",
+      "credit": "Sujet : Verre à boire transparent, photographie réelle de l’objet. — F ASTILY — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Cup_1_2013-09-12.jpg — Image redimensionnée / recadrée",
+      "sha256": "730b9a2f58c437c5b67fef0ff81bdadf1d793e1fdd14041c4c73feffa7c421ed",
+      "pack": "lot-16-001.json"
     },
     {
       "fichier": "victor-hugo.webp",

@@ -2815,7 +2815,179 @@ const liloDessins=(()=>{
    default:return '';
   }
  }
- function choix(c){const maths=mathIllustration(c);if(maths)return maths;const science=scienceIllustration(c);if(science)return science;if(c.s==='Vikidia'){const q=scene(c.title);return q||vikimage(c)}if(LIEU[c.title]&&typeof liloCartes!=='undefined'){const v=liloCartes.vignette(LIEU[c.title],c.title.replace(/^Département : /,''));if(v)return v}if(EMO[c.title])return affiche(c,EMO[c.title]);if(ETAPES[c.title])return etapes(c.title,ETAPES[c.title]);if(DUOS[c.title])return duo(DUOS[c.title],c.title.replace(/^Ne plus confondre (.)/,(m,a)=>a.toUpperCase()));
+ function scienceSpaceIllustration(c){
+  if(!['Sciences','Espace et astronomie','Physique-chimie'].includes(c.s))return '';
+  const label=(x,y,t,s=16,f=C.encre)=>T(x,y,t,s,{f,w:700});
+  const title=t=>papier()+titre(t);
+  const a=(x,y,X,Y,f=C.encre)=>fleche(x,y,X,Y,f,2.4);
+  const foot=(t,u='')=>T(240,u?268:280,t,Math.min(15,438/Math.max(1,t.length)/.57))+ (u?T(240,286,u,Math.min(15,438/Math.max(1,u.length)/.57)):'');
+  const box=(x,y,w,h,t,u,f=C.bleu)=>R(x,y,w,h,'#fff','rx="9" stroke="'+f+'" stroke-width="2"')+label(x+w/2,y+24,t,Math.min(16,(w-8)/Math.max(t.length,1)/.56),f)+(u?T(x+w/2,y+44,u,Math.min(14,(w-8)/Math.max(u.length,1)/.56)): '');
+  const dots=(x,y,pts,col=C.bleu)=>pts.map(([i,j])=>O(x+i,y+j,4,col)).join('');
+  const flow=(heading,items,f,g='')=>title(heading)+items.map(([t,u,col],i)=>{let x=15+i*154;return box(x,104,142,68,t,u,col)+(i<items.length-1?a(x+142,138,x+154,138):'')}).join('')+foot(f,g);
+  const sky=(heading)=>R(0,0,480,300,'#15243e','rx="16"')+titre(heading,'#f1f5ff');
+  const star=(x,y,r=4,color='#e8f4ff')=>O(x,y,r,color);
+  const skytext=(x,y,t,s=15)=>T(x,y,t,s,{f:'#e8f4ff'});
+  const skyline=(arr)=>arr.slice(1).map((q,i)=>L(arr[i][0],arr[i][1],q[0],q[1],'#809fc3',1.8)).join('');
+  const dipper=(showSmall)=>{
+   let s=sky(showSmall?'La Grande Ourse et la Petite Ourse':'Repérer l’étoile Polaire');
+   // The line from Merak through Dubhe is prolonged five times.
+   const B=[[65,200],[103,186],[140,183],[178,166],[229,165],[223,185],[180,210],[178,166]];
+   const north=[259,65];const little=[[259,65],[280,76],[302,91],[323,105],[350,101],[354,123],[327,127],[323,105]];
+   s+=skyline(B)+B.slice(0,7).map(([x,y])=>star(x,y,4.7)).join('')+L(223,185,north[0],north[1],'#ffd36b',2,'stroke-dasharray="5 4"')+star(...north,6,'#ffd36b')+skytext(306,50,'Polaire',15)+skytext(135,242,'Grande Ourse',17)+skytext(241,201,'Merak',11)+skytext(254,155,'Dubhe',11);
+   if(showSmall)s+=skyline(little)+little.slice(1,7).map(([x,y])=>star(x,y,3.8)).join('')+skytext(388,91,'Petite',14)+skytext(388,109,'Ourse',14);
+   return s+skytext(240,281,'Prolonge Merak → Dubhe environ 5 fois.',15);
+  };
+  switch(c.title){
+   case 'Le tableau périodique':{
+    const rows=[
+     [[1,1,'H'],[18,2,'He']],
+     [[1,3,'Li'],[2,4,'Be'],...['B','C','N','O','F','Ne'].map((q,i)=>[13+i,5+i,q])],
+     [[1,11,'Na'],[2,12,'Mg'],...['Al','Si','P','S','Cl','Ar'].map((q,i)=>[13+i,13+i,q])],
+     ['K','Ca','Sc','Ti','V','Cr','Mn','Fe','Co','Ni','Cu','Zn','Ga','Ge','As','Se','Br','Kr'].map((q,i)=>[1+i,19+i,q]),
+     ['Rb','Sr','Y','Zr','Nb','Mo','Tc','Ru','Rh','Pd','Ag','Cd','In','Sn','Sb','Te','I','Xe'].map((q,i)=>[1+i,37+i,q]),
+     [[1,55,'Cs'],[2,56,'Ba'],[3,0,'57–71'],...['Hf','Ta','W','Re','Os','Ir','Pt','Au','Hg','Tl','Pb','Bi','Po','At','Rn'].map((q,i)=>[4+i,72+i,q])],
+     [[1,87,'Fr'],[2,88,'Ra'],[3,0,'89–103'],...['Rf','Db','Sg','Bh','Hs','Mt','Ds','Rg','Cn','Nh','Fl','Mc','Lv','Ts','Og'].map((q,i)=>[4+i,104+i,q])]
+    ];
+    const lan='La Ce Pr Nd Pm Sm Eu Gd Tb Dy Ho Er Tm Yb Lu'.split(' ').map((q,i)=>[4+i,57+i,q]),act='Ac Th Pa U Np Pu Am Cm Bk Cf Es Fm Md No Lr'.split(' ').map((q,i)=>[4+i,89+i,q]); 
+    let s=title('Les 118 éléments chimiques');
+    const cell=(col,z,sym,y,bg)=>{const x=17+(col-1)*25;return R(x,y,24,22,bg,'rx="2" stroke="#738095" stroke-width=".55"')+(z?T(x+3,y+8,z,7,{a:'start',w:500})+label(x+12,y+18,sym,11.8):label(x+12,y+14,sym,6.8));};
+    for(let i=1;i<=18;i++)s+=T(17+(i-1)*25+12,44,i,8,{f:C.gris});
+    rows.forEach((row,i)=>{s+=T(9,65+i*23,i+1,9);row.forEach(([col,z,q])=>{s+=cell(col,z,q,48+i*23,col===18?'#fcebc9':'#e2eef9')})});
+    lan.forEach(([col,z,q])=>s+=cell(col,z,q,219,'#ddf0e2'));act.forEach(([col,z,q])=>s+=cell(col,z,q,242,'#eaddf4'));
+    return s+T(48,232,'Lanthanides',8,{w:600})+T(48,255,'Actinides',8,{w:600})+T(240,280,'Nombre = protons ; lettres = symbole chimique.',13)+T(240,294,'Tableau simplifié — touche pour agrandir.',11);
+   }
+   case 'Y a-t-il de l’air dans l’espace ?':{
+    return title('L’air ne remplit pas l’espace')+box(25,57,200,62,'Sur Terre','air autour de nous',C.vert)+box(255,57,200,62,'Dans l’espace','presque le vide',C.bleu)+R(25,130,200,109,'#e7f2ff','rx="8"')+dots(35,135,[[20,18],[45,45],[70,20],[100,65],[125,40],[154,18],[165,80],[85,87],[35,80],[130,95],[180,45],[11,55]])+R(255,130,200,109,'#e7f2ff','rx="8"')+O(394,158,3,C.bleu)+foot('Les points symbolisent les molécules de gaz.','Une combinaison fournit air respirable et pression.');
+   }
+   case 'Le bruit dans l’espace':{
+    let s=title('Le son a besoin de matière');
+    for(let i=0;i<2;i++){let x=20+i*235;s+=label(x+105,58,i?'Vide':'Air',20,i?C.rose:C.vert)+R(x,73,205,158,'#edf4ff','rx="10"')+R(x+12,125,24,28,'#879dc1','rx="4"')+P('M'+(x+36)+' 125L'+(x+51)+' 117V161L'+(x+36)+' 153Z',C.bleu,C.bleu,1)+T(x+105,216,i?'Aucun son transmis':'Vibrations transmises',15);
+    if(!i){for(let j=0;j<4;j++)s+=P('M'+(x+61+j*20)+' '+(121-j*7)+'Q'+(x+79+j*20)+' 139 '+(x+61+j*20)+' '+(157+j*7),'none',C.bleu,2);}}
+    return s+foot('Les ondes radio, elles, se propagent dans le vide.');
+   }
+   case 'Fait-il froid dans l’espace ?':return title('Soleil ou ombre : deux situations')+O(58,145,35,'#ffd068')+label(58,202,'Soleil',15,C.orange)+a(101,114,186,114,C.orange)+a(101,151,186,151,C.orange)+a(101,188,186,188,C.orange)+R(195,81,62,143,'#efaa75','rx="10" stroke="#b65c24" stroke-width="2"')+R(257,81,62,143,'#b3c9e8','rx="10" stroke="#45628b" stroke-width="2"')+label(226,150,'Éclairé',13)+label(288,150,'Ombre',13)+a(325,150,377,150,C.bleu)+label(409,125,'Rayonne',14,C.bleu)+label(409,147,'de la',14,C.bleu)+label(409,169,'chaleur',14,C.bleu)+foot('Dans le vide, les objets échangent de la chaleur par rayonnement.','Leur température dépend de leur exposition.');
+   case 'Comment est née la Lune':{
+    let s=title('L’origine de la Lune : hypothèse principale');
+    s+=O(69,140,38,'#9cc5d9','stroke="#486c8a" stroke-width="2"')+O(113,102,19,'#cf986e')+a(126,79,112,96,C.orange)+label(78,205,'1. Collision',16);
+    s+=O(234,140,32,'#9cc5d9')+dots(200,88,[[0,14],[14,2],[36,0],[64,9],[72,28],[64,67],[43,94],[18,87],[4,64]],C.orange)+label(234,205,'2. Débris en orbite',15);
+    s+=O(386,147,31,'#9cc5d9')+O(432,97,13,'#cdd4db','stroke="#65728a" stroke-width="1"')+P('M346 122Q403 65 457 120','none',C.gris,1.5,'stroke-dasharray="4 4"')+label(399,205,'3. Formation',16)+a(141,140,175,140)+a(300,140,330,140);
+    return s+foot('Il y a environ 4,5 milliards d’années.','Schéma de l’hypothèse ; tailles et distances non à l’échelle.');
+   }
+   case 'Comment est née la Terre':{
+    let s=title('La naissance de la Terre');
+    s+=O(72,143,54,'#efe3c9')+dots(24,93,[[8,54],[18,26],[28,69],[48,11],[74,28],[89,51],[64,82],[32,54],[56,43]],C.orange)+label(72,216,'Gaz et poussières',15);
+    s+=O(238,143,54,'#eae3f0')+O(238,143,22,'#f0aa51')+dots(188,92,[[12,21],[70,16],[91,48],[38,85],[8,60],[76,78]],C.gris)+label(238,216,'Blocs qui grossissent',15);
+    s+=O(406,143,47,'#e1ac74','stroke="#a86e40" stroke-width="2"')+label(406,216,'Jeune Terre',16)+a(135,143,176,143)+a(298,143,348,143);
+    return s+foot('Il y a environ 4,6 milliards d’années.','La gravité rassemble progressivement la matière.');
+   }
+   case 'À quelle vitesse tourne la Terre ?':return title('Deux mouvements différents')+O(110,145,58,'#b6dff0','stroke="#456991" stroke-width="2"')+L(50,145,170,145,C.bleu,3,'stroke-dasharray="4 3"')+P('M68 90Q110 58 148 90','none',C.rose,3)+a(139,83,148,90,C.rose)+label(110,225,'Rotation',18)+T(110,245,'≈ 1 670 km/h à l’équateur',13)+O(342,143,24,'#ffd068')+O(342,143,77,'none','stroke="#8095ad" stroke-width="2"')+O(419,143,12,'#b6dff0','stroke="#456991" stroke-width="1.5"')+a(407,96,416,116,C.rose)+label(342,240,'Orbite : ≈ 30 km/s',16)+foot('Une rotation sur elle-même, une orbite autour du Soleil.');
+   case 'Les constellations':return title('Des étoiles alignées en apparence')+box(19,63,140,62,'Depuis la Terre','image sur le ciel',C.bleu)+O(78,178,15,'#afd6ea')+P('M94 174L216 87M94 174L282 160M94 174L420 232','none',C.gris,1.5,'stroke-dasharray="4 4"')+O(216,87,7,'#e3a540')+O(282,160,7,'#e3a540')+O(420,232,7,'#e3a540')+label(236,76,'Étoile A',14)+label(305,149,'Étoile B',14)+label(411,217,'Étoile C',14)+T(285,201,'Distances différentes',16,{f:C.violet})+foot('Un dessin vu depuis la Terre ; les étoiles ne sont pas forcément proches.');
+   case 'L’étoile Polaire':return dipper(false);
+   case 'La Grande Ourse et la Petite Ourse':return dipper(true);
+   case 'Les exoplanètes':return title('Détecter une exoplanète par transit')+O(124,130,55,'#ffd068','stroke="#d9962c" stroke-width="2"')+O(124,130,13,'#3b4c66')+a(60,130,105,130,C.gris)+T(124,208,'Planète devant son étoile',15)+L(260,195,455,195,C.encre,1.5)+L(260,195,260,70,C.encre,1.5)+P('M260 91H310Q320 91 325 145H382Q387 91 397 91H455','none',C.bleu,3)+label(334,56,'Lumière reçue',15)+T(416,216,'Temps →',14)+T(349,168,'Baisse',14,{f:C.bleu})+foot('La lumière de l’étoile diminue un peu lors du passage.','Graphique de principe, pas une mesure réelle.');
+   case 'L’année-lumière':return title('Une année-lumière mesure une distance')+O(61,142,14,'#ffd068')+O(420,142,14,'#a5cce4')+a(82,142,398,142,C.orange)+label(240,114,'Lumière : 300 000 km/s',19,C.orange)+label(60,185,'Départ',15)+label(420,185,'Arrivée',15)+label(240,208,'1 an ≈ 9 460 milliards de km',23,C.bleu)+foot('La lumière met un an à parcourir cette distance.','Ce n’est pas une unité de temps.');
+   case 'La matière noire':return title('La gravité révèle de la matière invisible')+L(55,225,441,225,C.encre,1.8)+L(55,225,55,67,C.encre,1.8)+label(127,56,'Vitesse orbitale',15)+P('M55 223Q100 86 180 106Q290 148 438 185','none',C.orange,3)+P('M55 223Q100 80 180 85L438 87','none',C.bleu,3)+label(317,75,'Mesures typiques',15,C.bleu)+label(299,178,'Matière visible seule',15,C.orange)+T(343,248,'Distance au centre →',14)+foot('Une masse supplémentaire est nécessaire dans le modèle.','Courbes de principe ; la nature de la matière noire reste inconnue.');
+   case 'Tomberait-on si la Terre s’arrêtait ?':return title('La gravité ne dépend pas de la rotation')+O(240,169,68,'#b3d9ee','stroke="#597c9a" stroke-width="2"')+O(240,91,7,C.rose)+a(240,68,240,147,C.rose)+label(200,81,'Gravité',15,C.rose)+a(250,91,352,91,C.orange)+label(345,71,'Mouvement',15,C.orange)+label(240,174,'Terre',21)+box(22,102,121,59,'Objet','garde sa vitesse',C.orange)+box(337,137,123,59,'Gravité','attire vers le sol',C.rose)+foot('Arrêt imaginaire et brutal : inertie horizontale, gravité toujours présente.');
+   case 'Comparer la taille des planètes':{
+    const data=[['Mercure',.383],['Vénus',.949],['Terre',1],['Mars',.532],['Jupiter',11.21],['Saturne',9.45],['Uranus',4.01],['Neptune',3.88]];
+    let s=title('Diamètres comparés à celui de la Terre');
+    data.forEach(([n,r],i)=>{let y=53+i*26;s+=T(15,y+12,n,14,{a:'start'})+R(100,y, r*28,17,i<4?'#6c9ebd':'#d99d57','rx="3"')+T(106+r*28,y+13,r.toLocaleString('fr-FR')+' ×',12,{a:'start'})});
+    return s+foot('Longueur de chaque barre = diamètre relatif (Terre = 1).');
+   }
+   case 'Jours et années sur les autres planètes':{
+    const data=[['Mercure','58,6 j','88 j'],['Vénus','243 j','225 j'],['Terre','24 h','365 j'],['Mars','24,6 h','687 j'],['Jupiter','9,9 h','11,9 ans'],['Saturne','10,7 h','29,4 ans'],['Uranus','17,2 h','84 ans'],['Neptune','16,1 h','165 ans']];
+    let s=title('Rotation et révolution des planètes')+label(88,53,'Planète',15)+label(238,53,'Sur elle-même',15,C.bleu)+label(386,53,'Autour du Soleil',15,C.orange);
+    data.forEach(([n,j,a],i)=>{let y=60+i*24;s+=R(19,y,442,22,i%2?'#e7edf7':'#fff','rx="3"')+T(88,y+16,n,14)+T(238,y+16,j,14,{f:C.bleu})+T(386,y+16,a,14,{f:C.orange})});
+    return s+foot('Durées approximatives en unités terrestres.','Rotation ≠ durée entre deux levers du Soleil (ex. Vénus).');
+   }
+   case 'Pourquoi les étoiles scintillent':return title('La lumière traverse l’atmosphère agitée')+O(240,66,8,'#e2a947')+R(15,110,450,117,'#dbeaf8','rx="10"')+[135,165,195].map((y,i)=>P('M15 '+y+'Q75 '+(y-14)+' 135 '+y+'T255 '+y+'T375 '+y+'T465 '+y,'none','#a0bdd7',1.5)).join('')+P('M240 78L229 130L246 167L236 204L240 230','none',C.orange,3)+O(240,237,7,C.encre)+label(102,95,'Air en mouvement',15,C.bleu)+label(370,196,'Rayon dévié',15,C.orange)+foot('Les changements de l’air font varier la lumière reçue.');
+   case 'Orion, la constellation de l’hiver':{
+    const q=[[150,73],[316,84],[230,144],[250,153],[270,162],[143,233],[335,229]];
+    return sky('Orion : repérer la ceinture')+skyline([q[0],q[2],q[5],q[6],q[4],q[1],q[0]])+skyline(q.slice(2,5))+q.map(([x,y],i)=>star(x,y,i===0||i===6?6:4.5,i===0?'#ffa36e':i===6?'#a7d7ff':'#e9f4ff')).join('')+skytext(102,61,'Bételgeuse',14)+skytext(371,80,'Bellatrix',14)+skytext(385,234,'Rigel',14)+skytext(356,153,'Ceinture',15)+L(282,153,314,153,'#b8cee4',1.5)+O(241,187,7,'#adb9e4','opacity=".5"')+star(241,187,2.4,'#e1e4ff')+skytext(164,199,'Nébuleuse',13)+skytext(240,284,'Schéma de repérage simplifié.',15);
+   }
+   case 'Le ciel d’été':{
+    const q=[[92,73],[393,77],[257,236]];
+    return sky('Le Triangle d’été')+skyline([...q,q[0]])+q.map(([x,y])=>star(x,y,6,'#ffe2a1')).join('')+skytext(92,56,'Véga',17)+skytext(405,60,'Deneb',17)+skytext(257,259,'Altaïr',17)+skytext(146,105,'Lyre',14)+skytext(364,107,'Cygne',14)+skytext(315,227,'Aigle',14)+skytext(240,284,'Trois étoiles brillantes, dans trois constellations.',15);
+   }
+   case 'Cassiopée, Pégase et le Lion':{
+    let s=sky('Trois formes pour repérer les constellations');
+    const patterns=[[[28,90],[52,143],[81,98],[110,153],[132,115]],[[185,94],[282,94],[282,191],[185,191],[185,94]],[[336,145],[351,99],[377,84],[401,101],[386,137],[354,155],[402,184],[451,173],[436,135],[402,184]]];
+    patterns.forEach((q,i)=>{s+=skyline(q)+q.map(([x,y])=>star(x,y,3.5)).join('')+skytext([81,233,392][i],230,['Cassiopée','Grand carré','Lion'][i],15)+skytext([81,233,392][i],251,['W','de Pégase','tête et corps'][i],13)});
+    return s+skytext(240,282,'Formes simplifiées, pas une carte du ciel.',14);
+   }
+   case 'Le zodiaque et les signes':return title('Le zodiaque : une bande du ciel')+O(240,149,93,'none','stroke="#d8d2ef" stroke-width="15"')+O(240,149,48,'none','stroke="#8aa7bb" stroke-width="1.5"')+O(240,149,14,'#ffd068')+O(288,149,7,'#6c9ebd')+a(279,149,151,149,C.orange)+label(240,180,'Soleil',14)+label(309,136,'Terre',14)+T(240,49,'Bande du zodiaque (sur le ciel)',14,{f:C.violet})+T(240,210,'Orbite de la Terre',14,{f:C.bleu})+label(99,133,'Direction',13,C.orange)+label(99,150,'apparente',13,C.orange)+label(99,167,'du Soleil',13,C.orange)+foot('Depuis la Terre, le Soleil semble se déplacer le long de cette bande.','Schéma de principe ; l’astrologie ne permet pas de prédire l’avenir.');
+   case 'Les types de galaxies':{
+    let s=sky('Trois formes de galaxies');
+    // Abstract shapes, deliberately not photorealistic imagery.
+    for(let i=0;i<3;i++){let x=82+158*i,y=143;
+     if(i===0){s+=star(x,y,12,'#ffd68a');for(let j=0;j<3;j++){let pts=[];for(let k=0;k<22;k++){let r=5+k*2.7,a=j*2*Math.PI/3+k*.19;pts.push([x+r*Math.cos(a),y+r*.78*Math.sin(a)])}s+=skyline(pts)+pts.filter((_,k)=>k%3===0).map(([a,b])=>star(a,b,2.5)).join('')}}
+     if(i===1)s+='<ellipse cx="'+x+'" cy="'+y+'" rx="57" ry="38" fill="#b9c9e0"/><ellipse cx="'+x+'" cy="'+y+'" rx="31" ry="21" fill="#ffd68a"/>';
+     if(i===2)s+=dots(x-50,y-44,[[14,23],[36,10],[54,25],[46,38],[77,32],[85,58],[67,74],[31,61],[10,70],[45,84],[89,11]],'#a7c7ed')+star(x+10,y-4,9,'#ffd68a');
+     s+=skytext(x,233,['Spirale','Elliptique','Irrégulière'][i],18)}
+    return s+skytext(240,281,'Schémas de formes, pas des photographies.',15);
+   }
+   case 'Observer le ciel ce soir':return title('Préparer une observation du ciel')+box(22,58,208,80,'Avec un adulte','lieu loin des lampes',C.bleu)+box(248,58,208,80,'Laisser 20 minutes','habituer ses yeux',C.vert)+box(22,153,208,80,'Œil nu ou jumelles','observer la Lune',C.violet)+box(248,153,208,80,'Jamais le Soleil','danger pour les yeux',C.rose)+foot('Les astres visibles dépendent de la date, de l’heure et du lieu.');
+   case 'Un trou de ver':return title('Un trou de ver : une hypothèse')+R(25,62,430,185,'#e7ecfa','rx="18" stroke="#8a94b2" stroke-width="2"')+O(100,115,8,C.bleu)+O(380,115,8,C.orange)+P('M100 115Q105 228 240 228T380 115','none',C.gris,3,'stroke-dasharray="6 4"')+P('M111 115H369','none',C.violet,10)+a(214,115,250,115,'#fff')+label(100,96,'A',17,C.bleu)+label(380,96,'B',17,C.orange)+T(240,94,'Raccourci hypothétique',15,{f:C.violet})+T(240,194,'Trajet ordinaire',16)+foot('Analogie géométrique : aucun trou de ver observé.');
+   case 'Pourquoi on rougit':{
+    let s=title('Les petits vaisseaux se dilatent');
+    for(let i=0;i<2;i++){let x=27+i*236;s+=label(x+96,64,i?'Vaisseau dilaté':'Au repos',17)+R(x,86,190,126,'#f4daba','rx="10" stroke="#b99079" stroke-width="1.5"')+R(x+10,133-i*8,170,24+i*16,'#eaa4af','rx="12" stroke="#ac5263" stroke-width="2"')+a(x+30,145,x+156,145,C.rose)+T(x+95,237,i?'Débit sanguin accru':'Débit habituel',15)}return s+foot('Plus de sang afflue près de la surface de la peau.');
+   }
+   case 'Pourquoi on transpire':return title('L’évaporation refroidit la peau')+R(40,190,400,55,'#efd5ba','rx="8"')+R(40,186,400,12,'#d3a27d','rx="3"')+[120,240,360].map(x=>O(x,165,13,'#a9d8e6','stroke="#548eaa" stroke-width="1.5"')+a(x,147,x,84,C.bleu)).join('')+label(240,63,'Vapeur d’eau',18,C.bleu)+label(240,222,'Peau',18)+T(405,119,'Évaporation',12,{f:C.bleu})+foot('Quand la sueur s’évapore, elle emporte de la chaleur.');
+   case 'Pourquoi on a faim et le ventre gargouille':return title('Pourquoi le ventre fait du bruit')+P('M80 76V117Q38 141 63 197Q100 243 159 210Q190 191 183 150Q174 117 124 117V76Z','#f5d2af','#b87d69',2)+O(98,172,13,'#d7e9f4')+O(139,184,9,'#d7e9f4')+P('M71 201Q124 215 174 194','none','#c19070',4)+a(178,165,240,119,C.bleu)+a(178,165,240,195,C.orange)+box(242,88,209,62,'Air et liquide','se déplacent',C.bleu)+box(242,164,209,62,'Contractions','estomac et intestins',C.orange)+foot('La faim implique des signaux du corps reçus par le cerveau.','Les bruits digestifs peuvent aussi apparaître après un repas.');
+   case 'Pourquoi l’eau mouille':{
+    let s=title('L’eau s’étale ou reste en gouttes');
+    for(let i=0;i<2;i++){let x=22+236*i;s+=label(x+98,75,i?'Surface cirée':'Surface mouillable',17)+R(x,186,200,29,i?'#dad1ee':'#b8d4b8','rx="5"')+(i?P('M'+(x+60)+' 186C'+(x+35)+' 125 '+(x+160)+' 125 '+(x+137)+' 186Z','#aadaef',C.bleu,2):P('M'+(x+12)+' 186Q'+(x+100)+' 158 '+(x+188)+' 186Z','#aadaef',C.bleu,2))+label(x+98,239,i?'Goutte bombée':'Eau étalée',15,C.bleu)}
+    return s+foot('L’adhérence entre l’eau et le support dépend du matériau.');
+   }
+   case 'Les parties d’une fleur':{
+    let s=title('Les organes d’une fleur (coupe simplifiée)')+L(240,253,240,178,C.vert,7)+P('M240 190Q182 229 166 171Q201 184 240 190M240 190Q300 229 315 171Q280 184 240 190','#a9ce96',C.vert,2)+P('M229 187Q107 180 132 95Q176 66 224 155L240 184Q281 96 315 91Q369 141 266 184Z','#e7b5d5','#b465a2',2);
+    s+=P('M225 173Q227 147 234 132L235 93H245L246 132Q255 148 255 173Z','#d4e9a1','#76934a',2)+O(240,90,8,'#c1d884')+O(240,161,5,'#8da66c');
+    for(let i of [-1,1])s+=L(240+i*18,175,240+i*46,111,C.orange,3)+O(240+i*46,105,9,'#f5cb6b','stroke="#be832c" stroke-width="2"');
+    s+=a(90,92,164,125,C.rose)+label(75,84,'Pétale',15,C.rose)+a(391,85,285,105,C.orange)+label(397,74,'Étamine',15,C.orange)+a(386,149,250,134,C.vert)+label(397,139,'Pistil',15,C.vert)+a(97,210,177,189,C.vert)+label(69,226,'Sépale',15,C.vert)+foot('Exemple de fleur avec pétales, sépales, étamines et pistil.');
+    return s;
+   }
+   default:return '';
+  }
+ }
+ function paleoIllustration(c){
+  if(c.s!=='Dinosaures et vie ancienne')return '';
+  const label=(x,y,t,s=16,f=C.encre)=>T(x,y,t,s,{f,w:700});
+  const base=t=>papier()+titre(t);
+  const a=(x,y,X,Y,f=C.encre)=>fleche(x,y,X,Y,f,2.4);
+  const foot=(x,y='')=>T(240,y?266:281,x,Math.min(15,438/Math.max(1,x.length)/.57))+(y?T(240,286,y,Math.min(15,438/Math.max(1,y.length)/.57)):'');
+  const box=(x,y,w,h,t,u,f=C.bleu)=>R(x,y,w,h,'#fff','rx="9" stroke="'+f+'" stroke-width="2"')+label(x+w/2,y+24,t,Math.min(16,(w-8)/Math.max(t.length,1)/.56),f)+T(x+w/2,y+44,u,Math.min(14,(w-8)/Math.max(u.length,1)/.56));
+  switch(c.title){
+   case 'Les débuts de la vie':{
+    const X=n=>35+(4600-n)*410/4600;let s=base('La vie a une très longue histoire')+L(35,148,445,148,C.encre,2.5);
+    [[4600,'Formation','de la Terre',76],[3500,'Traces de vie','microbienne',207],[540,'Diversification','des animaux',76],[0,'Aujourd’hui','',207]].forEach(([n,t,u,y],i)=>{let x=X(n),tx=[69,136,388,422][i];s+=O(x,148,5,i===0?C.orange:C.vert)+L(x,148,tx,y>148?y-24:y+35,C.gris,1.3)+label(tx,y,t,14)+T(tx,y+18,u,13)+T(tx,y+33,n?n.toLocaleString('fr-FR')+' Ma':'0 Ma',13,{f:C.bleu})});
+    return s+foot('Ma = millions d’années avant aujourd’hui.','Les premières traces connues ne donnent pas la date exacte du début de la vie.');
+   }
+   case 'Quand les animaux sont sortis de l’eau':return base('De l’eau à la terre : des adaptations')+R(15,66,450,176,'#d7e9f9','rx="10"')+P('M240 241L348 115H465V241Z','#d4e5bb',C.vert,2)+P('M25 168Q76 123 135 170Q78 212 25 168Z','#a0beda',C.bleu,2)+P('M28 169L18 146V191Z','#a0beda',C.bleu,2)+O(114,162,3,C.encre)+label(91,223,'Poissons',16,C.bleu)+a(147,170,235,170,C.orange)+box(239,69,206,62,'Vers 370 Ma','premiers tétrapodes',C.vert)+T(359,205,'Membres et',15)+T(359,222,'respiration adaptés',14)+foot('Évolution progressive des lignées, et non transformation d’un individu.','Ma = millions d’années.');
+   case 'Quand vivaient les dinosaures':{
+    const X=n=>25+(252-n)*430/252;let s=base('Le temps des dinosaures')+L(25,145,455,145,C.encre,1);
+    [[252,201,'Trias','#d6c6ed'],[201,145,'Jurassique','#c8e3cf'],[145,66,'Crétacé','#f8e4b7'],[66,0,'Cénozoïque','#dce9f5']].forEach(([l,r,t,f])=>{s+=R(X(l),94,X(r)-X(l),51,f,'stroke="#8796ad" stroke-width="1"')+label((X(l)+X(r))/2,124,t,14)});
+    for(let n of [252,201,145,66,0])s+=L(X(n),146,X(n),157,C.encre,1)+T(X(n),176,n,12);
+    s+=R(X(230),193,X(66)-X(230),16,C.vert,'rx="5"')+label((X(230)+X(66))/2,228,'Dinosaures non aviens ≈ 230–66 Ma',15,C.vert);
+    return s+foot('Ma = millions d’années avant aujourd’hui.','Les oiseaux sont des dinosaures survivants.');
+   }
+   case 'Les humains ont-ils connu les dinosaures ?':{
+    // Time interval is linear: 230 Ma to today.
+    const X=n=>28+(230-n)*424/230;let s=base('Des époques très éloignées')+L(28,153,452,153,C.encre,2)+R(X(230),111,X(66)-X(230),27,'#c7e5cd','rx="4"')+label(170,103,'Dinosaures non aviens',15,C.vert)+L(X(66),93,X(66),183,C.rose,2)+T(X(66),199,'66 Ma',14,{f:C.rose})+T(28,174,'230 Ma',13)+O(X(.3),153,5,C.orange)+L(451,153,451,222,C.orange,1.5)+label(386,242,'Homo sapiens',15,C.orange)+T(386,257,'≈ 0,3 Ma',13,{f:C.orange})+T(345,71,'Aujourd’hui →',14);
+    return s+foot('Les humains ont connu les mammouths, pas les dinosaures non aviens.');
+   }
+   case 'Pourquoi les dinosaures ont disparu':{
+    let s=base('Une crise du vivant, il y a 66 Ma');
+    s+=box(35,53,176,68,'Impact','astéroïde',C.orange)+box(270,53,176,68,'Poussières et aérosols','moins de lumière',C.gris)+a(211,86,269,86)+box(270,163,176,68,'Photosynthèse','fortement réduite',C.vert)+a(358,121,358,162)+box(35,163,176,68,'Réseaux alimentaires','fortement perturbés',C.rose)+a(270,197,211,197);
+    return s+foot('Beaucoup d’espèces disparaissent. Les oiseaux survivent.','Schéma simplifié : d’autres facteurs ont pu contribuer à la crise.');
+   }
+   case 'Après les dinosaures : les mammifères':{
+    let s=base('Les mammifères se diversifient')+L(30,145,450,145,C.gris,2)+L(173,57,173,244,C.rose,2,'stroke-dasharray="4 4"')+label(173,49,'66 Ma',15,C.rose)+label(91,119,'Mammifères déjà',14,C.bleu)+label(91,136,'présents',14,C.bleu)+O(67,145,6,C.bleu)+O(173,145,6,C.bleu)+P('M173 145Q248 145 300 88H456M173 145H456M173 145Q248 145 300 206H456','none',C.bleu,2.5)+label(365,78,'Ex. cétacés',16,C.bleu)+label(365,135,'Ex. chevaux',16,C.bleu)+label(365,196,'Ex. primates',16,C.bleu)+label(240,235,'Diversification',16,C.vert);
+    return s+foot('Exemples de lignées ; schéma non chronologique des groupes.','Des mammifères existaient déjà avant la crise.');
+   }
+   default:return '';
+  }
+ }
+ function choix(c){const maths=mathIllustration(c);if(maths)return maths;const science=scienceIllustration(c);if(science)return science;const espace=scienceSpaceIllustration(c);if(espace)return espace;const paleo=paleoIllustration(c);if(paleo)return paleo;if(c.s==='Vikidia'){const q=scene(c.title);return q||vikimage(c)}if(LIEU[c.title]&&typeof liloCartes!=='undefined'){const v=liloCartes.vignette(LIEU[c.title],c.title.replace(/^Département : /,''));if(v)return v}if(EMO[c.title])return affiche(c,EMO[c.title]);if(ETAPES[c.title])return etapes(c.title,ETAPES[c.title]);if(DUOS[c.title])return duo(DUOS[c.title],c.title.replace(/^Ne plus confondre (.)/,(m,a)=>a.toUpperCase()));
   const sc=scene(c.title);if(sc)return sc;
   const x=Object.prototype.hasOwnProperty.call(EXACT,c.title)?EXACT[c.title]:null;if(x)return x();
   if(c.conjugation)return conjugaison(c);

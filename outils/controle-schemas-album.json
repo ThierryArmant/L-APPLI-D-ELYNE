@@ -2473,5 +2473,302 @@
     "signatureSchema": "13354fdfa553457d4eeef658577f2a22abcba5f99244c6db7fa7993fb21f2661",
     "decision": "schéma pédagogique validé",
     "note": "Virus informatique : exemple conceptuel d’infection et de propagation, distinction avec microbe."
+  },
+  {
+    "theme": "Espace et astronomie",
+    "titre": "Y a-t-il de l’air dans l’espace ?",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "3279f93c0f8f58ab4eeb7b760ab7e5f20de7036d7c28f154e2ee377728183947",
+    "signatureSchema": "a8de6d46b7d4fd2b05782253ce2bc01c490ae95edeefa35e2ab2da77d1176eaf",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma de principe : distinction entre air et vide presque total ; la combinaison apporte une pression et de l’air respirable."
+  },
+  {
+    "theme": "Espace et astronomie",
+    "titre": "Le bruit dans l’espace",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "26832a91810538b525f45eeb1e1b9edff972d8fce6e28b45f3e8a8acc8e378bf",
+    "signatureSchema": "0f8da0d0439184e6e248cdca3b8de01ac2669cba5926c9e4a7de4dd6100c7b27",
+    "decision": "schéma pédagogique validé",
+    "note": "Un émetteur sonore et des vibrations en présence d’air, absence de propagation dans le vide ; ondes radio distinguées."
+  },
+  {
+    "theme": "Espace et astronomie",
+    "titre": "Fait-il froid dans l’espace ?",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "d8ee9e7b42fdbb3abb1a0531cf629ae8c35239f7f66a92c7fb4d06903211cb21",
+    "signatureSchema": "d46c94632f9195203275d2e17fba94c9bb19bcf3ecb242dd07d165582791fd62",
+    "decision": "schéma pédagogique validé",
+    "note": "Échange thermique par rayonnement ; partie exposée au Soleil ou à l’ombre, sans attribuer une température unique au vide."
+  },
+  {
+    "theme": "Espace et astronomie",
+    "titre": "Comment est née la Lune",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "79c60a09acd6aaf2a0d0291e32647f4c6e23ae36555e9f15659f3f04a50c8115",
+    "signatureSchema": "29ee926936a53a6f67b7817812e32ff39a128d9adc632d2379166df9863e5980",
+    "decision": "schéma pédagogique validé",
+    "note": "Hypothèse principale de formation de la Lune : impact, débris et satellite ; distances non à l’échelle."
+  },
+  {
+    "theme": "Espace et astronomie",
+    "titre": "Comment est née la Terre",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "cdda983cd3b4de4b42e061f400ee5b6dafc036606376f0df8621b0dd3bceba29",
+    "signatureSchema": "bd3e514df384ef3c1170f1022161a4723281453e4f3fcf3a7cb2ba86ad021f83",
+    "decision": "schéma pédagogique validé",
+    "note": "Accrétion de la matière au début du système solaire, schéma en trois étapes."
+  },
+  {
+    "theme": "Espace et astronomie",
+    "titre": "À quelle vitesse tourne la Terre ?",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "8fb6e0f43c1fdbb8e1bb81d3d2fdd67b0450f8f27c6c4865eb4f844c2d8eefbb",
+    "signatureSchema": "a55425abdf1183951442cd5778e4c8ca821d92808cf182652ba3bf604780766d",
+    "decision": "schéma pédagogique validé",
+    "note": "Rotation de la Terre et révolution : valeurs approximatives en km/h à l’équateur et km/s en orbite."
+  },
+  {
+    "theme": "Espace et astronomie",
+    "titre": "Les constellations",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "b34903f715c4682ba35b8e7be9d32a02af675e097166e3fdd5e3ddcb7ad11fb0",
+    "signatureSchema": "e1e53a4863190409a11a323435b5a529597b9e92323d6e245eac3f793e308d71",
+    "decision": "schéma pédagogique validé",
+    "note": "Les étoiles situées à différentes distances forment des figures apparentes depuis la Terre."
+  },
+  {
+    "theme": "Espace et astronomie",
+    "titre": "L’étoile Polaire",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "a6ddecdaa6dc2c7d9b59ebf47e80021c1a9fc75a8096a2d3552200b961271f4b",
+    "signatureSchema": "b269eee0c1b915e551121652e829d470519f2ac8e9ee0094f267fa334421739e",
+    "decision": "schéma pédagogique validé",
+    "note": "Les deux étoiles du bord de la casserole, Merak vers Dubhe, prolongement d’environ cinq fois jusqu’à Polaris."
+  },
+  {
+    "theme": "Espace et astronomie",
+    "titre": "L’année-lumière",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "73feaeff3caecb4cb4dd0cf2bda81dca63397ab12326a2b4d4f681dcea4ecbc1",
+    "signatureSchema": "8d5eb819e9ad58c73f13e550480eace3591a1a5d6251630180309fc857e0b1a1",
+    "decision": "schéma pédagogique validé",
+    "note": "Année-lumière : distance de 9 460 milliards de kilomètres et vitesse approchée de la lumière."
+  },
+  {
+    "theme": "Espace et astronomie",
+    "titre": "La matière noire",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "fb1e3505144473c8b901191d9e2f19ef51032a66e7f7d2651f6f50b70e83e16b",
+    "signatureSchema": "825882fd17507c00c2f1cd636e3aa412a62aa9be6374d5fe5cd2a1431bd13d70",
+    "decision": "schéma pédagogique validé",
+    "note": "Courbes qualitatives de rotation galactique, observations comparées à un modèle avec matière visible seulement."
+  },
+  {
+    "theme": "Espace et astronomie",
+    "titre": "Tomberait-on si la Terre s’arrêtait ?",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "47ac5a43bb04be18361cb79b7772fa0e2453fbce714eff167df0ded777bb592f",
+    "signatureSchema": "9ab58c8c9e2295557bc29a2f33df4e3a954c9d586f9c061a74c84fa9575e42da",
+    "decision": "schéma pédagogique validé",
+    "note": "Vecteurs d’inertie tangentielle et gravité radiale distingués ; arrêt hypothétique."
+  },
+  {
+    "theme": "Dinosaures et vie ancienne",
+    "titre": "Les débuts de la vie",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "830436de4cc7c9a9127a94ced063776e6c8176c37083b6768832d3c2e388f32d",
+    "signatureSchema": "286f0633ec8c9b60b0bb24f1ea90a2e4cca9339b8c12ae8056e7584ff86813c7",
+    "decision": "schéma pédagogique validé",
+    "note": "Frise linéaire de 4 600 Ma à aujourd’hui, traces microbiennes anciennes et diversification des animaux."
+  },
+  {
+    "theme": "Dinosaures et vie ancienne",
+    "titre": "Quand vivaient les dinosaures",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "d57821c70c52bd8e1b02c178af86e6959ac7417043fd912c5e059c49acd4512b",
+    "signatureSchema": "26ba66b48c579d308ab323df23a052ee36273b1656b9f491b731cd3659fe8a77",
+    "decision": "schéma pédagogique validé",
+    "note": "Frise à échelle linéaire des périodes du Mésozoïque, intervalle approximatif des dinosaures non aviens, oiseaux survivants."
+  },
+  {
+    "theme": "Dinosaures et vie ancienne",
+    "titre": "Les humains ont-ils connu les dinosaures ?",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "724db3f67252a8ace37cd48f792573f47e6b19d389c4d19b156960f75c2e21bf",
+    "signatureSchema": "042ad7cd396c38fbbf90674189cfbade2eceb55e6f573ec7d5b1f5d764d96fe1",
+    "decision": "schéma pédagogique validé",
+    "note": "Chronologie linéaire des dinosaures non aviens et des Homo sapiens ; les humains n’ont pas connu ces dinosaures."
+  },
+  {
+    "theme": "Dinosaures et vie ancienne",
+    "titre": "Pourquoi les dinosaures ont disparu",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "36a3ee1aae0f718f72e4d6c1bc864370049ae231d49f94d75060e95e00e30adb",
+    "signatureSchema": "c83edb0e004f560502aaf8dfe39adb8f5241f0e82dcb5ae9a0750b9c92d3a4d8",
+    "decision": "schéma pédagogique validé",
+    "note": "Chaîne de mécanismes de crise à 66 Ma : impact, baisse de lumière et perturbations des réseaux alimentaires ; oiseaux survivants."
+  },
+  {
+    "theme": "Dinosaures et vie ancienne",
+    "titre": "Après les dinosaures : les mammifères",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "0523789039e4e80877295d37b6552355ccfec4373d29308da83ca3c826c3b793",
+    "signatureSchema": "a971baba9de58ba8845a78f6488d251c0d6ffd3a733fd0d8cc011cf9ef675275",
+    "decision": "schéma pédagogique validé",
+    "note": "Diversification de lignées de mammifères après la crise, exemples non datés, existence des mammifères auparavant."
+  },
+  {
+    "theme": "Espace et astronomie",
+    "titre": "Comparer la taille des planètes",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "faae229c4e328d146a746501d57604221a0cf753d30e7b8bef97b70c2dcc0414",
+    "signatureSchema": "56d436e18cbcba7610bd90b9479077fbeb17f769b2d54d0fb890438a7b467367",
+    "decision": "schéma pédagogique validé",
+    "note": "Barres proportionnelles aux diamètres équatoriaux relatifs, huit planètes comparées, Terre = 1."
+  },
+  {
+    "theme": "Espace et astronomie",
+    "titre": "Jours et années sur les autres planètes",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "8482afdfd3583e063bb4a7b93199dec7652ef00074a3a513a16857713588b075",
+    "signatureSchema": "237c4127315b455f751e2785bb375c038a707d8943e620f451dfd92342de63fe",
+    "decision": "schéma pédagogique validé",
+    "note": "Périodes approximatives de rotation et d’orbite, distinction entre rotation et jour solaire."
+  },
+  {
+    "theme": "Espace et astronomie",
+    "titre": "Pourquoi les étoiles scintillent",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "77783cec8ae58fc5ac6d6bc820b7b7fb3f9302a410678dd723337bd1f5b04ecd",
+    "signatureSchema": "25c5c3ff39d46584b7a2f040a0af12290d55fe245c538f061b786b94dd04b437",
+    "decision": "schéma pédagogique validé",
+    "note": "L’atmosphère agitée modifie le trajet de la lumière d’une étoile, modèle simplifié."
+  },
+  {
+    "theme": "Espace et astronomie",
+    "titre": "La Grande Ourse et la Petite Ourse",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "c46085f39f8feaa2c683323f4aa025937068192a1a907750c8a4ddce2bcf8826",
+    "signatureSchema": "c9ae527b09fc6f95f0d3d6151cc9ac619a3656acc7154477b0815730c30e67ce",
+    "decision": "schéma pédagogique validé",
+    "note": "Astérismes des deux Ourses avec l’étoile Polaire et ligne de Merak vers Dubhe."
+  },
+  {
+    "theme": "Espace et astronomie",
+    "titre": "Orion, la constellation de l’hiver",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "eedaaac8d40e6000f16c9ff37494a52e989ab93a3057b69e1d9356850d66ed0d",
+    "signatureSchema": "6084e04937187546408217ade5747cfa9b0ce034a4b6ff20e7bf06eae8cf9d44",
+    "decision": "schéma pédagogique validé",
+    "note": "Diagramme simplifié d’Orion, ceinture à trois étoiles, Bételgeuse, Bellatrix, Rigel et nébuleuse."
+  },
+  {
+    "theme": "Espace et astronomie",
+    "titre": "Le ciel d’été",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "7341a5d39d4628b1325c969115a6646dc1f3ba3537b5286973edbb9edf84b220",
+    "signatureSchema": "9a1213f2c1ba7837ad1c8cdf51229f0b2f5b5999aef34c7e3ef6e9872e7f0c3f",
+    "decision": "schéma pédagogique validé",
+    "note": "Triangle d’été : Véga, Deneb, Altaïr et noms de leurs constellations ; schéma de repérage."
+  },
+  {
+    "theme": "Espace et astronomie",
+    "titre": "Cassiopée, Pégase et le Lion",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "0afce27102e62def0eb19b3576c2d57acccead5476e8e570f85429f7aec90ddd",
+    "signatureSchema": "f45eec0408ff05b065bc18f276f16dcf1091cfba103a5c08be0fe329182ec3b2",
+    "decision": "schéma pédagogique validé",
+    "note": "Formes schématisées de Cassiopée, du Grand Carré de Pégase et du Lion, non carte précise."
+  },
+  {
+    "theme": "Espace et astronomie",
+    "titre": "Le zodiaque et les signes",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "a6ae5d82fc9b56b8dba263372972adb7b30de94f5679cda200894b8f493a18c2",
+    "signatureSchema": "a7cf60166831e7eb3c3418bec3977fca47e0109d7144b2ecc2b606f574a7c781",
+    "decision": "schéma pédagogique validé",
+    "note": "Projection apparente de la direction Terre-Soleil vers la bande zodiacale, distincte de l’orbite terrestre."
+  },
+  {
+    "theme": "Espace et astronomie",
+    "titre": "Les types de galaxies",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "96143d3ced5b6b5419f656173aa55842f9c6dbdf307f9e9112c268f82f80365f",
+    "signatureSchema": "ed018aae35ea2e8a819e83d708f0094527986c77bf4565597f49967e601c04c1",
+    "decision": "schéma pédagogique validé",
+    "note": "Trois modèles de formes de galaxies, explicitement distingués de photographies."
+  },
+  {
+    "theme": "Espace et astronomie",
+    "titre": "Observer le ciel ce soir",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "4cb41819286091cfac22b3dfb09bec0c062ee2bf1a5da02ec3193db497b4fe62",
+    "signatureSchema": "9ad2985c73ae51f2a09953d5e1b650a01ab16a6ba9c98b11c7bd3da503cc0f76",
+    "decision": "schéma pédagogique validé",
+    "note": "Conseils de préparation à l’observation accompagnée ; ne jamais regarder le Soleil directement ou aux jumelles."
+  },
+  {
+    "theme": "Sciences",
+    "titre": "Les parties d’une fleur",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "654da98d6e278d96ebb6264584bbad2793ce103c5015401a30de1abf4bc392bd",
+    "signatureSchema": "4a543ecb820819ad80eac69dbce47805525cbdf6b099b11cd6fbfc217b032573",
+    "decision": "schéma pédagogique validé",
+    "note": "Coupe simplifiée de fleur : pétale, sépale, étamine, pistil, flèches sur les bons organes."
+  },
+  {
+    "theme": "Physique-chimie",
+    "titre": "Le tableau périodique",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "301e95c67f5c5f5d94a2f8853fbf92e01951087b131efb43a0014aa808dccbda",
+    "signatureSchema": "aa98287324302950260d4ced164723c3160898afadb09320ef0709d4cb8b5b77",
+    "decision": "schéma pédagogique validé",
+    "note": "Table des 118 éléments, nombres atomiques et symboles modernes, groupes et deux séries déportées, à agrandir."
+  },
+  {
+    "theme": "Sciences",
+    "titre": "Un trou de ver",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "879738a422ff021366b9c6a3141d1f09655a879ec92481223b9e1424aad2d2a1",
+    "signatureSchema": "3b95001000ca90c8dda1f36933f39006fbddfe895d9f0e9707752033af7bab92",
+    "decision": "schéma pédagogique validé",
+    "note": "Analogie géométrique de raccourci hypothétique, aucun trou de ver observé."
+  },
+  {
+    "theme": "Sciences",
+    "titre": "Pourquoi on rougit",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "6dbdd2b8dec22eb6660598e7837ea2f72f6491dabf0f3858e7ac0266493ce9b7",
+    "signatureSchema": "45b8698f65e98a53f1db4bc063c59e3703db2061b8356d9b2896abfa7ae51f5d",
+    "decision": "schéma pédagogique validé",
+    "note": "Coupe conceptuelle de deux vaisseaux, vasodilatation et augmentation du débit près de la surface."
+  },
+  {
+    "theme": "Sciences",
+    "titre": "Pourquoi on transpire",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "5cb3478dae8e0d134104cfa4fad710ea17e62e8d7d5311d09a3bf722b1484a44",
+    "signatureSchema": "7954dfafe91f916909d793ad76c4fd73736aadd52af91cf1a8b2d71849be6cd9",
+    "decision": "schéma pédagogique validé",
+    "note": "Gouttes de sueur et flèches d’évaporation emportant de la chaleur : schéma du mécanisme."
+  },
+  {
+    "theme": "Sciences",
+    "titre": "Pourquoi on a faim et le ventre gargouille",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "5bc51ef03aa4edfa1d15de5d0dc9c8808311f94e69d2be669cd275429d7eb6b7",
+    "signatureSchema": "2256813edfdcf66d36ee5fab4e0d30e49135f78e9efad75c4a6c1887619528e4",
+    "decision": "schéma pédagogique validé",
+    "note": "Signaux de faim, mouvements digestifs de l’air et du liquide ; les bruits ne supposent pas un estomac vide."
+  },
+  {
+    "theme": "Sciences",
+    "titre": "Pourquoi l’eau mouille",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "b4daa95f57861978e13612719aa1cb7cd4a364d4c982e504219fe728aaf0617f",
+    "signatureSchema": "4cc248a2ffd41795a8943bf7caed5ccc2a225991c7d5fd91623061fcc7eb1476",
+    "decision": "schéma pédagogique validé",
+    "note": "Comparaison de l’étalement sur un support mouillable et d’une goutte sur un support ciré."
   }
 ]
