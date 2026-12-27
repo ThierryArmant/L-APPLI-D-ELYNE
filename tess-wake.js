@@ -22,17 +22,32 @@ const tessWake=(()=>{
   const addressed=/^(?:joue|mets|met|lance|ouvre|aide|explique|m expliquer|reste|fais|faire|donne|interroge|questionne|apprends|relis|lis|raconte|parle moi|baisse|baisser|diminue|diminuer|monte|monter|augmente|augmenter|moins fort|plus fort|arrete|arreter|stop|stoppe|pause|coupe|reprends|continue|suivant|precedent|peux tu|tu peux|tu sais|pourrais tu|est ce que|c est quoi|c est qui|qu est ce|que veut dire|que signifie|qui est|qui etait|qui a|pourquoi|comment|quel|quelle|quels|quelles|combien|ou est|ou sont|quand|retour|quitte|quitter|reviens|revenir|accueil|montre|affiche|je veux|je voudrais|j aimerais|je ne veux|je ne comprends|j ai pas compris|je n ai pas compris|j ai une question|je suis|j ai fini|je sais pas|je ne sais pas|j en ai marre|on arrete|on reprend|on continue|on passe|on peut|autre chose|ca suffit|bonne nuit|dodo)\b/.test(t);
   return addressed||control(tail)||dialogueControl(tail)?tail:null;
  };
- // V25_MUSIC_WAKE: do not confuse song lyrics or old wake aliases with Lilo.
- // Only a FINAL, explicit call by the current name may interrupt music.
+ // Musical mode: explicit address only. A partial can open a bounded probe,
+ // but its text is never dispatched as a command.
  const matchMusic=value=>{
   const q=folded(value).replace(/^[\s\p{P}]+/u,'');
-  const m=/^(?:(?:coucou|salut|bonjour|hey)\b[\s\p{P}]+)?lilo(?=$|[\s\p{P}])/iu.exec(q);
+  const m=/^(?:(?:coucou|salut|bonjour|hey|ecoute)\b[\s\p{P}]+)?lilo(?=$|[\s\p{P}])/iu.exec(q);
   if(!m)return null;
   const tail=q.slice(m[0].length).replace(/^[\s\p{P}]+|[\s\p{P}]+$/gu,'').trim();
   if(!tail)return '';
-  const normal=match(q);if(normal!==null)return normal;
+  const normal=match('Lilo '+tail);if(normal!==null)return normal;
   return /^(?:change de (?:chanson|musique)|(?:chanson|titre|morceau) (?:suivante?|precedente?)|une autre (?:chanson|musique)|repete (?:ce titre|cette chanson)|encore|ajoute (?:ce titre|cette chanson) a mes favoris|mes favoris)(?: (?:s il te plait|merci))?$/.test(normalizeTail(tail))?tail:null;
  };
+ // Native recognition can render the name as a near homophone. Accept these
+ // only when paired with a greeting or an explicit player command (never alone).
+ const matchMusicAddress=value=>{
+  const exact=matchMusic(value);if(exact!==null)return exact;
+  const q=normalizeTail(value);
+  const a=/^(?:(coucou|salut|bonjour|ecoute) )?(?:lilou|li lo|l ilot|lilot)(?: (.*))?$/.exec(q);
+  if(!a)return null;
+  const tail=a[2]||'';
+  if(!tail)return a[1]?'':null;
+  return /^(?:arrete(?:r)?|stop|stoppe|pause|coupe|baisse|diminue|monte|augmente|change de|reprends|continue|suivant|precedent|chanson suivante|titre suivant)\b/.test(tail)?tail:null;
+ };
+ // During continuous music the result can include a prefix of ambient
+ // lyrics. A salutation + name at the end can only open a fresh capture,
+ // never dispatch an ambient sentence as a command.
+ const musicCueSuffix=value=>/(?:^| )(?:ecoute|coucou|salut|bonjour) (?:lilo|lilou|li lo|l ilot|lilot)$/.test(normalizeTail(value));
  // Les commandes de veille sont volontairement précises : une chanson
  // « pour dormir » ne doit jamais couper le microphone.
  function control(value){
@@ -58,11 +73,16 @@ const tessWake=(()=>{
   if(/^(?:reprends|reprendre|continue|continuer|on reprend|on continue|reprends l exercice|reprendre l exercice|reprends l interrogation)$/.test(q))return 'resume';
   return null;
  }
- function create({allowed,onWake,onState,musicPlaying=()=>false}){
+ function create({allowed,onWake,onState,onMusicProbe=()=>{},musicPlaying=()=>false}){
   let enabled=false,rec=null,retry=null,watchdog=null,shortTimer=null,dialogueTimer=null,flushTimer=null,pulseTimer=null,epoch=0,checking=false,fastFailures=0,unhealthyRestarts=0,started=0,biasAllowed=true,nextDialogue=false,runningDialogue=false;
+  let probeTimer=null,probeDeadline=null,probePending=false,probeDucked=false,probeCooldownUntil=0;
+  function resetProbe(){
+   clearTimeout(probeTimer);clearTimeout(probeDeadline);probeTimer=null;probeDeadline=null;probePending=false;
+   if(probeDucked){probeDucked=false;probeCooldownUntil=Math.max(probeCooldownUntil,Date.now()+1500);onMusicProbe(false)}
+  }
   const engine=()=>tessRecognition.engine();
   const show=(phase,text)=>{if(typeof tessIndicator!=='undefined')tessIndicator.wake({enabled,phase,text});onState?.({enabled,phase,text})};
-  function stopRec(){clearTimeout(retry);retry=null;clearTimeout(watchdog);clearTimeout(shortTimer);clearTimeout(dialogueTimer);clearTimeout(flushTimer);clearTimeout(pulseTimer);runningDialogue=false;const r=rec;rec=null;if(r)try{r.abort()}catch{}}
+  function stopRec(){resetProbe();clearTimeout(retry);retry=null;clearTimeout(watchdog);clearTimeout(shortTimer);clearTimeout(dialogueTimer);clearTimeout(flushTimer);clearTimeout(pulseTimer);runningDialogue=false;const r=rec;rec=null;if(r)try{r.abort()}catch{}}
   function disable(message='Veille désactivée. Le micro est coupé.'){enabled=false;nextDialogue=false;epoch++;checking=false;stopRec();show('off',message)}
   function suspend(){if(!enabled)return;epoch++;checking=false;stopRec();show('paused','Veille suspendue pendant l’échange.')}
   function fail(text){disable(text)}
@@ -116,12 +136,36 @@ const tessWake=(()=>{
     r.onheartbeat=()=>{if(rec===r&&native){firstBeat??=Date.now();if(Date.now()-firstBeat>=10000)unhealthyRestarts=0;pulse()}};
     r.onstart=()=>{if(rec===r){clearTimeout(watchdog);if(native)pulse();if(dialogue){show('dialogue','🎙 Dialogue actif · Je t’écoute.');dialogueTimer=setTimeout(expireDialogue,12000)}else show('on',strict?'🎙 Musique · dis « Lilo » pour une commande.':'🎙 Veille locale active · dis « Lilo ».')}};
     r.onresult=e=>{
-     if(rec!==r||!enabled)return;if(!allowed()||strict!==!!musicPlaying()){if(!dialogue)diag('gate-blocked');return}
+     if(rec!==r||!enabled)return;if(!allowed()||strict!==!!musicPlaying()){resetProbe();if(!dialogue)diag('gate-blocked');return}
      if(strict){
       for(let i=e.resultIndex||0;i<e.results.length;i++){
-       const part=e.results[i];if(part.isFinal!==true)continue;
-       // Only the best final hypothesis, not a low-ranked alternative or homophone.
-       const tail=matchMusic(part[0]?.transcript);if(tail!==null&&wakeNow(tail))return;
+       const part=e.results[i],raw=part[0]?.transcript;
+       const tail=matchMusicAddress(raw);
+       if(part.isFinal===true){
+        // Best final hypothesis only. Never dispatch a partial command.
+        resetProbe();
+        diag(tail===null?'no-match-final':tail===''?'candidate-short':'candidate-command');
+        if(tail!==null&&wakeNow(tail))return;
+        if(tail===null&&musicCueSuffix(raw)&&Date.now()>=probeCooldownUntil){probeCooldownUntil=Date.now()+4000;if(wakeNow(''))return}
+        continue;
+       }
+       if(tail===null&&!musicCueSuffix(raw)){resetProbe();continue}
+       if(probePending||Date.now()<probeCooldownUntil)continue;
+       // A continuous song can prevent the final endpoint. Wait for a stable
+       // explicit address; a contradictory update cancels this preparation.
+       probePending=true;
+       probeTimer=setTimeout(()=>{
+        probeTimer=null;
+        if(rec!==r||!enabled||!allowed()||!musicPlaying()){resetProbe();return}
+        probeDucked=true;onMusicProbe(true);diag('candidate-partial');
+        // If reducing the playback still cannot produce a final endpoint,
+        // hand over to a fresh, muted, bounded command capture; no partial text.
+        probeDeadline=setTimeout(()=>{
+         if(rec!==r||!enabled||!allowed()||!musicPlaying()){resetProbe();return}
+         probeCooldownUntil=Date.now()+4000;
+         wakeNow('');
+        },900);
+       },450);
       }
       return;
      }
@@ -146,7 +190,7 @@ const tessWake=(()=>{
      }
      if(native){diag(reason==='heartbeat-timeout'?'restart-heartbeat':reason==='end'?'restart-end':'restart-capture');if(dialogue)nextDialogue=true}
      clearTimeout(shortTimer);clearTimeout(watchdog);clearTimeout(dialogueTimer);clearTimeout(flushTimer);clearTimeout(pulseTimer);
-     runningDialogue=false;rec=null;try{r.abort()}catch{}
+     resetProbe();runningDialogue=false;rec=null;try{r.abort()}catch{}
      if(!enabled||!allowed()){suspend();return}
      fastFailures=Date.now()-started<1200?fastFailures+1:0;
      if(fastFailures>=4||native&&++unhealthyRestarts>=4){fail('La veille ne peut pas rester ouverte. Réactive-la si nécessaire.');return}
@@ -178,6 +222,6 @@ const tessWake=(()=>{
  function preference(profile){try{return localStorage.getItem('stitch-wake-opt-in:'+profile)==='1'}catch{return false}}
  function transferDialogue(profile,active){try{if(active)sessionStorage.setItem('stitchDialogueTransfer',JSON.stringify({profile,until:Date.now()+30000}));else sessionStorage.removeItem('stitchDialogueTransfer')}catch{}}
  function takeDialogueTransfer(profile){try{const v=JSON.parse(sessionStorage.getItem('stitchDialogueTransfer')||'null');sessionStorage.removeItem('stitchDialogueTransfer');return !!(v&&v.profile===profile&&v.until>Date.now())}catch{return false}}
- return {create,match,matchMusic,control,dialogueControl,exerciseControl,transfer,takeTransfer,remember,preference,transferDialogue,takeDialogueTransfer};
+ return {create,match,matchMusic,matchMusicAddress,control,dialogueControl,exerciseControl,transfer,takeTransfer,remember,preference,transferDialogue,takeDialogueTransfer};
 })();
 
