@@ -1217,6 +1217,17 @@
       "pack": "lot-10-004.json"
     },
     {
+      "fichier": "charles-ix.webp",
+      "titre": "Charles IX",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Bemberg_Fondation_Toulouse_-_Portrait_de_Charles_IX_-_Fran%C3%A7ois_Clouet_-_Inv.1012.jpg",
+      "licence": "Public domain",
+      "auteur": "Didier Descouens",
+      "credit": "Sujet : Charles IX (roi de France) — Portrait de Charles IX par François Clouet, photographié à la Fondation Bemberg — Didier Descouens — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Bemberg_Fondation_Toulouse_-_Portrait_de_Charles_IX_-_Fran%C3%A7ois_Clouet_-_Inv.1012.jpg — Image redimensionnée / recadrée",
+      "sha256": "7e87060254d5b0051540fe1c88eb45de4491b3ebda70be80b3f9683c9c0de09a",
+      "pack": "lot-12-001.json"
+    },
+    {
       "fichier": "charles-martel-et-poitiers.webp",
       "titre": "Charles Martel et Poitiers",
       "type": "document",
@@ -1270,6 +1281,17 @@
       "credit": "Sujet : Charles VIII (roi de France) — Portrait de Charles VIII, école française du XVIe siècle, d’après Jean Perréal — D’après Jean Perréal — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Charles_VIII_Ecole_Francaise_16th_century_Musee_de_Conde_Chantilly.jpg — Image redimensionnée / recadrée",
       "sha256": "6ccdb1b1697446280ecc48b0ccd68a089f0756a0266d0c2ed215736f94ae7263",
       "pack": "lot-10-005.json"
+    },
+    {
+      "fichier": "charles-x.webp",
+      "titre": "Charles X",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Sir_Thomas_Lawrence_(1769-1830)_-_Charles_X_(1757-1836),_King_of_France_-_RCIN_405138_-_Royal_Collection.jpg",
+      "licence": "Public domain",
+      "auteur": "Thomas Lawrence",
+      "credit": "Sujet : Charles X — Portrait de Charles X par Thomas Lawrence, Royal Collection — Thomas Lawrence — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Sir_Thomas_Lawrence_(1769-1830)_-_Charles_X_(1757-1836),_King_of_France_-_RCIN_405138_-_Royal_Collection.jpg — Image redimensionnée / recadrée",
+      "sha256": "706565db0dccdc5f8ec5a3d4928a9405f8382573456b26fd2ac2c36142fb35cd",
+      "pack": "lot-12-001.json"
     },
     {
       "fichier": "cheval.webp",
@@ -2553,6 +2575,28 @@
       "credit": "Sujet : François Ier (roi de France) — Document historique. — Jean Clouet — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Ier_Louvre.jpg — Image redimensionnée / recadrée"
     },
     {
+      "fichier": "francois-ii.webp",
+      "titre": "François II",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Portrait_du_roi_de_France_Fran%C3%A7ois_II.jpg",
+      "licence": "Public domain",
+      "auteur": "attribué à François Clouet",
+      "credit": "Sujet : François II (roi de France) — Portrait sur panneau de chêne de François II, attribué à François Clouet — attribué à François Clouet — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Portrait_du_roi_de_France_Fran%C3%A7ois_II.jpg — Image redimensionnée / recadrée",
+      "sha256": "cd22351887036083e2231c0b97076109e45af5d94e92df6ccab1193a9af7ced2",
+      "pack": "lot-12-001.json"
+    },
+    {
+      "fichier": "francois-mitterrand.webp",
+      "titre": "François Mitterrand",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:President_Fran%C3%A7ois_Mitterrand_in_1983.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Comet Photo AG (Zürich)",
+      "credit": "Sujet : François Mitterrand — François Mitterrand lors d’une visite d’État en Suisse, 1983 ; photographie recadrée — Comet Photo AG (Zürich) — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:President_Fran%C3%A7ois_Mitterrand_in_1983.jpg — Image redimensionnée / recadrée",
+      "sha256": "89914974848eaca50a61e1f2710b4ae2f296548b8eb95c3c7251adcccbb39716",
+      "pack": "lot-12-002.json"
+    },
+    {
       "fichier": "fusees-ariane-et-la-conquete-spatiale.webp",
       "titre": "Les fusées Ariane et la conquête spatiale",
       "type": "photo",
@@ -2589,6 +2633,17 @@
       "licence": "Public domain",
       "auteur": "Elliott & Fry",
       "credit": "Sujet : Mohandas Karamchand Gandhi — Elliott & Fry — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Mahatma-Gandhi,_studio,_1931.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "georges-pompidou.webp",
+      "titre": "Georges Pompidou",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Georges_Pompidou_1969_(cropped).jpg",
+      "licence": "Public domain",
+      "auteur": "Farabola",
+      "credit": "Sujet : Georges Pompidou — Photographie de presse de Georges Pompidou, 1969 ; détail recadré — Farabola — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Georges_Pompidou_1969_(cropped).jpg — Image redimensionnée / recadrée",
+      "sha256": "c57d77768153632518338ee5b3af5c81640dde48acb3ab189c1c32bdacdc943c",
+      "pack": "lot-12-002.json"
     },
     {
       "fichier": "ghana.webp",
@@ -2704,6 +2759,28 @@
       "pack": "lot-10-005.json"
     },
     {
+      "fichier": "henri-iii.webp",
+      "titre": "Henri III",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Quesnel_Henry_III_of_France_in_Polish_hat.jpg",
+      "licence": "Public domain",
+      "auteur": "attribué à Étienne Dumonstier",
+      "credit": "Sujet : Henri III (roi de France) — Portrait d’Henri III en costume polonais, attribué à Étienne Dumonstier — attribué à Étienne Dumonstier — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Quesnel_Henry_III_of_France_in_Polish_hat.jpg — Image redimensionnée / recadrée",
+      "sha256": "5b74192631d324b3692a4f4b6f3413b7f45f313c232d4d0f3a5e8d74b3f5b56b",
+      "pack": "lot-12-001.json"
+    },
+    {
+      "fichier": "henri-iv.webp",
+      "titre": "Henri IV",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Henry_IV_of_france_by_pourbous_younger.jpg",
+      "licence": "Public domain",
+      "auteur": "Frans Pourbus le Jeune",
+      "credit": "Sujet : Henri IV (roi de France) — Portrait d’Henri IV par Frans Pourbus le Jeune — Frans Pourbus le Jeune — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Henry_IV_of_france_by_pourbous_younger.jpg — Image redimensionnée / recadrée",
+      "sha256": "7d44c88be8c1133b212b2c555bcbb0dccb88a674a79021430aa4a26b02be4f6f",
+      "pack": "lot-12-001.json"
+    },
+    {
       "fichier": "hippopotame.webp",
       "titre": "L’hippopotame",
       "type": "photo",
@@ -2807,6 +2884,17 @@
       "credit": "Sujet : Jacques Cartier — Portrait peint par Théophile Hamel, d’après François Riss ; représentation postérieure, traits non attestés — Théophile Hamel / D’après François Riss — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Jacques_Cartier_1851-1852.jpg — Image redimensionnée / recadrée",
       "sha256": "d4668cb5ae3d0bccaca3f804a385d182a6262102a8a6961f71875e0025813a6e",
       "pack": "lot-10-002.json"
+    },
+    {
+      "fichier": "jacques-chirac.webp",
+      "titre": "Jacques Chirac",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Jacques_Chirac_(1997)_(cropped).jpg",
+      "licence": "CC BY 4.0",
+      "auteur": "Christian Lambiotte",
+      "credit": "Sujet : Jacques Chirac — Photographie de Jacques Chirac, 1997, Christian Lambiotte — Christian Lambiotte — CC BY 4.0 — https://creativecommons.org/licenses/by/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Jacques_Chirac_(1997)_(cropped).jpg — Image redimensionnée / recadrée",
+      "sha256": "6cc82f09cbdc634ea1bdd48220711eb0b64c9b77f2265fbfe4d7dbc250a22629",
+      "pack": "lot-12-002.json"
     },
     {
       "fichier": "jean-de-la-fontaine.webp",
@@ -3014,6 +3102,17 @@
       "credit": "Sujet : Louis Pasteur — Paul Nadar — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Louis_Pasteur_(1822_-_1895),_microbiologist_and_chemist_Wellcome_V0026980.jpg — Image redimensionnée / recadrée"
     },
     {
+      "fichier": "louis-philippe.webp",
+      "titre": "Louis-Philippe",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:1841_portrait_painting_of_Louis_Philippe_I_(King_of_the_French)_by_Winterhalter.jpg",
+      "licence": "Public domain",
+      "auteur": "Franz Xaver Winterhalter",
+      "credit": "Sujet : Louis-Philippe Ier — Portrait peint de Louis-Philippe par Franz Xaver Winterhalter, 1841 — Franz Xaver Winterhalter — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:1841_portrait_painting_of_Louis_Philippe_I_(King_of_the_French)_by_Winterhalter.jpg — Image redimensionnée / recadrée",
+      "sha256": "522d69b823613d0eb3eb5a3c857af5d18c09e92340cc5349ddbecc632571aba0",
+      "pack": "lot-12-002.json"
+    },
+    {
       "fichier": "louis-vi-le-gros.webp",
       "titre": "Louis VI le Gros",
       "type": "document",
@@ -3080,6 +3179,17 @@
       "pack": "lot-10-005.json"
     },
     {
+      "fichier": "louis-xiii.webp",
+      "titre": "Louis XIII",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Louis_XIIIval_grace.jpg",
+      "licence": "Public domain",
+      "auteur": "École de Philippe de Champaigne",
+      "credit": "Sujet : Louis XIII — Portrait de Louis XIII, école de Philippe de Champaigne — École de Philippe de Champaigne — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Louis_XIIIval_grace.jpg — Image redimensionnée / recadrée",
+      "sha256": "78af87da4f37935da1b7c8bea5dcf093b183a74507f25205b83ab7844b647038",
+      "pack": "lot-12-001.json"
+    },
+    {
       "fichier": "louis-xiv.webp",
       "titre": "Louis XIV",
       "type": "document",
@@ -3089,6 +3199,39 @@
       "credit": "Sujet : Louis XIV — Portrait d’apparat de Louis XIV par Hyacinthe Rigaud — Hyacinthe Rigaud — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Louis_XIV_of_France.jpg — Image redimensionnée / recadrée",
       "sha256": "4d6664e7085a60c854f5d5019a75a9e1d68f249dd7fb18e3f14529ad90699d17",
       "pack": "lot-10-001.json"
+    },
+    {
+      "fichier": "louis-xv.webp",
+      "titre": "Louis XV",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Louis-Michel_van_Loo_(School_of)_-_Portrait_of_Louis_XV_-_Louvre_-_INV_6319.jpg",
+      "licence": "Public domain",
+      "auteur": "Manière de Louis-Michel van Loo",
+      "credit": "Sujet : Louis XV — Portrait de Louis XV, manière de Louis-Michel van Loo, musée du Louvre — Manière de Louis-Michel van Loo — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Louis-Michel_van_Loo_(School_of)_-_Portrait_of_Louis_XV_-_Louvre_-_INV_6319.jpg — Image redimensionnée / recadrée",
+      "sha256": "08642ed8e3a3d46332ae030c3986d8cc93262339842184b2743acc34f88e1aa0",
+      "pack": "lot-12-001.json"
+    },
+    {
+      "fichier": "louis-xvi.webp",
+      "titre": "Louis XVI",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Antoine-Fran%C3%A7ois_Callet_-_Louis_XVI,_roi_de_France_et_de_Navarre_(1754-1793),_rev%C3%AAtu_du_grand_costume_royal_en_1779_-_Google_Art_Project.jpg",
+      "licence": "Public domain",
+      "auteur": "Antoine-François Callet",
+      "credit": "Sujet : Louis XVI — Louis XVI en grand costume royal, peinture d’Antoine-François Callet — Antoine-François Callet — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Antoine-Fran%C3%A7ois_Callet_-_Louis_XVI,_roi_de_France_et_de_Navarre_(1754-1793),_rev%C3%AAtu_du_grand_costume_royal_en_1779_-_Google_Art_Project.jpg — Image redimensionnée / recadrée",
+      "sha256": "6cf1a91faf9689e7779b41b0008b0b3fa8dd5abcaebefdbe6cad97283238ced8",
+      "pack": "lot-12-001.json"
+    },
+    {
+      "fichier": "louis-xviii.webp",
+      "titre": "Louis XVIII",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Louis_XVIII_of_France.png",
+      "licence": "Public domain",
+      "auteur": "Peintre non identifié",
+      "credit": "Sujet : Louis XVIII — Portrait peint de Louis XVIII, auteur non identifié ; détail recadré — Peintre non identifié — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Louis_XVIII_of_France.png — Image redimensionnée / recadrée",
+      "sha256": "c7fc227957cf227adeea1fca9481a1330363e249cd7458f3ec84396fb540f7dc",
+      "pack": "lot-12-001.json"
     },
     {
       "fichier": "loup.webp",
@@ -3340,6 +3483,17 @@
       "alias": [
         "v-napoleon-ier"
       ]
+    },
+    {
+      "fichier": "napoleon-iii.webp",
+      "titre": "Napoléon III",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Franz_Xaver_Winterhalter_Napoleon_III.jpg",
+      "licence": "Public domain",
+      "auteur": "Franz Xaver Winterhalter",
+      "credit": "Sujet : Napoléon III — Portrait d’apparat de Napoléon III par Franz Xaver Winterhalter ; peinture, non photographie — Franz Xaver Winterhalter — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Franz_Xaver_Winterhalter_Napoleon_III.jpg — Image redimensionnée / recadrée",
+      "sha256": "02a82e2efe895a2357e3e4f6c585d0ab1ccbd9c83182bbaa776fcdb73ce5450d",
+      "pack": "lot-12-002.json"
     },
     {
       "fichier": "nebuleuses.webp",
@@ -3740,6 +3894,17 @@
       "credit": "Sujet : Robert II le Pieux — Sceau royal de Robert II le Pieux, reproduit par Natalis de Wailly — Natalis de Wailly — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Sceau_de_Robert_II_le_pieux.jpg — Image redimensionnée / recadrée",
       "sha256": "da8ec224f68c99a42bc4d0885bc72ca2870aca5fa64bfede7f180c001ce46535",
       "pack": "lot-10-003.json"
+    },
+    {
+      "fichier": "roi-du-royaume-uni.webp",
+      "titre": "Le roi du Royaume-Uni",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:King_Charles_III_(July_2023).jpg",
+      "licence": "Public domain",
+      "auteur": "Maison-Blanche",
+      "credit": "Sujet : Charles III (roi du Royaume-Uni) — Photographie de Charles III, roi du Royaume-Uni, juillet 2023, Maison-Blanche — Maison-Blanche — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:King_Charles_III_(July_2023).jpg — Image redimensionnée / recadrée",
+      "sha256": "563f9fd87dcdd3f47c1b94cb10179d23a70d05d657f4c9cc911a0c8d9a12d839",
+      "pack": "lot-12-002.json"
     },
     {
       "fichier": "royaume-uni.webp",
@@ -7917,6 +8082,17 @@
       "licence": "CC BY 3.0",
       "auteur": "Deborah Cordwell",
       "credit": "Sujet photographié : Vache — Deborah Cordwell — CC BY 3.0 — https://creativecommons.org/licenses/by/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Beautiful_Swiss_cows_-_panoramio.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "valery-giscard-d-estaing.webp",
+      "titre": "Valéry Giscard d’Estaing",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Val%C3%A9ry_Giscard_d%27Estaing_(1975).jpg",
+      "licence": "CC BY 4.0",
+      "auteur": "Christian Lambiotte",
+      "credit": "Sujet : Valéry Giscard d’Estaing — Photographie de Valéry Giscard d’Estaing, 1975, Christian Lambiotte — Christian Lambiotte — CC BY 4.0 — https://creativecommons.org/licenses/by/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Val%C3%A9ry_Giscard_d%27Estaing_(1975).jpg — Image redimensionnée / recadrée",
+      "sha256": "d6ab5485d1f6470d23a7598410b5fb2f27e43e46f5038fee27374ec6f1c3d432",
+      "pack": "lot-12-002.json"
     },
     {
       "fichier": "vatican.webp",
