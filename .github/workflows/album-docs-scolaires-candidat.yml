@@ -9,5 +9,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Installer le convertisseur
+        run: |
+          if ! /usr/bin/python3 -c 'from PIL import Image' 2>/dev/null; then
+            sudo apt-get update -qq
+            sudo apt-get install -y -qq python3-pil
+          fi
       - name: Documents du domaine public
-        run: python3 outils/album-docs-scolaires-candidat.py
+        run: /usr/bin/python3 outils/album-docs-scolaires-candidat.py
