@@ -2,11 +2,13 @@
     <uses-permission android:name="android.permission.INTERNET"/>
     <uses-permission android:name="android.permission.RECORD_AUDIO"/>
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.USE_FULL_SCREEN_INTENT"/>
     <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS"/>
     <application android:allowBackup="false" android:usesCleartextTraffic="false" android:label="Lilo Famille" android:theme="@style/FamilyTheme" android:icon="@drawable/family_icon">
         <activity android:name=".FamilyActivity" android:exported="true" android:launchMode="singleTop">
             <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
         </activity>
+        <activity android:name=".IncomingCallActivity" android:exported="false" android:excludeFromRecents="true" android:taskAffinity="fr.carnet.famille.incoming" android:launchMode="singleTask"/>
         <service android:name=".FamilyPushService" android:exported="false">
             <intent-filter><action android:name="com.google.firebase.MESSAGING_EVENT"/></intent-filter>
         </service>

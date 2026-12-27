@@ -66,7 +66,7 @@ class MainActivity : AppCompatActivity() {
     private var current: Session? = null
     @Volatile private var foreground = false
     private var familyOpening = false // Lilo family-calls
-    private class Session(val id: String, val reply: JavaScriptReplyProxy, val language: String = "fr", val wake: Boolean = false, val bridge: String = "legacy") {
+    private class Session(val id: String, val reply: JavaScriptReplyProxy, val language: String = "fr", val wake: Boolean = false, val bridge: String = "legacy", val musicWake: Boolean = false) {
         val requestedAt = SystemClock.elapsedRealtime()
         @Volatile var stop = false
         @Volatile var abort = false
@@ -81,6 +81,9 @@ class MainActivity : AppCompatActivity() {
         super.onCreate(state)
         supportActionBar?.hide()
         androidx.core.view.WindowCompat.setDecorFitsSystemWindows(window, false)
+        // Request IME insets instead of letting Android pan the entire WebView.
+        // Frame padding below already consumes the visible IME/system-bar intersection.
+        window.setSoftInputMode(android.view.WindowManager.LayoutParams.SOFT_INPUT_ADJUST_RESIZE)
         val frame = android.widget.FrameLayout(this)
         web = WebView(this)
         // Lilo family-calls: barre réservée, jamais au-dessus des contrôles pédagogiques.
@@ -175,7 +178,8 @@ class MainActivity : AppCompatActivity() {
                     when (obj.getString("action")) {
                         "start" -> {
                             val lang = obj.optString("lang", "fr").lowercase().substringBefore('-')
-                            if (lang in setOf("fr","en","es")) begin(Session(id, reply, lang,obj.optBoolean("wake",false),obj.optString("bridge","legacy").take(12)))
+                            val wake = obj.optBoolean("wake",false)
+                            if (lang in setOf("fr","en","es")) begin(Session(id, reply, lang,wake,obj.optString("bridge","legacy").take(12),lang == "fr" && wake && obj.optBoolean("musicWake",false)))
                         }
                         "wakeDiagnostic" -> {
                             val event = obj.optString("event")
@@ -631,7 +635,9 @@ class MainActivity : AppCompatActivity() {
                 val audio = capture.record
                 record = audio
                 s.record = audio
-                audioEffect = LiloAudioLab.attach(profile, audio.audioSessionId)
+                // V25: try the available Android echo canceller only during musical wake.
+                // Keep the existing capture source/route; unavailable AEC is a safe fallback.
+                audioEffect = LiloAudioLab.attach(if (s.musicWake) LiloAudioProfile.ECHO else profile, audio.audioSessionId)
                 if (s.stop || !foreground) return@execute
                 // No global hotwords. Only the opt-in wake session receives a static bias.
                 // Dialogue uses the same model with an unbiased stream, saving a second model in RAM.

@@ -1,0 +1,20 @@
+name: Carnet — dialogue PIN et clavier V24
+on:
+  push:
+    branches: [gpt-pro-pin-affichage-v24, integration-lilo-v24-recette]
+permissions:
+  contents: read
+jobs:
+  viewport:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: |
+          cd tests-sherpa
+          npm install --no-save playwright@1.62.1
+          npx playwright install --with-deps chromium
+          node test-profile-pin-viewport.mjs

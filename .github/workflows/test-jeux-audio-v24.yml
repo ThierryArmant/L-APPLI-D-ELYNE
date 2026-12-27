@@ -1,0 +1,44 @@
+name: V24 jeu de langues - voix immédiate
+on:
+  push:
+    branches: [gpt-pro-langues-audio-v24]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  voices:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Test du chemin direct sans modèles
+        run: |
+          node --check tess-sound.js
+          node --check english-course.js
+          node --check stitch-knowledge.js
+          bash -n tests-sherpa/build-android36.sh
+          node tests-sherpa/test-game-audio.cjs .
+          node tests-sherpa/test-language-voices.cjs .
+      - name: Générer avec les trois vrais modèles déjà prévus pour Android
+        run: |
+          python -m pip install --disable-pip-version-check --only-binary=:all: piper-tts==1.6.1
+          function download_voice() {
+            local locale="$1" model="$2" tag="$3"
+            local dest="language-voices/$locale" base="https://huggingface.co/rhasspy/piper-voices/resolve/v1.0.0/$model"
+            mkdir -p "$dest"
+            curl --fail --location --retry 3 "$base/$tag.onnx" -o "$dest/voice.onnx"
+            curl --fail --location --retry 3 "$base/$tag.onnx.json" -o "$dest/voice.json"
+            curl --fail --location --retry 3 "$base/MODEL_CARD" -o "$dest/MODEL_CARD"
+          }
+          download_voice fr-FR fr/fr_FR/siwis/medium fr_FR-siwis-medium
+          download_voice en-GB en/en_GB/alba/medium en_GB-alba-medium
+          download_voice es-ES es/es_ES/sharvard/medium es_ES-sharvard-medium
+          python tests-sherpa/make-game-audio.py .
+          test -f lang-game-audio/manifest.json
+          node tests-sherpa/test-game-audio.cjs .

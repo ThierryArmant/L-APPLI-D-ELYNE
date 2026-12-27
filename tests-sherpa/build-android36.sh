@@ -142,7 +142,7 @@ p.write_text(s)
 # Le code HTML conserve ses ressources et contrôles locaux.
 # Interdiction réseau au niveau du manifeste et de la WebView.
 p=Path('app/build.gradle');s=p.read_text().replace('fr.carnet.test.sherpa','fr.carnet.elyne')
-s=s.replace('versionCode 20261209','versionCode 20261242').replace('versionName "2.0.4"','versionName "2.0.4-natif23-famille"')
+s=s.replace('versionCode 20261209','versionCode 20261244').replace('versionName "2.0.4"','versionName "2.0.5-natif25-famille"')
 s=s.replace('dependencies {',"dependencies {\n    implementation 'androidx.webkit:webkit:1.12.1'")
 s=s.replace('android {', "android {\n    packagingOptions { jniLibs { useLegacyPackaging = true; keepDebugSymbols += ['**/libstitch_llama_cli.so'] } }\n",1)
 p.write_text(s)
@@ -194,6 +194,11 @@ download_voice en-US en/en_US/amy/medium en_US-amy-medium
 download_voice es-ES es/es_ES/sharvard/medium es_ES-sharvard-medium
 download_voice es-MX es/es_MX/ald/medium es_MX-ald-medium
 printf '%s\n' 'Piper voice models: https://huggingface.co/rhasspy/piper-voices (v1.0.0), model cards in each locale directory. SIWIS French candidate (dataset CC-BY 4.0, model card included); female speaker F selected for sharvard.' > "$VOICE_ROOT/NOTICE.txt"
+# Fixed game pronunciations: pre-render on the build machine, never on a child's tap.
+python3 -m venv /tmp/lilo-game-voice
+/tmp/lilo-game-voice/bin/python -m pip install --disable-pip-version-check --only-binary=:all: piper-tts==1.6.1
+/tmp/lilo-game-voice/bin/python "$ROOT/tests-sherpa/make-game-audio.py" "$(pwd)/app/src/main/assets/carnet"
+node "$ROOT/tests-sherpa/test-game-audio.cjs" "$(pwd)/app/src/main/assets/carnet"
 for file in app/src/main/assets/carnet/*.js; do node --check "$file"; done
 node "$ROOT/tests-sherpa/test-remediation.cjs" "$(pwd)/app/src/main/assets/carnet"
 node "$ROOT/tests-sherpa/test-lilo-visuals.cjs" "$(pwd)/app/src/main/assets/carnet"
@@ -201,12 +206,15 @@ node "$ROOT/tests-sherpa/test-savoirs.cjs" "$(pwd)/app/src/main/assets/carnet"
 node "$ROOT/tests-sherpa/test-cartes.cjs" "$(pwd)/app/src/main/assets/carnet"
 node "$ROOT/tests-sherpa/test-jeux.cjs"
 node "$ROOT/tests-sherpa/test-vikidia.cjs"
+node "$ROOT/tests-sherpa/test-piano.cjs"
 node "$ROOT/tests-sherpa/test-lilo-v19.cjs" "$(pwd)/app/src/main/assets/carnet"
 node "$ROOT/tests-sherpa/test-lilo-home-v20.cjs" "$(pwd)/app/src/main/assets/carnet"
 node "$ROOT/tests-sherpa/test-outils.cjs" "$(pwd)/app/src/main/assets/carnet"
 node "$ROOT/tests-sherpa/test-dialogue.cjs" "$(pwd)/app/src/main/assets/carnet"
 node "$ROOT/tests-sherpa/test-lilo-guided.cjs" "$(pwd)/app/src/main/assets/carnet"
 node "$ROOT/tests-sherpa/test-music-multi-import.cjs" "$ROOT"
+node "$ROOT/tests-sherpa/test-music-wake-v25.cjs" "$ROOT"
+node "$ROOT/tests-sherpa/test-music-volume-v25.cjs" "$ROOT"
 node "$ROOT/tests-sherpa/test-journal-static.cjs" "$ROOT"
 node "$ROOT/tests-sherpa/test-native-update.cjs" "$(pwd)/app/src/main/assets/carnet"
 node "$ROOT/tests-sherpa/test-lilo-persistence.cjs" "$(pwd)/app/src/main/assets/carnet"
@@ -231,8 +239,16 @@ with zipfile.ZipFile(sys.argv[1]) as apk:
     assert "assets/sherpa-onnx-streaming-zipformer-fr-2023-04-14/lilo-wake-hotwords.txt" in apk.namelist(), "Missing wake hotwords in APK"
     assert not any(n.startswith('assets/estelle-') or 'liblilo_estelle.so' in n for n in apk.namelist()), 'Unexpected Estelle assets'
     assert apk.getinfo('assets/carnet/language-voices/fr-FR/voice.onnx').file_size > 10000000
+    import json
+    manifest=json.loads(apk.read('assets/carnet/lang-game-audio/manifest.json'))
+    assert manifest['version']==1 and len(manifest['clips'])>=200
+    assert all(apk.getinfo('assets/carnet/lang-game-audio/'+name).file_size>44 for name in manifest['clips'].values())
+
     assert apk.getinfo('assets/carnet/vikidia-fiches.json').file_size > 500000
     assert apk.getinfo('assets/carnet/vikidia-LICENCE.txt').file_size > 0
+    assert apk.getinfo('assets/carnet/lilo-saisie.js').file_size > 0
+    assert apk.getinfo('assets/carnet/audio/piano/LICENCE.txt').file_size > 0
+    assert all(apk.getinfo(f'assets/carnet/audio/piano/p{m}.mp3').file_size > 8000 for m in range(36,97,3))
     assert b'globalThis.StitchVoice' not in apk.read('assets/carnet/tess-sound.js')
 PY
 AAPT="$ANDROID_HOME/build-tools/35.0.0/aapt"
@@ -245,7 +261,7 @@ grep -q 'android.permission.ACCESS_NETWORK_STATE' "$ROOT/out/permissions.txt"
 grep -q "targetSdkVersion:'36'" "$ROOT/out/manifest.txt"
 grep -Fq "application-label:'Lilo - Mon carnet'" "$ROOT/out/manifest.txt"
 grep -Fq "name='fr.carnet.elyne'" "$ROOT/out/manifest.txt"
-grep -Fq "versionCode='20261242'" "$ROOT/out/manifest.txt"
+grep -Fq "versionCode='20261244'" "$ROOT/out/manifest.txt"
 "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --verbose "$APK"
 cd "$ROOT/out"
 sha256sum Mon-Carnet-Elyne-Natif.apk > SHA256.txt

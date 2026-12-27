@@ -1,0 +1,44 @@
+name: V25 — veille musicale et écoute bornée
+on:
+  push:
+    branches: [gpt-pro-musique-veille-v25]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  music-and-dialogue:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Veille musicale, volume, dialogue pédagogique
+        run: |
+          node tests-sherpa/test-music-wake-v25.cjs .
+          node tests-sherpa/test-music-volume-v25.cjs .
+          node tests-sherpa/test-music-multi-import.cjs .
+          node tests-sherpa/test-dialogue.cjs .
+          node tests-sherpa/test-lilo-conversation.cjs .
+      - name: Pont Android simulé (même recette que V24)
+        run: |
+          stage="$(mktemp -d)"
+          cp ./*.js ./*.html "$stage/"
+          cp tests-sherpa/pilot-asr.js "$stage/tess-local-asr.js"
+          STAGE="$stage" python - <<'PYTHON'
+          import os,re
+          from pathlib import Path
+          root=Path(os.environ['STAGE'])
+          for p in root.iterdir():
+              if p.name!='sw.js' and p.name!='tess-local-asr.js':
+                  p.write_text(re.sub(r'\b(?:Tess|Stitch)\b(?![-\w])','Lilo',p.read_text()))
+          p=root/'tess-wake.js';s=p.read_text()
+          s=s.replace("const name='(?:tess+e?", "const name='(?:stitch|stich|stitche|stiche|stick|stik|tess+e?")
+          s=s.replace('(?:tess+e?|tesse|thess+e?)','(?:stitch|stich|stitche|stiche|stick|stik|tess+e?|tesse|thess+e?)')
+          s=s.replace('const local=tessRecognition.isVosk()','const local=tessRecognition.hasSpeechTiming()')
+          p.write_text(s)
+          p=root/'music-voice.js';p.write_text(p.read_text().replace('if(!tessRecognition.isVosk())','if(!tessRecognition.hasSpeechTiming())'))
+          PYTHON
+          node tests-sherpa/test-pilot.cjs "$stage"
+          rm -rf "$stage"

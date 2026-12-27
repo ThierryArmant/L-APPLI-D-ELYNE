@@ -1,0 +1,15 @@
+# V25 — éviter que Lilo écoute sa propre musique
+
+Demande de Thierry (27/12) : le lecteur musical peut entretenir le dialogue vocal avec ses propres paroles. Base du lot : V25 volume 95292c0 (V24 recette 6698178).
+
+- Tant que le lecteur de chansons joue, le dialogue libre ne se réarme jamais. La veille locale accepte uniquement une hypothèse **finale principale** commençant par le prénom exact « Lilo » (salutation éventuelle), isolé ou suivi d'une demande dirigée. Les homophones, anciennes variantes, alternatives secondaires et résultats provisoires ne réveillent pas Lilo en mode musique.
+- Dès la capture volontaire d'une nouvelle commande, le gain musical est atténué (18 % maximum), puis le lecteur seul est mis en sourdine le temps de l'écoute, sans arrêter la position de lecture. Une borne absolue de 8 secondes inclut la préparation et empêche que le bruit prolonge la capture. Une hypothèse inachevée à la limite est abandonnée ; aucune exécution à partir d'une simple parole ambiante.
+- Une fois la commande traitée ou annulée, le son revient au gain choisi (70 % maximum). Pas de dialogue automatique après un lancement musical. « Lilo, stop » est interprété comme arrêt de la musique lorsqu'il s'agit d'une commande du lecteur. Quand la musique ne joue plus, l'écoute scolaire retrouve son fonctionnement antérieur.
+- Android natif : le pont marque uniquement les sessions de veille musicale française. LiloAudioLab tente l'effet AcousticEchoCanceler sur la session de capture existante ; il revient sans erreur au comportement habituel si l'effet n'existe pas. Pas de changement de source ou de route audio, pas de réseau, pas de fichier vocal ni de réglage global de volume Android.
+- Les limites de volume casque configurées dans Android, le lecteur musical 70 %, les exercices de langues, jeux et piano, les appels et les données de journal ne sont pas modifiés.
+
+## Recette physique avant validation V25
+
+Sur la Lenovo, haut-parleurs puis enceinte Bluetooth puis casque : démarrer une chanson à différents volumes, laisser jouer 1 min sans parler (aucune relance de dialogue) ; dire « Lilo », « Lilo change de chanson », « Lilo baisse le son », « Lilo arrête la musique » ; lancer une écoute puis ne rien dire pendant 8 s ; vérifier la restauration du gain, le retour en veille et la reprise de dialogue scolaire sans musique. Vérifier les logs LiloAudioLab pour l'établissement de l'AEC (disponibilité/enabled ; pas de paroles enregistrées). Les filtres matériels et la détection exacte ne garantissent pas la reconnaissance au milieu d'une chanson forte, surtout par enceinte externe ; le bouton Parler reste le secours. Le test simulé n'est pas une mesure acoustique. Ne pas augmenter le niveau sonore pour compenser.
+
+Intégration : fusionner le lot isolé avec claude-piano-v25, conserver test-music-wake-v25.cjs, vérifier la non-régression et compiler le Kotlin lors de l'assemblage général V25. Bump de version APK/worker réservé à l'intégrateur ; aucun déploiement ni installation par ce lot.

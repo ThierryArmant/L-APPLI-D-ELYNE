@@ -19,57 +19,155 @@ function request(action,fields={}){
 const ink=['#4b2c70','#8f5cc1','#c04b8b','#c77080','#a76c2b','#214b82','#244638'];
 const positions=['0 0','100% 0','0 100%','100% 100%'];
 const status=t=>{$('authStatus').textContent=t};
-function visibility(input,button,shown,label){$(input).type=shown?'text':'password';$(button).setAttribute('aria-pressed',String(shown));$(button).textContent=(shown?'Masquer ':'Afficher ')+label}
-function hideSecrets(){visibility('pin','showPin',false,'le code');visibility('recoveryInput','showRecovery',false,'la clé')}
-$('showPin').onclick=()=>visibility('pin','showPin',$('pin').type==='password','le code');
-$('showRecovery').onclick=()=>visibility('recoveryInput','showRecovery',$('recoveryInput').type==='password','la clé');
-$('copyRecovery').onclick=async()=>{const v=$('recoveryCode').textContent.replace(/\s/g,'');if(!v)return;try{await navigator.clipboard.writeText(v);$('copyStatus').textContent='Clé copiée. Conserve-la hors de la tablette puis efface le presse-papiers.'}catch{const sel=getSelection(),range=document.createRange();range.selectNodeContents($('recoveryCode'));sel.removeAllRanges();sel.addRange(range);$('copyStatus').textContent='Clé sélectionnée : utilise Copier, puis efface le presse-papiers.'}};
-function authMode(m){
- mode=m;firstPin='';oldPin='';$('pin').value='';$('recoveryInput').value='';$('recoveryInput').hidden=m!=='recover';$('showRecovery').hidden=m!=='recover';hideSecrets();
- $('authTitle').textContent=m==='create'?'Choisis ton code':m==='recover'?'Retrouver mon journal':m==='change'?'Changer mon code':'Ton code secret';
- $('authHelp').textContent=m==='create'?'Quatre chiffres que toi seule connais.':m==='recover'?'Avec la clé de secours, choisis un nouveau code à quatre chiffres.':m==='change'?'Saisis ton ancien code à quatre chiffres.':'';
- $('forgot').hidden=m!=='unlock';status('');
+let parentConfigured=false,recoveryStage=false,credential='',parentContinuation='book';
+const compact=s=>String(s||'').replace(/\s/g,'');
+const isRecovery=m=>m==='recover'||m==='recover_parent';
+const credentialValid=(m,c)=>m==='recover_parent'?/^[0-9]{6}$/.test(c):/^[A-Za-z0-9_-]{43}$/.test(c);
+function visibility(input,button,shown,label){
+ $(input).type=shown?'text':'password';$(button).setAttribute('aria-pressed',String(shown));
+ $(button).setAttribute('aria-label',(shown?'Masquer ':'Afficher ')+label);$(button).textContent=shown?'Masquer':'👁 Voir';
 }
+function hideSecrets(){visibility('pin','showPin',false,'le code');visibility('recoveryInput','showRecovery',false,mode==='recover_parent'?'le code parent':'la clé')}
+$('showPin').onclick=()=>visibility('pin','showPin',$('pin').type==='password','le code');
+$('showRecovery').onclick=()=>visibility('recoveryInput','showRecovery',$('recoveryInput').type==='password',mode==='recover_parent'?'le code parent':'la clé');
+function updateCount(){const len=compact($('recoveryInput').value).length;$('recoveryLength').textContent=len+' / '+(mode==='recover_parent'?6:43)}
+$('recoveryInput').oninput=updateCount;
+$('pasteRecovery').onclick=async()=>{
+ if(busy||!recoveryStage)return;
+ const e=epoch,selectedMode=mode;
+ const stillActive=()=>e===epoch&&mode===selectedMode&&recoveryStage&&!$('auth').hidden;
+ try{const c=compact(await navigator.clipboard.readText());if(!stillActive())return;if(!credentialValid(mode,c)){status('Le presse-papiers ne contient pas le bon type de code.');return}$('recoveryInput').value=c;updateCount();status('Code collé.')}
+ catch{if(stillActive())status('Maintiens le doigt dans le champ et choisis Coller.')}
+};
+$('copyRecovery').onclick=async()=>{const v=compact($('recoveryCode').textContent);if(!v)return;try{await navigator.clipboard.writeText(v);$('copyStatus').textContent='Clé copiée. Conserve-la hors de la tablette puis efface le presse-papiers.'}catch{const sel=getSelection(),range=document.createRange();range.selectNodeContents($('recoveryCode'));sel.removeAllRanges();sel.addRange(range);$('copyStatus').textContent='Clé sélectionnée : utilise Copier, puis efface le presse-papiers.'}};
+function updateRecoveryStep(){
+ const recover=isRecovery(mode),parent=mode==='recover_parent';
+ $('credentialArea').hidden=!recoveryStage;$('pinArea').hidden=recoveryStage;
+ $('validate').textContent=recoveryStage?'Continuer':'Valider';
+ $('credentialLabel').textContent=parent?'Code parent à six chiffres':'Clé de secours à 43 caractères';
+ $('recoveryInput').placeholder=parent?'6 chiffres':'43 caractères';
+ $('recoveryInput').inputMode=parent?'numeric':'text';$('recoveryInput').maxLength=parent?6:100;
+ $('credentialHint').textContent=parent?'Un parent saisit son propre code sans le communiquer.':'Tu peux coller la clé. Les tirets et les underscores font partie du code.';
+ $('useLongKey').hidden=!recoveryStage||!parent;
+ $('useParentCode').hidden=!recoveryStage||parent||!parentConfigured;
+ $('editCredential').hidden=!recover||recoveryStage;
+ $('pinLabel').textContent=recover?'Nouveau code enfant (4 chiffres)':'Ton code à quatre chiffres';
+ $('authHelp').textContent=mode==='create'?'Quatre chiffres que toi seule connais.':recover?(recoveryStage?'Demande de l’aide à un parent.':'Choisis un nouveau code à quatre chiffres. Les pages sont conservées.'):mode==='change'?'Saisis ton ancien code à quatre chiffres.':'';
+ updateCount();hideSecrets();
+}
+function authMode(m){
+ mode=m;firstPin='';oldPin='';credential='';recoveryStage=isRecovery(m);
+ $('pin').value='';$('recoveryInput').value='';
+ $('authTitle').textContent=m==='create'?'Choisis ton code':isRecovery(m)?'Retrouver mon journal':m==='change'?'Changer mon code':'Ton code secret';
+ $('forgot').hidden=m!=='unlock';updateRecoveryStep();status('');
+}
+function backToCredential(message=''){
+ recoveryStage=true;firstPin='';$('pin').value='';$('recoveryInput').value=credential;credential='';updateRecoveryStep();status(message);
+}
+$('useLongKey').onclick=()=>{if(!busy)authMode('recover')};
+$('useParentCode').onclick=()=>{if(!busy&&parentConfigured)authMode('recover_parent')};
+$('editCredential').onclick=()=>{if(!busy)backToCredential()};
 async function openCover(){
  if(busy)return;busy=true;const e=++epoch;
- try{const r=await request('status');if(e!==epoch)return;if(r.status!=='ok')throw Error();authMode(r.exists?'unlock':'create');$('auth').hidden=false}
+ try{const r=await request('status');if(e!==epoch)return;if(r.status!=='ok')throw Error();parentConfigured=r.parentConfigured===true;authMode(r.exists?'unlock':'create');$('auth').hidden=false}
  catch{if(e===epoch)$('closedStatus').textContent='Le coffre privé est indisponible.'}
  finally{busy=false}
 }
 function key(k){
- if(busy)return;const el=$('pin');
+ if(busy||recoveryStage)return;const el=$('pin');
  if(k==='⌫')el.value=el.value.slice(0,-1);
  else if(el.value.length<4)el.value+=k;
 }
 for(const k of ['1','2','3','4','5','6','7','8','9','0','⌫']){
  const b=document.createElement('button');b.type='button';b.textContent=k;b.onclick=()=>key(k);$('keypad').append(b);
 }
-$('auth').addEventListener('keydown',e=>{if(e.target===$('recoveryInput'))return;if(/^[0-9]$/.test(e.key)){key(e.key);e.preventDefault()}else if(e.key==='Backspace'){key('⌫');e.preventDefault()}else if(e.key==='Enter'){validate();e.preventDefault()}});
-$('openBtn').onclick=openCover;$('forgot').onclick=()=>authMode('recover');$('cancel').onclick=()=>{if(busy)return;$('auth').hidden=true;$('pin').value='';$('recoveryInput').value='';firstPin='';oldPin='';hideSecrets();if(!opened)epoch++};
+$('auth').addEventListener('keydown',e=>{
+ if(e.target===$('recoveryInput')){if(e.key==='Enter'){validate();e.preventDefault()}return}
+ if(recoveryStage)return;
+ if(/^[0-9]$/.test(e.key)){key(e.key);e.preventDefault()}else if(e.key==='Backspace'){key('⌫');e.preventDefault()}else if(e.key==='Enter'&&e.target.tagName!=='BUTTON'){validate();e.preventDefault()}
+});
+$('openBtn').onclick=openCover;
+$('forgot').onclick=()=>{if(!busy)authMode(parentConfigured?'recover_parent':'recover')};
+$('cancel').onclick=()=>{if(busy)return;$('auth').hidden=true;$('pin').value='';$('recoveryInput').value='';credential='';firstPin='';oldPin='';hideSecrets();if(!opened)epoch++};
+const denied=r=>r.wait?'Réessaie dans '+r.wait+' secondes.':r.status==='denied'?'Code incorrect. Vérifie ta saisie.':r.status==='unconfigured'?'Aucun code parent enregistré. Utilise la clé longue.':'Le journal ne peut pas être ouvert.';
 async function validate(){
- const pin=$('pin').value;if(busy||!/^[0-9]{4}$/.test(pin)){status('Saisis les quatre chiffres.');return}
+ if(busy)return;
+ if(recoveryStage){
+  const c=compact($('recoveryInput').value);
+  if(!credentialValid(mode,c)){status(mode==='recover_parent'?'Saisis les six chiffres.':'Vérifie les 43 caractères (tirets et underscores compris).');return}
+  credential=c;$('recoveryInput').value='';recoveryStage=false;updateRecoveryStep();status('Saisis un nouveau code à quatre chiffres.');return;
+ }
+ const pin=$('pin').value;
+ if(!/^[0-9]{4}$/.test(pin)){status('Saisis les quatre chiffres.');return}
  if(mode==='change'&&!oldPin){oldPin=pin;$('pin').value='';status('Choisis ton nouveau code.');return}
- if((mode==='create'||mode==='recover'||mode==='change')&&!firstPin){firstPin=pin;$('pin').value='';status('Saisis une seconde fois ton nouveau code.');return}
+ if((mode==='create'||isRecovery(mode)||mode==='change')&&!firstPin){firstPin=pin;$('pin').value='';status('Saisis une seconde fois ton nouveau code.');return}
  if(firstPin&&pin!==firstPin){firstPin='';$('pin').value='';status('Les codes ne correspondent pas. Recommence.');return}
- const e=epoch;busy=true;const recovery=$('recoveryInput').value.replace(/\s/g,'');$('pin').value='';firstPin='';
+ const e=epoch,action=mode;busy=true;$('pin').value='';firstPin='';hideSecrets();
  try{
-  if(mode==='change')await flush();
-  const r=await request(mode,{pin,...(mode==='recover'?{recovery}:mode==='change'?{oldPin}:{})});
+  if(action==='change')await flush();
+  const r=await request(action,{pin,...(action==='recover'?{recovery:credential}:action==='recover_parent'?{parentPin:credential}:action==='change'?{oldPin}:{})});
   oldPin='';
   if(e!==epoch)return;
-  if(r.status!=='ok'){status(r.wait?'Réessaie dans '+r.wait+' secondes.':r.status==='denied'?'Code incorrect.':'Le journal ne peut pas être ouvert.');return}
-  $('auth').hidden=true;$('recoveryInput').value='';hideSecrets();
+  if(r.status!=='ok'){if(isRecovery(action))backToCredential(denied(r));else status(denied(r));return}
+  if(typeof r.parentConfigured==='boolean')parentConfigured=r.parentConfigured;
+  $('auth').hidden=true;$('recoveryInput').value='';credential='';hideSecrets();
   if(r.recovery){$('recoveryCode').textContent=r.recovery.match(/.{1,4}/g).join(' ');$('copyStatus').textContent='';$('recoveryNotice').hidden=false;return}
-  if(mode==='change'){lock();$('closedStatus').textContent='Ton code a été changé.';return}
+  if(action==='change'){lock();$('closedStatus').textContent='Ton code a été changé.';return}
+  if(isRecovery(action)){
+   if(action==='recover'&&!parentConfigured){showParentSetup('locked');return}
+   lock();$('closedStatus').textContent='Nouveau code enregistré. Tu peux ouvrir ton journal.';return
+  }
   await openBook(e);
- }catch{oldPin='';if(e===epoch)status('Impossible de valider le code. Recommence.')}
+ }catch{oldPin='';if(e===epoch){if(isRecovery(action))backToCredential('Impossible de valider le code. Recommence.');else status('Impossible de valider le code. Recommence.')}}
  finally{busy=false}
 }
 $('validate').onclick=validate;
-$('recoveryDone').onclick=()=>{$('recoveryCode').textContent='';$('copyStatus').textContent='';$('recoveryNotice').hidden=true;openBook(epoch)};
+$('recoveryDone').onclick=()=>{$('recoveryCode').textContent='';$('copyStatus').textContent='';$('recoveryNotice').hidden=true;showParentSetup('book')};
+function clearParentForm(){
+ for(const id of ['parentCurrent','parentPin','parentConfirm']){$(id).value='';$(id).type='password'}
+ $('showParent').setAttribute('aria-pressed','false');$('showParent').setAttribute('aria-label','Afficher les codes parent');$('showParent').textContent='👁 Voir les codes';$('parentStatus').textContent='';
+}
+function showParentSetup(continuation){
+ parentContinuation=continuation;clearParentForm();
+ $('parentCurrentArea').hidden=!parentConfigured;
+ $('parentTitle').textContent=parentConfigured?'Changer le code de secours parent':'Code de secours parent';
+ $('cancelParent').textContent=continuation==='book'?'Plus tard':continuation==='locked'?'Terminer sans code parent':'Annuler';
+ $('parentSetup').hidden=false;
+}
+$('showParent').onclick=()=>{
+ const shown=$('parentPin').type==='password';
+ for(const id of ['parentCurrent','parentPin','parentConfirm'])$(id).type=shown?'text':'password';
+ $('showParent').setAttribute('aria-pressed',String(shown));$('showParent').setAttribute('aria-label',shown?'Masquer les codes parent':'Afficher les codes parent');$('showParent').textContent=shown?'Masquer les codes':'👁 Voir les codes';
+};
+function validParent(code){return /^[0-9]{6}$/.test(code)&&new Set(code).size>=3&&!'0123456789012345'.includes(code)&&!'9876543210987654'.includes(code)&&code.slice(0,3)!==code.slice(3)}
+function updateParentButton(){$('parentCode').textContent=parentConfigured?'Secours parent ✓':'Configurer le secours parent'}
+async function finishParent(saved){
+ const continuation=parentContinuation;clearParentForm();$('parentSetup').hidden=true;
+ if(continuation==='locked'){lock();$('closedStatus').textContent=saved?'Code enfant et secours parent enregistrés. Tu peux ouvrir ton journal.':'Nouveau code enfant enregistré. Tu peux ouvrir ton journal.'}
+ else if(continuation==='book')await openBook(epoch);
+ else if(saved){updateParentButton();$('saveStatus').textContent='Code de secours parent enregistré.'}
+}
+$('saveParent').onclick=async()=>{
+ if(busy)return;
+ const code=$('parentPin').value,current=compact($('parentCurrent').value);
+ if(!validParent(code)){$('parentStatus').textContent='Choisis six chiffres, sans suite ni répétition simple.';return}
+ if(code!==$('parentConfirm').value){$('parentStatus').textContent='Les deux codes ne correspondent pas.';return}
+ if(parentConfigured&&!(/^[0-9]{6}$/.test(current)||/^[A-Za-z0-9_-]{43}$/.test(current))){$('parentStatus').textContent='Saisis le code parent actuel ou la clé à 43 caractères.';return}
+ busy=true;const e=epoch;
+ try{
+  if(opened)await flush();
+  const r=await request('configure_parent',{parentPin:code,...(parentConfigured?{current}:{})});
+  if(e!==epoch)return;
+  if(r.status!=='ok'){$('parentStatus').textContent=r.status==='weak'?'Choisis six chiffres moins faciles à deviner.':denied(r);return}
+  parentConfigured=true;await finishParent(true);
+ }catch{if(e===epoch)$('parentStatus').textContent='Impossible d’enregistrer le code parent. Réessaie.'}
+ finally{busy=false}
+};
+$('cancelParent').onclick=()=>{if(!busy)finishParent(false)};
+$('parentCode').onclick=()=>{if(opened&&!busy)showParentSetup('existing')};
 function readPage(i){return request('get',{page:i}).then(r=>{if(r.status!=='ok')throw Error();const v=JSON.parse(r.value);if(!Array.isArray(v.strokes))throw Error();return {date:String(v.date||'').slice(0,32),strokes:v.strokes,text:typeof v.text==='string'?v.text.slice(0,12000):''}})}
 async function openBook(e){
- if(e!==epoch)return;opened=true;$('closed').hidden=true;$('back').hidden=true;$('book').hidden=false;spread=0;await loadSpread(e)
+ if(e!==epoch)return;opened=true;updateParentButton();$('closed').hidden=true;$('back').hidden=true;$('book').hidden=false;spread=0;await loadSpread(e)
 }
 // The paper is CSS; the permanent ink canvas is updated only with new segments.
 function inkStyle(g,st){g.globalCompositeOperation=st.erase?'destination-out':'source-over';g.strokeStyle=ink.includes(st.color)?st.color:ink[0];g.lineWidth=st.erase?25:3.3;g.lineCap='round';g.lineJoin='round'}
@@ -152,7 +250,7 @@ $('pen').onclick=()=>{inputMode='pen';erase=false;tool()};$('eraser').onclick=()
 $('undo').onclick=()=>{const p=pages.find(x=>x.index===selected);if(p&&p.data.strokes.length){p.finish();p.data.strokes.pop();p.dirty=true;render(p);enqueue(p)}};
 function lock(){
  for(const p of pages){p.finish();if(p.dirty)enqueue(p);p.observer.disconnect()}
- epoch++;opened=false;oldPin='';pages=[];saving=Promise.resolve();$('spread').replaceChildren();$('book').hidden=true;$('closed').hidden=false;$('back').hidden=false;$('auth').hidden=true;$('recoveryNotice').hidden=true;$('recoveryCode').textContent='';$('pin').value='';$('recoveryInput').value='';firstPin='';hideSecrets();$('copyStatus').textContent='';request('lock').catch(()=>{})
+ epoch++;opened=false;oldPin='';credential='';recoveryStage=false;clearParentForm();$('parentSetup').hidden=true;pages=[];saving=Promise.resolve();$('spread').replaceChildren();$('book').hidden=true;$('closed').hidden=false;$('back').hidden=false;$('auth').hidden=true;$('recoveryNotice').hidden=true;$('recoveryCode').textContent='';$('pin').value='';$('recoveryInput').value='';firstPin='';hideSecrets();$('copyStatus').textContent='';request('lock').catch(()=>{})
 }
 window.journalLock=lock;
 $('closeBook').onclick=async()=>{if(busy)return;busy=true;try{await flush();lock()}catch{$('saveStatus').textContent='Enregistrement en échec. Réessaie avant de fermer.'}finally{busy=false}};
