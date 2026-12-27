@@ -1,5 +1,5 @@
 {
- "consigne": "Vraies photos libres (objets de musée, monuments, peintures antiques). Vignette affichée en carré : centrer le sujet. Cadrage large sans couper la tête ni le sommet. Vérifier que l'image montre bien l'objet nommé dans la légende, musée compris ; sinon, le signaler. Aucune image générée, aucun visage de momie à découvert.",
+ "consigne": "Vraies photos libres (objets de musée, monuments, œuvres anciennes). Vignette affichée en carré : centrer le sujet, sans couper la tête ni le sommet. Vérifier que l'image montre bien ce que dit la légende, musée compris ; sinon, le signaler. Aucune image générée, aucun visage de momie à découvert. Une reconstruction d'archéologues (maison, fortification) doit être signalée dans le crédit.",
  "images": [
   {
    "sujet": "Les hiéroglyphes",

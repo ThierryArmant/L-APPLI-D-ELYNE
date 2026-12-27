@@ -273,7 +273,7 @@ Contrôle : `node tests-sherpa/test-piano.cjs`. Rien n'a été essayé sur la ta
 ## Lot V28 : livrets d'images
 
 - Demande : la présentation des livrets documentaires d'école, avec de vraies images et une légende précise. Textes originaux ; aucune image ni légende de ces livrets n'est reprise.
-- `liloLivret.ouvrir('egypte')` : carte, sommaire, 39 vignettes en six parties, vue en grand avec lecture à voix haute. Six vignettes remplacent le dessin dans la réponse « L'Égypte des pharaons ».
-- Photos attendues : `cartes/livret-egypte-<nom>.webp`, inscrites dans `cartes/index.json`. Liste et recherches dans `outils/livret-egypte.json`. Sans photo, la case de couleur et la légende restent.
+- `liloLivret.ouvrir()` : l'étagère des six livrets (Égypte, Gaulois, Rome, Grèce, Moyen Âge, volcans). `liloLivret.ouvrir('egypte')` : carte, sommaire, vignettes par parties, vue en grand avec lecture à voix haute. À la voix : « ouvre le livret des Gaulois », « les livrets ». Six vignettes remplacent le dessin dans la réponse « L'Égypte des pharaons ».
+- Photos attendues : `cartes/livret-<theme>-<nom>.webp`, inscrites dans `cartes/index.json`. Liste et recherches dans `outils/livret-<theme>.json`. Sans photo, la case de couleur et la légende restent.
 - Album : chaque vignette a maintenant une légende courte. Dans les réponses, la vraie photo remplace le dessin, sauf pour les schémas utiles et les reconstitutions.
 - Contrôle : `node tests-sherpa/test-livret.cjs`.
