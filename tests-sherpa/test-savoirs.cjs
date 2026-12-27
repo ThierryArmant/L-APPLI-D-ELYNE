@@ -14,6 +14,7 @@ for(const c of K.toutes.slice(530)){
  for(const [q,a] of c.qa)verifie(q&&a&&a.length<=80,'question : '+c.title);
  // Chaque fiche doit se retrouver par son propre titre.
  const g=c.g.split(',')[0].replace('CM','CM2'),r=K.search(c.title,{grade:g});
+ if(c.s==='Allemand'){verifie(r.length===0,'allemand visible : '+c.title);continue}
  verifie(r.some(x=>x.id===c.id),'introuvable par son titre : '+c.title+' → '+r.map(x=>x.title));
 }
 // Formulations d'enfants : la bonne fiche en réponse directe et dans les sources.
@@ -35,10 +36,12 @@ for(const [q,n] of S.confidences){const r=K.createSession().answer(q,'CM2',1);ve
 {const s=K.createSession();s.answer('interroge moi sur le vent','CM2',1);const r=s.answer('l’air qui se déplace','CM2',1);assert.match(r.text,/Bravo/)}
 {const s=K.createSession();s.answer('interroge moi sur les araignées','CM2',1);assert.doesNotMatch(s.answer('neuf','CM2',1).text,/Bravo/)}
 // Toute réponse de référence est acceptée dans son propre quiz, sans être prise pour une question.
-{let n=0;for(const c of K.toutes.slice(530)){if(!c.qa.length||env.X.themes().some(x=>x.t===c.title))continue;const g=c.g.split(',').pop().replace('CM','CM2'),s=K.createSession();let r=s.answer('interroge moi sur '+c.title,g,1);if(r?.card!==c){verifie(false,'quiz : '+c.title+' → '+r?.card?.title);continue}
+{let n=0;for(const c of K.toutes.slice(530)){if(c.s==='Allemand'||!c.qa.length||env.X.themes().some(x=>x.t===c.title))continue;const g=c.g.split(',').pop().replace('CM','CM2'),s=K.createSession();let r=s.answer('interroge moi sur '+c.title,g,1);if(r?.card!==c){verifie(false,'quiz : '+c.title+' → '+r?.card?.title);continue}
  for(let i=0;i<c.qa.length;i++){const x=c.qa.find(([q])=>r.text.endsWith(q));if(!x){verifie(false,'question perdue : '+c.title);break}r=s.answer(x[1],g,1);n++;verifie(/^Bravo/.test(r?.text||''),'réponse juste refusée : '+c.title+' / '+x[0]+' / '+x[1]+' → '+(r?.text||'').slice(0,80));if(!/^Bravo/.test(r?.text||''))break}}
  assert.ok(n>500)}
-// Entraîneur : tous les exercices, à tous les niveaux, avec des nombres tirés au hasard (tirage reproductible).
+// Initiations facultatives : pas de conjugaison française par erreur.
+{const c=K.toutes.find(c=>c.title==='Le verbe être en latin'),s=K.createSession();assert.equal(s.answer('interroge moi sur '+c.title,'CM2',1).card,c);assert.match(K.createSession().answer('explique le verbe être en latin','CM2',1).text,/sum/);assert.ok(!K.createSession().answer('interroge moi sur Saluer et se présenter en allemand','CM2',1).card);assert.ok(K.search('Le verbe être en latin').some(x=>x.id===c.id))}
+ // Entraîneur : tous les exercices, à tous les niveaux, avec des nombres tirés au hasard (tirage reproductible).
 {const X=env.X;let g=20261225;X.hasard(()=>(g=(g*16807)%2147483647)/2147483647);
  const titres=new Set(K.toutes.map(c=>c.title));let n=0,calculs=0,types=0;
  const lettres=v=>String(v).replace('.',' virgule ').replace(/^-/,'moins ');

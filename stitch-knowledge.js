@@ -1762,8 +1762,10 @@ const stitchKnowledge=(()=>{
   return dedans||norm(strip(raw)).includes(norm(c.alias||'—'))&&norm(c.alias).includes(' ')?c:null;
  }
  // Correspondances explicites de l’initiation facultative : pas de collision sur le simple mot « italien » ou « latin ».
- const initiationExacte=raw=>{const cle=t=>norm(strip(t)).replace(/\b(?:en|le|la|les)\b/g,' ').replace(/\s+/g,' ').trim(),q=cle(raw).replace(/^(?:comment (?:on dit|dire|dit on) |je veux |apprends moi )/,'');if(!q)return null;return savoirs.find(c=>['Italien','Latin'].includes(c.s)&&[c.title,...(c.alias||'').split('|')].some(t=>cle(t)===q))||null};
+ const initiationExacte=raw=>{const cle=t=>norm(strip(t)).replace(/\b(?:en|le|la|les)\b/g,' ').replace(/\s+/g,' ').trim(),q=cle(raw).replace(/^(?:(?:interroge moi|questionne moi|fais moi reviser|entraine moi) (?:sur |en )?|comment (?:on dit|dire|dit on) |je veux |apprends moi )/,'');if(!q)return null;return savoirs.find(c=>['Italien','Latin'].includes(c.s)&&[c.title,...(c.alias||'').split('|')].some(t=>cle(t)===q))||null};
+ const allemandCours=raw=>{const q=strip(raw);return /\ben allemand\b|\b(?:apprendre|apprends|etudier|etudie|reviser|revise|cours|lecon|exercice|quiz|langue|conjugaison) (?:l |de l |d )?allemand\b/.test(q)||savoirs.some(c=>c.s==='Allemand'&&strip(c.title)===q)};
  function find(raw,grade='CM2',subject=''){
+  if(allemandCours(raw))return null;
   const direct=initiationExacte(raw);if(direct)return direct;
   const ancien=sansEtiquette(findBase(raw,grade,subject),raw),neuf=trouve(raw,grade,subject);
   if(!neuf)return ancien;
@@ -1776,7 +1778,7 @@ const stitchKnowledge=(()=>{
     modèle doit le dire. Règle et exemple tiennent ensemble en 350 caractères, coupés entre deux mots. */
  const extrait=(v,max=350)=>{v=String(v||'');if(v.length<=max)return v;const s=v.slice(0,max-1);const p=Math.max(s.lastIndexOf('. '),s.lastIndexOf('! '),s.lastIndexOf('? '));return p>max*0.5?s.slice(0,p+1):s.slice(0,s.lastIndexOf(' '))+'…'};
  function search(question,{grade='',subject='',limit=3}={}){
-  if(besoin(strip(question)))return [];
+  if(besoin(strip(question))||allemandCours(question))return [];
   const direct=initiationExacte(question),all=direct?[{c:direct,score:1.5}]:classe(question,grade,subject,false),top=all[0]?.score||0,max=Math.max(1,Math.min(10,Number(limit)||3)),pris=new Set(),out=[];
   for(const x of all){if(out.length>=max||x.score<top*0.75)break;const cle=norm(x.c.s+' '+x.c.title);if(pris.has(cle))continue;pris.add(cle);
    const c=x.c,rule=extrait(c.rule),reste=350-rule.length,ex=c.ex.length<=reste?c.ex:reste>=80?extrait(c.ex,reste):'';
@@ -1915,10 +1917,11 @@ const stitchKnowledge=(()=>{
    const cal=calcule(raw);
    if(cal?.texte&&quiz){quiz.assisted=true;return {text:'C’est à toi de chercher. '+question().h+' '+question().q,card:quiz.card}}
    if(cal?.texte&&!qa.get(q))return {text:cal.texte,calcul:true};
+   if(allemandCours(raw)){quiz=null;last=null;return {text:'Les langues proposées ici sont l’anglais, l’espagnol, l’italien et le latin. Laquelle veux-tu travailler ?',sansFiche:true}}
    if(!isQuestion(q))return null;
-   const vb=conjugueur(raw);
+   const vb=initiationExacte(raw)||/\b(?:italien|latin)\b/.test(q)?null:conjugueur(raw);
    if(vb){quiz=null;const c=cards.find(x=>x.conjugation&&x.conjugation.verb===vb.verbe)||cards.find(x=>x.title==='Les trois groupes de verbes');last=c;if(vb.inconnu)return {text:'Je ne suis pas sûre de bien conjuguer '+vb.verbe+' à ce temps. Vérifie dans un livre de conjugaison.',card:c};const PR=['je','tu','il','nous','vous','ils'],F=vb.formes&&vb.formes.length===6?vb.formes.map((z,k)=>(k===0&&/^[aeiouhéèêœ]/i.test(z)?'j’':PR[k]+' ')+z).join(', '):null;return {text:vb.texte,card:F?{id:'conjugaison-'+norm(vb.verbe+' '+vb.temps).replace(/ /g,'-'),g:c.g,s:'Français',title:'Conjugaison : '+vb.verbe,rule:vb.texte,ex:'',qa:[],alias:'',conjugation:{verb:vb.verbe,temps:vb.temps,forms:[F],pp:vb.pp}}:c}}
-   const conj=conjugation(q);if(conj){quiz=null;last=conj.c;return {text:conj.text,card:last}}
+   const conj=initiationExacte(raw)||/\b(?:italien|latin)\b/.test(q)?null:conjugation(q);if(conj){quiz=null;last=conj.c;return {text:conj.text,card:last}}
    if(/\b(?:frise|chronologie|chronologique)\b/.test(q)&&!/\b(?:musique|chanson)\b/.test(q)){quiz=null;return {text:'Voici des repères dans le temps. Les intervalles ne sont pas proportionnels. Choisis une époque pour découvrir son histoire.',timeline:true}}
    if(bloque(q)&&typeof stitchRemediation!=='undefined'){const c=find('explique '+bloque(q),grade);if(c){quiz=null;last=c;remedyStep=1;return {text:'D’accord, on reprend doucement. '+stitchRemediation.response(c.title,c.s,'je ne comprends pas',0,{practice:true}),card:c}}}
    if(veutEntrainer(q)){const X=entraineur(),s=X.serie(q,grade,progress.review(profile,grade).map(r=>r.topic)),deja=find(q,grade);
