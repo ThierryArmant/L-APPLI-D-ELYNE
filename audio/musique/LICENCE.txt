@@ -1,7 +1,7 @@
 SONS DE MUSIQUE DE LILO
 
 Les sons de ce dossier ont été fabriqués pour Lilo par synthèse, avec FluidSynth et la banque d'instruments TimGM6mb.sf2.
-Exception : les sons de piano (air-elise, air-nocturne, air-prelude, air-turque, ins-piano, mm-*, notes) sont joués avec les enregistrements d'un vrai piano :
+Exception : les sons de piano (air-elise, air-gymno, air-k545, air-lune, air-nocturne, air-prelude, air-turque, ins-piano, mm-*, notes) sont joués avec les enregistrements d'un vrai piano :
 Salamander Grand Piano V3, Alexander Holm, licence Creative Commons Attribution 3.0 (voir audio/piano/LICENCE.txt).
 Ce ne sont pas des enregistrements d'orchestre, et aucune personne n'a été enregistrée.
 

@@ -229,3 +229,8 @@ Contrôle : `node tests-sherpa/test-niveaux.cjs`. Sans niveaux pour l'instant : 
 **Barre de question** (`lilo-saisie.js`, branche de fusion). Quand le clavier monte, la barre passe en haut de la zone visible. La question reste affichée au-dessus de la réponse ; elle n'est pas enregistrée.
 
 Contrôle : `node tests-sherpa/test-piano.cjs`. Rien n'a été essayé sur la tablette ; le délai entre le toucher et le son reste à vérifier.
+
+**Le conservatoire** (`liloPiano.ouvrir('grand')`, `liloJeux.ouvrir('x-grand')`, « ouvre le conservatoire »). Neuf exercices de cinq niveaux, du CM2 à la 3e : œuvres et compositeurs (34 airs), intervalles, accords et renversements, cadences, dictée de rythme, dictée de mélodie, fausse note, armures et tonalités, culture musicale. Un niveau est acquis à 80 %.
+- « J'étudie une œuvre » : neuf œuvres avec leur contexte, la partition qui défile et trois questions d'analyse.
+- `liloPiano.ouvrir('grand:<exercice>')` ouvre directement un exercice au niveau atteint. Les scores sont rangés avec ceux du piano.
+- Les airs sont des arrangements courts écrits pour Lilo. Ils n'ont pas été vérifiés à l'oreille.
