@@ -14,3 +14,6 @@ Documentation : https://developers.cloudflare.com/durable-objects/platform/prici
 6. Si autorisé, créer une clé TURN Realtime dans le compte Cloudflare et définir TURN_KEY_ID, TURN_KEY_SECRET avec Wrangler secret put (identifiants privés). Le serveur délivre les identifiants TURN temporaires seulement à un appareil authentifié dans un appel accepté.
 7. Firebase Spark Cloud Messaging : créer projet sans Analytics, déclarer le package Android fr.carnet.famille, récupérer google-services.json et la clé compte de service FCM à droits minimaux. Placer le JSON privé compte de service exclusivement dans FCM_SERVICE_ACCOUNT_JSON (via Wrangler secret put, entrée standard ou console). Ne jamais mettre cette clé dans l'APK ni dans GitHub. Le fichier Android google-services.json, distinct du compte de service, est fourni au build via secret GitHub base64.
 8. Le compagnon doit être compilé avec l'URL HTTPS réellement déployée, FCM configuré et les deux APK signés par la clé du carnet installé. Suivre la recette Android/Family Link. Ne pas se servir de Lilo Famille comme moyen de joindre le 112/15.
+
+## Candidat V24 confort
+Voir [V24-CONFORT.md](../../V24-CONFORT.md) : le candidat introduit des reçus d’appels sans réponse bornés, et conserve les API V23. Aucun déploiement de cette branche en production.

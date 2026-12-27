@@ -29,4 +29,4 @@ const persisted=JSON.stringify(durableStore(storage).read());
 assert.ok(!persisted.includes(p.token)&&!persisted.includes(call.id)&&!persisted.includes(owner.invite));
 await req('admin/revoke',p.token,{id:child.self.id});
 await req('state',child.token,undefined,401);
-console.log('OK: adaptateur Request/Response, SQLite transactionnel, bootstrap unique, annuaire privé et aucun historique d’appel.');
+console.log('OK: adaptateur Request/Response, SQLite transactionnel, bootstrap unique, annuaire privé et aucun historique d’appel abouti.');

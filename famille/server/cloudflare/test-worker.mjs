@@ -25,6 +25,15 @@ await request('signal',child.token,{call:call.id,kind:'offer',value:'v=0\r\nm=au
 assert.equal((await request('state',papa.token)).call.signals.length,1);
 await request('hangup',papa.token,{call:call.id});
 assert.equal((await request('state',child.token)).call,null);
+// A non-answered ringing receipt must survive until the callee checks it.
+const missed=await request('dial',child.token,{to:papa.self.id});
+await new Promise(r=>setTimeout(r,41000));
+const inbox=(await request('state',papa.token)).missed;
+assert.equal(inbox.length,1);assert.equal(inbox[0].peer.id,child.self.id);
+await request('missed/ack',child.token,{ids:[inbox[0].id]});
+assert.equal((await request('state',papa.token)).missed.length,1);
+await request('missed/ack',papa.token,{ids:[inbox[0].id]});
+assert.deepEqual((await request('state',papa.token)).missed,[]);
 await request('admin/revoke',papa.token,{id:child.self.id});
 await request('state',child.token,undefined,401);
 console.log('OK: protocole sur Durable Object local, administration, appairage, signalisation et révocation.');

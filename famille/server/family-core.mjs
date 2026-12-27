@@ -8,6 +8,14 @@ export const uid=()=>crypto.randomBytes(16).toString('hex');
 export const isObject=x=>x!==null&&typeof x==='object'&&!Array.isArray(x);
 export const fail=(code,message)=>{throw Object.assign(new Error(message),{code})};
 const MINUTE=60000;
+// Minimal missed-call receipts; no audio, SDP, phone number or device token.
+const MISSED_TTL=48*60*MINUTE,MAX_MISSED=20;
+const receipts=db=>isObject(db.missed)?db.missed:{};
+function pruneReceipts(db,t){
+  const all=receipts(db);
+  for(const [id,r] of Object.entries(all))if(!isObject(r)||r.until<=t||!allowed(db.devices[r.caller],db.devices[r.callee]))delete all[id];
+  return all;
+}
 
 function phoneValue(value){
   if(value===undefined||value===null||value==='')return '';
@@ -42,7 +50,7 @@ export function invite(store,name,role,now=Date.now(),phone='',authorize=()=>{})
   return token;
 }
 export function revoke(store,id){
-  store.change(db=>{if(!validId(id)||!db.devices[id])throw Error('unknown device');delete db.devices[id]});
+  store.change(db=>{if(!validId(id)||!db.devices[id])throw Error('unknown device');delete db.devices[id];pruneReceipts(db,Date.now())});
 }
 export const publicDevice=d=>({id:d.id,name:d.name,role:d.role});
 const allowed=(a,b)=>a&&b&&!a.revoked&&!b.revoked&&a.id!==b.id&&(a.role!=='child'||b.role!=='child');
@@ -65,18 +73,76 @@ function auth(req,db){
   if(!d)fail(401,'Appareil non autorisé');return d;
 }
 
-export function createFamilyRouter({store,now=()=>Date.now(),turnUrls=[],turnSecret='',stunUrls=[],iceProvider=null,notify=async()=>{},waitUntil=p=>p.catch(()=>{}),bootstrapSecret='',maxCallMs=45*MINUTE}){
+export function createFamilyRouter({store,now=()=>Date.now(),turnUrls=[],turnSecret='',stunUrls=[],iceProvider=null,notify=async()=>false,waitUntil=p=>p.catch(()=>{}),wakeAt=()=>{},bootstrapSecret='',maxCallMs=45*MINUTE}){
   if(turnUrls.length&&!turnSecret)throw Error('TURN secret required');
   if(turnUrls.some(x=>!/^turns?:[^\s]+$/.test(x))||stunUrls.some(x=>!/^stuns?:[^\s]+$/.test(x)))throw Error('invalid ICE URL');
-  const calls=new Map(),rate=new Map();
+  const calls=new Map(),rate=new Map();let scheduledAt=Infinity;
+  function schedule(t){if(t<scheduledAt||scheduledAt<=now()){scheduledAt=t;wakeAt(t)}}
   function limit(key,count,window){
     const t=now();const r=rate.get(key);
     if(!r||r.end<=t){rate.set(key,{count:1,end:t+window});return}
     if(r.count>=count)fail(429,'Patiente avant de recommencer');r.count++;
   }
+  function remember(c){
+    const t=now();
+    store.change(db=>{
+      db.missed=pruneReceipts(db,t);
+      // Bound the inbox, preserving any outstanding ringing receipt.
+      const older=Object.entries(db.missed).filter(([,r])=>r.callee===c.callee).sort((a,b)=>a[1].at-b[1].at);
+      const count=Object.values(db.missed).filter(r=>r.callee===c.callee).length;
+      for(let i=0;i<Math.max(0,count-MAX_MISSED+1)&&i<older.length;i++)delete db.missed[older[i][0]];
+      db.missed[c.receipt]={caller:c.caller,callee:c.callee,at:t,readyAt:c.expires,until:t+MISSED_TTL,notified:false};
+    });
+    schedule(c.expires);
+  }
+  function settle(c,missed){
+    if(!c.receipt)return;
+    store.change(db=>{
+      const all=receipts(db),r=all[c.receipt];if(!r)return;
+      if(!missed||now()-r.at<3000||!allowed(db.devices[r.caller],db.devices[r.callee]))delete all[c.receipt];
+      else r.readyAt=Math.min(r.readyAt,now());
+    });
+    c.receipt=null;
+  }
+  async function sendPush(deviceId,token,callId,expires,kind){
+    let status='failed';
+    try{status=(await notify(token,callId,expires,kind))===false?'unconfigured':'accepted';}catch{}
+    // Record only delivery-to-FCM diagnostics. Accepted is NOT delivery to the phone.
+    if(kind!=='family_missed')try{store.change(db=>{
+      const device=db.devices[deviceId];if(device&&device.pushToken===token){device.pushStatus=status;device.pushCheckedAt=now();}
+    });}catch{}
+    return status;
+  }
+  function refreshReceipts(snapshot=store.read()){
+    const t=now(),all=receipts(snapshot);
+    if(Object.entries(all).some(([,r])=>!isObject(r)||r.until<=t||!allowed(snapshot.devices[r.caller],snapshot.devices[r.callee])||(!r.notified&&r.readyAt<=t))){
+      const pending=store.change(db=>{
+        db.missed=pruneReceipts(db,t);const out=[];
+        for(const [id,r] of Object.entries(db.missed))if(!r.notified&&r.readyAt<=t){
+          r.notified=true;const device=db.devices[r.callee];if(device?.pushToken)out.push({id,deviceId:device.id,token:device.pushToken,expires:r.until});
+        }
+        return out;
+      });
+      snapshot=store.read();
+      for(const r of pending)waitUntil(sendPush(r.deviceId,r.token,r.id,r.expires,'family_missed'));
+    }
+    let next=Infinity;
+    for(const r of Object.values(receipts(snapshot)))next=Math.min(next,r.until,r.notified?Infinity:r.readyAt);
+    if(Number.isFinite(next)&&next>t)schedule(next);
+    return snapshot;
+  }
   function sweep(db){
-    for(const [id,c] of calls)if(c.expires<=now()||now()-c.seenCaller>18000||(c.state==='accepted'&&now()-c.seenCallee>18000)||!allowed(db.devices[c.caller],db.devices[c.callee]))calls.delete(id);
+    let changed=false;
+    for(const [id,c] of calls)if(c.expires<=now()||now()-c.seenCaller>18000||(c.state==='accepted'&&now()-c.seenCallee>18000)||!allowed(db.devices[c.caller],db.devices[c.callee])){
+      if(c.state==='ringing'){settle(c,allowed(db.devices[c.caller],db.devices[c.callee]));changed=true;}
+      calls.delete(id);
+    }
     for(const [id,r] of rate)if(r.end<=now())rate.delete(id);
+    return refreshReceipts(changed?store.read():db);
+  }
+  function missedFor(db,d){
+    return Object.entries(receipts(db)).filter(([,r])=>r.callee===d.id&&r.readyAt<=now()&&r.until>now()&&allowed(d,db.devices[r.caller]))
+      .sort((a,b)=>b[1].at-a[1].at).slice(0,MAX_MISSED).map(([id,r])=>({id,at:r.at,peer:publicDevice(db.devices[r.caller])}));
   }
   const activeFor=id=>[...calls.values()].find(c=>c.caller===id||c.callee===id);
   function callFor(id,device){
@@ -117,7 +183,7 @@ export function createFamilyRouter({store,now=()=>Date.now(),turnUrls=[],turnSec
   }
   async function handler(req,res){
     try{
-      if(req.url==='/v1/health'&&req.method==='GET')return response(res,200,{ok:true});
+      if(req.url.split('?')[0]==='/v1/health'&&req.method==='GET')return response(res,200,{ok:true});
       const address=req.socket.remoteAddress||'unknown';
       if(req.url==='/v1/bootstrap'&&req.method==='POST'){
         limit('bootstrap',12,MINUTE);
@@ -141,12 +207,13 @@ export function createFamilyRouter({store,now=()=>Date.now(),turnUrls=[],turnSec
       }
       // Consume/validate the body before auth snapshot + mutation; no stale request races.
       const b=req.method==='POST'?await body(req):{};
-      const db=store.read(),d=auth(req,db);sweep(db);
+      let db=store.read();const d=auth(req,db);db=sweep(db);
       limit('request:'+d.id,240,MINUTE);
       if(req.url==='/v1/state'&&req.method==='GET'){
         const c=activeFor(d.id);
         if(c){if(c.caller===d.id)c.seenCaller=now();else c.seenCallee=now()}
-        return response(res,200,{self:publicDevice(d),contacts:Object.values(db.devices).filter(p=>allowed(d,p)).map(publicDevice),call:c?view(c,d,db):null});
+        const current=db,self=current.devices[d.id];
+        return response(res,200,{self:publicDevice(self),contacts:Object.values(current.devices).filter(p=>allowed(self,p)).map(publicDevice),call:c?view(c,d,current):null,missed:missedFor(current,self),delivery:{registered:!!self.pushToken,status:self.pushStatus||'unknown',checkedAt:self.pushCheckedAt||null}});
       }
       if(req.url==='/v1/ice'&&req.method==='GET'){
         const c=activeFor(d.id);if(!c||c.state!=='accepted')fail(409,'Appel non accepté');
@@ -181,30 +248,44 @@ export function createFamilyRouter({store,now=()=>Date.now(),turnUrls=[],turnSec
       }
       if(req.url==='/v1/admin/revoke'&&req.method==='POST'){
         admin(d);store.change(current=>{const owner=auth(req,current);admin(owner);
-          if(!validId(b.id)||!current.devices[b.id]||b.id===owner.id)fail(400,'Appareil non révocable');delete current.devices[b.id]});
+          if(!validId(b.id)||!current.devices[b.id]||b.id===owner.id)fail(400,'Appareil non révocable');delete current.devices[b.id];pruneReceipts(current,now())});
         sweep(store.read());return response(res,200,{ok:true});
       }
 
       if(req.url==='/v1/push'&&req.method==='POST'){
         if(typeof b.token!=='string'||b.token.length<20||b.token.length>4096||!/^[A-Za-z0-9_:\-]+$/.test(b.token))fail(400,'Jeton invalide');
-        store.change(current=>{const dev=auth(req,current);dev.pushToken=b.token});return response(res,200,{ok:true});
+        store.change(current=>{const dev=auth(req,current);if(dev.pushToken!==b.token){dev.pushToken=b.token;delete dev.pushStatus;delete dev.pushCheckedAt}});return response(res,200,{ok:true});
+      }
+      if(req.url==='/v1/missed/ack'&&req.method==='POST'){
+        if(!Array.isArray(b.ids)||b.ids.length<1||b.ids.length>MAX_MISSED||!b.ids.every(validId))fail(400,'Liste invalide');
+        store.change(current=>{
+          const dev=auth(req,current),all=receipts(current);
+          for(const id of b.ids){const r=all[id];if(r&&r.callee===dev.id&&r.readyAt<=now())delete all[id];}
+        });
+        return response(res,200,{ok:true});
+      }
+      if(req.url==='/v1/push/test'&&req.method==='POST'){
+        limit('push-test:'+d.id,3,MINUTE);
+        if(!d.pushToken)fail(409,'Notifications non enregistrées sur le serveur');
+        const status=await sendPush(d.id,d.pushToken,uid(),now()+40_000,'family_test');
+        return response(res,200,{status});
       }
       if(req.url==='/v1/dial'&&req.method==='POST'){
         limit('dial:'+d.id,6,MINUTE);
         const peer=validId(b.to)?db.devices[b.to]:null;
         if(!allowed(d,peer))fail(404,'Contact non autorisé');
         if(activeFor(d.id)||activeFor(peer.id))fail(409,'Un appel est déjà en cours');
-        const c={id:uid(),caller:d.id,callee:peer.id,state:'ringing',expires:now()+40000,seenCaller:now(),seenCallee:0,signals:[],seq:0};
-        calls.set(c.id,c);
-        if(peer.pushToken)waitUntil(Promise.resolve().then(()=>notify(peer.pushToken,c.id,c.expires)).catch(()=>{}));
+        const c={id:uid(),receipt:uid(),caller:d.id,callee:peer.id,state:'ringing',expires:now()+40000,seenCaller:now(),seenCallee:0,signals:[],seq:0};
+        remember(c);calls.set(c.id,c);
+        if(peer.pushToken)waitUntil(sendPush(peer.id,peer.pushToken,c.id,c.expires,'family_call'));
         return response(res,200,{call:view(c,d,db)});
       }
       if(req.url==='/v1/accept'&&req.method==='POST'){
         const c=callFor(b.call,d);if(c.callee!==d.id||c.state!=='ringing')fail(409,'Appel indisponible');
-        c.state='accepted';c.expires=now()+maxCallMs;c.seenCallee=now();return response(res,200,{call:view(c,d,db)});
+        settle(c,false);c.state='accepted';c.expires=now()+maxCallMs;c.seenCallee=now();return response(res,200,{call:view(c,d,db)});
       }
       if(req.url==='/v1/hangup'&&req.method==='POST'){
-        const c=callFor(b.call,d);calls.delete(c.id);return response(res,200,{ok:true});
+        const c=callFor(b.call,d);if(c.state==='ringing')settle(c,d.id===c.caller);calls.delete(c.id);refreshReceipts();return response(res,200,{ok:true});
       }
       if(req.url==='/v1/signal'&&req.method==='POST'){
         const c=callFor(b.call,d);if(c.state!=='accepted')fail(409,'Appel non accepté');
@@ -223,7 +304,7 @@ export function createFamilyRouter({store,now=()=>Date.now(),turnUrls=[],turnSec
 
 // FCM HTTP v1, optional: sends only a generic invitation ID and deadline, no caller name or content.
 export function makePush(credentials){
-  if(!credentials)return async()=>{};
+  if(!credentials)return async()=>false;
   const key=credentials.private_key,email=credentials.client_email,project=credentials.project_id;
   if(!key||!email||!project||!/^[a-z0-9-]+$/.test(project))throw Error('invalid FCM credentials');
   let cached=null;
@@ -235,11 +316,12 @@ export function makePush(credentials){
     const r=await fetch('https://oauth2.googleapis.com/token',{method:'POST',body:new URLSearchParams({grant_type:'urn:ietf:params:oauth:grant-type:jwt-bearer',assertion:jwt+'.'+signature}),signal:AbortSignal.timeout(8000)});
     if(!r.ok)throw Error('push auth failed');const data=await r.json();cached={token:data.access_token,until:Date.now()+Math.max(0,data.expires_in-60)*1000};return cached.token;
   }
-  return async(token,call,expires)=>{
-    const remaining=Math.max(0,Math.floor((expires-Date.now())/1000));if(!remaining)return;
+  return async(token,call,expires,kind='family_call')=>{
+    const remaining=Math.max(0,Math.floor((expires-Date.now())/1000));if(!remaining)return false;
+    if(!['family_call','family_missed','family_test'].includes(kind))throw Error('invalid notification kind');
     const bearer=await access();
-    const r=await fetch('https://fcm.googleapis.com/v1/projects/'+project+'/messages:send',{method:'POST',headers:{authorization:'Bearer '+bearer,'content-type':'application/json'},body:JSON.stringify({message:{token,data:{type:'family_call',call,expires:String(expires)},android:{priority:'HIGH',ttl:remaining+'s'}}}),signal:AbortSignal.timeout(8000)});
-    if(!r.ok)throw Error('push failed');
+    const r=await fetch('https://fcm.googleapis.com/v1/projects/'+project+'/messages:send',{method:'POST',headers:{authorization:'Bearer '+bearer,'content-type':'application/json'},body:JSON.stringify({message:{token,data:{type:kind,call,expires:String(expires)},android:{priority:kind==='family_missed'?'NORMAL':'HIGH',ttl:remaining+'s'}}}),signal:AbortSignal.timeout(8000)});
+    if(!r.ok)throw Error('push failed');return true;
   };
 }
 

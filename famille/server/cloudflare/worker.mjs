@@ -4,14 +4,21 @@ import { durableStore, managedIce, adaptRequest } from './adapter.mjs';
 
 export class FamilyState extends DurableObject {
   constructor(ctx,env){
-    super(ctx,env);
+    super(ctx,env);this.storage=ctx.storage;this.alarmQueue=Promise.resolve();
     this.router=createFamilyRouter({
       store:durableStore(ctx.storage),bootstrapSecret:env.FAMILY_BOOTSTRAP_SECRET||'',
       iceProvider:managedIce(env),
       notify:makePush(env.FCM_SERVICE_ACCOUNT_JSON?JSON.parse(env.FCM_SERVICE_ACCOUNT_JSON):null),
-      waitUntil:p=>ctx.waitUntil(p)
+      waitUntil:p=>ctx.waitUntil(p),
+      wakeAt:t=>{this.alarmQueue=this.alarmQueue.catch(()=>{}).then(()=>this.schedule(t));ctx.waitUntil(this.alarmQueue)}
     });
   }
+  async schedule(t){
+    // One alarm per object; no timer or network work while idle.
+    const old=await this.storage.getAlarm();
+    if(old===null||old>t||old<=Date.now())await this.storage.setAlarm(Math.max(Date.now()+1,t));
+  }
+  async alarm(){this.router.cleanup();await this.alarmQueue;}
   async fetch(request){return adaptRequest(request,this.router);}
 }
 

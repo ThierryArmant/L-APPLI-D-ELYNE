@@ -2,11 +2,11 @@
   const $=id=>document.getElementById(id);
   const channel=window.FamilyNative,waiting=new Map();let serial=0;
   let call=null,profile=null,contacts=[],running=true,busy=false,polling=false,disconnectAt=0,lastGood=0;
-  let actions=Promise.resolve(),adminOpen=false,directorySignature="",ignoredCall=null,capabilities=null;
+  let actions=Promise.resolve(),adminOpen=false,directorySignature="",missedSignature="",ignoredCall=null,capabilities=null,serverDelivery=null,missed=[],applying=false;
   function api(op,body={}){
     return new Promise((resolve,reject)=>{
       if(!channel){reject(Error('Application Android nécessaire'));return}
-      const id='r'+(++serial),timer=setTimeout(()=>{waiting.delete(id);reject(Error('Connexion interrompue'))},12000);
+      const id='r'+(++serial),timer=setTimeout(()=>{waiting.delete(id);reject(Error('Connexion interrompue'))},op==='prepareMicrophone'?120000:op==='push/test'?30000:12000);
       waiting.set(id,{resolve,reject,timer});
       try{channel.postMessage(JSON.stringify({id,op,body}))}catch(e){clearTimeout(timer);waiting.delete(id);reject(e)}
     });
@@ -17,6 +17,26 @@
     catch{}
   };
   const msg=s=>{$('message').textContent=s||''};
+  const normalizeCode=s=>String(s||'').replace(/\s/g,'');
+  const validCode=s=>/^[A-Za-z0-9_-]{43}$/.test(s);
+  function enrollmentMessage(s,error=false){$('enrollFeedback').textContent=s||'';$('enrollFeedback').dataset.error=error?'yes':'no'}
+  function updateCodeLength(){$('inviteLength').textContent=normalizeCode($('invite').value).length+' / 43'}
+  $('invite').addEventListener('input',updateCodeLength);
+  $('showInvite').addEventListener('click',()=>{const input=$('invite'),show=input.type==='password';input.type=show?'text':'password';$('showInvite').textContent=show?'Masquer':'Afficher';$('showInvite').setAttribute('aria-pressed',String(show))});
+  $('pasteInvite').addEventListener('click',async()=>{try{const r=await api('pasteInvite');$('invite').value=r.code;updateCodeLength();enrollmentMessage('Code collé. Appuie sur Connecter cet appareil.')}catch(e){enrollmentMessage(e.message,true)}});
+  $('copyInvite').addEventListener('click',async()=>{try{const code=$('inviteCode').value;if(!validCode(code))throw Error('Invitation indisponible');await api('copyInvite',{code});$('copyFeedback').textContent='Code copié. Partage-le uniquement avec le proche invité.'}catch(e){$('copyFeedback').textContent=e.message}});
+  async function ensureMic(){
+    const caps=await api('capabilities');if(caps.microphone)return;
+    const r=await api('prepareMicrophone');await readCapabilities();
+    if(!r.granted)throw Error('Microphone non autorisé. Active-le dans Son et notifications, puis rappelle.');
+  }
+  $('micSetup').addEventListener('click',()=>act(async()=>{await ensureMic();msg('Microphone autorisé. Aucun son n’est enregistré.')}));
+  $('notificationSettings').addEventListener('click',()=>api('openNotificationSettings').catch(e=>msg(e.message)));
+  $('appSettings').addEventListener('click',()=>api('openAppSettings').catch(e=>msg(e.message)));
+  $('testPush').addEventListener('click',()=>act(async()=>{
+    const r=await api('push/test');msg(r.status==='accepted'?'Notification envoyée à Android. Vérifie sa réception.':r.status==='unconfigured'?'Serveur de notifications non configuré.':'Envoi refusé par le service de notifications.');
+  }));
+  async function dialContact(c){if(call)return;await ensureMic();if(call)return;const x=await api('dial',{to:c.id});engine.consent(x.call.id);await updateCall(x.call)}
   const ring=on=>api('ring',{on}).catch(()=>{});
   function status(s,online){$('network').textContent=s;$('network').dataset.online=online?'yes':'no'}
   function showCall(){
@@ -26,32 +46,54 @@
     $('hangup').textContent=call.state==='ringing'&&call.role==='callee'?'Refuser':'Raccrocher';
     if(call.state==='ringing')$('callStatus').textContent=call.role==='caller'?'Appel en cours…':'Appel entrant';
   }
-  async function readCapabilities(){
-    try{
-      capabilities=await api('capabilities');
-      const el=$('delivery');
-      if(!capabilities.configured){el.textContent='Serveur familial non configuré. Demande à un parent.';el.hidden=false}
-      else if(!capabilities.pushConfigured){el.textContent='Appels entrants uniquement quand Lilo Famille est ouverte. Notifications à configurer.';el.hidden=false}
-      else if(!capabilities.notifications){el.textContent='Pour recevoir un appel hors écran, autorise les notifications.';el.hidden=false}
-      else{el.textContent='Notifications autorisées. La réception dépend du réseau et des réglages Android.';el.hidden=false}
-      $('enableNotifications').hidden=!capabilities.pushConfigured||capabilities.notifications||!profile;
-    }catch{}
+  function renderCapabilities(){
+    if(!capabilities)return;
+    const el=$('delivery'),parts=[];
+    if(!capabilities.configured)parts.push('Serveur familial non configuré.');
+    else if(!capabilities.pushConfigured)parts.push('Notifications non configurées dans cette application.');
+    else if(!capabilities.notifications)parts.push('Notifications Android désactivées.');
+    else parts.push('Notifications Android autorisées.');
+    if(capabilities.pushConfigured&&profile){
+      if(serverDelivery?.registered===false)parts.push('Inscription au serveur en attente.');
+      if(serverDelivery?.status==='failed')parts.push('Dernier envoi Firebase refusé.');
+      if(serverDelivery?.status==='unconfigured')parts.push('Service Firebase serveur non configuré.');
+      if(serverDelivery?.status==='accepted')parts.push('Dernier envoi accepté par Firebase (réception non garantie).');
+    }
+    if(capabilities.vibrate)parts.push('Mode vibreur.');
+    else if(capabilities.silent)parts.push('Téléphone en silencieux ou sonnerie à zéro.');
+    if(capabilities.dnd)parts.push('Ne pas déranger est actif.');
+    if(capabilities.batteryRestricted)parts.push('Vérifie les restrictions batterie si les appels verrouillés ne sonnent pas.');
+    if(capabilities.callChannelBlocked)parts.push('Canal Appels de la famille désactivé.');
+    else if(capabilities.callChannelSilent)parts.push('Son du canal Appels de la famille désactivé.');
+    el.textContent=parts.join(' ');
+    $('micStatus').textContent=capabilities.microphone?'Microphone autorisé, utilisé seulement pendant un appel accepté.':'Microphone non autorisé. Prépare-le avant le premier appel.';
+    $('enableNotifications').hidden=!capabilities.pushConfigured||capabilities.notifications||!profile;
+    $('micSetup').hidden=capabilities.microphone||!profile;
+    $('testPush').hidden=!profile||!capabilities.pushConfigured||!capabilities.notifications||serverDelivery?.registered!==true;
   }
+  async function readCapabilities(){try{capabilities=await api('capabilities');renderCapabilities()}catch{}}
   $('enableNotifications').addEventListener('click',()=>api('enableNotifications').then(()=>readCapabilities()).catch(()=>{}));
   window.familyPermissionChanged=readCapabilities;
+  function showMissed(){
+    $('missedPanel').hidden=missed.length===0;
+    const signature=JSON.stringify(missed)+String(busy);if(signature===missedSignature)return;missedSignature=signature;
+    const list=$('missedList');list.replaceChildren();
+    for(const entry of missed){const row=document.createElement('div');row.className='missedRow';const label=document.createElement('div'),name=document.createElement('strong'),when=document.createElement('small');
+      name.textContent=entry.peer.name;when.textContent=new Date(entry.at).toLocaleString('fr-FR',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'});label.append(name,when);
+      const button=document.createElement('button');button.textContent='Rappeler';button.disabled=busy;button.addEventListener('click',()=>act(()=>dialContact(entry.peer)));row.append(label,button);list.append(row)}
+  }
+  $('clearMissed').addEventListener('click',()=>act(async()=>{const ids=missed.map(x=>x.id);if(!ids.length)return;await api('missed/ack',{ids});missed=[];showMissed()}));
   function showDirectory(){
     $('calling').hidden=true;$('enroll').hidden=true;
     if(adminOpen&&profile?.role==='owner'){$('directory').hidden=true;$('parent').hidden=false;return}
     $('parent').hidden=true;$('directory').hidden=false;$('manage').hidden=profile?.role!=='owner';
-    $('identity').textContent=profile?.name||'Famille';
+    $('identity').textContent=profile?.name||'Famille';showMissed();renderCapabilities();
     const list=$('contacts');const signature=JSON.stringify(contacts)+String(busy);if(signature===directorySignature)return;directorySignature=signature;list.replaceChildren();
     for(const c of contacts){const b=document.createElement('button');b.className='contact';b.type='button';
       const a=document.createElement('span');a.className='avatar';a.textContent=c.name.slice(0,1).toUpperCase();
       const n=document.createElement('strong');n.textContent=c.name;
       const l=document.createElement('small');l.textContent='Appeler';
-      b.append(a,n,l);b.disabled=busy;b.addEventListener('click',()=>act(async()=>{
-        if(call)return;const x=await api('dial',{to:c.id});engine.consent(x.call.id);await updateCall(x.call);
-      }));list.append(b)
+      b.append(a,n,l);b.disabled=busy;b.addEventListener('click',()=>act(()=>dialContact(c)));list.append(b)
     }
     if(!contacts.length){const p=document.createElement('p');p.textContent='Aucun autre appareil autorisé pour le moment.';list.append(p)}
   }
@@ -79,7 +121,7 @@
     if(profile?.role!=='owner'||!adminOpen)return;
     const name=$('contactName').value,phone=$('contactPhone').value,role=$('contactRole').value;
     const result=await api('admin/invite',{name,phone,role});
-    if(!adminOpen||call)return;$('inviteCode').value=result.invite;$('inviteResult').hidden=false;
+    if(!adminOpen||call)return;$('inviteCode').value=result.invite;$('inviteResult').hidden=false;$('copyFeedback').textContent='';$('inviteResult').scrollIntoView({block:'nearest'});
     $('contactName').value='';$('contactPhone').value='';await loadAdmin();
   })});
   const engine=new FamilyCallEngine({
@@ -104,8 +146,8 @@
         // An old accepted session cannot restart microphone capture after a process restart.
         await api('hangup',{call:next.id}).catch(()=>{});call=null;engine.end('Relance l’appel pour utiliser le micro.',false);return;
       }
-      try{await engine.apply(next)}catch{
-        const id=call?.id;call=null;engine.end('Impossible de joindre le correspondant.',false);
+      try{await engine.apply(next)}catch(e){
+        const id=call?.id;call=null;const micFailure=['NotAllowedError','PermissionDeniedError','NotFoundError','NotReadableError'].includes(e?.name);engine.end(micFailure?'Microphone indisponible. Vérifie son autorisation.':'Impossible de joindre le correspondant. Vérifie le réseau.',false);
         if(id)api('hangup',{call:id}).catch(()=>{});ring(false);
       }
     }
@@ -116,7 +158,7 @@
   }
   $('answer').addEventListener('click',()=>act(async()=>{
     if(!call||call.role!=='callee'||call.state!=='ringing')return;
-    const id=call.id;engine.consent(id);ring(false);
+    const id=call.id;await ensureMic();if(call?.id!==id)return;engine.consent(id);ring(false);
     try{const x=await api('accept',{call:id});await updateCall(x.call)}
     catch(e){engine.authorized.delete(id);throw e}
   }));
@@ -127,21 +169,29 @@
   });
   $('listen').addEventListener('click',()=>{$('audio').play().then(()=>{$('listen').hidden=true}).catch(()=>msg('Le son n’a pas pu démarrer.'))});
   $('enrollForm').addEventListener('submit',e=>{e.preventDefault();act(async()=>{
-    const input=$('invite'),invite=input.value.trim();input.value='';
-    if(!/^[A-Za-z0-9_-]{43}$/.test(invite)){msg('Code invalide.');return}
-    await api('enroll',{invite});msg('Appareil relié.');await readCapabilities();
+    const input=$('invite'),invite=normalizeCode(input.value);
+    if(!validCode(invite)){enrollmentMessage('Code invalide : vérifie les 43 caractères.',true);return}
+    const button=$('connectDevice');button.disabled=true;enrollmentMessage('Association en cours…');
+    try{const r=await api('enroll',{invite});input.value='';updateCodeLength();enrollmentMessage('Appareil relié.');profile=r.self;contacts=[];showDirectory();msg('Appareil relié. Prépare le microphone dans Son et notifications.');$('deviceTools').open=true;await readCapabilities()}
+    catch(e){enrollmentMessage(e.message||'Association impossible. Réessaie.',true)}finally{button.disabled=false}
   })});
   async function poll(){
-    if(!running||polling)return;polling=true;
+    if(!running||polling)return;polling=true;const requestedFor=profile?.id;
     try{
       const data=await api('state');
       if(!running)return;
-      status('Connecté',true);lastGood=Date.now();disconnectAt=0;const previous=profile?.id;profile=data.self;contacts=data.contacts||[];if(previous!==profile.id)readCapabilities();
-      // Don't race a user action waiting for the server response (e.g. accept).
-      if(!busy)await updateCall(data.call);
+      status('Connecté',true);lastGood=Date.now();disconnectAt=0;const previous=profile?.id;profile=data.self;contacts=data.contacts||[];missed=data.missed||[];serverDelivery=data.delivery||null;renderCapabilities();if(previous!==profile.id)readCapabilities();
+      // Keep heartbeats flowing even while WebRTC/Android permission is awaiting a response.
+      if(!busy&&!applying){applying=true;updateCall(data.call).catch(e=>msg(e.message||'Connexion interrompue')).finally(()=>{applying=false})}
     }catch(e){
       if(!running)return;
-      if(e.code===401){profile=null;call=null;adminOpen=false;$('parent').hidden=true;$('adminList').replaceChildren();$('inviteCode').value='';$('inviteResult').hidden=true;engine.end('Appareil non autorisé',false);ring(false);$('calling').hidden=true;$('directory').hidden=true;$('enroll').hidden=false;status('Non relié',false)}
+      if(e.code===401){
+        if(profile&&profile.id!==requestedFor)return; // stale response from before enrollment
+        const wasEnrolled=!!profile;if(call||engine.id){call=null;engine.end('Appareil non autorisé',false);ring(false)}
+        profile=null;contacts=[];missed=[];serverDelivery=null;adminOpen=false;$('parent').hidden=true;$('adminList').replaceChildren();$('inviteCode').value='';$('inviteResult').hidden=true;
+        $('calling').hidden=true;$('directory').hidden=true;$('enroll').hidden=false;status('Non relié',false);
+        if(wasEnrolled)enrollmentMessage('Cet appareil n’est plus associé. Demande une nouvelle invitation.',true);
+      }
       else{status('Hors connexion',false);if(!disconnectAt)disconnectAt=Date.now();
         if(call&&Date.now()-lastGood>10000){const id=call.id;call=null;engine.end('Connexion interrompue',false);ring(false);api('hangup',{call:id}).catch(()=>{})}
       }

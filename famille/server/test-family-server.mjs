@@ -74,5 +74,5 @@ try{
   const disk=fs.readFileSync(path.join(dir,'private.json'),'utf8');
   for(const secret of [a,b,c,d,papa.token,elyne.token,offer,answer,third.id,call.id])assert.ok(!disk.includes(secret));
   assert.equal(fs.statSync(path.join(dir,'private.json')).mode&0o777,0o600);
-  console.log('OK: 5 appareils HTTP, invitations uniques, contacts privés, appels/SDP/ICE isolés, expirations, révocation, TURN temporaire, notification minimale, stockage sans historique.');
+  console.log('OK: 5 appareils HTTP, invitations uniques, contacts privés, appels/SDP/ICE isolés, expirations, révocation, TURN temporaire, notification minimale, aucun enregistrement audio ou SDP.');
 }finally{await new Promise(r=>server.close(r));fs.rmSync(dir,{recursive:true,force:true})}
