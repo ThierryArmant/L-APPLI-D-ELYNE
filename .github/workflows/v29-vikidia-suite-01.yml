@@ -1,4 +1,4 @@
-name: V29 - Finitions livrets et Vikidia suite 01
+name: V29 - Finitions scolaires et Vikidia suite 02
 on:
   push:
     branches: [gpt-v29-vikidia-suite-01]
@@ -19,6 +19,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: v29-livrets-vikidia-suite-01-candidats
+          name: v29-scolaires-vikidia-suite-02-candidats
           path: livrets-candidats/
           retention-days: 7
