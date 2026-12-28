@@ -1,0 +1,2422 @@
+{
+  "lot": 51,
+  "statut": "Précontrôle automatique des notices archivées ; pas une validation juridique ou visuelle individuelle",
+  "total": 170,
+  "domaine_public": 72,
+  "signalements": 86,
+  "visuels_signales": 48,
+  "fichiers": [
+    {
+      "sujet": "Simone Veil",
+      "fichier": "simone-veil.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Simone_Veil_2006.jpg",
+      "auteur": "Nicolas Richoffer",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "provenance": "Own work",
+      "sha256": "0ae9732ceb1975977eca248e98a80695131b4f4dbcf45fcc352dd4db0ad27c93",
+      "pretri_visuel": [
+        "Déjà indexé avec la même empreinte ; ne pas réintégrer."
+      ],
+      "flags": []
+    },
+    {
+      "sujet": "Poupée ancienne",
+      "fichier": "poupee-document.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Poup%C3%A9e_ancienne_2.jpg",
+      "auteur": "Vassil",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "Own work",
+      "sha256": "7127f2ded6a84ddf38cc800f8b055b63505839ae3bae7c00665bca57a8404cb7",
+      "pretri_visuel": [
+        "Déjà indexé avec la même empreinte ; ne pas réintégrer."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Ours en peluche ancien",
+      "fichier": "peluche-document.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:George_the_Steiff_Bear.jpg",
+      "auteur": "Brighton Toy and Model Museum",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "provenance": "Own work",
+      "sha256": "8ab10df04709a99309f5b2b7ab39fa056e282156bfdca119542f4fe5f20c8ff8",
+      "pretri_visuel": [
+        "Déjà indexé avec la même empreinte ; ne pas réintégrer."
+      ],
+      "flags": []
+    },
+    {
+      "sujet": "Anna Pavlova",
+      "fichier": "v-anna-pavlova.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Pavlova1.jpg",
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "archivio personale",
+      "sha256": "3a820c4888cb8d8c511414c55e7b5c4782b3a9bdf61418d2208a516d115e8507",
+      "pretri_visuel": [
+        "Auteur anonyme ou non renseigné avec précision : confirmer le fondement de la licence."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "auteur incertain ou attribution indirecte",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Abbaye d'Hautecombe",
+      "fichier": "v-abbaye-d-hautecombe.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Hautecombe.jpg",
+      "auteur": "Martin Leveneur",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "provenance": "Own work",
+      "sha256": "4aee224a6f4813bc4403ffa101ea2ef69bcf3deff6b72013bc1082ca0eb6907e",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Abolitionnisme",
+      "fichier": "v-abolitionnisme.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Anti-Slavery_Society_Convention,_1840_by_Benjamin_Robert_Haydon.jpg",
+      "auteur": "Benjamin Haydon",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "one or more  third parties have made copyright claims against Wikimedia Commons in relation to the work from which this is sourced or a purely mechanical reproduction thereof . This may be due to recognition of the \" sweat of the brow \" doctrine, allowing works to be eligible for protection through skill and labour, and not purely by originality as is the case in the United States (where this website is hosted). These claims may or may not be valid in all jurisdictions.\nAs such, use of this image in the jurisdiction of the claimant or other countries  may  be regarded as  copyright infringement . Please see  Commons:When to use the PD-Art tag  for more information.",
+      "sha256": "b4232ce8d26fd27c6792b909580e63f1719bc7c577a999fa486d678d9adee2c4",
+      "pretri_visuel": [],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "droits des éléments d'origine/œuvre dérivée à contrôler",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Acadie française",
+      "fichier": "v-acadie-francaise.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Acadie_1754.png",
+      "auteur": "Mikmaq",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "provenance": "Own work",
+      "sha256": "9cf2c9dd4119cf101d049abccf34a45428c87631e7a7906d85854c83e454cd98",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Acajou",
+      "fichier": "v-acajou.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Acajou.jpg",
+      "auteur": "Mnemosine",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "Own work",
+      "sha256": "22e7e5ef0eb4e57ed518e386b740ddcd0f48d441695dd47960ab9f7a65178c50",
+      "pretri_visuel": [],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Accélérateur de particules",
+      "fichier": "v-accelerateur-de-particules.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2mv_accelerator-MJC01.jpg",
+      "auteur": "Martin Conway",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "provenance": "Own work",
+      "sha256": "676286b8ddde5146f22cecd74fff70b3214eaf443ea57c8d772ead2171152858",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Accords d'Helsinki",
+      "fichier": "v-accords-d-helsinki.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Schlussakte_Helsinki_1975_(KSZE).jpg",
+      "auteur": "Rabax63",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "provenance": "Own work",
+      "sha256": "210acdb8a41586cb071293e44f6ba2589759454d50670ebc1288ca1a3646945d",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Achaz",
+      "fichier": "v-achaz.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Ahaz.png",
+      "auteur": "Published by Guillaume Rouille (1518?-1589)",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "Promptuarii Iconum Insigniorum",
+      "sha256": "87cf728fd3a9ccd4f1fc638ff7f5ae40e40ff7737c7854a82a3320a5c5abb1b1",
+      "pretri_visuel": [],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Actinium",
+      "fichier": "v-actinium.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Actinium_sample_(31481701837).png",
+      "auteur": "Oak Ridge National Laboratory",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "provenance": "Medical radioisotopes",
+      "sha256": "680c250e545580d1b24aed0e10ca3504ef2c192ef9a9c5f4436a9524e9cdf43a",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Adélaïde de Savoie",
+      "fichier": "v-adelaide-de-savoie.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Portrait_de_la_Reine_Adelaide_de_Savoie_-_btv1b8513946m_1.jpg",
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "This file comes from  Gallica Digital Library  and is available under the digital ID  btv1b8513946m",
+      "sha256": "2ff2a30272d086e744198fdc21da0a86e11ac0dd130bbf8538d3bbda713e4d65",
+      "pretri_visuel": [
+        "Auteur anonyme ou non renseigné avec précision : confirmer le fondement de la licence."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "auteur incertain ou attribution indirecte",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Agnès Sorel",
+      "fichier": "v-agnes-sorel.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Agn%C3%A8s_Sorel_-_portrait_anonyme_d%27apr%C3%A8s_Jean_Fouquet.jpg",
+      "auteur": "After   Jean Fouquet",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "Scan from  Jean Fouquet - das Diptychon von Melun ,   Gemäldegalerie  ,   Berlin  , 15 September 2017 – 7 January 2018,     ISBN     978-3-7319-0565-3 ,  p. 176-177,  cat.  no.    5",
+      "sha256": "9650b3eda714befb703b10c289eae69119c1a37a52cd98a21c67b31286a2423c",
+      "pretri_visuel": [
+        "Contraste très faible et très pâle ; préférer un portrait ancien plus lisible."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Agriculture commerciale",
+      "fichier": "v-agriculture-commerciale.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Harvesting_tea_in_Bogor,_West_Java.jpg",
+      "auteur": "Danumurthi Mahendra  from Jakarta, Indonesia",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "provenance": "Tea Pickers, Cisarua Bogor",
+      "sha256": "776cda614e4e99b1c546a226302a6e70475b1221c787c93a590aec2bdcc2b451",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Agriculture intensive",
+      "fichier": "v-agriculture-intensive.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Agriculture_(Plowing)_CNE-v1-p58-H.jpg",
+      "auteur": "Ewing Galloway",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "300 ppi scan of  Collier's New Encyclopedia, Volume 1  (1921), opposite page 58, panel H.",
+      "sha256": "1ff46bd10eb9195fa2ba4758d74798f5786111f6a8f4f3ac131bf07eda63c2eb",
+      "pretri_visuel": [
+        "Labour historique isolé : ne caractérise pas à lui seul l’agriculture intensive ; préférer un document explicite."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Ahouach",
+      "fichier": "v-ahouach.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Ahwach_Aoulouz.png",
+      "auteur": "Dounia Benjelloun-Mezian",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "provenance": "YouTube :   https://www.youtube.com/watch?v=Hl9UYgn79Es   – View/save archived versions on  archive.org",
+      "sha256": "88df6a004984f82cf88cff8387f062b0ed1675d5c24eca5d137a17fab61a444a",
+      "pretri_visuel": [],
+      "flags": [
+        "droits des éléments d'origine/œuvre dérivée à contrôler"
+      ]
+    },
+    {
+      "sujet": "Aigue-marine",
+      "fichier": "v-aigue-marine.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Berry_bleu2.jpg",
+      "auteur": "Didier Descouens",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "provenance": "Own work",
+      "sha256": "a81176a6925264973a0408db7e394ccb868f41a5d86efb5af185f2339d89fe40",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Aile (aéronautique)",
+      "fichier": "v-aile-aeronautique.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Wing.lufthansa.arp.jpg",
+      "auteur": "Arpingstone",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "Own work",
+      "sha256": "cd67bcef821c982abf314724bde32cfaf9a0753f393a1b380aa18a8b970cdf1d",
+      "pretri_visuel": [],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Airbus A380",
+      "fichier": "v-airbus-a380.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:A6-EDY_A380_Emirates_31_jan_2013_jfk_(8442269364)_(cropped).jpg",
+      "auteur": "Maarten Visser  from Capelle aan den IJssel, Nederland",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "provenance": "A6-EDY A380 Emirates 31 jan 2013 jfk",
+      "sha256": "7414a5ac28bbf2302357300e63f2f5a0c4817c7d4a2917cdb0381536b706f11b",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Aire d'autoroute",
+      "fichier": "v-aire-d-autoroute.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:BAB_13_Freienhufen_Ost_(01)_2006-09-17.JPG",
+      "auteur": "Norbert Kaiser",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "provenance": "Self-photographed",
+      "sha256": "20024afc3c2a68ca18a65c55e0039124bff6ed89c1d05eb1e1d44f454f26916e",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Aire marine protégée",
+      "fichier": "v-aire-marine-protegee.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:GlobalMPAs_logo_2020.jpg",
+      "auteur": "Kaiwahine22",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "provenance": "Own work",
+      "sha256": "d2e0cd18a35b76e59defa2953de0ba4444e67b4d6eac3ba1088b758d60b51419",
+      "pretri_visuel": [
+        "Légende très petite ; vérifier lisibilité à taille réelle et date de la carte."
+      ],
+      "flags": []
+    },
+    {
+      "sujet": "Akhal-Teké",
+      "fichier": "v-akhal-teke.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Studfarm_in_Turkmenistan_-_Flickr_-_Kerri-Jo_(106).jpg",
+      "auteur": "Kerri-Jo Stewart  from Vancouver, Canada",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "provenance": "Studfarm in Turkmenistan",
+      "sha256": "176c47d485f29da650900c0d7de91bdbd1b4008abaada8776545f38ef791f631",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Akihito",
+      "fichier": "v-akihito.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Emperor_Akihito_(2016).jpg",
+      "auteur": "Malacañang Photo Bureau",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "Presidenti",
+      "sha256": "9e9535da03e3e0b22cc443ec0ae097b77c5df65422e1c6bc6129b7706b176772",
+      "pretri_visuel": [],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Alain Conan",
+      "fichier": "v-alain-conan.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:AssociationSalomon-AlainConan.jpg",
+      "auteur": "Association Salomon",
+      "licence": "CC BY-SA 2.5",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "provenance": "http://data.abuledu.org/wp/?LOM=33006",
+      "sha256": "7718896489e7e10e6d95c883229d7fe70443c9a772692fa73941be45fda3c6f2",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Aldous Huxley",
+      "fichier": "v-aldous-huxley.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Aldous_Huxley_-_photo_Henri_Manuel.jpg",
+      "auteur": "Henri Manuel",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "http://www.artnet.fr/artistes/henri-manuel/aldous-huxley-DkIo-UfxDkQsTWXSvouiAA2",
+      "sha256": "33b54414586805c0e34bbac2e524defb4360598736c3ed8b55f5f4d957aec619",
+      "pretri_visuel": [],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Alfred Wegener",
+      "fichier": "v-alfred-wegener.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Alfred_Wegener_ca.1924-30.jpg",
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "Bildindex der Kunst und Architektur : object   20550837   – image file   fm426294a.jpg",
+      "sha256": "e6eda24118fc01fc4141d6a0a9a626ac049cfa82831cab97ec41293afe327a77",
+      "pretri_visuel": [
+        "Auteur anonyme ou non renseigné avec précision : confirmer le fondement de la licence."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "auteur incertain ou attribution indirecte",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Algèbre",
+      "fichier": "v-algebre.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Image-Al-Kit%C4%81b_al-mu%E1%B8%ABta%E1%B9%A3ar_f%C4%AB_%E1%B8%A5is%C4%81b_al-%C4%9Fabr_wa-l-muq%C4%81bala.jpg",
+      "auteur": "Muḥammad ibn Musa al-Khwarizmi",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "Esposito, John L., ed.  (1999)   The Oxford History of Islam , Oxford University Press      ISBN   :   0195107993 .   ; April 2006 (upload date) by  Spm",
+      "sha256": "a196417634844c1a7635b91ad318f3c2260c5d6f35cb3942d265151c14a685ce",
+      "pretri_visuel": [
+        "Manuscrit beaucoup trop petit sur fond uniforme ; recadrer ou choisir un exemple mathématique original."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Alhambra (Grenade)",
+      "fichier": "v-alhambra-grenade.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Dawn_Charles_V_Palace_Alhambra_Granada_Andalusia_Spain.jpg",
+      "auteur": "Jebulon",
+      "licence": "CC0",
+      "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "provenance": "Own work",
+      "sha256": "e7648565a236d1f7c850df7cbda8b075abeac0675569e9b488031c00fbfa1786",
+      "pretri_visuel": [],
+      "flags": [
+        "CC0 : confirmer que le déposant a les droits sur l'œuvre reproduite"
+      ]
+    },
+    {
+      "sujet": "Alliage à haute entropie",
+      "fichier": "v-alliage-a-haute-entropie.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Atomic_structure_model_of_fcc_CoCrFeMnNi.png",
+      "auteur": "Shaoqing Wang",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "provenance": "Wang, Shaoqing ( 13 December 2013 ). \"Atomic Structure Modeling of Multi-Principal-Element Alloys by the Principle of Maximum Entropy\".  Entropy   15  (12): 5536–5548.   DOI  : 10.3390/e15125536 .",
+      "sha256": "c86f24b44a349dd6378d812436223986403404f03053d590bfc907e3bc5c59b7",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Alliance française",
+      "fichier": "v-alliance-francaise.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Alian%C3%A7afrancesa.JPG",
+      "auteur": "Andrevruas",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "provenance": "Own work",
+      "sha256": "2976eaeb86b346a669f752c3f62f22a8ea842b1ccfbb7c7db8cd478ee0eab5fa",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Allumette",
+      "fichier": "v-allumette.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Streichholz.jpg",
+      "auteur": "Sebastian Ritter ( Rise0011 )",
+      "licence": "CC BY-SA 2.5",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "provenance": "Own work",
+      "sha256": "a915381a16092f2900b4d55d057fe6c3a6373a17c3f9d06fbca45744fdf5a7f1",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Alphabet hébreu",
+      "fichier": "v-alphabet-hebreu.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Alefbet_Hebrew.png",
+      "auteur": "Immanuel Giel",
+      "licence": "CC0",
+      "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "provenance": "Own work",
+      "sha256": "17913a1748efd3dfb51971e06a6250a6567f79b91eedd4aefb035fb8f98201dc",
+      "pretri_visuel": [],
+      "flags": [
+        "CC0 : confirmer que le déposant a les droits sur l'œuvre reproduite"
+      ]
+    },
+    {
+      "sujet": "Altermondialisme",
+      "fichier": "v-altermondialisme.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Manifestation_anti-G8_au_Havre_-_21_mai_2011_-_025_v1.jpg",
+      "auteur": "Guillaume Paumier",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "provenance": "Own work",
+      "sha256": "9da5d811121cb846e394411d2a02ef560b5451436f1017d3d256fb8131bbe9ab",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Amanite rougissante",
+      "fichier": "v-amanite-rougissante.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2011-07-30_Amanita_rubescens_1.jpg",
+      "auteur": "Andreas Kunze",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "provenance": "Own work",
+      "sha256": "64f1b8e4b02d2a5ce3c15bf7379686f5d44493017024b9d5643aef29e80f0bbf",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Ambassade",
+      "fichier": "v-ambassade.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Ambassade_de_France_Rabat_Maroc1-photo_Bertrand_SOUBEYRAND.jpg",
+      "auteur": "Bertrand SOUBEYRAND",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "provenance": "Own work",
+      "sha256": "5cb00d96c7d71e8453db8ff4b2adf0c839a1f7fa2f2bb52848b8866640637c44",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Ambre",
+      "fichier": "v-ambre.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Ambre_Moustique.jpg",
+      "auteur": "Didier Desouens",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "provenance": "Own work",
+      "sha256": "04f54cbb8af6a88e5e5db54e259b7ec28fb27beb07d9b4ddf572664c63a0526a",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Ambrosius Aurelianus",
+      "fichier": "v-ambrosius-aurelianus.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:History_of_the_Kings_(f.66)_Emrys_Wledig.jpg",
+      "auteur": "Unknown author Unknown author",
+      "licence": "CC0",
+      "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "provenance": "This digital image can be seen in its original context  here \n \n \n\n  \n      \n \n This image is available from the    National Library of Wales     You can view this image in its original context on the   NLW Catalogue",
+      "sha256": "f3318746989cd70f44611ae2c3293a3185be42cf646e382df37aaab30aa93a68",
+      "pretri_visuel": [
+        "Auteur anonyme ou non renseigné avec précision : confirmer le fondement de la licence."
+      ],
+      "flags": [
+        "CC0 : confirmer que le déposant a les droits sur l'œuvre reproduite",
+        "auteur incertain ou attribution indirecte"
+      ]
+    },
+    {
+      "sujet": "Amour courtois",
+      "fichier": "v-amour-courtois.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Codex_Manesse_Der_von_K%C3%BCrenberg.jpg",
+      "auteur": "Meister des Codex Manesse",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "http://digi.ub.uni-heidelberg.de/diglit/cpg848/0121",
+      "sha256": "ef2b28da88999e527b2b59385cda013600620202b496cc06b9de887d83473b41",
+      "pretri_visuel": [],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Amulette",
+      "fichier": "v-amulette.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:AMG_-_Amulett.jpg",
+      "auteur": "Wolfgang Sauber",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "provenance": "Own work",
+      "sha256": "8fb649b21f85ba1466667c3db31b73f0e0ed32a025d76d3cc00c744f9755c58b",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Amulius",
+      "fichier": "v-amulius.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Amulius_Silvius_from_Nuremberg_chronicles.png",
+      "auteur": "Michel Wolgemut, Wilhelm Pleydenwurff",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "",
+      "sha256": "1fd3831a4b9dbd6996c4fe62bd6fa667bd327355e54d41c96e7aa37077486267",
+      "pretri_visuel": [
+        "Gravure minuscule ; recadrer et préciser caractère légendaire.",
+        "Crédit de provenance absent."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "provenance originale absente",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Anaconda de Bolivie",
+      "fichier": "v-anaconda-de-bolivie.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Eunectes_beniensis,_Rio_Beni,_Puerto_Salinas,_El_Beni,_Bolivia.jpg",
+      "auteur": "Phil Whitehouse",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "provenance": "https://www.flickr.com/photos/philliecasablanca/2051883607/",
+      "sha256": "02c28f20aee49759a864bf156563c06dc6719f789470286ea71765d66a2fcbb9",
+      "pretri_visuel": [
+        "Animal trop distant pour en observer les caractères ; préférer une photo mieux cadrée."
+      ],
+      "flags": []
+    },
+    {
+      "sujet": "Anarchisme",
+      "fichier": "v-anarchisme.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Louise.Michel.A.jpg",
+      "auteur": "Ernest Appert",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "http://media-2.web.britannica.com/eb-media/53/36853-004-6E671A07.jpg",
+      "sha256": "1862d034a434be9fda5e6a7a15a1f7346b42bf04226bae6c03b71fa3b6cf21e7",
+      "pretri_visuel": [],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Anastasia Nikolaïevna de Russie",
+      "fichier": "v-anastasia-nikolaievna-de-russie.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Grand_Duchess_Anastasia_Nikolaevna.jpg",
+      "auteur": "Boissonnas et Eggler, St. Petersburg, Nevsky 24. – Bain News Service, publisher.",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "This image  is available from the United States  Library of Congress 's  Prints and Photographs division   under the digital ID  ggbain.38336 .  This tag does not indicate the copyright status of the attached work.  A normal  copyright tag  is still required.   See  Commons:Licensing .",
+      "sha256": "239325b50983974f5bbc06a831a02051fac6a4be1cd091b3e6d6de9a99254ad5",
+      "pretri_visuel": [],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Andouille",
+      "fichier": "v-andouille.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:AndouilleDeVire.jpg",
+      "auteur": "Ikmo-ned",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "provenance": "File:AndouilleDeVirePommeau.jpg",
+      "sha256": "baddbe19aa593e5b13a66900d208cc6f661c83160c6ba9679ebd54c5677d7f6d",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Andromède (mythologie)",
+      "fichier": "v-andromede-mythologie.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Corinthian_Vase_depicting_Perseus,_Andromeda_and_Ketos.jpg",
+      "auteur": "BishkekRocks",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "provenance": "Self made, location:  Altes Museum , Berlin",
+      "sha256": "aeabef7babb9270583b240c259c57912066bb9847e9fc4a6785c052cdcde9b99",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Anémone fraise",
+      "fichier": "v-anemone-fraise.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Actinia_fragacea_%C3%A0_mar%C3%A9e_basse.jpg",
+      "auteur": "Patrice78500",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "provenance": "Own work",
+      "sha256": "7b6cfa216d018180579e07dd489bbd30939ad0988fb58cb47b0709e64d0daa09",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Anglo-normand (cheval)",
+      "fichier": "v-anglo-normand-cheval.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Barrabas_%C3%A9talon_Anglo-normand.jpg",
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "This file comes from  Gallica Digital Library  and is available under the digital ID  bpt6k6260369c/f67",
+      "sha256": "c7a9d94f37d72c4fad251817b56b8a61d6fc20e82893f075bdbadec6e81ae103",
+      "pretri_visuel": [
+        "Auteur anonyme ou non renseigné avec précision : confirmer le fondement de la licence."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "auteur incertain ou attribution indirecte",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Anne de Kiev",
+      "fichier": "v-anne-de-kiev.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:AnnaKyjev.jpg",
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "http://artclassic.edu.ru/catalog.asp?cat_ob_no=&ob_no=15169&rt=&print=1",
+      "sha256": "21ede094eeb34723b070d38d8cae9c11390b0ec5476f00d531265a1fece3913f",
+      "pretri_visuel": [
+        "Portrait médiéval très petit et identification à confirmer.",
+        "Auteur anonyme ou non renseigné avec précision : confirmer le fondement de la licence."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "auteur incertain ou attribution indirecte",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Annette Kellerman",
+      "fichier": "v-annette-kellerman.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Annette_Kellerman_-_(cropped).jpg",
+      "auteur": "Bain News Service, publisher",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "Library of Congress\n \n   Catalog:   https://lccn.loc.gov/2014686119  \n  Image download:   https://cdn.loc.gov/service/pnp/ggbain/06100/06126v.jpg  \n  Original url:   https://www.loc.gov/pictures/item/2014686119/",
+      "sha256": "07237ef98178910df4b8a67eb1ef06b4498e64ee6cd2acabaeef0f53bc18ba2f",
+      "pretri_visuel": [],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Anniversaire",
+      "fichier": "v-anniversaire.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Birthday_cake.jpg",
+      "auteur": "Fir0002  at the English Wikipedia project",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "provenance": "Own work  Originally uploaded to English Wikipedia as  en:File:Birthday cake.jpg",
+      "sha256": "976a6075f3db61e39a29591f0bd0bfbf90c1b9d2b514e260a874825917c87975",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Annonciation",
+      "fichier": "v-annonciation.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Annunciation_Melozzo_da_Forli_Pantheon.jpg",
+      "auteur": "Jastrow",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "Own work",
+      "sha256": "60d39069b82c814373faf64a64588680376fc90ca56157f00dc3d98c741e5695",
+      "pretri_visuel": [],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Anthophila",
+      "fichier": "v-anthophila.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Bee_montage.jpg",
+      "auteur": "Derivative work:  MrJoker07 , for originals see sources.",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "provenance": "Derived from:  \n \n   File:Honey Bee takes Nectar.JPG   \n    Author:  Sajjad Fazel     \n   File:Carpenter bee.jpg   \n    Author:  Daniel Schwen     \n   File:Bee February 2008-3.jpg   \n    Author:  Alvesgaspar     \n   File:Bumblebee October 2007-3a.jpg   \n    Author:  Alvesgaspar     \n   File:Anthidium manicatum male.jpg   \n    Author:  Bruce Marlin     \n   File:Bee March 2008-14.jpg   \n    Author:  Alvesgaspar",
+      "sha256": "3d34b32cedfe4466be5603fa2bdfdaa74dc62029b14151f38aeb00ca25182009",
+      "pretri_visuel": [],
+      "flags": [
+        "droits des éléments d'origine/œuvre dérivée à contrôler"
+      ]
+    },
+    {
+      "sujet": "Anticléricalisme",
+      "fichier": "v-anticlericalisme.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Action_cl%C3%A9ricale.jpg",
+      "auteur": "Asmodée",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "La Calotte (Caricatures et caricature)  [1]",
+      "sha256": "7ed5c07e9ac7b3644aa007af87fe3c2f266e3c237ac19cd7fb8cdc05f52946d8",
+      "pretri_visuel": [],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Anticyclone",
+      "fichier": "v-anticyclone.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Twaves_fr.jpg",
+      "auteur": "Chris Landsea translated in French by  Pierre_cb",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "https://www.aoml.noaa.gov/hrd/tcfaq/A4.html",
+      "sha256": "a6869471c91b4a83bfcc858a7be7ef8304088aab2f0927fdeab8148c1c3a6e6c",
+      "pretri_visuel": [
+        "Schéma anglais peu lisible ; privilégier un schéma explicatif français."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Antilope",
+      "fichier": "v-antilope.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Haeckel_Antilopina.jpg",
+      "auteur": "Ernst Haeckel",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "Kunstformen der Natur  (1904), plate 100: Antilopina (see  here ,  here  and  here )",
+      "sha256": "5595777917ea6eb5756ed2b1a4d0293388635c77a318ad47f09a3d2906f7026e",
+      "pretri_visuel": [
+        "Planche ancienne plutôt que photographie d’animaux actuels."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Antoine Lavoisier",
+      "fichier": "v-antoine-lavoisier.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:David_-_Portrait_of_Monsieur_Lavoisier_(cropped).jpg",
+      "auteur": "Jacques-Louis David",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "This image has been  extracted  from another file",
+      "sha256": "ce59fedf988819451ce0594f84ee6eb02dc0dd8f541a389ad90af4b0d7956722",
+      "pretri_visuel": [],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "droits des éléments d'origine/œuvre dérivée à contrôler",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Antoine Pinay",
+      "fichier": "v-antoine-pinay.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Antoine_Pinay_1952.jpg",
+      "auteur": "Anonymous  Unknown author  (Central Press)",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "[1]",
+      "sha256": "26d3b94d83e662edb9bc6c7d1a773734c4503446eb535d83d68cdae74d0a9b67",
+      "pretri_visuel": [
+        "Auteur anonyme ou non renseigné avec précision : confirmer le fondement de la licence."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "auteur incertain ou attribution indirecte",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Aphrodite épineuse",
+      "fichier": "v-aphrodite-epineuse.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Aphrodita_aculeata2.jpg",
+      "auteur": "Anevrisme",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "provenance": "Own work",
+      "sha256": "54759e4880e2c54d0537e794b617ff969118ecf7d9e7446d3b0d28a007dc2634",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Aquaponie",
+      "fichier": "v-aquaponie.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Portable_fish_farm_at_growing_power.jpg",
+      "auteur": "charlie vinz  from chicago",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "provenance": "portable fish farm",
+      "sha256": "cadb76d3032612f430e1dbfc67701b4967d403929f36d5a57e3a734423bdcc40",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Arachnide",
+      "fichier": "v-arachnide.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Arachnid_collage.jpg",
+      "auteur": "See his respective owners",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "File:Brachypelma smithi 2009 G09.jpg  \n  File:Scorpion Photograph By Shantanu Kuveskar.jpg  \n  File:Ixodus ricinus 5x.jpg  \n  File:Rust Mite, Aceria anthocoptes.jpg  \n  File:Opiliones harvestman.jpg  \n  File:Gluvia1.jpg",
+      "sha256": "051f9f31591d04c10fd74601992d0aa18603ca1503c39d3e474db415a70a9ad2",
+      "pretri_visuel": [],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "auteur incertain ou attribution indirecte",
+        "droits des éléments d'origine/œuvre dérivée à contrôler",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Arawaks",
+      "fichier": "v-arawaks.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Arawak_languages_02.png",
+      "auteur": "Davius",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "Own work",
+      "sha256": "1630c7dfe278856b981d64725351e2f42ee0b89c488007ed2980d7ff22c45588",
+      "pretri_visuel": [
+        "Carte de répartition sans légende apparente ; vérifier portée et date."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Architecture gothique",
+      "fichier": "v-architecture-gothique.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Reims_Cathedral.jpg",
+      "auteur": "Balise42",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "provenance": "Own work",
+      "sha256": "74f74522fd3b0a32ebafb5567c5077431f3a8df2666ba60a6b631c86c473c933",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Architecture moderne",
+      "fichier": "v-architecture-moderne.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Exterieur_overzicht_-_Utrecht_-_20323960_-_RCE.jpg",
+      "auteur": "A. J. van der Wal",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "provenance": "Rijksdienst voor het Cultureel Erfgoed",
+      "sha256": "47f1031ca497ebb4b750917659d6a271a0340729378f112eb346ddde736111cd",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Ardoise",
+      "fichier": "v-ardoise.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Fumayschistewiki.jpg",
+      "auteur": "Vincent Anciaux",
+      "licence": "CC BY 2.5",
+      "licence_url": "https://creativecommons.org/licenses/by/2.5",
+      "provenance": "photographie",
+      "sha256": "bbe899528226c376bf9fab20d427cff1036bb0bf4f3f3bc9eec0f196255c140a",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Arènes de Lutèce",
+      "fichier": "v-arenes-de-lutece.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:P1090451_Paris_V_arenes_de_Lut%C3%A8ce_rwk.JPG",
+      "auteur": "Mbzt",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "provenance": "Own work",
+      "sha256": "77b9ea0dc74b97f527be11a7b934796bb62678d396211ac4e51e10d702ade927",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Ariane 5",
+      "fichier": "v-ariane-5.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Webb_Liftoff_on_Ariane_5_(potm2201a)_(cropped).png",
+      "auteur": "ESA/CNES/Arianespace/Optique Vidéo du CSG - JM Guillon",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "provenance": "Original file on Commons.",
+      "sha256": "e6426088f73269a3699a1a1a5b8e2da19594796989baedddd480cff2f5402afb",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Armée byzantine",
+      "fichier": "v-armee-byzantine.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Byzantine_fresca_from_St-Lucas.jpg",
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "[1]",
+      "sha256": "4056c506e5a303e530f6548a0b9013f3fabc92f4a66b7cbc87396cc19559c4aa",
+      "pretri_visuel": [
+        "Auteur anonyme ou non renseigné avec précision : confirmer le fondement de la licence."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "auteur incertain ou attribution indirecte",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Arpitan",
+      "fichier": "v-arpitan.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Arpitan_francoprovencal_map.jpg",
+      "auteur": "Savoyerli",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "Own work",
+      "sha256": "4377a5edf586121502b0dfc959a1b28f53c612ae05104f5db386de25889fd17e",
+      "pretri_visuel": [],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Arrêt de bus",
+      "fichier": "v-arret-de-bus.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:R%C3%A9seau_TUB_-_Arr%C3%AAt_Hillion_Centre.1.jpg",
+      "auteur": "Kev22",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "provenance": "Own work",
+      "sha256": "31cca7d06dd7c7741a3a078ba7e63e4bfa401dadda498c7fcf94d33f2a249c32",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Arsenic",
+      "fichier": "v-arsenic.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Arsen_1a.jpg",
+      "auteur": "Arsen_1.jpg : Original uploader was  Tomihahndorf  at  de.wikipedia  \n derivative work:  Materialscientist  (  talk  )",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "provenance": "Arsen_1.jpg",
+      "sha256": "b2a312e593ffaf6cc6eae480f405ed273f350842543b34c5205824f8ddc32d83",
+      "pretri_visuel": [
+        "Objet trop petit au centre de la vignette ; recadrer."
+      ],
+      "flags": [
+        "auteur incertain ou attribution indirecte",
+        "droits des éléments d'origine/œuvre dérivée à contrôler"
+      ]
+    },
+    {
+      "sujet": "Art déco",
+      "fichier": "v-art-deco.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Folies_Berg%C3%A8re_@_Paris_(34194934306).jpg",
+      "auteur": "Guilhem Vellut  from Paris, France",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "provenance": "Folies Bergère @ Paris",
+      "sha256": "badd085aaa50ae1161749ccdc9f290014559a2e8db230c85635585698db81389",
+      "pretri_visuel": [
+        "Droits de l’œuvre sculptée/architecturale à distinguer de ceux de la photo."
+      ],
+      "flags": []
+    },
+    {
+      "sujet": "Artiodactyles",
+      "fichier": "v-artiodactyles.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Artiodactyla.jpg",
+      "auteur": "Lorenz Oken",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "Natural History Prints",
+      "sha256": "9fcd2a306c6bfb78a8d22099a3e601ffda1cf6559892fc693de6bf0292cb8c83",
+      "pretri_visuel": [
+        "Planche ancienne pour animaux actuels ; préférer photos ou comparaison zoologique documentée."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Arts décoratifs",
+      "fichier": "v-arts-decoratifs.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Chinese_bowel,_Northern_Sung_dynesty,_11th_or_12th_century,_porcelaneous_pottery_with_celadon_glaze,_Honolulu_Academy_of_Arts.jpg",
+      "auteur": "haa900",
+      "licence": "CC0",
+      "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "provenance": "Own work",
+      "sha256": "ee115c68530772c2bd092319aa09e98a36af9625d33c2604ac0cf03cce279163",
+      "pretri_visuel": [],
+      "flags": [
+        "CC0 : confirmer que le déposant a les droits sur l'œuvre reproduite"
+      ]
+    },
+    {
+      "sujet": "Assassinat de Samuel Paty",
+      "fichier": "v-assassinat-de-samuel-paty.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Rassemblement_coll%C3%A8ge_conflans_17_10_20_-_fleurs_1.jpg",
+      "auteur": "Silanoc",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "provenance": "Own work",
+      "sha256": "c7e8a5e2008eb685a3921f60f1fd909a4d75b92d46cfe76cd947ea26865c4336",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Aurignacien",
+      "fichier": "v-aurignacien.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Lame_Aurignac_Lartet_global_N%C2%B0II.jpg",
+      "auteur": "Didier Descouens",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "provenance": "Own work",
+      "sha256": "555670b07fcddeba11f5c9ca7c2075d870bab7cd0062cf653967404e8b330ddc",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Avenue des Champs-Élysées",
+      "fichier": "v-avenue-des-champs-elysees.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Avenue_des_Champs-%C3%89lys%C3%A9es,_Paris_3_October_2010.jpg",
+      "auteur": "SoWhat",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "provenance": "Campos Eliseos",
+      "sha256": "e5d27df9cfb205034e92f8ea45d082721d4d5c15250af576f575f37baba52db0",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Axe Rome-Berlin-Tokyo",
+      "fichier": "v-axe-rome-berlin-tokyo.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Celebration_of_the_Japan-Germany-Italy-Triparite-Pact_(1940)_in_Tokio.jpg",
+      "auteur": "Unbekannter Fotograf (Foto vom 17. Dezember 1940)",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "https://globalvoices.org/2022/04/30/japan-officially-rebukes-ukraine-for-comparing-wartime-emperor-with-hitler-mussolini/",
+      "sha256": "7394e29ef1190202a77e4689fb2f229bfa6ea74fb9867df35e49d0b4ca3834b0",
+      "pretri_visuel": [],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Baïne",
+      "fichier": "v-baine.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:BaineMB.jpg",
+      "auteur": "Larrousiney  at  French Wikipedia",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "provenance": "Photo personnelle. Originally from  fr.wikipedia ; description page is/was  here .",
+      "sha256": "9a9ef5feda94d9643412e92efa8eac344ff4583af61603c63ea721c2e60b2f6e",
+      "pretri_visuel": [],
+      "flags": [
+        "auteur incertain ou attribution indirecte"
+      ]
+    },
+    {
+      "sujet": "Bakeneko",
+      "fichier": "v-bakeneko.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Buson_Bakeneko.jpg",
+      "auteur": "Yosa Buson  ( 与謝蕪村 , Japanese, *1716, †1784))",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "scanned from    ISBN     4-3360-4547-X .",
+      "sha256": "5bf2e502882fedba312918cd10e37ce12d52ae179a23b2f79bda5f986da15000",
+      "pretri_visuel": [],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Baku",
+      "fichier": "v-baku.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Baku_encyclop%C3%A9die_japonaise_(1875),_illustration_from_kinm%C5%8D_zui.jpg",
+      "auteur": "中村 惕斎, 1629-1702\n \n/ Nakamura, Tekisai, 下河辺 拾水 / Shimokōbe, Shūsui",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "Encyclopédie japonaise : le chapitre des quadrupèdes avec la première partie de celui des oiseaux ; Serrurier, L. (Lindor), Publication info: Leyde Netherlands, Brill 1875,  https://www.biodiversitylibrary.org/bibliography/61838",
+      "sha256": "6f1c374b36228e8947f14c3adbd75c716fe82957e865adbdfbc48ceb0c6391a8",
+      "pretri_visuel": [],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Ballets russes",
+      "fichier": "v-ballets-russes.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:RiteofSpringDancers.jpg",
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "Scanned from  First Nights: Five Musical Premieres  by Thomas F. Kelly. Yale University Press, New Haven 2000. Originally published in London, 1913, in the magazine   The Sketch",
+      "sha256": "758bb76a997c597134df63e3fe4dc1ad6fbcd395258fafce3a27a8f5e013a9b4",
+      "pretri_visuel": [
+        "Auteur anonyme ou non renseigné avec précision : confirmer le fondement de la licence."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "auteur incertain ou attribution indirecte",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Ballon d'or",
+      "fichier": "v-ballon-d-or.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:FigoBallond%27Or2000_(cropped).jpg",
+      "auteur": "Jaime de la Fuente",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "provenance": "originally posted to   Flickr   as  figo",
+      "sha256": "4fd3208457bd07923244f52e6b4f7738f54feb055ac0a41e8de90fb51379bcc4",
+      "pretri_visuel": [
+        "Vérifier droits du trophée et des éléments de marque, indépendamment de la photo."
+      ],
+      "flags": []
+    },
+    {
+      "sujet": "Bataille du golfe de Leyte",
+      "fichier": "v-bataille-du-golfe-de-leyte.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Leyte_map_annotated.jpg",
+      "auteur": "Map_of_Battle_of_Leyte_Gulf.jpg : United States Army \n derivative work:  Gdr  at  en.wikipedia",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "Map_of_Battle_of_Leyte_Gulf.jpg",
+      "sha256": "264c6e7fd1c838353fc7646d3b705669b42ec66adb3f65b4aa7d78abc4c9898d",
+      "pretri_visuel": [],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "auteur incertain ou attribution indirecte",
+        "droits des éléments d'origine/œuvre dérivée à contrôler",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Bonifacien",
+      "fichier": "v-bonifacien.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Ligurian_language_in_France.jpg",
+      "auteur": "Isoletta",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "provenance": "Own work",
+      "sha256": "98deb6238f9b055276226ee1e4bd1db182475aa109c699d156d50fbd696f8df9",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Calendrier grégorien",
+      "fichier": "v-calendrier-gregorien.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Pope_Gregory_XIII.jpg",
+      "auteur": "Esaias van Hulsen",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "Engraving, 30.5 x 18.6 cm / Sheet: 32.1 x 20.6 cm. Retrieved from the Smithsonian Institution Libraries,  Gregory XIII, Pope (1502 - 1585)",
+      "sha256": "0dc14302c6dee46f9d2c2a58777ebee85d029c9668fbbef2b51e13fec56041f6",
+      "pretri_visuel": [
+        "Portrait de Grégoire XIII au lieu d’un calendrier ; pertinent historiquement mais trop indirect."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Casier judiciaire",
+      "fichier": "v-casier-judiciaire.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Casier_Judiciaire.jpg",
+      "auteur": "Helvetia",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "Own work",
+      "sha256": "633342dd6f5e762849a8d87187fdbba6d6d4d6e445f44eeb2eafe062039a95b1",
+      "pretri_visuel": [
+        "Extrait suisse d’un document personnel ; vérifier toutes occultations et expliciter le pays ; préférer fac-similé fictif neutre sans données personnelles."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Cébidé",
+      "fichier": "v-cebide.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Handbook_to_the_Primates_Plate_19.jpg",
+      "auteur": "Henry Ogg Forbes (1851-1932). Species Plates by John Gerrard Keulemans (1842–1912).",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "Handbook to the Primates, Vol. I.  https://archive.org/details/handbooktoprimat01forbiala",
+      "sha256": "0eb5da8ae7e9998dde53c9267016cb7ed448e46961cc13e286343b1210d18b8a",
+      "pretri_visuel": [
+        "Dessin ancien de primate actuel, préférer une photographie."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Cellulose",
+      "fichier": "v-cellulose.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Zellstoff_200_fach_Polfilter.jpg",
+      "auteur": "Jan Homann",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "Self-photographed",
+      "sha256": "6931b07cb2df39a1d4d25625cf903ca983586a78edfd81388e3b7364bcaf8ce5",
+      "pretri_visuel": [],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Centre d'histoire de la résistance et de la déportation",
+      "fichier": "v-centre-d-histoire-de-la-resistance-et-de-la-deportation.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:CHRD-Lyon_Scenographie_exposition_Lyon_dans_la_guerre_(3)_@Pierre_Verrier.jpg",
+      "auteur": "Pierre Verrier",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "provenance": "Centre d'Histoire de la Résistance et de la Déportation",
+      "sha256": "8f2a56b4b540bc1c23977a4d40cb96bbada8186f4a3ca7d509082bfeda5f3a0c",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Centre régional opérationnel de surveillance et de sauvetage",
+      "fichier": "v-centre-regional-operationnel-de-surveillance-et-de-sauvetage.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Phare_du_cap_Gris-nez_DSC_8426.JPG",
+      "auteur": "Pline",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "provenance": "Own work",
+      "sha256": "bbd04f3db72a60a558b2ce40deb2b39ea0ac7328722f970fa38dc07a48403f92",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Chaîne des Puys",
+      "fichier": "v-chaine-des-puys.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:MC_Chaine_des_Puys.jpg",
+      "auteur": "Technob105",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "provenance": "Own work",
+      "sha256": "67a026aa20cc80aad717dfa6e18194a651339d18d6a326aa8cdf152416f7d8e7",
+      "pretri_visuel": [
+        "Carte de localisation sans légende évidente ; préférer paysage volcanique authentique et légende précise."
+      ],
+      "flags": []
+    },
+    {
+      "sujet": "Chant du départ",
+      "fichier": "v-chant-du-depart.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Ch%C3%A9nier,_M%C3%A9hul.-_Le_chant_du_d%C3%A9part,_1794.jpg",
+      "auteur": "Marie-Joseph Chénier",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "Bnf-Gallica",
+      "sha256": "a13ab71652d5c4440af1f598b24b8b5eebc8acd0ed9baaa0b37324cdc826a859",
+      "pretri_visuel": [],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Chasse",
+      "fichier": "v-chasse.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_(Winter)_-_Google_Art_Project.jpg",
+      "auteur": "Pieter Bruegel the Elder",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "WgFmzFNNN74nUg at Google Cultural Institute  maximum zoom level",
+      "sha256": "a00d4eb778ea41090c41465f16c602ff9e8fe12ef133782e3b10c2b83bfac958",
+      "pretri_visuel": [],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Chat de gouttière",
+      "fichier": "v-chat-de-gouttiere.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Rsgranne_-_Cats_cats_cats!_(Arrow_Rock,_Missouri,_20050703)_03_(by-sa).jpg",
+      "auteur": "Scott Granneman  from St. Louis, MO, USA",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "provenance": "Flickr",
+      "sha256": "fc7d7bff1c0d2962c740de4ffca218288eea0be45399601d4d28d40cecbb379a",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Chevreuil",
+      "fichier": "v-chevreuil.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:The_deer_of_all_lands_(1898)_European_roe_deer_(summer_%26_winter_pelage).png",
+      "auteur": "Richard Lydekker",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "The deer of all lands; a history of the family Cervidæ living and extinct",
+      "sha256": "065d6ed14f17f1e42723258298176fa9eff7de4ebb76851472b0f0605e080c4a",
+      "pretri_visuel": [
+        "Dessin ancien d’un animal actuel, préférer une photographie."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Chromatophore",
+      "fichier": "v-chromatophore.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Zfishchroma.jpg",
+      "auteur": "Rockpocket  at  English Wikipedia",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "Transferred from   en.wikipedia   to Commons.",
+      "sha256": "91f98382e1e3f6a8d950eac0ccd68e181eff07539af9e8abb795247f4769cb8c",
+      "pretri_visuel": [
+        "Micrographie très étroite et petite ; recadrer et légender précisément."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "auteur incertain ou attribution indirecte",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Classe Agosta",
+      "fichier": "v-classe-agosta.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:OuessantBrest2005.jpg",
+      "auteur": "Yannick Le Bris",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "provenance": "http://www.netmarine.net/bat/smarins/ouessant/photo05.htm \n \n  Removed watermark read: www.netmarine.net",
+      "sha256": "ec3d9b12e7b60f9e68a180987274ca8a4e957b5ae79fc625efa5db31b48ca4c7",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Classe Émeraude",
+      "fichier": "v-classe-emeraude.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Emeraude-Agence_Rol.jpeg",
+      "auteur": "Agence Rol",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "Gallica",
+      "sha256": "4fc2f6495a84c4a2bb5852cc1d22be3dee141f960ca6e092bfae16f5680f3a22",
+      "pretri_visuel": [],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Colobe guéréza",
+      "fichier": "v-colobe-guereza.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2021_sep_kenia-111_(51676967581).jpg",
+      "auteur": "leopoldo de castro",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "provenance": "2021 sep kenia-111",
+      "sha256": "07db3fb4a842e017b10e382742043e1146276fb0535667b0f621ef753006c925",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Constantin II de Grèce",
+      "fichier": "v-constantin-ii-de-grece.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:King_Constantine.jpg",
+      "auteur": "T.M._Constantine_&_Anne-Marie_of_Greece_Allan_Warren.jpg :  Allan warren  \n derivative work:  Daffy123  (  talk  )",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "provenance": "T.M._Constantine_&_Anne-Marie_of_Greece_Allan_Warren.jpg",
+      "sha256": "b88f90ebe0a0682ffa37df12692fbd8ca57c67db6dc7bf0bfcb57bd29b534136",
+      "pretri_visuel": [],
+      "flags": [
+        "droits des éléments d'origine/œuvre dérivée à contrôler"
+      ]
+    },
+    {
+      "sujet": "Constantin XI Paléologue",
+      "fichier": "v-constantin-xi-paleologue.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Konstantinos_XI_Palaiologos_fresco.jpg",
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "https://en.protothema.gr/2024/12/12/ministry-of-culture-portrait-of-the-last-byzantine-emperor-constantine-palaiologos-discovered/",
+      "sha256": "20c6d6e8b5d442dda3fa13ce8aaefe2b24ee49091db841344776ea66e2eecde5",
+      "pretri_visuel": [
+        "Identification de la fresque et droits de la photographie à confirmer.",
+        "Auteur anonyme ou non renseigné avec précision : confirmer le fondement de la licence."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "auteur incertain ou attribution indirecte",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Constitution de l'an X",
+      "fichier": "v-constitution-de-l-an-x.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Constitution_of_the_Year_X.jpg",
+      "auteur": "Sénat conservateur",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "https://www.richardfordmanuscripts.co.uk/catalogue/%EF%BB%BF10279",
+      "sha256": "59efe768df7f8d470f05419b1c4e0af0fc08e899b4942ae4ef37efc765a20e55",
+      "pretri_visuel": [
+        "Fac-similé minuscule ; recadrer."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Constitution des États-Unis",
+      "fichier": "v-constitution-des-etats-unis.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Constitution_of_the_United_States_-_DPLA_-_9ca804144bd5965e992ae3528bc3c6a3_(page_1).jpg",
+      "auteur": "Constitutional Convention",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "",
+      "sha256": "3bb8d13d04dabc0a4672df8408e550539b36ae5fbfdd446ce9ec1626a376b583",
+      "pretri_visuel": [
+        "Crédit de provenance absent."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "provenance originale absente",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Consulat (diplomatie)",
+      "fichier": "v-consulat-diplomatie.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:General_consulate_of_France_in_St.-Petersburg.jpg",
+      "auteur": "Oleg Kovalenko (Mirabo)",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "provenance": "originally posted to   Flickr   as  General consulate of France in St.-Petersburg",
+      "sha256": "aa681dd669956846f655e7da67009d142aac1bc3cfa0996b0c21045476a6f4e8",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Contrôleur de la navigation aérienne",
+      "fichier": "v-controleur-de-la-navigation-aerienne.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Air_traffic_controllers_at_the_Washington_ARTCC.jpg",
+      "auteur": "Work of the United States Federal Government under the terms of 17 U.S.C. § 105",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "http://www.faa.gov/airports_airtraffic/air_traffic/controller_staffing/images/AirTraffic-8.jpg    [   dead link   ]",
+      "sha256": "093c8438969753d912062067d9dcc0c6af78d77fc8afa5ba855b2ca3d12458a3",
+      "pretri_visuel": [],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Conventions de Genève",
+      "fichier": "v-conventions-de-geneve.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Original_Geneva_Conventions.jpg",
+      "auteur": "Kevin Quinn, Ohio, US",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "provenance": "Flickr",
+      "sha256": "6ee11f6e127a9d3ff54903d5c2ea286232f4aa4ab7fefaf4b15a895c07e46d0a",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Copán",
+      "fichier": "v-copan.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:CopanRuins.jpg",
+      "auteur": "Odelotj  at  English Wikipedia",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "Transferred from   en.wikipedia   to Commons by  Jalo .",
+      "sha256": "7390550431eddff61af5d1f10f7bd832fdfab30f8368ee0e54b6a3e40ebe96b0",
+      "pretri_visuel": [],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "auteur incertain ou attribution indirecte",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Coprin",
+      "fichier": "v-coprin.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Coprinus-comatus-gramberg-1913-pilzederheimatei00gram_0029.jpg",
+      "auteur": "Emil Doerstling, file cropped and uploaded by  Francisco Welter-Schultes",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "Gramberg, E. 1913: Pilze der Heimat; eine Auswahl der verbreitesten, essbaren ungeniessbaren und giftigen Pilze unserer Wälder. Erster Band: Blätterpilze (Agariaceae). - Leipzig.  Plate 7.",
+      "sha256": "8a4173242d17a9175ebaff28cefd3cda3a3ab61517ab68b5ff2896e8afd72ae2",
+      "pretri_visuel": [
+        "Illustration ancienne de champignon actuel, préférer une photo authentique."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Cordillère du Kunlun",
+      "fichier": "v-cordillere-du-kunlun.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:DEMTibet_annotated.png",
+      "auteur": "Gemini1980  based on  User:Jide~commonswiki",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "provenance": "Own work",
+      "sha256": "70f3c96bf613a2af468853cc719159a45f69c48919ea13fe90d95821262a9ea1",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Cordonnier",
+      "fichier": "v-cordonnier.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Swanson_Shoe_Repair_18.jpg",
+      "auteur": "Joe Mabel",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "provenance": "Photo by  Joe Mabel",
+      "sha256": "54b0922d8112e923f944252649678444ea2d3a6119d05de55439b462a7aa6da4",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Cormoran huppé",
+      "fichier": "v-cormoran-huppe.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Cormorans_Hupp%C3%A9s.jpg",
+      "auteur": "Alexis Minano",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "provenance": "Own work",
+      "sha256": "30f1691091b3587d777075cc60d058e5dabf2cee75c37fbf3d137b79155bbeb0",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Corneille d'Amérique",
+      "fichier": "v-corneille-d-amerique.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Corvus_BrachyrhynosI_2234.JPG",
+      "auteur": "DDWESQ",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "Own work",
+      "sha256": "ca7d2e23a364a2c1ab21b165ad6b07a593b59dc7df616961ee222cd83e38fd41",
+      "pretri_visuel": [],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Corneille mantelée",
+      "fichier": "v-corneille-mantelee.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Wrona_siwa_na_drzewie_w_Krakowie,_20260321_1652_5025.jpg",
+      "auteur": "Jakub Hałun",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "provenance": "Own work",
+      "sha256": "4c7f782e79c30ff8a4e17f652363563cead11e0010e034e10c87c0f0a3150f4e",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Coronelle girondine",
+      "fichier": "v-coronelle-girondine.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:BennyTrapp_Coronella_girondica.jpg",
+      "auteur": "Benny Trapp",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "provenance": "Own work",
+      "sha256": "a6daca14339db6f51ea7da2d8a799468368becfdba34f1df6af7dc3533c010c6",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Coronelle lisse",
+      "fichier": "v-coronelle-lisse.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:CoronellaAustriaca2.jpg",
+      "auteur": "Christian Fischer",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "provenance": "Own work .   Location:   North-eastern Lower Saxony, Germany.",
+      "sha256": "2bc4936a185108ac5a081f49b1bdefab2e9e620f318820bf3eac60924e9064df",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Coudée",
+      "fichier": "v-coudee.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Nippur_cubit.JPG",
+      "auteur": "Ana al'ain",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "provenance": "Own work",
+      "sha256": "f8504abbcc4f431168f68ce6f6c353536d3b3b7275d2d5c8ff69c5a9239c4bb1",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Couleuvre vipérine",
+      "fichier": "v-couleuvre-viperine.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Natrix_maura_(cropped).jpg",
+      "auteur": "Bernard DUPONT  from FRANCE",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "provenance": "Viperine Snake (Natrix maura)",
+      "sha256": "a163b432856b80cee1f3c068180400cb11ab0866bf1f22a19d8f0b31cca09e5c",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Country",
+      "fichier": "v-country.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:UnidentifiedMusicians.jpg",
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "http://www.1001tunes.com/fiddlers/photoarchiveNEW1.html",
+      "sha256": "cb4f09ff007368266fb0cd3b42e74e037b67400fbe0b36189482061df90e6ae0",
+      "pretri_visuel": [
+        "Document historique minuscule, recadrer et identifier groupe/date.",
+        "Auteur anonyme ou non renseigné avec précision : confirmer le fondement de la licence."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "auteur incertain ou attribution indirecte",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Coup de Prague",
+      "fichier": "v-coup-de-prague.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Gottwald_%26_Stalin.jpg",
+      "auteur": "National Archives (archive.org)",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "https://archive.org/details/gov.archives.arc.1538222",
+      "sha256": "b34d6e51fea2afcdbd1af611c78b0e6cc78594e825fb187da39886731eeb129d",
+      "pretri_visuel": [],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Cours d'eau",
+      "fichier": "v-cours-d-eau.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Ruisseau_de_la_source_Bergeret._(1).jpg",
+      "auteur": "Espirat",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "provenance": "Own work",
+      "sha256": "b8f889d6ae23c15bffad54e1c030493de5b4df0296602198ebcb1841a15d9ba5",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Crabe-araignée géant du Japon",
+      "fichier": "v-crabe-araignee-geant-du-japon.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Macrocheira_kaempferi.jpg",
+      "auteur": "Lycaon  (Hans Hillewaert)",
+      "licence": "CC BY 2.5",
+      "licence_url": "https://creativecommons.org/licenses/by/2.5",
+      "provenance": "Image:Riesenkrabbe.jpg  by  Michael Wolf",
+      "sha256": "fb62675757833038c319cbf917d66fb376f4fba7ea1923df48a36e9f75cc1790",
+      "pretri_visuel": [
+        "Extrémités des pattes coupées ; rechercher cadrage complet."
+      ],
+      "flags": []
+    },
+    {
+      "sujet": "Crater Lake",
+      "fichier": "v-crater-lake.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Crater_lake_oregon.jpg",
+      "auteur": "Zainubrazvi",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "provenance": "Own work",
+      "sha256": "8ed173231286340628608de9e9e39a7126c836665132687e1bdcd4023b419dba",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Crèche de Noël",
+      "fichier": "v-creche-de-noel.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_St.-Viktor-Kirche,_Innenansicht,_Krippe_--_2018_--_0612.jpg",
+      "auteur": "Dietmar Rabich",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "provenance": "Own work",
+      "sha256": "3965a0316c2dcbefaf50448a4012dc4024d0e26a61afc479c11d87bcfc998a93",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Crème chantilly",
+      "fichier": "v-creme-chantilly.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Cr%C3%A8me_Chantilly.jpg",
+      "auteur": "Paul Downey",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "provenance": "flickr.com",
+      "sha256": "69c2ac3c895633078aa36a94fec090140f81828dbd16d9b4dc9add7ad7480cc8",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Criollo",
+      "fichier": "v-criollo.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Criollo_horse.jpg",
+      "auteur": "User:Ildebrando",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "Own work",
+      "sha256": "b4c2d49bd9b33a0c4e0e23e2f9e26e9f2083c45071ffc32e7311803c7628ad88",
+      "pretri_visuel": [],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Crise du 6 février 1934",
+      "fichier": "v-crise-du-6-fevrier-1934.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:%C3%89meute_f%C3%A9vrier_1934_place_de_la_Concorde.jpg",
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "L'Histoire par l'image  .",
+      "sha256": "62afc970f0faa45cc9668770174d314a30d15cbd768c74e609b01eb848547369",
+      "pretri_visuel": [
+        "Auteur anonyme ou non renseigné avec précision : confirmer le fondement de la licence."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "auteur incertain ou attribution indirecte",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Crise économique",
+      "fichier": "v-crise-economique.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:7_3_15_Crise_%C3%A9conomique_%C3%A0_Berlin.png",
+      "auteur": "Unknown author Unknown author",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "provenance": "Bibliothèque nationale de France. Gallica",
+      "sha256": "e2e0d57d3eccd9dd3c703b348b66df1a782e256bcfb6a0e5d9acee1661568029",
+      "pretri_visuel": [
+        "Couverture de presse historique spécifique : préciser date et contexte ; crédit de numérisation à vérifier.",
+        "Auteur anonyme ou non renseigné avec précision : confirmer le fondement de la licence."
+      ],
+      "flags": [
+        "auteur incertain ou attribution indirecte"
+      ]
+    },
+    {
+      "sujet": "Cristiano Ronaldo",
+      "fichier": "v-cristiano-ronaldo.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_(cropped).jpg",
+      "auteur": "Bryan Berlin",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "provenance": "Own work",
+      "sha256": "df0a2307ae7e6eafad7ad6a85758071323db4f67ff183166a361bf7008fd9db4",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Criton (Platon)",
+      "fichier": "v-criton-platon.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Critone_-_c1.jpg",
+      "auteur": "Platone - Traduzione di Francesco Acri",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "xerox (photo)copy of the original book",
+      "sha256": "cf7a54cf3e1a1be98c39f9bdfb64e41495f21e6b0d0f9a05f6f29d45a5ce9d39",
+      "pretri_visuel": [],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Croissant fertile",
+      "fichier": "v-croissant-fertile.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Fertile_Crescent.png",
+      "auteur": "Sémhur  \n derivative work:  Rafy",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "provenance": "Middle East topographic map-blank.svg",
+      "sha256": "e945bbebb418df670eaab58d8f418b1664785690a21405904b547dfb3a65118b",
+      "pretri_visuel": [],
+      "flags": [
+        "droits des éléments d'origine/œuvre dérivée à contrôler"
+      ]
+    },
+    {
+      "sujet": "Croix d'Agadez",
+      "fichier": "v-croix-d-agadez.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Agadiz_Cross.jpg",
+      "auteur": "Azerty82",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "provenance": "Self-photographed",
+      "sha256": "32ad9e3ff1f2290f0eae0fa6b1a8741e3ff506f174e81ed2e1ad84af79d6a145",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Croix du Sud",
+      "fichier": "v-croix-du-sud.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Crux_constellation_map-fr.png",
+      "auteur": "Original uploader was  Orthogaffe  at  fr.wikipedia",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "provenance": "Transferred from  fr.wikipedia ; transferred to Commons by  User:Korrigan  using  CommonsHelper .",
+      "sha256": "d6706ab4dc121656d3899763dc18936bdafe7bca1688551aa33c240edf7d0771",
+      "pretri_visuel": [
+        "Carte de constellation minuscule, recadrer."
+      ],
+      "flags": [
+        "auteur incertain ou attribution indirecte"
+      ]
+    },
+    {
+      "sujet": "Cross-country (équitation)",
+      "fichier": "v-cross-country-equitation.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Blenheim_Horse_Trials_2.jpg",
+      "auteur": "Thowra_uk",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "provenance": "originally posted to   Flickr   as  Blenheim Horse Trials 2",
+      "sha256": "0c2bc2c0242bb499454c207b7fdb042a3817ab06065da10ecd41abff9b8129a2",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Crossope de Miller",
+      "fichier": "v-crossope-de-miller.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Neomys_anomalus.jpg",
+      "auteur": "Mnolf  ( talk    ·    contribs )",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "provenance": "Self-photographed",
+      "sha256": "cff88096ac9a12c906c3182f1fcde4b8a937d949f8570452440fb322cb5a7566",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Crucifix",
+      "fichier": "v-crucifix.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:InstrPassion.jpg",
+      "auteur": "This illustration    was made by      louis-garden    . \n Please credit this :  louis-garden \n  An email to        Louis-garden  or a message  here  would be appreciated too.\n  More pictures (not free) at    My Photos Site",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "provenance": "Mes photos de la Toscane",
+      "sha256": "5b9a4d1801c7e3e76ed6b54070785fbb847b716dc29ba6cabb1dd6c4131ccc10",
+      "pretri_visuel": [
+        "Croix avec instruments, sans figure du Christ : ne correspond pas à la définition de crucifix."
+      ],
+      "flags": []
+    },
+    {
+      "sujet": "Cryolophosaure",
+      "fichier": "v-cryolophosaure.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Cryolophosaurus_jconway.jpg",
+      "auteur": "No machine-readable author provided.  John.Conway~commonswiki  assumed (based on copyright claims).",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "provenance": "No machine-readable source provided. Own work assumed (based on copyright claims).",
+      "sha256": "ac1cc2b52b9517a1d0dc3456e95de66703c1407fc00d79f2ed50d3d720e5175b",
+      "pretri_visuel": [
+        "Tête seule ; crédit exact de l’illustrateur à vérifier, représentation paléontologique à préciser.",
+        "Auteur anonyme ou non renseigné avec précision : confirmer le fondement de la licence."
+      ],
+      "flags": [
+        "droits des éléments d'origine/œuvre dérivée à contrôler"
+      ]
+    },
+    {
+      "sujet": "Ctésiphon",
+      "fichier": "v-ctesiphon.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:ArchOfCtesiphon.jpg",
+      "auteur": "Sgt. Rebecca Schwab, 2nd Brigade Combat Team, 10th Mountain Division, USD-C",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "http://www.army.mil/media/131315",
+      "sha256": "3616fdca42755db1456ae170e7ccb722be2d74ad1c7dc9fb9bb50119cae16540",
+      "pretri_visuel": [],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Cuisine coréenne",
+      "fichier": "v-cuisine-coreenne.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Korean.food-Bulgogi-02.jpg",
+      "auteur": "nate steiner  (a flickr user)",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "provenance": "https://www.flickr.com/photos/nate/165066948/",
+      "sha256": "8f85c64fa3ad14b6f61af7c885fd9991f8efde0c5c7656af69280504a593aa4a",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Cuisine grecque",
+      "fichier": "v-cuisine-grecque.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Greek_Salad_Choriatiki.jpg",
+      "auteur": "https://www.flickr.com/photos/zone41/",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "provenance": "https://www.flickr.com/photos/zone41/989403349/sizes/o/",
+      "sha256": "34b2c0f5f691990ef87852962e3ad31280c4ce5f97e479ef8a076fd2c4cce161",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Cuisine hongroise",
+      "fichier": "v-cuisine-hongroise.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Hungarian_Guly%C3%A1s.jpg",
+      "auteur": "m.louis",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "provenance": "https://www.flickr.com/photos/m-louis/68682196/sizes/l/",
+      "sha256": "6d27085aaf2959053793dde8afa202ec99ae435e28c8559fcd2c1db64920da69",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Cuisine portugaise",
+      "fichier": "v-cuisine-portugaise.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Bacalhau_desfiado_com_migas_e_grelos_(9374133341).jpg",
+      "auteur": "silvar.net",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "provenance": "Bacalhau desfiado com migas e grelos",
+      "sha256": "eb3d842762918813ba6909abfcdff7ba0a77a7dc79768cebed84866f1dfbd7ea",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Culture de la Slovénie",
+      "fichier": "v-culture-de-la-slovenie.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Rogatec_stiskalnica.jpg",
+      "auteur": "Janez Novak, Ljubljana, Slovenija",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "provenance": "Own work",
+      "sha256": "6982cc533a2eb82677694887acc62bbd0172afefa1266ce88ba1b316b5fdc24d",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Cyclisme",
+      "fichier": "v-cyclisme.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:V%C3%A9lo_de_route.jpg",
+      "auteur": "VautrinThomas",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "provenance": "Own work",
+      "sha256": "c3b8df5ca3e9a31b41f1b40d9668d337c04d44e6630191c8133c08dda4f0d7e0",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Cyclone tropical",
+      "fichier": "v-cyclone-tropical.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Ivan_2004-09-07_1945Z.jpg",
+      "auteur": "NOAA",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "NOAA,  http://www.nnvl.noaa.gov/cgi-bin/index.cgi?page=items&ser=108174&large=1",
+      "sha256": "2927f1bd6b14f55caaf5052b4cd716bc9f87f7d3f0b9a6ffdbb4bf9e08a6b8e6",
+      "pretri_visuel": [],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Cymbalum",
+      "fichier": "v-cymbalum.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Cimbalom_(from_Emil_Richards_Collection).jpg",
+      "auteur": "Xylosmygame",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "provenance": "Own work",
+      "sha256": "b81e4988935049af83a4007768c0c0022750d8679ffdb5cd713b2ad66529e135",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Cymric",
+      "fichier": "v-cymric.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Cymric_-_Norwegian_forest_cat_presentation_show_Kotka_2009-02-01_IMG_0687.JPG",
+      "auteur": "Heikki Siltala",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "provenance": "http://www.heikkisiltala.com/galleries/20090201kotka/0031.html",
+      "sha256": "34403c18e253c64ac4568f39c79ee59a865c4781cf6efd6b310b7af5e747e218",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Cyrille Adoula",
+      "fichier": "v-cyrille-adoula.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Cyrille_Adoula_and_JFK_1962_b_(cropped).jpg",
+      "auteur": "U.S. Government",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "John F. Kennedy Presidential Library and Museum  ( http://www.jfklibrary.org/Asset-Viewer/Archives/JFKWHP-1962-02-05-B.aspx )",
+      "sha256": "57be8f7dc27bcfaadeaf552eb79474ce4afac3321164903c857d3c00ff7b3a1c",
+      "pretri_visuel": [
+        "Portrait minuscule, recadrer ou remplacer."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Dagobert II",
+      "fichier": "v-dagobert-ii.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Tiers_de_sou_d%27or_de_Dagobert_II.png",
+      "auteur": "Tiers_de_sou_d'or_de_Dagobert_II.jpeg : Inconnu \n derivative work:  Leovilok  (  talk  )",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "Tiers_de_sou_d'or_de_Dagobert_II.jpeg",
+      "sha256": "01dbce01ca01db96d804aa3bfb84f7b67186fdb3bac330a8458488d9516c2ad3",
+      "pretri_visuel": [
+        "Auteur anonyme ou non renseigné avec précision : confirmer le fondement de la licence."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "droits des éléments d'origine/œuvre dérivée à contrôler",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Dan Brown",
+      "fichier": "v-dan-brown.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Dan_Brown_November_2015.jpg",
+      "auteur": "Web Summit",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "provenance": "https://www.flickr.com/photos/websummit/22621354160/",
+      "sha256": "5b1255db4b5eb335474e8b3b22c43e2b64dd07fe28511f879b4878b1d11512bc",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Danaïdes",
+      "fichier": "v-danaides.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Danaides_Waterhouse_1903.jpg",
+      "auteur": "John William Waterhouse",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "http://www.art-reproductions.net/images/Artists/James-Waterhouse/The-Danaides.jpg",
+      "sha256": "327a76ab44e9cd3736ec7f908eaa71d8d3eeb6cd0d6c4a89dfed070676891fa5",
+      "pretri_visuel": [],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Dance-punk",
+      "fichier": "v-dance-punk.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:LCD_Soundsystem_-_Roskilde_Festival_2010.jpg",
+      "auteur": "Bill Ebbesen",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "provenance": "Transferred from  en.wikipedia",
+      "sha256": "8538091e628a32def1472c0eb6e5f4336b425c470bd96bbf4766c80e85dfce3f",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Danois sang-chaud",
+      "fichier": "v-danois-sang-chaud.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Dansky-teplokrevnik_jak41op.jpg",
+      "auteur": "Nicole Slanařová",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "provenance": "Own work",
+      "sha256": "c7b487f5b1f385ca5ddfa2d5e1018ae62ee34a1fc306929d39495744763a458e",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Danse bretonne",
+      "fichier": "v-danse-bretonne.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Fest_Noz_Langon_2.jpg",
+      "auteur": "muffinn  from Worcester, UK",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "provenance": "France, Langon - Fest Noz",
+      "sha256": "4d02086b516ee0a9b248e883f262c3cad72893b2734ca559aa423ee682b19271",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Dante Alighieri",
+      "fichier": "v-dante-alighieri.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Portrait_de_Dante.jpg",
+      "auteur": "Sandro Botticelli",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "telegraph    http://www.pileface.com/sollers/article.php3?id_article=312",
+      "sha256": "1f210ad807d4b858d1e187ab864536991aedc92571d3aeece899e4a071ffaa0e",
+      "pretri_visuel": [],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Décalogue",
+      "fichier": "v-decalogue.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Decalogue_parchment_by_Jekuthiel_Sofer_1768.jpg",
+      "auteur": "Jekuthiel Sofer",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "en:Image:Decalogue parchment by Jekuthiel Sofer 1768.jpg",
+      "sha256": "84bb885d7c5492f7cfc8964c79486796ef1360e4a264188a30aef82490f5ab23",
+      "pretri_visuel": [],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Déclaration de guerre de la France au roi de Bohême et de Hongrie",
+      "fichier": "v-declaration-de-guerre-de-la-france-au-roi-de-boheme-et-de-hongrie.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:LouisXVIWar92.png",
+      "auteur": "Johann Carl Bock",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "This file comes from  Gallica Digital Library  and is available under the digital ID  btv1b84115345/12148",
+      "sha256": "1d4f9b80826b20b48ab83971f0ef05d8ccd6b46a121edb54470df10195f8d677",
+      "pretri_visuel": [],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Défense et illustration de la langue française",
+      "fichier": "v-defense-et-illustration-de-la-langue-francaise.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:La_Deffence_et_Illustration_de_la_Langue_Francoyse.png",
+      "auteur": "Joachim Du Bellay",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "This file comes from  Gallica Digital Library  and is available under the digital ID  btv1b8609518r/f7",
+      "sha256": "321c9e82af55e0153995ba55524de6e5493052e3a8997f2e5d77a714646ddfae",
+      "pretri_visuel": [],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Déluge",
+      "fichier": "v-deluge.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Gustave_Dor%C3%A9_-_The_Holy_Bible_-_Plate_I,_The_Deluge.jpg",
+      "auteur": "Gustave Doré    /   Adam Cuerden",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "The Holy Bible: Containing the Old and New Testiments, According to the Authorised Version. With Illusrations by Gustave Doré.  ( Cassell / Company , Limited: London, Paris & Melbourne)",
+      "sha256": "84dade127bdde26cd90c27318a47cfaa0725b3c1407bab83984c3d9c06518a0f",
+      "pretri_visuel": [],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Démocratie parlementaire",
+      "fichier": "v-democratie-parlementaire.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Form_of_government_parliamentary2_parliamentary_systems.PNG",
+      "auteur": "Sjorskingma",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "provenance": "Own work",
+      "sha256": "285ccce932507084fa1e26299513ac531215a80f811f91328a330fb62c9c5a21",
+      "pretri_visuel": [
+        "Carte sans légende ni date apparente ; schéma institutionnel préférable."
+      ],
+      "flags": []
+    },
+    {
+      "sujet": "Dermoptère",
+      "fichier": "v-dermoptere.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Galeopterus_variegatus_(Taxidermied)_at_G%C3%B6teborgs_Naturhistoriska_Museum_8078.jpg",
+      "auteur": "Gunnar Creutz",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "provenance": "Own work",
+      "sha256": "33c36cfb7532526e11c2c29c0af28a37014a7f9447a1a7591471bec0d9a5a4a6",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Description de l'Égypte",
+      "fichier": "v-description-de-l-egypte.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Description_de_l%27%C3%89gypte_(10404007)_(cropped).jpg",
+      "auteur": "Charles-Joseph Panckoucke",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "list ,  main",
+      "sha256": "b47d50fd1a4ba304d7e8215e0935f1226609d9332a60b3de5bc2f761e3f925b0",
+      "pretri_visuel": [],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Désobéissance civile",
+      "fichier": "v-desobeissance-civile.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:GJ_Lille_20181208_152506.jpg",
+      "auteur": "RP87",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "provenance": "Own work",
+      "sha256": "d76e63f13dda5aeb3d19f7a558494a1510561881d9dc122c16702d6dc28396fa",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Déstalinisation",
+      "fichier": "v-destalinisation.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Stalin%27s_Boots.jpg",
+      "auteur": "Ines Zgonc",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "provenance": "Self-photographed",
+      "sha256": "8687e40981d3be2400d2bfd9722bc86fb995a987576fddea5379e2c7b5acb5e9",
+      "pretri_visuel": [
+        "Vestiges de statue : préciser contexte, vérifier droits du monument."
+      ],
+      "flags": []
+    },
+    {
+      "sujet": "Détroit de Gibraltar",
+      "fichier": "v-detroit-de-gibraltar.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Strait_of_Gibraltar_5.53940W_35.97279N.jpg",
+      "auteur": "NASA",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "Satellite imagery taken by screenshot from NASA World Wind software",
+      "sha256": "ed64ab768fecb64085b6827f115c7f52a8ee36f49bd132691d9c53c066940d43",
+      "pretri_visuel": [],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "droits des éléments d'origine/œuvre dérivée à contrôler",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Deuxième Guerre balkanique",
+      "fichier": "v-deuxieme-guerre-balkanique.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Balkans_1913.jpg",
+      "auteur": "scanned by  Qualimac",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "F. Schrader, F. Prudent, E. Anthoine,  Atlas de Géographie Moderne , Hachette, Paris 1913, carte N° 29",
+      "sha256": "6ee293c4db2eea4444f3d98e0e196b1039f08817b2ac614f416a67aaa357db63",
+      "pretri_visuel": [],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Devon rex",
+      "fichier": "v-devon-rex.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Syra.jpg",
+      "auteur": "Bebopscrx",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "provenance": "Own work",
+      "sha256": "907d0acccf0284abfe36d0dc661b2876b6dd265b1cc0e98aef71b31b97e2a883",
+      "pretri_visuel": [
+        "Chat minuscule dans le cadre ; rechercher photo identifiable."
+      ],
+      "flags": []
+    },
+    {
+      "sujet": "Dicoado",
+      "fichier": "v-dicoado.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Fr.dicoado.org_main_page_screenshot_1366x768.png",
+      "auteur": "Dicoado, screenshot taken by  Mignof",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "provenance": "https://fr.dicoado.org/dico/Dico:Accueil",
+      "sha256": "d2a5ab7d5ea334e5426987a6eb347e30a2334b0b12da51ead2696fdea27fec48",
+      "pretri_visuel": [
+        "Capture d’écran moderne : droits des éléments graphiques et logo à vérifier, pas seulement la licence du déposant."
+      ],
+      "flags": [
+        "droits des éléments d'origine/œuvre dérivée à contrôler"
+      ]
+    },
+    {
+      "sujet": "Dictionnaire de l'Académie française",
+      "fichier": "v-dictionnaire-de-l-academie-francaise.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:DAF3_frontispice.jpg",
+      "auteur": "Académie française",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "https://gallica.bnf.fr/ark:/12148/bpt6k12803887/f7.item#",
+      "sha256": "576fbfa24e1902c2a60d3a0f393765c8ca253bfb33fcf5b81d8b5eef8f2e2e18",
+      "pretri_visuel": [],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Dindon sauvage",
+      "fichier": "v-dindon-sauvage.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Wild_turkey_eastern_us.jpg",
+      "auteur": "Frederick Johnson \n \nOriginal uploader was  Dimus  at  en.wikipedia",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "Transferred from  en.wikipedia , Transferred to Commons by  Mareklug  using [ CommonsHelper ]",
+      "sha256": "24d87e733cc5b624e3c331489194e1ab5f247bfb59381050ccee0c8fc9d74b70",
+      "pretri_visuel": [],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "auteur incertain ou attribution indirecte",
+        "métadonnées essentielles manquantes"
+      ]
+    }
+  ]
+}
