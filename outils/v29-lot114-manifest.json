@@ -1,0 +1,478 @@
+[
+  {
+    "title": "Alaska",
+    "layer": "states",
+    "selectors": [
+      "Alaska"
+    ],
+    "type": "region",
+    "sub": "État des États-Unis — partie principale et îles visibles",
+    "expected": [
+      "Alaska"
+    ]
+  },
+  {
+    "title": "Atlas (chaîne de montagnes)",
+    "layer": "regions",
+    "selectors": [
+      674
+    ],
+    "type": "region",
+    "sub": "Chaîne de montagnes du nord-ouest de l’Afrique",
+    "expected": [
+      "Atlas"
+    ]
+  },
+  {
+    "title": "Calabre",
+    "layer": "regions",
+    "selectors": [
+      246
+    ],
+    "type": "region",
+    "sub": "Repère géographique de la Calabre, sans limite administrative",
+    "expected": [
+      "Calabre"
+    ]
+  },
+  {
+    "title": "Gaspésie",
+    "layer": "regions",
+    "selectors": [
+      474
+    ],
+    "type": "region",
+    "sub": "Péninsule à l’est du Québec",
+    "expected": [
+      "péninsule de la Gaspésie"
+    ]
+  },
+  {
+    "title": "Hokkaidō",
+    "layer": "regions",
+    "selectors": [
+      533
+    ],
+    "type": "region",
+    "sub": "Île du nord du Japon",
+    "expected": [
+      "Hokkaidō"
+    ]
+  },
+  {
+    "title": "Îles Canaries",
+    "layer": "regions",
+    "selectors": [
+      974
+    ],
+    "type": "region",
+    "sub": "Archipel de l’Atlantique, au large de l’Afrique",
+    "expected": [
+      "Îles Canaries"
+    ]
+  },
+  {
+    "title": "Khakassie",
+    "layer": "states",
+    "selectors": [
+      "Khakass"
+    ],
+    "type": "region",
+    "sub": "République de la fédération de Russie",
+    "expected": [
+      "Khakassie"
+    ]
+  },
+  {
+    "title": "Mindanao",
+    "layer": "regions",
+    "selectors": [
+      528
+    ],
+    "type": "region",
+    "sub": "Grande île du sud des Philippines",
+    "expected": [
+      "Mindanao"
+    ]
+  },
+  {
+    "title": "Porto Rico",
+    "layer": "regions",
+    "selectors": [
+      393
+    ],
+    "type": "region",
+    "sub": "Île principale de Porto Rico, dans les Caraïbes",
+    "expected": [
+      "Porto Rico"
+    ]
+  },
+  {
+    "title": "Scandinavie",
+    "layer": "country",
+    "selectors": [
+      "Norway",
+      "Sweden",
+      "Denmark"
+    ],
+    "type": "region",
+    "sub": "Danemark, Norvège et Suède (territoires européens)",
+    "expected": [
+      "Norvège",
+      "Suède",
+      "Danemark"
+    ]
+  },
+  {
+    "title": "Terre de Feu",
+    "layer": "regions",
+    "selectors": [
+      518
+    ],
+    "type": "region",
+    "sub": "Grande île de l’archipel, à l’extrême sud de l’Amérique",
+    "expected": [
+      "Terre de Feu"
+    ]
+  },
+  {
+    "title": "Détroit de Davis",
+    "layer": "marine",
+    "selectors": [
+      54
+    ],
+    "type": "water",
+    "sub": "Entre le Groenland et l’île de Baffin",
+    "expected": [
+      "détroit de Davis"
+    ]
+  },
+  {
+    "title": "Détroit de Gibraltar",
+    "layer": "marine",
+    "selectors": [
+      97
+    ],
+    "type": "water",
+    "sub": "Entre l’Europe et l’Afrique",
+    "expected": [
+      "détroit de Gibraltar"
+    ]
+  },
+  {
+    "title": "Golfe de Californie",
+    "layer": "marine",
+    "selectors": [
+      66
+    ],
+    "type": "water",
+    "sub": "Entre la Basse-Californie et le continent mexicain",
+    "expected": [
+      "golfe de Californie"
+    ]
+  },
+  {
+    "title": "Mer d'Andaman",
+    "layer": "marine",
+    "selectors": [
+      43
+    ],
+    "type": "water",
+    "sub": "À l’est du golfe du Bengale",
+    "expected": [
+      "mer d'Andaman"
+    ]
+  },
+  {
+    "title": "Mer d'Arafura",
+    "layer": "marine",
+    "selectors": [
+      48
+    ],
+    "type": "water",
+    "sub": "Entre l’Australie et la Nouvelle-Guinée",
+    "expected": [
+      "mer d'Arafura"
+    ]
+  },
+  {
+    "title": "Mer de Bismarck",
+    "layer": "marine",
+    "selectors": [
+      81
+    ],
+    "type": "water",
+    "sub": "Au nord-est de la Nouvelle-Guinée",
+    "expected": [
+      "mer de Bismarck"
+    ]
+  },
+  {
+    "title": "Mer de Java",
+    "layer": "marine",
+    "selectors": [
+      42
+    ],
+    "type": "water",
+    "sub": "Au nord de l’île de Java",
+    "expected": [
+      "mer de Java"
+    ]
+  },
+  {
+    "title": "Mer de Savu",
+    "layer": "marine",
+    "selectors": [
+      280
+    ],
+    "type": "water",
+    "sub": "Dans l’archipel indonésien",
+    "expected": [
+      "mer de Savu"
+    ]
+  },
+  {
+    "title": "Mer de Tasman",
+    "layer": "marine",
+    "selectors": [
+      10
+    ],
+    "type": "water",
+    "sub": "Entre l’Australie et la Nouvelle-Zélande",
+    "expected": [
+      "mer de Tasman"
+    ]
+  },
+  {
+    "title": "Mer des Philippines",
+    "layer": "marine",
+    "selectors": [
+      8
+    ],
+    "type": "water",
+    "sub": "Dans le Pacifique occidental",
+    "expected": [
+      "mer des Philippines"
+    ]
+  },
+  {
+    "title": "Passage du Nord-Ouest",
+    "layer": "marine",
+    "selectors": [
+      76
+    ],
+    "type": "water",
+    "sub": "Repère cartographique au nord du Canada, pas un itinéraire",
+    "expected": [
+      "passage du Nord-Ouest"
+    ]
+  },
+  {
+    "title": "Mackenzie",
+    "layer": "rivers",
+    "selectors": [
+      512,
+      513
+    ],
+    "type": "river",
+    "sub": "Fleuve canadien, vers la mer de Beaufort",
+    "expected": [
+      "Mackenzie",
+      "Mackenzie"
+    ]
+  },
+  {
+    "title": "Marne (rivière)",
+    "layer": "rivers",
+    "selectors": [
+      87
+    ],
+    "type": "river",
+    "sub": "Rivière française, affluent de la Seine",
+    "expected": [
+      "Marne"
+    ]
+  },
+  {
+    "title": "Rio Grande",
+    "layer": "rivers",
+    "selectors": [
+      136,
+      137
+    ],
+    "type": "river",
+    "sub": "Fleuve des États-Unis et du Mexique",
+    "expected": [
+      "Rio Grande",
+      "Rio Grande"
+    ]
+  },
+  {
+    "title": "Charlotte (Caroline du Nord)",
+    "layer": "cities",
+    "selectors": [
+      5459
+    ],
+    "type": "city",
+    "sub": "Caroline du Nord, États-Unis",
+    "expected": [
+      "Charlotte"
+    ]
+  },
+  {
+    "title": "Gao",
+    "layer": "cities",
+    "selectors": [
+      6626
+    ],
+    "type": "city",
+    "sub": "Ville du Mali",
+    "expected": [
+      "Gao"
+    ]
+  },
+  {
+    "title": "Héraklion",
+    "layer": "cities",
+    "selectors": [
+      5981
+    ],
+    "type": "city",
+    "sub": "Crète, Grèce",
+    "expected": [
+      "Iraklio"
+    ]
+  },
+  {
+    "title": "Kita",
+    "layer": "cities",
+    "selectors": [
+      3218
+    ],
+    "type": "city",
+    "sub": "Ville du Mali",
+    "expected": [
+      "Kita"
+    ]
+  },
+  {
+    "title": "Malacca",
+    "layer": "cities",
+    "selectors": [
+      5848
+    ],
+    "type": "city",
+    "sub": "Ville de Malaisie",
+    "expected": [
+      "Malacca"
+    ]
+  },
+  {
+    "title": "Montréal",
+    "layer": "cities",
+    "selectors": [
+      7264
+    ],
+    "type": "city",
+    "sub": "Québec, Canada",
+    "expected": [
+      "Montréal"
+    ]
+  },
+  {
+    "title": "Oulu",
+    "layer": "cities",
+    "selectors": [
+      5996
+    ],
+    "type": "city",
+    "sub": "Finlande",
+    "expected": [
+      "Oulu"
+    ]
+  },
+  {
+    "title": "Port de Rotterdam",
+    "layer": "cities",
+    "selectors": [
+      5011
+    ],
+    "type": "city",
+    "sub": "Rotterdam, Pays-Bas ; localisation de la ville-port",
+    "expected": [
+      "Rotterdam"
+    ]
+  },
+  {
+    "title": "Port Moresby",
+    "layer": "cities",
+    "selectors": [
+      6909
+    ],
+    "type": "city",
+    "sub": "Capitale de Papouasie-Nouvelle-Guinée",
+    "expected": [
+      "Port Moresby"
+    ]
+  },
+  {
+    "title": "Rio de Janeiro",
+    "layer": "cities",
+    "selectors": [
+      7337
+    ],
+    "type": "city",
+    "sub": "Brésil",
+    "expected": [
+      "Rio de Janeiro"
+    ]
+  },
+  {
+    "title": "Tianjin",
+    "layer": "cities",
+    "selectors": [
+      7230
+    ],
+    "type": "city",
+    "sub": "Chine",
+    "expected": [
+      "Tianjin"
+    ]
+  },
+  {
+    "title": "Turin",
+    "layer": "cities",
+    "selectors": [
+      5206
+    ],
+    "type": "city",
+    "sub": "Piémont, Italie",
+    "expected": [
+      "Turin"
+    ]
+  },
+  {
+    "title": "Volgograd",
+    "layer": "cities",
+    "selectors": [
+      6924
+    ],
+    "type": "city",
+    "sub": "Russie",
+    "expected": [
+      "Volgograd"
+    ]
+  },
+  {
+    "title": "Yokohama",
+    "layer": "cities",
+    "selectors": [
+      5336
+    ],
+    "type": "city",
+    "sub": "Japon",
+    "expected": [
+      "Yokohama"
+    ]
+  }
+]
