@@ -1,0 +1,24 @@
+name: V29 - Lot 59 - recherche ciblee des sources ecartees
+on:
+  push:
+    branches: [gpt-v29-lot59-recherche-ciblee]
+    paths: ['.github/workflows/v29-lot59-recherche.yml']
+permissions:
+  contents: read
+concurrency:
+  group: v29-recherche-alternative-notices
+  cancel-in-progress: false
+jobs:
+  notices:
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -m py_compile outils/v29-lot59-recherche.py
+      - run: python outils/v29-lot59-recherche.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v29-lot59-notices
+          path: vikidia-lot59-notices/
+          retention-days: 7

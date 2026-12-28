@@ -1,0 +1,137 @@
+[
+  {
+    "titre": "Angmar",
+    "fichier": "v-angmar.webp",
+    "exclure": "Carn_dum.jpg"
+  },
+  {
+    "titre": "Anneau unique",
+    "fichier": "v-anneau-unique.webp",
+    "exclure": "One_Ring_Blender_Render.png"
+  },
+  {
+    "titre": "Boule et Bill",
+    "fichier": "v-boule-et-bill.webp",
+    "exclure": "Cartoon_auf_einer_Hausfassade_in_Brüssel_(Belgien)_2.jpg"
+  },
+  {
+    "titre": "Coco (film, 2017)",
+    "fichier": "v-coco-film-2017.webp",
+    "exclure": "Disney's_Coco_logo.png"
+  },
+  {
+    "titre": "Ecthelion de la Source",
+    "fichier": "v-ecthelion-de-la-source.webp",
+    "exclure": "Ecthelion_slays_Orcobal.jpg"
+  },
+  {
+    "titre": "Elfe (Terre du Milieu)",
+    "fichier": "v-elfe-terre-du-milieu.webp",
+    "exclure": "Araniart_-_Galadriel_and_Celeborn.jpg"
+  },
+  {
+    "titre": "Eöl",
+    "fichier": "v-eol.webp",
+    "exclure": "Eöl_and_Aredhel.jpg"
+  },
+  {
+    "titre": "Évoli",
+    "fichier": "v-evoli.webp",
+    "exclure": "Pokemon_Eevee_Cosplayers_at_Animefest_2016.jpg"
+  },
+  {
+    "titre": "Forêt Noire (Terre du Milieu)",
+    "fichier": "v-foret-noire-terre-du-milieu.webp",
+    "exclure": "Mirkwood_-_entrance.jpg"
+  },
+  {
+    "titre": "Godzilla",
+    "fichier": "v-godzilla.webp",
+    "exclure": "Gojira_1954_Japanese_poster.jpg"
+  },
+  {
+    "titre": "James Bond",
+    "fichier": "v-james-bond.webp",
+    "exclure": "Daniel_Craig_-_Film_Premiere_\"Spectre\"_007_-_on_the_Red_Carpet_in_Berlin_(22387409720)_(cropped).jpg"
+  },
+  {
+    "titre": "Kodomo",
+    "fichier": "v-kodomo.webp",
+    "exclure": "Life_sized_cardboard_cutouts_of_the_Moe_Character(Monami_Gentsuki_and_friends).jpg"
+  },
+  {
+    "titre": "L'Enfant et les Sortilèges",
+    "fichier": "v-l-enfant-et-les-sortileges.webp",
+    "exclure": "Wedgwood.jpg"
+  },
+  {
+    "titre": "Le Chant des partisans",
+    "fichier": "v-chant-des-partisans.webp",
+    "exclure": "Partition_Le_chant_de_la_Libération,_2004.400(1).jpg"
+  },
+  {
+    "titre": "Le Lac des cygnes",
+    "fichier": "v-lac-des-cygnes.webp",
+    "exclure": "Yuka_Ebihara_(Odetta),_Jezioro_łabędzie,_Polski_Balet_Narodowy,_choreografia_Krzysztof_Pastor_wg_Lwa_Iwanowa,_fot._Ewa_Krasucka_TW-ON.jpg"
+  },
+  {
+    "titre": "Le Monde de Sophie",
+    "fichier": "v-monde-de-sophie.webp",
+    "exclure": "Sofies_Welt,_1993.jpg"
+  },
+  {
+    "titre": "Le Petit Nicolas",
+    "fichier": "v-petit-nicolas.webp",
+    "exclure": "Quay_Conti,_Left_Bank,_Paris_2014.jpg"
+  },
+  {
+    "titre": "Le Seigneur des anneaux",
+    "fichier": "v-seigneur-des-anneaux.webp",
+    "exclure": "El_Señor_de_los_Anillos_lectura.jpg"
+  },
+  {
+    "titre": "Marsupilami",
+    "fichier": "v-marsupilami.webp",
+    "exclure": "Marsupilami_12.jpg"
+  },
+  {
+    "titre": "Metropolis (comics)",
+    "fichier": "v-metropolis-comics.webp",
+    "exclure": "1_Manhattan,_New_York_City.jpg"
+  },
+  {
+    "titre": "Moria (Terre du Milieu)",
+    "fichier": "v-moria-terre-du-milieu.webp",
+    "exclure": "Silberhorn_im_Sonnenschein.JPG"
+  },
+  {
+    "titre": "Nain (Terre du Milieu)",
+    "fichier": "v-nain-terre-du-milieu.webp",
+    "exclure": "Dwarf_by_BrokenMachine86.jpg"
+  },
+  {
+    "titre": "Oui-Oui",
+    "fichier": "v-oui-oui.webp",
+    "exclure": "Noddy's_Car_on_Sesimbra_Carnival_2008.JPG"
+  },
+  {
+    "titre": "Sacha (Pokémon)",
+    "fichier": "v-sacha-pokemon.webp",
+    "exclure": "Ash_Ketchum_(5764005330).jpg"
+  },
+  {
+    "titre": "Thranduil",
+    "fichier": "v-thranduil.webp",
+    "exclure": "Elvenking_by_Nolwyn.jpg"
+  },
+  {
+    "titre": "Univers cinématographique Marvel",
+    "fichier": "v-univers-cinematographique-marvel.webp",
+    "exclure": "Marvel_Cinematic_Universe_logo.png"
+  },
+  {
+    "titre": "Valar",
+    "fichier": "v-valar.webp",
+    "exclure": "Varda_Elentári.jpg"
+  }
+]
