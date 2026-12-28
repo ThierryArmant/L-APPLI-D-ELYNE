@@ -3,7 +3,7 @@ on:
   push:
     branches: [claude-ministral-essais]
 permissions:
-  contents: read
+  contents: write
 concurrency:
   group: claude-ministral-essais
   cancel-in-progress: true
@@ -11,6 +11,13 @@ jobs:
   banc:
     runs-on: ubuntu-24.04
     timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {nom: nouveau, mode: nouveau, temp: '0.25'}
+          - {nom: nouveau-vif, mode: nouveau, temp: '0.5'}
+          - {nom: ancienne-consigne, mode: avant, temp: '0.25'}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -36,10 +43,26 @@ jobs:
           /tmp/llama/llama-server -m /tmp/m.gguf -c 2048 -np 1 -t 4 --no-jinja --port 8080 > /tmp/srv.log 2>&1 &
           for i in $(seq 90); do curl -fs http://127.0.0.1:8080/health && break; sleep 2; done || true
           mkdir -p /tmp/out
-          node tests-sherpa/banc-causerie.cjs . nouveau /tmp/out/nouveau.md || { tail -40 /tmp/srv.log; exit 1; }
-          grep MaxRSS /dev/null || true; grep VmRSS /proc/$(pgrep llama-server)/status | tee /tmp/out/memoire.txt
+          TEMP=${{ matrix.temp }} node tests-sherpa/banc-causerie.cjs . ${{ matrix.mode }} /tmp/out/${{ matrix.nom }}.md || { tail -40 /tmp/srv.log; exit 1; }
+          grep -E 'VmRSS|RssAnon' /proc/$(pgrep llama-server)/status >> /tmp/out/${{ matrix.nom }}.md
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: conversations
+          name: conversations-${{ matrix.nom }}
           path: /tmp/out
+  ranger:
+    needs: banc
+    if: always()
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: outils/ministral
+      - uses: actions/download-artifact@v4
+        with:
+          path: /tmp/r
+          merge-multiple: true
+      - run: |
+          mkdir -p outils/ministral/resultats && cp /tmp/r/*.md outils/ministral/resultats/
+          git config user.name "github-actions" && git config user.email "github-actions@users.noreply.github.com"
+          git add outils/ministral/resultats && git commit -m "Conversations d'essai Ministral" && git push

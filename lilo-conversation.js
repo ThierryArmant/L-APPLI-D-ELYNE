@@ -18,7 +18,7 @@ const liloConversation=(()=>{
     « memoire » est un petit index de recherche (BM25) sur les fiches, les récits, les « Dis-m'en plus » et les fiches Vikidia relues.
     Il est construit une seule fois, à la première conversation, et ne garde que des numéros : les textes ne sont pas recopiés. */
  const VIDES=new Set('le la les un une des de du d l au aux a et ou en dans sur sous par pour avec sans que qui quoi qu ce cet cette ces c s se sa son ses mon ma mes ton ta tes leur leurs notre nos votre vos je j tu t il ils elle elles on nous vous me m te moi toi lui eux y n ne pas plus tres trop bien aussi alors donc mais car si est es suis sont etait etaient etre ete ai as avait avaient avoir ont fait faire font fais dit dire dis va vas vont peut peux pouvait veux veut voudrais sais sait savoir savais connais comment pourquoi quand combien quel quelle quels quelles lequel laquelle lesquels est-ce truc trucs chose choses vrai vraiment tout tous toute toutes comme encore ca cela oui non ok ouais lilo lilou parle parler raconte raconter explique expliquer trouve crois pense aime adore adores prefere preferes aimes merci stp rigolo drole wouah waouh super genre meme autre autres peu beaucoup devenu devenus devenir devenait fin debut moment fois jour gens etait-ce tomber gros grosse plein mot mots'.split(' '));
- const racine=w=>{if(/[^e]aux$/.test(w)&&w.length>5)return w.replace(/aux$/,'al');if(w.length>4)w=w.replace(/(?:s|x)$/,'');if(w.length>4)w=w.replace(/e$/,'');return w.length>5?w.replace(/(?:ee|e|er)$/,''):w};
+ const FIXES=new Set('pouls temps corps poids bras paris mars perse'.split(' ')),racine=w=>{if(FIXES.has(w))return w;if(/[^e]aux$/.test(w)&&w.length>5)return w.replace(/aux$/,'al');if(w.length>4)w=w.replace(/(?:s|x)$/,'');if(w.length>4)w=w.replace(/e$/,'');return w.length>5?w.replace(/(?:ee|e|er)$/,''):w};
  const plat=v=>String(v||'').toLowerCase().replace(/œ/g,'oe').replace(/æ/g,'ae').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/t[- ]?rex\b/g,'tyrannosaure').replace(/[^a-z0-9]+/g,' ').trim();
  const mots=v=>plat(v).split(' ').filter(w=>w.length>1&&!VIDES.has(w)).map(racine);
  // Un enfant ne dit pas les mots de la fiche : « morte » doit retrouver « meurt ».
@@ -41,11 +41,12 @@ const liloConversation=(()=>{
    cle=k;return I={C,P:Int32Array.from(P),inv:new Map([...inv].map(([w,L])=>[w,Int32Array.from(L)])),n:P.length/3,moy:moy/(P.length/3),nv:V.length};
   }
   const texte=(J,p)=>{const c=J.C[J.P[p*3]],n=J.P[p*3+1];if(n>=0)return longs(c)[n]?.[1]||'';return c.recit||c.rule+(c.ex?' '+c.ex:'')};
-  function chercher(k,question,{grade='',sujet=null,limite=6}={}){
+  function chercher(k,question,{grade='',sujet=null,limite=6,avant=[]}={}){
    const J=construire(k),niveau=/^CM/.test(grade)?'CM':grade,Q=new Map,S=new Float32Array(J.n);
    for(const w of mots(question)){Q.set(w,1);for(const v of VOISINS[w]||[])if(!Q.has(v))Q.set(v,.55)}
    const propres=[...Q.keys()];
-   if(sujet)for(const w of mots(sujet.title))if(!Q.has(w))Q.set(w,.45);
+   if(sujet)for(const w of themeDe(sujet))if(!Q.has(w))Q.set(w,.45);
+   for(const w of avant)if(!Q.has(w))Q.set(w,.3);
    for(const [w,poids] of Q){const L=J.inv.get(w);if(!L)continue;const idf=Math.log(1+(J.n-L.length/2+.5)/(L.length/2+.5));for(let i=0;i<L.length;i+=2){const p=L[i],f=L[i+1];S[p]+=poids*idf*f*2.2/(f+1.2*(.4+.6*J.P[p*3+2]/J.moy))}}
    const R=[];for(let p=0;p<J.n;p++){if(!S[p])continue;const c=J.C[J.P[p*3]];if(niveau&&!c.g.split(',').includes(niveau))continue;let x=S[p];if(sujet&&c.id===sujet.id)x*=1.7;if(c.s==='Vikidia')x*=.85;if(OUTILS.test(c.s))x*=.45;R.push([x,p])}
    R.sort((a,b)=>b[0]-a[0]);
@@ -53,6 +54,8 @@ const liloConversation=(()=>{
   }
   return {chercher,construire,longs,taille:()=>I?{passages:I.n,mots:I.inv.size}:null};
  })();
+ // Mots qui portent le sujet : ceux que l'enfant a dits, sinon ceux du titre.
+ const themeDe=c=>c.theme?.length?c.theme:mots(c.title),avecTheme=(c,text)=>{if(!c||c.theme)return c;const Q=mots(text);return {...c,theme:mots(c.title).filter(w=>Q.includes(w))}};
  const riche=k=>typeof k?.fiches==='function';
  // Le sujet change quand l'enfant nomme autre chose ; sinon on reste sur le même.
  const NOUVEAU=/^(?:et |alors |bon |ok |sinon )*(?:parle|raconte|explique|dis moi|c est (?:quoi|qui)|qu est ce qu|qui (?:est|etait)|j (?:adore|aime)|on (?:parle|discute)|parlons|change|autre chose)/,PRONOM=/\b(?:il|elle|ils|elles|lui|leur|leurs|son|sa|ses|ca|cela|celui|celle|en)\b/;
@@ -84,16 +87,16 @@ const liloConversation=(()=>{
   return !t.some(w=>Q.includes(w));
  }
  const CAUSERIE={id:'causerie',title:'Causerie',g:'',s:'',rule:'',ex:'',recit:'Lilo n’a pas de savoir précis pour cette phrase. Elle réagit gentiment, sans donner aucun fait, et invite à choisir un sujet : les animaux, l’espace, les volcans, l’histoire, les pays, le corps humain, la musique ou les livres.',src:''};
- function passages(k,text,{grade,sujet=null,max=1500}={}){
+ function passages(k,text,{grade,sujet=null,max=1500,avant=[]}={}){
   const out=[],vu=new Set;let left=max;
   const pose=(c,part,t,n)=>{const id=c.id+'#'+part;if(vu.has(id)||left<140||!t||unsafe(c.title+' '+t))return;const recit=phrases(t,Math.min(n,left));if(!recit)return;vu.add(id);left-=recit.length;out.push({id:clean(id,120),title:clean(c.title,90),g:clean(c.g,30),s:clean(c.s,40),rule:'',ex:'',recit,src:clean(c.src,70)})};
-  const Q=mots(text),R=memoire.chercher(k,text,{grade,sujet,limite:30});
+  const Q=mots(text),R=memoire.chercher(k,text,{grade,sujet,limite:30,avant});
   if(sujet)pose(sujet,-1,sujet.recit||sujet.rule+(sujet.ex?' '+sujet.ex:''),620);
   // D'abord ce que l'enfant nomme en toutes lettres, puis les passages les plus proches de sa question.
   for(const x of R)if(out.length<3&&x.part<0&&couvre(x.card,Q)&&!OUTILS.test(x.card.s)&&x.card.id!==sujet?.id&&(!PRONOM.test(plat(text))||!sujet))pose(x.card,x.part,x.texte,400);
   const L=R.filter(x=>!vu.has(x.card.id+'#'+x.part)),seuil=(L[0]?.score||0)*.6;
   // Un passage d'une autre fiche n'est utile que s'il parle du sujet en cours ou de ce que l'enfant vient de nommer.
-  const T=sujet?mots(sujet.title):[],lie=x=>!sujet||x.card.id===sujet.id||couvre(x.card,Q)||mots(x.card.title+' '+x.texte).some(w=>T.includes(w));
+  const T=sujet?[...themeDe(sujet),...avant]:[],lie=x=>!sujet||x.card.id===sujet.id||couvre(x.card,Q)||mots(x.card.title+' '+x.texte).some(w=>T.includes(w));
   for(const x of L){if(out.length>=3||x.score<seuil||x.score<(sujet?5:9)&&!x.nomme||!lie(x))continue;pose(x.card,x.part,x.texte,560)}
   return out;
  }
@@ -135,7 +138,7 @@ const liloConversation=(()=>{
   function ensure(s){if(scope!==s)reset(s)}
   function hasHistory(s){return scope===s&&history.length>0}
   function remember(s,question,answer,sources){if(scope!==s)return;history.push({role:'user',text:clean(question,220)},{role:'assistant',text:clean(answer,420)});history=history.slice(-6);lastSources=sources}
-  function rememberDirect(o){if(!o?.scope||!directRecit(o.text,o.school))return;ensure(o.scope);cancel();sujet=o.school.card;remember(o.scope,o.text,o.school.text,sourcesFor(o.knowledge,o.text,{grade:o.grade,card:o.school.card}))}
+  function rememberDirect(o){if(!o?.scope||!directRecit(o.text,o.school))return;ensure(o.scope);cancel();sujet=avecTheme(o.school.card,o.text);remember(o.scope,o.text,o.school.text,sourcesFor(o.knowledge,o.text,{grade:o.grade,card:o.school.card}))}
   function finish(r,status){
    if(active!==r)return;
    active=null;clearTimer(r.timer);r.timer=null;
@@ -207,9 +210,9 @@ const liloConversation=(()=>{
    ensure(o.scope);cancel();
    const question=clean(o.text,240);
    if(!question||!eligible(question,{activeQuiz:o.activeQuiz,school:o.school,knowledge:o.knowledge,hasHistory:hasHistory(o.scope)})||o.valid&&!o.valid())return Promise.resolve({status:'fallback',text:''});
-   const libre=riche(o.knowledge)&&!o.exercice;
-   if(libre){const c=o.card&&!prefere(question,o.school,hasHistory(o.scope))?o.card:null;sujet=c||sujetDe(o.knowledge,question,o.grade,sujet)}
-   let sources=libre?passages(o.knowledge,question,{grade:o.grade,sujet}):sourcesFor(o.knowledge,question,{grade:o.grade,subject:o.subject,card:o.card,priorSources:lastSources});
+   const libre=riche(o.knowledge)&&!o.exercice;let avant=[];
+   if(libre){const c=o.card&&!prefere(question,o.school,hasHistory(o.scope))?o.card:null;const neuf=c||sujetDe(o.knowledge,question,o.grade,sujet);if(neuf?.id!==sujet?.id)sujet=avecTheme(neuf,question);else if(sujet)avant=[...new Set(lastSources.filter(x=>x.id.split('#')[0]!==sujet.id).flatMap(x=>mots(x.title)))].slice(0,6)}
+   let sources=libre?passages(o.knowledge,question,{grade:o.grade,sujet,avant}):sourcesFor(o.knowledge,question,{grade:o.grade,subject:o.subject,card:o.card,priorSources:lastSources});
    if(libre&&!sources.length&&(hasHistory(o.scope)||!demande(question)))sources=[CAUSERIE];
    const grave=libre&&sources[0]!==CAUSERIE&&GRAVE.test(plat(question+' '+(sujet?.title||'')+' '+sources[0]?.title));
    if(!sources.length)return Promise.resolve({status:'fallback',text:''});
