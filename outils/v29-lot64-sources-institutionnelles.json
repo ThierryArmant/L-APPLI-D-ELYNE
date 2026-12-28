@@ -1,0 +1,98 @@
+[
+  {
+    "titre": "Cratère météoritique",
+    "fichier": "v-cratere-meteoritique.webp",
+    "source": "https://www.usgs.gov/media/images/aerial-view-meteor-crater-color-coconino-county-arizona",
+    "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/thumbnails/image/rdj00001_cp.jpg",
+    "auteur": "David John Roddy / USGS",
+    "licence": "Public Domain",
+    "legende": "Vue aérienne de Meteor Crater, Arizona.",
+    "preuve_droits": "https://www.usgs.gov/media/images/aerial-view-meteor-crater-color-coconino-county-arizona",
+    "statut": "candidat; contrôle visuel et droits avant intégration",
+    "alternative_lot61": false
+  },
+  {
+    "titre": "Monts San Gabriel",
+    "fichier": "v-monts-san-gabriel.webp",
+    "source": "https://www.usgs.gov/media/images/san-gabriel-mountains-southern-california",
+    "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/PasadenaGlenFigure1.jpg",
+    "auteur": "Matthew A. Thomas / USGS",
+    "licence": "Public Domain",
+    "legende": "Versants des monts San Gabriel dans la forêt nationale d’Angeles, Californie.",
+    "preuve_droits": "https://www.usgs.gov/media/images/san-gabriel-mountains-southern-california",
+    "statut": "candidat; contrôle visuel et droits avant intégration",
+    "alternative_lot61": false
+  },
+  {
+    "titre": "Lamantin des Caraïbes",
+    "fichier": "v-lamantin-des-caraibes.webp",
+    "source": "https://www.fws.gov/media/florida-manatee-29",
+    "url": "https://www.fws.gov/sites/default/files/styles/max_1300x1300/public/images/2019-03/32813.jpg?itok=hm4BR0Qr",
+    "auteur": "Grayson Smith / USFWS",
+    "licence": "Public Domain",
+    "legende": "Lamantin de Floride, sous-espèce du lamantin des Caraïbes (Trichechus manatus latirostris).",
+    "preuve_droits": "https://www.fws.gov/media/florida-manatee-29",
+    "statut": "candidat; contrôle visuel et droits avant intégration",
+    "alternative_lot61": true
+  },
+  {
+    "titre": "Milan des marais",
+    "fichier": "v-milan-des-marais.webp",
+    "source": "https://www.fws.gov/media/snail-kite-1",
+    "url": "https://www.fws.gov/sites/default/files/styles/max_1300x1300/public/images/2019-03/32811.jpg?itok=MUaJytqb",
+    "auteur": "Grayson Smith / USFWS",
+    "licence": "Public Domain",
+    "legende": "Milan des marais (Rostrhamus sociabilis).",
+    "preuve_droits": "https://www.fws.gov/media/snail-kite-1",
+    "statut": "candidat; contrôle visuel et droits avant intégration",
+    "alternative_lot61": true
+  },
+  {
+    "titre": "Exploration sous-marine",
+    "fichier": "v-exploration-sous-marine.webp",
+    "source": "https://oceanexplorer.noaa.gov/multimedia/deep-discoverer-at-work/",
+    "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2026/09/ex2603-deep-discoverer-at-work.jpg",
+    "auteur": "NOAA Ocean Exploration, 2026 ROV Shakedown",
+    "licence": "Public Domain",
+    "legende": "Robot télécommandé Deep Discoverer explorant le mont sous-marin Dutton, près de Hawaï.",
+    "preuve_droits": "https://oceanexplorer.noaa.gov/faqs/",
+    "statut": "candidat; contrôle visuel et droits avant intégration",
+    "alternative_lot61": false
+  },
+  {
+    "titre": "Klioutchevskoï",
+    "fichier": "v-klioutchevskoi.webp",
+    "source": "https://science.nasa.gov/earth/earth-observatory/ash-plume-from-klyuchevskaya-volcano-36882/",
+    "url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/36000/36882/kamchatka_amo_2009027_lrg.jpg",
+    "auteur": "Jeff Schmaltz / MODIS Rapid Response / NASA Goddard Space Flight Center",
+    "licence": "Public Domain",
+    "legende": "Panache de cendres du Klioutchevskoï photographié par le satellite Aqua en janvier 2009.",
+    "preuve_droits": "https://science.nasa.gov/earth/faq/",
+    "statut": "candidat; contrôle visuel et droits avant intégration",
+    "alternative_lot61": false
+  },
+  {
+    "titre": "Perseverance (rover)",
+    "fichier": "v-perseverance-rover.webp",
+    "source": "https://www.jpl.nasa.gov/images/pia26344-perseverances-selfie-with-cheyava-falls/",
+    "url": "https://d2pn8kiwq2w21t.cloudfront.net/original_images/PIA26344-Perseverance-selfie-at-Cheyava-web.jpg",
+    "auteur": "NASA/JPL-Caltech/MSSS",
+    "licence": "NASA/JPL Image Use Policy",
+    "legende": "Autoportrait du rover Perseverance sur Mars, assemblage de 62 photographies, juillet 2024.",
+    "preuve_droits": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+    "statut": "candidat; contrôle visuel et droits avant intégration",
+    "alternative_lot61": false
+  },
+  {
+    "titre": "Mars Exploration Rover",
+    "fichier": "v-mars-exploration-rover.webp",
+    "source": "https://www.jpl.nasa.gov/images/pia07372-opportunity-self-portrait-sols-322-323/",
+    "url": "https://d2pn8kiwq2w21t.cloudfront.net/original_images/jpegPIA07372.jpg",
+    "auteur": "NASA/JPL/Cornell",
+    "licence": "NASA/JPL Image Use Policy",
+    "legende": "Autoportrait photographique du rover Opportunity montrant ses panneaux solaires, décembre 2004.",
+    "preuve_droits": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+    "statut": "candidat; contrôle visuel et droits avant intégration",
+    "alternative_lot61": false
+  }
+]
