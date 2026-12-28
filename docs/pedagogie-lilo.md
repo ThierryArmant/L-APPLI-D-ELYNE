@@ -277,3 +277,4 @@ Contrôle : `node tests-sherpa/test-piano.cjs`. Rien n'a été essayé sur la ta
 - Photos attendues : `cartes/livret-<theme>-<nom>.webp`, inscrites dans `cartes/index.json`. Liste et recherches dans `outils/livret-<theme>.json`. Sans photo, la case de couleur et la légende restent.
 - Album : chaque vignette a maintenant une légende courte. Dans les réponses, la vraie photo remplace le dessin, sauf pour les schémas utiles et les reconstitutions.
 - Contrôle : `node tests-sherpa/test-livret.cjs`.
+- Quiz de fin de livret (`liloLivret.quiz('egypte')`) : dix vignettes au hasard, d'abord celles qui ont une photo ; quatre réponses, un indice, la légende après chaque réponse, sans chronomètre. Une question ratée revient une fois, sans compter dans le score. Rien n'est enregistré.
