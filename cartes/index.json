@@ -2552,7 +2552,10 @@
       "auteur": "Dransy (1883-1945). Illustrateur",
       "credit": "Sujet : Affiche de propagande de l’Exposition coloniale de Paris de 1931, par Dransy. Elle reflète le discours colonial de l’époque, et non une description neutre des peuples colonisés. — Dransy (1883-1945). Illustrateur — CC0 — http://creativecommons.org/publicdomain/zero/1.0/deed.en — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Chemins_de_Fer_Fran%C3%A7ais._Visitez_l%27Exposition_coloniale_internationale_-_Paris,_mai-novembre_1931._Billets_%C3%A0_prix_r%C3%A9duits_-_Trains_directs_affiche,_Dransy.jpg — Image redimensionnée, sans recadrage",
       "sha256": "ae7d106be4f61042b00855a5c4e258a1441acc150f437103b425edc2074a62f8",
-      "pack": "lot-19-003.json"
+      "pack": "lot-19-003.json",
+      "alias": [
+        "v-propagande.webp"
+      ]
     },
     {
       "fichier": "combien-y-a-t-il-d-etoiles.webp",
@@ -4043,7 +4046,10 @@
       "auteur": "Zephyris",
       "credit": "Sujet : Photographie macro réelle : crêtes papillaires formant l’empreinte digitale. — Zephyris — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Fingerprint.jpg — Image redimensionnée / recadrée",
       "sha256": "9b3261fa6e0352e182857db2c3f6860656ec8dffcad23b7d18a4465998f715ae",
-      "pack": "lot-15-001.json"
+      "pack": "lot-15-001.json",
+      "alias": [
+        "livret-corps-empreinte.webp"
+      ]
     },
     {
       "fichier": "equateur.webp",
@@ -4566,7 +4572,8 @@
       "sha256": "44ef1b10cec072fc8ef9e95f71f4b7572c20f171dbf62e03b3a440fe8b700b92",
       "pack": "lot-19-002.json",
       "alias": [
-        "v-conference-de-yalta.webp"
+        "v-conference-de-yalta.webp",
+        "v-allies.webp"
       ]
     },
     {
@@ -6765,7 +6772,8 @@
       "sha256": "ac688e4906ac6a73f9e1576e4fdd02641df57e75dc0a98a5780c9b8a9d2f4459",
       "pack": "lot-18-006.json",
       "alias": [
-        "michel-ange-et-la-sculpture"
+        "michel-ange-et-la-sculpture",
+        "v-david-roi.webp"
       ]
     },
     {
@@ -7578,7 +7586,10 @@
       "auteur": "Hunanuk",
       "credit": "Sujet : Turquie — Istanbul et le Bosphore — Hunanuk — CC0 — http://creativecommons.org/publicdomain/zero/1.0/deed.en — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Historical_peninsula_and_modern_skyline_of_Istanbul.jpg — Image redimensionnée / recadrée",
       "sha256": "beda1321b3fbfa9794ff82feef9ef97548b810c6e6ad5f6eb0dca6ced2988c51",
-      "pack": "lot-08-geo-030.json"
+      "pack": "lot-08-geo-030.json",
+      "alias": [
+        "v-istanbul.webp"
+      ]
     },
     {
       "fichier": "tuvalu.webp",
