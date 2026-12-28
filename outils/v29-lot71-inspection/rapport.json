@@ -1,0 +1,61 @@
+[
+  {
+    "titre": "Tracteur",
+    "fichier": "v-tracteur.webp",
+    "source": "https://www.usgs.gov/media/images/farmers-application-fertilizer",
+    "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/thumbnails/image/fertilizer_application_0.png",
+    "auteur": "USGS / Water Resources Mission Area",
+    "legende": "Tracteur agricole tirant un appareil d’épandage dans une parcelle cultivée.",
+    "preuve_droits": "https://www.usgs.gov/media/images/farmers-application-fertilizer",
+    "licence": "Public domain",
+    "statut": "telecharge_a_controler_visuellement",
+    "url_finale": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/thumbnails/image/fertilizer_application_0.png",
+    "content_type": "image/png",
+    "dimensions_original": [
+      1000,
+      388
+    ],
+    "dimensions": [
+      1000,
+      388
+    ],
+    "sha256_original": "9470cdbe92978d3dd004d37ef38aa34d0bfafa24d31a6c55497a56dd7d39c1a0",
+    "sha256": "a482509101d9b88fcaf9521cd5780a0b4b3af01a145b21c607b1ef77056077e5"
+  },
+  {
+    "titre": "Séismes de 2023 en Turquie et Syrie",
+    "fichier": "v-seismes-de-2023-en-turquie-et-syrie.webp",
+    "source": "https://www.usgs.gov/media/images/fofez1rwyaafgf5jpg",
+    "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/FofeZ1RWYAAfGf5.jpg",
+    "auteur": "USGS / Office of Communications (crédits de la carte à préserver)",
+    "legende": "Carte scientifique préliminaire des ruptures du sol lors des séismes de février 2023, d’après les observations satellitaires et radar.",
+    "preuve_droits": "https://www.usgs.gov/media/images/fofez1rwyaafgf5jpg",
+    "licence": "Public domain",
+    "statut": "telecharge_a_controler_visuellement",
+    "url_finale": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/FofeZ1RWYAAfGf5.jpg",
+    "content_type": "image/jpeg",
+    "dimensions_original": [
+      2234,
+      2368
+    ],
+    "dimensions": [
+      849,
+      900
+    ],
+    "sha256_original": "da0fb4fa2c030de360f1cbf5e41014213387c33353a613a640e98bd96860ba81",
+    "sha256": "0c858a1ee3fc78ff4b0d88bafeb09f544a92b4eb204160fb75cc30064d477a2f"
+  },
+  {
+    "titre": "Queen Mary's Peak",
+    "fichier": "v-queen-mary-s-peak.webp",
+    "source": "https://science.nasa.gov/earth/earth-observatory/tristan-da-cunha-south-atlantic-ocean-80456/",
+    "url": "https://eoimages.gsfc.nasa.gov/images/imagerecords/80000/80456/ISS034-E-041528_lrg.jpg",
+    "auteur": "NASA / Expedition 34 crew, ISS Crew Earth Observations, Johnson Space Center",
+    "legende": "Tristan da Cunha photographié depuis l’ISS le 6 février 2013 ; le cratère du Queen Mary’s Peak est au centre de l’île.",
+    "preuve_droits": "https://science.nasa.gov/earth/faq/",
+    "licence": "Public domain",
+    "statut": "echec",
+    "erreur": "URLError(OSError(101, 'Network is unreachable'))",
+    "trace": "Traceback (most recent call last):\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 1357, in do_open\n    h.request(req.get_method(), req.selector, req.data, headers,\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py\", line 1386, in request\n    self._send_request(method, url, body, headers, encode_chunked)\nOSError: [Errno 101] Network is unreachable\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"<stdin>\", line 14, in <module>\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 215, in urlopen\n    return opener.open(url, data, timeout)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nurllib.error.URLError: <urlopen error [Errno 101] Network is unreachable>\n"
+  }
+]
