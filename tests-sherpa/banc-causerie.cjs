@@ -13,7 +13,7 @@ function message(m){
  if(mode==='avant')return 'Contexte scolaire : '+['grade','subject','topic','mode'].map(k=>net(m.context[k],90)+' ; ').join('')+'\nSources locales : '+m.sources.slice(0,3).map(c=>net(c.title,75)+' : '+(c.recit?net(c.recit,900):net(c.rule+' '+c.ex,350))+'\n').join('')+'Derniers échanges :\n'+m.history.slice(-4).map(h=>(h.role==='user'?'Élève':'Lilo')+' : '+net(h.text,180)+'\n').join('')+'Question actuelle : '+m.text;
  return 'SAVOIRS\n'+m.sources.slice(0,3).map(c=>net(c.title,75)+' : '+net(c.recit||c.rule+' '+c.ex,900)+'\n').join('')+(m.history.length?'\nCONVERSATION\n'+m.history.slice(-6).map(h=>(h.role==='user'?'Elle':'Lilo')+' : '+net(h.text,420)+'\n').join(''):'')+(m.context.absent?'\nATTENTION : SAVOIRS ne contient pas la réponse. Commence par « Ça, je ne sais pas ».\n':'')+'\nElle : '+m.text+'\nLilo :';
 }
-const D=JSON.parse(fs.readFileSync(path.join(R,'outils/ministral/dialogues.json'),'utf8'));
+const D=JSON.parse(fs.readFileSync(path.join(R,process.env.DIALOGUES||'outils/ministral/dialogues.json'),'utf8'));
 (async()=>{const O=[],M=[];const dit=x=>{O.push(x);console.log(x)};
  for(const d of D){dit('\n## '+d.nom);const s=K.createSession(),sc=d.nom;let req=null;const ctl=C.create({post:m=>{if(m.action==='chat')req=m}});
   for(const t of d.dits){req=null;const h=ctl.hasHistory(sc);let school=K.isRequest(t)||s.accepts(t,'6e',1)?s.answer(t,'6e',1):null,out='',par='';
@@ -26,7 +26,7 @@ const D=JSON.parse(fs.readFileSync(path.join(R,'outils/ministral/dialogues.json'
     if(req){const a=Date.now(),id=req.id,r=await fetch(U+'/v1/chat/completions',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({messages:[{role:'system',content:mode==='avant'?ANCIENNE:NOUVELLE},{role:'user',content:message(req)}],max_tokens:req.maxTokens,temperature:Number(process.env.TEMP||.25),top_k:30,top_p:.9,seed:7,cache_prompt:true})}).then(r=>r.json());
      const x=r.choices?.[0]?.message?.content||'';M.push({ms:Date.now()-a,entree:r.usage?.prompt_tokens,sortie:r.usage?.completion_tokens,relus:r.timings?.prompt_n,fin:r.choices?.[0]?.finish_reason});
      ctl.accept({id,type:'delta',text:x});ctl.accept({id,type:'done',status:'ok'});const q=await p;out=q.text||'(filtré) '+x;par='Ministral'+(req.context.absent?', réponse absente':'')+', '+req.sources.map(c=>c.title).join(' + ')+(x.trim()!==out.trim()?')_\n\n_(brut : '+x.replace(/\s+/g,' '):'')}
-    else{const q=await p;out=q.text||'(rien)';par=q.text?'texte relu, sans modèle':'refus'}}
+    else{const q=await p;out=q.text||'(rien)';par=q.text?'réponse immédiate, sans modèle':'refus'}}
    else{out=school?.text||'Je peux ouvrir un atelier, une leçon ou tes devoirs…';par=school?'fiche':'hors conversation'}
    dit(`\n**Elle :** ${t}\n\n**Lilo :** ${out}\n\n_(${par})_`)}}
  const moy=k=>Math.round(M.reduce((a,m)=>a+(m[k]||0),0)/M.length);

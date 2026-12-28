@@ -1,0 +1,71 @@
+[
+{
+"nom": "Van Gogh",
+"dits": [
+"tu connais Vincent van Gogh ?",
+"il était fou ?",
+"c'est quoi son tableau le plus connu ?",
+"moi je sais dessiner",
+"il gagnait beaucoup d'argent ?"
+]
+},
+{
+"nom": "La Lune",
+"dits": [
+"pourquoi la lune elle change de forme ?",
+"des gens y sont allés ?",
+"ils ont vu des extraterrestres ?",
+"on pourrait habiter là-bas ?",
+"ce serait trop bien"
+]
+},
+{
+"nom": "Les baleines",
+"dits": [
+"je me demande si les baleines sont des poissons",
+"elles respirent comment alors ?",
+"c'est laquelle la plus grosse ?",
+"elle mange quoi ?",
+"il y en a combien dans le monde ?"
+]
+},
+{
+"nom": "Les chevaliers",
+"dits": [
+"raconte moi les chevaliers",
+"ils avaient quel âge ?",
+"les filles pouvaient être chevalier ?",
+"et leurs chevaux ?",
+"c'était lourd une armure ?"
+]
+},
+{
+"nom": "Harry Potter puis le Japon",
+"dits": [
+"j'adore Harry Potter",
+"qui a écrit ça ?",
+"bon parlons du Japon",
+"ils mangent quoi là-bas ?",
+"il y a des volcans ?"
+]
+},
+{
+"nom": "Sujet grave",
+"dits": [
+"c'est quoi la Shoah ?",
+"pourquoi ils ont fait ça ?",
+"c'est horrible",
+"et Anne Frank ?"
+]
+},
+{
+"nom": "Les abeilles",
+"dits": [
+"les abeilles elles meurent quand elles piquent ?",
+"et les guêpes ?",
+"la reine elle fait quoi ?",
+"tu crois qu'elles sont tristes ?",
+"merci lilo"
+]
+}
+]

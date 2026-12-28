@@ -16,7 +16,7 @@ jobs:
       matrix:
         include:
           - {nom: nouveau, mode: nouveau, temp: '0.25'}
-          - {nom: nouveau-sobre, mode: nouveau, temp: '0.1'}
+          - {nom: conversations-inedites, mode: nouveau, temp: '0.25', dialogues: outils/ministral/dialogues-nouveaux.json}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -42,7 +42,7 @@ jobs:
           /tmp/llama/llama-server -m /tmp/m.gguf -c 2048 -np 1 -t 4 --no-jinja --port 8080 > /tmp/srv.log 2>&1 &
           for i in $(seq 90); do curl -fs http://127.0.0.1:8080/health && break; sleep 2; done || true
           mkdir -p /tmp/out
-          TEMP=${{ matrix.temp }} node tests-sherpa/banc-causerie.cjs . ${{ matrix.mode }} /tmp/out/${{ matrix.nom }}.md || { tail -40 /tmp/srv.log; exit 1; }
+          DIALOGUES=${{ matrix.dialogues }} TEMP=${{ matrix.temp }} node tests-sherpa/banc-causerie.cjs . ${{ matrix.mode }} /tmp/out/${{ matrix.nom }}.md || { tail -40 /tmp/srv.log; exit 1; }
           grep -E 'VmRSS|RssAnon' /proc/$(pgrep llama-server)/status >> /tmp/out/${{ matrix.nom }}.md
       - uses: actions/upload-artifact@v4
         if: always()
