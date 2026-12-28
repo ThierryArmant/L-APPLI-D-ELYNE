@@ -1,0 +1,36 @@
+{
+  "statut": "branche de contrôle, pas intégration officielle",
+  "base_officielle": "3716bacc50f2bc1df9d9726d06cb73d784fb5262",
+  "lot53": "ed912d6085077bf0ff76ed830891ae3b71899640",
+  "lot56": "6ea6a8c9a900a9cf4c54f0079a65e1485fde4c39",
+  "avant": {
+    "total": 4828,
+    "examines": 2780,
+    "school": 1993,
+    "schoolValid": 1993,
+    "viki": 2835,
+    "vikiValid": 787
+  },
+  "apres": {
+    "total": 4828,
+    "examines": 3092,
+    "school": 1993,
+    "schoolValid": 1993,
+    "viki": 2835,
+    "vikiValid": 1099
+  },
+  "ajouts": 312,
+  "packs_controles": 23,
+  "empreintes_verifiees": 312,
+  "livrets": "entrées préexistantes inchangées ; 642/642 selon audit officiel lot 50",
+  "exclusions": [
+    {
+      "fichier": "v-minijupe.webp",
+      "raison": "Remplacement demandé par Claude"
+    }
+  ],
+  "compilation": false,
+  "test_tablette": false,
+  "sha256_index_avant": "0c4bdd8143cb854e858cce828bce496d2296ed30d0a4cb417b84c985880966f5",
+  "sha256_index_apres": "11bf3d7976c439b28eb0ba35bccd37ba58e193a5288c8d064431c218d6ce3e4f"
+}
