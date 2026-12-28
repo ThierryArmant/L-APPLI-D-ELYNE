@@ -1,0 +1,20 @@
+name: V29 - controle livrets et sources Egypte
+on:
+  push:
+    branches: [gpt-v29-livrets-controle]
+permissions:
+  contents: read
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          node tests-sherpa/test-livret.cjs
+          node tests-sherpa/test-album-culture-lot32.cjs
+          node tests-sherpa/test-album-docs-lot30.cjs
+  sources:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python outils/livret-egypte-meta-v29.py
