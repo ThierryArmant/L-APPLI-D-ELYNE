@@ -1,4 +1,4 @@
-name: V29 - photos documentaires Egypte
+name: V29 - Egypte finitions et Prehistoire
 on:
   push:
     branches: [gpt-v29-livrets-controle]
@@ -10,9 +10,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python -m pip install Pillow
-      - run: python outils/livret-egypte-photos-v29.py
+      - run: python outils/livrets-v29-egypte-finitions-prehistoire.py
       - uses: actions/upload-artifact@v4
         with:
-          name: livret-egypte-v29-candidats
-          path: egypte-candidats/
+          name: livrets-egypte-finitions-prehistoire
+          path: livrets-candidats/
           if-no-files-found: warn
