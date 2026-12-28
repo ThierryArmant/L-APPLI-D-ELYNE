@@ -1,0 +1,31 @@
+name: V29 - Lot 89 reperes de fiction
+on:
+  push:
+    branches: [gpt-v29-lot89-reperes-fiction]
+    paths: ['.github/workflows/v29-lot89-rendu.yml']
+permissions:
+  contents: write
+jobs:
+  rendu:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            /outils/v29-schemas-lot89.py
+            /outils/v29-lot89-reperes.json
+          sparse-checkout-cone-mode: false
+      - run: python -m pip install Pillow
+      - run: |
+          set -euo pipefail
+          test "$GITHUB_REF_NAME" = gpt-v29-lot89-reperes-fiction
+          python outils/v29-schemas-lot89.py /tmp/lot89
+          mkdir -p outils/v29-lot89-inspection
+          cp /tmp/lot89/empreintes.json outils/v29-lot89-inspection/
+          for f in /tmp/lot89/*.webp; do base64 -w0 "$f" > "outils/v29-lot89-inspection/$(basename "$f").b64"; done
+          git add --sparse outils/v29-lot89-inspection
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git commit -m "V29 : rendu des reperes lot 89 pour controle visuel"
+          git push origin HEAD:refs/heads/gpt-v29-lot89-reperes-fiction
