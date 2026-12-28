@@ -18543,6 +18543,50 @@
       "sha256": "d69dc664a9dd0adbf96d1ac98f316f0f37ffac0f44e117bd9c02e85a9388b796",
       "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-album-interface-v29/outils/v29-schemas-lot49.py",
       "pack": "album-v29-lot49-003.json"
+    },
+    {
+      "fichier": "simone-veil.webp",
+      "titre": "Simone Veil",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Simone_Veil_2006.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Nicolas Richoffer",
+      "credit": "Sujet : Simone Veil lors d’une conférence de presse à Paris, 19 septembre 2006. — Nicolas Richoffer — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Simone_Veil_2006.jpg — Image redimensionnée sans recadrage supplémentaire",
+      "sha256": "0ae9732ceb1975977eca248e98a80695131b4f4dbcf45fcc352dd4db0ad27c93",
+      "pack": "album-v29-lot50-001.json"
+    },
+    {
+      "fichier": "poupee-document.webp",
+      "titre": "Poupée ancienne",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Poup%C3%A9e_ancienne_2.jpg",
+      "licence": "Public domain",
+      "auteur": "Vassil",
+      "credit": "Sujet : Photographie d’une poupée ancienne. — Vassil — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Poup%C3%A9e_ancienne_2.jpg — Image redimensionnée sans recadrage supplémentaire",
+      "sha256": "7127f2ded6a84ddf38cc800f8b055b63505839ae3bae7c00665bca57a8404cb7",
+      "pack": "album-v29-lot50-001.json"
+    },
+    {
+      "fichier": "peluche-document.webp",
+      "titre": "Ours en peluche ancien",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:George_the_Steiff_Bear.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Brighton Toy and Model Museum",
+      "credit": "Sujet : Ours Steiff George, vers 1910, conservé au Brighton Toy and Model Museum. — Brighton Toy and Model Museum — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:George_the_Steiff_Bear.jpg — Image redimensionnée sans recadrage supplémentaire ; contributeur Wikimedia : ErkDemon",
+      "sha256": "8ab10df04709a99309f5b2b7ab39fa056e282156bfdca119542f4fe5f20c8ff8",
+      "pack": "album-v29-lot50-001.json"
+    },
+    {
+      "fichier": "livret-guerre14-casque.webp",
+      "titre": "Le casque Adrian",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Casque_Adrian_-_blanc.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Ash Crow",
+      "credit": "Sujet : Casque Adrian M15, modèle 1915, photographie de l’objet historique. — Ash Crow — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Casque_Adrian_-_blanc.jpg — Image redimensionnée sans recadrage supplémentaire",
+      "sha256": "18aed0059f435c9179725a219b54237f9f1874228388f1d9e355b5ef5def933e",
+      "pack": "album-v29-lot50-001.json"
     }
   ],
   "comparaisons": [
@@ -19331,6 +19375,24 @@
           "fichier": "shetland-document.webp",
           "nom": "Shetland",
           "detail": "Poney petit et robuste."
+        }
+      ]
+    },
+    {
+      "fichier": "poupees-et-les-peluches.webp",
+      "titre": "Les poupées et les peluches",
+      "genre": "histoire",
+      "note": "Deux jouets anciens photographiés. Les images ne sont pas à la même échelle.",
+      "elements": [
+        {
+          "fichier": "poupee-document.webp",
+          "nom": "Une poupée ancienne",
+          "detail": "Jouet représentant un être humain."
+        },
+        {
+          "fichier": "peluche-document.webp",
+          "nom": "Un ours en peluche",
+          "detail": "Ours Steiff George, vers 1910."
         }
       ]
     }
