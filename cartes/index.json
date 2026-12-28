@@ -13345,6 +13345,23 @@
           "detail": "Photographie de Canis lupus."
         }
       ]
+    },
+    {
+      "fichier": "martin-luther-king-et-rosa-parks.webp",
+      "titre": "Martin Luther King et Rosa Parks",
+      "note": "Deux portraits historiques authentiques de la lutte pour les droits civiques aux États-Unis.",
+      "elements": [
+        {
+          "fichier": "rosa-parks.webp",
+          "nom": "Rosa Parks",
+          "detail": "Son refus de céder sa place dans un bus déclenche le boycott de Montgomery en 1955."
+        },
+        {
+          "fichier": "martin-luther-king.webp",
+          "nom": "Martin Luther King",
+          "detail": "Pasteur, meneur du boycott puis de la lutte non violente pour l’égalité."
+        }
+      ]
     }
   ]
 }
