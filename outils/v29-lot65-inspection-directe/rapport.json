@@ -1,0 +1,254 @@
+[
+  {
+    "titre": "Vêtement antique",
+    "fichier": "v-vetement-antique.webp",
+    "id": 444377,
+    "expected": "Tunic",
+    "legende": "Tunique en lin et laine, Égypte, IVe siècle.",
+    "source": "https://www.metmuseum.org/art/collection/search/444377",
+    "licence": "CC0",
+    "preuve_droits": "https://www.metmuseum.org/policies/image-resources",
+    "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/444377/853781/main-image",
+    "auteur": "Artiste non identifié",
+    "credit_musee": "Gift of George F. Baker, 1890",
+    "numero_objet": "90.5.904",
+    "preuve_notice": "Mention Public Domain et bouton Download Image vérifiés sur la notice d’objet ; politique Open Access CC0 du musée.",
+    "url_finale": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/444377/853781/main-image",
+    "content_type": "image/jpeg",
+    "statut": "telecharge_a_controler_visuellement",
+    "dimensions_original": [
+      686,
+      1200
+    ],
+    "dimensions": [
+      514,
+      900
+    ],
+    "sha256_original": "1c22db876433cf7242cc6b1b94ebc14a52cf5c83405d67c678dc404814b72c9b",
+    "sha256": "4c072cfda61a95d0f657bb22e704d243b9f89b9318046b77c03af095ec6eb382"
+  },
+  {
+    "titre": "Tapis de selle",
+    "fichier": "v-tapis-de-selle.webp",
+    "id": 70554,
+    "expected": "Saddle Rug",
+    "legende": "Tapis de selle chinois du XVIIIe siècle, dynastie Qing.",
+    "source": "https://www.metmuseum.org/art/collection/search/70554",
+    "licence": "CC0",
+    "preuve_droits": "https://www.metmuseum.org/policies/image-resources",
+    "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/70554/114238/main-image",
+    "auteur": "Artiste non identifié",
+    "credit_musee": "Bequest of Joseph V. McMullan, 1973",
+    "numero_objet": "1974.160.5",
+    "preuve_notice": "Mention Public Domain et bouton Download Image vérifiés sur la notice d’objet ; politique Open Access CC0 du musée.",
+    "url_finale": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/70554/114238/main-image",
+    "content_type": "image/jpeg",
+    "statut": "telecharge_a_controler_visuellement",
+    "dimensions_original": [
+      326,
+      634
+    ],
+    "dimensions": [
+      326,
+      634
+    ],
+    "sha256_original": "5ca54b2262ac7fa834fa4a9d647c9f5eb0e5006b112ecd766870801fde4e02fc",
+    "sha256": "68bde0bf617bb1fecd828a840747a70e1bc84094c21454fb09b891fc46c2df1d"
+  },
+  {
+    "titre": "Kappa (mythologie)",
+    "fichier": "v-kappa-mythologie.webp",
+    "id": 59126,
+    "expected": "Kappa with a cucumber",
+    "legende": "Netsuke japonais en bois représentant un kappa avec un concombre, XIXe siècle ; représentation traditionnelle, créature mythologique.",
+    "source": "https://www.metmuseum.org/art/collection/search/59126",
+    "licence": "CC0",
+    "preuve_droits": "https://www.metmuseum.org/policies/image-resources",
+    "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/59126/1590918/main-image",
+    "auteur": "Artiste non identifié",
+    "credit_musee": "Gift of Mrs. Russell Sage, 1910",
+    "numero_objet": "10.211.1961",
+    "preuve_notice": "Mention Public Domain et bouton Download Image vérifiés sur la notice d’objet ; politique Open Access CC0 du musée.",
+    "url_finale": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/59126/1590918/main-image",
+    "content_type": "image/jpeg",
+    "statut": "telecharge_a_controler_visuellement",
+    "dimensions_original": [
+      800,
+      1200
+    ],
+    "dimensions": [
+      600,
+      900
+    ],
+    "sha256_original": "344f1ef5ce3b9c7c6999627432c8ecb4bcc3669bbbc2ca2626d692d862d013f7",
+    "sha256": "2a057fc659531e8f980a0be844a2fd1e92fa7c5fdca95b943b83c53e92182b32"
+  },
+  {
+    "titre": "Hiéroglyphes égyptiens",
+    "fichier": "v-hieroglyphes-egyptiens.webp",
+    "id": 545752,
+    "expected": "Stela",
+    "legende": "Stèle égyptienne du Nouvel Empire portant des inscriptions hiéroglyphiques.",
+    "source": "https://www.metmuseum.org/art/collection/search/545752",
+    "licence": "CC0",
+    "preuve_droits": "https://www.metmuseum.org/policies/image-resources",
+    "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/545752/1907742/main-image",
+    "auteur": "Artiste non identifié",
+    "credit_musee": "Rogers Fund, 1920",
+    "numero_objet": "20.2.6",
+    "preuve_notice": "Mention Public Domain et bouton Download Image vérifiés sur la notice d’objet ; politique Open Access CC0 du musée.",
+    "url_finale": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/545752/1907742/main-image",
+    "content_type": "image/jpeg",
+    "statut": "telecharge_a_controler_visuellement",
+    "dimensions_original": [
+      960,
+      1200
+    ],
+    "dimensions": [
+      720,
+      900
+    ],
+    "sha256_original": "d8384defe7293f292a80188867f9e0c6c0024f4cc6e97f1c931cc351a1bf9e14",
+    "sha256": "dccfae845bed2e4a872e3d87ca0e434b1b8577a79dde2029cffbb78415320570"
+  },
+  {
+    "titre": "Empire ottoman",
+    "fichier": "v-empire-ottoman.webp",
+    "id": 457787,
+    "expected": "Portrait of Sultan Mustafa I",
+    "legende": "Portrait postérieur du sultan ottoman Mustafa Ier, exemple de la dynastie ; non réalisé de son vivant.",
+    "source": "https://www.metmuseum.org/art/collection/search/457787",
+    "licence": "CC0",
+    "preuve_droits": "https://www.metmuseum.org/policies/image-resources",
+    "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/457787/908353/main-image",
+    "auteur": "Artiste non identifié",
+    "credit_musee": "Purchase, Friends of Islamic Art Gifts, 2012",
+    "numero_objet": "2012.135",
+    "preuve_notice": "Mention Public Domain et bouton Download Image vérifiés sur la notice d’objet ; politique Open Access CC0 du musée.",
+    "url_finale": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/457787/908353/main-image",
+    "content_type": "image/jpeg",
+    "statut": "telecharge_a_controler_visuellement",
+    "dimensions_original": [
+      746,
+      1200
+    ],
+    "dimensions": [
+      560,
+      900
+    ],
+    "sha256_original": "05d9e0e10d58e549ab41a77cf3a55d12074eaf5013971c4b47c7d5f6c1e5735f",
+    "sha256": "23c62562e9ba8a7f478874d5de86c476cbc6f77fdd81e256bf662e6f18ae12ec"
+  },
+  {
+    "titre": "Histoire de l'écriture",
+    "fichier": "v-histoire-de-l-ecriture.webp",
+    "id": 327385,
+    "expected": "Cuneiform tablet",
+    "legende": "Tablette mésopotamienne ancienne, registre de céréales en écriture cunéiforme.",
+    "source": "https://www.metmuseum.org/art/collection/search/327385",
+    "licence": "CC0",
+    "preuve_droits": "https://www.metmuseum.org/policies/image-resources",
+    "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/327385/1315111/main-image",
+    "auteur": "Scribe non identifié",
+    "credit_musee": "The Metropolitan Museum of Art",
+    "numero_objet": "Objet 327385",
+    "preuve_notice": "Mention Public Domain et bouton Download Image vérifiés sur la notice d’objet ; politique Open Access CC0 du musée.",
+    "url_finale": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/327385/1315111/main-image",
+    "content_type": "image/jpeg",
+    "statut": "telecharge_a_controler_visuellement",
+    "dimensions_original": [
+      900,
+      1200
+    ],
+    "dimensions": [
+      675,
+      900
+    ],
+    "sha256_original": "9478a66ee72d0c010b1f7b39128f1c6fe7c4dcb1a74c69ab1e1e3ec867cd3cdf",
+    "sha256": "b4df5a067ac7d62bd58986ce8008c26d0a4a454bac75ed32c90e50daecb4e96e"
+  },
+  {
+    "titre": "Masque mortuaire",
+    "fichier": "v-masque-mortuaire.webp",
+    "id": 188829,
+    "expected": "Death mask of Napoleon I",
+    "legende": "Masque mortuaire de Napoléon Ier, moulage en plâtre de 1821, réalisation en bronze vers 1833.",
+    "source": "https://www.metmuseum.org/art/collection/search/188829",
+    "licence": "CC0",
+    "preuve_droits": "https://www.metmuseum.org/policies/image-resources",
+    "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/188829/391330/main-image",
+    "auteur": "Francesco Antommarchi",
+    "credit_musee": "Gift of Mrs. Robert W. de Forest, 1903",
+    "numero_objet": "03.13",
+    "preuve_notice": "Mention Public Domain et bouton Download Image vérifiés sur la notice d’objet ; politique Open Access CC0 du musée.",
+    "url_finale": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/188829/391330/main-image",
+    "content_type": "image/jpeg",
+    "statut": "telecharge_a_controler_visuellement",
+    "dimensions_original": [
+      937,
+      1200
+    ],
+    "dimensions": [
+      703,
+      900
+    ],
+    "sha256_original": "14db522bff88da9de62d3899e574d042c382e80de0e30133246cab9c34a2f702",
+    "sha256": "0f4aeb8abc0da5b5d5ef3da0dce61260515cd84c7bc3b4d14a1b3886a50d5049"
+  },
+  {
+    "titre": "Pierre Breughel l'Ancien",
+    "fichier": "v-pierre-breughel-l-ancien.webp",
+    "id": 435809,
+    "expected": "The Harvesters",
+    "legende": "Les Moissonneurs, tableau de Pieter Bruegel l’Ancien, 1565 ; exemple de son œuvre, pas son portrait.",
+    "source": "https://www.metmuseum.org/art/collection/search/435809",
+    "licence": "CC0",
+    "preuve_droits": "https://www.metmuseum.org/policies/image-resources",
+    "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/435809/794356/main-image",
+    "auteur": "Pieter Bruegel l’Ancien",
+    "credit_musee": "The Metropolitan Museum of Art",
+    "numero_objet": "Objet 435809",
+    "preuve_notice": "Mention Public Domain et bouton Download Image vérifiés sur la notice d’objet ; politique Open Access CC0 du musée.",
+    "url_finale": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/435809/794356/main-image",
+    "content_type": "image/jpeg",
+    "statut": "telecharge_a_controler_visuellement",
+    "dimensions_original": [
+      1200,
+      884
+    ],
+    "dimensions": [
+      1200,
+      884
+    ],
+    "sha256_original": "f57dba06005d3eb40cde37ea9ad4a0ccfe0836978646f996ae1ef654574e7dae",
+    "sha256": "5c2bba261a8b39cabe36ea19d5cc6a4d42d894093d01e5a77521823df55a7f4b"
+  },
+  {
+    "titre": "Instrument de musique",
+    "fichier": "v-instrument-de-musique.webp",
+    "id": 503045,
+    "expected": "Gould",
+    "legende": "Violon « Gould », Antonio Stradivari, 1693 ; exemple d’instrument à cordes frottées.",
+    "source": "https://www.metmuseum.org/art/collection/search/503045",
+    "licence": "CC0",
+    "preuve_droits": "https://www.metmuseum.org/policies/image-resources",
+    "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/503045/1023109/main-image",
+    "auteur": "Antonio Stradivari",
+    "credit_musee": "The Metropolitan Museum of Art",
+    "numero_objet": "Objet 503045",
+    "preuve_notice": "Mention Public Domain et bouton Download Image vérifiés sur la notice d’objet ; politique Open Access CC0 du musée.",
+    "url_finale": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/503045/1023109/main-image",
+    "content_type": "image/jpeg",
+    "statut": "telecharge_a_controler_visuellement",
+    "dimensions_original": [
+      960,
+      1200
+    ],
+    "dimensions": [
+      720,
+      900
+    ],
+    "sha256_original": "705167765e144b834c835612156f35279fa862e2094e82e45a112577d0cd1706",
+    "sha256": "1b630c0f860e3cd0aea5aead7b66046406d184249e1f8150c38999765242ab95"
+  }
+]
