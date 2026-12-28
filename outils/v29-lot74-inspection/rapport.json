@@ -1,0 +1,78 @@
+[
+  {
+    "titre": "Plongeon (oiseau)",
+    "fichier": "v-plongeon-oiseau.webp",
+    "source": "https://www.usgs.gov/media/images/common-loon-gavia-immer",
+    "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/Animals_Birds_00059.jpg",
+    "auteur": "John J. Mosesso / USGS",
+    "legende": "Plongeon huard (Gavia immer), photographié par l’USGS.",
+    "preuve_droits": "https://www.usgs.gov/media/images/common-loon-gavia-immer",
+    "licence": "Public domain",
+    "statut": "telecharge_a_controler_visuellement",
+    "url_finale": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/Animals_Birds_00059.jpg",
+    "content_type": "image/jpeg",
+    "dimensions_original": [
+      3639,
+      2426
+    ],
+    "dimensions": [
+      1200,
+      800
+    ],
+    "sha256_original": "095c9f3add58f9c5c21bafccc345e7f1f94ffc0b05049c801e395c4d9c562520",
+    "sha256": "f4592e91d6b53fb3dc0e4afe9c9e33c52b481272b107523ff092cf42693f434c"
+  },
+  {
+    "titre": "Piment",
+    "fichier": "v-piment.webp",
+    "source": "https://www.ars.usda.gov/oc/images/photos/featuredphoto/nov22/hotpeppers/",
+    "url": "https://aglab.ars.usda.gov/sites/default/files/styles/embedded/public/media/images/HabaneroChilisd812-5.jpg?itok=sOs-EI7L",
+    "auteur": "Stephen Ausmus / USDA Agricultural Research Service",
+    "legende": "Piments habanero orange de la variété TigerPaw-NR, photographie USDA.",
+    "preuve_droits": "https://www.ars.usda.gov/oc/images/copyright",
+    "licence": "Public domain",
+    "statut": "echec",
+    "url_finale": "https://aglab.ars.usda.gov/sites/default/files/styles/embedded/public/media/images/HabaneroChilisd812-5.jpg?itok=sOs-EI7L",
+    "content_type": "image/jpeg",
+    "erreur": "AssertionError((440, 293))",
+    "trace": "Traceback (most recent call last):\n  File \"<stdin>\", line 25, in <module>\nAssertionError: (440, 293)\n"
+  },
+  {
+    "titre": "Paludisme",
+    "fichier": "v-paludisme.webp",
+    "source": "https://wwwn.cdc.gov/PHIL/Details.aspx?pid=20404",
+    "url": "https://wwwn.cdc.gov/phil/PHIL_Images/20404/20404_lores.jpg",
+    "auteur": "CDC / Dr Mae Melvin",
+    "legende": "Photomicrographie de 1966 : parasite Plasmodium malariae dans un globule rouge, agent du paludisme.",
+    "preuve_droits": "https://wwwn.cdc.gov/PHIL/Details.aspx?pid=20404",
+    "licence": "Public domain",
+    "statut": "telecharge_a_controler_visuellement",
+    "url_finale": "https://wwwn.cdc.gov/phil/PHIL_Images/20404/20404_lores.jpg",
+    "content_type": "image/jpeg",
+    "dimensions_original": [
+      700,
+      460
+    ],
+    "dimensions": [
+      700,
+      460
+    ],
+    "sha256_original": "1167887ad4545e503c26719c9fbed6ddbb32a09fa8bbcd4df7504809bfaca5a3",
+    "sha256": "5719908f21fb4d90d99d28fdd87910dc8f36d6f83cbb52a464b55eb33dd10ad6"
+  },
+  {
+    "titre": "Scarlatine",
+    "fichier": "v-scarlatine.webp",
+    "source": "https://wwwn.cdc.gov/PHIL/Details.aspx?pid=2109",
+    "url": "https://wwwn.cdc.gov/phil/PHIL_Images/09132002/00003/PHIL_2109_lores.jpg",
+    "auteur": "CDC / Public Health Image Library",
+    "legende": "Photomicrographie de Streptococcus pyogenes, bactérie responsable notamment de la scarlatine.",
+    "preuve_droits": "https://wwwn.cdc.gov/PHIL/Details.aspx?pid=2109",
+    "licence": "Public domain",
+    "statut": "echec",
+    "url_finale": "https://wwwn.cdc.gov/phil/PHIL_Images/09132002/00003/PHIL_2109_lores.jpg",
+    "content_type": "image/jpeg",
+    "erreur": "AssertionError((528, 499))",
+    "trace": "Traceback (most recent call last):\n  File \"<stdin>\", line 25, in <module>\nAssertionError: (528, 499)\n"
+  }
+]
