@@ -1,7 +1,7 @@
-name: V29 - Vikidia suite 03 - 350 candidats
+name: V29 - Vikidia lot 56 - 320 candidats
 on:
   push:
-    branches: [gpt-v29-vikidia-suite-01]
+    branches: [gpt-v29-lot56-collecte]
     paths: ['.github/workflows/v29-vikidia-suite-01.yml']
 permissions:
   contents: read
@@ -19,6 +19,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: v29-vikidia-suite-03-candidats
+          name: v29-vikidia-lot56-candidats
           path: livrets-candidats/
           retention-days: 7

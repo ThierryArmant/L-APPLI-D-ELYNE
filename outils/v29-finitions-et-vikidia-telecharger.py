@@ -37,7 +37,7 @@ for i,x in enumerate(items):
     schema_png=(x.get('type_souhaite')=='schema' and thumb_url.scheme=='https'
                 and thumb_url.hostname in ('thumb.wikimedia.org','upload.wikimedia.org')
                 and thumb_url.path.lower().endswith('.png'))
-    if not ii.get('thumburl') or not (licence in ['Public domain','CC0'] or re.fullmatch(r'CC BY(?:-SA)? [0-9.]+',licence)) or not ii.get('mime','').startswith('image/') or (svg_source and not schema_png):
+    if not val('Artist') or not ii.get('thumburl') or not (licence in ['Public domain','CC0'] or re.fullmatch(r'CC BY(?:-SA)? [0-9.]+',licence)) or not ii.get('mime','').startswith('image/') or (svg_source and not schema_png):
         print('V29_SKIPPED:'+json.dumps(row,ensure_ascii=False));continue
     try:
         raw=request(ii['thumburl'],'image/*')
