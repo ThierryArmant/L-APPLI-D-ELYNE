@@ -31226,6 +31226,149 @@
       "credit": "Comparaison de taille indicative et repères biographiques de Bart, ours brun acteur ; silhouettes symboliques, pas de photographie. Conversions arrondies de 9 pieds 6 pouces et 1500 livres. — Création originale Mon Carnet Élyne, CC0 (https://creativecommons.org/publicdomain/zero/1.0/). Source factuelle : https://www.vitalground.org/Bart%20the%20Bear/",
       "sha256": "47c6b4e0e8b1f453fc791cf6794671aa860f9a47b4fc0561c5b2cd1c666649db",
       "pack": "v29-lot106-schemas.json"
+    },
+    {
+      "fichier": "v-droit-d-eteule.webp",
+      "titre": "Droit d'éteule",
+      "type": "schema",
+      "source": "https://fr.vikidia.org",
+      "auteur": "Équipe pédagogique Mon Carnet Élyne",
+      "licence": "CC0",
+      "credit": "Schéma pédagogique original, non photographique — création CC0 (https://creativecommons.org/publicdomain/zero/1.0/). Source factuelle : Vikidia, article « Droit d'éteule ».",
+      "sha256": "0c61444651286d234950f28e75479535829c59fd68f1617e8e30ce0b98dcb7ff",
+      "pack": "v29-lot107-schemas.json"
+    },
+    {
+      "fichier": "v-plante-a-fleurs-d-eau-douce.webp",
+      "titre": "Plante à fleurs d'eau douce",
+      "type": "schema",
+      "source": "https://fr.vikidia.org",
+      "auteur": "Équipe pédagogique Mon Carnet Élyne",
+      "licence": "CC0",
+      "credit": "Schéma pédagogique original, non photographique — création CC0 (https://creativecommons.org/publicdomain/zero/1.0/). Source factuelle : Vikidia, article « Plante à fleurs d'eau douce ».",
+      "sha256": "9157124b2c156eefbb16f0ade7a39473a3a4d36b1e71570c31bf4f4d7e068f51",
+      "pack": "v29-lot107-schemas.json"
+    },
+    {
+      "fichier": "v-lithium.webp",
+      "titre": "Lithium",
+      "type": "schema",
+      "source": "https://fr.vikidia.org",
+      "auteur": "Équipe pédagogique Mon Carnet Élyne",
+      "licence": "CC0",
+      "credit": "Schéma pédagogique original, non photographique — création CC0 (https://creativecommons.org/publicdomain/zero/1.0/). Source factuelle : Vikidia, article « Lithium ».",
+      "sha256": "eafd705953a8fcb5d0b3f0a6e729034dcf556fc6698503fdd1b2ede75b842072",
+      "pack": "v29-lot107-schemas.json"
+    },
+    {
+      "fichier": "v-maraca.webp",
+      "titre": "Maraca",
+      "type": "schema",
+      "source": "https://fr.vikidia.org",
+      "auteur": "Équipe pédagogique Mon Carnet Élyne",
+      "licence": "CC0",
+      "credit": "Schéma pédagogique original, non photographique — création CC0 (https://creativecommons.org/publicdomain/zero/1.0/). Source factuelle : Vikidia, article « Maraca ».",
+      "sha256": "311bc4a19d7f703819ebb958ac696ecc91d53b87758e15b587424714a3328a15",
+      "pack": "v29-lot107-schemas.json"
+    },
+    {
+      "fichier": "v-nickel.webp",
+      "titre": "Nickel",
+      "type": "schema",
+      "source": "https://fr.vikidia.org",
+      "auteur": "Équipe pédagogique Mon Carnet Élyne",
+      "licence": "CC0",
+      "credit": "Schéma pédagogique original, non photographique — création CC0 (https://creativecommons.org/publicdomain/zero/1.0/). Source factuelle : Vikidia, article « Nickel ».",
+      "sha256": "f0617465a374934879b778c75e67388f80e38d0a9449ab86fd052d36adcfc067",
+      "pack": "v29-lot107-schemas.json"
+    },
+    {
+      "fichier": "v-grelot.webp",
+      "titre": "Grelot",
+      "type": "schema",
+      "source": "https://fr.vikidia.org",
+      "auteur": "Équipe pédagogique Mon Carnet Élyne",
+      "licence": "CC0",
+      "credit": "Schéma pédagogique original, non photographique — création CC0 (https://creativecommons.org/publicdomain/zero/1.0/). Source factuelle : Vikidia, article « Grelot ».",
+      "sha256": "3c02d805a423d1c4c98691e280562fb4b9e28fc0f723d9cb56b142bc3c07c104",
+      "pack": "v29-lot107-schemas.json"
+    },
+    {
+      "fichier": "v-impots-royaux-en-france-sous-l-ancien-regime.webp",
+      "titre": "Impôts royaux en France sous l'Ancien Régime",
+      "type": "schema",
+      "source": "https://fr.vikidia.org",
+      "auteur": "Équipe pédagogique Mon Carnet Élyne",
+      "licence": "CC0",
+      "credit": "Schéma pédagogique original, non photographique — création CC0 (https://creativecommons.org/publicdomain/zero/1.0/). Source factuelle : Vikidia, article « Impôts royaux en France sous l'Ancien Régime ».",
+      "sha256": "f75bdd6090b787a2ab9bf85e6555cde0821c2d472e0bf4f57632ed0ca7bf51dd",
+      "pack": "v29-lot107-schemas.json"
+    },
+    {
+      "fichier": "v-justice-en-france-sous-l-ancien-regime.webp",
+      "titre": "Justice en France sous l'Ancien Régime",
+      "type": "schema",
+      "source": "https://fr.vikidia.org",
+      "auteur": "Équipe pédagogique Mon Carnet Élyne",
+      "licence": "CC0",
+      "credit": "Schéma pédagogique original, non photographique — création CC0 (https://creativecommons.org/publicdomain/zero/1.0/). Source factuelle : Vikidia, article « Justice en France sous l'Ancien Régime ».",
+      "sha256": "d63248f651935003badc9a035729c30ba71a56c5d588d91beead988d86c2ab75",
+      "pack": "v29-lot107-schemas.json"
+    },
+    {
+      "fichier": "v-infusion.webp",
+      "titre": "Infusion",
+      "type": "schema",
+      "source": "https://fr.vikidia.org",
+      "auteur": "Équipe pédagogique Mon Carnet Élyne",
+      "licence": "CC0",
+      "credit": "Schéma pédagogique original, non photographique — création CC0 (https://creativecommons.org/publicdomain/zero/1.0/). Source factuelle : Vikidia, article « Infusion ».",
+      "sha256": "9305a603450aff5efb6460e3e7b12d7ad57f08a4a868d80bcc46f1cca63ea654",
+      "pack": "v29-lot107-schemas.json"
+    },
+    {
+      "fichier": "v-fut.webp",
+      "titre": "Fût",
+      "type": "schema",
+      "source": "https://fr.vikidia.org",
+      "auteur": "Équipe pédagogique Mon Carnet Élyne",
+      "licence": "CC0",
+      "credit": "Schéma pédagogique original, non photographique — création CC0 (https://creativecommons.org/publicdomain/zero/1.0/). Source factuelle : Vikidia, article « Fût ».",
+      "sha256": "b025939add21095bc1c0f522d9608c9b9e60766ac743d442929ef4bb39806476",
+      "pack": "v29-lot107-schemas.json"
+    },
+    {
+      "fichier": "v-musique-electronique.webp",
+      "titre": "Musique électronique",
+      "type": "schema",
+      "source": "https://fr.vikidia.org",
+      "auteur": "Équipe pédagogique Mon Carnet Élyne",
+      "licence": "CC0",
+      "credit": "Schéma pédagogique original, non photographique — création CC0 (https://creativecommons.org/publicdomain/zero/1.0/). Source factuelle : Vikidia, article « Musique électronique ».",
+      "sha256": "d09ec4958b08375342441fe1775e5bf549de37d9fde33b0d89ac6722bc28af45",
+      "pack": "v29-lot107-schemas.json"
+    },
+    {
+      "fichier": "v-regime-alimentaire.webp",
+      "titre": "Régime alimentaire",
+      "type": "schema",
+      "source": "https://fr.vikidia.org",
+      "auteur": "Équipe pédagogique Mon Carnet Élyne",
+      "licence": "CC0",
+      "credit": "Schéma pédagogique original, non photographique — création CC0 (https://creativecommons.org/publicdomain/zero/1.0/). Source factuelle : Vikidia, article « Régime alimentaire ».",
+      "sha256": "00bf50a42ae79e2f0489a3cfc25be79d55e558cad27a01ac9f43b008fd0d5355",
+      "pack": "v29-lot107-schemas.json"
+    },
+    {
+      "fichier": "v-calendrier-gregorien.webp",
+      "titre": "Calendrier grégorien",
+      "type": "schema",
+      "source": "https://fr.vikidia.org",
+      "auteur": "Équipe pédagogique Mon Carnet Élyne",
+      "licence": "CC0",
+      "credit": "Schéma pédagogique original, non photographique — création CC0 (https://creativecommons.org/publicdomain/zero/1.0/). Source factuelle : Vikidia, article « Calendrier grégorien ».",
+      "sha256": "1b0a97b30402ea4dd1d133599b139b809a3d01175a7a0b980da594b6864c98d9",
+      "pack": "v29-lot107-schemas.json"
     }
   ],
   "comparaisons": [
