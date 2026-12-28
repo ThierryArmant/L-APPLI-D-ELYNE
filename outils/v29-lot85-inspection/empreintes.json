@@ -1,0 +1,72 @@
+[
+  {
+    "titre": "Schizophrénie",
+    "fichier": "v-schizophrenie.webp",
+    "sha256": "89b62c70997d94f853948c3a7e19165e9a6448f793a2e0bea4720741b1081821",
+    "largeur": 960,
+    "hauteur": 600
+  },
+  {
+    "titre": "Trouble dissociatif de l'identité",
+    "fichier": "v-trouble-dissociatif-de-l-identite.webp",
+    "sha256": "00daf6071d67a80189a6f2a89000155080a566fefec98bca393e39d99d353501",
+    "largeur": 960,
+    "hauteur": 600
+  },
+  {
+    "titre": "Tumeur cérébrale",
+    "fichier": "v-tumeur-cerebrale.webp",
+    "sha256": "4c7d677659f36be786878fd4ed421f49891dc209f35032340c7592d78ecbcc98",
+    "largeur": 960,
+    "hauteur": 600
+  },
+  {
+    "titre": "Schisme de 1054",
+    "fichier": "v-schisme-de-1054.webp",
+    "sha256": "382a2ca03deb17d29cfa04ddc18e0e6c74df70b1d828b2ed5f6053b7ea592a15",
+    "largeur": 960,
+    "hauteur": 600
+  },
+  {
+    "titre": "Sous-alimentation",
+    "fichier": "v-sous-alimentation.webp",
+    "sha256": "7c56c327621f09a3ba3bf6a7314de209f4eb55a0de9c4d8c25ba40d6b425c16b",
+    "largeur": 960,
+    "hauteur": 600
+  },
+  {
+    "titre": "Diététique",
+    "fichier": "v-dietetique.webp",
+    "sha256": "19027903cba8228f216583b5c60373eb989e18fab58b7e8b293ce2e5ae7cae2d",
+    "largeur": 960,
+    "hauteur": 600
+  },
+  {
+    "titre": "État d'urgence",
+    "fichier": "v-etat-d-urgence.webp",
+    "sha256": "76264c6f6564b6e990e03d56e9527dbdcafe8b92b80770e7e7140f36b88b9cb1",
+    "largeur": 960,
+    "hauteur": 600
+  },
+  {
+    "titre": "Transition de genre",
+    "fichier": "v-transition-de-genre.webp",
+    "sha256": "673f6a9bd053a1e9db137686f6a684624114120b68c9d2e7f084ad79469d84f0",
+    "largeur": 960,
+    "hauteur": 600
+  },
+  {
+    "titre": "Serment d'Hippocrate",
+    "fichier": "v-serment-d-hippocrate.webp",
+    "sha256": "2764a9f887ddc30d2e6fb2a5200ba6378433f517e446845d3475a395a16f0cb2",
+    "largeur": 960,
+    "hauteur": 600
+  },
+  {
+    "titre": "Alcoolisme",
+    "fichier": "v-alcoolisme.webp",
+    "sha256": "1f57df6fb0082be8c4f1973a8e0d97ed3178c339cb58fe386e70b306dc4e7eea",
+    "largeur": 960,
+    "hauteur": 600
+  }
+]
