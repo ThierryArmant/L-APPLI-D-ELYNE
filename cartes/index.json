@@ -14054,6 +14054,105 @@
       "credit": "Sujet : Stéthoscope original de Laennec en bois et laiton. — Science Museum London / Science and Society Picture Library — CC BY-SA 2.0 — https://creativecommons.org/licenses/by-sa/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Laennecs_stethoscope,_c_1820._(9660576833).jpg — Image redimensionnée et centrée sans recadrage.",
       "sha256": "12a166e869442b610b1b46877a149592abf3477d01ea1521e275fd6d597cb094",
       "pack": "livret-v29-lot37-020.json"
+    },
+    {
+      "fichier": "livret-rome-course-de-chars.webp",
+      "titre": "La course de chars",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Circus_mosaic_from_Ainay_(Lyon,_Mus_Gall-Rom_2000.0.1209)_02.jpg",
+      "licence": "CC BY 4.0",
+      "auteur": "Mark Landon",
+      "credit": "Sujet : Mosaïque antique du cirque d’Ainay, course de quadriges autour de la spina. — Mark Landon — CC BY 4.0 — https://creativecommons.org/licenses/by/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Circus_mosaic_from_Ainay_(Lyon,_Mus_Gall-Rom_2000.0.1209)_02.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "c3a4e6bbc5817bb4d30e896e9a965be6063f2c34cd8df8679b0a0699fe05c13e",
+      "pack": "livret-v29-lot38-001.json"
+    },
+    {
+      "fichier": "livret-rome-laraire.webp",
+      "titre": "Le laraire",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Casa_dei_Vettii_-_Larario.jpg",
+      "licence": "CC BY-SA 2.5",
+      "auteur": "Patricio Lorente (photo) ; Waterborough (rectification du fichier source)",
+      "credit": "Sujet : Laraire de la maison des Vettii, Pompéi. — Patricio Lorente (photo) ; Waterborough (rectification du fichier source) — CC BY-SA 2.5 — https://creativecommons.org/licenses/by-sa/2.5 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Casa_dei_Vettii_-_Larario.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "c269b62345c75c6be6e2d89ec7af9c89baf90f20900edcbca8ade05c185f0d3c",
+      "pack": "livret-v29-lot38-001.json"
+    },
+    {
+      "fichier": "livret-grece-ostraka.webp",
+      "titre": "Les ostraka",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Ostraka_against_Themistocles,_482_BC,_Agora_Museum_Athens,_080635.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Zde",
+      "credit": "Sujet : Ostraka portant le nom de Thémistocle, musée de l’Agora antique d’Athènes. — Zde — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Ostraka_against_Themistocles,_482_BC,_Agora_Museum_Athens,_080635.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "b052d6cf2661844ea316d701aae8e72c3d2d2af0e2a7adf2998a59c352799507",
+      "pack": "livret-v29-lot38-001.json"
+    },
+    {
+      "fichier": "livret-grece-triere.webp",
+      "titre": "La trière",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:ACMA_Relief_Lenormant.jpg",
+      "licence": "CC BY-SA 2.5",
+      "auteur": "Marsyas",
+      "credit": "Sujet : Relief Lenormant de l’Acropole, fragment représentant des rameurs d’une trière. — Marsyas — CC BY-SA 2.5 — https://creativecommons.org/licenses/by-sa/2.5 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:ACMA_Relief_Lenormant.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "9c6effbe95f3a7d9b2d63ce5a198679ea6c59684ab4543c08bc2ac1eed1e42ce",
+      "pack": "livret-v29-lot38-001.json"
+    },
+    {
+      "fichier": "livret-grece-casque-corinthien.webp",
+      "titre": "Le casque corinthien",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Corinthian_helmet_Denda_Staatliche_Antikensammlungen_4330.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "MatthiasKabel",
+      "credit": "Sujet : Casque corinthien de la tombe de Denda, Staatliche Antikensammlungen, inv. 4330. — MatthiasKabel — CC BY-SA 3.0 — http://creativecommons.org/licenses/by-sa/3.0/ — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Corinthian_helmet_Denda_Staatliche_Antikensammlungen_4330.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "5f97b8ae5cb7a72df44fc130d5a08d6d288bca96957ab60145c92028300377ef",
+      "pack": "livret-v29-lot38-001.json"
+    },
+    {
+      "fichier": "livret-moyenage-moulin.webp",
+      "titre": "Le moulin",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Landscape_with_a_watermill_-_Le_Tresor_des_Histoires_(15th_C),_f.345v_-_BL_Cotton_MS_Augustus_V.jpg",
+      "licence": "CC0",
+      "auteur": "Enlumineur non identifié ; numérisation British Library",
+      "credit": "Sujet : Moulin à eau dans une enluminure du XVe siècle, Le Tresor des Histoires, Cotton MS Augustus V, f.345v. — Enlumineur non identifié ; numérisation British Library — CC0 — http://creativecommons.org/publicdomain/zero/1.0/deed.en — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Landscape_with_a_watermill_-_Le_Tresor_des_Histoires_(15th_C),_f.345v_-_BL_Cotton_MS_Augustus_V.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "b284f439a948e8c4866b43ebd3a1d4914c289f817b372ecc1611e12ee487f446",
+      "pack": "livret-v29-lot38-002.json"
+    },
+    {
+      "fichier": "livret-volcans-obsidienne.webp",
+      "titre": "L’obsidienne",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Obsidian.jpg",
+      "licence": "Public domain",
+      "auteur": "United States Geological Survey / Mineral Information Institute",
+      "credit": "Sujet : Échantillon d’obsidienne, projet Minerals in Your World. — United States Geological Survey / Mineral Information Institute — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Obsidian.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "6cdbeadb4ed857d5b586a4760575c8359300ec1448280e759faf935af2fd8c74",
+      "pack": "livret-v29-lot38-002.json"
+    },
+    {
+      "fichier": "livret-corps-dents.webp",
+      "titre": "Les dents",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Panoramicfilm.JPG",
+      "licence": "Public domain",
+      "auteur": "DRosenbach (publication et mise dans le domaine public)",
+      "credit": "Sujet : Radiographie panoramique de la denture humaine. — DRosenbach (publication et mise dans le domaine public) — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Panoramicfilm.JPG — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "3f42544ca408d782baa26e2eea420f3619f0f9a7c798452daa04a19ceb502578",
+      "pack": "livret-v29-lot38-002.json"
+    },
+    {
+      "fichier": "livret-corps-vesale.webp",
+      "titre": "André Vésale",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:A._Vesalius,_De_humani_corporis_fabrica_Wellcome_L0021649.jpg",
+      "licence": "CC BY 4.0",
+      "auteur": "André Vésale (ouvrage) ; Wellcome Library, Londres (numérisation)",
+      "credit": "Sujet : Planche anatomique du traité de Vésale, De humani corporis fabrica, 1543, L0021649. — André Vésale (ouvrage) ; Wellcome Library, Londres (numérisation) — CC BY 4.0 — https://creativecommons.org/licenses/by/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:A._Vesalius,_De_humani_corporis_fabrica_Wellcome_L0021649.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "5ab4081ca5907c0bf8e44d10fe1aa13418a908e739dc4132d4c5e3c8b8d423aa",
+      "pack": "livret-v29-lot38-002.json"
     }
   ],
   "comparaisons": [
