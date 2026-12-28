@@ -1,0 +1,75 @@
+name: V29 - Controle isole du lot 65
+on:
+  push:
+    branches: [gpt-v29-controle-integration-53-56]
+    paths: ['.github/workflows/v29-controle-integration-lot65.yml']
+permissions:
+  contents: write
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Importer exclusivement le lot 65
+        run: |
+          set -euo pipefail
+          lot65=06338d15c259d80bf2329834b637d9ffb8adec96
+          git fetch --no-tags --depth=1 origin "$lot65"
+          files=(
+            outils/v29-appliquer-lot65.py
+            outils/v29-lot65-index-ajouts.json
+            outils/v29-lot65-validation.json
+          )
+          for f in "${files[@]}"; do test ! -e "$f"; done
+          git checkout "$lot65" -- "${files[@]}"
+          python - <<'PY'
+          import json,base64,hashlib,subprocess
+          from pathlib import Path
+          patch=json.loads(Path('outils/v29-lot65-index-ajouts.json').read_text())
+          assert len(patch['images'])==9
+          for row in patch['images']:
+              name=row['fichier']
+              b64=subprocess.check_output(['git','show','06338d15c259d80bf2329834b637d9ffb8adec96:outils/v29-lot65-inspection-directe/'+name+'.b64']).decode().strip()
+              raw=base64.b64decode(b64,validate=True)
+              assert raw[:4]==b'RIFF' and raw[8:12]==b'WEBP'
+              assert hashlib.sha256(raw).hexdigest()==row['sha256']
+              dest=Path('cartes/packs')/row['pack']
+              assert not dest.exists()
+              dest.write_text(json.dumps({'version':1,'images':{name:b64}},separators=(',',':'))+'\n')
+          PY
+      - name: Verifier les ajouts et audit du compteur
+        run: |
+          set -euo pipefail
+          node outils/v29-lot56-audit.cjs > /tmp/avant.json
+          cp cartes/index.json /tmp/avant-index.json
+          python outils/v29-appliquer-lot65.py > /tmp/ajout.json
+          python outils/v29-appliquer-lot65.py > /tmp/second.json
+          node outils/v29-lot56-audit.cjs > /tmp/apres.json
+          python - <<'PY'
+          import json,hashlib
+          from pathlib import Path
+          def load(p): return json.loads(Path(p).read_text())
+          before,after=load('/tmp/avant.json'),load('/tmp/apres.json')
+          assert before['examines']==3126 and before['total']==4828,before
+          assert after['examines']==3135 and after['vikiValid']==1142 and after['schoolValid']==1993,after
+          assert load('/tmp/ajout.json')['ajouts']==9
+          assert load('/tmp/second.json')['ajouts']==0
+          idx,old=load('cartes/index.json'),load('/tmp/avant-index.json')
+          assert idx['images'][:len(old['images'])]==old['images']
+          assert {k:v for k,v in idx.items() if k!='images'}=={k:v for k,v in old.items() if k!='images'}
+          assert idx['images'][len(old['images']):]==load('outils/v29-lot65-index-ajouts.json')['images']
+          report={'statut':'contrôle isolé, non officiel','avant':before,'apres':after,'ajouts':9,'second_passage':0,'index_preexistant_preserve':True,'compilation':False,'test_tablette':False,'sha256_index':hashlib.sha256(Path('cartes/index.json').read_bytes()).hexdigest()}
+          Path('outils/v29-controle-integration-lot65.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
+          print(report)
+          PY
+      - name: Sauvegarder exclusivement sur la branche de controle
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF_NAME" = gpt-v29-controle-integration-53-56
+          git add cartes/index.json cartes/packs/vikidia-docs-v29-lot65-*.json outils/v29-appliquer-lot65.py outils/v29-lot65-index-ajouts.json outils/v29-lot65-validation.json outils/v29-controle-integration-lot65.json
+          git diff --cached --check -- cartes/index.json outils/v29-controle-integration-lot65.json
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git commit -m "V29 : contrôle isolé 9 documents lot 65"
+          git push origin HEAD:refs/heads/gpt-v29-controle-integration-53-56
