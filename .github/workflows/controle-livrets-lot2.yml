@@ -1,0 +1,17 @@
+name: Controle livrets photos lot 2
+on:
+  push:
+    branches: [gpt-v29-livrets-lot2-controle]
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          node tests-sherpa/test-livrets-photos-lot2.cjs
+          node tests-sherpa/test-livret-egypte-photos-lot1.cjs
+          node tests-sherpa/test-livret.cjs
+          node tests-sherpa/test-album-culture-lot34.cjs
