@@ -1,0 +1,214 @@
+{
+  "version": 1,
+  "images": [
+    {
+      "fichier": "v-monde-de-sophie.webp",
+      "titre": "Le Monde de Sophie",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Jostein_Gaarder_2019.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Christoph Kockelmann",
+      "credit": "Jostein Gaarder, auteur du roman Le Monde de Sophie, photographié en 2019. — Christoph Kockelmann — Own work — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 — Mise à l’échelle et marges ajoutées, sans recadrage — Wikimedia Commons.",
+      "sha256": "cff79ce44911bc6cbac1c3b60313d4f319e3444a8c5ff5c302ace2eec28f7165",
+      "pack": "vikidia-docs-v29-lot61-001.json"
+    },
+    {
+      "fichier": "v-lac-des-cygnes.webp",
+      "titre": "Le Lac des cygnes",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Swanlake001.jpg",
+      "licence": "CC BY 2.0",
+      "auteur": "scillystuff  from UK",
+      "credit": "Zenaida Yanowsky dans le rôle d’Odette du ballet Le Lac des cygnes, Royal Opera House. — scillystuff  from UK — P2100152 — CC BY 2.0 https://creativecommons.org/licenses/by/2.0 — Mise à l’échelle et marges ajoutées, sans recadrage — Wikimedia Commons.",
+      "sha256": "6b4e26d804e28d1d19c61ab048550f27efb871c19498a7155b0346ff26b89de1",
+      "pack": "vikidia-docs-v29-lot61-002.json"
+    },
+    {
+      "fichier": "v-l-enfant-et-les-sortileges.webp",
+      "titre": "L'Enfant et les Sortilèges",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Colette_and_Maurice_Ravel%27s_L%27enfant_et_les_sortil%C3%A8ges,_1st_scene.jpg",
+      "licence": "Public domain",
+      "auteur": "Anonymous, published by Durand et Cie.  Restored by  Adam Cuerden",
+      "credit": "Décor de la première scène de L’Enfant et les Sortilèges, production parisienne de 1926, document d’archive restauré. — Anonymous, published by Durand et Cie.  Restored by  Adam Cuerden — This file comes from  Gallica Digital Library  and is available under the digital ID  btv1b8437453k/f2 — Public domain  — Mise à l’échelle et marges ajoutées, sans recadrage — Wikimedia Commons.",
+      "sha256": "eaeb5ea09131c380cbd5331826fcfc1c95100915c9d97562d318d4682f9e53e8",
+      "pack": "vikidia-docs-v29-lot61-003.json"
+    },
+    {
+      "fichier": "v-petit-nicolas.webp",
+      "titre": "Le Petit Nicolas",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Ren%C3%A9_Goscinny.jpg",
+      "licence": "CC0",
+      "auteur": "Hans Peters  for  Anefo",
+      "credit": "René Goscinny, auteur des récits du Petit Nicolas, photographié avec un autre de ses ouvrages ; pas une image du personnage. — Hans Peters  for  Anefo — Nationaal Archief Fotocollectie Anefo  (cropped) Nationaal Archief, Den Haag, Rijksfotoarchief: Fotocollectie Algemeen Nederlands Fotopersbureau (ANEFO), 1945-1989 - negatiefstroken zwart/wit, nummer toegang 2.24.01.05, bestanddeelnummer 924-5891 — CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en — Mise à l’échelle et marges ajoutées, sans recadrage — Wikimedia Commons.",
+      "sha256": "fe40afb3f42dfcef827b31aed1644a6a18d706d8183eda5a6542d567a93a560a",
+      "pack": "vikidia-docs-v29-lot61-004.json"
+    },
+    {
+      "fichier": "v-marsupilami.webp",
+      "titre": "Marsupilami",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Andr%C3%A9_Franquin,_tekenaar_strip_Guust_Flater,_1979_-_29.jpg",
+      "licence": "CC0",
+      "auteur": "Fotopersbureau De Boer",
+      "credit": "André Franquin, créateur du Marsupilami, portrait photographique de 1979 ; pas une image du personnage. — Fotopersbureau De Boer — André Franquin, tekenaar strip Guust Flater , Noord-Hollands Archief, collectie Fotopersbureau De Boer, Deelcollectie Kleinbeeld, NL-HlmNHA_1478_18588K00_20 — CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en — Mise à l’échelle et marges ajoutées, sans recadrage — Wikimedia Commons.",
+      "sha256": "5bbc267ef7ec39daa188acf9712b0bdf39b77bdcb28f7569035de335ed9ec8e9",
+      "pack": "vikidia-docs-v29-lot61-005.json"
+    },
+    {
+      "fichier": "v-james-bond.webp",
+      "titre": "James Bond",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Ian_Fleming_Blue_Plaquet.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Iomega",
+      "credit": "Plaque commémorative de Ian Fleming à Londres, créateur de James Bond. — Iomega — Own work — CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0 — Mise à l’échelle et marges ajoutées, sans recadrage — Wikimedia Commons.",
+      "sha256": "056a90d1399ff71f685a4ac9c0c140b60b96caadb0912c69ec3a9b5e769cc700",
+      "pack": "vikidia-docs-v29-lot61-006.json"
+    },
+    {
+      "fichier": "v-seigneur-des-anneaux.webp",
+      "titre": "Le Seigneur des anneaux",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:JRR_Tolkien_plaque_Jan_2022.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Chemical Engineer",
+      "credit": "Plaque commémorative de J. R. R. Tolkien à Leeds, auteur du Seigneur des anneaux. — Chemical Engineer — Own work — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 — Mise à l’échelle et marges ajoutées, sans recadrage — Wikimedia Commons.",
+      "sha256": "52d6e1547382de226724f9755bf2dd3e5ebc601148d8fb2e26d488b5eede83a7",
+      "pack": "vikidia-docs-v29-lot61-007.json"
+    },
+    {
+      "fichier": "v-oui-oui.webp",
+      "titre": "Oui-Oui",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Blyton_blue_plaque.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Ash",
+      "credit": "Plaque commémorative d’Enid Blyton, créatrice de Oui-Oui, près de la bibliothèque de Dulwich. — Ash — Own work — CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0 — Mise à l’échelle et marges ajoutées, sans recadrage — Wikimedia Commons.",
+      "sha256": "10590786051b2a4c56d827ef0083fedb489171f6d01c7d938b3f8d89f1965089",
+      "pack": "vikidia-docs-v29-lot61-008.json"
+    },
+    {
+      "fichier": "v-chant-des-partisans.webp",
+      "titre": "Le Chant des partisans",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:2015-11-21_10-29-08_commemo-71e.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Thomas Bresson",
+      "credit": "Photographie d’une commémoration publique de la libération de Belfort en 2015, où fut interprété le Chant des partisans ; aucun son ni partition. — Thomas Bresson — Own work — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 — Mise à l’échelle et marges ajoutées, sans recadrage — Wikimedia Commons.",
+      "sha256": "e6c309640a3e4335b48672ad8a03399fa44a272fab0b2584f06830b606f4d1b6",
+      "pack": "vikidia-docs-v29-lot61-009.json"
+    },
+    {
+      "fichier": "v-aigle-des-singes.webp",
+      "titre": "Aigle des singes",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Philippine_eagle_Pithecophaga_jefferyi.jpg",
+      "licence": "CC BY 2.0",
+      "auteur": "shankar s.",
+      "credit": "Aigle des singes (Pithecophaga jefferyi) en captivité. — shankar s. — The Philippine Eagle — CC BY 2.0 https://creativecommons.org/licenses/by/2.0 — Mise à l’échelle et marges ajoutées, sans recadrage — Wikimedia Commons.",
+      "sha256": "1fa8a755ef5fe4510560224f187450c9d6a241f8644a1fbcbe8e583d643905c5",
+      "pack": "vikidia-docs-v29-lot61-010.json"
+    },
+    {
+      "fichier": "v-coati-brun.webp",
+      "titre": "Coati brun",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:South_American_coati_(Nasua_nasua).jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Frederique  Burgers' Zoo",
+      "credit": "Coati brun (Nasua nasua) au Burgers’ Zoo. — Frederique  Burgers' Zoo — Rode neusbeer - Burgers' Zoo — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 — Mise à l’échelle et marges ajoutées, sans recadrage — Wikimedia Commons.",
+      "sha256": "6409ee5b4b65f0990c73f367752c36a25da69372f96f272c30478c065b4b8954",
+      "pack": "vikidia-docs-v29-lot61-012.json"
+    },
+    {
+      "fichier": "v-couleuvre-a-collier.webp",
+      "titre": "Couleuvre à collier",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Grass_Snake_-_Natrix_natrix.jpg",
+      "licence": "CC BY 2.0",
+      "auteur": "Lukas Jonaitis  from Vilnius, Lithuania",
+      "credit": "Couleuvre à collier (Natrix natrix) photographiée en Lituanie. — Lukas Jonaitis  from Vilnius, Lithuania — Grass Snake - Natrix natrix \n \n  Uploaded by  berichard — CC BY 2.0 https://creativecommons.org/licenses/by/2.0 — Mise à l’échelle et marges ajoutées, sans recadrage — Wikimedia Commons.",
+      "sha256": "b2a9fe6d8b0dcf2c66e8955004cecbbddf563f44ba7aa5a37e5d67b4d0e71231",
+      "pack": "vikidia-docs-v29-lot61-013.json"
+    },
+    {
+      "fichier": "v-fou-de-grant.webp",
+      "titre": "Fou de Grant",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Nazca_Booby_(Sula_granti)_(20481484549).jpg",
+      "licence": "CC BY-SA 2.0",
+      "auteur": "Lip Kee  from Singapore, Republic of Singapore",
+      "credit": "Fou de Grant (Sula granti) en vol près de l’île Santa Fe, Galápagos. — Lip Kee  from Singapore, Republic of Singapore — Nazca Booby (Sula granti) — CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0 — Mise à l’échelle et marges ajoutées, sans recadrage — Wikimedia Commons.",
+      "sha256": "c6166fdef4edb32489058cdcb2df1c788de5c3e419b36ed916c0d6477c7aacfb",
+      "pack": "vikidia-docs-v29-lot61-014.json"
+    },
+    {
+      "fichier": "v-triton-ponctue.webp",
+      "titre": "Triton ponctué",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:TriturusVulgarisLarva2.JPG",
+      "licence": "CC BY-SA 2.5",
+      "auteur": "Piet Spaans",
+      "credit": "Larve de triton ponctué (Lissotriton vulgaris). — Piet Spaans — Own work — CC BY-SA 2.5 https://creativecommons.org/licenses/by-sa/2.5 — Mise à l’échelle et marges ajoutées, sans recadrage — Wikimedia Commons.",
+      "sha256": "d9fe522697476a3f258cfc3e829510b85e5fcda93d50acc7ff6e18f77e638d78",
+      "pack": "vikidia-docs-v29-lot61-015.json"
+    },
+    {
+      "fichier": "v-durian.webp",
+      "titre": "Durian",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Malvales_-_Durio_zibethinus_-_2.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Emőke Dénes",
+      "credit": "Durians (Durio zibethinus) sur un marché de Londres. — Emőke Dénes — kindly granted by the author — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 — Mise à l’échelle et marges ajoutées, sans recadrage — Wikimedia Commons.",
+      "sha256": "327f0f683ff7ca7261a1c515aa625212aa123075e5b61105029cd4c7e553b32d",
+      "pack": "vikidia-docs-v29-lot61-016.json"
+    },
+    {
+      "fichier": "v-figuier.webp",
+      "titre": "Figuier",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Common_Fig_01.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "SuperJew",
+      "credit": "Figuier commun (Ficus carica) avec feuilles et fruits. — SuperJew — Own work — CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0 — Mise à l’échelle et marges ajoutées, sans recadrage — Wikimedia Commons.",
+      "sha256": "a25a51ca0324220e0425000e6357048ccd583533a48926667c5c0415acf4d1c9",
+      "pack": "vikidia-docs-v29-lot61-017.json"
+    },
+    {
+      "fichier": "v-noyer.webp",
+      "titre": "Noyer",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Juglans_regia_young.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Moinats",
+      "credit": "Jeune noyer commun (Juglans regia) dans un fossé. — Moinats — Own work — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 — Mise à l’échelle et marges ajoutées, sans recadrage — Wikimedia Commons.",
+      "sha256": "1d8ee7ae5dde8f67743a4e976a3457ec59447376b46591961e21cc631147bbb8",
+      "pack": "vikidia-docs-v29-lot61-018.json"
+    },
+    {
+      "fichier": "v-palmier-a-huile.webp",
+      "titre": "Palmier à huile",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Elaeis_guineensis_MS_4765.JPG",
+      "licence": "CC BY-SA 2.5",
+      "auteur": "Marco Schmidt",
+      "credit": "Fruits du palmier à huile (Elaeis guineensis), Sénégal. — Marco Schmidt — Own work — CC BY-SA 2.5 https://creativecommons.org/licenses/by-sa/2.5 — Mise à l’échelle et marges ajoutées, sans recadrage — Wikimedia Commons.",
+      "sha256": "e026f0ca97680c436e6628542f768095072419912c871b0668d58df514e6eb36",
+      "pack": "vikidia-docs-v29-lot61-019.json"
+    },
+    {
+      "fichier": "v-airbus-a350-xwb.webp",
+      "titre": "Airbus A350 XWB",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:A350XWB-Demo.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "FlugKerl2",
+      "credit": "Airbus A350 XWB en vol de démonstration. — FlugKerl2 — Own work — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 — Mise à l’échelle et marges ajoutées, sans recadrage — Wikimedia Commons.",
+      "sha256": "2f08ff64a3c062bdc397938c5c1ade4d3b81a7acbedd0e6549fde032e3f5043e",
+      "pack": "vikidia-docs-v29-lot61-020.json"
+    }
+  ]
+}
