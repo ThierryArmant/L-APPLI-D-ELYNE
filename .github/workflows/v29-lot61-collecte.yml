@@ -1,0 +1,39 @@
+name: V29 - Lot 61 - collecte notices ciblees
+on:
+  push:
+    branches: [gpt-v29-lot61-sources-documentaires]
+    paths: ['.github/workflows/v29-lot61-collecte.yml']
+permissions:
+  contents: read
+concurrency:
+  group: v29-finitions-vikidia-images
+  cancel-in-progress: false
+jobs:
+  collecte:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -m pip install pillow
+      - name: Preparer les notices ciblees et reutiliser le collecteur verifie
+        run: |
+          set -euo pipefail
+          git fetch --no-tags --depth=1 origin f95a616bbc6a01f706e8139c922f54479f101a8b
+          git checkout f95a616bbc6a01f706e8139c922f54479f101a8b -- outils/v29-finitions-et-vikidia-telecharger.py outils/v29-lot60-test-licences.py
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          rows=json.loads(Path('outils/v29-lot61-notices-ciblees.json').read_text())
+          exclusions={'v-lamantin-des-caraibes.webp','v-milan-des-marais.webp','v-poisson-loup.webp'}
+          out=[dict(r,sujet=r['titre'],recherche=r['titre'],legende_affichee=r['legende_proposee'],type_souhaite='photo') for r in rows if r['fichier'] not in exclusions]
+          assert len(out)==21 and len({r['fichier'] for r in out})==21
+          Path('outils/v29-finitions-et-vikidia-candidats.json').write_text(json.dumps(out,ensure_ascii=False,indent=2))
+          PY
+      - run: python outils/v29-lot60-test-licences.py
+      - run: python outils/v29-finitions-et-vikidia-telecharger.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v29-lot61-candidats
+          path: livrets-candidats/
+          retention-days: 7
