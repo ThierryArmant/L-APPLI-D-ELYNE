@@ -22019,6 +22019,160 @@
       "credit": "Parc national de Yosemite — photographie documentaire — Diliff — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Tunnel_View,_Yosemite_Valley,_Yosemite_NP_-_Diliff.jpg — Image redimensionnée, sans recadrage",
       "sha256": "290cd6cf6e56a59d95499b1f29dde2dfab89db923b79af0c3406caa4853f3e11",
       "pack": "vikidia-docs-v29-lot56-020.json"
+    },
+    {
+      "fichier": "v-adresse-mail.webp",
+      "titre": "Adresse mail",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot62-schemas-concepts/outils/v29-schemas-lot62.py",
+      "licence": "CC0",
+      "auteur": "Projet Album d’Élyne — schéma pédagogique original (GPT)",
+      "credit": "Schéma pédagogique original, distinct d’une photographie documentaire — CC0 https://creativecommons.org/publicdomain/zero/1.0/ — Exemples fictifs indiqués, mécanismes simplifiés.",
+      "sha256": "9201d0a0cbd2c187a37a055e5a2f89c95590b5d480186efda49d207d43d2efac",
+      "pack": "vikidia-schemas-v29-lot62-001.json"
+    },
+    {
+      "fichier": "v-chatbot.webp",
+      "titre": "Chatbot",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot62-schemas-concepts/outils/v29-schemas-lot62.py",
+      "licence": "CC0",
+      "auteur": "Projet Album d’Élyne — schéma pédagogique original (GPT)",
+      "credit": "Schéma pédagogique original, distinct d’une photographie documentaire — CC0 https://creativecommons.org/publicdomain/zero/1.0/ — Exemples fictifs indiqués, mécanismes simplifiés.",
+      "sha256": "7c69b7e58571134b5291c297d44abe96aedfd681832349a788a878567b2e3ffd",
+      "pack": "vikidia-schemas-v29-lot62-001.json"
+    },
+    {
+      "fichier": "v-cheval-vapeur.webp",
+      "titre": "Cheval-vapeur",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot62-schemas-concepts/outils/v29-schemas-lot62.py",
+      "licence": "CC0",
+      "auteur": "Projet Album d’Élyne — schéma pédagogique original (GPT)",
+      "credit": "Schéma pédagogique original, distinct d’une photographie documentaire — CC0 https://creativecommons.org/publicdomain/zero/1.0/ — Exemples fictifs indiqués, mécanismes simplifiés.",
+      "sha256": "cb6afb14e34e0ed883f45562fe6ffb70d8222fbbc5fcd9e22ed394006f19b211",
+      "pack": "vikidia-schemas-v29-lot62-001.json"
+    },
+    {
+      "fichier": "v-confidentialite.webp",
+      "titre": "Confidentialité",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot62-schemas-concepts/outils/v29-schemas-lot62.py",
+      "licence": "CC0",
+      "auteur": "Projet Album d’Élyne — schéma pédagogique original (GPT)",
+      "credit": "Schéma pédagogique original, distinct d’une photographie documentaire — CC0 https://creativecommons.org/publicdomain/zero/1.0/ — Exemples fictifs indiqués, mécanismes simplifiés.",
+      "sha256": "92ffd09de1f698e5ba57349436997b57da13f5aadf0e283f1054b4b5c94d8242",
+      "pack": "vikidia-schemas-v29-lot62-001.json"
+    },
+    {
+      "fichier": "v-fracture-numerique.webp",
+      "titre": "Fracture numérique",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot62-schemas-concepts/outils/v29-schemas-lot62.py",
+      "licence": "CC0",
+      "auteur": "Projet Album d’Élyne — schéma pédagogique original (GPT)",
+      "credit": "Schéma pédagogique original, distinct d’une photographie documentaire — CC0 https://creativecommons.org/publicdomain/zero/1.0/ — Exemples fictifs indiqués, mécanismes simplifiés.",
+      "sha256": "dba87d5588153db6354281ea5f79ead75ce10673e0517d7b61a1761df79b4cfb",
+      "pack": "vikidia-schemas-v29-lot62-002.json"
+    },
+    {
+      "fichier": "v-gravitation.webp",
+      "titre": "Gravitation",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot62-schemas-concepts/outils/v29-schemas-lot62.py",
+      "licence": "CC0",
+      "auteur": "Projet Album d’Élyne — schéma pédagogique original (GPT)",
+      "credit": "Schéma pédagogique original, distinct d’une photographie documentaire — CC0 https://creativecommons.org/publicdomain/zero/1.0/ — Exemples fictifs indiqués, mécanismes simplifiés.",
+      "sha256": "3a411cca1e83dde5a09446cc71ee3ac76b15dd823216014c0773814a59382a00",
+      "pack": "vikidia-schemas-v29-lot62-002.json"
+    },
+    {
+      "fichier": "v-heterozygote.webp",
+      "titre": "Hétérozygote",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot62-schemas-concepts/outils/v29-schemas-lot62.py",
+      "licence": "CC0",
+      "auteur": "Projet Album d’Élyne — schéma pédagogique original (GPT)",
+      "credit": "Schéma pédagogique original, distinct d’une photographie documentaire — CC0 https://creativecommons.org/publicdomain/zero/1.0/ — Exemples fictifs indiqués, mécanismes simplifiés.",
+      "sha256": "1e920f3bb498b28e8d7e7ae1fac1d6ebb043b052b8e14fbb6482b414b9479db4",
+      "pack": "vikidia-schemas-v29-lot62-002.json"
+    },
+    {
+      "fichier": "v-mise-en-abyme.webp",
+      "titre": "Mise en abyme",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot62-schemas-concepts/outils/v29-schemas-lot62.py",
+      "licence": "CC0",
+      "auteur": "Projet Album d’Élyne — schéma pédagogique original (GPT)",
+      "credit": "Schéma pédagogique original, distinct d’une photographie documentaire — CC0 https://creativecommons.org/publicdomain/zero/1.0/ — Exemples fictifs indiqués, mécanismes simplifiés.",
+      "sha256": "e91241cbf16d4738f5342511b449a079cc9ab6e0a4c69b6ce476eb0ab196aff2",
+      "pack": "vikidia-schemas-v29-lot62-002.json"
+    },
+    {
+      "fichier": "v-puissance-physique.webp",
+      "titre": "Puissance (physique)",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot62-schemas-concepts/outils/v29-schemas-lot62.py",
+      "licence": "CC0",
+      "auteur": "Projet Album d’Élyne — schéma pédagogique original (GPT)",
+      "credit": "Schéma pédagogique original, distinct d’une photographie documentaire — CC0 https://creativecommons.org/publicdomain/zero/1.0/ — Exemples fictifs indiqués, mécanismes simplifiés.",
+      "sha256": "1250152327c53e1111f4227bdd63d356aa8d1b02c04a943196c3735a524b44d5",
+      "pack": "vikidia-schemas-v29-lot62-003.json"
+    },
+    {
+      "fichier": "v-refrigeration.webp",
+      "titre": "Réfrigération",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot62-schemas-concepts/outils/v29-schemas-lot62.py",
+      "licence": "CC0",
+      "auteur": "Projet Album d’Élyne — schéma pédagogique original (GPT)",
+      "credit": "Schéma pédagogique original, distinct d’une photographie documentaire — CC0 https://creativecommons.org/publicdomain/zero/1.0/ — Exemples fictifs indiqués, mécanismes simplifiés.",
+      "sha256": "41041711f4b025c9e0a695bb04904dc7edc5d88bc927be8a4545855004c26594",
+      "pack": "vikidia-schemas-v29-lot62-003.json"
+    },
+    {
+      "fichier": "v-reseau-social.webp",
+      "titre": "Réseau social",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot62-schemas-concepts/outils/v29-schemas-lot62.py",
+      "licence": "CC0",
+      "auteur": "Projet Album d’Élyne — schéma pédagogique original (GPT)",
+      "credit": "Schéma pédagogique original, distinct d’une photographie documentaire — CC0 https://creativecommons.org/publicdomain/zero/1.0/ — Exemples fictifs indiqués, mécanismes simplifiés.",
+      "sha256": "caf156af06fa982b6921b075b6df4a7ea0f10c8398806519f70ee9cbd5c4fe4e",
+      "pack": "vikidia-schemas-v29-lot62-003.json"
+    },
+    {
+      "fichier": "v-sediment.webp",
+      "titre": "Sédiment",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot62-schemas-concepts/outils/v29-schemas-lot62.py",
+      "licence": "CC0",
+      "auteur": "Projet Album d’Élyne — schéma pédagogique original (GPT)",
+      "credit": "Schéma pédagogique original, distinct d’une photographie documentaire — CC0 https://creativecommons.org/publicdomain/zero/1.0/ — Exemples fictifs indiqués, mécanismes simplifiés.",
+      "sha256": "8d01eb0623c9cc618313ea93b83d833e4486e269d54e6dc212cf5d80cc4a5abf",
+      "pack": "vikidia-schemas-v29-lot62-003.json"
+    },
+    {
+      "fichier": "v-geolocalisation.webp",
+      "titre": "Géolocalisation",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot62-schemas-concepts/outils/v29-schemas-lot62.py",
+      "licence": "CC0",
+      "auteur": "Projet Album d’Élyne — schéma pédagogique original (GPT)",
+      "credit": "Schéma pédagogique original, distinct d’une photographie documentaire — CC0 https://creativecommons.org/publicdomain/zero/1.0/ — Exemples fictifs indiqués, mécanismes simplifiés.",
+      "sha256": "642548a54de326b62bbd2c4715133e1523bb09326874130c44d66bd9823e00e2",
+      "pack": "vikidia-schemas-v29-lot62-004.json"
+    },
+    {
+      "fichier": "v-infrarouge.webp",
+      "titre": "Infrarouge",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot62-schemas-concepts/outils/v29-schemas-lot62.py",
+      "licence": "CC0",
+      "auteur": "Projet Album d’Élyne — schéma pédagogique original (GPT)",
+      "credit": "Schéma pédagogique original, distinct d’une photographie documentaire — CC0 https://creativecommons.org/publicdomain/zero/1.0/ — Exemples fictifs indiqués, mécanismes simplifiés.",
+      "sha256": "657c198a7574f3050fb32e9069d161911c29c6abf328feeff6dac32d0b8e2e05",
+      "pack": "vikidia-schemas-v29-lot62-004.json"
     }
   ],
   "comparaisons": [

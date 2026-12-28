@@ -1,0 +1,165 @@
+{
+  "statut": "14 schémas validés visuellement et vérifiés techniquement ; hors index commun",
+  "date": "2026-12-28",
+  "images": [
+    {
+      "titre": "Adresse mail",
+      "fichier": "v-adresse-mail.webp",
+      "sha256": "9201d0a0cbd2c187a37a055e5a2f89c95590b5d480186efda49d207d43d2efac",
+      "largeur": 960,
+      "hauteur": 600,
+      "decision": "validé visuellement",
+      "format": "WebP",
+      "droits": "CC0 1.0",
+      "verification_pack_distant": "base64 identique au fichier local décodé"
+    },
+    {
+      "titre": "Chatbot",
+      "fichier": "v-chatbot.webp",
+      "sha256": "7c69b7e58571134b5291c297d44abe96aedfd681832349a788a878567b2e3ffd",
+      "largeur": 960,
+      "hauteur": 600,
+      "decision": "validé visuellement",
+      "format": "WebP",
+      "droits": "CC0 1.0",
+      "verification_pack_distant": "base64 identique au fichier local décodé"
+    },
+    {
+      "titre": "Cheval-vapeur",
+      "fichier": "v-cheval-vapeur.webp",
+      "sha256": "cb6afb14e34e0ed883f45562fe6ffb70d8222fbbc5fcd9e22ed394006f19b211",
+      "largeur": 960,
+      "hauteur": 600,
+      "decision": "validé visuellement",
+      "format": "WebP",
+      "droits": "CC0 1.0",
+      "verification_pack_distant": "base64 identique au fichier local décodé"
+    },
+    {
+      "titre": "Confidentialité",
+      "fichier": "v-confidentialite.webp",
+      "sha256": "92ffd09de1f698e5ba57349436997b57da13f5aadf0e283f1054b4b5c94d8242",
+      "largeur": 960,
+      "hauteur": 600,
+      "decision": "validé visuellement",
+      "format": "WebP",
+      "droits": "CC0 1.0",
+      "verification_pack_distant": "base64 identique au fichier local décodé"
+    },
+    {
+      "titre": "Fracture numérique",
+      "fichier": "v-fracture-numerique.webp",
+      "sha256": "dba87d5588153db6354281ea5f79ead75ce10673e0517d7b61a1761df79b4cfb",
+      "largeur": 960,
+      "hauteur": 600,
+      "decision": "validé visuellement",
+      "format": "WebP",
+      "droits": "CC0 1.0",
+      "verification_pack_distant": "base64 identique au fichier local décodé"
+    },
+    {
+      "titre": "Gravitation",
+      "fichier": "v-gravitation.webp",
+      "sha256": "3a411cca1e83dde5a09446cc71ee3ac76b15dd823216014c0773814a59382a00",
+      "largeur": 960,
+      "hauteur": 600,
+      "decision": "validé visuellement",
+      "format": "WebP",
+      "droits": "CC0 1.0",
+      "verification_pack_distant": "base64 identique au fichier local décodé"
+    },
+    {
+      "titre": "Hétérozygote",
+      "fichier": "v-heterozygote.webp",
+      "sha256": "1e920f3bb498b28e8d7e7ae1fac1d6ebb043b052b8e14fbb6482b414b9479db4",
+      "largeur": 960,
+      "hauteur": 600,
+      "decision": "validé visuellement",
+      "format": "WebP",
+      "droits": "CC0 1.0",
+      "verification_pack_distant": "base64 identique au fichier local décodé"
+    },
+    {
+      "titre": "Mise en abyme",
+      "fichier": "v-mise-en-abyme.webp",
+      "sha256": "e91241cbf16d4738f5342511b449a079cc9ab6e0a4c69b6ce476eb0ab196aff2",
+      "largeur": 960,
+      "hauteur": 600,
+      "decision": "validé visuellement",
+      "format": "WebP",
+      "droits": "CC0 1.0",
+      "verification_pack_distant": "base64 identique au fichier local décodé"
+    },
+    {
+      "titre": "Puissance (physique)",
+      "fichier": "v-puissance-physique.webp",
+      "sha256": "1250152327c53e1111f4227bdd63d356aa8d1b02c04a943196c3735a524b44d5",
+      "largeur": 960,
+      "hauteur": 600,
+      "decision": "validé visuellement",
+      "format": "WebP",
+      "droits": "CC0 1.0",
+      "verification_pack_distant": "base64 identique au fichier local décodé"
+    },
+    {
+      "titre": "Réfrigération",
+      "fichier": "v-refrigeration.webp",
+      "sha256": "41041711f4b025c9e0a695bb04904dc7edc5d88bc927be8a4545855004c26594",
+      "largeur": 960,
+      "hauteur": 600,
+      "decision": "validé visuellement",
+      "format": "WebP",
+      "droits": "CC0 1.0",
+      "verification_pack_distant": "base64 identique au fichier local décodé"
+    },
+    {
+      "titre": "Réseau social",
+      "fichier": "v-reseau-social.webp",
+      "sha256": "caf156af06fa982b6921b075b6df4a7ea0f10c8398806519f70ee9cbd5c4fe4e",
+      "largeur": 960,
+      "hauteur": 600,
+      "decision": "validé visuellement",
+      "format": "WebP",
+      "droits": "CC0 1.0",
+      "verification_pack_distant": "base64 identique au fichier local décodé"
+    },
+    {
+      "titre": "Sédiment",
+      "fichier": "v-sediment.webp",
+      "sha256": "8d01eb0623c9cc618313ea93b83d833e4486e269d54e6dc212cf5d80cc4a5abf",
+      "largeur": 960,
+      "hauteur": 600,
+      "decision": "validé visuellement",
+      "format": "WebP",
+      "droits": "CC0 1.0",
+      "verification_pack_distant": "base64 identique au fichier local décodé"
+    },
+    {
+      "titre": "Géolocalisation",
+      "fichier": "v-geolocalisation.webp",
+      "sha256": "642548a54de326b62bbd2c4715133e1523bb09326874130c44d66bd9823e00e2",
+      "largeur": 960,
+      "hauteur": 600,
+      "decision": "validé visuellement",
+      "format": "WebP",
+      "droits": "CC0 1.0",
+      "verification_pack_distant": "base64 identique au fichier local décodé"
+    },
+    {
+      "titre": "Infrarouge",
+      "fichier": "v-infrarouge.webp",
+      "sha256": "657c198a7574f3050fb32e9069d161911c29c6abf328feeff6dac32d0b8e2e05",
+      "largeur": 960,
+      "hauteur": 600,
+      "decision": "validé visuellement",
+      "format": "WebP",
+      "droits": "CC0 1.0",
+      "verification_pack_distant": "base64 identique au fichier local décodé"
+    }
+  ],
+  "notes": [
+    "Les schémas ne sont pas des photos. Exemples fictifs signalés.",
+    "Corrections visuelles appliquées à Adresse mail, Sédiment, Gravitation, Hétérozygote et Fracture numérique après lecture des planches.",
+    "Audit de l'index réel à faire sur la branche de contrôle après import des packs."
+  ]
+}
