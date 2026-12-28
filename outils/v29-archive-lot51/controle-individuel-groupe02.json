@@ -1,0 +1,308 @@
+{
+  "lot": 51,
+  "groupe": 2,
+  "statut": "Contrôle individuel de candidats réservés, sans intégration",
+  "controle": "Lecture des pixels WebP archivés et rapprochement avec les métadonnées source ; licence déclarée, non libération du lot.",
+  "fichiers": [
+    {
+      "fichier": "v-andromede-mythologie.webp",
+      "titre": "Andromède (mythologie)",
+      "source": "https://commons.wikimedia.org/wiki/File:Corinthian_Vase_depicting_Perseus,_Andromeda_and_Ketos.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "auteur": "BishkekRocks",
+      "credit": "Vase corinthien antique représentant Persée, Andromède et le monstre marin Kétos. — BishkekRocks — CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Corinthian_Vase_depicting_Perseus,_Andromeda_and_Ketos.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "aeabef7babb9270583b240c259c57912066bb9847e9fc4a6785c052cdcde9b99",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-anemone-fraise.webp",
+      "titre": "Anémone fraise",
+      "source": "https://commons.wikimedia.org/wiki/File:Actinia_fragacea_%C3%A0_mar%C3%A9e_basse.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Patrice78500",
+      "credit": "Anémone fraise (Actinia fragacea) à marée basse. — Patrice78500 — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Actinia_fragacea_%C3%A0_mar%C3%A9e_basse.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "7b6cfa216d018180579e07dd489bbd30939ad0988fb58cb47b0709e64d0daa09",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-anniversaire.webp",
+      "titre": "Anniversaire",
+      "source": "https://commons.wikimedia.org/wiki/File:Birthday_cake.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "auteur": "Fir0002  at the English Wikipedia project",
+      "credit": "Gâteau d'anniversaire avec quinze bougies. — Fir0002  at the English Wikipedia project — CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Birthday_cake.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "976a6075f3db61e39a29591f0bd0bfbf90c1b9d2b514e260a874825917c87975",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-aphrodite-epineuse.webp",
+      "titre": "Aphrodite épineuse",
+      "source": "https://commons.wikimedia.org/wiki/File:Aphrodita_aculeata2.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "Anevrisme",
+      "credit": "Aphrodita aculeata photographiée à Oye-Plage. — Anevrisme — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Aphrodita_aculeata2.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "54759e4880e2c54d0537e794b617ff969118ecf7d9e7446d3b0d28a007dc2634",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-aquaponie.webp",
+      "titre": "Aquaponie",
+      "source": "https://commons.wikimedia.org/wiki/File:Portable_fish_farm_at_growing_power.jpg",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "auteur": "charlie vinz  from chicago",
+      "credit": "Installation aquaponique portable cultivant du cresson. — charlie vinz  from chicago — CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Portable_fish_farm_at_growing_power.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "cadb76d3032612f430e1dbfc67701b4967d403929f36d5a57e3a734423bdcc40",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-architecture-gothique.webp",
+      "titre": "Architecture gothique",
+      "source": "https://commons.wikimedia.org/wiki/File:Reims_Cathedral.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Balise42",
+      "credit": "Façade gothique de la cathédrale de Reims. — Balise42 — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Reims_Cathedral.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "74f74522fd3b0a32ebafb5567c5077431f3a8df2666ba60a6b631c86c473c933",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-architecture-moderne.webp",
+      "titre": "Architecture moderne",
+      "source": "https://commons.wikimedia.org/wiki/File:Exterieur_overzicht_-_Utrecht_-_20323960_-_RCE.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "A. J. van der Wal",
+      "credit": "Maison Rietveld-Schröder à Utrecht, exemple d'architecture moderne. — A. J. van der Wal — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Exterieur_overzicht_-_Utrecht_-_20323960_-_RCE.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "47f1031ca497ebb4b750917659d6a271a0340729378f112eb346ddde736111cd",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "à vérifier : Architecture moderne : vérifier droits du bâtiment et exception applicable."
+    },
+    {
+      "fichier": "v-ardoise.webp",
+      "titre": "Ardoise",
+      "source": "https://commons.wikimedia.org/wiki/File:Fumayschistewiki.jpg",
+      "licence": "CC BY 2.5",
+      "licence_url": "https://creativecommons.org/licenses/by/2.5",
+      "auteur": "Vincent Anciaux",
+      "credit": "Fragments de schistes ardoisiers. — Vincent Anciaux — CC BY 2.5 (https://creativecommons.org/licenses/by/2.5) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Fumayschistewiki.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "bbe899528226c376bf9fab20d427cff1036bb0bf4f3f3bc9eec0f196255c140a",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-arenes-de-lutece.webp",
+      "titre": "Arènes de Lutèce",
+      "source": "https://commons.wikimedia.org/wiki/File:P1090451_Paris_V_arenes_de_Lut%C3%A8ce_rwk.JPG",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "auteur": "Mbzt",
+      "credit": "Arènes de Lutèce, à Paris. — Mbzt — CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:P1090451_Paris_V_arenes_de_Lut%C3%A8ce_rwk.JPG — adaptation de format WebP, licence conservée.",
+      "sha256": "77b9ea0dc74b97f527be11a7b934796bb62678d396211ac4e51e10d702ade927",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-ariane-5.webp",
+      "titre": "Ariane 5",
+      "source": "https://commons.wikimedia.org/wiki/File:Webb_Liftoff_on_Ariane_5_(potm2201a)_(cropped).png",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "auteur": "ESA/CNES/Arianespace/Optique Vidéo du CSG - JM Guillon",
+      "credit": "Décollage d'Ariane 5 emportant le télescope James Webb. — ESA/CNES/Arianespace/Optique Vidéo du CSG - JM Guillon — CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Webb_Liftoff_on_Ariane_5_(potm2201a)_(cropped).png — adaptation de format WebP, licence conservée.",
+      "sha256": "e6426088f73269a3699a1a1a5b8e2da19594796989baedddd480cff2f5402afb",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "à vérifier : Crédit multi-organismes : confirmer licence sur la source ESA."
+    },
+    {
+      "fichier": "v-arret-de-bus.webp",
+      "titre": "Arrêt de bus",
+      "source": "https://commons.wikimedia.org/wiki/File:R%C3%A9seau_TUB_-_Arr%C3%AAt_Hillion_Centre.1.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Kev22",
+      "credit": "Arrêt de bus Hillion Centre, réseau TUB. — Kev22 — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:R%C3%A9seau_TUB_-_Arr%C3%AAt_Hillion_Centre.1.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "31cca7d06dd7c7741a3a078ba7e63e4bfa401dadda498c7fcf94d33f2a249c32",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-assassinat-de-samuel-paty.webp",
+      "titre": "Assassinat de Samuel Paty",
+      "source": "https://commons.wikimedia.org/wiki/File:Rassemblement_coll%C3%A8ge_conflans_17_10_20_-_fleurs_1.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Silanoc",
+      "credit": "Fleurs et messages déposés en hommage à Samuel Paty. — Silanoc — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Rassemblement_coll%C3%A8ge_conflans_17_10_20_-_fleurs_1.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "c7e8a5e2008eb685a3921f60f1fd909a4d75b92d46cfe76cd947ea26865c4336",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "à vérifier : Messages manuscrits et documents tiers lisibles : préférer photo de fleurs sans textes identifiants."
+    },
+    {
+      "fichier": "v-aurignacien.webp",
+      "titre": "Aurignacien",
+      "source": "https://commons.wikimedia.org/wiki/File:Lame_Aurignac_Lartet_global_N%C2%B0II.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Didier Descouens",
+      "credit": "Grattoir sur lame aurignacien, trois vues du même spécimen. — Didier Descouens — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Lame_Aurignac_Lartet_global_N%C2%B0II.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "555670b07fcddeba11f5c9ca7c2075d870bab7cd0062cf653967404e8b330ddc",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-avenue-des-champs-elysees.webp",
+      "titre": "Avenue des Champs-Élysées",
+      "source": "https://commons.wikimedia.org/wiki/File:Avenue_des_Champs-%C3%89lys%C3%A9es,_Paris_3_October_2010.jpg",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "auteur": "SoWhat",
+      "credit": "Avenue des Champs-Élysées et Arc de Triomphe, Paris. — SoWhat — CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Avenue_des_Champs-%C3%89lys%C3%A9es,_Paris_3_October_2010.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "e5d27df9cfb205034e92f8ea45d082721d4d5c15250af576f575f37baba52db0",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-bonifacien.webp",
+      "titre": "Bonifacien",
+      "source": "https://commons.wikimedia.org/wiki/File:Ligurian_language_in_France.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Isoletta",
+      "credit": "Carte des dialectes ligures en France, Bonifacio figurant en violet. — Isoletta — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Ligurian_language_in_France.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "98deb6238f9b055276226ee1e4bd1db182475aa109c699d156d50fbd696f8df9",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "à vérifier : Carte sans légende des couleurs ; fond et données à vérifier."
+    },
+    {
+      "fichier": "v-centre-d-histoire-de-la-resistance-et-de-la-deportation.webp",
+      "titre": "Centre d'histoire de la résistance et de la déportation",
+      "source": "https://commons.wikimedia.org/wiki/File:CHRD-Lyon_Scenographie_exposition_Lyon_dans_la_guerre_(3)_@Pierre_Verrier.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Pierre Verrier",
+      "credit": "Salle de l'exposition permanente du CHRD de Lyon. — Pierre Verrier — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:CHRD-Lyon_Scenographie_exposition_Lyon_dans_la_guerre_(3)_@Pierre_Verrier.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "8f2a56b4b540bc1c23977a4d40cb96bbada8186f4a3ca7d509082bfeda5f3a0c",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "à vérifier : Scénographie et documents exposés : vérifier droits des éléments reproduits."
+    },
+    {
+      "fichier": "v-centre-regional-operationnel-de-surveillance-et-de-sauvetage.webp",
+      "titre": "Centre régional opérationnel de surveillance et de sauvetage",
+      "source": "https://commons.wikimedia.org/wiki/File:Phare_du_cap_Gris-nez_DSC_8426.JPG",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "Pline",
+      "credit": "Phare et bâtiments du cap Gris-Nez. — Pline — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Phare_du_cap_Gris-nez_DSC_8426.JPG — adaptation de format WebP, licence conservée.",
+      "sha256": "bbd04f3db72a60a558b2ce40deb2b39ea0ac7328722f970fa38dc07a48403f92",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "à vérifier : La source identifie le phare, confirmer la présence du CROSS et légender précisément."
+    },
+    {
+      "fichier": "v-chat-de-gouttiere.webp",
+      "titre": "Chat de gouttière",
+      "source": "https://commons.wikimedia.org/wiki/File:Rsgranne_-_Cats_cats_cats!_(Arrow_Rock,_Missouri,_20050703)_03_(by-sa).jpg",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "auteur": "Scott Granneman  from St. Louis, MO, USA",
+      "credit": "Groupe de chats domestiques vivant en liberté dans le Missouri. — Scott Granneman  from St. Louis, MO, USA — CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Rsgranne_-_Cats_cats_cats!_(Arrow_Rock,_Missouri,_20050703)_03_(by-sa).jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "fc7d7bff1c0d2962c740de4ffca218288eea0be45399601d4d28d40cecbb379a",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "à vérifier : Chats libres, absence de pedigree non établie ; choisir un sujet individuel mieux cadré."
+    },
+    {
+      "fichier": "v-classe-agosta.webp",
+      "titre": "Classe Agosta",
+      "source": "https://commons.wikimedia.org/wiki/File:OuessantBrest2005.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "auteur": "Yannick Le Bris",
+      "credit": "Sous-marin Ouessant en rade de Brest en 2005. — Yannick Le Bris — CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:OuessantBrest2005.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "ec3d9b12e7b60f9e68a180987274ca8a4e957b5ae79fc625efa5db31b48ca4c7",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-colobe-guereza.webp",
+      "titre": "Colobe guéréza",
+      "source": "https://commons.wikimedia.org/wiki/File:2021_sep_kenia-111_(51676967581).jpg",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "auteur": "leopoldo de castro",
+      "credit": "Colobe noir et blanc photographié au Kenya. — leopoldo de castro — CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:2021_sep_kenia-111_(51676967581).jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "07db3fb4a842e017b10e382742043e1146276fb0535667b0f621ef753006c925",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "à vérifier : Source ne nomme pas l'espèce ; confirmer Colobus guereza."
+    }
+  ]
+}
