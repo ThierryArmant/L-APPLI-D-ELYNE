@@ -1,0 +1,75 @@
+name: V29 - Deux documents historiques rares
+on:
+  push:
+    branches: [gpt-v29-lot99-documents-rares]
+    paths: ['.github/workflows/v29-lot99-documents-rares.yml']
+permissions:
+  contents: write
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            /outils/v29-lot99-inspection
+          sparse-checkout-cone-mode: false
+      - run: python -m pip install pillow pymupdf
+      - name: Récupérer les documents historiques
+        run: |
+          python - <<'PY'
+          import json,base64,hashlib,io,pathlib,urllib.request,urllib.parse
+          from PIL import Image,ImageOps
+          import fitz
+          out=pathlib.Path('outils/v29-lot99-inspection');out.mkdir(parents=True,exist_ok=True)
+          ua='ElyneEducationalAlbum/29 (github.com/ThierryArmant/L-APPLI-D-ELYNE)'
+          def req(url,maximum=80*1024*1024):
+              assert urllib.parse.urlparse(url).hostname in {'commons.wikimedia.org','upload.wikimedia.org','thumb.wikimedia.org'}
+              with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':ua}),timeout=90) as f:
+                  assert urllib.parse.urlparse(f.geturl()).hostname in {'commons.wikimedia.org','upload.wikimedia.org','thumb.wikimedia.org'}
+                  b=f.read(maximum+1)
+                  assert len(b)<=maximum
+                  return b
+          def save(row,pic):
+              with Image.open(io.BytesIO(pic)) as im:
+                  im=ImageOps.exif_transpose(im).convert('RGB');row['dimensions_original']=im.size
+                  im.thumbnail((1200,900),Image.Resampling.LANCZOS)
+                  buf=io.BytesIO();im.save(buf,'WEBP',quality=86,method=6);data=buf.getvalue()
+              row.update(statut='candidat à vérifier',dimensions=im.size,sha256=hashlib.sha256(data).hexdigest(),sha256_original=hashlib.sha256(pic).hexdigest())
+              (out/(row['fichier']+'.b64')).write_text(base64.b64encode(data).decode())
+          rows=[]
+          r={'titre':'Clotaire IV','fichier':'v-clotaire-iv.webp','source':'https://commons.wikimedia.org/wiki/File:Portret_van_Chlotarius_IV,_koning_van_Frankrijk,_RP-P-1920-1177.jpg','auteur':'Graveur anonyme, éditeur Balthazar Moncornet / Rijksmuseum','licence':'CC0 / domaine public','notice':'https://www.rijksmuseum.nl/nl/collectie/object/Portret-van-Chlotarius-IV%2C-koning-van-Frankrijk--762d2d25db789dc85032e729031913f9'}
+          try:
+              title='File:Portret van Chlotarius IV, koning van Frankrijk, RP-P-1920-1177.jpg'
+              u='https://commons.wikimedia.org/w/api.php?'+urllib.parse.urlencode({'action':'query','format':'json','titles':title,'prop':'imageinfo','iiprop':'url|extmetadata','iiurlwidth':'960'})
+              page=next(iter(json.loads(req(u))['query']['pages'].values()));info=page['imageinfo'][0]
+              r['metadata']=info['extmetadata'];r['url_image']=info.get('thumburl',info['url'])
+              assert r['metadata']['LicenseShortName']['value'] in ['CC0','Public domain']
+              save(r,req(r['url_image']))
+          except Exception as e: r.update(statut='echec',erreur=repr(e))
+          rows.append(r)
+          r={'titre':'Philippe de France (1209-1218)','fichier':'v-philippe-de-france-1209-1218.webp','source':'https://upload.wikimedia.org/wikipedia/commons/3/30/Bulletin_de_la_Soci%C3%A9t%C3%A9_nivernaise_des_sciences%2C_lettres_et_arts_%28IA_bulletindelasoc00sciegoog%29.pdf#page=191','auteur':'Société nivernaise des sciences, lettres et arts, 1869, seconde série tome III','licence':'Domaine public (publication de 1869)','notice':'Document historique imprimé, mention de Philippe fils aîné de Louis VIII en juillet 1218 ; non portrait.'}
+          try:
+              raw=req(r['source'].split('#')[0],150*1024*1024)
+              d=fitz.open(stream=raw,filetype='pdf')
+              p=d[190]
+              hits=p.search_for('fils aîné du prince')
+              if hits:
+                  a=hits[0];clip=fitz.Rect(0,max(0,a.y0-75),p.rect.width,min(p.rect.height,a.y1+35))
+              else: clip=p.rect
+              r['page']=191;r['texte_ocr']=p.get_text()[:2500];r['rognage']=list(clip)
+              pic=p.get_pixmap(matrix=fitz.Matrix(2.5,2.5),clip=clip,alpha=False).tobytes('png')
+              save(r,pic)
+          except Exception as e:r.update(statut='echec',erreur=repr(e))
+          rows.append(r)
+          (out/'records.json').write_text(json.dumps(rows,ensure_ascii=False,indent=2)+'\n')
+          print([(r['titre'],r['statut'],r.get('erreur')) for r in rows])
+          PY
+      - name: Archiver les résultats
+        run: |
+          git add --sparse outils/v29-lot99-inspection
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git commit -m "V29 : documents historiques rares à vérifier"
+          git push origin HEAD:refs/heads/gpt-v29-lot99-documents-rares
