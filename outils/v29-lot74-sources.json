@@ -1,0 +1,46 @@
+[
+  {
+    "titre": "Plongeon (oiseau)",
+    "fichier": "v-plongeon-oiseau.webp",
+    "source": "https://www.usgs.gov/media/images/common-loon-gavia-immer",
+    "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/Animals_Birds_00059.jpg",
+    "auteur": "John J. Mosesso / USGS",
+    "legende": "Plongeon huard (Gavia immer), photographié par l’USGS.",
+    "preuve_droits": "https://www.usgs.gov/media/images/common-loon-gavia-immer",
+    "licence": "Public domain",
+    "statut": "candidat; vérifier image et droit"
+  },
+  {
+    "titre": "Piment",
+    "fichier": "v-piment.webp",
+    "source": "https://www.ars.usda.gov/oc/images/photos/featuredphoto/nov22/hotpeppers/",
+    "url": "https://aglab.ars.usda.gov/sites/default/files/styles/embedded/public/media/images/HabaneroChilisd812-5.jpg?itok=sOs-EI7L",
+    "auteur": "Stephen Ausmus / USDA Agricultural Research Service",
+    "legende": "Piments habanero orange de la variété TigerPaw-NR, photographie USDA.",
+    "preuve_droits": "https://www.ars.usda.gov/oc/images/copyright",
+    "licence": "Public domain",
+    "statut": "candidat; vérifier correspondance photo D812-5 et droit des Featured Photos"
+  },
+  {
+    "titre": "Paludisme",
+    "fichier": "v-paludisme.webp",
+    "source": "https://wwwn.cdc.gov/PHIL/Details.aspx?pid=20404",
+    "url": "https://wwwn.cdc.gov/phil/PHIL_Images/20404/20404_lores.jpg",
+    "auteur": "CDC / Dr Mae Melvin",
+    "legende": "Photomicrographie de 1966 : parasite Plasmodium malariae dans un globule rouge, agent du paludisme.",
+    "preuve_droits": "https://wwwn.cdc.gov/PHIL/Details.aspx?pid=20404",
+    "licence": "Public domain",
+    "statut": "candidat; vérifier image et droit"
+  },
+  {
+    "titre": "Scarlatine",
+    "fichier": "v-scarlatine.webp",
+    "source": "https://wwwn.cdc.gov/PHIL/Details.aspx?pid=2109",
+    "url": "https://wwwn.cdc.gov/phil/PHIL_Images/09132002/00003/PHIL_2109_lores.jpg",
+    "auteur": "CDC / Public Health Image Library",
+    "legende": "Photomicrographie de Streptococcus pyogenes, bactérie responsable notamment de la scarlatine.",
+    "preuve_droits": "https://wwwn.cdc.gov/PHIL/Details.aspx?pid=2109",
+    "licence": "Public domain",
+    "statut": "candidat; vérifier image et droit"
+  }
+]
