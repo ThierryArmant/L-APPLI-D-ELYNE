@@ -27464,6 +27464,61 @@
       "credit": "Photographie de la maquette de la sonde Rosetta (échelle 1:4), exposée au festival Bluedot à Jodrell Bank, avec panneau solaire et antenne ; la sonde réelle n'est pas photographiée ici. — Photograph by  Mike Peel  ( www.mikepeel.net ). — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:Model_of_the_Rosetta_satellite.jpg — Vignette redimensionnée/convertie en WebP, licence conservée.",
       "sha256": "883f5beb58215989aadebe99607aae8876c5c7cebe87c4bb27194e5f0db6249e",
       "pack": "vikidia-docs-v29-lot92-007.json"
+    },
+    {
+      "fichier": "v-l-or-du-rhin.webp",
+      "titre": "L'Or du Rhin",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot94-reperes/outils/v29-schemas-lot94.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Repère bibliographique : prologue de la tétralogie de Richard Wagner créé en 1869. Aucune musique ni image de mise en scène reproduite. Référence : https://www.operadeparis.fr/apropos/ressources/le-vocabulaire-de-lopera ; https://www.operadeparis.fr/saison-26-27/opera/lor-du-rhin — CC0 1.0.",
+      "sha256": "8d20049ba1de4c4bfda8ebebd64772f844d59a571b7143f3125512a482060858",
+      "pack": "vikidia-docs-v29-lot94-001.json"
+    },
+    {
+      "fichier": "v-plan-xvii.webp",
+      "titre": "Plan XVII",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot94-reperes/outils/v29-schemas-lot94.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Repère historique non opérationnel : plan français adopté en 1913, au contexte de l'entrée en guerre en 1914. Référence : https://www.musee-du-genie-angers.fr/fpdb/19771022-10-aout1914%E2%80%93lamobilisationetlaconcentrationdesforces.pdf#page=3 — CC0 1.0.",
+      "sha256": "43beaf72b5716321c1d30703dbb8dc32fce29f73553aef789cd9b6df244e26ed",
+      "pack": "vikidia-docs-v29-lot94-002.json"
+    },
+    {
+      "fichier": "v-encerclement.webp",
+      "titre": "Encerclement",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot94-reperes/outils/v29-schemas-lot94.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Définition visuelle générale du terme, sans manœuvre militaire, carte tactique ou instruction. Référence : https://www.larousse.fr/dictionnaires/college/encerclement/14205 — CC0 1.0.",
+      "sha256": "9abf2d251dabf3e806126bdec3c10c662f4a9e9e3081e4bb09bfb55d5ecf895c",
+      "pack": "vikidia-docs-v29-lot94-003.json"
+    },
+    {
+      "fichier": "v-mer-de-seram.webp",
+      "titre": "Mer de Seram",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot94-reperes/outils/v29-schemas-lot94.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Repères de situation géographique en Indonésie entre Seram, Misool et l'ouest de la Papouasie. Disposition indicative, pas carte de navigation. Référence : https://journal.iagi.or.id/index.php/FOSI/article/view/190 ; https://sharkrayareas.org/portfolio-item/seram-sea-isra/ — CC0 1.0.",
+      "sha256": "20ab29e25bb854e74a4ecf3edb5f9a3c56435047947c2f0b4da005e7c4edc101",
+      "pack": "vikidia-docs-v29-lot94-004.json"
+    },
+    {
+      "fichier": "v-mer-des-moluques.webp",
+      "titre": "Mer des Moluques",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot94-reperes/outils/v29-schemas-lot94.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Repères de situation de la mer des Moluques entre Sulawesi, Halmahera et les îles Sula. Disposition indicative, pas carte de navigation. Référence : https://www.pemsea.org/sites/default/files/2023-11/Regional%20State%20of%20Ocean%20and%20Coasts%202021%20The%20East%20Asian%20Seas%20Region%20VOLUME%201.pdf#page=41 — CC0 1.0.",
+      "sha256": "04d74530411ca91b19859278a06ce6002266ff2552f20856c061b04ca67cd2bb",
+      "pack": "vikidia-docs-v29-lot94-005.json"
     }
   ],
   "comparaisons": [

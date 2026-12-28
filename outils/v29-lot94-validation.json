@@ -1,0 +1,43 @@
+{
+  "lot": 94,
+  "statut": "5 schémas originaux contrôlés visuellement sur planches; correction de la flèche nord Moluques; références et empreintes SHA256 renseignées",
+  "images": [
+    {
+      "titre": "L'Or du Rhin",
+      "fichier": "v-l-or-du-rhin.webp",
+      "sha256": "8d20049ba1de4c4bfda8ebebd64772f844d59a571b7143f3125512a482060858",
+      "largeur": 960,
+      "hauteur": 600
+    },
+    {
+      "titre": "Plan XVII",
+      "fichier": "v-plan-xvii.webp",
+      "sha256": "43beaf72b5716321c1d30703dbb8dc32fce29f73553aef789cd9b6df244e26ed",
+      "largeur": 960,
+      "hauteur": 600
+    },
+    {
+      "titre": "Encerclement",
+      "fichier": "v-encerclement.webp",
+      "sha256": "9abf2d251dabf3e806126bdec3c10c662f4a9e9e3081e4bb09bfb55d5ecf895c",
+      "largeur": 960,
+      "hauteur": 600
+    },
+    {
+      "titre": "Mer de Seram",
+      "fichier": "v-mer-de-seram.webp",
+      "sha256": "20ab29e25bb854e74a4ecf3edb5f9a3c56435047947c2f0b4da005e7c4edc101",
+      "largeur": 960,
+      "hauteur": 600
+    },
+    {
+      "titre": "Mer des Moluques",
+      "fichier": "v-mer-des-moluques.webp",
+      "sha256": "04d74530411ca91b19859278a06ce6002266ff2552f20856c061b04ca67cd2bb",
+      "largeur": 960,
+      "hauteur": 600
+    }
+  ],
+  "compilation": false,
+  "test_tablette": false
+}

@@ -1,0 +1,35 @@
+{
+  "statut": "contrôle isolé, non officiel",
+  "avant": {
+    "total": 4828,
+    "examines": 3587,
+    "school": 1993,
+    "schoolValid": 1993,
+    "viki": 2835,
+    "vikiValid": 1594
+  },
+  "apres": {
+    "total": 4828,
+    "examines": 3592,
+    "school": 1993,
+    "schoolValid": 1993,
+    "viki": 2835,
+    "vikiValid": 1599
+  },
+  "ajouts": 5,
+  "lots": {
+    "94": 5
+  },
+  "fichiers": [
+    "v-l-or-du-rhin.webp",
+    "v-plan-xvii.webp",
+    "v-encerclement.webp",
+    "v-mer-de-seram.webp",
+    "v-mer-des-moluques.webp"
+  ],
+  "second_passage": 0,
+  "index_preexistant_preserve": true,
+  "compilation": false,
+  "test_tablette": false,
+  "sha256_index": "0afdde83b3788a4b6235816840b5fadb69c7f5802a4bd980d483721c551a5eb5"
+}
