@@ -25484,6 +25484,28 @@
       "credit": "Tristan da Cunha photographié depuis l’ISS le 6 février 2013 ; le cratère du Queen Mary’s Peak est au centre de l’île. — NASA / Expedition 34 crew, ISS Crew Earth Observations, Johnson Space Center — Domaine public : https://science.nasa.gov/earth/faq/ — Photographie spatiale authentique, mise à l’échelle.",
       "sha256": "ce8f30f299824ffa5005cd5d988cebeff7b09dbd2dc49febc5242f5c063a5453",
       "pack": "vikidia-docs-v29-lot73-002.json"
+    },
+    {
+      "fichier": "v-plongeon-oiseau.webp",
+      "titre": "Plongeon (oiseau)",
+      "type": "photo",
+      "source": "https://www.usgs.gov/media/images/common-loon-gavia-immer",
+      "licence": "Public domain",
+      "auteur": "John J. Mosesso / USGS",
+      "credit": "Plongeon huard (Gavia immer), photographié par l’USGS. — John J. Mosesso / USGS — Domaine public : https://www.usgs.gov/media/images/common-loon-gavia-immer — Photographie scientifique authentique, mise à l’échelle.",
+      "sha256": "f4592e91d6b53fb3dc0e4afe9c9e33c52b481272b107523ff092cf42693f434c",
+      "pack": "vikidia-docs-v29-lot74-001.json"
+    },
+    {
+      "fichier": "v-paludisme.webp",
+      "titre": "Paludisme",
+      "type": "photo",
+      "source": "https://wwwn.cdc.gov/PHIL/Details.aspx?pid=20404",
+      "licence": "Public domain",
+      "auteur": "CDC / Dr Mae Melvin",
+      "credit": "Photomicrographie de 1966 : parasite Plasmodium malariae dans un globule rouge, agent du paludisme. — CDC / Dr Mae Melvin — Domaine public : https://wwwn.cdc.gov/PHIL/Details.aspx?pid=20404 — Photographie scientifique authentique, mise à l’échelle.",
+      "sha256": "5719908f21fb4d90d99d28fdd87910dc8f36d6f83cbb52a464b55eb33dd10ad6",
+      "pack": "vikidia-docs-v29-lot74-002.json"
     }
   ],
   "comparaisons": [
