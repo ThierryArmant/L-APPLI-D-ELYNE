@@ -1,0 +1,74 @@
+[
+  {
+    "titre": "Rwenzori",
+    "fichier": "v-rwenzori.webp",
+    "source": "https://science.nasa.gov/earth/earth-observatory/mountains-of-the-moon-154313/",
+    "url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/154000/154313/rwenzori_oli2_20240313_lrg.jpg",
+    "auteur": "Lauren Dauphin / NASA Earth Observatory, données Landsat USGS",
+    "legende": "Vue satellite en couleurs naturelles des monts Rwenzori, mars 2024.",
+    "preuve_droits": "https://science.nasa.gov/earth/faq/",
+    "licence": "Public domain",
+    "statut": "candidat; vérifier image et droit",
+    "alternative_lot61": false
+  },
+  {
+    "titre": "Tibet",
+    "fichier": "v-tibet.webp",
+    "source": "https://science.nasa.gov/earth/earth-observatory/tibet-36252/",
+    "url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/36000/36252/tibet_tmo_2008353_lrg.jpg",
+    "auteur": "Jeff Schmaltz / NASA GSFC MODIS Rapid Response Team",
+    "legende": "Vue satellite du haut plateau tibétain, décembre 2008.",
+    "preuve_droits": "https://science.nasa.gov/earth/faq/",
+    "licence": "Public domain",
+    "statut": "candidat; vérifier image et droit",
+    "alternative_lot61": false
+  },
+  {
+    "titre": "Lançon (poisson)",
+    "fichier": "v-lancon-poisson.webp",
+    "source": "https://www.usgs.gov/media/images/pacific-sand-lance-beach-seine",
+    "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/thumbnails/image/sand%20lance.JPG",
+    "auteur": "David Ayers / USGS",
+    "legende": "Lançon du Pacifique photographié sur un filet, État de Washington.",
+    "preuve_droits": "https://www.usgs.gov/media/images/pacific-sand-lance-beach-seine",
+    "licence": "Public domain",
+    "statut": "candidat; vérifier image et droit",
+    "alternative_lot61": false
+  },
+  {
+    "titre": "Paléontologie",
+    "fichier": "v-paleontologie.webp",
+    "source": "https://www.usgs.gov/media/images/fossil-carnivore-skull",
+    "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/thumbnails/image/jd323.jpg",
+    "auteur": "USGS / Geology and Ecology of National Parks",
+    "legende": "Moulage d’un crâne fossile de carnivore provenant de la formation de John Day, présenté au musée paléontologique.",
+    "preuve_droits": "https://www.usgs.gov/media/images/fossil-carnivore-skull",
+    "licence": "Public domain",
+    "statut": "candidat; vérifier image et droit",
+    "alternative_lot61": false
+  },
+  {
+    "titre": "Poisson-loup",
+    "fichier": "v-poisson-loup.webp",
+    "source": "https://www.fisheries.noaa.gov/species/atlantic-wolffish",
+    "url": "https://www.fisheries.noaa.gov/s3/styles/full_width/s3/dam-migration/wolffish_woods_hole_aquarium.jpg?itok=XM8NaJS9",
+    "auteur": "NOAA Fisheries / Woods Hole Science Aquarium",
+    "legende": "Poisson-loup de l’Atlantique (Anarhichas lupus), photographie en aquarium.",
+    "preuve_droits": "https://cd2-www.fisheries.noaa.gov/national/about-us/website-policies-and-disclaimers",
+    "licence": "Public domain",
+    "statut": "candidat; vérifier image et droit",
+    "alternative_lot61": true
+  },
+  {
+    "titre": "Sierra Nevada (États-Unis)",
+    "fichier": "v-sierra-nevada-etats-unis.webp",
+    "source": "https://www.usgs.gov/media/images/sierraescarpmentcajpg",
+    "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/thumbnails/image/SierraEscarpmentCA.jpg",
+    "auteur": "G. Thomas / Wikimedia Commons, reproduit par USGS",
+    "legende": "Panorama de la Sierra Nevada en Californie.",
+    "preuve_droits": "https://www.usgs.gov/media/images/sierraescarpmentcajpg",
+    "licence": "Public domain",
+    "statut": "candidat; vérifier image et droit",
+    "alternative_lot61": false
+  }
+]
