@@ -16,25 +16,13 @@ def query(host, params):
     return v['query']
 def clean(v):
     return html.unescape(re.sub(r'<[^>]+>',' ',v or '')).strip()
-titles=list(dict.fromkeys(x[1] for x in pairs))
-q=query('fr.wikipedia.org',{'prop':'pageimages','piprop':'name|thumbnail','pithumbsize':640,'pilimit':50,'pilicense':'free','redirects':1,'titles':'|'.join(titles)})
-rename={x['from']:x['to'] for x in q.get('normalized',[])+q.get('redirects',[])}
-pages={p['title']:p for p in q['pages']}
-def resolve(t):
-    for _ in range(5):
-        if t not in rename: break
-        t=rename[t]
-    return t
-imgs={p['pageimage'] for p in q['pages'] if p.get('pageimage')}
-print('ALBUM_META_PAGES:'+str(len(q['pages']))+' images='+str(len(imgs)))
-if not imgs:sys.exit(0)
-time.sleep(12)
+norm=lambda x:x.replace('_',' ')
+imgs={norm(x[2]) for x in pairs}
 data=query('commons.wikimedia.org',{'prop':'imageinfo','iiprop':'url|extmetadata|mime','iiurlwidth':640,'iiextmetadatafilter':'Artist|LicenseShortName|LicenseUrl|UsageTerms|ImageDescription|AttributionRequired','titles':'|'.join('File:'+x for x in sorted(imgs))})
-files={p['title'].removeprefix('File:'):p['imageinfo'][0] for p in data['pages'] if p.get('imageinfo')}
-for title,wp in pairs:
-    p=pages.get(resolve(wp),{})
-    filename=p.get('pageimage')
-    ii=files.get(filename)
+files={norm(p['title'].removeprefix('File:')):p['imageinfo'][0] for p in data['pages'] if p.get('imageinfo')}
+for title,wp,filename in pairs:
+    p={'title':wp}
+    ii=files.get(norm(filename))
     if not ii:
         print('ALBUM_META_MISSING:'+json.dumps({'titre':title,'page':wp,'file':filename},ensure_ascii=False));continue
     md=ii.get('extmetadata',{})
