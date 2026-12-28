@@ -3542,7 +3542,29 @@ const liloDessins=(()=>{
   });
   return s+L(12,256,468,256,'#d7d4cb',1)+write(foot,240,277,446,34,14,C.rose,C.gris,'middle');
  }
- function choix(c){const maths=mathIllustration(c);if(maths)return maths;const science=scienceIllustration(c);if(science)return science;const espace=scienceSpaceIllustration(c);if(espace)return espace;const paleo=paleoIllustration(c);if(paleo)return paleo;const hist=historyIllustration(c);if(hist)return hist;const geo=geoIllustration(c);if(geo)return geo;const art=artsSportIllustration(c);if(art)return art;const culture=cultureIllustration(c);if(culture)return culture;const fr=francaisIllustration(c);if(fr)return fr;if(c.s==='Vikidia'){const q=scene(c.title);return q||vikimage(c)}if(LIEU[c.title]&&typeof liloCartes!=='undefined'){const v=liloCartes.vignette(LIEU[c.title],c.title.replace(/^Département : /,''));if(v)return v}if(EMO[c.title])return affiche(c,EMO[c.title]);if(ETAPES[c.title])return etapes(c.title,ETAPES[c.title]);if(DUOS[c.title])return duo(DUOS[c.title],c.title.replace(/^Ne plus confondre (.)/,(m,a)=>a.toUpperCase()));
+ function scolaireLot24(c){
+ const d={
+ 'EMI':{
+ 'Vérifier une information':[['Auteur et date','Qui a publié ? Quand ?'],['Source','Retrouve le document original.'],['Comparer','Deux sources indépendantes concordent ?'],'Exemple : une vieille photo peut être hors contexte.'],
+ 'Repérer une fausse information':[['Stop','Ne partage pas sous le coup de l’émotion.'],['Vérifie','Auteur, date, lieu et contexte de l’image.'],['Compare','Cherche une confirmation indépendante.'],'En cas de doute, demande à un adulte.'],
+ 'Droit à l’image et données personnelles':[['Photo d’un camarade','Demande son accord et celui de ses parents.'],['Données privées','Garde adresse, école et nom pour toi.'],['Avant de publier','Demande l’aide de tes parents.'],'Tu peux aussi choisir de ne rien publier.'],
+ 'Le droit d’auteur':[['Texte','Reformule avec tes propres mots.'],['Citation courte','Guillemets, auteur et source.'],['Image ou musique','Vérifie le droit de réutilisation.'],'Citer la source ne suffit pas toujours pour copier.'],
+ 'Les réseaux sociaux':[['Avant tout','Respecte les règles fixées par tes parents.'],['Message suspect','Ne réponds pas à un inconnu.'],['Si tu es gênée','Montre le message à un adulte de confiance.'],'N’ouvre pas de compte sans autorisation.'],
+ 'Le journal et le journaliste':[['Titre','Une nouvelle mare à l’école'],['Chapeau','La classe a créé une mare mardi.'],['Article','Qui ? Quoi ? Où ? Quand ? Comment ? Pourquoi ?'],'Exemple fictif : un fait se vérifie, un avis se discute.']},
+ 'Méthodes':{
+ 'Apprendre une leçon':[['Lire','Comprends une petite partie.'],['Cacher','Redis-la avec tes mots, sans regarder.'],['Vérifier','Corrige, puis recommence demain.'],'Se tester aide à mémoriser.'],
+ 'S’organiser dans ses devoirs':[['Agenda','Demain : maths et lecture.'],['Priorités','Maths, puis lecture ; une tâche à la fois.'],['Préparer','Range les cahiers dans le sac.'],'Avance un peu sur les devoirs de la semaine.'],
+ 'Préparer un exposé':[['Question','Comment les abeilles aident-elles les fleurs ?'],['Plan','Introduction, idées principales, conclusion.'],['Entraînement','Mots-clés, voix haute, chronomètre.'],'Compare des sources avec un adulte.'],
+ 'Réviser pour un contrôle':[['Mardi','Relis, puis cache la leçon.'],['Mercredi','Refais un exercice et vérifie.'],['Jeudi','Teste les points encore difficiles.'],'Exemple : contrôle vendredi.'],
+ 'Lire un énoncé de problème':[['Énoncé','Léa a 9 ans. Elle achète 3 cahiers à 2 €.'],['Question','Prix total ? L’âge ne sert pas au calcul.'],['Calcul','3 × 2 € = 6 €'],'Réponse : Léa dépense 6 €.'],
+ 'Vérifier son travail':[['Consigne','Ai-je répondu à toutes les questions ?'],['Résultat','Est-il plausible ? Unité correcte ?'],['Relecture','Vérifie accords, calculs et mots oubliés.'],'Un crayon à 200 € ? Vérifie ton calcul.']}}
+ const a=d[c.s]?.[c.title];if(!a)return '';
+ let v=R(0,0,W,H,'#f5f8fc')+T(240,26,c.title,c.title.length>35?17:20,{w:800});
+ const cols=['#215ca8','#236d45','#7542a0'];
+ for(let i=0;i<3;i++){const y=44+i*68;v+=R(20,y,440,59,'#fff','rx="9" stroke="#d5deeb"')+O(47,y+29,15,cols[i])+T(47,y+35,String(i+1),17,{f:'#fff',w:800})+T(72,y+21,a[i][0],16,{a:'start',f:cols[i],w:800})+T(72,y+43,a[i][1],13,{a:'start',w:600});}
+ return v+R(20,251,440,36,'#e1eaf7','rx="8"')+T(240,273,a[3],13,{w:600});
+}
+ function choix(c){const scolaire=scolaireLot24(c);if(scolaire)return scolaire;const maths=mathIllustration(c);if(maths)return maths;const science=scienceIllustration(c);if(science)return science;const espace=scienceSpaceIllustration(c);if(espace)return espace;const paleo=paleoIllustration(c);if(paleo)return paleo;const hist=historyIllustration(c);if(hist)return hist;const geo=geoIllustration(c);if(geo)return geo;const art=artsSportIllustration(c);if(art)return art;const culture=cultureIllustration(c);if(culture)return culture;const fr=francaisIllustration(c);if(fr)return fr;if(c.s==='Vikidia'){const q=scene(c.title);return q||vikimage(c)}if(LIEU[c.title]&&typeof liloCartes!=='undefined'){const v=liloCartes.vignette(LIEU[c.title],c.title.replace(/^Département : /,''));if(v)return v}if(EMO[c.title])return affiche(c,EMO[c.title]);if(ETAPES[c.title])return etapes(c.title,ETAPES[c.title]);if(DUOS[c.title])return duo(DUOS[c.title],c.title.replace(/^Ne plus confondre (.)/,(m,a)=>a.toUpperCase()));
   const sc=scene(c.title);if(sc)return sc;
   const x=Object.prototype.hasOwnProperty.call(EXACT,c.title)?EXACT[c.title]:null;if(x)return x();
   if(c.conjugation)return conjugaison(c);

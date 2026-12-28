@@ -7315,5 +7315,113 @@
     "signatureSchema": "8ff78149688b933651d67e063b9df3e15ec61513785c9dd71b2001b270e5cfc9",
     "decision": "schéma pédagogique validé",
     "note": "Exemples originaux relus : Synonymes : beau / joli : sens proche ; Antonymes : beau / laid : sens opposé ; Homophones : mer / mère : même son. Repère : Les homonymes ont la même forme sonore ou écrite."
+  },
+  {
+    "theme": "EMI",
+    "titre": "Vérifier une information",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "0eda8eb630b1f184f3b96ea9b704b71003f5ec1903ee77efa711ca55a449f498",
+    "signatureSchema": "d541d29546bd83d575ff47e8248a9fb2409ae32ff43b8a1e06550b6a873d2997",
+    "decision": "schéma pédagogique validé",
+    "note": "Trois vérifications distinctes : auteur/date, document original, sources indépendantes ; photo hors contexte."
+  },
+  {
+    "theme": "EMI",
+    "titre": "Repérer une fausse information",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "3d4a035fa1feb1608291782d7676237b6b2814181dee41ddc28b397e19555717",
+    "signatureSchema": "5999643bcc7814142ca7ee59b908299a7cec6aabfbb9378d67fee62681ca8c4f",
+    "decision": "schéma pédagogique validé",
+    "note": "Freiner le partage, vérifier le contexte et comparer ; solliciter un adulte."
+  },
+  {
+    "theme": "EMI",
+    "titre": "Droit à l’image et données personnelles",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "aac9451f3aac39a1a1ac754dd95263cb32038b9142cbdb2a0eac8119d80094ef",
+    "signatureSchema": "67a27cccd4ff62c93ca8cf324f0f75a8cac37cfaaebdbe235c766d67a92f2e4f",
+    "decision": "schéma pédagogique validé",
+    "note": "Accord de la personne et des parents pour un enfant ; protection des données ; pas d’incitation à publier."
+  },
+  {
+    "theme": "EMI",
+    "titre": "Le droit d’auteur",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "7449b06cb3487f2e47ed6fc2042e558982b879899820e74252892a96c306f7dc",
+    "signatureSchema": "361e2fe18bb5ced67878ccf4a5f507a1fbb157445a50896c937bebf0d4919914",
+    "decision": "schéma pédagogique validé",
+    "note": "Reformulation, citation courte attribuée et vérification des droits avant réutilisation."
+  },
+  {
+    "theme": "EMI",
+    "titre": "Les réseaux sociaux",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "02b177587b0f273989f46537e8c53068aea1b9a492a375d621a77c50b93d3c2b",
+    "signatureSchema": "7a2b4e578f9a27d6abc0367fc4bc48b29545652200e012df8fe7d79a8448ee99",
+    "decision": "schéma pédagogique validé",
+    "note": "Règles parentales prioritaires ; aucun lien ni ouverture de compte ; demander de l’aide."
+  },
+  {
+    "theme": "EMI",
+    "titre": "Le journal et le journaliste",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "12eaabae280e24d176ee7f862b7b1c0d7ac233e1e2809ee13bbaa2320c618e76",
+    "signatureSchema": "2642aa07b71e0ba098dde7238032dac9c47749d1f83ef46a39bf3402f3f06b98",
+    "decision": "schéma pédagogique validé",
+    "note": "Mini-article original fictif : titre, chapeau, questions du journaliste, distinction fait/avis."
+  },
+  {
+    "theme": "Méthodes",
+    "titre": "Apprendre une leçon",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "72f512074e44a08f58ee1a6e90bd8a7a1ce87dda6a24680e9f2157fd808e98e9",
+    "signatureSchema": "3dd2c8254638f66b4852f6d52c4cb345f4ff637847aa01feb24532355ab2a5f7",
+    "decision": "schéma pédagogique validé",
+    "note": "Rappel actif puis vérification et répétition espacée."
+  },
+  {
+    "theme": "Méthodes",
+    "titre": "S’organiser dans ses devoirs",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "892723944e9542b9a25f40b0d2af4e530fa82518290af66df31e2a56620845b2",
+    "signatureSchema": "e19e8fdef52702d7381def338e517cecc74d1df658b925fd522562ff5f1323f6",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemple d’agenda, ordre des tâches et préparation du sac."
+  },
+  {
+    "theme": "Méthodes",
+    "titre": "Préparer un exposé",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "40aadc156d8557a345f0d9a6a735a4ea8f06c77a8eaadb5244ea9569960580ef",
+    "signatureSchema": "8f642b149e46330c4f892ce96abfecf9f552cd36e28fbc9dcb9bac0e41b37e2a",
+    "decision": "schéma pédagogique validé",
+    "note": "Question sur les abeilles, plan et entraînement oral ; sources avec adulte."
+  },
+  {
+    "theme": "Méthodes",
+    "titre": "Réviser pour un contrôle",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "eaa30334634f5c935ae5a100fab207dba847fce77fc35d259ba1d3f05369fff2",
+    "signatureSchema": "bdc1b9f9e09c5d511dc3b64ff58dc97cc0deb94d5e157749d2453c18d8c1b959",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemple de planning mardi à jeudi pour contrôle vendredi."
+  },
+  {
+    "theme": "Méthodes",
+    "titre": "Lire un énoncé de problème",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "298240939b092c4f4fd62e597fc1245164963b7b0b1cdd0405ad69ff362a0f89",
+    "signatureSchema": "276e3983e620ff9ef4c0ee131289069b334346d9bd6d53219e787e1a246f661a",
+    "decision": "schéma pédagogique validé",
+    "note": "Distingue donnée inutile (âge), question et calcul exact 3 × 2 € = 6 €."
+  },
+  {
+    "theme": "Méthodes",
+    "titre": "Vérifier son travail",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "72e594fff82fae588b78f51dcb0d83f7e6366607347f6ef954db5b8c9be15240",
+    "signatureSchema": "240a30aaacbb86d9145dc54c6252eedbb727710d99eceab776027dd9cdb69914",
+    "decision": "schéma pédagogique validé",
+    "note": "Contrôle de la consigne, de l’unité, de la plausibilité et de la relecture."
   }
 ]
