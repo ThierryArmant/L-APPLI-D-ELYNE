@@ -1,0 +1,791 @@
+{
+  "acceptes": [
+    {
+      "titre": "Alaska",
+      "fichier": "v-alaska.webp",
+      "sha256": "adb55a648c2f799e7db0c39eb7576ec77673ec844288819a5abde757cf64dc9d",
+      "dimensions": [
+        960,
+        600
+      ],
+      "source_layer": "ne_50m_admin_1_states_provinces",
+      "source_features": [
+        "Alaska"
+      ],
+      "caption": "État des États-Unis — partie principale et îles visibles ; Zone géographique indicative.",
+      "bounds": [
+        -205.5,
+        46.0,
+        -100.5,
+        80.0
+      ],
+      "source": "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_50m_admin_1_states_provinces.geojson",
+      "credit": "État des États-Unis — partie principale et îles visibles ; Zone géographique indicative. — carte de localisation originale (projection simplifiée) ; données Natural Earth v5.1.2, domaine public (https://www.naturalearthdata.com/about/terms-of-use/). Entités sources : Alaska. Source : https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_50m_admin_1_states_provinces.geojson. Carte pédagogique sous CC BY-SA 3.0.",
+      "type": "schema",
+      "auteur": "Mon Carnet Élyne — cartographie originale, données Natural Earth",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "titre": "Atlas (chaîne de montagnes)",
+      "fichier": "v-atlas-chaine-de-montagnes.webp",
+      "sha256": "0b1ace525c0176b2c993f4c4d78c2b20d2de09b0c3063c1f5052ff8c439fbf34",
+      "dimensions": [
+        960,
+        600
+      ],
+      "source_layer": "ne_10m_geography_regions_polys",
+      "source_features": [
+        "Atlas"
+      ],
+      "caption": "Chaîne de montagnes du nord-ouest de l’Afrique ; Zone géographique indicative.",
+      "bounds": [
+        -18.35041531078254,
+        25.612896999999997,
+        17.82968431078253,
+        40.006257
+      ],
+      "source": "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_geography_regions_polys.geojson",
+      "credit": "Chaîne de montagnes du nord-ouest de l’Afrique ; Zone géographique indicative. — carte de localisation originale (projection simplifiée) ; données Natural Earth v5.1.2, domaine public (https://www.naturalearthdata.com/about/terms-of-use/). Entités sources : Atlas. Source : https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_geography_regions_polys.geojson. Carte pédagogique sous CC BY-SA 3.0.",
+      "type": "schema",
+      "auteur": "Mon Carnet Élyne — cartographie originale, données Natural Earth",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "titre": "Hokkaidō",
+      "fichier": "v-hokkaido.webp",
+      "sha256": "ec8ed6ba5e4d0cba08c09d7a4480d8afee1ab1b1a0513994e3af6c6d18fd45ce",
+      "dimensions": [
+        960,
+        600
+      ],
+      "source_layer": "ne_10m_geography_regions_polys",
+      "source_features": [
+        "Hokkaidō"
+      ],
+      "caption": "Île du nord du Japon ; Zone géographique indicative.",
+      "bounds": [
+        133.3022022308429,
+        40.1973583,
+        152.33387776915708,
+        46.7354047
+      ],
+      "source": "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_geography_regions_polys.geojson",
+      "credit": "Île du nord du Japon ; Zone géographique indicative. — carte de localisation originale (projection simplifiée) ; données Natural Earth v5.1.2, domaine public (https://www.naturalearthdata.com/about/terms-of-use/). Entités sources : Hokkaidō. Source : https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_geography_regions_polys.geojson. Carte pédagogique sous CC BY-SA 3.0.",
+      "type": "schema",
+      "auteur": "Mon Carnet Élyne — cartographie originale, données Natural Earth",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "titre": "Khakassie",
+      "fichier": "v-khakassie.webp",
+      "sha256": "f5686fcd468e8ce80600b36db3ac0e7580fca83ea82ce0b50220938c9af182e9",
+      "dimensions": [
+        960,
+        600
+      ],
+      "source_layer": "ne_50m_admin_1_states_provinces",
+      "source_features": [
+        "Khakassie"
+      ],
+      "caption": "République de la fédération de Russie ; Zone géographique indicative.",
+      "bounds": [
+        78.14268875789814,
+        50.0775793,
+        101.54284024210183,
+        56.68436170000001
+      ],
+      "source": "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_50m_admin_1_states_provinces.geojson",
+      "credit": "République de la fédération de Russie ; Zone géographique indicative. — carte de localisation originale (projection simplifiée) ; données Natural Earth v5.1.2, domaine public (https://www.naturalearthdata.com/about/terms-of-use/). Entités sources : Khakassie. Source : https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_50m_admin_1_states_provinces.geojson. Carte pédagogique sous CC BY-SA 3.0.",
+      "type": "schema",
+      "auteur": "Mon Carnet Élyne — cartographie originale, données Natural Earth",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "titre": "Mindanao",
+      "fichier": "v-mindanao.webp",
+      "sha256": "581a3c11e2e82158ee5938fbc4c4ad9e7e21abf1e3060a41c6a3be1738e03d2c",
+      "dimensions": [
+        960,
+        600
+      ],
+      "source_layer": "ne_10m_geography_regions_polys",
+      "source_features": [
+        "Mindanao"
+      ],
+      "caption": "Grande île du sud des Philippines ; Zone géographique indicative.",
+      "bounds": [
+        117.1539034158333,
+        4.3509282,
+        131.34365458416673,
+        11.0071778
+      ],
+      "source": "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_geography_regions_polys.geojson",
+      "credit": "Grande île du sud des Philippines ; Zone géographique indicative. — carte de localisation originale (projection simplifiée) ; données Natural Earth v5.1.2, domaine public (https://www.naturalearthdata.com/about/terms-of-use/). Entités sources : Mindanao. Source : https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_geography_regions_polys.geojson. Carte pédagogique sous CC BY-SA 3.0.",
+      "type": "schema",
+      "auteur": "Mon Carnet Élyne — cartographie originale, données Natural Earth",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "titre": "Porto Rico",
+      "fichier": "v-porto-rico.webp",
+      "sha256": "c9ac2e3dbe5d8d741ff8b05825872d470c6253f6bb68d3e69b7b5f61fe13ee23",
+      "dimensions": [
+        960,
+        600
+      ],
+      "source_layer": "ne_10m_geography_regions_polys",
+      "source_features": [
+        "Porto Rico"
+      ],
+      "caption": "Île principale de Porto Rico, dans les Caraïbes ; Zone géographique indicative.",
+      "bounds": [
+        -67.89008072679589,
+        17.579628,
+        -64.99847327320411,
+        18.879627999999997
+      ],
+      "source": "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_geography_regions_polys.geojson",
+      "credit": "Île principale de Porto Rico, dans les Caraïbes ; Zone géographique indicative. — carte de localisation originale (projection simplifiée) ; données Natural Earth v5.1.2, domaine public (https://www.naturalearthdata.com/about/terms-of-use/). Entités sources : Porto Rico. Source : https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_geography_regions_polys.geojson. Carte pédagogique sous CC BY-SA 3.0.",
+      "type": "schema",
+      "auteur": "Mon Carnet Élyne — cartographie originale, données Natural Earth",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "titre": "Scandinavie",
+      "fichier": "v-scandinavie.webp",
+      "sha256": "2fa3775480f071a99c5b0707bb41137bfca224bc18e7f4b1c90ef89682e66498",
+      "dimensions": [
+        960,
+        600
+      ],
+      "source_layer": "ne_50m_admin_0_countries",
+      "source_features": [
+        "Norvège",
+        "Suède",
+        "Danemark"
+      ],
+      "caption": "Danemark, Norvège et Suède (territoires européens) ; Zone géographique indicative.",
+      "bounds": [
+        -3.5,
+        48.5,
+        33.5,
+        71.5
+      ],
+      "source": "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_50m_admin_0_countries.geojson",
+      "credit": "Danemark, Norvège et Suède (territoires européens) ; Zone géographique indicative. — carte de localisation originale (projection simplifiée) ; données Natural Earth v5.1.2, domaine public (https://www.naturalearthdata.com/about/terms-of-use/). Entités sources : Norvège, Suède, Danemark. Source : https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_50m_admin_0_countries.geojson. Carte pédagogique sous CC BY-SA 3.0.",
+      "type": "schema",
+      "auteur": "Mon Carnet Élyne — cartographie originale, données Natural Earth",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "titre": "Détroit de Davis",
+      "fichier": "v-detroit-de-davis.webp",
+      "sha256": "0f845dfebd23880a1b69973416deb85ce1c9ca6b7faa7b7d6b54a9860d06f965",
+      "dimensions": [
+        960,
+        600
+      ],
+      "source_layer": "ne_10m_geography_marine_polys",
+      "source_features": [
+        "détroit de Davis"
+      ],
+      "caption": "Entre le Groenland et l’île de Baffin ; Zone maritime indicative.",
+      "bounds": [
+        -96.3533603913079,
+        57.22498530000001,
+        -17.732041608692086,
+        72.9120077
+      ],
+      "source": "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_geography_marine_polys.geojson",
+      "credit": "Entre le Groenland et l’île de Baffin ; Zone maritime indicative. — carte de localisation originale (projection simplifiée) ; données Natural Earth v5.1.2, domaine public (https://www.naturalearthdata.com/about/terms-of-use/). Entités sources : détroit de Davis. Source : https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_geography_marine_polys.geojson. Carte pédagogique sous CC BY-SA 3.0.",
+      "type": "schema",
+      "auteur": "Mon Carnet Élyne — cartographie originale, données Natural Earth",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "titre": "Golfe de Californie",
+      "fichier": "v-golfe-de-californie.webp",
+      "sha256": "8c9aa1946b1efcc043e09762b6b0af7dff014e32a9051ed3aa9110cde9961ec1",
+      "dimensions": [
+        960,
+        600
+      ],
+      "source_layer": "ne_10m_geography_marine_polys",
+      "source_features": [
+        "golfe de Californie"
+      ],
+      "caption": "Entre la Basse-Californie et le continent mexicain ; Zone maritime indicative.",
+      "bounds": [
+        -127.39478908126969,
+        20.674761600000004,
+        -94.46124491873033,
+        34.4915104
+      ],
+      "source": "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_geography_marine_polys.geojson",
+      "credit": "Entre la Basse-Californie et le continent mexicain ; Zone maritime indicative. — carte de localisation originale (projection simplifiée) ; données Natural Earth v5.1.2, domaine public (https://www.naturalearthdata.com/about/terms-of-use/). Entités sources : golfe de Californie. Source : https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_geography_marine_polys.geojson. Carte pédagogique sous CC BY-SA 3.0.",
+      "type": "schema",
+      "auteur": "Mon Carnet Élyne — cartographie originale, données Natural Earth",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "titre": "Mer d'Andaman",
+      "fichier": "v-mer-d-andaman.webp",
+      "sha256": "57cedfe2435dbd461200e7ed5ec2d65b93cf7a0eb8501d17c63f5707b12822dc",
+      "dimensions": [
+        960,
+        600
+      ],
+      "source_layer": "ne_10m_geography_marine_polys",
+      "source_features": [
+        "mer d'Andaman"
+      ],
+      "caption": "À l’est du golfe du Bengale ; Zone maritime indicative.",
+      "bounds": [
+        76.69377385602066,
+        2.2860669,
+        114.38227514397936,
+        19.795118099999996
+      ],
+      "source": "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_geography_marine_polys.geojson",
+      "credit": "À l’est du golfe du Bengale ; Zone maritime indicative. — carte de localisation originale (projection simplifiée) ; données Natural Earth v5.1.2, domaine public (https://www.naturalearthdata.com/about/terms-of-use/). Entités sources : mer d'Andaman. Source : https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_geography_marine_polys.geojson. Carte pédagogique sous CC BY-SA 3.0.",
+      "type": "schema",
+      "auteur": "Mon Carnet Élyne — cartographie originale, données Natural Earth",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "titre": "Mer d'Arafura",
+      "fichier": "v-mer-d-arafura.webp",
+      "sha256": "93c0681436497363b64cd3a512a600435396b6128d337d34d8ed53ecc5e58528",
+      "dimensions": [
+        960,
+        600
+      ],
+      "source_layer": "ne_10m_geography_marine_polys",
+      "source_features": [
+        "mer d'Arafura"
+      ],
+      "caption": "Entre l’Australie et la Nouvelle-Guinée ; Zone maritime indicative.",
+      "bounds": [
+        120.45293725707167,
+        -15.252697099999999,
+        152.48938074292835,
+        -0.22692590000000123
+      ],
+      "source": "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_geography_marine_polys.geojson",
+      "credit": "Entre l’Australie et la Nouvelle-Guinée ; Zone maritime indicative. — carte de localisation originale (projection simplifiée) ; données Natural Earth v5.1.2, domaine public (https://www.naturalearthdata.com/about/terms-of-use/). Entités sources : mer d'Arafura. Source : https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_geography_marine_polys.geojson. Carte pédagogique sous CC BY-SA 3.0.",
+      "type": "schema",
+      "auteur": "Mon Carnet Élyne — cartographie originale, données Natural Earth",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "titre": "Mer de Bismarck",
+      "fichier": "v-mer-de-bismarck.webp",
+      "sha256": "968a34e6cda063b4230b82196ebfb638c0dea182baf911d9ffdba017fa0e95f3",
+      "dimensions": [
+        960,
+        600
+      ],
+      "source_layer": "ne_10m_geography_marine_polys",
+      "source_features": [
+        "mer de Bismarck"
+      ],
+      "caption": "Au nord-est de la Nouvelle-Guinée ; Zone maritime indicative.",
+      "bounds": [
+        139.55477388196775,
+        -7.359405300000001,
+        155.1167601180322,
+        -0.00861969999999923
+      ],
+      "source": "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_geography_marine_polys.geojson",
+      "credit": "Au nord-est de la Nouvelle-Guinée ; Zone maritime indicative. — carte de localisation originale (projection simplifiée) ; données Natural Earth v5.1.2, domaine public (https://www.naturalearthdata.com/about/terms-of-use/). Entités sources : mer de Bismarck. Source : https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_geography_marine_polys.geojson. Carte pédagogique sous CC BY-SA 3.0.",
+      "type": "schema",
+      "auteur": "Mon Carnet Élyne — cartographie originale, données Natural Earth",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "titre": "Mer de Java",
+      "fichier": "v-mer-de-java.webp",
+      "sha256": "c063039c818ab0ca1a740abed38b4ab0b7362756074705d035609138f412cd9c",
+      "dimensions": [
+        960,
+        600
+      ],
+      "source_layer": "ne_10m_geography_marine_polys",
+      "source_features": [
+        "mer de Java"
+      ],
+      "caption": "Au nord de l’île de Java ; Zone maritime indicative.",
+      "bounds": [
+        101.2644807,
+        -10.22566660180834,
+        122.80769330000003,
+        -0.06967339819165907
+      ],
+      "source": "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_geography_marine_polys.geojson",
+      "credit": "Au nord de l’île de Java ; Zone maritime indicative. — carte de localisation originale (projection simplifiée) ; données Natural Earth v5.1.2, domaine public (https://www.naturalearthdata.com/about/terms-of-use/). Entités sources : mer de Java. Source : https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_geography_marine_polys.geojson. Carte pédagogique sous CC BY-SA 3.0.",
+      "type": "schema",
+      "auteur": "Mon Carnet Élyne — cartographie originale, données Natural Earth",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "titre": "Mer de Savu",
+      "fichier": "v-mer-de-savu.webp",
+      "sha256": "d6e9463ce218f534311c2a19b74427f559334564aee2c55634b688212af86d78",
+      "dimensions": [
+        960,
+        600
+      ],
+      "source_layer": "ne_10m_geography_marine_polys",
+      "source_features": [
+        "mer de Savu"
+      ],
+      "caption": "Dans l’archipel indonésien ; Zone maritime indicative.",
+      "bounds": [
+        116.983838325,
+        -11.811967779454246,
+        126.61567067500002,
+        -7.316270220545753
+      ],
+      "source": "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_geography_marine_polys.geojson",
+      "credit": "Dans l’archipel indonésien ; Zone maritime indicative. — carte de localisation originale (projection simplifiée) ; données Natural Earth v5.1.2, domaine public (https://www.naturalearthdata.com/about/terms-of-use/). Entités sources : mer de Savu. Source : https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_geography_marine_polys.geojson. Carte pédagogique sous CC BY-SA 3.0.",
+      "type": "schema",
+      "auteur": "Mon Carnet Élyne — cartographie originale, données Natural Earth",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "titre": "Mer de Tasman",
+      "fichier": "v-mer-de-tasman.webp",
+      "sha256": "ed4f936e3ff7dc61533ae6d1d5f2c2119e73e947fb4a41c51b4aebb92e9ea39a",
+      "dimensions": [
+        960,
+        600
+      ],
+      "source_layer": "ne_10m_geography_marine_polys",
+      "source_features": [
+        "mer de Tasman"
+      ],
+      "caption": "Entre l’Australie et la Nouvelle-Zélande ; Zone maritime indicative.",
+      "bounds": [
+        114.43156607882764,
+        -57.066893799999995,
+        207.18297392117233,
+        -23.600740199999997
+      ],
+      "source": "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_geography_marine_polys.geojson",
+      "credit": "Entre l’Australie et la Nouvelle-Zélande ; Zone maritime indicative. — carte de localisation originale (projection simplifiée) ; données Natural Earth v5.1.2, domaine public (https://www.naturalearthdata.com/about/terms-of-use/). Entités sources : mer de Tasman. Source : https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_geography_marine_polys.geojson. Carte pédagogique sous CC BY-SA 3.0.",
+      "type": "schema",
+      "auteur": "Mon Carnet Élyne — cartographie originale, données Natural Earth",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "titre": "Mer des Philippines",
+      "fichier": "v-mer-des-philippines.webp",
+      "sha256": "197f747a48295f91fc6f2ade2522a1a612b50b30380bb1ae6f8ea118faa2441d",
+      "dimensions": [
+        960,
+        600
+      ],
+      "source_layer": "ne_10m_geography_marine_polys",
+      "source_features": [
+        "mer des Philippines"
+      ],
+      "caption": "Dans le Pacifique occidental ; Zone maritime indicative.",
+      "bounds": [
+        75.50910945905773,
+        -7.129192,
+        191.61873054094227,
+        44.87474400000001
+      ],
+      "source": "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_geography_marine_polys.geojson",
+      "credit": "Dans le Pacifique occidental ; Zone maritime indicative. — carte de localisation originale (projection simplifiée) ; données Natural Earth v5.1.2, domaine public (https://www.naturalearthdata.com/about/terms-of-use/). Entités sources : mer des Philippines. Source : https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_geography_marine_polys.geojson. Carte pédagogique sous CC BY-SA 3.0.",
+      "type": "schema",
+      "auteur": "Mon Carnet Élyne — cartographie originale, données Natural Earth",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "titre": "Passage du Nord-Ouest",
+      "fichier": "v-passage-du-nord-ouest.webp",
+      "sha256": "a0450023d35410d3361559c3296f007c5140848e8a4572a75df129202a7ecd22",
+      "dimensions": [
+        960,
+        600
+      ],
+      "source_layer": "ne_10m_geography_marine_polys",
+      "source_features": [
+        "passage du Nord-Ouest"
+      ],
+      "caption": "Repère cartographique au nord du Canada, pas un itinéraire ; Zone maritime indicative.",
+      "bounds": [
+        -134.0,
+        60.0,
+        -56.0,
+        84.0
+      ],
+      "source": "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_geography_marine_polys.geojson",
+      "credit": "Repère cartographique au nord du Canada, pas un itinéraire ; Zone maritime indicative. — carte de localisation originale (projection simplifiée) ; données Natural Earth v5.1.2, domaine public (https://www.naturalearthdata.com/about/terms-of-use/). Entités sources : passage du Nord-Ouest. Source : https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_geography_marine_polys.geojson. Carte pédagogique sous CC BY-SA 3.0.",
+      "type": "schema",
+      "auteur": "Mon Carnet Élyne — cartographie originale, données Natural Earth",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "titre": "Mackenzie",
+      "fichier": "v-mackenzie.webp",
+      "sha256": "6fb2a52ff412e2127f54b2c565e4b98874e594b7970e3278a356315103048777",
+      "dimensions": [
+        960,
+        600
+      ],
+      "source_layer": "ne_10m_rivers_lake_centerlines",
+      "source_features": [
+        "Mackenzie",
+        "Mackenzie"
+      ],
+      "caption": "Fleuve canadien, vers la mer de Beaufort ; Cours d’eau représenté.",
+      "bounds": [
+        -157.74236992815236,
+        58.56780409999999,
+        -91.56730107184762,
+        71.7312809
+      ],
+      "source": "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_rivers_lake_centerlines.geojson",
+      "credit": "Fleuve canadien, vers la mer de Beaufort ; Cours d’eau représenté. — carte de localisation originale (projection simplifiée) ; données Natural Earth v5.1.2, domaine public (https://www.naturalearthdata.com/about/terms-of-use/). Entités sources : Mackenzie, Mackenzie. Source : https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_rivers_lake_centerlines.geojson. Carte pédagogique sous CC BY-SA 3.0.",
+      "type": "schema",
+      "auteur": "Mon Carnet Élyne — cartographie originale, données Natural Earth",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "titre": "Rio Grande",
+      "fichier": "v-rio-grande.webp",
+      "sha256": "c50699a12896bbb0910d1aa40bb9542bfec95d82e3a0f56f8cd8a3dabaaa43bf",
+      "dimensions": [
+        960,
+        600
+      ],
+      "source_layer": "ne_10m_rivers_lake_centerlines",
+      "source_features": [
+        "Rio Grande",
+        "Rio Grande"
+      ],
+      "caption": "Fleuve des États-Unis et du Mexique ; Cours d’eau représenté.",
+      "bounds": [
+        -126.14446585231703,
+        22.246125,
+        -78.42139014768297,
+        41.435773
+      ],
+      "source": "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_rivers_lake_centerlines.geojson",
+      "credit": "Fleuve des États-Unis et du Mexique ; Cours d’eau représenté. — carte de localisation originale (projection simplifiée) ; données Natural Earth v5.1.2, domaine public (https://www.naturalearthdata.com/about/terms-of-use/). Entités sources : Rio Grande, Rio Grande. Source : https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_rivers_lake_centerlines.geojson. Carte pédagogique sous CC BY-SA 3.0.",
+      "type": "schema",
+      "auteur": "Mon Carnet Élyne — cartographie originale, données Natural Earth",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "titre": "Héraklion",
+      "fichier": "v-heraklion.webp",
+      "sha256": "ef2c6e71628a46d361f6a2ad4ef96ef613f9f754b4c746b1f5abc51f48ed6300",
+      "dimensions": [
+        960,
+        600
+      ],
+      "source_layer": "ne_10m_populated_places_simple",
+      "source_features": [
+        "Iraklio"
+      ],
+      "caption": "Crète, Grèce ; Repère de localisation.",
+      "bounds": [
+        21.24635506861914,
+        33.825013,
+        29.014638931380844,
+        36.825013
+      ],
+      "source": "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_populated_places_simple.geojson",
+      "credit": "Crète, Grèce ; Repère de localisation. — carte de localisation originale (projection simplifiée) ; données Natural Earth v5.1.2, domaine public (https://www.naturalearthdata.com/about/terms-of-use/). Entités sources : Iraklio. Source : https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_populated_places_simple.geojson. Carte pédagogique sous CC BY-SA 3.0.",
+      "type": "schema",
+      "auteur": "Mon Carnet Élyne — cartographie originale, données Natural Earth",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "titre": "Malacca",
+      "fichier": "v-malacca.webp",
+      "sha256": "ae546b1ad7e0a5a105e7586ce69334de5b8070c752ff4014d5cf50089cca23a7",
+      "dimensions": [
+        960,
+        600
+      ],
+      "source_layer": "ne_10m_populated_places_simple",
+      "source_features": [
+        "Malacca"
+      ],
+      "caption": "Ville de Malaisie ; Repère de localisation.",
+      "bounds": [
+        99.07509570588915,
+        0.7064140000000001,
+        105.41782629411087,
+        3.706414
+      ],
+      "source": "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_populated_places_simple.geojson",
+      "credit": "Ville de Malaisie ; Repère de localisation. — carte de localisation originale (projection simplifiée) ; données Natural Earth v5.1.2, domaine public (https://www.naturalearthdata.com/about/terms-of-use/). Entités sources : Malacca. Source : https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_populated_places_simple.geojson. Carte pédagogique sous CC BY-SA 3.0.",
+      "type": "schema",
+      "auteur": "Mon Carnet Élyne — cartographie originale, données Natural Earth",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "titre": "Montréal",
+      "fichier": "v-montreal.webp",
+      "sha256": "1e212270e6c7de9aeaf5315d876a017ca82cd3b062fe225f7ff4c91234a9414d",
+      "dimensions": [
+        960,
+        600
+      ],
+      "source_layer": "ne_10m_populated_places_simple",
+      "source_features": [
+        "Montréal"
+      ],
+      "caption": "Québec, Canada ; Repère de localisation.",
+      "bounds": [
+        -78.1066892457748,
+        44.001945,
+        -69.06379675422521,
+        47.001945
+      ],
+      "source": "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_populated_places_simple.geojson",
+      "credit": "Québec, Canada ; Repère de localisation. — carte de localisation originale (projection simplifiée) ; données Natural Earth v5.1.2, domaine public (https://www.naturalearthdata.com/about/terms-of-use/). Entités sources : Montréal. Source : https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_populated_places_simple.geojson. Carte pédagogique sous CC BY-SA 3.0.",
+      "type": "schema",
+      "auteur": "Mon Carnet Élyne — cartographie originale, données Natural Earth",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "titre": "Oulu",
+      "fichier": "v-oulu.webp",
+      "sha256": "a4dc359e98ff713febe51f0179815149def545e1fbde43663ab572027e00e1f0",
+      "dimensions": [
+        960,
+        600
+      ],
+      "source_layer": "ne_10m_populated_places_simple",
+      "source_features": [
+        "Oulu"
+      ],
+      "caption": "Finlande ; Repère de localisation.",
+      "bounds": [
+        17.97148541752709,
+        63.499998000000005,
+        32.96853658247291,
+        66.499998
+      ],
+      "source": "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_populated_places_simple.geojson",
+      "credit": "Finlande ; Repère de localisation. — carte de localisation originale (projection simplifiée) ; données Natural Earth v5.1.2, domaine public (https://www.naturalearthdata.com/about/terms-of-use/). Entités sources : Oulu. Source : https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_populated_places_simple.geojson. Carte pédagogique sous CC BY-SA 3.0.",
+      "type": "schema",
+      "auteur": "Mon Carnet Élyne — cartographie originale, données Natural Earth",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "titre": "Port de Rotterdam",
+      "fichier": "v-port-de-rotterdam.webp",
+      "sha256": "e13c5fc40ae90755cda84b0b73805b7283e25b56bdddfaf99f13d22be0aaeea8",
+      "dimensions": [
+        960,
+        600
+      ],
+      "source_layer": "ne_10m_populated_places_simple",
+      "source_features": [
+        "Rotterdam"
+      ],
+      "caption": "Rotterdam, Pays-Bas ; localisation de la ville-port ; Repère de localisation.",
+      "bounds": [
+        -0.6603457370189698,
+        50.421915,
+        9.61640173701896,
+        53.421915
+      ],
+      "source": "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_populated_places_simple.geojson",
+      "credit": "Rotterdam, Pays-Bas ; localisation de la ville-port ; Repère de localisation. — carte de localisation originale (projection simplifiée) ; données Natural Earth v5.1.2, domaine public (https://www.naturalearthdata.com/about/terms-of-use/). Entités sources : Rotterdam. Source : https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_populated_places_simple.geojson. Carte pédagogique sous CC BY-SA 3.0.",
+      "type": "schema",
+      "auteur": "Mon Carnet Élyne — cartographie originale, données Natural Earth",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "titre": "Port Moresby",
+      "fichier": "v-port-moresby.webp",
+      "sha256": "5d90e74c00ebc546ac5733da67f53322c8b63e34b01bfa6c522b0597a7c89182",
+      "dimensions": [
+        960,
+        600
+      ],
+      "source_layer": "ne_10m_populated_places_simple",
+      "source_features": [
+        "Port Moresby"
+      ],
+      "caption": "Capitale de Papouasie-Nouvelle-Guinée ; Repère de localisation.",
+      "bounds": [
+        143.979755012239,
+        -10.964708,
+        150.40525298776097,
+        -7.964708
+      ],
+      "source": "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_populated_places_simple.geojson",
+      "credit": "Capitale de Papouasie-Nouvelle-Guinée ; Repère de localisation. — carte de localisation originale (projection simplifiée) ; données Natural Earth v5.1.2, domaine public (https://www.naturalearthdata.com/about/terms-of-use/). Entités sources : Port Moresby. Source : https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_populated_places_simple.geojson. Carte pédagogique sous CC BY-SA 3.0.",
+      "type": "schema",
+      "auteur": "Mon Carnet Élyne — cartographie originale, données Natural Earth",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "titre": "Rio de Janeiro",
+      "fichier": "v-rio-de-janeiro.webp",
+      "sha256": "1684876aaf4031fdd0a8f1e3307d197f9f49bce869480f61a6af5ce8cfa2323f",
+      "dimensions": [
+        960,
+        600
+      ],
+      "source_layer": "ne_10m_populated_places_simple",
+      "source_features": [
+        "Rio de Janeiro"
+      ],
+      "caption": "Brésil ; Repère de localisation.",
+      "bounds": [
+        -46.65245033852735,
+        -24.407308,
+        -39.77178366147266,
+        -21.407308
+      ],
+      "source": "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_populated_places_simple.geojson",
+      "credit": "Brésil ; Repère de localisation. — carte de localisation originale (projection simplifiée) ; données Natural Earth v5.1.2, domaine public (https://www.naturalearthdata.com/about/terms-of-use/). Entités sources : Rio de Janeiro. Source : https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_populated_places_simple.geojson. Carte pédagogique sous CC BY-SA 3.0.",
+      "type": "schema",
+      "auteur": "Mon Carnet Élyne — cartographie originale, données Natural Earth",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "titre": "Tianjin",
+      "fichier": "v-tianjin.webp",
+      "sha256": "6ba9b3be5f1bde0f4fb514434f0ac2e49652e98ff236577857467fb03120efc5",
+      "dimensions": [
+        960,
+        600
+      ],
+      "source_layer": "ne_10m_populated_places_simple",
+      "source_features": [
+        "Tianjin"
+      ],
+      "caption": "Chine ; Repère de localisation.",
+      "bounds": [
+        113.11406759681607,
+        37.582772,
+        121.27914640318387,
+        40.582772
+      ],
+      "source": "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_populated_places_simple.geojson",
+      "credit": "Chine ; Repère de localisation. — carte de localisation originale (projection simplifiée) ; données Natural Earth v5.1.2, domaine public (https://www.naturalearthdata.com/about/terms-of-use/). Entités sources : Tianjin. Source : https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_populated_places_simple.geojson. Carte pédagogique sous CC BY-SA 3.0.",
+      "type": "schema",
+      "auteur": "Mon Carnet Élyne — cartographie originale, données Natural Earth",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "titre": "Turin",
+      "fichier": "v-turin.webp",
+      "sha256": "9e157114712b22c51daa56c72b2215bce105354febd2de62fc08c1f094dd2f88",
+      "dimensions": [
+        960,
+        600
+      ],
+      "source_layer": "ne_10m_populated_places_simple",
+      "source_features": [
+        "Turin"
+      ],
+      "caption": "Piémont, Italie ; Repère de localisation.",
+      "bounds": [
+        3.180683700993928,
+        43.572333,
+        12.155346299006066,
+        46.572333
+      ],
+      "source": "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_populated_places_simple.geojson",
+      "credit": "Piémont, Italie ; Repère de localisation. — carte de localisation originale (projection simplifiée) ; données Natural Earth v5.1.2, domaine public (https://www.naturalearthdata.com/about/terms-of-use/). Entités sources : Turin. Source : https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_populated_places_simple.geojson. Carte pédagogique sous CC BY-SA 3.0.",
+      "type": "schema",
+      "auteur": "Mon Carnet Élyne — cartographie originale, données Natural Earth",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "titre": "Yokohama",
+      "fichier": "v-yokohama.webp",
+      "sha256": "d6e9ff04f2db332799a6710a7718f04a49b6c9e709bbd1a4c2814998540a3718",
+      "dimensions": [
+        960,
+        600
+      ],
+      "source_layer": "ne_10m_populated_places_simple",
+      "source_features": [
+        "Yokohama"
+      ],
+      "caption": "Japon ; Repère de localisation.",
+      "bounds": [
+        135.71279038382298,
+        33.930656,
+        143.4912516161771,
+        36.930656
+      ],
+      "source": "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_populated_places_simple.geojson",
+      "credit": "Japon ; Repère de localisation. — carte de localisation originale (projection simplifiée) ; données Natural Earth v5.1.2, domaine public (https://www.naturalearthdata.com/about/terms-of-use/). Entités sources : Yokohama. Source : https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_populated_places_simple.geojson. Carte pédagogique sous CC BY-SA 3.0.",
+      "type": "schema",
+      "auteur": "Mon Carnet Élyne — cartographie originale, données Natural Earth",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    }
+  ],
+  "deja_presents_ou_ecartes": [
+    "Calabre",
+    "Gaspésie",
+    "Îles Canaries",
+    "Terre de Feu",
+    "Détroit de Gibraltar",
+    "Marne (rivière)",
+    "Charlotte (Caroline du Nord)",
+    "Gao",
+    "Kita",
+    "Volgograd"
+  ],
+  "nature": "cartes originales non photographiques",
+  "provenance": {
+    "version": "v5.1.2",
+    "source": "https://github.com/nvkelso/natural-earth-vector/tree/v5.1.2/geojson",
+    "licence": "https://www.naturalearthdata.com/about/terms-of-use/",
+    "empreintes_sources": {
+      "ne_50m_admin_0_countries": "3e458fc036ad0a66411f2c1e6cac49c5d7bfb81cb1123bc513b22511a2b7fdeb",
+      "ne_50m_admin_1_states_provinces": "69a0e06e640b2d505858ae1cb63034e4677f3000b35a98e16312932b98c426b9",
+      "ne_10m_geography_regions_polys": "b7b26e50ea917d3696aec87f932def2bf5f890f5770e441d59c162c6f4c92a77",
+      "ne_10m_geography_marine_polys": "53f865e8ffa966cdd402145c82c5cd14ee7ce974cd0eb9a3f59f03a4cfd2d66c",
+      "ne_10m_populated_places_simple": "fd3fa867a320cbd5c5b6bb5bc550afeec2939fb2cef688e508007282a55ac42f",
+      "ne_10m_rivers_lake_centerlines": "bb854a900ecbd3b408df46d5e16e3e0f974ba55993f9d8b5c26e855273c0905a"
+    }
+  },
+  "avant": 4235,
+  "apres": 4264,
+  "ajouts": 29
+}
