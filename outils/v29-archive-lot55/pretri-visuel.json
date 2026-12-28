@@ -1,0 +1,2228 @@
+{
+  "lot": 55,
+  "statut": "pré-tri visuel de planches en lecture seule, pas une validation finale",
+  "nombre": 350,
+  "planches_examinees": 39,
+  "flags": 117,
+  "aucun_defaut_manifeste": 233,
+  "attention": "Les clichés sans défaut manifeste sur planche restent à contrôler individuellement, avec vérification de correspondance à la fiche, de la provenance, des droits de l'œuvre et de la photographie, et des crédits complets. Aucune intégration ni écriture sur la branche partenaire.",
+  "fichiers": [
+    {
+      "fichier": "v-arche-de-noe-coquillage.webp",
+      "sujet": "Arche de Noé (coquillage)",
+      "sha256": "e2a7f11fa6facdddcf1e892d8b3e663b492acc1a47cfea271ffa1c40f5dc3937",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-bourdon-terrestre.webp",
+      "sujet": "Bourdon terrestre",
+      "sha256": "09e89b699af87284b7f11c519dcf4133d408e8ec6339bb99e5a82651dd3af957",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-bombyx-de-l-ailanthe.webp",
+      "sujet": "Bombyx de l'ailanthe",
+      "sha256": "1301b0abfa55b8d74fc48aaae9a393bb158ce362323f08e4e7a80f19d594c6f2",
+      "statut": "à vérifier / corriger",
+      "remarque": "Sous-espèce éri : vérifier correspondance taxonomique exacte du sujet; légende larvaire déjà présente."
+    },
+    {
+      "fichier": "v-berger-belge-laekenois.webp",
+      "sujet": "Berger belge Laekenois",
+      "sha256": "b5e945f09dcec363d03f84294364f8f0dc6b1f69c8885e073271d57a604ace29",
+      "statut": "à vérifier / corriger",
+      "remarque": "Chien relativement petit dans le cadre ; envisager recadrage."
+    },
+    {
+      "fichier": "v-canaroie-semipalmee.webp",
+      "sujet": "Canaroie semipalmée",
+      "sha256": "00dcfeb7fa8aadb6242b8cfab1cec1c773f16952db034952a82fb368b4b34b4c",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-caragouille-rosee.webp",
+      "sujet": "Caragouille rosée",
+      "sha256": "c26b919580613b18b93b8aafcbfdb74e40f835c74029ffecd31a0d45e991ccab",
+      "statut": "à vérifier / corriger",
+      "remarque": "Escargot minuscule dans le paysage, rechercher vue rapprochée."
+    },
+    {
+      "fichier": "v-castagnole.webp",
+      "sujet": "Castagnole",
+      "sha256": "2633613ce15657264e7686b9ef71ed947b4269252d5094243f9bf314ff676bc2",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-ceinture-de-venus.webp",
+      "sujet": "Ceinture de Vénus",
+      "sha256": "32dc18337829bb8c7fb7a86eaea656dcb661948c42abbbcb807b5c94c4524f58",
+      "statut": "à vérifier / corriger",
+      "remarque": "Spécimen transparent difficile à distinguer ; privilégier photo nette."
+    },
+    {
+      "fichier": "v-chauve-souris-spectre.webp",
+      "sujet": "Chauve-souris spectre",
+      "sha256": "68816b4c08d6b361b2cc898ae356016f32621962b256e97c5f9a5d47e679270b",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-coeur-de-boeuf.webp",
+      "sujet": "Cœur de bœuf",
+      "sha256": "272196006b0f05e2c248ad7a9bd3b5dea6127ed54cfc7d93b579151f12b2d929",
+      "statut": "à vérifier / corriger",
+      "remarque": "Fruits distants, vérifier possibilité de recadrage."
+    },
+    {
+      "fichier": "v-ecureuil-a-ventre-rouge.webp",
+      "sujet": "Écureuil à ventre rouge",
+      "sha256": "67fc5a92598d5d977dbbe8d3ab3256304c7f2c33d825191bfaf2f6fd654ff915",
+      "statut": "à vérifier / corriger",
+      "remarque": "Écureuil trop petit, caractères non lisibles."
+    },
+    {
+      "fichier": "v-faucon-aplomado.webp",
+      "sujet": "Faucon aplomado",
+      "sha256": "ee83a0db61140e9c7ac05758d99f6a6d416ef383fc989d53fe911efb6b717ae4",
+      "statut": "à vérifier / corriger",
+      "remarque": "Faucon en vol petit ; image de remplacement plus identifiable."
+    },
+    {
+      "fichier": "v-faucon-hobereau.webp",
+      "sujet": "Faucon hobereau",
+      "sha256": "2b1179c62d6456ea2aca41ef64f90b032003d748cfe8edeeef729e6ee193ef8c",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-hydre-animal.webp",
+      "sujet": "Hydre (animal)",
+      "sha256": "143744bdab9f75295698d9c41dd98c83487f7db74e9eecc0227cc8ed6d6ff86d",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-labride.webp",
+      "sujet": "Labridé",
+      "sha256": "248b27095eee64b120875044141b99d71a4fb03120bda62ff1e8552c9046e67b",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-ardennais.webp",
+      "sujet": "Ardennais",
+      "sha256": "c4bac73585d1b6b7db1b398cae66edcee6b3c2fb42d40189b163e710d28bbe7e",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-balinais-chat.webp",
+      "sujet": "Balinais (chat)",
+      "sha256": "ff592a5e31c58b72ce145dc079c9645a4d8e64d55ad25e30af668a59cc9fa1ca",
+      "statut": "à vérifier / corriger",
+      "remarque": "Signature/marque en bas de portrait du chat : vérifier conditions et conserver crédit."
+    },
+    {
+      "fichier": "v-iguane-marin.webp",
+      "sujet": "Iguane marin",
+      "sha256": "3cb881f4c04886ea75fc4223ea121a0d0b3703a565ad098cbf1846cea150b589",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-tapir-malais.webp",
+      "sujet": "Tapir malais",
+      "sha256": "06d215e688c96c822aeda565a75542a5bc759049351984ad790f9a394d8cec01",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-ours-noir.webp",
+      "sujet": "Ours noir",
+      "sha256": "89bf83bb3917bacfe2532c1cdc9295fbe17bcf507ffda0ae15541ee761e4f982",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-musaraigne-aquatique.webp",
+      "sujet": "Musaraigne aquatique",
+      "sha256": "513275009f559a6a36caada4c30a1c24dac62e0a585c9dc7f9826819a2de0db4",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-bigorneau-commun.webp",
+      "sujet": "Bigorneau commun",
+      "sha256": "fdc4b419d7c60435803b68cd61da6084af9a515b2787209573f8d63d0c273baf",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-salamandre-de-siberie.webp",
+      "sujet": "Salamandre de Sibérie",
+      "sha256": "14a8c082f0a71a5a9d5cbe27001248adc2fbb79953796667c76cdbe876c4afde",
+      "statut": "à vérifier / corriger",
+      "remarque": "Ponte/œufs, non salamandre adulte ; légende explicite nécessaire ou remplacement."
+    },
+    {
+      "fichier": "v-sangsue-d-amerique-du-nord.webp",
+      "sujet": "Sangsue d'Amérique du Nord",
+      "sha256": "18fa9e2f01f5a3a2c72004f119f71ebf5bdd4af0eef6f15f35fb5df8217b531f",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-aime-bonpland.webp",
+      "sujet": "Aimé Bonpland",
+      "sha256": "f3cfa500af3e9965e4ad05ecad3f3162bcd0f2beda8c2134108a6bbbf741c1a0",
+      "statut": "à vérifier / corriger",
+      "remarque": "Portrait de Bonpland très petit dans cadre."
+    },
+    {
+      "fichier": "v-art-nouveau.webp",
+      "sujet": "Art nouveau",
+      "sha256": "287467d4e8f0b15ee979ef75322766aceb81b3227cb6dd30e993b1774554c8e6",
+      "statut": "à vérifier / corriger",
+      "remarque": "Montage : vérifier crédits et licences de chaque panneau, détails petits."
+    },
+    {
+      "fichier": "v-childebert-iv.webp",
+      "sujet": "Childebert IV",
+      "sha256": "906fef95ee7764b11001ce4410ebfaa82ab231a33f1dd50120d04fba9299e583",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-clydesdale.webp",
+      "sujet": "Clydesdale",
+      "sha256": "152b9db511065a3b0387dd719c20715da876511fdfd789c2bf716a75619fa34c",
+      "statut": "à vérifier / corriger",
+      "remarque": "Carte du district écossais : vérifier si la fiche concerne le cheval Clydesdale ou le district."
+    },
+    {
+      "fichier": "v-constipation.webp",
+      "sujet": "Constipation",
+      "sha256": "4050d14be5ba293a19d6243b6e89211e58d550afc9ef633134644d76d29d94e8",
+      "statut": "à vérifier / corriger",
+      "remarque": "Radiographie : contrôler anonymisation et légender ce qu'elle montre, pas de diagnostic."
+    },
+    {
+      "fichier": "v-dengue.webp",
+      "sujet": "Dengue",
+      "sha256": "830fd41ce143fd78d51fd87dc7d19f07cd10e7b6f5357d1341376de3b23ef82d",
+      "statut": "à vérifier / corriger",
+      "remarque": "Photo de rash trop petite."
+    },
+    {
+      "fichier": "v-dragon-ball-z.webp",
+      "sujet": "Dragon Ball Z",
+      "sha256": "955439308483be3f861e98b676ff8926b08f05572aba0ce5f1c4a126c239fcb8",
+      "statut": "à vérifier / corriger",
+      "remarque": "Logo officiel Dragon Ball Z : droits de l'œuvre/logo non établis; préférer repère de lecture original."
+    },
+    {
+      "fichier": "v-duke-ellington.webp",
+      "sujet": "Duke Ellington",
+      "sha256": "8bd83c87cbadc21b35ea9f595872c30be4d295c41ef3d8623affa2d535aab036",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-eclipse-lunaire.webp",
+      "sujet": "Éclipse lunaire",
+      "sha256": "c7bedcb7c3ff8ba4d2db46d0bb69bda4d4c44da1d8ed8b7149bfece06c643b46",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-edwin-hubble.webp",
+      "sujet": "Edwin Hubble",
+      "sha256": "d23a3589587011ef44e530763af5ac1e89e8a4c2257066992e03afc4cbd6a854",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-ellis-island.webp",
+      "sujet": "Ellis Island",
+      "sha256": "0074e76f354384a473533d7f4da8eea458aa6f83513d0e3e01272e6d6a4c6002",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-elton-john.webp",
+      "sujet": "Elton John",
+      "sha256": "b763d601eabfa427ca07dc8736ae445c8d6329af2a8e8fda6d6c90d631046003",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-emile-combes.webp",
+      "sujet": "Émile Combes",
+      "sha256": "629d122dd44c36d4c89732613133357fa88052449273dcf3fdca09af11ced080",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-emily-bronte.webp",
+      "sujet": "Emily Brontë",
+      "sha256": "0a2541d925e7f7ad92297434ba670ca84c3ab8c17ffbf051e12eaffab98707fd",
+      "statut": "à vérifier / corriger",
+      "remarque": "Bord de portrait collectif : préciser que l'extrait montre bien Emily Brontë."
+    },
+    {
+      "fichier": "v-emma-goldman.webp",
+      "sujet": "Emma Goldman",
+      "sha256": "37d46a30c80a41577a2da3f592d973bb76a2c804809330c9249378192faf1a4f",
+      "statut": "à vérifier / corriger",
+      "remarque": "Portrait Emma Goldman petit dans cadre."
+    },
+    {
+      "fichier": "v-emma-watson.webp",
+      "sujet": "Emma Watson",
+      "sha256": "d1934c7c51aa588ce1e2004c87c38165612d5a7fdd714b6d161be2f3d3badd5e",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-empuries.webp",
+      "sujet": "Empúries",
+      "sha256": "a7f54c9e51d5c6129257139251325d79a8fcbecd8ddb53530d595a6ae0cff63e",
+      "statut": "à vérifier / corriger",
+      "remarque": "Carte Empúries aux libellés très fins ; lisibilité à vérifier."
+    },
+    {
+      "fichier": "v-enrico-dandolo.webp",
+      "sujet": "Enrico Dandolo",
+      "sha256": "c662966aeaf49125a97b5b9f1b3d89c60314abe6741153a232261cae215aee91",
+      "statut": "à vérifier / corriger",
+      "remarque": "Source secondaire commerciale, rechercher reproduction historique et provenance."
+    },
+    {
+      "fichier": "v-erwin-schrodinger.webp",
+      "sujet": "Erwin Schrödinger",
+      "sha256": "1d7a5dafdb41e137ae9fe259d8c2dcff41c98ee3eac08f96151da0839af08edd",
+      "statut": "à vérifier / corriger",
+      "remarque": "Portrait Schrödinger petit dans cadre."
+    },
+    {
+      "fichier": "v-eudes-de-france.webp",
+      "sujet": "Eudes de France",
+      "sha256": "10cc0d60369b3d6731121374eddfa46b4d0a076914edb34c08dae8e38a4b6f02",
+      "statut": "à vérifier / corriger",
+      "remarque": "Miniature Eudes : détails trop petits, préciser source et sujet."
+    },
+    {
+      "fichier": "v-euphrate.webp",
+      "sujet": "Euphrate",
+      "sha256": "4fca5f56fd934c095d1e3a16ad9a0b4b8f786f284e097b9bb1a0e8b7408e6570",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-euripide.webp",
+      "sujet": "Euripide",
+      "sha256": "9dc2a30d21c78fe354898984bc6de9a7b7e3d94d89744c4bcc6b92f047f18915",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-euromaidan.webp",
+      "sujet": "Euromaïdan",
+      "sha256": "e22b56765df03584bb28e1734eec78be98e8955721d50aef4414dcf9e0054911",
+      "statut": "à vérifier / corriger",
+      "remarque": "Montage Euromaïdan : vérifier crédits et licences de chaque photo."
+    },
+    {
+      "fichier": "v-expansion-de-l-univers.webp",
+      "sujet": "Expansion de l'Univers",
+      "sha256": "64d9a80b61981147ca4a86650cd59d21d4c6f3c30ed6b1e1e0b7c9971156c08d",
+      "statut": "à vérifier / corriger",
+      "remarque": "Photographie d'étincelles : métaphore trompeuse de l'expansion de l'univers ; schéma explicatif recommandé."
+    },
+    {
+      "fichier": "v-eyjafjallajokull.webp",
+      "sujet": "Eyjafjallajökull",
+      "sha256": "3d021e72f3092396129fd581fa4032f36e74bed630d5f64aa1b833331574a7cf",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-fahrenheit-451.webp",
+      "sujet": "Fahrenheit 451",
+      "sha256": "3d899039712eda11bb7c80a21763b8e8e59847a57a4a6a390f0b58edc8b3e415",
+      "statut": "à vérifier / corriger",
+      "remarque": "Couverture d'une édition récente de Fahrenheit 451 : droits spécifiques non établis, remplacer par repère de lecture."
+    },
+    {
+      "fichier": "v-felix-leclerc.webp",
+      "sujet": "Félix Leclerc",
+      "sha256": "470c1fd83e6b4bffb1a6fda13b6672ac0d9ca8d4052e15bbb4179c78bd2fcb13",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-felix-vallotton.webp",
+      "sujet": "Félix Vallotton",
+      "sha256": "a36fd7be36cf799184e631eafbe561e9de155cef1120cbd063233d2bea76f7b8",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-fernando-arrabal.webp",
+      "sujet": "Fernando Arrabal",
+      "sha256": "66e3bb5d46f1999a55f3481df21b4913aaa50bbc94c74073d99bd9404430e40d",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-fernando-botero.webp",
+      "sujet": "Fernando Botero",
+      "sha256": "9472d81a0086d0d4287bcb6d2bca2991ea6ae9c2e49f3d551edf72e3c5cf6b7d",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-fish-eye.webp",
+      "sujet": "Fish-eye",
+      "sha256": "ae92190da6b042383ef9417d977369e23901e569598f13c5d81b61f2f581ad9e",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-flora-tristan.webp",
+      "sujet": "Flora Tristan",
+      "sha256": "2eb1f3fa25cab2bcea80ef6e0c0cde02a4326a368d074a74e371789d8538a895",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-florence-nightingale.webp",
+      "sujet": "Florence Nightingale",
+      "sha256": "bbc34876ffd5529d50627d641c95314cbf97ae7fa381201996aff2bd9ed5a5ff",
+      "statut": "à vérifier / corriger",
+      "remarque": "Portrait Nightingale petit dans cadre."
+    },
+    {
+      "fichier": "v-fontaine-wallace.webp",
+      "sujet": "Fontaine Wallace",
+      "sha256": "ad18a1965b6fa3e3cc3d57d0dc2d0ef68b917366e0f2444d50a4a625dc9c38e7",
+      "statut": "à vérifier / corriger",
+      "remarque": "Fontaine Wallace masquée par les personnes, préférer vue nette."
+    },
+    {
+      "fichier": "v-fort-de-douaumont.webp",
+      "sujet": "Fort de Douaumont",
+      "sha256": "0a958c260799087a1f62c8e8d82803a2b40be7dc4ecb0f58afc68c7093ce68c7",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-fort-de-france.webp",
+      "sujet": "Fort-de-France",
+      "sha256": "68fb5114bd43b0602263a1a2082690daced75053866bf7b8ab58309d09c73e95",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-forteresse-de-salses.webp",
+      "sujet": "Forteresse de Salses",
+      "sha256": "0125cec469f7bc06701102e3380e2e860824ed4522ca6f51dcc4904a9120bebc",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-fourviere.webp",
+      "sujet": "Fourvière",
+      "sha256": "db1eb41654d88247458830ce880b159d2e06b7c71d9c3c8c150c588a689bb154",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-france-preseren.webp",
+      "sujet": "France Prešeren",
+      "sha256": "c19718a561ce0fdf04723f57283d98e5787b54bdd57c67437e24b26dcc8cbcea",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-francis-cabrel.webp",
+      "sujet": "Francis Cabrel",
+      "sha256": "773e7374ce44cdbf692994a53a63c576d2317663e7e6e1bcb7a98df3035c8149",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-francis-ford-coppola.webp",
+      "sujet": "Francis Ford Coppola",
+      "sha256": "a92546eeeb1c29cdf62d4c2aaae94dc87d83ffb10fc356d764778e71b8e5d76f",
+      "statut": "à vérifier / corriger",
+      "remarque": "Francis Ford Coppola petit dans cadre."
+    },
+    {
+      "fichier": "v-francois-rude.webp",
+      "sujet": "François Rude",
+      "sha256": "70b59ee3147e330982360133845f768ea085909f16d8f6708203659c5d6b3e34",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-francois-viete.webp",
+      "sujet": "François Viète",
+      "sha256": "b7436e8266af151e75c27e7d41334f2d6ed8d77fe54b66c5005f26c59c0b8778",
+      "statut": "à vérifier / corriger",
+      "remarque": "Viète, portrait petit; crédit du numériseur ne suffit pas à identifier l'œuvre."
+    },
+    {
+      "fichier": "v-francoise-hardy.webp",
+      "sujet": "Françoise Hardy",
+      "sha256": "277d7982e891faed8282c64f172ba995a7f01ab873fe765549b71bab58fdf12d",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-frantisek-kupka.webp",
+      "sujet": "František Kupka",
+      "sha256": "17c9279e35629cb8e7b98a96795b28d0317df4f73a61f1802ba5fc28bd9c4fd0",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-franz-xaver-messerschmidt.webp",
+      "sujet": "Franz Xaver Messerschmidt",
+      "sha256": "3f3c72ec6c0ce1dfb65b3f43ae514b18cce4139d7207a2750615c79d2164d590",
+      "statut": "à vérifier / corriger",
+      "remarque": "Œuvre de Messerschmidt, pas portrait du sculpteur ; préciser titre et auteur de la sculpture."
+    },
+    {
+      "fichier": "v-frederic-mistral.webp",
+      "sujet": "Frédéric Mistral",
+      "sha256": "a96eda980e8f344fcd327e50994ddd6fbbafeb75f90a6c908a89fd80a0062e2e",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-friedrich-nietzsche.webp",
+      "sujet": "Friedrich Nietzsche",
+      "sha256": "bd9e2b6071eb58c25d1c1cfe4d4b7d52e032e2ba0fd377f88950c4b619fc4c7d",
+      "statut": "à vérifier / corriger",
+      "remarque": "Source indiquée : couverture d'ouvrage récent, vérifier origine de la photo historique."
+    },
+    {
+      "fichier": "v-gabriel-faure.webp",
+      "sujet": "Gabriel Fauré",
+      "sha256": "8a122efc25e13e3f622b41810d306e22de9dab3c4c7d590202c8144851c578e1",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-gabriel-ier-de-montgommery.webp",
+      "sujet": "Gabriel Ier de Montgommery",
+      "sha256": "4a2bf5cae267db7f1ea36e375a3192467b0f3fd9e2524e5171a6054dc3fca7c3",
+      "statut": "à vérifier / corriger",
+      "remarque": "Provenance du portrait incertaine ; rechercher institution de conservation."
+    },
+    {
+      "fichier": "v-gafsa.webp",
+      "sujet": "Gafsa",
+      "sha256": "e4a58b6c1efbb0145fd041e61d4fca5587e26bbc007dd0a7dd8030790f4cea7f",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-gaia.webp",
+      "sujet": "Gaïa",
+      "sha256": "8579071b76f682a8e998d71814fca746ddf656e9d4964120ae9185a042e053b2",
+      "statut": "à vérifier / corriger",
+      "remarque": "Relief : identifier Gaïa précisément dans la scène et créditer l'objet photographié."
+    },
+    {
+      "fichier": "v-galba.webp",
+      "sujet": "Galba",
+      "sha256": "127ec64e9c047285e072944c795089aaf599b7a6b00e08b585fdc7d5ba7a593b",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-galswinthe.webp",
+      "sujet": "Galswinthe",
+      "sha256": "313b403d3f70dc951eae8b85b3b9aa2c094aeebaaafbc0474a2332e0bd8c9f2f",
+      "statut": "à vérifier / corriger",
+      "remarque": "Gravure narrative : ne pas présenter comme portrait authentique de Galswinthe."
+    },
+    {
+      "fichier": "v-gamecube.webp",
+      "sujet": "GameCube",
+      "sha256": "b518a562f6c4277ffcd2f997fd234f8ba91d57da30bdc74fe4e7eab7e7e261c8",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-gangnam-style.webp",
+      "sujet": "Gangnam Style",
+      "sha256": "596575f3a5e563abda8294ee5d3dc5e15f99ac9777b88d4711e0afd9981b18ff",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-gare.webp",
+      "sujet": "Gare",
+      "sha256": "9bccdce6aeb75b6b54afde5082a90fa1104f22074426170b4502dda0cadb4fe0",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-gaspard-monge.webp",
+      "sujet": "Gaspard Monge",
+      "sha256": "63b399837074a24602f71becaf73f1904c9eff871cb2a75f4c46c0abd3142a9e",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-george-balanchine.webp",
+      "sujet": "George Balanchine",
+      "sha256": "2fce8608a8c6d96e3dc7a02c93b7921b8d86a322ca90b659cc2c932a66993c66",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-george-sand.webp",
+      "sujet": "George Sand",
+      "sha256": "c1f0ccc1dce646bf958306709dfbabce802354dde1685269e534d49fb0eb57b6",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-georges-perec.webp",
+      "sujet": "Georges Perec",
+      "sha256": "6ad0417de421cd7ca6513ea4fa87746a7ab5f821ebd8b5627d25c1178d0f3e01",
+      "statut": "à vérifier / corriger",
+      "remarque": "Photo teintée en violet, signature visible ; vérifier source et crédit et préférer photo non altérée."
+    },
+    {
+      "fichier": "v-gerard-de-nerval.webp",
+      "sujet": "Gérard de Nerval",
+      "sha256": "c3f59401c5d2706a486b925a6970a03c77641e47c2d01517bd95d91b9e73f440",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-gerland.webp",
+      "sujet": "Gerland",
+      "sha256": "c98cc55ba711f025b7371954cbd40c216de033b5214536e4d489bb3d5a50da2e",
+      "statut": "à vérifier / corriger",
+      "remarque": "Vue aérienne de Lyon très large : localiser Gerland dans l'image."
+    },
+    {
+      "fichier": "v-geryon.webp",
+      "sujet": "Géryon",
+      "sha256": "dba9d71ca8d64f80eed7c6b977adab95dc4b5d6efe57df12058fd46274721862",
+      "statut": "à vérifier / corriger",
+      "remarque": "Reflet important sur le vase ; figure de Géryon à identifier dans la légende."
+    },
+    {
+      "fichier": "v-gims.webp",
+      "sujet": "Gims",
+      "sha256": "73e115c6aaaf2046c0a96148d11479c6d657011d52277baace980a5c95594bff",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-gnocchi.webp",
+      "sujet": "Gnocchi",
+      "sha256": "2d9e5e1a6f3f1de75c874e04afe490f100545c4769aabf06da983dbcdf1e302f",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-golfe-du-bengale.webp",
+      "sujet": "Golfe du Bengale",
+      "sha256": "86e8f87db4618e37ec9ffee8e342c74fdb6533f3264b6c64b7db40c828d10f86",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-golfe-du-saint-laurent.webp",
+      "sujet": "Golfe du Saint-Laurent",
+      "sha256": "f3f9fae135ba0964231a7768df8702aee4f8c073f1a8f92839179ab5fbf51d02",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-gollum.webp",
+      "sujet": "Gollum",
+      "sha256": "b7c60ce7a2670bf9b01fe64c3efc594f5cb28da8b65603fc4997622c93f4cdb3",
+      "statut": "à vérifier / corriger",
+      "remarque": "Illustration de Gollum, personnage protégé : droits et adaptation non établis; préférer repère de lecture original."
+    },
+    {
+      "fichier": "v-goma.webp",
+      "sujet": "Goma",
+      "sha256": "964d36e2d5189ac2227b4e6d6159d1448a46e5e631e3dae66d9fdc1d6c55a1e6",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-google.webp",
+      "sujet": "Google",
+      "sha256": "c575251cf09e574829b735ebbba1a42a32e42e3352c1ab94827f7cf0753afad5",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-graffiti.webp",
+      "sujet": "Graffiti",
+      "sha256": "84b2d6aa7602955a4f687ad8b8f53f824d663b67ee30ac4c5b35f6dcbad841ce",
+      "statut": "à vérifier / corriger",
+      "remarque": "Graffiti : droits de l'œuvre photographiée distincts des droits de la photo, à vérifier."
+    },
+    {
+      "fichier": "v-greenpeace.webp",
+      "sujet": "Greenpeace",
+      "sha256": "ab07cd03c09000b0caffe5657f40ea2cf90151531151ea3bdd9afab800a8b162",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-greta-thunberg.webp",
+      "sujet": "Greta Thunberg",
+      "sha256": "cb69ae7a36177131698fedbe842ada6e0f004e7991fa12b404e330b47c4adaa1",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-griffith-park.webp",
+      "sujet": "Griffith Park",
+      "sha256": "19e650debabd1962e64c8ac65f4b838b5ff4455d804d1b008a715cbc053abab5",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-griot.webp",
+      "sujet": "Griot",
+      "sha256": "96d3d6d740585464bc1e629122ce6b2a3c15d86025e4ea51d248b1178ff3f55c",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-guillaume-de-la-marck.webp",
+      "sujet": "Guillaume de La Marck",
+      "sha256": "dd5e3132f5df6a8af469e1c1fc99fd85ff6f6c98c4decf7d31c659c227961612",
+      "statut": "à vérifier / corriger",
+      "remarque": "Guillaume de La Marck : scène sculptée avec plusieurs personnes, identifier précisément le personnage."
+    },
+    {
+      "fichier": "v-gustav-kirchhoff.webp",
+      "sujet": "Gustav Kirchhoff",
+      "sha256": "6f32420f5b78eb2d14e215ed91450e83288728ba4503a6e1b664d6d530ee2cb4",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-haile-selassie.webp",
+      "sujet": "Haïlé Sélassié",
+      "sha256": "66e64f7ad231e3d62f8c66c89e09449be2b053068c86bcc636465952cf5f5320",
+      "statut": "à vérifier / corriger",
+      "remarque": "Source Pinterest/original inconnu : droits non démontrés."
+    },
+    {
+      "fichier": "v-hampton-court.webp",
+      "sujet": "Hampton Court",
+      "sha256": "5903b02729188e7245fbd04fb3e862a80005d180172a8b584146db6bf3b544e2",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-hansel-et-gretel.webp",
+      "sujet": "Hansel et Gretel",
+      "sha256": "9dcb089a0e167b12934a680f77dcb27f7eda799229e832aa025e59233aa89df7",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-harriet-tubman.webp",
+      "sujet": "Harriet Tubman",
+      "sha256": "5da9226d17223a47cc51cceba9f3e1d37536dee94c940f2dc27cd6f56838e5cd",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-hassan-ii.webp",
+      "sujet": "Hassan II",
+      "sha256": "2d47a6e71496232a2ff1dd6517ec1250aa64d01a54074f9c5e5eea0fed103b35",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-hector.webp",
+      "sujet": "Hector",
+      "sha256": "a872c635d63e8b51653d0dc78576f2ff5b1b0be81baaf647c0c4a90dddb69cf9",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-hector-malot.webp",
+      "sujet": "Hector Malot",
+      "sha256": "78897a1ec2c4b3898da553b1b2c3cb1e4023f5af717c189f16e8503082a283fe",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-helmut-schmidt.webp",
+      "sujet": "Helmut Schmidt",
+      "sha256": "7c43cc8221ffa5b60afa1426b4cd6a36bce9a7c2185117db6432599dd5e93247",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-heraklion.webp",
+      "sujet": "Héraklion",
+      "sha256": "3ba4eaf19e3ec0270fa2a0c399916565c571bb4b515e04c4787c5b30c36a46fa",
+      "statut": "à vérifier / corriger",
+      "remarque": "Montage Héraklion : vérifier crédits/licences de chaque composant."
+    },
+    {
+      "fichier": "v-herge.webp",
+      "sujet": "Hergé",
+      "sha256": "d3fb63541fd69823994c9c561877a485b9e69f52870cc3d9650e6a9e658c680f",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-heron-garde-boeufs.webp",
+      "sujet": "Héron garde-bœufs",
+      "sha256": "3a04de4ae9bd75398d81d2b443bbd43536250502f2952ba559e7a96f0be63408",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-hokkaido.webp",
+      "sujet": "Hokkaidō",
+      "sha256": "d42bc5c097d104ce7659611ad0b3678805072138da43d04f7e6b6b7a26b3164c",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-horse-ball.webp",
+      "sujet": "Horse-ball",
+      "sha256": "7d4ddaed8115ecd362d94ade7f97567fbf5c21c3ffdb1c517c7466c5d03e7f33",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-huile-d-olive.webp",
+      "sujet": "Huile d'olive",
+      "sha256": "7acdf0e6ebff3937027c7a02f64f67e0922bd5954af47f0e38985ec4eb84deee",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-hyde-park.webp",
+      "sujet": "Hyde Park",
+      "sha256": "e52a45c68512011c46a23b443f43dac86139ee4043fdda5dcde44314af708b5b",
+      "statut": "à vérifier / corriger",
+      "remarque": "Marque en bas d'image : vérifier attribution."
+    },
+    {
+      "fichier": "v-iannis-xenakis.webp",
+      "sujet": "Iannis Xenakis",
+      "sha256": "e85467bf94f8f6c01887fb6686a570d399eefd63ff866bd0fb6c074c60f66622",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-ile-d-ellesmere.webp",
+      "sujet": "Île d'Ellesmere",
+      "sha256": "df192fc65f517bf732ba855ce2555dcfa71d49fdeda90a1728fc15ec3096788e",
+      "statut": "à vérifier / corriger",
+      "remarque": "Image satellite sans indication précise de l'île d'Ellesmere : ajouter repère ou choisir une carte explicite."
+    },
+    {
+      "fichier": "v-imagine-dragons.webp",
+      "sujet": "Imagine Dragons",
+      "sha256": "64a257aa8ecab6d04c2c5f2fea899f75186ab3400cea1e0ff296f4f5770f9340",
+      "statut": "à vérifier / corriger",
+      "remarque": "Dan Reynolds seul : légender chanteur d'Imagine Dragons, conserver crédit visible."
+    },
+    {
+      "fichier": "v-indira-gandhi.webp",
+      "sujet": "Indira Gandhi",
+      "sha256": "8c515e7d6885ccae195fe8b0a98477a89a902b8760e2b20816f70aea90213b50",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-indri.webp",
+      "sujet": "Indri",
+      "sha256": "a3eb67056c2d0704736fc52c5829c736080b3f1b8b45936cba684678b511e81d",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-inoxtag.webp",
+      "sujet": "Inoxtag",
+      "sha256": "ca849a1ec47e83c0634499307d9376110a73634938eddb528b23e532e330be6f",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-irene-joliot-curie.webp",
+      "sujet": "Irène Joliot-Curie",
+      "sha256": "2ef5eab41986f0e6de3fb02d456b76cbd83142a812982772fd1cd3448b789dca",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-iron-bridge.webp",
+      "sujet": "Iron Bridge",
+      "sha256": "bccf41307be39aacc001af15917a154e8cf9ba2450c4ec9c0181108a48870677",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-j-k-rowling.webp",
+      "sujet": "J. K. Rowling",
+      "sha256": "9dc665bdb04f5f794f35368faf491994f53471895253a39325a7b286f62a3e50",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-jacques-prevert.webp",
+      "sujet": "Jacques Prévert",
+      "sha256": "b543f285603764ac067fa1f5961cceae346c546a31816d1b34727279475aeb06",
+      "statut": "à vérifier / corriger",
+      "remarque": "Prévert minuscule dans le cadre."
+    },
+    {
+      "fichier": "v-jane-austen.webp",
+      "sujet": "Jane Austen",
+      "sha256": "2b22003370482b5b3628cda5bfc30d91df5a172d7a29d948db751be37fac72fa",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-jane-eyre.webp",
+      "sujet": "Jane Eyre",
+      "sha256": "b43063b5bef096f95c6336f6c7aa5dd2bb1e3115a1857cbdef1c52dc811ef171",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-jane-goodall.webp",
+      "sujet": "Jane Goodall",
+      "sha256": "fcbbb62c2ea5137537f48af058f72133b510043b90b1a7b5f78ebfd46e589f73",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-jean-casimir-perier.webp",
+      "sujet": "Jean Casimir-Perier",
+      "sha256": "1d9de7cadf5fc50cb91b15425765603cb171f52f2529aa75d1d22fd6df89466a",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-jean-francois-champollion.webp",
+      "sujet": "Jean-François Champollion",
+      "sha256": "1740043d4f3dd750287f6913849ae8cb7b6a1988cf8fb813d9705e88314211fa",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-jean-francois-de-la-perouse.webp",
+      "sujet": "Jean-François de La Pérouse",
+      "sha256": "aeacb09d939f5d035a3237f56d6a7fdf7b0c3c40b10690c22df4572049ad4d45",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-jeanne-iii-d-albret.webp",
+      "sujet": "Jeanne III d'Albret",
+      "sha256": "327a3964446e5d4c9f4741678dd4435a6fac105f6e9ab445888ddfa1c55dceac",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-jef-aerosol.webp",
+      "sujet": "Jef Aérosol",
+      "sha256": "58e32cb98aa274d713ce4804a7089d9f6fc503e42d5e20caf8421bc2ee256fd6",
+      "statut": "à vérifier / corriger",
+      "remarque": "Œuvre de street art visible : droits et rôle du sujet à vérifier."
+    },
+    {
+      "fichier": "v-jengish-chokusu.webp",
+      "sujet": "Jengish Chokusu",
+      "sha256": "183317b0e31d3e2bdc80b370fcf495b99f7f9dbf7abea6c1daf7dcaa4ea98692",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-jimin.webp",
+      "sujet": "Jimin",
+      "sha256": "5314ee934b7f36fea3375b58d5c53ad5218a5d2c23967a2ba25668c1f7371e7d",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-joan-miro.webp",
+      "sujet": "Joan Miró",
+      "sha256": "48b884124889adb4b085abe6c2d53d25b1b3dd71b74780299d6474b6d1f70114",
+      "statut": "à vérifier / corriger",
+      "remarque": "Portrait Miró sombre ; préférer image lisible."
+    },
+    {
+      "fichier": "v-john-cage.webp",
+      "sujet": "John Cage",
+      "sha256": "f222e5701e4ef8054e4576b6b555f375b2d1f13357afdcbc24b1614211cbfbb6",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-john-mccain.webp",
+      "sujet": "John McCain",
+      "sha256": "164bb0b4359763917542c0a0ddd99efbb444c5306a5a32eed3009d86c433260a",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-joseph-paris-duverney.webp",
+      "sujet": "Joseph Pâris Duverney",
+      "sha256": "3f77ed7fe1de0752f7bef60ed92f7b9793e4d458ffa47443ff41c17b14a380d7",
+      "statut": "à vérifier / corriger",
+      "remarque": "Portrait Joseph Pâris-Duverney petit dans cadre."
+    },
+    {
+      "fichier": "v-journee-des-dupes.webp",
+      "sujet": "Journée des Dupes",
+      "sha256": "d7df38ecf75618a68a638f4aba10e6eb3dd1a98dd509d2157d49802a7e475dc1",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-karaoke.webp",
+      "sujet": "Karaoké",
+      "sha256": "718ccd76afdf81c8023555aece10f6fb471bcecbc84cc105effba77063f4ed46",
+      "statut": "à vérifier / corriger",
+      "remarque": "Karaoké sombre; rechercher scène et microphone plus lisibles."
+    },
+    {
+      "fichier": "v-kateb-yacine.webp",
+      "sujet": "Kateb Yacine",
+      "sha256": "6951e599e6aa58a1ce7d8ecf54c84c7aca6b39da6cf48094915c5984194a997f",
+      "statut": "à vérifier / corriger",
+      "remarque": "Photographe inconnu, provenance web faible : établir date et droits."
+    },
+    {
+      "fichier": "v-katherine-johnson.webp",
+      "sujet": "Katherine Johnson",
+      "sha256": "4373205bd18f2e50cf3a673f0a96c3222eb6bdd49434d7b3c611286ecc4eef2a",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-kees-van-dongen.webp",
+      "sujet": "Kees van Dongen",
+      "sha256": "bfa021f310c314272bdd181951f9906af55c9b8799f86b7598aa8d9ee6e24b5c",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-kim-jong-un.webp",
+      "sujet": "Kim Jong-un",
+      "sha256": "cf8c34e094f1d13a1b248f2cc9076cac0e40bb023098a733ac279597e72211c8",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-kouign-amann.webp",
+      "sujet": "Kouign-amann",
+      "sha256": "621dd92681b56ba37d91c40dd9fccec7a6d40289be48e22d48f0a210fc238a60",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-l-astree.webp",
+      "sujet": "L'Astrée",
+      "sha256": "c4cf2c1e1986c582a515824c9ec4986b446fe7dade451f2ad58e636d5ed60e2e",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-l-humanite.webp",
+      "sujet": "L'Humanité",
+      "sha256": "16f85bfa9a018eb66998260dfabf63f71acd9251259c9492ddec6409610ecba6",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-ferrassie.webp",
+      "sujet": "La Ferrassie",
+      "sha256": "20fb92fe63730c0ca052095b67cd2df3e1a3b7d6c7615661b346b5c841302b42",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-labyrinthe-de-versailles.webp",
+      "sujet": "Labyrinthe de Versailles",
+      "sha256": "94f81c6f7dba02f98d59c52ab59c407f2c3fda7efb876ee08210c888ab164e6c",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-lac-de-neuchatel.webp",
+      "sujet": "Lac de Neuchâtel",
+      "sha256": "cf2dba7cfbb3e5355bea611e8a35de057ea600d57c6569218dc1101089cdb181",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-lampe.webp",
+      "sujet": "Lampe",
+      "sha256": "d8f08190456d19abaa111c1bec2aff1724d88fff7aef9e5d9f067de3ca9bfce9",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-langila.webp",
+      "sujet": "Langila",
+      "sha256": "957e725a6cbb4061083f570d2a9db52f2715c805f1b930ecc89d3fdbae0bbd17",
+      "statut": "à vérifier / corriger",
+      "remarque": "Image satellite Langila : repérer précisément le volcan dans la légende."
+    },
+    {
+      "fichier": "v-carnaval-des-animaux.webp",
+      "sujet": "Le Carnaval des animaux",
+      "sha256": "fb8fdb15c3552e761885567806cea3578694dd4895b333e986c9c93e9913b8e2",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-fantome-de-l-opera.webp",
+      "sujet": "Le Fantôme de l'Opéra",
+      "sha256": "a46d10c76e51abbd4add6ae31502e04a4ac285f6afe889272824d66fc9c46a79",
+      "statut": "à vérifier / corriger",
+      "remarque": "Illustration du Fantôme de l'Opéra : vérifier édition et auteur de l'image ancienne."
+    },
+    {
+      "fichier": "v-lebron-james.webp",
+      "sujet": "LeBron James",
+      "sha256": "52c8cedb9dc25a2070ca0dbeb9053e191e6d0b2074a5580d6f4e477ea45d712d",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-leeds.webp",
+      "sujet": "Leeds",
+      "sha256": "2d5537d9d09cf52c3fa2d740bc5c6b3c736ff16d88dd49129e129eb1db8502c3",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-leopoldine-hugo.webp",
+      "sujet": "Léopoldine Hugo",
+      "sha256": "eb2127e532f9725aa3c4f64cbfcfef02b139849768962308352386bf5f1e1e32",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-lerot.webp",
+      "sujet": "Lérot",
+      "sha256": "e58aeeec799deabfe8e30a1ab1d6d81750876862dd002bb56f8c317d4439c38f",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-simpson.webp",
+      "sujet": "Les Simpson",
+      "sha256": "550508906849574553503db43ae7b0e07f6baba8c4ff413ede0ef6669efe28f2",
+      "statut": "à vérifier / corriger",
+      "remarque": "Logo officiel des Simpson : licence du logo non établie; remplacer par repère de lecture."
+    },
+    {
+      "fichier": "v-lise-meitner.webp",
+      "sujet": "Lise Meitner",
+      "sha256": "d55877db24eae2da86deeaadee009bee9bb83230900fccb06bb4b83a2fbb7707",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-lithium.webp",
+      "sujet": "Lithium",
+      "sha256": "b53ce0a7c80abbf84981bdff1216d9c1df4682ae6d9a4dbf632ba25e6c9db288",
+      "statut": "à vérifier / corriger",
+      "remarque": "Lithium métallique dans récipient : identifier précisément métal et milieu dans légende."
+    },
+    {
+      "fichier": "v-long-island.webp",
+      "sujet": "Long Island",
+      "sha256": "013887018b2313afc63a351f149fec85c8255b1a96aaf6181157289cd43b7332",
+      "statut": "à vérifier / corriger",
+      "remarque": "Carte muette de Long Island : ajouter repère et nom ou choisir autre carte."
+    },
+    {
+      "fichier": "v-lothaire-ier.webp",
+      "sujet": "Lothaire Ier",
+      "sha256": "31d1a501dfedcaf57e375dc8a123a518d0a8c0d91ddc34b69d28d5c4fd98221d",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-louis-barthou.webp",
+      "sujet": "Louis Barthou",
+      "sha256": "8657ff8c297f3b1e509605777ca8c3ee98905616ea0c5ab24dc95edba98a09ba",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-louis-de-broglie.webp",
+      "sujet": "Louis de Broglie",
+      "sha256": "e31818bda1eec566d7f42208d4c3fa5ca8a88a202596fe5e66bc25f7a76d0c59",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-louis-iv-henri-de-bourbon-conde.webp",
+      "sujet": "Louis IV Henri de Bourbon-Condé",
+      "sha256": "7af7ac35f96538d560ac7299dcf2ca70ca4d0810cab778e746305b528ef7b41f",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-louis-le-vau.webp",
+      "sujet": "Louis Le Vau",
+      "sha256": "7532610ad5458ce41ecbbd82ab8a7cda71833ca803a7a5617bf1201389293994",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-louis-mandrin.webp",
+      "sujet": "Louis Mandrin",
+      "sha256": "fc9c7e1e048e4cdc1d6f110725ced4f4ee0740d212aecf58bca9210a88899013",
+      "statut": "à vérifier / corriger",
+      "remarque": "Gravure narrative de Louis Mandrin, préciser la nature de la représentation et son époque."
+    },
+    {
+      "fichier": "v-luis-bunuel.webp",
+      "sujet": "Luis Buñuel",
+      "sha256": "59a86bb40e98e9e279ed5112a43f2bf9d5707a234feef0a3165bfff289fc599a",
+      "statut": "à vérifier / corriger",
+      "remarque": "Photo de magazine de 1968 : vérifier statut en France et source précise."
+    },
+    {
+      "fichier": "v-lutte-ouvriere.webp",
+      "sujet": "Lutte ouvrière",
+      "sha256": "a1b4a212595f9e9916397b5837e5c4f1a1f66ed697bce4bcd433ac769ee917a6",
+      "statut": "à vérifier / corriger",
+      "remarque": "Logo Lutte ouvrière : vérifier droits du graphisme ou utiliser photo documentaire."
+    },
+    {
+      "fichier": "v-m4-sherman.webp",
+      "sujet": "M4 Sherman",
+      "sha256": "d9c3f492d546cfd7b96d3ff2419d866498a3af2c79b426654b527b09068c8ae4",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-madeleine-renaud.webp",
+      "sujet": "Madeleine Renaud",
+      "sha256": "e7ab171bedce6affc0637ed01dfe06ae45f14d202d7a978221b753565b4cd8d3",
+      "statut": "à vérifier / corriger",
+      "remarque": "Signature portrait Madeleine Renaud : contrôler crédit de la photographie."
+    },
+    {
+      "fichier": "v-malcolm-iii.webp",
+      "sujet": "Malcolm III",
+      "sha256": "4785259e0662d2148f575cb29de0e44797622c36b4ef24c72d7e02d38d28e016",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-manfred-von-richthofen.webp",
+      "sujet": "Manfred von Richthofen",
+      "sha256": "6902d2d655c72df5c090d11b16c392aa883784fb22e2b8432cb1dd0b1a3a1303",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-manmohan-singh.webp",
+      "sujet": "Manmohan Singh",
+      "sha256": "10325c41bf7ffb73786fb3980486799b4b1ddc03ccdbe9f366df187926d755a8",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-maraichage.webp",
+      "sujet": "Maraîchage",
+      "sha256": "3aecc3d8e1eb04acb3633672751f1ede542cb20e2db4c1444801b0ebd09039de",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-maria-callas.webp",
+      "sujet": "Maria Callas",
+      "sha256": "8642561b2dd0ca59c7839eb1fd6e9f02abdf2f4fe13d8a443c3c432a11003078",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-marie-d-anjou.webp",
+      "sujet": "Marie d'Anjou",
+      "sha256": "6e4476e1f729a9d9456cd6ad7a4aaa14810c2f8eb25f8007b834e6c0150843bd",
+      "statut": "à vérifier / corriger",
+      "remarque": "Marie d'Anjou : représentation très peu contrastée."
+    },
+    {
+      "fichier": "v-marie-de-gournay.webp",
+      "sujet": "Marie de Gournay",
+      "sha256": "861f5e3f811ae979f81f23d0f89b1e9d09336f3e2e2f77e2abca316efc33aaec",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-marius-petipa.webp",
+      "sujet": "Marius Petipa",
+      "sha256": "cd94196db56b1cfe1f90bf023f66f9d5b069aa8abf0023117ae9da790d8300a1",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-mars-express.webp",
+      "sujet": "Mars Express",
+      "sha256": "25b825998a4a845eddcf1cd4929836b1a1ce29b8b15d16ad00407a778220f2f0",
+      "statut": "à vérifier / corriger",
+      "remarque": "Mars Express : vue d'artiste; identifier comme telle ou préférer photo de maquette/sonde authentique."
+    },
+    {
+      "fichier": "v-martha-argerich.webp",
+      "sujet": "Martha Argerich",
+      "sha256": "55af8757025599e7f0555fe9e7e85969af9890eea14ca9eb6ef3df4e0b3dfd57",
+      "statut": "à vérifier / corriger",
+      "remarque": "Martha Argerich petit portrait."
+    },
+    {
+      "fichier": "v-massif-central.webp",
+      "sujet": "Massif central",
+      "sha256": "78dc1478343c3894815289abf6a287d718007b98c507cc204a7ef1f028cff89a",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-max-weber.webp",
+      "sujet": "Max Weber",
+      "sha256": "38513d6f85bd3d1b33e1f67ad19d1c7cf887439c3498a38124f51caea24baa89",
+      "statut": "à vérifier / corriger",
+      "remarque": "Crédit numérique absent."
+    },
+    {
+      "fichier": "v-maximin-isnard.webp",
+      "sujet": "Maximin Isnard",
+      "sha256": "7618815c6b166461b330923c477d3ebf5ebc8919f10596447c5d3c3ababf8de4",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-mer-de-banda.webp",
+      "sujet": "Mer de Banda",
+      "sha256": "5651d6ee13533d27ddc7363726ef6c3a5177039d89a6ccc761bf8740bc292073",
+      "statut": "à vérifier / corriger",
+      "remarque": "Mer de Banda : carte minuscule et muette."
+    },
+    {
+      "fichier": "v-mer-du-nord.webp",
+      "sujet": "Mer du Nord",
+      "sha256": "1620a8937c562ae6bfcf1ed278eb61b4ffe697a4423d110bf93967b2dd100c29",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-mers.webp",
+      "sujet": "MERS",
+      "sha256": "46c7789e62c9ab23b0cf296e98ed33ca54e3070d0414b07cda717f54a22e1b65",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-michael-schumacher.webp",
+      "sujet": "Michael Schumacher",
+      "sha256": "eaa93683f1b7deaaa460045c1268887f657d6678f84b7c389a9535628b6aab81",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-michel-vinaver.webp",
+      "sujet": "Michel Vinaver",
+      "sha256": "f8c03b5bfe8ada6bf922de64b2fe1b0f6a9db54a38e253737c4222accbec5786",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-michele-morgan.webp",
+      "sujet": "Michèle Morgan",
+      "sha256": "4462a686554479fa9fe583c5e651da80d1a78e0ca298e95d783a137829512f12",
+      "statut": "à vérifier / corriger",
+      "remarque": "Crédit générique 'archivio cinema 1951', provenance et droits à préciser."
+    },
+    {
+      "fichier": "v-microsoft.webp",
+      "sujet": "Microsoft",
+      "sha256": "e64f39f19243ca2d91dc472103353aba3a8567363c056d6bd81290aff4262917",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-mihrab.webp",
+      "sujet": "Mihrab",
+      "sha256": "358c658028366b5cb096d1172a64ae663d37893b467ceebdaf8c01e8f78453d3",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-milan-kundera.webp",
+      "sujet": "Milan Kundera",
+      "sha256": "21dc07e396e89a7e0b77be41c9d0ae8669460a3a4f337136abebe34da300ef87",
+      "statut": "à vérifier / corriger",
+      "remarque": "Milan Kundera sombre : préférer image lisible."
+    },
+    {
+      "fichier": "v-millie-bobby-brown.webp",
+      "sujet": "Millie Bobby Brown",
+      "sha256": "5c7f6c9cd03035ed953e10e326dded40f03643911279375e66dd6ece286dbc61",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-moteur-fusee.webp",
+      "sujet": "Moteur-fusée",
+      "sha256": "6f88651f4da76d400adbd1a4f9a93728ba0a28ac382c27ba9acfee249e6eda56",
+      "statut": "à vérifier / corriger",
+      "remarque": "Schéma de moteur-fusée aux annotations très fines : vérifier lisibilité à taille réelle."
+    },
+    {
+      "fichier": "v-mouvement-perpetuel.webp",
+      "sujet": "Mouvement perpétuel",
+      "sha256": "ad4dbe59301f039eb10189b74b74bbcff28c0918e6464f016694d6e6da4d7479",
+      "statut": "à vérifier / corriger",
+      "remarque": "Mouvement perpétuel : préciser que dispositif hypothétique ne fonctionne pas, éviter de suggérer le contraire."
+    },
+    {
+      "fichier": "v-mulhacen.webp",
+      "sujet": "Mulhacén",
+      "sha256": "251ace8ec3e1a09dfba9535c9f12d74c9275f054cbf10c22009d28ab887e1234",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-musee-matisse-de-nice.webp",
+      "sujet": "Musée Matisse de Nice",
+      "sha256": "edb96f82451cc11f89b3fcecf8fd623c82c96dd783b9fddc0b6dbe87aa9831fa",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-muses.webp",
+      "sujet": "Muses",
+      "sha256": "bf2ea55a022a482accef18ba89b21672b8037d816f133109dd2302396f070850",
+      "statut": "à vérifier / corriger",
+      "remarque": "Relief des Muses : identifier les personnages et provenance de l'objet."
+    },
+    {
+      "fichier": "v-naadam.webp",
+      "sujet": "Naadam",
+      "sha256": "2459a0593061c13dcf5a5814c5f422237159b11609ba77317cf1d08f357bf6db",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-nadar.webp",
+      "sujet": "Nadar",
+      "sha256": "1444750c620bb842adf8784a1db485198825fce513d3b76de525db91e1f9e7bd",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-nadia-boulanger.webp",
+      "sujet": "Nadia Boulanger",
+      "sha256": "bff43cf40c0827e70fce41de1371412b959890f13588471b66b7c37253ce39fa",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-nadia-comaneci.webp",
+      "sujet": "Nadia Comăneci",
+      "sha256": "d1fa8d0eca948aac8682718610ece60717f7455fab20b931bd4c5450b38ae9a2",
+      "statut": "à vérifier / corriger",
+      "remarque": "Photographe non identifié ; vérifier droit du comité olympique et statut en France."
+    },
+    {
+      "fichier": "v-nanga-parbat.webp",
+      "sujet": "Nanga Parbat",
+      "sha256": "36fc2e936969cbc2f8f2fe6aacdfd16f5e495e83c4616eddbe2575102f7f31fe",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-nenuphar.webp",
+      "sujet": "Nénuphar",
+      "sha256": "41548e10642b89ad90e916366c3cfe2ec2af545007025c9852ce00cc4948f96d",
+      "statut": "à vérifier / corriger",
+      "remarque": "Nénuphar minuscule."
+    },
+    {
+      "fichier": "v-neville-chamberlain.webp",
+      "sujet": "Neville Chamberlain",
+      "sha256": "ff75b5315aa7c37f4a61f47200a0d86c1bdc2885b6e4975adb83b60457fda0c9",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-nintendo.webp",
+      "sujet": "Nintendo",
+      "sha256": "e3c026dda2f76f9ec62505854e9a9de94824f51fe00eab79aa89dc3ef4ac5bb9",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-nouakchott.webp",
+      "sujet": "Nouakchott",
+      "sha256": "e9f7c7d95265df624ec79fd6e6064a5dbfe37f7241991c185555c10318414062",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-nougat.webp",
+      "sujet": "Nougat",
+      "sha256": "bd3177bbbc9d7198d7b7fbc545b801fb4da59b1dbd55f09ef1be00ed48b7bbfd",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-numitor.webp",
+      "sujet": "Numitor",
+      "sha256": "70147d83e198a84fa8d0661129fdf510ac4e5da5d3e5ceeedcef90b3996b762c",
+      "statut": "à vérifier / corriger",
+      "remarque": "Numitor très petit, préciser gravure et époque. Crédit de source absent."
+    },
+    {
+      "fichier": "v-nyiragongo.webp",
+      "sujet": "Nyiragongo",
+      "sha256": "5dc19ce78c301ed3632f65fa6fc46466e6b17a4564aa802360be1706a11114ce",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-olive.webp",
+      "sujet": "Olive",
+      "sha256": "c5842164e18f3ea47c48b08278daa3ad0886910f5a787fdecee94c72cb801998",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-olympias.webp",
+      "sujet": "Olympias",
+      "sha256": "99ca7e28d285f19c21127b4923e76aca2ca5879517f34dff0a2826db7ee5b05a",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-omar-khayyam.webp",
+      "sujet": "Omar Khayyam",
+      "sha256": "efa93e40766529708c1cf8cff036357081495a605026f272507db186496d0702",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-otto-dix.webp",
+      "sujet": "Otto Dix",
+      "sha256": "c2b5bb29a3c9081e2f46c52d3cff817b7c7ae1e048698ad55d6946d16c39c6c6",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-oulipo.webp",
+      "sujet": "Oulipo",
+      "sha256": "7c084f1cf4d28fc23892638829a72d968a4e45a3de75ee1b824063b90e2260d3",
+      "statut": "à vérifier / corriger",
+      "remarque": "Logo Oulipo : droits graphiques à vérifier, privilégier document ou schéma des contraintes littéraires."
+    },
+    {
+      "fichier": "v-oulu.webp",
+      "sujet": "Oulu",
+      "sha256": "c8453a2706ea952225861ad9a762b31a7b79de1538638e6b3d938eda828fb9b1",
+      "statut": "à vérifier / corriger",
+      "remarque": "Montage Oulu : crédits/licences de chaque composant à vérifier."
+    },
+    {
+      "fichier": "v-oyonnax.webp",
+      "sujet": "Oyonnax",
+      "sha256": "79f7065c0f9211a7d3bb57399edc0dbf8c560242d6fd1e21bbf25baa1eb81693",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-palawan.webp",
+      "sujet": "Palawan",
+      "sha256": "f595cc2e5b7c61014d72fc77aae1c1c307f71c8f971df68ebfdfffd5f595ae78",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-palenque.webp",
+      "sujet": "Palenque",
+      "sha256": "2e5a04fe810c1aa3d92b9b0e14d5074c74f38df0a3eee7519b9eec59327193fd",
+      "statut": "à vérifier / corriger",
+      "remarque": "Montage Palenque : crédits/licences de chaque composant et détails petits."
+    },
+    {
+      "fichier": "v-panettone.webp",
+      "sujet": "Panettone",
+      "sha256": "9713e79a8d48ce138d8b364f90f0db089cdabaf33d95aba25cd2c16c378aca30",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-patrice-de-mac-mahon.webp",
+      "sujet": "Patrice de Mac Mahon",
+      "sha256": "2f5e452e548fc8b8a5ee694f19d8095a4cb731fc0cda245ffbdc34f6aa9abe9b",
+      "statut": "à vérifier / corriger",
+      "remarque": "Mac-Mahon portrait petit dans cadre."
+    },
+    {
+      "fichier": "v-paul-reynaud.webp",
+      "sujet": "Paul Reynaud",
+      "sha256": "2873b520f483f7ca28f1f6fc0ae3ece07449e1d845d42489efb532adccdc5187",
+      "statut": "à vérifier / corriger",
+      "remarque": "Source commerciale antiquaire : document original et date à vérifier."
+    },
+    {
+      "fichier": "v-pele.webp",
+      "sujet": "Pelé",
+      "sha256": "fd33431ae31aaf1056603cd71eab2fc309f82422188bd9339322f5fe1aa80c18",
+      "statut": "à vérifier / corriger",
+      "remarque": "Photographe inconnu, magazine El Gráfico : vérifier droits et date de publication."
+    },
+    {
+      "fichier": "v-pendule-de-foucault.webp",
+      "sujet": "Pendule de Foucault",
+      "sha256": "fdfc09f14008ddbef492530ae26c1beb63386e81a7a0fa596b86c0798d59b79e",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-pepin-de-landen.webp",
+      "sujet": "Pépin de Landen",
+      "sha256": "4c25d75f22dabb2f46f159cdef0bb0730366fbb82153f2dc2e85fce3166ea124",
+      "statut": "à vérifier / corriger",
+      "remarque": "Pépin de Landen : sculpture dans façade, sujet difficile à distinguer ; légender précisément."
+    },
+    {
+      "fichier": "v-peyo.webp",
+      "sujet": "Peyo",
+      "sha256": "4b74cf8a673583fcebcf9f0d3b53a221cdd68449c5f342ae65180d3b503043f1",
+      "statut": "à vérifier / corriger",
+      "remarque": "Peyo minuscule dans cadre."
+    },
+    {
+      "fichier": "v-philibert-delorme.webp",
+      "sujet": "Philibert Delorme",
+      "sha256": "a97cedb0e736d2e4ceb8aa5e5d070a806c2d629e1c3b52754b1f0c10fca973b3",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-phocas.webp",
+      "sujet": "Phocas",
+      "sha256": "0deed0ac2b019c5247b8150124bcde29971de9047d3ea4026fb36294b635198c",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-pico-da-neblina.webp",
+      "sujet": "Pico da Neblina",
+      "sha256": "5a3c605e1af86a3031a013548474e388d6889c052747e873cfa1f740ebef6ecd",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-pierre-de-coubertin.webp",
+      "sujet": "Pierre de Coubertin",
+      "sha256": "1df9ed0cb48fef392b4d8f3ba0bb6b865951092a5ce2b06940b73add3073efaa",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-pierre-de-fermat.webp",
+      "sujet": "Pierre de Fermat",
+      "sha256": "d38ee588f41100c0e2669c94c11985ec10117dff657c332727009ffcf20ef2ee",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-pierre-elie-ferrier.webp",
+      "sujet": "Pierre Élie Ferrier",
+      "sha256": "f3866f648bcec3941c009af3096b71ce5de06b2eefb7f311776bf821eb0ff7da",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-pierre-henry.webp",
+      "sujet": "Pierre Henry",
+      "sha256": "ab0a3018e54e158c224ff05c1572c1231fc1aa475c8025ecfe0f6f8d88173b0e",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-pierre-ii-de-courtenay.webp",
+      "sujet": "Pierre II de Courtenay",
+      "sha256": "ed9f9e2df218dfbeab2c18469a43a07274fc0a1ad17bb3b5913373530d26128c",
+      "statut": "à vérifier / corriger",
+      "remarque": "Miniature Pierre II de Courtenay : scène avec plusieurs personnages, identifier le sujet."
+    },
+    {
+      "fichier": "v-pierre-joseph-cambon.webp",
+      "sujet": "Pierre-Joseph Cambon",
+      "sha256": "3b95aefb5a565151cd7968b8ed28d191a1c953050511321b5e3775a95c75f765",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-pierre-jules-hetzel.webp",
+      "sujet": "Pierre-Jules Hetzel",
+      "sha256": "87b980f78cd3191e56653031b3045436514039f1134019c18796f904ef2d5cd3",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-pierre-larousse.webp",
+      "sujet": "Pierre Larousse",
+      "sha256": "d1e98a37aa16f432da838c774ac0620e9a7b1f6cab2d730fd8106e995a1dc8da",
+      "statut": "à vérifier / corriger",
+      "remarque": "Pierre Larousse minuscule dans cadre."
+    },
+    {
+      "fichier": "v-pierre-loti.webp",
+      "sujet": "Pierre Loti",
+      "sha256": "eac3956ab30ff2abf5d27379d832d99eca5eaece770bc5492abe419773268415",
+      "statut": "à vérifier / corriger",
+      "remarque": "Site secondaire sans référence exacte : vérifier institution et date."
+    },
+    {
+      "fichier": "v-pierre-schaeffer.webp",
+      "sujet": "Pierre Schaeffer",
+      "sha256": "14141efca62bf7e7e4487d75dad9d75aaa433ceb46d3e8731a254572764169d6",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-pinocchio.webp",
+      "sujet": "Pinocchio",
+      "sha256": "6cdd1892b609bb47483ab63fc9173906ab947671c19e63a88b4cfb416101f333",
+      "statut": "à vérifier / corriger",
+      "remarque": "Pinocchio : vérifier que l'image correspond à une édition originale publique, et non une adaptation récente."
+    },
+    {
+      "fichier": "v-pocahontas.webp",
+      "sujet": "Pocahontas",
+      "sha256": "af61b77a070617038c604f4b6ca50460f98c3748c9e2ef298abd6505324123b1",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-polonais.webp",
+      "sujet": "Polonais",
+      "sha256": "1fe914e63fc9cb76440a94903850efac64c4dfcdf2ed64a78c2c105171b35054",
+      "statut": "à vérifier / corriger",
+      "remarque": "Carte du polonais : libellés de légende trop fins."
+    },
+    {
+      "fichier": "v-pont-des-arts.webp",
+      "sujet": "Pont des Arts",
+      "sha256": "f17e6baee98e90f564fa08e414e502463fa99086cb43a3823adc9786abc5d22d",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-prince-de-monaco.webp",
+      "sujet": "Prince de Monaco",
+      "sha256": "e106c2fe58c31a6d6032a06e2a888e1f10dce37fb5c30cf2f1f2a52018d71412",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-prison-de-la-sante.webp",
+      "sujet": "Prison de la Santé",
+      "sha256": "74567abf4ac4ff07b5cfb6e03d4b18944e97a785df115711f5550f20e5c3ed57",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-puncak-jaya.webp",
+      "sujet": "Puncak Jaya",
+      "sha256": "9fef1afe31e7791a33e4637a67609cb6f75f1c47bcdc3fa0994f6bfe06992f8b",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-qin-shi-huang.webp",
+      "sujet": "Qin Shi Huang",
+      "sha256": "7ae6aff09a4f665a33ade37f2738a5084eef13e53a58ee363eba8f8615900095",
+      "statut": "à vérifier / corriger",
+      "remarque": "Source livre 2010 : légender l'original historique et confirmer droit de reproduction."
+    },
+    {
+      "fichier": "v-queen.webp",
+      "sujet": "Queen",
+      "sha256": "d3020203418cfe7c4d5d46f1447d12e26ef2ca71940253bdd0ff10360564aa19",
+      "statut": "à vérifier / corriger",
+      "remarque": "Montage Queen : licences et crédits individuels à vérifier."
+    },
+    {
+      "fichier": "v-radegonde.webp",
+      "sujet": "Radegonde",
+      "sha256": "8d3ad6bd791d739b4abe5d72769e377abfbcf06381f8937eda25785eed44d2f1",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-ramirezi.webp",
+      "sujet": "Ramirezi",
+      "sha256": "e8ded084e3bba52ecfe318e47d0768f25d0487a297caa28178cf876f5ae3d1c0",
+      "statut": "à vérifier / corriger",
+      "remarque": "Ramirezi petit dans cadre, recadrage souhaitable."
+    },
+    {
+      "fichier": "v-raqqa.webp",
+      "sujet": "Raqqa",
+      "sha256": "c1f8b0d5e432dca01044d22927035b9c43229deb882516d5672ef372c209c954",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-ratatouille.webp",
+      "sujet": "Ratatouille",
+      "sha256": "64c476a1c30eed1f343e85040f5efed66a939bef06b6e11c39ba32c51e2f8bcd",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-ray-bradbury.webp",
+      "sujet": "Ray Bradbury",
+      "sha256": "5c85f5d66255b956834fdbf6099f4bc83992f8e73c80b4063165182ba26989e1",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-raymond-queneau.webp",
+      "sujet": "Raymond Queneau",
+      "sha256": "3ff6d082cedb5b39ee4fd94726a111937eaa8409591046427fb295ce90431edc",
+      "statut": "à vérifier / corriger",
+      "remarque": "Raymond Queneau : dessin ou estampe, vérifier auteur et licence de l'œuvre, préférer photo."
+    },
+    {
+      "fichier": "v-referendum.webp",
+      "sujet": "Référendum",
+      "sha256": "e14dedc2260a9ace3d733139936ab18b6268bce02b35e36431e3c4decd109152",
+      "statut": "à vérifier / corriger",
+      "remarque": "Bulletin de référendum en russe : préciser pays, date et traduction des choix, pas de document générique."
+    },
+    {
+      "fichier": "v-rene-goscinny.webp",
+      "sujet": "René Goscinny",
+      "sha256": "f8fe5b10c7c04e5bab2fb489518301eca72e2106dc0b58612a25cedd8ae6af46",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-richard-cromwell.webp",
+      "sujet": "Richard Cromwell",
+      "sha256": "6305ba508d6a0d320b9ec44febf626e52522d65a0f3cbfa16eebc1216f8f4169",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-rio-parana.webp",
+      "sujet": "Rio Paraná",
+      "sha256": "2bde09209ad21bf09e5d0f3822a3c9cc73a6398178e23a8aae7dabe28ad3bb91",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-rio-purus.webp",
+      "sujet": "Rio Purus",
+      "sha256": "8abfe5ef65c2789b8a85319ff01ffc159f026e43047c1da2c876998c70511197",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-rio-sao-francisco.webp",
+      "sujet": "Rio São Francisco",
+      "sha256": "b8c68570fe88ec439ecec9e17f222dac5c4cfc59da98aff743f428a6f6903d7e",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-robert-desnos.webp",
+      "sujet": "Robert Desnos",
+      "sha256": "3de98975f8fdff6f859ae69f13784049b505d296ec406aecb0f27c6d215ea786",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-robert-guiscard.webp",
+      "sujet": "Robert Guiscard",
+      "sha256": "54469dbe780d54e87846ee5c3614b3a4f6809a44ec2c954e3937906c4525600e",
+      "statut": "à vérifier / corriger",
+      "remarque": "Robert Guiscard : portrait rétrospectif, préciser date/auteur."
+    },
+    {
+      "fichier": "v-rosette-de-lyon.webp",
+      "sujet": "Rosette de Lyon",
+      "sha256": "400dd963f34f4fe42e82edf095d17adb7137ec238f89f161a72131500e4b202d",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-saddlebred.webp",
+      "sujet": "Saddlebred",
+      "sha256": "834924f04b9af7fd0fc839eb446e4e7718ca43b9ae54d107aaf2ce2d4a5fa2c9",
+      "statut": "à vérifier / corriger",
+      "remarque": "Saddlebred : marque du photographe visible, vérifier crédit et licence."
+    },
+    {
+      "fichier": "v-saint-amand-les-eaux.webp",
+      "sujet": "Saint-Amand-les-Eaux",
+      "sha256": "6c8da103aea8dd596bf3d91a2815606c6f45d99b344773183e53426adef36b26",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-sainte-ampoule.webp",
+      "sujet": "Sainte Ampoule",
+      "sha256": "6f8d1be34a7fb8ae53d21ae9a2616392337ceff1743c972138bdd389a9d55bdd",
+      "statut": "à vérifier / corriger",
+      "remarque": "Sainte Ampoule : préciser s'il s'agit d'un reliquaire, d'une reconstitution ou du contenant historique."
+    },
+    {
+      "fichier": "v-sakurajima.webp",
+      "sujet": "Sakurajima",
+      "sha256": "2a9c54616b8d226a877e8a4c15c15db702027e25e6e8a76e8288a9f6d9bd4188",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-salome-zourabichvili.webp",
+      "sujet": "Salomé Zourabichvili",
+      "sha256": "59d58210112ec147c53e5d9ae7e88e9b99c3fcb6708e7320fcaa0b729bdd4f28",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-samuel-beckett.webp",
+      "sujet": "Samuel Beckett",
+      "sha256": "ae52e4a9cb3e79034e77a16669626af57d8c6563c74f83e3bac4aa2bfc678ef2",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-sangay.webp",
+      "sujet": "Sangay",
+      "sha256": "f364c77f7c953140755eb9266d6e0f1ee2753e0da47a43dbd03be72e352e55d3",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-sarah-bernhardt.webp",
+      "sujet": "Sarah Bernhardt",
+      "sha256": "8125841fa611fd179d3cbdd5f5122f0b305dc106549c517371a08f509c738377",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-saturn-v.webp",
+      "sujet": "Saturn V",
+      "sha256": "6666c1411c8ef75b9430a74e7f9cc11be77da103cc44ddf765f21ce33ced7610",
+      "statut": "à vérifier / corriger",
+      "remarque": "Saturn V de nuit : sujet sombre, préférer photo de jour."
+    },
+    {
+      "fichier": "v-saxophone.webp",
+      "sujet": "Saxophone",
+      "sha256": "0eb0a35fd8bf23ef0c7b295cf6317c71c26c111b6189a09b35cbc4a2a8df7667",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-selim-ier.webp",
+      "sujet": "Sélim Ier",
+      "sha256": "5208ab06a10d7923385c0d676bebe59ba10bcea7864f2e1ba878b3d025d0624e",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-semeru.webp",
+      "sujet": "Semeru",
+      "sha256": "ef84037be364ae5e41bfbbd91260a166e5b63636aaebe8e5036075bd96cf3df7",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-silvio-berlusconi.webp",
+      "sujet": "Silvio Berlusconi",
+      "sha256": "1c414cc80b37a3dcae7080760e67fb01699974343147844d20e9378d493ffc58",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-sorraia.webp",
+      "sujet": "Sorraia",
+      "sha256": "9bedb53471221ac7eb930243f19f0fb9ad9473386bc979490a4be8ab69c2b506",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-spotify.webp",
+      "sujet": "Spotify",
+      "sha256": "91d2c4cb3041502aeb327f9d65ae93ac91858abfeb28a179774781d4e3e0a99d",
+      "statut": "à vérifier / corriger",
+      "remarque": "Bâtiment Spotify : vérifier lien exact avec société, expliciter dans légende."
+    },
+    {
+      "fichier": "v-squeezie.webp",
+      "sujet": "Squeezie",
+      "sha256": "14f7cb1195be7cb2652849bcb8c8e9dfc451fd67d1ff8d6fcc04bb4cd742be01",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-stray-kids.webp",
+      "sujet": "Stray Kids",
+      "sha256": "37fd6de18344a8b0d9b248cbedff72702e04320a9cd4ef6d7f28e41cbe817297",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-taipei-101.webp",
+      "sujet": "Taipei 101",
+      "sha256": "a484695bdab8276c6906561b6e812fa2d9006d47f1e3083075a561737744dee6",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-taylor-swift.webp",
+      "sujet": "Taylor Swift",
+      "sha256": "b0a792377b355971b33f2eb6f04b698624e2d7172440e50787afe2efe01ee393",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-tayra.webp",
+      "sujet": "Tayra",
+      "sha256": "a98d1428a3bfb5e0c4edbba5644b025c918a7a8218caac7ba47d2bc24ff702e7",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-terreur-blanche-de-1815.webp",
+      "sujet": "Terreur blanche de 1815",
+      "sha256": "4f2bf97f5692ef6be562ffcd9d489e1f8270b8bd6f72e01963adedd220471d88",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-thanksgiving.webp",
+      "sujet": "Thanksgiving",
+      "sha256": "0d73747ad48d7bb6e05b0e4fc6e2651258ef8c9bc0d3ed417a3335e0f867cfeb",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-theophraste-renaudot.webp",
+      "sujet": "Théophraste Renaudot",
+      "sha256": "ed452c0187da892b1ccb460f5d5c37714fea16c0b4358990f0e2b49839f8b894",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-thermes-de-cluny.webp",
+      "sujet": "Thermes de Cluny",
+      "sha256": "d0034be6a270abd74c4fce21551bb6841097bf60125b63438d5ccabf169e6ace",
+      "statut": "à vérifier / corriger",
+      "remarque": "Maquette des thermes de Cluny : préciser modèle/reconstitution, pas une photo des thermes en l'état."
+    },
+    {
+      "fichier": "v-thierry-ier.webp",
+      "sujet": "Thierry Ier",
+      "sha256": "6895228914be53701504275af40f9916b7f9817a6800afb5c48dfb863c1f903b",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-thingol.webp",
+      "sujet": "Thingol",
+      "sha256": "3b1f3c577aee52068ab2ea00d92b201fd18960f760739e5aad172258df63af22",
+      "statut": "à vérifier / corriger",
+      "remarque": "Thingol : illustration d'un personnage de Tolkien, droits d'adaptation à vérifier; préférer repère de lecture."
+    },
+    {
+      "fichier": "v-thomas-edison.webp",
+      "sujet": "Thomas Edison",
+      "sha256": "8078e29032f5b25c79de101c7bb732046a7a4c008289de2a9dbc4ba56fbcb39c",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-thomas-jefferson.webp",
+      "sujet": "Thomas Jefferson",
+      "sha256": "4097184001a502366c4cb39e8ff102c6fccc5f47fe7953c44207794668ed0c6d",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-thomas-sankara.webp",
+      "sujet": "Thomas Sankara",
+      "sha256": "020db4d24d3b8df864f6c8b9c19c9d185590bc2336fb445e2b8c9215f7c47956",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-thomas-telford.webp",
+      "sujet": "Thomas Telford",
+      "sha256": "bf8293c5b2a90ea810d9a3366c78613f841853fc293cbfcfc501c87c8e75b3b3",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-tianjin.webp",
+      "sujet": "Tianjin",
+      "sha256": "8ce18fe629f3ede9dd713e2e25c6c7339f1c8dad7d82208edd25dd04490de562",
+      "statut": "à vérifier / corriger",
+      "remarque": "Montage Tianjin : vérifier droits et crédits individuels."
+    },
+    {
+      "fichier": "v-tibere.webp",
+      "sujet": "Tibère",
+      "sha256": "ab2ee95a7f64370f138ef13af0acaee702dc26b370add58ff6d33033b659ecf3",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-times-square.webp",
+      "sujet": "Times Square",
+      "sha256": "dd98fd59972d8603bbc98bf4a94153491d6ed7516bffea84b6ceec2bf7533036",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-tomorrow-x-together.webp",
+      "sujet": "Tomorrow X Together",
+      "sha256": "76cd665bdf250a20f02252c6c85557f6e7464feb78a0a0b0f49d333ef9234452",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-tony-parker.webp",
+      "sujet": "Tony Parker",
+      "sha256": "f094be67a472ee122de02b827d122736a8c834acf9b4a4e8ba21abfa9c587ecb",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-tour-montparnasse.webp",
+      "sujet": "Tour Montparnasse",
+      "sha256": "1755a409c018c413d62b43328fca6dd02743bda6c68314828f685ddf1613ea86",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-trafalgar-square.webp",
+      "sujet": "Trafalgar Square",
+      "sha256": "414ea7199c694a0ff36a057398ff2fe1097ced8eff00cde39cbb7dde6b2d8908",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-trappist-1.webp",
+      "sujet": "TRAPPIST-1",
+      "sha256": "f8178e7236ae7712fb4d22dd513134a5d4497ed3a33555a118465db9e1f71381",
+      "statut": "à vérifier / corriger",
+      "remarque": "Photo TRAPPIST-1 : étoile ponctuelle, préciser ce qu'on voit et ne pas présenter comme photo des planètes."
+    },
+    {
+      "fichier": "v-treve-de-dieu.webp",
+      "sujet": "Trêve de Dieu",
+      "sha256": "dd878d258f707f297e9dd2e64ffb669ee83804adaa40e717f10a41f3c68d2634",
+      "statut": "à vérifier / corriger",
+      "remarque": "Plaque Trêve de Dieu illisible à cette taille : document ou repère historique plus explicite."
+    },
+    {
+      "fichier": "v-triglav.webp",
+      "sujet": "Triglav",
+      "sha256": "9444483c7044e3b9bcb6b4a11216142ec351c5c794aa200205698ab03cb62321",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-turin.webp",
+      "sujet": "Turin",
+      "sha256": "de36665a8f73ef56a203c172bdbbcf7c34a1de0d6b78dd0212b27ea3c15968b4",
+      "statut": "à vérifier / corriger",
+      "remarque": "Montage Turin : vérifier droits et crédits individuels. Crédit de source absent."
+    },
+    {
+      "fichier": "v-uther-pendragon.webp",
+      "sujet": "Uther Pendragon",
+      "sha256": "2040d5a9e839eb546454bb2330c39d248653f64d4be87581edd625b34282bdac",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-vaccination.webp",
+      "sujet": "Vaccination",
+      "sha256": "c79f31d22ee8cc75c4317fed8451fe8ddda48e146298770d30669dc4e26d07ae",
+      "statut": "à vérifier / corriger",
+      "remarque": "Statue liée à la vaccination : préférer photo documentaire ou schéma simple, identifier la sculpture."
+    },
+    {
+      "fichier": "v-val-sans-retour.webp",
+      "sujet": "Val sans retour",
+      "sha256": "52868398eb1b6508d7ce8d43b40c503f37059744ed6e0d9ccac4e1065e1357cb",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-vanikoro.webp",
+      "sujet": "Vanikoro",
+      "sha256": "eae467254752783a9beeed487176ff4b8a52f1e4113b41c6213b30d8a723eaf7",
+      "statut": "à vérifier / corriger",
+      "remarque": "Vanikoro : préciser ce monument et sa localisation, pas simplement une vue d'ensemble de l'île."
+    },
+    {
+      "fichier": "v-vicente-blasco-ibanez.webp",
+      "sujet": "Vicente Blasco Ibáñez",
+      "sha256": "935e3e1d7cde74d52ed8cc3b976ad1a4f37bc6334ec898478fec9d1d55f74614",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-victor-schoelcher.webp",
+      "sujet": "Victor Schoelcher",
+      "sha256": "2ea0a9ce98ff91a93fa7094aebac61affc5401f57c2979a4d14e0cb0ecc4bd53",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-victor-vasarely.webp",
+      "sujet": "Victor Vasarely",
+      "sha256": "5723f691daa26cbc22b4169bb715dba67fcd4c239cf36e152dda6b88bf454f16",
+      "statut": "à vérifier / corriger",
+      "remarque": "Auteur inconnu et lien d'exposition : date/provenance de la photographie à vérifier."
+    },
+    {
+      "fichier": "v-vikidia.webp",
+      "sujet": "Vikidia",
+      "sha256": "8792383adfac72c6eab38adaf1fc4016493905b2e7b08382e47fadb635960212",
+      "statut": "à vérifier / corriger",
+      "remarque": "Logo Vikidia : vérifier licence spécifique du logo et sa version."
+    },
+    {
+      "fichier": "v-vindolanda.webp",
+      "sujet": "Vindolanda",
+      "sha256": "09df80c1dde0c052178d5db226905f7975b1624c423c1e0e13364982ba43e6ca",
+      "statut": "à vérifier / corriger",
+      "remarque": "Vindolanda : ruines lointaines peu lisibles."
+    },
+    {
+      "fichier": "v-virginia-woolf.webp",
+      "sujet": "Virginia Woolf",
+      "sha256": "f987d9c2e3f48cd4fa81f79b3d9281c0cfe9313b113d03f364e552d063e5c817",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-vitrail.webp",
+      "sujet": "Vitrail",
+      "sha256": "6d2086c456d97f1a3d8847b02d1c745a80ca8a71bbb97429e208cfad863820c9",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-vladimir-cosma.webp",
+      "sujet": "Vladimir Cosma",
+      "sha256": "53365ca9ee2aeac6e9d75102d75b27f6b5b29121d643a8e7b6b01d13ba6564ae",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-voltige-cosaque.webp",
+      "sujet": "Voltige cosaque",
+      "sha256": "0a8f79b45be4c61b5dbd1104460141b309889f79f385de322e10cf007abc6004",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-vortigern.webp",
+      "sujet": "Vortigern",
+      "sha256": "a258dae7a83309c926a9c0324c113ca388790bc88a6bd7c59ce2ade8a3b37954",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-walt-disney.webp",
+      "sujet": "Walt Disney",
+      "sha256": "0a2b792c4b3ba250cbc99de2aa896c172b041599627259788593842768b101a6",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-walter-crane.webp",
+      "sujet": "Walter Crane",
+      "sha256": "b45f03b7735f20e65e77f2b6660d839034d6f477ee749623c41b4f8b3fc8a7ea",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-wejdene.webp",
+      "sujet": "Wejdene",
+      "sha256": "c55fc7be1acb70f0468793faee17918d2e3830f37d2bc72a088f3ef076ef7ae7",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-wiki.webp",
+      "sujet": "Wiki",
+      "sha256": "e9baad745d6a95d528e87fe871d68916cc6da72f7926800a345f3f60caf0a956",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-wikimedia-france.webp",
+      "sujet": "Wikimédia France",
+      "sha256": "23a95ae8a6846c60a2886b29c0d4d15375c6d10e6defa960dab807509beec1ed",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-willem-de-kooning.webp",
+      "sujet": "Willem de Kooning",
+      "sha256": "a3e1801b7c2aff1152adb27917948fe8879d45405b8177ab8d2efc9e79f6649f",
+      "statut": "à vérifier / corriger",
+      "remarque": "Œuvres visibles derrière Willem de Kooning : vérifier droits/incidence sur la photographie."
+    },
+    {
+      "fichier": "v-william-gladstone.webp",
+      "sujet": "William Gladstone",
+      "sha256": "96a124da8c8206dfc7c96e843932cbabd23b01b1a0d14fff71052bfcbc4fa4f8",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-yokai.webp",
+      "sujet": "Yōkai",
+      "sha256": "6cccb3766b527ffe20f8a5a3f9d2e83c076a7e18097e99b1a1270735cb064961",
+      "statut": "à vérifier / corriger",
+      "remarque": "Estampe Yōkai très petite; préciser type de créature et auteur."
+    },
+    {
+      "fichier": "v-yokohama.webp",
+      "sujet": "Yokohama",
+      "sha256": "847763881804aae054970d2f58a4af4034c4176d189be8a8c30ca67dc0f9ffff",
+      "statut": "à vérifier / corriger",
+      "remarque": "Montage Yokohama : vérifier droits et crédits individuels."
+    },
+    {
+      "fichier": "v-yoshi.webp",
+      "sujet": "Yoshi",
+      "sha256": "420838ae9fe5c55d4166a16451dbcb2bc4a2f796bf2ae245270348798b6c78b6",
+      "statut": "à vérifier / corriger",
+      "remarque": "Cosplay Yoshi : droits de la photo distincts des droits du personnage; remplacer par repère de lecture."
+    },
+    {
+      "fichier": "v-youtube.webp",
+      "sujet": "YouTube",
+      "sha256": "76a5d19857ba59b534f0c09b94532700d569e2f0b3bca01b7305a4c48eb5d536",
+      "statut": "à vérifier / corriger",
+      "remarque": "Capture YouTube avec interface et miniatures tierces : droits composés non établis; préférer un schéma générique sans interface copiée."
+    },
+    {
+      "fichier": "v-yuki-onna.webp",
+      "sujet": "Yuki-onna",
+      "sha256": "b259fb2551a3408310ab4eba69f9237282a2bbbeee0210a4e8ec0a129d3961fd",
+      "statut": "à vérifier / corriger",
+      "remarque": "Yuki-onna : vérifier auteur et date de l'illustration du folklore."
+    },
+    {
+      "fichier": "v-yves-saint-laurent.webp",
+      "sujet": "Yves Saint Laurent",
+      "sha256": "bb3797f2fa451ef69041f19d0440ea28850c6510eaee8bc31c6d60bdf49d4634",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-zorro.webp",
+      "sujet": "Zorro",
+      "sha256": "ec7af1018906f51e0eef0b5e1a3365a4edc43dbb678ab9d959380d813e70fdd7",
+      "statut": "à vérifier / corriger",
+      "remarque": "Cosplay Zorro : distinguer personnage littéraire ancien de l'apparence d'adaptations protégées; préférer document ancien correctement sourcé."
+    },
+    {
+      "fichier": "v-zugspitze.webp",
+      "sujet": "Zugspitze",
+      "sha256": "98cddf41017c0ebd19a3109111fc2e0d72cfc74945361ea983640926fe6c9c39",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-felix-houphouet-boigny.webp",
+      "sujet": "Félix Houphouët-Boigny",
+      "sha256": "9471b825e715a6d7fcfb43274419e1a89be00d7ff694613303e61c2b4a6a49c8",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-voie-sacree-verdun.webp",
+      "sujet": "Voie sacrée (Verdun)",
+      "sha256": "591091ce78fe717145ce12459f7783ec3938511a9ed4f88c98d6f84461beb3df",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-images-d-epinal.webp",
+      "sujet": "Images d'Épinal",
+      "sha256": "ca1d706d4c014272e5baf3f76bd49048d0e99925a7f010c509d84d50c952b944",
+      "statut": "à vérifier / corriger",
+      "remarque": "Enseigne Images d'Épinal : objet dérivé, préférer une véritable planche ancienne libre."
+    },
+    {
+      "fichier": "v-manifeste-du-duc-de-brunswick.webp",
+      "sujet": "Manifeste du duc de Brunswick",
+      "sha256": "6d5ea8a9d2acedb475bfc5057501b70b6c04e3b7bb3f49b2fd5a24c1cbdc01ec",
+      "statut": "à vérifier / corriger",
+      "remarque": "Caricature historique : préciser relation exacte avec le manifeste et source."
+    },
+    {
+      "fichier": "v-minute-de-silence.webp",
+      "sujet": "Minute de silence",
+      "sha256": "3b444743d3cb18a1007e2827dd48e5c03eeaf67dd949440be379c5a0dd86e6f3",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-robinson-crusoe.webp",
+      "sujet": "Robinson Crusoé",
+      "sha256": "d6034109ee24ccf8a3ade2fb81f133f19604b61e7279c672c06442c2889c88f0",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-roman-de-renart.webp",
+      "sujet": "Roman de Renart",
+      "sha256": "38e82cfe4b39cf8a86c4ca7e441fe178888e4e211b4fca2b59a805563c138090",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-trotteur-norfolk.webp",
+      "sujet": "Trotteur Norfolk",
+      "sha256": "7f82839b182b425a92c5031bc47704d223e971222690b379c3add01af1bd3dad",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-acra.webp",
+      "sujet": "Acra",
+      "sha256": "5ce81bb796493e948b0125770873a62e7c12915e7c790886d178e6c0234663ef",
+      "statut": "aucun défaut manifeste sur planche"
+    },
+    {
+      "fichier": "v-adam-et-eve.webp",
+      "sujet": "Adam et Ève",
+      "sha256": "0122c5114df22ef9c0db6bcc087129b4a893d9be5c3ec8bc0f3c4227b40adb79",
+      "statut": "à vérifier / corriger",
+      "remarque": "Tableau d'Adam et Ève : œuvre historique non sexuelle, envisager une image plus adaptée à l'âge du public, légender œuvre/auteur."
+    },
+    {
+      "fichier": "v-dionysos.webp",
+      "sujet": "Dionysos",
+      "sha256": "faa55a5ab3cf9eab8b0f9ccd7125c15131c088f4b34dec8c8fa49a5d7a11682d",
+      "statut": "à vérifier / corriger",
+      "remarque": "Fresque de Dionysos : personnage à identifier dans scène et provenance de l'objet."
+    },
+    {
+      "fichier": "v-dukono.webp",
+      "sujet": "Dukono",
+      "sha256": "5185c2f77117ffdfa7086c5c709591fab8c1927e2ada7f141480cd31a5092d5f",
+      "statut": "aucun défaut manifeste sur planche"
+    }
+  ]
+}
