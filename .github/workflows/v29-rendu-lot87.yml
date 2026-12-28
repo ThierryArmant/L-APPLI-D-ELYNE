@@ -1,4 +1,4 @@
-name: V29 Lot 85 - rendu pedagogique
+name: V29 Lot 87 - rendu pedagogique
 on:
   push:
     branches: [gpt-v29-lot87-schemas-pedagogiques]
@@ -22,12 +22,12 @@ jobs:
       - name: Rendre exclusivement dix schémas originaux
         run: |
           set -euo pipefail
-          python outils/v29-schemas-lot87.py /tmp/images85
+          python outils/v29-schemas-lot87.py /tmp/images87
           python - <<'PY'
           import json,base64,hashlib
           from pathlib import Path
           from PIL import Image
-          files=Path('/tmp/images85')
+          files=Path('/tmp/images87')
           p=Path('outils/v29-lot87-inspection');p.mkdir(exist_ok=True)
           rows=json.loads((files/'empreintes.json').read_text())
           assert len(rows)==10
@@ -46,3 +46,5 @@ jobs:
           git add --sparse outils/v29-lot87-inspection
           git commit -m "V29 lot 87 : rendus WebP originaux, a controler visuellement"
           git push origin HEAD:refs/heads/gpt-v29-lot87-schemas-pedagogiques
+
+# Relance des deux corrections visuelles après premier contrôle.
