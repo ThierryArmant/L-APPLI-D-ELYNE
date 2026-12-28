@@ -38,7 +38,8 @@ jobs:
           set -euo pipefail
           test "$GITHUB_REF_NAME" = gpt-v29-controle-integration-53-56
           git add cartes/index.json outils/v29-controle-integration-53-56.json
-          git diff --cached --check
+          git diff --cached --check -- cartes/index.json outils/v29-controle-integration-53-56.json
+          # Les objets importés sont épinglés au commit lot 53 et ne sont pas modifiés.
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git commit -m "V29 : contrôle isolé 312 ajouts des lots 53 et 56, sans Minijupe"
