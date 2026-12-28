@@ -51,11 +51,11 @@ def draw(title):
   d.foot('Trois activités centrales de la vie bénédictine, en communauté.')
  elif title=='Extrême droite':
   d.t('Une famille de mouvements politiques',480,125,28,bold=True)
-  for i,s in enumerate(['Gauche','Centre','Droite','Extrême droite']):
-   xx=55+i*214
-   d.box((xx,195,xx+208,282),s,PEACH if i==3 else LIGHT,ORANGE if i==3 else BLUE,21)
+  for i,s in enumerate(['Extrême\ngauche','Gauche','Centre','Droite','Extrême\ndroite']):
+   xx=54+i*172
+   d.box((xx,195,xx+164,282),s,PEACH if i==4 else LIGHT,ORANGE if i==4 else BLUE,21)
   d.line((60,302),(899,302),GRAY,4)
-  d.line((800,289),(800,333),ORANGE,4)
+  d.line((824,289),(824,333),ORANGE,4)
   d.box((545,340,910,465),'Souvent : nationalisme\net valorisation de l’autorité',PEACH,ORANGE,23)
   d.box((48,350,502,456),'Le vocabulaire politique\ndépend du pays et de l’époque',WHITE,GRAY,22)
   d.foot('Repère simplifié : les courants politiques sont divers ; ce dessin ne classe aucun parti.')
@@ -76,10 +76,10 @@ def draw(title):
  elif title=='Mafia':
   d.t('Un type de criminalité organisée',480,125,28,bold=True)
   d.box((277,164,683,240),'Organisation criminelle',PEACH,ORANGE,27)
-  for x,s,col,fill in [(170,'Victimes\net intimidation',ORANGE,PEACH),(480,'Atteintes à la\nvie collective',BLUE,LIGHT),(790,'Justice et\nprotection',GREEN,PALE)]:
-   d.line((480,247),(x,320),GRAY,4);d.box((x-132,327,x+132,438),s,fill,col,23)
-  d.t('La criminalité organisée nuit à la société.',480,487,25,bold=True)
-  d.foot('Représentation de principe : aucune méthode criminelle, aucun réseau réel.')
+  for x,s,col,fill in [(246,'Victimes\net intimidation',ORANGE,PEACH),(714,'Atteintes à la\nvie collective',BLUE,LIGHT)]:
+   d.line((480,247),(x,292),GRAY,4);d.box((x-185,298,x+185,387),s,fill,col,23)
+  d.box((175,428,785,503),'Réponse : protection des victimes et justice',PALE,GREEN,25)
+  d.foot('La criminalité organisée nuit à la société ; la justice lutte contre les infractions.')
  elif title=='Enfant illégitime':
   d.t('Une ancienne appellation juridique et sociale',480,125,27,bold=True)
   d.box((49,190,424,279),'Enfant né\nde parents mariés',LIGHT,BLUE,25)
