@@ -1,0 +1,59 @@
+name: V29 - Preparation audit lecture seule lot 54
+on:
+  push:
+    branches: [gpt-v29-lot54-audit-lecture-seule]
+    paths: ['.github/workflows/v29-lot54-audit-lecture-seule.yml']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  inspection:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            /outils/v29-lot54-candidats.json
+          sparse-checkout-cone-mode: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: v29-lot54-documents-candidats
+          run-id: 52296628106
+          github-token: ${{ github.token }}
+          path: /tmp/lot54
+      - run: python -m pip install Pillow
+      - name: Conserver les candidats et verifier leurs empreintes, sans integration
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF_NAME" = gpt-v29-lot54-audit-lecture-seule
+          python - <<'PY'
+          from pathlib import Path
+          import json,base64,hashlib
+          from PIL import Image
+          root=Path('/tmp/lot54')
+          out=Path('outils/v29-lot54-audit-lecture-seule');out.mkdir(parents=True,exist_ok=True)
+          rows=json.loads((root/'records.json').read_text())
+          assert len(rows)==114
+          manifest=json.loads(Path('outils/v29-lot54-candidats.json').read_text())
+          assert all(any(c['fichier']==x['fichier'] and c['commons']==x['commons'] for c in manifest) for x in rows)
+          seen=set()
+          for row in rows:
+              name=row['fichier']
+              assert name not in seen and '/' not in name and name.endswith('.webp')
+              seen.add(name)
+              raw=(root/name).read_bytes()
+              assert hashlib.sha256(raw).hexdigest()==row['sha256']
+              with Image.open(root/name) as im:
+                  im.load();assert im.format=='WEBP';row['dimensions']=list(im.size)
+              (out/(name+'.b64')).write_text(base64.b64encode(raw).decode()+'\n')
+          for sheet in sorted(root.glob('sheet-*.jpg')):
+              (out/(sheet.name+'.b64')).write_text(base64.b64encode(sheet.read_bytes()).decode()+'\n')
+          (out/'records.json').write_text(json.dumps(rows,ensure_ascii=False,indent=2)+'\n')
+          (out/'bilan-technique.json').write_text(json.dumps({'lot':54,'artifact_id':18051388021,'run_id':52296628106,'candidats':len(rows),'empreintes_exactes':len(rows),'statut':'lecture seule, non integre, validation documentaire et visuelle a faire','compteur_change':False},ensure_ascii=False,indent=2)+'\n')
+          PY
+          git add --sparse outils/v29-lot54-audit-lecture-seule/
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git commit -m "V29 : sauvegarder les 114 candidats lot 54 pour controle sans integration"
+          git push origin HEAD:refs/heads/gpt-v29-lot54-audit-lecture-seule
