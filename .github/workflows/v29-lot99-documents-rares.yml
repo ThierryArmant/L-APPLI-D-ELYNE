@@ -35,8 +35,8 @@ jobs:
               with Image.open(io.BytesIO(pic)) as im:
                   im=ImageOps.exif_transpose(im).convert('RGB');row['dimensions_original']=im.size
                   if row['titre']=='Clotaire IV':
-                  w,h=im.size;im=im.crop((int(w*.22),int(h*.225),int(w*.75),int(h*.76)))
-              im.thumbnail((1200,900),Image.Resampling.LANCZOS)
+                      w,h=im.size;im=im.crop((int(w*.22),int(h*.225),int(w*.75),int(h*.76)))
+                  im.thumbnail((1200,900),Image.Resampling.LANCZOS)
                   buf=io.BytesIO();im.save(buf,'WEBP',quality=86,method=6);data=buf.getvalue()
               row.update(statut='candidat à vérifier',dimensions=im.size,sha256=hashlib.sha256(data).hexdigest(),sha256_original=hashlib.sha256(pic).hexdigest())
               (out/(row['fichier']+'.b64')).write_text(base64.b64encode(data).decode())
