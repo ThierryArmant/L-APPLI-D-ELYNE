@@ -1,0 +1,158 @@
+{
+  "lot": 55,
+  "groupe": 3,
+  "statut": "préparation isolée ; aucune intégration autorisée",
+  "controle": "10 fichiers vus individuellement à la résolution de livraison, crédits examinés",
+  "fichiers": [
+    {
+      "fichier": "v-griffith-park.webp",
+      "titre": "Griffith Park",
+      "source": "https://commons.wikimedia.org/wiki/File:Griffith_Park_welcome_sign.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "auteur": "Coolcaesar  at  English Wikipedia",
+      "credit": "Entrée du Griffith Park, Los Angeles ; le nom du parc est visible. — Coolcaesar  at  English Wikipedia — CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Griffith_Park_welcome_sign.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "19e650debabd1962e64c8ac65f4b838b5ff4455d804d1b008a715cbc053abab5",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-griot.webp",
+      "titre": "Griot",
+      "source": "https://commons.wikimedia.org/wiki/File:Diffa_Niger_Griot_DSC_0177.jpg",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "auteur": "Roland",
+      "credit": "Griot en train de chanter et de jouer d'un instrument à cordes à Diffa, Niger ; type précis d'instrument incertain. — Roland — CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Diffa_Niger_Griot_DSC_0177.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "96d3d6d740585464bc1e629122ce6b2a3c15d86025e4ea51d248b1178ff3f55c",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-hampton-court.webp",
+      "titre": "Hampton Court",
+      "source": "https://commons.wikimedia.org/wiki/File:Hampton_Court_Palace,_Base_Court,_Main_Entrance_Tower,_Richmond_upon_Thames_1193127_20230823_0072.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Tilman2007",
+      "credit": "Cour et tour d'entrée du palais de Hampton Court, Royaume-Uni. — Tilman2007 — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Hampton_Court_Palace,_Base_Court,_Main_Entrance_Tower,_Richmond_upon_Thames_1193127_20230823_0072.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "5903b02729188e7245fbd04fb3e862a80005d180172a8b584146db6bf3b544e2",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-hassan-ii.webp",
+      "titre": "Hassan II",
+      "source": "https://commons.wikimedia.org/wiki/File:Hassan_II_(1983).jpg",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "auteur": "Christian Lambiotte",
+      "credit": "Hassan II, roi du Maroc, lors de sa rencontre avec Gaston Thorn en 1983 ; © Communautés européennes 1983. — Christian Lambiotte — CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Hassan_II_(1983).jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "2d47a6e71496232a2ff1dd6517ec1250aa64d01a54074f9c5e5eea0fed103b35",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-helmut-schmidt.webp",
+      "titre": "Helmut Schmidt",
+      "source": "https://commons.wikimedia.org/wiki/File:Bundeskanzler_Helmut_Schmidt_(cropped,_ratio_2_to_3).jpg",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "auteur": "Hans Schafgans",
+      "credit": "Portrait du chancelier allemand Helmut Schmidt en 1977, photographie Hans Schafgans. — Hans Schafgans — CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Bundeskanzler_Helmut_Schmidt_(cropped,_ratio_2_to_3).jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "7c43cc8221ffa5b60afa1426b4cd6a36bce9a7c2185117db6432599dd5e93247",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-heron-garde-boeufs.webp",
+      "titre": "Héron garde-bœufs",
+      "source": "https://commons.wikimedia.org/wiki/File:H%C3%A9ron_garde_boeufs_lac_sud_de_Tunis.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "El Golli Mohamed",
+      "credit": "Héron garde-bœufs photographié au lac sud de Tunis ; bec et plumage bien visibles. — El Golli Mohamed — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:H%C3%A9ron_garde_boeufs_lac_sud_de_Tunis.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "3a04de4ae9bd75398d81d2b443bbd43536250502f2952ba559e7a96f0be63408",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-horse-ball.webp",
+      "titre": "Horse-ball",
+      "source": "https://commons.wikimedia.org/wiki/File:Horseball-2.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "Goéland",
+      "credit": "Deux cavaliers effectuent une passe avec la balle à anses lors d'un match de horse-ball. — Goéland — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Horseball-2.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "7d4ddaed8115ecd362d94ade7f97567fbf5c21c3ffdb1c517c7466c5d03e7f33",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-huile-d-olive.webp",
+      "titre": "Huile d'olive",
+      "source": "https://commons.wikimedia.org/wiki/File:Huile_d%27olive_04.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Arnaud 25",
+      "credit": "Huile d'olive provençale en carafe, avec olives et branche d'olivier. — Arnaud 25 — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Huile_d%27olive_04.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "7acdf0e6ebff3937027c7a02f64f67e0922bd5954af47f0e38985ec4eb84deee",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-iannis-xenakis.webp",
+      "titre": "Iannis Xenakis",
+      "source": "https://commons.wikimedia.org/wiki/File:Iannis_Xenakis_1975.jpg",
+      "licence": "CC BY 2.5",
+      "licence_url": "https://creativecommons.org/licenses/by/2.5",
+      "auteur": "The Friends of Xenakis",
+      "credit": "Portrait de Iannis Xenakis, 1975 ; crédit The Friends of Xenakis, autorisation consignée sur Commons. — The Friends of Xenakis — CC BY 2.5 (https://creativecommons.org/licenses/by/2.5) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Iannis_Xenakis_1975.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "e85467bf94f8f6c01887fb6686a570d399eefd63ff866bd0fb6c074c60f66622",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-indri.webp",
+      "titre": "Indri",
+      "source": "https://commons.wikimedia.org/wiki/File:Indri_indri_by_Frank_Vassen.jpg",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "auteur": "Frank Vassen",
+      "credit": "Indri (Indri indri), lémurien de Madagascar, perché sur une branche. — Frank Vassen — CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Indri_indri_by_Frank_Vassen.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "a3eb67056c2d0704736fc52c5829c736080b3f1b8b45936cba684678b511e81d",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    }
+  ]
+}
