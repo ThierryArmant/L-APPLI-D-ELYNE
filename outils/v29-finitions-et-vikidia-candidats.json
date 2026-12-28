@@ -63,15 +63,6 @@
     "statut": "candidat à vérifier"
   },
   {
-    "titre": "Le pont du Gard et le Colisée",
-    "sujet": "Pont du Gard",
-    "fichier": "pont-du-gard-document.webp",
-    "commons": "Pont Du Gard.jpg",
-    "recherche": "Pont du Gard",
-    "legende_affichee": "Le pont du Gard, construit au Ier siècle, portait un aqueduc qui menait l’eau à Nîmes. Le Colisée, à Rome, accueillait au moins 50 000 spectateurs pour des combats de gladiateurs.",
-    "statut": "candidat à vérifier"
-  },
-  {
     "titre": "Capitale de l’Indonésie",
     "sujet": "Capitale de l’Indonésie",
     "fichier": "capitale-de-l-indonesie.webp",
@@ -818,13 +809,13 @@
   {
     "sujet": "Babiroussa",
     "fichier": "v-babiroussa.webp",
-    "commons": "Babiroussa 1.jpg",
+    "commons": "Babirusa at Chester Zoo.jpg",
     "recherche": "Babiroussa",
     "legende_affichee": "Le babiroussa, ou cochon-cerf est un mammifère artiodactyle, cousin du cochon et du sanglier, ce qui en fait donc un membre de la famille des Suidae, endémique d'Indonésie. Le mâle",
-    "source": "https://commons.wikimedia.org/wiki/File:Babiroussa_1.jpg",
-    "licence": "CC BY-SA 3.0",
-    "auteur": "Sitron",
-    "description": "Babyrousa by Jean-Charles Werner 1830",
+    "source": "https://commons.wikimedia.org/wiki/File:Babirusa_at_Chester_Zoo.jpg",
+    "licence": "CC BY-SA 4.0",
+    "auteur": "Photograph by Mike Peel (www.mikepeel.net)",
+    "description": "Photographie d'un babiroussa au zoo de Chester, 17 juin 2012.",
     "statut": "candidat métadonnées contrôlées ; visuel à valider"
   },
   {
@@ -890,13 +881,13 @@
   {
     "sujet": "Bataille d'Anvers",
     "fichier": "v-bataille-d-anvers.webp",
-    "commons": "Anvers 1832 horace vernet.jpg",
+    "commons": "Eerste Wereldoorlog, propaganda, ansichtkaarten, prentbriefkaarten, SFA018000019.jpg",
     "recherche": "Bataille d'Anvers",
     "legende_affichee": "La bataille d'Anvers est une bataille de la Première Guerre mondiale, se déroulant du 28 septembre au 10 octobre 1914 autour de la ville belge d'Anvers.",
-    "source": "https://commons.wikimedia.org/wiki/File:Anvers_1832_horace_vernet.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Eerste_Wereldoorlog,_propaganda,_ansichtkaarten,_prentbriefkaarten,_SFA018000019.jpg",
     "licence": "Public domain",
-    "auteur": "Horace Vernet",
-    "description": "\"Siège de la citadelle d’Anvers, 22 décembre 1832\". Au centre de la toile, les deux fils aînés du roi Louis-Philippe, le duc de Nemours (en rouge) et le duc d'Orléans (barbu, à droite de Nemours) en compagnie du maréchal Gérard (à droite d'Orléans), ministre de la guerre. Huile sur toile d'Horace Vernet commandée en 1840 par le roi Louis-Philippe pour le Musée de l'Histoire de France à Versailles.",
+    "auteur": "Auteur inconnu — Spaarnestad Photo",
+    "description": "Carte postale d'époque : pont détruit sur l'Escaut à Anvers, 1914. Document de la Première Guerre mondiale.",
     "statut": "candidat métadonnées contrôlées ; visuel à valider"
   },
   {
