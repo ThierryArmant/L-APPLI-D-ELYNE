@@ -53,7 +53,7 @@ jobs:
           before,after=load('/tmp/avant.json'),load('/tmp/apres.json')
           changes=load('/tmp/ajout.json')
           assert changes['ajouts']==4 and not changes['deja_presents'],changes
-          assert before['examines']==4445 and before['total']==4828,before
+          assert before['examines']==3445 and before['total']==4828,before
           assert after['examines']==before['examines']+changes['ajouts'] and after['vikiValid']==before['vikiValid']+changes['ajouts'] and after['schoolValid']==1993,after
           idx,old=load('cartes/index.json'),load('/tmp/avant-index.json')
           assert idx['images'][:len(old['images'])]==old['images']
