@@ -1,0 +1,78 @@
+{
+  "statut": "8 schémas originaux contrôlés visuellement en WebP, 960 × 600, sans photographie simulée",
+  "licence": "CC0 1.0",
+  "images": [
+    {
+      "titre": "Littérature d'enfance et de jeunesse",
+      "fichier": "v-litterature-d-enfance-et-de-jeunesse.webp",
+      "sha256": "3873e3a0d5258eedbae546c6767c166bf88d280e5b64f787f210821ca5a5b0da",
+      "largeur": 960,
+      "hauteur": 600,
+      "reference": "https://www.bnf.fr/sites/default/files/2025-04/Charte_Documentaire_BnF.pdf#page=47",
+      "controle_visuel": "validé"
+    },
+    {
+      "titre": "Russophobie",
+      "fichier": "v-russophobie.webp",
+      "sha256": "f57e93efc015865fe3d5124ee831982be4ec9196b2cd75de32930284ebddcbd1",
+      "largeur": 960,
+      "hauteur": 600,
+      "reference": "https://www.dictionnaire-academie.fr/article/A9R3239",
+      "controle_visuel": "validé"
+    },
+    {
+      "titre": "Informaticien",
+      "fichier": "v-informaticien.webp",
+      "sha256": "5a18d5faf7c74438cb126f303a8004e5d89362a6c8018a6eecdb92267d66cf86",
+      "largeur": 960,
+      "hauteur": 600,
+      "reference": "https://www.onisep.fr/metier/decouvrir-le-monde-professionnel/informatique/les-metiers-et-l-emploi-dans-l-informatique",
+      "controle_visuel": "validé"
+    },
+    {
+      "titre": "Scolastique",
+      "fichier": "v-scolastique.webp",
+      "sha256": "51675a6743fe0fb17ec15936ecffa923471122394d6edd99a0f02ad6ea663349",
+      "largeur": 960,
+      "hauteur": 600,
+      "reference": "https://hls-dhs-dss.ch/fr/articles/011414/2012-11-21/",
+      "controle_visuel": "validé"
+    },
+    {
+      "titre": "Économie de guerre",
+      "fichier": "v-economie-de-guerre.webp",
+      "sha256": "e633c4d6db9edd4d88442e210bc1b354336f224d4876ab064b19491999f0cac4",
+      "largeur": 960,
+      "hauteur": 600,
+      "reference": "https://hls-dhs-dss.ch/fr/articles/013781/2008-11-04/",
+      "controle_visuel": "validé"
+    },
+    {
+      "titre": "Youtubeur",
+      "fichier": "v-youtubeur.webp",
+      "sha256": "2d923bfb061ae794a4bc368ebf53f0d39a2627db4b3d260b5b0e26239561d2b5",
+      "largeur": 960,
+      "hauteur": 600,
+      "reference": "https://dictionnaire.lerobert.com/definition/youtubeur",
+      "controle_visuel": "validé"
+    },
+    {
+      "titre": "Théâtre de l'absurde",
+      "fichier": "v-theatre-de-l-absurde.webp",
+      "sha256": "525b45148b65093866b4d41add69cca1d216c899b91a52b8ae8cf1fdddfa2fb5",
+      "largeur": 960,
+      "hauteur": 600,
+      "reference": "https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/26541528/theatre-de-labsurde",
+      "controle_visuel": "validé"
+    },
+    {
+      "titre": "Végétarisme",
+      "fichier": "v-vegetarisme.webp",
+      "sha256": "b9f3f0ee31c7f14fe3fe57234f4920b8dab12ec6e7df80cef4633fea98fc970c",
+      "largeur": 960,
+      "hauteur": 600,
+      "reference": "https://www.larousse.fr/dictionnaires/college/v%C3%A9g%C3%A9tarisme/41770",
+      "controle_visuel": "validé"
+    }
+  ]
+}

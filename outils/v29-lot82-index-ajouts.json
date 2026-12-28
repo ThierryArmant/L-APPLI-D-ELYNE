@@ -1,0 +1,92 @@
+{
+  "images": [
+    {
+      "fichier": "v-litterature-d-enfance-et-de-jeunesse.webp",
+      "titre": "Littérature d'enfance et de jeunesse",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot82-schemas-pedagogiques/outils/v29-schemas-lot82.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Littérature d'enfance et de jeunesse — Schéma pédagogique original simplifié, sans photographie simulée. — Album d’Élyne — CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/ — Référence documentaire : https://www.bnf.fr/sites/default/files/2025-04/Charte_Documentaire_BnF.pdf#page=47",
+      "sha256": "3873e3a0d5258eedbae546c6767c166bf88d280e5b64f787f210821ca5a5b0da",
+      "pack": "vikidia-docs-v29-lot82-001.json"
+    },
+    {
+      "fichier": "v-russophobie.webp",
+      "titre": "Russophobie",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot82-schemas-pedagogiques/outils/v29-schemas-lot82.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Russophobie — Schéma pédagogique original simplifié, sans photographie simulée. — Album d’Élyne — CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/ — Référence documentaire : https://www.dictionnaire-academie.fr/article/A9R3239",
+      "sha256": "f57e93efc015865fe3d5124ee831982be4ec9196b2cd75de32930284ebddcbd1",
+      "pack": "vikidia-docs-v29-lot82-002.json"
+    },
+    {
+      "fichier": "v-informaticien.webp",
+      "titre": "Informaticien",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot82-schemas-pedagogiques/outils/v29-schemas-lot82.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Informaticien — Schéma pédagogique original simplifié, sans photographie simulée. — Album d’Élyne — CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/ — Référence documentaire : https://www.onisep.fr/metier/decouvrir-le-monde-professionnel/informatique/les-metiers-et-l-emploi-dans-l-informatique",
+      "sha256": "5a18d5faf7c74438cb126f303a8004e5d89362a6c8018a6eecdb92267d66cf86",
+      "pack": "vikidia-docs-v29-lot82-003.json"
+    },
+    {
+      "fichier": "v-scolastique.webp",
+      "titre": "Scolastique",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot82-schemas-pedagogiques/outils/v29-schemas-lot82.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Scolastique — Schéma pédagogique original simplifié, sans photographie simulée. — Album d’Élyne — CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/ — Référence documentaire : https://hls-dhs-dss.ch/fr/articles/011414/2012-11-21/",
+      "sha256": "51675a6743fe0fb17ec15936ecffa923471122394d6edd99a0f02ad6ea663349",
+      "pack": "vikidia-docs-v29-lot82-004.json"
+    },
+    {
+      "fichier": "v-economie-de-guerre.webp",
+      "titre": "Économie de guerre",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot82-schemas-pedagogiques/outils/v29-schemas-lot82.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Économie de guerre — Schéma pédagogique original simplifié, sans photographie simulée. — Album d’Élyne — CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/ — Référence documentaire : https://hls-dhs-dss.ch/fr/articles/013781/2008-11-04/",
+      "sha256": "e633c4d6db9edd4d88442e210bc1b354336f224d4876ab064b19491999f0cac4",
+      "pack": "vikidia-docs-v29-lot82-005.json"
+    },
+    {
+      "fichier": "v-youtubeur.webp",
+      "titre": "Youtubeur",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot82-schemas-pedagogiques/outils/v29-schemas-lot82.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Youtubeur — Schéma pédagogique original simplifié, sans photographie simulée. — Album d’Élyne — CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/ — Référence documentaire : https://dictionnaire.lerobert.com/definition/youtubeur",
+      "sha256": "2d923bfb061ae794a4bc368ebf53f0d39a2627db4b3d260b5b0e26239561d2b5",
+      "pack": "vikidia-docs-v29-lot82-006.json"
+    },
+    {
+      "fichier": "v-theatre-de-l-absurde.webp",
+      "titre": "Théâtre de l'absurde",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot82-schemas-pedagogiques/outils/v29-schemas-lot82.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Théâtre de l'absurde — Schéma pédagogique original simplifié, sans photographie simulée. — Album d’Élyne — CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/ — Référence documentaire : https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/26541528/theatre-de-labsurde",
+      "sha256": "525b45148b65093866b4d41add69cca1d216c899b91a52b8ae8cf1fdddfa2fb5",
+      "pack": "vikidia-docs-v29-lot82-007.json"
+    },
+    {
+      "fichier": "v-vegetarisme.webp",
+      "titre": "Végétarisme",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot82-schemas-pedagogiques/outils/v29-schemas-lot82.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Végétarisme — Schéma pédagogique original simplifié, sans photographie simulée. — Album d’Élyne — CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/ — Référence documentaire : https://www.larousse.fr/dictionnaires/college/v%C3%A9g%C3%A9tarisme/41770",
+      "sha256": "b9f3f0ee31c7f14fe3fe57234f4920b8dab12ec6e7df80cef4633fea98fc970c",
+      "pack": "vikidia-docs-v29-lot82-008.json"
+    }
+  ]
+}

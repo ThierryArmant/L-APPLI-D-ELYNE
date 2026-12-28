@@ -1,0 +1,36 @@
+{
+  "statut": "contrôle isolé, non officiel",
+  "avant": {
+    "total": 4828,
+    "examines": 3449,
+    "school": 1993,
+    "schoolValid": 1993,
+    "viki": 2835,
+    "vikiValid": 1456
+  },
+  "apres": {
+    "total": 4828,
+    "examines": 3457,
+    "school": 1993,
+    "schoolValid": 1993,
+    "viki": 2835,
+    "vikiValid": 1464
+  },
+  "ajouts": 8,
+  "deja_presents": [],
+  "fichiers": [
+    "v-litterature-d-enfance-et-de-jeunesse.webp",
+    "v-russophobie.webp",
+    "v-informaticien.webp",
+    "v-scolastique.webp",
+    "v-economie-de-guerre.webp",
+    "v-youtubeur.webp",
+    "v-theatre-de-l-absurde.webp",
+    "v-vegetarisme.webp"
+  ],
+  "second_passage": 0,
+  "index_preexistant_preserve": true,
+  "compilation": false,
+  "test_tablette": false,
+  "sha256_index": "cdf44901af8da5c408be7a80d55d94fc91c563866b0c17d95e61b2aac6e5dbaf"
+}
