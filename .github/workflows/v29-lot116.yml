@@ -1,0 +1,37 @@
+name: V29 lot 116 — nouvelles archives à contrôler
+on:
+  push:
+    branches: [gpt-v29-lot111-galeries]
+    paths: ['.github/workflows/v29-lot116.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  collecte:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: gpt-v29-consolidation-archives-101
+      - uses: actions/checkout@v4
+        with:
+          path: collecte-script
+          ref: gpt-v29-lot111-galeries
+          sparse-checkout: outils/v29-lot116.py
+          sparse-checkout-cone-mode: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: v29-lot103-candidats
+          run-id: 52395204597
+          github-token: ${{ github.token }}
+          path: lot103
+      - run: python -m pip install pillow
+      - run: |
+          node tests-sherpa/test-v29-inventaire.cjs > inventaire116.json
+          python collecte-script/outils/v29-lot116.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v29-lot116-candidats
+          path: lot116/
