@@ -7233,7 +7233,7 @@ const liloAlbum=(()=>{
   const exact=new Map;
   for(const z of j?.images||[]){PH.set(groupKey(z.fichier),z);exact.set(z.fichier,z);for(const alias of z.alias||[])PH.set(groupKey(alias),z)}
   for(const g of j?.comparaisons||[]){
-   if(!validFile(g.fichier)||PH.has(groupKey(g.fichier))||CG.has(groupKey(g.fichier))||!Array.isArray(g.elements)||g.elements.length<2||g.elements.length>3)continue;
+   if(!validFile(g.fichier)||PH.has(groupKey(g.fichier))||CG.has(groupKey(g.fichier))||!Array.isArray(g.elements)||g.elements.length<2||g.elements.length>(g.genre==='races'?4:3))continue;
    if(g.elements.some(e=>!validFile(e.fichier)||!exact.has(e.fichier)||!['photo','reconstitution','document'].includes(exact.get(e.fichier).type)||typeof e.nom!=='string'||!e.nom.trim()||typeof e.detail!=='string'||!e.detail.trim())||new Set(g.elements.map(e=>e.fichier)).size!==g.elements.length)continue;
    CG.set(groupKey(g.fichier),{...g,elements:g.elements.map(e=>({...e,ressource:exact.get(e.fichier)}))});
   }
@@ -7252,7 +7252,7 @@ const liloAlbum=(()=>{
   return i
  };
  const comparer=(g,c,grand)=>{
-  const b=h('div',`display:grid;grid-template-columns:${grand?'repeat(auto-fit,minmax(min(150px,100%),1fr))':'repeat('+g.elements.length+',minmax(0,1fr))'};gap:${grand?10:4}px;width:100%;box-sizing:border-box;${grand?'':'aspect-ratio:8/5;align-content:center;'}`);
+  const b=h('div',`display:grid;grid-template-columns:${grand?'repeat(auto-fit,minmax(min(150px,100%),1fr))':'repeat('+(g.elements.length===4?2:g.elements.length)+',minmax(0,1fr))'};gap:${grand?10:4}px;width:100%;box-sizing:border-box;${grand?'':g.elements.length===4?'align-content:center;':'aspect-ratio:8/5;align-content:center;'}`);
   b.dataset.comparaison='1';b.dataset.type='comparaison';b.setAttribute('role','group');b.setAttribute('aria-label','Comparaison : '+c.title);
   const rec=g.elements.some(e=>e.ressource.type==='reconstitution');
   for(const e of g.elements){
