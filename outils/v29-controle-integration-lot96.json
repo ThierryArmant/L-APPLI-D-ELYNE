@@ -1,0 +1,40 @@
+{
+  "statut": "contrôle isolé, non officiel",
+  "avant": {
+    "total": 4828,
+    "examines": 3612,
+    "school": 1993,
+    "schoolValid": 1993,
+    "viki": 2835,
+    "vikiValid": 1619
+  },
+  "apres": {
+    "total": 4828,
+    "examines": 3622,
+    "school": 1993,
+    "schoolValid": 1993,
+    "viki": 2835,
+    "vikiValid": 1629
+  },
+  "ajouts": 10,
+  "lots": {
+    "96": 10
+  },
+  "fichiers": [
+    "v-che-guevara.webp",
+    "v-levre.webp",
+    "v-guerre-d-hiver.webp",
+    "v-pactole.webp",
+    "v-paul-emile-victor.webp",
+    "v-bataille-du-bosphore.webp",
+    "v-colonie-de-vacances.webp",
+    "v-tigron.webp",
+    "v-vol-air-france-447.webp",
+    "v-clovis-iii.webp"
+  ],
+  "second_passage": 0,
+  "index_preexistant_preserve": true,
+  "compilation": false,
+  "test_tablette": false,
+  "sha256_index": "20cb01bfb60c02bbe898ce39e97a7a20b67d5854d134bf2bf85901eeb48d9aea"
+}

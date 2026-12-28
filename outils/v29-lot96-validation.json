@@ -1,0 +1,148 @@
+{
+  "lot": 96,
+  "statut": "contrôle individuel de 10 documents ; aucune compilation",
+  "acceptes": 10,
+  "refuses": 0,
+  "decisions": [
+    {
+      "titre": "Che Guevara",
+      "fichier": "v-che-guevara.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-78854-0008%2C_Heinrich_Rau_und_Dr._Ernesto_Guevara.jpg",
+      "dimensions": [
+        800,
+        508
+      ],
+      "sha256": "34763578ad2b3d5f6a2db5b1d04c829b34c13b855a2ed5297d35db92958c4281",
+      "decision": "accepté",
+      "observation": "Che Guevara (à gauche) et Heinrich Rau lors d'une rencontre officielle en 1960 ; photographie historique du Bundesarchiv.",
+      "auteur": "Horst Sturm",
+      "licence": "CC BY-SA 3.0 de"
+    },
+    {
+      "titre": "Lèvre",
+      "fichier": "v-levre.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Lips_2023.jpg",
+      "dimensions": [
+        960,
+        445
+      ],
+      "sha256": "d9090833bb5bccd5c2f730aecb34389418e99745d86e7340ca352aca66ff4de6",
+      "decision": "accepté",
+      "observation": "Photographie rapprochée des lèvres supérieure et inférieure.",
+      "auteur": "PumpkinMan1943",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "titre": "Guerre d'Hiver",
+      "fichier": "v-guerre-d-hiver.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Talvisodan_v%C3%A4%C3%A4peli_SA-kuva.jpg",
+      "dimensions": [
+        600,
+        900
+      ],
+      "sha256": "2122502c7f5b67c6ef77c5905aa32ac4ca9bbe1f3db9079fff97b313d15ae9fa",
+      "decision": "accepté",
+      "observation": "Portrait d'un soldat finlandais pendant la guerre d'Hiver de 1939 ; archive historique SA-kuva, musée militaire finlandais.",
+      "auteur": "Photographe non identifié / SA-kuva, Musée militaire finlandais",
+      "licence": "CC BY 4.0"
+    },
+    {
+      "titre": "Pactole",
+      "fichier": "v-pactole.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:%CE%A0%CE%B1%CE%BA%CF%84%CF%89%CE%BB%CF%8C%CF%82.jpg",
+      "dimensions": [
+        294,
+        226
+      ],
+      "sha256": "dbf0d58a79f4d3e26eb99d537a25cb9f6ae7872321a44b24f0d92f4653e6717f",
+      "decision": "accepté",
+      "observation": "Le Sart Çayı, ancien Pactole, en Turquie ; photographie authentique de petite définition, conservée sans agrandissement.",
+      "auteur": "Spiridon Ion Cepleanu",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "titre": "Paul-Émile Victor",
+      "fichier": "v-paul-emile-victor.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Signature_P.E._Victor.jpg",
+      "dimensions": [
+        960,
+        496
+      ],
+      "sha256": "a7d44b323d88ebccef4d51d14d55f6c5a97e9a0c4896e08bc37412cc848630d5",
+      "decision": "accepté",
+      "observation": "Signature authentique de Paul-Émile Victor, numérisée à partir d'un livre dédicacé ; ce document n'est pas un portrait.",
+      "auteur": "Michel-georges bernard",
+      "licence": "CC BY-SA 3.0"
+    },
+    {
+      "titre": "Bataille du Bosphore",
+      "fichier": "v-bataille-du-bosphore.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Siege_of_Constantinople_BnF_MS_Fr_9087.jpg",
+      "dimensions": [
+        631,
+        900
+      ],
+      "sha256": "f9f437b413f28999f525100f9ca351463408089bd43cd6d51cd358a4d982b5b9",
+      "decision": "accepté",
+      "observation": "Enluminure du siège de Constantinople de 1453, réalisée en 1455 ; contexte historique de la bataille navale du Bosphore, et non représentation certaine de la bataille elle-même (BnF Français 9087, fol. 207v).",
+      "auteur": "Jean Le Tavernier / BnF",
+      "licence": "Public domain"
+    },
+    {
+      "titre": "Colonie de vacances",
+      "fichier": "v-colonie-de-vacances.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Ymca_wanakita_cabin.jpg",
+      "dimensions": [
+        960,
+        642
+      ],
+      "sha256": "36c3ac5697c56a4594e2d83e7dd4534ff3b866d1b8c7ca3b3febc63b668e13d7",
+      "decision": "accepté",
+      "observation": "Cabane d'hébergement du camp de vacances YMCA Wanakita, au Canada ; exemple réel de colonie de vacances.",
+      "auteur": "Connor Behan",
+      "licence": "CC0"
+    },
+    {
+      "titre": "Tigron",
+      "fichier": "v-tigron.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Tigon2_(cropped).jpg",
+      "dimensions": [
+        597,
+        449
+      ],
+      "sha256": "c99e6a8638c3c144f5a09b888169694e7b1a36e2c38d3bcf5c2659f60e16a5b6",
+      "decision": "accepté",
+      "observation": "Tigron photographié au zoo de Canberra ; l'animal est visible de profil.",
+      "auteur": "The bellman",
+      "licence": "Public domain"
+    },
+    {
+      "titre": "Vol Air France 447",
+      "fichier": "v-vol-air-france-447.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Af447_rio.jpg",
+      "dimensions": [
+        960,
+        616
+      ],
+      "sha256": "6f9251f50696751458fa48b296a3daa735a4b96ac33aa6250747a4ab33b3f45d",
+      "decision": "accepté",
+      "observation": "Mémorial du vol AF447 à Rio de Janeiro ; photographie documentaire de l'œuvre publique permanente de Ricardo Villar, sans image du drame. Article 48 de la loi brésilienne 9.610/1998.",
+      "auteur": "Arne Müseler (photographie), Ricardo Villar (mémorial)",
+      "licence": "CC BY-SA 3.0 de"
+    },
+    {
+      "titre": "Clovis III",
+      "fichier": "v-clovis-iii.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Clovis_III_coin.png",
+      "dimensions": [
+        448,
+        219
+      ],
+      "sha256": "fe9df80696d3f6071c3a6533f4ca855ee3bad1c413ac0adf4bdad9905e6f4466",
+      "decision": "accepté",
+      "observation": "Monnaie attribuée à Clovis III (675), Prou 71 = Belfort 5503, catalogue BnF de 1892 ; reproduction historique de petite définition, sans agrandissement.",
+      "auteur": "Maurice Prou (catalogue BnF 1892) ; reproduction numérisée, auteur non identifié",
+      "licence": "Domaine public (planche 1892), notice Commons CC BY 4.0"
+    }
+  ]
+}
