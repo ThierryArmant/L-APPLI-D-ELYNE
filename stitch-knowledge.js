@@ -7233,7 +7233,7 @@ const liloAlbum=(()=>{
   const exact=new Map;
   for(const z of j?.images||[]){PH.set(groupKey(z.fichier),z);exact.set(z.fichier,z);for(const alias of z.alias||[])PH.set(groupKey(alias),z)}
   for(const g of j?.comparaisons||[]){
-   if(!validFile(g.fichier)||PH.has(groupKey(g.fichier))||CG.has(groupKey(g.fichier))||!Array.isArray(g.elements)||g.elements.length<2||g.elements.length>3)continue;
+   if(!validFile(g.fichier)||PH.has(groupKey(g.fichier))||CG.has(groupKey(g.fichier))||!Array.isArray(g.elements)||g.elements.length<2||g.elements.length>(g.genre==='races'?4:3))continue;
    if(g.elements.some(e=>!validFile(e.fichier)||!exact.has(e.fichier)||!['photo','reconstitution','document'].includes(exact.get(e.fichier).type)||typeof e.nom!=='string'||!e.nom.trim()||typeof e.detail!=='string'||!e.detail.trim())||new Set(g.elements.map(e=>e.fichier)).size!==g.elements.length)continue;
    CG.set(groupKey(g.fichier),{...g,elements:g.elements.map(e=>({...e,ressource:exact.get(e.fichier)}))});
   }
@@ -7252,7 +7252,7 @@ const liloAlbum=(()=>{
   return i
  };
  const comparer=(g,c,grand)=>{
-  const b=h('div',`display:grid;grid-template-columns:${grand?'repeat(auto-fit,minmax(min(150px,100%),1fr))':'repeat('+g.elements.length+',minmax(0,1fr))'};gap:${grand?10:4}px;width:100%;box-sizing:border-box;${grand?'':'aspect-ratio:8/5;align-content:center;'}`);
+  const b=h('div',`display:grid;grid-template-columns:${grand?'repeat(auto-fit,minmax(min(150px,100%),1fr))':'repeat('+(g.elements.length===4?2:g.elements.length)+',minmax(0,1fr))'};gap:${grand?10:4}px;width:100%;box-sizing:border-box;${grand?'':g.elements.length===4?'align-content:center;':'aspect-ratio:8/5;align-content:center;'}`);
   b.dataset.comparaison='1';b.dataset.type='comparaison';b.setAttribute('role','group');b.setAttribute('aria-label','Comparaison : '+c.title);
   const rec=g.elements.some(e=>e.ressource.type==='reconstitution');
   for(const e of g.elements){
@@ -7894,6 +7894,95 @@ Le dugong|dugong|On l’appelle « vache de mer », car il broute les herbes du 
 La loutre de mer|loutre-de-mer|Elle casse les coquillages avec une pierre, sur son ventre. Elle tient parfois sa voisine par la patte pour dormir.|v-loutre-de-mer
 @Les minuscules
 Le tardigrade|tardigrade|Long de moins d’un millimètre, il survit au gel, au manque d’eau et même à un séjour dans l’espace.|v-tardigrade
+!compagnons|Chevaux, chiens et chats|#8a4b2f|Le cheval;Le chien;Le chat
+@Chevaux de selle et de sport
+Le cheval gris|cheval|Un cheval gris naît souvent foncé, puis blanchit en vieillissant. Ses taches rondes s’appellent des pommelures.|cheval
+Le pur-sang arabe|pur-sang-arabe|Très endurant, il a un profil creusé et porte haut sa queue. Beaucoup de races ont des ancêtres arabes.|v-pur-sang-arabe
+Le pur-sang anglais|pur-sang-anglais|C’est le cheval des grandes courses au galop. Il peut dépasser 60 kilomètres par heure.|v-pur-sang-anglais
+Le Quarter Horse|quarter-horse|Ce cheval américain est champion du départ rapide, sur un quart de mile. Il est aussi très doué avec les vaches.|v-quarter-horse
+Le Holsteiner|holsteiner|Élevé dans le nord de l’Allemagne, il est très apprécié en saut d’obstacles.|v-holsteiner
+Le Morgan|morgan-cheval|Toute cette race américaine descend d’un seul étalon, nommé Figure.|v-morgan-cheval
+Le Connemara|connemara-cheval|Ce poney d’Irlande est solide, gentil et bon sauteur.|v-connemara-cheval
+Le lipizzan|lipizzan|Il vient de Slovénie. À Vienne, il apprend des figures spectaculaires. Les poulains naissent foncés.|v-lipizzan
+@Chevaux d’attelage et de course au trot
+Le percheron|percheron|Ce géant français pouvait tirer de lourdes charges. Il vient du Perche, à l’ouest de Paris.|v-percheron
+Le Cleveland Bay|cleveland-bay|Cette vieille race anglaise est toujours baie : corps brun, crinière et queue noires. Elle tire les voitures de la famille royale.|v-cleveland-bay
+Le trotteur français|trotteur-francais|Il court au trot, avec un cavalier ou une petite voiture, le sulky. S’il galope trop, il est disqualifié.|v-trotteur-francais
+Le trotteur d’Orlov|trotteur-orlov|Le comte Orlov a créé cette race en Russie au 18e siècle. Il est souvent gris.|v-trotteur-orlov
+@Chiens
+Des chiens au travail|chien|Courir, guider, tirer un traîneau, travailler avec des soldats : les humains ont confié mille métiers aux chiens.|chien
+Le husky de Sibérie|husky-siberien|Ce chien de traîneau supporte de grands froids. Il a parfois un œil bleu et un œil brun.|v-husky-siberien
+Le golden retriever|golden-retriever|Doux et attentif, il devient souvent chien guide ou chien d’assistance.|v-golden-retriever
+Le retriever|retriever|« Retriever » vient d’un mot anglais qui veut dire rapporter. Il ramène le gibier sans l’abîmer.|v-retriever
+Le berger belge tervueren|berger-belge-tervuren|Vif et intelligent, il gardait les troupeaux. Il a besoin de beaucoup d’activité.|v-berger-belge-tervuren
+Le chihuahua|chihuahua-chien|C’est l’une des plus petites races du monde. Elle porte le nom d’un État du Mexique.|v-chihuahua-chien
+@Chats
+Le chat européen|chat|C’est le cousin de race de nos chats de gouttière. Son pelage tigré le camoufle bien.|chat
+Le British shorthair|british-shorthair|Une tête ronde, un pelage épais et souvent de grands yeux cuivrés.|v-british-shorthair
+Le bleu russe|bleu-russe|Son poil court est gris-bleu, avec des reflets argentés. Ses yeux sont verts.|v-bleu-russe
+L’abyssin|abyssin|Chaque poil porte plusieurs bandes de couleur. Il est très joueur et adore grimper.|v-abyssin
+Le sphynx|sphynx|Il paraît nu, mais il a souvent un fin duvet. Il craint le froid et les coups de soleil.|v-sphynx
+Le Selkirk rex|selkirk-rex|Son pelage est bouclé, comme celui d’un mouton. Même ses moustaches frisent !|v-selkirk-rex
+Le toyger|toyger|Créée aux États-Unis, cette race a des rayures qui rappellent celles du tigre. Mais c’est bien un chat de maison.|v-toyger
+Le singapura|singapura|C’est l’une des plus petites races de chats. Elle porte le nom malais de Singapour.|v-singapura
+L’Australian mist|australian-mist|Première race de chats créée en Australie, elle a un pelage tacheté comme dans la brume.|v-australian-mist
+!france|La France en images|#2b4a9b|Le musée du Louvre;Les merveilles de Provence;Le drapeau français;Département : Vaucluse;Département : Bouches-du-Rhône;Département : Gard;Département : Var;Département : Ardèche;Département : Gironde;Département : Dordogne;Département : Corse-du-Sud
+@Paris et ses environs
+La tour Eiffel|tour-eiffel|Elle devait être démontée au bout de vingt ans. La radio l’a sauvée : on y a installé des antennes.|tour-eiffel
+Notre-Dame de Paris|notre-dame-de-paris|Abîmée par un incendie en 2019, elle a rouvert en décembre 2024.|notre-dame-de-paris
+Le Louvre|musee-du-louvre|Ancien palais des rois, c’est le musée le plus visité du monde. Sa pyramide de verre date de 1989.|musee-du-louvre
+La Défense|hauts-de-seine|Ce quartier d’affaires, à l’ouest de Paris, rassemble les plus hautes tours de France.|departement-hauts-de-seine
+Versailles|yvelines|Le château de Louis XIV est entouré d’immenses jardins dessinés par André Le Nôtre.|departement-yvelines
+Vincennes|val-de-marne|Son donjon, haut d’environ 50 mètres, date du 14e siècle.|departement-val-de-marne
+@Le Nord et l’Est
+Lille|nord|Sur la Grand-Place, les façades rappellent les villes de Belgique, toute proche.|departement-nord
+Laon|aisne|Des statues de bœufs décorent les tours de sa cathédrale. Elles rendent hommage aux animaux qui ont tiré les pierres.|departement-aisne
+La place Ducale|ardennes|Charleville-Mézières. Bâtie au 17e siècle, elle ressemble à la place des Vosges, à Paris.|departement-ardennes
+Troyes|aube|Ses maisons à pans de bois ont été reconstruites après un grand incendie, en 1524.|departement-aube
+Metz|moselle|Le Temple neuf se dresse au bout d’une île, au bord de la Moselle.|departement-moselle
+La place Stanislas|meurthe-et-moselle|Nancy. Un ancien roi de Pologne, devenu duc de Lorraine, l’a fait construire au 18e siècle.|departement-meurthe-et-moselle
+Les Vosges|vosges|La route des Crêtes a été ouverte pendant la Première Guerre mondiale pour ravitailler les soldats.|departement-vosges
+Besançon|doubs|La citadelle de Vauban domine la ville, dans une boucle du Doubs.|departement-doubs
+@La Normandie et l’Ouest
+Honfleur|calvados|Ce vieux port normand a beaucoup inspiré les peintres impressionnistes.|departement-calvados
+La baie d’Écalgrain|manche|Tout au bout du Cotentin, des landes sauvages descendent jusqu’à la mer.|departement-manche
+La Seine aux Andelys|eure|Richard Cœur de Lion a fait bâtir ici Château-Gaillard, une forteresse, à la fin du 12e siècle.|departement-eure
+Quimper|finistere|L’Odet traverse cette ville bretonne, connue pour sa faïence peinte à la main.|departement-finistere
+Les Sables-d’Olonne|vendee|C’est le départ du Vendée Globe, une course autour du monde, en solitaire et sans escale.|departement-vendee
+Le château d’Angers|maine-et-loire|Dix-sept grosses tours le protègent. Il abrite une tapisserie de l’Apocalypse longue d’environ 100 mètres.|departement-maine-et-loire
+Chenonceau|indre-et-loire|On l’appelle le château des Dames. Sa galerie enjambe le Cher comme un pont.|departement-indre-et-loire
+@Le Centre et les montagnes
+Vézelay|yonne|Au Moyen Âge, des pèlerins y passaient avant de partir vers Compostelle, en Espagne.|departement-yonne
+Le puy Mary|cantal|Ce sommet faisait partie d’un immense volcan, le plus grand d’Europe. Il est éteint depuis des millions d’années.|departement-cantal
+Saint-Michel d’Aiguilhe|haute-loire|Au Puy-en-Velay, cette chapelle est perchée sur un piton volcanique. Il faut monter 268 marches !|departement-haute-loire
+Grenoble|isere|Trois massifs de montagnes entourent la ville. Elle a accueilli les Jeux olympiques d’hiver en 1968.|departement-isere
+Le pic du Midi d’Ossau|pyrenees-atlantiques|Avec sa forme de dent, il culmine à 2 884 mètres. C’est ce qui reste d’un très vieux volcan.|departement-pyrenees-atlantiques
+@Le Sud-Ouest
+La dune du Pilat|gironde|C’est la plus haute dune d’Europe, avec plus de 100 mètres. Le vent la fait avancer vers la forêt.|departement-gironde
+La Roque-Gageac|dordogne|Le village est serré entre la falaise et la Dordogne.|departement-dordogne
+Conques|aveyron|Étape vers Compostelle, son abbatiale a des vitraux modernes de Pierre Soulages.|departement-aveyron
+Les gorges du Tarn|lozere|La rivière a creusé le calcaire sur plusieurs centaines de mètres de profondeur.|departement-lozere
+Albi|tarn|Sa cathédrale en brique rouge ressemble à une forteresse. C’est la ville du peintre Toulouse-Lautrec.|departement-tarn
+Carcassonne|aude|Cette cité est entourée de deux enceintes et d’une cinquantaine de tours.|departement-aude
+Foix|ariege|Le château des comtes de Foix domine la ville, au pied des Pyrénées.|departement-ariege
+Collioure|pyrenees-orientales|En 1905, Matisse et Derain y peignent avec des couleurs éclatantes. On les surnomme les « fauves ».|departement-pyrenees-orientales
+@La Provence et la Méditerranée
+Gordes|vaucluse|Ce village du Luberon s’accroche à son rocher. Ses murs sont en pierre sèche et en calcaire clair.|departement-vaucluse
+Le mont Ventoux|merveilles-de-provence|Il culmine à environ 1 910 mètres. Son sommet est couvert de cailloux blancs, comme s’il avait neigé.|merveilles-de-provence
+Le palais des Papes|palais-des-papes-d-avignon|Avignon. Au 14e siècle, sept papes ont vécu dans cette ville.|palais-des-papes-d-avignon
+Le pont du Gard|gallo-romains|Ce pont romain portait l’eau jusqu’à Nîmes.|gallo-romains
+Le pont d’Arc|ardeche|La rivière a percé la falaise. La grotte Chauvet se trouve tout près.|departement-ardeche
+La Drôme|drome|La lavande fleurit en été, au pied de la montagne de Glandasse.|departement-drome
+Marseille|marseille|Notre-Dame-de-la-Garde veille sur la ville. Les Marseillais l’appellent « la Bonne Mère ».|marseille
+L’Estérel|var|Ses roches rouges viennent d’anciens volcans.|departement-var
+Nice|alpes-maritimes|La ville est devenue française en 1860. Avant, elle appartenait au royaume de Piémont-Sardaigne.|departement-alpes-maritimes
+Bonifacio|corse-du-sud|Ce port de Corse est entouré de hautes falaises blanches. Par beau temps, on voit la Sardaigne.|departement-corse-du-sud
+@Outre-mer
+La Martinique|martinique|La montagne Pelée domine Saint-Pierre, détruite par son éruption en 1902.|departement-martinique
+La Guadeloupe|guadeloupe|Vue du ciel, l’île principale ressemble à un papillon.|departement-guadeloupe
+La Réunion|la-reunion|Dans l’océan Indien, cette île possède l’un des volcans les plus actifs du monde.|departement-la-reunion
+Mayotte|mayotte|Entourée d’un grand lagon, c’est un département français depuis 2011.|departement-mayotte
+Cayenne|guyane|C’est la capitale de la Guyane. La forêt couvre presque tout le territoire, et les fusées décollent de Kourou.|departement-guyane
 !monde|Le tour du monde|#0f7078|Le Taj Mahal;La Grande Muraille de Chine;Les Incas et le Machu Picchu;Les Mayas;La statue de la Liberté;La tour Eiffel;New York;Le Cambodge;La Jordanie;Le Népal;La plus haute montagne;La Namibie
 @Europe
 La tour Eiffel|tour-eiffel|Paris, France. Construite pour l’Exposition de 1889, elle atteint 330 mètres avec ses antennes.|tour-eiffel
@@ -7940,6 +8029,85 @@ Les tours du Paine|chili|Patagonie, Chili. Au lever du jour, la roche devient or
 @Océanie
 L’île de Pâques|ile-de-paques|Territoire du Chili, dans le Pacifique. Ses habitants y ont sculpté près de 900 statues géantes, les moaï.|v-ile-de-paques
 Le lac aux méduses|palaos|Palaos. Des millions de méduses y vivent. Leur piqûre se sent à peine.|palaos
+!artistes|Artistes et savants|#7a4b12|Victor Hugo;Molière;Jean de La Fontaine;Jules Verne;William Shakespeare;Antoine de Saint-Exupéry;Marcel Pagnol;Jean Giono;Roald Dahl;Agatha Christie;Mozart;Beethoven;Tchaïkovski;Vincent van Gogh;Claude Monet et l’impressionnisme;Frida Kahlo;Léonard de Vinci;Galilée;Isaac Newton;Charles Darwin;Louis Pasteur;Marie Curie;Albert Einstein;Ada Lovelace;Louis Braille
+@Écrivains
+Pierre de Ronsard|pierre-de-ronsard|Poète de la Renaissance, il écrit « Mignonne, allons voir si la rose ».|v-pierre-de-ronsard
+Michel de Montaigne|michel-de-montaigne|Il s’observe lui-même pour mieux comprendre les humains. Son livre s’appelle les Essais.|v-michel-de-montaigne
+William Shakespeare|william-shakespeare|Ce Londonien a écrit Roméo et Juliette et Hamlet.|william-shakespeare
+Molière|moliere|Auteur et comédien, il se moque des avares et des faux savants.|moliere
+Jean de La Fontaine|jean-de-la-fontaine|Dans ses fables, les animaux parlent pour montrer les défauts des humains.|jean-de-la-fontaine
+Honoré de Balzac|honore-de-balzac|Il écrivait la nuit en buvant beaucoup de café. Il a créé plus de 2 000 personnages.|v-honore-de-balzac
+Alexandre Dumas|alexandre-dumas|L’auteur des Trois Mousquetaires était le petit-fils d’une esclave de Saint-Domingue.|v-alexandre-dumas
+Victor Hugo|victor-hugo|Il a écrit Les Misérables et combattu la peine de mort.|victor-hugo
+Hans Christian Andersen|hans-christian-andersen|Ce Danois a inventé La Petite Sirène et Le Vilain Petit Canard.|v-hans-christian-andersen
+La comtesse de Ségur|comtesse-de-segur|Née en Russie, elle a commencé à écrire pour ses petits-enfants après 50 ans.|v-comtesse-de-segur
+Gustave Flaubert|gustave-flaubert|Il criait ses phrases à voix haute pour vérifier qu’elles sonnaient bien.|v-gustave-flaubert
+Charles Baudelaire|charles-baudelaire|Son livre de poèmes, Les Fleurs du mal, a été condamné par un tribunal en 1857.|charles-baudelaire
+Jules Verne|jules-verne|Il fait voyager ses lecteurs sous les mers, autour du monde et jusqu’à la Lune.|jules-verne
+Lewis Carroll|lewis-carroll|Ce professeur de mathématiques a écrit Alice au pays des merveilles.|v-lewis-carroll
+Robert Louis Stevenson|robert-louis-stevenson|Cet Écossais a écrit L’Île au trésor. Il a traversé les Cévennes avec une ânesse.|v-robert-louis-stevenson
+Arthur Rimbaud|arthur-rimbaud|Il écrit ses plus beaux poèmes avant 21 ans, puis arrête tout et part voyager.|arthur-rimbaud
+Rudyard Kipling|rudyard-kipling|Né en Inde, il a écrit Le Livre de la jungle.|v-rudyard-kipling
+Maurice Leblanc|maurice-leblanc|Il a inventé Arsène Lupin, le gentleman cambrioleur.|v-maurice-leblanc
+Agatha Christie|agatha-christie|Cette Anglaise a créé les enquêteurs Hercule Poirot et Miss Marple.|agatha-christie
+J. R. R. Tolkien|j-r-r-tolkien|Spécialiste des langues anciennes, il en a inventé plusieurs pour ses livres, dont Le Seigneur des anneaux.|v-j-r-r-tolkien
+Jean Giono|jean-giono|Né à Manosque, il a raconté la Haute-Provence et la nature. Marqué par la guerre de 14, il est devenu pacifiste.|jean-giono
+Marcel Pagnol|marcel-pagnol|Né à Aubagne, il raconte son enfance dans La Gloire de mon père.|marcel-pagnol
+Antoine de Saint-Exupéry|antoine-de-saint-exupery|Pilote et écrivain, il est l’auteur du Petit Prince. Son avion a disparu au large de Marseille en 1944.|antoine-de-saint-exupery
+Albert Camus|albert-camus|Né en Algérie, il reçoit le prix Nobel de littérature en 1957.|v-albert-camus
+Roald Dahl|roald-dahl|Il a écrit Matilda et Charlie et la chocolaterie. Il avait été pilote de guerre.|roald-dahl
+@Peintres
+Léonard de Vinci|leonard-de-vinci|Peintre de La Joconde, il était aussi ingénieur et étudiait le corps humain.|leonard-de-vinci
+Pierre Paul Rubens|pierre-paul-rubens|Ce peintre flamand dirigeait un grand atelier à Anvers. Il était aussi diplomate.|v-pierre-paul-rubens
+Une toile de Georges de La Tour|georges-de-la-tour|Ce peintre lorrain éclairait souvent ses scènes avec une seule bougie. Ici, un charpentier et un enfant.|v-georges-de-la-tour
+Rembrandt|rembrandt|Ce Hollandais s’est représenté des dizaines de fois, de sa jeunesse à sa vieillesse.|v-rembrandt
+Eugène Delacroix|eugene-delacroix|Il a peint La Liberté guidant le peuple, après la révolution de 1830.|v-eugene-delacroix
+Honoré Daumier|honore-daumier|Ses caricatures se moquaient des puissants. L’une d’elles l’a conduit en prison.|v-honore-daumier
+Claude Monet|claude-monet-et-l-impressionnisme|Il peignait dehors, pour saisir la lumière. Son jardin de Giverny se visite.|claude-monet-et-l-impressionnisme
+Auguste Renoir|pierre-auguste-renoir|Il aimait peindre les fêtes, les danses et les enfants. Âgé et malade des mains, il peignait encore.|v-pierre-auguste-renoir
+Berthe Morisot|berthe-morisot|Elle participe à la première exposition des impressionnistes, en 1874.|v-berthe-morisot
+Mary Cassatt|mary-cassatt|Cette Américaine installée à Paris peignait des mères et leurs enfants. Elle exposait avec les impressionnistes.|v-mary-cassatt
+Vincent van Gogh|vincent-van-gogh|Il s’est peint lui-même de nombreuses fois, car il n’avait pas d’argent pour payer des modèles.|vincent-van-gogh
+Henri Matisse|henri-matisse|À la fin de sa vie, il « dessinait » avec des ciseaux, dans du papier de couleur.|v-henri-matisse
+Frida Kahlo|frida-kahlo|Cette Mexicaine a peint sa douleur et sa force dans de nombreux autoportraits.|frida-kahlo
+@Musiciens
+Henry Purcell|henry-purcell|Ce compositeur anglais a écrit l’opéra Didon et Énée.|v-henry-purcell
+Jean-Sébastien Bach|johann-sebastian-bach|Maître de l’orgue et du clavecin, il a eu 20 enfants, dont plusieurs musiciens.|v-johann-sebastian-bach
+Georg Friedrich Haendel|georg-friedrich-handel|Né en Allemagne, il vit à Londres. On chante partout son « Alléluia ».|v-georg-friedrich-handel
+Joseph Haydn|joseph-haydn|Il a écrit plus de 100 symphonies. L’une contient un coup d’orchestre pour surprendre les dormeurs !|joseph-haydn
+Mozart|mozart|Il composait déjà à 5 ans. Ce portrait n’a jamais été terminé.|mozart
+Beethoven|beethoven|Il devient sourd, mais continue à composer.|beethoven
+Franz Schubert|franz-schubert|Mort à 31 ans, il laisse environ 600 chansons pour voix et piano.|v-franz-schubert
+Rossini|rossini|Il a composé Le Barbier de Séville en quelques semaines. Il adorait aussi la cuisine.|rossini
+Hector Berlioz|hector-berlioz|Dans sa Symphonie fantastique, on entend un bal, un orage et des sorcières.|v-hector-berlioz
+Frédéric Chopin|frederic-chopin|Né en Pologne, il a écrit presque uniquement pour le piano. C’est l’une de ses très rares photos.|v-frederic-chopin
+Giuseppe Verdi|giuseppe-verdi|Cet Italien a composé de grands opéras, comme La Traviata et Aïda.|giuseppe-verdi
+Offenbach|offenbach|Ses opérettes faisaient rire Paris. Le célèbre French cancan vient de l’une d’elles.|offenbach
+Johann Strauss|johann-strauss|On l’appelait « le roi de la valse ». Il a écrit Le Beau Danube bleu.|johann-strauss
+Johannes Brahms|johannes-brahms|On lui doit une berceuse connue dans le monde entier.|johannes-brahms
+Camille Saint-Saëns|camille-saint-saens|Dans Le Carnaval des animaux, il imite un lion, un éléphant et même des pianistes !|camille-saint-saens
+Georges Bizet|georges-bizet|Il meurt à 36 ans, sans savoir que son opéra Carmen deviendra l’un des plus joués au monde.|v-georges-bizet
+Tchaïkovski|tchaikovski|Il a composé Le Lac des cygnes et Casse-Noisette.|tchaikovski
+Antonín Dvořák|antonin-dvorak|Ce Tchèque a écrit sa Symphonie du Nouveau Monde en Amérique.|antonin-dvorak
+Edvard Grieg|grieg|Ce Norvégien a composé Dans l’antre du roi de la montagne.|grieg
+Maurice Ravel|maurice-ravel|Dans son Boléro, le même rythme de tambour se répète jusqu’à la fin.|v-maurice-ravel
+Serge Prokofiev|serge-prokofiev|Dans Pierre et le Loup, chaque personnage a son instrument.|v-serge-prokofiev
+@Savants
+Hippocrate|hippocrate|Ce médecin grec cherchait des causes naturelles aux maladies. Les médecins prêtent encore un serment à son nom.|v-hippocrate
+Galilée|galilee|Il tourne sa lunette vers le ciel et découvre quatre lunes de Jupiter.|galilee
+René Descartes|rene-descartes|Philosophe et mathématicien, il écrit « Je pense, donc je suis ».|v-rene-descartes
+Blaise Pascal|blaise-pascal|Très jeune, il invente une machine à calculer pour aider son père, la Pascaline.|v-blaise-pascal
+Isaac Newton|isaac-newton|Il comprend que la même force fait tomber une pomme et tourner la Lune.|isaac-newton
+Carl von Linné|carl-von-linne|Ce Suédois a donné aux êtres vivants un nom latin en deux mots, comme Homo sapiens.|v-carl-von-linne
+Buffon|georges-louis-leclerc-de-buffon|Il décrit les animaux dans une immense Histoire naturelle, et dirige le jardin du roi à Paris.|v-georges-louis-leclerc-de-buffon
+Benjamin Franklin|benjamin-franklin|Il invente le paratonnerre et participe à l’indépendance des États-Unis.|v-benjamin-franklin
+Carl Friedrich Gauss|carl-friedrich-gauss|On raconte qu’enfant, il a additionné en un instant tous les nombres de 1 à 100.|v-carl-friedrich-gauss
+Ada Lovelace|ada-lovelace|En 1843, elle publie ce que l’on considère souvent comme le premier programme informatique.|ada-lovelace
+Louis Braille|louis-braille|Aveugle depuis l’enfance, il invente une écriture à lire avec les doigts.|louis-braille
+Charles Darwin|charles-darwin|Il explique comment les espèces changent au fil du temps.|charles-darwin
+Louis Pasteur|louis-pasteur|Il étudie les microbes et met au point un vaccin contre la rage.|louis-pasteur
+Marie Curie|marie-curie|Elle a reçu deux prix Nobel, en physique et en chimie.|marie-curie
+Albert Einstein|albert-einstein|Il a changé notre idée du temps et de l’espace avec la relativité.|albert-einstein
 `.trim().split('\n')){if(l[0]==='!'){const [k,t,c,s]=l.slice(1).split('|');id=k;TH[k]={titre:t,coul:c,sujets:s.split(';'),V:[]};continue}if(l[0]==='@'){g=l.slice(1);continue}const [t,n,x,a]=l.split('|');TH[id].V.push({t,n,x,g,id,a})}}
  const FOND=['#c8402f','#2f8fb8','#d9a21b','#7b4a78','#4b7f52','#b8682a'];
  const el=(t,css,x)=>{const n=document.createElement(t);if(css)n.style.cssText=css;if(x!==undefined)n.textContent=x;return n};
@@ -7956,7 +8124,7 @@ Le lac aux méduses|palaos|Palaos. Des millions de méduses y vivent. Leur piqû
   const d=el('div','');d.innerHTML=`<svg viewBox="0 0 390 356" role="img" aria-label="Carte de l’Égypte et du Nil" style="display:block;width:100%;height:auto;border:2px solid #1f6f9c"><rect width="390" height="356" fill="#a9d3e6"/><polygon points="${P(cote)}" fill="#efc84a"/><polygon points="${P('31.2,30.15 30.4,31.42 31,31.58 31.8,31.48')}" fill="#7fae5a"/><g fill="none" stroke="#1f6f9c" stroke-linecap="round" stroke-linejoin="round"><polyline points="${P(nil)}" stroke="#7fae5a" stroke-width="11"/><polyline points="${P(nil)}" stroke-width="4"/><polyline points="${P('31.2,30.15 30.8,30.8 30.4,31.42')}" stroke-width="3"/><polyline points="${P('31.2,30.15 31.5,30.9 31.8,31.48')}" stroke-width="3"/></g><g font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#1d2145">${L.map(([t,a,b,s])=>`<circle cx="${X(a)}" cy="${Y(b)}" r="4" fill="#c8402f"/><text x="${X(a)+(s||-1)*9}" y="${Y(b)+(s?4:16)}" text-anchor="${s>0?'start':'end'}">${t}</text>`).join('')}</g><g font-family="system-ui,sans-serif" font-size="13" font-style="italic" fill="#17405a"><text x="12" y="16">Mer Méditerranée</text><text x="325" y="170">Mer</text><text x="325" y="185">Rouge</text><text x="30" y="190" fill="#7a5a10">Désert</text><text x="30" y="205" fill="#7a5a10">de Libye</text></g></svg>`;return d}
  // Livrets dont aucune fiche n'est remplacée : seul le bouton s'ajoute sous la réponse.
  const RECON='Images reconstituées d’après les fossiles. Personne ne connaît les vraies couleurs des dinosaures.';
- const SANS=['rois','volcans','espace','dinos','animaux','monde'];
+ const SANS=['rois','volcans','espace','dinos','animaux','monde','france','artistes','compagnons'];
  // Page de garde : le schéma du volcan, sinon la première photo disponible.
  const couverture=T=>{const d=el('div');if(T===TH.volcans){const f=stitchKnowledge.fiches().find(c=>c.title==='Les volcans');if(f&&typeof liloDessins!=='undefined'){liloDessins.render(d,f);if(d.firstChild)return d}}const v=T.V.find(v=>ph(v));return v?(d.append(image(v,0,'width:100%;aspect-ratio:4/3')),d):null};
  let D=null;const ferme=()=>{lis('');D?.close()};
@@ -8001,7 +8169,7 @@ Le lac aux méduses|palaos|Palaos. Des millions de méduses y vivent. Leur piqû
   const b=bt('📚 '+T.titre+' : '+T.V.length+' vignettes',()=>ouvrir(id),'display:block;width:100%;margin-top:12px;white-space:normal;background:'+T.coul+';color:#fff');if(!d.principal){d.style.cssText='max-width:640px;margin:12px auto;box-sizing:border-box';b.style.marginTop='0';d.append(b);return d}d.append(g,b);
   liloAlbum.charge().then(()=>{const avec=T.V.filter(v=>ph(v)),S=avec.slice(0,6);if(!S.length){g.remove();b.style.marginTop='0';return}g.style.gridTemplateColumns=`repeat(${Math.min(S.length,3)},1fr)`;for(const v of S){const k=T.V.indexOf(v),q=el('button','display:block;align-self:start;width:100%;min-width:0;border:0;padding:0;background:none;color:inherit;text-align:left;cursor:pointer;font:700 15px/1.2 system-ui,sans-serif');q.type='button';q.onclick=()=>ouvrir(id,v.n);q.append(image(v,k,'width:100%;margin-bottom:5px;aspect-ratio:'+(S.length===1?'8/5':'1/1')),v.t);g.append(q)}if(d.principal)d.dispatchEvent(new CustomEvent('photos'))});return d}
  // « ouvre le livret des Gaulois », « les livrets ».
- const MOTS={egypte:/egypt|pharaon/,gaulois:/gaul/,rome:/rom[ae]/,grece:/gre(?:ce|c)/,moyenage:/moyen age|chevalier|chateau/,volcans:/volcan/,prehistoire:/prehist|grotte/,revolution:/revolution/,guerre14:/grande guerre|premiere guerre|quatorze|tranchee/,corps:/corps/,rois:/\brois?\b|empereur|louis/,espace:/espace|planete|etoile/,dinos:/dinosaure/,animaux:/animaux|animal/,monde:/monde|voyage|monument/};
+ const MOTS={egypte:/egypt|pharaon/,gaulois:/gaul/,rome:/rom[ae]/,grece:/gre(?:ce|c)/,moyenage:/moyen age|chevalier|chateau/,volcans:/volcan/,prehistoire:/prehist|grotte/,revolution:/revolution/,guerre14:/grande guerre|premiere guerre|quatorze|tranchee/,corps:/corps/,rois:/\brois?\b|empereur|louis/,espace:/espace|planete|etoile/,dinos:/dinosaure/,compagnons:/cheva(?:l|ux)|chiens?\b|chats?\b/,animaux:/animaux|animal/,france:/france\b|departement|region/,artistes:/artiste|savant|musicien|peintre|ecrivain/,monde:/monde|voyage|monument/};
  const demande=q=>{const t=String(q).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z]+/g,' ').trim();if(!/\blivrets?\b/.test(t)||/piano|musique|note/.test(t))return null;const k=Object.keys(MOTS).find(k=>MOTS[k].test(t.replace(/^.*?livrets?/,'')));return k||(/^(?:lilo )?(?:(?:ouvre|montre|voir|donne)(?: moi)? )?(?:les |mes |le |des )?livrets?(?: d images)?$/.test(t)?'':null)};
  return {ouvrir,demande,indice,quiz:id=>TH[id]?(liloAlbum.charge().then(()=>quiz(TH[id])),true):false,ferme,pour,vitrine,themes:()=>TH}})();
 
