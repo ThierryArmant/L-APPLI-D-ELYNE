@@ -1,0 +1,211 @@
+{
+  "Elfe (Terre du Milieu)": {
+    "fichier": "v-elfe-terre-du-milieu.webp",
+    "subtitle": "Peuple imaginaire de l’œuvre de Tolkien",
+    "labels": [
+      "Arda : le monde fictif",
+      "Elfes",
+      "Nains et autres peuples"
+    ],
+    "foot": "Les Elfes comptent parmi les premiers êtres parlants du légendaire.",
+    "source": "https://www.tolkienestate.com/writing/christopher-tolkien-the-silmarillion/"
+  },
+  "Moria (Terre du Milieu)": {
+    "fichier": "v-moria-terre-du-milieu.webp",
+    "subtitle": "Une cité souterraine imaginaire",
+    "labels": [
+      "Montagnes",
+      "Cité des Nains",
+      "Mines et galeries"
+    ],
+    "foot": "Khazad-dûm est un autre nom de la Moria.",
+    "source": "https://tolkiengateway.net/wiki/Moria"
+  },
+  "Valar": {
+    "fichier": "v-valar.webp",
+    "subtitle": "Des puissances dans la mythologie de Tolkien",
+    "labels": [
+      "Ainur",
+      "Valar",
+      "Monde d’Arda"
+    ],
+    "foot": "Les Valar appartiennent aux Ainur ; ils sont liés à la destinée du monde.",
+    "source": "https://tolkiengateway.net/wiki/The_valar"
+  },
+  "Nain (Terre du Milieu)": {
+    "fichier": "v-nain-terre-du-milieu.webp",
+    "subtitle": "Un peuple imaginaire dans les romans de Tolkien",
+    "labels": [
+      "Nains",
+      "Artisans et forgerons",
+      "Bâtisseurs et mineurs"
+    ],
+    "foot": "À distinguer des peuples réels et des nains d’autres récits.",
+    "source": "https://www.tolkienestate.com/writing/christopher-tolkien-the-silmarillion/"
+  },
+  "Thranduil": {
+    "fichier": "v-thranduil.webp",
+    "subtitle": "Un personnage des récits de Tolkien",
+    "labels": [
+      "Thranduil",
+      "Roi des Elfes sylvains",
+      "Royaume forestier"
+    ],
+    "foot": "Le roi des Elfes apparaît notamment dans Le Hobbit.",
+    "source": "https://www.theonering.net/torwp/the-hobbit/characters/thranduil/"
+  },
+  "Angmar": {
+    "fichier": "v-angmar.webp",
+    "subtitle": "Un royaume imaginaire du légendaire",
+    "labels": [
+      "Terre du Milieu",
+      "Nord des Monts Brumeux",
+      "Angmar"
+    ],
+    "foot": "Repère géographique conceptuel ; ce n’est pas une carte du monde fictif.",
+    "source": "https://tolkiengateway.net/wiki/Angmar"
+  },
+  "Anneau unique": {
+    "fichier": "v-anneau-unique.webp",
+    "subtitle": "Un objet fictif au cœur d’un récit",
+    "labels": [
+      "Le Seigneur des anneaux",
+      "Objet de pouvoir",
+      "Enjeu de la quête"
+    ],
+    "foot": "L’objet est mentionné sans reproduire son apparence ni son inscription.",
+    "source": "https://tolkiengateway.net/wiki/One_Ring"
+  },
+  "Forêt Noire (Terre du Milieu)": {
+    "fichier": "v-foret-noire-terre-du-milieu.webp",
+    "subtitle": "Un lieu imaginaire des romans de Tolkien",
+    "labels": [
+      "Terre du Milieu",
+      "Forêt et royaume sylvain",
+      "Lieu d’aventures"
+    ],
+    "foot": "Ne pas confondre avec la région réelle de la Forêt-Noire en Allemagne.",
+    "source": "https://tolkiengateway.net/wiki/Mirkwood"
+  },
+  "Ecthelion de la Source": {
+    "fichier": "v-ecthelion-de-la-source.webp",
+    "subtitle": "Un personnage du légendaire de Tolkien",
+    "labels": [
+      "Le Silmarillion",
+      "Ecthelion",
+      "Cité de Gondolin"
+    ],
+    "foot": "Un elfe associé à Gondolin dans les récits du Premier Âge.",
+    "source": "https://tolkiengateway.net/wiki/Ecthelion_of_the_Fountain"
+  },
+  "Eöl": {
+    "fichier": "v-eol.webp",
+    "subtitle": "Un personnage du légendaire de Tolkien",
+    "labels": [
+      "Eöl",
+      "Aredhel",
+      "Maeglin, leur fils"
+    ],
+    "foot": "Repère familial dans Le Silmarillion ; aucun portrait inventé.",
+    "source": "https://tolkiengateway.net/wiki/Aredhel"
+  },
+  "Univers cinématographique Marvel": {
+    "fichier": "v-univers-cinematographique-marvel.webp",
+    "subtitle": "Des histoires adaptées au cinéma dans un univers partagé",
+    "labels": [
+      "Bandes dessinées",
+      "Adaptations au cinéma",
+      "Films liés entre eux"
+    ],
+    "foot": "Le sigle MCU désigne cet univers cinématographique.",
+    "source": "https://www.disneyplus.com/en-gb/explore/articles/marvel-movies-in-order"
+  },
+  "Metropolis (comics)": {
+    "fichier": "v-metropolis-comics.webp",
+    "subtitle": "Une ville imaginaire dans les bandes dessinées",
+    "labels": [
+      "DC Comics",
+      "Metropolis",
+      "Univers de Superman"
+    ],
+    "foot": "Il s’agit d’un lieu fictif, non d’une ville réelle.",
+    "source": "https://www.dc.com/characters/superman"
+  },
+  "L'Enfant et la Rivière": {
+    "fichier": "v-l-enfant-et-la-riviere.webp",
+    "subtitle": "Un roman pour la jeunesse d’Henri Bosco",
+    "labels": [
+      "Henri Bosco",
+      "Roman (1945)",
+      "Enfance et nature"
+    ],
+    "foot": "Le récit explore la curiosité pour la rivière et la découverte du monde.",
+    "source": "https://ecolitt.univ-angers.fr/fr/ressources-pour-tous/fiches-de-lecture/henri-bosco-l-enfant-et-la-riviere.html"
+  },
+  "Godzilla": {
+    "fichier": "v-godzilla.webp",
+    "subtitle": "Un personnage du cinéma japonais",
+    "labels": [
+      "Japon",
+      "Premier film en 1954",
+      "Monstre géant fictif"
+    ],
+    "foot": "Un repère de l’histoire du cinéma, sans représentation du monstre.",
+    "source": "https://godzilla.com/en-gb/blogs/movies/godzilla-1954"
+  },
+  "Erin Hunter": {
+    "fichier": "v-erin-hunter.webp",
+    "subtitle": "Un nom de plume partagé par plusieurs écrivains",
+    "labels": [
+      "Plusieurs auteurs",
+      "Un nom commun",
+      "Séries de romans"
+    ],
+    "foot": "Erin Hunter ne désigne pas une seule personne.",
+    "source": "https://www.scholastic.com.au/erin-hunter"
+  },
+  "Évoli": {
+    "fichier": "v-evoli.webp",
+    "subtitle": "Un Pokémon fictif dont les évolutions sont multiples",
+    "labels": [
+      "Évoli",
+      "Huit évolutions",
+      "Types différents"
+    ],
+    "foot": "Repère de lecture du Pokédex ; aucun dessin de personnage.",
+    "source": "https://in.portal-pokemon.com/pokedex/0133/"
+  },
+  "Coco (film, 2017)": {
+    "fichier": "v-coco-film-2017.webp",
+    "subtitle": "Un film d’animation centré sur les liens familiaux",
+    "labels": [
+      "Pixar • 2017",
+      "Mémoire familiale",
+      "Fête des Morts au Mexique"
+    ],
+    "foot": "Un récit de fiction qui prend appui sur une tradition réelle.",
+    "source": "https://www.disney.fr/films/coco"
+  },
+  "Boule et Bill": {
+    "fichier": "v-boule-et-bill.webp",
+    "subtitle": "Une bande dessinée humoristique créée par Jean Roba",
+    "labels": [
+      "1959",
+      "Boule : un enfant",
+      "Bill : son chien"
+    ],
+    "foot": "La vie quotidienne est racontée en gags ; aucun dessin de la BD reproduit.",
+    "source": "https://www.dargaud.com/bd/boule-bill/boule-bill"
+  },
+  "Sacha (Pokémon)": {
+    "fichier": "v-sacha-pokemon.webp",
+    "subtitle": "Un personnage fictif de la série animée",
+    "labels": [
+      "Bourg Palette",
+      "Sacha, dresseur",
+      "Voyages et rencontres"
+    ],
+    "foot": "La série suit l’apprentissage et les aventures du personnage.",
+    "source": "https://www.pokemon.com/fr/actualites/regardez-les-episodes-de-la-serie-pokemon-les-voyages-ultimes-sur-gulli"
+  }
+}

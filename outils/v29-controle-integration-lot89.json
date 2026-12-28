@@ -1,0 +1,49 @@
+{
+  "statut": "contrôle isolé, non officiel",
+  "avant": {
+    "total": 4828,
+    "examines": 3530,
+    "school": 1993,
+    "schoolValid": 1993,
+    "viki": 2835,
+    "vikiValid": 1537
+  },
+  "apres": {
+    "total": 4828,
+    "examines": 3549,
+    "school": 1993,
+    "schoolValid": 1993,
+    "viki": 2835,
+    "vikiValid": 1556
+  },
+  "ajouts": 19,
+  "lots": {
+    "89": 19
+  },
+  "fichiers": [
+    "v-elfe-terre-du-milieu.webp",
+    "v-moria-terre-du-milieu.webp",
+    "v-valar.webp",
+    "v-nain-terre-du-milieu.webp",
+    "v-thranduil.webp",
+    "v-angmar.webp",
+    "v-anneau-unique.webp",
+    "v-foret-noire-terre-du-milieu.webp",
+    "v-ecthelion-de-la-source.webp",
+    "v-eol.webp",
+    "v-univers-cinematographique-marvel.webp",
+    "v-metropolis-comics.webp",
+    "v-l-enfant-et-la-riviere.webp",
+    "v-godzilla.webp",
+    "v-erin-hunter.webp",
+    "v-evoli.webp",
+    "v-coco-film-2017.webp",
+    "v-boule-et-bill.webp",
+    "v-sacha-pokemon.webp"
+  ],
+  "second_passage": 0,
+  "index_preexistant_preserve": true,
+  "compilation": false,
+  "test_tablette": false,
+  "sha256_index": "a7c0bea9bc4689f69c6e6c1b1619070b7732d61739800b73b46a22b7cc280e58"
+}
