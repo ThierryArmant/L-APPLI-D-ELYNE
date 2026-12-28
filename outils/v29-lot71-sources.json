@@ -1,0 +1,35 @@
+[
+  {
+    "titre": "Tracteur",
+    "fichier": "v-tracteur.webp",
+    "source": "https://www.usgs.gov/media/images/farmers-application-fertilizer",
+    "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/thumbnails/image/fertilizer_application_0.png",
+    "auteur": "USGS / Water Resources Mission Area",
+    "legende": "Tracteur agricole tirant un appareil d’épandage dans une parcelle cultivée.",
+    "preuve_droits": "https://www.usgs.gov/media/images/farmers-application-fertilizer",
+    "licence": "Public domain",
+    "statut": "candidat; vérifier image et droit"
+  },
+  {
+    "titre": "Séismes de 2023 en Turquie et Syrie",
+    "fichier": "v-seismes-de-2023-en-turquie-et-syrie.webp",
+    "source": "https://www.usgs.gov/media/images/fofez1rwyaafgf5jpg",
+    "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/FofeZ1RWYAAfGf5.jpg",
+    "auteur": "USGS / Office of Communications (crédits de la carte à préserver)",
+    "legende": "Carte scientifique préliminaire des ruptures du sol lors des séismes de février 2023, d’après les observations satellitaires et radar.",
+    "preuve_droits": "https://www.usgs.gov/media/images/fofez1rwyaafgf5jpg",
+    "licence": "Public domain",
+    "statut": "candidat; vérifier image et droit"
+  },
+  {
+    "titre": "Queen Mary's Peak",
+    "fichier": "v-queen-mary-s-peak.webp",
+    "source": "https://science.nasa.gov/earth/earth-observatory/tristan-da-cunha-south-atlantic-ocean-80456/",
+    "url": "https://eoimages.gsfc.nasa.gov/images/imagerecords/80000/80456/ISS034-E-041528_lrg.jpg",
+    "auteur": "NASA / Expedition 34 crew, ISS Crew Earth Observations, Johnson Space Center",
+    "legende": "Tristan da Cunha photographié depuis l’ISS le 6 février 2013 ; le cratère du Queen Mary’s Peak est au centre de l’île.",
+    "preuve_droits": "https://science.nasa.gov/earth/faq/",
+    "licence": "Public domain",
+    "statut": "candidat; vérifier image et droit"
+  }
+]
