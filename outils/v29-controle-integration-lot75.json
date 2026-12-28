@@ -1,0 +1,37 @@
+{
+  "statut": "contrôle isolé, non officiel",
+  "avant": {
+    "total": 4828,
+    "examines": 3409,
+    "school": 1993,
+    "schoolValid": 1993,
+    "viki": 2835,
+    "vikiValid": 1416
+  },
+  "apres": {
+    "total": 4828,
+    "examines": 3418,
+    "school": 1993,
+    "schoolValid": 1993,
+    "viki": 2835,
+    "vikiValid": 1425
+  },
+  "ajouts": 9,
+  "deja_presents": [],
+  "fichiers": [
+    "v-mecanique-quantique.webp",
+    "v-proteine.webp",
+    "v-giec.webp",
+    "v-couche-d-ozone.webp",
+    "v-resistance-composant.webp",
+    "v-lymphe.webp",
+    "v-webradio.webp",
+    "v-nitrate.webp",
+    "v-eucaryote.webp"
+  ],
+  "second_passage": 0,
+  "index_preexistant_preserve": true,
+  "compilation": false,
+  "test_tablette": false,
+  "sha256_index": "0d9c7070be1234336cd405d8ea181d94fd8a52c1e2ae82f42a39ba6cfdf0e3be"
+}
