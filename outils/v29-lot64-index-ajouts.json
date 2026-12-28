@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "images": [
+    {
+      "fichier": "v-monts-san-gabriel.webp",
+      "titre": "Monts San Gabriel",
+      "type": "photo",
+      "source": "https://www.usgs.gov/media/images/san-gabriel-mountains-southern-california",
+      "licence": "Public domain",
+      "auteur": "Matthew A. Thomas / USGS",
+      "credit": "Versants des monts San Gabriel dans la forêt nationale d’Angeles, Californie. — Matthew A. Thomas / USGS — Public Domain — https://www.usgs.gov/media/images/san-gabriel-mountains-southern-california — Image redimensionnée sans recadrage. Versants et agglomération visibles en arrière-plan.",
+      "sha256": "f1458949236086eba7defb283ff03096fed7d16142d1b5e9555923d3bb3199fd",
+      "pack": "vikidia-docs-v29-lot64-001.json"
+    },
+    {
+      "fichier": "v-lamantin-des-caraibes.webp",
+      "titre": "Lamantin des Caraïbes",
+      "type": "photo",
+      "source": "https://www.fws.gov/media/florida-manatee-29",
+      "licence": "Public domain",
+      "auteur": "Grayson Smith / USFWS",
+      "credit": "Lamantin de Floride, sous-espèce du lamantin des Caraïbes (Trichechus manatus latirostris). — Grayson Smith / USFWS — Public Domain — https://www.fws.gov/media/florida-manatee-29 — Image redimensionnée sans recadrage. Gros plan du museau et de la tête émergés ; sous-espèce explicitée.",
+      "sha256": "03c95c202ea56427595b2fee1e5b0c55c58d632481b7ace1775b69d13c768bab",
+      "pack": "vikidia-docs-v29-lot64-002.json"
+    },
+    {
+      "fichier": "v-milan-des-marais.webp",
+      "titre": "Milan des marais",
+      "type": "photo",
+      "source": "https://www.fws.gov/media/snail-kite-1",
+      "licence": "Public domain",
+      "auteur": "Grayson Smith / USFWS",
+      "credit": "Milan des marais (Rostrhamus sociabilis). — Grayson Smith / USFWS — Public Domain — https://www.fws.gov/media/snail-kite-1 — Image redimensionnée sans recadrage. Oiseau perché bien visible, source taxonomique exacte.",
+      "sha256": "7308993a74e70abfc68753346b52c5640e69f437879327da63f2f226481ef458",
+      "pack": "vikidia-docs-v29-lot64-003.json"
+    },
+    {
+      "fichier": "v-exploration-sous-marine.webp",
+      "titre": "Exploration sous-marine",
+      "type": "photo",
+      "source": "https://oceanexplorer.noaa.gov/multimedia/deep-discoverer-at-work/",
+      "licence": "Public domain",
+      "auteur": "NOAA Ocean Exploration, 2026 ROV Shakedown",
+      "credit": "Robot télécommandé Deep Discoverer explorant le mont sous-marin Dutton, près de Hawaï. — NOAA Ocean Exploration, 2026 ROV Shakedown — Public Domain — https://oceanexplorer.noaa.gov/faqs/ — Image redimensionnée sans recadrage. ROV et fond océanique bien visibles.",
+      "sha256": "5482aa7b80f48f7255f6d255ed0231737399aac24dbe2541b7463b79e93be904",
+      "pack": "vikidia-docs-v29-lot64-004.json"
+    },
+    {
+      "fichier": "v-klioutchevskoi.webp",
+      "titre": "Klioutchevskoï",
+      "type": "photo",
+      "source": "https://science.nasa.gov/earth/earth-observatory/ash-plume-from-klyuchevskaya-volcano-36882/",
+      "licence": "Public domain",
+      "auteur": "Jeff Schmaltz / MODIS Rapid Response / NASA Goddard Space Flight Center",
+      "credit": "Panache de cendres du Klioutchevskoï photographié par le satellite Aqua en janvier 2009. — Jeff Schmaltz / MODIS Rapid Response / NASA Goddard Space Flight Center — Public Domain — https://science.nasa.gov/earth/faq/ — Image redimensionnée sans recadrage. Vue satellitaire : le panache gris et brun est visible sur la partie gauche de l’image ; échelle régionale, pas une vue rapprochée du cône.",
+      "sha256": "118787716a66cbd0705787262fe95aec182c98ef34c9e23efb5234b053e1a314",
+      "pack": "vikidia-docs-v29-lot64-005.json"
+    },
+    {
+      "fichier": "v-perseverance-rover.webp",
+      "titre": "Perseverance (rover)",
+      "type": "photo",
+      "source": "https://www.jpl.nasa.gov/images/pia26344-perseverances-selfie-with-cheyava-falls/",
+      "licence": "NASA/JPL Image Use Policy",
+      "auteur": "NASA/JPL-Caltech/MSSS",
+      "credit": "Autoportrait du rover Perseverance sur Mars, assemblage de 62 photographies, juillet 2024. — NASA/JPL-Caltech/MSSS — NASA/JPL Image Use Policy — https://www.jpl.nasa.gov/jpl-image-use-policy/ — Image redimensionnée sans recadrage. Rover reconnaissable au sol, mosaïque authentique.",
+      "sha256": "47622aab9b72108517fd6a4c5338da297e43f339012be612845194fb1ae0f43f",
+      "pack": "vikidia-docs-v29-lot64-006.json"
+    },
+    {
+      "fichier": "v-mars-exploration-rover.webp",
+      "titre": "Mars Exploration Rover",
+      "type": "photo",
+      "source": "https://www.jpl.nasa.gov/images/pia07372-opportunity-self-portrait-sols-322-323/",
+      "licence": "NASA/JPL Image Use Policy",
+      "auteur": "NASA/JPL/Cornell",
+      "credit": "Autoportrait photographique du rover Opportunity montrant ses panneaux solaires, décembre 2004. — NASA/JPL/Cornell — NASA/JPL Image Use Policy — https://www.jpl.nasa.gov/jpl-image-use-policy/ — Image redimensionnée sans recadrage. Vue plongeante en mosaïque d'Opportunity ; bords noirs d'origine sans données, panneaux solaires visibles.",
+      "sha256": "3fb6e75f0868b7da40e58ac8027def5cace72642912101659a39a7a7c14aff2e",
+      "pack": "vikidia-docs-v29-lot64-007.json"
+    }
+  ]
+}
