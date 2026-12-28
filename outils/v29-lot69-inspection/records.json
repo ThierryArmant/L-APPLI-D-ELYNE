@@ -1,0 +1,342 @@
+[
+  {
+    "i": 0,
+    "titre": "Affaire des Poisons",
+    "fichier": "v-affaire-des-poisons.webp",
+    "commons": "Catherine Deshayes (Monvoisin, dite «La Voisin») 1680.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Catherine_Deshayes_(Monvoisin,_dite_%C2%ABLa_Voisin%C2%BB)_1680.jpg",
+    "auteur": "Antoine Coypel",
+    "licence": "Public domain",
+    "licence_url": "",
+    "description": "Catherine Deshayes, veuve Montvoisin, dite  La Voisin",
+    "credit_source": "This file comes from  Gallica Digital Library  and is available under the digital ID  btv1b8405424d/f1",
+    "attribution": "",
+    "statut": "telecharge_a_controler_visuellement",
+    "url_image": "https://upload.wikimedia.org/wikipedia/commons/5/59/Catherine_Deshayes_%28Monvoisin%2C_dite_%C2%ABLa_Voisin%C2%BB%29_1680.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "auteur_verifie": "Antoine Coypel",
+    "licence_verifiee": "Public domain",
+    "licence_url_verifiee": "",
+    "dimensions_original": [
+      2320,
+      3791
+    ],
+    "dimensions": [
+      551,
+      900
+    ],
+    "sha256_original": "8857a5b2de2f44f005911685fb5815a6a461e4be9dc8cd019339fda0af64bc23",
+    "sha256": "276f396d496765a88ee00aaf55d8edfde6189f084bc376547024115fd99da348"
+  },
+  {
+    "i": 1,
+    "titre": "Alcoolisme",
+    "fichier": "v-alcoolisme.webp",
+    "commons": "L'Alcool, voilà l'ennemi. Tableau d'anti-alcoolisme par le Dr Galtier-Boissière. Collection de tableaux muraux Armand Colin & Cie, Tableau 6 affiche, Bertin & Cie, sc..jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:L%27Alcool,_voil%C3%A0_l%27ennemi._Tableau_d%27anti-alcoolisme_par_le_Dr_Galtier-Boissi%C3%A8re._Collection_de_tableaux_muraux_Armand_Colin_%26_Cie,_Tableau_6_affiche,_Bertin_%26_Cie,_sc..jpg",
+    "auteur": "Unknown Unknown",
+    "licence": "Public domain",
+    "licence_url": "",
+    "description": "Title :   L'Alcool , voilà l'ennemi ... Tableau d'anti-alcoolisme par le Dr Galtier-Boissière... : Collection de tableaux muraux Armand Colin & Cie, Tableau 6 : [affiche] / Bertin & Cie, sc.  Publisher :   [s.n.]  Publisher :   Draeger (Paris)  Publication date :   1900  Subject :   Alcoolisme -- Prévention -- Publicité    Subject :   Santé    Relationship :    http://catalogue.bnf.fr/ark:/12148/cb42563426c   Type :  image   Type :  still image   Type :  engraving   Language :   french  Format :  1 est. : lithogr. en coul. ; 100 x 120 cm   Format :  image/jpeg   Format :  Nombre total de vues ",
+    "credit_source": "This file comes from  Gallica Digital Library  and is available under the digital ID  btv1b530195083",
+    "attribution": "",
+    "statut": "echec",
+    "erreur": "AssertionError('https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/L%27Alcool%2C_voil%C3%A0_l%27ennemi._Tableau_d%27anti-alcoolisme_par_le_Dr_Galtier-Boissi%C3%A8re._Collection_de_tableaux_muraux_Armand_Colin_%26_Cie%2C_Tableau_6_affiche%2C_Bertin_%26_Cie%2C_sc..jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail')"
+  },
+  {
+    "i": 7,
+    "titre": "Conseil de l'Union européenne",
+    "fichier": "v-conseil-de-l-union-europeenne.webp",
+    "commons": "Présidence estonienne sur le bâtiment Europa.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pr%C3%A9sidence_estonienne_sur_le_b%C3%A2timent_Europa.jpg",
+    "auteur": "Masterdeis",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "description": "Affiche célébrant la présidence estonienne du Conseil de l'Union européenne en 2017, sur le bâtiment Europa.",
+    "credit_source": "Own work",
+    "attribution": "",
+    "statut": "telecharge_a_controler_visuellement",
+    "url_image": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Pr%C3%A9sidence_estonienne_sur_le_b%C3%A2timent_Europa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "auteur_verifie": "Masterdeis",
+    "licence_verifiee": "CC BY-SA 4.0",
+    "licence_url_verifiee": "https://creativecommons.org/licenses/by-sa/4.0",
+    "dimensions_original": [
+      2760,
+      4232
+    ],
+    "dimensions": [
+      587,
+      900
+    ],
+    "sha256_original": "cc97de72c4f99cb69aed4042c91a8ca167f923bf6f81d1c9766fa05d75f2fcfb",
+    "sha256": "ad0aa1c3adba0641657c1b1edaec3fc5169946e339f5852e3f6a62b6de49fa19"
+  },
+  {
+    "i": 11,
+    "titre": "Éclipse solaire du 12 août 2026",
+    "fichier": "v-eclipse-solaire-du-12-aout-2026.webp",
+    "commons": "Eclipse totale du 12 août 2026 enregistrée depuis Palencia en Espagne. Couronne solaire. Photo Photo Saâd A. Tazi.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Eclipse_totale_du_12_ao%C3%BBt_2026_enregistr%C3%A9e_depuis_Palencia_en_Espagne._Couronne_solaire._Photo_Photo_Sa%C3%A2d_A._Tazi.jpg",
+    "auteur": "Saadtazi",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "description": "Eclipse totale du 12 août 2026 enregistrée depuis Palencia en Espagne.Décomposition de l'éclipse.  Photo Photo Saâd A. Tazi",
+    "credit_source": "Own work",
+    "attribution": "",
+    "statut": "telecharge_a_controler_visuellement",
+    "url_image": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Eclipse_totale_du_12_ao%C3%BBt_2026_enregistr%C3%A9e_depuis_Palencia_en_Espagne._Couronne_solaire._Photo_Photo_Sa%C3%A2d_A._Tazi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "auteur_verifie": "Saadtazi",
+    "licence_verifiee": "CC BY-SA 4.0",
+    "licence_url_verifiee": "https://creativecommons.org/licenses/by-sa/4.0",
+    "dimensions_original": [
+      1600,
+      1066
+    ],
+    "dimensions": [
+      1200,
+      800
+    ],
+    "sha256_original": "aa2ebfc7c1658061dc07a08ed39f8322d4ad8ceb8aa224dc47821fb4e23c6136",
+    "sha256": "e065ba5b488f580612585c0db39350f98ad094eaa90c4c4bd850bed30add28f5"
+  },
+  {
+    "i": 12,
+    "titre": "Éclipse solaire du 20 mars 2015",
+    "fichier": "v-eclipse-solaire-du-20-mars-2015.webp",
+    "commons": "Total solar eclipse of March 20, 2015 by Damien Deltenre (licensed for free use). (32844461616).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Total_solar_eclipse_of_March_20,_2015_by_Damien_Deltenre_(licensed_for_free_use)._(32844461616).jpg",
+    "auteur": "Penn State",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "description": "Total solar eclipse of March 20, 2015 by Damien Deltenre (licensed for free use).",
+    "credit_source": "Total solar eclipse of March 20, 2015 by Damien Deltenre (licensed for free use).",
+    "attribution": "",
+    "statut": "telecharge_a_controler_visuellement",
+    "url_image": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Total_solar_eclipse_of_March_20%2C_2015_by_Damien_Deltenre_%28licensed_for_free_use%29._%2832844461616%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "auteur_verifie": "Penn State",
+    "licence_verifiee": "CC BY 2.0",
+    "licence_url_verifiee": "https://creativecommons.org/licenses/by/2.0",
+    "dimensions_original": [
+      600,
+      600
+    ],
+    "dimensions": [
+      600,
+      600
+    ],
+    "sha256_original": "68ef0740966d00faaddf64f743ec79eec60005d8420a22703cc1ad9535fb6d64",
+    "sha256": "4b290897941be69709f2d9c5830059b2f423dfb05283e9a0dd5490c67b7d50ff"
+  },
+  {
+    "i": 13,
+    "titre": "Émigration (1789-1815)",
+    "fichier": "v-emigration-1789-1815.webp",
+    "commons": "Cathelin after Lenoir - Louis Joseph de Bourbon, Prince of Condé.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cathelin_after_Lenoir_-_Louis_Joseph_de_Bourbon,_Prince_of_Cond%C3%A9.jpg",
+    "auteur": "Louis-Jacques Cathelin    /  After   Simon-Bernard Lenoir",
+    "licence": "Public domain",
+    "licence_url": "",
+    "description": "Portrait of   Louis Joseph, Prince of Condé   (1736-1818), son of   Louis Henri, Duke of Bourbon",
+    "credit_source": "Transferred from  fr.wikipedia",
+    "attribution": "",
+    "statut": "telecharge_a_controler_visuellement",
+    "url_image": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Cathelin_after_Lenoir_-_Louis_Joseph_de_Bourbon%2C_Prince_of_Cond%C3%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "auteur_verifie": "Louis-Jacques Cathelin    /  After   Simon-Bernard Lenoir",
+    "licence_verifiee": "Public domain",
+    "licence_url_verifiee": "",
+    "dimensions_original": [
+      416,
+      590
+    ],
+    "dimensions": [
+      416,
+      590
+    ],
+    "sha256_original": "309839e999b1c4d34de54041aee361a11e551575dcdda5fb46f58e0329088943",
+    "sha256": "ebe57e1d69d3355afcae21030ff1f0e8650a3371388a48d33460a41bfbde5153"
+  },
+  {
+    "i": 14,
+    "titre": "Empire du Monomotapa",
+    "fichier": "v-empire-du-monomotapa.webp",
+    "commons": "Great Zimbabwe Closeup.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Great_Zimbabwe_Closeup.jpg",
+    "auteur": "Macvivo  at  English Wikipedia  \n \n( Original text:   Samwise Gamgee   )",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "close up,  en:Great Zimbabwe",
+    "credit_source": "Own work  ( Original text:   self-made   )",
+    "attribution": "Macvivo  at  English Wikipedia",
+    "statut": "echec",
+    "erreur": "AssertionError((450, 270))"
+  },
+  {
+    "i": 18,
+    "titre": "Époque moderne",
+    "fichier": "v-epoque-moderne.webp",
+    "commons": "Columbus landing on Hispaniola adj.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Columbus_landing_on_Hispaniola_adj.jpg",
+    "auteur": "Theodor de Bry",
+    "licence": "Public domain",
+    "licence_url": "",
+    "description": "Columbus landing on Hispaniola, Dec. 6, 1492; greeted by Arawak Natives",
+    "credit_source": "This image  is available from the United States  Library of Congress 's  Prints and Photographs division   under the digital ID  cph.3b07443 .  This tag does not indicate the copyright status of the attached work.  A normal  copyright tag  is still required.   See  Commons:Licensing .",
+    "attribution": "",
+    "statut": "telecharge_a_controler_visuellement",
+    "url_image": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Columbus_landing_on_Hispaniola_adj.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "auteur_verifie": "Theodor de Bry",
+    "licence_verifiee": "Public domain",
+    "licence_url_verifiee": "",
+    "dimensions_original": [
+      816,
+      693
+    ],
+    "dimensions": [
+      816,
+      693
+    ],
+    "sha256_original": "91d3b0e886f11946cd1f32c03e06771605e206f4f835c3cf17eec6c28c7a749e",
+    "sha256": "79ef709d75abc53a53dd8fa85a668dccfab857f09b6cc0ffb66a778df1066c5f"
+  },
+  {
+    "i": 19,
+    "titre": "Erik le Rouge",
+    "fichier": "v-erik-le-rouge.webp",
+    "commons": "Eirik-Raudes Groenland.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Eirik-Raudes_Groenland.jpg",
+    "auteur": "Finn Bjørklid",
+    "licence": "CC BY 2.5",
+    "licence_url": "https://creativecommons.org/licenses/by/2.5",
+    "description": "Map over Eirik Raude's Greenland",
+    "credit_source": "Uploader's own drawing",
+    "attribution": "",
+    "statut": "echec",
+    "erreur": "AssertionError((400, 437))"
+  },
+  {
+    "i": 24,
+    "titre": "Exmoor",
+    "fichier": "v-exmoor.webp",
+    "commons": "Exmoor national park.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Exmoor_national_park.jpg",
+    "auteur": "ModificateurFédéral",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "description": "Entrée du parc",
+    "credit_source": "Own work",
+    "attribution": "",
+    "statut": "telecharge_a_controler_visuellement",
+    "url_image": "https://upload.wikimedia.org/wikipedia/commons/3/36/Exmoor_national_park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "auteur_verifie": "ModificateurFédéral",
+    "licence_verifiee": "CC BY-SA 4.0",
+    "licence_url_verifiee": "https://creativecommons.org/licenses/by-sa/4.0",
+    "dimensions_original": [
+      1280,
+      960
+    ],
+    "dimensions": [
+      1200,
+      900
+    ],
+    "sha256_original": "a482980e6b72f8be7787e12b16dbf9db039f2f357c2d2f7bf10db01342a83ec0",
+    "sha256": "fe899b58ead4ded9210a0e5c7b650e403626aea5cc5bc469cb137e2d41def7dc"
+  },
+  {
+    "i": 26,
+    "titre": "Fauconnerie",
+    "fichier": "v-fauconnerie.webp",
+    "commons": "Falconry Dubai.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Falconry_Dubai.jpg",
+    "auteur": "Flickr user  el7bara",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "description": "Domestic falcons used for falconry at rest. Adult (foreground) and juvenile falcons ( Falco  sp.). Photo taken in Dubai, United Arab Emirates.",
+    "credit_source": "Flickr  here",
+    "attribution": "",
+    "statut": "telecharge_a_controler_visuellement",
+    "url_image": "https://upload.wikimedia.org/wikipedia/commons/0/05/Falconry_Dubai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "auteur_verifie": "Flickr user  el7bara",
+    "licence_verifiee": "CC BY 2.0",
+    "licence_url_verifiee": "https://creativecommons.org/licenses/by/2.0",
+    "dimensions_original": [
+      480,
+      640
+    ],
+    "dimensions": [
+      480,
+      640
+    ],
+    "sha256_original": "8242a3b066212d2f7da6370bd4084978c2ca10e40a4da1063a992bbfca117da1",
+    "sha256": "57d0cb770e7c9dfb5b809b0760e8c43986d71d9f4af992ce9e25186ba849581a"
+  },
+  {
+    "i": 30,
+    "titre": "Gojoseon",
+    "fichier": "v-gojoseon.webp",
+    "commons": "Bronze mirror. Gojoseon period. D. 11.2 cm. National Museum of Korea.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bronze_mirror._Gojoseon_period._D._11.2_cm._National_Museum_of_Korea.jpg",
+    "auteur": "Prof. Gary Lee Todd",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "description": "Bronze mirror. Steppic style. D. 11.2 cm. From near P'yongyang, Seongcheon-gun, Pyeongannam-do. Gojoseon period, Early Iron Age. National Museum of Korea. Accession number : Bongwan-013238-000",
+    "credit_source": "[1]",
+    "attribution": "",
+    "statut": "telecharge_a_controler_visuellement",
+    "url_image": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Bronze_mirror._Gojoseon_period._D._11.2_cm._National_Museum_of_Korea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "auteur_verifie": "Prof. Gary Lee Todd",
+    "licence_verifiee": "CC BY-SA 4.0",
+    "licence_url_verifiee": "https://creativecommons.org/licenses/by-sa/4.0",
+    "dimensions_original": [
+      4129,
+      3456
+    ],
+    "dimensions": [
+      1075,
+      900
+    ],
+    "sha256_original": "e659e0178f496180a32eb3387a17c1dea9fd65e76750ba575953704be56dda68",
+    "sha256": "c5c0b19bfca03bfc4d969bbc14989835a162c94789436134a369c3eb339f7ebe"
+  },
+  {
+    "i": 32,
+    "titre": "Grand schisme d'Occident",
+    "fichier": "v-grand-schisme-d-occident.webp",
+    "commons": "Couronnement de Benoît XIII.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Couronnement_de_Beno%C3%AEt_XIII.jpg",
+    "auteur": "Peintre des Chroniques de Froissart",
+    "licence": "Public domain",
+    "licence_url": "",
+    "description": "Couronnement de Benoît XIII par les carinaux de Neufchâtel et de Saint-Martial 28 septembre 1394",
+    "credit_source": "Bibliothèque nationale de France FR 2646, Folio 190,   verso",
+    "attribution": "",
+    "statut": "telecharge_a_controler_visuellement",
+    "url_image": "https://upload.wikimedia.org/wikipedia/commons/1/12/Couronnement_de_Beno%C3%AEt_XIII.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "auteur_verifie": "Peintre des Chroniques de Froissart",
+    "licence_verifiee": "Public domain",
+    "licence_url_verifiee": "",
+    "dimensions_original": [
+      606,
+      742
+    ],
+    "dimensions": [
+      606,
+      742
+    ],
+    "sha256_original": "38d634c272cdedc3fdfbd1c8690a8dd17614f11033e868053bfcbcd9f96bda2f",
+    "sha256": "313664907744c468c30cbb35ddcb70c473c71d019627ee01db735d764c626a48"
+  },
+  {
+    "i": 33,
+    "titre": "Guerre d'Hiver",
+    "fichier": "v-guerre-d-hiver.webp",
+    "commons": "A Finnish guard during the Battle of Salla.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:A_Finnish_guard_during_the_Battle_of_Salla.jpg",
+    "auteur": "Finnish Wartime Photograph Archive (sa-kuva.fi)",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "description": "A Finnish guard near Kemijärvi. 11 February 1940",
+    "credit_source": "http://sa-kuva.fi/  Image record in Finna:  https://finna.fi/Record/sa-kuva.sa-kuva-114160",
+    "attribution": "",
+    "statut": "echec",
+    "erreur": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+  }
+]
