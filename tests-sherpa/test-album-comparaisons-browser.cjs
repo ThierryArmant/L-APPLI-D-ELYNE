@@ -7,7 +7,7 @@ const groups=manifest.comparaisons||[],idx=new Map(manifest.images.map(x=>[x.fic
 assert(groups.length>=19);
 for(const g of groups){
  assert.match(g.fichier,/^[a-z0-9-]+\.webp$/);assert(!keys.has(g.fichier),g.fichier);keys.add(g.fichier);
- assert(g.titre&&g.elements.length>=2&&g.elements.length<=3);
+ assert(g.titre&&g.elements.length>=2&&g.elements.length<=(g.genre==='races'?4:3));
  assert.equal(new Set(g.elements.map(e=>e.fichier)).size,g.elements.length);
  for(const e of g.elements){assert(e.nom&&e.detail);assert(idx.has(e.fichier),e.fichier);const r=idx.get(e.fichier);assert(['photo','document','reconstitution'].includes(r.type));if(r.type!=='reconstitution')assert(r.credit&&r.source&&r.licence)}
 }
@@ -31,7 +31,7 @@ const server=http.createServer((req,res)=>{
   await page.goto(origin+'/_album-test');await page.evaluate(()=>liloAlbum.charge());
   const n=await page.evaluate(groups=>{
    const main=document.querySelector('#test');main.style.cssText='display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;';
-   for(const g of groups){const c=stitchKnowledge.fiches().find(c=>c.title===g.titre);if(!c)throw Error('Fiche absente : '+g.titre);const el=liloAlbum.photo(c,true);if(!el||!el.dataset.comparaison)throw Error('Pas de comparaison : '+g.titre);
+   for(const g of groups){const c=g.fichier.startsWith('v-')?{title:g.titre,s:'Vikidia'}:stitchKnowledge.fiches().find(c=>c.title===g.titre);if(!c)throw Error('Fiche absente : '+g.titre);const el=liloAlbum.photo(c,true);if(!el||!el.dataset.comparaison)throw Error('Pas de comparaison : '+g.titre);
     const card=document.createElement('article');card.style.cssText='background:white;border-radius:12px;padding:8px;min-width:0';const t=document.createElement('h3');t.style.margin='0 0 7px';t.textContent=g.titre;card.append(t,el);main.append(card)}
    return main.querySelectorAll('[data-comparaison]').length
   },groups);

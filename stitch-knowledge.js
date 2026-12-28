@@ -7604,7 +7604,7 @@ L’affiche de mobilisation|mobilisation|Le 1er août 1914, elle est collée dan
 Les taxis de la Marne|taxis|En septembre 1914, environ 600 taxis parisiens emmènent des soldats vers le front. Leur rôle militaire est modeste, mais leur image est restée.
 Le général Joffre|joffre|Il commande l’armée française au début de la guerre. Il arrête l’armée allemande sur la Marne.|v-joseph-joffre
 @Dans les tranchées
-La tranchée|tranchee|Les soldats vivent dans ces fossés, dans la boue, le froid et le bruit. Entre les deux camps s’étend le no man’s land.
+La tranchée|tranchee|Au début, chacun creuse un trou pour s’abriter, comme ici. Reliés, les trous deviennent de longs fossés, dans la boue et le froid.
 Le casque Adrian|casque|Au début, les soldats français n’avaient qu’un képi en tissu. Ce casque d’acier arrive en 1915 et sauve des vies.
 Le masque à gaz|masque|Des gaz de combat sont utilisés à grande échelle à partir d’avril 1915. Chacun doit garder un masque près de lui.
 Le canon de 75|canon|Rapide et précis, il est célèbre dans l’armée française. L’artillerie cause la plupart des pertes de cette guerre.
@@ -7704,13 +7704,13 @@ Le Kilimandjaro|kilimandjaro|Ce géant de Tanzanie est le plus haut sommet d’A
 Le Krakatoa|krakatoa|En 1883, son explosion s’entend à des milliers de kilomètres. Elle provoque un terrible tsunami en Indonésie.
 Santorin|santorin|Cette île grecque en forme de croissant est le bord d’un immense cratère envahi par la mer. L’éruption date d’environ 3 600 ans.|v-santorin
 Le Yasur|yasur|Au Vanuatu, dans le Pacifique, ce volcan lance des gerbes de lave plusieurs fois par heure.|vanuatu
-Le mont Saint Helens|saint-helens|Le 18 mai 1980, aux États-Unis, tout un flanc de la montagne s’effondre. Le volcan perd environ 400 mètres de hauteur.
+Le mont Saint Helens|saint-helens|Le 18 mai 1980, aux États-Unis, tout un flanc de la montagne s’effondre. Le volcan perd environ 400 mètres de hauteur. Sur cette image satellite, la végétation est en rouge.
 @Autour des volcans
 Les geysers|geyser|L’eau chauffée sous terre jaillit d’un coup. À Yellowstone, Old Faithful le fait environ toutes les heures et demie.|geysers
 Une île qui naît|surtsey|En 1963, l’île de Surtsey sort de la mer, près de l’Islande. Les scientifiques y observent l’arrivée de la vie.
 Les fumeurs noirs|fumeurs-noirs|Au fond des océans, une eau brûlante et chargée de minéraux jaillit de cheminées. Des vers géants vivent autour, sans lumière.
 La lave en coussins|laves-en-coussins|Quand la lave sort sous l’eau, elle refroidit d’un coup et forme des boules, comme des oreillers. Photo prise au fond du Pacifique.|volcans-sous-marins
-Le volcanologue|volcanologue|Il mesure la chaleur, les gaz, les séismes et la forme du volcan. Une combinaison argentée le protège de la chaleur.
+Le volcanologue|volcanologue|Il mesure la chaleur, les gaz, les séismes et la forme du volcan. Ici, il prélève un peu de lave encore brûlante.
 Olympus Mons|olympus-mons|Le plus haut volcan connu n’est pas sur Terre, mais sur Mars. Il dépasse 20 kilomètres de haut.
 !corps|Le corps humain|#b23a5b|Le corps et la reproduction;Le cœur;Le sang;Le cerveau;Les os;Les muscles et les courbatures;Les dents;La peau;Digestion;Respiration;Les organes de la digestion;Poumons et respiration;L’oreille et l’audition;La circulation du sang
 @Se tenir et bouger
