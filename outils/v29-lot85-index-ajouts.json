@@ -1,0 +1,114 @@
+{
+  "images": [
+    {
+      "fichier": "v-schizophrenie.webp",
+      "titre": "Schizophrénie",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot85-schemas-pedagogiques/outils/v29-schemas-lot85.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Schéma pédagogique original : Schizophrénie. Référence documentaire : https://www.who.int/fr/news-room/fact-sheets/detail/schizophrenia — CC0 1.0 — représentation symbolique, non photographique.",
+      "sha256": "89b62c70997d94f853948c3a7e19165e9a6448f793a2e0bea4720741b1081821",
+      "pack": "vikidia-docs-v29-lot85-001.json"
+    },
+    {
+      "fichier": "v-trouble-dissociatif-de-l-identite.webp",
+      "titre": "Trouble dissociatif de l'identité",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot85-schemas-pedagogiques/outils/v29-schemas-lot85.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Schéma pédagogique original : Trouble dissociatif de l'identité. Référence documentaire : https://www.msdmanuals.com/fr/accueil/troubles-mentaux/troubles-dissociatifs/trouble-dissociatif-de-l-identit%C3%A9 — CC0 1.0 — représentation symbolique, non photographique.",
+      "sha256": "00daf6071d67a80189a6f2a89000155080a566fefec98bca393e39d99d353501",
+      "pack": "vikidia-docs-v29-lot85-002.json"
+    },
+    {
+      "fichier": "v-tumeur-cerebrale.webp",
+      "titre": "Tumeur cérébrale",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot85-schemas-pedagogiques/outils/v29-schemas-lot85.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Schéma pédagogique original : Tumeur cérébrale. Référence documentaire : https://www.e-cancer.fr/content/download/144827/1809470/file/Tumeurs-du-cerveau_2010.pdf#page=9 — CC0 1.0 — représentation symbolique, non photographique.",
+      "sha256": "4c7d677659f36be786878fd4ed421f49891dc209f35032340c7592d78ecbcc98",
+      "pack": "vikidia-docs-v29-lot85-003.json"
+    },
+    {
+      "fichier": "v-schisme-de-1054.webp",
+      "titre": "Schisme de 1054",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot85-schemas-pedagogiques/outils/v29-schemas-lot85.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Schéma pédagogique original : Schisme de 1054. Référence documentaire : https://www.larousse.fr/dictionnaires/college/schisme_dOrient/36450 — CC0 1.0 — représentation symbolique, non photographique.",
+      "sha256": "382a2ca03deb17d29cfa04ddc18e0e6c74df70b1d828b2ed5f6053b7ea592a15",
+      "pack": "vikidia-docs-v29-lot85-004.json"
+    },
+    {
+      "fichier": "v-sous-alimentation.webp",
+      "titre": "Sous-alimentation",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot85-schemas-pedagogiques/outils/v29-schemas-lot85.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Schéma pédagogique original : Sous-alimentation. Référence documentaire : https://www.fao.org/measuring-hunger/access-to-dietary-energy/computing-the-pou/fr — CC0 1.0 — représentation symbolique, non photographique.",
+      "sha256": "7c56c327621f09a3ba3bf6a7314de209f4eb55a0de9c4d8c25ba40d6b425c16b",
+      "pack": "vikidia-docs-v29-lot85-005.json"
+    },
+    {
+      "fichier": "v-dietetique.webp",
+      "titre": "Diététique",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot85-schemas-pedagogiques/outils/v29-schemas-lot85.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Schéma pédagogique original : Diététique. Référence documentaire : https://www.larousse.fr/dictionnaires/francais/di%C3%A9t%C3%A9tique/25409 — CC0 1.0 — représentation symbolique, non photographique.",
+      "sha256": "19027903cba8228f216583b5c60373eb989e18fab58b7e8b293ce2e5ae7cae2d",
+      "pack": "vikidia-docs-v29-lot85-006.json"
+    },
+    {
+      "fichier": "v-etat-d-urgence.webp",
+      "titre": "État d'urgence",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot85-schemas-pedagogiques/outils/v29-schemas-lot85.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Schéma pédagogique original : État d'urgence. Référence documentaire : https://vie-publique.fr/questions-reponses/269427-etat-durgence-et-autres-regimes-dexception-le-point-en-7-questions — CC0 1.0 — représentation symbolique, non photographique.",
+      "sha256": "76264c6f6564b6e990e03d56e9527dbdcafe8b92b80770e7e7140f36b88b9cb1",
+      "pack": "vikidia-docs-v29-lot85-007.json"
+    },
+    {
+      "fichier": "v-transition-de-genre.webp",
+      "titre": "Transition de genre",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot85-schemas-pedagogiques/outils/v29-schemas-lot85.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Schéma pédagogique original : Transition de genre. Référence documentaire : https://www.has-sante.fr/upload/docs/application/pdf/2026-03/transidentite_accompagnement_du_mineur_et_de_son_entourage_et_soins_proposes_note_de_cadrage.pdf#page=4 — CC0 1.0 — représentation symbolique, non photographique.",
+      "sha256": "673f6a9bd053a1e9db137686f6a684624114120b68c9d2e7f084ad79469d84f0",
+      "pack": "vikidia-docs-v29-lot85-008.json"
+    },
+    {
+      "fichier": "v-serment-d-hippocrate.webp",
+      "titre": "Serment d'Hippocrate",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot85-schemas-pedagogiques/outils/v29-schemas-lot85.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Schéma pédagogique original : Serment d'Hippocrate. Référence documentaire : https://www.conseil-national.medecin.fr/medecin/devoirs-droits/serment-dhippocrate — CC0 1.0 — représentation symbolique, non photographique.",
+      "sha256": "2764a9f887ddc30d2e6fb2a5200ba6378433f517e446845d3475a395a16f0cb2",
+      "pack": "vikidia-docs-v29-lot85-009.json"
+    },
+    {
+      "fichier": "v-alcoolisme.webp",
+      "titre": "Alcoolisme",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot85-schemas-pedagogiques/outils/v29-schemas-lot85.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Schéma pédagogique original : Alcoolisme. Référence documentaire : https://www.ameli.fr/assure/sante/themes/alcool-sante/maladies-liees-alcool — CC0 1.0 — représentation symbolique, non photographique.",
+      "sha256": "1f57df6fb0082be8c4f1973a8e0d97ed3178c339cb58fe386e70b306dc4e7eea",
+      "pack": "vikidia-docs-v29-lot85-010.json"
+    }
+  ]
+}
