@@ -56,19 +56,32 @@ def draw(title):
   d.box((535,195,855,285),b,LIGHT,BLUE,30)
   d.line((425,240),(535,240),GRAY,4);d.line((480,240),(480,365),GRAY,4)
   d.box((300,365,660,460),c,PALE,GREEN,29)
- elif title in ['Elfe (Terre du Milieu)','Nain (Terre du Milieu)','Thranduil','Valar','Metropolis (comics)','Coco (film, 2017)','Boule et Bill']:
+ elif title=='Valar':
+  d.rect((90,175,870,352),WHITE,BLUE,24,3);d.t('Ainur',480,210,29,BLUE,True)
+  d.box((275,244,685,328),'Valar',LIGHT,BLUE,29)
+  d.arrow((480,360),(480,407),GRAY,4);d.t('liés au monde',650,385,20,GRAY)
+  d.box((275,416,685,496),'Arda',PALE,GREEN,29)
+ elif title=='Metropolis (comics)':
+  d.box((225,190,735,262),'Univers de Superman (DC Comics)',WHITE,BLUE,26)
+  d.arrow((480,270),(480,335),GRAY,4)
+  d.box((255,343,705,448),'Metropolis : ville imaginaire',LIGHT,BLUE,27)
+ elif title in ['Elfe (Terre du Milieu)','Nain (Terre du Milieu)','Thranduil','Coco (film, 2017)','Boule et Bill']:
   d.box((275,190,685,270),a,WHITE,BLUE,28)
   d.line((480,275),(255,337),GRAY,4);d.line((480,275),(705,337),GRAY,4)
   d.box((52,340,458,455),b,LIGHT,BLUE,27)
   d.box((502,340,908,455),c,PALE,GREEN,27)
- elif title in ['Moria (Terre du Milieu)','Angmar','Forêt Noire (Terre du Milieu)']:
+ elif title=='Forêt Noire (Terre du Milieu)':
+  d.rect((75,178,885,483),WHITE,BLUE,24,3);d.t('Terre du Milieu : Forêt Noire',480,218,28,BLUE,True)
+  d.box((115,282,455,428),'Grande forêt',LIGHT,BLUE,28)
+  d.box((505,282,845,428),'Royaume des\nElfes sylvains'.replace(chr(10),chr(10)),PALE,GREEN,26)
+ elif title in ['Moria (Terre du Milieu)','Angmar']:
   # Repères emboîtés, ni carte ni plan d’un lieu fictif.
   d.rect((90,175,870,490),WHITE,BLUE,24,3);d.t(a,480,206,27,BLUE,True)
   d.rect((184,244,776,470),LIGHT,BLUE,20,3);d.t(b,480,277,26,INK,True)
   d.box((275,329,685,431),c,PALE,GREEN,28)
  elif title=='Erin Hunter':
-  for x in (185,300,415,530,645,760):
-   d.circ(x,205,19,LIGHT,BLUE,3);d.line((x,229),(480,291),GRAY,2)
+  d.box((180,172,780,242),'Plusieurs auteurs (nombre variable)',LIGHT,BLUE,26)
+  d.arrow((480,249),(480,290),GRAY,4)
   d.box((260,296,700,372),b,WHITE,BLUE,30)
   d.arrow((480,379),(480,413),GRAY,4)
   d.box((270,419,690,495),c,PALE,GREEN,26)
