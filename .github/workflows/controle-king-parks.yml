@@ -1,0 +1,13 @@
+name: Controle des portraits King Parks
+on:
+  push:
+    branches: [gpt-v29-king-parks-controle]
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          node tests-sherpa/test-album-king-parks.cjs
+          node tests-sherpa/test-livrets-photos-lot2.cjs
+          node tests-sherpa/test-album-culture-lot34.cjs
