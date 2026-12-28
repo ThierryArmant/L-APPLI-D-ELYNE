@@ -1,0 +1,45 @@
+name: Essai de conversation Ministral (ordinateur, sans APK)
+on:
+  push:
+    branches: [claude-ministral-essais]
+permissions:
+  contents: read
+concurrency:
+  group: claude-ministral-essais
+  cancel-in-progress: true
+jobs:
+  banc:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            /*.js
+            /*.json
+            /outils/ministral
+            /tests-sherpa
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Moteur et modèle de la tablette
+        run: |
+          curl -fsSL --retry 3 https://github.com/ggml-org/llama.cpp/releases/download/b13709/llama-b13709-bin-ubuntu-x64.tar.gz -o /tmp/l.tgz
+          mkdir /tmp/llama && tar xzf /tmp/l.tgz -C /tmp/llama --strip-components=1
+          curl -fsSL --retry 3 https://huggingface.co/mistralai/Ministral-3-3B-Instruct-2512-GGUF/resolve/main/Ministral-3-3B-Instruct-2512-Q4_K_M.gguf -o /tmp/m.gguf
+          ls -l /tmp/m.gguf
+          echo "9ed150d4367e68df0ac8e1540f6ddc65b42d0ee26378329d1ecbca60f93fc5f8  /tmp/m.gguf" | sha256sum -c -
+      - name: Conversations
+        run: |
+          export LD_LIBRARY_PATH=/tmp/llama
+          /tmp/llama/llama-server -m /tmp/m.gguf -c 2048 -np 1 -t 4 --no-jinja --port 8080 > /tmp/srv.log 2>&1 &
+          for i in $(seq 90); do curl -fs http://127.0.0.1:8080/health && break; sleep 2; done || true
+          mkdir -p /tmp/out
+          node tests-sherpa/banc-causerie.cjs . nouveau /tmp/out/nouveau.md || { tail -40 /tmp/srv.log; exit 1; }
+          grep MaxRSS /dev/null || true; grep VmRSS /proc/$(pgrep llama-server)/status | tee /tmp/out/memoire.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: conversations
+          path: /tmp/out
