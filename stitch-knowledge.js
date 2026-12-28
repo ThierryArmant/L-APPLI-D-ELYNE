@@ -6000,7 +6000,7 @@ Poséidon|poseidon|Dieu de la mer, il tient un trident. On le croyait responsabl
 Apollon|apollon|Dieu de la musique, de la lumière et des oracles, il joue de la lyre. Son grand sanctuaire est à Delphes.
 Artémis|artemis|Sœur jumelle d’Apollon, elle chasse avec un arc et protège les animaux sauvages. La biche l’accompagne souvent.
 @Les héros
-Héraclès|heracles|Hercule en latin. Ici, il porte la peau du lion de Némée, son premier travail.
+Héraclès|heracles|Hercule en latin. Ici, il combat le lion de Némée, son premier travail.
 Thésée et le Minotaure|thesee|Au fond du labyrinthe de Crète, Thésée tue le monstre à tête de taureau. Le fil d’Ariane l’aide à retrouver la sortie.
 Les murs de Troie|murs-de-troie|Ces remparts se trouvent à Hisarlik, en Turquie. Ils appartiennent à la ville que l’on pense être Troie, mais ne prouvent pas que l’histoire du cheval est vraie.|odyssee-et-la-guerre-de-troie
 Ulysse et les sirènes|ulysse|Attaché au mât, Ulysse écoute le chant sans pouvoir les rejoindre. Pour les Grecs, les sirènes avaient un corps d’oiseau !
@@ -6090,13 +6090,13 @@ L’affiche de mobilisation|mobilisation|Le 1er août 1914, elle est collée dan
 Les taxis de la Marne|taxis|En septembre 1914, environ 600 taxis parisiens emmènent des soldats vers le front. Leur rôle militaire est modeste, mais leur image est restée.
 Le général Joffre|joffre|Il commande l’armée française au début de la guerre. Il arrête l’armée allemande sur la Marne.|v-joseph-joffre
 @Dans les tranchées
-La tranchée|tranchee|Les soldats vivent dans ces fossés, dans la boue, le froid et le bruit. Entre les deux camps s’étend le no man’s land.
+La tranchée|tranchee|Au début, chacun creuse un trou pour s’abriter, comme ici. Reliés, les trous deviennent de longs fossés, dans la boue et le froid.
 Le casque Adrian|casque|Au début, les soldats français n’avaient qu’un képi en tissu. Ce casque d’acier arrive en 1915 et sauve des vies.
 Le masque à gaz|masque|Des gaz de combat sont utilisés à grande échelle à partir d’avril 1915. Chacun doit garder un masque près de lui.
 Le canon de 75|canon|Rapide et précis, il est célèbre dans l’armée française. L’artillerie cause la plupart des pertes de cette guerre.
 Le char Renault|char|Petit et léger, avec une tourelle qui tourne, le FT de 1917 a servi de modèle à de nombreux chars.
 L’avion|avion|D’abord utilisé pour observer, l’avion devient une arme. Georges Guynemer est l’un des pilotes français les plus connus.
-Le pigeon Vaillant|pigeon|En juin 1916, il porte le dernier message du fort de Vaux, près de Verdun. Quand les téléphones sont coupés, les pigeons sont précieux.
+Le pigeon Vaillant|pigeon|En juin 1916, il porte le dernier message du fort de Vaux, près de Verdun. Quand les téléphones sont coupés, les pigeons sont précieux. Cette plaque du fort de Vaux rend hommage aux pigeons et aux colombophiles.
 Les objets des poilus|artisanat|Pour s’occuper, des soldats fabriquent des bagues, des vases ou des briquets avec des douilles d’obus.
 @Écrire et tenir
 La carte postale|lettre|Le soldat Maurice Izambard écrit à son épouse le 6 avril 1915. Les lettres étaient souvent lues par la censure.|1914-1918-une-lettre-du-front
@@ -6190,13 +6190,13 @@ Le Kilimandjaro|kilimandjaro|Ce géant de Tanzanie est le plus haut sommet d’A
 Le Krakatoa|krakatoa|En 1883, son explosion s’entend à des milliers de kilomètres. Elle provoque un terrible tsunami en Indonésie.
 Santorin|santorin|Cette île grecque en forme de croissant est le bord d’un immense cratère envahi par la mer. L’éruption date d’environ 3 600 ans.|v-santorin
 Le Yasur|yasur|Au Vanuatu, dans le Pacifique, ce volcan lance des gerbes de lave plusieurs fois par heure.|vanuatu
-Le mont Saint Helens|saint-helens|Le 18 mai 1980, aux États-Unis, tout un flanc de la montagne s’effondre. Le volcan perd environ 400 mètres de hauteur.
+Le mont Saint Helens|saint-helens|Le 18 mai 1980, aux États-Unis, tout un flanc de la montagne s’effondre. Le volcan perd environ 400 mètres de hauteur. Sur cette image satellite, la végétation est en rouge.
 @Autour des volcans
 Les geysers|geyser|L’eau chauffée sous terre jaillit d’un coup. À Yellowstone, Old Faithful le fait environ toutes les heures et demie.|geysers
 Une île qui naît|surtsey|En 1963, l’île de Surtsey sort de la mer, près de l’Islande. Les scientifiques y observent l’arrivée de la vie.
 Les fumeurs noirs|fumeurs-noirs|Au fond des océans, une eau brûlante et chargée de minéraux jaillit de cheminées. Des vers géants vivent autour, sans lumière.
 La lave en coussins|laves-en-coussins|Quand la lave sort sous l’eau, elle refroidit d’un coup et forme des boules, comme des oreillers. Photo prise au fond du Pacifique.|volcans-sous-marins
-Le volcanologue|volcanologue|Il mesure la chaleur, les gaz, les séismes et la forme du volcan. Une combinaison argentée le protège de la chaleur.
+Le volcanologue|volcanologue|Il mesure la chaleur, les gaz, les séismes et la forme du volcan. Ici, il prélève un peu de lave encore brûlante.
 Olympus Mons|olympus-mons|Le plus haut volcan connu n’est pas sur Terre, mais sur Mars. Il dépasse 20 kilomètres de haut.
 !corps|Le corps humain|#b23a5b|Le corps et la reproduction;Le cœur;Le sang;Le cerveau;Les os;Les muscles et les courbatures;Les dents;La peau;Digestion;Respiration;Les organes de la digestion;Poumons et respiration;L’oreille et l’audition;La circulation du sang
 @Se tenir et bouger
