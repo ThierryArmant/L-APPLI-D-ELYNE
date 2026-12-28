@@ -1,0 +1,41 @@
+{
+  "statut": "contrôle isolé, non officiel",
+  "avant": {
+    "total": 4828,
+    "examines": 3592,
+    "school": 1993,
+    "schoolValid": 1993,
+    "viki": 2835,
+    "vikiValid": 1599
+  },
+  "apres": {
+    "total": 4828,
+    "examines": 3603,
+    "school": 1993,
+    "schoolValid": 1993,
+    "viki": 2835,
+    "vikiValid": 1610
+  },
+  "ajouts": 11,
+  "lots": {
+    "93": 11
+  },
+  "fichiers": [
+    "v-amerindiens.webp",
+    "v-catch.webp",
+    "v-barbe.webp",
+    "v-valse.webp",
+    "v-catharisme.webp",
+    "v-peninsule-de-kola.webp",
+    "v-marc-antoine-charpentier.webp",
+    "v-expedition-des-dardanelles.webp",
+    "v-premiere-guerre-sino-japonaise.webp",
+    "v-guerre-du-pacifique.webp",
+    "v-execution-de-louis-xvi.webp"
+  ],
+  "second_passage": 0,
+  "index_preexistant_preserve": true,
+  "compilation": false,
+  "test_tablette": false,
+  "sha256_index": "d69749c0d4f16c485f7424355d7fd3edb5812f92e535cfdc19d26a54b6094d30"
+}
