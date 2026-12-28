@@ -1,0 +1,17 @@
+{
+  "lot": 53,
+  "controle": "30 schémas originaux de notions abstraites, contrôlés visuellement sur cinq planches, puis corrections et nouvelle lecture intégrale. Exemples fictifs signalés. Aucun sujet réel représenté par une fausse photographie. CC0.",
+  "sources_notions": {
+    "Collectivité territoriale": "https://vie-publique.fr/fiches/19605-quelles-sont-les-collectivites-territoriales-de-droit-commun",
+    "Discrimination au logement": "https://www.service-public.gouv.fr/particuliers/vosdroits/F14750",
+    "Licences Creative Commons": "https://creativecommons.org/cc-licenses/",
+    "Illettrisme": "https://www.anlci.gouv.fr/illettrisme/quest-ce-que-lillettrisme/",
+    "Travail au noir": "https://travail-emploi.gouv.fr/droit-du-travail/lutte-contre-le-travail-illegal-10802/article/le-travail-dissimule",
+    "Hangeul": "https://www.korean.go.kr/eng_hangeul/principle/001.html",
+    "Katakana": "https://marugoto.jpf.go.jp/assets/docs/download/elementary2_a/MarugotoElementary2ActivitiesVocabularyIndex2_FR.pdf",
+    "Ratification": "https://treaties-prod.un.org/pages/Overview.aspx?path=overview%2Fglossary%2Fpage1_en.xml",
+    "Chat de Schrödinger": "https://lejournal.cnrs.fr/articles/donner-du-sens-a-la-mecanique-quantique"
+  },
+  "selection": "Fiches non illustrées au lot 50, hors manifestes des collectes 170 et 350. Schémas indépendants de la collecte de notices 707.",
+  "integration": "Patch additif uniquement; préserver index du lot 51. Ne pas compter avant intégration effective."
+}
