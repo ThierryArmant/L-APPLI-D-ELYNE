@@ -1,0 +1,813 @@
+{
+  "lot": 83,
+  "controle_visuel": "25 fichiers ouverts individuellement, vingt retenus ; 5 téléchargements impossibles et 5 défauts documentaires ou de lisibilité.",
+  "valides": [
+    {
+      "i": 101,
+      "titre": "Résistance intérieure française",
+      "fichier": "v-resistance-interieure-francaise.webp",
+      "commons": "Conseil National de la Résistance.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Conseil_National_de_la_R%C3%A9sistance.jpg",
+      "auteur": "Agence Presse Libération F.F.I",
+      "licence": "CC0",
+      "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "description": "Members of the National Council of the Resistance (Conseil National de la Résistance) after the Liberation of Paris",
+      "credit_source": "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/liberation-de-paris-septembre-1944-membres-du-conseil-national-de-la",
+      "attribution": "",
+      "statut": "valide_visuellement",
+      "url_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Conseil_National_de_la_R%C3%A9sistance.jpg/960px-Conseil_National_de_la_R%C3%A9sistance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "auteur_verifie": "Agence Presse Libération F.F.I",
+      "licence_verifiee": "CC0",
+      "licence_url_verifiee": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "dimensions_original": [
+        960,
+        723
+      ],
+      "dimensions": [
+        960,
+        723
+      ],
+      "sha256_original": "7296b012ea3e07f8085193be8b58ab546b7a6b7e7c0f135b3d7828791e6ddc3e",
+      "sha256": "207e42e66ab758a68fa432845791b3466f5687972b7482cca1b820787de7b231",
+      "legende": "Membres du Conseil national de la Résistance après la libération de Paris, septembre 1944. Musée Carnavalet, Paris Musées."
+    },
+    {
+      "i": 105,
+      "titre": "Scarlatine",
+      "fichier": "v-scarlatine.webp",
+      "commons": "Streptococcus pyogenes 01.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Streptococcus_pyogenes_01.jpg",
+      "auteur": "Photo Credit: \n Content Providers(s):",
+      "licence": "Public domain",
+      "licence_url": "",
+      "description": "Photomicrograph of Streptococcus pyogenes bacteria, 900x Mag.\nA pus specimen, viewed using Pappenheim's stain. Last century, infections by S. pyogenes claimed many lives especially since the organism was the most important cause of puerperal fever and scarlet fever. Streptococci",
+      "credit_source": "This media comes from the  Centers for Disease Control and Prevention 's  Public Health Image Library  (PHIL), with identification number   #2110  .\n \n \n  Note:  Not all PHIL images are public domain; be sure to check copyright status and credit authors and content providers.\n \n \n \n   العربية  |  Deutsch  |  English  |  македонски  |  slovenščina  |   +/−",
+      "attribution": "",
+      "statut": "valide_visuellement",
+      "url_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Streptococcus_pyogenes_01.jpg/960px-Streptococcus_pyogenes_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "auteur_verifie": "Photo Credit: \n Content Providers(s):",
+      "licence_verifiee": "Public domain",
+      "licence_url_verifiee": "",
+      "dimensions_original": [
+        960,
+        964
+      ],
+      "dimensions": [
+        896,
+        900
+      ],
+      "sha256_original": "9c47bf7e334407e7f9cf9232950a8496a0fac62eba509c7dd89cd406978d509d",
+      "sha256": "e38f6e4f8829a249a15e03e2aa56dbe4aa5aed197fa75ce2f8150af47faee277",
+      "legende": "Microphotographie colorée de bactéries Streptococcus pyogenes, pouvant causer la scarlatine (CDC PHIL n° 2110, 1954, grossissement 900×). https://wwwn.cdc.gov/phil/Details.aspx?pid=2110"
+    },
+    {
+      "i": 110,
+      "titre": "Shabbat",
+      "fichier": "v-shabbat.webp",
+      "commons": "020210821 135240 Sanok County in the 20th century, Jewish Shabbat Table.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:020210821_135240_Sanok_County_in_the_20th_century,_Jewish_Shabbat_Table.jpg",
+      "auteur": "Silar",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "description": "Sanok in the 20th century, Jewish Shabbat Table",
+      "credit_source": "Own work",
+      "attribution": "",
+      "statut": "valide_visuellement",
+      "url_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/020210821_135240_Sanok_County_in_the_20th_century%2C_Jewish_Shabbat_Table.jpg/960px-020210821_135240_Sanok_County_in_the_20th_century%2C_Jewish_Shabbat_Table.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "auteur_verifie": "Silar",
+      "licence_verifiee": "CC BY-SA 4.0",
+      "licence_url_verifiee": "https://creativecommons.org/licenses/by-sa/4.0",
+      "dimensions_original": [
+        960,
+        693
+      ],
+      "dimensions": [
+        960,
+        693
+      ],
+      "sha256_original": "40906c094456311f422691c55ea4b76b0cd9f99626cbd267a8c486d99338e411",
+      "sha256": "1575647690677b7a23dbceb8264e14d4ea0ba356e4021a2b2036e33264b7a528",
+      "legende": "Table de shabbat juive présentée dans une reconstitution muséale à Sanok (Pologne)."
+    },
+    {
+      "i": 111,
+      "titre": "Sherlock Holmes",
+      "fichier": "v-sherlock-holmes.webp",
+      "commons": "Portrait of Sherlock Holmes by Sidney Paget.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Sherlock_Holmes_by_Sidney_Paget.jpg",
+      "auteur": "Sidney Paget",
+      "licence": "Public domain",
+      "licence_url": "",
+      "description": "Portrait of Sherlock Holmes by Sidney Paget. Original drawing, ink and wash (6” X 8”).",
+      "credit_source": "https://www.biblioctopus.com/pages/books/276/sidney-paget/original-portrait-of-sherlock-holmes/?soldItem=true",
+      "attribution": "",
+      "statut": "valide_visuellement",
+      "url_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Portrait_of_Sherlock_Holmes_by_Sidney_Paget.jpg/960px-Portrait_of_Sherlock_Holmes_by_Sidney_Paget.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "auteur_verifie": "Sidney Paget",
+      "licence_verifiee": "Public domain",
+      "licence_url_verifiee": "",
+      "dimensions_original": [
+        960,
+        738
+      ],
+      "dimensions": [
+        960,
+        738
+      ],
+      "sha256_original": "81e6ad6fb9ee99e092b74d48645295124d284542afe4b43ca72b870c37644bc7",
+      "sha256": "ccb6ae1d68c56ef1f5894ac4c56bce3f405b38c78481db72d8a0ff7ad70e8838",
+      "legende": "Portrait du personnage fictif Sherlock Holmes par Sidney Paget, illustrateur des récits de Conan Doyle (dessin ancien)."
+    },
+    {
+      "i": 121,
+      "titre": "Thor",
+      "fichier": "v-thor.webp",
+      "commons": "Thor's Fishing.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Thor%27s_Fishing.jpg",
+      "auteur": "W.G. Collingwood  (1854 - 1932)",
+      "licence": "Public domain",
+      "licence_url": "",
+      "description": "Illustration to Hymiskviða. The list of illustrations in the front matter of the book gives this one the title  Thor's Fishing .",
+      "credit_source": "The Elder or Poetic Edda; commonly known as Sæmund's Edda. Edited and translated with introduction and notes by Olive Bray. Illustrated by W.G. Collingwood (1908)  Page 113. Digitized by the Internet Archive and available from  https://archive.org/details/elderorpoeticedd01brayuoft  This image was made from the JPEG 2000 image of the relevant page via image processing (crop, rotate, color-levels, mode) with the GIMP by  User:Haukurth . The image processing is probably not eligible for copyright but in case it is  User:Haukurth  releases his modified version into the public domain.",
+      "attribution": "",
+      "statut": "valide_visuellement",
+      "url_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Thor%27s_Fishing.jpg/960px-Thor%27s_Fishing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "auteur_verifie": "W.G. Collingwood  (1854 - 1932)",
+      "licence_verifiee": "Public domain",
+      "licence_url_verifiee": "",
+      "dimensions_original": [
+        960,
+        707
+      ],
+      "dimensions": [
+        960,
+        707
+      ],
+      "sha256_original": "daaa3167f86c60496765d6f8a2078c35c2ec809dc845d31f7638a651457ac5f5",
+      "sha256": "f2782c962c6e8204fb958f3da0f7a33f2e97d4d03044998cacbba430c06d618b",
+      "legende": "Thor et le serpent de mer dans un récit mythologique nordique, illustration de W. G. Collingwood, édition de l’Edda de 1908."
+    },
+    {
+      "i": 123,
+      "titre": "Toungouska inférieure",
+      "fichier": "v-toungouska-inferieure.webp",
+      "commons": "Untere Tunguska.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Untere_Tunguska.jpg",
+      "auteur": "A.P. Kurilovich",
+      "licence": "Public domain",
+      "licence_url": "",
+      "description": "Rocks at N. Tunguska (1927)",
+      "credit_source": "Turuchansker Polarexpedition",
+      "attribution": "",
+      "statut": "valide_visuellement",
+      "url_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Untere_Tunguska.jpg/960px-Untere_Tunguska.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "auteur_verifie": "A.P. Kurilovich",
+      "licence_verifiee": "Public domain",
+      "licence_url_verifiee": "",
+      "dimensions_original": [
+        960,
+        1246
+      ],
+      "dimensions": [
+        693,
+        900
+      ],
+      "sha256_original": "8ed8d90e3d670710321fcfc6a7dd7c6ba6eff94ab230ba9f63ff116a3030c575",
+      "sha256": "e56bb23ad2f3b1569312cee2883180878a9cb7fc3a9be32f15ccfc160497e81b",
+      "legende": "Rochers et rive de la Toungouska inférieure, photographie d’une expédition polaire de 1927."
+    },
+    {
+      "i": 133,
+      "titre": "Vandalisme",
+      "fichier": "v-vandalisme.webp",
+      "commons": "Bamboe met inkervingen.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Bamboe_met_inkervingen.JPG",
+      "auteur": "Barbarossa  ( talk    ·    contribs )",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "description": "Bamboo  stem with love engravings in  Montpellier   botanical garden .",
+      "credit_source": "Self-photographed",
+      "attribution": "",
+      "statut": "valide_visuellement",
+      "url_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Bamboe_met_inkervingen.JPG/960px-Bamboe_met_inkervingen.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "auteur_verifie": "Barbarossa  ( talk    ·    contribs )",
+      "licence_verifiee": "CC BY-SA 3.0",
+      "licence_url_verifiee": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "dimensions_original": [
+        960,
+        1280
+      ],
+      "dimensions": [
+        675,
+        900
+      ],
+      "sha256_original": "74a4ba369bbc9ee6f4f968611b1a9578992e7ddefa5cc24c0b9835eec3ab3082",
+      "sha256": "e74e53ec5dc8762392ae3c35509478cfbc05726f97c4ac7de4e05ffca8082541",
+      "legende": "Inscriptions gravées sur une tige de bambou au jardin botanique de Montpellier : exemple de dégradation d’un espace public."
+    },
+    {
+      "i": 136,
+      "titre": "Voile (toile)",
+      "fichier": "v-voile-toile.webp",
+      "commons": "Bear of Britain from downwind.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bear_of_Britain_from_downwind.jpg",
+      "auteur": "No machine-readable author provided.  Malcolm Morley~commonswiki  assumed (based on copyright claims).",
+      "licence": "Public domain",
+      "licence_url": "",
+      "description": "Bear of Britain with spinnaker up. Taken Sept 2004.",
+      "credit_source": "No machine-readable source provided. Own work assumed (based on copyright claims).",
+      "attribution": "",
+      "statut": "valide_visuellement",
+      "url_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Bear_of_Britain_from_downwind.jpg/960px-Bear_of_Britain_from_downwind.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "auteur_verifie": "No machine-readable author provided.  Malcolm Morley~commonswiki  assumed (based on copyright claims).",
+      "licence_verifiee": "Public domain",
+      "licence_url_verifiee": "",
+      "dimensions_original": [
+        960,
+        1769
+      ],
+      "dimensions": [
+        488,
+        900
+      ],
+      "sha256_original": "ea0999e42575da826055718433a95ba7e90e09599a92516b0790a543a605aff0",
+      "sha256": "6251ae611251e07f1aabfa2b389c717f27d92ecf59193a3558e4b2b08c450de3",
+      "legende": "Voilier Bear of Britain portant une grande voile de type spinnaker, septembre 2004 ; cliché libéré par son détenteur de droits."
+    },
+    {
+      "i": 141,
+      "titre": "Corse (langue)",
+      "fichier": "v-corse-langue.webp",
+      "commons": "Calacuccia panneaux routiers.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Calacuccia_panneaux_routiers.jpg",
+      "auteur": "Pierre Bona",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "description": "Calacuccia ( Corse ) - Panneaux routiers sur la D84",
+      "credit_source": "Own work",
+      "attribution": "",
+      "statut": "valide_visuellement",
+      "url_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Calacuccia_panneaux_routiers.jpg/960px-Calacuccia_panneaux_routiers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "auteur_verifie": "Pierre Bona",
+      "licence_verifiee": "CC BY-SA 3.0",
+      "licence_url_verifiee": "https://creativecommons.org/licenses/by-sa/3.0",
+      "dimensions_original": [
+        960,
+        720
+      ],
+      "dimensions": [
+        960,
+        720
+      ],
+      "sha256_original": "c406283699ff76e40389011c0b374ed5808b02079e777cbbd04013b4f15d2606",
+      "sha256": "3a10e81d13143e519dfd04812bb21d8893115dfe8d88fa1ee82e78efae85676f",
+      "legende": "Panneaux routiers bilingues français et corse sur la D84 à Calacuccia."
+    },
+    {
+      "i": 152,
+      "titre": "Les Aventures d'Alice au pays des merveilles",
+      "fichier": "v-aventures-d-alice-au-pays-des-merveilles.webp",
+      "commons": "Alice's Adventures in Wonderland cover (1865).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Alice%27s_Adventures_in_Wonderland_cover_(1865).jpg",
+      "auteur": "Lewis Carroll",
+      "licence": "Public domain",
+      "licence_url": "",
+      "description": "The cover of the 1865 edition of Alice's Adventures in Wonderland.",
+      "credit_source": "https://alice.fandom.com/wiki/Alice%27s_Adventures_in_Wonderland?file=Alice_in_Wonderland.jpg \n \n http://web.archive.org/web/20130205073644/http://unews.utah.edu/news_releases/lewis-carrolls-childrens-classics-acquired-by-marriott-library/",
+      "attribution": "",
+      "statut": "valide_visuellement",
+      "url_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Alice%27s_Adventures_in_Wonderland_cover_%281865%29.jpg/960px-Alice%27s_Adventures_in_Wonderland_cover_%281865%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "auteur_verifie": "Lewis Carroll",
+      "licence_verifiee": "Public domain",
+      "licence_url_verifiee": "",
+      "dimensions_original": [
+        960,
+        1486
+      ],
+      "dimensions": [
+        581,
+        900
+      ],
+      "sha256_original": "cb41c243e4a24d3183c79a812a7f26b22dfcb8b83ef4291344a4db499d7c79d7",
+      "sha256": "f9891d0161c79bfda12fa3684390b0919813461fd2a6c30c0e1cbbc66b0ee616",
+      "legende": "Couverture de l’édition de 1865 du récit de Lewis Carroll, avec son décor illustré d’époque."
+    },
+    {
+      "i": 158,
+      "titre": "Mont Rose",
+      "fichier": "v-mont-rose.webp",
+      "commons": "Mont Rose - Kl. Matterhorn.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Mont_Rose_-_Kl._Matterhorn.jpg",
+      "auteur": "Ov3rSoul",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "description": "Panorama du Massif du  Mont Rose  (depuis le Stockhorn, 3405m)",
+      "credit_source": "Own work",
+      "attribution": "",
+      "statut": "valide_visuellement",
+      "url_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Mont_Rose_-_Kl._Matterhorn.jpg/960px-Mont_Rose_-_Kl._Matterhorn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "auteur_verifie": "Ov3rSoul",
+      "licence_verifiee": "CC BY-SA 3.0",
+      "licence_url_verifiee": "https://creativecommons.org/licenses/by-sa/3.0",
+      "dimensions_original": [
+        960,
+        258
+      ],
+      "dimensions": [
+        960,
+        258
+      ],
+      "sha256_original": "39478d9dcb84807800af4e2069f2317d41dcae4cae37f6342cef52af5fc1e04a",
+      "sha256": "66f5308c07c24dddb2282e8eb2cb90ea69f672666442788805c3f245607d80ff",
+      "legende": "Panorama des sommets enneigés du massif du Mont Rose depuis le Stockhorn."
+    },
+    {
+      "i": 177,
+      "titre": "Frédéric Joliot-Curie",
+      "fichier": "v-frederic-joliot-curie.webp",
+      "commons": "Irène et Frédéric Joliot-Curie 1935.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Ir%C3%A8ne_et_Fr%C3%A9d%C3%A9ric_Joliot-Curie_1935.jpg",
+      "auteur": "Agence de presse Meurisse",
+      "licence": "Public domain",
+      "licence_url": "",
+      "description": "Irène and Frédéric Joliot-Curie in their laboratory in 1935.",
+      "credit_source": "Bibliothèque nationale de France",
+      "attribution": "",
+      "statut": "valide_visuellement",
+      "url_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Ir%C3%A8ne_et_Fr%C3%A9d%C3%A9ric_Joliot-Curie_1935.jpg/960px-Ir%C3%A8ne_et_Fr%C3%A9d%C3%A9ric_Joliot-Curie_1935.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "auteur_verifie": "Agence de presse Meurisse",
+      "licence_verifiee": "Public domain",
+      "licence_url_verifiee": "",
+      "dimensions_original": [
+        960,
+        658
+      ],
+      "dimensions": [
+        960,
+        658
+      ],
+      "sha256_original": "0d1adbbaa2fa1d0b8e60dbbcf38d12d3e034e4763da45637ea7c5b3ed815d284",
+      "sha256": "164149ad1e3c013394bcdcddb68d3828d04418daa1b3c6cbcd57d8ad981f8187",
+      "legende": "Irène et Frédéric Joliot-Curie (à droite) dans leur laboratoire en 1935."
+    },
+    {
+      "i": 194,
+      "titre": "Révolte arabe de 1916-1918",
+      "fichier": "v-revolte-arabe-de-1916-1918.webp",
+      "commons": "Faisal I, King of Syria and King of Iraq.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Faisal_I,_King_of_Syria_and_King_of_Iraq.jpg",
+      "auteur": "Vandyk photographic studio",
+      "licence": "Public domain",
+      "licence_url": "",
+      "description": "Photograph of King Feisal of Iraq: three-quarters length portrait, standing, in full military dress, with many medals and insignia on jacket, sash, holding a sword; helmet on table. Signed by the sitter. This was probably taken on the Kings' visit to London, shortly before he died in 1933.",
+      "credit_source": "Royal Collection RCIN 2915365",
+      "attribution": "",
+      "statut": "valide_visuellement",
+      "url_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Faisal_I%2C_King_of_Syria_and_King_of_Iraq.jpg/960px-Faisal_I%2C_King_of_Syria_and_King_of_Iraq.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "auteur_verifie": "Vandyk photographic studio",
+      "licence_verifiee": "Public domain",
+      "licence_url_verifiee": "",
+      "dimensions_original": [
+        960,
+        1422
+      ],
+      "dimensions": [
+        608,
+        900
+      ],
+      "sha256_original": "e25a4e73c27788faf37f90143a111bd0ef9673171923b65f85f13a8ef3ef336b",
+      "sha256": "14ad30986014cba5e7ad642ef181e4036765ee9ef1c3c051d03afa6d11650cd7",
+      "legende": "Portrait de Fayçal, figure de la révolte arabe, devenu roi d’Irak ; photographie postérieure aux événements, vers 1933."
+    },
+    {
+      "i": 195,
+      "titre": "Rouen",
+      "fichier": "v-rouen.webp",
+      "commons": "Abbatiale Saint-Ouen vue depuis la cathédrale Notre-Dame de Rouen.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Abbatiale_Saint-Ouen_vue_depuis_la_cath%C3%A9drale_Notre-Dame_de_Rouen.jpg",
+      "auteur": "Frédéric BISSON",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "description": "Abbatiale Saint-Ouen vue depuis la cathédrale Notre-Dame de Rouen",
+      "credit_source": "Flickr :  Abbatiale Saint-Ouen",
+      "attribution": "",
+      "statut": "valide_visuellement",
+      "url_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Abbatiale_Saint-Ouen_vue_depuis_la_cath%C3%A9drale_Notre-Dame_de_Rouen.jpg/960px-Abbatiale_Saint-Ouen_vue_depuis_la_cath%C3%A9drale_Notre-Dame_de_Rouen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "auteur_verifie": "Frédéric BISSON",
+      "licence_verifiee": "CC BY 2.0",
+      "licence_url_verifiee": "https://creativecommons.org/licenses/by/2.0",
+      "dimensions_original": [
+        960,
+        638
+      ],
+      "dimensions": [
+        960,
+        638
+      ],
+      "sha256_original": "9aed85667bfc89b6b751ca5e57999b8669419f9f9f3032bbf2bbed6da51d5aac",
+      "sha256": "e8e0e81d2cd42b4a3e5526e6687b4880031575a8eea7c35c2aa52b184b4ad50e",
+      "legende": "Vue de Rouen et de l’abbatiale Saint-Ouen depuis la cathédrale Notre-Dame."
+    },
+    {
+      "i": 196,
+      "titre": "Royaume de Thessalonique",
+      "fichier": "v-royaume-de-thessalonique.webp",
+      "commons": "LatinEmpire-fr.png",
+      "source": "https://commons.wikimedia.org/wiki/File:LatinEmpire-fr.png",
+      "auteur": "original work:  Varana \n \nderivative works:  LatinEmpire ,  Rowanwindwhistler ,  GrandEscogriffe",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "description": "États successeurs de l'empire byzantin après la quatrième croisade (1204) :\n  États latins catholiques \n \n     Empire latin de Constantinople \n     Royaume de Thessalonique \n     Seigneurie de Négrepont \n     Duché d'Athènes \n     Principauté de Achaïe \n     Duché de Naxos \n     Comté palatin de Céphalonie et Zante \n  États grecs orthodoxes \n \n     Empire de Nicée \n     Rhodes (dynastie Gabalas) \n     Empire de Trébizonde \n     Despotat d'Épire \n  Possessions vénitiennes (date d'obtention et le cas échéant de perte) \n \n     République de Venise \n  États latins catholiques d'Outremer \n \n     Ro",
+      "credit_source": "File:LatinEmpire-fr.svg",
+      "attribution": "",
+      "statut": "valide_visuellement",
+      "url_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/LatinEmpire-fr.png/960px-LatinEmpire-fr.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "auteur_verifie": "original work:  Varana \n \nderivative works:  LatinEmpire ,  Rowanwindwhistler ,  GrandEscogriffe",
+      "licence_verifiee": "CC BY-SA 4.0",
+      "licence_url_verifiee": "https://creativecommons.org/licenses/by-sa/4.0",
+      "dimensions_original": [
+        960,
+        532
+      ],
+      "dimensions": [
+        960,
+        532
+      ],
+      "sha256_original": "e185124c92de8609f83aab425d0cb81c0e5b7b16fffbee21d91f0e084f8e1747",
+      "sha256": "30a8453eca568cb2d5d70599068e9124367069d1374a1b391f7961b9b4ac7670",
+      "legende": "Carte historique des États successeurs de l’Empire byzantin après la quatrième croisade : royaume de Thessalonique identifié par son nom, à l’ouest de Constantinople."
+    },
+    {
+      "i": 199,
+      "titre": "Standardbred",
+      "fichier": "v-standardbred.webp",
+      "commons": "Standardbred Hunter.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Standardbred_Hunter.jpg",
+      "auteur": "Izzypie  Isabella Marks, AU",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "description": "The Standardbred horse can be considered a hunter type due to its well carried head, angled shoulders, and strong legs with powerful hindquarters. This breed can look very attractive when well turned-out.",
+      "credit_source": "Own work",
+      "attribution": "",
+      "statut": "valide_visuellement",
+      "url_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Standardbred_Hunter.jpg/960px-Standardbred_Hunter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "auteur_verifie": "Izzypie  Isabella Marks, AU",
+      "licence_verifiee": "CC BY 3.0",
+      "licence_url_verifiee": "https://creativecommons.org/licenses/by/3.0",
+      "dimensions_original": [
+        960,
+        812
+      ],
+      "dimensions": [
+        960,
+        812
+      ],
+      "sha256_original": "117ce4b0554495068e095b0fda9b1278551c6753040f49e0a8f9d66495985035",
+      "sha256": "dfa79086dec519921a092233dcb699af11e048e66dfc40d6e153f3588bdf73e3",
+      "legende": "Cheval de race Standardbred présenté de profil."
+    },
+    {
+      "i": 203,
+      "titre": "Vallée de San Gabriel",
+      "fichier": "v-vallee-de-san-gabriel.webp",
+      "commons": "San Gabriel Valley Panorama.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:San_Gabriel_Valley_Panorama.JPG",
+      "auteur": "Sailsbystars",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "description": "A panorama of the San Gabriel Valley taken from near Henninger Flats along the Mt. Wilson Toll Road. \n Locations of interest:\n \n  Foreground - Altadena, Eaton Canyon \n Right (San Gabriel Valley) - Pasadena \n Right (far) - Downtown LA, Santa Monica, Pacific Ocean \n Center (San Gabriel Valley) - Rosemead, Temple City, Alhambra, I-210 \n Center (far) - Long Beach, Catalina Island \n Left (San Gabriel Valley) - Arcadia, El Monte, Duarte, Santa Fe Dam, I-605, Santa Anita Park",
+      "credit_source": "Own work",
+      "attribution": "",
+      "statut": "valide_visuellement",
+      "url_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/San_Gabriel_Valley_Panorama.JPG/960px-San_Gabriel_Valley_Panorama.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "auteur_verifie": "Sailsbystars",
+      "licence_verifiee": "CC BY-SA 3.0",
+      "licence_url_verifiee": "https://creativecommons.org/licenses/by-sa/3.0",
+      "dimensions_original": [
+        960,
+        270
+      ],
+      "dimensions": [
+        960,
+        270
+      ],
+      "sha256_original": "14a2d9df467c2e84bdd57e743c080823e11c816149df5a7e31f4863d708e505a",
+      "sha256": "7828beaa17c024835d42f8accf30483983cda3edb8e49caa7504060cfc52cb1d",
+      "legende": "Panorama de la vallée de San Gabriel en Californie, vu depuis le secteur de Henninger Flats."
+    },
+    {
+      "i": 205,
+      "titre": "Vérone",
+      "fichier": "v-verone.webp",
+      "commons": "Campanile San Giorgio in Braida .Verona, Italy.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Campanile_San_Giorgio_in_Braida_.Verona,_Italy.jpg",
+      "auteur": "Ввласенко",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "description": "Campanile San Giorgio in Braida .Verona, Italy",
+      "credit_source": "Own work",
+      "attribution": "",
+      "statut": "valide_visuellement",
+      "url_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Campanile_San_Giorgio_in_Braida_.Verona%2C_Italy.jpg/960px-Campanile_San_Giorgio_in_Braida_.Verona%2C_Italy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "auteur_verifie": "Ввласенко",
+      "licence_verifiee": "CC BY-SA 3.0",
+      "licence_url_verifiee": "https://creativecommons.org/licenses/by-sa/3.0",
+      "dimensions_original": [
+        960,
+        629
+      ],
+      "dimensions": [
+        960,
+        629
+      ],
+      "sha256_original": "e97b4e0ba034653b6c822e00cabf6dd89179013033929925ff3b400af2ad2850",
+      "sha256": "e87599cfe4d9eb33cae89479a1ebd67276afd89735ebef70686669cd801d7bc1",
+      "legende": "Église San Giorgio in Braida et son campanile, sur les rives de l’Adige à Vérone."
+    },
+    {
+      "i": 208,
+      "titre": "Météorite de Tcheliabinsk",
+      "fichier": "v-meteorite-de-tcheliabinsk.webp",
+      "commons": "Chelyabinsk meteorite-2021 - 1.jpeg",
+      "source": "https://commons.wikimedia.org/wiki/File:Chelyabinsk_meteorite-2021_-_1.jpeg",
+      "auteur": "Vyacheslav Bukharov",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "description": "Фрагмент метеорита «Челябинск» в экспозиции Государственного исторического музея Южного Урала",
+      "credit_source": "Own work",
+      "attribution": "",
+      "statut": "valide_visuellement",
+      "url_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Chelyabinsk_meteorite-2021_-_1.jpeg/960px-Chelyabinsk_meteorite-2021_-_1.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "auteur_verifie": "Vyacheslav Bukharov",
+      "licence_verifiee": "CC BY-SA 4.0",
+      "licence_url_verifiee": "https://creativecommons.org/licenses/by-sa/4.0",
+      "dimensions_original": [
+        960,
+        540
+      ],
+      "dimensions": [
+        960,
+        540
+      ],
+      "sha256_original": "3813988cc74d3eb5ebb35c437d24d51375877c6f47753df04aca6023c794a715",
+      "sha256": "0a30065ac0db83b78202324413cf8d9616e7beba6540ca5ba0d8677c3aef2e89",
+      "legende": "Fragment authentique de la météorite de Tcheliabinsk, exposé au musée historique de l’Oural du Sud."
+    },
+    {
+      "i": 209,
+      "titre": "Prêt-bail",
+      "fichier": "v-pret-bail.webp",
+      "commons": "A United States Army truck convoy carrying supplies for Russia.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:A_United_States_Army_truck_convoy_carrying_supplies_for_Russia.jpg",
+      "auteur": "Nick Parrino",
+      "licence": "Public domain",
+      "licence_url": "",
+      "description": "Somewhere in the Persian corridor. A United States Army truck convoy carrying supplies for Russia. Snow covered trucks start pushing through the mountain passes of Iran. 1943.",
+      "credit_source": "This image  is available from the United States  Library of Congress 's  Prints and Photographs division   under the digital ID  fsa.8d29573 .  This tag does not indicate the copyright status of the attached work.  A normal  copyright tag  is still required.   See  Commons:Licensing .",
+      "attribution": "",
+      "statut": "valide_visuellement",
+      "url_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/A_United_States_Army_truck_convoy_carrying_supplies_for_Russia.jpg/960px-A_United_States_Army_truck_convoy_carrying_supplies_for_Russia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "auteur_verifie": "Nick Parrino",
+      "licence_verifiee": "Public domain",
+      "licence_url_verifiee": "",
+      "dimensions_original": [
+        960,
+        1018
+      ],
+      "dimensions": [
+        849,
+        900
+      ],
+      "sha256_original": "19b9093de34e8bba8129326fa843f8ac19edd88aa11e7d6c750b32aa77598101",
+      "sha256": "68855c4e1fcac18c85758ed0550e82274b3b146e268c60a0287992d7bda7aa9e",
+      "legende": "Convoi américain de ravitaillement destiné à l’Union soviétique, en Iran en 1943 (fonds de la Library of Congress)."
+    }
+  ],
+  "non_valides": [
+    {
+      "i": 91,
+      "titre": "Printemps de Prague",
+      "fichier": "v-printemps-de-prague.webp",
+      "commons": "Helsinki demonstration against the invasion of Czechoslovakia in 1968.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Helsinki_demonstration_against_the_invasion_of_Czechoslovakia_in_1968.jpg",
+      "auteur": "Szilas",
+      "licence": "Public domain",
+      "licence_url": "",
+      "description": "Demonstration in Helsinki against the Soviet-led invasion of Czechoslovakia in August 1968.",
+      "credit_source": "Self-photographed",
+      "attribution": "",
+      "statut": "echec",
+      "erreur": "AssertionError('pas de vignette standard 960px; aucun original téléchargé')",
+      "raison": "AssertionError('pas de vignette standard 960px; aucun original téléchargé')"
+    },
+    {
+      "i": 92,
+      "titre": "Prix Nobel de la paix",
+      "fichier": "v-prix-nobel-de-la-paix.webp",
+      "commons": "Bertha von Suttner nobel.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bertha_von_Suttner_nobel.jpg",
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "licence_url": "",
+      "description": "Bertha von Suttner, Nobel Peace Prize 1905",
+      "credit_source": "http://www.nobelprize.org/nobel_prizes/peace/laureates/1905/suttner.html",
+      "attribution": "",
+      "statut": "echec",
+      "erreur": "AssertionError('pas de vignette standard 960px; aucun original téléchargé')",
+      "raison": "AssertionError('pas de vignette standard 960px; aucun original téléchargé')"
+    },
+    {
+      "i": 122,
+      "titre": "Tigron",
+      "fichier": "v-tigron.webp",
+      "commons": "Tigon2.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Tigon2.jpg",
+      "auteur": "The bellman",
+      "licence": "Public domain",
+      "licence_url": "",
+      "description": "Tigon at Canberra Zoo.",
+      "credit_source": "Own work",
+      "attribution": "",
+      "statut": "telecharge_a_controler_visuellement",
+      "url_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Tigon2.jpg/960px-Tigon2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "auteur_verifie": "The bellman",
+      "licence_verifiee": "Public domain",
+      "licence_url_verifiee": "",
+      "dimensions_original": [
+        960,
+        722
+      ],
+      "dimensions": [
+        960,
+        722
+      ],
+      "sha256_original": "7a641b0247285e4c0f1954569ba33565eae5ba5905d8ee90187f85675cb02052",
+      "sha256": "8582791b7f7d542c5900e950ae7478816e598e87b5d6bc0f15941044d5360455",
+      "raison": "Photo lointaine et floue, animal peu identifiable."
+    },
+    {
+      "i": 135,
+      "titre": "Vin",
+      "fichier": "v-vin.webp",
+      "commons": "Jarre néolithique contenant du vin.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Jarre_n%C3%A9olithique_contenant_du_vin.jpg",
+      "auteur": "Georgi1",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "description": "Découvert à Shulaveri en Géorgie, il est daté du VIème millénaire.\n Musée national de Tbilissi.",
+      "credit_source": "Own work",
+      "attribution": "",
+      "statut": "telecharge_a_controler_visuellement",
+      "url_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Jarre_n%C3%A9olithique_contenant_du_vin.jpg/960px-Jarre_n%C3%A9olithique_contenant_du_vin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "auteur_verifie": "Georgi1",
+      "licence_verifiee": "CC BY-SA 3.0",
+      "licence_url_verifiee": "https://creativecommons.org/licenses/by-sa/3.0",
+      "dimensions_original": [
+        960,
+        540
+      ],
+      "dimensions": [
+        960,
+        540
+      ],
+      "sha256_original": "4c08b479d2c083399ff9b1c0222bb63bf75e70eef3c75eb0d19f6e1b3e6bc00f",
+      "sha256": "c75ca6eebc4f38244103fc2cc6fe32d6c81eaf019ce56a123bb5f4bfb8122210",
+      "raison": "Jarre archéologique sans vin visible ; trop indirect pour le sujet."
+    },
+    {
+      "i": 161,
+      "titre": "Ostracisme (Grèce antique)",
+      "fichier": "v-ostracisme-grece-antique.webp",
+      "commons": "AGMA Ostrakon Aristide.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:AGMA_Ostrakon_Aristide.jpg",
+      "auteur": "Marsyas",
+      "licence": "CC BY-SA 2.5",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "description": "Ostracon bearing the name of  Aristides , 483-482 BC.  Ancient Agora Museum in Athens .",
+      "credit_source": "Own work",
+      "attribution": "",
+      "statut": "echec",
+      "erreur": "AssertionError('pas de vignette standard 960px; aucun original téléchargé')",
+      "raison": "AssertionError('pas de vignette standard 960px; aucun original téléchargé')"
+    },
+    {
+      "i": 166,
+      "titre": "Che Guevara",
+      "fichier": "v-che-guevara.webp",
+      "commons": "Che Guevara, Sabri and Nasser.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Che_Guevara,_Sabri_and_Nasser.jpg",
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "licence_url": "",
+      "description": "Shortly before  Che Guevara 's disappearance from public life in 1966, and on his way to Algeria, he stopped in Cairo, where he was warmly received by former president  Gamal Abdel Nasser . In the photo, Guevara (left) in Cairo with Nasser (centre) and his prime minister  Ali Sabri  (right)",
+      "credit_source": "http://www.cubaminrex.cu/GaleriaChe/imagenes/Fotos/2.Con%20%20el%20Presidente%20Gamal%20%20Abdel%20Nasser%20y%20el%20Vicepresidente%20Husse.jpg",
+      "attribution": "",
+      "statut": "telecharge_a_controler_visuellement",
+      "url_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Che_Guevara%2C_Sabri_and_Nasser.jpg/960px-Che_Guevara%2C_Sabri_and_Nasser.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "auteur_verifie": "Unknown author Unknown author",
+      "licence_verifiee": "Public domain",
+      "licence_url_verifiee": "",
+      "dimensions_original": [
+        960,
+        736
+      ],
+      "dimensions": [
+        960,
+        736
+      ],
+      "sha256_original": "491011398c85c8b2ebc5f29d0ec7d99db82f9834f8281a44261087721de8c840",
+      "sha256": "a3f5f57a18930c171eaeed3095325b8cee1c01fdb7329bd7c665804ed224f7f8",
+      "raison": "Domaine public local indiqué mais origine et droits de diffusion internationale incertains."
+    },
+    {
+      "i": 198,
+      "titre": "Sergueï Korolev",
+      "fichier": "v-serguei-korolev.webp",
+      "commons": "The Soviet Union 1969 CPA 3731 stamp (Sergei Korolev).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Soviet_Union_1969_CPA_3731_stamp_(Sergei_Korolev).jpg",
+      "auteur": "Почта CCCH",
+      "licence": "Public domain",
+      "licence_url": "",
+      "description": "1969  Soviet Union  10 kopeks stamp.  Sergei Korolev .",
+      "credit_source": "Self-scanned",
+      "attribution": "",
+      "statut": "telecharge_a_controler_visuellement",
+      "url_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/The_Soviet_Union_1969_CPA_3731_stamp_%28Sergei_Korolev%29.jpg/960px-The_Soviet_Union_1969_CPA_3731_stamp_%28Sergei_Korolev%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "auteur_verifie": "Почта CCCH",
+      "licence_verifiee": "Public domain",
+      "licence_url_verifiee": "",
+      "dimensions_original": [
+        960,
+        692
+      ],
+      "dimensions": [
+        960,
+        692
+      ],
+      "sha256_original": "c18995fb50e4a3bc847f493be17b0942c06189efc4583ec0b424a4e8a6aeea6f",
+      "sha256": "30f445095b3167e602a80eb484129c66445fca9f5ff8ac0712c1489933a4fd78",
+      "raison": "Timbre authentique mais priorité à un vrai portrait photographique."
+    },
+    {
+      "i": 200,
+      "titre": "Tellure",
+      "fichier": "v-tellure.webp",
+      "commons": "Tellurium-89043.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Tellurium-89043.jpg",
+      "auteur": "Christian Rewitzer",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "description": "Tellurium \n    Locality: Emperor Mine,  Vatukoula , Tavua Gold Field,  Viti Levu , Fiji ( Locality at mindat.org ) \n Tellurium crystal on sylvanite. Picture width 2 mm. Collection and photograph Christian Rewitzer  This Photo was Mindat.org Photo of the Day - 5th Apr 2007",
+      "credit_source": "http://www.mindat.org/photo-89043.html",
+      "attribution": "Christian Rewitzer",
+      "statut": "echec",
+      "erreur": "AssertionError('pas de vignette standard 960px; aucun original téléchargé')",
+      "raison": "AssertionError('pas de vignette standard 960px; aucun original téléchargé')"
+    },
+    {
+      "i": 202,
+      "titre": "Troubadour",
+      "fichier": "v-troubadour.webp",
+      "commons": "BnF ms. 854 fol. 49 - Perdigon (2).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:BnF_ms._854_fol._49_-_Perdigon_(2).jpg",
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "licence_url": "",
+      "description": "Perdigon.",
+      "credit_source": "This file comes from  Gallica Digital Library  and is available under the digital ID  btv1b8419245d",
+      "attribution": "",
+      "statut": "echec",
+      "erreur": "AssertionError('pas de vignette standard 960px; aucun original téléchargé')",
+      "raison": "AssertionError('pas de vignette standard 960px; aucun original téléchargé')"
+    },
+    {
+      "i": 204,
+      "titre": "Valse",
+      "fichier": "v-valse.webp",
+      "commons": "Modern Dancing (1914) - Vernon and Irene Castle - Illustration 17 (cropped).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Modern_Dancing_(1914)_-_Vernon_and_Irene_Castle_-_Illustration_17_(cropped).jpg",
+      "auteur": "Vernon Castle and Irene Castle",
+      "licence": "Public domain",
+      "licence_url": "",
+      "description": "Illustration of a 1914 book about modern dances. It shows Vernon Castle and Irene Castle demonstrating a dance figure.",
+      "credit_source": "Modern Dancing (1914), Harper & Brothers",
+      "attribution": "",
+      "statut": "telecharge_a_controler_visuellement",
+      "url_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Modern_Dancing_%281914%29_-_Vernon_and_Irene_Castle_-_Illustration_17_%28cropped%29.jpg/960px-Modern_Dancing_%281914%29_-_Vernon_and_Irene_Castle_-_Illustration_17_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "auteur_verifie": "Vernon Castle and Irene Castle",
+      "licence_verifiee": "Public domain",
+      "licence_url_verifiee": "",
+      "dimensions_original": [
+        960,
+        1434
+      ],
+      "dimensions": [
+        603,
+        900
+      ],
+      "sha256_original": "f400a6aebaefdc760c3f7bcfc1a5277820303afbd6d1c52cd3001fa511d899d2",
+      "sha256": "2445269ca70633c81c11b3164fb51af8507b136c6f35d8c88189c0b7242183ec",
+      "raison": "La description ne confirme pas que la figure est une valse ; privilégier un document explicitement légendé."
+    }
+  ]
+}
