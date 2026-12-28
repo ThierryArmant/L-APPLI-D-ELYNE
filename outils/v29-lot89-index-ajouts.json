@@ -1,0 +1,215 @@
+{
+  "version": 1,
+  "lot": 89,
+  "images": [
+    {
+      "fichier": "v-elfe-terre-du-milieu.webp",
+      "titre": "Elfe (Terre du Milieu)",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot89-reperes-fiction/outils/v29-schemas-lot89.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Repère de lecture original : Elfe (Terre du Milieu). Référence documentaire : https://www.tolkienestate.com/writing/christopher-tolkien-the-silmarillion/ — CC0 1.0 — représentation conceptuelle, aucune image ou apparence d’un personnage, œuvre ou logo protégés reproduite.",
+      "sha256": "6328b3d2464d265b396f17a3c176af141a4c215059e3378906db89cda12e487d",
+      "pack": "vikidia-docs-v29-lot89-001.json"
+    },
+    {
+      "fichier": "v-moria-terre-du-milieu.webp",
+      "titre": "Moria (Terre du Milieu)",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot89-reperes-fiction/outils/v29-schemas-lot89.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Repère de lecture original : Moria (Terre du Milieu). Référence documentaire : https://tolkiengateway.net/wiki/Moria — CC0 1.0 — représentation conceptuelle, aucune image ou apparence d’un personnage, œuvre ou logo protégés reproduite.",
+      "sha256": "93e024afa86d1511b54f862938ba4d65b9ff158a2ebe53731c07a1e0c180f206",
+      "pack": "vikidia-docs-v29-lot89-002.json"
+    },
+    {
+      "fichier": "v-valar.webp",
+      "titre": "Valar",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot89-reperes-fiction/outils/v29-schemas-lot89.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Repère de lecture original : Valar. Référence documentaire : https://tolkiengateway.net/wiki/The_valar — CC0 1.0 — représentation conceptuelle, aucune image ou apparence d’un personnage, œuvre ou logo protégés reproduite.",
+      "sha256": "76f8e0fefa286e7f62dd4aaf3a2453412c01a657c5263a324e757962c2369023",
+      "pack": "vikidia-docs-v29-lot89-003.json"
+    },
+    {
+      "fichier": "v-nain-terre-du-milieu.webp",
+      "titre": "Nain (Terre du Milieu)",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot89-reperes-fiction/outils/v29-schemas-lot89.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Repère de lecture original : Nain (Terre du Milieu). Référence documentaire : https://www.tolkienestate.com/writing/christopher-tolkien-the-silmarillion/ — CC0 1.0 — représentation conceptuelle, aucune image ou apparence d’un personnage, œuvre ou logo protégés reproduite.",
+      "sha256": "b61785dec47c7306d6fb973b8944d00f77d16f2fdc8433ddffc7cea519e0682f",
+      "pack": "vikidia-docs-v29-lot89-004.json"
+    },
+    {
+      "fichier": "v-thranduil.webp",
+      "titre": "Thranduil",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot89-reperes-fiction/outils/v29-schemas-lot89.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Repère de lecture original : Thranduil. Référence documentaire : https://www.theonering.net/torwp/the-hobbit/characters/thranduil/ — CC0 1.0 — représentation conceptuelle, aucune image ou apparence d’un personnage, œuvre ou logo protégés reproduite.",
+      "sha256": "8681da2873e11c048c16573cdba4848dd4f7c86ceefbd379669523507298c05a",
+      "pack": "vikidia-docs-v29-lot89-005.json"
+    },
+    {
+      "fichier": "v-angmar.webp",
+      "titre": "Angmar",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot89-reperes-fiction/outils/v29-schemas-lot89.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Repère de lecture original : Angmar. Référence documentaire : https://tolkiengateway.net/wiki/Angmar — CC0 1.0 — représentation conceptuelle, aucune image ou apparence d’un personnage, œuvre ou logo protégés reproduite.",
+      "sha256": "14ea12421af948a6c9e714143558a1fb9c76c4f8895ad420dea18d40d8d8781e",
+      "pack": "vikidia-docs-v29-lot89-006.json"
+    },
+    {
+      "fichier": "v-anneau-unique.webp",
+      "titre": "Anneau unique",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot89-reperes-fiction/outils/v29-schemas-lot89.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Repère de lecture original : Anneau unique. Référence documentaire : https://tolkiengateway.net/wiki/One_Ring — CC0 1.0 — représentation conceptuelle, aucune image ou apparence d’un personnage, œuvre ou logo protégés reproduite.",
+      "sha256": "551d5ed973d9163abaa9c5a25daa738ba189813d1272af38702fcefb55814e00",
+      "pack": "vikidia-docs-v29-lot89-007.json"
+    },
+    {
+      "fichier": "v-foret-noire-terre-du-milieu.webp",
+      "titre": "Forêt Noire (Terre du Milieu)",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot89-reperes-fiction/outils/v29-schemas-lot89.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Repère de lecture original : Forêt Noire (Terre du Milieu). Référence documentaire : https://tolkiengateway.net/wiki/Mirkwood — CC0 1.0 — représentation conceptuelle, aucune image ou apparence d’un personnage, œuvre ou logo protégés reproduite.",
+      "sha256": "64768fa7561e4a85c152cd22162af4b30692f64234151fb53a90c86d3d798761",
+      "pack": "vikidia-docs-v29-lot89-008.json"
+    },
+    {
+      "fichier": "v-ecthelion-de-la-source.webp",
+      "titre": "Ecthelion de la Source",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot89-reperes-fiction/outils/v29-schemas-lot89.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Repère de lecture original : Ecthelion de la Source. Référence documentaire : https://tolkiengateway.net/wiki/Ecthelion_of_the_Fountain — CC0 1.0 — représentation conceptuelle, aucune image ou apparence d’un personnage, œuvre ou logo protégés reproduite.",
+      "sha256": "8f2229669719d76e8b000b4455079696efecaa43b0f229a30b14fbf4db3eb79b",
+      "pack": "vikidia-docs-v29-lot89-009.json"
+    },
+    {
+      "fichier": "v-eol.webp",
+      "titre": "Eöl",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot89-reperes-fiction/outils/v29-schemas-lot89.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Repère de lecture original : Eöl. Référence documentaire : https://tolkiengateway.net/wiki/Aredhel — CC0 1.0 — représentation conceptuelle, aucune image ou apparence d’un personnage, œuvre ou logo protégés reproduite.",
+      "sha256": "78072e16ef64795af26e5346e1c7947d23eb6e23d0fd051e02574701c1c55137",
+      "pack": "vikidia-docs-v29-lot89-010.json"
+    },
+    {
+      "fichier": "v-univers-cinematographique-marvel.webp",
+      "titre": "Univers cinématographique Marvel",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot89-reperes-fiction/outils/v29-schemas-lot89.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Repère de lecture original : Univers cinématographique Marvel. Référence documentaire : https://www.disneyplus.com/en-gb/explore/articles/marvel-movies-in-order — CC0 1.0 — représentation conceptuelle, aucune image ou apparence d’un personnage, œuvre ou logo protégés reproduite.",
+      "sha256": "ad434f7ba5020ca532d6847d00ea9a415d490d20dfb55f1fe7e20ce08a6c06bd",
+      "pack": "vikidia-docs-v29-lot89-011.json"
+    },
+    {
+      "fichier": "v-metropolis-comics.webp",
+      "titre": "Metropolis (comics)",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot89-reperes-fiction/outils/v29-schemas-lot89.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Repère de lecture original : Metropolis (comics). Référence documentaire : https://www.dc.com/characters/superman — CC0 1.0 — représentation conceptuelle, aucune image ou apparence d’un personnage, œuvre ou logo protégés reproduite.",
+      "sha256": "95d2118d5c0579d9ca60166ef0a60055a98f7d997cd2bcb27e6b5ec0a2e99af2",
+      "pack": "vikidia-docs-v29-lot89-012.json"
+    },
+    {
+      "fichier": "v-l-enfant-et-la-riviere.webp",
+      "titre": "L'Enfant et la Rivière",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot89-reperes-fiction/outils/v29-schemas-lot89.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Repère de lecture original : L'Enfant et la Rivière. Référence documentaire : https://ecolitt.univ-angers.fr/fr/ressources-pour-tous/fiches-de-lecture/henri-bosco-l-enfant-et-la-riviere.html — CC0 1.0 — représentation conceptuelle, aucune image ou apparence d’un personnage, œuvre ou logo protégés reproduite.",
+      "sha256": "e4699b4543c792836f425f0c338c74ef6d622c718f881f3b37db9fa37fc285d7",
+      "pack": "vikidia-docs-v29-lot89-013.json"
+    },
+    {
+      "fichier": "v-godzilla.webp",
+      "titre": "Godzilla",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot89-reperes-fiction/outils/v29-schemas-lot89.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Repère de lecture original : Godzilla. Référence documentaire : https://godzilla.com/en-gb/blogs/movies/godzilla-1954 — CC0 1.0 — représentation conceptuelle, aucune image ou apparence d’un personnage, œuvre ou logo protégés reproduite.",
+      "sha256": "e0b3b144f0a6729494af5bb7e774db0541e4c29ebe8294e2b81f945cb731f054",
+      "pack": "vikidia-docs-v29-lot89-014.json"
+    },
+    {
+      "fichier": "v-erin-hunter.webp",
+      "titre": "Erin Hunter",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot89-reperes-fiction/outils/v29-schemas-lot89.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Repère de lecture original : Erin Hunter. Référence documentaire : https://www.scholastic.com.au/erin-hunter — CC0 1.0 — représentation conceptuelle, aucune image ou apparence d’un personnage, œuvre ou logo protégés reproduite.",
+      "sha256": "d75da2785b7085ba03bb421c43ca7741dc854b345e41dc4102d5db0b833b0ffe",
+      "pack": "vikidia-docs-v29-lot89-015.json"
+    },
+    {
+      "fichier": "v-evoli.webp",
+      "titre": "Évoli",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot89-reperes-fiction/outils/v29-schemas-lot89.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Repère de lecture original : Évoli. Référence documentaire : https://in.portal-pokemon.com/pokedex/0133/ — CC0 1.0 — représentation conceptuelle, aucune image ou apparence d’un personnage, œuvre ou logo protégés reproduite.",
+      "sha256": "b1e907b2fe03da2c688f5fabb80bc08ae7e7e9d57424a9aee4bcc9daad83ca80",
+      "pack": "vikidia-docs-v29-lot89-016.json"
+    },
+    {
+      "fichier": "v-coco-film-2017.webp",
+      "titre": "Coco (film, 2017)",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot89-reperes-fiction/outils/v29-schemas-lot89.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Repère de lecture original : Coco (film, 2017). Référence documentaire : https://www.disney.fr/films/coco — CC0 1.0 — représentation conceptuelle, aucune image ou apparence d’un personnage, œuvre ou logo protégés reproduite.",
+      "sha256": "e45ee613e79cbaca40f6e1b651e78a93157b463eb4dc3ffba3fd9c7ee83048af",
+      "pack": "vikidia-docs-v29-lot89-017.json"
+    },
+    {
+      "fichier": "v-boule-et-bill.webp",
+      "titre": "Boule et Bill",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot89-reperes-fiction/outils/v29-schemas-lot89.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Repère de lecture original : Boule et Bill. Référence documentaire : https://www.dargaud.com/bd/boule-bill/boule-bill — CC0 1.0 — représentation conceptuelle, aucune image ou apparence d’un personnage, œuvre ou logo protégés reproduite.",
+      "sha256": "fa83da1969cab890971d7d94bdeed89440211dacfd8ad5d3c9b7b20aeeda57c7",
+      "pack": "vikidia-docs-v29-lot89-018.json"
+    },
+    {
+      "fichier": "v-sacha-pokemon.webp",
+      "titre": "Sacha (Pokémon)",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot89-reperes-fiction/outils/v29-schemas-lot89.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Repère de lecture original : Sacha (Pokémon). Référence documentaire : https://www.pokemon.com/fr/actualites/regardez-les-episodes-de-la-serie-pokemon-les-voyages-ultimes-sur-gulli — CC0 1.0 — représentation conceptuelle, aucune image ou apparence d’un personnage, œuvre ou logo protégés reproduite.",
+      "sha256": "599cd172a1d27ed454d2d13f769235c3ad45221ea35385ff682779322110c9e1",
+      "pack": "vikidia-docs-v29-lot89-019.json"
+    }
+  ]
+}
