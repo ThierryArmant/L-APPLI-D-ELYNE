@@ -1,0 +1,87 @@
+{
+  "lot": 97,
+  "statut": "contrôle individuel",
+  "acceptes": 6,
+  "refuses": 1,
+  "decisions": [
+    {
+      "titre": "Proche-Orient",
+      "fichier": "v-proche-orient.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Map-World-Near-East.png",
+      "dimensions": [
+        960,
+        444
+      ],
+      "sha256": "f7f77d6b9d62adebc53929328333fcb5179f4213da8b71183dd7cdc94a592082",
+      "decision": "accepté",
+      "observation": "Carte mondiale situant une définition restreinte du Proche-Orient (Égypte et Levant) en vert ; les limites de cette région varient selon les usages. Carte de 2006, non actuelle pour les frontières."
+    },
+    {
+      "titre": "Troubadour",
+      "fichier": "v-troubadour.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:BnF_ms._12473_fol._102v_-_Jaufr%C3%A9_Rudel_(1).jpg",
+      "dimensions": [
+        446,
+        487
+      ],
+      "sha256": "d2fad78d336ff59039cbde2ce5c895fbf7af61d291e23a0a6d6dd393c491a6ef",
+      "decision": "accepté",
+      "observation": "Jaufré Rudel à cheval dans une initiale ornée du Chansonnier K, BnF Français 12473, fol. 107v (le nom du fichier mentionne à tort 102v). Enluminure médiévale, non portrait photographique."
+    },
+    {
+      "titre": "Hunter (cheval)",
+      "fichier": "v-hunter-cheval.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Chippison_(ISH)_%E2%80%93_Dublin_2008.jpg",
+      "dimensions": [
+        960,
+        886
+      ],
+      "sha256": "d13ee637174634bc0c71e12ce6a39540886f7c6fb4ff75971868cf4faf44a0f1",
+      "decision": "accepté",
+      "observation": "Chippison, cheval de sport irlandais (Irish Sport Horse), monté par Marie Burke en 2008 ; exemple de cheval irlandais demi-sang de type sport, apparenté au type Hunter, et non une race distincte."
+    },
+    {
+      "titre": "Volkssturm",
+      "fichier": "v-volkssturm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1974-120-20A%2C_Alter_Mann_mit_Armbinde_%22Deutscher_Volkssturm%22.jpg",
+      "dimensions": [
+        604,
+        800
+      ],
+      "sha256": "b898de0b840b66f35eca08bea7f4ccfc42958d114e932e7bdb11bd2544d4fc05",
+      "decision": "accepté",
+      "observation": "Photographie d'archive d'un membre du Volkssturm, milice du régime nazi, en 1944. Document historique présenté sans valorisation du régime."
+    },
+    {
+      "titre": "Bataille d'Alep",
+      "fichier": "v-bataille-d-alep.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Aleppo_in_the_war_2016.jpg",
+      "dimensions": [
+        960,
+        640
+      ],
+      "sha256": "d7de980c5dc1a8167427b2377cf9731be555fd9fc0f5bdfb8a6f686f6f1d2998",
+      "decision": "accepté",
+      "observation": "Vue documentaire de la ville d'Alep et de sa citadelle pendant la guerre en 2016, sans représentation d'affrontements ni images violentes."
+    },
+    {
+      "titre": "Première guerre de Tchétchénie",
+      "fichier": "v-premiere-guerre-de-tchetchenie.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Evstafiev-chechnya-boy-house-burns.jpg",
+      "dimensions": [
+        960,
+        629
+      ],
+      "sha256": "6d21e046412a9dd87fefbe0b0dc6d6620dedd702ddf631ec4f09d328a6dd7960",
+      "decision": "accepté",
+      "observation": "Un jeune Tchétchène dans une rue de Grozny, devant un bâtiment en feu, pendant la première guerre de Tchétchénie ; photographie documentaire des conséquences du conflit."
+    },
+    {
+      "titre": "Sergueï Korolev",
+      "fichier": "v-serguei-korolev.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Korolev%2C_Serge_Paulovich_(SDASM_Archives).jpg",
+      "decision": "refusé",
+      "observation": "No restrictions n'établit pas à lui seul une licence de redistribution ou une origine publique."
+    }
+  ]
+}
