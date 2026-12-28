@@ -1,0 +1,72 @@
+[
+  {
+    "titre": "Règle de saint Benoît",
+    "fichier": "v-regle-de-saint-benoit.webp",
+    "sha256": "75b1f35f00fb5eb98cbf6ab9cd6e15be4b8b7e881c512c9e98d221d85aa0783d",
+    "largeur": 960,
+    "hauteur": 600
+  },
+  {
+    "titre": "Extrême droite",
+    "fichier": "v-extreme-droite.webp",
+    "sha256": "b88d315903751c0d7c0f8e08fedcc7d44ac43d11f411223c5cfd4761cd6effc5",
+    "largeur": 960,
+    "hauteur": 600
+  },
+  {
+    "titre": "Génocide culturel",
+    "fichier": "v-genocide-culturel.webp",
+    "sha256": "70fd37809cb090784a39edbb81c7072e4694700ff9343102f5d0dcb34ccc3e28",
+    "largeur": 960,
+    "hauteur": 600
+  },
+  {
+    "titre": "Messie",
+    "fichier": "v-messie.webp",
+    "sha256": "8e3b62a2129b9764d0946619ec005f51e017b7c8e947896029dd47939354fefe",
+    "largeur": 960,
+    "hauteur": 600
+  },
+  {
+    "titre": "Mafia",
+    "fichier": "v-mafia.webp",
+    "sha256": "a632cad6bc74dab65a4f3d3cb354973750767f1ad6f1b2e8ab05dc43075c58dd",
+    "largeur": 960,
+    "hauteur": 600
+  },
+  {
+    "titre": "Enfant illégitime",
+    "fichier": "v-enfant-illegitime.webp",
+    "sha256": "00f89f6eb1fefbca411fb4ea00fa74800f63b821c6a2e12758148957ccb9aefd",
+    "largeur": 960,
+    "hauteur": 600
+  },
+  {
+    "titre": "Ostracisme (Grèce antique)",
+    "fichier": "v-ostracisme-grece-antique.webp",
+    "sha256": "5336172d4a80bb15cab3dec41f7d745eab1af527590e704b7e11f5ad473ccdb4",
+    "largeur": 960,
+    "hauteur": 600
+  },
+  {
+    "titre": "Querelle des Bouffons",
+    "fichier": "v-querelle-des-bouffons.webp",
+    "sha256": "cb75e41988930dc9a0da83a625881159bb7cfb6f2246d299c73e25f9e759d347",
+    "largeur": 960,
+    "hauteur": 600
+  },
+  {
+    "titre": "Projet de Troisième Restauration",
+    "fichier": "v-projet-de-troisieme-restauration.webp",
+    "sha256": "cd853c42da11a34dba6ba3ea2556d84d53f16440f1dc9d4a0a013b5786810bb5",
+    "largeur": 960,
+    "hauteur": 600
+  },
+  {
+    "titre": "Kodomo",
+    "fichier": "v-kodomo.webp",
+    "sha256": "ef12ff6deefd7b50036e3d05dc0c911b0dc256bf7037d0d312b6b318acf35812",
+    "largeur": 960,
+    "hauteur": 600
+  }
+]
