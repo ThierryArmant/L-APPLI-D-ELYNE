@@ -1,0 +1,35 @@
+[
+  {
+    "titre": "Séismes de 2023 en Turquie et Syrie",
+    "fichier": "v-seismes-de-2023-en-turquie-et-syrie.webp",
+    "source": "https://science.nasa.gov/earth/earth-observatory/landslides-in-turkiye-151016/",
+    "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/151000/151016/ISS068-E-53831_lrg.jpg?fit=clip&h=1200&w=1200",
+    "auteur": "NASA / Expedition 68 crew, ISS Crew Earth Observations Facility, Johnson Space Center",
+    "legende": "Glissement de terrain près d’İslahiye (Turquie) après les séismes de février 2023, photographié depuis l’ISS le 14 février 2023.",
+    "preuve_droits": "https://science.nasa.gov/earth/faq/",
+    "licence": "Public domain",
+    "statut": "candidat; vérifier image et droit"
+  },
+  {
+    "titre": "Queen Mary's Peak",
+    "fichier": "v-queen-mary-s-peak.webp",
+    "source": "https://science.nasa.gov/earth/earth-observatory/tristan-da-cunha-south-atlantic-ocean-80456/",
+    "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/80000/80456/ISS034-E-041528_lrg.jpg?fit=clip&h=1200&w=1200",
+    "auteur": "NASA / Expedition 34 crew, ISS Crew Earth Observations, Johnson Space Center",
+    "legende": "Tristan da Cunha photographié depuis l’ISS le 6 février 2013 ; le cratère du Queen Mary’s Peak est au centre de l’île.",
+    "preuve_droits": "https://science.nasa.gov/earth/faq/",
+    "licence": "Public domain",
+    "statut": "candidat; vérifier image et droit"
+  },
+  {
+    "titre": "Mer des Moluques",
+    "fichier": "v-mer-des-moluques.webp",
+    "source": "https://science.nasa.gov/earth/earth-observatory/activity-at-soputan-volcano-51302/",
+    "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/51000/51302/soputan_tmo_2011184_lrg.jpg?fit=clip&h=1200&w=1200",
+    "auteur": "Jeff Schmaltz / NASA MODIS Rapid Response Team, Goddard Space Flight Center",
+    "legende": "Vue satellitaire du nord-est de Sulawesi et de la mer des Moluques, survolée par le panache du Soputan le 3 juillet 2011.",
+    "preuve_droits": "https://science.nasa.gov/earth/faq/",
+    "licence": "Public domain",
+    "statut": "candidat; vérifier visibilité de la mer et droit"
+  }
+]
