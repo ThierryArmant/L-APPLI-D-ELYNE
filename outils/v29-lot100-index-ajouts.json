@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "lot": 100,
+  "images": [
+    {
+      "fichier": "v-serguei-korolev.webp",
+      "titre": "Sergueï Korolev",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Soviet_Union_1969_CPA_3731_stamp_(Sergei_Korolev).jpg",
+      "licence": "Domaine public (timbre officiel soviétique, reproduit intégralement)",
+      "auteur": "Poste de l’URSS (Почта СССР), reproduction numérisée par le contributeur Commons",
+      "credit": "Timbre officiel soviétique de 1969 à l'effigie de Sergueï Korolev, émis par la Poste de l'URSS ; document philatélique reproduit dans son intégralité, non portrait photographique isolé. — Poste de l’URSS (Почта СССР), reproduction numérisée par le contributeur Commons — Domaine public (timbre officiel soviétique, reproduit intégralement), article 1259 du code civil russe et notice Commons — https://commons.wikimedia.org/wiki/File:The_Soviet_Union_1969_CPA_3731_stamp_(Sergei_Korolev).jpg — Conversion WebP du timbre entier, sans extraction de son illustration.",
+      "sha256": "30f445095b3167e602a80eb484129c66445fca9f5ff8ac0712c1489933a4fd78",
+      "pack": "vikidia-docs-v29-lot100-001.json"
+    }
+  ]
+}
