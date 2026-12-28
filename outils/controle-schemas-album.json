@@ -7423,5 +7423,167 @@
     "signatureSchema": "240a30aaacbb86d9145dc54c6252eedbb727710d99eceab776027dd9cdb69914",
     "decision": "schéma pédagogique validé",
     "note": "Contrôle de la consigne, de l’unité, de la plausibilité et de la relecture."
+  },
+  {
+    "theme": "Méthodes",
+    "titre": "Gérer le stress avant un contrôle",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "9e94f62fd27a8df3a653bad2ecdd0d67a337ea1e488a36b6b4089d964509dfbf",
+    "signatureSchema": "1dbafcffd1737f5ac924f4744dbf457b683c57f756226a9207e8adeaee495aa4",
+    "decision": "schéma pédagogique validé",
+    "note": "Respiration calme, ordre de travail et recul sur la note."
+  },
+  {
+    "theme": "Méthodes",
+    "titre": "Le brevet des collèges",
+    "niveau": "3e",
+    "signatureFiche": "c002badaccee635bfea995ade651ff680e882f5f1ec2aa8dd2a0491aaf41131d",
+    "signatureSchema": "cbb3596490ad13e17b3c83861c9ce123ead8f2568f230614b2edaae718c3700b",
+    "decision": "schéma pédagogique validé",
+    "note": "Quatre écrits et oral des candidats scolaires, vérifiés sur Éduscol (session 2027)."
+  },
+  {
+    "theme": "Méthodes",
+    "titre": "À quoi sert l’école",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "b4b1dae0659f9608fc7bbb332212df98c543c1183047b3fa60a7eb166e111073",
+    "signatureSchema": "be92c188b89267c2d544b31011a65991fdea167e0be75aaba61a656472e96c50",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemples originaux d’autonomie en lecture, calcul et raisonnement."
+  },
+  {
+    "theme": "Méthodes",
+    "titre": "Faire une carte mentale",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "60b5d8e06b1eb21fb52cd124e68d4b27fb6bec5496aba0a2de17f212def28725",
+    "signatureSchema": "a15850683bb318398c097a3e9d2cc75fbcc1449706b1fe0327bb15b77d496cf1",
+    "decision": "schéma pédagogique validé",
+    "note": "Étapes pour construire une carte mentale sur les Gaulois, exemple de mots-clés."
+  },
+  {
+    "theme": "Méthodes",
+    "titre": "Prendre des notes",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "20196c0be823a6b5215e14e7c0129c44558c5b1d0c83850c4d223b9a7baadc40",
+    "signatureSchema": "5dc4ba76b60b2be3a636a7c0016b2b9f6065e72da4d0fb528b8f455c2e373e1f",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemple d’abréviation d’un repère historique exact, puis complément."
+  },
+  {
+    "theme": "Méthodes",
+    "titre": "Réussir une dictée",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "7b86493b5874b1880f4572b345f7a42a9523abb71002024fbb4f472053d7e424",
+    "signatureSchema": "36d4f2958a67583602f2161f2094ed6029b11e5a1707808838a8d61f06a034cf",
+    "decision": "schéma pédagogique validé",
+    "note": "Accords du sujet et du groupe nominal, relecture ciblée."
+  },
+  {
+    "theme": "Méthodes",
+    "titre": "Apprendre du vocabulaire étranger",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "75a6172407cc9bc57a8eb4a51028a2b2efea6f6f29491476ba29274584709d05",
+    "signatureSchema": "104ce3c571e492dfa7dd79728e619c4f8e981e23fb8015f55fa97a31d14b6c1c",
+    "decision": "schéma pédagogique validé",
+    "note": "Carte recto-verso et phrase anglaise correctement traduite."
+  },
+  {
+    "theme": "Méthodes",
+    "titre": "Apprendre une poésie par cœur",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "08ff1067e80db5b8520cc80c8cf3b9678817ba66e0a2c2657fa3d2168cae46b9",
+    "signatureSchema": "3b68dae3c1747ef3622b37f53f77ce705f514b4292d78e874211a816f2b97723",
+    "decision": "schéma pédagogique validé",
+    "note": "Mémorisation par deux vers puis enchaînement ; aucune poésie protégée reproduite."
+  },
+  {
+    "theme": "Méthodes",
+    "titre": "Retenir des dates",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "8e973465f8b07e251b72ee13c8d3eee1acd4d67a3a71e08c38000564a4f8b7a6",
+    "signatureSchema": "b75c7f0d3b5315234db89e0e8d1464ca0dc8e8ae1cde4405a8910687730ac242",
+    "decision": "schéma pédagogique validé",
+    "note": "Trois repères historiques exacts, ordre non proportionnel explicite."
+  },
+  {
+    "theme": "Méthodes",
+    "titre": "Se concentrer pour travailler",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "290ee76a134b2fe7c0a5dcb7c38f36c375c0ecbc07a6045b738f2e1fee2b87b6",
+    "signatureSchema": "49a373ab33e186b8e258ae17d234cdb9858a153a3874f2f411a161f4394eff4f",
+    "decision": "schéma pédagogique validé",
+    "note": "Une seule tâche, éloignement des écrans de loisir et pause."
+  },
+  {
+    "theme": "Méthodes",
+    "titre": "Par où commencer un exercice",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "e0fd1e99e64fd845c51e248e05c1e6096e9a24b29c15b3bc45d67a9471847be3",
+    "signatureSchema": "e016a568f068c8c9f285f1ca05394c9a258c0e77e108c10273deecdacbedfdc2",
+    "decision": "schéma pédagogique validé",
+    "note": "Deux verbes de consigne, recherche d’un exemple, premier essai."
+  },
+  {
+    "theme": "Méthodes",
+    "titre": "Utiliser un dictionnaire",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "0645db4e964bb3e64ecdc5d8ec35989f8b4d3d89719a909b6621836978959ea9",
+    "signatureSchema": "0f05f522fd29299e39b106184573197a5852e2aebaafc8462bacfa5ec3a03f4f",
+    "decision": "schéma pédagogique validé",
+    "note": "Infinitif finir, ordre alphabétique fin/finir/flamme et choix du sens."
+  },
+  {
+    "theme": "Méthodes",
+    "titre": "Lire un livre en entier",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "6816e986fc7d37b7e43975477ad57f72dc698a8262d371906d32c823db08982d",
+    "signatureSchema": "0805b7725122b34533f210f8d272a0597c3031e14a1ecd738c08ff33a3c08ef4",
+    "decision": "schéma pédagogique validé",
+    "note": "120 ÷ 12 = 10 et résumé de chapitre."
+  },
+  {
+    "theme": "Méthodes",
+    "titre": "Analyser un document en histoire",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "e00cdfcb94ea81e4309413a79ed2e73cd11d4f16ca07d70162e858ad722d3932",
+    "signatureSchema": "0ee42db32522b57aa16b9fdcc0a749fef7a42c0bd7c2becb70faa54f7f35fd42",
+    "decision": "schéma pédagogique validé",
+    "note": "Rigaud, 1701 : exemple de méthode, distinction observation/interprétation."
+  },
+  {
+    "theme": "Méthodes",
+    "titre": "Faire un croquis de géographie",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "991f4f412c54c3144e74ef98c16639697675dcfc67fe102e7c9a30ce543b7325",
+    "signatureSchema": "ba822edb160ee9ff22e213c3fd07b8d9c715b952d67f598bc04cf375405c8e6a",
+    "decision": "schéma pédagogique validé",
+    "note": "Trois types de figurés et légende expliqués, pas de fausse carte."
+  },
+  {
+    "theme": "Méthodes",
+    "titre": "Écrire une réponse complète",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "94e0597cccac280bdd472d004f30d1e4231e49b01406ef7e8c5e7a5600862a65",
+    "signatureSchema": "2e91077cda29617737e053da046eb687dfdd0eb11aca187bdbdec33dbced7d86",
+    "decision": "schéma pédagogique validé",
+    "note": "Exemple original de réponse justifiée sur la fusion de la glace."
+  },
+  {
+    "theme": "Méthodes",
+    "titre": "Mieux mémoriser",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "83f17b613e939e1e2541857270f5f8d30bdbc4ebf5696b04aace131b9d478ed6",
+    "signatureSchema": "c06de5bddf9a8a4d55bece824ca4c22a5e1109f7bec5b0c03a13184d4d32e4f1",
+    "decision": "schéma pédagogique validé",
+    "note": "Rappel actif espacé et sommeil."
+  },
+  {
+    "theme": "Méthodes",
+    "titre": "Travailler avec Lilo sans tricher",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "13d3cccf0863e71556a6cc5cc8d7ef18298d0bc3e3d983ed26a910f87278ee34",
+    "signatureSchema": "c41f30f34dca22efb37b294e937f0b22d80d03f90a5ff2b0feec1b925faf9b5d",
+    "decision": "schéma pédagogique validé",
+    "note": "Indice plutôt que réponse ; rappel de la possibilité d’erreur de l’assistant."
   }
 ]
