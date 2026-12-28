@@ -1,0 +1,39 @@
+name: V29 lot 117 — nouvelles archives à contrôler
+on:
+  push:
+    branches: [gpt-v29-lot111-galeries]
+    paths: ['.github/workflows/v29-lot117.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  collecte:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: gpt-v29-consolidation-archives-101
+      - uses: actions/checkout@v4
+        with:
+          path: collecte-script
+          ref: gpt-v29-lot111-galeries
+          sparse-checkout: |
+            outils/v29-lot117.py
+            outils/v29-lot117-choix.json
+          sparse-checkout-cone-mode: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: v29-lot111-candidats
+          run-id: 52402103144
+          github-token: ${{ github.token }}
+          path: lot111
+      - run: python -m pip install pillow
+      - run: |
+          node tests-sherpa/test-v29-inventaire.cjs > inventaire117.json
+          python collecte-script/outils/v29-lot117.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v29-lot117-candidats
+          path: lot117/
