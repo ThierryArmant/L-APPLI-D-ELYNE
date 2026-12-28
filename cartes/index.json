@@ -31193,6 +31193,39 @@
       "sha256": "09df80c1dde0c052178d5db226905f7975b1624c423c1e0e13364982ba43e6ca",
       "type": "document",
       "pack": "v29-lot105-reserves-07.json"
+    },
+    {
+      "fichier": "v-iguane-rose.webp",
+      "titre": "Iguane rose",
+      "type": "schema",
+      "source": "https://www.galapagos.org/about_galapagos/biodiversity/",
+      "auteur": "Équipe pédagogique Mon Carnet Élyne",
+      "licence": "CC0",
+      "credit": "Schéma simplifié original de la coloration rose et sombre de Conolophus marthae et de son habitat limité au volcan Wolf sur Isabela. Ce n'est pas une photographie ni une restitution anatomique de précision. — Création originale Mon Carnet Élyne, CC0 (https://creativecommons.org/publicdomain/zero/1.0/). Source factuelle : https://www.galapagos.org/about_galapagos/biodiversity/",
+      "sha256": "3cf18b3bc6f58cd34345d87ce6e272b76f02ba251bc0085f3901bb9592e23858",
+      "pack": "v29-lot106-schemas.json"
+    },
+    {
+      "fichier": "v-carolyn-carlson.webp",
+      "titre": "Carolyn Carlson",
+      "type": "schema",
+      "source": "https://carolyncarlson.fr/biographie",
+      "auteur": "Équipe pédagogique Mon Carnet Élyne",
+      "licence": "CC0",
+      "credit": "Frise biographique originale de quatre étapes du parcours de Carolyn Carlson. La silhouette de danse est symbolique, non un portrait. — Création originale Mon Carnet Élyne, CC0 (https://creativecommons.org/publicdomain/zero/1.0/). Source factuelle : https://carolyncarlson.fr/biographie",
+      "sha256": "7da76f090954f9940c7ffe2ceb1ac1a26288e36065345beaaa25299fa3609cf3",
+      "pack": "v29-lot106-schemas.json"
+    },
+    {
+      "fichier": "v-bart-l-ours.webp",
+      "titre": "Bart l'ours",
+      "type": "schema",
+      "source": "https://www.vitalground.org/Bart%20the%20Bear/",
+      "auteur": "Équipe pédagogique Mon Carnet Élyne",
+      "licence": "CC0",
+      "credit": "Comparaison de taille indicative et repères biographiques de Bart, ours brun acteur ; silhouettes symboliques, pas de photographie. Conversions arrondies de 9 pieds 6 pouces et 1500 livres. — Création originale Mon Carnet Élyne, CC0 (https://creativecommons.org/publicdomain/zero/1.0/). Source factuelle : https://www.vitalground.org/Bart%20the%20Bear/",
+      "sha256": "47c6b4e0e8b1f453fc791cf6794671aa860f9a47b4fc0561c5b2cd1c666649db",
+      "pack": "v29-lot106-schemas.json"
     }
   ],
   "comparaisons": [
