@@ -25286,6 +25286,17 @@
       "credit": "Miniature des Chroniques de Froissart montrant le couronnement de Benoît XIII en 1394, durant le Grand Schisme d’Occident. — Peintre des Chroniques de Froissart — Public domain  — Bibliothèque nationale de France FR 2646, Folio 190,   verso — Wikimedia Commons. Mise à l’échelle sans recadrage supplémentaire.",
       "sha256": "313664907744c468c30cbb35ddcb70c473c71d019627ee01db735d764c626a48",
       "pack": "vikidia-docs-v29-lot69-008.json"
+    },
+    {
+      "fichier": "v-tracteur.webp",
+      "titre": "Tracteur",
+      "type": "photo",
+      "source": "https://www.usgs.gov/media/images/farmers-application-fertilizer",
+      "licence": "Public domain",
+      "auteur": "USGS / Water Resources Mission Area",
+      "credit": "Tracteur agricole tirant un appareil d’épandage dans une parcelle cultivée. — USGS / Water Resources Mission Area — Public domain https://www.usgs.gov/media/images/farmers-application-fertilizer — Photographie institutionnelle, mise à l’échelle sans recadrage.",
+      "sha256": "a482509101d9b88fcaf9521cd5780a0b4b3af01a145b21c607b1ef77056077e5",
+      "pack": "vikidia-docs-v29-lot71-001.json"
     }
   ],
   "comparaisons": [
