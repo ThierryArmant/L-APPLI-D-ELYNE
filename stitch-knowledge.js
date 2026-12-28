@@ -7514,7 +7514,7 @@ Poséidon|poseidon|Dieu de la mer, il tient un trident. On le croyait responsabl
 Apollon|apollon|Dieu de la musique, de la lumière et des oracles, il joue de la lyre. Son grand sanctuaire est à Delphes.
 Artémis|artemis|Sœur jumelle d’Apollon, elle chasse avec un arc et protège les animaux sauvages. La biche l’accompagne souvent.
 @Les héros
-Héraclès|heracles|Hercule en latin. Ici, il porte la peau du lion de Némée, son premier travail.
+Héraclès|heracles|Hercule en latin. Ici, il combat le lion de Némée, son premier travail.
 Thésée et le Minotaure|thesee|Au fond du labyrinthe de Crète, Thésée tue le monstre à tête de taureau. Le fil d’Ariane l’aide à retrouver la sortie.
 Les murs de Troie|murs-de-troie|Ces remparts se trouvent à Hisarlik, en Turquie. Ils appartiennent à la ville que l’on pense être Troie, mais ne prouvent pas que l’histoire du cheval est vraie.|odyssee-et-la-guerre-de-troie
 Ulysse et les sirènes|ulysse|Attaché au mât, Ulysse écoute le chant sans pouvoir les rejoindre. Pour les Grecs, les sirènes avaient un corps d’oiseau !
@@ -7610,7 +7610,7 @@ Le masque à gaz|masque|Des gaz de combat sont utilisés à grande échelle à p
 Le canon de 75|canon|Rapide et précis, il est célèbre dans l’armée française. L’artillerie cause la plupart des pertes de cette guerre.
 Le char Renault|char|Petit et léger, avec une tourelle qui tourne, le FT de 1917 a servi de modèle à de nombreux chars.
 L’avion|avion|D’abord utilisé pour observer, l’avion devient une arme. Georges Guynemer est l’un des pilotes français les plus connus.
-Le pigeon Vaillant|pigeon|En juin 1916, il porte le dernier message du fort de Vaux, près de Verdun. Quand les téléphones sont coupés, les pigeons sont précieux.
+Le pigeon Vaillant|pigeon|En juin 1916, il porte le dernier message du fort de Vaux, près de Verdun. Quand les téléphones sont coupés, les pigeons sont précieux. Cette plaque du fort de Vaux rend hommage aux pigeons et aux colombophiles.
 Les objets des poilus|artisanat|Pour s’occuper, des soldats fabriquent des bagues, des vases ou des briquets avec des douilles d’obus.
 @Écrire et tenir
 La carte postale|lettre|Le soldat Maurice Izambard écrit à son épouse le 6 avril 1915. Les lettres étaient souvent lues par la censure.|1914-1918-une-lettre-du-front
