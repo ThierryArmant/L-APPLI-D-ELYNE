@@ -1,0 +1,23 @@
+name: V29 - Recherche alternative de notices Vikidia
+on:
+  push:
+    branches: [gpt-v29-recherche-alternative]
+    paths: ['.github/workflows/v29-recherche-alternative.yml']
+permissions:
+  contents: read
+concurrency:
+  group: v29-recherche-alternative-notices
+  cancel-in-progress: false
+jobs:
+  notices:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: python outils/v29-recherche-alternative.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v29-alternative-notices
+          path: vikidia-alternative-notices/
+          retention-days: 7
