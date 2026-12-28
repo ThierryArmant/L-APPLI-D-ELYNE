@@ -1,0 +1,23 @@
+name: V29 lot 114 — cartes Natural Earth
+on:
+  push:
+    branches: [gpt-v29-lot114-cartes]
+    paths: ['.github/workflows/v29-lot114.yml']
+permissions:
+  contents: read
+jobs:
+  cartes:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -m pip install pillow
+      - run: |
+          mkdir -p ne114
+          for n in ne_50m_admin_0_countries ne_50m_admin_1_states_provinces ne_10m_geography_regions_polys ne_10m_geography_marine_polys ne_10m_populated_places_simple ne_10m_rivers_lake_centerlines; do
+            curl -fsSL "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/$n.geojson" -o "ne114/$n.geojson"
+          done
+          python outils/v29-lot114-cartes.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: v29-lot114-cartes
+          path: lot114/
