@@ -29,3 +29,5 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git commit -m "V29 : rendu des reperes lot 89 pour controle visuel"
           git push origin HEAD:refs/heads/gpt-v29-lot89-reperes-fiction
+
+# Relance des quatre repères corrigés.
