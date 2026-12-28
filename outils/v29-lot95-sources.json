@@ -1,0 +1,93 @@
+[
+  {
+    "titre": "Race (chat)",
+    "fichier": "v-race-chat.webp",
+    "commons": "Cornish Rex.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cornish_Rex.jpg"
+  },
+  {
+    "titre": "Proche-Orient",
+    "fichier": "v-proche-orient.webp",
+    "commons": "East coast of Mediterranean sea location map.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:East_coast_of_Mediterranean_sea_location_map.svg"
+  },
+  {
+    "titre": "Troubadour",
+    "fichier": "v-troubadour.webp",
+    "commons": "Bertran de Lamanon.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Bertran_de_Lamanon.png"
+  },
+  {
+    "titre": "Mathilde d'Écosse",
+    "fichier": "v-mathilde-d-ecosse.webp",
+    "commons": "EditeMatildeEscócia.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:EditeMatildeEsc%C3%B3cia.jpg"
+  },
+  {
+    "titre": "Hunter (cheval)",
+    "fichier": "v-hunter-cheval.webp",
+    "commons": "Irish Sport Horse - Assagart Lord Lancer.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Irish_Sport_Horse_-_Assagart_Lord_Lancer.jpg"
+  },
+  {
+    "titre": "Sergueï Korolev",
+    "fichier": "v-serguei-korolev.webp",
+    "commons": "Korolyov (1927).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Korolyov_(1927).jpg"
+  },
+  {
+    "titre": "Louis de Buade de Frontenac",
+    "fichier": "v-louis-de-buade-de-frontenac.webp",
+    "commons": "Louis de Buade de Frontenac.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Louis_de_Buade_de_Frontenac.jpg"
+  },
+  {
+    "titre": "Lance-pierre",
+    "fichier": "v-lance-pierre.webp",
+    "commons": "Slingshot (weapon).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Slingshot_(weapon).jpg"
+  },
+  {
+    "titre": "Volkssturm",
+    "fichier": "v-volkssturm.webp",
+    "commons": "Bundesarchiv Bild 146-1974-120-20A, Alter Mann mit Armbinde \"Deutscher Volkssturm\".jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1974-120-20A%2C_Alter_Mann_mit_Armbinde_%22Deutscher_Volkssturm%22.jpg"
+  },
+  {
+    "titre": "T-34",
+    "fichier": "v-t-34.webp",
+    "commons": "T-34-85 tank at the Imperial War Museum London.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:T-34-85_tank_at_the_Imperial_War_Museum_London.jpg"
+  },
+  {
+    "titre": "Persécution des chrétiens dans la Rome antique",
+    "fichier": "v-persecution-des-chretiens-dans-la-rome-antique.webp",
+    "commons": "Catacombe.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Catacombe.jpg"
+  },
+  {
+    "titre": "Duncan Ier",
+    "fichier": "v-duncan-ier.webp",
+    "commons": "Jacob Jacobsz de Wet II (Haarlem 1641-2 - Amsterdam 1697) - Duncan I, King of Scotland (1034-40) - RCIN 403308 - Royal Collection.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Jacob_Jacobsz_de_Wet_II_(Haarlem_1641-2_-_Amsterdam_1697)_-_Duncan_I%2C_King_of_Scotland_(1034-40)_-_RCIN_403308_-_Royal_Collection.jpg"
+  },
+  {
+    "titre": "Bataille d'Alep",
+    "fichier": "v-bataille-d-alep.webp",
+    "commons": "Aleppo old city after war.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Aleppo_old_city_after_war.jpg"
+  },
+  {
+    "titre": "Eudes III de Bourgogne",
+    "fichier": "v-eudes-iii-de-bourgogne.webp",
+    "commons": "Sceau de Eudes III Duc de Bourgogne.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Sceau_de_Eudes_III_Duc_de_Bourgogne.png",
+    "exception_resolution": "Document ancien rare : sceau reproduit en 1779, taille native, inspection individuelle obligatoire"
+  },
+  {
+    "titre": "Bataille de Kiev (2022)",
+    "fichier": "v-bataille-de-kiev-2022.webp",
+    "commons": "House in Kyiv (Podilskyi District) after shelling on 15 March 2022 (03).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:House_in_Kyiv_(Podilskyi_District)_after_shelling_on_15_March_2022_(03).jpg"
+  }
+]
