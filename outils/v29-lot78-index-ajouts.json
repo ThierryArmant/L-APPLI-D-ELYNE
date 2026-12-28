@@ -1,0 +1,125 @@
+{
+  "images": [
+    {
+      "fichier": "v-heros.webp",
+      "titre": "Héros",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Herakles_Olympos_Louvre_F30.jpg",
+      "licence": "Public domain",
+      "auteur": "Amasis (potier), Peintre d’Amasis ; photographie Bibi Saint-Pol (2007)",
+      "credit": "Héraclès entrant dans l’Olympe, détail d’une céramique grecque antique conservée au Louvre : exemple de héros mythologique. — Amasis (potier), Peintre d’Amasis ; photographie Bibi Saint-Pol (2007) — Public domain (mention sur la notice Commons) — https://commons.wikimedia.org/wiki/File:Herakles_Olympos_Louvre_F30.jpg — Vignette officielle redimensionnée en WebP, licence conservée.",
+      "sha256": "80411688e020f8ac85e39dbf26d068e949c78ab4fe11f88ab7f72e66be90995c",
+      "pack": "vikidia-docs-v29-lot78-001.json"
+    },
+    {
+      "fichier": "v-homme-au-masque-de-fer.webp",
+      "titre": "Homme au masque de fer",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:L%27homme_au_masque_de_fer,_acte_d%27%C3%A9crou,_1698.jpg",
+      "licence": "Public domain",
+      "auteur": "Agence de presse Meurisse / Bibliothèque nationale de France, Gallica btv1b90561976",
+      "credit": "Registre de la Bastille mentionnant l’incarcération du prisonnier au masque de fer en 1698 : archive historique, pas un portrait. — Agence de presse Meurisse / Bibliothèque nationale de France, Gallica btv1b90561976 — Public domain (mention sur la notice Commons) — https://commons.wikimedia.org/wiki/File:L%27homme_au_masque_de_fer,_acte_d%27%C3%A9crou,_1698.jpg — Vignette officielle redimensionnée en WebP, licence conservée.",
+      "sha256": "8de224ca0993c1ef9f58d86300924825477495f1d84691102a6bdad139572e64",
+      "pack": "vikidia-docs-v29-lot78-002.json"
+    },
+    {
+      "fichier": "v-lapin-angora.webp",
+      "titre": "Lapin angora",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Joey_Giant_Angora_Buck-rebalanced.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Oldhaus ; retouche Devvyn",
+      "credit": "Lapin angora géant à la fourrure très longue et abondante. — Oldhaus ; retouche Devvyn — CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0 — https://commons.wikimedia.org/wiki/File:Joey_Giant_Angora_Buck-rebalanced.jpg — Vignette officielle redimensionnée en WebP, licence conservée.",
+      "sha256": "3c2cb35e1ad4764b0bf9f3cb737aaf1221a5b8469475d20193f4ebc1cbc810b0",
+      "pack": "vikidia-docs-v29-lot78-003.json"
+    },
+    {
+      "fichier": "v-lisiere.webp",
+      "titre": "Lisière",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Edge_Effect.jpg",
+      "licence": "CC BY 2.0",
+      "auteur": "Nicholas",
+      "credit": "Lisière forestière entre arbres et milieu ouvert, en Pennsylvanie (États-Unis). — Nicholas — CC BY 2.0 https://creativecommons.org/licenses/by/2.0 — https://commons.wikimedia.org/wiki/File:Edge_Effect.jpg — Vignette officielle redimensionnée en WebP, licence conservée.",
+      "sha256": "eb6290dc4ab6b13437045c013cb76a420ef20b2e6600beeb30e406e69d45732d",
+      "pack": "vikidia-docs-v29-lot78-004.json"
+    },
+    {
+      "fichier": "v-louis-de-france-1707-1712.webp",
+      "titre": "Louis de France (1707-1712)",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Acte_de_naissance_1707.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Michelon2805",
+      "credit": "Registre de la paroisse Notre-Dame de Versailles mentionnant en 1707 l’ondoiement de Louis de France, duc de Bretagne : archive historique, pas un portrait. — Michelon2805 — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 — https://commons.wikimedia.org/wiki/File:Acte_de_naissance_1707.jpg — Vignette officielle redimensionnée en WebP, licence conservée.",
+      "sha256": "c9aad94dbbfec84731013b6876262398f6aaf28c22e2b5730a916405a6318e37",
+      "pack": "vikidia-docs-v29-lot78-005.json"
+    },
+    {
+      "fichier": "v-louis-v-le-faineant.webp",
+      "titre": "Louis V le Fainéant",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Dipl%C3%B4me_de_Lothaire_et_Louis_V.jpg",
+      "licence": "Public domain",
+      "auteur": "Chancellerie des rois Lothaire et Louis V / Archives nationales, K/17/5/R",
+      "credit": "Diplôme royal de Lothaire et Louis V donné à Compiègne le 2 mars 986 : document médiéval, pas un portrait. — Chancellerie des rois Lothaire et Louis V / Archives nationales, K/17/5/R — Public domain (mention sur la notice Commons) — https://commons.wikimedia.org/wiki/File:Dipl%C3%B4me_de_Lothaire_et_Louis_V.jpg — Vignette officielle redimensionnée en WebP, licence conservée.",
+      "sha256": "5e6756ccd7f4fdcecc30b62b090ac3470cb8a97b7b8ee7ea5cbe1f73d353bc02",
+      "pack": "vikidia-docs-v29-lot78-006.json"
+    },
+    {
+      "fichier": "v-matthias-grunewald.webp",
+      "titre": "Matthias Grünewald",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Die_hll._Erasmus_und_Mauritius_Matthias_Gr%C3%BCnewald.jpg",
+      "licence": "Public domain",
+      "auteur": "Matthias Grünewald ; reproduction Yelkrokoyade (2015)",
+      "credit": "Rencontre de saint Érasme et de saint Maurice, œuvre de Matthias Grünewald ; le tableau montre son travail, pas le portrait du peintre. — Matthias Grünewald ; reproduction Yelkrokoyade (2015) — Public domain (mention sur la notice Commons) — https://commons.wikimedia.org/wiki/File:Die_hll._Erasmus_und_Mauritius_Matthias_Gr%C3%BCnewald.jpg — Vignette officielle redimensionnée en WebP, licence conservée.",
+      "sha256": "2464ddbb0426953bab80e47ae33ad0d753e0c62799b3fb8f21bb5a8faf02ab44",
+      "pack": "vikidia-docs-v29-lot78-007.json"
+    },
+    {
+      "fichier": "v-ogooue.webp",
+      "titre": "Ogooué",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Ogoou%C3%A9.JPG",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Susi4",
+      "credit": "Le fleuve Ogooué au Gabon, traversant un paysage forestier. — Susi4 — CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0 — https://commons.wikimedia.org/wiki/File:Ogoou%C3%A9.JPG — Vignette officielle redimensionnée en WebP, licence conservée.",
+      "sha256": "d75ca337dc4b2ab05051d2e6b6c4f08526e3f92d0132790cc08682c326685077",
+      "pack": "vikidia-docs-v29-lot78-008.json"
+    },
+    {
+      "fichier": "v-pelagornis-sandersi.webp",
+      "titre": "Pelagornis sandersi",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Pelagornis_sandersi.png",
+      "licence": "CC BY 3.0",
+      "auteur": "Jaime A. Headden (Qilong)",
+      "credit": "Reconstitution scientifique du crâne de Pelagornis sandersi, oiseau marin disparu, avec son bec à pseudo-dents. Dessin anatomique et non photographie. — Jaime A. Headden (Qilong) — CC BY 3.0 https://creativecommons.org/licenses/by/3.0 — https://commons.wikimedia.org/wiki/File:Pelagornis_sandersi.png — Vignette officielle redimensionnée en WebP, licence conservée.",
+      "sha256": "8801cd90c31be5c336db1a7f7d45c7ccf111efa0783461719581cfded04f4ada",
+      "pack": "vikidia-docs-v29-lot78-009.json"
+    },
+    {
+      "fichier": "v-piment.webp",
+      "titre": "Piment",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Piment_fort.jpg",
+      "licence": "CC BY 3.0",
+      "auteur": "Atilin",
+      "credit": "Plant de piments forts portant des fruits de couleurs différentes. — Atilin — CC BY 3.0 https://creativecommons.org/licenses/by/3.0 — https://commons.wikimedia.org/wiki/File:Piment_fort.jpg — Vignette officielle redimensionnée en WebP, licence conservée.",
+      "sha256": "68dbe37b9ff3f0fb6b39e46f0c59361492e16c6e9d4f4fd40e0eb3077cd7900b",
+      "pack": "vikidia-docs-v29-lot78-010.json"
+    },
+    {
+      "fichier": "v-premiere-revolution-anglaise.webp",
+      "titre": "Première révolution anglaise",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:0_Charles_1er_d%27Angleterre_-_Antoon_Van_Dyck_(1).JPG",
+      "licence": "Public domain",
+      "auteur": "Anthony van Dyck ; reproduction Jean-Pol Grandmont (2013)",
+      "credit": "Portrait de Charles Ier d’Angleterre par Anthony van Dyck : le souverain est une figure centrale du conflit politique et de la première révolution anglaise ; ce n’est pas une scène de bataille. — Anthony van Dyck ; reproduction Jean-Pol Grandmont (2013) — Public domain (mention sur la notice Commons) — https://commons.wikimedia.org/wiki/File:0_Charles_1er_d%27Angleterre_-_Antoon_Van_Dyck_(1).JPG — Vignette officielle redimensionnée en WebP, licence conservée.",
+      "sha256": "acbcf594821ed6cc50df09cea880f919fe03d5a3e4e576a242919e31c6a9a888",
+      "pack": "vikidia-docs-v29-lot78-011.json"
+    }
+  ]
+}
