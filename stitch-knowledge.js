@@ -208,7 +208,7 @@ const stitchKnowledge=(()=>{
   {"id":"savoir-culture-generale-les-vikings","g":"CM,6e,5e,4e,3e","s":"Culture générale","title":"Les vikings","rule":"Marins, marchands et guerriers venus de Scandinavie, entre le VIIIe et le XIe siècle. Ils ont atteint l’Amérique vers l’an 1000 et ont donné leur nom à la Normandie. Leurs casques n’avaient pas de cornes.","ex":"","qa":[["Les casques vikings avaient-ils des cornes ?","non"]],"src":"Savoirs Lilo V16","alias":"viking|casque viking"},
   {"id":"savoir-culture-generale-les-chevaliers-et-les-chateaux-forts","g":"CM,6e,5e,4e,3e","s":"Culture générale","title":"Les chevaliers et les châteaux forts","rule":"Le chevalier est un guerrier à cheval au service d’un seigneur. Il reçoit ses armes lors de l’adoubement. Le château fort protège avec ses remparts, ses fossés, son pont-levis et son donjon.","ex":"","qa":[["Comment s’appelle la cérémonie qui fait un chevalier ?","l’adoubement"]],"src":"Savoirs Lilo V16","alias":"chevalier|chateau fort|donjon|adoubement|tournoi"},
   {"id":"savoir-culture-generale-les-pirates-et-les-corsaires","g":"CM,6e,5e,4e,3e","s":"Culture générale","title":"Les pirates et les corsaires","rule":"Un pirate attaque les navires pour lui-même : il est hors la loi. Un corsaire a une lettre du roi qui l’autorise à attaquer les navires ennemis en temps de guerre, comme Surcouf, de Saint-Malo.","ex":"","qa":[["Qui avait l’autorisation du roi ?","le corsaire"]],"src":"Savoirs Lilo V16","alias":"pirate|corsaire|surcouf|difference pirate corsaire"},
-  {"id":"savoir-culture-generale-le-titanic","g":"CM,6e,5e,4e,3e","s":"Culture générale","title":"Le Titanic","rule":"Ce paquebot britannique heurte un iceberg dans la nuit du 14 au 15 avril 1912, pendant son premier voyage. Plus de 1 500 personnes meurent, notamment parce qu’il manquait des canots.","ex":"","qa":[["Qu’a heurté le Titanic ?","un iceberg"]],"src":"Savoirs Lilo V16","alias":"titanic|naufrage"},
+  {"id":"savoir-culture-generale-le-titanic","g":"CM,6e,5e,4e,3e","s":"Culture générale","title":"Le Titanic","rule":"Ce paquebot britannique heurte un iceberg dans la nuit du 14 au 15 avril 1912, pendant son premier voyage. Environ 1 500 personnes meurent, notamment parce qu’il manquait des canots.","ex":"","qa":[["Qu’a heurté le Titanic ?","un iceberg"]],"src":"Savoirs Lilo V16","alias":"titanic|naufrage"},
   {"id":"savoir-culture-generale-le-chocolat-et-le-pain","g":"CM,6e,5e,4e,3e","s":"Culture générale","title":"Le chocolat et le pain","rule":"Le chocolat vient des graines du cacaoyer, un arbre d’Amérique ; on les fermente, les torréfie et les broie. Le pain est fait de farine, d’eau, de sel et de levure : la levure produit un gaz qui gonfle la pâte.","ex":"","qa":[["De quel arbre vient le chocolat ?","le cacaoyer"]],"src":"Savoirs Lilo V16","alias":"chocolat|d ou vient le chocolat|cacao|comment on fait le pain|levure"},
   {"id":"savoir-culture-generale-la-tomate-est-un-fruit","g":"CM,6e,5e,4e,3e","s":"Culture générale","title":"La tomate est un fruit","rule":"Pour le botaniste, un fruit vient de la fleur et contient les graines : la tomate, la courgette et le concombre sont donc des fruits. En cuisine, on les appelle légumes.","ex":"","qa":[["Pour le botaniste, la tomate est-elle un fruit ?","oui"]],"src":"Savoirs Lilo V16","alias":"tomate fruit|tomate legume|fruit ou legume|difference fruit legume"},
   {"id":"savoir-culture-generale-pourquoi-les-feuilles-tombent-en-automne","g":"CM,6e,5e,4e,3e","s":"Culture générale","title":"Pourquoi les feuilles tombent en automne","rule":"En automne, l’arbre cesse de fabriquer la chlorophylle, verte. On voit alors le jaune et l’orange. Puis il laisse tomber ses feuilles, ce qui évite de perdre de l’eau quand le sol est froid.","ex":"Le sapin garde ses aiguilles en hiver. Le mélèze est un conifère, lui aussi, mais il les perd.","qa":[["Quelle substance rend les feuilles vertes ?","la chlorophylle"]],"src":"Savoirs Lilo V16","alias":"feuille tombe|feuilles automne|feuilles jaunes|arbre perd ses feuilles"},
@@ -6357,7 +6357,7 @@ Son père|Otto Frank, seul survivant, fait publier le journal en 1947. Il est tr
 # Le Titanic;Titanic
 Un géant|Long de 269 mètres, il part de Southampton le 10 avril 1912 vers New York.
 La nuit du 14 avril|Il heurte un iceberg peu avant minuit et coule en moins de trois heures.
-Trop peu de canots|Il n’y avait de la place que pour la moitié des passagers environ. Plus de 1 400 personnes meurent.
+Trop peu de canots|Il n’y avait de la place que pour la moitié des passagers environ. Environ 1 500 personnes meurent.
 Ce qui a changé|On impose ensuite assez de canots pour tous, et une surveillance des glaces.
 L’épave|Elle est retrouvée en 1985, à environ 3 800 mètres de profondeur.
 # Zeus
@@ -7160,6 +7160,123 @@ Des voyageurs|Algèbre, sucre et chiffre viennent de l’arabe, piano de l’ita
 `;const nn=t=>String(t||'').toLowerCase().replace(/œ/g,'oe').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim(),M=new Map,N=[];
  for(const b of B.split(/\n# /).slice(1)){const [t,...L]=b.trim().split('\n'),n=t.split(';').map(s=>s.trim()),P=L.map(l=>{const i=l.indexOf('|');return [l.slice(0,i),l.slice(i+1)]});N.push(n);for(const k of n)M.set(nn(k),P)}
  const pour=c=>c&&M.get(nn(c.title))||[];
+ // Réponses courtes aux questions d'enfants : utilisées par la conversation, pas affichées dans « Dis-m'en plus ».
+ const R=new Map;for(const b of `
+# Cléopâtre
+Sa mort|Après sa défaite contre Octave, Cléopâtre meurt à Alexandrie, en 30 avant Jésus-Christ. On ne sait pas exactement comment. Une légende célèbre parle d’une morsure de serpent.
+Ses enfants|Cléopâtre a eu quatre enfants. L’aîné, Césarion, fils de Jules César, est tué sur l’ordre d’Octave. Les trois autres, fils et fille de Marc Antoine, sont emmenés à Rome et élevés par Octavie, la sœur d’Octave. Sa fille, Cléopâtre Séléné, devient plus tard reine de Maurétanie, en Afrique du Nord.
+Ses amours|Cléopâtre a eu une histoire d’amour avec Jules César, puis avec Marc Antoine. C’étaient aussi des alliances pour protéger son royaume. Ce qu’elle ressentait vraiment, personne ne peut le savoir.
+# Le loup
+Combien de loups en France|Il y avait environ 1 360 loups en France pendant l’hiver 2025-2026, selon l’Office français de la biodiversité. C’est une estimation, refaite chaque année.
+Le loup et l’homme|Le loup se méfie des humains et les évite. Les attaques sur des personnes sont extrêmement rares. Le méchant loup des contes est un personnage inventé.
+Les loups célèbres|Les loups les plus célèbres viennent des histoires : le grand méchant loup du Petit Chaperon rouge, ou la louve qui nourrit Romulus et Rémus dans la légende de Rome.
+# Les abeilles et le miel
+La piqûre|Quand une abeille à miel pique un humain, son dard a de petits crochets et reste planté dans la peau. Il s’arrache de son corps, et elle meurt peu après. La plupart des autres espèces d’abeilles gardent leur dard.
+Les guêpes|Une guêpe peut piquer plusieurs fois, car son dard ne reste généralement pas planté. Les guêpes ne font pas de miel.
+La reine|La reine des abeilles pond les œufs, parfois plus de mille par jour au printemps. Elle ne commande pas la ruche comme une reine de conte.
+# Le Japon
+Ce qu’on mange au Japon|Au Japon, on mange beaucoup de riz, de poisson, de nouilles et de soupe miso. Les sushis sont faits de riz vinaigré, souvent avec du poisson cru. On mange avec des baguettes.
+Les volcans du Japon|Le Japon a plus de cent volcans actifs. Le plus célèbre est le mont Fuji, qui est aussi la plus haute montagne du pays, avec 3 776 mètres.
+# Les chevaliers et les châteaux forts
+Le poids d’une armure|Une armure complète de chevalier, à la fin du Moyen Âge, pesait environ 20 à 25 kilos. Le poids était réparti sur tout le corps : le chevalier pouvait marcher, courir et monter à cheval.
+Les filles et la chevalerie|Au Moyen Âge, presque tous les chevaliers étaient des hommes. Quelques femmes nobles ont pourtant défendu leur château ou commandé des troupes.
+# Les gladiateurs
+Des femmes dans l’arène|Des femmes gladiateurs ont existé, mais elles étaient rares. Vers l’an 200, l’empereur Septime Sévère interdit leurs combats.
+Le public|Les femmes pouvaient assister aux combats de gladiateurs. À partir de l’empereur Auguste, la plupart devaient s’asseoir tout en haut des gradins.
+Le plus célèbre|Le gladiateur le plus célèbre est Spartacus. En 73 avant Jésus-Christ, il s’échappe et mène une grande révolte d’esclaves contre Rome.
+La mort au combat|Les gladiateurs ne mouraient pas à chaque combat. Le perdant pouvait être épargné, et beaucoup de combats finissaient sans mort.
+# Napoléon Bonaparte
+Sa taille|Napoléon n’était pas petit : il mesurait environ 1 mètre 69, une taille normale pour un homme de son époque. La légende vient des caricatures anglaises et d’une confusion entre les pouces français et les pouces anglais.
+Ses enfants|Napoléon a eu un fils avec l’impératrice Marie-Louise, né en 1811. On l’appelait le roi de Rome. Il est mort jeune, à 21 ans.
+Waterloo|Napoléon a perdu la bataille de Waterloo, le 18 juin 1815, contre les Anglais, les Prussiens et leurs alliés. Il est ensuite envoyé en exil sur l’île de Sainte-Hélène, où il meurt en 1821.
+Qui était-il|Napoléon Bonaparte est un général français né en Corse en 1769. Il prend le pouvoir en 1799 et devient empereur des Français en 1804.
+# Le chat
+Sa durée de vie|Un chat domestique vit souvent entre 12 et 18 ans. Quelques-uns dépassent 20 ans.
+# L’orage, l’éclair et le tonnerre
+Qu’est-ce que la foudre|La foudre est une énorme décharge électrique entre un nuage d’orage et le sol. L’éclair est la lumière qu’elle produit, et le tonnerre est son bruit.
+Se protéger de la foudre|La foudre est dangereuse. Pendant un orage, mets-toi à l’abri dans une maison ou une voiture fermée. Ne reste pas sous un arbre isolé, ni dans l’eau.
+# Les séismes
+Les séismes en France|Il y a des séismes en France, mais la plupart sont trop faibles pour être ressentis. Les régions les plus concernées sont les Antilles, les Pyrénées, les Alpes, la Provence et l’Alsace.
+Peut-on les prévoir|On ne sait pas prévoir le jour ni l’heure d’un séisme. On sait seulement dans quelles régions il risque de s’en produire.
+# Mars
+Vivre sur Mars|Aujourd’hui, on ne peut pas vivre sur Mars sans équipement. L’air y est très fin, presque sans oxygène, et il y fait très froid. Il faudrait une combinaison et une base bien fermée.
+# Les pirates et les corsaires
+Les pirates ont-ils existé|Les pirates ont vraiment existé, et il en existe encore aujourd’hui sur certaines mers.
+Le plus célèbre pirate|L’un des pirates les plus célèbres est l’Anglais Edward Teach, surnommé Barbe-Noire. Il attaquait les navires dans les Caraïbes et sur les côtes d’Amérique, et il est mort en 1718.
+Le trésor des pirates|Les pirates volaient surtout des marchandises : du sucre, du tissu, des armes, parfois de l’or et de l’argent. Ils se partageaient le butin et le dépensaient vite. Les trésors enterrés viennent surtout des romans.
+# Le dauphin
+Son intelligence|Les dauphins font partie des animaux les plus intelligents. Ils apprennent vite, coopèrent pour chasser et peuvent se reconnaître dans un miroir.
+Un mammifère, pas un poisson|Le dauphin n’est pas un poisson, c’est un mammifère : il respire de l’air et allaite son petit.
+# La baleine est un mammifère
+Sa respiration|La baleine respire de l’air avec des poumons, comme nous. Elle remonte à la surface et souffle par un évent, un trou situé sur le dessus de sa tête.
+Son repas|La baleine bleue mange surtout du krill, de toutes petites crevettes. Elle peut en avaler plusieurs tonnes par jour. D’autres baleines mangent aussi des petits poissons.
+La plus grosse|La baleine bleue est la plus grosse des baleines, et même le plus gros animal connu.
+# Les requins
+Mangent-ils les humains|Les requins ne chassent pas les humains pour se nourrir. Les attaques sont très rares. Quand elles arrivent, c’est souvent une erreur ou de la curiosité.
+Le sommeil des requins|Les requins se reposent, mais on connaît encore mal leur sommeil. Certaines espèces restent posées au fond, d’autres doivent continuer à nager pour respirer.
+Le plus gros requin|Le plus gros requin est le requin-baleine, qui peut dépasser 12 mètres. Il ne mange que du plancton et de petits animaux.
+# Louis XIV
+Se lavait-il|Louis XIV se lavait, mais pas comme nous. À son époque, on se méfiait de l’eau. On se frottait avec un linge propre, on changeait souvent de chemise et on se parfumait. Dire qu’il n’a pris qu’un seul bain dans sa vie est faux.
+Le Roi-Soleil|On appelle Louis XIV le Roi-Soleil parce qu’il avait choisi le Soleil comme emblème. Il voulait montrer que tout tournait autour de lui.
+Son palais|Louis XIV a d’abord habité dans plusieurs châteaux, dont le Louvre et Saint-Germain-en-Laye. En 1682, il s’installe avec sa cour à Versailles.
+Son règne|Louis XIV a régné 72 ans, de 1643 à 1715. C’est le plus long règne de l’histoire de France.
+# Les serpents
+Sont-ils tous venimeux|Tous les serpents ne sont pas venimeux : la plupart ne le sont pas. En France, les vipères sont venimeuses, alors que la plupart des couleuvres sont inoffensives.
+Le plus long|Le plus long serpent est le python réticulé, qui vit en Asie. Il peut dépasser 6 mètres. Le plus lourd est l’anaconda vert, en Amérique du Sud.
+L’ouïe des serpents|Les serpents n’ont pas d’oreilles visibles, mais ils entendent. Ils sentent surtout les vibrations, qui passent par les os de leur mâchoire.
+# Les vaccins
+Comment marche un vaccin|Un vaccin montre au corps un microbe affaibli, tué, ou seulement un petit morceau. Le corps apprend à le reconnaître et à se défendre. S’il rencontre un jour le vrai microbe, il réagit plus vite.
+# Louis Pasteur
+Virus et bactéries|Un virus et une bactérie ne sont pas la même chose. Une bactérie est une cellule vivante, qui peut se multiplier seule. Un virus est bien plus petit, et il a besoin d’entrer dans une cellule pour se multiplier.
+Ce qu’il a fait|Louis Pasteur a montré le rôle des microbes dans certaines maladies. Il a aussi mis au point le vaccin contre la rage en 1885 et la pasteurisation.
+# Les trous noirs
+Le Soleil deviendra-t-il un trou noir|Le Soleil ne deviendra pas un trou noir : il n’est pas assez lourd pour cela. Dans environ 5 milliards d’années, il gonflera, puis il finira en une petite étoile appelée naine blanche.
+# Le tyrannosaure
+Avait-il des plumes|Le tyrannosaure adulte avait sans doute surtout des écailles : on a retrouvé des traces de sa peau. Certains de ses cousins plus anciens avaient des plumes.
+# Le cœur
+Pourquoi il accélère|Quand tu cours, tes muscles ont besoin de plus d’oxygène. Ton cœur bat plus vite pour leur envoyer plus de sang. Quand tu te reposes, il ralentit.
+Le cœur pendant le sommeil|Quand tu dors, ton cœur bat plus lentement, mais il ne s’arrête pas.
+S’il s’arrête|Le cœur bat sans pause pendant toute la vie. À cause d’une maladie ou d’un accident, il peut s’arrêter : c’est une urgence, il faut appeler le 15 ou le 112. C’est très rare chez les enfants en bonne santé.
+# Les pyramides d’Égypte
+La durée du chantier|La construction de la grande pyramide de Khéops a duré une vingtaine d’années, selon les estimations.
+À l’intérieur|Dans la grande pyramide, il y a des couloirs, une grande galerie et plusieurs chambres. Dans la chambre du roi, on voit encore un sarcophage de pierre, vide.
+# Pourquoi la mer est salée
+La profondeur de la mer|Les océans ont en moyenne environ 3 700 mètres de profondeur. L’endroit le plus profond est la fosse des Mariannes, dans le Pacifique, avec presque 11 000 mètres.
+Le fond de la mer|Au fond de la mer, il fait noir et froid. On y trouve des montagnes, des volcans et des animaux étranges, dont certains fabriquent leur propre lumière.
+# La tour Eiffel
+Le vent|Quand le vent souffle fort, le sommet de la tour Eiffel bouge un peu, de quelques centimètres. C’est normal et sans danger.
+Pourquoi on l’a construite|La tour Eiffel a été construite pour l’Exposition universelle de 1889, à Paris. Elle devait montrer ce qu’on savait faire avec le fer.
+# Mozart
+Son argent|Mozart a gagné beaucoup d’argent certaines années, mais il en dépensait beaucoup aussi. À la fin de sa vie, il a dû emprunter à des amis.
+Ses débuts|Mozart commence le clavier vers 3 ou 4 ans, et il compose ses premiers petits morceaux à 5 ans.
+# Vincent van Gogh
+Sa maladie|Vincent van Gogh a souffert de graves crises et il a été soigné dans un hôpital. Il était malade, et les médecins discutent encore de quelle maladie. Entre les crises, il peignait énormément.
+L’argent|Vincent van Gogh a vendu très peu de tableaux de son vivant. Son frère Théo l’aidait à vivre. Aujourd’hui, ses tableaux valent des millions.
+Son tableau le plus connu|Les tableaux les plus connus de Vincent van Gogh sont La Nuit étoilée et Les Tournesols.
+# La Joconde
+Pourquoi elle est si célèbre|La Joconde est célèbre pour son sourire mystérieux et pour l’art de Léonard de Vinci. Elle l’est devenue encore plus en 1911, quand elle a été volée au Louvre. On l’a retrouvée deux ans plus tard.
+# Jeanne d’Arc
+Savait-elle se battre|Jeanne d’Arc portait une armure et accompagnait les soldats au combat, où elle a été blessée. À son procès, elle a dit qu’elle préférait porter son étendard et qu’elle n’avait jamais tué personne.
+Pourquoi elle est condamnée|Jeanne d’Arc est jugée par un tribunal d’Église favorable aux Anglais. Il l’accuse d’hérésie, c’est-à-dire de croyances interdites, et elle est brûlée à Rouen en 1431. En 1456, un nouveau procès reconnaît que le premier était injuste.
+# Le cheval
+Le plus grand|Le shire, un cheval de trait anglais, est l’une des plus grandes races de chevaux. Il peut dépasser 1 mètre 80 au garrot, c’est-à-dire en haut des épaules.
+Le plus petit|Le falabella est l’une des plus petites races de chevaux : il mesure moins de 1 mètre au garrot.
+Pourquoi il dort debout|Dans la nature, le cheval est une proie. En dormant debout, il peut s’enfuir plus vite en cas de danger.
+# Les os
+Le plus grand os|Le plus grand os du corps est le fémur, l’os de la cuisse. Le plus petit est l’étrier, au fond de l’oreille.
+Combien d’os|Un adulte a 206 os. Un bébé en a davantage, car certains se soudent en grandissant.
+# Les premiers pas sur la Lune
+Combien de personnes|Douze hommes ont marché sur la Lune, entre 1969 et 1972. Le premier est l’Américain Neil Armstrong.
+# La Lune
+Des humains sur la Lune|Douze hommes ont marché sur la Lune, entre 1969 et 1972. Ils n’y ont rencontré aucun être vivant.
+Habiter sur la Lune|Personne n’habite sur la Lune. Il n’y a pas d’air à respirer, il faudrait donc vivre dans une base bien fermée.
+# Marie Curie
+Sa nationalité|Marie Curie est née polonaise, à Varsovie. Elle est devenue française en épousant Pierre Curie, en 1895.
+# Beethoven
+Composer sans entendre|Beethoven entendait la musique dans sa tête. Il notait ses idées dans des carnets, et il connaissait si bien les notes qu’il pouvait composer sans les entendre.
+Son morceau le plus célèbre|Les morceaux les plus célèbres de Beethoven sont la Lettre à Élise, le début de la Cinquième Symphonie et l’Ode à la joie.
+`.split(/\n# /).slice(1)){const [t,...L]=b.trim().split('\n');R.set(nn(t),L.map(l=>{const i=l.indexOf('|');return [l.slice(0,i),l.slice(i+1)]}))}
+ const reponses=c=>c&&R.get(nn(c.title))||[];
  const DEMANDE=/^(?:(?:oui|ok|lilo|et|alors|s il te plait|stp|allez)\s+)*(?:(?:dis|raconte|explique|donne|parle)(?:\s+(?:moi|m|nous))?\s+(?:en\s+)?(?:plus|encore|davantage|la suite)(?:\s+(?:de choses|encore|sur (?:ca|lui|elle|ce sujet)))?|(?:je (?:veux|voudrais) |j aimerais )?(?:en )?savoir plus(?:\s+(?:sur (?:ca|ce sujet)))?|(?:et )?(?:la suite|quoi d autre|quoi encore)|tu (?:en )?sais (?:plus|autre chose))(?:\s+(?:lilo|s il te plait|stp))?$/;
  const demande=q=>DEMANDE.test(nn(q));
  // Affichage : un bouton, puis toutes les parties, chacune avec sa lecture à voix haute.
@@ -7167,7 +7284,7 @@ Des voyageurs|Algèbre, sucre et chiffre viennent de l’arabe, piano de l’ita
  function bloc(c,{ouvert=false,coul='#235a91'}={}){const P=pour(c);if(!P.length)return null;const el=(t,css,x)=>{const n=document.createElement(t);n.style.cssText=css||'';if(x!==undefined)n.textContent=x;return n},d=el('div','max-width:640px;margin:12px auto;text-align:left;font-family:system-ui,-apple-system,sans-serif'),b=el('button',`display:block;margin:0 auto;min-height:52px;padding:8px 24px;border:0;border-radius:26px;background:${coul};color:#fff;font:800 19px system-ui,sans-serif;cursor:pointer`,'📖 Dis-m’en plus');b.type='button';d.dataset.longs=c.title;
   const ouvre=()=>{b.remove();for(const [h,x] of P){const s=el('section','background:#fff;color:#1d2145;border-radius:16px;padding:12px 16px;margin:10px 0;box-shadow:0 2px 9px rgba(20,30,60,.12)'),l=el('div','display:flex;align-items:center;gap:10px'),t=el('h4','flex:1;margin:0;font-size:20px;font-weight:800;line-height:1.25',h),v=el('button','min-width:48px;min-height:48px;border:0;border-radius:24px;background:#ffe27a;font-size:20px;cursor:pointer','🔊');v.type='button';v.setAttribute('aria-label','Lis-moi : '+h);v.onclick=()=>lis(h+'. '+x);l.append(t,v);s.append(l,el('p','margin:6px 0 0;font-size:19px;line-height:1.5;font-weight:500',x));d.append(s)}};
   b.onclick=ouvre;d.append(b);if(ouvert)ouvre();return d}
- return {pour,demande,bloc,noms:()=>N,taille:()=>N.length}})();
+ return {pour,reponses,sujetsReponses:()=>[...R.keys()],demande,bloc,noms:()=>N,taille:()=>N.length}})();
 
 /* ========== ALBUM : feuilleter toutes les cartes de Lilo ==========
    liloAlbum.ouvrir()                    → toutes les collections

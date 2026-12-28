@@ -15,9 +15,10 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {nom: choix-connus, mode: choix, temp: '0.25', dialogues: outils/ministral/dialogues.json}
-          - {nom: choix-inedits, mode: choix, temp: '0.25', dialogues: outils/ministral/dialogues-nouveaux.json}
-          - {nom: choix-100, mode: choix, temp: '0.25', dialogues: outils/ministral/dialogues-100.json}
+          - {nom: reglage-a, mode: choix, temp: '0.25', dialogues: outils/ministral/dialogues.json}
+          - {nom: reglage-b, mode: choix, temp: '0.25', dialogues: outils/ministral/dialogues-nouveaux.json}
+          - {nom: reglage-c, mode: choix, temp: '0.25', dialogues: outils/ministral/dialogues-100.json}
+          - {nom: examen, mode: choix, temp: '0.25', dialogues: outils/ministral/examen.json}
     steps:
       - uses: actions/checkout@v4
         with:
