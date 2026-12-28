@@ -1,0 +1,98 @@
+[
+  {
+    "titre": "Chouette de Tengmalm",
+    "fichier": "v-chouette-de-tengmalm.webp",
+    "source": "https://www.fws.gov/media/boreal-owl-2",
+    "url": "https://www.fws.gov/sites/default/files/styles/max_1300x1300/public/images/2025-02/boreal-owl-courtney-celley-4.jpg?itok=a1oNNIE0",
+    "auteur": "Courtney Celley / USFWS",
+    "legende": "Chouette de Tengmalm (Aegolius funereus), photo du 20 janvier 2025.",
+    "licence": "Public domain",
+    "preuve_droits": "https://www.fws.gov/media/boreal-owl-2",
+    "type": "photo",
+    "url_finale": "https://www.fws.gov/sites/default/files/styles/max_1300x1300/public/images/2025-02/boreal-owl-courtney-celley-4.jpg?itok=a1oNNIE0",
+    "content_type": "image/jpeg",
+    "statut": "telecharge_a_controler_visuellement",
+    "dimensions_original": [
+      1300,
+      867
+    ],
+    "dimensions": [
+      1200,
+      800
+    ],
+    "sha256_original": "d17939357bdb27b00611ed0447b3ee129554f2af61c8ebf4b974d1e2494e9710",
+    "sha256": "a5b610c10d2e14aee71e0c6a900426399b6b588eff2a8a5e10a178aaae9a78f8"
+  },
+  {
+    "titre": "Céphalopode",
+    "fichier": "v-cephalopode.webp",
+    "source": "https://oceanexplorer.noaa.gov/multimedia/daily-image-media-20211217/",
+    "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2021/12/20211217-hires.jpg",
+    "auteur": "NOAA Ocean Exploration, Exploration of the Gulf of Mexico 2014",
+    "legende": "Une pieuvre dumbo (octopode cirrate), exemple de céphalopode photographié lors de l’expédition de 2014 dans le golfe du Mexique.",
+    "licence": "Public domain",
+    "preuve_droits": "https://oceanexplorer.noaa.gov/faqs/",
+    "type": "photo",
+    "url_finale": "https://oceanexplorer.noaa.gov/wp-content/uploads/2021/12/20211217-hires.jpg",
+    "content_type": "image/jpeg",
+    "statut": "telecharge_a_controler_visuellement",
+    "dimensions_original": [
+      1920,
+      1080
+    ],
+    "dimensions": [
+      1200,
+      675
+    ],
+    "sha256_original": "31e5b212d8f25651a2ee509c6f8a6352c2aa7165bf6a68b48b5e908bf68ca9b5",
+    "sha256": "b2cc13b8b2ee808675ecba29d205b0407c8032296a1e679363ef2243fbaee762"
+  },
+  {
+    "titre": "Monts Hengduan",
+    "fichier": "v-monts-hengduan.webp",
+    "source": "https://science.nasa.gov/earth/earth-observatory/hengduan-mountains-china-8098/",
+    "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/8000/8098/hengduan_tmo_2000360_lrg.jpg?fit=clip&h=1200&w=1200",
+    "auteur": "Jesse Allen / NASA Earth Observatory, données MODIS/LAADS",
+    "legende": "Monts Hengduan en Chine, sommets enneigés, image satellite Terra MODIS du 25 décembre 2000.",
+    "licence": "Public domain",
+    "preuve_droits": "https://science.nasa.gov/earth/faq/",
+    "type": "photo",
+    "url_finale": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/8000/8098/hengduan_tmo_2000360_lrg.jpg?fit=clip&h=1200&w=1200",
+    "content_type": "image/jpeg",
+    "statut": "telecharge_a_controler_visuellement",
+    "dimensions_original": [
+      959,
+      1200
+    ],
+    "dimensions": [
+      719,
+      900
+    ],
+    "sha256_original": "dfbb950d1a2294c40f5c8e3dee01428e87a15b7129de8d146b73ba78b4c5d87d",
+    "sha256": "5ac773f0cf144121c58baa49e21140f7330d0ccd4c07239a011fdb2b4640781e"
+  },
+  {
+    "titre": "Rosetta (sonde spatiale)",
+    "fichier": "v-rosetta-sonde-spatiale.webp",
+    "source": "https://www.esa.int/media/rosetta-and-philae-at-comet-en-375271",
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2013/12/rosetta_and_philae_at_comet/13435611-1-eng-GB/Rosetta_and_Philae_at_comet.jpg?dl=",
+    "auteur": "ESA–C. Carreau/ATG medialab",
+    "legende": "Vue d’artiste officielle de l’ESA : Rosetta libérant Philae près de la comète 67P, schéma d’anticipation publié en 2013, pas une photographie ni une vue à l’échelle.",
+    "licence": "CC BY-SA 3.0 IGO",
+    "preuve_droits": "https://creativecommons.org/licenses/by-sa/3.0/igo/",
+    "type": "document",
+    "url_finale": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2013/12/rosetta_and_philae_at_comet/13435611-1-eng-GB/Rosetta_and_Philae_at_comet.jpg?dl=",
+    "content_type": "image/jpeg",
+    "statut": "telecharge_a_controler_visuellement",
+    "dimensions_original": [
+      1534,
+      2000
+    ],
+    "dimensions": [
+      690,
+      900
+    ],
+    "sha256_original": "3cb1b0e378c72971db82ca2cc277a9f5c2c1b9f6fa6bcf27a60273087a9c7924",
+    "sha256": "43938b69f403f47d44cdb372332f0437d6cb0ed3e840267bf131254ce73e643c"
+  }
+]
