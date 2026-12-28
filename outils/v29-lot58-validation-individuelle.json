@@ -1,0 +1,14 @@
+{
+  "statut": "six fichiers WebP exacts inspectés individuellement et empreintes concordantes",
+  "controle_source": "GitHub Actions 52358917281",
+  "avis_claude": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/issues/1#issuecomment-8159924778",
+  "notes": {
+    "livret-corps-vaisseaux.webp": "Fond opaque, artère/veine/capillaires lisibles ; libellés spécialisés secondaires plus fins et rose pâle.",
+    "v-acide-desoxyribonucleique.webp": "Fond opaque blanc, double hélice et quatre bases lisibles.",
+    "v-aspirine.webp": "Modèle moléculaire bien contrasté, fond blanc.",
+    "livret-gaulois-maison-carree.webp": "Façade entière, sans recadrage gênant.",
+    "livret-rome-mur-d-hadrien.webp": "Mur continu nettement visible.",
+    "v-minijupe.webp": "Dessin MoMu CC0 du vêtement seul, choix n°9, à ajouter si absent."
+  },
+  "cible_exclue": "livret-volcans-coulee.webp : garder l'ancienne image ; nouvelle photo à chercher."
+}

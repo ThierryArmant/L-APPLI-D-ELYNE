@@ -1,0 +1,73 @@
+{
+  "statut": "contrôle isolé, non officiel",
+  "avant": {
+    "total": 4828,
+    "examines": 3353,
+    "school": 1993,
+    "schoolValid": 1993,
+    "viki": 2835,
+    "vikiValid": 1360
+  },
+  "apres": {
+    "total": 4828,
+    "examines": 3354,
+    "school": 1993,
+    "schoolValid": 1993,
+    "viki": 2835,
+    "vikiValid": 1361
+  },
+  "remplacements": [
+    {
+      "fichier": "livret-corps-vaisseaux.webp",
+      "ancienne_empreinte": "029818b33a55995005002257c7f695d6cf7f4587db6b3a63da1af3a60273a8b6",
+      "nouvelle_empreinte": "72ec90b8ad7257f6f43e8d86b8228b3e9e8feafed3e8f958ee15074019062284",
+      "pack": "album-v29-lot48-003.json"
+    },
+    {
+      "fichier": "v-acide-desoxyribonucleique.webp",
+      "ancienne_empreinte": "26d7c8bbea42c2439af5fcf9bf483c40d77de32411f2079f0f7a34270812760b",
+      "nouvelle_empreinte": "6fbc3c060725ed3cd1f1c8a01d4b60c8a8d18a120fa2207d3d82028a25d2387d",
+      "pack": "album-v29-lot42-014.json"
+    },
+    {
+      "fichier": "v-aspirine.webp",
+      "ancienne_empreinte": "1e1652d15d4ea3824884f4630da179c50fe29ae41e59356c17fc78813e09e795",
+      "nouvelle_empreinte": "bc6679a854ca90bc4f9ae5f66da68ab4a357a7f3e74630f3068729b321d10134",
+      "pack": "album-v29-lot42-008.json"
+    },
+    {
+      "fichier": "livret-gaulois-maison-carree.webp",
+      "ancienne_empreinte": "a0de9390219537a7ff59418ecb78177f2ed39e27be483b66feb0316fbe4fecc0",
+      "nouvelle_empreinte": "8a94c927b84807dcb6c8c48b612e4d53306f51d7be6fc47b37785df27ae79da2",
+      "pack": "album-v29-lot48-001.json"
+    },
+    {
+      "fichier": "livret-rome-mur-d-hadrien.webp",
+      "ancienne_empreinte": "0f231404458f222aa80de62456f33e614204dbb8d8eb73e6028fce34e66c034a",
+      "nouvelle_empreinte": "fc944d5ca1646f97b1c1dca8db0bced13c647be35076637d2faa29c30aeeca72",
+      "pack": "livret-v29-lot37-003.json"
+    }
+  ],
+  "ajouts": [
+    "v-minijupe.webp"
+  ],
+  "deja_presents": [],
+  "second_passage": {
+    "remplacements": [],
+    "ajouts": [],
+    "deja_presents": [
+      "livret-corps-vaisseaux.webp",
+      "v-acide-desoxyribonucleique.webp",
+      "v-aspirine.webp",
+      "livret-gaulois-maison-carree.webp",
+      "livret-rome-mur-d-hadrien.webp",
+      "v-minijupe.webp"
+    ]
+  },
+  "index_non_cible_preserve": true,
+  "packs_non_cibles_preserves": true,
+  "legendes_livrets_preservees": true,
+  "compilation": false,
+  "test_tablette": false,
+  "sha256_index": "208df4fbea557342450d9db83f53cf86c7a70940c55f48c4d53900967488794b"
+}

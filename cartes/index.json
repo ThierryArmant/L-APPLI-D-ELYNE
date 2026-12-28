@@ -12958,11 +12958,11 @@
       "fichier": "livret-rome-mur-d-hadrien.webp",
       "titre": "Le mur d’Hadrien",
       "type": "photo",
-      "source": "https://commons.wikimedia.org/wiki/File:Hadrian%E2%80%99s_Wall.jpg",
-      "licence": "CC BY-SA 4.0",
-      "auteur": "Tereezc",
-      "credit": "Sujet : Vestiges du mur d’Hadrien. — Tereezc — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Hadrian%E2%80%99s_Wall.jpg — Image redimensionnée et centrée sans recadrage.",
-      "sha256": "0f231404458f222aa80de62456f33e614204dbb8d8eb73e6028fce34e66c034a",
+      "source": "https://commons.wikimedia.org/wiki/File:Hadrian%27s_Wall_Housesteads.jpg",
+      "licence": "Public domain",
+      "auteur": "Steven Fruitsmaak",
+      "credit": "Mur d’Hadrien près du fort romain de Housesteads, tracé bien visible. Légende du livret inchangée. — Steven Fruitsmaak — Own work — Public domain  — Mise à l’échelle et marges ajoutées, sans recadrage — Wikimedia Commons.",
+      "sha256": "fc944d5ca1646f97b1c1dca8db0bced13c647be35076637d2faa29c30aeeca72",
       "pack": "livret-v29-lot37-003.json"
     },
     {
@@ -15416,8 +15416,8 @@
       "source": "https://commons.wikimedia.org/wiki/File:Aspirin-3D-vdW.png",
       "licence": "Public domain",
       "auteur": "Benjah-bmm27",
-      "credit": "Sujet : Modèle moléculaire de l’acide acétylsalicylique (aspirine), et non photographie de médicament. — Benjah-bmm27 — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Aspirin-3D-vdW.png — Image redimensionnée et centrée sans recadrage.",
-      "sha256": "1e1652d15d4ea3824884f4630da179c50fe29ae41e59356c17fc78813e09e795",
+      "credit": "Modèle moléculaire de l’acide acétylsalicylique (aspirine), fond blanc. — Benjah-bmm27 — Own work — Public domain  — Mise à l’échelle et marges ajoutées, sans recadrage — Wikimedia Commons.",
+      "sha256": "bc6679a854ca90bc4f9ae5f66da68ab4a357a7f3e74630f3068729b321d10134",
       "pack": "album-v29-lot42-008.json"
     },
     {
@@ -15855,9 +15855,9 @@
       "type": "schema",
       "source": "https://commons.wikimedia.org/wiki/File:DNA_structure_and_bases_FR.svg",
       "licence": "CC BY-SA 3.0",
-      "auteur": "derivative work: Dosto ( talk ) DNA_structure_and_bases_PL.svg : MesserWoland",
-      "credit": "Sujet : Schéma moléculaire de l’ADN en double hélice. — derivative work: Dosto ( talk ) DNA_structure_and_bases_PL.svg : MesserWoland — CC BY-SA 3.0 — http://creativecommons.org/licenses/by-sa/3.0/ — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:DNA_structure_and_bases_FR.svg — Image redimensionnée et centrée sans recadrage.",
-      "sha256": "26d7c8bbea42c2439af5fcf9bf483c40d77de32411f2079f0f7a34270812760b",
+      "auteur": "derivative work:  Dosto  (  talk  ) \n  DNA_structure_and_bases_PL.svg :  MesserWoland",
+      "credit": "Schéma moléculaire de l’ADN en double hélice, fond blanc. — derivative work:  Dosto  (  talk  ) \n  DNA_structure_and_bases_PL.svg :  MesserWoland — DNA_structure_and_bases_PL.svg — CC BY-SA 3.0 http://creativecommons.org/licenses/by-sa/3.0/ — Mise à l’échelle et marges ajoutées, sans recadrage — Wikimedia Commons.",
+      "sha256": "6fbc3c060725ed3cd1f1c8a01d4b60c8a8d18a120fa2207d3d82028a25d2387d",
       "pack": "album-v29-lot42-014.json"
     },
     {
@@ -16678,11 +16678,11 @@
       "fichier": "livret-gaulois-maison-carree.webp",
       "titre": "La Maison carrée",
       "type": "photo",
-      "source": "https://commons.wikimedia.org/wiki/File:Temple_romain_de_la_Maison_Carr%C3%A9e_-_Nemausus_(N%C3%AEmes).jpg",
-      "licence": "CC BY-SA 4.0",
-      "auteur": "Simon LEQUEUX CHASSANY",
-      "credit": "Sujet : Détail de la Maison Carrée à Nîmes — Simon LEQUEUX CHASSANY — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Temple_romain_de_la_Maison_Carr%C3%A9e_-_Nemausus_(N%C3%AEmes).jpg — Image redimensionnée, sans recadrage supplémentaire",
-      "sha256": "a0de9390219537a7ff59418ecb78177f2ed39e27be483b66feb0316fbe4fecc0",
+      "source": "https://commons.wikimedia.org/wiki/File:MaisonCarr%C3%A9eFace.JPG",
+      "licence": "Public domain",
+      "auteur": "Danichou",
+      "credit": "Façade complète de la Maison Carrée à Nîmes, janvier 2011. Légende du livret inchangée. — Danichou — Own work — Public domain  — Mise à l’échelle et marges ajoutées, sans recadrage — Wikimedia Commons.",
+      "sha256": "8a94c927b84807dcb6c8c48b612e4d53306f51d7be6fc47b37785df27ae79da2",
       "pack": "album-v29-lot48-001.json"
     },
     {
@@ -16801,9 +16801,9 @@
       "type": "schema",
       "source": "https://commons.wikimedia.org/wiki/File:Blood_vessels_fr.svg",
       "licence": "CC BY-SA 3.0",
-      "auteur": "Kelvinsong File:Blood vessels-en.svg derivative work: Chandres",
-      "credit": "Sujet : Blood vessels fr.svg — Kelvinsong File:Blood vessels-en.svg derivative work: Chandres — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Blood_vessels_fr.svg — Image redimensionnée, sans recadrage supplémentaire",
-      "sha256": "029818b33a55995005002257c7f695d6cf7f4587db6b3a63da1af3a60273a8b6",
+      "auteur": "Kelvinsong   File:Blood vessels-en.svg \n \n  derivative work:  Chandres",
+      "credit": "Schéma des vaisseaux sanguins en français. Fond blanc opaque ; titre et légende du livret inchangés. — Kelvinsong   File:Blood vessels-en.svg \n \n  derivative work:  Chandres — This file was derived from:   Blood vessels-en.svg : — CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0 — Mise à l’échelle et marges ajoutées, sans recadrage — Wikimedia Commons.",
+      "sha256": "72ec90b8ad7257f6f43e8d86b8228b3e9e8feafed3e8f958ee15074019062284",
       "pack": "album-v29-lot48-003.json"
     },
     {
@@ -24890,6 +24890,17 @@
       "credit": "Werner Heisenberg, photographie d’archive. — Bundesarchiv, Bild 183-R57262 / Unknown author Unknown author  / CC-BY-SA 3.0 — This image was provided to Wikimedia Commons by the  German Federal Archive  (Deutsches Bundesarchiv) as part of a  cooperation project . The German Federal Archive guarantees an authentic representation only using the originals (negative and/or positive), resp. the digitalization of the originals as provided by the  Digital Image Archive . — CC BY-SA 3.0 de https://creativecommons.org/licenses/by-sa/3.0/de/deed.en — Mise à l’échelle et marges ajoutées, sans recadrage — Wikimedia Commons.",
       "sha256": "5d32c722a79b4bedf16c3f5a6d89d84552f8d27f8f5e3078c3d5a267e5ae0536",
       "pack": "vikidia-docs-v29-lot60-038.json"
+    },
+    {
+      "fichier": "v-minijupe.webp",
+      "titre": "Minijupe",
+      "pack": "vikidia-docs-v29-lot58-minijupe.json",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Mini_skirt.jpg",
+      "licence": "CC0",
+      "auteur": "David Ring",
+      "credit": "Dessin documentaire d’une minijupe, MoMu/Europeana Fashion. — David Ring — Drawing made by David Ring, commissioned by Europeana Fashion, scanned by team of MoMu – Fashion Museum Province of Antwerp.  https://commons.wikimedia.org/wiki/Commons:Europeana_Fashion_-_MoMu_-_Thesaurus_drawings — CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en — Mise à l’échelle et marges ajoutées, sans recadrage — Wikimedia Commons.",
+      "sha256": "2b76a7b2c1d668cde5596184949be7f452ca22c48a31208cd1bbc6d345918772"
     }
   ],
   "comparaisons": [
