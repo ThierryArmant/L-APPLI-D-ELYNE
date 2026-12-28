@@ -1,0 +1,308 @@
+{
+  "lot": 55,
+  "groupe": 6,
+  "statut": "Contrôle individuel de candidats réservés, sans intégration",
+  "controle": "Lecture des pixels WebP archivés et rapprochement avec les métadonnées source ; licence déclarée, non libération du lot.",
+  "fichiers": [
+    {
+      "fichier": "v-sorraia.webp",
+      "titre": "Sorraia",
+      "source": "https://commons.wikimedia.org/wiki/File:Altamiro,_Purebred_Sorraia_Stallion.jpg",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "auteur": "Selona",
+      "credit": "Étalon de race Sorraia, Altamiro. — Selona — CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Altamiro,_Purebred_Sorraia_Stallion.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "9bedb53471221ac7eb930243f19f0fb9ad9473386bc979490a4be8ab69c2b506",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-squeezie.webp",
+      "titre": "Squeezie",
+      "source": "https://commons.wikimedia.org/wiki/File:Squeezie_Zack_en_Roue_Libre_2025.png",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "Zack Nani",
+      "credit": "Squeezie en interview en 2025. — Zack Nani — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Squeezie_Zack_en_Roue_Libre_2025.png — adaptation de format WebP, licence conservée.",
+      "sha256": "14f7cb1195be7cb2652849bcb8c8e9dfc451fd67d1ff8d6fcc04bb4cd742be01",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "à vérifier : Capture vidéo et texte tronqué : licence vidéo originale à confirmer."
+    },
+    {
+      "fichier": "v-stray-kids.webp",
+      "titre": "Stray Kids",
+      "source": "https://commons.wikimedia.org/wiki/File:Stray_Kids_at_the_40th_Golden_Disc_Awards,_January_10,_2026_(1).png",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "auteur": "K-POPIT 케이팝잇",
+      "credit": "Stray Kids aux Golden Disc Awards en janvier 2026. — K-POPIT 케이팝잇 — CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Stray_Kids_at_the_40th_Golden_Disc_Awards,_January_10,_2026_(1).png — adaptation de format WebP, licence conservée.",
+      "sha256": "37fd6de18344a8b0d9b248cbedff72702e04320a9cd4ef6d7f28e41cbe817297",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "à vérifier : Capture vidéo ; licence originale et arrière-plan événementiel à confirmer."
+    },
+    {
+      "fichier": "v-taipei-101.webp",
+      "titre": "Taipei 101",
+      "source": "https://commons.wikimedia.org/wiki/File:Taipei_101_in_2019.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "James Tang",
+      "credit": "Taipei 101, photographie d'octobre 2019. — James Tang — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Taipei_101_in_2019.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "a484695bdab8276c6906561b6e812fa2d9006d47f1e3083075a561737744dee6",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-taylor-swift.webp",
+      "titre": "Taylor Swift",
+      "source": "https://commons.wikimedia.org/wiki/File:Taylor_Swift_at_the_Golden_Globes_2024_(Enhanced,_cropped)_2.jpg",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "auteur": "iHeartRadioCA",
+      "credit": "Taylor Swift aux Golden Globes 2024. — iHeartRadioCA — CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Taylor_Swift_at_the_Golden_Globes_2024_(Enhanced,_cropped)_2.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "b0a792377b355971b33f2eb6f04b698624e2d7172440e50787afe2efe01ee393",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "à vérifier : Capture vidéo améliorée : licence originale et modifications à confirmer."
+    },
+    {
+      "fichier": "v-tayra.webp",
+      "titre": "Tayra",
+      "source": "https://commons.wikimedia.org/wiki/File:DirkvdM_tayra.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "auteur": "Dirk van der Made",
+      "credit": "Tayra (Eira barbara) au zoo de Summit, Panama. — Dirk van der Made — CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:DirkvdM_tayra.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "a98d1428a3bfb5e0c4edbba5644b025c918a7a8218caac7ba47d2bc24ff702e7",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-times-square.webp",
+      "titre": "Times Square",
+      "source": "https://commons.wikimedia.org/wiki/File:Times_Square_April_2022_by_Don_Ramey_Logan.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Don Ramey Logan",
+      "credit": "Times Square à New York en avril 2022. — Don Ramey Logan — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Times_Square_April_2022_by_Don_Ramey_Logan.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "dd98fd59972d8603bbc98bf4a94153491d6ed7516bffea84b6ceec2bf7533036",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "à vérifier : Écrans publicitaires contenant des œuvres tierces, droits à vérifier."
+    },
+    {
+      "fichier": "v-tomorrow-x-together.webp",
+      "titre": "Tomorrow X Together",
+      "source": "https://commons.wikimedia.org/wiki/File:Tomorrow_X_Together_at_a_Dior_event,_April_18,_2025.png",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "auteur": "K-POPIT 케이팝잇",
+      "credit": "Tomorrow X Together lors d'un événement Dior en avril 2025. — K-POPIT 케이팝잇 — CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Tomorrow_X_Together_at_a_Dior_event,_April_18,_2025.png — adaptation de format WebP, licence conservée.",
+      "sha256": "76cd665bdf250a20f02252c6c85557f6e7464feb78a0a0b0f49d333ef9234452",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "à vérifier : Capture vidéo : licence originale et arrière-plan promotionnel à confirmer."
+    },
+    {
+      "fichier": "v-tony-parker.webp",
+      "titre": "Tony Parker",
+      "source": "https://commons.wikimedia.org/wiki/File:Tony_Parker_ASVEL_Basket_Euroleague_20261117_(6)_(cropped).JPG",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "User:Zafer",
+      "credit": "Tony Parker pendant un événement de l'ASVEL en 2026. — User:Zafer — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Tony_Parker_ASVEL_Basket_Euroleague_20261117_(6)_(cropped).JPG — adaptation de format WebP, licence conservée.",
+      "sha256": "f094be67a472ee122de02b827d122736a8c834acf9b4a4e8ba21abfa9c587ecb",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-trafalgar-square.webp",
+      "titre": "Trafalgar Square",
+      "source": "https://commons.wikimedia.org/wiki/File:Trafalgar_Square,_London_2_-_Jun_2009.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "Diliff",
+      "credit": "Trafalgar Square, Londres, en juin 2009. — Diliff — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Trafalgar_Square,_London_2_-_Jun_2009.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "414ea7199c694a0ff36a057398ff2fe1097ced8eff00cde39cbb7dde6b2d8908",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-triglav.webp",
+      "titre": "Triglav",
+      "source": "https://commons.wikimedia.org/wiki/File:Triglav.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "auteur": "Andrej Jakobčič",
+      "credit": "Le Triglav vu de l'est. — Andrej Jakobčič — CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Triglav.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "9444483c7044e3b9bcb6b4a11216142ec351c5c794aa200205698ab03cb62321",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-val-sans-retour.webp",
+      "titre": "Val sans retour",
+      "source": "https://commons.wikimedia.org/wiki/File:Val_sans_retour_automne_2017.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Tsaag Valren",
+      "credit": "Le Val sans retour derrière le Miroir aux fées, en automne. — Tsaag Valren — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Val_sans_retour_automne_2017.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "52868398eb1b6508d7ce8d43b40c503f37059744ed6e0d9ccac4e1065e1357cb",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-vitrail.webp",
+      "titre": "Vitrail",
+      "source": "https://commons.wikimedia.org/wiki/File:Vitrail_Notre-Dame_du_Sablon.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "auteur": "Photo et montage :  fr:User:Roby",
+      "credit": "Vitrail de Samuel Coucke, 1861, Notre-Dame du Sablon. — Photo et montage :  fr:User:Roby — CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Vitrail_Notre-Dame_du_Sablon.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "6d2086c456d97f1a3d8847b02d1c745a80ca8a71bbb97429e208cfad863820c9",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-vladimir-cosma.webp",
+      "titre": "Vladimir Cosma",
+      "source": "https://commons.wikimedia.org/wiki/File:Vladimir_Cosma,_2007_(cropped).jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Fbernaud",
+      "credit": "Vladimir Cosma en 2007. — Fbernaud — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Vladimir_Cosma,_2007_(cropped).jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "53365ca9ee2aeac6e9d75102d75b27f6b5b29121d643a8e7b6b01d13ba6564ae",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-wiki.webp",
+      "titre": "Wiki",
+      "source": "https://commons.wikimedia.org/wiki/File:Scrittura_su_Wikipedia.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "GastRomagna",
+      "credit": "Modification d'un article sur Wikipédia. — GastRomagna — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Scrittura_su_Wikipedia.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "e9baad745d6a95d528e87fe871d68916cc6da72f7926800a345f3f60caf0a956",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "à vérifier : Écran avec texte et photographie tierce : attributions du contenu affiché à établir."
+    },
+    {
+      "fichier": "v-wikimedia-france.webp",
+      "titre": "Wikimédia France",
+      "source": "https://commons.wikimedia.org/wiki/File:Conf%C3%A9rence_de_presse_Wikim%C3%A9dia_France_13_janvier_2026_7410.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Michael Barbereau WMFr",
+      "credit": "Équipe de Wikimédia France lors d'une conférence de presse en janvier 2026. — Michael Barbereau WMFr — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Conf%C3%A9rence_de_presse_Wikim%C3%A9dia_France_13_janvier_2026_7410.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "23a95ae8a6846c60a2886b29c0d4d15375c6d10e6defa960dab807509beec1ed",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-zugspitze.webp",
+      "titre": "Zugspitze",
+      "source": "https://commons.wikimedia.org/wiki/File:ZugspitzeJubilaeumsgratHoellental.JPG",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "Christian Nawroth",
+      "credit": "Le Zugspitze vu de l'Alpspitze. — Christian Nawroth — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:ZugspitzeJubilaeumsgratHoellental.JPG — adaptation de format WebP, licence conservée.",
+      "sha256": "98cddf41017c0ebd19a3109111fc2e0d72cfc74945361ea983640926fe6c9c39",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-minute-de-silence.webp",
+      "titre": "Minute de silence",
+      "source": "https://commons.wikimedia.org/wiki/File:Opening_MEPs_held_minute_of_silence_in_memory_of_the_victims_of_the_earthquakes_(52704397641).jpg",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "auteur": "European Parliament  from EU",
+      "credit": "Minute de silence au Parlement européen. — European Parliament  from EU — CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Opening_MEPs_held_minute_of_silence_in_memory_of_the_victims_of_the_earthquakes_(52704397641).jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "3b444743d3cb18a1007e2827dd48e5c03eeaf67dd949440be379c5a0dd86e6f3",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-acra.webp",
+      "titre": "Acra",
+      "source": "https://commons.wikimedia.org/wiki/File:Acra_fortress_-_Givati_Parking_Lot_dig_1.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "אסף פרץ",
+      "credit": "Vestiges identifiés comme ceux de l'Acra, site archéologique de Jérusalem. — אסף פרץ — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Acra_fortress_-_Givati_Parking_Lot_dig_1.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "5ce81bb796493e948b0125770873a62e7c12915e7c790886d178e6c0234663ef",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-dukono.webp",
+      "titre": "Dukono",
+      "source": "https://commons.wikimedia.org/wiki/File:Mt_Dukono.jpg",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "auteur": "Grant Davey",
+      "credit": "Cratère du volcan Dukono. — Grant Davey — CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Mt_Dukono.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "5185c2f77117ffdfa7086c5c709591fab8c1927e2ada7f141480cd31a5092d5f",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    }
+  ]
+}
