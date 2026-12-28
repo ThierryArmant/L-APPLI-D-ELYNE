@@ -1,0 +1,37 @@
+{
+  "statut": "contrôle isolé, non officiel",
+  "avant": {
+    "total": 4828,
+    "examines": 3573,
+    "school": 1993,
+    "schoolValid": 1993,
+    "viki": 2835,
+    "vikiValid": 1580
+  },
+  "apres": {
+    "total": 4828,
+    "examines": 3580,
+    "school": 1993,
+    "schoolValid": 1993,
+    "viki": 2835,
+    "vikiValid": 1587
+  },
+  "ajouts": 7,
+  "lots": {
+    "90": 7
+  },
+  "fichiers": [
+    "v-western.webp",
+    "v-cinema-muet.webp",
+    "v-freyja.webp",
+    "v-valhalla.webp",
+    "v-thanatos.webp",
+    "v-erik-le-rouge.webp",
+    "v-empire-du-monomotapa.webp"
+  ],
+  "second_passage": 0,
+  "index_preexistant_preserve": true,
+  "compilation": false,
+  "test_tablette": false,
+  "sha256_index": "1b3496ac1dbabcb24d0c89081edc99213f34895333d97ce92e24c551aabba1a7"
+}
