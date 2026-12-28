@@ -1,0 +1,488 @@
+{
+  "lot": 51,
+  "groupe": 3,
+  "statut": "Contrôle individuel de candidats réservés, sans intégration",
+  "controle": "Lecture des pixels WebP archivés et rapprochement avec les métadonnées source ; licence déclarée, non libération du lot.",
+  "fichiers": [
+    {
+      "fichier": "v-consulat-diplomatie.webp",
+      "titre": "Consulat (diplomatie)",
+      "source": "https://commons.wikimedia.org/wiki/File:General_consulate_of_France_in_St.-Petersburg.jpg",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "auteur": "Oleg Kovalenko (Mirabo)",
+      "credit": "Consulat général de France à Saint-Pétersbourg. — Oleg Kovalenko (Mirabo) — CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:General_consulate_of_France_in_St.-Petersburg.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "aa681dd669956846f655e7da67009d142aac1bc3cfa0996b0c21045476a6f4e8",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-conventions-de-geneve.webp",
+      "titre": "Conventions de Genève",
+      "source": "https://commons.wikimedia.org/wiki/File:Original_Geneva_Conventions.jpg",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "auteur": "Kevin Quinn, Ohio, US",
+      "credit": "Fac-similé de la première Convention de Genève de 1864, musée international de la Croix-Rouge. — Kevin Quinn, Ohio, US — CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Original_Geneva_Conventions.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "6ee11f6e127a9d3ff54903d5c2ea286232f4aa4ab7fefaf4b15a895c07e46d0a",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-cordillere-du-kunlun.webp",
+      "titre": "Cordillère du Kunlun",
+      "source": "https://commons.wikimedia.org/wiki/File:DEMTibet_annotated.png",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Gemini1980  based on  User:Jide~commonswiki",
+      "credit": "Carte du relief du plateau tibétain et des chaînes environnantes, dont le Kunlun. — Gemini1980  based on  User:Jide~commonswiki — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:DEMTibet_annotated.png — adaptation de format WebP, licence conservée.",
+      "sha256": "70f3c96bf613a2af468853cc719159a45f69c48919ea13fe90d95821262a9ea1",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "à vérifier : Carte dérivée : licence du fond et données à vérifier ; texte peu contrasté."
+    },
+    {
+      "fichier": "v-cordonnier.webp",
+      "titre": "Cordonnier",
+      "source": "https://commons.wikimedia.org/wiki/File:Swanson_Shoe_Repair_18.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "auteur": "Joe Mabel",
+      "credit": "Cordonnier dans son atelier de réparation de chaussures à Seattle. — Joe Mabel — CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Swanson_Shoe_Repair_18.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "54b0922d8112e923f944252649678444ea2d3a6119d05de55439b462a7aa6da4",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-cormoran-huppe.webp",
+      "titre": "Cormoran huppé",
+      "source": "https://commons.wikimedia.org/wiki/File:Cormorans_Hupp%C3%A9s.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Alexis Minano",
+      "credit": "Cormorans huppés en plumage nuptial et juvénile. — Alexis Minano — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Cormorans_Hupp%C3%A9s.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "30f1691091b3587d777075cc60d058e5dabf2cee75c37fbf3d137b79155bbeb0",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-corneille-mantelee.webp",
+      "titre": "Corneille mantelée",
+      "source": "https://commons.wikimedia.org/wiki/File:Wrona_siwa_na_drzewie_w_Krakowie,_20260321_1652_5025.jpg",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "auteur": "Jakub Hałun",
+      "credit": "Corneille mantelée (Corvus cornix) perchée à Cracovie. — Jakub Hałun — CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Wrona_siwa_na_drzewie_w_Krakowie,_20260321_1652_5025.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "4c7f782e79c30ff8a4e17f652363563cead11e0010e034e10c87c0f0a3150f4e",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-coronelle-girondine.webp",
+      "titre": "Coronelle girondine",
+      "source": "https://commons.wikimedia.org/wiki/File:BennyTrapp_Coronella_girondica.jpg",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "auteur": "Benny Trapp",
+      "credit": "Coronelle girondine (Coronella girondica). — Benny Trapp — CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:BennyTrapp_Coronella_girondica.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "a6daca14339db6f51ea7da2d8a799468368becfdba34f1df6af7dc3533c010c6",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-coronelle-lisse.webp",
+      "titre": "Coronelle lisse",
+      "source": "https://commons.wikimedia.org/wiki/File:CoronellaAustriaca2.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "Christian Fischer",
+      "credit": "Jeune coronelle lisse (Coronella austriaca). — Christian Fischer — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:CoronellaAustriaca2.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "2bc4936a185108ac5a081f49b1bdefab2e9e620f318820bf3eac60924e9064df",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-coudee.webp",
+      "titre": "Coudée",
+      "source": "https://commons.wikimedia.org/wiki/File:Nippur_cubit.JPG",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "Ana al'ain",
+      "credit": "Étalon de mesure antique de la coudée de Nippur, musée archéologique d'Istanbul. — Ana al'ain — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Nippur_cubit.JPG — adaptation de format WebP, licence conservée.",
+      "sha256": "f8504abbcc4f431168f68ce6f6c353536d3b3b7275d2d5c8ff69c5a9239c4bb1",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "à vérifier : Étalon pertinent mais texte muséal tiers et peu lisible."
+    },
+    {
+      "fichier": "v-couleuvre-viperine.webp",
+      "titre": "Couleuvre vipérine",
+      "source": "https://commons.wikimedia.org/wiki/File:Natrix_maura_(cropped).jpg",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "auteur": "Bernard DUPONT  from FRANCE",
+      "credit": "Couleuvre vipérine (Natrix maura), Avène, Hérault. — Bernard DUPONT  from FRANCE — CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Natrix_maura_(cropped).jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "a163b432856b80cee1f3c068180400cb11ab0866bf1f22a19d8f0b31cca09e5c",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-cours-d-eau.webp",
+      "titre": "Cours d'eau",
+      "source": "https://commons.wikimedia.org/wiki/File:Ruisseau_de_la_source_Bergeret._(1).jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Espirat",
+      "credit": "Ruisseau de la source Bergeret. — Espirat — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Ruisseau_de_la_source_Bergeret._(1).jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "b8f889d6ae23c15bffad54e1c030493de5b4df0296602198ebcb1841a15d9ba5",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-crater-lake.webp",
+      "titre": "Crater Lake",
+      "source": "https://commons.wikimedia.org/wiki/File:Crater_lake_oregon.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "auteur": "Zainubrazvi",
+      "credit": "Crater Lake, lac de caldeira dans l'Oregon. — Zainubrazvi — CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Crater_lake_oregon.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "8ed173231286340628608de9e9e39a7126c836665132687e1bdcd4023b419dba",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "à vérifier : Provenance photo aérienne à confirmer."
+    },
+    {
+      "fichier": "v-creche-de-noel.webp",
+      "titre": "Crèche de Noël",
+      "source": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_St.-Viktor-Kirche,_Innenansicht,_Krippe_--_2018_--_0612.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Dietmar Rabich",
+      "credit": "Crèche de Noël en bois à l'église Saint-Victor de Dülmen. — Dietmar Rabich — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_St.-Viktor-Kirche,_Innenansicht,_Krippe_--_2018_--_0612.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "3965a0316c2dcbefaf50448a4012dc4024d0e26a61afc479c11d87bcfc998a93",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "à vérifier : Sculptures de la crèche : confirmer ancienneté/autorisation des œuvres."
+    },
+    {
+      "fichier": "v-creme-chantilly.webp",
+      "titre": "Crème chantilly",
+      "source": "https://commons.wikimedia.org/wiki/File:Cr%C3%A8me_Chantilly.jpg",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "auteur": "Paul Downey",
+      "credit": "Crème fouettée dans une coupe. — Paul Downey — CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Cr%C3%A8me_Chantilly.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "69c2ac3c895633078aa36a94fec090140f81828dbd16d9b4dc9add7ad7480cc8",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "à vérifier : Source indique crème fouettée ; pas de preuve qu'elle est sucrée, condition de la chantilly."
+    },
+    {
+      "fichier": "v-cristiano-ronaldo.webp",
+      "titre": "Cristiano Ronaldo",
+      "source": "https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_(cropped).jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Bryan Berlin",
+      "credit": "Cristiano Ronaldo lors du match Portugal-Croatie en juillet 2026. — Bryan Berlin — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_(cropped).jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "df0a2307ae7e6eafad7ad6a85758071323db4f67ff183166a361bf7008fd9db4",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-croix-d-agadez.webp",
+      "titre": "Croix d'Agadez",
+      "source": "https://commons.wikimedia.org/wiki/File:Agadiz_Cross.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Azerty82",
+      "credit": "Pendentif touareg de type croix d'Agadez. — Azerty82 — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Agadiz_Cross.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "32ad9e3ff1f2290f0eae0fa6b1a8741e3ff506f174e81ed2e1ad84af79d6a145",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "à vérifier : Pendentif : confirmer droit du motif et provenance."
+    },
+    {
+      "fichier": "v-cross-country-equitation.webp",
+      "titre": "Cross-country (équitation)",
+      "source": "https://commons.wikimedia.org/wiki/File:Blenheim_Horse_Trials_2.jpg",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "auteur": "Thowra_uk",
+      "credit": "Cavalier franchissant un obstacle de cross à Blenheim en 2006. — Thowra_uk — CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Blenheim_Horse_Trials_2.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "0c2bc2c0242bb499454c207b7fdb042a3817ab06065da10ecd41abff9b8129a2",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-crossope-de-miller.webp",
+      "titre": "Crossope de Miller",
+      "source": "https://commons.wikimedia.org/wiki/File:Neomys_anomalus.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "auteur": "Mnolf  ( talk    ·    contribs )",
+      "credit": "Crossope de Miller (Neomys anomalus) à Innsbruck. — Mnolf  ( talk    ·    contribs ) — CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Neomys_anomalus.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "cff88096ac9a12c906c3182f1fcde4b8a937d949f8570452440fb322cb5a7566",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-cuisine-coreenne.webp",
+      "titre": "Cuisine coréenne",
+      "source": "https://commons.wikimedia.org/wiki/File:Korean.food-Bulgogi-02.jpg",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "auteur": "nate steiner  (a flickr user)",
+      "credit": "Bulgogi accompagné de petits plats coréens (banchan). — nate steiner  (a flickr user) — CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Korean.food-Bulgogi-02.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "8f85c64fa3ad14b6f61af7c885fd9991f8efde0c5c7656af69280504a593aa4a",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-cuisine-grecque.webp",
+      "titre": "Cuisine grecque",
+      "source": "https://commons.wikimedia.org/wiki/File:Greek_Salad_Choriatiki.jpg",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "auteur": "https://www.flickr.com/photos/zone41/",
+      "credit": "Salade grecque choriatiki à la feta. — https://www.flickr.com/photos/zone41/ — CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Greek_Salad_Choriatiki.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "34b2c0f5f691990ef87852962e3ad31280c4ce5f97e479ef8a076fd2c4cce161",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "à vérifier : Auteur fourni comme URL Flickr, relever le nom exact du compte."
+    },
+    {
+      "fichier": "v-cuisine-hongroise.webp",
+      "titre": "Cuisine hongroise",
+      "source": "https://commons.wikimedia.org/wiki/File:Hungarian_Guly%C3%A1s.jpg",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "auteur": "m.louis",
+      "credit": "Goulasch hongrois préparé à Osaka. — m.louis — CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Hungarian_Guly%C3%A1s.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "6d27085aaf2959053793dde8afa202ec99ae435e28c8559fcd2c1db64920da69",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-cuisine-portugaise.webp",
+      "titre": "Cuisine portugaise",
+      "source": "https://commons.wikimedia.org/wiki/File:Bacalhau_desfiado_com_migas_e_grelos_(9374133341).jpg",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "auteur": "silvar.net",
+      "credit": "Morue émiettée avec migas et pousses de navet, plat portugais. — silvar.net — CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Bacalhau_desfiado_com_migas_e_grelos_(9374133341).jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "eb3d842762918813ba6909abfcdff7ba0a77a7dc79768cebed84866f1dfbd7ea",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-culture-de-la-slovenie.webp",
+      "titre": "Culture de la Slovénie",
+      "source": "https://commons.wikimedia.org/wiki/File:Rogatec_stiskalnica.jpg",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "auteur": "Janez Novak, Ljubljana, Slovenija",
+      "credit": "Ancien pressoir au musée de plein air de Rogatec, patrimoine slovène. — Janez Novak, Ljubljana, Slovenija — CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Rogatec_stiskalnica.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "6982cc533a2eb82677694887acc62bbd0172afefa1266ce88ba1b316b5fdc24d",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-cyclisme.webp",
+      "titre": "Cyclisme",
+      "source": "https://commons.wikimedia.org/wiki/File:V%C3%A9lo_de_route.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "VautrinThomas",
+      "credit": "Cycliste sur un vélo de route. — VautrinThomas — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:V%C3%A9lo_de_route.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "c3b8df5ca3e9a31b41f1b40d9668d337c04d44e6630191c8133c08dda4f0d7e0",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-cymbalum.webp",
+      "titre": "Cymbalum",
+      "source": "https://commons.wikimedia.org/wiki/File:Cimbalom_(from_Emil_Richards_Collection).jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "Xylosmygame",
+      "credit": "Cymbalum de la collection Emil Richards. — Xylosmygame — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Cimbalom_(from_Emil_Richards_Collection).jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "b81e4988935049af83a4007768c0c0022750d8679ffdb5cd713b2ad66529e135",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-cymric.webp",
+      "titre": "Cymric",
+      "source": "https://commons.wikimedia.org/wiki/File:Cymric_-_Norwegian_forest_cat_presentation_show_Kotka_2009-02-01_IMG_0687.JPG",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "auteur": "Heikki Siltala",
+      "credit": "Chat Cymric présenté lors d'une exposition féline. — Heikki Siltala — CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Cymric_-_Norwegian_forest_cat_presentation_show_Kotka_2009-02-01_IMG_0687.JPG — adaptation de format WebP, licence conservée.",
+      "sha256": "34403c18e253c64ac4568f39c79ee59a865c4781cf6efd6b310b7af5e747e218",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-dan-brown.webp",
+      "titre": "Dan Brown",
+      "source": "https://commons.wikimedia.org/wiki/File:Dan_Brown_November_2015.jpg",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "auteur": "Web Summit",
+      "credit": "Dan Brown au Web Summit en 2015. — Web Summit — CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Dan_Brown_November_2015.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "5b1255db4b5eb335474e8b3b22c43e2b64dd07fe28511f879b4878b1d11512bc",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "à vérifier : Crédit Web Summit / Sportsfile : relever photographe et attribution complète."
+    },
+    {
+      "fichier": "v-dance-punk.webp",
+      "titre": "Dance-punk",
+      "source": "https://commons.wikimedia.org/wiki/File:LCD_Soundsystem_-_Roskilde_Festival_2010.jpg",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "auteur": "Bill Ebbesen",
+      "credit": "LCD Soundsystem en concert au festival de Roskilde en 2010. — Bill Ebbesen — CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:LCD_Soundsystem_-_Roskilde_Festival_2010.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "8538091e628a32def1472c0eb6e5f4336b425c470bd96bbf4766c80e85dfce3f",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-danois-sang-chaud.webp",
+      "titre": "Danois sang-chaud",
+      "source": "https://commons.wikimedia.org/wiki/File:Dansky-teplokrevnik_jak41op.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Nicole Slanařová",
+      "credit": "Cheval danois sang-chaud. — Nicole Slanařová — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Dansky-teplokrevnik_jak41op.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "c7b487f5b1f385ca5ddfa2d5e1018ae62ee34a1fc306929d39495744763a458e",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-danse-bretonne.webp",
+      "titre": "Danse bretonne",
+      "source": "https://commons.wikimedia.org/wiki/File:Fest_Noz_Langon_2.jpg",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "auteur": "muffinn  from Worcester, UK",
+      "credit": "Danse collective lors d'un fest-noz à Langon. — muffinn  from Worcester, UK — CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Fest_Noz_Langon_2.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "4d02086b516ee0a9b248e883f262c3cad72893b2734ca559aa423ee682b19271",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-dermoptere.webp",
+      "titre": "Dermoptère",
+      "source": "https://commons.wikimedia.org/wiki/File:Galeopterus_variegatus_(Taxidermied)_at_G%C3%B6teborgs_Naturhistoriska_Museum_8078.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Gunnar Creutz",
+      "credit": "Spécimen naturalisé de Galeopterus variegatus, musée d'histoire naturelle de Göteborg. — Gunnar Creutz — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Galeopterus_variegatus_(Taxidermied)_at_G%C3%B6teborgs_Naturhistoriska_Museum_8078.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "33c36cfb7532526e11c2c29c0af28a37014a7f9447a1a7591471bec0d9a5a4a6",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-desobeissance-civile.webp",
+      "titre": "Désobéissance civile",
+      "source": "https://commons.wikimedia.org/wiki/File:GJ_Lille_20181208_152506.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "RP87",
+      "credit": "Manifestant portant un message de désobéissance non violente sur un gilet jaune, Lille, 2018. — RP87 — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:GJ_Lille_20181208_152506.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "d76e63f13dda5aeb3d19f7a558494a1510561881d9dc122c16702d6dc28396fa",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "à vérifier : Texte manuscrit dominant et peu lisible ; préférer illustration claire et neutre."
+    }
+  ]
+}
