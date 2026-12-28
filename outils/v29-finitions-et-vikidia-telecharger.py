@@ -8,7 +8,7 @@ clean=lambda v:html.unescape(re.sub(r'<[^>]+>',' ',v or '')).strip()
 def request(url,accept):
     req=urllib.request.Request(url,headers={'User-Agent':UA,'Accept':accept})
     with urllib.request.urlopen(req,timeout=45) as r: return r.read()
-params={'action':'query','format':'json','formatversion':'2','maxlag':'5','prop':'imageinfo','iiprop':'url|extmetadata|mime','iiurlwidth':640,'iiextmetadatafilter':'Artist|LicenseShortName|LicenseUrl|UsageTerms|ImageDescription|AttributionRequired|Credit|Attribution','titles':'|'.join('File:'+x['commons'] for x in items)}
+params={'action':'query','format':'json','formatversion':'2','maxlag':'5','prop':'imageinfo','iiprop':'url|extmetadata|mime','iiurlwidth':1100,'iiextmetadatafilter':'Artist|LicenseShortName|LicenseUrl|UsageTerms|ImageDescription|AttributionRequired|Credit|Attribution','titles':'|'.join('File:'+x['commons'] for x in items)}
 out=Path('livrets-candidats');out.mkdir(exist_ok=True)
 records=[]
 files={}
@@ -44,11 +44,14 @@ for i,x in enumerate(items):
         with Image.open(io.BytesIO(raw)) as opened:
             if svg_source and opened.format!='PNG':
                 raise ValueError('Le schéma SVG doit être fourni sous forme de PNG par Wikimedia')
-            im=ImageOps.exif_transpose(opened).convert('RGB')
+            im=ImageOps.exif_transpose(opened).convert('RGBA')
+            white=Image.new('RGBA',im.size,(255,255,255,255))
+            white.alpha_composite(im)
+            im=white.convert('RGB')
         size=(720,720) if x['fichier'].startswith('livret-') else (960,600)
         im.thumbnail(size,Image.Resampling.LANCZOS)
-        bg=Image.new('RGB',size,'#e8dfd1');bg.paste(im,((size[0]-im.width)//2,(size[1]-im.height)//2))
-        dest=out/x['fichier'];bg.save(dest,'WEBP',quality=84,method=6)
+        bg=Image.new('RGB',size,'white' if x.get('type_souhaite')=='schema' else '#e8dfd1');bg.paste(im,((size[0]-im.width)//2,(size[1]-im.height)//2))
+        dest=out/x['fichier'];bg.save(dest,'WEBP',quality=92,method=6)
         row.update(sha256=hashlib.sha256(dest.read_bytes()).hexdigest(),bytes=dest.stat().st_size)
         records.append(row);print('V29_DL:'+json.dumps(row,ensure_ascii=False),flush=True)
     except urllib.error.HTTPError as e:
