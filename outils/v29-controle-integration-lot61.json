@@ -1,0 +1,47 @@
+{
+  "statut": "contrôle isolé, non officiel",
+  "avant": {
+    "total": 4828,
+    "examines": 3354,
+    "school": 1993,
+    "schoolValid": 1993,
+    "viki": 2835,
+    "vikiValid": 1361
+  },
+  "apres": {
+    "total": 4828,
+    "examines": 3373,
+    "school": 1993,
+    "schoolValid": 1993,
+    "viki": 2835,
+    "vikiValid": 1380
+  },
+  "ajouts": 19,
+  "deja_presents": [],
+  "fichiers": [
+    "v-monde-de-sophie.webp",
+    "v-lac-des-cygnes.webp",
+    "v-l-enfant-et-les-sortileges.webp",
+    "v-petit-nicolas.webp",
+    "v-marsupilami.webp",
+    "v-james-bond.webp",
+    "v-seigneur-des-anneaux.webp",
+    "v-oui-oui.webp",
+    "v-chant-des-partisans.webp",
+    "v-aigle-des-singes.webp",
+    "v-coati-brun.webp",
+    "v-couleuvre-a-collier.webp",
+    "v-fou-de-grant.webp",
+    "v-triton-ponctue.webp",
+    "v-durian.webp",
+    "v-figuier.webp",
+    "v-noyer.webp",
+    "v-palmier-a-huile.webp",
+    "v-airbus-a350-xwb.webp"
+  ],
+  "second_passage": 0,
+  "index_preexistant_preserve": true,
+  "compilation": false,
+  "test_tablette": false,
+  "sha256_index": "67ea6721107458a6818275616cf5e568b62071efb20469a9fbe591657b5fc461"
+}
