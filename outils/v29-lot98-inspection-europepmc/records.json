@@ -1,0 +1,5 @@
+{
+  "statut": "echec",
+  "etape": "supplementaryFiles",
+  "erreur": "<HTTPError 500: 'Internal Server Error'>"
+}
