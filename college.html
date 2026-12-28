@@ -429,7 +429,7 @@ const collegeTess=(()=>{
    }
    if(!valid())return;
    speaking=false;handoff=false;
-   if(!result.text){reply(fallback);return}
+   if(!result.text){reply(liloConversation.repli(text,school,fallback,{knowledge:stitchKnowledge,grade:level,sujet:stitchAI.chatSujet?.()}));return}
    schoolSession.noteReply(result.text);
    if(result.status!=='ok')$('ctReply').textContent=result.text+' Je n’ai pas terminé ma réponse.';
    if(follow&&permitted()&&dialog.open)voice.start('',{followup:true});else schedule();
@@ -482,6 +482,7 @@ const collegeTess=(()=>{
   if(navigateLocal(text)||readingLocal(text))return;
   const control=tessWake.control(text);if(control){applyControl(control);return}
   if(musicVoice.parse(text,[]).type==='libraryView'){primary('musique');return}if(tessDay.reading(text)){primary('lectures');return}const school=stitchKnowledge.isRequest(text)||schoolSession.accepts(text,grade+'e',profileNumber)||schoolSession.activeQuiz(profileNumber)?schoolSession.answer(text,grade+'e',profileNumber):null;
+  if(liloConversation.prefere(text,school,stitchAI?.chatHistory('college:'+profileNumber+':'+grade+'e'))&&tryResidentReply(text,null,school.text))return;
   if(school){if(school.jeu){openGame(text,school.jeu);return}if(languageVoiceOptions(school.langue)){liloHomeV20.showKnowledge($('ctSchoolVisual'),school);reply(school.text,languageVoiceOptions(school.langue));return}if(school.reserve||school.calcul||school.precision||school.vikidia||school.suite||school.sansFiche||school.outil||school.geo!==undefined){liloHomeV20.showKnowledge($('ctSchoolVisual'),school);reply(school.text);return}if(school.studyText){const route=tessStudy.resolve(school.studyText,grade+'e',[]);if(route&&(route.id||route.s)){openStudy(route);return}}liloHomeV20.showKnowledge($('ctSchoolVisual'),school);if(!school.studyText&&tryResidentReply(text,school,school.text))return;if(school.plan&&typeof stitchAI!=='undefined'&&stitchAI){const token=++talkToken,id=profileNumber;handoff=true;suspend();$('ctReply').textContent='Je réfléchis à une autre manière de t’aider…';stitchAI.chooseRemediation(text,school.plan.context,school.plan.options,1800).then(out=>{if(token===talkToken&&id===profileNumber&&dialog.open&&permitted()){handoff=false;schoolSession.noteReply(out||school.text);reply(out||school.text)}else{handoff=false;schedule()}});return}reply(school.studyText?'Je n’ai pas identifié cet atelier. Choisis la matière dans ton carnet.':school.text);return}
   stitchKnowledge.show($('ctSchoolVisual'),null);
   const req=tessStudy.resolve(text,grade+'e',[]);
@@ -497,7 +498,7 @@ const collegeTess=(()=>{
   reply('Je peux ouvrir un atelier, une leçon ou tes devoirs. Dis-moi la matière et la notion. Pour choisir une chanson, ouvre Ma musique.');
  }
  const voice=musicVoice.create({commandPhrases:()=>musicVoice.commandVocabulary([],T.filter(t=>t.g===grade)),commandKnown:text=>{
-  if(typeof liloConversation!=='undefined'&&(liloConversation.request(text)||stitchAI?.chatHistory('college:'+profileNumber+':'+grade+'e')&&liloConversation.follow(text))||stitchKnowledge.isRequest(text)||schoolSession.accepts(text,grade+'e',profileNumber)||schoolSession.activeQuiz(profileNumber))return true;
+  if(typeof liloConversation!=='undefined'&&(liloConversation.request(text)||stitchAI?.chatHistory('college:'+profileNumber+':'+grade+'e')&&liloConversation.cause(text))||stitchKnowledge.isRequest(text)||schoolSession.accepts(text,grade+'e',profileNumber)||schoolSession.activeQuiz(profileNumber))return true;
   const study=tessStudy.resolve(text,grade+'e',[]);
   return musicVoice.parse(text,[]).type!=='unknown'||!!(study&&(study.id||study.s||study.choices?.length))||!!tessWake.control(text)||!!tessDay.navigation(text)||!!tessDay.reading(text)||!!tessDay.intent(text)
  },silenceMs:text=>{if(tessWake.control(text))return 1000;const study=tessStudy.resolve(text,grade+'e',[]);return study?tessTutor.delayForSubject(study.s):1000},button:$('ctListen'),setup:$('ctSetup'),status:$('ctMic'),onCommand:text=>command(text,true),allowed:()=>permitted()&&(dialog.open||!!liloV19.active()),onListening:v=>{mic=v;if(v){suspend();stopSpeech();stopVoice()}else schedule()}});

@@ -16,8 +16,7 @@ jobs:
       matrix:
         include:
           - {nom: nouveau, mode: nouveau, temp: '0.25'}
-          - {nom: nouveau-vif, mode: nouveau, temp: '0.5'}
-          - {nom: ancienne-consigne, mode: avant, temp: '0.25'}
+          - {nom: nouveau-sobre, mode: nouveau, temp: '0.1'}
     steps:
       - uses: actions/checkout@v4
         with:

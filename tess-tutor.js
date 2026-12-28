@@ -150,7 +150,7 @@ const tessTutor=(()=>{
    (async()=>{
     let result={status:'fallback',text:''};
     if(await stitchAI.chatAvailable({valid,onWait:()=>{if(valid())status.textContent='Je prépare Lilo…'}})&&valid()){
-     result=await stitchAI.chat({text,scope:'exercise:'+profileScope+':'+grade+':'+topic,grade,subject:side.subject,topic:side.title,knowledge:stitchKnowledge,valid,
+     result=await stitchAI.chat({text,exercice:true,scope:'exercise:'+profileScope+':'+grade+':'+topic,grade,subject:side.subject,topic:side.title,knowledge:stitchKnowledge,valid,
       onText:value=>{if(valid()){if(!st.safe(value))throw Error('réponse non validée');status.textContent=value}},
       onSpeak:part=>new Promise(resolve=>{if(!valid()||!st.safe(part)||!st.speak.checked||!st.soundAllowed()){resolve();return}st.beforeSpeak();tessSound.speak(part,resolve,message=>{if(valid())st.b3Info.textContent=message})}),
       stopAudio:()=>tessSound.stop()});

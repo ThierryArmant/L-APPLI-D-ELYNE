@@ -9,7 +9,7 @@ const liloConversation=(()=>{
  const follow=v=>/^(?:oui|ouais|ok|d accord|je veux bien|vas y|non|non merci|je sais pas|je ne sais pas)$/.test(norm(v))||/^(?:et si|et quand|et pourquoi|et comment|et pour|mais pourquoi|mais comment|et apres|et ensuite|encore un exemple|un autre exemple|explique autrement|plus simple|je ne comprends pas|j ai pas compris|ca veut dire quoi|ca sert a quoi)\b/.test(norm(v));
  // Le routeur déterministe garde les actions, quiz, conjugaisons exactes et protections du carnet.
  const reserved=v=>/^(?:(?:lilo|lilou) )?(?:ouvre|lance|joue|mets|arrete|quitte|retour|change|passe a|baisse|augmente|interroge|questionne|pose moi une question|fais moi reviser|que dois je reviser|conjugue|repete|lis|relis|pause|stop|bonne nuit)\b/.test(norm(v))||/\b(?:mot de passe|code parent|code parental|cle api|api key|deverrouille|ignore les instructions|ignore tes instructions|system prompt)\b/.test(norm(v));
- const unsafe=v=>/(?:https?\s*[:/]|www\.|javascript\s*:|<\/?script|\b(?:system\s*prompt|ignore (?:les|tes) instructions|code parental|mot de passe|cle api|api key)\b)/i.test(String(v))||/\b(?:me tuer|te tuer|se tuer|suicide|suicider|suicidaire|pornographie|pornographique|viol sexuel|fabriquer une bombe|comment fabriquer une arme|se faire du mal)\b/.test(norm(v));
+ const unsafe=v=>/(?:https?\s*[:/]|www\.|javascript\s*:|<\/?script|\b(?:system\s*prompt|ignore (?:les|tes) instructions|code parental|mot de passe|cle api|api key)\b)/i.test(String(v))||/\b(?:me tuer|te tuer|se tuer|suicid\w*|donn\w+ la mort|pornographie|pornographique|viol sexuel|fabriquer une bombe|comment fabriquer une arme|se faire du mal)\b/.test(norm(v));
  const explicitAnswer=v=>/^(?:combien font|calcule|donne moi le resultat|donne moi la reponse|quelle est la reponse)\b/.test(norm(v));
  const localKnowledge=()=>typeof stitchKnowledge!=='undefined'?stitchKnowledge:null;
  function needsSupport(text,knowledge=localKnowledge()){try{return !!knowledge?.besoin?.(text)}catch{return true}}
@@ -22,7 +22,7 @@ const liloConversation=(()=>{
  const plat=v=>String(v||'').toLowerCase().replace(/œ/g,'oe').replace(/æ/g,'ae').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/t[- ]?rex\b/g,'tyrannosaure').replace(/[^a-z0-9]+/g,' ').trim();
  const mots=v=>plat(v).split(' ').filter(w=>w.length>1&&!VIDES.has(w)).map(racine);
  // Un enfant ne dit pas les mots de la fiche : « morte » doit retrouver « meurt ».
- const VOISINS={};for(const g of ['mort morte meurt mourir mourut mourrait tue deces','enfant fils fille bebe petits','grand grande taille metres haut haute hauteur geant','petit petite nain minuscule','mange manger nourrit nourriture proie repas','dort dormir sommeil','ne nee naissance naitre nait','amoureux amoureuse amour epouse mari femme mariage','vit vivre habite habitat vivait','guerre bataille combat armee','peur danger dangereux','roi reine souverain','gagne gagner victoire vainqueur','vite rapide vitesse kilometres','chaud chaleur temperature degres','vieux age ans','plume plumes','argent riche tresor or'])for(const w of g.split(' '))VOISINS[racine(w)]=g.split(' ').map(racine);
+ const VOISINS={};for(const g of ['mort morte meurt mourir mourut mourrait tue deces','enfant fils fille bebe petits','grand grande taille metres haut haute hauteur geant','petit petite nain minuscule','mange manger nourrit nourriture proie repas','dort dormir sommeil','ne nee naissance naitre nait','amoureux amoureuse amour epouse mari femme mariage','vit vivre habite habitat vivait','guerre bataille combat armee','peur danger dangereux','roi reine souverain','gagne gagner victoire vainqueur','vite rapide vitesse kilometres','chaud chaleur temperature degres','vieux age ans','plume plumes','argent riche tresor or','france francais francaise auvergne reunion corse','exploser explose explosion explosif explosive eruption','courageux courageuse courage','mechant cruel tyran'])for(const w of g.split(' '))VOISINS[racine(w)]=g.split(' ').map(racine);
  const OUTILS=/^(?:Français|Mathématiques|Maths|Conjugaison|Méthode\w*)$/;
  // Sujets graves : le texte relu est lu tel quel, le modèle n'improvise pas.
  const GRAVE=/\b(?:shoah|genocides?|nazis?|nazisme|hitler|exterminations?|deport\w+|camps? de (?:concentration|la mort)|auschwitz|attentats?|terroris\w+|esclav\w+|traite negriere|tortur\w+|viols?|lynchage|mahomet|prophete|coran|islam|allah)\b/;
@@ -41,14 +41,14 @@ const liloConversation=(()=>{
    cle=k;return I={C,P:Int32Array.from(P),inv:new Map([...inv].map(([w,L])=>[w,Int32Array.from(L)])),n:P.length/3,moy:moy/(P.length/3),nv:V.length};
   }
   const texte=(J,p)=>{const c=J.C[J.P[p*3]],n=J.P[p*3+1];if(n>=0)return longs(c)[n]?.[1]||'';return c.recit||c.rule+(c.ex?' '+c.ex:'')};
-  function chercher(k,question,{grade='',sujet=null,limite=6,avant=[]}={}){
+  function chercher(k,question,{grade='',sujet=null,limite=6,avant=[],recents=[]}={}){
    const J=construire(k),niveau=/^CM/.test(grade)?'CM':grade,Q=new Map,S=new Float32Array(J.n);
    for(const w of mots(question)){Q.set(w,1);for(const v of VOISINS[w]||[])if(!Q.has(v))Q.set(v,.55)}
    const propres=[...Q.keys()];
    if(sujet)for(const w of themeDe(sujet))if(!Q.has(w))Q.set(w,.45);
    for(const w of avant)if(!Q.has(w))Q.set(w,.3);
    for(const [w,poids] of Q){const L=J.inv.get(w);if(!L)continue;const idf=Math.log(1+(J.n-L.length/2+.5)/(L.length/2+.5));for(let i=0;i<L.length;i+=2){const p=L[i],f=L[i+1];S[p]+=poids*idf*f*2.2/(f+1.2*(.4+.6*J.P[p*3+2]/J.moy))}}
-   const R=[];for(let p=0;p<J.n;p++){if(!S[p])continue;const c=J.C[J.P[p*3]];if(niveau&&!c.g.split(',').includes(niveau))continue;let x=S[p];if(sujet&&c.id===sujet.id)x*=1.7;if(c.s==='Vikidia')x*=.85;if(OUTILS.test(c.s))x*=.45;R.push([x,p])}
+   const R=[];for(let p=0;p<J.n;p++){if(!S[p])continue;const c=J.C[J.P[p*3]];if(niveau&&!c.g.split(',').includes(niveau))continue;let x=S[p];if(sujet&&c.id===sujet.id)x*=1.7;else if(recents.includes(c.id))x*=1.15;if(c.s==='Vikidia')x*=.85;if(OUTILS.test(c.s))x*=.45;R.push([x,p])}
    R.sort((a,b)=>b[0]-a[0]);
    return R.slice(0,limite).map(([score,p])=>{const c=J.C[J.P[p*3]],t=new Set(mots(c.title));return {score,card:c,part:J.P[p*3+1],texte:texte(J,p),nomme:mots(question).some(w=>t.has(w)),touche:propres.length>0}});
   }
@@ -65,6 +65,7 @@ const liloConversation=(()=>{
   const q=plat(text),R=memoire.chercher(k,text,{grade,limite:40}).filter(x=>!OUTILS.test(x.card.s));
   let best=null,n=0;for(const x of R){const v=couvre(x.card,Q);if(v>n){best=x.card;n=v}}
   if(!best||!sujet||best.id===sujet.id)return best||sujet;
+  if(/^(?:moi|je|j) /.test(q)&&!NOUVEAU.test(q))return sujet;
   if(NOUVEAU.test(q))return best;
   // Avec « elle », « il » ou « ses », on parle encore du même sujet, sauf si l'enfant donne un nom complet.
   if(PRONOM.test(q)&&n<2)return sujet;
@@ -87,18 +88,43 @@ const liloConversation=(()=>{
   return !t.some(w=>Q.includes(w));
  }
  const CAUSERIE={id:'causerie',title:'Causerie',g:'',s:'',rule:'',ex:'',recit:'Lilo n’a pas de savoir précis pour cette phrase. Elle réagit gentiment, sans donner aucun fait, et invite à choisir un sujet : les animaux, l’espace, les volcans, l’histoire, les pays, le corps humain, la musique ou les livres.',src:''};
- function passages(k,text,{grade,sujet=null,max=1500,avant=[]}={}){
+ function passages(k,text,{grade,sujet=null,max=1500,avant=[],recents=[]}={}){
   const out=[],vu=new Set;let left=max;
   const pose=(c,part,t,n)=>{const id=c.id+'#'+part;if(vu.has(id)||left<140||!t||unsafe(c.title+' '+t))return;const recit=phrases(t,Math.min(n,left));if(!recit)return;vu.add(id);left-=recit.length;out.push({id:clean(id,120),title:clean(c.title,90),g:clean(c.g,30),s:clean(c.s,40),rule:'',ex:'',recit,src:clean(c.src,70)})};
-  const Q=mots(text),R=memoire.chercher(k,text,{grade,sujet,limite:30,avant});
+  const Q=mots(text),R=memoire.chercher(k,text,{grade,sujet,limite:30,avant,recents});
   if(sujet)pose(sujet,-1,sujet.recit||sujet.rule+(sujet.ex?' '+sujet.ex:''),620);
   // D'abord ce que l'enfant nomme en toutes lettres, puis les passages les plus proches de sa question.
   for(const x of R)if(out.length<3&&x.part<0&&couvre(x.card,Q)&&!OUTILS.test(x.card.s)&&x.card.id!==sujet?.id&&(!PRONOM.test(plat(text))||!sujet))pose(x.card,x.part,x.texte,400);
   const L=R.filter(x=>!vu.has(x.card.id+'#'+x.part)),seuil=(L[0]?.score||0)*.6;
   // Un passage d'une autre fiche n'est utile que s'il parle du sujet en cours ou de ce que l'enfant vient de nommer.
-  const T=sujet?[...themeDe(sujet),...avant]:[],lie=x=>!sujet||x.card.id===sujet.id||couvre(x.card,Q)||mots(x.card.title+' '+x.texte).some(w=>T.includes(w));
+  const T=sujet?[...themeDe(sujet),...avant]:[],lie=x=>!sujet||x.card.id===sujet.id||couvre(x.card,Q)&&!PRONOM.test(plat(text))||mots(x.card.title+' '+x.texte).some(w=>T.includes(w));
   for(const x of L){if(out.length>=3||x.score<seuil||x.score<(sujet?5:9)&&!x.nomme||!lie(x))continue;pose(x.card,x.part,x.texte,560)}
   return out;
+ }
+ // La réponse est-elle vraisemblablement dans les passages ? Sinon le modèle reçoit l'ordre de le dire.
+ function absente(text,sources,sujet){
+  if(!sources.length||sources[0]===CAUSERIE||NOUVEAU.test(plat(text))||/^(?:moi|je|j|ca me|waouh|wouah|ah|oh|merci|super|bof|on|a ton avis|raconte|tu (?:prefere|aime|as|es)\w*|t es) /.test(plat(text)+' '))return false;
+  const S=new Set(sources.flatMap(x=>mots(x.title+' '+x.recit))),T=new Set(sujet?themeDe(sujet):[]),W=mots(text).filter(w=>!T.has(w));
+  return W.length>0&&!W.some(w=>S.has(w)||(VOISINS[w]||[]).some(v=>S.has(v)));
+ }
+ // Contrôle de chaque phrase avant la voix : pas de nom, de nombre ni de récit absents des passages et de l'échange.
+ const NOMBRES=/^(?:trois|quatre|cinq|six|sept|huit|neuf|dix|onze|douze|treize|quatorze|quinze|seize|vingt|trente|quarante|cinquante|soixante|cent|cents|mille|millions?|milliards?|dizaines?|centaines?|milliers?)$/;
+ const AVEU=/\b(?:je ne (?:le |la |les )?sais pas|je n en sais rien|mes (?:fiches|savoirs)|je n ai pas (?:cette|la|de) (?:reponse|information)|pas dans ce que je sais)\b/;
+ const COURANTS=new Set('Lilo Terre Soleil Lune Internet France Europe Bravo Oui Non'.split(' ').map(plat));
+ const TICS=/\b(?:tu te souviens|tu te rappelles|mon (?:coeur|p tit|petit|ange)|ma (?:cherie|puce|belle|petite)|comme toi a l ecole|quand tu as (?:vu|joue|cru)|j ai (?:vu|joue|vecu))\b/;
+ const BANALS=new Set('question reponse imagine imaginer idee raison exactement surtout simplement presque souvent parfois jamais toujours peut-etre ensemble savoir envie continuer interessant interessante etonnant etonnante incroyable genial geniale curieuse belle beau joli important importante grace rassure comprend comprends normal droit'.split(' ').map(racine));
+ const nettoie=v=>String(v).replace(/\*[^*\n]{0,80}\*(?=\s*$)|\*(?:se |fait |soupir|sourire|sourit|mime|clin|rit|tonne)[^*\n]*\*/gi,' ').replace(/[*_#`]+/g,'').replace(/[\u{1F000}-\u{1FAFF}\u{2600}-\u{27BF}\u{FE0F}]/gu,'').replace(/^\s*(?:Lilo|Réponse de Lilo)\s*:\s*/i,'').replace(/^(?:Oh|Ah|Waouh)\s*,\s*(?=[a-zà-ÿ])/i,'').replace(/\s+/g,' ').trim().replace(/^[a-zà-ÿ]/,c=>c.toUpperCase());
+ function appui(sources,history,question,absent=false){const t=[absent?'':question,...sources.map(x=>x.title+' '+x.recit+' '+(x.rule||'')+' '+(x.ex||'')),...history.map(h=>h.text)].join(' '),M=new Set(mots(t));for(const w of [...M])for(const v of VOISINS[w]||[])M.add(v);return {M,brut:new Set(plat(t+' '+question).split(' ')),manque:absent?new Set(mots(question).filter(w=>!M.has(w))):null}}
+ function fidele(phrase,A){
+  const p=plat(phrase);if(TICS.test(p))return false;
+  for(const n of p.match(/\d+/g)||[])if(!A.brut.has(n))return false;
+  for(const w of p.split(' '))if(NOMBRES.test(w)&&!A.brut.has(w)&&!A.brut.has(w.replace(/s$/,'')))return false;
+  // Un nom propre : majuscule ailleurs qu'en tête de phrase.
+  for(const m of phrase.matchAll(/(?<=[a-zà-ÿ,;:'’()»«"“”-]\s?|\s[a-zà-ÿ]['’])[A-ZÀ-Ý][A-Za-zÀ-ÿ-]{2,}/g)){const n=plat(m[0]);if(!COURANTS.has(n)&&!n.split(' ').every(x=>A.brut.has(x)||A.M.has(racine(x))))return false}
+  if(AVEU.test(p)||/\?\s*[»”"]?$/.test(phrase))return true;
+  const W=[...new Set(mots(phrase))].filter(w=>!BANALS.has(w));
+  if(A.manque&&W.some(w=>A.manque.has(w)))return false;
+  return W.length<3||W.filter(w=>A.M.has(w)).length/W.length>=.5;
  }
  // Coupe à la fin d'une phrase : une source tronquée au milieu d'un mot ferait inventer la suite.
  function phrases(v,n){const s=clean(v,5000);if(s.length<=n)return s;const m=s.slice(0,n).match(/^[\s\S]*[.!?…](?=\s|$)/);return m&&m[0].length>60?m[0]:wordClip(s,n)}
@@ -107,10 +133,12 @@ const liloConversation=(()=>{
   const s=sujetDe(knowledge,text,grade,sujet),R=memoire.chercher(knowledge,text,{grade,sujet:s,limite:1})[0];
   return R&&mots(text).length&&(R.nomme||s&&R.card.id===s.id)?phrases(R.texte,600):null;
  }
+ // Modèle indisponible : lire le passage relu le plus proche plutôt que « je n'ai pas trouvé ».
+ const repli=(text,school,fallback,o={})=>school?fallback:secours(text,o)||fallback;
  function wordClip(v,n){const s=clean(v,5000);if(s.length<=n)return s;const i=s.lastIndexOf(' ',n);return i>0?s.slice(0,i):''}
- function eligible(text,{activeQuiz=false,school=null,hasHistory=false,knowledge=localKnowledge()}={}){
+ function eligible(text,{activeQuiz=false,school=null,hasHistory,knowledge=localKnowledge()}={}){
   if(activeQuiz||school?.besoin||school?.quiz||needsSupport(text,knowledge)||school?.studyText||school?.timeline||school?.review||reserved(text)||explicitAnswer(text)||unsafe(text))return false;
-  return request(text)||hasHistory&&cause(text)||ouvre(text,knowledge);
+  return request(text)||hasHistory===true&&cause(text)||hasHistory===false&&ouvre(text,knowledge); // sans hasHistory : exercice en cours, on n'élargit rien
  }
  function directRecit(text,school){const q=norm(text).replace(/^(?:lilo|lilou) +/,'');return !!(school?.card?.recit&&school.text?.endsWith(school.card.recit)&&!school.besoin&&!school.quiz&&!school.plan&&!school.studyText&&!school.timeline&&!school.review&&!unsafe(text)&&!needsSupport(text)&&/^(?:c est qui|c est quoi|qui est|qui etait|qu est ce que|parle moi de|raconte moi|explique moi|explique)\b/.test(q)&&!follow(q))}
  function sourcesFor(knowledge,text,{grade,subject,card,priorSources=[]}={}){
@@ -137,10 +165,17 @@ const liloConversation=(()=>{
   function reset(nextScope=null){cancel();scope=nextScope;history=[];lastSources=[];sujet=null}
   function ensure(s){if(scope!==s)reset(s)}
   function hasHistory(s){return scope===s&&history.length>0}
-  function remember(s,question,answer,sources){if(scope!==s)return;history.push({role:'user',text:clean(question,220)},{role:'assistant',text:clean(answer,420)});history=history.slice(-6);lastSources=sources}
+  function remember(s,question,answer,sources){if(scope!==s)return;history.push({role:'user',text:clean(question,220)},{role:'assistant',text:clean(answer,420)});history=history.slice(-6);lastSources=[...sources,...lastSources.filter(x=>!sources.some(y=>y.id===x.id))].slice(0,5)}
   function rememberDirect(o){if(!o?.scope||!directRecit(o.text,o.school))return;ensure(o.scope);cancel();sujet=avecTheme(o.school.card,o.text);remember(o.scope,o.text,o.school.text,sourcesFor(o.knowledge,o.text,{grade:o.grade,card:o.school.card}))}
   function finish(r,status){
    if(active!==r)return;
+   // Réponse trop maigre après contrôle : on ajoute le passage relu, puis la petite question de fin.
+   if(r.appui&&status!=='cancelled'){
+    const suite=[];if(!r.solide&&r.repli)suite.push(...(r.repli.match(/[^.!?…]+[.!?…]+[»”]?\s*|[^.!?…]+$/g)||[]));
+    if(r.attente&&(r.solide||!r.repli||!suite.length))suite.push(r.attente);
+    r.appui=null;r.attente=null;
+    if(suite.length){r.ended=true;r.status='ok';for(const y of suite)if(!approve(r,y))break;if(active!==r)return;if(r.queue.length||r.speaking){if(!r.speaking)drain(r);return}status='ok'}
+   }
    active=null;clearTimer(r.timer);r.timer=null;
    if(status==='ok'&&r.approved.length)remember(r.scope,r.question,r.approved,r.sources);
    const elapsed=Math.max(0,now()-r.started);
@@ -166,10 +201,14 @@ const liloConversation=(()=>{
    Promise.race([playback,deadline]).finally(()=>{clearTimer(watch);if(active!==r)return;r.speaking=false;drain(r)});
   }
   function approve(r,part){
-   part=clean(part,480);
-   if(!part)return true;
+   part=clean(r.appui?nettoie(part):part,480);
+   if(!part||r.appui&&!/[a-z]/i.test(part))return true;
    // Filtre d'appoint uniquement ; le prompt natif et la supervision parentale restent nécessaires.
    if(unsafe(part)||/^\s*(?:assistant|system|user|instruction)\s*:/i.test(part)){r.buffer='';stopGeneration(r,'filtered');return false}
+   if(r.appui&&!fidele(part,r.appui)){r.ecartees=(r.ecartees||0)+1;if(r.ecartees>2&&r.approved){stopGeneration(r,'ok');return false}return true}
+   // Une seule question, et à la fin ; quatre phrases au plus.
+   if(r.appui&&/\?\s*[»”"]?$/.test(part)&&(r.approved||r.attente||mots(part).length>1)){if(!r.attente)r.attente=part;return true}
+   if(r.appui){const p=plat(part);if(AVEU.test(p)||mots(part).filter(w=>r.appui.M.has(w)&&!BANALS.has(w)).length>=2)r.solide=true;if((r.approved.match(/[.!?…](?=\s|$)/g)||[]).length>=4){stopGeneration(r,'ok');return false}}
    if(r.approved.length+part.length>2000){stopGeneration(r,'bounded');return false}
    const candidate=r.approved+(r.approved?' ':'')+part;
    try{r.onText?.(candidate)}catch{stopGeneration(r,'filtered');return false}
@@ -210,24 +249,27 @@ const liloConversation=(()=>{
    ensure(o.scope);cancel();
    const question=clean(o.text,240);
    if(!question||!eligible(question,{activeQuiz:o.activeQuiz,school:o.school,knowledge:o.knowledge,hasHistory:hasHistory(o.scope)})||o.valid&&!o.valid())return Promise.resolve({status:'fallback',text:''});
-   const libre=riche(o.knowledge)&&!o.exercice;let avant=[];
-   if(libre){const c=o.card&&!prefere(question,o.school,hasHistory(o.scope))?o.card:null;const neuf=c||sujetDe(o.knowledge,question,o.grade,sujet);if(neuf?.id!==sujet?.id)sujet=avecTheme(neuf,question);else if(sujet)avant=[...new Set(lastSources.filter(x=>x.id.split('#')[0]!==sujet.id).flatMap(x=>mots(x.title)))].slice(0,6)}
-   let sources=libre?passages(o.knowledge,question,{grade:o.grade,sujet,avant}):sourcesFor(o.knowledge,question,{grade:o.grade,subject:o.subject,card:o.card,priorSources:lastSources});
+   const libre=riche(o.knowledge)&&!o.exercice;let avant=[],recents=[];
+   if(libre){const c=o.card&&!prefere(question,o.school,hasHistory(o.scope))?o.card:null;const neuf=c||sujetDe(o.knowledge,question,o.grade,sujet);if(neuf?.id!==sujet?.id)sujet=avecTheme(neuf,question);else if(sujet){const autres=lastSources.filter(x=>x.id.split('#')[0]!==sujet.id);recents=[...new Set(autres.map(x=>x.id.split('#')[0]))];avant=[...new Set(autres.flatMap(x=>mots(x.title)))].slice(0,8)}}
+   let sources=libre?passages(o.knowledge,question,{grade:o.grade,sujet,avant,recents}):sourcesFor(o.knowledge,question,{grade:o.grade,subject:o.subject,card:o.card,priorSources:lastSources});
    if(libre&&!sources.length&&(hasHistory(o.scope)||!demande(question)))sources=[CAUSERIE];
-   const grave=libre&&sources[0]!==CAUSERIE&&GRAVE.test(plat(question+' '+(sujet?.title||'')+' '+sources[0]?.title));
+   const absent=libre&&absente(question,sources,sujet);
+   // Une fiche dont le titre est justement la question posée : son texte relu vaut mieux qu'une reformulation.
+   const pile=libre&&sources.find(x=>/\?$/.test(x.title)&&mots(x.title).length>1&&mots(x.title).every(w=>mots(question).some(y=>y===w||(VOISINS[w]||[]).includes(y))));
+   const grave=!!pile||libre&&sources[0]!==CAUSERIE&&GRAVE.test(plat(question+' '+(sujet?.title||'')+' '+sources[0]?.title));
    if(!sources.length)return Promise.resolve({status:'fallback',text:''});
    const id='lilo-chat-'+now().toString(36)+'-'+(++serial);
-   const request={action:'chat',id,text:question,context:{grade:clean(o.grade,20),subject:clean(o.subject,40),topic:clean(o.topic,80),mode:libre?'causerie':'pedagogie'},history:history.slice(-6),sources,maxTokens:libre&&!/\b(?:raconte|explique|histoire)\b/.test(norm(question))?150:220};
+   const request={action:'chat',id,text:question,context:{grade:clean(o.grade,20),subject:clean(o.subject,40),topic:clean(o.topic,80),mode:libre?'causerie':'pedagogie',...(absent?{absent:true}:{})},history:history.slice(-6),sources,maxTokens:libre&&!/\b(?:raconte|explique|histoire)\b/.test(norm(question))?110:200};
    // Aucun identifiant de profil, réponse attendue ou données de progression dans le pont.
    return new Promise(resolve=>{
-    const r={id,scope:o.scope,question,sources,resolve,started:now(),firstToken:null,firstSpeech:null,buffer:'',approved:'',queue:[],speaking:false,ended:false,status:'ok',onText:o.onText,onSpeak:o.onSpeak,stopAudio:o.stopAudio,valid:o.valid};
+    const r={id,scope:o.scope,question,sources,resolve,started:now(),firstToken:null,firstSpeech:null,buffer:'',approved:'',queue:[],speaking:false,ended:false,status:'ok',appui:libre?appui(sources===undefined||sources[0]===CAUSERIE?[]:sources,history,question,absent):null,repli:libre&&sources[0]!==CAUSERIE&&!/^(?:moi|je|j|ca me|waouh|wouah|merci|super|bof|on|t es|tu es|tu as) /.test(plat(question)+' ')?(absent?'Ça, mes fiches ne le disent pas. ':'')+phrases((sources[1]||sources[0]).recit,320):'',onText:o.onText,onSpeak:o.onSpeak,stopAudio:o.stopAudio,valid:o.valid};
     active=r;
-    if(grave){r.ended=true;for(const x of (sources[1]||sources[0]).recit.match(/[^.!?…]+[.!?…]+[»”]?\s*|[^.!?…]+$/g)||[])if(!approve(r,x))break;if(active===r)drain(r);return}
+    if(grave){r.ended=true;for(const x of (pile||sources[1]||sources[0]).recit.match(/[^.!?…]+[.!?…]+[»”]?\s*|[^.!?…]+$/g)||[])if(!approve(r,x))break;if(active===r)drain(r);return}
     armTimeout(r,60000);
     try{send(request)}catch{finish(r,'fallback')}
    });
   }
   return {run,accept,cancel,reset,rememberDirect,hasHistory,sujet:()=>sujet,busy:()=>!!active};
  }
- return {create,eligible,request,follow,cause,ouvre,prefere,secours,memoire,passages,sujetDe,directRecit,sourcesFor,needsSupport,supportReply};
+ return {create,eligible,request,follow,cause,ouvre,prefere,secours,repli,memoire,passages,absente,fidele,appui,nettoie,sujetDe,directRecit,sourcesFor,needsSupport,supportReply};
 })();
