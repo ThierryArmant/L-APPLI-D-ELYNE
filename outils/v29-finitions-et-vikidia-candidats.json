@@ -1213,5 +1213,83 @@
     "auteur": "frankenstoen",
     "description": "Photographie de Physarum polycephalum se développant sur une écorce.",
     "statut": "candidat métadonnées contrôlées ; visuel à valider"
+  },
+  {
+    "sujet": "Acide désoxyribonucléique",
+    "fichier": "v-acide-desoxyribonucleique.webp",
+    "commons": "DNA structure and bases FR.svg",
+    "recherche": "Acide désoxyribonucléique",
+    "legende_affichee": "L'acide désoxyribonucléique, plus souvent appelé ADN, est la molécule qui code tous les caractères d'une espèce. C'est un peu comme le mode d'emploi d'un organisme.",
+    "source": "https://commons.wikimedia.org/wiki/File:DNA_structure_and_bases_FR.svg",
+    "licence": "CC BY-SA 3.0",
+    "auteur": "Dosto (adaptation française), MesserWoland",
+    "description": "Schéma documentaire de la double hélice et des bases de l'ADN, en français.",
+    "type_souhaite": "schema",
+    "statut": "candidat métadonnées contrôlées ; visuel à valider"
+  },
+  {
+    "sujet": "Adénosine triphosphate",
+    "fichier": "v-adenosine-triphosphate.webp",
+    "commons": "ATP structure revised.png",
+    "recherche": "Adénosine triphosphate",
+    "legende_affichee": "En biochimie, l'adénosine triphosphate, souvent abrégé ATP, est une substance produite par tous les êtres vivants connus jusqu'à présent. Elle est nécessaire au métabolisme des êtr",
+    "source": "https://commons.wikimedia.org/wiki/File:ATP_structure_revised.png",
+    "licence": "Public domain",
+    "auteur": "Batterytime (adaptation), Mysid (original)",
+    "description": "Schéma chimique de l'adénosine triphosphate (ATP).",
+    "type_souhaite": "schema",
+    "statut": "candidat métadonnées contrôlées ; visuel à valider"
+  },
+  {
+    "sujet": "Avocat (métier)",
+    "fichier": "v-avocat-metier.webp",
+    "commons": "Alexandre Novion in 2023.jpg",
+    "recherche": "Avocat (métier)",
+    "legende_affichee": "Un avocat est une personne chargée de défendre ses clients, en justice, en plaidant pour faire valoir leurs intérêts et, plus généralement, pour les représenter.",
+    "source": "https://commons.wikimedia.org/wiki/File:Alexandre_Novion_in_2023.jpg",
+    "licence": "CC BY-SA 4.0",
+    "auteur": "Bastoche*",
+    "description": "Photographie d'un avocat français en 2023 ; vérifier que la tenue professionnelle est clairement visible.",
+    "type_souhaite": "photo",
+    "statut": "candidat métadonnées contrôlées ; visuel à valider"
+  },
+  {
+    "sujet": "Blason",
+    "fichier": "v-blason.webp",
+    "commons": "Armoiries Villars Vaux.jpg",
+    "recherche": "Blason",
+    "legende_affichee": "Un blason est un symbole, représentant une famille de la noblesse, de la bourgeoisie, un artisan ou un commerçant. Il peut, être, aussi un des symboles d'une ville, d'une région ou",
+    "source": "https://commons.wikimedia.org/wiki/File:Armoiries_Villars_Vaux.jpg",
+    "licence": "Public domain",
+    "auteur": "Jebulon",
+    "description": "Exemple réel d'armoiries du duc de Villars au château de Vaux-le-Vicomte.",
+    "type_souhaite": "photo",
+    "statut": "candidat métadonnées contrôlées ; visuel à valider"
+  },
+  {
+    "sujet": "Bataille de Caporetto",
+    "fichier": "v-bataille-de-caporetto.webp",
+    "commons": "GefangeneCividale.jpg",
+    "recherche": "Bataille de Caporetto",
+    "legende_affichee": "La bataille de Caporetto est une bataille de la Première Guerre mondiale, se déroulant dans la région italienne de la Vénétie du 24 octobre au 9 novembre 1917.",
+    "source": "https://commons.wikimedia.org/wiki/File:GefangeneCividale.jpg",
+    "licence": "Public domain",
+    "auteur": "Photographe militaire inconnu — Kriegsarchiv Wien",
+    "description": "Photographie historique de prisonniers italiens à Cividale, 1917 ; contrôle visuel pour la jeunesse nécessaire.",
+    "type_souhaite": "document",
+    "statut": "candidat métadonnées contrôlées ; visuel à valider"
+  },
+  {
+    "sujet": "Attaque d'un château fort",
+    "fichier": "v-attaque-d-un-chateau-fort.webp",
+    "commons": "Vigiles du roi Charles VII 25.jpg",
+    "recherche": "Attaque d'un château fort",
+    "legende_affichee": "À l'époque médiévale, un château fort n'était pas facile à attaquer, la force ne suffisait pas forcément pour prendre un château. Les attaquants disposaient de différentes méthodes",
+    "source": "https://commons.wikimedia.org/wiki/File:Vigiles_du_roi_Charles_VII_25.jpg",
+    "licence": "Public domain",
+    "auteur": "Enlumineur du XVe siècle — manuscrit des Vigiles de Charles VII, Gallica",
+    "description": "Enluminure historique représentant le siège de Château-Gaillard.",
+    "type_souhaite": "document",
+    "statut": "candidat métadonnées contrôlées ; visuel à valider"
   }
 ]
