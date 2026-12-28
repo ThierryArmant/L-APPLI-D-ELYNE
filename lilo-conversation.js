@@ -95,7 +95,7 @@ const liloConversation=(()=>{
  // Une vraie phrase de conversation, et non une commande.
  const OUVRE=/^(?:(?:lilo|lilou|bonjour|salut|coucou|dis|eh|he|hey) )*(?:j (?:adore|aime|ai (?:vu|lu|appris|une question|entendu))|je (?:me demande|trouve|pense|crois|suis passionnee?|prefere|sais que)|est ce|c est vrai|a ton avis|tu (?:sais|savais|connais|preferes|penses|aimes|crois)|on (?:discute|parle|papote|cause)|discutons|parlons|qu est ce que tu|raconte|dis moi|il y a|y a t il|ca existe|ca sert|et si)\b/;
  const cause=v=>{const q=norm(v);return !!q&&!reserved(v)&&!explicitAnswer(v)&&!unsafe(v)&&q.split(' ').length<=45};
- const ouvre=(v,k=localKnowledge())=>OUVRE.test(plat(v))||cause(v)&&plat(v).split(' ').length>=3&&riche(k)&&!!sujetDe(k,v,'',null);
+ const ouvre=(v,k=localKnowledge())=>OUVRE.test(plat(v))||cause(v)&&!!personnel(v)||cause(v)&&plat(v).split(' ').length>=3&&riche(k)&&!!sujetDe(k,v,'',null);
  // La conversation passe avant une réponse toute faite quand celle-ci demande « de quoi parles-tu ? » ou vise un autre sujet.
  function prefere(text,school,hasHistory){
   if(!school||school.besoin||school.quiz||school.jeu||school.reserve||school.calcul||school.studyText||school.timeline||school.review||school.outil||school.langue||school.geo!==undefined||!cause(text))return false;
@@ -189,7 +189,7 @@ const liloConversation=(()=>{
  // Preuve par le texte : chaque réponse de causerie ne contient que des phrases relues, des formules et des titres.
  function estRelue(k,reponse){
   let t=' '+clean(reponse,6000)+' ';const J=memoire.construire(k);
-  if(!estRelue.K||estRelue.J!==J){estRelue.J=J;estRelue.K=new Set;for(let p=0;p<J.n;p++){const c=J.C[J.P[p*3]];for(const x of morceaux(c,J.P[p*3+1]).P)estRelue.K.add(x)}}
+  if(!estRelue.K||estRelue.J!==J){estRelue.J=J;estRelue.K=new Set;for(let p=0;p<J.n;p++){const c=J.C[J.P[p*3]];for(const x of morceaux(c,J.P[p*3+1]).P)estRelue.K.add(x);if(J.P[p*3+1]<0)for(const x of phrasesDe(c.rule+' '+(c.ex||'')))estRelue.K.add(x)}}
   for(const f of TOUTES)t=f.includes('%')?t.replace(f.split('%')[0],' ').replace(f.split('%')[1],' '):t.split(f).join(' ');
   const reste=phrasesDe(t).filter(x=>!TOUTES.has(x)&&!/^« [^»]{1,90} »\.?$/.test(x)&&!estRelue.K.has(x)&&!/^[^.!?]{1,90}$/.test(x)&&![...estRelue.K].some(y=>y.includes(x)));
   return {ok:!reste.length,reste};
