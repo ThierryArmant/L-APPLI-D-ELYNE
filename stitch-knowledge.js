@@ -7441,7 +7441,7 @@ Le tonneau|tonneau|Plus solide qu’une amphore et facile à rouler, il a peu à
 Les monnaies|monnaies|Beaucoup de peuples gaulois frappaient leurs propres pièces. Celle-ci vient d’Auvergne. Les personnages et les chevaux y sont souvent dessinés de façon étonnante.|gaulois
 Le vase de Vix|vase-de-vix|Ce vase de bronze mesure 1,64 mètre et pouvait contenir 1 100 litres. Fabriqué par des Grecs, il était dans la tombe d’une grande dame, en Bourgogne.
 @Vivre en Gaule
-La maison gauloise|maison|Murs de bois et de terre, toit de paille : elle était souvent rectangulaire. Une ferme réunissait la maison, les greniers et les enclos.
+La maison gauloise|maison|Murs de bois et de terre, toit de paille : elle était souvent rectangulaire. Une ferme réunissait la maison, les greniers et les enclos. Ici, une maison reconstruite aujourd’hui.
 L’oppidum|oppidum|Cette ville fortifiée était souvent bâtie sur une hauteur. Bibracte, en Bourgogne, était la capitale des Éduens : on y trouvait des quartiers d’artisans et un marché.
 Le rempart|rempart|César l’appelle « mur gaulois ». Des poutres croisées, clouées avec du fer, étaient remplies de terre et couvertes de pierres.
 Le char|char|Les Gaulois étaient réputés pour leurs chars. Notre mot « char » vient de leur langue, comme « chemin », « mouton » et « chêne ».
@@ -7450,11 +7450,11 @@ Le sanglier-enseigne|sanglier|Le sanglier représentait la force au combat. Mais
 Le chaudron de Gundestrup|chaudron|Ce grand chaudron d’argent, trouvé au Danemark, montre des dieux et des guerriers celtes. L’un d’eux porte des bois de cerf : on pense que c’est Cernunnos.
 Le calendrier de Coligny|calendrier|Cette plaque de bronze brisée, trouvée dans l’Ain en 1897, est l’un des plus longs textes en langue gauloise. Elle date de l’époque romaine. Musée de Lyon.
 Le carnyx|carnyx|Cette longue trompette de guerre se terminait par une tête d’animal. On la tenait debout pour que le son passe au-dessus des soldats.
-Le héros de Glanum|glanum|À Glanum, près de Saint-Rémy-de-Provence, vivaient des Gaulois du Sud, les Salyens. Leurs sculpteurs représentaient des hommes assis en tailleur.
+Le guerrier de Roquepertuse|glanum|Près de Velaux, dans les Bouches-du-Rhône, vivaient des Gaulois du Sud, les Salyens. Ils sculptaient des guerriers assis en tailleur, il y a plus de 2 200 ans. Marseille.
 @Face à Rome
 Vercingétorix|vercingetorix|Ce chef arverne rassemble de nombreux peuples en 52 avant Jésus-Christ. Aucun portrait sûr ne nous est parvenu : son visage sur les monnaies est sans doute imaginaire.|vercingetorix
 Jules César|jules-cesar|Il conquiert la Gaule entre 58 et 50 avant Jésus-Christ. Son livre, La Guerre des Gaules, est notre principale source, mais il y raconte sa propre version.|jules-cesar
-Alésia|alesia|César encercle la ville avec deux lignes de fossés, de tours et de pièges. La plupart des spécialistes situent Alésia à Alise-Sainte-Reine, en Bourgogne.
+Alésia|alesia|César encercle la ville avec deux lignes de fossés, de tours et de pièges. La plupart des spécialistes situent Alésia à Alise-Sainte-Reine, en Bourgogne. Ici, une reconstitution.
 La statue d’Alise|statue-alise|Napoléon III la fait dresser en 1865. Ses longues moustaches et sa cuirasse montrent surtout l’image que le 19e siècle avait des Gaulois.
 @Devenir gallo-romain
 La Maison carrée|maison-carree|Ce temple de Nîmes, très bien conservé, a environ 2 000 ans. Il était dédié à deux petits-fils de l’empereur Auguste, qu’il avait adoptés.
@@ -7512,7 +7512,7 @@ Poséidon|poseidon|Dieu de la mer, il tient un trident. On le croyait responsabl
 Apollon|apollon|Dieu de la musique, de la lumière et des oracles, il joue de la lyre. Son grand sanctuaire est à Delphes.
 Artémis|artemis|Sœur jumelle d’Apollon, elle chasse avec un arc et protège les animaux sauvages. La biche l’accompagne souvent.
 @Les héros
-Héraclès|heracles|Hercule en latin. Ici, il porte la peau du lion de Némée, son premier travail.
+Héraclès|heracles|Hercule en latin. Ici, il combat le lion de Némée, son premier travail.
 Thésée et le Minotaure|thesee|Au fond du labyrinthe de Crète, Thésée tue le monstre à tête de taureau. Le fil d’Ariane l’aide à retrouver la sortie.
 Les murs de Troie|murs-de-troie|Ces remparts se trouvent à Hisarlik, en Turquie. Ils appartiennent à la ville que l’on pense être Troie, mais ne prouvent pas que l’histoire du cheval est vraie.|odyssee-et-la-guerre-de-troie
 Ulysse et les sirènes|ulysse|Attaché au mât, Ulysse écoute le chant sans pouvoir les rejoindre. Pour les Grecs, les sirènes avaient un corps d’oiseau !
@@ -7608,7 +7608,7 @@ Le masque à gaz|masque|Des gaz de combat sont utilisés à grande échelle à p
 Le canon de 75|canon|Rapide et précis, il est célèbre dans l’armée française. L’artillerie cause la plupart des pertes de cette guerre.
 Le char Renault|char|Petit et léger, avec une tourelle qui tourne, le FT de 1917 a servi de modèle à de nombreux chars.
 L’avion|avion|D’abord utilisé pour observer, l’avion devient une arme. Georges Guynemer est l’un des pilotes français les plus connus.
-Le pigeon Vaillant|pigeon|En juin 1916, il porte le dernier message du fort de Vaux, près de Verdun. Quand les téléphones sont coupés, les pigeons sont précieux.
+Le pigeon Vaillant|pigeon|En juin 1916, il porte le dernier message du fort de Vaux, près de Verdun. Quand les téléphones sont coupés, les pigeons sont précieux. Cette plaque du fort de Vaux rend hommage aux pigeons et aux colombophiles.
 Les objets des poilus|artisanat|Pour s’occuper, des soldats fabriquent des bagues, des vases ou des briquets avec des douilles d’obus.
 @Écrire et tenir
 La carte postale|lettre|Le soldat Maurice Izambard écrit à son épouse le 6 avril 1915. Les lettres étaient souvent lues par la censure.|1914-1918-une-lettre-du-front

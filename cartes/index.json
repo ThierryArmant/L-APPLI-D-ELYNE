@@ -13165,7 +13165,8 @@
       "pack": "livret-v29-lot37-007.json",
       "alias": [
         "v-heracles.webp",
-        "v-douze-travaux-d-heracles.webp"
+        "v-douze-travaux-d-heracles.webp",
+        "livret-grece-heracles.webp"
       ]
     },
     {
@@ -14153,6 +14154,50 @@
       "credit": "Sujet : Planche anatomique du traité de Vésale, De humani corporis fabrica, 1543, L0021649. — André Vésale (ouvrage) ; Wellcome Library, Londres (numérisation) — CC BY 4.0 — https://creativecommons.org/licenses/by/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:A._Vesalius,_De_humani_corporis_fabrica_Wellcome_L0021649.jpg — Image redimensionnée et centrée sans recadrage.",
       "sha256": "5ab4081ca5907c0bf8e44d10fe1aa13418a908e739dc4132d4c5e3c8b8d423aa",
       "pack": "livret-v29-lot38-002.json"
+    },
+    {
+      "fichier": "livret-gaulois-maison.webp",
+      "titre": "La maison gauloise",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Samara_-_maison_Celte.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "JackyM59",
+      "credit": "Sujet : Photographie de la maison celte de forme ronde, reconstitution à l’archéosite de Samara. — JackyM59 — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Samara_-_maison_Celte.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "fba60fc009ac26658cb55ad4543347a72bb034a418434c0a969299c5ca12c417",
+      "pack": "livret-v29-lot39-001.json"
+    },
+    {
+      "fichier": "livret-gaulois-glanum.webp",
+      "titre": "Le guerrier de Roquepertuse",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Seated_warrior_8270_from_Roquepertuse_-_front_(Marseille,_Mus_d%27arch_med).jpg",
+      "licence": "CC BY 4.0",
+      "auteur": "Mark Landon",
+      "credit": "Sujet : Statue de guerrier assis provenant de Roquepertuse, conservée à Marseille. — Mark Landon — CC BY 4.0 — https://creativecommons.org/licenses/by/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Seated_warrior_8270_from_Roquepertuse_-_front_(Marseille,_Mus_d%27arch_med).jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "ebb510e95a86a24d5682b71b4be50257c8fc9c3363b11a3a792b27a3bdc36cba",
+      "pack": "livret-v29-lot39-001.json"
+    },
+    {
+      "fichier": "livret-gaulois-alesia.webp",
+      "titre": "Alésia",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9oparc_d%27Al%C3%A9sia_ligne_d%C3%A9fensive.JPG",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Prosopee",
+      "credit": "Sujet : Photographie de la ligne défensive reconstruite au MuséoParc Alésia. — Prosopee — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Mus%C3%A9oparc_d%27Al%C3%A9sia_ligne_d%C3%A9fensive.JPG — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "5011c291787924b1dc663022002857af012e8f5bdea7b580bc5bb7d340d41e11",
+      "pack": "livret-v29-lot39-001.json"
+    },
+    {
+      "fichier": "livret-guerre14-pigeon.webp",
+      "titre": "Le pigeon Vaillant",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Fortress_Wall_with_Colombophile_(Pigeon-Trainer)_Plaque_-_Fort_Vaux_-_Verdun_-_Meuse_-_France_(52149364989).jpg",
+      "licence": "CC BY 2.0",
+      "auteur": "Adam Jones from Kelowna, BC, Canada",
+      "credit": "Sujet : Plaque commémorative du fort de Vaux aux colombophiles morts pour la France et au pigeon de Verdun ; ce n’est pas un portrait de Vaillant. — Adam Jones from Kelowna, BC, Canada — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Fortress_Wall_with_Colombophile_(Pigeon-Trainer)_Plaque_-_Fort_Vaux_-_Verdun_-_Meuse_-_France_(52149364989).jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "87b3b04eb669b16635605bbd828e00e0a114bf27e1065cd43b4e622c6ee3b5a3",
+      "pack": "livret-v29-lot39-001.json"
     }
   ],
   "comparaisons": [
