@@ -1,0 +1,42 @@
+[
+  {
+    "titre": "Sierra Nevada (Espagne)",
+    "fichier": "v-sierra-nevada-espagne.webp",
+    "source": "https://science.nasa.gov/earth/earth-observatory/sierra-nevada-spain-6237/",
+    "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/6000/6237/ISS012-E-11144_lrg.jpg?fit=clip&h=1200&w=1200",
+    "auteur": "NASA / ISS Crew Earth Observations, Johnson Space Center",
+    "legende": "Région du sommet Veleta, chaîne de la Sierra Nevada en Espagne, photographiée depuis l’ISS le 11 décembre 2005.",
+    "preuve_droits": "https://science.nasa.gov/earth/faq/",
+    "licence": "Public domain"
+  },
+  {
+    "titre": "Mogadiscio",
+    "fichier": "v-mogadiscio.webp",
+    "source": "https://science.nasa.gov/earth/earth-observatory/mogadishu-somalia-146868/",
+    "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/146000/146868/iss062e039375_lrg.jpg?fit=clip&h=1200&w=1200",
+    "auteur": "NASA / Expedition 62, ISS Crew Earth Observations, Johnson Space Center",
+    "legende": "Mogadiscio, capitale de la Somalie et port de l’océan Indien, photographiée depuis l’ISS le 19 février 2020.",
+    "preuve_droits": "https://science.nasa.gov/earth/faq/",
+    "licence": "Public domain"
+  },
+  {
+    "titre": "Grand lac de l'Ours",
+    "fichier": "v-grand-lac-de-l-ours.webp",
+    "source": "https://science.nasa.gov/earth/earth-observatory/lakes-and-rivers-have-ice-too-90504/",
+    "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/90000/90504/amundsengulf_tmo_2017149_lrg.jpg?fit=clip&h=1200&w=1200",
+    "auteur": "Joshua Stevens / NASA Earth Observatory, données MODIS LANCE/EOSDIS",
+    "legende": "Grand lac de l’Ours pris dans les glaces, et golfe d’Amundsen, observés par MODIS sur Terra le 29 mai 2017.",
+    "preuve_droits": "https://science.nasa.gov/earth/faq/",
+    "licence": "Public domain"
+  },
+  {
+    "titre": "Extrêmophile",
+    "fichier": "v-extremophile.webp",
+    "source": "https://www.usgs.gov/media/images/vibrant-multicolored-extremophilic-bacteria-outflow-grand-prismatic-spring-yellowstone",
+    "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/grandRunoff.jpg",
+    "auteur": "Elizabeth Mordensky / USGS",
+    "legende": "Tapis de bactéries extrêmophiles aux couleurs variées dans l’écoulement de la source chaude Grand Prismatic Spring, Yellowstone, 12 mai 2024.",
+    "preuve_droits": "https://www.usgs.gov/media/images/vibrant-multicolored-extremophilic-bacteria-outflow-grand-prismatic-spring-yellowstone",
+    "licence": "Public domain"
+  }
+]
