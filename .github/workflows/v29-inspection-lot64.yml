@@ -1,0 +1,56 @@
+name: V29 Lot 64 - inspection des fichiers reçus
+on:
+  push:
+    branches: [gpt-v29-lot64-sources-institutionnelles]
+    paths: ['.github/workflows/v29-inspection-lot64.yml']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  inspection:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: v29-lot64-fichiers-a-verifier
+          run-id: 52350243665
+          github-token: ${{ github.token }}
+          path: lot64
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install Pillow
+      - name: Vérifier et exposer les candidats pour relecture
+        run: |
+          python - <<'PY'
+          import json, pathlib, hashlib, base64
+          from PIL import Image
+          source=pathlib.Path('lot64')
+          dest=pathlib.Path('outils/v29-lot64-inspection')
+          dest.mkdir(parents=True,exist_ok=True)
+          rows=json.loads((source/'rapport.json').read_text())
+          seen=set()
+          for row in rows:
+              if row['statut']!='telecharge_a_controler_visuellement':
+                  continue
+              p=source/row['fichier']
+              d=p.read_bytes()
+              assert hashlib.sha256(d).hexdigest()==row['sha256']
+              assert row['sha256'] not in seen; seen.add(row['sha256'])
+              with Image.open(p) as im:
+                  assert im.format=='WEBP' and tuple(row['dimensions'])==im.size
+                  im.load()
+              (dest/(p.name+'.b64')).write_text(base64.b64encode(d).decode('ascii'))
+          (dest/'rapport.json').write_text(json.dumps(rows,ensure_ascii=False,indent=2)+'\n')
+          if (source/'planche.jpg').exists():
+              (dest/'planche.jpg.b64').write_text(base64.b64encode((source/'planche.jpg').read_bytes()).decode('ascii'))
+          print('Fichiers décodés et empreintes vérifiées:',len(seen))
+          PY
+      - name: Sauvegarder exclusivement les candidats sur la branche dédiée
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add outils/v29-lot64-inspection
+          git commit -m "V29 lot 64 : fichiers candidats et audit binaire, sans intégration"
+          git push origin HEAD:gpt-v29-lot64-sources-institutionnelles
