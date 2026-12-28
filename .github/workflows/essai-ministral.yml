@@ -15,8 +15,9 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {nom: nouveau, mode: nouveau, temp: '0.25'}
-          - {nom: conversations-inedites, mode: nouveau, temp: '0.25', dialogues: outils/ministral/dialogues-nouveaux.json}
+          - {nom: choix-connus, mode: choix, temp: '0.25', dialogues: outils/ministral/dialogues.json}
+          - {nom: choix-inedits, mode: choix, temp: '0.25', dialogues: outils/ministral/dialogues-nouveaux.json}
+          - {nom: choix-100, mode: choix, temp: '0.25', dialogues: outils/ministral/dialogues-100.json}
     steps:
       - uses: actions/checkout@v4
         with:
