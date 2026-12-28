@@ -25297,6 +25297,171 @@
       "credit": "Tracteur agricole tirant un appareil d’épandage dans une parcelle cultivée. — USGS / Water Resources Mission Area — Public domain https://www.usgs.gov/media/images/farmers-application-fertilizer — Photographie institutionnelle, mise à l’échelle sans recadrage.",
       "sha256": "a482509101d9b88fcaf9521cd5780a0b4b3af01a145b21c607b1ef77056077e5",
       "pack": "vikidia-docs-v29-lot71-001.json"
+    },
+    {
+      "fichier": "v-glande-thyroide.webp",
+      "titre": "Glande thyroïde",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot72-schemas-pedagogiques/outils/v29-schemas-lot72.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Glande thyroïde — Schéma pédagogique original et simplifié, sans photographie simulée. — Album d’Élyne — CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/ — Référence documentaire : https://www.christie.nhs.uk/your-treatment-and-care/services/endocrinology/what-is-endocrinology/thyroid-gland-issues",
+      "sha256": "bf4bacc40b51c94863ac7ecefad719dfd871f3ddd0f00baa5d57cd5821aa0cbe",
+      "pack": "vikidia-docs-v29-lot72-001.json"
+    },
+    {
+      "fichier": "v-immunosuppression.webp",
+      "titre": "Immunosuppression",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot72-schemas-pedagogiques/outils/v29-schemas-lot72.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Immunosuppression — Schéma pédagogique original et simplifié, sans photographie simulée. — Album d’Élyne — CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/ — Référence documentaire : https://www.inserm.fr/dossier/transplantation-organes-greffe/",
+      "sha256": "bb3a9fa790e2363d033afe259f59d3a314cba5f6ff51ab3cd6925610d399274a",
+      "pack": "vikidia-docs-v29-lot72-002.json"
+    },
+    {
+      "fichier": "v-maladie-des-os-de-verre.webp",
+      "titre": "Maladie des os de verre",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot72-schemas-pedagogiques/outils/v29-schemas-lot72.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Maladie des os de verre — Schéma pédagogique original et simplifié, sans photographie simulée. — Album d’Élyne — CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/ — Référence documentaire : https://ipubli.inserm.fr/bitstream/handle/10608/5646/MS_2005_12_1034.html",
+      "sha256": "1a0c182ceb09e6b1efe78a9d471a178199b2831ae16f57a58a7cde073c467c10",
+      "pack": "vikidia-docs-v29-lot72-003.json"
+    },
+    {
+      "fichier": "v-mucoviscidose.webp",
+      "titre": "Mucoviscidose",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot72-schemas-pedagogiques/outils/v29-schemas-lot72.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Mucoviscidose — Schéma pédagogique original et simplifié, sans photographie simulée. — Album d’Élyne — CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/ — Référence documentaire : https://www.inserm.fr/dossier/mucoviscidose/",
+      "sha256": "411265d9ba0dbb404118f787ba0f4d2412ad67d0ab45daccbb9fbae6008d3a63",
+      "pack": "vikidia-docs-v29-lot72-004.json"
+    },
+    {
+      "fichier": "v-peril-fecal.webp",
+      "titre": "Péril fécal",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot72-schemas-pedagogiques/outils/v29-schemas-lot72.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Péril fécal — Schéma pédagogique original et simplifié, sans photographie simulée. — Album d’Élyne — CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/ — Référence documentaire : https://www.who.int/news-room/fact-sheets/detail/E-Coli",
+      "sha256": "0dec12e2f372a7678ed1781da7e81fe78901aceee9c4ecef43aaff03ee9bd729",
+      "pack": "vikidia-docs-v29-lot72-005.json"
+    },
+    {
+      "fichier": "v-phobie.webp",
+      "titre": "Phobie",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot72-schemas-pedagogiques/outils/v29-schemas-lot72.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Phobie — Schéma pédagogique original et simplifié, sans photographie simulée. — Album d’Élyne — CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/ — Référence documentaire : https://www.nhs.uk/mental-health/conditions/phobias/",
+      "sha256": "c7d8acf1f138c3e541062d3f45b62dea247efd75a4226117bafdd9855df266ba",
+      "pack": "vikidia-docs-v29-lot72-006.json"
+    },
+    {
+      "fichier": "v-maladie-chronique.webp",
+      "titre": "Maladie chronique",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot72-schemas-pedagogiques/outils/v29-schemas-lot72.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Maladie chronique — Schéma pédagogique original et simplifié, sans photographie simulée. — Album d’Élyne — CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/ — Référence documentaire : https://www.has-sante.fr/upload/docs/application/pdf/2023-02/argumentaire._parcours_de_sante_dune_personne_presentant_une_douleur_chronique.pdf",
+      "sha256": "d3c1ed4881943216fbcb364cd0229cdc8ce878a5ac3f73fb487ca6e1f01270ae",
+      "pack": "vikidia-docs-v29-lot72-007.json"
+    },
+    {
+      "fichier": "v-etre-vivant.webp",
+      "titre": "Être vivant",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot72-schemas-pedagogiques/outils/v29-schemas-lot72.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Être vivant — Schéma pédagogique original et simplifié, sans photographie simulée. — Album d’Élyne — CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/ — Référence documentaire : https://eduscol.education.gouv.fr/6066/focus-sur-la-cellule-unite-du-vivant",
+      "sha256": "d015323fd5e0de28ac2dbf0e7c47c8676e15f965257b0f769ef1a9d1c3bcdf5f",
+      "pack": "vikidia-docs-v29-lot72-008.json"
+    },
+    {
+      "fichier": "v-langues-celtiques.webp",
+      "titre": "Langues celtiques",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot72-schemas-pedagogiques/outils/v29-schemas-lot72.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Langues celtiques — Schéma pédagogique original et simplifié, sans photographie simulée. — Album d’Élyne — CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/ — Référence documentaire : https://axl.cefan.ulaval.ca/monde/langues_celtiques.htm",
+      "sha256": "9dab30af50d4393ba0868bf2334722716b3b43be601308d9bbf0522da12fb868",
+      "pack": "vikidia-docs-v29-lot72-009.json"
+    },
+    {
+      "fichier": "v-polyester.webp",
+      "titre": "Polyester",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot72-schemas-pedagogiques/outils/v29-schemas-lot72.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Polyester — Schéma pédagogique original et simplifié, sans photographie simulée. — Album d’Élyne — CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/ — Référence documentaire : https://goldbook.iupac.org/terms/view/15278",
+      "sha256": "cbbc74844c705260e23cc53da9130cebc2e4136ed42e1c3c913e3b356382b1ff",
+      "pack": "vikidia-docs-v29-lot72-010.json"
+    },
+    {
+      "fichier": "v-pochoir.webp",
+      "titre": "Pochoir",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot72-schemas-pedagogiques/outils/v29-schemas-lot72.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Pochoir — Schéma pédagogique original et simplifié, sans photographie simulée. — Album d’Élyne — CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/ — Référence documentaire : https://www.cnrtl.fr/definition/pochoir",
+      "sha256": "357450d6fddb32f29b24ebb6855600ab8562f9c08d9952ab513d7c3d05e231f9",
+      "pack": "vikidia-docs-v29-lot72-011.json"
+    },
+    {
+      "fichier": "v-frazione.webp",
+      "titre": "Frazione",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot72-schemas-pedagogiques/outils/v29-schemas-lot72.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Frazione — Schéma pédagogique original et simplifié, sans photographie simulée. — Album d’Élyne — CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/ — Référence documentaire : https://www.treccani.it/enciclopedia/frazione/",
+      "sha256": "a33bbfe60c67f88cd8ce62d89432b2ff0957c1e652eb89d9d9106d15098cf04c",
+      "pack": "vikidia-docs-v29-lot72-012.json"
+    },
+    {
+      "fichier": "v-paroisse-civile.webp",
+      "titre": "Paroisse civile",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot72-schemas-pedagogiques/outils/v29-schemas-lot72.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Paroisse civile — Schéma pédagogique original et simplifié, sans photographie simulée. — Album d’Élyne — CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/ — Référence documentaire : https://www.ribblevalley.gov.uk/county-town-parish-councils/information-town-parish-councils",
+      "sha256": "d2c4e369eb5dead813bec366316e773fb5f9114240d9d2ad43f4b8661f5cbb79",
+      "pack": "vikidia-docs-v29-lot72-013.json"
+    },
+    {
+      "fichier": "v-iie-siecle-av-j-c.webp",
+      "titre": "IIe siècle av. J.-C.",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot72-schemas-pedagogiques/outils/v29-schemas-lot72.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "IIe siècle av. J.-C. — Schéma pédagogique original et simplifié, sans photographie simulée. — Album d’Élyne — CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/ — Référence documentaire : Convention chronologique : deuxième siècle avant notre ère = années 200 à 101, incluses.",
+      "sha256": "1173150ae6a6e82f6b99791478914e62e602b1bc93d18e2a380dcc2602a904bf",
+      "pack": "vikidia-docs-v29-lot72-014.json"
+    },
+    {
+      "fichier": "v-laniakea.webp",
+      "titre": "Laniakea",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot72-schemas-pedagogiques/outils/v29-schemas-lot72.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Laniakea — Schéma pédagogique original et simplifié, sans photographie simulée. — Album d’Élyne — CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/ — Référence documentaire : https://lejournal.cnrs.fr/articles/le-big-bang-a-portee-de-telescope",
+      "sha256": "678baccc5647088aee99fdb629c7b1ce2933387d59aede6cb0cbbbf83a239576",
+      "pack": "vikidia-docs-v29-lot72-015.json"
     }
   ],
   "comparaisons": [

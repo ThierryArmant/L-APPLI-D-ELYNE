@@ -1,0 +1,43 @@
+{
+  "statut": "contrôle isolé, non officiel",
+  "avant": {
+    "total": 4828,
+    "examines": 3390,
+    "school": 1993,
+    "schoolValid": 1993,
+    "viki": 2835,
+    "vikiValid": 1397
+  },
+  "apres": {
+    "total": 4828,
+    "examines": 3405,
+    "school": 1993,
+    "schoolValid": 1993,
+    "viki": 2835,
+    "vikiValid": 1412
+  },
+  "ajouts": 15,
+  "deja_presents": [],
+  "fichiers": [
+    "v-glande-thyroide.webp",
+    "v-immunosuppression.webp",
+    "v-maladie-des-os-de-verre.webp",
+    "v-mucoviscidose.webp",
+    "v-peril-fecal.webp",
+    "v-phobie.webp",
+    "v-maladie-chronique.webp",
+    "v-etre-vivant.webp",
+    "v-langues-celtiques.webp",
+    "v-polyester.webp",
+    "v-pochoir.webp",
+    "v-frazione.webp",
+    "v-paroisse-civile.webp",
+    "v-iie-siecle-av-j-c.webp",
+    "v-laniakea.webp"
+  ],
+  "second_passage": 0,
+  "index_preexistant_preserve": true,
+  "compilation": false,
+  "test_tablette": false,
+  "sha256_index": "eb61db7e36d056118aca032d058cbb341dfc037555657045af487f4e9513f724"
+}
