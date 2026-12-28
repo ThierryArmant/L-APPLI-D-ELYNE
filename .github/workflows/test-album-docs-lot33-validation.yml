@@ -1,0 +1,16 @@
+name: V29 - controle lot documentaire 33
+on:
+  push:
+    branches: [gpt-v29-docs-lot33-validation]
+permissions:
+  contents: read
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          node tests-sherpa/test-album-docs-lot33.cjs
+          node tests-sherpa/test-livret.cjs
+          node tests-sherpa/test-album-culture-lot32.cjs
+          node tests-sherpa/test-album-docs-lot30.cjs
