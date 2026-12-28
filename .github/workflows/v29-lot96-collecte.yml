@@ -1,0 +1,29 @@
+name: V29 - Lot 96 documents
+on:
+  push:
+    branches: [gpt-v29-lot96-documents]
+    paths: ['.github/workflows/v29-lot96-collecte.yml']
+permissions:
+  contents: write
+jobs:
+  collecte:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            /outils/v29-lot96-sources.json
+            /outils/v29-lot96-collecte.py
+          sparse-checkout-cone-mode: false
+      - run: python -m pip install Pillow
+      - run: python outils/v29-lot96-collecte.py
+      - name: Sauvegarder exclusivement les candidats sur la branche dediee
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF_NAME" = gpt-v29-lot96-documents
+          git add --sparse outils/v29-lot96-inspection/
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git commit -m "V29 : sauvegarder les candidats lot 96 avant controle visuel"
+          git push origin HEAD:refs/heads/gpt-v29-lot96-documents
