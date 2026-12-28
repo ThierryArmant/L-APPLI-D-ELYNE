@@ -1,0 +1,308 @@
+{
+  "lot": 55,
+  "groupe": 2,
+  "statut": "préparation isolée ; aucune intégration autorisée",
+  "controle": "20 fichiers vus individuellement à la résolution de livraison, crédits examinés ; trois signalements à traiter",
+  "fichiers": [
+    {
+      "fichier": "v-euripide.webp",
+      "titre": "Euripide",
+      "source": "https://commons.wikimedia.org/wiki/File:Euripide.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "NikonZ7II",
+      "credit": "Buste représentant Euripide ; vérifier date et provenance du buste avant validation des droits de la sculpture. — NikonZ7II — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Euripide.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "9dc2a30d21c78fe354898984bc6de9a7b7e3d94d89744c4bcc6b92f047f18915",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "à compléter avant validation"
+    },
+    {
+      "fichier": "v-fernando-arrabal.webp",
+      "titre": "Fernando Arrabal",
+      "source": "https://commons.wikimedia.org/wiki/File:Fernando_Arrabal,_2012.JPG",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "Fernando Arrabal",
+      "credit": "Autoportrait photographique de Fernando Arrabal, 2012. — Fernando Arrabal — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Fernando_Arrabal,_2012.JPG — adaptation de format WebP, licence conservée.",
+      "sha256": "66e3bb5d46f1999a55f3481df21b4913aaa50bbc94c74073d99bd9404430e40d",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-fernando-botero.webp",
+      "titre": "Fernando Botero",
+      "source": "https://commons.wikimedia.org/wiki/File:Fernando_Botero_(2018).jpg",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "auteur": "Culturespaces",
+      "credit": "Portrait de Fernando Botero, 2018. — Culturespaces — CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Fernando_Botero_(2018).jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "9472d81a0086d0d4287bcb6d2bca2991ea6ae9c2e49f3d551edf72e3c5cf6b7d",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-fish-eye.webp",
+      "titre": "Fish-eye",
+      "source": "https://commons.wikimedia.org/wiki/File:Nikon_Fisheye_2,8_10,5_DSC7316EC.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "JPRoche",
+      "credit": "Objectif photographique fisheye monté sur un appareil ; exemple réel. — JPRoche — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Nikon_Fisheye_2,8_10,5_DSC7316EC.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "ae92190da6b042383ef9417d977369e23901e569598f13c5d81b61f2f581ad9e",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-fort-de-france.webp",
+      "titre": "Fort-de-France",
+      "source": "https://commons.wikimedia.org/wiki/File:Fort-de-france-harbor.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Scott S Bateman",
+      "credit": "Le front de mer et le port de Fort-de-France, en Martinique. — Scott S Bateman — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Fort-de-france-harbor.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "68fb5114bd43b0602263a1a2082690daced75053866bf7b8ab58309d09c73e95",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-forteresse-de-salses.webp",
+      "titre": "Forteresse de Salses",
+      "source": "https://commons.wikimedia.org/wiki/File:Forteresse_de_Salses_-_C%C3%B4t%C3%A9_Ouest.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "Groumfy69",
+      "credit": "Vue extérieure de la forteresse de Salses, côté ouest. — Groumfy69 — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Forteresse_de_Salses_-_C%C3%B4t%C3%A9_Ouest.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "0125cec469f7bc06701102e3380e2e860824ed4522ca6f51dcc4904a9120bebc",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-fourviere.webp",
+      "titre": "Fourvière",
+      "source": "https://commons.wikimedia.org/wiki/File:France-003038_-_Basilica_of_Notre-Dame_de_Fourvi%C3%A8re_(15939822990).jpg",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "auteur": "Dennis G. Jarvis",
+      "credit": "Basilique Notre-Dame de Fourvière dominant Lyon ; vue depuis la ville. — Dennis G. Jarvis — CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:France-003038_-_Basilica_of_Notre-Dame_de_Fourvi%C3%A8re_(15939822990).jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "db1eb41654d88247458830ce880b159d2e06b7c71d9c3c8c150c588a689bb154",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-francis-cabrel.webp",
+      "titre": "Francis Cabrel",
+      "source": "https://commons.wikimedia.org/wiki/File:Francis_Cabrel_Brussels.jpg",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "auteur": "sally-rose",
+      "credit": "Francis Cabrel sur scène à Bruxelles, 2008. — sally-rose — CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Francis_Cabrel_Brussels.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "773e7374ce44cdbf692994a53a63c576d2317663e7e6e1bcb7a98df3035c8149",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-francois-rude.webp",
+      "titre": "François Rude",
+      "source": "https://commons.wikimedia.org/wiki/File:Buste_Fran%C3%A7ois_Rude.JPG",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "Arnaud 25",
+      "credit": "Buste de François Rude par le sculpteur Paul Cabet, vers 1852–1855, musée des Beaux-Arts de Dijon. — Arnaud 25 — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Buste_Fran%C3%A7ois_Rude.JPG — adaptation de format WebP, licence conservée.",
+      "sha256": "70b59ee3147e330982360133845f768ea085909f16d8f6708203659c5d6b3e34",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-gabriel-faure.webp",
+      "titre": "Gabriel Fauré",
+      "source": "https://commons.wikimedia.org/wiki/File:Gabriel_Faur%C3%A9_Paul_Nadar_1905.JPG",
+      "licence": "Domaine public de l'œuvre originale (Paul Nadar 1856–1939, cliché 1905) ; notice Commons CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "Paul Nadar",
+      "credit": "Portrait photographique de Gabriel Fauré par Paul Nadar (1905). Nadar mort en 1939 : domaine public de l'oeuvre originale, voir BnF. — Paul Nadar — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Gabriel_Faur%C3%A9_Paul_Nadar_1905.JPG — https://expositions.bnf.fr/les-nadar/chronologie/index.php — adaptation de format WebP, licence conservée.",
+      "sha256": "8a122efc25e13e3f622b41810d306e22de9dab3c4c7d590202c8144851c578e1",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-galba.webp",
+      "titre": "Galba",
+      "source": "https://commons.wikimedia.org/wiki/File:Bronze_Galba_MBA_Lyon.JPG",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "Ursus",
+      "credit": "Sesterce de Galba (68–69), portrait de profil de l'empereur romain. — Ursus — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Bronze_Galba_MBA_Lyon.JPG — adaptation de format WebP, licence conservée.",
+      "sha256": "127ec64e9c047285e072944c795089aaf599b7a6b00e08b585fdc7d5ba7a593b",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-gangnam-style.webp",
+      "titre": "Gangnam Style",
+      "source": "https://commons.wikimedia.org/wiki/File:Gangnam_Style_PSY_17logo_(8037750783).jpg",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "auteur": "Korea.net  / Korean Culture and Information Service (Jeon Han)",
+      "credit": "PSY interprétant Gangnam Style ; fond graphique de spectacle prédominant, droits sous-jacents à vérifier ou recadrer. — Korea.net  / Korean Culture and Information Service (Jeon Han) — CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Gangnam_Style_PSY_17logo_(8037750783).jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "596575f3a5e563abda8294ee5d3dc5e15f99ac9777b88d4711e0afd9981b18ff",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "à compléter avant validation"
+    },
+    {
+      "fichier": "v-gaspard-monge.webp",
+      "titre": "Gaspard Monge",
+      "source": "https://commons.wikimedia.org/wiki/File:Jean-Baptiste_Mauzaisse_%E2%80%93_Gaspard_Monge,_Comte_de_Peluse_(1746-1818)_Ch%C3%A2teau_de_Versailles.png",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Мурад Зиналиев",
+      "credit": "Portrait peint de Gaspard Monge par Jean-Baptiste Mauzaisse, conservé à Versailles ; photographie par Мурад Зиналиев. — Мурад Зиналиев — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Jean-Baptiste_Mauzaisse_%E2%80%93_Gaspard_Monge,_Comte_de_Peluse_(1746-1818)_Ch%C3%A2teau_de_Versailles.png — adaptation de format WebP, licence conservée.",
+      "sha256": "63b399837074a24602f71becaf73f1904c9eff871cb2a75f4c46c0abd3142a9e",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-gims.webp",
+      "titre": "Gims",
+      "source": "https://commons.wikimedia.org/wiki/File:NDLE2025Gims_1.jpg",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "auteur": "Selbymay",
+      "credit": "Gims sur scène au festival La Nuit de l'Erdre en 2025. — Selbymay — CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:NDLE2025Gims_1.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "73e115c6aaaf2046c0a96148d11479c6d657011d52277baace980a5c95594bff",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-gnocchi.webp",
+      "titre": "Gnocchi",
+      "source": "https://commons.wikimedia.org/wiki/File:Gnocchi_di_ricotta_burro_e_salvia.jpg",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "auteur": "Paoletta S.",
+      "credit": "Gnocchi à la ricotta. — Paoletta S. — CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Gnocchi_di_ricotta_burro_e_salvia.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "2d9e5e1a6f3f1de75c874e04afe490f100545c4769aabf06da983dbcdf1e302f",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-golfe-du-saint-laurent.webp",
+      "titre": "Golfe du Saint-Laurent",
+      "source": "https://commons.wikimedia.org/wiki/File:Golfe_Saint-Laurent_4_fr.png",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "MonsieurPoint",
+      "credit": "Carte du golfe du Saint-Laurent ; base cartographique à documenter avant intégration. — MonsieurPoint — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Golfe_Saint-Laurent_4_fr.png — adaptation de format WebP, licence conservée.",
+      "sha256": "f3f9fae135ba0964231a7768df8702aee4f8c073f1a8f92839179ab5fbf51d02",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "à compléter avant validation"
+    },
+    {
+      "fichier": "v-goma.webp",
+      "titre": "Goma",
+      "source": "https://commons.wikimedia.org/wiki/File:Ville_de_Goma_vue_a%C3%A9rienne.png",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Dieulaisevambesa",
+      "credit": "Vue aérienne de Goma et du lac Kivu. — Dieulaisevambesa — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Ville_de_Goma_vue_a%C3%A9rienne.png — adaptation de format WebP, licence conservée.",
+      "sha256": "964d36e2d5189ac2227b4e6d6159d1448a46e5e631e3dae66d9fdc1d6c55a1e6",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-google.webp",
+      "titre": "Google",
+      "source": "https://commons.wikimedia.org/wiki/File:Googleplex_HQ_(cropped).jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Asoundd",
+      "credit": "Siège de Google à Mountain View ; logo visible sur le bâtiment à titre documentaire. — Asoundd — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Googleplex_HQ_(cropped).jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "c575251cf09e574829b735ebbba1a42a32e42e3352c1ab94827f7cf0753afad5",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-greenpeace.webp",
+      "titre": "Greenpeace",
+      "source": "https://commons.wikimedia.org/wiki/File:Greenpeace_Climate_March_2015_Madrid.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "OsvaldoGago",
+      "credit": "Manifestation de Greenpeace pour le climat, photographiée en 2015 ; les panneaux illustrent l'activité publique de l'association. — OsvaldoGago — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Greenpeace_Climate_March_2015_Madrid.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "ab07cd03c09000b0caffe5657f40ea2cf90151531151ea3bdd9afab800a8b162",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-greta-thunberg.webp",
+      "titre": "Greta Thunberg",
+      "source": "https://commons.wikimedia.org/wiki/File:Greta_Thunberg_in_November_in_Stockholm_(cropped)(2).jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Kushal Das",
+      "credit": "Greta Thunberg à Stockholm en novembre 2025. — Kushal Das — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Greta_Thunberg_in_November_in_Stockholm_(cropped)(2).jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "cb69ae7a36177131698fedbe842ada6e0f004e7991fa12b404e330b47c4adaa1",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    }
+  ]
+}
