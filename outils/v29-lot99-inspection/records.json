@@ -88,10 +88,10 @@
     ],
     "statut": "candidat à vérifier",
     "dimensions": [
-      708,
-      900
+      509,
+      653
     ],
-    "sha256": "5de4f63c16eca897e130064b767787baa762e6c0c7d1e08a2c9f87937665fbd0",
+    "sha256": "f3894fde192012515d368e1d00e460e2f306f0a1e29aa76791fc71b51987268e",
     "sha256_original": "6601ac85a0e4e825994facebebafa012fb0eeb63e3a6696abe9e0d96d166cd16"
   },
   {
@@ -104,21 +104,21 @@
     "page": 191,
     "texte_ocr": "",
     "rognage": [
-      0.0,
-      0.0,
-      425.0,
-      660.0
+      51.0,
+      125.4,
+      348.5,
+      217.8
     ],
     "dimensions_original": [
-      1063,
-      1650
+      745,
+      232
     ],
     "statut": "candidat à vérifier",
     "dimensions": [
-      580,
-      900
+      745,
+      232
     ],
-    "sha256": "9050bfd4bd7a46eec649a25635900ab3673bc47e26287853a1177a9471037792",
-    "sha256_original": "0fc37ff0486ddba842fee31b97c6c2b9e15991f7def38089cf1ed7c9f3b800de"
+    "sha256": "d222c24396a46186b7cca736bab3bf3ad2fc3f81fc195b283ecfd6b1b1678926",
+    "sha256_original": "d536fdcc899e806f34ee9c6965939a275daed81cec8f32394659e488f681406c"
   }
 ]
