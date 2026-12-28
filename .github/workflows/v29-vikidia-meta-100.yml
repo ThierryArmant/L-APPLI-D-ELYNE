@@ -1,0 +1,17 @@
+name: V29 métadonnées 100 fiches Vikidia
+on:
+  push:
+    branches: [gpt-album-vikidia-meta-candidat]
+jobs:
+  metadata:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          set -o pipefail
+          python outils/album-vikidia-meta-candidats.py | tee vikidia-meta.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: vikidia-meta-100
+          path: vikidia-meta.log
