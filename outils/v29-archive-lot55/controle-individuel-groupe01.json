@@ -1,0 +1,308 @@
+{
+  "lot": 55,
+  "groupe": "01",
+  "statut": "préparation conditionnelle, aucune intégration : réservation partenaire maintenue",
+  "controle": "20 fichiers archivés vus individuellement à leur résolution de livraison ; cohérence et crédits disponibles examinés ; empreintes reprises de l’archive contrôlée, à recalculer au moment d’une intégration autorisée",
+  "fichiers": [
+    {
+      "fichier": "v-arche-de-noe-coquillage.webp",
+      "titre": "Arche de Noé (coquillage)",
+      "source": "https://commons.wikimedia.org/wiki/File:Arca_noae_0001.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "H. Zell",
+      "credit": "Valve d’Arca noae d’un spécimen de collection ; plusieurs vues de la coquille, non animal vivant. — H. Zell — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Arca_noae_0001.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "e2a7f11fa6facdddcf1e892d8b3e663b492acc1a47cfea271ffa1c40f5dc3937",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-bourdon-terrestre.webp",
+      "titre": "Bourdon terrestre",
+      "source": "https://commons.wikimedia.org/wiki/File:Bourdon_terrestre_(Bombus_terrestris)_(1).jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Gzen92",
+      "credit": "Bombus terrestris photographié à Colmar, corps et pilosité clairement visibles. — Gzen92 — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Bourdon_terrestre_(Bombus_terrestris)_(1).jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "09e89b699af87284b7f11c519dcf4133d408e8ec6339bb99e5a82651dd3af957",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-canaroie-semipalmee.webp",
+      "titre": "Canaroie semipalmée",
+      "source": "https://commons.wikimedia.org/wiki/File:Anseranas_semipalmata_352517994.jpg",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "auteur": "Ben Johnson",
+      "credit": "Portrait photographique d’une canaroie semipalmée (Anseranas semipalmata), observation australienne. — Ben Johnson — CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Anseranas_semipalmata_352517994.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "00dcfeb7fa8aadb6242b8cfab1cec1c773f16952db034952a82fb368b4b34b4c",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-castagnole.webp",
+      "titre": "Castagnole",
+      "source": "https://commons.wikimedia.org/wiki/File:Chromis_chromis.jpg",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "auteur": "Anders Finn Jørgensen  from Copenhagen, Denmark",
+      "credit": "Deux poissons Chromis chromis photographiés dans leur milieu aquatique. — Anders Finn Jørgensen  from Copenhagen, Denmark — CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Chromis_chromis.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "2633613ce15657264e7686b9ef71ed947b4269252d5094243f9bf314ff676bc2",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-chauve-souris-spectre.webp",
+      "titre": "Chauve-souris spectre",
+      "source": "https://commons.wikimedia.org/wiki/File:Spectral_bat_photo.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "Marco Tschapka",
+      "credit": "Vampyrum spectrum photographiée lors d’une manipulation de recherche ; ne pas manipuler soi-même les animaux sauvages. — Marco Tschapka — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Spectral_bat_photo.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "68816b4c08d6b361b2cc898ae356016f32621962b256e97c5f9a5d47e679270b",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-faucon-hobereau.webp",
+      "titre": "Faucon hobereau",
+      "source": "https://commons.wikimedia.org/wiki/File:Hobby_-_Falco_subbuteo.jpg",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "auteur": "Andy Morffew  from Itchen Abbas, Hampshire, UK",
+      "credit": "Falco subbuteo perché sur une branche. — Andy Morffew  from Itchen Abbas, Hampshire, UK — CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Hobby_-_Falco_subbuteo.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "2b1179c62d6456ea2aca41ef64f90b032003d748cfe8edeeef729e6ee193ef8c",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-hydre-animal.webp",
+      "titre": "Hydre (animal)",
+      "source": "https://commons.wikimedia.org/wiki/File:Hydravulgaris.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "Corvana",
+      "credit": "Hydra vulgaris, exemple d’hydre vu au microscope optique. — Corvana — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Hydravulgaris.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "143744bdab9f75295698d9c41dd98c83487f7db74e9eecc0227cc8ed6d6ff86d",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-labride.webp",
+      "titre": "Labridé",
+      "source": "https://commons.wikimedia.org/wiki/File:Labridae_Cheilinus_trilobatus_1.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "NasserHalaweh",
+      "credit": "Cheilinus trilobatus, exemple de la famille des Labridés, photographié en aquarium. — NasserHalaweh — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Labridae_Cheilinus_trilobatus_1.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "248b27095eee64b120875044141b99d71a4fb03120bda62ff1e8552c9046e67b",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-ardennais.webp",
+      "titre": "Ardennais",
+      "source": "https://commons.wikimedia.org/wiki/File:ArdennaisAlezan.jpg",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "auteur": "Jean-Louis Zimmermann ; adaptation Tsaag Valren",
+      "credit": "Jument et poulain ardennais lors d’un concours de race à Poussay. — Jean-Louis Zimmermann ; adaptation Tsaag Valren — CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:ArdennaisAlezan.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "c4bac73585d1b6b7db1b398cae66edcee6b3c2fb42d40189b163e710d28bbe7e",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-iguane-marin.webp",
+      "titre": "Iguane marin",
+      "source": "https://commons.wikimedia.org/wiki/File:Amblyrhynchus_cristatus_813.jpg",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "auteur": "Putneymark",
+      "credit": "Iguanes marins de l’île Española, Galápagos. — Putneymark — CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Amblyrhynchus_cristatus_813.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "3cb881f4c04886ea75fc4223ea121a0d0b3703a565ad098cbf1846cea150b589",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-tapir-malais.webp",
+      "titre": "Tapir malais",
+      "source": "https://commons.wikimedia.org/wiki/File:Tapirus_indicus_(Tapir_de_Malaisie)_-_450.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "William Crochot (Medium69)",
+      "credit": "Tapirs malais au ZooParc de Beauval. — William Crochot (Medium69) — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Tapirus_indicus_(Tapir_de_Malaisie)_-_450.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "06d215e688c96c822aeda565a75542a5bc759049351984ad790f9a394d8cec01",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-ours-noir.webp",
+      "titre": "Ours noir",
+      "source": "https://commons.wikimedia.org/wiki/File:Ours_noir_(Ursus_americanus).jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Laurent Bélanger",
+      "credit": "Ours noir (Ursus americanus) au Zoo sauvage de Saint-Félicien au Québec. — Laurent Bélanger — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Ours_noir_(Ursus_americanus).jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "89bf83bb3917bacfe2532c1cdc9295fbe17bcf507ffda0ae15541ee761e4f982",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-musaraigne-aquatique.webp",
+      "titre": "Musaraigne aquatique",
+      "source": "https://commons.wikimedia.org/wiki/File:Neomys_fodiens_(Arendal,_Norway).jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Jostein Austevik",
+      "credit": "Individu de Neomys fodiens photographié à Arendal (Norvège) ; posture identifiable, absence de certitude sur l’état de l’animal. — Jostein Austevik — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Neomys_fodiens_(Arendal,_Norway).jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "513275009f559a6a36caada4c30a1c24dac62e0a585c9dc7f9826819a2de0db4",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-bigorneau-commun.webp",
+      "titre": "Bigorneau commun",
+      "source": "https://commons.wikimedia.org/wiki/File:Bigorneau_Littorina_littorea_Wimereux_F_Lamiot_a_01.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Lamiot",
+      "credit": "Littorina littorea dans une mare à marée basse, Wimereux. — Lamiot — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Bigorneau_Littorina_littorea_Wimereux_F_Lamiot_a_01.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "fdc4b419d7c60435803b68cd61da6084af9a515b2787209573f8d63d0c273baf",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-sangsue-d-amerique-du-nord.webp",
+      "titre": "Sangsue d'Amérique du Nord",
+      "source": "https://commons.wikimedia.org/wiki/File:North_American_Medicinal_Leech_imported_from_iNaturalist_photo_56392667_on_4_December_2022.jpg",
+      "licence": "CC0",
+      "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "auteur": "krisskinou (iNaturalist)",
+      "credit": "Macrobdella decora, observation iNaturalist. — krisskinou (iNaturalist) — CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:North_American_Medicinal_Leech_imported_from_iNaturalist_photo_56392667_on_4_December_2022.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "18fa9e2f01f5a3a2c72004f119f71ebf5bdd4af0eef6f15f35fb5df8217b531f",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-eclipse-lunaire.webp",
+      "titre": "Éclipse lunaire",
+      "source": "https://commons.wikimedia.org/wiki/File:%C3%89clipse_Lunaire_14_mars_2025.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "PineappleV034",
+      "credit": "Photographie du début de l’éclipse lunaire du 14 mars 2025. — PineappleV034 — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:%C3%89clipse_Lunaire_14_mars_2025.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "c7bedcb7c3ff8ba4d2db46d0bb69bda4d4c44da1d8ed8b7149bfece06c643b46",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-ellis-island.webp",
+      "titre": "Ellis Island",
+      "source": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Ellis_Island,_Jersey_City,_New_Jersey_LCCN2011635626_-_cropped_balance.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Carol M. Highsmith",
+      "credit": "Vue aérienne d’Ellis Island, photographie de Carol M. Highsmith conservée à la Library of Congress. — Carol M. Highsmith — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Aerial_view_of_Ellis_Island,_Jersey_City,_New_Jersey_LCCN2011635626_-_cropped_balance.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "0074e76f354384a473533d7f4da8eea458aa6f83513d0e3e01272e6d6a4c6002",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-elton-john.webp",
+      "titre": "Elton John",
+      "source": "https://commons.wikimedia.org/wiki/File:Elton_John_in_Nederland_(cropped).jpg",
+      "licence": "CC0",
+      "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "auteur": "Bert Verhoeff  for  Anefo",
+      "credit": "Elton John aux Pays-Bas, photographie d’archives de 1971, Anefo/Nationaal Archief. — Bert Verhoeff  for  Anefo — CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Elton_John_in_Nederland_(cropped).jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "b763d601eabfa427ca07dc8736ae445c8d6329af2a8e8fda6d6c90d631046003",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-emma-watson.webp",
+      "titre": "Emma Watson",
+      "source": "https://commons.wikimedia.org/wiki/File:Emma_Watson_ONU_2017.jpg",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "auteur": "ONU Brasil",
+      "credit": "Emma Watson dans une campagne des Nations unies de 2017 ; image extraite d’une vidéo publiée sous CC BY 3.0, licence revue par Commons le 6 avril 2025. — ONU Brasil — CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Emma_Watson_ONU_2017.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "d1934c7c51aa588ce1e2004c87c38165612d5a7fdd714b6d161be2f3d3badd5e",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-euphrate.webp",
+      "titre": "Euphrate",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Euphrates_River_in_Turkey,_Rumkale_(52031477798).jpg",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "auteur": "Carole Raddato  from Frankfurt, Germany",
+      "credit": "Le fleuve Euphrate à Rumkale, en Turquie. — Carole Raddato  from Frankfurt, Germany — CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:The_Euphrates_River_in_Turkey,_Rumkale_(52031477798).jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "4fca5f56fd934c095d1e3a16ad9a0b4b8f786f284e097b9bb1a0e8b7408e6570",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    }
+  ]
+}
