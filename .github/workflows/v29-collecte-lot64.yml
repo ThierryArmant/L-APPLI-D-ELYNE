@@ -1,0 +1,25 @@
+name: V29 Lot 64 - sources institutionnelles
+on:
+  push:
+    branches: [gpt-v29-lot64-sources-institutionnelles]
+    paths: ['.github/workflows/v29-collecte-lot64.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  collecte:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install Pillow
+      - run: python outils/v29-collecte-lot64.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v29-lot64-fichiers-a-verifier
+          path: lot64/
+          retention-days: 7
