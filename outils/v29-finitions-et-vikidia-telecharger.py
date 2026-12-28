@@ -5,6 +5,19 @@ items=json.loads(Path('outils/v29-finitions-et-vikidia-candidats.json').read_tex
 UA='MonCarnetElyneEducationalAlbum/1.0 (documentary offline educational illustrations; https://github.com/ThierryArmant/L-APPLI-D-ELYNE)'
 norm=lambda x:x.replace('_',' ')
 clean=lambda v:html.unescape(re.sub(r'<[^>]+>',' ',v or '')).strip()
+def licence_libre(licence, url):
+    if licence in ('Public domain','CC0'):
+        return True
+    m=re.fullmatch(r'CC BY(-SA)? ([0-9]+\.[0-9]+)(?: ([a-z]{2}(?:-[a-z]{2})?))?',licence)
+    if not m:return False
+    p=urllib.parse.urlparse(url or '')
+    if p.scheme not in ('http','https') or p.hostname!='creativecommons.org':return False
+    prefix='/licenses/'+('by-sa' if m[1] else 'by')+'/'+m[2]+'/'
+    if m[3]:prefix+=m[3]+'/'
+    # Une correspondance exacte du type, de la version et de la juridiction.
+    path=p.path
+    return path==prefix.rstrip('/') or path==prefix or bool(re.fullmatch(re.escape(prefix)+r'deed(?:\.[a-z-]+)?|'+re.escape(prefix)+r'legalcode(?:\.[a-z-]+)?',path))
+
 def request(url,accept):
     req=urllib.request.Request(url,headers={'User-Agent':UA,'Accept':accept})
     with urllib.request.urlopen(req,timeout=45) as r: return r.read()
@@ -37,7 +50,7 @@ for i,x in enumerate(items):
     schema_png=(x.get('type_souhaite')=='schema' and thumb_url.scheme=='https'
                 and thumb_url.hostname in ('thumb.wikimedia.org','upload.wikimedia.org')
                 and thumb_url.path.lower().endswith('.png'))
-    if not val('Artist') or not ii.get('thumburl') or not (licence in ['Public domain','CC0'] or re.fullmatch(r'CC BY(?:-SA)? [0-9.]+',licence)) or not ii.get('mime','').startswith('image/') or (svg_source and not schema_png):
+    if not val('Artist') or not ii.get('thumburl') or not licence_libre(licence,val('LicenseUrl')) or not ii.get('mime','').startswith('image/') or (svg_source and not schema_png):
         print('V29_SKIPPED:'+json.dumps(row,ensure_ascii=False));continue
     try:
         raw=request(ii['thumburl'],'image/*')
@@ -47,6 +60,7 @@ for i,x in enumerate(items):
             im=ImageOps.exif_transpose(opened).convert('RGBA')
             white=Image.new('RGBA',im.size,(255,255,255,255))
             white.alpha_composite(im)
+            if opened.format=='GIF':row['transformation']='Première image fixe du GIF, à contrôler visuellement'
             im=white.convert('RGB')
         size=(720,720) if x['fichier'].startswith('livret-') else (960,600)
         im.thumbnail(size,Image.Resampling.LANCZOS)
