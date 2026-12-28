@@ -1,0 +1,1257 @@
+{
+  "lot": 54,
+  "statut": "Audit préparatoire en lecture seule. Pas de validation définitive, pas d'intégration, réservation conservée.",
+  "examines_planches": 114,
+  "empreintes_verifiees": 114,
+  "planches": 13,
+  "coincidence_index_controle": 0,
+  "defauts_ou_verifications": 80,
+  "visuels_sans_defaut_manifeste": 34,
+  "sans_auteur": 53,
+  "sans_credit_source": 34,
+  "fichiers": [
+    {
+      "numero": 1,
+      "sujet": "Ansériforme",
+      "fichier": "v-anseriforme.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Netta_rufina_m2.jpg",
+      "sha256": "508fcfe4f6aa5dc749dbcac6e9a77c4e3367f3b32ade65aa75690bf94f7c4ef8",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle.",
+        "Provenance de la copie numérique à compléter sur la notice."
+      ]
+    },
+    {
+      "numero": 2,
+      "sujet": "Autriche-Hongrie",
+      "fichier": "v-autriche-hongrie.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Austro-Hungarian_Monarchy_(1914).svg",
+      "sha256": "bbb6980ca5264d6934887552541523d05a4bdfcf0878de3a59dbb3dfdf1c7347",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Fond noir sur rendu de SVG : vérifier la transparence d’origine et refaire sur blanc si nécessaire."
+      ]
+    },
+    {
+      "numero": 3,
+      "sujet": "Averroès",
+      "fichier": "v-averroes.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:AverroesColor.jpg",
+      "sha256": "63a86b32c4aa7afbdc185d89c03383c88ad0f224e53e960ac6564ecb3eec8762",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Sujet de petite taille au centre d'un cadre beige ; vérifier la résolution du fichier d'origine et recadrer/redimensionner si possible.",
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle.",
+        "Provenance de la copie numérique à compléter sur la notice."
+      ]
+    },
+    {
+      "numero": 4,
+      "sujet": "Bac à sable",
+      "fichier": "v-bac-a-sable.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Sandpit.jpg",
+      "sha256": "231fe18e15b3a985976bc5f09eb464ec369f32f750a129c0548a67a720acb755",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle.",
+        "Provenance de la copie numérique à compléter sur la notice."
+      ]
+    },
+    {
+      "numero": 5,
+      "sujet": "Baie de Baffin",
+      "fichier": "v-baie-de-baffin.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Baffin_Bay_map-fr.svg",
+      "sha256": "12d1836256cd1684d6078f270810e2242c3b0c8aa82d8f73597ce8e18f05ae0f",
+      "statut": "premier_tri_visuel_sans_defaut_manifeste; controle_individuel_restant",
+      "observations": []
+    },
+    {
+      "numero": 6,
+      "sujet": "Banc (siège)",
+      "fichier": "v-banc-siege.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Settle_of_Carved_Oak.jpg",
+      "sha256": "65263eb6ce346121c89f8e56e3f8aea28ba558a94b9b452df41b21a573e824e0",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle.",
+        "Provenance de la copie numérique à compléter sur la notice."
+      ]
+    },
+    {
+      "numero": 7,
+      "sujet": "Bantoustan",
+      "fichier": "v-bantoustan.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:South_Africa_%26_South_West_Africa_Bantustans_Map.svg",
+      "sha256": "49ecac0f395f793c671de0a7b58565434cf1f156ee3df7ad185445ab4e78f7f4",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Fond noir sur rendu de SVG : vérifier la transparence d’origine et refaire sur blanc si nécessaire."
+      ]
+    },
+    {
+      "numero": 8,
+      "sujet": "Basque",
+      "fichier": "v-basque.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Basque_%25_(most_recent).svg",
+      "sha256": "45a4291db4ec0145f6a13e860be3f011c70137643ec1db346b76d0c798c64342",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Fond noir sur rendu de SVG : vérifier la transparence d’origine et refaire sur blanc si nécessaire."
+      ]
+    },
+    {
+      "numero": 9,
+      "sujet": "Bataille de Salamine",
+      "fichier": "v-bataille-de-salamine.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Salamine_battle_map-fr.svg",
+      "sha256": "0248e370b2a87f129e04d22efb09b3be3c17167f9118dff97fd68d1429692b53",
+      "statut": "premier_tri_visuel_sans_defaut_manifeste; controle_individuel_restant",
+      "observations": []
+    },
+    {
+      "numero": 10,
+      "sujet": "Bathyscaphe",
+      "fichier": "v-bathyscaphe.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Bathyscaphe_Trieste_thumbnail.png",
+      "sha256": "5e5ee2521fa547c9e3835b4945010eb89108323cbb80994cd2d429ae4e2f36fe",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Sujet de petite taille au centre d'un cadre beige ; vérifier la résolution du fichier d'origine et recadrer/redimensionner si possible.",
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle.",
+        "Provenance de la copie numérique à compléter sur la notice."
+      ]
+    },
+    {
+      "numero": 11,
+      "sujet": "Benito Mussolini",
+      "fichier": "v-benito-mussolini.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Mussolini_mezzobusto.jpg",
+      "sha256": "4d5e8f51264ae7625390e056f54620c25b04a55ad37cd8ac7b2e243d5efec784",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle.",
+        "Provenance de la copie numérique à compléter sur la notice."
+      ]
+    },
+    {
+      "numero": 12,
+      "sujet": "Bouenza",
+      "fichier": "v-bouenza.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Bouenza_in_Congo.svg",
+      "sha256": "a16644fb38b19cfc4c8ba95655623592a52556d0ed4a857d36f2a9131c62122d",
+      "statut": "premier_tri_visuel_sans_defaut_manifeste; controle_individuel_restant",
+      "observations": []
+    },
+    {
+      "numero": 13,
+      "sujet": "Capitale-Nationale",
+      "fichier": "v-capitale-nationale.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Capitale-Nationale_in_Quebec.svg",
+      "sha256": "6f8b1e40219573b0631a90232b9835116a2eeb59a1d761e7e3742846615a2920",
+      "statut": "premier_tri_visuel_sans_defaut_manifeste; controle_individuel_restant",
+      "observations": []
+    },
+    {
+      "numero": 14,
+      "sujet": "Chaîne des Cascades",
+      "fichier": "v-chaine-des-cascades.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Cascade_Range_topographic_map-fr.svg",
+      "sha256": "7b0879fd608b2f005b8a7435c7e1212a8f66732875da3566971751594348c703",
+      "statut": "premier_tri_visuel_sans_defaut_manifeste; controle_individuel_restant",
+      "observations": []
+    },
+    {
+      "numero": 15,
+      "sujet": "Charles d'Orléans (1394-1465)",
+      "fichier": "v-charles-d-orleans-1394-1465.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Charles_d%27Orl%C3%A9ans.png",
+      "sha256": "95378fe7fda75572a043a257713261399c76ab7a2b03ce093bfa1ce840bfebdb",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle."
+      ]
+    },
+    {
+      "numero": 16,
+      "sujet": "Charte constitutionnelle de 1814",
+      "fichier": "v-charte-constitutionnelle-de-1814.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Charte_constitutionnelle_du_4_juin_1814._Page_1_-_Archives_Nationales_-_AE-I-29.jpg",
+      "sha256": "3fc9b11cd51e7afe218d5837a6768588b022987f8ae71c4eca858c3eed56267e",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle."
+      ]
+    },
+    {
+      "numero": 17,
+      "sujet": "Chongqing",
+      "fichier": "v-chongqing.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Chongqing_in_China_(%2Ball_claims_hatched).svg",
+      "sha256": "8aa6bdb7ea6da9bfd316085c5205c02e9b1837efa8e065a31b50f21380f93397",
+      "statut": "premier_tri_visuel_sans_defaut_manifeste; controle_individuel_restant",
+      "observations": []
+    },
+    {
+      "numero": 18,
+      "sujet": "Comté de Nice",
+      "fichier": "v-comte-de-nice.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Comt%C3%A9_de_Nice.svg",
+      "sha256": "903e9bbf514ceacdee393744acefe21b21dc6c24234d75bedc3c8445e3a7dcf2",
+      "statut": "premier_tri_visuel_sans_defaut_manifeste; controle_individuel_restant",
+      "observations": []
+    },
+    {
+      "numero": 19,
+      "sujet": "Conférence de Bandung",
+      "fichier": "v-conference-de-bandung.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Bandung-Staaten_1955.svg",
+      "sha256": "f3b2e233c296b7b8ef6667bf058c841f29d94e32f675d4ad7014d85836aee1f3",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Fond noir sur rendu de SVG : vérifier la transparence d’origine et refaire sur blanc si nécessaire."
+      ]
+    },
+    {
+      "numero": 20,
+      "sujet": "Confucius",
+      "fichier": "v-confucius.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Konfuzius-1770.jpg",
+      "sha256": "5b22eae82c670d54ecc97a35cfb6d2aa3bc9211cdbf3948394bf1805411cfc96",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle."
+      ]
+    },
+    {
+      "numero": 21,
+      "sujet": "Constitution de l'an I",
+      "fichier": "v-constitution-de-l-an-i.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Constitution_de_1793._Page_4_-_Archives_Nationales_-_AE-I-10-4.jpg",
+      "sha256": "4e17dc9161d511583a798803dbf5ff4d8e774d4567ff6fa1c97a70020b91f549",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle."
+      ]
+    },
+    {
+      "numero": 22,
+      "sujet": "Constitution française de 1791",
+      "fichier": "v-constitution-francaise-de-1791.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Constitution_de_1791._Page_1_-_Archives_Nationales_-_AE-I-10-1.jpg",
+      "sha256": "541ee2f7ff8f16882489887fe824753b31bb15270fabd503b5c6e985aa2ffa7b",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle."
+      ]
+    },
+    {
+      "numero": 23,
+      "sujet": "Convention internationale des droits de l'enfant",
+      "fichier": "v-convention-internationale-des-droits-de-l-enfant.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Convention_on_the_Rights_of_the_Child.svg",
+      "sha256": "894cdc758c93060e6c8eec5329b8e8bed30b3ca25b34acd29c9bbc7571118dc0",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Fond noir sur rendu de SVG : vérifier la transparence d’origine et refaire sur blanc si nécessaire."
+      ]
+    },
+    {
+      "numero": 24,
+      "sujet": "Croix (symbole)",
+      "fichier": "v-croix-symbole.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Cross2.svg",
+      "sha256": "5676bf6bf5bc15b77eb5b4d280b1b98a5d9cf69c40f05392d8aefd96d3930084",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Fond noir sur rendu de SVG : vérifier la transparence d’origine et refaire sur blanc si nécessaire.",
+        "Croix invisible sur fond entièrement noir ; reprendre le PNG d'origine et composer sur fond blanc."
+      ]
+    },
+    {
+      "numero": 25,
+      "sujet": "Cuvette (département)",
+      "fichier": "v-cuvette-departement.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Cuvette_in_Congo.svg",
+      "sha256": "6b3544ffdce75943c4bc95def2ebc09dd08062eaf004533cfbf6cbc586241299",
+      "statut": "premier_tri_visuel_sans_defaut_manifeste; controle_individuel_restant",
+      "observations": []
+    },
+    {
+      "numero": 26,
+      "sujet": "Cuvette-Ouest",
+      "fichier": "v-cuvette-ouest.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Cuvette-Ouest_in_Congo.svg",
+      "sha256": "b67f87e385bf0a52a45f19d618c77ab240233696d366cedd8aa074bfc1588b0b",
+      "statut": "premier_tri_visuel_sans_defaut_manifeste; controle_individuel_restant",
+      "observations": []
+    },
+    {
+      "numero": 27,
+      "sujet": "Despotat de Morée",
+      "fichier": "v-despotat-de-moree.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Despotate_of_Morea_1450.svg",
+      "sha256": "a8529c8a289297177e7ef0f14b973f4a49887a30923ecea2f8a07fcf2760f9b6",
+      "statut": "premier_tri_visuel_sans_defaut_manifeste; controle_individuel_restant",
+      "observations": []
+    },
+    {
+      "numero": 28,
+      "sujet": "Douze tribus d'Israël",
+      "fichier": "v-douze-tribus-d-israel.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:12_tribus_de_Israel_fr.svg",
+      "sha256": "2292f18c812d771d74c72717c8be5ec52c44b50116bd58416e330ba3abce7158",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Fond noir sur rendu de SVG : vérifier la transparence d’origine et refaire sur blanc si nécessaire."
+      ]
+    },
+    {
+      "numero": 29,
+      "sujet": "Drapeau du Portugal",
+      "fichier": "v-drapeau-du-portugal.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Portugal_(official).svg",
+      "sha256": "151c691b1dcde784aa0175b5fa14c2c83767002665e73aa90707e661587d03d7",
+      "statut": "premier_tri_visuel_sans_defaut_manifeste; controle_individuel_restant",
+      "observations": []
+    },
+    {
+      "numero": 30,
+      "sujet": "Duché de Bourgogne",
+      "fichier": "v-duche-de-bourgogne.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Bourgogne_in_France_(1789).svg",
+      "sha256": "7f6bf02c0e0e60ae13d40732ac699c1e071ed72c073bd4424f28459857c2a26f",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Carte de la province de Bourgogne en 1789, différente du duché médiéval (IXe–XVe siècles)."
+      ]
+    },
+    {
+      "numero": 31,
+      "sujet": "Duché de Brabant",
+      "fichier": "v-duche-de-brabant.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Locator_Duchy_of_Brabant_(1350).svg",
+      "sha256": "ec0aa73d4f3d73f36486b968aee241e8bad087d51565bad433c9f50d44bf7989",
+      "statut": "premier_tri_visuel_sans_defaut_manifeste; controle_individuel_restant",
+      "observations": []
+    },
+    {
+      "numero": 32,
+      "sujet": "Elbourz",
+      "fichier": "v-elbourz.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Carte_Elbourz.svg",
+      "sha256": "4968dd7696bc5a08022f3dc07e4f34b15797bdbc62b0511b05b41fb1fd32682f",
+      "statut": "premier_tri_visuel_sans_defaut_manifeste; controle_individuel_restant",
+      "observations": []
+    },
+    {
+      "numero": 33,
+      "sujet": "Élections régionales françaises de 2015",
+      "fichier": "v-elections-regionales-francaises-de-2015.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:French_regional_elections_2015.svg",
+      "sha256": "99256abe36ec754d55ba5566696e23140894b66e58fa3f70ca72b970884f1cf3",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Fond noir sur rendu de SVG : vérifier la transparence d’origine et refaire sur blanc si nécessaire."
+      ]
+    },
+    {
+      "numero": 34,
+      "sujet": "Evangelista Torricelli",
+      "fichier": "v-evangelista-torricelli.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Torricelli.jpg",
+      "sha256": "5c3eb2ddb0b7a4c6cdbe0430ccece1899441f46d8440e9b9afd458675513f456",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle.",
+        "Provenance de la copie numérique à compléter sur la notice."
+      ]
+    },
+    {
+      "numero": 35,
+      "sujet": "Fossile vivant",
+      "fichier": "v-fossile-vivant.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Nautilus_pompilius.jpg",
+      "sha256": "c3cd8aa889c95343c212531a319c61382cdb3744a2a83b82ab382f5eb45acfa5",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle.",
+        "Provenance de la copie numérique à compléter sur la notice."
+      ]
+    },
+    {
+      "numero": 36,
+      "sujet": "Francisco Ferrer",
+      "fichier": "v-francisco-ferrer.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Francisco_Ferrer_Guardia.jpg",
+      "sha256": "68ef4fdd7df319de4af4a33835875bef8ff70840ef1d0c5493bed7f48f1376a4",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle.",
+        "Provenance de la copie numérique à compléter sur la notice."
+      ]
+    },
+    {
+      "numero": 37,
+      "sujet": "Frédéric-Guillaume de Brandebourg",
+      "fichier": "v-frederic-guillaume-de-brandebourg.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:FWvBrandenburg.jpg",
+      "sha256": "1ae178e17f7f566d7b8659dbea2515f51b3a2e0bd589a3af77f72926d4e8ae58",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Sujet de petite taille au centre d'un cadre beige ; vérifier la résolution du fichier d'origine et recadrer/redimensionner si possible.",
+        "Le fichier représente Friedrich Wilhelm Graf von Brandenburg (XIXe siècle), pas l'électeur Frédéric-Guillaume (1620–1688).",
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle.",
+        "Provenance de la copie numérique à compléter sur la notice."
+      ]
+    },
+    {
+      "numero": 38,
+      "sujet": "Frédéric III du Saint-Empire",
+      "fichier": "v-frederic-iii-du-saint-empire.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Hans_Burgkmair_d._%C3%84._005.jpg",
+      "sha256": "f55f75924e7a1368911d947305e610d35abcbf734e6462e0a1e7de1dd92c12b4",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle.",
+        "Provenance de la copie numérique à compléter sur la notice."
+      ]
+    },
+    {
+      "numero": 39,
+      "sujet": "Gaspésie",
+      "fichier": "v-gaspesie.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:GaspePeninsula23.jpg",
+      "sha256": "7e89110c06beff936ebe103df9052287d6c372262fff554d5522938029fb2400",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Sujet de petite taille au centre d'un cadre beige ; vérifier la résolution du fichier d'origine et recadrer/redimensionner si possible.",
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle.",
+        "Provenance de la copie numérique à compléter sur la notice."
+      ]
+    },
+    {
+      "numero": 40,
+      "sujet": "Golfe de Californie",
+      "fichier": "v-golfe-de-californie.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Baja_peninsula_(mexico)_250m.jpg",
+      "sha256": "9cb2516ad155e38f51c3e70318387c31f3ca00ec82e81bdaa2607deab4657001",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle.",
+        "Provenance de la copie numérique à compléter sur la notice."
+      ]
+    },
+    {
+      "numero": 41,
+      "sujet": "Golfe de Gascogne",
+      "fichier": "v-golfe-de-gascogne.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Celtic_Sea_and_Bay_of_Biscay_bathymetric_map-fr.svg",
+      "sha256": "5346f2cd13394b2fd201559e7be85d9fa9d60759f001a11f4410462f59f1f9fa",
+      "statut": "premier_tri_visuel_sans_defaut_manifeste; controle_individuel_restant",
+      "observations": []
+    },
+    {
+      "numero": 42,
+      "sujet": "Golfe de Guinée",
+      "fichier": "v-golfe-de-guinee.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Limites_du_golfe_de_Guin%C3%A9e-fr.svg",
+      "sha256": "87f05f571cada832c79561711ff13d29050d8ba467e4b854ed844183bb6df7a1",
+      "statut": "premier_tri_visuel_sans_defaut_manifeste; controle_individuel_restant",
+      "observations": []
+    },
+    {
+      "numero": 43,
+      "sujet": "Golfe Saronique",
+      "fichier": "v-golfe-saronique.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Saronic_Gulf_map-fr.svg",
+      "sha256": "ad8a15cfe81dd4a91af0aadeae79bd5a2cf2fd732fb47d79c66ed39450f65bca",
+      "statut": "premier_tri_visuel_sans_defaut_manifeste; controle_individuel_restant",
+      "observations": []
+    },
+    {
+      "numero": 44,
+      "sujet": "Guerres médiques",
+      "fichier": "v-guerres-mediques.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Map_Greco-Persian_Wars-fr.svg",
+      "sha256": "383e176922b60085d278c0f7b58ed2ae0c0390c1ff4bd866b6f87ed617265baf",
+      "statut": "premier_tri_visuel_sans_defaut_manifeste; controle_individuel_restant",
+      "observations": []
+    },
+    {
+      "numero": 45,
+      "sujet": "Guitare basse",
+      "fichier": "v-guitare-basse.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Fender_Precision_Bass.jpg",
+      "sha256": "beeac37fae37f771a69476ad0df4b2e63e025931329b0955e1013102156d8186",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle."
+      ]
+    },
+    {
+      "numero": 46,
+      "sujet": "James Prescott Joule",
+      "fichier": "v-james-prescott-joule.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:SS-joule.jpg",
+      "sha256": "eb1ea9b25eec0621cc4e4c8673f7c28c0afaaa924599cec7edd7b893d58706e2",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle.",
+        "Provenance de la copie numérique à compléter sur la notice."
+      ]
+    },
+    {
+      "numero": 47,
+      "sujet": "Jean-Baptiste de Machault d'Arnouville",
+      "fichier": "v-jean-baptiste-de-machault-d-arnouville.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Jean-Baptiste_de_Machault_d%27Arnouville.jpg",
+      "sha256": "f2263bdee478cf328aafaf3464ac5cd219af1b6a983b5ccda5d8a93714a88b6a",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle.",
+        "Provenance de la copie numérique à compléter sur la notice."
+      ]
+    },
+    {
+      "numero": 48,
+      "sujet": "Jean-Dominique Cassini (1625-1712)",
+      "fichier": "v-jean-dominique-cassini-1625-1712.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Giovanni_Cassini.jpg",
+      "sha256": "90f97d9c84cebb8e909b06d4079e7b2c4930c971ff9f1c16e84bbb4d6af2cb16",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle.",
+        "Provenance de la copie numérique à compléter sur la notice."
+      ]
+    },
+    {
+      "numero": 49,
+      "sujet": "Jean-Henri Fabre",
+      "fichier": "v-jean-henri-fabre.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Jean-henri_fabre.jpg",
+      "sha256": "ba44863dd2c98c5ddebccee7279b1fd913e463b535084a63e0102c7dc88c79d5",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle."
+      ]
+    },
+    {
+      "numero": 50,
+      "sujet": "Jeanne de Castille",
+      "fichier": "v-jeanne-de-castille.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Juana_la_Beltraneja.jpg",
+      "sha256": "4ef026644eff43467ab5438ce170f2c2dd4519e4ae6b0328ee6888ccaf82f2fc",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Juana la Beltraneja n'est pas Jeanne Ire dite la Folle (1479–1555) : remplacer.",
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle.",
+        "Provenance de la copie numérique à compléter sur la notice."
+      ]
+    },
+    {
+      "numero": 51,
+      "sujet": "Joachim du Bellay",
+      "fichier": "v-joachim-du-bellay.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Joachim_du_Bellay.png",
+      "sha256": "02eed814a71ecd7f48aea3459c7c6166c94ae801b083bacf467c5826e178768f",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Portrait avec artefacts multicolores sur l'arrière-plan, à reprendre ou remplacer.",
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle.",
+        "Provenance de la copie numérique à compléter sur la notice."
+      ]
+    },
+    {
+      "numero": 52,
+      "sujet": "Johannes Gutenberg",
+      "fichier": "v-johannes-gutenberg.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Gutenberg.jpg",
+      "sha256": "e4fe22aedcb4b4ac1134fd0540cdcd20185a7b93ac4d2b148b11da72c9f010b1",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle."
+      ]
+    },
+    {
+      "numero": 53,
+      "sujet": "Karl Weierstrass",
+      "fichier": "v-karl-weierstrass.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Karl_Weierstrass.jpg",
+      "sha256": "eeee9fb5c833789806560e2bbae2be9f996b3e87369d5a303ecdb7b502db0c9e",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle.",
+        "Provenance de la copie numérique à compléter sur la notice."
+      ]
+    },
+    {
+      "numero": 54,
+      "sujet": "Kita",
+      "fichier": "v-kita.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Map_commune_Mali_-_KITA.svg",
+      "sha256": "e9fe53b83bb62d53e74f5e83f18e2ac7d7d75f67587b01b651ca74c48380f5a7",
+      "statut": "premier_tri_visuel_sans_defaut_manifeste; controle_individuel_restant",
+      "observations": []
+    },
+    {
+      "numero": 55,
+      "sujet": "Lac Balkhach",
+      "fichier": "v-lac-balkhach.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:LakeBalkhash-EO.jpg",
+      "sha256": "a5ae0f43a1a0b234dacb52ce8012ffe98a90d9439e9df79e7a9a26d6497da49d",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Sujet de petite taille au centre d'un cadre beige ; vérifier la résolution du fichier d'origine et recadrer/redimensionner si possible.",
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle."
+      ]
+    },
+    {
+      "numero": 56,
+      "sujet": "Lac Érié",
+      "fichier": "v-lac-erie.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Lake-Erie.svg",
+      "sha256": "e68864f4a5b1e917579bb777da178670b55038e0ed75dd9cc8ee0239bf79dba0",
+      "statut": "premier_tri_visuel_sans_defaut_manifeste; controle_individuel_restant",
+      "observations": []
+    },
+    {
+      "numero": 57,
+      "sujet": "Languedoc-Roussillon",
+      "fichier": "v-languedoc-roussillon.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Languedoc-Roussillon_region_locator_map.svg",
+      "sha256": "6c2b399321137f3e23fd6ee69a63973c2246a9dbfb7088255d33c3db46c4f472",
+      "statut": "premier_tri_visuel_sans_defaut_manifeste; controle_individuel_restant",
+      "observations": []
+    },
+    {
+      "numero": 58,
+      "sujet": "Langues régionales de France",
+      "fichier": "v-langues-regionales-de-france.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Langues_de_la_France.svg",
+      "sha256": "b2d9797ebaa97b40e8514430bf0d37cec4dbf5996652dc652c8afe5f74eca631",
+      "statut": "premier_tri_visuel_sans_defaut_manifeste; controle_individuel_restant",
+      "observations": []
+    },
+    {
+      "numero": 59,
+      "sujet": "Levée en masse",
+      "fichier": "v-levee-en-masse.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Levee_en_masse.jpg",
+      "sha256": "9f9cab0f6e90d614a7ca219a54eecc2017b08ef0c273ab59fb3ca2f165aed6e5",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle."
+      ]
+    },
+    {
+      "numero": 60,
+      "sujet": "Likouala (département)",
+      "fichier": "v-likouala-departement.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Likouala_in_Congo.svg",
+      "sha256": "237f555d343a10a1c1b070cbd79aa933a8d373ccdeb163ad0fc21aad5d43c54d",
+      "statut": "premier_tri_visuel_sans_defaut_manifeste; controle_individuel_restant",
+      "observations": []
+    },
+    {
+      "numero": 61,
+      "sujet": "Lotharingie",
+      "fichier": "v-lotharingie.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Empire_carolingien_855-fr.svg",
+      "sha256": "6ffb7b6457a1a0ba4e233f2de1a95bae78b40b7f31df620bead22662f5eb7f8e",
+      "statut": "premier_tri_visuel_sans_defaut_manifeste; controle_individuel_restant",
+      "observations": []
+    },
+    {
+      "numero": 62,
+      "sujet": "Mahâbhârata",
+      "fichier": "v-mahabharata.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Kurukshetra.jpg",
+      "sha256": "983a2bbc598e380cb5933b3835b65bf70505392a3dc7fee8c99fbc618aac8f39",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Sujet de petite taille au centre d'un cadre beige ; vérifier la résolution du fichier d'origine et recadrer/redimensionner si possible.",
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle."
+      ]
+    },
+    {
+      "numero": 63,
+      "sujet": "Mandchoukouo",
+      "fichier": "v-mandchoukouo.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Manchukuo_in_the_Greater_East_Asia_Co-Prosperity_Sphere_(orthographic_projection).svg",
+      "sha256": "15a79ab6c7de5d26458db448cbcb942b7ae72e4f91b7b0aa5d2b0a2b14cfeaaa",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Fond noir sur rendu de SVG : vérifier la transparence d’origine et refaire sur blanc si nécessaire."
+      ]
+    },
+    {
+      "numero": 64,
+      "sujet": "Médée",
+      "fichier": "v-medee.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Jason_Medea_Altemps_Inv8647-8648.jpg",
+      "sha256": "921fe35820955fdeee668eba5a97c7b1d236fc6a6cd872bbb0b8b7f0476636c3",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle."
+      ]
+    },
+    {
+      "numero": 65,
+      "sujet": "Mer d'Arabie",
+      "fichier": "v-mer-d-arabie.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Arabian_Sea_in_its_region.svg",
+      "sha256": "dc3675332765917a3a779f5668c95fae3d0022b5ec78256684d7d044012c718e",
+      "statut": "premier_tri_visuel_sans_defaut_manifeste; controle_individuel_restant",
+      "observations": []
+    },
+    {
+      "numero": 66,
+      "sujet": "Mer d'Arafura",
+      "fichier": "v-mer-d-arafura.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Arafura_Sea_map.png",
+      "sha256": "6ebbb2f9f1fb5fb2c23c0b16ed0d7c00f8ae50ef936cfa966491caf7a3fd8d2b",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle.",
+        "Provenance de la copie numérique à compléter sur la notice."
+      ]
+    },
+    {
+      "numero": 67,
+      "sujet": "Mer de Bali",
+      "fichier": "v-mer-de-bali.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Bali_Sea_location.svg",
+      "sha256": "a5a60780dc966f7c17b318cdd50330b901628f1a463401794c01794598452ac8",
+      "statut": "premier_tri_visuel_sans_defaut_manifeste; controle_individuel_restant",
+      "observations": []
+    },
+    {
+      "numero": 68,
+      "sujet": "Mer de Java",
+      "fichier": "v-mer-de-java.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Java_sea.jpg",
+      "sha256": "69d00b44f7142e2501a2fbb66e6ddab145e009ec92526af09f88fd5c897d28cd",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Sujet de petite taille au centre d'un cadre beige ; vérifier la résolution du fichier d'origine et recadrer/redimensionner si possible.",
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle.",
+        "Provenance de la copie numérique à compléter sur la notice."
+      ]
+    },
+    {
+      "numero": 69,
+      "sujet": "Mer de Tasman",
+      "fichier": "v-mer-de-tasman.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Tasman_sea.jpg",
+      "sha256": "88a16a3225fc60a7b5c98d3f3d0215c160fbaeb3930660ba43d8093c479da59b",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Couverture nuageuse importante ; mer peu identifiable sans situation ni légende.",
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle.",
+        "Provenance de la copie numérique à compléter sur la notice."
+      ]
+    },
+    {
+      "numero": 70,
+      "sujet": "Mer des Philippines",
+      "fichier": "v-mer-des-philippines.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:MAP_Philippine_sea.jpg",
+      "sha256": "1aba2532f8d8eabfc0fb6cdbf6922d137dae837cec3df4fe9a47f997244387c8",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Sujet de petite taille au centre d'un cadre beige ; vérifier la résolution du fichier d'origine et recadrer/redimensionner si possible.",
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle."
+      ]
+    },
+    {
+      "numero": 71,
+      "sujet": "Mer Jaune",
+      "fichier": "v-mer-jaune.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Bohai_map-fr.svg",
+      "sha256": "d2297801dc590d953ef47d6f5c5de9ac770bba23abf176fe3529b4ae769bce81",
+      "statut": "premier_tri_visuel_sans_defaut_manifeste; controle_individuel_restant",
+      "observations": []
+    },
+    {
+      "numero": 72,
+      "sujet": "Mer Rouge",
+      "fichier": "v-mer-rouge.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Red_Sea_topographic_map-fr.svg",
+      "sha256": "e000090739a452af47bdfb5a83ed90f63ff0f9e27e132402b189b8ad38606521",
+      "statut": "premier_tri_visuel_sans_defaut_manifeste; controle_individuel_restant",
+      "observations": []
+    },
+    {
+      "numero": 73,
+      "sujet": "Michel Chasles",
+      "fichier": "v-michel-chasles.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Michel_Chasles.jpg",
+      "sha256": "27fd288494336b768369737dbb386a53c30d8c6b1101cc8899762daec59907f6",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle.",
+        "Provenance de la copie numérique à compléter sur la notice."
+      ]
+    },
+    {
+      "numero": 74,
+      "sujet": "Monnaie grecque antique",
+      "fichier": "v-monnaie-grecque-antique.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Tetradrachm_Athens_reverse_CdM_Paris.jpg",
+      "sha256": "53340a3850c3546f16c2e0bb4d164332cb8493db98af5b0592654d324ae0e1ad",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle."
+      ]
+    },
+    {
+      "numero": 75,
+      "sujet": "Monophysisme",
+      "fichier": "v-monophysisme.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Nature_christologique3.svg",
+      "sha256": "344ff96e712969491a2938c5b709635f5baa4993ff094eb2a1de8a28f5bf3da6",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Fond noir sur rendu de SVG : vérifier la transparence d’origine et refaire sur blanc si nécessaire.",
+        "Texte vert/bleu quasi illisible sur fond noir, à refaire."
+      ]
+    },
+    {
+      "numero": 76,
+      "sujet": "Niari",
+      "fichier": "v-niari.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Niari_in_Congo.svg",
+      "sha256": "d512a6eeb455aa13534d4cd7b5a985743a4bfccf47a8f8b6ab605e1fdcbcb26f",
+      "statut": "premier_tri_visuel_sans_defaut_manifeste; controle_individuel_restant",
+      "observations": []
+    },
+    {
+      "numero": 77,
+      "sujet": "Océanie",
+      "fichier": "v-oceanie.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Oceania_(centered_orthographic_projection).svg",
+      "sha256": "de221a2af70426ccceebaf45fedb6ec91297de67ee8e4e0b10fdddccfeb6fe11",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Fond noir sur rendu de SVG : vérifier la transparence d’origine et refaire sur blanc si nécessaire."
+      ]
+    },
+    {
+      "numero": 78,
+      "sujet": "OMC",
+      "fichier": "v-omc.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:WTO_members_and_observers.svg",
+      "sha256": "620d487096d313351b70b8070bf6077a649aadd22d88a85e268c88b0033592b5",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Fond noir sur rendu de SVG : vérifier la transparence d’origine et refaire sur blanc si nécessaire."
+      ]
+    },
+    {
+      "numero": 79,
+      "sujet": "Otton Ier du Saint-Empire",
+      "fichier": "v-otton-ier-du-saint-empire.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Siegel_Otto_I_968.jpg",
+      "sha256": "e1018bc60a1862fc15a20c2904be00b528edff7af73bc3796bf9559f05ab3276",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle.",
+        "Provenance de la copie numérique à compléter sur la notice."
+      ]
+    },
+    {
+      "numero": 80,
+      "sujet": "Pascal Paoli",
+      "fichier": "v-pascal-paoli.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Richard_Cosway_-_Pasquale_Paoli.png",
+      "sha256": "5dceba89bfd12aa6bc3096f40b7d1e04d62708e049faedeadd87fca7ca9fdee5",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Sujet de petite taille au centre d'un cadre beige ; vérifier la résolution du fichier d'origine et recadrer/redimensionner si possible.",
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle.",
+        "Provenance de la copie numérique à compléter sur la notice."
+      ]
+    },
+    {
+      "numero": 81,
+      "sujet": "Passage du Nord-Ouest",
+      "fichier": "v-passage-du-nord-ouest.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Northwest_passage.jpg",
+      "sha256": "9193f7f65a150699555609e6db891132303e33b337fdef7c89815ff7332cc19c",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle.",
+        "Provenance de la copie numérique à compléter sur la notice."
+      ]
+    },
+    {
+      "numero": 82,
+      "sujet": "Paul Dukas",
+      "fichier": "v-paul-dukas.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Paul_Dukas_01.jpg",
+      "sha256": "a4ff8fc7c7b71d91fdc7dc55b4f9137a4d995bfdd806f44316c823abd9fe5ad5",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Sujet de petite taille au centre d'un cadre beige ; vérifier la résolution du fichier d'origine et recadrer/redimensionner si possible.",
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle."
+      ]
+    },
+    {
+      "numero": 83,
+      "sujet": "Pays-Bas espagnols",
+      "fichier": "v-pays-bas-espagnols.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Spanish_Netherlands.svg",
+      "sha256": "592f56b7840b6156790c2084bcc5722418db99336ca4a84bde13aa88f509ae3b",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Fond noir sur rendu de SVG : vérifier la transparence d’origine et refaire sur blanc si nécessaire."
+      ]
+    },
+    {
+      "numero": 84,
+      "sujet": "Petit Pingouin",
+      "fichier": "v-petit-pingouin.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Razorbill_iceland.JPG",
+      "sha256": "d5555a63e53bc9cc052cf9190cccced61c85048c71a00bbadb7dd58700f6cba3",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle.",
+        "Provenance de la copie numérique à compléter sur la notice."
+      ]
+    },
+    {
+      "numero": 85,
+      "sujet": "Portugais",
+      "fichier": "v-portugais.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Portuguese_Speaking_Countries_Detailed_SVG.svg",
+      "sha256": "9f4f3fece3af67abf96fd7da027417c2750164920eb8b5ae24fe4738179b4cef",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Fond noir sur rendu de SVG : vérifier la transparence d’origine et refaire sur blanc si nécessaire."
+      ]
+    },
+    {
+      "numero": 86,
+      "sujet": "Prusse",
+      "fichier": "v-prusse.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Map-DR-Prussia.svg",
+      "sha256": "6bf1ab3bdb0265485218a2cff4e06882b832f6cc5f08a4e65ce8afeb68e02c34",
+      "statut": "premier_tri_visuel_sans_defaut_manifeste; controle_individuel_restant",
+      "observations": []
+    },
+    {
+      "numero": 87,
+      "sujet": "Régime de Vichy",
+      "fichier": "v-regime-de-vichy.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:French_State_1942.svg",
+      "sha256": "f4119f62bdd83d732611bb88cf5df3abbdec7f5da19c9bb873fe852df8d98c47",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Fond noir sur rendu de SVG : vérifier la transparence d’origine et refaire sur blanc si nécessaire."
+      ]
+    },
+    {
+      "numero": 88,
+      "sujet": "Région italienne",
+      "fichier": "v-region-italienne.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Italian_regions_provinces_white_no_labels.svg",
+      "sha256": "02eb69d3b12b52bc43b8a2e33fecf1465d2b54a055d5a3d4a464bcc57db7095d",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Fond noir sur rendu de SVG : vérifier la transparence d’origine et refaire sur blanc si nécessaire."
+      ]
+    },
+    {
+      "numero": 89,
+      "sujet": "République arabe unie",
+      "fichier": "v-republique-arabe-unie.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:United_Arab_Republic_(orthographic_projection).svg",
+      "sha256": "bf9cded4346b7f41cdaeb29bba49fa8730187496cf5c6534abde7b7b18b633b8",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Fond noir sur rendu de SVG : vérifier la transparence d’origine et refaire sur blanc si nécessaire."
+      ]
+    },
+    {
+      "numero": 90,
+      "sujet": "République d'Irlande",
+      "fichier": "v-republique-d-irlande.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:EU-Ireland.svg",
+      "sha256": "49381c1c1eef5f9e0e040a303fa0f03b239847e0a55836a2e8f4d61fa5f63c8c",
+      "statut": "premier_tri_visuel_sans_defaut_manifeste; controle_individuel_restant",
+      "observations": []
+    },
+    {
+      "numero": 91,
+      "sujet": "République populaire de Hongrie",
+      "fichier": "v-republique-populaire-de-hongrie.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Hungary_1956-1990.svg",
+      "sha256": "c4c337b3965bcabe3893cdc03305877df84ab461f8d6cb76a7f3881d3296db00",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Fond noir sur rendu de SVG : vérifier la transparence d’origine et refaire sur blanc si nécessaire."
+      ]
+    },
+    {
+      "numero": 92,
+      "sujet": "République populaire de Pologne",
+      "fichier": "v-republique-populaire-de-pologne.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Poland_1956-1990.svg",
+      "sha256": "df86d9e930c3a18cb29637787a3b78d0b9117ae3e325582a200cd3f453d4810b",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Fond noir sur rendu de SVG : vérifier la transparence d’origine et refaire sur blanc si nécessaire."
+      ]
+    },
+    {
+      "numero": 93,
+      "sujet": "Révolution verte",
+      "fichier": "v-revolution-verte.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Index-of-cereal-production-yield-and-land-use_World.svg",
+      "sha256": "1b5e3036f1b3d23cb0cb5bf2af6074652526d7b21291b849efcf6cff558500a2",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Fond noir sur rendu de SVG : vérifier la transparence d’origine et refaire sur blanc si nécessaire.",
+        "Courbes et légendes en anglais peu contrastées sur fond noir ; privilégier un schéma en français et sourcé."
+      ]
+    },
+    {
+      "numero": 94,
+      "sujet": "Royaume de Sicile",
+      "fichier": "v-royaume-de-sicile.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Kingdom_of_Sicily_1190.svg",
+      "sha256": "359948914cd71900ffc1624319076b7d98f215f3f79ddd3118aeda54d0f51689",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Fond noir sur rendu de SVG : vérifier la transparence d’origine et refaire sur blanc si nécessaire."
+      ]
+    },
+    {
+      "numero": 95,
+      "sujet": "Sabot (chaussure)",
+      "fichier": "v-sabot-chaussure.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Wooden_Shoes-willow-plain_wood.jpg",
+      "sha256": "8fe3f9a5a38d8f0a90f88a65566844d534ce2a68323505d95b06c81962c717b1",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle."
+      ]
+    },
+    {
+      "numero": 96,
+      "sujet": "Sangha (département congolais)",
+      "fichier": "v-sangha-departement-congolais.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Sangha_in_Congo.svg",
+      "sha256": "abd0dbf687f7cc5d392bcaaa3ac8c08107729268ee9b59314e407d5d4051339f",
+      "statut": "premier_tri_visuel_sans_defaut_manifeste; controle_individuel_restant",
+      "observations": []
+    },
+    {
+      "numero": 97,
+      "sujet": "Scandinavie",
+      "fichier": "v-scandinavie.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Scandinavia.jpg",
+      "sha256": "7dbc39c4dd7bc1777ddb77b11250742996a6a57c3b6752c6b8309939b6e441a7",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Sujet de petite taille au centre d'un cadre beige ; vérifier la résolution du fichier d'origine et recadrer/redimensionner si possible.",
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle.",
+        "Provenance de la copie numérique à compléter sur la notice."
+      ]
+    },
+    {
+      "numero": 98,
+      "sujet": "Sextant",
+      "fichier": "v-sextant.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Sextant-2.jpg",
+      "sha256": "4a5d7f21364df3692cf95983651f91ebb1dfeb88749529ba53102f1021f3cabe",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Sujet de petite taille au centre d'un cadre beige ; vérifier la résolution du fichier d'origine et recadrer/redimensionner si possible.",
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle.",
+        "Provenance de la copie numérique à compléter sur la notice."
+      ]
+    },
+    {
+      "numero": 99,
+      "sujet": "SMIC",
+      "fichier": "v-smic.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:SMIC_horaire_brut_depuis_1980.svg",
+      "sha256": "b3f700b72584e03cd1b9acc6f8034f3d9a44648e28eaa8ddc026cb449faffc95",
+      "statut": "premier_tri_visuel_sans_defaut_manifeste; controle_individuel_restant",
+      "observations": []
+    },
+    {
+      "numero": 100,
+      "sujet": "Sourate",
+      "fichier": "v-sourate.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Blue_Qur%27an_-_Qur%27anic_Manuscript.jpg",
+      "sha256": "04ff324bd00a3b8891b4cfe18144d8242ac0de9f06ecfc4aafe084e6338409a5",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle."
+      ]
+    },
+    {
+      "numero": 101,
+      "sujet": "Sun Yat-sen",
+      "fichier": "v-sun-yat-sen.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Sun_Yat-sen_2.jpg",
+      "sha256": "cd43a0f305af4f962933fce97c2750b209fae344c76f690f96a71727c9f4d456",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle.",
+        "Provenance de la copie numérique à compléter sur la notice."
+      ]
+    },
+    {
+      "numero": 102,
+      "sujet": "Swahili",
+      "fichier": "v-swahili.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Maeneo_penye_wasemaji_wa_Kiswahili.svg",
+      "sha256": "e2a148e3c8b6a0f04630158d26a8df1086bd13085698c6fad7298581a84d393a",
+      "statut": "premier_tri_visuel_sans_defaut_manifeste; controle_individuel_restant",
+      "observations": []
+    },
+    {
+      "numero": 103,
+      "sujet": "Télescope spatial James-Webb",
+      "fichier": "v-telescope-spatial-james-webb.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:James_Webb_Space_Telescope.jpg",
+      "sha256": "150a6cb1af3a0aed150f9ff1248cc9f2a961aa488f76e8887bd72bdab522e082",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Vue d'artiste ou modèle, pas une photographie réelle du télescope James-Webb ; remplacer par une photographie NASA de l’instrument.",
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle.",
+        "Provenance de la copie numérique à compléter sur la notice."
+      ]
+    },
+    {
+      "numero": 104,
+      "sujet": "Terre de Feu",
+      "fichier": "v-terre-de-feu.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:NASA_Tierra_del_Fuego_image.jpg",
+      "sha256": "c363b2fa1a1974b5f237d381c18d349b6af414f9d24014cb63ad10f3279bd35f",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle.",
+        "Provenance de la copie numérique à compléter sur la notice."
+      ]
+    },
+    {
+      "numero": 105,
+      "sujet": "Titre de transport",
+      "fichier": "v-titre-de-transport.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Billet_STIB.svg",
+      "sha256": "3634c52d59a3be9639a86115acbe2154a0934137bc1473beff308b3b514c5eae",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Ticket recréé en SVG ; vérifier les droits du design STIB et privilégier une photo de ticket authentique."
+      ]
+    },
+    {
+      "numero": 106,
+      "sujet": "Troisième République (France)",
+      "fichier": "v-troisieme-republique-france.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:France_1939.svg",
+      "sha256": "491ba2fe7b31560d749ea44ed7f6b21e6739b54c51d230f1a5f968118b543fa9",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Fond noir sur rendu de SVG : vérifier la transparence d’origine et refaire sur blanc si nécessaire."
+      ]
+    },
+    {
+      "numero": 107,
+      "sujet": "Unification italienne",
+      "fichier": "v-unification-italienne.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Italy_1796_AD-fr.svg",
+      "sha256": "f54b869b538955399edb99e3ac0e9e9c4943458084ccac7c79bf75293fff2f27",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Carte de 1796, bien antérieure à l’unification 1859–1870 ; choisir une carte montrant les étapes ou l'aboutissement."
+      ]
+    },
+    {
+      "numero": 108,
+      "sujet": "Union des républiques socialistes soviétiques",
+      "fichier": "v-union-des-republiques-socialistes-sovietiques.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Union_of_Soviet_Socialist_Republics_(orthographic_projection).svg",
+      "sha256": "3f94d5d6cf430dbab57d03d7181b224f0a5aeb85df67440dc08bb68e01d61c40",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Fond noir sur rendu de SVG : vérifier la transparence d’origine et refaire sur blanc si nécessaire."
+      ]
+    },
+    {
+      "numero": 109,
+      "sujet": "Université Duke",
+      "fichier": "v-universite-duke.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Duke_Chapel_4_16_05.jpg",
+      "sha256": "7649d1fa4b43abcfd70b7312837dabbea3874cf4ab8bc2e011ca599db3641030",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle.",
+        "Provenance de la copie numérique à compléter sur la notice."
+      ]
+    },
+    {
+      "numero": 110,
+      "sujet": "Utah Beach",
+      "fichier": "v-utah-beach.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:DD_tanks_on_Utah_beach.jpg",
+      "sha256": "a77f5760c17041304b53a90318c0f81167b2fb1af9ad534e18e0abd8a6d6b28c",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Sujet de petite taille au centre d'un cadre beige ; vérifier la résolution du fichier d'origine et recadrer/redimensionner si possible.",
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle."
+      ]
+    },
+    {
+      "numero": 111,
+      "sujet": "Venice (Los Angeles)",
+      "fichier": "v-venice-los-angeles.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Beach_bikepath_in_the_Venice_Beach_park,_California.jpg",
+      "sha256": "b6cefb79a5f00157be1cb1d7a218dff1d3c329e8083432ceeb80f83153cc4d3e",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Sujet de petite taille au centre d'un cadre beige ; vérifier la résolution du fichier d'origine et recadrer/redimensionner si possible.",
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle.",
+        "Provenance de la copie numérique à compléter sur la notice."
+      ]
+    },
+    {
+      "numero": 112,
+      "sujet": "Vénus (mythologie)",
+      "fichier": "v-venus-mythologie.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Venus_Arles.jpg",
+      "sha256": "977ea8e578de1cd2f6286db79972a415ff932d144f0b881f0c3179ad041c380d",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle."
+      ]
+    },
+    {
+      "numero": 113,
+      "sujet": "Virus de l'immunodéficience humaine",
+      "fichier": "v-virus-de-l-immunodeficience-humaine.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:HI-Virion-fr.svg",
+      "sha256": "2a4e777818e719846b0f415b8645e74ac6873355217d829e12027e84c59b5624",
+      "statut": "a_corriger_ou_verifier",
+      "observations": [
+        "Fond noir sur rendu de SVG : vérifier la transparence d’origine et refaire sur blanc si nécessaire.",
+        "Légendes noires perdues sur le fond noir ; rendre sur blanc et vérifier que les annotations restent lisibles."
+      ]
+    },
+    {
+      "numero": 114,
+      "sujet": "Zambèze",
+      "fichier": "v-zambeze.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Zambezi_river_basin-fr.svg",
+      "sha256": "9c2a1e2d0fc155151227db182b6ee73d2b675470813d10f935f0dc5e2f09a7e3",
+      "statut": "premier_tri_visuel_sans_defaut_manifeste; controle_individuel_restant",
+      "observations": []
+    }
+  ]
+}
