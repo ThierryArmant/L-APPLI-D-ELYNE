@@ -1,0 +1,58 @@
+[
+  {
+    "titre": "Myxine",
+    "fichier": "v-myxine.webp",
+    "source": "https://oceanexplorer.noaa.gov/multimedia/daily-image-media-20211016/",
+    "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2021/10/20211016-hires-1024x576.jpg",
+    "auteur": "NOAA Ocean Exploration, 2019 Southeastern U.S. Deep-sea Exploration",
+    "legende": "Myxine photographiée lors d’une plongée d’exploration au large de la Floride en 2019.",
+    "licence": "Public domain",
+    "preuve_droits": "https://oceanexplorer.noaa.gov/faqs/",
+    "type": "photo"
+  },
+  {
+    "titre": "Tempera",
+    "fichier": "v-tempera.webp",
+    "source": "https://www.metmuseum.org/art/collection/search/435658",
+    "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/435658/2178923/main-image",
+    "auteur": "Berlinghiero / The Metropolitan Museum of Art, Gift of Irma N. Straus, 1960",
+    "legende": "Vierge à l’Enfant de Berlinghiero, vers les années 1230 : exemple de tempera sur bois et fond d’or.",
+    "licence": "CC0",
+    "preuve_droits": "https://www.metmuseum.org/policies/image-resources",
+    "type": "document"
+  },
+  {
+    "titre": "Omaha Beach",
+    "fichier": "v-omaha-beach.webp",
+    "source": "https://www.archives.gov/research/still-pictures/highlights/into-the-jaws-of-death",
+    "url": "https://www.archives.gov/files/research/still-pictures/026-g-036-019-001.jpg",
+    "auteur": "Robert F. Sargent / U.S. Coast Guard / National Archives, 26-G-2343",
+    "legende": "Photographie d’archives du débarquement allié à Omaha Beach en Normandie, le 6 juin 1944.",
+    "licence": "Public domain",
+    "preuve_droits": "https://www.archives.gov/research/still-pictures/publish-photos",
+    "type": "photo"
+  },
+  {
+    "titre": "Concombre",
+    "fichier": "v-concombre.webp",
+    "source": "https://www.ars.usda.gov/oc/images/photos/aug21/d4687-1/",
+    "mode": "usda",
+    "image_id": "D4687-1",
+    "auteur": "James Altland, USDA Agricultural Research Service",
+    "legende": "Concombres cultivés dans un environnement contrôlé, photographie USDA-ARS.",
+    "licence": "Public domain",
+    "preuve_droits": "https://www.ars.usda.gov/oc/images/copyright/",
+    "type": "photo"
+  },
+  {
+    "titre": "Laurel et Hardy",
+    "fichier": "v-laurel-et-hardy.webp",
+    "source": "https://www.loc.gov/item/2017697342/",
+    "mode": "loc",
+    "auteur": "United States Office of War Information / Library of Congress, LC-USE6-D-009836",
+    "legende": "Stan Laurel et Oliver Hardy lors d’une tournée de l’USO dans les Caraïbes en avril 1943.",
+    "licence": "Public domain",
+    "preuve_droits": "https://www.loc.gov/rr/print/res/071_fsab.html",
+    "type": "photo"
+  }
+]
