@@ -25605,6 +25605,50 @@
       "credit": "Eucaryote — Schéma pédagogique original simplifié, sans photographie simulée. — Album d’Élyne — CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/ — Référence documentaire : https://www.genome.gov/genetics-glossary/Cell",
       "sha256": "2e81e825c6c636e16c7a87576d41c3d83aed253d299118dc57d11379c96814cc",
       "pack": "vikidia-docs-v29-lot75-009.json"
+    },
+    {
+      "fichier": "v-sierra-nevada-espagne.webp",
+      "titre": "Sierra Nevada (Espagne)",
+      "type": "photo",
+      "source": "https://science.nasa.gov/earth/earth-observatory/sierra-nevada-spain-6237/",
+      "licence": "Public domain",
+      "auteur": "NASA / ISS Crew Earth Observations, Johnson Space Center",
+      "credit": "Région du sommet Veleta, chaîne de la Sierra Nevada en Espagne, photographiée depuis l’ISS le 11 décembre 2005. — NASA / ISS Crew Earth Observations, Johnson Space Center — Domaine public : https://science.nasa.gov/earth/faq/ — Photographie documentaire, mise à l’échelle.",
+      "sha256": "12988ab315349b5ea0deb81b9796eab6c8c643f98bcd0bd7de7b580e6c9593b0",
+      "pack": "vikidia-docs-v29-lot76-001.json"
+    },
+    {
+      "fichier": "v-mogadiscio.webp",
+      "titre": "Mogadiscio",
+      "type": "photo",
+      "source": "https://science.nasa.gov/earth/earth-observatory/mogadishu-somalia-146868/",
+      "licence": "Public domain",
+      "auteur": "NASA / Expedition 62, ISS Crew Earth Observations, Johnson Space Center",
+      "credit": "Mogadiscio, capitale de la Somalie et port de l’océan Indien, photographiée depuis l’ISS le 19 février 2020. La zone urbanisée est visible dans la partie supérieure, au bord de la mer. — NASA / Expedition 62, ISS Crew Earth Observations, Johnson Space Center — Domaine public : https://science.nasa.gov/earth/faq/ — Photographie documentaire, mise à l’échelle.",
+      "sha256": "04908811178205fdee1474f48121347e0ff8af9605aac6b8fd9b9c075cfca99b",
+      "pack": "vikidia-docs-v29-lot76-002.json"
+    },
+    {
+      "fichier": "v-grand-lac-de-l-ours.webp",
+      "titre": "Grand lac de l'Ours",
+      "type": "photo",
+      "source": "https://science.nasa.gov/earth/earth-observatory/lakes-and-rivers-have-ice-too-90504/",
+      "licence": "Public domain",
+      "auteur": "Joshua Stevens / NASA Earth Observatory, données MODIS LANCE/EOSDIS",
+      "credit": "Grand lac de l’Ours pris dans les glaces (en bas à gauche), et golfe d’Amundsen (au nord), observés par MODIS sur Terra le 29 mai 2017. — Joshua Stevens / NASA Earth Observatory, données MODIS LANCE/EOSDIS — Domaine public : https://science.nasa.gov/earth/faq/ — Photographie documentaire, mise à l’échelle.",
+      "sha256": "e1904f39a02114b9f7788d35c6bb7b03db442bace785c2d859b1f4904d0236f9",
+      "pack": "vikidia-docs-v29-lot76-003.json"
+    },
+    {
+      "fichier": "v-extremophile.webp",
+      "titre": "Extrêmophile",
+      "type": "photo",
+      "source": "https://www.usgs.gov/media/images/vibrant-multicolored-extremophilic-bacteria-outflow-grand-prismatic-spring-yellowstone",
+      "licence": "Public domain",
+      "auteur": "Elizabeth Mordensky / USGS",
+      "credit": "Tapis de bactéries extrêmophiles aux couleurs variées dans l’écoulement de la source chaude Grand Prismatic Spring, Yellowstone, 12 mai 2024. — Elizabeth Mordensky / USGS — Domaine public : https://www.usgs.gov/media/images/vibrant-multicolored-extremophilic-bacteria-outflow-grand-prismatic-spring-yellowstone — Photographie documentaire, mise à l’échelle.",
+      "sha256": "94153adae44a7d2b5a65dd1ee42e2ad907d56ec4a46023bd7ecbacb4ccef03fe",
+      "pack": "vikidia-docs-v29-lot76-004.json"
     }
   ],
   "comparaisons": [
