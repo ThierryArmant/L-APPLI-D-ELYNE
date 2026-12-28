@@ -2868,7 +2868,10 @@
       "auteur": "Chensiyuan",
       "credit": "Sujet : Vue aérienne de la cité fortifiée de Carcassonne, dans l’Aude. — Chensiyuan — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:1_carcassonne_aerial_2016.jpg — Image redimensionnée, sans recadrage",
       "sha256": "e1fe40210df32218d6aa6cfd9abd1b42ef917b0d8aaa831c24119c1595f691f9",
-      "pack": "lot-21-021.json"
+      "pack": "lot-21-021.json",
+      "alias": [
+        "v-cite-de-carcassonne.webp"
+      ]
     },
     {
       "fichier": "departement-aveyron.webp",
@@ -4013,7 +4016,10 @@
       "auteur": "Petar Milošević",
       "credit": "Sujet : Mosaïque de Justinien à la basilique Saint-Vital de Ravenne, document artistique historique. — Petar Milošević — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Mosaic_of_Justinianus_I_-_Basilica_San_Vitale_(Ravenna).jpg — Image redimensionnée, sans recadrage",
       "sha256": "7b2f73887224467bf1c7609d277f31c466f827a6452e37b8a207f8c5c00c8e52",
-      "pack": "lot-18-002.json"
+      "pack": "lot-18-002.json",
+      "alias": [
+        "v-justinien-ier.webp"
+      ]
     },
     {
       "fichier": "empire-de-charlemagne.webp",
@@ -4273,7 +4279,10 @@
       "auteur": "Jean-Louis Prieur",
       "credit": "Sujet : Estampe historique de Jean-Louis Prieur représentant l’arrestation de Louis XVI à Varennes en 1791, musée de la Révolution française à Vizille. — Jean-Louis Prieur — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Arrestation_de_Louis_Capet_%C3%A0_Varennes,_22_juin_1791,_Mus%C3%A9e_de_la_R%C3%A9volution_fran%C3%A7aise_-_Vizille.jpg — Image redimensionnée, sans recadrage",
       "sha256": "61bcc448938184bb1d4ab8ca2f4efb431a9968e17defe59d1d99635320f90dff",
-      "pack": "lot-20-004.json"
+      "pack": "lot-20-004.json",
+      "alias": [
+        "v-fuite-de-louis-xvi.webp"
+      ]
     },
     {
       "fichier": "fusees-ariane-et-la-conquete-spatiale.webp",
@@ -4355,7 +4364,10 @@
       "auteur": "Ashnag",
       "credit": "Sujet : Photographie historique du mémorial du génocide arménien à Deir ez-Zor, Syrie. — Ashnag — CC BY-SA 2.0 — https://creativecommons.org/licenses/by-sa/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Armenian_Genocide_Memorial_in_Der_Zor,_Syria.jpg — Image redimensionnée, sans recadrage",
       "sha256": "6ae9ff2fe2134923a9658643f4bc30fee64f4f514027631fded7779f51957434",
-      "pack": "lot-19-003.json"
+      "pack": "lot-19-003.json",
+      "alias": [
+        "v-deir-ez-zor.webp"
+      ]
     },
     {
       "fichier": "georges-clemenceau.webp",
@@ -5735,7 +5747,8 @@
       "credit": "Sujet : Temple de Kukulcán, site maya de Chichén Itzá, Mexique. — Fcb981 — CC BY-SA 3.0 — http://creativecommons.org/licenses/by-sa/3.0/ — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:El_Castillo_Stitch_2008_Edit_1.jpg — Image redimensionnée, sans recadrage",
       "alias": [
         "1492-des-continents-deja-habites",
-        "v-chichen-itza.webp"
+        "v-chichen-itza.webp",
+        "v-pyramide-de-kukulcan.webp"
       ],
       "sha256": "ab6eb1bda64815e812287640245a6c03f59a6b862992df6fc7a2779e259e716e",
       "pack": "lot-19-009.json"
@@ -6041,7 +6054,10 @@
       "auteur": "Murat Özsoy 1958",
       "credit": "Sujet : Vestiges des habitations néolithiques de Çatalhöyük, Turquie, photographiés sur le site archéologique. — Murat Özsoy 1958 — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:%C3%87atalh%C3%B6y%C3%BCk,_7400_BC,_Konya,_Turkey_-_UNESCO_World_Heritage_Site,_08.jpg — Image redimensionnée, sans recadrage",
       "sha256": "2ffe58683c82111a81a77d94ba669ccf8f12cb221fbce1dacc036d69a6ec789a",
-      "pack": "lot-19-004.json"
+      "pack": "lot-19-004.json",
+      "alias": [
+        "v-catal-hoyuk.webp"
+      ]
     },
     {
       "fichier": "nepal.webp",
@@ -6338,7 +6354,10 @@
       "auteur": "Nomadtales ( d · contributions )",
       "credit": "Sujet : Sommet du mont Wilhelm, point culminant de la Papouasie-Nouvelle-Guinée. — Nomadtales ( d · contributions ) — CC BY-SA 2.1 au — https://creativecommons.org/licenses/by-sa/2.1/au/deed.en — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Mount_Wilhelm.jpg — Image redimensionnée, sans recadrage",
       "sha256": "7fd672d92efa1958bc928c497689025e7e659a48776709ed002a87a9b24cafba",
-      "pack": "lot-21-009.json"
+      "pack": "lot-21-009.json",
+      "alias": [
+        "v-point-culminant.webp"
+      ]
     },
     {
       "fichier": "paraguay.webp",
@@ -7081,7 +7100,8 @@
       "auteur": "Jack Downey, U.S. Office of War Information",
       "credit": "Sujet : Photographie d’époque de la foule célébrant la Libération de Paris sur les Champs-Élysées en août 1944, par Jack Downey (Office of War Information). — Jack Downey, U.S. Office of War Information — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Crowds_of_French_patriots_line_the_Champs_Elysees-edit2.jpg — Image redimensionnée, sans recadrage",
       "alias": [
-        "debarquement-et-la-liberation"
+        "debarquement-et-la-liberation",
+        "v-liberation-de-la-france.webp"
       ],
       "sha256": "e8ed768f4412a6abe43a74adf0051a2a6bee66032fb61381c05399be8e907b9a",
       "pack": "lot-19-002.json"
@@ -10210,7 +10230,11 @@
       "source": "https://commons.wikimedia.org/wiki/File:Place_de_la_Com%C3%A9die_(2377437375).jpg",
       "licence": "CC BY 2.0",
       "auteur": "Wolfgang Staudt from Saarbruecken, Germany",
-      "credit": "Sujet : Montpellier — Wolfgang Staudt from Saarbruecken, Germany — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Place_de_la_Com%C3%A9die_(2377437375).jpg — Image redimensionnée / recadrée"
+      "credit": "Sujet : Place de la Comédie, Montpellier — Wolfgang Staudt from Saarbruecken, Germany — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Place_de_la_Com%C3%A9die_(2377437375).jpg — Image redimensionnée / recadrée",
+      "sha256": "9228965a0b9df15d221577126037f59534b62cb457ce3f98d0ef4f1938e46a22",
+      "alias": [
+        "v-place-de-la-comedie-montpellier.webp"
+      ]
     },
     {
       "fichier": "v-monts-cantabriques.webp",
@@ -11501,7 +11525,10 @@
       "auteur": "Original uploader was Erasoft24 at fr.wikipedia",
       "credit": "Sujet : Photographie d’un exemplaire de la Constitution française de la Ve République, avec le sceau de la République. — Original uploader was Erasoft24 at fr.wikipedia — CC BY 1.0 — https://creativecommons.org/licenses/by/1.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Constitution_sceau.jpg — Image redimensionnée, sans recadrage",
       "sha256": "09497a27a903c648913ff2a65535825ac5ae36c0a1fc9df1fc5a41d3556520c4",
-      "pack": "lot-19-003.json"
+      "pack": "lot-19-003.json",
+      "alias": [
+        "v-constitution-francaise-de-1958.webp"
+      ]
     },
     {
       "fichier": "velociraptor.webp",
@@ -12217,7 +12244,10 @@
       "auteur": "Hans Hillewaert",
       "credit": "Sujet : La pierre de Rosette. The Rosetta Stone in the British Museum . — Hans Hillewaert — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Rosetta_Stone.JPG — Image redimensionnée et centrée sans recadrage.",
       "sha256": "35f5d43b0255cf057a683c5027eaf49b011d7b6bfc764de20fa5be9111d1b708",
-      "pack": "livret-egypte-001.json"
+      "pack": "livret-egypte-001.json",
+      "alias": [
+        "v-traduction.webp"
+      ]
     },
     {
       "fichier": "livret-egypte-palette-de-narmer.webp",
@@ -13231,7 +13261,10 @@
       "auteur": "Osama Shukir Muhammed Amin FRCP(Glasg)",
       "credit": "Sujet : Masque de théâtre grec conservé au National Museum of Scotland. — Osama Shukir Muhammed Amin FRCP(Glasg) — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Greek_theater_mask,_from_Greece,_2nd_or_1st_century_BCE._National_Museum_of_Scotland,_Edinburgh.jpg — Image redimensionnée et centrée sans recadrage.",
       "sha256": "dde93e69aa5441662b157ae2c5c52126d2dacc0ce0a40948691a90c6e6582d35",
-      "pack": "livret-v29-lot37-008.json"
+      "pack": "livret-v29-lot37-008.json",
+      "alias": [
+        "v-theatre-grec.webp"
+      ]
     },
     {
       "fichier": "livret-grece-jeux-olympiques.webp",
@@ -13244,7 +13277,8 @@
       "sha256": "877385f114dbe3d79c0339bf005f4c6bd47429d18939b0216eebcd3d4ab0707f",
       "pack": "livret-v29-lot37-008.json",
       "alias": [
-        "v-jeux-olympiques-antiques.webp"
+        "v-jeux-olympiques-antiques.webp",
+        "v-course-a-pied.webp"
       ]
     },
     {
@@ -13441,7 +13475,10 @@
       "auteur": "Helman, Isidore-Stanislas, 1743-1806 or 1809, engraver; Monnet, Charles, 1732-1809?, artist",
       "credit": "Sujet : Estampe historique de l’abolition des privilèges dans la nuit du 4 août. — Helman, Isidore-Stanislas, 1743-1806 or 1809, engraver; Monnet, Charles, 1732-1809?, artist — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Assembl%C3%A9e_nationale,_abandon_de_tous_les_privileges,_%C3%A0_Versailles_sceance_de_la_nuit_du_4_au_5_aout_1789_-_dessin%C3%A9_par_C._Monnet,_peintre_du_Roi_;_grav%C3%A9_par_Helman,_de_l%27Acad%C3%A9mie_des_Arts_de_LCCN2014645199.jpg — Image redimensionnée et centrée sans recadrage.",
       "sha256": "20f28812bd7ae06587f4c788c46f035299d360c73f87ffb5e722001148e98176",
-      "pack": "livret-v29-lot37-011.json"
+      "pack": "livret-v29-lot37-011.json",
+      "alias": [
+        "v-abolition-des-privileges.webp"
+      ]
     },
     {
       "fichier": "livret-revolution-marche-des-femmes.webp",
@@ -13708,7 +13745,10 @@
       "auteur": "Hervé Sthioul",
       "credit": "Sujet : Lac de lave de l’Erta Ale en Éthiopie. — Hervé Sthioul — CC BY 2.5 — https://creativecommons.org/licenses/by/2.5 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Erta-ale_lac-de-lave_2001.jpg — Image redimensionnée et centrée sans recadrage.",
       "sha256": "ac996c91337796ba27c85c585e4cbab79e3a6868e086d0c939fd7fe256ddf716",
-      "pack": "livret-v29-lot37-016.json"
+      "pack": "livret-v29-lot37-016.json",
+      "alias": [
+        "v-erta-ale.webp"
+      ]
     },
     {
       "fichier": "livret-volcans-coulee.webp",
@@ -13898,7 +13938,10 @@
       "auteur": "NASA/JPL",
       "credit": "Sujet : Photomosaïque orbitale de la caldeira sommitale d’Olympus Mons, Mars (NASA/JPL). — NASA/JPL — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:PIA02984_Photomosiac_of_Olympus_Mons.jpg — Image redimensionnée et centrée sans recadrage.",
       "sha256": "6aedae5f8b125fb8931f9889c87e4f042884e6d5169f429cb41cd21b8b6be19b",
-      "pack": "livret-v29-lot37-018.json"
+      "pack": "livret-v29-lot37-018.json",
+      "alias": [
+        "v-caldeira.webp"
+      ]
     },
     {
       "fichier": "livret-corps-squelette.webp",
@@ -13988,7 +14031,8 @@
       "sha256": "72fb486d343b8f3261356097ba359191a2195f7c83d4d091411b19ff7d1c2463",
       "pack": "livret-v29-lot37-019.json",
       "alias": [
-        "v-iris-oeil.webp"
+        "v-iris-oeil.webp",
+        "v-macrophotographie.webp"
       ]
     },
     {
