@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "images": [
+    {
+      "fichier": "v-seismes-de-2023-en-turquie-et-syrie.webp",
+      "titre": "Séismes de 2023 en Turquie et Syrie",
+      "type": "photo",
+      "source": "https://science.nasa.gov/earth/earth-observatory/landslides-in-turkiye-151016/",
+      "licence": "Public domain",
+      "auteur": "NASA / Expedition 68 crew, ISS Crew Earth Observations Facility, Johnson Space Center",
+      "credit": "Glissement de terrain près d’İslahiye (Turquie) après les séismes de février 2023, photographié depuis l’ISS le 14 février 2023. — NASA / Expedition 68 crew, ISS Crew Earth Observations Facility, Johnson Space Center — Domaine public : https://science.nasa.gov/earth/faq/ — Photographie spatiale authentique, mise à l’échelle.",
+      "sha256": "5baad5e5debbbc55f04d65a0a4eded0b6c938eb57bc5a11ddd4d59894d26df97",
+      "pack": "vikidia-docs-v29-lot73-001.json"
+    },
+    {
+      "fichier": "v-queen-mary-s-peak.webp",
+      "titre": "Queen Mary's Peak",
+      "type": "photo",
+      "source": "https://science.nasa.gov/earth/earth-observatory/tristan-da-cunha-south-atlantic-ocean-80456/",
+      "licence": "Public domain",
+      "auteur": "NASA / Expedition 34 crew, ISS Crew Earth Observations, Johnson Space Center",
+      "credit": "Tristan da Cunha photographié depuis l’ISS le 6 février 2013 ; le cratère du Queen Mary’s Peak est au centre de l’île. — NASA / Expedition 34 crew, ISS Crew Earth Observations, Johnson Space Center — Domaine public : https://science.nasa.gov/earth/faq/ — Photographie spatiale authentique, mise à l’échelle.",
+      "sha256": "ce8f30f299824ffa5005cd5d988cebeff7b09dbd2dc49febc5242f5c063a5453",
+      "pack": "vikidia-docs-v29-lot73-002.json"
+    }
+  ]
+}

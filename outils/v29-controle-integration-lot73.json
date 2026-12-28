@@ -1,0 +1,30 @@
+{
+  "statut": "contrôle isolé, non officiel",
+  "avant": {
+    "total": 4828,
+    "examines": 3405,
+    "school": 1993,
+    "schoolValid": 1993,
+    "viki": 2835,
+    "vikiValid": 1412
+  },
+  "apres": {
+    "total": 4828,
+    "examines": 3407,
+    "school": 1993,
+    "schoolValid": 1993,
+    "viki": 2835,
+    "vikiValid": 1414
+  },
+  "ajouts": 2,
+  "deja_presents": [],
+  "fichiers": [
+    "v-seismes-de-2023-en-turquie-et-syrie.webp",
+    "v-queen-mary-s-peak.webp"
+  ],
+  "second_passage": 0,
+  "index_preexistant_preserve": true,
+  "compilation": false,
+  "test_tablette": false,
+  "sha256_index": "4d1f26dbdf778c7f965f7a3f1458e23fa2342d53f1a853f7a24fc08614a149e8"
+}
