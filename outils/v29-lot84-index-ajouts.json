@@ -1,0 +1,48 @@
+{
+  "images": [
+    {
+      "fichier": "v-leopold-ii-du-saint-empire.webp",
+      "titre": "Léopold II du Saint-Empire",
+      "type": "document",
+      "source": "https://www.metmuseum.org/art/collection/search/399832",
+      "licence": "CC0",
+      "auteur": "Carlo Faucci, d’après Giuseppe Zocchi / The Met, Bequest of Phyllis Massar, 2011",
+      "credit": "Portrait gravé du futur empereur Léopold II, alors archiduc d’Autriche et grand-duc de Toscane, vers 1760–1767. — Carlo Faucci, d’après Giuseppe Zocchi / The Met, Bequest of Phyllis Massar, 2011 — CC0 — https://www.metmuseum.org/art/collection/search/399832 — Droits : https://www.metmuseum.org/policies/image-resources — Image redimensionnée en WebP.",
+      "sha256": "02b6f73cc687796df568e965a89e8d255027d3adcce45db5d2b2b7b2fb6343d7",
+      "pack": "vikidia-docs-v29-lot84-001.json"
+    },
+    {
+      "fichier": "v-jardins-suspendus-de-babylone.webp",
+      "titre": "Jardins suspendus de Babylone",
+      "type": "document",
+      "source": "https://www.metmuseum.org/art/collection/search/891628",
+      "licence": "CC0",
+      "auteur": "Fabrication britannique, 1898 / The Metropolitan Museum of Art, 2023.668",
+      "credit": "Plat en porcelaine de 1898 représentant une vision imaginaire des jardins de Babylone. Leur emplacement et leur aspect exact ne sont pas établis par l’archéologie. — Fabrication britannique, 1898 / The Metropolitan Museum of Art, 2023.668 — CC0 — https://www.metmuseum.org/art/collection/search/891628 — Droits : https://www.metmuseum.org/policies/image-resources — Image redimensionnée en WebP.",
+      "sha256": "aba58871d9057601107e2a8d1ac68e469a4e9311ca45b541bd4c27eecb5876ee",
+      "pack": "vikidia-docs-v29-lot84-002.json"
+    },
+    {
+      "fichier": "v-concombre.webp",
+      "titre": "Concombre",
+      "type": "photo",
+      "source": "https://www.ars.usda.gov/oc/images/photos/mar07/d730-30/",
+      "licence": "Public domain",
+      "auteur": "Stephen Ausmus, USDA Agricultural Research Service",
+      "credit": "Fruits de concombre en développement sur les plants, photographie de l’USDA-ARS. — Stephen Ausmus, USDA Agricultural Research Service — Public domain — https://www.ars.usda.gov/oc/images/photos/mar07/d730-30/ — Droits : https://www.ars.usda.gov/oc/images/copyright/ — Image redimensionnée en WebP.",
+      "sha256": "0b870561d225005a44e0d8a53a3bdc8dc5e70a13a7c286f72b8a97952923ab63",
+      "pack": "vikidia-docs-v29-lot84-003.json"
+    },
+    {
+      "fichier": "v-illusionnisme.webp",
+      "titre": "Illusionnisme",
+      "type": "document",
+      "source": "https://www.loc.gov/item/2014636963/",
+      "licence": "Public domain",
+      "auteur": "Calvert Lithographic Co. / Library of Congress, Prints & Photographs Division, LC-DIG-var-1681",
+      "credit": "Affiche de spectacle de magie de 1892 figurant un illusionniste et son chapeau. Illustration publicitaire ancienne, pas une photographie de phénomène réel. — Calvert Lithographic Co. / Library of Congress, Prints & Photographs Division, LC-DIG-var-1681 — Public domain — https://www.loc.gov/item/2014636963/ — Droits : https://www.loc.gov/pictures/item/2014636963/ — Image redimensionnée en WebP.",
+      "sha256": "7bd07b2705c3b3cec1fdd04021b9d88ef6f9dbe0743fb4ae40a7b629fe5b8ca3",
+      "pack": "vikidia-docs-v29-lot84-004.json"
+    }
+  ]
+}
