@@ -1,0 +1,541 @@
+{
+  "lot": 93,
+  "candidats": 19,
+  "acceptes": 11,
+  "rejetes": 8,
+  "controle": "3 planches examinées ; chaque document retenu contrôlé en pleine résolution ; vérification sujet, droits, crédits, empreintes et absence de doublons lors de l'audit",
+  "decisions": [
+    {
+      "titre": "Amérindiens",
+      "fichier": "v-amerindiens.webp",
+      "commons": "Powwow is an annual traditional First Nations festival of song, dance and culture in Canada. Toronto, 2023 01.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Powwow_is_an_annual_traditional_First_Nations_festival_of_song%2C_dance_and_culture_in_Canada._Toronto%2C_2023_01.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Joi54a",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "description": "culture first nations, Canada traditional dancers.",
+      "credit_source": "Own work",
+      "attribution": "",
+      "statut": "telecharge_a_controler_visuellement",
+      "url_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Powwow_is_an_annual_traditional_First_Nations_festival_of_song%2C_dance_and_culture_in_Canada._Toronto%2C_2023_01.jpg/960px-Powwow_is_an_annual_traditional_First_Nations_festival_of_song%2C_dance_and_culture_in_Canada._Toronto%2C_2023_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "auteur_verifie": "Joi54a",
+      "licence_verifiee": "CC BY-SA 4.0",
+      "licence_url_verifiee": "https://creativecommons.org/licenses/by-sa/4.0",
+      "dimensions_original": [
+        960,
+        640
+      ],
+      "dimensions": [
+        960,
+        640
+      ],
+      "sha256_original": "b50e5788b8b56cd7009eb8c544a4c99c5b079465cbe055b715657f11276a1102",
+      "sha256": "885576624a67a99deeb0aeb3bf19cd9cf3175102eadd51a18cc3860b5426fc9b",
+      "decision": "accepte_visuellement",
+      "motif": "Danse traditionnelle lors d'un pow-wow des Premières Nations à Toronto (Canada, 2023) ; exemple d'une tradition autochtone, non représentation de l'ensemble des peuples amérindiens."
+    },
+    {
+      "titre": "Catch",
+      "fichier": "v-catch.webp",
+      "commons": "IPW-UK outdoor show at Snodland carnival, July 2014.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:IPW-UK_outdoor_show_at_Snodland_carnival%2C_July_2014.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Daniel Edler ( MillwallDan85 )",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "description": "An International Pro Wrestling: United Kingdom (IPW:UK) match in an outdoor ring at a carnival in Snodland, Kent, 5 July 2014.",
+      "credit_source": "Own work",
+      "attribution": "",
+      "statut": "telecharge_a_controler_visuellement",
+      "url_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/IPW-UK_outdoor_show_at_Snodland_carnival%2C_July_2014.jpg/960px-IPW-UK_outdoor_show_at_Snodland_carnival%2C_July_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "auteur_verifie": "Daniel Edler ( MillwallDan85 )",
+      "licence_verifiee": "CC BY-SA 4.0",
+      "licence_url_verifiee": "https://creativecommons.org/licenses/by-sa/4.0",
+      "dimensions_original": [
+        960,
+        720
+      ],
+      "dimensions": [
+        960,
+        720
+      ],
+      "sha256_original": "740ca6c02392d63a1c10ba4be85ce2cd0e5e8625e9bfa8f3d2c4befbbe0cdb88",
+      "sha256": "d82d150f039144d35cc9bb9c629df60692bb13a8a0e9b21a356c54c91f481895",
+      "decision": "accepte_visuellement",
+      "motif": "Match de catch professionnel IPW:UK, dans un ring en plein air à Snodland (Royaume-Uni)."
+    },
+    {
+      "titre": "Barbe",
+      "fichier": "v-barbe.webp",
+      "commons": "India - Varanasi portrait - 2583.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:India_-_Varanasi_portrait_-_2583.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Jorge Royan",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "description": "India bearded man portrait with reading glasses",
+      "credit_source": "Own work",
+      "attribution": "© Jorge Royan /  http://www.royan.com.ar",
+      "statut": "telecharge_a_controler_visuellement",
+      "url_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/India_-_Varanasi_portrait_-_2583.jpg/960px-India_-_Varanasi_portrait_-_2583.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "auteur_verifie": "Jorge Royan",
+      "licence_verifiee": "CC BY-SA 3.0",
+      "licence_url_verifiee": "https://creativecommons.org/licenses/by-sa/3.0",
+      "dimensions_original": [
+        960,
+        640
+      ],
+      "dimensions": [
+        960,
+        640
+      ],
+      "sha256_original": "5ec0f46a653dc110717b24871de1601a957c22f7099af9106b56e138f4c307e1",
+      "sha256": "1d66f0f47296e5f4253601746465da32f6169eb9f0afbc0fb957fc569d872a8e",
+      "decision": "accepte_visuellement",
+      "motif": "Portrait d'un homme portant une barbe, à Varanasi en Inde."
+    },
+    {
+      "titre": "Lèvre",
+      "fichier": "v-levre.webp",
+      "commons": "Adult human lips anatomy (textless template).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Adult_human_lips_anatomy_(textless_template).jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "VVVBoldrini",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "description": "Textless template for the surface anatomy of an adult human’s lips, showcasing different parts of a person’s lips. Made to be labeled in different languages.\nMade using a modified photograph by Genusfotografen (Tomas Gunnarsson).",
+      "credit_source": "Own work",
+      "attribution": "",
+      "statut": "telecharge_a_controler_visuellement",
+      "url_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Adult_human_lips_anatomy_%28textless_template%29.jpg/960px-Adult_human_lips_anatomy_%28textless_template%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "auteur_verifie": "VVVBoldrini",
+      "licence_verifiee": "CC BY-SA 4.0",
+      "licence_url_verifiee": "https://creativecommons.org/licenses/by-sa/4.0",
+      "dimensions_original": [
+        960,
+        768
+      ],
+      "dimensions": [
+        960,
+        768
+      ],
+      "sha256_original": "c8b5fefa4ac74064a39daf2dcdd7b537a04fd47f3d844e43d7ba736fdc07ffb4",
+      "sha256": "3c0ad1957addeff9ad85a1d98d95ad81ca9f946d6618ae0a54f59de59402f33c",
+      "decision": "ecarte",
+      "motif": "Photographie anatomique avec flèches et zones sans aucune légende ; préférer une vue sans annotations ou une légende complète."
+    },
+    {
+      "titre": "Valse",
+      "fichier": "v-valse.webp",
+      "commons": "Waltz UMass Amherst.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Waltz_UMass_Amherst.jpg",
+      "licence": "Public domain",
+      "auteur": "Gabeodess",
+      "licence_url": "",
+      "description": "Ballroom dance waltz gabe odess rebecca reyes binghapton collegiate competition",
+      "credit_source": "Own work",
+      "attribution": "",
+      "statut": "telecharge_a_controler_visuellement",
+      "url_image": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Waltz_UMass_Amherst.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "auteur_verifie": "Gabeodess",
+      "licence_verifiee": "Public domain",
+      "licence_url_verifiee": "",
+      "dimensions_original": [
+        403,
+        604
+      ],
+      "dimensions": [
+        403,
+        604
+      ],
+      "sha256_original": "6b294f1b3a688431f6e7c80860b93307d1015a2764ae990734ea7f93de7ce59b",
+      "sha256": "750262e7f97f0c1d06744f238f0d7763f8d283ea620a98be1d24bfd45009401d",
+      "decision": "accepte_visuellement",
+      "motif": "Couple de danseurs exécutant une valse en compétition de danse de salon."
+    },
+    {
+      "titre": "Pactole",
+      "fichier": "v-pactole.webp",
+      "commons": "Pactolus River map.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Pactolus_River_map.svg",
+      "licence": "CC BY-SA 2.0",
+      "auteur": "Hdeplaen",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "description": "Pactolus River (Sart Çayı) map",
+      "credit_source": "Own work",
+      "attribution": "",
+      "statut": "telecharge_a_controler_visuellement",
+      "url_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Pactolus_River_map.svg/960px-Pactolus_River_map.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "auteur_verifie": "Hdeplaen",
+      "licence_verifiee": "CC BY-SA 2.0",
+      "licence_url_verifiee": "https://creativecommons.org/licenses/by-sa/2.0",
+      "dimensions_original": [
+        960,
+        1231
+      ],
+      "dimensions": [
+        702,
+        900
+      ],
+      "sha256_original": "33ec1ef9e96c340cee5ca2fe458a3699e7d5948bf28b3b54129d29d9de7ca3d8",
+      "sha256": "9f6037f84a73df2efc9419f4d2990a66bef258d6537081ad5a6a5cf5f70bd453",
+      "decision": "ecarte",
+      "motif": "Carte non concordante avec la localisation indépendante du Pactole à Sardes (38.479382, 28.02969), notice Commons centrée à 28.419510 ; fond cartographique non crédité. Sources de vérification : https://vici.org/vici/26132/?lang=en et https://mapcarta.com/31908676"
+    },
+    {
+      "titre": "Colonie de vacances",
+      "fichier": "v-colonie-de-vacances.webp",
+      "commons": "Science Rocks! summer camp 2015 (19590392295).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Science_Rocks!_summer_camp_2015_(19590392295).jpg",
+      "licence": "CC BY 2.0",
+      "auteur": "University of the Fraser Valley",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "description": "The Faculty of Science offers Science Rocks! summer camps every year throughout July and August. Designed especially for young people in Grades 4, 5, and 6. These camps are great fun and an awesome learning opportunity for campers.",
+      "credit_source": "https://www.flickr.com/photos/ufv/19590392295/",
+      "attribution": "",
+      "statut": "telecharge_a_controler_visuellement",
+      "url_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Science_Rocks%21_summer_camp_2015_%2819590392295%29.jpg/960px-Science_Rocks%21_summer_camp_2015_%2819590392295%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "auteur_verifie": "University of the Fraser Valley",
+      "licence_verifiee": "CC BY 2.0",
+      "licence_url_verifiee": "https://creativecommons.org/licenses/by/2.0",
+      "dimensions_original": [
+        960,
+        640
+      ],
+      "dimensions": [
+        960,
+        640
+      ],
+      "sha256_original": "6a61d9ea060fdc04671dec632085a3be5853b776ac5a7a927742c1ffd3834a4b",
+      "sha256": "f5a3db2f61edf0f91b1b3a3b4cb695739ad279dd286753214cd1bb8f6c9b0c00",
+      "decision": "ecarte",
+      "motif": "Activité de camp scientifique, sans preuve d'hébergement alors que la fiche précise ce critère."
+    },
+    {
+      "titre": "Tigron",
+      "fichier": "v-tigron.webp",
+      "commons": "Tigon1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Tigon1.jpg",
+      "licence": "Public domain",
+      "auteur": "The bellman",
+      "licence_url": "",
+      "description": "Tigon at Canberra Zoo.",
+      "credit_source": "Own work",
+      "attribution": "",
+      "statut": "telecharge_a_controler_visuellement",
+      "url_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Tigon1.jpg/960px-Tigon1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "auteur_verifie": "The bellman",
+      "licence_verifiee": "Public domain",
+      "licence_url_verifiee": "",
+      "dimensions_original": [
+        960,
+        723
+      ],
+      "dimensions": [
+        960,
+        723
+      ],
+      "sha256_original": "8d5373be3fc4a90d14c4d66a83f7bba2be3f75a3addfb36abb641b5c95f83175",
+      "sha256": "71347d718e992f9ee86d6b3bb8f8300d62d0d52a352dff94cfded4078a044c59",
+      "decision": "ecarte",
+      "motif": "Animal dans l'ombre, trop lointain, détails du visage et du pelage indistincts ; cliché authentique insuffisant à l'usage pédagogique."
+    },
+    {
+      "titre": "Catharisme",
+      "fichier": "v-catharisme.webp",
+      "commons": "Montsegur3.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Montsegur3.jpg",
+      "licence": "CC BY 2.0",
+      "auteur": "Duncan Harris",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "description": "The old Cathar fortress perched atop a huge 1200m [3,000 ft] 'pog' [rock] in Ariège, Languedoc, south-west France. The original fortress was a stronghold of the Cathar [Albigensian] heretic in the HIgh Middle Ages.  The Pope and the Kings of France pursued a brutal 'crusade' against them, culminating in the siege and capture of Montsegur in 1244. A couple of hundred Cathars were burned en masse at the foot of the pog.  The current  Castèl  is 17th century.",
+      "credit_source": "Flickr :  Montsegur",
+      "attribution": "",
+      "statut": "telecharge_a_controler_visuellement",
+      "url_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Montsegur3.jpg/960px-Montsegur3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "auteur_verifie": "Duncan Harris",
+      "licence_verifiee": "CC BY 2.0",
+      "licence_url_verifiee": "https://creativecommons.org/licenses/by/2.0",
+      "dimensions_original": [
+        960,
+        639
+      ],
+      "dimensions": [
+        960,
+        639
+      ],
+      "sha256_original": "9c943f8ec27266c6d4fc29981f3318799375b54a17ddc97a7b7ae1728bd11623",
+      "sha256": "8b8261f959c816ddd9e97701cb06ac88dcaf176aa6284471c1ee32044c5556c1",
+      "decision": "accepte_visuellement",
+      "motif": "Montségur en Ariège, lieu historique du catharisme ; les ruines visibles sont celles d'une fortification postérieure à la forteresse cathare."
+    },
+    {
+      "titre": "Péninsule de Kola",
+      "fichier": "v-peninsule-de-kola.webp",
+      "commons": "Panorama Kola.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Panorama_Kola.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Pink floyd88 a",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "description": "Panoramic view of Kola Peninsula",
+      "credit_source": "Own work",
+      "attribution": "",
+      "statut": "telecharge_a_controler_visuellement",
+      "url_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Panorama_Kola.jpg/960px-Panorama_Kola.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "auteur_verifie": "Pink floyd88 a",
+      "licence_verifiee": "CC BY-SA 3.0",
+      "licence_url_verifiee": "https://creativecommons.org/licenses/by-sa/3.0",
+      "dimensions_original": [
+        960,
+        264
+      ],
+      "dimensions": [
+        960,
+        264
+      ],
+      "sha256_original": "3fc4528303bd97e748c419be2adf2cfe5977919330818d0c531613f62583970f",
+      "sha256": "3d9db0d39d466ca85ff574cec1cba88d05c792c5ecfa97fd8f58c7b011ad6859",
+      "decision": "accepte_visuellement",
+      "motif": "Panorama photographique d'un paysage côtier de la péninsule de Kola, au nord-ouest de la Russie."
+    },
+    {
+      "titre": "Marc-Antoine Charpentier",
+      "fichier": "v-marc-antoine-charpentier.webp",
+      "commons": "Marc-Antoine Charpentier - Médée - title page of the libretto - Paris 1693.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Marc-Antoine_Charpentier_-_M%C3%A9d%C3%A9e_-_title_page_of_the_libretto_-_Paris_1693.png",
+      "licence": "Public domain",
+      "auteur": "Marc-Antoine Charpentier, Thomas Corneille",
+      "licence_url": "",
+      "description": "Marc-Antoine Charpentier - Médée - title page of the libretto - Paris 1693",
+      "credit_source": "http://gallica.bnf.fr/ark:/12148/bpt6k71764t",
+      "attribution": "",
+      "statut": "telecharge_a_controler_visuellement",
+      "url_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Marc-Antoine_Charpentier_-_M%C3%A9d%C3%A9e_-_title_page_of_the_libretto_-_Paris_1693.png/960px-Marc-Antoine_Charpentier_-_M%C3%A9d%C3%A9e_-_title_page_of_the_libretto_-_Paris_1693.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "auteur_verifie": "Marc-Antoine Charpentier, Thomas Corneille",
+      "licence_verifiee": "Public domain",
+      "licence_url_verifiee": "",
+      "dimensions_original": [
+        960,
+        1565
+      ],
+      "dimensions": [
+        552,
+        900
+      ],
+      "sha256_original": "dc2a7743d363d3dd39203bd9c1ba948ba89391fad8df9e0f56a6c62faf922287",
+      "sha256": "4e724d1d832d3f088fdc7f4f7d1e82eb1254e1c57ee8aa5925e80a3af6e958d7",
+      "decision": "accepte_visuellement",
+      "motif": "Page de titre du livret de Médée (Paris, 1693), tragédie en musique de Marc-Antoine Charpentier sur un livret de Thomas Corneille ; document d'époque conservé à la BnF."
+    },
+    {
+      "titre": "Carolyn Carlson",
+      "fichier": "v-carolyn-carlson.webp",
+      "commons": "Colysée Roubaix CCN.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Colys%C3%A9e_Roubaix_CCN.JPG",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "LPLT",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "description": "The Colysée theatre in  Roubaix  which hosts the Centre chorégraphique national de Roubaix directed by Carolyn Carlson.",
+      "credit_source": "Own work",
+      "attribution": "",
+      "statut": "telecharge_a_controler_visuellement",
+      "url_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Colys%C3%A9e_Roubaix_CCN.JPG/960px-Colys%C3%A9e_Roubaix_CCN.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "auteur_verifie": "LPLT",
+      "licence_verifiee": "CC BY-SA 3.0",
+      "licence_url_verifiee": "https://creativecommons.org/licenses/by-sa/3.0",
+      "dimensions_original": [
+        960,
+        720
+      ],
+      "dimensions": [
+        960,
+        720
+      ],
+      "sha256_original": "033dbc6e2efc6a8bf7179d72263f668e22ce40ca6903776ea18cbaf8d2f03aa2",
+      "sha256": "0a990307f12a38d3dc9a5b8e73e520e4501681ae3c33ee923590f66ca2b43e32",
+      "decision": "ecarte",
+      "motif": "Théâtre associé à la chorégraphe mais pas de représentation de la personne ; rechercher photo libre authentique."
+    },
+    {
+      "titre": "Che Guevara",
+      "fichier": "v-che-guevara.webp",
+      "commons": "Che Guevara, Guerrillero Heroico.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Che_Guevara%2C_Guerrillero_Heroico.jpg",
+      "licence": "Public domain",
+      "auteur": "Alberto Korda",
+      "licence_url": "",
+      "description": "Popularized cropped version of  Guerrillero Heroico  -  Che Guevara  at the funeral for the victims of the  La Coubre explosion .",
+      "credit_source": "Museo Che Guevara, Havana Cuba",
+      "attribution": "",
+      "statut": "telecharge_a_controler_visuellement",
+      "url_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Che_Guevara%2C_Guerrillero_Heroico.jpg/960px-Che_Guevara%2C_Guerrillero_Heroico.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "auteur_verifie": "Alberto Korda",
+      "licence_verifiee": "Public domain",
+      "licence_url_verifiee": "",
+      "dimensions_original": [
+        960,
+        1254
+      ],
+      "dimensions": [
+        689,
+        900
+      ],
+      "sha256_original": "ede1e843aa72dfa5b501fe1dd452466c5ecfc423603f49510e0e98fd538b45d2",
+      "sha256": "4b67cecb3d581a786cfa975975fc140368df2878e359b9efdf6ab62573667010",
+      "decision": "ecarte",
+      "motif": "Domaine public revendiqué selon des règles de droit cubain ; statut de réutilisation libre en France non établi."
+    },
+    {
+      "titre": "Vol Air France 447",
+      "fichier": "v-vol-air-france-447.webp",
+      "commons": "Af447 rio.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Af447_rio.jpg",
+      "statut": "echec",
+      "erreur": "AssertionError(('CC BY-SA 3.0 de', None, 'Arne Müseler'))",
+      "decision": "ecarte",
+      "motif": "Licence localisée non acceptée par le collecteur, pas de fichier contrôlé ; revoir licence CC BY-SA 3.0 DE."
+    },
+    {
+      "titre": "Guerre d'Hiver",
+      "fichier": "v-guerre-d-hiver.webp",
+      "commons": "Winter War Monument in Raatteen Portti in Suomussalmi, Kainuu, Finland, 2021 June.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Winter_War_Monument_in_Raatteen_Portti_in_Suomussalmi%2C_Kainuu%2C_Finland%2C_2021_June.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Ximonic (Simo Räsänen)",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "description": "Winter War Monument in Raatteen Portti in Suomussalmi, Kainuu, Finland in June 2021.",
+      "credit_source": "Own work",
+      "attribution": "",
+      "statut": "telecharge_a_controler_visuellement",
+      "url_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Winter_War_Monument_in_Raatteen_Portti_in_Suomussalmi%2C_Kainuu%2C_Finland%2C_2021_June.jpg/960px-Winter_War_Monument_in_Raatteen_Portti_in_Suomussalmi%2C_Kainuu%2C_Finland%2C_2021_June.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "auteur_verifie": "Ximonic (Simo Räsänen)",
+      "licence_verifiee": "CC BY-SA 4.0",
+      "licence_url_verifiee": "https://creativecommons.org/licenses/by-sa/4.0",
+      "dimensions_original": [
+        960,
+        639
+      ],
+      "dimensions": [
+        960,
+        639
+      ],
+      "sha256_original": "3ac78faa7b81cb7c35724ab98dff984e3c8fa84054a01432b8b73b68817267d2",
+      "sha256": "c5ebbc7a37d415e482d1d670ccec4768b41a8a326eb97db072063847875cb775",
+      "decision": "ecarte",
+      "motif": "Photo libre mais monument artistique de 2003 attribué à Erkki Pullinen, droits sous-jacents non établis. https://visitsuomussalmi.fi/en/reittiarkisto/winter-war-monument/"
+    },
+    {
+      "titre": "Expédition des Dardanelles",
+      "fichier": "v-expedition-des-dardanelles.webp",
+      "commons": "Lone Pine Memorial - Gallipoli Peninsula - Dardanelles - Turkey (5734750306).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Lone_Pine_Memorial_-_Gallipoli_Peninsula_-_Dardanelles_-_Turkey_(5734750306).jpg",
+      "licence": "CC BY-SA 2.0",
+      "auteur": "Adam Jones  from Kelowna, BC, Canada",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "description": "Lone Pine Memorial - Gallipoli Peninsula - Dardanelles - Turkey",
+      "credit_source": "Lone Pine Memorial - Gallipoli Peninsula - Dardanelles - Turkey",
+      "attribution": "",
+      "statut": "telecharge_a_controler_visuellement",
+      "url_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Lone_Pine_Memorial_-_Gallipoli_Peninsula_-_Dardanelles_-_Turkey_%285734750306%29.jpg/960px-Lone_Pine_Memorial_-_Gallipoli_Peninsula_-_Dardanelles_-_Turkey_%285734750306%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "auteur_verifie": "Adam Jones  from Kelowna, BC, Canada",
+      "licence_verifiee": "CC BY-SA 2.0",
+      "licence_url_verifiee": "https://creativecommons.org/licenses/by-sa/2.0",
+      "dimensions_original": [
+        960,
+        640
+      ],
+      "dimensions": [
+        960,
+        640
+      ],
+      "sha256_original": "cee34ab674fb352eb957031eaad64c0a2fc031b672c44c3b0ed2826b4d0bc93c",
+      "sha256": "351ac2583fbe37df5d9cd0eaa19371bdaaefa83e1a90cd1a40c8edaa4af10be0",
+      "decision": "accepte_visuellement",
+      "motif": "Mémorial de Lone Pine, péninsule de Gallipoli (Turquie), en hommage aux soldats de l'expédition des Dardanelles."
+    },
+    {
+      "titre": "Première guerre sino-japonaise",
+      "fichier": "v-premiere-guerre-sino-japonaise.webp",
+      "commons": "Treaty of Shimonoseki Nippon tennō.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Treaty_of_Shimonoseki_Nippon_tenn%C5%8D.jpg",
+      "licence": "Public domain",
+      "auteur": "大日本帝國政府",
+      "licence_url": "",
+      "description": "​中日講和條約（馬關條約）日皇核簽本",
+      "credit_source": "故宮博物院〈中華民國外交部保存之前清條約協定〉資料庫",
+      "attribution": "",
+      "statut": "telecharge_a_controler_visuellement",
+      "url_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Treaty_of_Shimonoseki_Nippon_tenn%C5%8D.jpg/960px-Treaty_of_Shimonoseki_Nippon_tenn%C5%8D.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "auteur_verifie": "大日本帝國政府",
+      "licence_verifiee": "Public domain",
+      "licence_url_verifiee": "",
+      "dimensions_original": [
+        960,
+        467
+      ],
+      "dimensions": [
+        960,
+        467
+      ],
+      "sha256_original": "f070cfa62fa98c5220b349de58c1d862ae8d4689a5ac4e8558caca3ef2622110",
+      "sha256": "fcea1b9101a0d234d0ce9ff06ff0201816d1e044414b3ebf3018d28f33d14714",
+      "decision": "accepte_visuellement",
+      "motif": "Traité de Shimonoseki (1895), exemplaire ratifié par l'empereur japonais : document qui marque la fin de la première guerre sino-japonaise. Filigrane de l'institution de conservation conservé."
+    },
+    {
+      "titre": "Guerre du Pacifique",
+      "fichier": "v-guerre-du-pacifique.webp",
+      "commons": "80-G-332672 (22724353019).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:80-G-332672_(22724353019).jpg",
+      "licence": "Public domain",
+      "auteur": "National Museum of the U.S. Navy",
+      "licence_url": "",
+      "description": "80-G-332672:  Surrender of Japan, Tokyo Bay, 2 September 1945. Japanese Foreign Minister Mamoru Shigemitsu signs the Instrument of Surrender on behalf of the Japanese Government, on board USS Missouri (BB-63), 2 September 1945.  Lieutenant General Richard K. Sutherland, U.S. Army, watches from the opposite side of the table. Foreign Ministry representative Toshikazu Kase is assisting Mr. Shigemitsu.  Photographed by PHOM1/C James M. Mull.  U.S. Navy photograph, now in the collections of the National Archives.    (2015/11/17). Note, the original is a very small photograph.",
+      "credit_source": "80-G-332672",
+      "attribution": "",
+      "statut": "telecharge_a_controler_visuellement",
+      "url_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/80-G-332672_%2822724353019%29.jpg/960px-80-G-332672_%2822724353019%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "auteur_verifie": "National Museum of the U.S. Navy",
+      "licence_verifiee": "Public domain",
+      "licence_url_verifiee": "",
+      "dimensions_original": [
+        960,
+        1241
+      ],
+      "dimensions": [
+        696,
+        900
+      ],
+      "sha256_original": "5c0a77ebbaac6cc472082e4c69f2f31460137f2eaa398d4b634a2d603cb0cfbf",
+      "sha256": "5bf9ab20d163a581cc6fa0eb26581e91277873c082906e4334d3dccd8719e390",
+      "decision": "accepte_visuellement",
+      "motif": "Photographie historique de la signature de la capitulation japonaise en septembre 1945, qui met fin à la guerre du Pacifique ; archives de l'US Navy, National Archives, référence 80-G-332672."
+    },
+    {
+      "titre": "Exécution de Louis XVI",
+      "fichier": "v-execution-de-louis-xvi.webp",
+      "commons": "Statue de Louis XVI soutenu par un ange, Chapelle expiatoire.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Statue_de_Louis_XVI_soutenu_par_un_ange%2C_Chapelle_expiatoire.jpg",
+      "licence": "CC BY 2.0",
+      "auteur": "couscouschocolat  from Issy-Les-Moulineaux, France",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "description": "Chapelle expiatoire, Paris, France.",
+      "credit_source": "Statue de Louis XVI soutenu par un ange",
+      "attribution": "",
+      "statut": "telecharge_a_controler_visuellement",
+      "url_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Statue_de_Louis_XVI_soutenu_par_un_ange%2C_Chapelle_expiatoire.jpg/960px-Statue_de_Louis_XVI_soutenu_par_un_ange%2C_Chapelle_expiatoire.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "auteur_verifie": "couscouschocolat  from Issy-Les-Moulineaux, France",
+      "licence_verifiee": "CC BY 2.0",
+      "licence_url_verifiee": "https://creativecommons.org/licenses/by/2.0",
+      "dimensions_original": [
+        960,
+        1280
+      ],
+      "dimensions": [
+        675,
+        900
+      ],
+      "sha256_original": "b831b2246a11f9c0ab18f1e67e51438513a4b9e00b1bd01e81c18e065052d826",
+      "sha256": "66ea0b4c90e58e513e3142e04a8f99b5beedc3a946be12c5054f8b454888dba3",
+      "decision": "accepte_visuellement",
+      "motif": "Statue commémorative de Louis XVI soutenu par un ange, à la Chapelle expiatoire de Paris ; œuvre postérieure, non représentation de l'exécution."
+    }
+  ]
+}
