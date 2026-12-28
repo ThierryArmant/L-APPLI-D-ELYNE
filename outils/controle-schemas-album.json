@@ -8923,9 +8923,9 @@
     "titre": "La pieuvre",
     "niveau": "CM,6e,5e,4e,3e",
     "signatureFiche": "aaf1dacfde2b429dba84ac59e338858c72d36b8c184bc059d53b0bc9cbff98e9",
-    "signatureSchema": "0fea0d5a0a8250cbac9e9b1434c3cb97de3d9cf6617366445b3c1c2842a2453a",
+    "signatureSchema": "f9b401388a1d54851276f090fb6b14dcb7d111124d5356f00b813b89e3439b5f",
     "decision": "schéma pédagogique validé",
-    "note": "Schéma explicatif original du phénomène ; rendu 480 × 300 vérifié."
+    "note": "Schéma explicatif original du phénomène ; rendu 480 × 300 vérifié. Coordonnées arrondies au millième pour stabilité des empreintes entre moteurs Node."
   },
   {
     "theme": "Culture générale",
