@@ -1,0 +1,182 @@
+[
+  {
+    "theme": "prehistoire",
+    "sujet": "La meule",
+    "fichier": "livret-prehistoire-meule.webp",
+    "legende_affichee": "En écrasant le blé entre deux pierres, on obtenait de la farine. C’était un travail long et fatigant.",
+    "commons": "UlsterMuseumPrehistoryNeo.JPG",
+    "recherche": "La meule",
+    "statut": "candidat à vérifier"
+  },
+  {
+    "theme": "egypte",
+    "sujet": "Akhenaton",
+    "fichier": "livret-egypte-akhenaton.webp",
+    "legende_affichee": "Ce roi a imposé le culte d’un dieu principal, Aton, le disque du Soleil. Il a bâti une nouvelle capitale, Amarna. Après sa mort, les Égyptiens sont revenus à leurs anciens dieux.",
+    "commons": "Akenaton.jpg",
+    "recherche": "Akhenaton",
+    "statut": "candidat à vérifier"
+  },
+  {
+    "theme": "egypte",
+    "sujet": "Anubis",
+    "fichier": "livret-egypte-anubis.webp",
+    "legende_affichee": "Ce dieu à tête de chacal veille sur les momies et guide les morts. On le voit souvent penché sur un corps, pendant l’embaumement.",
+    "commons": "Deir el-Medina-18-Grab 1-Sennedjem-Anubis-Mumie-1982-gje.jpg",
+    "recherche": "Anubis",
+    "statut": "candidat à vérifier"
+  },
+  {
+    "theme": "egypte",
+    "sujet": "La moisson",
+    "fichier": "livret-egypte-moisson.webp",
+    "legende_affichee": "On coupait le blé et l’orge à la faucille. Le pain et la bière étaient la base des repas. Une partie de la récolte était versée en impôt.",
+    "commons": "Deir el-Medina-12-Grab 1-Sennedjem-Feldbau-1982-gje.jpg",
+    "recherche": "La moisson",
+    "statut": "candidat à vérifier"
+  },
+  {
+    "titre": "Simone Veil",
+    "sujet": "Simone Veil",
+    "fichier": "simone-veil.webp",
+    "commons": "Official portrait of Simone Veil.jpg",
+    "recherche": "Simone Veil",
+    "legende_affichee": "Survivante d’Auschwitz, elle devient ministre de la Santé et fait voter en 1975 la loi qui autorise l’avortement. En 1979, elle est la première présidente du Parlement européen élu par les citoyens. Elle repose au Panthéon.",
+    "statut": "candidat à vérifier"
+  },
+  {
+    "titre": "Marco Polo et Magellan",
+    "sujet": "Marco Polo",
+    "fichier": "marco-polo-document.webp",
+    "commons": "Marco Polo Mosaic from Palazzo Tursi.jpg",
+    "recherche": "Marco Polo",
+    "legende_affichee": "Marco Polo, marchand de Venise, raconte son voyage en Chine au XIIIe siècle. Vasco de Gama atteint l’Inde par la mer en 1498. L’expédition de Magellan, partie en 1519, réussit le premier tour du monde en 1522, sans lui : il est mort en route.",
+    "statut": "candidat à vérifier"
+  },
+  {
+    "titre": "Marco Polo et Magellan",
+    "sujet": "Fernand de Magellan",
+    "fichier": "magellan-document.webp",
+    "commons": "Ferdinand Magellan.jpg",
+    "recherche": "Fernand de Magellan",
+    "legende_affichee": "Marco Polo, marchand de Venise, raconte son voyage en Chine au XIIIe siècle. Vasco de Gama atteint l’Inde par la mer en 1498. L’expédition de Magellan, partie en 1519, réussit le premier tour du monde en 1522, sans lui : il est mort en route.",
+    "statut": "candidat à vérifier"
+  },
+  {
+    "titre": "Le pont du Gard et le Colisée",
+    "sujet": "Pont du Gard",
+    "fichier": "pont-du-gard-document.webp",
+    "commons": "Pont Du Gard.jpg",
+    "recherche": "Pont du Gard",
+    "legende_affichee": "Le pont du Gard, construit au Ier siècle, portait un aqueduc qui menait l’eau à Nîmes. Le Colisée, à Rome, accueillait au moins 50 000 spectateurs pour des combats de gladiateurs.",
+    "statut": "candidat à vérifier"
+  },
+  {
+    "titre": "Capitale de l’Indonésie",
+    "sujet": "Capitale de l’Indonésie",
+    "fichier": "capitale-de-l-indonesie.webp",
+    "commons": "Jakarta City Skyline.jpg",
+    "recherche": "Capitale de l’Indonésie",
+    "legende_affichee": "La capitale de l’Indonésie est Jakarta. Une nouvelle capitale, Nusantara, est en construction. Continent ou région : Asie.",
+    "statut": "candidat à vérifier"
+  },
+  {
+    "titre": "La Guinée",
+    "sujet": "La Guinée",
+    "fichier": "guinee.webp",
+    "commons": "Conakry.jpg",
+    "recherche": "La Guinée",
+    "legende_affichee": "La Guinée est un pays d’Afrique. Sa capitale est Conakry. C’est un pays environ deux fois plus petit que la France métropolitaine.",
+    "statut": "candidat à vérifier"
+  },
+  {
+    "titre": "La Somalie",
+    "sujet": "La Somalie",
+    "fichier": "somalie.webp",
+    "commons": "MOGADISHU.jpg",
+    "recherche": "La Somalie",
+    "legende_affichee": "La Somalie est un pays d’Afrique. Sa capitale est Mogadiscio. C’est un pays à peu près aussi grand que la France métropolitaine.",
+    "statut": "candidat à vérifier"
+  },
+  {
+    "titre": "L’Érythrée",
+    "sujet": "L’Érythrée",
+    "fichier": "erythree.webp",
+    "commons": "Asmara City Eritrea.jpg",
+    "recherche": "L’Érythrée",
+    "legende_affichee": "L’Érythrée est un pays d’Afrique. Sa capitale est Asmara. C’est un pays environ 4 fois plus petit que la France métropolitaine.",
+    "statut": "candidat à vérifier"
+  },
+  {
+    "titre": "Bach, Vivaldi et Chopin",
+    "sujet": "Antonio Vivaldi (portrait traditionnellement attribué)",
+    "fichier": "vivaldi-document.webp",
+    "commons": "Antonio Vivaldi.jpg",
+    "recherche": "Antonio Vivaldi (portrait traditionnellement attribué)",
+    "legende_affichee": "Vivaldi, Italien, compose Les Quatre Saisons vers 1720. Bach, Allemand, écrit une musique très construite, pour l’orgue, le clavecin ou la voix. Chopin, né près de Varsovie, compose au XIXe siècle surtout pour le piano.",
+    "statut": "candidat à vérifier"
+  },
+  {
+    "titre": "Diana, princesse de Galles",
+    "sujet": "Diana, princesse de Galles",
+    "fichier": "diana-princesse-de-galles.webp",
+    "commons": "Princess Diana 1985.jpg",
+    "recherche": "Diana, princesse de Galles",
+    "legende_affichee": "Diana Spencer est née en 1961. Elle a épousé en 1981 le prince Charles, devenu depuis le roi Charles III. Elle s’est engagée pour les malades et contre les mines antipersonnel. Elle est morte en 1997 dans un accident de voiture, à Paris. Ses fils sont William et Harry.",
+    "statut": "candidat à vérifier"
+  },
+  {
+    "titre": "Beyoncé",
+    "sujet": "Beyoncé",
+    "fichier": "beyonce.webp",
+    "commons": "Beyonce in Rome 1.jpg",
+    "recherche": "Beyoncé",
+    "legende_affichee": "Beyoncé est une chanteuse américaine, née en 1981 au Texas. Elle est devenue célèbre avec le groupe Destiny’s Child, puis en solo. C’est l’artiste qui a reçu le plus de Grammy Awards, de grands prix de musique.",
+    "statut": "candidat à vérifier"
+  },
+  {
+    "titre": "La K-pop",
+    "sujet": "La K-pop",
+    "fichier": "k-pop.webp",
+    "commons": "Bangtan Boys during a photography session, May 2014 03.jpg",
+    "recherche": "La K-pop",
+    "legende_affichee": "La K-pop est la musique pop de Corée du Sud. Les groupes chantent et dansent des chorégraphies très précises, après des années d’entraînement. BTS et Blackpink sont connus dans le monde entier.",
+    "statut": "candidat à vérifier"
+  },
+  {
+    "titre": "Disneyland Paris",
+    "sujet": "Disneyland Paris",
+    "fichier": "disneyland-paris.webp",
+    "commons": "Entrance Disneyland Paris (2026-08-02)-2.jpg",
+    "recherche": "Disneyland Paris",
+    "legende_affichee": "Disneyland Paris est un parc d’attractions ouvert en 1992 à Marne-la-Vallée, à l’est de Paris. Le tout premier Disneyland a ouvert en 1955 en Californie, imaginé par Walt Disney.",
+    "statut": "candidat à vérifier"
+  },
+  {
+    "titre": "Les poupées et les peluches",
+    "sujet": "Les poupées et les peluches",
+    "fichier": "poupees-et-les-peluches.webp",
+    "commons": "Old Teddy Bear.jpg",
+    "recherche": "Les poupées et les peluches",
+    "legende_affichee": "L’ours en peluche est né au début du XXe siècle. Aux États-Unis, on l’a appelé « teddy bear », d’après le président Theodore « Teddy » Roosevelt, qui avait refusé de tuer un ours. Un doudou aide à se sentir en sécurité.",
+    "statut": "candidat à vérifier"
+  },
+  {
+    "titre": "Les races de chevaux",
+    "sujet": "Cheval Camargue",
+    "fichier": "camargue-document.webp",
+    "commons": "Camargue-Pferde 1.JPG",
+    "recherche": "Cheval Camargue",
+    "legende_affichee": "Il existe des centaines de races. Le pur-sang est très rapide. Le percheron, énorme et calme, tirait des charges lourdes. Le camargue, à la robe grise, vit dans les marais du sud de la France. Le shetland est un tout petit poney, très robuste.",
+    "statut": "candidat à vérifier"
+  },
+  {
+    "titre": "Les races de chevaux",
+    "sujet": "Poney Shetland",
+    "fichier": "shetland-document.webp",
+    "commons": "Shetland Pony.jpg",
+    "recherche": "Poney Shetland",
+    "legende_affichee": "Il existe des centaines de races. Le pur-sang est très rapide. Le percheron, énorme et calme, tirait des charges lourdes. Le camargue, à la robe grise, vit dans les marais du sud de la France. Le shetland est un tout petit poney, très robuste.",
+    "statut": "candidat à vérifier"
+  }
+]
