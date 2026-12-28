@@ -1,0 +1,438 @@
+[
+  {
+    "titre": "Iguane rose",
+    "fichier": "v-iguane-rose.webp",
+    "commons": "Foto de Iguana terrestre rosada (Conolophus marthae).png",
+    "source": "https://commons.wikimedia.org/wiki/File:Foto_de_Iguana_terrestre_rosada_(Conolophus_marthae).png",
+    "statut": "echec",
+    "erreur": "KeyError('Foto de Iguana terrestre rosada (Conolophus marthae).png')"
+  },
+  {
+    "titre": "Proche-Orient",
+    "fichier": "v-proche-orient.webp",
+    "commons": "Cercano Oriente.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Cercano_Oriente.png",
+    "licence": "CC BY-SA 3.0",
+    "auteur": "Maulucioni",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "Map of the Near East   — the contemporary/modern region, primarily within the   Middle East   of   Western Asia  .\n      The  Fertile Crescent  of the   Ancient Near East   is shown in dark green.",
+    "credit_source": "Own work",
+    "attribution": "",
+    "statut": "echec",
+    "erreur": "AssertionError((443, 247))"
+  },
+  {
+    "titre": "Charles III le Gros",
+    "fichier": "v-charles-iii-le-gros.webp",
+    "commons": "Emperor Charles III the Fat.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Emperor_Charles_III_the_Fat.jpg",
+    "licence": "Public domain",
+    "auteur": "Johannes Berardi (Johannes Berardus)",
+    "licence_url": "",
+    "description": "Emperor Charles III the Fat. (Bibliothèque nationale de France, Latin 5411, fol. 118, Detail)",
+    "credit_source": "Bibliothèque nationale de France",
+    "attribution": "",
+    "statut": "telecharge_a_controler_visuellement",
+    "url_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Emperor_Charles_III_the_Fat.jpg/960px-Emperor_Charles_III_the_Fat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "auteur_verifie": "Johannes Berardi (Johannes Berardus)",
+    "licence_verifiee": "Public domain",
+    "licence_url_verifiee": "",
+    "dimensions_original": [
+      960,
+      1427
+    ],
+    "dimensions": [
+      605,
+      900
+    ],
+    "sha256_original": "a269f7bd39250bfeddf1e2869f42b6f704e7df318d8bb27cebdfd96e95d3b0da",
+    "sha256": "a608bea75fe1c2505809628e6e288679ba6748dddd61f434a98a1b4bacf23382"
+  },
+  {
+    "titre": "Carloman II",
+    "fichier": "v-carloman-ii.webp",
+    "commons": "Denier sous Carloman II.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Denier_sous_Carloman_II.jpg",
+    "licence": "CC BY-SA 3.0",
+    "auteur": "cgb.fr",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "Nom de l'atelier/ville : Limoges\n Métal : argent\nDiamètre : 22,5mm\nAxe des coins : 3h.\nPoids : 1,66g.\nDegré de rareté : R3\n  Titulature avers : + CARLOMAN REX, (légende commençant à 1 heure).\nDescription avers : Croix.\nTraduction avers : (Carloman, roi).\nTitulature revers : + LIMOV X CIVIS.\nDescription revers : Monogramme au nom de Charles.\n \nTraduction revers : (Cité de Limoges).",
+    "credit_source": "http://vso.numishop.eu/fiche-v37_0833-vso_mo-1-CARLOMAN_II_Denier_c_879_884.html",
+    "attribution": "",
+    "statut": "telecharge_a_controler_visuellement",
+    "url_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Denier_sous_Carloman_II.jpg/960px-Denier_sous_Carloman_II.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "auteur_verifie": "cgb.fr",
+    "licence_verifiee": "CC BY-SA 3.0",
+    "licence_url_verifiee": "https://creativecommons.org/licenses/by-sa/3.0",
+    "dimensions_original": [
+      960,
+      479
+    ],
+    "dimensions": [
+      960,
+      479
+    ],
+    "sha256_original": "ef8a600d28ed13e2728392e092e36465842e4254b32c019a16310926642475f0",
+    "sha256": "f01d0f08198397da0fd6374ad59d6354911dc1be6fbc1faf4e7650ff0bff8d53"
+  },
+  {
+    "titre": "Troubadour",
+    "fichier": "v-troubadour.webp",
+    "commons": "Regles de Trobar.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Regles_de_Trobar.jpg",
+    "licence": "Public domain",
+    "auteur": "Jofre de Foixà",
+    "licence_url": "",
+    "description": "Regles de trobar  of  Jaufre de Foixa , folio 12r of MS 239 in the  Biblioteca de Catalunya .",
+    "credit_source": "Biblioteca de Catalunya",
+    "attribution": "",
+    "statut": "echec",
+    "erreur": "AssertionError((344, 446))"
+  },
+  {
+    "titre": "Mathilde d'Écosse",
+    "fichier": "v-mathilde-d-ecosse.webp",
+    "commons": "Matylda zena.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Matylda_zena.jpg",
+    "licence": "Public domain",
+    "auteur": "Anonymous  Unknown author",
+    "licence_url": "",
+    "description": "Matilda of Scotland",
+    "credit_source": "http://molcat1.bl.uk/IllImages/Kslides%5Cmid/K066/K066599.jpg",
+    "attribution": "",
+    "statut": "echec",
+    "erreur": "AssertionError((323, 331))"
+  },
+  {
+    "titre": "Imam",
+    "fichier": "v-imam.webp",
+    "commons": "Kocatepe Mosque friday prayers imam DSCF8868.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kocatepe_Mosque_friday_prayers_imam_DSCF8868.jpg",
+    "licence": "CC BY-SA 4.0",
+    "auteur": "R Prazeres",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "description": "Imam sitting on the minbar of the Kocatepe Mosque, right before the sermon, while the Adhan is being recited from the nearby platform.",
+    "credit_source": "Own work",
+    "attribution": "",
+    "statut": "telecharge_a_controler_visuellement",
+    "url_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Kocatepe_Mosque_friday_prayers_imam_DSCF8868.jpg/960px-Kocatepe_Mosque_friday_prayers_imam_DSCF8868.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "auteur_verifie": "R Prazeres",
+    "licence_verifiee": "CC BY-SA 4.0",
+    "licence_url_verifiee": "https://creativecommons.org/licenses/by-sa/4.0",
+    "dimensions_original": [
+      960,
+      1035
+    ],
+    "dimensions": [
+      835,
+      900
+    ],
+    "sha256_original": "756ea9c21af2c26e46ef9d93f0a4e3d60636010e094f0ac46b8f360a7f897bfe",
+    "sha256": "82b628eb1d16c32e2bb952e2cf9c67bffc76b8fe432e8c169f096c9cd843c51e"
+  },
+  {
+    "titre": "Attentat contre Charlie Hebdo",
+    "fichier": "v-attentat-contre-charlie-hebdo.webp",
+    "commons": "Recueillement charlie hebdo place de la republique 2.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Recueillement_charlie_hebdo_place_de_la_republique_2.JPG",
+    "licence": "CC BY-SA 4.0",
+    "auteur": "lepipou",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "description": "bougies et messages personnels en hommages au victimes de Charlie Hebdo",
+    "credit_source": "Own work",
+    "attribution": "",
+    "statut": "telecharge_a_controler_visuellement",
+    "url_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Recueillement_charlie_hebdo_place_de_la_republique_2.JPG/960px-Recueillement_charlie_hebdo_place_de_la_republique_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "auteur_verifie": "lepipou",
+    "licence_verifiee": "CC BY-SA 4.0",
+    "licence_url_verifiee": "https://creativecommons.org/licenses/by-sa/4.0",
+    "dimensions_original": [
+      960,
+      960
+    ],
+    "dimensions": [
+      900,
+      900
+    ],
+    "sha256_original": "f83f02cfa9344f44e7bfe3349f63b03779749930c6dfdf91ead2d77a98d5b485",
+    "sha256": "79a434b19f7cf1d04372a4654a3cf66a08079ab36e7b58dc185ce682d7eef8d6"
+  },
+  {
+    "titre": "Anti-Liban",
+    "fichier": "v-anti-liban.webp",
+    "commons": "Aarsal Landscape 001.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Aarsal_Landscape_001.jpg",
+    "licence": "CC BY 4.0",
+    "auteur": "SamerofNyx",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "description": "Aarsal, a traditional town nestled in the slopes of the anti-Lebanon mountains, boasts a renowned local hand-made carpet industry. It stands out in the Anti-Lebanon region for its reliable water supply, a rarity in the area. However, it has faced security challenges in recent years due to the expansion of ISIS and the onset of the Syrian Civil War. Neglected by successive Lebanese governments, Aarsal suffers from underdevelopment, impacting infrastructure, economic growth, and the well-being of its residents. Its proximity to the Syrian border has also led to an influx of refugees escaping conflict, exacerbating tensions with the local population over limited resources.",
+    "credit_source": "Own work",
+    "attribution": "",
+    "statut": "telecharge_a_controler_visuellement",
+    "url_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Aarsal_Landscape_001.jpg/960px-Aarsal_Landscape_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "auteur_verifie": "SamerofNyx",
+    "licence_verifiee": "CC BY 4.0",
+    "licence_url_verifiee": "https://creativecommons.org/licenses/by/4.0",
+    "dimensions_original": [
+      960,
+      640
+    ],
+    "dimensions": [
+      960,
+      640
+    ],
+    "sha256_original": "34ebc9be8a63c229c0fe4fa845eeca46c79fe210170f3cbceb97665c77524387",
+    "sha256": "62da125103986f1e56ee2f07f0f7982930f4cf8d7be4ea79823893add384e0bc"
+  },
+  {
+    "titre": "Péninsule de Kola",
+    "fichier": "v-peninsule-de-kola.webp",
+    "commons": "Kola peninsula.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Kola_peninsula.png",
+    "licence": "CC BY-SA 3.0",
+    "auteur": "собственная доработка исходного файла",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "Kola Peninsula (by GSE) on map of Murmansk region.",
+    "credit_source": "File:Murman_region.png",
+    "attribution": "",
+    "statut": "telecharge_a_controler_visuellement",
+    "url_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Kola_peninsula.png/960px-Kola_peninsula.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "auteur_verifie": "собственная доработка исходного файла",
+    "licence_verifiee": "CC BY-SA 3.0",
+    "licence_url_verifiee": "https://creativecommons.org/licenses/by-sa/3.0",
+    "dimensions_original": [
+      960,
+      724
+    ],
+    "dimensions": [
+      960,
+      724
+    ],
+    "sha256_original": "d5129b9e58fb5abb6eee1d33b5c8ada8d89e1bad46854755f5aede04c51313ce",
+    "sha256": "52a563761ef23eb4e0c6fc6fc0495e58a9f3a66ff9049f5430fd76572cafbd5c"
+  },
+  {
+    "titre": "Sergueï Korolev",
+    "fichier": "v-serguei-korolev.webp",
+    "commons": "Korolev, Serge Paulovich (SDASM Archives).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Korolev%2C_Serge_Paulovich_(SDASM_Archives).jpg",
+    "statut": "echec",
+    "erreur": "AssertionError(('No restrictions', None, 'SDASM Archives'))"
+  },
+  {
+    "titre": "Paul-Émile Victor",
+    "fichier": "v-paul-emile-victor.webp",
+    "commons": "Brest2012-HB40 (5).JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Brest2012-HB40_(5).JPG",
+    "licence": "CC BY-SA 3.0",
+    "auteur": "Frédéric MICHEL",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "Tonnerres de Brest 2012 : Exposition de l'Institut Paul Emile Victor. \n \nVéhicule Hotchkiss Bouffort HB40 ayant servi aux  expéditions polaires françaises",
+    "credit_source": "Own work",
+    "attribution": "",
+    "statut": "telecharge_a_controler_visuellement",
+    "url_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Brest2012-HB40_%285%29.JPG/960px-Brest2012-HB40_%285%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "auteur_verifie": "Frédéric MICHEL",
+    "licence_verifiee": "CC BY-SA 3.0",
+    "licence_url_verifiee": "https://creativecommons.org/licenses/by-sa/3.0",
+    "dimensions_original": [
+      960,
+      720
+    ],
+    "dimensions": [
+      960,
+      720
+    ],
+    "sha256_original": "1a5bf66883923f9805a3bdda55eed22994380bfabc9a97b3fc974f1a59c3632e",
+    "sha256": "0eac437baf4c93e9801b79983e792c70a5d8e41c895b93b8517c8716909ed889"
+  },
+  {
+    "titre": "Carolyn Carlson",
+    "fichier": "v-carolyn-carlson.webp",
+    "commons": "Portrait de Carolyn Carlson dansant. Photographie de spectacle - Anne Nordmann - btv1b104669774.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Portrait_de_Carolyn_Carlson_dansant._Photographie_de_spectacle_-_Anne_Nordmann_-_btv1b104669774.jpg",
+    "licence": "Public domain",
+    "auteur": "Nordmann, Anne (1942-...). Photographe",
+    "licence_url": "",
+    "description": "Sujet : Carlson, Carolyn (1943-....)\nLangue : sans contenu linguistique",
+    "credit_source": "Bibliothèque nationale de France",
+    "attribution": "",
+    "statut": "telecharge_a_controler_visuellement",
+    "url_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Portrait_de_Carolyn_Carlson_dansant._Photographie_de_spectacle_-_Anne_Nordmann_-_btv1b104669774.jpg/960px-Portrait_de_Carolyn_Carlson_dansant._Photographie_de_spectacle_-_Anne_Nordmann_-_btv1b104669774.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "auteur_verifie": "Nordmann, Anne (1942-...). Photographe",
+    "licence_verifiee": "Public domain",
+    "licence_url_verifiee": "",
+    "dimensions_original": [
+      960,
+      1302
+    ],
+    "dimensions": [
+      664,
+      900
+    ],
+    "sha256_original": "b0b3d772488fad966bad1c58eac092366ffa3f449c3bd9ef76999a0ea51485d6",
+    "sha256": "7380bbf103009e8acb376a8d0cda999c136007dbb39093046b7bfd48fbf9df9f"
+  },
+  {
+    "titre": "Louis de Buade de Frontenac",
+    "fichier": "v-louis-de-buade-de-frontenac.webp",
+    "commons": "Portrait of Louis de Buade, Count of Frontenac (cropped).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Louis_de_Buade%2C_Count_of_Frontenac_(cropped).jpg",
+    "licence": "CC BY-SA 4.0",
+    "auteur": "Thomas1313",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "description": "Portrait of Louis de Buade, Count of Frontenac, Lobby, Château Frontenac, 1, Des Carrières Street, Québec, Québec, G1R, Canada.",
+    "credit_source": "Own work",
+    "attribution": "",
+    "statut": "telecharge_a_controler_visuellement",
+    "url_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Portrait_of_Louis_de_Buade%2C_Count_of_Frontenac_%28cropped%29.jpg/960px-Portrait_of_Louis_de_Buade%2C_Count_of_Frontenac_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "auteur_verifie": "Thomas1313",
+    "licence_verifiee": "CC BY-SA 4.0",
+    "licence_url_verifiee": "https://creativecommons.org/licenses/by-sa/4.0",
+    "dimensions_original": [
+      960,
+      1173
+    ],
+    "dimensions": [
+      737,
+      900
+    ],
+    "sha256_original": "110599fd3d94ea634b656a913cc143a2de7683a182bd07f57e92c01f836e7b5f",
+    "sha256": "2d02a77f4c709260533cb7ab3bc1fe6c84c41d7e844f7853d5961949d41f981f"
+  },
+  {
+    "titre": "Hébertistes",
+    "fichier": "v-hebertistes.webp",
+    "commons": "Jacques René Hébert. G.39980.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Jacques_Ren%C3%A9_H%C3%A9bert._G.39980.jpg",
+    "licence": "CC0",
+    "auteur": "Bovinet, Edme (Chaumont-sur-Loire, 1767 - Creil, entre 1832 et 1837), graveur",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "description": "Auteur(s):\n \n Bovinet, Edme (Chaumont-sur-Loire, 1767 - Creil, entre 1832 et 1837), graveur\n Bonneville, François, dessinateur\n \n  \n \n Autre titre:\n \n Jacques René Hébert (1757-1794), journaliste et homme politique. (Titre factice)\n  \n \n Type(s) d'objet(s):\n \n Estampe, Arts graphiques\n  \n \n Dénomination(s):\n \n Estampe\n  \n \n Matériaux et techniques:\n \n Eau-forte, Burin\n  \n \n Dimensions - Oeuvre:\n \n \n    Hauteur : 24.9 cm\n   Largeur : 17 cm\n \n Dimensions - Montage:\n \n    Hauteur : 32.5 cm\n   Largeur : 49.9 cm\n \n  \n \n Description:\n \n \n Collé en plein sur un montage.\n \n  \n \n Institution:\n \n Musée Carnavalet, Histoire de Paris\n  \n \n Numéro d’inventaire:\n \n G.39980\n  \n \n IIIF Manifest:\n \n  https://apicollections.parismusees.paris.fr/iiif/320324608/manifest",
+    "credit_source": "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/jacques-rene-hebert#infos-principales",
+    "attribution": "",
+    "statut": "telecharge_a_controler_visuellement",
+    "url_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Jacques_Ren%C3%A9_H%C3%A9bert._G.39980.jpg/960px-Jacques_Ren%C3%A9_H%C3%A9bert._G.39980.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "auteur_verifie": "Bovinet, Edme (Chaumont-sur-Loire, 1767 - Creil, entre 1832 et 1837), graveur",
+    "licence_verifiee": "CC0",
+    "licence_url_verifiee": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "dimensions_original": [
+      960,
+      1339
+    ],
+    "dimensions": [
+      645,
+      900
+    ],
+    "sha256_original": "79a930f99c65a7aaaf1a370edb985c1ae5e40c757882f2d8f43b8ca109632fd0",
+    "sha256": "a1726fa3ca4a37a2ebf755f3aa46132f8b74eeb53a4998b43f01e86cc5c0a259"
+  },
+  {
+    "titre": "Mer de Seram",
+    "fichier": "v-mer-de-seram.webp",
+    "commons": "Seram and Buru with a coastal view, Van den Bosch atlas plate VI, 1818 (Rijksmuseum NG-936-7).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Seram_and_Buru_with_a_coastal_view%2C_Van_den_Bosch_atlas_plate_VI%2C_1818_(Rijksmuseum_NG-936-7).jpg",
+    "licence": "Public domain",
+    "auteur": "C. van Baarsel en Zoon and Abraham Lion Zeelander (printmakers) · Johannes van den Bosch (atlas author)",
+    "licence_url": "",
+    "description": "Map of Seram and Buru in the Moluccas with a view of Seram from the strait below the map. The view is captioned ‘Gezicht van Ceram by A.’ Plate VI of Johannes van den Bosch’s 1818 overseas atlas.",
+    "credit_source": "Rijksmuseum  ·  Full file  ·  Rights and provenance",
+    "attribution": "",
+    "statut": "telecharge_a_controler_visuellement",
+    "url_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Seram_and_Buru_with_a_coastal_view%2C_Van_den_Bosch_atlas_plate_VI%2C_1818_%28Rijksmuseum_NG-936-7%29.jpg/960px-Seram_and_Buru_with_a_coastal_view%2C_Van_den_Bosch_atlas_plate_VI%2C_1818_%28Rijksmuseum_NG-936-7%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "auteur_verifie": "C. van Baarsel en Zoon and Abraham Lion Zeelander (printmakers) · Johannes van den Bosch (atlas author)",
+    "licence_verifiee": "Public domain",
+    "licence_url_verifiee": "",
+    "dimensions_original": [
+      960,
+      727
+    ],
+    "dimensions": [
+      960,
+      727
+    ],
+    "sha256_original": "5841ef0956bf9cf9b7b7b240ca7de8fcd5a9e7ce36c11fd0cbffba32d99e1452",
+    "sha256": "a02b8a153a25ecebc9732ddb73fca7692dd34174505af7f16f6466151189fd35"
+  },
+  {
+    "titre": "Mer des Moluques",
+    "fichier": "v-mer-des-moluques.webp",
+    "commons": "2-Molucca Strait.png",
+    "source": "https://commons.wikimedia.org/wiki/File:2-Molucca_Strait.png",
+    "licence": "CC BY-SA 4.0",
+    "auteur": "Й1ц3",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "description": "Карта Малайского архипелага с обозначением границ внутренних морей Малайского архипелага",
+    "credit_source": "Own work",
+    "attribution": "",
+    "statut": "telecharge_a_controler_visuellement",
+    "url_image": "https://upload.wikimedia.org/wikipedia/commons/2/25/2-Molucca_Strait.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "auteur_verifie": "Й1ц3",
+    "licence_verifiee": "CC BY-SA 4.0",
+    "licence_url_verifiee": "https://creativecommons.org/licenses/by-sa/4.0",
+    "dimensions_original": [
+      850,
+      465
+    ],
+    "dimensions": [
+      850,
+      465
+    ],
+    "sha256_original": "b74da0f84173765953d61eddef6a571c6145e6875ed60eb3767b49c839b1448b",
+    "sha256": "4a19f95a742347913d4c309fdc6078708dcacc6662c491ff6840b8d7fac0e56a"
+  },
+  {
+    "titre": "Rosetta (sonde spatiale)",
+    "fichier": "v-rosetta-sonde-spatiale.webp",
+    "commons": "Model of the Rosetta satellite.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Model_of_the_Rosetta_satellite.jpg",
+    "licence": "CC BY-SA 4.0",
+    "auteur": "Photograph by  Mike Peel  ( www.mikepeel.net ).",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "description": "Model of the Rosetta satellite at the Bluedot festival at Jodrell Bank Observatory, United Kingdom",
+    "credit_source": "Own work",
+    "attribution": "Photograph by  Mike Peel  ( www.mikepeel.net ).",
+    "statut": "telecharge_a_controler_visuellement",
+    "url_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Model_of_the_Rosetta_satellite.jpg/960px-Model_of_the_Rosetta_satellite.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "auteur_verifie": "Photograph by  Mike Peel  ( www.mikepeel.net ).",
+    "licence_verifiee": "CC BY-SA 4.0",
+    "licence_url_verifiee": "https://creativecommons.org/licenses/by-sa/4.0",
+    "dimensions_original": [
+      960,
+      720
+    ],
+    "dimensions": [
+      960,
+      720
+    ],
+    "sha256_original": "f6e095e5f70ce9f68a6103ce7dc53c9d679a87a36046231b5058be263af6d281",
+    "sha256": "883f5beb58215989aadebe99607aae8876c5c7cebe87c4bb27194e5f0db6249e"
+  },
+  {
+    "titre": "Marc-Antoine Charpentier",
+    "fichier": "v-marc-antoine-charpentier.webp",
+    "commons": "MA Charpentier II.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:MA_Charpentier_II.jpg",
+    "licence": "Public domain",
+    "auteur": "Unknown author Unknown author",
+    "licence_url": "",
+    "description": "Portrait presumed to be of Baroque composer  Marc-Antoine Charpentier .",
+    "credit_source": "http://www.ranumspanat.com/portrait_charpentier.html",
+    "attribution": "",
+    "statut": "telecharge_a_controler_visuellement",
+    "url_image": "https://upload.wikimedia.org/wikipedia/commons/d/db/MA_Charpentier_II.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "auteur_verifie": "Unknown author Unknown author",
+    "licence_verifiee": "Public domain",
+    "licence_url_verifiee": "",
+    "dimensions_original": [
+      850,
+      1080
+    ],
+    "dimensions": [
+      708,
+      900
+    ],
+    "sha256_original": "ec1df009c84f5155d8ce25fbd038d96ca0185a298e2072a158ff687a6e652050",
+    "sha256": "b9507f90864cc5ed1b1f53d022846fd05aef4cffadce46083f5038246cf58a2e"
+  }
+]
