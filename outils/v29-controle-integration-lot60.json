@@ -1,0 +1,53 @@
+{
+  "statut": "contrôle isolé, non officiel",
+  "avant": {
+    "total": 4828,
+    "examines": 3328,
+    "school": 1993,
+    "schoolValid": 1993,
+    "viki": 2835,
+    "vikiValid": 1335
+  },
+  "apres": {
+    "total": 4828,
+    "examines": 3353,
+    "school": 1993,
+    "schoolValid": 1993,
+    "viki": 2835,
+    "vikiValid": 1360
+  },
+  "ajouts": 25,
+  "deja_presents": [],
+  "fichiers": [
+    "v-abba.webp",
+    "v-couteau.webp",
+    "v-crocidure-des-jardins.webp",
+    "v-fritz-lang.webp",
+    "v-grosse-bertha.webp",
+    "v-iaroslav-le-sage.webp",
+    "v-kofi-annan.webp",
+    "v-kulturkampf.webp",
+    "v-lucques.webp",
+    "v-mariner-10.webp",
+    "v-meteorologie.webp",
+    "v-olybrius.webp",
+    "v-panzerkampfwagen-v-panther.webp",
+    "v-passage-a-niveau.webp",
+    "v-patrice-lumumba.webp",
+    "v-pluviometrie.webp",
+    "v-prefet-france.webp",
+    "v-raymond-barre.webp",
+    "v-rio-madeira.webp",
+    "v-rosa-luxemburg.webp",
+    "v-saint-empire-romain-germanique.webp",
+    "v-seisme-et-tsunami-de-2004-dans-l-ocean-indien.webp",
+    "v-streaming.webp",
+    "v-telegraphe.webp",
+    "v-werner-heisenberg.webp"
+  ],
+  "second_passage": 0,
+  "index_preexistant_preserve": true,
+  "compilation": false,
+  "test_tablette": false,
+  "sha256_index": "0652d91c031154c50a30012ae87afcdf60c62976b08d2d56b9ce87c3262ba69c"
+}
