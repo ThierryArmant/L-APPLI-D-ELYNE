@@ -26,9 +26,9 @@ jobs:
           cmp lot56/publish/outils/v29-lot56-validation.json outils/v29-lot56-validation.json
           cp lot56/publish/cartes/packs/*.json cartes/packs/
           cp cartes/index.json /tmp/index-avant.json
-          node outils/plan-album.cjs > /tmp/avant.json
+          node outils/v29-lot56-audit.cjs > /tmp/avant.json
           python outils/v29-appliquer-lot56.py
-          node outils/plan-album.cjs > /tmp/apres.json
+          node outils/v29-lot56-audit.cjs > /tmp/apres.json
           python - <<'PY'
           import json
           a=json.load(open('/tmp/avant.json')); b=json.load(open('/tmp/apres.json'))
@@ -36,6 +36,7 @@ jobs:
           print('Audit apres:', b['examines'], '/', b['total'])
           assert b['examines']-a['examines']==283
           assert a['total']==b['total']==4828
+          assert a['examines']==2780 and b['examines']==3063
           PY
           python outils/v29-appliquer-lot56.py
           cp /tmp/index-avant.json cartes/index.json
