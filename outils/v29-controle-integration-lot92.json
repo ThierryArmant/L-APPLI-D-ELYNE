@@ -1,0 +1,37 @@
+{
+  "statut": "contrôle isolé, non officiel",
+  "avant": {
+    "total": 4828,
+    "examines": 3580,
+    "school": 1993,
+    "schoolValid": 1993,
+    "viki": 2835,
+    "vikiValid": 1587
+  },
+  "apres": {
+    "total": 4828,
+    "examines": 3587,
+    "school": 1993,
+    "schoolValid": 1993,
+    "viki": 2835,
+    "vikiValid": 1594
+  },
+  "ajouts": 7,
+  "lots": {
+    "92": 7
+  },
+  "fichiers": [
+    "v-charles-iii-le-gros.webp",
+    "v-carloman-ii.webp",
+    "v-imam.webp",
+    "v-attentat-contre-charlie-hebdo.webp",
+    "v-anti-liban.webp",
+    "v-hebertistes.webp",
+    "v-rosetta-sonde-spatiale.webp"
+  ],
+  "second_passage": 0,
+  "index_preexistant_preserve": true,
+  "compilation": false,
+  "test_tablette": false,
+  "sha256_index": "8fc8571f0684b93bb64660034ae69dc7278d157a0aa3089ee6207cb076e05438"
+}

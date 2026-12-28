@@ -27387,6 +27387,83 @@
       "credit": "Carte historique de l'Afrique australe de Willem Blaeu, où est nommé le Monomotapa ; limites anciennes non exactes. — Willem Blaeu — Public domain — https://commons.wikimedia.org/wiki/File:Monomotapa_Map.jpg — Vignette redimensionnée/convertie en WebP, licence conservée.",
       "sha256": "1f2edf37ecd2e4175a17862394bf12daf3083366625775614948ae5af837d538",
       "pack": "vikidia-docs-v29-lot90-007.json"
+    },
+    {
+      "fichier": "v-charles-iii-le-gros.webp",
+      "titre": "Charles III le Gros",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Emperor_Charles_III_the_Fat.jpg",
+      "licence": "Public domain",
+      "auteur": "Johannes Berardi (Johannes Berardus) ; Bibliothèque nationale de France",
+      "credit": "Détail d'une représentation de l'empereur dans un manuscrit conservé à la Bibliothèque nationale de France, Latin 5411, folio 118 ; non portrait photographique. — Johannes Berardi (Johannes Berardus) ; Bibliothèque nationale de France — Public domain — https://commons.wikimedia.org/wiki/File:Emperor_Charles_III_the_Fat.jpg — Vignette redimensionnée/convertie en WebP, licence conservée.",
+      "sha256": "a608bea75fe1c2505809628e6e288679ba6748dddd61f434a98a1b4bacf23382",
+      "pack": "vikidia-docs-v29-lot92-001.json"
+    },
+    {
+      "fichier": "v-carloman-ii.webp",
+      "titre": "Carloman II",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Denier_sous_Carloman_II.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "cgb.fr",
+      "credit": "Denier d'argent frappé sous Carloman II, atelier de Limoges, avers et revers. — cgb.fr — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — https://commons.wikimedia.org/wiki/File:Denier_sous_Carloman_II.jpg — Vignette redimensionnée/convertie en WebP, licence conservée.",
+      "sha256": "f01d0f08198397da0fd6374ad59d6354911dc1be6fbc1faf4e7650ff0bff8d53",
+      "pack": "vikidia-docs-v29-lot92-002.json"
+    },
+    {
+      "fichier": "v-imam.webp",
+      "titre": "Imam",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Kocatepe_Mosque_friday_prayers_imam_DSCF8868.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "R Prazeres",
+      "credit": "Imam assis sur le minbar (chaire) de la mosquée Kocatepe, à Ankara ; exemple de fonction religieuse. — R Prazeres — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:Kocatepe_Mosque_friday_prayers_imam_DSCF8868.jpg — Vignette redimensionnée/convertie en WebP, licence conservée.",
+      "sha256": "82b628eb1d16c32e2bb952e2cf9c67bffc76b8fe432e8c169f096c9cd843c51e",
+      "pack": "vikidia-docs-v29-lot92-003.json"
+    },
+    {
+      "fichier": "v-attentat-contre-charlie-hebdo.webp",
+      "titre": "Attentat contre Charlie Hebdo",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Recueillement_charlie_hebdo_place_de_la_republique_2.JPG",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "lepipou",
+      "credit": "Bougies, fleurs et messages de recueillement en hommage aux victimes ; photographie du mémorial spontané, sans représentation de la violence. — lepipou — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:Recueillement_charlie_hebdo_place_de_la_republique_2.JPG — Vignette redimensionnée/convertie en WebP, licence conservée.",
+      "sha256": "79a434b19f7cf1d04372a4654a3cf66a08079ab36e7b58dc185ce682d7eef8d6",
+      "pack": "vikidia-docs-v29-lot92-004.json"
+    },
+    {
+      "fichier": "v-anti-liban.webp",
+      "titre": "Anti-Liban",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Aarsal_Landscape_001.jpg",
+      "licence": "CC BY 4.0",
+      "auteur": "SamerofNyx",
+      "credit": "Aarsal, localité libanaise située sur les pentes de la chaîne de l'Anti-Liban. — SamerofNyx — CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) — https://commons.wikimedia.org/wiki/File:Aarsal_Landscape_001.jpg — Vignette redimensionnée/convertie en WebP, licence conservée.",
+      "sha256": "62da125103986f1e56ee2f07f0f7982930f4cf8d7be4ea79823893add384e0bc",
+      "pack": "vikidia-docs-v29-lot92-005.json"
+    },
+    {
+      "fichier": "v-hebertistes.webp",
+      "titre": "Hébertistes",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Jacques_Ren%C3%A9_H%C3%A9bert._G.39980.jpg",
+      "licence": "CC0",
+      "auteur": "Edme Bovinet (graveur), François Bonneville (dessinateur) ; Musée Carnavalet, Paris Musées",
+      "credit": "Portrait gravé de Jacques-René Hébert, figure du courant hébertiste, conservé au musée Carnavalet (G.39980). — Edme Bovinet (graveur), François Bonneville (dessinateur) ; Musée Carnavalet, Paris Musées — CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en) — https://commons.wikimedia.org/wiki/File:Jacques_Ren%C3%A9_H%C3%A9bert._G.39980.jpg — Vignette redimensionnée/convertie en WebP, licence conservée.",
+      "sha256": "a1726fa3ca4a37a2ebf755f3aa46132f8b74eeb53a4998b43f01e86cc5c0a259",
+      "pack": "vikidia-docs-v29-lot92-006.json"
+    },
+    {
+      "fichier": "v-rosetta-sonde-spatiale.webp",
+      "titre": "Rosetta (sonde spatiale)",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Model_of_the_Rosetta_satellite.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Photograph by  Mike Peel  ( www.mikepeel.net ).",
+      "credit": "Photographie de la maquette de la sonde Rosetta (échelle 1:4), exposée au festival Bluedot à Jodrell Bank, avec panneau solaire et antenne ; la sonde réelle n'est pas photographiée ici. — Photograph by  Mike Peel  ( www.mikepeel.net ). — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:Model_of_the_Rosetta_satellite.jpg — Vignette redimensionnée/convertie en WebP, licence conservée.",
+      "sha256": "883f5beb58215989aadebe99607aae8876c5c7cebe87c4bb27194e5f0db6249e",
+      "pack": "vikidia-docs-v29-lot92-007.json"
     }
   ],
   "comparaisons": [
