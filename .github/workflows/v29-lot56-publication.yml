@@ -1,4 +1,4 @@
-name: V29 - Lot 56 - publication des images controlees
+name: V29 - Lot 56 - publication et audit perimetre lot 50
 on:
   push:
     branches: [gpt-v29-lot56-validation]
