@@ -1,0 +1,16 @@
+{
+  "lot": 44,
+  "controle": "33 schémas originaux de notions abstraites, contrôlés visuellement en planches et par vérification des fichiers; cinq mutualisations documentaires du même sujet, attribution conservée. Aucune photographie simulée.",
+  "sources_notions": {
+    "Théorème de Bernoulli": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/bernoullis-equation-1/",
+    "Fins de l'Univers": "https://www.esa.int/articles/about-us/directorates/science/planck/key-questions",
+    "Master (diplôme)": "https://information.monmaster.gouv.fr/en/la-saisine-du-recteur/"
+  },
+  "mutualisations": {
+    "Diana Spencer": "Diana, princesse de Galles, photographie authentique de 1985",
+    "Disneyland Paris": "Entrée du parc, même sujet",
+    "Fernand de Magellan": "Portrait peint historique du même personnage",
+    "Poney Shetland": "Photographie de la même race",
+    "Viêt Nam": "Photographie du fleuve Saïgon à Hô Chi Minh-Ville, Vietnam"
+  }
+}

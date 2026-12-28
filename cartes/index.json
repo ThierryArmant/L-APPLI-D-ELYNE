@@ -11636,7 +11636,10 @@
       "auteur": "Diego Delso",
       "credit": "Sujet : Vietnam — Le fleuve Saïgon à Hô Chi Minh-Ville — Diego Delso — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:R%C3%ADo_Saig%C3%B3n,_Ciudad_Ho_Chi_Minh,_Vietnam,_2013-08-14,_DD_29.JPG — Image redimensionnée / recadrée",
       "sha256": "21e38c2fa07bc50aaf531ee0d4c5fbf83c897998745cd8ae257e5d489398d26c",
-      "pack": "lot-08-geo-031.json"
+      "pack": "lot-08-geo-031.json",
+      "alias": [
+        "v-viet-nam.webp"
+      ]
     },
     {
       "fichier": "vikings-et-la-normandie.webp",
@@ -14787,7 +14790,10 @@
       "auteur": "Auteur inconnu (mention Wikimedia Commons)",
       "credit": "Sujet : Portrait peint historique attribué à un auteur inconnu, représentant Fernand de Magellan. — Auteur inconnu (mention Wikimedia Commons) — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Ferdinand_Magellan.jpg — Image redimensionnée et centrée sans recadrage.",
       "sha256": "1274bf1001e586cb6dc8fb6ce78908c86bc08c72fc41bc3c4a00c313260528a9",
-      "pack": "album-v29-lot42-001.json"
+      "pack": "album-v29-lot42-001.json",
+      "alias": [
+        "v-fernand-de-magellan.webp"
+      ]
     },
     {
       "fichier": "capitale-de-l-indonesie.webp",
@@ -14853,7 +14859,10 @@
       "auteur": "White House photographer",
       "credit": "Sujet : Diana, princesse de Galles, à la Maison-Blanche en 1985. — White House photographer — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Princess_Diana_1985.jpg — Image redimensionnée et centrée sans recadrage.",
       "sha256": "0c62b2fa58cb3b896aed92cad7b99a2016518f34c5d74102798f6e73c928efe8",
-      "pack": "album-v29-lot42-002.json"
+      "pack": "album-v29-lot42-002.json",
+      "alias": [
+        "v-diana-spencer.webp"
+      ]
     },
     {
       "fichier": "beyonce.webp",
@@ -14886,7 +14895,10 @@
       "auteur": "Sneeuwvlakte",
       "credit": "Sujet : Entrée de Disneyland Paris, photographie du 2 août 2026. — Sneeuwvlakte — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Entrance_Disneyland_Paris_(2026-08-02)-2.jpg — Image redimensionnée et centrée sans recadrage.",
       "sha256": "3280cedbbaa4dd6518762146ab388236e637803bdf1644a13df193eaae3ce042",
-      "pack": "album-v29-lot42-003.json"
+      "pack": "album-v29-lot42-003.json",
+      "alias": [
+        "v-disneyland-paris.webp"
+      ]
     },
     {
       "fichier": "camargue-document.webp",
@@ -14908,7 +14920,10 @@
       "auteur": "SuperJew",
       "credit": "Sujet : Poney Shetland photographié en Israël. — SuperJew — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Shetland_Pony.jpg — Image redimensionnée et centrée sans recadrage.",
       "sha256": "38869fd1868d47522b00b1d4c176fe8ecf5501a571b3b78816b673b8a2116500",
-      "pack": "album-v29-lot42-003.json"
+      "pack": "album-v29-lot42-003.json",
+      "alias": [
+        "v-poney-shetland.webp"
+      ]
     },
     {
       "fichier": "v-abbe-de-l-epee.webp",
@@ -15888,6 +15903,369 @@
       "credit": "Sujet : Enluminure du XVe siècle représentant le siège de Château-Gaillard. — Auteur inconnu (mention Wikimedia Commons) — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Vigiles_du_roi_Charles_VII_25.jpg — Image redimensionnée et centrée sans recadrage.",
       "sha256": "89d7a88c582fda76470cb5e50d4259544a6fdfa9a2a168a0284973915df55410",
       "pack": "album-v29-lot42-015.json"
+    },
+    {
+      "fichier": "v-amplificateur.webp",
+      "titre": "Amplificateur",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-album-interface-v29/outils/v29-schemas-vikidia-lot44.py",
+      "licence": "CC0",
+      "auteur": "Projet Album d’Élyne — schéma pédagogique original (GPT)",
+      "credit": "Schéma pédagogique original, séparé des photographies documentaires — CC0 https://creativecommons.org/publicdomain/zero/1.0/ — Exemples fictifs signalés, lorsque nécessaire.",
+      "sha256": "83df2404125c2b021a2f2cdb3b89aca8d6c732dc9d4b291cd85b67851e4804e5",
+      "pack": "vikidia-schemas-v29-lot44-001.json"
+    },
+    {
+      "fichier": "v-acide-nucleique.webp",
+      "titre": "Acide nucléique",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-album-interface-v29/outils/v29-schemas-vikidia-lot44.py",
+      "licence": "CC0",
+      "auteur": "Projet Album d’Élyne — schéma pédagogique original (GPT)",
+      "credit": "Schéma pédagogique original, séparé des photographies documentaires — CC0 https://creativecommons.org/publicdomain/zero/1.0/ — Exemples fictifs signalés, lorsque nécessaire.",
+      "sha256": "dc7fc1cf9eb2a98b6adbf9582319a78c7360d4763da111009952c020f6ecfa75",
+      "pack": "vikidia-schemas-v29-lot44-001.json"
+    },
+    {
+      "fichier": "v-antigene.webp",
+      "titre": "Antigène",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-album-interface-v29/outils/v29-schemas-vikidia-lot44.py",
+      "licence": "CC0",
+      "auteur": "Projet Album d’Élyne — schéma pédagogique original (GPT)",
+      "credit": "Schéma pédagogique original, séparé des photographies documentaires — CC0 https://creativecommons.org/publicdomain/zero/1.0/ — Exemples fictifs signalés, lorsque nécessaire.",
+      "sha256": "76dda4df8b4564986a6744d7009c997224ecc226844e28f52a7dc8e4b89763f9",
+      "pack": "vikidia-schemas-v29-lot44-001.json"
+    },
+    {
+      "fichier": "v-alphabet-phonetique-international.webp",
+      "titre": "Alphabet phonétique international",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-album-interface-v29/outils/v29-schemas-vikidia-lot44.py",
+      "licence": "CC0",
+      "auteur": "Projet Album d’Élyne — schéma pédagogique original (GPT)",
+      "credit": "Schéma pédagogique original, séparé des photographies documentaires — CC0 https://creativecommons.org/publicdomain/zero/1.0/ — Exemples fictifs signalés, lorsque nécessaire.",
+      "sha256": "b244e14f5311471c03360628dcffe2b1cd14103581ea6259c8a319f85d2fb24a",
+      "pack": "vikidia-schemas-v29-lot44-001.json"
+    },
+    {
+      "fichier": "v-cryptographie.webp",
+      "titre": "Cryptographie",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-album-interface-v29/outils/v29-schemas-vikidia-lot44.py",
+      "licence": "CC0",
+      "auteur": "Projet Album d’Élyne — schéma pédagogique original (GPT)",
+      "credit": "Schéma pédagogique original, séparé des photographies documentaires — CC0 https://creativecommons.org/publicdomain/zero/1.0/ — Exemples fictifs signalés, lorsque nécessaire.",
+      "sha256": "5e0eeb310f24561d13a2df3fa5683688a15363bcaf89b1ea7e9ca141b1509c36",
+      "pack": "vikidia-schemas-v29-lot44-001.json"
+    },
+    {
+      "fichier": "v-equation-aux-dimensions.webp",
+      "titre": "Équation aux dimensions",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-album-interface-v29/outils/v29-schemas-vikidia-lot44.py",
+      "licence": "CC0",
+      "auteur": "Projet Album d’Élyne — schéma pédagogique original (GPT)",
+      "credit": "Schéma pédagogique original, séparé des photographies documentaires — CC0 https://creativecommons.org/publicdomain/zero/1.0/ — Exemples fictifs signalés, lorsque nécessaire.",
+      "sha256": "9201d47e04c30ad2186d5a33ca7f9a443b01eb86083db68f4072b29180885813",
+      "pack": "vikidia-schemas-v29-lot44-001.json"
+    },
+    {
+      "fichier": "v-nombre-complexe.webp",
+      "titre": "Nombre complexe",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-album-interface-v29/outils/v29-schemas-vikidia-lot44.py",
+      "licence": "CC0",
+      "auteur": "Projet Album d’Élyne — schéma pédagogique original (GPT)",
+      "credit": "Schéma pédagogique original, séparé des photographies documentaires — CC0 https://creativecommons.org/publicdomain/zero/1.0/ — Exemples fictifs signalés, lorsque nécessaire.",
+      "sha256": "f8479454edc5c16cf026336fc0cc766723a0d69e5730108f111736618f3aecce",
+      "pack": "vikidia-schemas-v29-lot44-001.json"
+    },
+    {
+      "fichier": "v-nombre-d-or.webp",
+      "titre": "Nombre d'or",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-album-interface-v29/outils/v29-schemas-vikidia-lot44.py",
+      "licence": "CC0",
+      "auteur": "Projet Album d’Élyne — schéma pédagogique original (GPT)",
+      "credit": "Schéma pédagogique original, séparé des photographies documentaires — CC0 https://creativecommons.org/publicdomain/zero/1.0/ — Exemples fictifs signalés, lorsque nécessaire.",
+      "sha256": "e51fa36f55dd5731ba1e732cef8097bfb360cf8518db67a7ddce26970af93fae",
+      "pack": "vikidia-schemas-v29-lot44-001.json"
+    },
+    {
+      "fichier": "v-theoreme-de-bernoulli.webp",
+      "titre": "Théorème de Bernoulli",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-album-interface-v29/outils/v29-schemas-vikidia-lot44.py",
+      "licence": "CC0",
+      "auteur": "Projet Album d’Élyne — schéma pédagogique original (GPT)",
+      "credit": "Schéma pédagogique original, séparé des photographies documentaires — CC0 https://creativecommons.org/publicdomain/zero/1.0/ — Exemples fictifs signalés, lorsque nécessaire.",
+      "sha256": "cd70b865a0a12aa8f49f1d3bbdd00c4dc307d7115782daf7b5c12e332ab82b5f",
+      "pack": "vikidia-schemas-v29-lot44-001.json"
+    },
+    {
+      "fichier": "v-theorie-des-probabilites.webp",
+      "titre": "Théorie des probabilités",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-album-interface-v29/outils/v29-schemas-vikidia-lot44.py",
+      "licence": "CC0",
+      "auteur": "Projet Album d’Élyne — schéma pédagogique original (GPT)",
+      "credit": "Schéma pédagogique original, séparé des photographies documentaires — CC0 https://creativecommons.org/publicdomain/zero/1.0/ — Exemples fictifs signalés, lorsque nécessaire.",
+      "sha256": "dcecd8a53f9d0506698625b9c725f5afd4d434226f85fef3d7b493eff3ba519b",
+      "pack": "vikidia-schemas-v29-lot44-001.json"
+    },
+    {
+      "fichier": "v-noeud-unite-de-mesure.webp",
+      "titre": "Nœud (unité de mesure)",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-album-interface-v29/outils/v29-schemas-vikidia-lot44.py",
+      "licence": "CC0",
+      "auteur": "Projet Album d’Élyne — schéma pédagogique original (GPT)",
+      "credit": "Schéma pédagogique original, séparé des photographies documentaires — CC0 https://creativecommons.org/publicdomain/zero/1.0/ — Exemples fictifs signalés, lorsque nécessaire.",
+      "sha256": "a86cfea556933e6ee78ae1376d0746493cb5981982c03a7d7230274421d7200d",
+      "pack": "vikidia-schemas-v29-lot44-001.json"
+    },
+    {
+      "fichier": "v-octet.webp",
+      "titre": "Octet",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-album-interface-v29/outils/v29-schemas-vikidia-lot44.py",
+      "licence": "CC0",
+      "auteur": "Projet Album d’Élyne — schéma pédagogique original (GPT)",
+      "credit": "Schéma pédagogique original, séparé des photographies documentaires — CC0 https://creativecommons.org/publicdomain/zero/1.0/ — Exemples fictifs signalés, lorsque nécessaire.",
+      "sha256": "fea5bf47aa31e68ddc3a5e547cc2a17f78dc8ad34fba965e27ef844fd99d832b",
+      "pack": "vikidia-schemas-v29-lot44-001.json"
+    },
+    {
+      "fichier": "v-recherche-en-mathematiques.webp",
+      "titre": "Recherche en mathématiques",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-album-interface-v29/outils/v29-schemas-vikidia-lot44.py",
+      "licence": "CC0",
+      "auteur": "Projet Album d’Élyne — schéma pédagogique original (GPT)",
+      "credit": "Schéma pédagogique original, séparé des photographies documentaires — CC0 https://creativecommons.org/publicdomain/zero/1.0/ — Exemples fictifs signalés, lorsque nécessaire.",
+      "sha256": "c6d24babfe4ffad660fdeff91a3d1eb86ae6fa2b1feb317e24410f05436577b8",
+      "pack": "vikidia-schemas-v29-lot44-001.json"
+    },
+    {
+      "fichier": "v-emulation-de-console-de-jeux.webp",
+      "titre": "Émulation de console de jeux",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-album-interface-v29/outils/v29-schemas-vikidia-lot44.py",
+      "licence": "CC0",
+      "auteur": "Projet Album d’Élyne — schéma pédagogique original (GPT)",
+      "credit": "Schéma pédagogique original, séparé des photographies documentaires — CC0 https://creativecommons.org/publicdomain/zero/1.0/ — Exemples fictifs signalés, lorsque nécessaire.",
+      "sha256": "49a30693ac70af154dbaf487feb603b358c95fe550ab1687dab98481f47fbc2c",
+      "pack": "vikidia-schemas-v29-lot44-001.json"
+    },
+    {
+      "fichier": "v-esperance-de-vie.webp",
+      "titre": "Espérance de vie",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-album-interface-v29/outils/v29-schemas-vikidia-lot44.py",
+      "licence": "CC0",
+      "auteur": "Projet Album d’Élyne — schéma pédagogique original (GPT)",
+      "credit": "Schéma pédagogique original, séparé des photographies documentaires — CC0 https://creativecommons.org/publicdomain/zero/1.0/ — Exemples fictifs signalés, lorsque nécessaire.",
+      "sha256": "dce662110a2ad423ad8a47342c742396c068ef6a39f355b8ca96d6fe9ab0e686",
+      "pack": "vikidia-schemas-v29-lot44-001.json"
+    },
+    {
+      "fichier": "v-fins-de-l-univers.webp",
+      "titre": "Fins de l'Univers",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-album-interface-v29/outils/v29-schemas-vikidia-lot44.py",
+      "licence": "CC0",
+      "auteur": "Projet Album d’Élyne — schéma pédagogique original (GPT)",
+      "credit": "Schéma pédagogique original, séparé des photographies documentaires — CC0 https://creativecommons.org/publicdomain/zero/1.0/ — Exemples fictifs signalés, lorsque nécessaire.",
+      "sha256": "2e9f97b0a1dbb5bf3bd2bf926eaf10dc44dc932a018030d99567d3244e73066b",
+      "pack": "vikidia-schemas-v29-lot44-001.json"
+    },
+    {
+      "fichier": "v-fonctionnement-du-cerveau.webp",
+      "titre": "Fonctionnement du cerveau",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-album-interface-v29/outils/v29-schemas-vikidia-lot44.py",
+      "licence": "CC0",
+      "auteur": "Projet Album d’Élyne — schéma pédagogique original (GPT)",
+      "credit": "Schéma pédagogique original, séparé des photographies documentaires — CC0 https://creativecommons.org/publicdomain/zero/1.0/ — Exemples fictifs signalés, lorsque nécessaire.",
+      "sha256": "15206e0ca71b04147a63f08da381f6ea21c9e2e7c131595912184c831a904fae",
+      "pack": "vikidia-schemas-v29-lot44-002.json"
+    },
+    {
+      "fichier": "v-debat-inne-et-acquis.webp",
+      "titre": "Débat inné et acquis",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-album-interface-v29/outils/v29-schemas-vikidia-lot44.py",
+      "licence": "CC0",
+      "auteur": "Projet Album d’Élyne — schéma pédagogique original (GPT)",
+      "credit": "Schéma pédagogique original, séparé des photographies documentaires — CC0 https://creativecommons.org/publicdomain/zero/1.0/ — Exemples fictifs signalés, lorsque nécessaire.",
+      "sha256": "16fd39f889746650c940a3ab86acb9aed043340006a92ddd7f8fa8d72b3d2e52",
+      "pack": "vikidia-schemas-v29-lot44-002.json"
+    },
+    {
+      "fichier": "v-charge-mentale.webp",
+      "titre": "Charge mentale",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-album-interface-v29/outils/v29-schemas-vikidia-lot44.py",
+      "licence": "CC0",
+      "auteur": "Projet Album d’Élyne — schéma pédagogique original (GPT)",
+      "credit": "Schéma pédagogique original, séparé des photographies documentaires — CC0 https://creativecommons.org/publicdomain/zero/1.0/ — Exemples fictifs signalés, lorsque nécessaire.",
+      "sha256": "128a32aaf2f9a168bd3b8deb1b2dc4e8c4e97315ebcaad5c0626d7a37e3d3444",
+      "pack": "vikidia-schemas-v29-lot44-002.json"
+    },
+    {
+      "fichier": "v-budget-de-l-etat-francais.webp",
+      "titre": "Budget de l'État français",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-album-interface-v29/outils/v29-schemas-vikidia-lot44.py",
+      "licence": "CC0",
+      "auteur": "Projet Album d’Élyne — schéma pédagogique original (GPT)",
+      "credit": "Schéma pédagogique original, séparé des photographies documentaires — CC0 https://creativecommons.org/publicdomain/zero/1.0/ — Exemples fictifs signalés, lorsque nécessaire.",
+      "sha256": "590ba5fbdae25a4689dfa38d17f2dc3c715faca1087e947eccb6aed5d48d3e6e",
+      "pack": "vikidia-schemas-v29-lot44-002.json"
+    },
+    {
+      "fichier": "v-orientation-scolaire-et-professionnelle.webp",
+      "titre": "Orientation scolaire et professionnelle",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-album-interface-v29/outils/v29-schemas-vikidia-lot44.py",
+      "licence": "CC0",
+      "auteur": "Projet Album d’Élyne — schéma pédagogique original (GPT)",
+      "credit": "Schéma pédagogique original, séparé des photographies documentaires — CC0 https://creativecommons.org/publicdomain/zero/1.0/ — Exemples fictifs signalés, lorsque nécessaire.",
+      "sha256": "cb7255b5eec2bea9038b15ae759a73a4df8c31e1886ff3221e83fefcc717d433",
+      "pack": "vikidia-schemas-v29-lot44-002.json"
+    },
+    {
+      "fichier": "v-master-diplome.webp",
+      "titre": "Master (diplôme)",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-album-interface-v29/outils/v29-schemas-vikidia-lot44.py",
+      "licence": "CC0",
+      "auteur": "Projet Album d’Élyne — schéma pédagogique original (GPT)",
+      "credit": "Schéma pédagogique original, séparé des photographies documentaires — CC0 https://creativecommons.org/publicdomain/zero/1.0/ — Exemples fictifs signalés, lorsque nécessaire.",
+      "sha256": "df3d4f0758ce67ef46abe72acde488df3614a6ad89363e50cdab5f6ba2e1a0a4",
+      "pack": "vikidia-schemas-v29-lot44-002.json"
+    },
+    {
+      "fichier": "v-ordre-de-succession.webp",
+      "titre": "Ordre de succession",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-album-interface-v29/outils/v29-schemas-vikidia-lot44.py",
+      "licence": "CC0",
+      "auteur": "Projet Album d’Élyne — schéma pédagogique original (GPT)",
+      "credit": "Schéma pédagogique original, séparé des photographies documentaires — CC0 https://creativecommons.org/publicdomain/zero/1.0/ — Exemples fictifs signalés, lorsque nécessaire.",
+      "sha256": "1ec6114876c15800df801725448cebf8ce23a1fefbf7586eda307109b90e9f97",
+      "pack": "vikidia-schemas-v29-lot44-002.json"
+    },
+    {
+      "fichier": "v-plafond-de-verre.webp",
+      "titre": "Plafond de verre",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-album-interface-v29/outils/v29-schemas-vikidia-lot44.py",
+      "licence": "CC0",
+      "auteur": "Projet Album d’Élyne — schéma pédagogique original (GPT)",
+      "credit": "Schéma pédagogique original, séparé des photographies documentaires — CC0 https://creativecommons.org/publicdomain/zero/1.0/ — Exemples fictifs signalés, lorsque nécessaire.",
+      "sha256": "056e9a5ab6d1c8c57fb03291f7201914e878c67565f103f418b897cce378d3f8",
+      "pack": "vikidia-schemas-v29-lot44-002.json"
+    },
+    {
+      "fichier": "v-desinformation.webp",
+      "titre": "Désinformation",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-album-interface-v29/outils/v29-schemas-vikidia-lot44.py",
+      "licence": "CC0",
+      "auteur": "Projet Album d’Élyne — schéma pédagogique original (GPT)",
+      "credit": "Schéma pédagogique original, séparé des photographies documentaires — CC0 https://creativecommons.org/publicdomain/zero/1.0/ — Exemples fictifs signalés, lorsque nécessaire.",
+      "sha256": "d05f845c261f042246b7ee50c709a784d40132151405b017739b4f1b5f03e124",
+      "pack": "vikidia-schemas-v29-lot44-002.json"
+    },
+    {
+      "fichier": "v-segregation-professionnelle.webp",
+      "titre": "Ségrégation professionnelle",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-album-interface-v29/outils/v29-schemas-vikidia-lot44.py",
+      "licence": "CC0",
+      "auteur": "Projet Album d’Élyne — schéma pédagogique original (GPT)",
+      "credit": "Schéma pédagogique original, séparé des photographies documentaires — CC0 https://creativecommons.org/publicdomain/zero/1.0/ — Exemples fictifs signalés, lorsque nécessaire.",
+      "sha256": "0f63c61200f9312d7e0598ea05e82d90389b49750c448a55f62e968e6e2d6f1e",
+      "pack": "vikidia-schemas-v29-lot44-002.json"
+    },
+    {
+      "fichier": "v-egalite-devant-la-loi.webp",
+      "titre": "Égalité devant la loi",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-album-interface-v29/outils/v29-schemas-vikidia-lot44.py",
+      "licence": "CC0",
+      "auteur": "Projet Album d’Élyne — schéma pédagogique original (GPT)",
+      "credit": "Schéma pédagogique original, séparé des photographies documentaires — CC0 https://creativecommons.org/publicdomain/zero/1.0/ — Exemples fictifs signalés, lorsque nécessaire.",
+      "sha256": "2f8c9ce219566cbbba4c7bb19498f97935da569f3d90fbd4ed55f34c65b22a66",
+      "pack": "vikidia-schemas-v29-lot44-002.json"
+    },
+    {
+      "fichier": "v-agisme.webp",
+      "titre": "Âgisme",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-album-interface-v29/outils/v29-schemas-vikidia-lot44.py",
+      "licence": "CC0",
+      "auteur": "Projet Album d’Élyne — schéma pédagogique original (GPT)",
+      "credit": "Schéma pédagogique original, séparé des photographies documentaires — CC0 https://creativecommons.org/publicdomain/zero/1.0/ — Exemples fictifs signalés, lorsque nécessaire.",
+      "sha256": "04e84f039bb21ddce693f70c8fe4b1916a5771881994f7e1fbc7c32f8c42af8a",
+      "pack": "vikidia-schemas-v29-lot44-002.json"
+    },
+    {
+      "fichier": "v-audisme.webp",
+      "titre": "Audisme",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-album-interface-v29/outils/v29-schemas-vikidia-lot44.py",
+      "licence": "CC0",
+      "auteur": "Projet Album d’Élyne — schéma pédagogique original (GPT)",
+      "credit": "Schéma pédagogique original, séparé des photographies documentaires — CC0 https://creativecommons.org/publicdomain/zero/1.0/ — Exemples fictifs signalés, lorsque nécessaire.",
+      "sha256": "a8c0a2800766211954e8704e8fc69d86353a0b9c53743c1117a9ae2cd5bf4213",
+      "pack": "vikidia-schemas-v29-lot44-002.json"
+    },
+    {
+      "fichier": "v-accueil-et-activites-periscolaires.webp",
+      "titre": "Accueil et activités périscolaires",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-album-interface-v29/outils/v29-schemas-vikidia-lot44.py",
+      "licence": "CC0",
+      "auteur": "Projet Album d’Élyne — schéma pédagogique original (GPT)",
+      "credit": "Schéma pédagogique original, séparé des photographies documentaires — CC0 https://creativecommons.org/publicdomain/zero/1.0/ — Exemples fictifs signalés, lorsque nécessaire.",
+      "sha256": "73a82cfb0f225d2fddcfbc6098847efa1af913972eba93db413d38d7e5604e6d",
+      "pack": "vikidia-schemas-v29-lot44-002.json"
+    },
+    {
+      "fichier": "v-xiie-siecle.webp",
+      "titre": "XIIe siècle",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-album-interface-v29/outils/v29-schemas-vikidia-lot44.py",
+      "licence": "CC0",
+      "auteur": "Projet Album d’Élyne — schéma pédagogique original (GPT)",
+      "credit": "Schéma pédagogique original, séparé des photographies documentaires — CC0 https://creativecommons.org/publicdomain/zero/1.0/ — Exemples fictifs signalés, lorsque nécessaire.",
+      "sha256": "81c9ded3a9c68f968d0838adbc9958c89b718d771a068f3ab9c89a6f888ab6ad",
+      "pack": "vikidia-schemas-v29-lot44-003.json"
+    },
+    {
+      "fichier": "v-xvie-siecle.webp",
+      "titre": "XVIe siècle",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-album-interface-v29/outils/v29-schemas-vikidia-lot44.py",
+      "licence": "CC0",
+      "auteur": "Projet Album d’Élyne — schéma pédagogique original (GPT)",
+      "credit": "Schéma pédagogique original, séparé des photographies documentaires — CC0 https://creativecommons.org/publicdomain/zero/1.0/ — Exemples fictifs signalés, lorsque nécessaire.",
+      "sha256": "8743bf9a083b6671ed9a3c7a40085d5d493cc3be7a2934d5b6f68533f3e36730",
+      "pack": "vikidia-schemas-v29-lot44-003.json"
+    },
+    {
+      "fichier": "v-xviie-siecle.webp",
+      "titre": "XVIIe siècle",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-album-interface-v29/outils/v29-schemas-vikidia-lot44.py",
+      "licence": "CC0",
+      "auteur": "Projet Album d’Élyne — schéma pédagogique original (GPT)",
+      "credit": "Schéma pédagogique original, séparé des photographies documentaires — CC0 https://creativecommons.org/publicdomain/zero/1.0/ — Exemples fictifs signalés, lorsque nécessaire.",
+      "sha256": "5b6a11111d966ad645f6fe4a4f0606ca85c4410b5e190378e8e3aedbafc45dca",
+      "pack": "vikidia-schemas-v29-lot44-003.json"
     }
   ],
   "comparaisons": [
