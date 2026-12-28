@@ -34,7 +34,9 @@ jobs:
           def save(row,pic):
               with Image.open(io.BytesIO(pic)) as im:
                   im=ImageOps.exif_transpose(im).convert('RGB');row['dimensions_original']=im.size
-                  im.thumbnail((1200,900),Image.Resampling.LANCZOS)
+                  if row['titre']=='Clotaire IV':
+                  w,h=im.size;im=im.crop((int(w*.22),int(h*.225),int(w*.75),int(h*.76)))
+              im.thumbnail((1200,900),Image.Resampling.LANCZOS)
                   buf=io.BytesIO();im.save(buf,'WEBP',quality=86,method=6);data=buf.getvalue()
               row.update(statut='candidat à vérifier',dimensions=im.size,sha256=hashlib.sha256(data).hexdigest(),sha256_original=hashlib.sha256(pic).hexdigest())
               (out/(row['fichier']+'.b64')).write_text(base64.b64encode(data).decode())
@@ -57,7 +59,7 @@ jobs:
               hits=p.search_for('fils aîné du prince')
               if hits:
                   a=hits[0];clip=fitz.Rect(0,max(0,a.y0-75),p.rect.width,min(p.rect.height,a.y1+35))
-              else: clip=p.rect
+              else: clip=fitz.Rect(p.rect.width*.12,p.rect.height*.19,p.rect.width*.82,p.rect.height*.33)
               r['page']=191;r['texte_ocr']=p.get_text()[:2500];r['rognage']=list(clip)
               pic=p.get_pixmap(matrix=fitz.Matrix(2.5,2.5),clip=clip,alpha=False).tobytes('png')
               save(r,pic)
@@ -71,5 +73,5 @@ jobs:
           git add --sparse outils/v29-lot99-inspection
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git commit -m "V29 : documents historiques rares à vérifier"
+          git commit -m "V29 : recadrage des deux documents historiques"
           git push origin HEAD:refs/heads/gpt-v29-lot99-documents-rares
