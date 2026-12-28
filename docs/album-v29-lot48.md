@@ -1,0 +1,184 @@
+# V29 — lot 48, collecte documentaire 176
+
+Base : f24efb2e9ab36dec0e97099cd2ec64835edafdde. Collecte GitHub Actions 52271391448, artefact 18043526394. Les 173 WebP ont été décodés et leurs empreintes SHA-256 comparées aux notices. Contrôle visuel sur planches ; rejet des cas douteux. 147 ressources acceptées : 131 Vikidia et 16 livrets. 26 différées ou doublons ; aucune image générée. Les dessins, cartes, peintures et objets anciens sont signalés comme documents ou schémas ; photographies authentiques pour les personnes, animaux et lieux, lorsque disponibles.
+
+Couverture estimée sur la base validée du lot 46 : 1 991/1 993 scolaires, 766/2 835 Vikidia, total 2 757/4 828 (57,10 %). Livrets : 638/642 (nouveaux 200/204). Les deux fiches scolaires restent à traiter. Les compteurs devront être recalculés via les fonctions de catalogue à la prochaine intégration. Pas de compilation ni de test tablette.
+
+## Ressources ajoutées
+
+- livret-gaulois-tonneau.webp — Le tonneau — Public domain — https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_lapidaire_Avignon-Sc%C3%A8ne_de_halage.jpg
+- livret-gaulois-maison-carree.webp — La Maison carrée — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Temple_romain_de_la_Maison_Carr%C3%A9e_-_Nemausus_(N%C3%AEmes).jpg
+- livret-rome-spqr.webp — SPQR — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:ManholeSPQR.JPG
+- livret-rome-voie-appienne.webp — La voie Appienne — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Rome_Lazio_Via_Appia_Antica.jpg
+- livret-rome-cave-canem.webp — Le chien de Pompéi — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Cave_canem_mosaic_-_House_of_the_Tragic_Poet_IMG_0093.JPG
+- livret-grece-thesee.webp — Thésée et le Minotaure — CC BY 2.5 — https://commons.wikimedia.org/wiki/File:Theseus_Minotaur_Met_47.11.5.jpg
+- livret-moyenage-labours.webp — Les labours — Public domain — https://commons.wikimedia.org/wiki/File:Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_mars.jpg
+- livret-moyenage-rue.webp — Une rue marchande — Public domain — https://commons.wikimedia.org/wiki/File:Medieval_market.jpg
+- livret-revolution-trois-ordres.webp — Les trois ordres — Public domain — https://commons.wikimedia.org/wiki/File:Les3ordresV3.jpg
+- livret-revolution-calendrier.webp — Le calendrier républicain — CC0 — https://commons.wikimedia.org/wiki/File:CalendrierR%C3%A9publicainAnII1793.jpg
+- livret-volcans-krakatoa.webp — Le Krakatoa — Public domain — https://commons.wikimedia.org/wiki/File:Krakatoa_eruption_lithograph.jpg
+- livret-corps-coeur.webp — Le cœur — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Heart_Anatomy_Model_(50693708337).jpg
+- livret-corps-vaisseaux.webp — Les vaisseaux — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Blood_vessels_fr.svg
+- livret-corps-poumons.webp — Les poumons — CC0 — https://commons.wikimedia.org/wiki/File:The_Human_Lungs.jpg
+- livret-corps-intestin.webp — L’intestin grêle — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Jejunum_histology.jpg
+- livret-corps-globule-blanc.webp — Le globule blanc — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Band_form_neutrophil_in_Wright_stained_PBS_microscopy.jpg
+- v-barack-obama.webp — Barack Obama — Public domain — https://commons.wikimedia.org/wiki/File:President_Barack_Obama.jpg
+- v-bartolomeu-dias.webp — Bartolomeu Dias — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Bartolomeu_Dias,_South_Africa_House_(cut).JPG
+- v-bataille-de-covadonga.webp — Bataille de Covadonga — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Cueva_de_Santa_Mar%C3%ADa_-_Covadonga.JPG
+- v-bataille-de-fontenoy.webp — Bataille de Fontenoy — Public domain — https://commons.wikimedia.org/wiki/File:Battle_of_Fontenoy_1745.PNG
+- v-bataille-de-lepante.webp — Bataille de Lépante — Public domain — https://commons.wikimedia.org/wiki/File:(Venice)_Allegoria_della_battaglia_di_Lepanto_-_Gallerie_Accademia.jpg
+- v-bataille-de-normandie.webp — Bataille de Normandie — Public domain — https://commons.wikimedia.org/wiki/File:Seconde-guerre-mondiale-debarquement-LCVP-6juin1944.jpg
+- v-bataille-de-vouille.webp — Bataille de Vouillé — Public domain — https://commons.wikimedia.org/wiki/File:Clovis_tue_Alaric_II.jpg
+- v-bathilde.webp — Bathilde — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Paris_Jardins_Luxembourg_Sainte_Bathilde_2014.jpg
+- v-bergen-belsen.webp — Bergen-Belsen — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Bergen-Belsen_concentration_camp_memorial_-_01_(cropped).jpg
+- v-berger-belge-groenendael.webp — Berger belge Groenendael — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:European_Groenendael_male.jpg
+- v-bergeronnette-grise.webp — Bergeronnette grise — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:White_wagtail_2024_04_16.jpg
+- v-bete-du-gevaudan.webp — Bête du Gévaudan — Public domain — https://commons.wikimedia.org/wiki/File:Figure_du_monstre_qui_d%C3%A9sole_le_Gevaudan.jpg
+- v-bibliotheque-nationale-de-france.webp — Bibliothèque nationale de France — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Biblioth%C3%A8que_Mitterrand_Mai_2022.jpg
+- v-bigflo-oli.webp — Bigflo & Oli — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Bigflo-oli-foire-aux-vins-alsace-2026-colmar-show.jpg
+- v-bill-gates.webp — Bill Gates — Public domain — https://commons.wikimedia.org/wiki/File:Bill_Gates_-_Nov._8,_2019.jpg
+- v-bloc-operatoire.webp — Bloc opératoire — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Operating_theatre.jpg
+- v-blocus-de-berlin.webp — Blocus de Berlin — Public domain — https://commons.wikimedia.org/wiki/File:C-54_landing_at_Tempelhof.jpg
+- v-boeing-777.webp — Boeing 777 — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Cathay_Pacific_Boeing_777-200;_B-HNL@HKG.jpg
+- v-bohemond-de-tarente.webp — Bohémond de Tarente — Public domain — https://commons.wikimedia.org/wiki/File:Bohemond_I_of_Antioch_(by_Blondel).jpg
+- v-bondree-apivore.webp — Bondrée apivore — CC BY-SA 2.5 — https://commons.wikimedia.org/wiki/File:Wespenbussard_European_honey_buzzard_Pernis_apivorus.jpg
+- v-bonne-de-luxembourg.webp — Bonne de Luxembourg — Public domain — https://commons.wikimedia.org/wiki/File:Bonne_of_Luxembourg,_with_her_husband_Jean.jpg
+- v-bonnie-et-clyde.webp — Bonnie et Clyde — Public domain — https://commons.wikimedia.org/wiki/File:Bonnie_Parker_and_Clyde_Barrow.jpg
+- v-bonobo.webp — Bonobo — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Bonobo1_CincinnatiZoo.jpg
+- v-boris-cyrulnik.webp — Boris Cyrulnik — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Boris_Cyrulnik_-_2011-11-01_-_cropped.jpg
+- v-boris-vian.webp — Boris Vian — Public domain — https://commons.wikimedia.org/wiki/File:Boris_Vian.jpg
+- v-boucle-d-or-et-les-trois-ours.webp — Boucle d'or et les Trois Ours — Public domain — https://commons.wikimedia.org/wiki/File:The_three_bears_pg_14.jpg
+- v-boulangerie.webp — Boulangerie — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:BOULANGERIE_P%C3%82TISSERIE_AU_BON_PAIN_DU_PRE.jpg
+- v-bouvreuil-pivoine.webp — Bouvreuil pivoine — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Bullfinch_male.jpg
+- v-brigitte-bardot.webp — Brigitte Bardot — Public domain — https://commons.wikimedia.org/wiki/File:Brigitte_Bardot_-_1962.jpg
+- v-british-museum.webp — British Museum — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:British_Museum_from_NE_2.JPG
+- v-britney-spears.webp — Britney Spears — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Britney_Spears_2013_(Straighten_Crop).jpg
+- v-broderie.webp — Broderie — Public domain — https://commons.wikimedia.org/wiki/File:Simm_Stickerin.jpg
+- v-bts-groupe.webp — BTS (groupe) — Public domain — https://commons.wikimedia.org/wiki/File:BTS_at_the_White_House_on_May_31,_2022_04.jpg
+- v-bucarde-epineuse.webp — Bucarde épineuse — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Cardiidae_-_Acanthocardia_aculeata.JPG
+- v-buckingham-palace.webp — Buckingham Palace — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Buckingham_Palace_London_Morning_2020_01_(cropped).jpg
+- v-bug-de-l-an-2000.webp — Bug de l'an 2000 — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Bug_de_l%27an_2000.jpg
+- v-burgondes.webp — Burgondes — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:02019_0846_(3)_Burgunder_Funde_der_Luboszyce-Kultur_in_Schlesien,_Brandenburg,_Hinterpommern_und_der_Lausitz_Horizont_in_sp%C3%A4tr%C3%B6mischer_Zeit_(3._bis_5._Jahrhundert_n._Chr.).jpg
+- v-caiman-a-lunettes.webp — Caïman à lunettes — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Caiman_crocodilus_Nausicaa.jpg
+- v-cairn-de-petit-mont.webp — Cairn de Petit Mont — Public domain — https://commons.wikimedia.org/wiki/File:Petit_Mont_Cairn_Arzon.jpg
+- v-caixa-de-rotllan.webp — Caixa de Rotllan — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Caixa_de_Rottlan_3.JPG
+- v-calao-a-bec-rouge.webp — Calao à bec rouge — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Hornbill,_Ethiopia_(47971177468).jpg
+- v-calmar-commun.webp — Calmar commun — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Loligo_vulgaris.jpg
+- v-camouflage.webp — Camouflage — CC BY-SA 2.5 — https://commons.wikimedia.org/wiki/File:Flounder_camo_md.jpg
+- v-canneberge.webp — Canneberge — CC BY-SA 2.5 — https://commons.wikimedia.org/wiki/File:Canneberge_vosges.jpg
+- v-capitole-de-washington.webp — Capitole de Washington — Public domain — https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg
+- v-caramel.webp — Caramel — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Caramel-2.jpg
+- v-caricature.webp — Caricature — CC0 — https://commons.wikimedia.org/wiki/File:Les_repr%C3%A9sentans_repr%C3%A9sent%C3%A9s,_Victor_Hugo,_3017.jpg
+- v-carlo-collodi.webp — Carlo Collodi — Public domain — https://commons.wikimedia.org/wiki/File:Carlo_Collodi.jpg
+- v-carol-ii.webp — Carol II — Public domain — https://commons.wikimedia.org/wiki/File:Carol_al_II-lea.jpg
+- v-carte-de-cassini.webp — Carte de Cassini — Public domain — https://commons.wikimedia.org/wiki/File:Versailles_0_Carte_Cassini.jpg
+- v-carte-mere.webp — Carte mère — CC BY-SA 2.5 — https://commons.wikimedia.org/wiki/File:ASRock_K7VT4A_Pro_Mainboard.jpg
+- v-casoar-de-bennett.webp — Casoar de Bennett — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Dwarf_Cassowary_Lae.jpg
+- v-casque-audio.webp — Casque audio — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Headphones_1.jpg
+- v-castagnettes.webp — Castagnettes — Public domain — https://commons.wikimedia.org/wiki/File:Castanets_(PSF).jpg
+- v-cathedrale-de-la-trinite-de-saint-petersbourg.webp — Cathédrale de la Trinité de Saint-Pétersbourg — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:The_Trinity_Cathedral_in_Saint_Petersburg_(1).jpg
+- v-cathedrale-notre-dame-d-anvers.webp — Cathédrale Notre-Dame d'Anvers — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Antwerp_-_Cathedral_of_Our_Lady.jpg
+- v-cathedrale-notre-dame-de-reims.webp — Cathédrale Notre-Dame de Reims — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Exterior_view_of_the_west_facade_of_Notre-Dame_Cathedral_in_Reims.jpg
+- v-cathedrale-saint-maurice-d-angers.webp — Cathédrale Saint-Maurice d'Angers — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Saint-Maurice_cathedral,_west_facade._Angers,_France.jpg
+- v-catholicisme.webp — Catholicisme — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Vatican_City_and_St._Peter_Square_evening_twilight_aerial_view.jpg
+- v-cecrops.webp — Cécrops — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Kekrops_on_a_red-figure_cup_(Codrus_Ptr,_Berlin_Ant_F_2537).jpg
+- v-celestin-freinet.webp — Célestin Freinet — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Freinet.jpg
+- v-censure.webp — Censure — Public domain — https://commons.wikimedia.org/wiki/File:Andr%C3%A9_Gill_-_Madame_Anastasie.jpg
+- v-centre-medical-cedars-sinai.webp — Centre médical Cedars-Sinai — CC BY 2.5 — https://commons.wikimedia.org/wiki/File:Cedars-Sinai_West.jpg
+- v-cerf-des-marais.webp — Cerf des marais — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Marsh_deer_Pantanal_Brazil_2.jpg
+- v-cerise.webp — Cerise — Public domain — https://commons.wikimedia.org/wiki/File:Bing_Cherries_(USDA_ARS).jpg
+- v-cerise-de-cayenne.webp — Cerise de Cayenne — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Eugenia_uniflora_fruits.jpg
+- v-cesare-beccaria.webp — Cesare Beccaria — Public domain — https://commons.wikimedia.org/wiki/File:Cesare_Beccaria.jpg
+- v-chaine-d-alaska.webp — Chaîne d'Alaska — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Relief_map_of_Alaska_Range.png
+- v-chaka-zoulou.webp — Chaka Zoulou — Public domain — https://commons.wikimedia.org/wiki/File:KingShaka.jpg
+- v-char-d-assaut.webp — Char d'assaut — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Royal_Tank_Museum_76.jpg
+- v-charles-d-orleans-1459-1496.webp — Charles d'Orléans (1459-1496) — Public domain — https://commons.wikimedia.org/wiki/File:CHARLES_DE_VALOIS-ORL%C3%89ANS_COMTE_D%27ANGOUL%C3%8AME.PNG
+- v-charles-francois-lebrun.webp — Charles-François Lebrun — Public domain — https://commons.wikimedia.org/wiki/File:Charles_Fran%C3%A7ois_Lebrun_prince_architr%C3%A9sorier_de_l%27Empire.jpg
+- v-charles-ii-le-chauve.webp — Charles II le Chauve — Public domain — https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D1%80%D0%BB_%D0%9B%D1%8B%D1%81%D1%8B%D0%B9.jpg
+- v-charles-le-temeraire.webp — Charles le Téméraire — Public domain — https://commons.wikimedia.org/wiki/File:Charles_the_Bold_1460.jpg
+- v-charles-louis-auguste-fouquet-de-belle-isle.webp — Charles Louis Auguste Fouquet de Belle-Isle — Public domain — https://commons.wikimedia.org/wiki/File:Charles_Louis_Auguste_Fouquet.jpg
+- v-charles-maurras.webp — Charles Maurras — Public domain — https://commons.wikimedia.org/wiki/File:Charles_Maurras,_photo_Studio_Harcourt,_1937.jpg
+- v-charles-nodier.webp — Charles Nodier — Public domain — https://commons.wikimedia.org/wiki/File:Charles_Nodier_par_Guerin.jpg
+- v-charles-peguy.webp — Charles Péguy — Public domain — https://commons.wikimedia.org/wiki/File:Jean-Pierre_Laurens-P%C3%A9guy.jpg
+- v-charlie-chaplin.webp — Charlie Chaplin — Public domain — https://commons.wikimedia.org/wiki/File:Charlie_Chaplin_portrait_Getty_1739411952.jpg
+- v-charlotte-bronte.webp — Charlotte Brontë — Public domain — https://commons.wikimedia.org/wiki/File:Charlotte_Bronte_by_George_Richmond.jpg
+- v-chat-d-iriomote.webp — Chat d'Iriomote — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Iriomote_cat_1_(cropped).jpg
+- v-chat-de-biet.webp — Chat de Biet — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Chinese_Mountain_Cat_(Felis_Bieti)_in_XiNing_Wild_Zoo.jpg
+- v-chat-de-geoffroy.webp — Chat de Geoffroy — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Geoffroy%27s_Cat.jpg
+- v-chat-de-temminck.webp — Chat de Temminck — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Asian_Golden_cat.jpg
+- v-chat-des-sables.webp — Chat des sables — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Felis_margarita_harrisoni_-_Sandkatze_SOM.jpg
+- v-chateau-d-eau.webp — Château d'eau — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Chateau_d%27eau_de_l%27hopital_Marchant_Pierre_Debeaux_architecte_1963.jpg
+- v-chateau-de-balmoral.webp — Château de Balmoral — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Balmoral_Castle.jpg
+- v-chateau-de-rambouillet.webp — Château de Rambouillet — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Rambouillet_(DSC_7006).jpg
+- v-chateau-de-windsor.webp — Château de Windsor — CC BY 2.5 — https://commons.wikimedia.org/wiki/File:Windsor_Castle_at_Sunset_-_Nov_2006.jpg
+- v-chef-d-oeuvre.webp — Chef d'œuvre — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Michelangelo%27s_David_-_right_view_2.jpg
+- v-cheval-de-sport.webp — Cheval de sport — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Master_pro_CSO_2015_-_Benjamin_Barbot_et_O%27Z_du_Moulin.JPG
+- v-cheval-iberique.webp — Cheval ibérique — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Zeyan.jpg
+- v-chevaliers-de-la-table-ronde.webp — Chevaliers de la Table ronde — Public domain — https://commons.wikimedia.org/wiki/File:Holy-grail-round-table-bnf-fr-120-f524v-15th.jpg
+- v-chien-de-montagne-des-pyrenees.webp — Chien de montagne des Pyrénées — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Great_Pyrenees_Mountain_Dog.jpg
+- v-chien-de-traineau.webp — Chien de traîneau — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Husky_sled.JPG
+- v-childebert-ier.webp — Childebert Ier — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Childeberto_Louvre_02.JPG
+- v-chimere-mythologie.webp — Chimère (mythologie) — Public domain — https://commons.wikimedia.org/wiki/File:Chimera_Apulia_Louvre_K362.jpg
+- v-chinua-achebe.webp — Chinua Achebe — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:Chinua_Achebe_-_Buffalo_25Sep2008_crop.jpg
+- v-chomage.webp — Chômage — Public domain — https://commons.wikimedia.org/wiki/File:UnemployedMarch.jpg
+- v-chouette-lapone.webp — Chouette lapone — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:%D0%91%D0%BE%D1%80%D0%BE%D0%B4%D0%B0%D1%82%D0%B0%D1%8F_%D0%BD%D0%B5%D1%8F%D1%81%D1%8B%D1%82%D1%8C_(Strix_nebulosa,_m),_%D0%91%D0%BE%D1%82%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D1%81%D0%B0%D0%B4.jpg
+- v-chouette-rayee.webp — Chouette rayée — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Barred_Owl_(33795815188).jpg
+- v-christchurch.webp — Christchurch — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Christchurch_City.jpg
+- v-christian-boltanski.webp — Christian Boltanski — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Christian_Boltanski_(UNTREF_-_Bienal_Sur_2016)_(cropped).jpg
+- v-christine-de-pisan.webp — Christine de Pisan — Public domain — https://commons.wikimedia.org/wiki/File:Christine_de_Pisan_-_cathedra.jpg
+- v-chute-de-constantinople.webp — Chute de Constantinople — Public domain — https://commons.wikimedia.org/wiki/File:Benjamin-Constant-The_Entry_of_Mahomet_II_into_Constantinople-1876.jpg
+- v-ciceron.webp — Cicéron — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Bust_of_Cicero_(1st-cent._BC)_-_Palazzo_Nuovo_-_Musei_Capitolini_-_Rome_2016.jpg
+- v-cimetiere-du-pere-lachaise.webp — Cimetière du Père-Lachaise — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Main_gate_of_the_P%C3%A8re-Lachaise_Cemetery,_Paris_13_June_2014.jpg
+- v-cite-ideale.webp — Cité idéale — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Aerial_image_of_Neuf-Brisach_(view_from_the_southwest).jpg
+- v-cixi.webp — Cixi — Public domain — https://commons.wikimedia.org/wiki/File:The_Ci-Xi_Imperial_Dowager_Empress_(9.2).PNG
+- v-clara-schumann.webp — Clara Schumann — Public domain — https://commons.wikimedia.org/wiki/File:Franz_Hanfstaengl_-_Clara_Schumann_(1857).jpg
+- v-claude-de-france-1499-1524.webp — Claude de France (1499-1524) — Public domain — https://commons.wikimedia.org/wiki/File:Claude_de_France_(1499-1524).jpg
+- v-claude-favre-de-vaugelas.webp — Claude Favre de Vaugelas — Public domain — https://commons.wikimedia.org/wiki/File:Claude_Favre_de_Vaugelas_-_Versailles_MV_2891.png
+- v-claus-von-stauffenberg.webp — Claus von Stauffenberg — Public domain — https://commons.wikimedia.org/wiki/File:Claus_von_Stauffenberg_Portrait_Photograph.jpg
+- v-clemence-de-hongrie.webp — Clémence de Hongrie — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:Cl%C3%A9mence_d%27Anjou.jpg
+- v-clotaire-iii.webp — Clotaire III — Public domain — https://commons.wikimedia.org/wiki/File:Tiers_de_sou_de_Clotaire_III_frapp%C3%A9_%C3%A0_Paris.jpeg
+- v-cob-normand.webp — Cob Normand — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Promenade_en_cal%C3%A8che_avec_les_cobs_normands.JPG
+- v-cobra-royal.webp — Cobra royal — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:12_-_The_Mystical_King_Cobra_and_Coffee_Forests.jpg
+- v-coco-chanel.webp — Coco Chanel — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Coco_Chanel_in_Los_Angeles,_1931_(cropped).jpg
+- v-codage-des-caracteres.webp — Codage des caractères — CC BY 2.5 — https://commons.wikimedia.org/wiki/File:Punched_card.jpg
+- v-coenraad-jacob-temminck.webp — Coenraad Jacob Temminck — Public domain — https://commons.wikimedia.org/wiki/File:Portret_van_Coenraad_Jacob_Temminck,_directeur_van_het_Rijksmuseumvan_natuurlijke_Historie_BN_1380,_BN_320.jpg
+- v-colette.webp — Colette — Public domain — https://commons.wikimedia.org/wiki/File:Colette_-_photo_Henri_Manuel.jpg
+- v-combrailles.webp — Combrailles — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Gorges_de_la_Sioule_Saint-Gervais_d%27Auvergne_n14.jpg
+- v-comite-de-surete-generale.webp — Comité de sûreté générale — Public domain — https://commons.wikimedia.org/wiki/File:Comit%C3%A9_de_s%C3%BBret%C3%A9_g%C3%A9n%C3%A9rale_-_embl%C3%A8me.jpg
+- v-comite-international-olympique.webp — Comité international olympique — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Si%C3%A8ge_CIO_2020_(1).jpg
+- v-concert.webp — Concert — Public domain — https://commons.wikimedia.org/wiki/File:Adolph_Menzel_-_Fl%C3%B6tenkonzert_Friedrichs_des_Gro%C3%9Fen_in_Sanssouci_-_Google_Art_Project.jpg
+- v-concerto.webp — Concerto — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:210917_Competition_Final_Day_122_copy.jpg
+- v-concino-concini.webp — Concino Concini — Public domain — https://commons.wikimedia.org/wiki/File:Concino-Concini.jpg
+- v-concordat-de-1801.webp — Concordat de 1801 — Public domain — https://commons.wikimedia.org/wiki/File:Signature_du_Concordat.jpg
+- v-concorde-avion.webp — Concorde (avion) — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Concorde_1_94-9-5_kix_(cropped).jpg
+- v-condensateur.webp — Condensateur — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Capacitors_electrolytic.jpg
+- v-condor-de-californie.webp — Condor de Californie — Public domain — https://commons.wikimedia.org/wiki/File:California_condor.jpg
+
+## À revoir
+
+- livret-revolution-bonnet.webp — qualité / adéquation ou attribution à clarifier
+- livret-volcans-puy-de-dome.webp — qualité / adéquation ou attribution à clarifier
+- livret-corps-neurone.webp — qualité / adéquation ou attribution à clarifier
+- v-barbe.webp — qualité / adéquation ou attribution à clarifier
+- v-bellerophon.webp — qualité / adéquation ou attribution à clarifier
+- v-biome.webp — qualité / adéquation ou attribution à clarifier
+- v-breton.webp — qualité / adéquation ou attribution à clarifier
+- v-butane.webp — qualité / adéquation ou attribution à clarifier
+- v-caldeira.webp — illustration déjà présente (alias compris)
+- v-carloman-ii.webp — qualité / adéquation ou attribution à clarifier
+- v-carolyn-carlson.webp — qualité / adéquation ou attribution à clarifier
+- v-carte-de-paiement.webp — qualité / adéquation ou attribution à clarifier
+- v-casablanca.webp — qualité / adéquation ou attribution à clarifier
+- v-catharisme.webp — qualité / adéquation ou attribution à clarifier
+- v-cephalopode.webp — qualité / adéquation ou attribution à clarifier
+- v-charles-iii-le-gros.webp — qualité / adéquation ou attribution à clarifier
+- v-christian-dior.webp — qualité / adéquation ou attribution à clarifier
+- v-cinema-muet.webp — qualité / adéquation ou attribution à clarifier
+- v-classification-classique.webp — qualité / adéquation ou attribution à clarifier
+- v-clotaire-iv.webp — qualité / adéquation ou attribution à clarifier
+- v-clovis-iii.webp — qualité / adéquation ou attribution à clarifier
+- v-code-justinien.webp — qualité / adéquation ou attribution à clarifier
+- v-colonie-de-vacances.webp — qualité / adéquation ou attribution à clarifier
+- v-commune-france.webp — qualité / adéquation ou attribution à clarifier
+- v-concombre.webp — qualité / adéquation ou attribution à clarifier
+- v-congres-de-vienne.webp — qualité / adéquation ou attribution à clarifier
