@@ -1,0 +1,52 @@
+{
+  "Breton": {
+    "fichier": "v-breton.webp",
+    "source": "https://www.fr.brezhoneg.bzh/UTB_FS/1/4-histoire.htm",
+    "caption": "Langue celtique de la branche brittonique, parlée en Bretagne."
+  },
+  "Slovène": {
+    "fichier": "v-slovene.webp",
+    "source": "https://slovenia.si/this-is-slovenia/slovenian-language",
+    "caption": "Langue slave du Sud, officielle en Slovénie."
+  },
+  "Romanche": {
+    "fichier": "v-romanche.webp",
+    "source": "https://www.bk.admin.ch/fr/romanche",
+    "caption": "Langue romane, nationale en Suisse depuis 1938."
+  },
+  "Mozilla Firefox": {
+    "fichier": "v-mozilla-firefox.webp",
+    "source": "https://developer.mozilla.org/fr/docs/Mozilla/Firefox",
+    "caption": "Navigateur web open source développé par Mozilla ; schéma générique sans interface ou logo reproduit."
+  },
+  "Mouvement Emmaüs": {
+    "fichier": "v-mouvement-emmaus.webp",
+    "source": "https://emmaus-france.org/qui-sommes-nous/",
+    "caption": "Réemploi et solidarité ; la priorité est le projet social."
+  },
+  "Trésor impérial du Japon": {
+    "fichier": "v-tresor-imperial-du-japon.webp",
+    "source": "https://www.kunaicho.go.jp/en/word/from-index.html",
+    "caption": "Trois objets sacrés transmis avec le trône ; formes symboliques, pas photographies ni reconstitutions exactes."
+  },
+  "Gouvernement provisoire de la République française": {
+    "fichier": "v-gouvernement-provisoire-de-la-republique-francaise.webp",
+    "source": "https://formation-civique.interieur.gouv.fr/fiches-par-journ%C3%A9e/journ%C3%A9e-2/histoire/les-regimes-politiques-depuis-1789/le-gouvernement-provisoire-de-la-republique-francaise-1944-1946/ ; https://www.vie-publique.fr/files/rapport/pdf/004001437.pdf#page=120",
+    "caption": "Repères institutionnels : 3 juin 1944 création, restauration de la légalité républicaine, IVe République en 1946."
+  },
+  "Opération chirurgicale": {
+    "fichier": "v-operation-chirurgicale.webp",
+    "source": "https://www.larousse.fr/encyclopedie/medical/intervention_chirurgicale/13943",
+    "caption": "Schéma général non technique ; aucune opération réelle représentée."
+  },
+  "Fourches caudines": {
+    "fichier": "v-fourches-caudines.webp",
+    "source": "https://www.larousse.fr/encyclopedie/divers/fourches_Caudines/112161",
+    "caption": "Repère historique des acteurs, de la date et de la région ; aucune tactique représentée."
+  },
+  "Romioi": {
+    "fichier": "v-romioi.webp",
+    "source": "https://fr.wikipedia.org/wiki/Romioi",
+    "caption": "Terme d’auto-identification des habitants de l’Empire romain d’Orient, dit byzantin. Wikimedia, article de synthèse."
+  }
+}
