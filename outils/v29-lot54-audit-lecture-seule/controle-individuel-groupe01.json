@@ -1,0 +1,456 @@
+{
+  "lot": 54,
+  "groupe": 1,
+  "statut": "Contrôle individuel de candidats réservés, sans intégration",
+  "controle": "Lecture des pixels WebP archivés et rapprochement avec les métadonnées source ; licence déclarée, non libération du lot.",
+  "fichiers": [
+    {
+      "fichier": "v-bataille-de-salamine.webp",
+      "titre": "Bataille de Salamine",
+      "source": "https://commons.wikimedia.org/wiki/File:Salamine_battle_map-fr.svg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "Pinpin",
+      "provenance": "Own Work made with Inkscape from  Image:Salamine.png  and  Image:Saronic Gulf map-fr.svg",
+      "credit": "Carte historique de la bataille navale de Salamine. — Pinpin — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Salamine_battle_map-fr.svg — adaptation de format WebP, licence conservée.",
+      "sha256": "0248e370b2a87f129e04d22efb09b3be3c17167f9118dff97fd68d1429692b53",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "à vérifier : Carte dérivée de deux fichiers : remonter aux auteurs et licences."
+    },
+    {
+      "fichier": "v-bouenza.webp",
+      "titre": "Bouenza",
+      "source": "https://commons.wikimedia.org/wiki/File:Bouenza_in_Congo.svg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "TUBS",
+      "provenance": "This  vector image  includes elements that have been taken or adapted from this file:",
+      "credit": "Département de la Bouenza en rouge, en république du Congo. — TUBS — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Bouenza_in_Congo.svg — adaptation de format WebP, licence conservée.",
+      "sha256": "a16644fb38b19cfc4c8ba95655623592a52556d0ed4a857d36f2a9131c62122d",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "à vérifier : Source du fond cartographique tronquée ; crédit d'origine à rétablir."
+    },
+    {
+      "fichier": "v-capitale-nationale.webp",
+      "titre": "Capitale-Nationale",
+      "source": "https://commons.wikimedia.org/wiki/File:Capitale-Nationale_in_Quebec.svg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Judicieux",
+      "provenance": "Own work",
+      "credit": "Région administrative de la Capitale-Nationale en rouge, au Québec. — Judicieux — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Capitale-Nationale_in_Quebec.svg — adaptation de format WebP, licence conservée.",
+      "sha256": "6f8b1e40219573b0631a90232b9835116a2eeb59a1d761e7e3742846615a2920",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-chaine-des-cascades.webp",
+      "titre": "Chaîne des Cascades",
+      "source": "https://commons.wikimedia.org/wiki/File:Cascade_Range_topographic_map-fr.svg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "Bourrichon  -  fr:Bourrichon",
+      "provenance": "Own work ;\n  Coast :  NASA Shuttle Radar Topography Mission  (SRTM3 v.2) (public domain) edited with  3DEM , vectorized with  Inkscape  ; \n Rivers :  USGS Hydro1K  édited with  Quantum GIS  \n Topography and bathymetry : NGDC  ETOPO1  edited with  Global Mapper 9  (dlgv32pro limited edition), de l'United States Geological Survey (USGS); \n Cities, roads, lakes :  Demis  add-on for World Wind (see the  approval e-mail  and the  Demis forum ) ; \n Scale symbol :  Image:Scale_kilometres_miles_svg.svg  de  Sémhur , under \"Public domain\" \n Locator map from  File:United States (orthographic projection).svg  \n Others symbols from  File:Maps template-fr.svg  \n Equidistant conic Albers projection ; WGS84 datum ; shaded relief (image of N-W lightning position) ; \n  Note  : The shaded relief is a raster image embedded in the SVG file.",
+      "credit": "Carte topographique de la chaîne des Cascades, avec ses sommets. — Bourrichon  -  fr:Bourrichon — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Cascade_Range_topographic_map-fr.svg — adaptation de format WebP, licence conservée.",
+      "sha256": "7b0879fd608b2f005b8a7435c7e1212a8f66732875da3566971751594348c703",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "à vérifier : Carte étroite ; texte petit, vérifier version zoomable et données cartographiques."
+    },
+    {
+      "fichier": "v-chongqing.webp",
+      "titre": "Chongqing",
+      "source": "https://commons.wikimedia.org/wiki/File:Chongqing_in_China_(%2Ball_claims_hatched).svg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "TUBS",
+      "provenance": "This  vector image  includes elements that have been taken or adapted from this file:",
+      "credit": "Municipalité de Chongqing en rouge sur une carte de la Chine ; territoires revendiqués hachurés. — TUBS — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Chongqing_in_China_(%2Ball_claims_hatched).svg — adaptation de format WebP, licence conservée.",
+      "sha256": "8aa6bdb7ea6da9bfd316085c5205c02e9b1837efa8e065a31b50f21380f93397",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "à vérifier : Source du fond cartographique tronquée ; crédit d'origine et traitement des frontières contestées à vérifier."
+    },
+    {
+      "fichier": "v-comte-de-nice.webp",
+      "titre": "Comté de Nice",
+      "source": "https://commons.wikimedia.org/wiki/File:Comt%C3%A9_de_Nice.svg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "Notscott  pour la version initiale,  Theon  pour la présente version modifiée.",
+      "provenance": "File:County_of_nice.svg",
+      "credit": "Comté de Nice vers 1860, avant son rattachement à la France. — Notscott  pour la version initiale,  Theon  pour la présente version modifiée. — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Comt%C3%A9_de_Nice.svg — adaptation de format WebP, licence conservée.",
+      "sha256": "903e9bbf514ceacdee393744acefe21b21dc6c24234d75bedc3c8445e3a7dcf2",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "à vérifier : Carte dérivée ; inclure notice d'origine et légende des couleurs."
+    },
+    {
+      "fichier": "v-cuvette-departement.webp",
+      "titre": "Cuvette (département)",
+      "source": "https://commons.wikimedia.org/wiki/File:Cuvette_in_Congo.svg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "TUBS",
+      "provenance": "This  vector image  includes elements that have been taken or adapted from this file:",
+      "credit": "Département de la Cuvette en rouge, en république du Congo. — TUBS — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Cuvette_in_Congo.svg — adaptation de format WebP, licence conservée.",
+      "sha256": "6b3544ffdce75943c4bc95def2ebc09dd08062eaf004533cfbf6cbc586241299",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "à vérifier : Source du fond cartographique tronquée ; crédit d'origine à rétablir."
+    },
+    {
+      "fichier": "v-cuvette-ouest.webp",
+      "titre": "Cuvette-Ouest",
+      "source": "https://commons.wikimedia.org/wiki/File:Cuvette-Ouest_in_Congo.svg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "TUBS",
+      "provenance": "This  vector image  includes elements that have been taken or adapted from this file:",
+      "credit": "Département de la Cuvette-Ouest en rouge, en république du Congo. — TUBS — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Cuvette-Ouest_in_Congo.svg — adaptation de format WebP, licence conservée.",
+      "sha256": "b67f87e385bf0a52a45f19d618c77ab240233696d366cedd8aa074bfc1588b0b",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "à vérifier : Source du fond cartographique tronquée ; crédit d'origine à rétablir."
+    },
+    {
+      "fichier": "v-despotat-de-moree.webp",
+      "titre": "Despotat de Morée",
+      "source": "https://commons.wikimedia.org/wiki/File:Despotate_of_Morea_1450.svg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "auteur": "MapMaster",
+      "provenance": "Own work",
+      "credit": "Despotat de Morée vers 1450, divisé entre Thomas et Démétrios Paléologue. — MapMaster — CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Despotate_of_Morea_1450.svg — adaptation de format WebP, licence conservée.",
+      "sha256": "a8529c8a289297177e7ef0f14b973f4a49887a30923ecea2f8a07fcf2760f9b6",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "à vérifier : Légende en anglais et unité de l'échelle manquante ; préférer traduction avec mention de modification."
+    },
+    {
+      "fichier": "v-duche-de-brabant.webp",
+      "titre": "Duché de Brabant",
+      "source": "https://commons.wikimedia.org/wiki/File:Locator_Duchy_of_Brabant_(1350).svg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "Sir Iain",
+      "provenance": "Based on the map 'Lage landen omsteeks 1350' in the  De bosatlas van de geschiedenis van Nederland , p. 145 (2011).",
+      "credit": "Duché de Brabant vers 1350 en rouge. — Sir Iain — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Locator_Duchy_of_Brabant_(1350).svg — adaptation de format WebP, licence conservée.",
+      "sha256": "ec0aa73d4f3d73f36486b968aee241e8bad087d51565bad433c9f50d44bf7989",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "à vérifier : Carte basée sur atlas moderne : vérifier droits et licence du fond."
+    },
+    {
+      "fichier": "v-elbourz.webp",
+      "titre": "Elbourz",
+      "source": "https://commons.wikimedia.org/wiki/File:Carte_Elbourz.svg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Boldair",
+      "provenance": "Own work , Relief : STRM3 v2\nHydrologie, routes et limites administratives : Openstreetmap, Free Gis Data, diva-gis.org\n \nProjection : WGS 84 / UTM zone 39N (EPSG 32639)",
+      "credit": "Carte du massif de l'Elbourz au sud de la mer Caspienne, en Iran. — Boldair — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Carte_Elbourz.svg — adaptation de format WebP, licence conservée.",
+      "sha256": "4968dd7696bc5a08022f3dc07e4f34b15797bdbc62b0511b05b41fb1fd32682f",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "à vérifier : Données OpenStreetMap : ajouter attribution exacte et autres fournisseurs."
+    },
+    {
+      "fichier": "v-golfe-de-gascogne.webp",
+      "titre": "Golfe de Gascogne",
+      "source": "https://commons.wikimedia.org/wiki/File:Celtic_Sea_and_Bay_of_Biscay_bathymetric_map-fr.svg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "Eric Gaba ( Sting  -  fr:Sting )",
+      "provenance": "Own work \n \n  Sources used: \n  GEBCO_2019 Grid (public domain)  \n NGDC GSHHS (public domain)  \n EEA ECRINS (free)  \n IHO:   Limits of oceans and seas  , 4th edition in force in 2019    \n References: \n  IHO-IOC GEBCO  Undersea Feature Names Gazetteer  (on NGDC's Website)  \n  Marine Regions Gazetteer   \n IFREMER: Menot Lénaik et Van den Beld Inge,  Nature, distribution et diversité des habitats de substrats durs du golfe de Gascogne , 2013  \n Université de Bretagne Occidentale: Charefeddine Assassi,   Variabilité interannuelle et analyse de la turbulence géostrophique dans le golfe de Gascogne à partir de simulations  , thèse, 2015  \n IFREMER: Sibuet Jean-Claude  et al. ,   Carte bathymétrique de l'Atlantique nord-est et du golfe de Gascogne  , 2003-2004  \n IFREMER: Le Suavé Raymond  et al. ,   La marge nord du golfe de Gascogne  , 2000  \n Université de Bretagne Occidentale: Mansor Sandra,   Faciès sismiques et architecture du système turbiditique armoricain  , 2004  \n Deep Sea Drilling Project: Montadert L.  et al. ,   Rifting and subsidence of the northern continental margin of the Bay of Biscay    \n Géosciences Montpellier: Lallemand Serge and Sibuet Jean-Claude,   Tectonic implications of canyon directions over the northeast Atlantic continental margin  , 1986  \n Université Bordeaux 1: Mas Virginie,   Processus sédimentaires et conditions environnementales enregistrées sur la pente continentale du Golfe de Gascogne  , 2004 \n Search and Discovery: D. Van Rooij  et al. ,   Neogene sedimentary processes of submarine channels, West off Ireland  , 2009  \n NGA:   Undersea features gazetteer  , 2009  \n European Commission:  Maratlas",
+      "credit": "Carte bathymétrique de la mer Celtique et du golfe de Gascogne. — Eric Gaba ( Sting  -  fr:Sting ) — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Celtic_Sea_and_Bay_of_Biscay_bathymetric_map-fr.svg — adaptation de format WebP, licence conservée.",
+      "sha256": "5346f2cd13394b2fd201559e7be85d9fa9d60759f001a11f4410462f59f1f9fa",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "à vérifier : Légende difficile à lire ; vérifier zoom et crédits des données EEA."
+    },
+    {
+      "fichier": "v-golfe-saronique.webp",
+      "titre": "Golfe Saronique",
+      "source": "https://commons.wikimedia.org/wiki/File:Saronic_Gulf_map-fr.svg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "Eric Gaba ( Sting  -  fr:Sting )",
+      "provenance": "Own work ; Background map :  NASA Shuttle Radar Topography Mission  (SRTM3 v.2) data (public domain) edited with  3DEM  from Visualization Software LLC ; UTM projection, WGS84 datum ; Compass rose :  Image:Brújula.svg  (modified) created by  Serg!o  under GFDL",
+      "credit": "Golfe Saronique en Grèce, entre l'Attique et le Péloponnèse. — Eric Gaba ( Sting  -  fr:Sting ) — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Saronic_Gulf_map-fr.svg — adaptation de format WebP, licence conservée.",
+      "sha256": "ad8a15cfe81dd4a91af0aadeae79bd5a2cf2fd732fb47d79c66ed39450f65bca",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "à vérifier : Rose des vents dérivée : ajouter auteur et licence."
+    },
+    {
+      "fichier": "v-guerres-mediques.webp",
+      "titre": "Guerres médiques",
+      "source": "https://commons.wikimedia.org/wiki/File:Map_Greco-Persian_Wars-fr.svg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "auteur": "User:Bibi Saint-Pol",
+      "provenance": "Création personnelle. Données basées sur  Image:Perserkriege.jpg  par  Captain Blood , qui reprend le  dtv-Atlas Weltgeschichte. Von den Anfängen bis zur Gegenwart , p. 56. Fond de carte de  Image:Map greek sanctuaries-fr.svg .",
+      "credit": "Carte du monde grec pendant les guerres médiques, vers 500-479 av. J.-C. — User:Bibi Saint-Pol — CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Map_Greco-Persian_Wars-fr.svg — adaptation de format WebP, licence conservée.",
+      "sha256": "383e176922b60085d278c0f7b58ed2ae0c0390c1ff4bd866b6f87ed617265baf",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "à vérifier : Atlas moderne et fond dérivé : vérifier crédits/chaîne de droits."
+    },
+    {
+      "fichier": "v-kita.webp",
+      "titre": "Kita",
+      "source": "https://commons.wikimedia.org/wiki/File:Map_commune_Mali_-_KITA.svg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "Michiel1972",
+      "provenance": "Own work , using public sources",
+      "credit": "Localisation de la commune de Kita au Mali. — Michiel1972 — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Map_commune_Mali_-_KITA.svg — adaptation de format WebP, licence conservée.",
+      "sha256": "e9fe53b83bb62d53e74f5e83f18e2ac7d7d75f67587b01b651ca74c48380f5a7",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "à vérifier : Carte sans noms des pays ni légende ; ajouter repères et confirmer source publique précise."
+    },
+    {
+      "fichier": "v-lac-erie.webp",
+      "titre": "Lac Érié",
+      "source": "https://commons.wikimedia.org/wiki/File:Lake-Erie.svg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "auteur": "Phizzy  ( talk )",
+      "provenance": "Own work  ( Original text:   I created this work entirely by myself.   )",
+      "credit": "Lac Érié en bleu foncé, parmi les cinq Grands Lacs d'Amérique du Nord. — Phizzy  ( talk ) — CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Lake-Erie.svg — adaptation de format WebP, licence conservée.",
+      "sha256": "e68864f4a5b1e917579bb777da178670b55038e0ed75dd9cc8ee0239bf79dba0",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-languedoc-roussillon.webp",
+      "titre": "Languedoc-Roussillon",
+      "source": "https://commons.wikimedia.org/wiki/File:Languedoc-Roussillon_region_locator_map.svg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "Original map:  Sting , modifications by Wikialine",
+      "provenance": "File:France_location_map-Regions.svg",
+      "credit": "Ancienne région administrative du Languedoc-Roussillon en rouge, avant la réforme territoriale de 2016. — Original map:  Sting , modifications by Wikialine — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Languedoc-Roussillon_region_locator_map.svg — adaptation de format WebP, licence conservée.",
+      "sha256": "6c2b399321137f3e23fd6ee69a63973c2246a9dbfb7088255d33c3db46c4f472",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "à vérifier : Fond de carte réutilisé : confirmer attribution de Sting."
+    },
+    {
+      "fichier": "v-likouala-departement.webp",
+      "titre": "Likouala (département)",
+      "source": "https://commons.wikimedia.org/wiki/File:Likouala_in_Congo.svg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "TUBS",
+      "provenance": "This  vector image  includes elements that have been taken or adapted from this file:",
+      "credit": "Département de la Likouala en rouge, en république du Congo. — TUBS — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Likouala_in_Congo.svg — adaptation de format WebP, licence conservée.",
+      "sha256": "237f555d343a10a1c1b070cbd79aa933a8d373ccdeb163ad0fc21aad5d43c54d",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "à vérifier : Source du fond cartographique tronquée ; crédit d'origine à rétablir."
+    },
+    {
+      "fichier": "v-lotharingie.webp",
+      "titre": "Lotharingie",
+      "source": "https://commons.wikimedia.org/wiki/File:Empire_carolingien_855-fr.svg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "Trasamundo",
+      "provenance": "This  is a      retouched picture     , which means that it has been digitally altered from its original version.  The original can be viewed here:   Carolingian empire 855.svg :       .",
+      "credit": "Partage de Prüm en 855 : la Lotharingie de Lothaire II apparaît en violet. — Trasamundo — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Empire_carolingien_855-fr.svg — adaptation de format WebP, licence conservée.",
+      "sha256": "6ffb7b6457a1a0ba4e233f2de1a95bae78b40b7f31df620bead22662f5eb7f8e",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "à vérifier : Carte retouchée d'un autre fichier : auteur d'origine et licence à relever."
+    },
+    {
+      "fichier": "v-mer-d-arabie.webp",
+      "titre": "Mer d'Arabie",
+      "source": "https://commons.wikimedia.org/wiki/File:Arabian_Sea_in_its_region.svg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Aplaice",
+      "provenance": "Own work",
+      "credit": "Localisation de la mer d'Arabie, en bleu foncé, selon la délimitation cartographique indiquée par la source. — Aplaice — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Arabian_Sea_in_its_region.svg — adaptation de format WebP, licence conservée.",
+      "sha256": "dc3675332765917a3a779f5668c95fae3d0022b5ec78256684d7d044012c718e",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-mer-rouge.webp",
+      "titre": "Mer Rouge",
+      "source": "https://commons.wikimedia.org/wiki/File:Red_Sea_topographic_map-fr.svg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Eric Gaba ( Sting  -  fr:Sting )",
+      "provenance": "Own work ; \n \n  Topographic data :  NASA Shuttle Radar Topography Mission  (SRTM30 v.2) (public domain) edited with  3DEM  and  dlgv32 Pro  ; UTM projection ; WGS84 datum ; shaded relief (composite image of N-W, W and N lightning positions) ;  \n Bathymetric data : NGDC ETOPO1 ;  \n Shorelines and additional data : USGov public domain data  VMap-0  ;  \n Locator map :  Image:World_map_with_nations.svg  (modified) created by  User:STyx  under PD.",
+      "credit": "Carte topographique et bathymétrique de la mer Rouge. — Eric Gaba ( Sting  -  fr:Sting ) — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Red_Sea_topographic_map-fr.svg — adaptation de format WebP, licence conservée.",
+      "sha256": "e000090739a452af47bdfb5a83ed90f63ff0f9e27e132402b189b8ad38606521",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "à vérifier : Carte étroite ; petits textes et crédits de données à compléter."
+    },
+    {
+      "fichier": "v-niari.webp",
+      "titre": "Niari",
+      "source": "https://commons.wikimedia.org/wiki/File:Niari_in_Congo.svg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "TUBS",
+      "provenance": "This  vector image  includes elements that have been taken or adapted from this file:",
+      "credit": "Département du Niari en rouge, en république du Congo. — TUBS — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Niari_in_Congo.svg — adaptation de format WebP, licence conservée.",
+      "sha256": "d512a6eeb455aa13534d4cd7b5a985743a4bfccf47a8f8b6ab605e1fdcbcb26f",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "à vérifier : Source du fond cartographique tronquée ; crédit d'origine à rétablir."
+    },
+    {
+      "fichier": "v-prusse.webp",
+      "titre": "Prusse",
+      "source": "https://commons.wikimedia.org/wiki/File:Map-DR-Prussia.svg",
+      "licence": "CC BY-SA 2.5",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "auteur": "User:52 Pickup",
+      "provenance": "Based on map data of the IEG-Maps project (Andreas Kunz, B. Johnen and Joachim Robert Moeschl: University of Mainz) —  http://www.ieg-maps.uni-mainz.de",
+      "credit": "Royaume de Prusse en bleu foncé à l'intérieur de l'Empire allemand. — User:52 Pickup — CC BY-SA 2.5 (https://creativecommons.org/licenses/by-sa/2.5) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Map-DR-Prussia.svg — adaptation de format WebP, licence conservée.",
+      "sha256": "6bf1ab3bdb0265485218a2cff4e06882b832f6cc5f08a4e65ce8afeb68e02c34",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "à vérifier : Données IEG-Maps : confirmer conditions de réutilisation."
+    },
+    {
+      "fichier": "v-republique-d-irlande.webp",
+      "titre": "République d'Irlande",
+      "source": "https://commons.wikimedia.org/wiki/File:EU-Ireland.svg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "NuclearVacuum",
+      "provenance": "File:Locauropean nation states.svg  yw",
+      "credit": "République d'Irlande en vert foncé, Union européenne en vert clair. — NuclearVacuum — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:EU-Ireland.svg — adaptation de format WebP, licence conservée.",
+      "sha256": "49381c1c1eef5f9e0e040a303fa0f03b239847e0a55836a2e8f4d61fa5f63c8c",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "à vérifier : Source dérivée ; vérifier crédit du fond et date de la carte UE."
+    },
+    {
+      "fichier": "v-sangha-departement-congolais.webp",
+      "titre": "Sangha (département congolais)",
+      "source": "https://commons.wikimedia.org/wiki/File:Sangha_in_Congo.svg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "TUBS",
+      "provenance": "This  vector image  includes elements that have been taken or adapted from this file:",
+      "credit": "Département de la Sangha en rouge, en république du Congo. — TUBS — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Sangha_in_Congo.svg — adaptation de format WebP, licence conservée.",
+      "sha256": "abd0dbf687f7cc5d392bcaaa3ac8c08107729268ee9b59314e407d5d4051339f",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "à vérifier : Source du fond cartographique tronquée ; crédit d'origine à rétablir."
+    },
+    {
+      "fichier": "v-smic.webp",
+      "titre": "SMIC",
+      "source": "https://commons.wikimedia.org/wiki/File:SMIC_horaire_brut_depuis_1980.svg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Teek36",
+      "provenance": "Own work  d'après données  Insee",
+      "credit": "Évolution historique du SMIC horaire brut en euros, de 1980 à 2025, France hors Mayotte, données Insee. — Teek36 — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:SMIC_horaire_brut_depuis_1980.svg — adaptation de format WebP, licence conservée.",
+      "sha256": "b3f700b72584e03cd1b9acc6f8034f3d9a44648e28eaa8ddc026cb449faffc95",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-swahili.webp",
+      "titre": "Swahili",
+      "source": "https://commons.wikimedia.org/wiki/File:Maeneo_penye_wasemaji_wa_Kiswahili.svg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "Hogweard",
+      "provenance": "Africa map with inset.svg",
+      "credit": "Carte des zones d'usage du swahili en Afrique orientale et centrale. — Hogweard — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Maeneo_penye_wasemaji_wa_Kiswahili.svg — adaptation de format WebP, licence conservée.",
+      "sha256": "e2a148e3c8b6a0f04630158d26a8df1086bd13085698c6fad7298581a84d393a",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "à vérifier : Fond réutilisé et légende absente : compléter les trois catégories d'usage."
+    },
+    {
+      "fichier": "v-zambeze.webp",
+      "titre": "Zambèze",
+      "source": "https://commons.wikimedia.org/wiki/File:Zambezi_river_basin-fr.svg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "auteur": "Eric Gaba ( Sting  -  fr:Sting )",
+      "provenance": "Own work  ( Original text:   Own work ; Topographic background map :  NASA Shuttle Radar Topography Mission  (SRTM30 v.2) (public domain) edited with  MicroDEM  and  dlgv32 Pro / Global Mapper  ; UTM projection ; WGS84 datum ; References for the additional data :  Demis World Map data  (see the  approval e-mail  and the  Demis forum ) and  UNESCO map  ; Locator map :  File:Africa map blank.svg  (modified) created by myself.   )",
+      "credit": "Carte du bassin hydrographique du Zambèze ; limite du bassin en jaune. — Eric Gaba ( Sting  -  fr:Sting ) — CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Zambezi_river_basin-fr.svg — adaptation de format WebP, licence conservée.",
+      "sha256": "9c2a1e2d0fc155151227db182b6ee73d2b675470813d10f935f0dc5e2f09a7e3",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    }
+  ]
+}
