@@ -1,0 +1,78 @@
+{
+  "lot": 91,
+  "statut": "10 schémas originaux contrôlés visuellement sur planches; sources et empreintes SHA256 renseignées",
+  "images": [
+    {
+      "titre": "Breton",
+      "fichier": "v-breton.webp",
+      "sha256": "2eacc089b2fd6725849532689eac0680c5353ab71b260cf95929e1f7deb055d6",
+      "largeur": 960,
+      "hauteur": 600
+    },
+    {
+      "titre": "Slovène",
+      "fichier": "v-slovene.webp",
+      "sha256": "aadfe20a55f1c17d143c61a8ee08538edeaf65f6c3eca22b28328a8c0be55535",
+      "largeur": 960,
+      "hauteur": 600
+    },
+    {
+      "titre": "Romanche",
+      "fichier": "v-romanche.webp",
+      "sha256": "57d65c89f522a48b622532b0c49d2a94d8ec58cd0d65acf9264ac6848dc6a42d",
+      "largeur": 960,
+      "hauteur": 600
+    },
+    {
+      "titre": "Mozilla Firefox",
+      "fichier": "v-mozilla-firefox.webp",
+      "sha256": "0eb00a7b7f5f4c15b721ba4e43ec1613e4b60baf7e6c222d3d10e0134da7e912",
+      "largeur": 960,
+      "hauteur": 600
+    },
+    {
+      "titre": "Mouvement Emmaüs",
+      "fichier": "v-mouvement-emmaus.webp",
+      "sha256": "04b08b16bbb1489ae2cbfb0cef5b5ea6c28e3666f4576bb2da0b5f80b5c9d8b9",
+      "largeur": 960,
+      "hauteur": 600
+    },
+    {
+      "titre": "Trésor impérial du Japon",
+      "fichier": "v-tresor-imperial-du-japon.webp",
+      "sha256": "bb3c7e2f993062e7fb555e1251c77a50a7410eeceebea9512e15c9bdcab54797",
+      "largeur": 960,
+      "hauteur": 600
+    },
+    {
+      "titre": "Gouvernement provisoire de la République française",
+      "fichier": "v-gouvernement-provisoire-de-la-republique-francaise.webp",
+      "sha256": "64803d8086f614590f2c421c4d790374cb6452c4fbe84f5686703465d71cdd1a",
+      "largeur": 960,
+      "hauteur": 600
+    },
+    {
+      "titre": "Opération chirurgicale",
+      "fichier": "v-operation-chirurgicale.webp",
+      "sha256": "9f3c38475a61e6437506e6a82915ebeccc66db247fbca244a8041cd7432e9b0a",
+      "largeur": 960,
+      "hauteur": 600
+    },
+    {
+      "titre": "Fourches caudines",
+      "fichier": "v-fourches-caudines.webp",
+      "sha256": "e1bd037ac72815d4b4e983af8e2567c30799b19a732e4d9a1aae7913e26d2db6",
+      "largeur": 960,
+      "hauteur": 600
+    },
+    {
+      "titre": "Romioi",
+      "fichier": "v-romioi.webp",
+      "sha256": "f50a67e58cc6a8393cfc6571b32668f9b62ff7e096476c47544b428e598fe24a",
+      "largeur": 960,
+      "hauteur": 600
+    }
+  ],
+  "compilation": false,
+  "test_tablette": false
+}

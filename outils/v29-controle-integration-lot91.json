@@ -1,0 +1,40 @@
+{
+  "statut": "contrôle isolé, non officiel",
+  "avant": {
+    "total": 4828,
+    "examines": 3563,
+    "school": 1993,
+    "schoolValid": 1993,
+    "viki": 2835,
+    "vikiValid": 1570
+  },
+  "apres": {
+    "total": 4828,
+    "examines": 3573,
+    "school": 1993,
+    "schoolValid": 1993,
+    "viki": 2835,
+    "vikiValid": 1580
+  },
+  "ajouts": 10,
+  "lots": {
+    "91": 10
+  },
+  "fichiers": [
+    "v-breton.webp",
+    "v-slovene.webp",
+    "v-romanche.webp",
+    "v-mozilla-firefox.webp",
+    "v-mouvement-emmaus.webp",
+    "v-tresor-imperial-du-japon.webp",
+    "v-gouvernement-provisoire-de-la-republique-francaise.webp",
+    "v-operation-chirurgicale.webp",
+    "v-fourches-caudines.webp",
+    "v-romioi.webp"
+  ],
+  "second_passage": 0,
+  "index_preexistant_preserve": true,
+  "compilation": false,
+  "test_tablette": false,
+  "sha256_index": "4eba432151e96c4f0b6653adcbe3e02bbec64d3968629be60c031671fab8816e"
+}

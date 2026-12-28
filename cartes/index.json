@@ -27200,6 +27200,116 @@
       "credit": "Vue de Gamla, site archéologique du plateau du Golan ; photographie de paysage, sans représentation de frontières. — EdoM — Public domain — https://commons.wikimedia.org/wiki/File:Golan_Heights_-_Gamla_view.jpg — Vignette redimensionnée/convertie en WebP, licence conservée.",
       "sha256": "cf603cd38dc65d85d9f8f22e14001c8fe0d176544154cc60c227a71356b70d61",
       "pack": "vikidia-docs-v29-lot88-014.json"
+    },
+    {
+      "fichier": "v-breton.webp",
+      "titre": "Breton",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot91-reperes/outils/v29-schemas-lot91.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Langue celtique de la branche brittonique, parlée en Bretagne. Référence : https://www.fr.brezhoneg.bzh/UTB_FS/1/4-histoire.htm — CC0 1.0.",
+      "sha256": "2eacc089b2fd6725849532689eac0680c5353ab71b260cf95929e1f7deb055d6",
+      "pack": "vikidia-docs-v29-lot91-001.json"
+    },
+    {
+      "fichier": "v-slovene.webp",
+      "titre": "Slovène",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot91-reperes/outils/v29-schemas-lot91.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Langue slave du Sud, officielle en Slovénie. Référence : https://slovenia.si/this-is-slovenia/slovenian-language — CC0 1.0.",
+      "sha256": "aadfe20a55f1c17d143c61a8ee08538edeaf65f6c3eca22b28328a8c0be55535",
+      "pack": "vikidia-docs-v29-lot91-002.json"
+    },
+    {
+      "fichier": "v-romanche.webp",
+      "titre": "Romanche",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot91-reperes/outils/v29-schemas-lot91.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Langue romane, nationale en Suisse depuis 1938. Référence : https://www.bk.admin.ch/fr/romanche — CC0 1.0.",
+      "sha256": "57d65c89f522a48b622532b0c49d2a94d8ec58cd0d65acf9264ac6848dc6a42d",
+      "pack": "vikidia-docs-v29-lot91-003.json"
+    },
+    {
+      "fichier": "v-mozilla-firefox.webp",
+      "titre": "Mozilla Firefox",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot91-reperes/outils/v29-schemas-lot91.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Navigateur web open source développé par Mozilla ; schéma générique sans interface ou logo reproduit. Référence : https://developer.mozilla.org/fr/docs/Mozilla/Firefox — CC0 1.0.",
+      "sha256": "0eb00a7b7f5f4c15b721ba4e43ec1613e4b60baf7e6c222d3d10e0134da7e912",
+      "pack": "vikidia-docs-v29-lot91-004.json"
+    },
+    {
+      "fichier": "v-mouvement-emmaus.webp",
+      "titre": "Mouvement Emmaüs",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot91-reperes/outils/v29-schemas-lot91.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Réemploi et solidarité ; la priorité est le projet social. Référence : https://emmaus-france.org/qui-sommes-nous/ — CC0 1.0.",
+      "sha256": "04b08b16bbb1489ae2cbfb0cef5b5ea6c28e3666f4576bb2da0b5f80b5c9d8b9",
+      "pack": "vikidia-docs-v29-lot91-005.json"
+    },
+    {
+      "fichier": "v-tresor-imperial-du-japon.webp",
+      "titre": "Trésor impérial du Japon",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot91-reperes/outils/v29-schemas-lot91.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Trois objets sacrés transmis avec le trône ; formes symboliques, pas photographies ni reconstitutions exactes. Référence : https://www.kunaicho.go.jp/en/word/from-index.html — CC0 1.0.",
+      "sha256": "bb3c7e2f993062e7fb555e1251c77a50a7410eeceebea9512e15c9bdcab54797",
+      "pack": "vikidia-docs-v29-lot91-006.json"
+    },
+    {
+      "fichier": "v-gouvernement-provisoire-de-la-republique-francaise.webp",
+      "titre": "Gouvernement provisoire de la République française",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot91-reperes/outils/v29-schemas-lot91.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Repères institutionnels : 3 juin 1944 création, restauration de la légalité républicaine, IVe République en 1946. Référence : https://formation-civique.interieur.gouv.fr/fiches-par-journ%C3%A9e/journ%C3%A9e-2/histoire/les-regimes-politiques-depuis-1789/le-gouvernement-provisoire-de-la-republique-francaise-1944-1946/ ; https://www.vie-publique.fr/files/rapport/pdf/004001437.pdf#page=120 — CC0 1.0.",
+      "sha256": "64803d8086f614590f2c421c4d790374cb6452c4fbe84f5686703465d71cdd1a",
+      "pack": "vikidia-docs-v29-lot91-007.json"
+    },
+    {
+      "fichier": "v-operation-chirurgicale.webp",
+      "titre": "Opération chirurgicale",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot91-reperes/outils/v29-schemas-lot91.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Schéma général non technique ; aucune opération réelle représentée. Référence : https://www.larousse.fr/encyclopedie/medical/intervention_chirurgicale/13943 — CC0 1.0.",
+      "sha256": "9f3c38475a61e6437506e6a82915ebeccc66db247fbca244a8041cd7432e9b0a",
+      "pack": "vikidia-docs-v29-lot91-008.json"
+    },
+    {
+      "fichier": "v-fourches-caudines.webp",
+      "titre": "Fourches caudines",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot91-reperes/outils/v29-schemas-lot91.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Repère historique des acteurs, de la date et de la région ; aucune tactique représentée. Référence : https://www.larousse.fr/encyclopedie/divers/fourches_Caudines/112161 — CC0 1.0.",
+      "sha256": "e1bd037ac72815d4b4e983af8e2567c30799b19a732e4d9a1aae7913e26d2db6",
+      "pack": "vikidia-docs-v29-lot91-009.json"
+    },
+    {
+      "fichier": "v-romioi.webp",
+      "titre": "Romioi",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot91-reperes/outils/v29-schemas-lot91.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Terme d’auto-identification des habitants de l’Empire romain d’Orient, dit byzantin. Wikimedia, article de synthèse. Référence : https://fr.wikipedia.org/wiki/Romioi — CC0 1.0.",
+      "sha256": "f50a67e58cc6a8393cfc6571b32668f9b62ff7e096476c47544b428e598fe24a",
+      "pack": "vikidia-docs-v29-lot91-010.json"
     }
   ],
   "comparaisons": [
