@@ -1,0 +1,23 @@
+name: V29 lot 54 - correction PNG alpha
+on:
+  push:
+    branches:
+      - gpt-v29-lot54-audit-lecture-seule
+    paths:
+      - '.github/workflows/v29-lot54-correction-alpha.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  correction:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -m pip install pillow
+      - run: python outils/v29-lot54-audit-lecture-seule/corriger-alpha.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lot54-correction-alpha
+          path: lot54-correction-alpha/
+          if-no-files-found: error
