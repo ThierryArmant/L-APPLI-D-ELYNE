@@ -1,0 +1,74 @@
+name: V29 - Controle isole correctifs 58
+on:
+  push:
+    branches: [gpt-v29-controle-integration-53-56]
+    paths: ['.github/workflows/v29-controle-integration-lot58.yml']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: v29-lots58-60-candidats
+          run-id: 52346461162
+          github-token: ${{ github.token }}
+          path: candidats
+      - name: Appliquer sur six cibles exclusives
+        run: |
+          set -euo pipefail
+          git fetch --no-tags --depth=1 origin f4dae85388a64be359ae332afa05382911c4ac10
+          git checkout f4dae85388a64be359ae332afa05382911c4ac10 -- outils/v29-appliquer-correctifs58.py outils/v29-lot58-validation-individuelle.json
+          node outils/v29-lot56-audit.cjs > /tmp/avant.json
+          cp cartes/index.json /tmp/avant-index.json
+          python outils/v29-appliquer-correctifs58.py candidats > /tmp/ajout.json
+          python outils/v29-appliquer-correctifs58.py candidats > /tmp/second.json
+          node outils/v29-lot56-audit.cjs > /tmp/apres.json
+          python - <<'PY'
+          import json,hashlib,subprocess
+          from pathlib import Path
+          def load(p): return json.loads(Path(p).read_text())
+          before,after=load('/tmp/avant.json'),load('/tmp/apres.json')
+          assert before['examines']==3353 and before['total']==4828,before
+          assert after['examines']==3354 and after['vikiValid']==1361 and after['schoolValid']==1993,after
+          changes=load('/tmp/ajout.json');second=load('/tmp/second.json')
+          assert len(changes['remplacements'])==5 and changes['ajouts']==['v-minijupe.webp']
+          assert second['remplacements']==second['ajouts']==[] and len(second['deja_presents'])==6
+          idx,old=load('cartes/index.json'),load('/tmp/avant-index.json')
+          changed={x['fichier'] for x in changes['remplacements']}
+          assert len(idx['images'])==len(old['images'])+1
+          assert {k:v for k,v in idx.items() if k!='images'}=={k:v for k,v in old.items() if k!='images'}
+          for a,b in zip(old['images'],idx['images']):
+              assert a['fichier']==b['fichier']
+              if a['fichier'] not in changed: assert a==b
+              else:
+                  assert all(a[k]==b[k] for k in a if k not in ('type','source','licence','auteur','credit','sha256'))
+          for pack in {x['pack'] for x in changes['remplacements']}:
+              p='cartes/packs/'+pack
+              a=json.loads(subprocess.check_output(['git','show','HEAD:'+p]))['images']
+              b=load(p)['images']
+              assert a.keys()==b.keys()
+              assert all(a[k]==b[k] for k in a if k not in changed)
+          diff=subprocess.check_output(['git','diff','--name-only']).decode().splitlines()
+          assert all(x=='cartes/index.json' or x.startswith('cartes/packs/') or x.removeprefix('cartes/') in changed for x in diff),diff
+          report={'statut':'contrôle isolé, non officiel','avant':before,'apres':after,**changes,'second_passage':second,'index_non_cible_preserve':True,'packs_non_cibles_preserves':True,'legendes_livrets_preservees':True,'compilation':False,'test_tablette':False,'sha256_index':hashlib.sha256(Path('cartes/index.json').read_bytes()).hexdigest()}
+          Path('outils/v29-controle-integration-lot58.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
+          print(report)
+          PY
+      - name: Sauvegarder exclusivement sur la branche de controle
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF_NAME" = gpt-v29-controle-integration-53-56
+          git add cartes/index.json cartes/packs/ outils/v29-appliquer-correctifs58.py outils/v29-lot58-validation-individuelle.json outils/v29-controle-integration-lot58.json
+          for f in livret-corps-vaisseaux.webp v-acide-desoxyribonucleique.webp v-aspirine.webp livret-gaulois-maison-carree.webp livret-rome-mur-d-hadrien.webp; do
+            if test -f "cartes/$f"; then git add "cartes/$f"; fi
+          done
+          git diff --cached --check -- cartes/index.json outils/v29-controle-integration-lot58.json
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git commit -m "V29 : correctifs lot 58 audit conditionnel des six cibles"
+          git push origin HEAD:refs/heads/gpt-v29-controle-integration-53-56
