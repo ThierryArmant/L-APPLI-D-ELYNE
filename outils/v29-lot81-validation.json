@@ -1,0 +1,168 @@
+{
+  "statut": "4 documents authentiques validés, 1 photo de plants rejetée car les fruits sont peu visibles",
+  "images": [
+    {
+      "titre": "Myxine",
+      "fichier": "v-myxine.webp",
+      "source": "https://oceanexplorer.noaa.gov/multimedia/daily-image-media-20211016/",
+      "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2021/10/20211016-hires-1024x576.jpg",
+      "auteur": "NOAA Ocean Exploration, 2019 Southeastern U.S. Deep-sea Exploration",
+      "legende": "Myxine photographiée lors d’une plongée d’exploration au large de la Floride en 2019.",
+      "licence": "Public domain",
+      "preuve_droits": "https://oceanexplorer.noaa.gov/faqs/",
+      "type": "photo",
+      "url_finale": "https://oceanexplorer.noaa.gov/wp-content/uploads/2021/10/20211016-hires-1024x576.jpg",
+      "statut": "telecharge_a_controler_visuellement",
+      "dimensions_original": [
+        1024,
+        576
+      ],
+      "dimensions": [
+        1024,
+        576
+      ],
+      "sha256_original": "c6f232c9ced537f39368ccd49d5448eecaf61af198b29b86293dff671390e4f7",
+      "sha256": "f5d2e2b94eb31cf94103ecaae02d9c0381fd694b48cb6ade09800acb0ace9a22",
+      "controle_visuel": "validé"
+    },
+    {
+      "titre": "Tempera",
+      "fichier": "v-tempera.webp",
+      "source": "https://www.metmuseum.org/art/collection/search/435658",
+      "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/435658/2178923/main-image",
+      "auteur": "Berlinghiero / The Metropolitan Museum of Art, Gift of Irma N. Straus, 1960",
+      "legende": "Vierge à l’Enfant de Berlinghiero, vers les années 1230 : exemple de tempera sur bois et fond d’or.",
+      "licence": "CC0",
+      "preuve_droits": "https://www.metmuseum.org/policies/image-resources",
+      "type": "document",
+      "url_finale": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/435658/2178923/main-image",
+      "statut": "telecharge_a_controler_visuellement",
+      "dimensions_original": [
+        838,
+        1200
+      ],
+      "dimensions": [
+        628,
+        900
+      ],
+      "sha256_original": "53aec5b39b79cfdf590e31dab876e04de8c388db59ff3d306ffb6b5f9be042db",
+      "sha256": "a0498ce2c9a9b73ddb640604c8973d1bbcec76cba910ae2f8714afc1ad7f6553",
+      "controle_visuel": "validé"
+    },
+    {
+      "titre": "Omaha Beach",
+      "fichier": "v-omaha-beach.webp",
+      "source": "https://www.archives.gov/research/still-pictures/highlights/into-the-jaws-of-death",
+      "url": "https://www.archives.gov/files/research/still-pictures/026-g-036-019-001.jpg",
+      "auteur": "Robert F. Sargent / U.S. Coast Guard / National Archives, 26-G-2343",
+      "legende": "Photographie d’archives du débarquement allié à Omaha Beach en Normandie, le 6 juin 1944.",
+      "licence": "Public domain",
+      "preuve_droits": "https://www.archives.gov/research/still-pictures/publish-photos",
+      "type": "photo",
+      "url_finale": "https://www.archives.gov/files/research/still-pictures/026-g-036-019-001.jpg",
+      "statut": "telecharge_a_controler_visuellement",
+      "dimensions_original": [
+        1200,
+        1017
+      ],
+      "dimensions": [
+        1062,
+        900
+      ],
+      "sha256_original": "ea8ce01b4ba0f0b3a9b066d698854d332b967384445ddf617cbe0f7f9d4ffe41",
+      "sha256": "d894cb27a0b73ab9f7dcae49e67dcdc04be136c3543957d902fd920137a5ea74",
+      "controle_visuel": "validé"
+    },
+    {
+      "titre": "Concombre",
+      "fichier": "v-concombre.webp",
+      "source": "https://www.ars.usda.gov/oc/images/photos/aug21/d4687-1/",
+      "mode": "usda",
+      "image_id": "D4687-1",
+      "auteur": "James Altland, USDA Agricultural Research Service",
+      "legende": "Concombres cultivés dans un environnement contrôlé, photographie USDA-ARS.",
+      "licence": "Public domain",
+      "preuve_droits": "https://www.ars.usda.gov/oc/images/copyright/",
+      "type": "photo",
+      "urls_trouvees": [
+        "https://www.ars.usda.gov/ARSUserFiles/oc/images/photos/300dpi/kesa/D4687-1.jpg",
+        "https://www.ars.usda.gov/ARSUserFiles/oc/images/photos/aug21/D4687-1i.jpg",
+        "https://www.ars.usda.gov/ARSUserFiles/oc/images/photos/aug21/D4687-1.jpg"
+      ],
+      "url": "https://www.ars.usda.gov/ARSUserFiles/oc/images/photos/300dpi/kesa/D4687-1.jpg",
+      "url_finale": "https://www.ars.usda.gov/ARSUserFiles/oc/images/photos/300dpi/kesa/D4687-1.jpg",
+      "statut": "telecharge_a_controler_visuellement",
+      "dimensions_original": [
+        810,
+        1080
+      ],
+      "dimensions": [
+        675,
+        900
+      ],
+      "sha256_original": "4e0e3f331802771829b7cccea3634764ab2e40259dceb9bfe6818327d68dbde2",
+      "sha256": "45a00c661c22222610580fcfc04e639229260c9b26cb52b8a81dbc9524fc2dad",
+      "controle_visuel": "rejet provisoire : plants authentiques, fruits insuffisamment reconnaissables"
+    },
+    {
+      "titre": "Laurel et Hardy",
+      "fichier": "v-laurel-et-hardy.webp",
+      "source": "https://www.loc.gov/item/2017697342/",
+      "mode": "loc",
+      "auteur": "United States Office of War Information / Library of Congress, LC-USE6-D-009836",
+      "legende": "Stan Laurel et Oliver Hardy lors d’une tournée de l’USO dans les Caraïbes en avril 1943.",
+      "licence": "Public domain",
+      "preuve_droits": "https://www.loc.gov/rr/print/res/071_fsab.html",
+      "type": "photo",
+      "rights_metadata": [
+        "<p>The contents of the Library of Congress Farm Security Administration/Office of War Information Black-and-White Negatives are in the public domain and are free to use and reuse.</p>\r\n<p> Credit Line: Library of Congress, Prints &amp; Photographs Division, Farm Security Administration/Office of War Information Black-and-White Negatives.</p>\r\n<p>For information about reproducing, publishing, and citing material from this collection, as well as access to the original items, see: <a href=\"https://guides.loc.gov/p-and-p-rights-and-restrictions/rights#071_fsab.html\">U.S. Farm Security Administration/Office of War Information Black &amp; White Photographs - Rights and Restrictions Information</a>\r\n</p>\r\n<p>More about <a href=\"/legal/\">Copyright and other Restrictions</a> </p>\r\n<p>For guidance about compiling full citations consult <a href=\"https://www.loc.gov/teachers/usingprimarysources/citing.html\">Citing Primary Sources</a>.</p>"
+      ],
+      "collection_metadata": [
+        {
+          "count": 135,
+          "title": "lot 3474",
+          "url": "https://www.loc.gov/search/?fa=partof:lot+3474&fo=json"
+        },
+        {
+          "count": 171512,
+          "title": "farm security administration/office of war information black-and-white negatives",
+          "url": "https://www.loc.gov/collections/fsa-owi-black-and-white-negatives/?fo=json"
+        },
+        {
+          "count": 419424,
+          "title": "american memory",
+          "url": "https://www.loc.gov/search/?fa=partof:american+memory&fo=json"
+        },
+        {
+          "count": 907249,
+          "title": "prints & photographs online catalog (library of congress)",
+          "url": "https://www.loc.gov/search/?fa=partof:prints+%26+photographs+online+catalog+%28library+of+congress%29&fo=json"
+        },
+        {
+          "count": 1163727,
+          "title": "prints and photographs division",
+          "url": "https://www.loc.gov/search/?fa=partof:prints+and+photographs+division&fo=json"
+        },
+        {
+          "count": 1904951,
+          "title": "catalog",
+          "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+        }
+      ],
+      "url": "https://tile.loc.gov/storage-services/service/pnp/fsa/8b06000/8b06400/8b06468v.jpg",
+      "url_finale": "https://tile.loc.gov/storage-services/service/pnp/fsa/8b06000/8b06400/8b06468v.jpg",
+      "statut": "telecharge_a_controler_visuellement",
+      "dimensions_original": [
+        1024,
+        822
+      ],
+      "dimensions": [
+        1024,
+        822
+      ],
+      "sha256_original": "6984f1228b927607c64a555ad0704f71ad5fd0e3022138fb3dfd360259967160",
+      "sha256": "3e8a4240e0406d98ae05c026cafb1f7c7d94de76dcf277c17f1d791ac33ba707",
+      "controle_visuel": "validé"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "statut": "contrôle isolé, non officiel",
+  "avant": {
+    "total": 4828,
+    "examines": 3445,
+    "school": 1993,
+    "schoolValid": 1993,
+    "viki": 2835,
+    "vikiValid": 1452
+  },
+  "apres": {
+    "total": 4828,
+    "examines": 3449,
+    "school": 1993,
+    "schoolValid": 1993,
+    "viki": 2835,
+    "vikiValid": 1456
+  },
+  "ajouts": 4,
+  "deja_presents": [],
+  "fichiers": [
+    "v-myxine.webp",
+    "v-tempera.webp",
+    "v-omaha-beach.webp",
+    "v-laurel-et-hardy.webp"
+  ],
+  "second_passage": 0,
+  "index_preexistant_preserve": true,
+  "compilation": false,
+  "test_tablette": false,
+  "sha256_index": "b543ca393674af4194f939732f301bf049be1c3f25b7f9faad3cea053f9d424d"
+}

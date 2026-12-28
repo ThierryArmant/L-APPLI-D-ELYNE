@@ -25902,6 +25902,50 @@
       "credit": "Monts Hengduan en Chine, sommets enneigés, image satellite Terra MODIS du 25 décembre 2000. — Jesse Allen / NASA Earth Observatory, données MODIS/LAADS — Domaine public : https://science.nasa.gov/earth/faq/ — Photographie documentaire, mise à l’échelle.",
       "sha256": "5ac773f0cf144121c58baa49e21140f7330d0ccd4c07239a011fdb2b4640781e",
       "pack": "vikidia-docs-v29-lot79-003.json"
+    },
+    {
+      "fichier": "v-myxine.webp",
+      "titre": "Myxine",
+      "type": "photo",
+      "source": "https://oceanexplorer.noaa.gov/multimedia/daily-image-media-20211016/",
+      "licence": "Public domain",
+      "auteur": "NOAA Ocean Exploration, 2019 Southeastern U.S. Deep-sea Exploration",
+      "credit": "Myxine photographiée lors d’une plongée d’exploration au large de la Floride en 2019. — NOAA Ocean Exploration, 2019 Southeastern U.S. Deep-sea Exploration — Domaine public : https://oceanexplorer.noaa.gov/faqs/ — Document authentique, mise à l’échelle.",
+      "sha256": "f5d2e2b94eb31cf94103ecaae02d9c0381fd694b48cb6ade09800acb0ace9a22",
+      "pack": "vikidia-docs-v29-lot81-001.json"
+    },
+    {
+      "fichier": "v-tempera.webp",
+      "titre": "Tempera",
+      "type": "document",
+      "source": "https://www.metmuseum.org/art/collection/search/435658",
+      "licence": "CC0",
+      "auteur": "Berlinghiero / The Metropolitan Museum of Art, Gift of Irma N. Straus, 1960",
+      "credit": "Vierge à l’Enfant de Berlinghiero, vers les années 1230 : exemple de tempera sur bois et fond d’or. — Berlinghiero / The Metropolitan Museum of Art, Gift of Irma N. Straus, 1960 — CC0 : https://www.metmuseum.org/policies/image-resources — Document authentique, mise à l’échelle.",
+      "sha256": "a0498ce2c9a9b73ddb640604c8973d1bbcec76cba910ae2f8714afc1ad7f6553",
+      "pack": "vikidia-docs-v29-lot81-002.json"
+    },
+    {
+      "fichier": "v-omaha-beach.webp",
+      "titre": "Omaha Beach",
+      "type": "photo",
+      "source": "https://www.archives.gov/research/still-pictures/highlights/into-the-jaws-of-death",
+      "licence": "Public domain",
+      "auteur": "Robert F. Sargent / U.S. Coast Guard / National Archives, 26-G-2343",
+      "credit": "Photographie d’archives du débarquement allié à Omaha Beach en Normandie, le 6 juin 1944. — Robert F. Sargent / U.S. Coast Guard / National Archives, 26-G-2343 — Domaine public : https://www.archives.gov/research/still-pictures/publish-photos — Document authentique, mise à l’échelle.",
+      "sha256": "d894cb27a0b73ab9f7dcae49e67dcdc04be136c3543957d902fd920137a5ea74",
+      "pack": "vikidia-docs-v29-lot81-003.json"
+    },
+    {
+      "fichier": "v-laurel-et-hardy.webp",
+      "titre": "Laurel et Hardy",
+      "type": "photo",
+      "source": "https://www.loc.gov/item/2017697342/",
+      "licence": "Public domain",
+      "auteur": "United States Office of War Information / Library of Congress, LC-USE6-D-009836",
+      "credit": "Stan Laurel et Oliver Hardy lors d’une tournée de l’USO dans les Caraïbes en avril 1943. — United States Office of War Information / Library of Congress, LC-USE6-D-009836 ; Prints & Photographs Division, Farm Security Administration/Office of War Information Black-and-White Negatives — Domaine public : https://www.loc.gov/rr/print/res/071_fsab.html — Document authentique, mise à l’échelle.",
+      "sha256": "3e8a4240e0406d98ae05c026cafb1f7c7d94de76dcf277c17f1d791ac33ba707",
+      "pack": "vikidia-docs-v29-lot81-004.json"
     }
   ],
   "comparaisons": [
