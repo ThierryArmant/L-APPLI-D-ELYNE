@@ -2061,7 +2061,7 @@ const stitchKnowledge=(()=>{
   if(res.card?.visual&&!res.quiz){host.hidden=false;art(res.card.visual,host)}
   illustrer();
   if(typeof liloLongs!=='undefined'&&res.card&&!res.quiz){const b=liloLongs.bloc(res.card,{ouvert:!!res.suite});if(b){host.hidden=false;const im=host.querySelector('svg,img,picture');let pos=im;while(pos&&pos.parentNode!==host)pos=pos.parentNode;pos?pos.after(b):host.prepend(b)}}
-  if(typeof liloLivret!=='undefined'&&res.card&&!res.quiz){const v=liloLivret.vitrine(res.card);if(v){host.hidden=false;v.addEventListener('photos',()=>{for(const n of [...host.children])if(n!==v&&(n.matches('svg,img')||n.matches('button')&&/Voir en grand/.test(n.textContent)))n.remove()});host.prepend(v)}}
+  if(typeof liloLivret!=='undefined'&&res.card&&!res.quiz){const v=liloLivret.vitrine(res.card);if(v){host.hidden=false;v.addEventListener('photos',()=>{for(const n of [...host.children])if(n!==v&&(n.matches('svg,img')||n.matches('button')&&/Voir en grand/.test(n.textContent)))n.remove()});v.principal?host.prepend(v):host.append(v)}}
  }
  return {createMemory,progress,createSession,fiches:()=>cards,find,search,besoin:raw=>!!besoin(strip(raw)),show,isRequest:raw=>{const q=strip(relance(raw));return !!recherche(relance(raw))||!!jeuCarte(q)||typeof liloOutils!=='undefined'&&(!!liloOutils.demande(raw)||liloGeo.demande(raw)!==null)||typeof liloSuites!=='undefined'&&(!!liloSuites.lire(q)||liloSuites.vague(q))||!!calcule(raw)?.texte||isQuestion(q)&&!nav(q)},stats:()=>({cards:cards.length,questions:cards.reduce((n,c)=>n+c.qa.length+(c.quiz?.length||0),0),verbs:cards.filter(c=>c.conjugation).length,subjects:[...new Set(cards.map(c=>c.s))]})};
 })();
@@ -7481,6 +7481,55 @@ Le Soldat inconnu|soldat-inconnu|Depuis 1920, il repose sous l’Arc de triomphe
 Le monument aux morts|monument|Presque toutes les communes de France en ont un. Lis les noms de celui de ton village : on y voit souvent plusieurs frères.
 Les villages détruits|villages|Autour de Verdun, neuf villages ont été rayés de la carte. Certains ont encore un maire, pour garder leur mémoire.
 Le bleuet|bleuet|Cette fleur bleue poussait encore dans les champs de bataille. C’est le symbole français du souvenir, comme le coquelicot pour les Britanniques.
+!rois|Les rois et empereurs de France|#7a1f3d|Où vivaient les rois de France;Louis XIV;Vivre à la cour de Versailles;Henri IV;François Ier;Louis XV;Louis XI;Napoléon III;Hugues Capet et les Capétiens
+@Mérovingiens et Carolingiens
+Childéric Ier|merovingiens|Le père de Clovis scellait ses messages avec un anneau à son image. Sa tombe a été trouvée à Tournai, en Belgique, en 1653. Ici, c’est une copie.|merovingiens
+Clovis|clovis-et-le-vase-de-soissons|Roi des Francs vers 481, il devient chrétien et choisit Paris comme capitale. Ce portrait a été peint environ mille ans plus tard.|clovis-et-le-vase-de-soissons
+Brunehaut|partage-du-royaume-et-brunehaut|Princesse venue d’Espagne, elle épouse le roi Sigebert et gouverne longtemps pour ses descendants. Cette image montre son mariage.|partage-du-royaume-et-brunehaut
+Dagobert Ier|dagobert-ier|Il règne sur tous les Francs dans les années 630. La chanson de la culotte à l’envers a été inventée plus de mille ans après lui !|dagobert-ier
+Charles Martel|charles-martel-et-poitiers|Il n’est pas roi, mais il dirige le royaume. En 732, il arrête une armée venue d’Espagne près de Poitiers.|charles-martel-et-poitiers
+Pépin le Bref|pepin-le-bref|Fils de Charles Martel, il devient roi en 751. « Bref » veut dire petit. Le peintre a imaginé son visage au 19e siècle.|pepin-le-bref
+Charlemagne|charlemagne|Cette pièce d’argent a été frappée de son vivant. Il y est montré comme un empereur romain, avec une couronne de laurier.|charlemagne
+Louis le Pieux|louis-le-pieux-et-le-partage-de-verdun|Fils de Charlemagne, il devient empereur en 814. Ses fils se disputent l’empire et le partagent à Verdun en 843.|louis-le-pieux-et-le-partage-de-verdun
+@Capétiens et Valois
+Hugues Capet|hugues-capet-et-les-capetiens|Élu roi en 987, il fonde une famille qui régnera pendant des siècles.|hugues-capet-et-les-capetiens
+Philippe Auguste|philippe-auguste|Il agrandit beaucoup le royaume et gagne la bataille de Bouvines en 1214. Ce sceau servait à signer ses actes.|philippe-auguste
+Saint Louis|louis-ix-ou-saint-louis|Louis IX voulait une justice plus équitable. Mort en croisade à Tunis en 1270, il est déclaré saint en 1297.|louis-ix-ou-saint-louis
+Philippe le Bel|philippe-iv-le-bel|Il fait arrêter les Templiers en 1307 et réunit les premiers états généraux en 1302.|philippe-iv-le-bel
+Philippe VI|philippe-vi|Premier roi de la famille des Valois, il est sacré en 1328. C’est sous son règne que commence la guerre de Cent Ans.|philippe-vi
+Jean le Bon|jean-ii-le-bon|Ce tableau est l’un des plus anciens portraits peints d’un roi de France. Les Anglais le font prisonnier à Poitiers en 1356.|jean-ii-le-bon
+Charles V|charles-v-le-sage|Il aimait les livres et installa une grande bibliothèque au Louvre. Cette statue de son tombeau a été sculptée de son vivant.|charles-v-le-sage
+Charles VI|charles-vi-le-fou|Pendant trente ans, il souffre de crises où il ne reconnaît plus ses proches. Des princes se disputent alors le pouvoir.|charles-vi-le-fou
+Charles VII|charles-vii|Jeanne d’Arc le conduit à Reims pour son sacre, en 1429. À la fin de son règne, la guerre de Cent Ans se termine.|charles-vii
+Louis XI|louis-xi|Prudent et rusé, il préférait négocier. Il crée des relais de chevaux pour porter vite ses messages.|louis-xi
+Anne de Beaujeu|anne-de-beaujeu|Fille de Louis XI, elle gouverne le royaume pour son jeune frère Charles VIII, avec beaucoup d’habileté.|v-anne-de-beaujeu
+Charles VIII|charles-viii|Il part en guerre en Italie en 1494. Il meurt en 1498 après s’être cogné la tête contre une porte, au château d’Amboise.|charles-viii
+Louis XII|louis-xii|On le surnomme « le Père du peuple », car il a baissé certains impôts.|louis-xii
+@La Renaissance et les Bourbons
+François Ier|francois-ier|Grand amateur d’art, il invite Léonard de Vinci en France. Il mesurait près de deux mètres.|francois-ier
+Chambord|ou-vivaient-les-rois-de-france|François Ier fait bâtir ce château pour chasser et impressionner. Il n’y passe que quelques semaines en tout.|ou-vivaient-les-rois-de-france
+Henri II|henri-ii|Il meurt en 1559, blessé à l’œil par une lance lors d’un tournoi.|henri-ii
+Catherine de Médicis|catherine-de-medicis|Veuve d’Henri II, elle gouverne avec ses fils pendant les guerres de Religion.|catherine-de-medicis
+Charles IX|charles-ix|Roi à 10 ans, il règne pendant le massacre de la Saint-Barthélemy, en 1572. Il meurt à 23 ans.|charles-ix
+Henri III|henri-iii|D’abord roi de Pologne, il rentre vite en France à la mort de son frère. Il est assassiné en 1589.|henri-iii
+Henri IV|henri-iv|Avec l’édit de Nantes, en 1598, il ramène la paix entre catholiques et protestants.|henri-iv
+Louis XIII|louis-xiii|Roi à 8 ans, il gouverne plus tard avec le cardinal de Richelieu. Il jouait de la musique et composait.|louis-xiii
+Louis XIV|louis-xiv|Le peintre Rigaud le montre à 63 ans, en costume de sacre. Le roi était fier de ses jambes de danseur !|louis-xiv
+Madame de Maintenon|madame-de-maintenon|Louis XIV l’épouse en secret. Elle fonde à Saint-Cyr une école pour des jeunes filles nobles et pauvres.|v-madame-de-maintenon
+Le château de Versailles|departement-yvelines|Louis XIV s’y installe avec sa cour en 1682. Des milliers de personnes y vivaient et y travaillaient.|departement-yvelines
+La galerie des Glaces|vivre-a-la-cour-de-versailles|Longue de 73 mètres, elle servait de passage et accueillait de grandes fêtes.|vivre-a-la-cour-de-versailles
+Louis XV|louis-xv|Arrière-petit-fils de Louis XIV, il devient roi à 5 ans, en 1715.|louis-xv
+La couronne de Louis XV|monarchie|Faite en 1722 pour son sacre, elle portait de vrais diamants. Ils ont ensuite été remplacés par des copies. Musée du Louvre.|monarchie
+Marie Leszczynska|marie-leszczynska|Fille d’un ancien roi de Pologne, elle épouse Louis XV en 1725. Ils ont dix enfants.|v-marie-leszczynska
+Madame de Pompadour|madame-de-pompadour|Proche de Louis XV, elle soutient les artistes et l’Encyclopédie des philosophes.|v-madame-de-pompadour
+Louis XVI|louis-xvi|Passionné de géographie et de serrurerie, il est renversé par la Révolution et exécuté en 1793.|louis-xvi
+@Empereurs et derniers rois
+Napoléon Ier|napoleon-bonaparte|Empereur en 1804, il domine une grande partie de l’Europe avant d’être battu à Waterloo, en 1815.|napoleon-bonaparte
+Joséphine|josephine-de-beauharnais|Née en Martinique, elle est couronnée impératrice par Napoléon lui-même. Elle aimait les roses et les plantes rares.|v-josephine-de-beauharnais
+Louis XVIII|louis-xviii|Frère de Louis XVI, il devient roi après Napoléon. Il accepte une charte, qui limite son pouvoir.|louis-xviii
+Charles X|charles-x|Dernier roi sacré à Reims, en 1825. Il veut réduire les libertés, et la révolution de 1830 le chasse.|charles-x
+Louis-Philippe|louis-philippe|Il se dit « roi des Français », et non « de France ». Une révolution met fin à son règne en 1848.|louis-philippe
+Napoléon III|napoleon-iii|Neveu de Napoléon Ier, c’est le dernier souverain français. Il perd le pouvoir en 1870.|napoleon-iii
 !volcans|Les volcans|#b5451f|Les volcans;Les volcans sous-marins;Les geysers
 @Comment ça marche
 Le cratère|cratere|C’est l’ouverture par où sortent la lave, les cendres et les gaz. Il peut être au sommet ou sur le côté du volcan.
@@ -7547,6 +7596,205 @@ Le globule blanc|globule-blanc|Il patrouille dans le sang et attaque les microbe
 La bactérie|bacterie|Elle est si petite qu’on peut en aligner des centaines sur un millimètre. Beaucoup sont utiles, quelques-unes rendent malade.
 Le stéthoscope|stethoscope|Le médecin français René Laennec l’invente en 1816, avec un simple rouleau de papier. Il permet d’écouter le cœur et les poumons.
 André Vésale|vesale|En 1543, ce médecin publie un livre d’anatomie aux dessins superbes. Il corrige de vieilles erreurs en observant de vrais corps.
+!espace|L’espace|#24306e|Le système solaire;Le Soleil;La Terre, notre planète;La Lune;Mercure;Vénus;Mars;Jupiter;Saturne;Uranus;Neptune;Pluton;Les nébuleuses;Vivre dans la Station spatiale;Les premiers pas sur la Lune
+@Le système solaire
+Le Soleil|soleil|Notre étoile est une boule de gaz brûlant. Cette image montre une lumière que nos yeux ne voient pas. Ne regarde jamais le Soleil en face.|soleil
+Mercure|mercure|La plus petite planète et la plus proche du Soleil. Il y fait environ 430 degrés le jour et −180 la nuit.|mercure
+Vénus|venus|Son épaisse couche de gaz garde la chaleur. C’est la planète la plus chaude : environ 460 degrés.|venus
+La Terre|terre-notre-planete|L’équipage d’Apollo 17 a pris cette photo en 1972. On la surnomme « la bille bleue ».|terre-notre-planete
+La Lune|lune|Les taches sombres, appelées « mers », sont d’anciennes coulées de lave.|lune
+Mars|mars|La grande cicatrice est un canyon, Valles Marineris. Il est long d’environ 4 000 kilomètres.|mars
+Jupiter|jupiter|Ses bandes sont des nuages poussés par des vents violents. La tache rouge est une tempête géante.|jupiter
+Saturne|saturne|Ses anneaux sont faits de morceaux de glace et de roche, du grain de poussière au gros rocher.|saturne
+Uranus|uranus|Elle tourne presque couchée sur le côté. Un gaz, le méthane, lui donne sa couleur.|uranus
+Neptune|neptune|C’est la planète la plus lointaine. Elle met environ 165 ans à faire le tour du Soleil.|neptune
+@Lunes et petits mondes
+Les lunes de Galilée|grandes-lunes-du-systeme-solaire|Io, Europe, Ganymède et Callisto tournent autour de Jupiter. Galilée les a découvertes en 1610.|grandes-lunes-du-systeme-solaire
+Encelade|encelade-satellite|Cette lune de Saturne est couverte de glace. Des jets d’eau s’échappent de son pôle Sud : elle cache un océan.|v-encelade-satellite
+Titania|titania-satellite|C’est la plus grande lune d’Uranus. Les lunes d’Uranus portent des noms de personnages de théâtre et de poèmes anglais.|v-titania-satellite
+Triton|triton-satellite|Cette lune de Neptune tourne à l’envers. La planète l’a sans doute capturée.|v-triton-satellite
+Pluton|pluton|Planète naine depuis 2006. La grande tache claire en forme de cœur est une plaine d’azote gelé.|pluton
+Charon|charon-satellite|Cette lune est à peu près deux fois plus petite que Pluton en diamètre. Elles tournent l’une autour de l’autre.|v-charon-satellite
+L’astéroïde Bennu|asteroides|Ce tas de rochers mesure environ 500 mètres. Une sonde en a rapporté des morceaux sur Terre en 2023.|asteroides
+La comète NEOWISE|cometes|Une comète est une boule de glace et de poussière. Près du Soleil, elle s’évapore et forme une queue. Celle-ci est passée en 2020.|cometes
+@Étoiles et galaxies
+Sirius|etoiles-celebres|C’est l’étoile la plus brillante de la nuit. Le petit point, en bas à gauche, est sa compagne, Sirius B.|etoiles-celebres
+La nébuleuse de la Carène|nebuleuses|Dans ces nuages de gaz et de poussière, de nouvelles étoiles se forment.|nebuleuses
+La nébuleuse du Crabe|vie-et-mort-des-etoiles|C’est ce qui reste d’une étoile qui a explosé. Des astronomes chinois ont vu cette lumière en 1054.|vie-et-mort-des-etoiles
+Un amas d’étoiles|combien-y-a-t-il-d-etoiles|Des centaines de milliers d’étoiles très anciennes sont serrées les unes près des autres.|combien-y-a-t-il-d-etoiles
+De jeunes étoiles|couleur-des-etoiles|Les étoiles bleues sont les plus chaudes. Les plus massives brûlent vite et vivent peu de temps.|couleur-des-etoiles
+Des galaxies qui se rencontrent|collision-de-galaxies|Les galaxies des Antennes se mélangent peu à peu. Les étoiles sont si éloignées qu’elles ne se cognent presque jamais.|v-collision-de-galaxies
+Le trou noir M87*|que-se-passe-t-il-dans-un-trou-noir|Première image d’un trou noir, montrée en 2019. On voit son ombre, entourée de gaz brûlant.|que-se-passe-t-il-dans-un-trou-noir
+Très loin, très longtemps|univers-a-t-il-une-fin|Presque chaque point est une galaxie entière. Certaines lumières ont voyagé plus de 13 milliards d’années.|univers-a-t-il-une-fin
+Une planète d’une autre étoile|exoplanetes|Le point rouge est l’une des premières planètes photographiées hors du système solaire.|exoplanetes
+@Les explorateurs
+Laïka|premier-animal-dans-l-espace|Cette petite chienne de Moscou part autour de la Terre en novembre 1957. Personne n’avait prévu de la faire revenir, et on a beaucoup critiqué ce choix.|premier-animal-dans-l-espace
+Youri Gagarine|premier-humain-dans-l-espace|Premier humain dans l’espace, le 12 avril 1961. Son vol dure 108 minutes.|premier-humain-dans-l-espace
+Buzz Aldrin|buzz-aldrin|Deuxième homme à marcher sur la Lune, en juillet 1969, quelques minutes après Neil Armstrong.|v-buzz-aldrin
+Descendre sur la Lune|module-lunaire-apollo|Aldrin descend l’échelle du module lunaire. C’est Neil Armstrong qui prend la photo.|v-module-lunaire-apollo
+S’entraîner|devenir-astronaute|Avant une sortie dans l’espace, on s’exerce dans une immense piscine. L’eau aide à imiter l’apesanteur.|devenir-astronaute
+Un repas dans l’ISS|vivre-dans-la-station-spatiale|Tout flotte, même la nourriture ! On évite le pain, car ses miettes iraient partout.|vivre-dans-la-station-spatiale
+Thomas Pesquet|francais-dans-l-espace|Cet astronaute français a fait deux longs séjours dans la Station spatiale, en 2016 et en 2021.|francais-dans-l-espace
+@Machines de l’espace
+Le télescope Hubble|telescopes|Lancé en 1990, il tourne autour de la Terre. Au-dessus de l’air, il voit bien plus net.|telescopes
+La navette Atlantis|navette-spatiale-atlantis|Elle décollait comme une fusée et se posait comme un avion. Voici son dernier départ, en 2011.|v-navette-spatiale-atlantis
+Ariane 5|fusees-ariane-et-la-conquete-spatiale|Le 25 décembre 2021, cette fusée européenne emporte le télescope James-Webb depuis la Guyane.|fusees-ariane-et-la-conquete-spatiale
+Voyager|sonde-spatiale|Les deux sondes Voyager sont parties en 1977. Elles emportent un disque d’or avec des sons et des images de la Terre. Ici, c’est un modèle d’essai.|v-sonde-spatiale
+Le départ de Voyager 1|programme-voyager|C’est l’objet fabriqué par l’Homme le plus éloigné de la Terre.|v-programme-voyager
+Perseverance sur Mars|aller-sur-mars|Ce robot s’est posé en 2021. Il a pris ce panorama et cherche des traces de vie très ancienne.|aller-sur-mars
+Artemis I|retour-vers-la-lune|En 2022, le vaisseau Orion fait le tour de la Lune sans équipage. On voit la Terre et la Lune ensemble.|retour-vers-la-lune
+@Vu du ciel et de la Terre
+L’éclipse totale|eclipses|Juste avant que la Lune cache tout le Soleil, un dernier éclat brille comme un diamant.|eclipses
+L’aurore boréale|aurores-boreales|Des particules du Soleil frappent la haute atmosphère. Cette photo est prise depuis la Station spatiale.|aurores-boreales
+!dinos|Les dinosaures|#4a6b2f|Le tyrannosaure;Le tricératops;Le diplodocus;Le vélociraptor;Le stégosaure;Pourquoi les dinosaures ont disparu;Trouver des dinosaures en France
+@Les géants au long cou
+Le platéosaure|plateosaure|L’un des premiers grands herbivores, il y a plus de 200 millions d’années. On en a trouvé beaucoup en Allemagne et en Suisse.|plateosaure
+Le diplodocus|diplodocus|Il mesurait environ 25 mètres, surtout grâce à son cou et à sa queue.|diplodocus
+Le brachiosaure|brachiosaure|Ses pattes avant étaient plus longues que ses pattes arrière. Il broutait très haut.|brachiosaure
+L’argentinosaure|argentinosaure|C’est l’un des plus gros animaux terrestres connus : peut-être 30 mètres et plus de 60 tonnes.|argentinosaure
+L’ampélosaure|ampelosaure|Son nom veut dire « lézard de la vigne ». On l’a trouvé dans l’Aude, en France.|ampelosaure
+@Armés et cuirassés
+Le stégosaure|stegosaure|De grandes plaques sur le dos et quatre piques au bout de la queue.|stegosaure
+L’ankylosaure|ankylosaure|Son dos était couvert d’os. Sa queue se terminait par une lourde massue.|ankylosaure
+Le tricératops|triceratops|Trois cornes et une grande collerette. Il coupait les plantes dures avec son bec.|triceratops
+Le styracosaure|styracosaure|De longues pointes décoraient sa collerette. Elles servaient sans doute à impressionner.|styracosaure
+Le protocératops|protoceratops|Gros comme un mouton, il vivait dans les déserts de Mongolie.|protoceratops
+Le pachycéphalosaure|pachycephalosaure|Le dessus de son crâne pouvait atteindre plus de 20 centimètres d’épaisseur !|pachycephalosaure
+@Les herbivores à bec
+L’iguanodon|iguanodon|Il avait un pouce en forme de pointe. C’est l’un des tout premiers dinosaures étudiés, dès 1825.|iguanodon
+Le maiasaura|maiasaura|Son nom veut dire « bonne mère lézard ». Des nids montrent que les parents s’occupaient des petits.|maiasaura
+Le parasaurolophus|parasaurolophus|Sa longue crête creuse servait peut-être à produire un son grave, comme une trompe.|parasaurolophus
+@Les chasseurs
+Le cœlophysis|coelophysis|Léger et rapide, il vivait il y a plus de 200 millions d’années.|coelophysis
+Le dilophosaure|dilophosaure|Deux crêtes sur la tête. Dans un film célèbre, il crache du venin : c’est une invention.|dilophosaure
+L’allosaure|allosaure|Grand chasseur du Jurassique, il vivait bien avant le tyrannosaure.|allosaure
+Le mégalosaure|megalosaure|En 1824, c’est le premier dinosaure à recevoir un nom scientifique. Le mot « dinosaure » n’existait pas encore !|megalosaure
+Le baryonyx|baryonyx|Il avait une très grande griffe au pouce. On a trouvé des écailles de poisson dans son ventre.|baryonyx
+Le spinosaure|spinosaure|Une haute voile sur le dos et une tête de crocodile. Il vivait près de l’eau et mangeait du poisson.|spinosaure
+Le carnotaure|carnotaure|Deux cornes au-dessus des yeux et des bras minuscules.|carnotaure
+Le giganotosaure|giganotosaure|Trouvé en Argentine, il était à peu près aussi long que le tyrannosaure, ou un peu plus.|giganotosaure
+Le tyrannosaure|tyrannosaure|Sa morsure broyait les os. Il vivait en Amérique du Nord, il y a environ 68 à 66 millions d’années.|tyrannosaure
+@Des plumes et des ailes
+Le compsognathe|compsognathe|À peine plus gros qu’une poule. Un beau squelette a été trouvé dans le Var, à Canjuers.|compsognathe
+Le vélociraptor|velociraptor|De la taille d’une dinde, il avait des plumes, mais ne volait pas.|velociraptor
+Le microraptor|microraptor|Avec des plumes sur les quatre pattes, il planait sans doute d’arbre en arbre.|microraptor
+L’archéoptéryx|archeopteryx|Des ailes et des plumes, mais aussi des dents et une longue queue. Il aide à comprendre l’origine des oiseaux.|archeopteryx
+L’oviraptor|oviraptor|Son nom veut dire « voleur d’œufs ». C’était une erreur : il couvait ses propres œufs !|oviraptor
+Le gallimime|gallimime|Il ressemblait à une autruche et courait très vite.|gallimime
+Le thérizinosaure|therizinosaure|Ses griffes pouvaient mesurer plus de 50 centimètres. Pourtant, il mangeait sans doute des plantes.|therizinosaure
+@Leurs voisins, qui n’étaient pas des dinosaures
+Le ptéranodon|pteranodon|Ce reptile volant n’avait pas de dents. Ses ailes pouvaient dépasser 6 mètres d’envergure.|pteranodon
+Le quetzalcoatlus|quetzalcoatlus|Debout, il était presque aussi haut qu’une girafe. C’est l’un des plus grands animaux volants connus.|quetzalcoatlus
+L’ichtyosaure|ichtyosaure|Ce reptile marin ressemblait à un dauphin. Il ne pondait pas : ses petits naissaient dans l’eau.|ichtyosaure
+Le plésiosaure|plesiosaure|Quatre nageoires et souvent un très long cou. Il devait remonter pour respirer.|plesiosaure
+Le mosasaure|mosasaure|Ce géant des mers est proche des lézards et des serpents d’aujourd’hui.|mosasaure
+!animaux|Les animaux du monde|#2e7d5b|Le lion;Le tigre;L’éléphant;La girafe;Le loup;Le renard;L’ours polaire;Le dauphin;Le panda géant;Le koala;Le kangourou;L’ornithorynque;Le manchot empereur;Le castor;Les singes
+@La savane d’Afrique
+Le lion|lion|La crinière impressionne les rivaux. Un lion peut dormir jusqu’à vingt heures par jour.|lion
+L’éléphant d’Afrique|elephant|C’est le plus gros animal terrestre. Ses oreilles l’aident à se rafraîchir.|elephant
+La girafe|girafe|Sa langue sombre mesure environ 45 centimètres. Elle attrape les feuilles entre les épines.|girafe
+L’hippopotame|hippopotame|Il passe la journée dans l’eau et broute la nuit. Il paraît calme, mais il est très dangereux.|hippopotame
+Le rhinocéros blanc|rhinoceros|Sa corne est faite de kératine, comme tes ongles. On le tue pour elle, et il est très menacé.|rhinoceros
+La gazelle de Thomson|gazelle-de-thomson|Rapide et agile, elle fait de grands bonds pour échapper au guépard.|v-gazelle-de-thomson
+Le léopard|leopard|Il monte souvent ses proies dans un arbre, à l’abri des lions et des hyènes.|cmp-leopard
+Le lycaon|lycaon-animal|Chaque lycaon a des taches différentes. La meute chasse ensemble et nourrit les petits et les blessés.|v-lycaon-animal
+@Les forêts tropicales
+Le tigre|tigre|Le plus grand des félins. Il aime nager.|tigre
+Le jaguar|jaguar|Des petits points au milieu de ses taches le distinguent du léopard. Il vit en Amérique.|cmp-jaguar
+Le chimpanzé|chimpanze-commun|Il fabrique des outils, comme des bâtons pour attraper des termites. C’est l’un de nos plus proches cousins.|v-chimpanze-commun
+Le paresseux|paresseux|Il descend de son arbre environ une fois par semaine. Des algues poussent dans ses poils.|paresseux
+Le tamanoir|tamanoir|Sa langue peut mesurer 60 centimètres. Il avale des milliers de fourmis et de termites par jour.|v-tamanoir
+Le capybara|capybara|Le plus gros rongeur du monde peut dépasser 50 kilos. Il adore l’eau.|v-capybara
+L’ara hyacinthe|ara-hyacinthe|C’est l’un des plus grands perroquets : environ un mètre. Son bec casse des noix très dures.|v-ara-hyacinthe
+La plus petite chauve-souris|kitti-a-nez-de-porc|La kitti à nez de porc, de Thaïlande, pèse environ 2 grammes. Celle-ci est conservée dans un musée.|v-kitti-a-nez-de-porc
+@Montagnes et déserts
+Le panda géant|panda-geant|Il vit dans les montagnes de Chine et mange surtout du bambou.|panda-geant
+La panthère des neiges|panthere-des-neiges|Sa longue queue lui sert de balancier et d’écharpe. On l’observe très rarement.|v-panthere-des-neiges
+Le condor des Andes|condor-des-andes|Ses ailes dépassent 3 mètres d’envergure. Il plane des heures presque sans battre des ailes.|v-condor-des-andes
+Le lama|lama|Il porte des charges et donne sa laine. Quand il est fâché, il crache !|lama
+Le fennec|fennec|Le plus petit des renards. Ses grandes oreilles évacuent la chaleur.|v-fennec
+Le dromadaire|dromadaire|Sa bosse contient de la graisse, pas de l’eau. Il peut boire une centaine de litres en quelques minutes.|cmp-dromadaire
+Le manul|chat-de-pallas|Ce chat sauvage d’Asie a l’air grincheux. Sa fourrure est l’une des plus épaisses des félins.|v-chat-de-pallas
+@Les pays froids
+L’ours polaire|ours-polaire|Sous ses poils, sa peau est noire. Il a besoin de la banquise pour chasser.|ours-polaire
+Le manchot empereur|manchot-empereur|Le père couve l’œuf sur ses pattes pendant l’hiver de l’Antarctique.|manchot-empereur
+Le narval|narval|Sa « corne » est une dent qui peut dépasser 2 mètres. On la vendait autrefois comme corne de licorne.|v-narval
+Le bœuf musqué|boeuf-musque|Face aux loups, les adultes forment un cercle autour des petits.|v-boeuf-musque
+Le macareux moine|macareux-moine|Il peut porter plusieurs petits poissons à la fois dans son bec. Il niche aussi en Bretagne.|v-macareux-moine
+@L’Australie
+Le kangourou|kangourou|Le bébé naît grand comme un haricot et finit de grandir dans la poche.|kangourou
+Le koala|koala|Il ne mange presque que des feuilles d’eucalyptus et dort très longtemps.|koala
+L’ornithorynque|ornithorynque|Un mammifère qui pond des œufs !|ornithorynque
+L’échidné|echidne|Lui aussi pond des œufs. En danger, il se met en boule ou s’enterre.|v-echidne
+L’émeu|emeu|Il ne vole pas, mais court à près de 50 kilomètres par heure. C’est le père qui couve.|v-emeu
+@Chez nous, en France
+Le loup|loup|Revenu d’Italie au début des années 1990, il vit en famille.|loup
+Le lynx|lynx|Il porte de petits pinceaux de poils au bout des oreilles. On le trouve surtout dans le Jura.|lynx
+Le renard|renard|Il entend une souris sous la neige et plonge dessus.|renard
+Le cerf|cerf|Ses bois tombent chaque année et repoussent. À l’automne, il brame.|cerf
+Le blaireau|blaireau|Il creuse de grands terriers, utilisés par sa famille pendant des dizaines d’années.|blaireau
+Le castor|castor|Ses dents orange contiennent du fer. Il vit aussi au bord du Rhône et de la Durance.|castor
+Le desman des Pyrénées|desman-des-pyrenees|Ce cousin de la taupe a une petite trompe et nage dans les torrents. Il est très rare.|v-desman-des-pyrenees
+Le gypaète barbu|gypaete-barbu|Il lâche les os sur les rochers pour les casser, puis les avale.|v-gypaete-barbu
+La chevêche d’Athéna|cheveche-d-athena|Cette petite chouette était le symbole de la déesse Athéna. Elle sort parfois en plein jour.|v-cheveche-d-athena
+@Dans l’eau
+Le grand dauphin|dauphin|Chacun a un sifflement à lui, comme un prénom.|dauphin
+L’orque|orque|Le plus grand des dauphins. Chaque famille a ses propres cris.|cmp-orque
+Le cachalot|cachalot|Il plonge à plus de 1 000 mètres pour chasser le calmar.|cmp-cachalot
+La baleine à bosse|baleine-a-bosse|Les mâles chantent pendant des heures. Elle pèse une trentaine de tonnes et mange de minuscules crevettes et des petits poissons.|v-baleine-a-bosse
+Le grand requin blanc|grand-requin-blanc|Il sent les faibles courants électriques de ses proies.|v-grand-requin-blanc
+L’hippocampe|hippocampe|C’est le père qui porte les œufs dans sa poche.|hippocampe
+La méduse|meduse|Ni cerveau, ni cœur, ni os.|meduse
+Le dugong|dugong|On l’appelle « vache de mer », car il broute les herbes du fond. Les marins l’auraient pris pour une sirène.|v-dugong
+La loutre de mer|loutre-de-mer|Elle casse les coquillages avec une pierre, sur son ventre. Elle tient parfois sa voisine par la patte pour dormir.|v-loutre-de-mer
+@Les minuscules
+Le tardigrade|tardigrade|Long de moins d’un millimètre, il survit au gel, au manque d’eau et même à un séjour dans l’espace.|v-tardigrade
+!monde|Le tour du monde|#0f7078|Le Taj Mahal;La Grande Muraille de Chine;Les Incas et le Machu Picchu;Les Mayas;La statue de la Liberté;La tour Eiffel;New York;Le Cambodge;La Jordanie;Le Népal;La plus haute montagne;La Namibie
+@Europe
+La tour Eiffel|tour-eiffel|Paris, France. Construite pour l’Exposition de 1889, elle atteint 330 mètres avec ses antennes.|tour-eiffel
+L’Acropole|grece|Athènes, Grèce. Le Parthénon domine la ville depuis près de 2 500 ans.|grece
+Le Colisée|colisee-de-rome|Rome, Italie. Il pouvait accueillir au moins 50 000 spectateurs.|colisee-de-rome
+La basilique Saint-Pierre|vatican|Le Vatican est le plus petit pays du monde. Michel-Ange a dessiné la coupole de sa basilique.|vatican
+Westminster|royaume-uni|Londres, Royaume-Uni. Le Parlement siège dans ce palais. Big Ben est la grosse cloche de la tour.|royaume-uni
+Les moulins de Kinderdijk|pays-bas|Pays-Bas. Ils pompaient l’eau pour garder les terres au sec, car elles sont plus basses que la rivière.|pays-bas
+Saint-Basile|capitale-de-la-russie|Moscou, Russie. Cette cathédrale aux bulbes colorés a été bâtie au 16e siècle.|capitale-de-la-russie
+@Afrique
+Les pyramides de Gizeh|pyramides-d-egypte|Égypte. La plus grande a environ 4 500 ans.|pyramides-d-egypte
+La mosquée d’Agadez|niger|Niger. Elle est en terre crue. Les morceaux de bois qui dépassent servent d’échelle pour la réparer.|niger
+L’arche d’Aloba|tchad|Tchad. Le vent et l’eau ont creusé cette arche haute d’environ 120 mètres.|tchad
+Les chutes Victoria|zambie|Entre la Zambie et le Zimbabwe. Leur nom local veut dire « la fumée qui gronde ».|zambie
+Les dunes du Namib|namibie|Namibie. Certaines dépassent 300 mètres. Ce désert est l’un des plus anciens du monde.|namibie
+Le Kilimandjaro|tanzanie|Tanzanie. Le plus haut sommet d’Afrique est un volcan.|tanzanie
+Le Grand Zimbabwe|zimbabwe|Zimbabwe. Ces murs de pierre sans ciment entouraient une ville riche, entre le 11e et le 15e siècle.|zimbabwe
+Anse Source d’Argent|seychelles|Seychelles. Ces rochers de granite ont été arrondis par la pluie et le vent.|seychelles
+@Asie
+Pétra|jordanie|Jordanie. Les Nabatéens ont taillé leur ville dans la roche, il y a environ 2 000 ans.|jordanie
+Le Registan|ouzbekistan|Samarcande, Ouzbékistan. Trois grandes écoles couvertes de mosaïques, sur la route de la soie.|ouzbekistan
+Le Taj Mahal|taj-mahal|Agra, Inde. Un empereur l’a fait construire au 17e siècle pour sa femme Mumtaz Mahal.|taj-mahal
+L’Everest|plus-haute-montagne|Entre le Népal et la Chine. Il culmine à 8 849 mètres. Ici, il est vu depuis une navette spatiale.|plus-haute-montagne
+L’Annapurna|nepal|Népal. En 1950, des Français y ont gravi pour la première fois un sommet de plus de 8 000 mètres.|nepal
+Sigiriya|sri-lanka|Sri Lanka. Un roi a bâti son palais au sommet de ce rocher, au 5e siècle.|sri-lanka
+Bagan|birmanie|Birmanie. Plus de 2 000 temples et pagodes se dressent encore dans la plaine.|birmanie
+Angkor Vat|cambodge|Cambodge. C’est l’un des plus grands monuments religieux du monde. Il figure sur le drapeau du pays.|cambodge
+Borobudur|indonesie|Java, Indonésie. Ce temple bouddhiste du 9e siècle porte des centaines de statues de Bouddha.|indonesie
+La Grande Muraille|grande-muraille-de-chine|Chine. En comptant tous ses morceaux, elle dépasse 21 000 kilomètres.|grande-muraille-de-chine
+Le désert de Gobi|mongolie|Mongolie. Il y fait très chaud l’été, et jusqu’à −40 degrés l’hiver.|mongolie
+Les rizières en terrasses|philippines|Philippines. Les habitants de la montagne les creusent et les entretiennent depuis des siècles.|philippines
+Les Maldives|maldives|Environ 1 200 îles de corail, presque au niveau de la mer. La montée des eaux les menace.|maldives
+@Amériques
+New York|new-york|États-Unis. Manhattan est une île couverte de gratte-ciel.|new-york
+La statue de la Liberté|statue-de-la-liberte|New York, États-Unis. La France l’a offerte. Elle est verte parce que son cuivre a changé au contact de l’air.|statue-de-la-liberte
+Nuuk|groenland|Groenland. Cette petite capitale a des maisons de toutes les couleurs. Elles aidaient à reconnaître les métiers.|groenland
+Chichén Itzá|mayas|Mexique. En comptant la dernière plateforme, cette pyramide maya a 365 marches, une par jour de l’année.|mayas
+Le Grand Trou bleu|belize|Belize. Cette ancienne grotte effondrée fait environ 300 mètres de large et plus de 120 mètres de profondeur.|belize
+La citadelle Laferrière|haiti|Haïti. Elle a été bâtie après l’indépendance de 1804, pour se défendre si les Français revenaient.|haiti
+Le canal de Panama|panama|Panama. Des écluses font monter et descendre les bateaux entre deux océans, depuis 1914.|panama
+Le Machu Picchu|incas-et-le-machu-picchu|Pérou. Cette cité inca est perchée à environ 2 400 mètres.|incas-et-le-machu-picchu
+Le Corcovado|bresil|Rio de Janeiro, Brésil. La statue du Christ mesure 30 mètres, sans son socle.|bresil
+Les tours du Paine|chili|Patagonie, Chili. Au lever du jour, la roche devient orange.|chili
+@Océanie
+L’île de Pâques|ile-de-paques|Territoire du Chili, dans le Pacifique. Ses habitants y ont sculpté près de 900 statues géantes, les moaï.|v-ile-de-paques
+Le lac aux méduses|palaos|Palaos. Des millions de méduses y vivent. Leur piqûre se sent à peine.|palaos
 `.trim().split('\n')){if(l[0]==='!'){const [k,t,c,s]=l.slice(1).split('|');id=k;TH[k]={titre:t,coul:c,sujets:s.split(';'),V:[]};continue}if(l[0]==='@'){g=l.slice(1);continue}const [t,n,x,a]=l.split('|');TH[id].V.push({t,n,x,g,id,a})}}
  const FOND=['#c8402f','#2f8fb8','#d9a21b','#7b4a78','#4b7f52','#b8682a'];
  const el=(t,css,x)=>{const n=document.createElement(t);if(css)n.style.cssText=css;if(x!==undefined)n.textContent=x;return n};
@@ -7561,6 +7809,9 @@ André Vésale|vesale|En 1543, ce médecin publie un livre d’anatomie aux dess
   const cote='24.4,31.7 25,31.6 26,31.5 27.2,31.35 28.5,31.05 29.2,30.85 29.9,31.2 30.4,31.45 31,31.6 31.8,31.5 32.3,31.25 33.1,31.1 34.2,31.3 34.9,32.3 37.4,32.3 37.4,28 35.5,28 34.95,29.5 34.65,28.9 34.45,28.2 34.25,27.75 33.6,28.3 33.2,28.9 32.7,29.8 32.55,29.95 32.4,29.6 32.7,29 33.2,28.3 33.6,27.8 33.85,27.2 34.3,26.1 34.9,25.1 35.5,23.95 35.6,23 36.9,22 36.9,21.5 24.4,21.5',nil='31.3,21.5 31.62,22.34 32.5,23.2 32.9,24.09 32.87,24.98 32.55,25.3 32.64,25.7 32.72,26.16 32.24,26.05 31.7,26.56 31.18,27.18 30.9,27.65 30.75,28.1 31.1,29.07 31.25,29.85 31.2,30.15';
   const L=[['Gizeh',31.13,29.98,-1],['Saqqarah',31.22,29.55,1],['Amarna',30.9,27.65,-1],['Vallée des Rois',32.6,25.74,-1],['Louxor et Karnak',32.66,25.66,1],['Assouan',32.9,24.09,1],['Abou Simbel',31.62,22.34,-1],['Alexandrie',29.9,31.08,0]];
   const d=el('div','');d.innerHTML=`<svg viewBox="0 0 390 356" role="img" aria-label="Carte de l’Égypte et du Nil" style="display:block;width:100%;height:auto;border:2px solid #1f6f9c"><rect width="390" height="356" fill="#a9d3e6"/><polygon points="${P(cote)}" fill="#efc84a"/><polygon points="${P('31.2,30.15 30.4,31.42 31,31.58 31.8,31.48')}" fill="#7fae5a"/><g fill="none" stroke="#1f6f9c" stroke-linecap="round" stroke-linejoin="round"><polyline points="${P(nil)}" stroke="#7fae5a" stroke-width="11"/><polyline points="${P(nil)}" stroke-width="4"/><polyline points="${P('31.2,30.15 30.8,30.8 30.4,31.42')}" stroke-width="3"/><polyline points="${P('31.2,30.15 31.5,30.9 31.8,31.48')}" stroke-width="3"/></g><g font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#1d2145">${L.map(([t,a,b,s])=>`<circle cx="${X(a)}" cy="${Y(b)}" r="4" fill="#c8402f"/><text x="${X(a)+(s||-1)*9}" y="${Y(b)+(s?4:16)}" text-anchor="${s>0?'start':'end'}">${t}</text>`).join('')}</g><g font-family="system-ui,sans-serif" font-size="13" font-style="italic" fill="#17405a"><text x="12" y="16">Mer Méditerranée</text><text x="325" y="170">Mer</text><text x="325" y="185">Rouge</text><text x="30" y="190" fill="#7a5a10">Désert</text><text x="30" y="205" fill="#7a5a10">de Libye</text></g></svg>`;return d}
+ // Livrets dont aucune fiche n'est remplacée : seul le bouton s'ajoute sous la réponse.
+ const RECON='Images reconstituées d’après les fossiles. Personne ne connaît les vraies couleurs des dinosaures.';
+ const SANS=['rois','volcans','espace','dinos','animaux','monde'];
  // Page de garde : le schéma du volcan, sinon la première photo disponible.
  const couverture=T=>{const d=el('div');if(T===TH.volcans){const f=stitchKnowledge.fiches().find(c=>c.title==='Les volcans');if(f&&typeof liloDessins!=='undefined'){liloDessins.render(d,f);if(d.firstChild)return d}}const v=T.V.find(v=>ph(v));return v?(d.append(image(v,0,'width:100%;aspect-ratio:4/3')),d):null};
  let D=null;const ferme=()=>{lis('');D?.close()};
@@ -7571,22 +7822,22 @@ André Vésale|vesale|En 1543, ce médecin publie un livre d’anatomie aux dess
  function etagere(){const {h,z}=cadre({coul:'#1d2145'}),x=bt('✕',ferme);x.setAttribute('aria-label','Fermer les livrets');h.append(el('span','width:52px'),titreBarre('Les livrets d’images'),x);const g=el('div','max-width:1120px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:20px');for(const id of Object.keys(TH)){const T=TH[id],k=Math.max(0,T.V.findIndex(v=>ph(v))),b=el('button','display:block;align-self:start;border:2px solid '+T.coul+';padding:0;background:#fff;color:#1d2145;text-align:left;cursor:pointer;font:800 21px/1.2 system-ui,sans-serif');b.type='button';b.dataset.theme=id;b.onclick=()=>pages(T);b.append(image(T.V[k],k,'width:100%;aspect-ratio:8/5'),el('span','display:block;padding:12px 14px 2px',T.titre),el('span','display:block;padding:0 14px 12px;font-size:16px;font-weight:500',T.V.length+' vignettes'));g.append(b)}z.append(g)}
  function pages(T,k0){const {h,z}=cadre(T),x=bt('✕',ferme);x.setAttribute('aria-label','Fermer le livret');h.append(bt('‹ Livrets',etagere),titreBarre(T.titre),x);
   const p=el('div','max-width:1120px;margin:0 auto;background:#fff;border:2px solid '+T.coul+';padding:18px;box-sizing:border-box'),c=el('div','display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:22px;margin-bottom:22px'),liste=el('div','columns:2 170px;column-gap:18px');
-  T.V.forEach((v,k)=>{const b=bt(v.t,()=>vue(T,k),'display:block;width:100%;min-height:44px;padding:4px 6px;border-radius:8px;background:none;text-align:left;font-size:16px;font-weight:600;line-height:1.2;break-inside:avoid');liste.append(b)});const im=T===TH.egypte?carte():couverture(T);im?c.append(im,liste):(c.style.gridTemplateColumns='1fr',liste.style.columns='4 200px',c.append(liste));p.append(c);
+  T.V.forEach((v,k)=>{const b=bt(v.t,()=>vue(T,k),'display:block;width:100%;min-height:44px;padding:4px 6px;border-radius:8px;background:none;text-align:left;font-size:16px;font-weight:600;line-height:1.2;break-inside:avoid');liste.append(b)});const im=T===TH.egypte?carte():couverture(T);im?c.append(im,liste):(c.style.gridTemplateColumns='1fr',liste.style.columns='4 200px',c.append(liste));p.append(c);if(T===TH.dinos)p.append(el('p','margin:0;font-size:16px;color:#4d5468',RECON));
   let g='',G;T.V.forEach((v,k)=>{if(v.g!==g){g=v.g;p.append(el('h3','margin:22px 0 10px;font-size:24px;color:'+T.coul,g));G=el('div','display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,235px),1fr));gap:18px');p.append(G)}
    const b=el('button','display:block;align-self:start;width:100%;border:0;padding:0;background:none;color:inherit;text-align:left;cursor:pointer;font:inherit');b.type='button';b.dataset.vignette=v.n;b.onclick=()=>vue(T,k);b.append(image(v,k,'width:100%;aspect-ratio:1/1'),el('strong','display:block;margin:8px 0 3px;font-size:17px;line-height:1.2',v.t),el('span','display:block;font-size:16px;line-height:1.4',v.x));G.append(b)});
   z.append(p);if(k0>=0)p.querySelectorAll('[data-vignette]')[k0]?.scrollIntoView({block:'center'})}
  function vue(T,k){const v=T.V[k],{h,z}=cadre(T),x=bt('✕',ferme);x.setAttribute('aria-label','Fermer le livret');h.append(bt('‹ Livret',()=>pages(T,k)),titreBarre(`${v.g}   ${k+1} / ${T.V.length}`),x);
   const d=el('div','max-width:1120px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:22px;align-items:start'),t=el('div','background:#fff;padding:18px 22px;border:2px solid '+T.coul),g=el('div',''),i=ph(v);
-  if(i){i.style.cssText='display:block;width:100%;max-height:calc(100dvh - 190px);object-fit:contain;background:#20242f';g.append(i);if(i.legende)g.append(el('small','display:block;margin-top:6px;color:#4d5468;font-size:13px;overflow-wrap:anywhere',i.legende))}else{const f=schema(v);g.append(f||image(v,k,'width:100%;aspect-ratio:8/6'))}
+  if(i){i.style.cssText='display:block;width:100%;max-height:calc(100dvh - 190px);object-fit:contain;background:#20242f';g.append(i);const lg=[i.legende,T===TH.dinos?RECON:''].filter(Boolean).join(' ');if(lg)g.append(el('small','display:block;margin-top:6px;color:#4d5468;font-size:13px;overflow-wrap:anywhere',lg))}else{const f=schema(v);g.append(f||image(v,k,'width:100%;aspect-ratio:8/6'))}
   const s=bt('🔊 Lis-moi',()=>lis(v.t+'. '+v.x),'background:#ffe27a'),r=el('div','display:flex;gap:10px;flex-wrap:wrap;margin-top:18px'),a=bt('◀',()=>vue(T,(k+T.V.length-1)%T.V.length),'background:#e9eef2'),b=bt('▶',()=>vue(T,(k+1)%T.V.length),'background:'+T.coul+';color:#fff');a.setAttribute('aria-label','Image précédente');b.setAttribute('aria-label','Image suivante');r.append(a,s,b);
   t.append(el('h3','margin:0 0 10px;font-size:28px;line-height:1.15',v.t),el('p','margin:0;font-size:21px;line-height:1.5',v.x),r);d.append(g,t);z.append(d)}
  const pour=c=>c?Object.keys(TH).find(k=>TH[k].sujets.includes(c.title))||'':'';
  // Sous une réponse ou une carte : six vignettes, puis le livret entier. « principal » : elles remplacent le dessin.
- function vitrine(c){const id=pour(c);if(!id)return null;const T=TH[id],d=el('div','max-width:640px;margin:0 auto 12px;background:#fff;color:#1d2145;border:2px solid '+T.coul+';padding:12px;box-sizing:border-box;font-family:system-ui,sans-serif'),g=el('div','display:grid;grid-template-columns:repeat(3,1fr);gap:10px');d.dataset.livret=id;d.principal=c.title===T.sujets[0]&&id!=='volcans';
-  const b=bt('📚 '+T.titre+' : '+T.V.length+' vignettes',()=>ouvrir(id),'display:block;width:100%;margin-top:12px;white-space:normal;background:'+T.coul+';color:#fff');d.append(g,b);
+ function vitrine(c){const id=pour(c);if(!id)return null;const T=TH[id],d=el('div','max-width:640px;margin:0 auto 12px;background:#fff;color:#1d2145;border:2px solid '+T.coul+';padding:12px;box-sizing:border-box;font-family:system-ui,sans-serif'),g=el('div','display:grid;grid-template-columns:repeat(3,1fr);gap:10px');d.dataset.livret=id;d.principal=c.title===T.sujets[0]&&!SANS.includes(id);
+  const b=bt('📚 '+T.titre+' : '+T.V.length+' vignettes',()=>ouvrir(id),'display:block;width:100%;margin-top:12px;white-space:normal;background:'+T.coul+';color:#fff');if(!d.principal){d.style.cssText='max-width:640px;margin:12px auto;box-sizing:border-box';b.style.marginTop='0';d.append(b);return d}d.append(g,b);
   liloAlbum.charge().then(()=>{const avec=T.V.filter(v=>ph(v)),S=avec.slice(0,6);if(!S.length){g.remove();b.style.marginTop='0';return}g.style.gridTemplateColumns=`repeat(${Math.min(S.length,3)},1fr)`;for(const v of S){const k=T.V.indexOf(v),q=el('button','display:block;align-self:start;width:100%;min-width:0;border:0;padding:0;background:none;color:inherit;text-align:left;cursor:pointer;font:700 15px/1.2 system-ui,sans-serif');q.type='button';q.onclick=()=>ouvrir(id,v.n);q.append(image(v,k,'width:100%;margin-bottom:5px;aspect-ratio:'+(S.length===1?'8/5':'1/1')),v.t);g.append(q)}if(d.principal)d.dispatchEvent(new CustomEvent('photos'))});return d}
  // « ouvre le livret des Gaulois », « les livrets ».
- const MOTS={egypte:/egypt|pharaon/,gaulois:/gaul/,rome:/rom[ae]/,grece:/gre(?:ce|c)/,moyenage:/moyen age|chevalier|chateau/,volcans:/volcan/,prehistoire:/prehist|grotte/,revolution:/revolution/,guerre14:/grande guerre|premiere guerre|quatorze|tranchee/,corps:/corps/};
+ const MOTS={egypte:/egypt|pharaon/,gaulois:/gaul/,rome:/rom[ae]/,grece:/gre(?:ce|c)/,moyenage:/moyen age|chevalier|chateau/,volcans:/volcan/,prehistoire:/prehist|grotte/,revolution:/revolution/,guerre14:/grande guerre|premiere guerre|quatorze|tranchee/,corps:/corps/,rois:/\brois?\b|empereur|louis/,espace:/espace|planete|etoile/,dinos:/dinosaure/,animaux:/animaux|animal/,monde:/monde|voyage|monument/};
  const demande=q=>{const t=String(q).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z]+/g,' ').trim();if(!/\blivrets?\b/.test(t)||/piano|musique|note/.test(t))return null;const k=Object.keys(MOTS).find(k=>MOTS[k].test(t.replace(/^.*?livrets?/,'')));return k||(/^(?:lilo )?(?:(?:ouvre|montre|voir|donne)(?: moi)? )?(?:les |mes |le |des )?livrets?(?: d images)?$/.test(t)?'':null)};
  return {ouvrir,demande,ferme,pour,vitrine,themes:()=>TH}})();
 
