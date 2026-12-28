@@ -1,0 +1,48 @@
+name: V29 Lot 85 - rendu pedagogique
+on:
+  push:
+    branches: [gpt-v29-lot87-schemas-pedagogiques]
+    paths: ['.github/workflows/v29-rendu-lot87.yml']
+permissions:
+  contents: write
+jobs:
+  rendu:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            /outils/v29-schemas-lot87.py
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install Pillow
+      - name: Rendre exclusivement dix schémas originaux
+        run: |
+          set -euo pipefail
+          python outils/v29-schemas-lot87.py /tmp/images85
+          python - <<'PY'
+          import json,base64,hashlib
+          from pathlib import Path
+          from PIL import Image
+          files=Path('/tmp/images85')
+          p=Path('outils/v29-lot87-inspection');p.mkdir(exist_ok=True)
+          rows=json.loads((files/'empreintes.json').read_text())
+          assert len(rows)==10
+          for r in rows:
+              f=files/r['fichier'];raw=f.read_bytes()
+              assert hashlib.sha256(raw).hexdigest()==r['sha256']
+              with Image.open(f) as im:im.load();assert im.size==(960,600)
+              (p/(r['fichier']+'.b64')).write_text(base64.b64encode(raw).decode()+'\n')
+          (p/'empreintes.json').write_text(json.dumps(rows,ensure_ascii=False,indent=2)+'\n')
+          PY
+      - name: Sauvegarder exclusivement sur la branche dédiée
+        run: |
+          test "$GITHUB_REF_NAME" = gpt-v29-lot87-schemas-pedagogiques
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add --sparse outils/v29-lot87-inspection
+          git commit -m "V29 lot 87 : rendus WebP originaux, a controler visuellement"
+          git push origin HEAD:refs/heads/gpt-v29-lot87-schemas-pedagogiques
