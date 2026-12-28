@@ -1,0 +1,68 @@
+name: V29 Lot 57 - inspection des candidats reçus
+on:
+  push:
+    branches: [gpt-v29-lot57-collecte]
+    paths: ['.github/workflows/v29-inspection-lot57.yml']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  inspection:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: v29-vikidia-lot57-candidats
+          run-id: 52344641428
+          github-token: ${{ github.token }}
+          path: candidats
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install Pillow
+      - name: Vérifier fichiers et créer planches indexées
+        run: |
+          python - <<'PY'
+          import json, pathlib, hashlib, base64, io
+          from PIL import Image,ImageDraw
+          source=pathlib.Path('candidats')
+          dest=pathlib.Path('outils/v29-lot57-inspection')
+          dest.mkdir(parents=True,exist_ok=True)
+          rows=json.loads((source/'records.json').read_text())
+          manifest=json.loads(pathlib.Path('outils/v29-finitions-et-vikidia-candidats.json').read_text())
+          keys={x['fichier'] for x in manifest}
+          assert len(keys)==len(manifest)==231
+          seen=set()
+          for i,row in enumerate(rows):
+              p=source/row['fichier'];d=p.read_bytes()
+              assert row['fichier'] in keys and row['fichier'] not in seen
+              seen.add(row['fichier'])
+              assert hashlib.sha256(d).hexdigest()==row['sha256']
+              assert row['auteur'] and row['licence'] and row['source']
+              with Image.open(p) as im:
+                  assert im.format=='WEBP';im.load()
+                  row['dimensions']=list(im.size)
+              row['numero']=i+1
+          (dest/'records.json').write_text(json.dumps(rows,ensure_ascii=False,indent=2)+'\n')
+          for a in range(0,len(rows),8):
+              sheet=Image.new('RGB',(960,((len(rows[a:a+8])+1)//2)*330),'white')
+              draw=ImageDraw.Draw(sheet)
+              for i,row in enumerate(rows[a:a+8]):
+                  with Image.open(source/row['fichier']) as im:
+                      im.thumbnail((460,300))
+                      x=i%2*480;y=i//2*330
+                      sheet.paste(im,(x+(480-im.width)//2,y+(300-im.height)//2))
+                  draw.text((x+10,y+305),str(row['numero'])+' | '+row['fichier'][:55],fill='black')
+              buf=io.BytesIO();sheet.save(buf,'JPEG',quality=82)
+              (dest/f'planche-{a//8+1:02d}.jpg.b64').write_text(base64.b64encode(buf.getvalue()).decode())
+          print('Fichiers décodés et empreintes vérifiées:',len(rows))
+          PY
+      - name: Sauvegarder exclusivement les planches et notices
+        run: |
+          test "$GITHUB_REF_NAME" = gpt-v29-lot57-collecte
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add outils/v29-lot57-inspection
+          git commit -m "V29 lot57 : planches indexées et audit binaire des candidats"
+          git push origin HEAD:refs/heads/gpt-v29-lot57-collecte
