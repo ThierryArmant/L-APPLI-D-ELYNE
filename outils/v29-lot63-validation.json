@@ -1,0 +1,167 @@
+{
+  "statut": "13 schémas validés visuellement et vérifiés techniquement ; hors index commun",
+  "date": "2026-12-28",
+  "images": [
+    {
+      "titre": "Conformisme",
+      "fichier": "v-conformisme.webp",
+      "sha256": "55b40245b9d2349290937eb91c5c42dbbe1ff3b4603310a65fbfb9aa6b5f2dc2",
+      "largeur": 960,
+      "hauteur": 600,
+      "decision": "validé visuellement",
+      "format": "WebP",
+      "droits": "CC0 1.0",
+      "verification_pack_distant": "base64 identique au fichier local décodé",
+      "reference_documentaire": "https://www.cnrtl.fr/definition/conformisme"
+    },
+    {
+      "titre": "Mensonge",
+      "fichier": "v-mensonge.webp",
+      "sha256": "32bde5e9f579d6449841978eda83049425f88444b5e5e935fd9796825ad62062",
+      "largeur": 960,
+      "hauteur": 600,
+      "decision": "validé visuellement",
+      "format": "WebP",
+      "droits": "CC0 1.0",
+      "verification_pack_distant": "base64 identique au fichier local décodé",
+      "reference_documentaire": "exemple original de principe"
+    },
+    {
+      "titre": "Liberté de religion",
+      "fichier": "v-liberte-de-religion.webp",
+      "sha256": "8cb6b52ebf8bab97de7ebe4b6dc3c7b57c21840df2f47c1df806881cb5b2a806",
+      "largeur": 960,
+      "hauteur": 600,
+      "decision": "validé visuellement",
+      "format": "WebP",
+      "droits": "CC0 1.0",
+      "verification_pack_distant": "base64 identique au fichier local décodé",
+      "reference_documentaire": "https://vie-publique.fr/fiches/23873-quest-ce-que-la-liberte-religieuse"
+    },
+    {
+      "titre": "Glottophobie",
+      "fichier": "v-glottophobie.webp",
+      "sha256": "e88a147d9c3e54de4324ce927dc299e52b8d82b53009b5fd46ed36d5eca7c993",
+      "largeur": 960,
+      "hauteur": 600,
+      "decision": "validé visuellement",
+      "format": "WebP",
+      "droits": "CC0 1.0",
+      "verification_pack_distant": "base64 identique au fichier local décodé",
+      "reference_documentaire": "exemple original de principe"
+    },
+    {
+      "titre": "Harcèlement scolaire",
+      "fichier": "v-harcelement-scolaire.webp",
+      "sha256": "7855ed433788d09b14c75c9f86b613406805c840f20ddbf267942de3e664a55a",
+      "largeur": 960,
+      "hauteur": 600,
+      "decision": "validé visuellement",
+      "format": "WebP",
+      "droits": "CC0 1.0",
+      "verification_pack_distant": "base64 identique au fichier local décodé",
+      "reference_documentaire": "https://www.education.gouv.fr/non-au-harcelement/qu-est-ce-que-le-harcelement-325361"
+    },
+    {
+      "titre": "Taylorisme",
+      "fichier": "v-taylorisme.webp",
+      "sha256": "49834b826cebacb57bfc3387b41c9fa54461d19e84296f4ce55efaa17b8b2a07",
+      "largeur": 960,
+      "hauteur": 600,
+      "decision": "validé visuellement",
+      "format": "WebP",
+      "droits": "CC0 1.0",
+      "verification_pack_distant": "base64 identique au fichier local décodé",
+      "reference_documentaire": "https://junior.universalis.fr/encyclopedie/taylorisme"
+    },
+    {
+      "titre": "Seuil de pauvreté",
+      "fichier": "v-seuil-de-pauvrete.webp",
+      "sha256": "6a6f4a6198daf1c16d33118d8f392862edb1a62ad9ec0ec689c7ac4548ee9f51",
+      "largeur": 960,
+      "hauteur": 600,
+      "decision": "validé visuellement",
+      "format": "WebP",
+      "droits": "CC0 1.0",
+      "verification_pack_distant": "base64 identique au fichier local décodé",
+      "reference_documentaire": "https://www.insee.fr/fr/metadonnees/definition/c1653"
+    },
+    {
+      "titre": "Utopie",
+      "fichier": "v-utopie.webp",
+      "sha256": "1f9712540939798d7a147f38e41908c2f1620a7dc1aad44f1fac9b89b3938a10",
+      "largeur": 960,
+      "hauteur": 600,
+      "decision": "validé visuellement",
+      "format": "WebP",
+      "droits": "CC0 1.0",
+      "verification_pack_distant": "base64 identique au fichier local décodé",
+      "reference_documentaire": "https://www.cnrtl.fr/definition/Utopie"
+    },
+    {
+      "titre": "Échelle de Beaufort",
+      "fichier": "v-echelle-de-beaufort.webp",
+      "sha256": "5b1534686612b8dc94fca7f70c965ce3e2397521407e12c39ac3e3d7a9b59850",
+      "largeur": 960,
+      "hauteur": 600,
+      "decision": "validé visuellement",
+      "format": "WebP",
+      "droits": "CC0 1.0",
+      "verification_pack_distant": "base64 identique au fichier local décodé",
+      "reference_documentaire": "https://weather.metoffice.gov.uk/guides/coast-and-sea/beaufort-scale"
+    },
+    {
+      "titre": "Croûte terrestre",
+      "fichier": "v-croute-terrestre.webp",
+      "sha256": "4fc49e66672bdf1554e4d7871ae460bf4dd8e934c71a64c7ca653ae7f9406aac",
+      "largeur": 960,
+      "hauteur": 600,
+      "decision": "validé visuellement",
+      "format": "WebP",
+      "droits": "CC0 1.0",
+      "verification_pack_distant": "base64 identique au fichier local décodé",
+      "reference_documentaire": "https://pubs.usgs.gov/gip/dynamic/inside.html"
+    },
+    {
+      "titre": "Cratère météoritique",
+      "fichier": "v-cratere-meteoritique.webp",
+      "sha256": "7bb8b903900f8c854905cbf3d4988a2be1f036c2e4914e1d7d78d15df09a1069",
+      "largeur": 960,
+      "hauteur": 600,
+      "decision": "validé visuellement",
+      "format": "WebP",
+      "droits": "CC0 1.0",
+      "verification_pack_distant": "base64 identique au fichier local décodé",
+      "reference_documentaire": "https://www.usgs.gov/faqs/how-can-i-tell-if-i-have-found-impact-crater"
+    },
+    {
+      "titre": "Jeu de rôle",
+      "fichier": "v-jeu-de-role.webp",
+      "sha256": "ad24051852d26e78d9cecc182b6796dc1b93d1e54faba7930f31acdaa52a49da",
+      "largeur": 960,
+      "hauteur": 600,
+      "decision": "validé visuellement",
+      "format": "WebP",
+      "droits": "CC0 1.0",
+      "verification_pack_distant": "base64 identique au fichier local décodé",
+      "reference_documentaire": "exemple original de principe"
+    },
+    {
+      "titre": "Histoire de la Terre",
+      "fichier": "v-histoire-de-la-terre.webp",
+      "sha256": "20b587df85bdd9dfd5cdb8f31faef8730fcd51387430b7dcb7b24822ed881778",
+      "largeur": 960,
+      "hauteur": 600,
+      "decision": "validé visuellement",
+      "format": "WebP",
+      "droits": "CC0 1.0",
+      "verification_pack_distant": "base64 identique au fichier local décodé",
+      "reference_documentaire": "https://nightsky.jpl.nasa.gov/media/documents/resources/LIUEarthTimeline.pdf"
+    }
+  ],
+  "notes": [
+    "Aucune photographie simulée. Exemples fictifs indiqués.",
+    "Corrections visuelles après lecture de la première planche : Mensonge, Croûte terrestre, Glottophobie, Utopie, Conformisme, Histoire de la Terre. Planche relue après les modifications.",
+    "Audit de l'index réel à faire sur la branche de contrôle après import des packs."
+  ]
+}
