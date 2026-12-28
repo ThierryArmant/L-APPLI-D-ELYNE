@@ -1,0 +1,642 @@
+{
+  "collecte": 52268760990,
+  "artefact": 18041840015,
+  "candidats": 111,
+  "decisions": [
+    {
+      "fichier": "livret-prehistoire-meule.webp",
+      "decision": "validé",
+      "motif": "Vitrine néolithique de l’Ulster Museum : meule dormante et molette (inventaire n° 6), parmi les outils présentés"
+    },
+    {
+      "fichier": "livret-egypte-akhenaton.webp",
+      "decision": "validé",
+      "motif": "Buste monumental d’Akhenaton provenant du temple d’Aton à Karnak"
+    },
+    {
+      "fichier": "livret-egypte-anubis.webp",
+      "decision": "validé",
+      "motif": "Anubis auprès d’une momie, peinture de la tombe de Sennedjem à Deir el-Médineh"
+    },
+    {
+      "fichier": "livret-egypte-moisson.webp",
+      "decision": "validé",
+      "motif": "Travaux des champs et moisson, peinture de la tombe de Sennedjem à Deir el-Médineh"
+    },
+    {
+      "fichier": "marco-polo-document.webp",
+      "decision": "validé",
+      "motif": "Mosaïque historique représentant Marco Polo, palais Doria-Tursi à Gênes ; pas un portrait photographique"
+    },
+    {
+      "fichier": "magellan-document.webp",
+      "decision": "validé",
+      "motif": "Portrait peint historique attribué à un auteur inconnu, représentant Fernand de Magellan"
+    },
+    {
+      "fichier": "capitale-de-l-indonesie.webp",
+      "decision": "validé",
+      "motif": "Vue urbaine de Jakarta, capitale actuelle de l’Indonésie au 28 décembre 2026 ; transfert légal à Nusantara encore en attente"
+    },
+    {
+      "fichier": "guinee.webp",
+      "decision": "validé",
+      "motif": "Vue aérienne de Conakry, capitale de la Guinée"
+    },
+    {
+      "fichier": "somalie.webp",
+      "decision": "validé",
+      "motif": "Vue aérienne de la côte de Mogadiscio, capitale de la Somalie"
+    },
+    {
+      "fichier": "erythree.webp",
+      "decision": "validé",
+      "motif": "Vue d’Asmara, capitale de l’Érythrée"
+    },
+    {
+      "fichier": "vivaldi-document.webp",
+      "decision": "validé",
+      "motif": "Gravure de François Morellon la Cave traditionnellement identifiée comme Antonio Vivaldi"
+    },
+    {
+      "fichier": "diana-princesse-de-galles.webp",
+      "decision": "validé",
+      "motif": "Diana, princesse de Galles, à la Maison-Blanche en 1985"
+    },
+    {
+      "fichier": "beyonce.webp",
+      "decision": "validé",
+      "motif": "Beyoncé sur scène à Rome en 2018"
+    },
+    {
+      "fichier": "k-pop.webp",
+      "decision": "validé",
+      "motif": "Deux membres du groupe sud-coréen BTS, séance photographique de 2014 ; exemple de K-pop, pas le groupe complet"
+    },
+    {
+      "fichier": "disneyland-paris.webp",
+      "decision": "validé",
+      "motif": "Entrée de Disneyland Paris, photographie du 2 août 2026"
+    },
+    {
+      "fichier": "poupees-et-les-peluches.webp",
+      "decision": "non compté",
+      "motif": "Ours seul : fiche au titre poupées et peluches, attendre une poupée et une meilleure présentation."
+    },
+    {
+      "fichier": "camargue-document.webp",
+      "decision": "validé",
+      "motif": "Chevaux Camargue photographiés dans les marais"
+    },
+    {
+      "fichier": "shetland-document.webp",
+      "decision": "validé",
+      "motif": "Poney Shetland photographié en Israël"
+    },
+    {
+      "fichier": "v-abbe-de-l-epee.webp",
+      "decision": "validé",
+      "motif": "Gravure ancienne représentant Charles-Michel de L’Épée"
+    },
+    {
+      "fichier": "v-abbe-pierre.webp",
+      "decision": "validé",
+      "motif": "Abbé Pierre — photographie documentaire"
+    },
+    {
+      "fichier": "v-abd-al-rahman-ier.webp",
+      "decision": "validé",
+      "motif": "Statue d’Abd al-Rahman Ier à Almuñécar ; représentation sculptée, non portrait d’époque"
+    },
+    {
+      "fichier": "v-abel-gance.webp",
+      "decision": "validé",
+      "motif": "Abel Gance — photographie documentaire"
+    },
+    {
+      "fichier": "v-abel-tasman.webp",
+      "decision": "validé",
+      "motif": "Portrait peint d’Abel Tasman par Jacob Gerritsz. Cuyp"
+    },
+    {
+      "fichier": "v-abolition-des-privileges.webp",
+      "decision": "non compté",
+      "motif": "Fiche déjà illustrée par un document validé au lot 41."
+    },
+    {
+      "fichier": "v-accenteur-alpin.webp",
+      "decision": "validé",
+      "motif": "Accenteur alpin — photographie documentaire"
+    },
+    {
+      "fichier": "v-aden.webp",
+      "decision": "validé",
+      "motif": "Aden — photographie documentaire"
+    },
+    {
+      "fichier": "v-adrien-maurice-de-noailles.webp",
+      "decision": "validé",
+      "motif": "Portrait peint d’Adrien Maurice de Noailles, d’après François de Troy"
+    },
+    {
+      "fichier": "v-adrienne-lecouvreur.webp",
+      "decision": "validé",
+      "motif": "Adrienne Lecouvreur dans le rôle de Cornélie, peinture de Charles-Antoine Coypel"
+    },
+    {
+      "fichier": "v-agrippine-l-ainee.webp",
+      "decision": "validé",
+      "motif": "Portrait en marbre d’Agrippine l’Aînée, musée archéologique national de Venise"
+    },
+    {
+      "fichier": "v-ahmed-ben-bella.webp",
+      "decision": "validé",
+      "motif": "Ahmed Ben Bella — photographie documentaire"
+    },
+    {
+      "fichier": "v-ahmed-sekou-toure.webp",
+      "decision": "validé",
+      "motif": "Ahmed Sékou Touré — photographie documentaire"
+    },
+    {
+      "fichier": "v-aigle-imperial.webp",
+      "decision": "validé",
+      "motif": "Aigle impérial, jeune oiseau en cours de mue"
+    },
+    {
+      "fichier": "v-alain-philosophe.webp",
+      "decision": "validé",
+      "motif": "Alain (philosophe) — photographie documentaire"
+    },
+    {
+      "fichier": "v-albert-uderzo.webp",
+      "decision": "validé",
+      "motif": "Albert Uderzo — photographie documentaire"
+    },
+    {
+      "fichier": "v-alexander-graham-bell.webp",
+      "decision": "validé",
+      "motif": "Alexander Graham Bell — photographie documentaire"
+    },
+    {
+      "fichier": "v-alexandra-david-neel.webp",
+      "decision": "validé",
+      "motif": "Alexandra David-Néel — photographie documentaire"
+    },
+    {
+      "fichier": "v-alexandre-soljenitsyne.webp",
+      "decision": "validé",
+      "motif": "Alexandre Soljenitsyne — photographie documentaire"
+    },
+    {
+      "fichier": "v-alexis-v-doukas-murzuphle.webp",
+      "decision": "validé",
+      "motif": "Miniature historique de l’empereur byzantin Alexis V Doukas"
+    },
+    {
+      "fichier": "v-ambrussum.webp",
+      "decision": "validé",
+      "motif": "Voie pavée du site archéologique d’Ambrussum"
+    },
+    {
+      "fichier": "v-amedeo-modigliani.webp",
+      "decision": "validé",
+      "motif": "Amedeo Modigliani — photographie documentaire"
+    },
+    {
+      "fichier": "v-amerigo-vespucci.webp",
+      "decision": "validé",
+      "motif": "Portrait peint ancien d’Amerigo Vespucci"
+    },
+    {
+      "fichier": "v-ammout.webp",
+      "decision": "validé",
+      "motif": "Ammout dans le Livre des morts d’Ani : représentation mythologique égyptienne"
+    },
+    {
+      "fichier": "v-amou-daria.webp",
+      "decision": "validé",
+      "motif": "Delta de l’Amou-Daria vu depuis l’espace, image NASA"
+    },
+    {
+      "fichier": "v-amphitheatre-d-el-jem.webp",
+      "decision": "validé",
+      "motif": "Amphithéâtre romain d’El Jem, Tunisie"
+    },
+    {
+      "fichier": "v-amphitrite.webp",
+      "decision": "validé",
+      "motif": "Amphitrite figurée sur un camée antique remanié à la Renaissance"
+    },
+    {
+      "fichier": "v-andre-leo.webp",
+      "decision": "validé",
+      "motif": "André Léo — photographie documentaire"
+    },
+    {
+      "fichier": "v-andre-marie-ampere.webp",
+      "decision": "validé",
+      "motif": "Portrait peint d’André-Marie Ampère conservé au musée de Poleymieux"
+    },
+    {
+      "fichier": "v-andrea-palladio.webp",
+      "decision": "validé",
+      "motif": "Portrait peint d’Andrea Palladio, copie du XVIIe siècle"
+    },
+    {
+      "fichier": "v-anne-fine.webp",
+      "decision": "validé",
+      "motif": "Anne Fine, photographie extraite d’une vidéo libre de 2024"
+    },
+    {
+      "fichier": "v-anne-robert-jacques-turgot.webp",
+      "decision": "validé",
+      "motif": "Portrait peint attribué à Antoine Graincourt, représentant Turgot"
+    },
+    {
+      "fichier": "v-annie-ernaux.webp",
+      "decision": "validé",
+      "motif": "Annie Ernaux — photographie documentaire"
+    },
+    {
+      "fichier": "v-anton-tchekhov.webp",
+      "decision": "validé",
+      "motif": "Anton Tchekhov — photographie documentaire"
+    },
+    {
+      "fichier": "v-antonio-lopez-garcia.webp",
+      "decision": "validé",
+      "motif": "Antonio López García — photographie documentaire"
+    },
+    {
+      "fichier": "v-arapaima.webp",
+      "decision": "validé",
+      "motif": "Arapaima gigas en aquarium"
+    },
+    {
+      "fichier": "v-arc-de-triomphe-de-l-etoile.webp",
+      "decision": "validé",
+      "motif": "Arc de triomphe de l'Étoile — photographie documentaire"
+    },
+    {
+      "fichier": "v-aretha-franklin.webp",
+      "decision": "validé",
+      "motif": "Aretha Franklin — photographie documentaire"
+    },
+    {
+      "fichier": "v-argali.webp",
+      "decision": "validé",
+      "motif": "Argali — photographie documentaire"
+    },
+    {
+      "fichier": "v-armand-emmanuel-du-plessis-de-richelieu.webp",
+      "decision": "validé",
+      "motif": "Portrait peint du duc de Richelieu par Thomas Lawrence"
+    },
+    {
+      "fichier": "v-arnould-de-metz.webp",
+      "decision": "validé",
+      "motif": "Saint Arnould de Metz représenté sur un vitrail de la chapelle Sainte-Glossinde"
+    },
+    {
+      "fichier": "v-arthur-dove.webp",
+      "decision": "validé",
+      "motif": "Arthur Dove — photographie documentaire"
+    },
+    {
+      "fichier": "v-arthur-rackham.webp",
+      "decision": "validé",
+      "motif": "Autoportrait peint d’Arthur Rackham"
+    },
+    {
+      "fichier": "v-arthur-rubinstein.webp",
+      "decision": "validé",
+      "motif": "Arthur Rubinstein — photographie documentaire"
+    },
+    {
+      "fichier": "v-arthur-schopenhauer.webp",
+      "decision": "validé",
+      "motif": "Portrait peint d’Arthur Schopenhauer par Jules Lunteschütz"
+    },
+    {
+      "fichier": "v-aspirine.webp",
+      "decision": "validé",
+      "motif": "Modèle moléculaire de l’acide acétylsalicylique (aspirine), et non photographie de médicament"
+    },
+    {
+      "fichier": "v-assommoir.webp",
+      "decision": "validé",
+      "motif": "Assommoir dans la salle de la herse de Castle Rushen, avec mannequins et scène historique reconstituée au musée"
+    },
+    {
+      "fichier": "v-assouan.webp",
+      "decision": "validé",
+      "motif": "Assouan — photographie documentaire"
+    },
+    {
+      "fichier": "v-astrophysique.webp",
+      "decision": "validé",
+      "motif": "Nébuleuse annulaire M57, exemple d’objet étudié en astrophysique ; image Hubble, couleurs astronomiques traitées"
+    },
+    {
+      "fichier": "v-atlas-mythologie.webp",
+      "decision": "validé",
+      "motif": "Atlas portant la sphère céleste, sculpture romaine dite Atlas Farnèse, musée archéologique de Naples"
+    },
+    {
+      "fichier": "v-augustin-d-hippone.webp",
+      "decision": "validé",
+      "motif": "Saint Augustin dans son cabinet, peinture de Sandro Botticelli"
+    },
+    {
+      "fichier": "v-aung-san-suu-kyi.webp",
+      "decision": "validé",
+      "motif": "Aung San Suu Kyi — photographie documentaire"
+    },
+    {
+      "fichier": "v-aurochs.webp",
+      "decision": "validé",
+      "motif": "Squelette fossile d’aurochs dit de Vig, trouvé au Danemark ; animal disparu"
+    },
+    {
+      "fichier": "v-babiroussa.webp",
+      "decision": "validé",
+      "motif": "Babiroussa — photographie documentaire"
+    },
+    {
+      "fichier": "v-bande-dessinee.webp",
+      "decision": "validé",
+      "motif": "Planche historique de bande dessinée Little Nemo in Slumberland, par Winsor McCay"
+    },
+    {
+      "fichier": "v-barbastelle-d-europe.webp",
+      "decision": "validé",
+      "motif": "Tête de barbastelle d’Europe, photographie rapprochée"
+    },
+    {
+      "fichier": "v-barcelonnette.webp",
+      "decision": "validé",
+      "motif": "Barcelonnette — photographie documentaire"
+    },
+    {
+      "fichier": "v-barrage-de-malpasset.webp",
+      "decision": "validé",
+      "motif": "Ruines du barrage de Malpasset, état photographié en 2014"
+    },
+    {
+      "fichier": "v-baruch-spinoza.webp",
+      "decision": "validé",
+      "motif": "Portrait peint ancien de Baruch Spinoza"
+    },
+    {
+      "fichier": "v-bataille-d-anvers.webp",
+      "decision": "validé",
+      "motif": "Carte postale d’époque : destruction du pont sur l’Escaut à Anvers, Première Guerre mondiale"
+    },
+    {
+      "fichier": "v-bataille-de-liege.webp",
+      "decision": "validé",
+      "motif": "Illustration historique d’Anton Hoffmann parue en 1919 représentant la bataille de Liège"
+    },
+    {
+      "fichier": "v-bataille-de-varsovie-1915.webp",
+      "decision": "validé",
+      "motif": "Photographie d’époque de Varsovie pendant l’occupation allemande en 1915, conséquence de la bataille"
+    },
+    {
+      "fichier": "v-bataille-des-pyramides.webp",
+      "decision": "validé",
+      "motif": "Bataille des Pyramides, tableau historique peint par Antoine-Jean Gros en 1810, non photographie"
+    },
+    {
+      "fichier": "v-beaufort-fromage.webp",
+      "decision": "validé",
+      "motif": "Beaufort (fromage) — photographie documentaire"
+    },
+    {
+      "fichier": "v-bejaia.webp",
+      "decision": "validé",
+      "motif": "Cap Carbon, site littoral près de Béjaïa, Algérie"
+    },
+    {
+      "fichier": "v-bela-bartok.webp",
+      "decision": "validé",
+      "motif": "Béla Bartók — photographie documentaire"
+    },
+    {
+      "fichier": "v-benjamin-constant.webp",
+      "decision": "validé",
+      "motif": "Portrait historique de Benjamin Constant attribué à Lina Vallier"
+    },
+    {
+      "fichier": "v-bernard-palissy.webp",
+      "decision": "validé",
+      "motif": "Portrait gravé de Bernard Palissy, d’après Charles Durupt"
+    },
+    {
+      "fichier": "v-bertrand-du-guesclin.webp",
+      "decision": "validé",
+      "motif": "Gisant sculpté de Bertrand du Guesclin, basilique de Saint-Denis"
+    },
+    {
+      "fichier": "v-bibracte.webp",
+      "decision": "non compté",
+      "motif": "Fiche déjà illustrée par la porte du Rebout."
+    },
+    {
+      "fichier": "v-blaise-cendrars.webp",
+      "decision": "validé",
+      "motif": "Blaise Cendrars — photographie documentaire"
+    },
+    {
+      "fichier": "v-blennie-ocellee.webp",
+      "decision": "validé",
+      "motif": "Blennie ocellée — photographie documentaire"
+    },
+    {
+      "fichier": "v-abricot-des-antilles.webp",
+      "decision": "validé",
+      "motif": "Abricot des Antilles (Mammea americana) : fruit entier et fruit ouvert montrant la graine"
+    },
+    {
+      "fichier": "v-adolphe-sax.webp",
+      "decision": "validé",
+      "motif": "Portrait photographique ancien d’Adolphe Sax, collection Paris Musées"
+    },
+    {
+      "fichier": "v-alexandre-scriabine.webp",
+      "decision": "validé",
+      "motif": "Portrait dessiné d’Alexandre Scriabine, par Louis Velfert"
+    },
+    {
+      "fichier": "v-anna-pavlova.webp",
+      "decision": "non compté",
+      "motif": "Anna Pavlova : photographie de dos, visage trop peu visible ; rechercher un portrait."
+    },
+    {
+      "fichier": "v-antennaire-des-sargasses.webp",
+      "decision": "validé",
+      "motif": "Antennaire des sargasses (Histrio histrio), camouflée parmi les algues"
+    },
+    {
+      "fichier": "v-arnold-schonberg.webp",
+      "decision": "validé",
+      "motif": "Autoportrait peint d’Arnold Schönberg"
+    },
+    {
+      "fichier": "v-assemblee-nationale-france.webp",
+      "decision": "validé",
+      "motif": "Façade nord du palais Bourbon, siège de l’Assemblée nationale française"
+    },
+    {
+      "fichier": "v-aubepine.webp",
+      "decision": "validé",
+      "motif": "Aubépine monogyne en fleurs"
+    },
+    {
+      "fichier": "v-basse-autriche.webp",
+      "decision": "validé",
+      "motif": "Vue de Melk depuis l’abbaye, Basse-Autriche"
+    },
+    {
+      "fichier": "v-bataille-de-namur.webp",
+      "decision": "validé",
+      "motif": "Document imprimé d’époque : forteresse de Namur et pont détruit en 1914, reproduit dans un ouvrage publié en 1919"
+    },
+    {
+      "fichier": "v-beluga-baleine.webp",
+      "decision": "validé",
+      "motif": "Béluga (Delphinapterus leucas) photographié en aquarium"
+    },
+    {
+      "fichier": "v-berger-blanc-suisse.webp",
+      "decision": "validé",
+      "motif": "Berger blanc suisse — photographie documentaire"
+    },
+    {
+      "fichier": "v-bertrade-de-laon.webp",
+      "decision": "validé",
+      "motif": "Gisant de Bertrade de Laon, basilique Saint-Denis"
+    },
+    {
+      "fichier": "v-bibliotheque-municipale-de-lyon.webp",
+      "decision": "validé",
+      "motif": "Entrée de la bibliothèque municipale de Lyon, Part-Dieu, 2022"
+    },
+    {
+      "fichier": "v-blob.webp",
+      "decision": "validé",
+      "motif": "Blob (Physarum polycephalum), plasmode jaune sur du bois"
+    },
+    {
+      "fichier": "v-acide-desoxyribonucleique.webp",
+      "decision": "validé",
+      "motif": "Schéma moléculaire de l’ADN en double hélice"
+    },
+    {
+      "fichier": "v-adenosine-triphosphate.webp",
+      "decision": "validé",
+      "motif": "Formule développée de l’adénosine triphosphate (ATP)"
+    },
+    {
+      "fichier": "v-avocat-metier.webp",
+      "decision": "validé",
+      "motif": "Alexandre Novion, avocat, interrogé par la presse en 2023 ; exemple réel du métier"
+    },
+    {
+      "fichier": "v-blason.webp",
+      "decision": "non compté",
+      "motif": "Fiche déjà illustrée par le Codex Manesse."
+    },
+    {
+      "fichier": "v-bataille-de-caporetto.webp",
+      "decision": "validé",
+      "motif": "Prisonniers italiens à Cividale après Caporetto, 1917 ; archives de guerre de Vienne"
+    },
+    {
+      "fichier": "v-attaque-d-un-chateau-fort.webp",
+      "decision": "validé",
+      "motif": "Enluminure du XVe siècle représentant le siège de Château-Gaillard"
+    }
+  ],
+  "comparaisons": [
+    {
+      "fichier": "marco-polo-et-magellan.webp",
+      "titre": "Marco Polo et Magellan",
+      "genre": "histoire",
+      "note": "Documents de représentation historique, pas des photographies ; Marco Polo voyage en Asie tandis que l’expédition de Magellan accomplit le premier tour du monde.",
+      "elements": [
+        {
+          "fichier": "marco-polo-document.webp",
+          "nom": "Marco Polo",
+          "detail": "Mosaïque historique de Gênes."
+        },
+        {
+          "fichier": "magellan-document.webp",
+          "nom": "Fernand de Magellan",
+          "detail": "Portrait peint historique."
+        }
+      ]
+    },
+    {
+      "fichier": "bach-vivaldi-et-chopin.webp",
+      "titre": "Bach, Vivaldi et Chopin",
+      "genre": "histoire",
+      "note": "Documents historiques authentiques ; l’identification du portrait de Vivaldi repose sur une attribution traditionnelle.",
+      "elements": [
+        {
+          "fichier": "v-johann-sebastian-bach.webp",
+          "nom": "Jean-Sébastien Bach",
+          "detail": "Portrait peint par Haussmann."
+        },
+        {
+          "fichier": "vivaldi-document.webp",
+          "nom": "Antonio Vivaldi",
+          "detail": "Gravure traditionnellement attribuée à Vivaldi."
+        },
+        {
+          "fichier": "v-frederic-chopin.webp",
+          "nom": "Frédéric Chopin",
+          "detail": "Photographie historique de Louis-Auguste Bisson."
+        }
+      ]
+    },
+    {
+      "fichier": "races-de-chevaux.webp",
+      "titre": "Les races de chevaux",
+      "genre": "races",
+      "note": "Quatre races de tailles et aptitudes différentes ; les photos ne sont pas à la même échelle.",
+      "elements": [
+        {
+          "fichier": "v-pur-sang-anglais.webp",
+          "nom": "Pur-sang anglais",
+          "detail": "Cheval sélectionné pour les courses."
+        },
+        {
+          "fichier": "v-percheron.webp",
+          "nom": "Percheron",
+          "detail": "Grand et puissant cheval de trait."
+        },
+        {
+          "fichier": "camargue-document.webp",
+          "nom": "Camargue",
+          "detail": "Robe souvent grise à l’âge adulte."
+        },
+        {
+          "fichier": "shetland-document.webp",
+          "nom": "Shetland",
+          "detail": "Poney petit et robuste."
+        }
+      ]
+    }
+  ],
+  "verification_jakarta": "https://www.bernama.com/en/region/news.php?id=2649369",
+  "verification_conakry": "https://commons.wikimedia.org/wiki/File:Conakry.jpg",
+  "verification_abricot": "https://commons.wikimedia.org/wiki/File:Mammee_apple.jpg",
+  "verification_caporetto": "https://commons.wikimedia.org/wiki/File:GefangeneCividale.jpg",
+  "correction_aspirine": {
+    "avant": "L'acide acétylsalicylique est extrait des fleurs de Spiraea ulmaria.",
+    "apres": "L’acide acétylsalicylique est fabriqué par synthèse chimique à partir de l’acide salicylique.",
+    "source": "https://www.pedagogie.ac-aix-marseille.fr/upload/docs/application/pdf/2022-06/aspirine.pdf"
+  }
+}

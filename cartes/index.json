@@ -14722,6 +14722,1172 @@
       "credit": "Schéma pédagogique original, séparé des photographies documentaires — CC0 https://creativecommons.org/publicdomain/zero/1.0/ — Exemples fictifs signalés, lorsque nécessaire.",
       "sha256": "dd0cd9f3b2be814c237d065b48e0ae81b7479436d268f86bc08b0beb3ca063e6",
       "pack": "vikidia-schemas-v29-lot40-003.json"
+    },
+    {
+      "fichier": "livret-prehistoire-meule.webp",
+      "titre": "La meule",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:UlsterMuseumPrehistoryNeo.JPG",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Notafly",
+      "credit": "Sujet : Vitrine néolithique de l’Ulster Museum : meule dormante et molette (inventaire n° 6), parmi les outils présentés. — Notafly — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:UlsterMuseumPrehistoryNeo.JPG — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "7e375809a73aad48bcc1269f593ca938496359cde2fb6fc3636c1ae983749d43",
+      "pack": "album-v29-lot42-001.json"
+    },
+    {
+      "fichier": "livret-egypte-akhenaton.webp",
+      "titre": "Akhenaton",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Akenaton.jpg",
+      "licence": "Public domain",
+      "auteur": "qwelk",
+      "credit": "Sujet : Buste monumental d’Akhenaton provenant du temple d’Aton à Karnak. — qwelk — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Akenaton.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "3e5fc6be15d84598da126f580e2004dcabaa2d76134faa076d319c2d4eccb6b4",
+      "pack": "album-v29-lot42-001.json"
+    },
+    {
+      "fichier": "livret-egypte-anubis.webp",
+      "titre": "Anubis",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Deir_el-Medina-18-Grab_1-Sennedjem-Anubis-Mumie-1982-gje.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Gerd Eichmann",
+      "credit": "Sujet : Anubis auprès d’une momie, peinture de la tombe de Sennedjem à Deir el-Médineh. — Gerd Eichmann — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Deir_el-Medina-18-Grab_1-Sennedjem-Anubis-Mumie-1982-gje.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "9eec4dbc6381977d59530340560459830801c8d9610880da01f154cab261f1f6",
+      "pack": "album-v29-lot42-001.json"
+    },
+    {
+      "fichier": "livret-egypte-moisson.webp",
+      "titre": "La moisson",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Deir_el-Medina-12-Grab_1-Sennedjem-Feldbau-1982-gje.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Gerd Eichmann",
+      "credit": "Sujet : Travaux des champs et moisson, peinture de la tombe de Sennedjem à Deir el-Médineh. — Gerd Eichmann — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Deir_el-Medina-12-Grab_1-Sennedjem-Feldbau-1982-gje.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "0795d4b5c86107efc4d6c40dd8e1b18edcb180b7a957ea4500d250f8efafd0a9",
+      "pack": "album-v29-lot42-001.json"
+    },
+    {
+      "fichier": "marco-polo-document.webp",
+      "titre": "Marco Polo",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Marco_Polo_Mosaic_from_Palazzo_Tursi.jpg",
+      "licence": "Public domain",
+      "auteur": "Salviati",
+      "credit": "Sujet : Mosaïque historique représentant Marco Polo, palais Doria-Tursi à Gênes ; pas un portrait photographique. — Salviati — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Marco_Polo_Mosaic_from_Palazzo_Tursi.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "fda122c2bceb73b1164d5bf291934f9dbf3884f57e47879c575c0bbb00874122",
+      "pack": "album-v29-lot42-001.json"
+    },
+    {
+      "fichier": "magellan-document.webp",
+      "titre": "Fernand de Magellan",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Ferdinand_Magellan.jpg",
+      "licence": "Public domain",
+      "auteur": "Auteur inconnu (mention Wikimedia Commons)",
+      "credit": "Sujet : Portrait peint historique attribué à un auteur inconnu, représentant Fernand de Magellan. — Auteur inconnu (mention Wikimedia Commons) — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Ferdinand_Magellan.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "1274bf1001e586cb6dc8fb6ce78908c86bc08c72fc41bc3c4a00c313260528a9",
+      "pack": "album-v29-lot42-001.json"
+    },
+    {
+      "fichier": "capitale-de-l-indonesie.webp",
+      "titre": "Capitale de l’Indonésie",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Jakarta_City_Skyline.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Vian kadal",
+      "credit": "Sujet : Vue urbaine de Jakarta, capitale actuelle de l’Indonésie au 28 décembre 2026 ; transfert légal à Nusantara encore en attente. — Vian kadal — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Jakarta_City_Skyline.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "cd1b50fcf4782d3d6d8f8190caaf0d79fb974732f759d69d4a6fa72606e0d090",
+      "pack": "album-v29-lot42-001.json"
+    },
+    {
+      "fichier": "guinee.webp",
+      "titre": "La Guinée",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Conakry.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Joelguinea",
+      "credit": "Sujet : Vue aérienne de Conakry, capitale de la Guinée. — Joelguinea — CC BY-SA 3.0 — http://creativecommons.org/licenses/by-sa/3.0/ — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Conakry.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "c85043862a92c77a3788258ac10ec43034977b2c918e89bef519e6ed24b98f25",
+      "pack": "album-v29-lot42-001.json"
+    },
+    {
+      "fichier": "somalie.webp",
+      "titre": "La Somalie",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:MOGADISHU.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Ahmet mousa",
+      "credit": "Sujet : Vue aérienne de la côte de Mogadiscio, capitale de la Somalie. — Ahmet mousa — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:MOGADISHU.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "26c628da204ee8b2d94a0c9eaafdc0314f3260a46e0dbc013a4f1c476c64f521",
+      "pack": "album-v29-lot42-002.json"
+    },
+    {
+      "fichier": "erythree.webp",
+      "titre": "L’Érythrée",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Asmara_City_Eritrea.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Robel Weldeab",
+      "credit": "Sujet : Vue d’Asmara, capitale de l’Érythrée. — Robel Weldeab — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Asmara_City_Eritrea.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "2dcff8371bb2237918da31b42b6ec8008ecef42865770328e5f9c7a7d98370d4",
+      "pack": "album-v29-lot42-002.json"
+    },
+    {
+      "fichier": "vivaldi-document.webp",
+      "titre": "Antonio Vivaldi (portrait traditionnellement attribué)",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Antonio_Vivaldi.jpg",
+      "licence": "Public domain",
+      "auteur": "François Morellon la Cave",
+      "credit": "Sujet : Gravure de François Morellon la Cave traditionnellement identifiée comme Antonio Vivaldi. — François Morellon la Cave — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Antonio_Vivaldi.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "18cd1d07dc217fb869d477c8afee623225bfb5fffccbb74e8e293a49ff41785e",
+      "pack": "album-v29-lot42-002.json"
+    },
+    {
+      "fichier": "diana-princesse-de-galles.webp",
+      "titre": "Diana, princesse de Galles",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Princess_Diana_1985.jpg",
+      "licence": "Public domain",
+      "auteur": "White House photographer",
+      "credit": "Sujet : Diana, princesse de Galles, à la Maison-Blanche en 1985. — White House photographer — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Princess_Diana_1985.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "0c62b2fa58cb3b896aed92cad7b99a2016518f34c5d74102798f6e73c928efe8",
+      "pack": "album-v29-lot42-002.json"
+    },
+    {
+      "fichier": "beyonce.webp",
+      "titre": "Beyoncé",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Beyonce_in_Rome_1.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "J.ébey",
+      "credit": "Sujet : Beyoncé sur scène à Rome en 2018. — J.ébey — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Beyonce_in_Rome_1.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "6646b1cc35282e5257d02ab2c6306f89a61df68d5210a1ced38eccfd3b6f150c",
+      "pack": "album-v29-lot42-002.json"
+    },
+    {
+      "fichier": "k-pop.webp",
+      "titre": "La K-pop",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Bangtan_Boys_during_a_photography_session,_May_2014_03.jpg",
+      "licence": "CC BY 4.0",
+      "auteur": "BANGTAN BLOG",
+      "credit": "Sujet : Deux membres du groupe sud-coréen BTS, séance photographique de 2014 ; exemple de K-pop, pas le groupe complet. — BANGTAN BLOG — CC BY 4.0 — https://creativecommons.org/licenses/by/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Bangtan_Boys_during_a_photography_session,_May_2014_03.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "96c443c067e36179b7644922b7a3c4e842c563d331503b24c861fe364ca4ae47",
+      "pack": "album-v29-lot42-002.json"
+    },
+    {
+      "fichier": "disneyland-paris.webp",
+      "titre": "Disneyland Paris",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Entrance_Disneyland_Paris_(2026-08-02)-2.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Sneeuwvlakte",
+      "credit": "Sujet : Entrée de Disneyland Paris, photographie du 2 août 2026. — Sneeuwvlakte — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Entrance_Disneyland_Paris_(2026-08-02)-2.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "3280cedbbaa4dd6518762146ab388236e637803bdf1644a13df193eaae3ce042",
+      "pack": "album-v29-lot42-003.json"
+    },
+    {
+      "fichier": "camargue-document.webp",
+      "titre": "Cheval Camargue",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Camargue-Pferde_1.JPG",
+      "licence": "Public domain",
+      "auteur": "Brücke-Osteuropa",
+      "credit": "Sujet : Chevaux Camargue photographiés dans les marais. — Brücke-Osteuropa — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Camargue-Pferde_1.JPG — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "3df70b7167a5a34a2ab8b962db63b056653266915aa9cb283b148fd62544a69f",
+      "pack": "album-v29-lot42-003.json"
+    },
+    {
+      "fichier": "shetland-document.webp",
+      "titre": "Poney Shetland",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Shetland_Pony.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "SuperJew",
+      "credit": "Sujet : Poney Shetland photographié en Israël. — SuperJew — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Shetland_Pony.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "38869fd1868d47522b00b1d4c176fe8ecf5501a571b3b78816b673b8a2116500",
+      "pack": "album-v29-lot42-003.json"
+    },
+    {
+      "fichier": "v-abbe-de-l-epee.webp",
+      "titre": "Abbé de l'Épée",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Charles-Michel_de_L%27%C3%89p%C3%A9e.jpg",
+      "licence": "Public domain",
+      "auteur": "Claude-André Deseine (portrait), James Posselwhite (stipple engraving)",
+      "credit": "Sujet : Gravure ancienne représentant Charles-Michel de L’Épée. — Claude-André Deseine (portrait), James Posselwhite (stipple engraving) — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Charles-Michel_de_L%27%C3%89p%C3%A9e.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "b3ccbe68a70052b69277d7a7ffc6579725205a28d99ea652c952a8184b82d8dc",
+      "pack": "album-v29-lot42-003.json"
+    },
+    {
+      "fichier": "v-abbe-pierre.webp",
+      "titre": "Abbé Pierre",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:ABBE_PIERRE-24x30-1999.jpg",
+      "licence": "CC BY 3.0",
+      "auteur": "Studio Harcourt",
+      "credit": "Sujet : Abbé Pierre — photographie documentaire. — Studio Harcourt — CC BY 3.0 — https://creativecommons.org/licenses/by/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:ABBE_PIERRE-24x30-1999.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "9cb6a732b5277ae18bcd30c21041e4c6888062d18e845b086bd05963ef23620b",
+      "pack": "album-v29-lot42-003.json"
+    },
+    {
+      "fichier": "v-abd-al-rahman-ier.webp",
+      "titre": "Abd al-Rahman Ier",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Abd_ar-Rahman_I.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "NoelWalley at English Wikipedia",
+      "credit": "Sujet : Statue d’Abd al-Rahman Ier à Almuñécar ; représentation sculptée, non portrait d’époque. — NoelWalley at English Wikipedia — CC BY-SA 3.0 — http://creativecommons.org/licenses/by-sa/3.0/ — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Abd_ar-Rahman_I.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "901c3cf88caf4b4ac73506f027a7ed82fd62f300e6aac0a3d925b47b48534396",
+      "pack": "album-v29-lot42-004.json"
+    },
+    {
+      "fichier": "v-abel-gance.webp",
+      "titre": "Abel Gance",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:GANCE_Abel-24x30b-.jpg",
+      "licence": "CC BY 3.0",
+      "auteur": "Studio Harcourt",
+      "credit": "Sujet : Abel Gance — photographie documentaire. — Studio Harcourt — CC BY 3.0 — https://creativecommons.org/licenses/by/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:GANCE_Abel-24x30b-.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "1a9997e8931899a01760526bfd39e004e1cc435af5793d15d53287045ed88c3d",
+      "pack": "album-v29-lot42-004.json"
+    },
+    {
+      "fichier": "v-abel-tasman.webp",
+      "titre": "Abel Tasman",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:AbelTasman.jpg",
+      "licence": "Public domain",
+      "auteur": "Jacob Gerritsz. Cuyp",
+      "credit": "Sujet : Portrait peint d’Abel Tasman par Jacob Gerritsz. Cuyp. — Jacob Gerritsz. Cuyp — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:AbelTasman.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "03c8267fe7866c6a4a9509d3c1690af22f577b5cda7e932845d0a348b7058a95",
+      "pack": "album-v29-lot42-004.json"
+    },
+    {
+      "fichier": "v-accenteur-alpin.webp",
+      "titre": "Accenteur alpin",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Prunella_collaris_Pic_Saint-Loup.JPG",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Thomas Koffel",
+      "credit": "Sujet : Accenteur alpin — photographie documentaire. — Thomas Koffel — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Prunella_collaris_Pic_Saint-Loup.JPG — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "d9511d3b9edc14ad5768d8212bb7af56ee10584242494a6c43de01b1d1129af9",
+      "pack": "album-v29-lot42-004.json"
+    },
+    {
+      "fichier": "v-aden.webp",
+      "titre": "Aden",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Aden._Steamer_Point._Aug_2013_(9727325813).jpg",
+      "licence": "CC BY-SA 2.0",
+      "auteur": "Brian Harrington Spier from Shanghai, China",
+      "credit": "Sujet : Aden — photographie documentaire. — Brian Harrington Spier from Shanghai, China — CC BY-SA 2.0 — https://creativecommons.org/licenses/by-sa/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Aden._Steamer_Point._Aug_2013_(9727325813).jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "4eed3ab60c6025741f2742ce0d07c9a5a387bce229365d06d04c215c19f2c251",
+      "pack": "album-v29-lot42-004.json"
+    },
+    {
+      "fichier": "v-adrien-maurice-de-noailles.webp",
+      "titre": "Adrien Maurice de Noailles",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:F%C3%A9ron_-_Adrien_Maurice_de_Noailles_(1678-1766)_-_MV_1082.jpg",
+      "licence": "Public domain",
+      "auteur": "After François de Troy / Éloi Firmin Féron",
+      "credit": "Sujet : Portrait peint d’Adrien Maurice de Noailles, d’après François de Troy. — After François de Troy / Éloi Firmin Féron — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:F%C3%A9ron_-_Adrien_Maurice_de_Noailles_(1678-1766)_-_MV_1082.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "8cc2c3376234f588b4d92e5e2f0b52339c44216ff68cc11da5c9783ef3ddd0b9",
+      "pack": "album-v29-lot42-004.json"
+    },
+    {
+      "fichier": "v-adrienne-lecouvreur.webp",
+      "titre": "Adrienne Lecouvreur",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Adrienne_lecouvreur_dans_cornlie.jpg",
+      "licence": "Public domain",
+      "auteur": "Charles-Antoine Coypel",
+      "credit": "Sujet : Adrienne Lecouvreur dans le rôle de Cornélie, peinture de Charles-Antoine Coypel. — Charles-Antoine Coypel — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Adrienne_lecouvreur_dans_cornlie.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "33970e6fbcbfc9539e5387325fc9a61326812afe0b2ec2425ae31aeabcd33373",
+      "pack": "album-v29-lot42-004.json"
+    },
+    {
+      "fichier": "v-agrippine-l-ainee.webp",
+      "titre": "Agrippine l'Aînée",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:(Venice)_Portrait_of_Agrippine_Major_in_National_archeologic_museum.jpg",
+      "licence": "Public domain",
+      "auteur": "Didier Descouens",
+      "credit": "Sujet : Portrait en marbre d’Agrippine l’Aînée, musée archéologique national de Venise. — Didier Descouens — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:(Venice)_Portrait_of_Agrippine_Major_in_National_archeologic_museum.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "87aebe96ad68c132ee6ef4a6ccb69799f9ceffc3004d0c277cb6740a4ed7a792",
+      "pack": "album-v29-lot42-004.json"
+    },
+    {
+      "fichier": "v-ahmed-ben-bella.webp",
+      "titre": "Ahmed Ben Bella",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Ahmed_Ben_Bella_aux_USA,_oct.1962_(cropped).jpg",
+      "licence": "Public domain",
+      "auteur": "aziz3d",
+      "credit": "Sujet : Ahmed Ben Bella — photographie documentaire. — aziz3d — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Ahmed_Ben_Bella_aux_USA,_oct.1962_(cropped).jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "b9d9a3d2169600b905c3b4248e225e9ca8e95ad5275afe43d4b9104d734eac6e",
+      "pack": "album-v29-lot42-004.json"
+    },
+    {
+      "fichier": "v-ahmed-sekou-toure.webp",
+      "titre": "Ahmed Sékou Touré",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Ahmed_Seko%C3%BA_in_1962_at_White_House_cropped.jpg",
+      "licence": "Public domain",
+      "auteur": "Robert Knudsen. White House Photographs. John F. Kennedy Presidential Library and Museum, Boston",
+      "credit": "Sujet : Ahmed Sékou Touré — photographie documentaire. — Robert Knudsen. White House Photographs. John F. Kennedy Presidential Library and Museum, Boston — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Ahmed_Seko%C3%BA_in_1962_at_White_House_cropped.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "7a0041c5b3f9b04860c3f89a1ce323a9491c1e30034de62c7b8fa956e0e9b465",
+      "pack": "album-v29-lot42-005.json"
+    },
+    {
+      "fichier": "v-aigle-imperial.webp",
+      "titre": "Aigle impérial",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Eastern_Imperial_Eagle_cr.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Sumeet Moghe",
+      "credit": "Sujet : Aigle impérial, jeune oiseau en cours de mue. — Sumeet Moghe — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Eastern_Imperial_Eagle_cr.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "9d50781c02dbc92b5f111bb310fb681703c25d8b0bd52b9d733859e37605c6a1",
+      "pack": "album-v29-lot42-005.json"
+    },
+    {
+      "fichier": "v-alain-philosophe.webp",
+      "titre": "Alain (philosophe)",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:%C3%89mile_Chartier_portrait.jpg",
+      "licence": "Public domain",
+      "auteur": "Auteur inconnu (mention Wikimedia Commons)",
+      "credit": "Sujet : Alain (philosophe) — photographie documentaire. — Auteur inconnu (mention Wikimedia Commons) — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:%C3%89mile_Chartier_portrait.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "11bf13131a024b2c855cbe7a096febd8c20c7afcf081e5fafc1f58e6d193392c",
+      "pack": "album-v29-lot42-005.json"
+    },
+    {
+      "fichier": "v-albert-uderzo.webp",
+      "titre": "Albert Uderzo",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Albert_Uderzo_20080318_Salon_du_livre_3.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Georges Seguin ( Okki )",
+      "credit": "Sujet : Albert Uderzo — photographie documentaire. — Georges Seguin ( Okki ) — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Albert_Uderzo_20080318_Salon_du_livre_3.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "5e99036585f1bbb0c2e61828f2cb9d19fa6f18db08e622164100670498fe7a62",
+      "pack": "album-v29-lot42-005.json"
+    },
+    {
+      "fichier": "v-alexander-graham-bell.webp",
+      "titre": "Alexander Graham Bell",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Alexander_Graham_Bell.jpg",
+      "licence": "Public domain",
+      "auteur": "Moffett Studio",
+      "credit": "Sujet : Alexander Graham Bell — photographie documentaire. — Moffett Studio — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Alexander_Graham_Bell.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "0213b3ffb66813b83da52a542e0d52a2d414ece229b68e879a307a8215b11744",
+      "pack": "album-v29-lot42-005.json"
+    },
+    {
+      "fichier": "v-alexandra-david-neel.webp",
+      "titre": "Alexandra David-Néel",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Alexandra_David-Neels.jpg",
+      "licence": "CC BY 2.0",
+      "auteur": "Preus museum",
+      "credit": "Sujet : Alexandra David-Néel — photographie documentaire. — Preus museum — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Alexandra_David-Neels.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "3f874b2a11c5a43cd8b0e2a6add4f8740e6607d8ac06d5f32a193e6a0febe304",
+      "pack": "album-v29-lot42-005.json"
+    },
+    {
+      "fichier": "v-alexandre-soljenitsyne.webp",
+      "titre": "Alexandre Soljenitsyne",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Alexander_Solzhenitsyn_in_Moscow,_December_1998.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Yuryi Abramochkin / Юрий Абрамочкин",
+      "credit": "Sujet : Alexandre Soljenitsyne — photographie documentaire. — Yuryi Abramochkin / Юрий Абрамочкин — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Alexander_Solzhenitsyn_in_Moscow,_December_1998.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "74d3f44f8b86d77fe8c80cf0119ae7fb521c5a78fc1853e73c6f493c78e49889",
+      "pack": "album-v29-lot42-005.json"
+    },
+    {
+      "fichier": "v-alexis-v-doukas-murzuphle.webp",
+      "titre": "Alexis V Doukas Murzuphle",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Alexius_V.JPG",
+      "licence": "Public domain",
+      "auteur": "Auteur inconnu (mention Wikimedia Commons)",
+      "credit": "Sujet : Miniature historique de l’empereur byzantin Alexis V Doukas. — Auteur inconnu (mention Wikimedia Commons) — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Alexius_V.JPG — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "c7c6acf4e664cfd9e514e973e03ba6578671a6ee8c0801a584e33350a90df2f9",
+      "pack": "album-v29-lot42-005.json"
+    },
+    {
+      "fichier": "v-ambrussum.webp",
+      "titre": "Ambrussum",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Ambrussum_voies_marqu%C3%A9es_10-04-2006.jpg",
+      "licence": "CC BY 2.5",
+      "auteur": "Benoît Strepenne",
+      "credit": "Sujet : Voie pavée du site archéologique d’Ambrussum. — Benoît Strepenne — CC BY 2.5 — https://creativecommons.org/licenses/by/2.5 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Ambrussum_voies_marqu%C3%A9es_10-04-2006.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "6efba52b1190e1edfb999d3604f75cc79c9cc74134de9276dd3f77ad8b6ac2e3",
+      "pack": "album-v29-lot42-005.json"
+    },
+    {
+      "fichier": "v-amedeo-modigliani.webp",
+      "titre": "Amedeo Modigliani",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Amedeo_Modigliani_1918_restored.jpg",
+      "licence": "Public domain",
+      "auteur": "Auteur inconnu (mention Wikimedia Commons)",
+      "credit": "Sujet : Amedeo Modigliani — photographie documentaire. — Auteur inconnu (mention Wikimedia Commons) — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Amedeo_Modigliani_1918_restored.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "04e027255ae60a39433855e2d973c2f11ec8a02abb4167c750dcef33b030daa9",
+      "pack": "album-v29-lot42-005.json"
+    },
+    {
+      "fichier": "v-amerigo-vespucci.webp",
+      "titre": "Amerigo Vespucci",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Amerigo_Vespucci_3.jpg",
+      "licence": "Public domain",
+      "auteur": "Auteur inconnu (mention Wikimedia Commons)",
+      "credit": "Sujet : Portrait peint ancien d’Amerigo Vespucci. — Auteur inconnu (mention Wikimedia Commons) — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Amerigo_Vespucci_3.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "3e2d49d0b14e838f0ea100e134bda0030f209f35f96a4d3a5468aeea71016b6b",
+      "pack": "album-v29-lot42-005.json"
+    },
+    {
+      "fichier": "v-ammout.webp",
+      "titre": "Ammout",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Ammit_BD.jpg",
+      "licence": "Public domain",
+      "auteur": "BD_Weighing_of_the_Heart.jpg : Photographed by the British Museum; original artist unknown",
+      "credit": "Sujet : Ammout dans le Livre des morts d’Ani : représentation mythologique égyptienne. — BD_Weighing_of_the_Heart.jpg : Photographed by the British Museum; original artist unknown — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Ammit_BD.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "1e6d63dd694c55b3781dc4d4af5607aa772784d92ea039d52ef27984909a84e0",
+      "pack": "album-v29-lot42-006.json"
+    },
+    {
+      "fichier": "v-amou-daria.webp",
+      "titre": "Amou-Daria",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Amu_darya_delta.jpg",
+      "licence": "Public domain",
+      "auteur": "Science and Analysis Laboratory, NASA-Johnson Space Center.",
+      "credit": "Sujet : Delta de l’Amou-Daria vu depuis l’espace, image NASA. — Science and Analysis Laboratory, NASA-Johnson Space Center. — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Amu_darya_delta.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "717a0d6f2edc20e83bc55aade0e38db150e2b1402b60730316fc53ced5f5a97f",
+      "pack": "album-v29-lot42-006.json"
+    },
+    {
+      "fichier": "v-amphitheatre-d-el-jem.webp",
+      "titre": "Amphithéâtre d'El Jem",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Anfiteatro,_El_Jem,_T%C3%BAnez,_2016-09-04,_DD_55-66_HDR_PAN.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Diego Delso",
+      "credit": "Sujet : Amphithéâtre romain d’El Jem, Tunisie. — Diego Delso — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Anfiteatro,_El_Jem,_T%C3%BAnez,_2016-09-04,_DD_55-66_HDR_PAN.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "104693f9ad625d168a7e19f66f4630db49c47d1c571dbe53bac0ca5dce36b037",
+      "pack": "album-v29-lot42-006.json"
+    },
+    {
+      "fichier": "v-amphitrite.webp",
+      "titre": "Amphitrite",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Arte_romana,_anfitrite_su_un_toro_marino,_ritoccato_nel_rinascimento.JPG",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "sailko",
+      "credit": "Sujet : Amphitrite figurée sur un camée antique remanié à la Renaissance. — sailko — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Arte_romana,_anfitrite_su_un_toro_marino,_ritoccato_nel_rinascimento.JPG — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "97ffd07176e6a57d5566c3a6b6589f065082fc7456dc1415d2dca52ebd036447",
+      "pack": "album-v29-lot42-006.json"
+    },
+    {
+      "fichier": "v-andre-leo.webp",
+      "titre": "André Léo",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Andre-Leo_fond_photos_reclus_rtv.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Tourtin, around 1868",
+      "credit": "Sujet : André Léo — photographie documentaire. — Tourtin, around 1868 — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Andre-Leo_fond_photos_reclus_rtv.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "8b11d4b0b219bc728183e1b9b82044fe4d9a726149c3b90f3b475a69f3253117",
+      "pack": "album-v29-lot42-006.json"
+    },
+    {
+      "fichier": "v-andre-marie-ampere.webp",
+      "titre": "André-Marie Ampère",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Ampere_portrait_at_the_Musee_Poleymieux.jpg",
+      "licence": "Public domain",
+      "auteur": "Anonymous Unknown author",
+      "credit": "Sujet : Portrait peint d’André-Marie Ampère conservé au musée de Poleymieux. — Anonymous Unknown author — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Ampere_portrait_at_the_Musee_Poleymieux.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "bb585ea497f4ab9114f5d185c020950acb87a512dd8bf91879828a9a28644bfa",
+      "pack": "album-v29-lot42-007.json"
+    },
+    {
+      "fichier": "v-andrea-palladio.webp",
+      "titre": "Andrea Palladio",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Palladio.jpg",
+      "licence": "Public domain",
+      "auteur": "Copista del sec. XVII",
+      "credit": "Sujet : Portrait peint d’Andrea Palladio, copie du XVIIe siècle. — Copista del sec. XVII — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Palladio.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "f02784fc047f56f9459d98cfc1b1ca28f1c4d435541c498a1f8e597710510815",
+      "pack": "album-v29-lot42-007.json"
+    },
+    {
+      "fichier": "v-anne-fine.webp",
+      "titre": "Anne Fine",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Anne_Fine_on_Just_Imagine_Centre.jpg",
+      "licence": "CC BY 3.0",
+      "auteur": "Nikki Gamble",
+      "credit": "Sujet : Anne Fine, photographie extraite d’une vidéo libre de 2024. — Nikki Gamble — CC BY 3.0 — https://creativecommons.org/licenses/by/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Anne_Fine_on_Just_Imagine_Centre.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "53a7c7e9311aa1750ad4efee8953aaabe220d113c173576b7da43aefe96e036c",
+      "pack": "album-v29-lot42-007.json"
+    },
+    {
+      "fichier": "v-anne-robert-jacques-turgot.webp",
+      "titre": "Anne Robert Jacques Turgot",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Graincourt,_attributed_to_-_Turgot_-_Versailles_MV_3923.jpg",
+      "licence": "Public domain",
+      "auteur": "Attributed to Antoine Graincourt",
+      "credit": "Sujet : Portrait peint attribué à Antoine Graincourt, représentant Turgot. — Attributed to Antoine Graincourt — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Graincourt,_attributed_to_-_Turgot_-_Versailles_MV_3923.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "70cfe8b6bd98c0cd54af9000ecc872734335214e8ecf58973e8a661370ec82e7",
+      "pack": "album-v29-lot42-007.json"
+    },
+    {
+      "fichier": "v-annie-ernaux.webp",
+      "titre": "Annie Ernaux",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Annie_Ernaux_in_2022_(9_av_11).jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Frankie Fouganthin",
+      "credit": "Sujet : Annie Ernaux — photographie documentaire. — Frankie Fouganthin — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Annie_Ernaux_in_2022_(9_av_11).jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "4436278cd20b06ec1532555cbf26680c7fe55a6657c6b6d01bc5991dc3ad6bb4",
+      "pack": "album-v29-lot42-007.json"
+    },
+    {
+      "fichier": "v-anton-tchekhov.webp",
+      "titre": "Anton Tchekhov",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Anton_Chekhov_with_bow-tie_sepia_image.jpg",
+      "licence": "Public domain",
+      "auteur": "Auteur inconnu (mention Wikimedia Commons)",
+      "credit": "Sujet : Anton Tchekhov — photographie documentaire. — Auteur inconnu (mention Wikimedia Commons) — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Anton_Chekhov_with_bow-tie_sepia_image.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "65cae83acf23cb20b1b598014583e8bfb6b85b032d0aa8a468930af1210d1556",
+      "pack": "album-v29-lot42-007.json"
+    },
+    {
+      "fichier": "v-antonio-lopez-garcia.webp",
+      "titre": "Antonio López García",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:AntonioLopez.jpg",
+      "licence": "CC BY-SA 2.0",
+      "auteur": "Manuel Castells Clemente",
+      "credit": "Sujet : Antonio López García — photographie documentaire. — Manuel Castells Clemente — CC BY-SA 2.0 — https://creativecommons.org/licenses/by-sa/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:AntonioLopez.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "c18cc826e2e692ac827186e4c26bfdbfcf8e35b312469c94640eab93dc4a21ec",
+      "pack": "album-v29-lot42-007.json"
+    },
+    {
+      "fichier": "v-arapaima.webp",
+      "titre": "Arapaima",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Arapaima_gigas_captivity.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Citron",
+      "credit": "Sujet : Arapaima gigas en aquarium. — Citron — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Arapaima_gigas_captivity.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "06b1fca78c4918b22b5ba1c4b3ea11d5fd20601434bbb1eefb9892307bbec0e8",
+      "pack": "album-v29-lot42-007.json"
+    },
+    {
+      "fichier": "v-arc-de-triomphe-de-l-etoile.webp",
+      "titre": "Arc de triomphe de l'Étoile",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Arc_de_Triomphe_-_Ao%C3%BBt_2026.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "ZeusUpsistos",
+      "credit": "Sujet : Arc de triomphe de l'Étoile — photographie documentaire. — ZeusUpsistos — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Arc_de_Triomphe_-_Ao%C3%BBt_2026.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "9bb35b3cfc5d0373c3131179a88663726a0f6ea3f8b70667a53599fd2a7426db",
+      "pack": "album-v29-lot42-007.json"
+    },
+    {
+      "fichier": "v-aretha-franklin.webp",
+      "titre": "Aretha Franklin",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Aretha_Franklin_1968.jpg",
+      "licence": "Public domain",
+      "auteur": "Atlantic Records (Life time: Published before 1978 without a copyright notice)",
+      "credit": "Sujet : Aretha Franklin — photographie documentaire. — Atlantic Records (Life time: Published before 1978 without a copyright notice) — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Aretha_Franklin_1968.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "90be0429a6e56f4b4bcb2c5e066f7b0595c9993bfc81fd0b2818dc597f160fd5",
+      "pack": "album-v29-lot42-007.json"
+    },
+    {
+      "fichier": "v-argali.webp",
+      "titre": "Argali",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Ovis_ammon_(cropped).jpg",
+      "licence": "CC0",
+      "auteur": "James Eaton",
+      "credit": "Sujet : Argali — photographie documentaire. — James Eaton — CC0 — http://creativecommons.org/publicdomain/zero/1.0/deed.en — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Ovis_ammon_(cropped).jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "99fc1e426d74701c97640c08b6219319ef7ce5243ed7e873805f26a968c107b2",
+      "pack": "album-v29-lot42-008.json"
+    },
+    {
+      "fichier": "v-armand-emmanuel-du-plessis-de-richelieu.webp",
+      "titre": "Armand-Emmanuel du Plessis de Richelieu",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Armand_Emmanuel_Duke_of_Richelieu.jpg",
+      "licence": "Public domain",
+      "auteur": "Thomas Lawrence",
+      "credit": "Sujet : Portrait peint du duc de Richelieu par Thomas Lawrence. — Thomas Lawrence — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Armand_Emmanuel_Duke_of_Richelieu.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "c1d33d2bc31f99a38f59dc4c961ff56c6b066720c324c766cc7a31735727dd18",
+      "pack": "album-v29-lot42-008.json"
+    },
+    {
+      "fichier": "v-arnould-de-metz.webp",
+      "titre": "Arnould de Metz",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Saint_Arnould.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Graoully",
+      "credit": "Sujet : Saint Arnould de Metz représenté sur un vitrail de la chapelle Sainte-Glossinde. — Graoully — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Saint_Arnould.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "2783bdaac7907795a11c1cbac995dfac96f8376a3239fe9d5461d574dae26c85",
+      "pack": "album-v29-lot42-008.json"
+    },
+    {
+      "fichier": "v-arthur-dove.webp",
+      "titre": "Arthur Dove",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Arthur_Dove_by_Alfred_Stieglitz_1912.png",
+      "licence": "Public domain",
+      "auteur": "Alfred Stieglitz 1864-1946",
+      "credit": "Sujet : Arthur Dove — photographie documentaire. — Alfred Stieglitz 1864-1946 — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Arthur_Dove_by_Alfred_Stieglitz_1912.png — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "b39a1f1806d4bd8e17658060c518db849012e20d832042053b6d473480a0d0e8",
+      "pack": "album-v29-lot42-008.json"
+    },
+    {
+      "fichier": "v-arthur-rackham.webp",
+      "titre": "Arthur Rackham",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Arthur_rackham_selfportrait.jpg",
+      "licence": "Public domain",
+      "auteur": "Arthur Rackham",
+      "credit": "Sujet : Autoportrait peint d’Arthur Rackham. — Arthur Rackham — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Arthur_rackham_selfportrait.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "e93fed02ec3a100ef73aa2cf4654ee60831d5d1353b9790f433b7fb69cc54f8a",
+      "pack": "album-v29-lot42-008.json"
+    },
+    {
+      "fichier": "v-arthur-rubinstein.webp",
+      "titre": "Arthur Rubinstein",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Optreden_Arthur_Rubinstein_in_Concertgebouw,_Bestanddeelnr_913-5228.jpg",
+      "licence": "CC0",
+      "auteur": "Wim van Rossem for Anefo",
+      "credit": "Sujet : Arthur Rubinstein — photographie documentaire. — Wim van Rossem for Anefo — CC0 — http://creativecommons.org/publicdomain/zero/1.0/deed.en — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Optreden_Arthur_Rubinstein_in_Concertgebouw,_Bestanddeelnr_913-5228.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "82afc2fa2f992403d3ec338e2a5583bf19069788a1a98d9d98503f006df4814b",
+      "pack": "album-v29-lot42-008.json"
+    },
+    {
+      "fichier": "v-arthur-schopenhauer.webp",
+      "titre": "Arthur Schopenhauer",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Schopenhauer_by_Jules_Luntesch%C3%BCtz.jpg",
+      "licence": "Public domain",
+      "auteur": "Jules Lunteschütz (1822–1893)",
+      "credit": "Sujet : Portrait peint d’Arthur Schopenhauer par Jules Lunteschütz. — Jules Lunteschütz (1822–1893) — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Schopenhauer_by_Jules_Luntesch%C3%BCtz.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "abc0abf3bfa083a38e2dea513568c2bce970da9e333b6ac6a56d28b8eaea0dd5",
+      "pack": "album-v29-lot42-008.json"
+    },
+    {
+      "fichier": "v-aspirine.webp",
+      "titre": "Aspirine",
+      "type": "schema",
+      "source": "https://commons.wikimedia.org/wiki/File:Aspirin-3D-vdW.png",
+      "licence": "Public domain",
+      "auteur": "Benjah-bmm27",
+      "credit": "Sujet : Modèle moléculaire de l’acide acétylsalicylique (aspirine), et non photographie de médicament. — Benjah-bmm27 — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Aspirin-3D-vdW.png — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "1e1652d15d4ea3824884f4630da179c50fe29ae41e59356c17fc78813e09e795",
+      "pack": "album-v29-lot42-008.json"
+    },
+    {
+      "fichier": "v-assommoir.webp",
+      "titre": "Assommoir",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Castle_Rushen_Portcullis_Chamber.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Manxruler",
+      "credit": "Sujet : Assommoir dans la salle de la herse de Castle Rushen, avec mannequins et scène historique reconstituée au musée. — Manxruler — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Castle_Rushen_Portcullis_Chamber.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "fe3d8186bd032382a0fccbf4e46ef64c65f1add473b59a4c66cd897d8953186d",
+      "pack": "album-v29-lot42-008.json"
+    },
+    {
+      "fichier": "v-assouan.webp",
+      "titre": "Assouan",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Aswan,_Egypt.jpg",
+      "licence": "CC BY 4.0",
+      "auteur": "Vyacheslav Argenberg",
+      "credit": "Sujet : Assouan — photographie documentaire. — Vyacheslav Argenberg — CC BY 4.0 — https://creativecommons.org/licenses/by/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Aswan,_Egypt.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "7a63fd53a2151a46722036e1f76ae8b9f36ec9b724b1b89f124f0bd19d337701",
+      "pack": "album-v29-lot42-008.json"
+    },
+    {
+      "fichier": "v-astrophysique.webp",
+      "titre": "Astrophysique",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Ring_Nebula.jpg",
+      "licence": "Public domain",
+      "auteur": "The Hubble Heritage Team (AURA/STScI/NASA)",
+      "credit": "Sujet : Nébuleuse annulaire M57, exemple d’objet étudié en astrophysique ; image Hubble, couleurs astronomiques traitées. — The Hubble Heritage Team (AURA/STScI/NASA) — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Ring_Nebula.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "ed302fdb05357b54dadf05c635454c59ca538302de03b4a82fca8e63863fd122",
+      "pack": "album-v29-lot42-008.json"
+    },
+    {
+      "fichier": "v-atlas-mythologie.webp",
+      "titre": "Atlas (mythologie)",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:MAN_Atlante_fronte_1040572.JPG",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Lalupa",
+      "credit": "Sujet : Atlas portant la sphère céleste, sculpture romaine dite Atlas Farnèse, musée archéologique de Naples. — Lalupa — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:MAN_Atlante_fronte_1040572.JPG — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "ad1f6e09eecf51957eb73b7bf81c38bd60b22eb817a596e561a1ff3b859f0b0d",
+      "pack": "album-v29-lot42-008.json"
+    },
+    {
+      "fichier": "v-augustin-d-hippone.webp",
+      "titre": "Augustin d'Hippone",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_050.jpg",
+      "licence": "Public domain",
+      "auteur": "Sandro Botticelli",
+      "credit": "Sujet : Saint Augustin dans son cabinet, peinture de Sandro Botticelli. — Sandro Botticelli — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_050.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "056ac6fa3208886beaffe2c20f593203e64dd095c88905df0ffce866b3c0c66e",
+      "pack": "album-v29-lot42-009.json"
+    },
+    {
+      "fichier": "v-aung-san-suu-kyi.webp",
+      "titre": "Aung San Suu Kyi",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Remise_du_Prix_Sakharov_%C3%A0_Aung_San_Suu_Kyi_Strasbourg_22_octobre_2013-18.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Claude TRUONG-NGOC",
+      "credit": "Sujet : Aung San Suu Kyi — photographie documentaire. — Claude TRUONG-NGOC — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Remise_du_Prix_Sakharov_%C3%A0_Aung_San_Suu_Kyi_Strasbourg_22_octobre_2013-18.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "84e37e3a2bf7b8ff98db1b39bf33dcfe2f73e2b8f9e1c703b81b17088a20c221",
+      "pack": "album-v29-lot42-009.json"
+    },
+    {
+      "fichier": "v-aurochs.webp",
+      "titre": "Aurochs",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Bos_primigenius_Vig_uroksen.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Malene Thyssen",
+      "credit": "Sujet : Squelette fossile d’aurochs dit de Vig, trouvé au Danemark ; animal disparu. — Malene Thyssen — CC BY-SA 3.0 — http://creativecommons.org/licenses/by-sa/3.0/ — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Bos_primigenius_Vig_uroksen.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "b39386d320f3ed5b63f1c172c9f52668bed04d719469eb1d3305d2d51b32a931",
+      "pack": "album-v29-lot42-009.json"
+    },
+    {
+      "fichier": "v-babiroussa.webp",
+      "titre": "Babiroussa",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Babirusa_at_Chester_Zoo.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Photograph by Mike Peel ( www.mikepeel.net ).",
+      "credit": "Sujet : Babiroussa — photographie documentaire. — Photograph by Mike Peel ( www.mikepeel.net ). — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Babirusa_at_Chester_Zoo.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "3d8ef53dd91cea38e70f9d2b9638e51ba7612b584f6e34726e291a3247ddf674",
+      "pack": "album-v29-lot42-009.json"
+    },
+    {
+      "fichier": "v-bande-dessinee.webp",
+      "titre": "Bande dessinée",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Little_nemo_the_walking_bed.jpg",
+      "licence": "Public domain",
+      "auteur": "Winsor McCay",
+      "credit": "Sujet : Planche historique de bande dessinée Little Nemo in Slumberland, par Winsor McCay. — Winsor McCay — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Little_nemo_the_walking_bed.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "8262209d1ab273c35b6e055de02c939bf7d6dfbcc61209856bc9df8ad2e48438",
+      "pack": "album-v29-lot42-009.json"
+    },
+    {
+      "fichier": "v-barbastelle-d-europe.webp",
+      "titre": "Barbastelle d'Europe",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Barbastella_barbastellus_head.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Jean Roulin, recadrage",
+      "credit": "Sujet : Tête de barbastelle d’Europe, photographie rapprochée. — Jean Roulin, recadrage — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Barbastella_barbastellus_head.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "1d1c23056c6108a704cd0900834805c68cdaf4fc789bcf25671a2f7dc181632d",
+      "pack": "album-v29-lot42-009.json"
+    },
+    {
+      "fichier": "v-barcelonnette.webp",
+      "titre": "Barcelonnette",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Barcelonnette.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Ubaye",
+      "credit": "Sujet : Barcelonnette — photographie documentaire. — Ubaye — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Barcelonnette.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "e17efb61f750943cb833590be1534a550cb354bcf473f495c2b583606b4837d4",
+      "pack": "album-v29-lot42-009.json"
+    },
+    {
+      "fichier": "v-barrage-de-malpasset.webp",
+      "titre": "Barrage de Malpasset",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Barrage_de_Malpasset_2014.JPG",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Eolefr",
+      "credit": "Sujet : Ruines du barrage de Malpasset, état photographié en 2014. — Eolefr — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Barrage_de_Malpasset_2014.JPG — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "5ca0b66e2aafda413c80d2d8e07afd95488691af7dba70ae1be64a99e94e651b",
+      "pack": "album-v29-lot42-010.json"
+    },
+    {
+      "fichier": "v-baruch-spinoza.webp",
+      "titre": "Baruch Spinoza",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Spinoza.jpg",
+      "licence": "Public domain",
+      "auteur": "anonymous",
+      "credit": "Sujet : Portrait peint ancien de Baruch Spinoza. — anonymous — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Spinoza.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "84f04959f5dfd7fb8ef301e7c4af15910dc329a08bdf3cf805423eaa9824dc3d",
+      "pack": "album-v29-lot42-010.json"
+    },
+    {
+      "fichier": "v-bataille-d-anvers.webp",
+      "titre": "Bataille d'Anvers",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Eerste_Wereldoorlog,_propaganda,_ansichtkaarten,_prentbriefkaarten,_SFA018000019.jpg",
+      "licence": "Public domain",
+      "auteur": "Auteur inconnu (mention Wikimedia Commons)",
+      "credit": "Sujet : Carte postale d’époque : destruction du pont sur l’Escaut à Anvers, Première Guerre mondiale. — Auteur inconnu (mention Wikimedia Commons) — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Eerste_Wereldoorlog,_propaganda,_ansichtkaarten,_prentbriefkaarten,_SFA018000019.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "14c990cd996e9a9978dd7097d55feb06aa70e672ffdedf95d9925fef1c6e33d1",
+      "pack": "album-v29-lot42-010.json"
+    },
+    {
+      "fichier": "v-bataille-de-liege.webp",
+      "titre": "Bataille de Liège",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:The_storming_of_a_fort_at_Li%C3%A8ge,_7._August_1914.jpg",
+      "licence": "Public domain",
+      "auteur": "Anton Hoffmann",
+      "credit": "Sujet : Illustration historique d’Anton Hoffmann parue en 1919 représentant la bataille de Liège. — Anton Hoffmann — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:The_storming_of_a_fort_at_Li%C3%A8ge,_7._August_1914.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "52088a8d2948b61a6c7aae1045c12d3dca551dc04c77e7048d4350c13db1afaf",
+      "pack": "album-v29-lot42-010.json"
+    },
+    {
+      "fichier": "v-bataille-de-varsovie-1915.webp",
+      "titre": "Bataille de Varsovie (1915)",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Warschau_unter_Deutscher_Besetzung_1915_-_einzug_deutscher_Kavallerie_(75299019)_(cropped).jpg",
+      "licence": "Public domain",
+      "auteur": "Auteur inconnu (mention Wikimedia Commons)",
+      "credit": "Sujet : Photographie d’époque de Varsovie pendant l’occupation allemande en 1915, conséquence de la bataille. — Auteur inconnu (mention Wikimedia Commons) — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Warschau_unter_Deutscher_Besetzung_1915_-_einzug_deutscher_Kavallerie_(75299019)_(cropped).jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "35b4fda7a86ab2e4c54e7ee4e7753364c047b63da0f268522584752243f6c412",
+      "pack": "album-v29-lot42-011.json"
+    },
+    {
+      "fichier": "v-bataille-des-pyramides.webp",
+      "titre": "Bataille des Pyramides",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Baron_Antoine-Jean_Gros-Battle_Pyramids_1810.jpg",
+      "licence": "Public domain",
+      "auteur": "Antoine-Jean Gros",
+      "credit": "Sujet : Bataille des Pyramides, tableau historique peint par Antoine-Jean Gros en 1810, non photographie. — Antoine-Jean Gros — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Baron_Antoine-Jean_Gros-Battle_Pyramids_1810.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "81af7934ab27ba3b5e32fa2c9df771aa40a6318507c021cc6f7b4eea7e58e576",
+      "pack": "album-v29-lot42-011.json"
+    },
+    {
+      "fichier": "v-beaufort-fromage.webp",
+      "titre": "Beaufort (fromage)",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Beaufort_(fromage)_01.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Coyau",
+      "credit": "Sujet : Beaufort (fromage) — photographie documentaire. — Coyau — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Beaufort_(fromage)_01.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "0786a72be92167ba536c328c9425ff211669748937f653d79ffc9999b425fbcd",
+      "pack": "album-v29-lot42-011.json"
+    },
+    {
+      "fichier": "v-bejaia.webp",
+      "titre": "Béjaïa",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Cap_carbon_B%C3%A9jaia.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Ahlem mmd",
+      "credit": "Sujet : Cap Carbon, site littoral près de Béjaïa, Algérie. — Ahlem mmd — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Cap_carbon_B%C3%A9jaia.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "213df684c079513186489b067cb3d11fecbdbc569aedc17ceddb2faa69e9e2f8",
+      "pack": "album-v29-lot42-012.json"
+    },
+    {
+      "fichier": "v-bela-bartok.webp",
+      "titre": "Béla Bartók",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Bart%C3%B3k_B%C3%A9la_1927.jpg",
+      "licence": "Public domain",
+      "auteur": "Auteur inconnu (mention Wikimedia Commons)",
+      "credit": "Sujet : Béla Bartók — photographie documentaire. — Auteur inconnu (mention Wikimedia Commons) — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Bart%C3%B3k_B%C3%A9la_1927.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "c7319545cc9b13ab60181d3019bd52cda264ca1e2eb35002e9fcaca4d6e31433",
+      "pack": "album-v29-lot42-012.json"
+    },
+    {
+      "fichier": "v-benjamin-constant.webp",
+      "titre": "Benjamin Constant",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Henri-Benjamin_Constant_de_Rebecque.png",
+      "licence": "Public domain",
+      "auteur": "Lina Vallier (fl. 1836 - 1852)",
+      "credit": "Sujet : Portrait historique de Benjamin Constant attribué à Lina Vallier. — Lina Vallier (fl. 1836 - 1852) — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Henri-Benjamin_Constant_de_Rebecque.png — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "2bc15f56deda29bf100896b2cea54c64ab7ee14a2d4d2a2118fd3044a8001ff5",
+      "pack": "album-v29-lot42-012.json"
+    },
+    {
+      "fichier": "v-bernard-palissy.webp",
+      "titre": "Bernard Palissy",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Bernard_Palissy.jpg",
+      "licence": "Public domain",
+      "auteur": "Tony Goutière / After Charles Durupt",
+      "credit": "Sujet : Portrait gravé de Bernard Palissy, d’après Charles Durupt. — Tony Goutière / After Charles Durupt — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Bernard_Palissy.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "4ce46d4278398ff7036c17dc4d145cd40093c031be552c4479ec65ee61e0615b",
+      "pack": "album-v29-lot42-012.json"
+    },
+    {
+      "fichier": "v-bertrand-du-guesclin.webp",
+      "titre": "Bertrand du Guesclin",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Bertrand_du_Guesclin_P1210353.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "David Monniaux",
+      "credit": "Sujet : Gisant sculpté de Bertrand du Guesclin, basilique de Saint-Denis. — David Monniaux — CC BY-SA 3.0 — http://creativecommons.org/licenses/by-sa/3.0/ — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Bertrand_du_Guesclin_P1210353.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "499d9a04f88fbfe1a88328e3367845ea4e7e139454f7ff1df693935c4a028840",
+      "pack": "album-v29-lot42-012.json"
+    },
+    {
+      "fichier": "v-blaise-cendrars.webp",
+      "titre": "Blaise Cendrars",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Cendrars_%C5%A0tyrsk%C3%BD.jpg",
+      "licence": "Public domain",
+      "auteur": "Jindřich Štyrský",
+      "credit": "Sujet : Blaise Cendrars — photographie documentaire. — Jindřich Štyrský — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Cendrars_%C5%A0tyrsk%C3%BD.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "255bdc87bea0ce3d6609413fc090e17a9a494ca6c3ab2c291d1eda75fe9fd3e7",
+      "pack": "album-v29-lot42-012.json"
+    },
+    {
+      "fichier": "v-blennie-ocellee.webp",
+      "titre": "Blennie ocellée",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Blennius_ocellaris_Messina.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Etrusko25",
+      "credit": "Sujet : Blennie ocellée — photographie documentaire. — Etrusko25 — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Blennius_ocellaris_Messina.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "7fa274d0e7e767d01ea52f3226f05b148f7198fbf704775355f526d4ab3cc317",
+      "pack": "album-v29-lot42-012.json"
+    },
+    {
+      "fichier": "v-abricot-des-antilles.webp",
+      "titre": "Abricot des Antilles",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Mammee_apple.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Fibonacci",
+      "credit": "Sujet : Abricot des Antilles (Mammea americana) : fruit entier et fruit ouvert montrant la graine. — Fibonacci — CC BY-SA 3.0 — http://creativecommons.org/licenses/by-sa/3.0/ — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Mammee_apple.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "dad4c52ab936c460aa484349ea991ebecca9fbbf35546e03e1b479e81d3005d9",
+      "pack": "album-v29-lot42-012.json"
+    },
+    {
+      "fichier": "v-adolphe-sax.webp",
+      "titre": "Adolphe Sax",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Portrait_de_Sax_Adolphe,_(1814-1894),_(facteur_d%27instruments,_cr%C3%A9ateur_du_saxophone),_PH56339.jpg",
+      "licence": "CC0",
+      "auteur": "Clarkington, Charles (Londres, en 1826 - Londres, en 1861), photographe",
+      "credit": "Sujet : Portrait photographique ancien d’Adolphe Sax, collection Paris Musées. — Clarkington, Charles (Londres, en 1826 - Londres, en 1861), photographe — CC0 — http://creativecommons.org/publicdomain/zero/1.0/deed.en — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Portrait_de_Sax_Adolphe,_(1814-1894),_(facteur_d%27instruments,_cr%C3%A9ateur_du_saxophone),_PH56339.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "f8f6fa19e6e367f9e9117806413ace2a1341006c2875ff57c469d896b457ef4c",
+      "pack": "album-v29-lot42-012.json"
+    },
+    {
+      "fichier": "v-alexandre-scriabine.webp",
+      "titre": "Alexandre Scriabine",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Alexander_Scriabin%27s_portrait.jpeg",
+      "licence": "Public domain",
+      "auteur": "Louis Velfert",
+      "credit": "Sujet : Portrait dessiné d’Alexandre Scriabine, par Louis Velfert. — Louis Velfert — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Alexander_Scriabin%27s_portrait.jpeg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "ef6ead645c8517df4ffe601e5fe1a1669d026e41c0069788a9e4fb8e31a26c83",
+      "pack": "album-v29-lot42-012.json"
+    },
+    {
+      "fichier": "v-antennaire-des-sargasses.webp",
+      "titre": "Antennaire des sargasses",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Histrio_histrio.jpg",
+      "licence": "Public domain",
+      "auteur": "Art Howard/Ross et al, NOAA-OE, HBOI",
+      "credit": "Sujet : Antennaire des sargasses (Histrio histrio), camouflée parmi les algues. — Art Howard/Ross et al, NOAA-OE, HBOI — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Histrio_histrio.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "dea98f65d3d13dccf0e8c9228f19352d05c78997f4cb80642662972d3621f586",
+      "pack": "album-v29-lot42-013.json"
+    },
+    {
+      "fichier": "v-arnold-schonberg.webp",
+      "titre": "Arnold Schönberg",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Sch%C3%B6nberg_-_CR_022.jpg",
+      "licence": "Public domain",
+      "auteur": "Arnold Schoenberg",
+      "credit": "Sujet : Autoportrait peint d’Arnold Schönberg. — Arnold Schoenberg — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Sch%C3%B6nberg_-_CR_022.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "2a5fb1db6bc67bd58b187b5dc7f0a1b5a21a777c4e2bb7b998009ae7c2be81c4",
+      "pack": "album-v29-lot42-013.json"
+    },
+    {
+      "fichier": "v-assemblee-nationale-france.webp",
+      "titre": "Assemblée nationale (France)",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Assembl%C3%A9e_Nationale_Paris_1.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Chabe01",
+      "credit": "Sujet : Façade nord du palais Bourbon, siège de l’Assemblée nationale française. — Chabe01 — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Assembl%C3%A9e_Nationale_Paris_1.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "874f15e8435b9e065b4b8667e4de234b2fa2d3b7b08a60506beb2bb0a01f48a7",
+      "pack": "album-v29-lot42-013.json"
+    },
+    {
+      "fichier": "v-aubepine.webp",
+      "titre": "Aubépine",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Crataegus_monogyna_kz05.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Krzysztof Ziarnek, Kenraiz",
+      "credit": "Sujet : Aubépine monogyne en fleurs. — Krzysztof Ziarnek, Kenraiz — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Crataegus_monogyna_kz05.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "a0a9a49a55996994b7d21b88fa35a9a96b7bfca3a8bd7f91a2226d9db47e5236",
+      "pack": "album-v29-lot42-013.json"
+    },
+    {
+      "fichier": "v-basse-autriche.webp",
+      "titre": "Basse-Autriche",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Melk_river_from_abbey.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Robot8A",
+      "credit": "Sujet : Vue de Melk depuis l’abbaye, Basse-Autriche. — Robot8A — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Melk_river_from_abbey.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "869f40476da2dfdae27513c20a476406d8ba5f5c5570cd852a2448c7010576c7",
+      "pack": "album-v29-lot42-013.json"
+    },
+    {
+      "fichier": "v-bataille-de-namur.webp",
+      "titre": "Bataille de Namur",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Fortress_at_Namur_Belgium_from_destroyed_bridge_1914_(48176087672).jpg",
+      "licence": "CC BY 2.0",
+      "auteur": "Thomas Quine",
+      "credit": "Sujet : Document imprimé d’époque : forteresse de Namur et pont détruit en 1914, reproduit dans un ouvrage publié en 1919. — Thomas Quine — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Fortress_at_Namur_Belgium_from_destroyed_bridge_1914_(48176087672).jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "704f28feeec4756e8512b7cb8474c52592d2eb33f8f1ebee419e3df8cc43b047",
+      "pack": "album-v29-lot42-014.json"
+    },
+    {
+      "fichier": "v-beluga-baleine.webp",
+      "titre": "Béluga (baleine)",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Beluga_Whale_Delphinapterus_Leucas.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "EgorovaSvetlana",
+      "credit": "Sujet : Béluga (Delphinapterus leucas) photographié en aquarium. — EgorovaSvetlana — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Beluga_Whale_Delphinapterus_Leucas.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "015eef16b89fd54c810b51ebd0d06516002acf16e99594aad6e6b66c0975a702",
+      "pack": "album-v29-lot42-014.json"
+    },
+    {
+      "fichier": "v-berger-blanc-suisse.webp",
+      "titre": "Berger blanc suisse",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Bergerblanc2.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Canarian",
+      "credit": "Sujet : Berger blanc suisse — photographie documentaire. — Canarian — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Bergerblanc2.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "baf468a15708e36af8d8be955f38d714c61f65e29003ade525bf93faf24288ba",
+      "pack": "album-v29-lot42-014.json"
+    },
+    {
+      "fichier": "v-bertrade-de-laon.webp",
+      "titre": "Bertrade de Laon",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Bertrada_of_Laon.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Cgoodwin",
+      "credit": "Sujet : Gisant de Bertrade de Laon, basilique Saint-Denis. — Cgoodwin — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Bertrada_of_Laon.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "220253e4fe6a10a9302dbf8343dba22a4b867b292db77ffcb6d2a34c06887099",
+      "pack": "album-v29-lot42-014.json"
+    },
+    {
+      "fichier": "v-bibliotheque-municipale-de-lyon.webp",
+      "titre": "Bibliothèque municipale de Lyon",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Biblioth%C3%A8que_municipale_de_Lyon_-_Part-Dieu_-_entr%C3%A9e_en_avril_2022.JPG",
+      "licence": "CC0",
+      "auteur": "Benoît Prieur",
+      "credit": "Sujet : Entrée de la bibliothèque municipale de Lyon, Part-Dieu, 2022. — Benoît Prieur — CC0 — http://creativecommons.org/publicdomain/zero/1.0/deed.en — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Biblioth%C3%A8que_municipale_de_Lyon_-_Part-Dieu_-_entr%C3%A9e_en_avril_2022.JPG — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "492d253076bc0d969118a999f90d7eb1ca90af7a0a31ac8d9ab24adefb80e6b9",
+      "pack": "album-v29-lot42-014.json"
+    },
+    {
+      "fichier": "v-blob.webp",
+      "titre": "Blob",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Physarum_polycephalum_plasmodium.jpg",
+      "licence": "CC BY 2.5",
+      "auteur": "frankenstoen",
+      "credit": "Sujet : Blob (Physarum polycephalum), plasmode jaune sur du bois. — frankenstoen — CC BY 2.5 — https://creativecommons.org/licenses/by/2.5 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Physarum_polycephalum_plasmodium.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "068d249255ed8ab84a12315bef512d4af89b41700c99f04fa6a21cb99e21d142",
+      "pack": "album-v29-lot42-014.json"
+    },
+    {
+      "fichier": "v-acide-desoxyribonucleique.webp",
+      "titre": "Acide désoxyribonucléique",
+      "type": "schema",
+      "source": "https://commons.wikimedia.org/wiki/File:DNA_structure_and_bases_FR.svg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "derivative work: Dosto ( talk ) DNA_structure_and_bases_PL.svg : MesserWoland",
+      "credit": "Sujet : Schéma moléculaire de l’ADN en double hélice. — derivative work: Dosto ( talk ) DNA_structure_and_bases_PL.svg : MesserWoland — CC BY-SA 3.0 — http://creativecommons.org/licenses/by-sa/3.0/ — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:DNA_structure_and_bases_FR.svg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "26d7c8bbea42c2439af5fcf9bf483c40d77de32411f2079f0f7a34270812760b",
+      "pack": "album-v29-lot42-014.json"
+    },
+    {
+      "fichier": "v-adenosine-triphosphate.webp",
+      "titre": "Adénosine triphosphate",
+      "type": "schema",
+      "source": "https://commons.wikimedia.org/wiki/File:ATP_structure_revised.png",
+      "licence": "Public domain",
+      "auteur": "derivative work: Batterytime ( talk ) ATP_structure.svg : User:Mysid",
+      "credit": "Sujet : Formule développée de l’adénosine triphosphate (ATP). — derivative work: Batterytime ( talk ) ATP_structure.svg : User:Mysid — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:ATP_structure_revised.png — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "5f8a27d1c23e91aefc0b281bea9d58e8693225604de71281032d3247ce382bb5",
+      "pack": "album-v29-lot42-014.json"
+    },
+    {
+      "fichier": "v-avocat-metier.webp",
+      "titre": "Avocat (métier)",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Alexandre_Novion_in_2023.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Bastoche*",
+      "credit": "Sujet : Alexandre Novion, avocat, interrogé par la presse en 2023 ; exemple réel du métier. — Bastoche* — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Alexandre_Novion_in_2023.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "232433ef593e94664446d90118afa688c652ca7395602bc2422f49d55dd420dd",
+      "pack": "album-v29-lot42-014.json"
+    },
+    {
+      "fichier": "v-bataille-de-caporetto.webp",
+      "titre": "Bataille de Caporetto",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:GefangeneCividale.jpg",
+      "licence": "Public domain",
+      "auteur": "unknown military photographer during WW I",
+      "credit": "Sujet : Prisonniers italiens à Cividale après Caporetto, 1917 ; archives de guerre de Vienne. — unknown military photographer during WW I — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:GefangeneCividale.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "52978d045ce7e1b664280d360351190386b25f95b50ce9c913c24cd4b3d81806",
+      "pack": "album-v29-lot42-015.json"
+    },
+    {
+      "fichier": "v-attaque-d-un-chateau-fort.webp",
+      "titre": "Attaque d'un château fort",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Vigiles_du_roi_Charles_VII_25.jpg",
+      "licence": "Public domain",
+      "auteur": "Auteur inconnu (mention Wikimedia Commons)",
+      "credit": "Sujet : Enluminure du XVe siècle représentant le siège de Château-Gaillard. — Auteur inconnu (mention Wikimedia Commons) — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Vigiles_du_roi_Charles_VII_25.jpg — Image redimensionnée et centrée sans recadrage.",
+      "sha256": "89d7a88c582fda76470cb5e50d4259544a6fdfa9a2a168a0284973915df55410",
+      "pack": "album-v29-lot42-015.json"
     }
   ],
   "comparaisons": [
@@ -15441,6 +16607,75 @@
           "fichier": "v-milan-royal.webp",
           "nom": "Milan royal",
           "detail": "Queue profondément fourchue et plumage roux."
+        }
+      ]
+    },
+    {
+      "fichier": "marco-polo-et-magellan.webp",
+      "titre": "Marco Polo et Magellan",
+      "genre": "histoire",
+      "note": "Documents de représentation historique, pas des photographies ; Marco Polo voyage en Asie tandis que l’expédition de Magellan accomplit le premier tour du monde.",
+      "elements": [
+        {
+          "fichier": "marco-polo-document.webp",
+          "nom": "Marco Polo",
+          "detail": "Mosaïque historique de Gênes."
+        },
+        {
+          "fichier": "magellan-document.webp",
+          "nom": "Fernand de Magellan",
+          "detail": "Portrait peint historique."
+        }
+      ]
+    },
+    {
+      "fichier": "bach-vivaldi-et-chopin.webp",
+      "titre": "Bach, Vivaldi et Chopin",
+      "genre": "histoire",
+      "note": "Documents historiques authentiques ; l’identification du portrait de Vivaldi repose sur une attribution traditionnelle.",
+      "elements": [
+        {
+          "fichier": "v-johann-sebastian-bach.webp",
+          "nom": "Jean-Sébastien Bach",
+          "detail": "Portrait peint par Haussmann."
+        },
+        {
+          "fichier": "vivaldi-document.webp",
+          "nom": "Antonio Vivaldi",
+          "detail": "Gravure traditionnellement attribuée à Vivaldi."
+        },
+        {
+          "fichier": "v-frederic-chopin.webp",
+          "nom": "Frédéric Chopin",
+          "detail": "Photographie historique de Louis-Auguste Bisson."
+        }
+      ]
+    },
+    {
+      "fichier": "races-de-chevaux.webp",
+      "titre": "Les races de chevaux",
+      "genre": "races",
+      "note": "Quatre races de tailles et aptitudes différentes ; les photos ne sont pas à la même échelle.",
+      "elements": [
+        {
+          "fichier": "v-pur-sang-anglais.webp",
+          "nom": "Pur-sang anglais",
+          "detail": "Cheval sélectionné pour les courses."
+        },
+        {
+          "fichier": "v-percheron.webp",
+          "nom": "Percheron",
+          "detail": "Grand et puissant cheval de trait."
+        },
+        {
+          "fichier": "camargue-document.webp",
+          "nom": "Camargue",
+          "detail": "Robe souvent grise à l’âge adulte."
+        },
+        {
+          "fichier": "shetland-document.webp",
+          "nom": "Shetland",
+          "detail": "Poney petit et robuste."
         }
       ]
     }
