@@ -1,0 +1,33 @@
+{
+  "statut": "contrôle isolé, non officiel",
+  "avant": {
+    "total": 4828,
+    "examines": 3376,
+    "school": 1993,
+    "schoolValid": 1993,
+    "viki": 2835,
+    "vikiValid": 1383
+  },
+  "apres": {
+    "total": 4828,
+    "examines": 3381,
+    "school": 1993,
+    "schoolValid": 1993,
+    "viki": 2835,
+    "vikiValid": 1388
+  },
+  "ajouts": 5,
+  "deja_presents": [],
+  "fichiers": [
+    "v-biotechnologie.webp",
+    "v-plasma-sanguin.webp",
+    "v-maladie-auto-immune.webp",
+    "v-test-du-miroir.webp",
+    "v-begaiement.webp"
+  ],
+  "second_passage": 0,
+  "index_preexistant_preserve": true,
+  "compilation": false,
+  "test_tablette": false,
+  "sha256_index": "dd82c2ac29708c2b400b5b0adefaeb95e167a21b1baeeef1efa27797c390feb2"
+}

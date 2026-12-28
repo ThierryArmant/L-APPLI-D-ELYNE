@@ -25143,6 +25143,61 @@
       "credit": "Aureus romain frappé en 70, montrant la tête de l’empereur Vespasien. — Artisan romain inconnu / The Metropolitan Museum of Art, Gift of Joseph H. Durkee, 1899 — CC0 https://www.metmuseum.org/policies/image-resources — Photographie institutionnelle, mise à l’échelle sans recadrage.",
       "sha256": "0b64113dc5274e420a42d7e8da054b2399a6cbf0bbce50a0bb180d1ded1657ec",
       "pack": "vikidia-docs-v29-lot68-003.json"
+    },
+    {
+      "fichier": "v-biotechnologie.webp",
+      "titre": "Biotechnologie",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot70-schemas-pedagogiques/outils/v29-schemas-lot70.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Biotechnologie — Schéma pédagogique original et simplifié, sans photographie simulée. — Album d’Élyne — CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/ — Référence documentaire : https://www.inrae.fr/actualites/biotechnologies-agro-industries-bioeconomie-quels-enjeux-deploiement-europe",
+      "sha256": "69107aeff5faea92b1e57e912fa49c0581156bcb088cd2f857ba425d261d9c55",
+      "pack": "vikidia-docs-v29-lot70-001.json"
+    },
+    {
+      "fichier": "v-plasma-sanguin.webp",
+      "titre": "Plasma sanguin",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot70-schemas-pedagogiques/outils/v29-schemas-lot70.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Plasma sanguin — Schéma pédagogique original et simplifié, sans photographie simulée. — Album d’Élyne — CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/ — Référence documentaire : https://dondesang.efs.sante.fr/sites/default/files/2022-04/D%C3%A9pliant_Plasma_BD_0.pdf",
+      "sha256": "ee0f805b43dba7b87dcce604c18ec807903dca336d45dfeb0bd83abbe2dac866",
+      "pack": "vikidia-docs-v29-lot70-002.json"
+    },
+    {
+      "fichier": "v-maladie-auto-immune.webp",
+      "titre": "Maladie auto-immune",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot70-schemas-pedagogiques/outils/v29-schemas-lot70.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Maladie auto-immune — Schéma pédagogique original et simplifié, sans photographie simulée. — Album d’Élyne — CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/ — Référence documentaire : https://www.inserm.fr/dossier/maladies-auto-immunes/",
+      "sha256": "7c3e5103a81b2cff3945219bef37edba2c774a55f2e95da3acce37ffe21c9d45",
+      "pack": "vikidia-docs-v29-lot70-003.json"
+    },
+    {
+      "fichier": "v-test-du-miroir.webp",
+      "titre": "Test du miroir",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot70-schemas-pedagogiques/outils/v29-schemas-lot70.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Test du miroir — Schéma pédagogique original et simplifié, sans photographie simulée. — Album d’Élyne — CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/ — Référence documentaire : https://evoanth.cnrs.fr/2025/05/05/wild-recognition-conducting-the-mark-test-for-mirror-self-recognition-on-wild-baboons/",
+      "sha256": "5d7a426a38f69a6a978e73af3bf218b66a390c9131a1e61b36b3e3bd699d002b",
+      "pack": "vikidia-docs-v29-lot70-004.json"
+    },
+    {
+      "fichier": "v-begaiement.webp",
+      "titre": "Bégaiement",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot70-schemas-pedagogiques/outils/v29-schemas-lot70.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Bégaiement — Schéma pédagogique original et simplifié, sans photographie simulée. — Album d’Élyne — CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/ — Référence documentaire : https://www.ameli.fr/assure/sante/themes/trouble-expression-langage-oral-enfant/comprendre-troubles-langage-oral",
+      "sha256": "74da3b23b274daf5e5a4ede6cea90b077b5a5ceae048b45eb5d6ea9ef4d7c6da",
+      "pack": "vikidia-docs-v29-lot70-005.json"
     }
   ],
   "comparaisons": [
