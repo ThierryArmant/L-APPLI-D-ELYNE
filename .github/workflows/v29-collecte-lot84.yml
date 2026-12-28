@@ -1,0 +1,101 @@
+name: V29 Lot 84 - sources institutionnelles
+on:
+  push:
+    branches: [gpt-v29-lot84-documents-institutionnels]
+    paths: ['.github/workflows/v29-collecte-lot84.yml']
+permissions:
+  contents: write
+jobs:
+  collecte:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install Pillow
+      - name: Récupérer exclusivement les liens publics vérifiés
+        run: |
+          python - <<'PY'
+          import json, urllib.request, urllib.error, urllib.parse, io, time, base64, hashlib, re
+          from pathlib import Path
+          from html.parser import HTMLParser
+          from PIL import Image,ImageOps
+          rows=json.loads(Path('outils/v29-lot84-sources.json').read_text())
+          p=Path('outils/v29-lot84-inspection');p.mkdir(exist_ok=True)
+          allowed={'oceanexplorer.noaa.gov','collectionapi.metmuseum.org','www.archives.gov','www.ars.usda.gov','ars.usda.gov','www.loc.gov','loc.gov','tile.loc.gov','hdl.loc.gov','www.rijksmuseum.nl','rijksmuseum.nl','iiif.micr.io','images.rijksmuseum.nl'}
+          def get(url):
+              assert urllib.parse.urlparse(url).scheme=='https' and urllib.parse.urlparse(url).hostname in allowed,url
+              f=urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'ElyneEducationalAlbum/29 (github.com/ThierryArmant/L-APPLI-D-ELYNE)'}),timeout=45)
+              assert urllib.parse.urlparse(f.geturl()).hostname in allowed, f.geturl()
+              return f
+          class Links(HTMLParser):
+              def __init__(self):super().__init__();self.urls=[]
+              def handle_starttag(self,tag,attrs):
+                  for k,v in attrs:
+                      if k in ('src','href','data-src') and v: self.urls.append(v)
+          result=[]
+          for row in rows:
+              r=dict(row)
+              try:
+                  url=row.get('url')
+                  if row.get('mode')=='usda':
+                      with get(row['source']) as f: content=f.read().decode('utf-8','replace')
+                      assert row['match'] in content and row['author_match'] in content
+                      parser=Links();parser.feed(content)
+                      candidates=[urllib.parse.urljoin(row['source'],x) for x in parser.urls if re.search(re.escape(row['image_id']),x,re.I) and re.search(r'\.(?:jpg|jpeg|png)(?:\?|$)',x,re.I)]
+                      r['urls_trouvees']=candidates
+                      assert candidates,'Aucun lien image exact dans la page'
+                      url=next((x for x in candidates if not re.search('thumb|small',x,re.I)),candidates[0])
+                  elif row.get('mode')=='rijks':
+                      with get(row['source']) as f: content=f.read().decode('utf-8','replace')
+                      assert 'La Bruy' in content and 'RP-P-OB-51.032' in content
+                      class Meta(HTMLParser):
+                          def __init__(self):super().__init__();self.img=[]
+                          def handle_starttag(self,tag,attrs):
+                              a=dict(attrs)
+                              if tag=='meta' and a.get('property')=='og:image' and a.get('content'):self.img.append(a['content'])
+                      parser=Meta();parser.feed(content);r['urls_trouvees']=parser.img
+                      assert parser.img,'pas de lien image explicite dans la notice'
+                      url=urllib.parse.urljoin(row['source'],parser.img[0])
+                  elif row.get('mode')=='loc':
+                      with get(row['source']+'?fo=json') as f: meta=json.load(f)
+                      data=meta['item'];assert row['match'].lower() in str(data.get('title','')).lower()
+                      assert '1892' in json.dumps(data)
+                      r['rights_metadata']=data.get('rights_advisory',data.get('rights',''))
+                      r['collection_metadata']=data.get('collection',data.get('partof',[]))
+                      files=[x for resource in meta.get('resources',[]) for page in resource.get('files',[]) for x in page if isinstance(x,dict) and x.get('mimetype')=='image/jpeg' and x.get('url')]
+                      assert files,'Pas de JPEG dans la notice officielle'
+                      files.sort(key=lambda f:(f.get('width') or 0)*(f.get('height') or 0),reverse=True)
+                      url=files[0]['url']
+                  r['url']=url
+                  with get(url) as f:
+                      assert f.headers.get('Content-Type','').startswith('image/'),f.headers.get('Content-Type')
+                      raw=f.read(40*1024*1024+1);r['url_finale']=f.geturl()
+                  assert len(raw)<=40*1024*1024
+                  with Image.open(io.BytesIO(raw)) as im:
+                      im=ImageOps.exif_transpose(im).convert('RGB');dims=im.size
+                      assert min(dims)>=300 and max(dims)>=600,dims
+                      im.thumbnail((1200,900),Image.Resampling.LANCZOS)
+                      buf=io.BytesIO();im.save(buf,'WEBP',quality=86,method=6);data=buf.getvalue()
+                  with Image.open(io.BytesIO(data)) as check:check.load()
+                  (p/(row['fichier']+'.b64')).write_text(base64.b64encode(data).decode())
+                  r.update(statut='telecharge_a_controler_visuellement',dimensions_original=dims,dimensions=im.size,sha256_original=hashlib.sha256(raw).hexdigest(),sha256=hashlib.sha256(data).hexdigest())
+              except urllib.error.HTTPError as e:
+                  r.update(statut='echec',erreur=str(e))
+                  if e.code in (429,503):
+                      r['retry_after']=e.headers.get('Retry-After');result.append(r);break
+              except Exception as e:r.update(statut='echec',erreur=repr(e))
+              result.append(r);time.sleep(7)
+          (p/'rapport.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n')
+          print('Téléchargés, non encore validés:',sum(x['statut']=='telecharge_a_controler_visuellement' for x in result))
+          PY
+      - name: Sauvegarder exclusivement sur la branche dédiée
+        run: |
+          test "$GITHUB_REF_NAME" = gpt-v29-lot84-documents-institutionnels
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add outils/v29-lot84-inspection
+          git commit -m "V29 lot 84 : téléchargement documentaire, résultats à relire"
+          git push origin HEAD:refs/heads/gpt-v29-lot84-documents-institutionnels
