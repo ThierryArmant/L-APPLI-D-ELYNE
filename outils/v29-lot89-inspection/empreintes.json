@@ -16,7 +16,7 @@
   {
     "titre": "Valar",
     "fichier": "v-valar.webp",
-    "sha256": "0ea6899adad70da67d1250248fd800a1db62b0ceb8f2d27cfcc73be284b500ed",
+    "sha256": "76f8e0fefa286e7f62dd4aaf3a2453412c01a657c5263a324e757962c2369023",
     "largeur": 960,
     "hauteur": 600
   },
@@ -51,7 +51,7 @@
   {
     "titre": "Forêt Noire (Terre du Milieu)",
     "fichier": "v-foret-noire-terre-du-milieu.webp",
-    "sha256": "2f342a00d17073f8153124f595421c2d97481fea91b51b04fbbe9907b94ec102",
+    "sha256": "64768fa7561e4a85c152cd22162af4b30692f64234151fb53a90c86d3d798761",
     "largeur": 960,
     "hauteur": 600
   },
@@ -79,7 +79,7 @@
   {
     "titre": "Metropolis (comics)",
     "fichier": "v-metropolis-comics.webp",
-    "sha256": "e4ffc09ac2e30d2ef8ea61a42b92fe9020975b09208faee5cf4b8cacd95e9665",
+    "sha256": "95d2118d5c0579d9ca60166ef0a60055a98f7d997cd2bcb27e6b5ec0a2e99af2",
     "largeur": 960,
     "hauteur": 600
   },
@@ -100,7 +100,7 @@
   {
     "titre": "Erin Hunter",
     "fichier": "v-erin-hunter.webp",
-    "sha256": "20049b5da2382b83aae56b2796219dc8e6bf52f6b453d6e8f8463696515414f6",
+    "sha256": "d75da2785b7085ba03bb421c43ca7741dc854b345e41dc4102d5db0b833b0ffe",
     "largeur": 960,
     "hauteur": 600
   },
