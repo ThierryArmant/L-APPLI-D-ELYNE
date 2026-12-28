@@ -1,0 +1,71 @@
+name: V29 - Figure scientifique via Europe PMC
+on:
+  push:
+    branches: [gpt-v29-lot98-iguane-scientifique]
+    paths: ['.github/workflows/v29-lot98-europepmc.yml']
+permissions:
+  contents: write
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            /outils/v29-lot98-inspection-europepmc
+          sparse-checkout-cone-mode: false
+      - run: python -m pip install pillow
+      - name: Récupérer uniquement la figure autorisée
+        run: |
+          python - <<'PY'
+          import base64,hashlib,io,json,pathlib,zipfile,urllib.request,urllib.parse,xml.etree.ElementTree as ET
+          from PIL import Image,ImageOps
+          out=pathlib.Path('outils/v29-lot98-inspection-europepmc');out.mkdir(exist_ok=True)
+          ua='ElyneEducationalAlbum/29 (github.com/ThierryArmant/L-APPLI-D-ELYNE)'
+          def req(url,maximum):
+              with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':ua}),timeout=90) as f:
+                  assert urllib.parse.urlparse(f.geturl()).hostname in {'www.ebi.ac.uk','europepmc.org'}
+                  data=f.read(maximum+1)
+                  assert len(data)<=maximum
+                  return data
+          try:
+              rooturl='https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12857553/'
+              step='fullTextXML'
+              xml=req(rooturl+'fullTextXML',12*1024*1024)
+              step='supplementaryFiles'
+              href=rooturl+'supplementaryFiles'
+              raw=req(href,80*1024*1024)
+              with zipfile.ZipFile(io.BytesIO(raw)) as z:
+                  names=z.namelist();print('Archive entries:', names[:50])
+                  f=next(m for m in z.infolist() if pathlib.PurePosixPath(m.filename).name=='peerj-14-20683-g003.jpg')
+                  assert f.file_size<=30*1024*1024
+                  pic=z.read(f)
+              step='license and figure verification'
+              doc=ET.fromstring(xml)
+              lic=doc.find('.//license')
+              assert lic is not None
+              licence=ET.tostring(lic,encoding='unicode')
+              assert 'creativecommons.org/licenses/by/4.0' in licence,licence
+              fig=next(el for el in doc.findall('.//fig') if 'peerj-14-20683-g003' in ET.tostring(el,encoding='unicode'))
+              caption=' '.join(''.join(fig.find('caption').itertext()).split())
+              assert 'Carrión-Tacuri' in caption or 'Carrion-Tacuri' in caption,caption
+              with Image.open(io.BytesIO(pic)) as im:
+                  im=ImageOps.exif_transpose(im).convert('RGB');dims=im.size
+                  assert min(dims)>=240 and max(dims)>=480
+                  im.thumbnail((1200,900),Image.Resampling.LANCZOS)
+                  buf=io.BytesIO();im.save(buf,'WEBP',quality=86,method=6);data=buf.getvalue()
+              (out/'v-iguane-rose.webp.b64').write_text(base64.b64encode(data).decode())
+              report={'titre':'Iguane rose','fichier':'v-iguane-rose.webp','statut':'candidat à vérifier visuellement, non intégré','source':'https://pmc.ncbi.nlm.nih.gov/articles/PMC12857553/','doi':'10.7717/peerj.20683/fig-3','auteur':'Jorge Carrión-Tacuri ; Carrión-Tacuri et al., PeerJ 2026','licence':'CC BY 4.0','licence_url':'https://creativecommons.org/licenses/by/4.0/','licence_notice':licence,'caption_originale':caption,'archive':href,'fichier_archive':f.filename,'dimensions_original':dims,'dimensions':im.size,'sha256_original':hashlib.sha256(pic).hexdigest(),'sha256':hashlib.sha256(data).hexdigest()}
+          except Exception as e:
+              report={'statut':'echec','etape':step,'erreur':repr(e)}
+          (out/'records.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
+          print(report)
+          PY
+      - name: Archiver le résultat
+        run: |
+          git add --sparse outils/v29-lot98-inspection-europepmc
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git commit -m "V29 : récupération figure scientifique Europe PMC"
+          git push origin HEAD:refs/heads/gpt-v29-lot98-iguane-scientifique
