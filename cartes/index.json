@@ -106,7 +106,8 @@
       "auteur": "",
       "credit": "Sujet : Photographie historique de la raffinerie Standard Oil en 1889, à Cleveland (États-Unis) : exemple de paysage industriel. — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Standard_Oil_Company_1889_CP04381_-_DPLA_-_032e381bb16b1a45abecfd1a6a86ae3a_(cropped).jpg — Image redimensionnée, sans recadrage",
       "alias": [
-        "revolution-industrielle"
+        "revolution-industrielle",
+        "v-revolution-industrielle.webp"
       ],
       "sha256": "2e815a976135c53051c8ae27669a934753db6fb379fffee0a96d7d681807ad41",
       "pack": "lot-19-001.json"
@@ -1880,7 +1881,10 @@
       "auteur": "Thomas Lawrence",
       "credit": "Sujet : Charles X — Portrait de Charles X par Thomas Lawrence, Royal Collection — Thomas Lawrence — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Sir_Thomas_Lawrence_(1769-1830)_-_Charles_X_(1757-1836),_King_of_France_-_RCIN_405138_-_Royal_Collection.jpg — Image redimensionnée / recadrée",
       "sha256": "706565db0dccdc5f8ec5a3d4928a9405f8382573456b26fd2ac2c36142fb35cd",
-      "pack": "lot-12-001.json"
+      "pack": "lot-12-001.json",
+      "alias": [
+        "v-charles-x-de-france.webp"
+      ]
     },
     {
       "fichier": "chat.webp",
@@ -2136,7 +2140,10 @@
       "auteur": "Christophe Licoppe / European Union, 2024 / EC - Audiovisual Service",
       "credit": "Sujet : Photographie de François Hollande en 2024, ancien président de la République. — Christophe Licoppe / European Union, 2024 / EC - Audiovisual Service — CC BY 4.0 — https://creativecommons.org/licenses/by/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Hollande_-_Ceremony_of_Honour_for_Jacques_Delors_-_2024.jpg — Image redimensionnée, sans recadrage",
       "sha256": "51c17baf67cd4b0c01c08c7b09439239868eeff2152897ab27b7ee4f8a844d4c",
-      "pack": "lot-20-005.json"
+      "pack": "lot-20-005.json",
+      "alias": [
+        "v-francois-hollande.webp"
+      ]
     },
     {
       "fichier": "cmp-gecko-tarente.webp",
@@ -2348,7 +2355,10 @@
       "auteur": "首相官邸",
       "credit": "Sujet : Photographie de Nicolas Sarkozy en 2022, ancien président de la République. — 首相官邸 — CC BY 4.0 — https://creativecommons.org/licenses/by/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Nicolas_Sarkozy_20220927.jpg — Image redimensionnée, sans recadrage",
       "sha256": "edb377339ddd7fb312a8d635b35032e03a6b74ea14f019a0484bf44b58e387b0",
-      "pack": "lot-20-005.json"
+      "pack": "lot-20-005.json",
+      "alias": [
+        "v-nicolas-sarkozy.webp"
+      ]
     },
     {
       "fichier": "cmp-orque.webp",
@@ -6346,7 +6356,10 @@
       "auteur": "Frères de Limbourg (Herman, Paul et Jean) / Barthélemy d'Eyck / Jean Colombe",
       "credit": "Sujet : Scène de fenaison (mois de juin), enluminure des Très Riches Heures du duc de Berry. Document authentique sur la représentation du travail agricole médiéval. — Frères de Limbourg (Herman, Paul et Jean) / Barthélemy d'Eyck / Jean Colombe — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_juin.jpg — Image redimensionnée, sans recadrage",
       "sha256": "a33f05f80c97e7889d1dcee1cf0314942b0e26a3b3fba02261d6b6a8427819fb",
-      "pack": "lot-20-003.json"
+      "pack": "lot-20-003.json",
+      "alias": [
+        "v-vie-des-paysans-au-moyen-age.webp"
+      ]
     },
     {
       "fichier": "pepin-le-bref.webp",
@@ -6701,7 +6714,10 @@
       "auteur": "Fil22plm",
       "credit": "Sujet : Récepteur radio multibande JRC NRD-525, appareil réel. — Fil22plm — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Communication_multi-bands_receiver_JRC_NRD-525.jpg — Image redimensionnée / recadrée",
       "sha256": "2a5fcf6670f0f57a8f4badca3750aa78405bbddc9d08254afd7cc9e40e3c7d83",
-      "pack": "lot-15-001.json"
+      "pack": "lot-15-001.json",
+      "alias": [
+        "v-recepteur-radio.webp"
+      ]
     },
     {
       "fichier": "renaissance.webp",
@@ -10711,7 +10727,10 @@
       "auteur": "NEW - Namur",
       "credit": "Sujet : Province de Namur — Namur et la Meuse vus depuis la citadelle — NEW - Namur — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Vue_de_la_Meuse_depuis_la_Citadelle.jpg — Image redimensionnée / recadrée",
       "sha256": "33744477d8d714546b3207bd5b4bd06fbdc922a92997475af5d3d4740f5a1571",
-      "pack": "lot-09-025.json"
+      "pack": "lot-09-025.json",
+      "alias": [
+        "v-namur.webp"
+      ]
     },
     {
       "fichier": "v-province-du-brabant-wallon.webp",
@@ -11721,6 +11740,50 @@
       "licence": "CC BY 4.0",
       "auteur": "Hadi Abyar",
       "credit": "Sujet : Zinédine Zidane — Hadi Abyar — CC BY 4.0 — https://creativecommons.org/licenses/by/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Zinedine_Zidane_by_Tasnim_03.jpg — Image redimensionnée / recadrée"
+    },
+    {
+      "fichier": "emile-zola.webp",
+      "titre": "Émile Zola",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Emile_Zola_by_Nadar.jpg",
+      "licence": "Public domain",
+      "auteur": "Nadar",
+      "credit": "Sujet : Émile Zola — Portrait photographique antérieur à 1895. — Nadar — Domaine public — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Portrait_of_Emile_Zola_by_Nadar.jpg — Image redimensionnée sans recadrage",
+      "sha256": "8d842525bb2392734e9fff3cb7faad2c841347f615e690c9ae766e4de09d9000",
+      "pack": "lot-30-docs-001.json"
+    },
+    {
+      "fichier": "jean-jacques-rousseau.webp",
+      "titre": "Jean-Jacques Rousseau",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Maurice_Quentin_de_La_Tour_-_Portrait_of_Jean-Jacques_Rousseau_-_adjusted.jpg",
+      "licence": "Public domain",
+      "auteur": "Maurice Quentin de La Tour",
+      "credit": "Sujet : Jean-Jacques Rousseau — Portrait peint, 1753. — Maurice Quentin de La Tour — Domaine public — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Maurice_Quentin_de_La_Tour_-_Portrait_of_Jean-Jacques_Rousseau_-_adjusted.jpg — Image redimensionnée sans recadrage",
+      "sha256": "97c28c22ca6810f0cfb4f4d623df1d8b8f8e4fc37ba70f1908c3a039e8b1ef10",
+      "pack": "lot-30-docs-001.json"
+    },
+    {
+      "fichier": "guy-de-maupassant.webp",
+      "titre": "Guy de Maupassant",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Maupassant_par_Nadar.jpg",
+      "licence": "Public domain",
+      "auteur": "Nadar",
+      "credit": "Sujet : Guy de Maupassant — Portrait photographique vers 1888, fonds Gallica. — Nadar — Domaine public — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Maupassant_par_Nadar.jpg — Image redimensionnée sans recadrage",
+      "sha256": "e84d447c544ce44bebddef2171734ead0b3f3ba719847a59a96de6ec7d3f5b44",
+      "pack": "lot-30-docs-001.json"
+    },
+    {
+      "fichier": "joconde.webp",
+      "titre": "La Joconde",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_-_Mona_Lisa_(Louvre).jpg",
+      "licence": "Public domain",
+      "auteur": "Léonard de Vinci",
+      "credit": "Sujet : La Joconde — Reproduction fidèle du tableau du Louvre, début du XVIe siècle. — Léonard de Vinci — Domaine public — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_-_Mona_Lisa_(Louvre).jpg — Image redimensionnée sans recadrage",
+      "sha256": "baf140baf10dd06b5400c10989a90f4c52d4b79f183ed3ad60a19b0dad18a010",
+      "pack": "lot-30-docs-001.json"
     }
   ],
   "comparaisons": [
