@@ -1,0 +1,12 @@
+name: Album V29 metadata documentary batch
+on:
+  push:
+    branches: [gpt-album-docs-batch-v29]
+permissions:
+  contents: read
+jobs:
+  metadata:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 outils/album-docs-batch-v29.py
