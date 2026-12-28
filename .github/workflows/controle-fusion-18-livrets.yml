@@ -1,0 +1,24 @@
+name: Controle fusion 18 livrets et inventaire V29
+on:
+  push:
+    branches: [gpt-v29-fusion-18-livrets-controle]
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          node tests-sherpa/test-v29-inventaire.cjs > inventaire-v29.json
+          node -e "const a=require('./inventaire-v29.json'); console.log(JSON.stringify({total:a.total,done:a.done,school:a.school,vikidia:a.vikidia,stale:a.stale,livres:a.livres.length}))"
+          node tests-sherpa/test-livret.cjs
+          node tests-sherpa/test-livret-egypte-photos-lot1.cjs
+          node tests-sherpa/test-livrets-photos-lot2.cjs
+          node tests-sherpa/test-album-king-parks.cjs
+          node tests-sherpa/test-album-culture-lot34.cjs
+          node tests-sherpa/test-album-culture-lot28.cjs
+          node tests-sherpa/test-album-images.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: inventaire-v29
+          path: inventaire-v29.json
