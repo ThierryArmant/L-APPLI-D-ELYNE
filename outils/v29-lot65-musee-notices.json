@@ -1,0 +1,92 @@
+[
+  {
+    "titre": "Vêtement antique",
+    "fichier": "v-vetement-antique.webp",
+    "id": 444377,
+    "expected": "Tunic",
+    "legende": "Tunique en lin et laine, Égypte, IVe siècle.",
+    "source": "https://www.metmuseum.org/art/collection/search/444377",
+    "licence": "CC0, à confirmer isPublicDomain",
+    "preuve_droits": "https://www.metmuseum.org/policies/image-resources"
+  },
+  {
+    "titre": "Tapis de selle",
+    "fichier": "v-tapis-de-selle.webp",
+    "id": 70554,
+    "expected": "Saddle Rug",
+    "legende": "Tapis de selle chinois du XVIIIe siècle, dynastie Qing.",
+    "source": "https://www.metmuseum.org/art/collection/search/70554",
+    "licence": "CC0, à confirmer isPublicDomain",
+    "preuve_droits": "https://www.metmuseum.org/policies/image-resources"
+  },
+  {
+    "titre": "Kappa (mythologie)",
+    "fichier": "v-kappa-mythologie.webp",
+    "id": 59126,
+    "expected": "Kappa with a cucumber",
+    "legende": "Netsuke japonais en bois représentant un kappa avec un concombre, XIXe siècle ; représentation traditionnelle, créature mythologique.",
+    "source": "https://www.metmuseum.org/art/collection/search/59126",
+    "licence": "CC0, à confirmer isPublicDomain",
+    "preuve_droits": "https://www.metmuseum.org/policies/image-resources"
+  },
+  {
+    "titre": "Hiéroglyphes égyptiens",
+    "fichier": "v-hieroglyphes-egyptiens.webp",
+    "id": 545752,
+    "expected": "Stela",
+    "legende": "Stèle égyptienne du Nouvel Empire portant des inscriptions hiéroglyphiques.",
+    "source": "https://www.metmuseum.org/art/collection/search/545752",
+    "licence": "CC0, à confirmer isPublicDomain",
+    "preuve_droits": "https://www.metmuseum.org/policies/image-resources"
+  },
+  {
+    "titre": "Empire ottoman",
+    "fichier": "v-empire-ottoman.webp",
+    "id": 457787,
+    "expected": "Portrait of Sultan Mustafa I",
+    "legende": "Portrait postérieur du sultan ottoman Mustafa Ier, exemple de la dynastie ; non réalisé de son vivant.",
+    "source": "https://www.metmuseum.org/art/collection/search/457787",
+    "licence": "CC0, à confirmer isPublicDomain",
+    "preuve_droits": "https://www.metmuseum.org/policies/image-resources"
+  },
+  {
+    "titre": "Histoire de l'écriture",
+    "fichier": "v-histoire-de-l-ecriture.webp",
+    "id": 327385,
+    "expected": "Cuneiform tablet",
+    "legende": "Tablette mésopotamienne ancienne, registre de céréales en écriture cunéiforme.",
+    "source": "https://www.metmuseum.org/art/collection/search/327385",
+    "licence": "CC0, à confirmer isPublicDomain",
+    "preuve_droits": "https://www.metmuseum.org/policies/image-resources"
+  },
+  {
+    "titre": "Masque mortuaire",
+    "fichier": "v-masque-mortuaire.webp",
+    "id": 188829,
+    "expected": "Death mask of Napoleon I",
+    "legende": "Masque mortuaire de Napoléon Ier, moulage en plâtre de 1821, réalisation en bronze vers 1833.",
+    "source": "https://www.metmuseum.org/art/collection/search/188829",
+    "licence": "CC0, à confirmer isPublicDomain",
+    "preuve_droits": "https://www.metmuseum.org/policies/image-resources"
+  },
+  {
+    "titre": "Pierre Breughel l'Ancien",
+    "fichier": "v-pierre-breughel-l-ancien.webp",
+    "id": 435809,
+    "expected": "The Harvesters",
+    "legende": "Les Moissonneurs, tableau de Pieter Bruegel l’Ancien, 1565 ; exemple de son œuvre, pas son portrait.",
+    "source": "https://www.metmuseum.org/art/collection/search/435809",
+    "licence": "CC0, à confirmer isPublicDomain",
+    "preuve_droits": "https://www.metmuseum.org/policies/image-resources"
+  },
+  {
+    "titre": "Instrument de musique",
+    "fichier": "v-instrument-de-musique.webp",
+    "id": 503045,
+    "expected": "Gould",
+    "legende": "Violon « Gould », Antonio Stradivari, 1693 ; exemple d’instrument à cordes frottées.",
+    "source": "https://www.metmuseum.org/art/collection/search/503045",
+    "licence": "CC0, à confirmer isPublicDomain",
+    "preuve_droits": "https://www.metmuseum.org/policies/image-resources"
+  }
+]
