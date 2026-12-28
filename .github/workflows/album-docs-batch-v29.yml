@@ -1,12 +1,20 @@
-name: Album V29 metadata documentary batch
+name: Album V29 documentary downloads
 on:
   push:
     branches: [gpt-album-docs-batch-v29]
 permissions:
   contents: read
 jobs:
-  metadata:
+  download:
     runs-on: ubuntu-latest
+    timeout-minutes: 18
     steps:
       - uses: actions/checkout@v4
-      - run: python3 outils/album-docs-batch-v29.py
+      - run: python3 -m pip install Pillow
+      - run: python3 outils/album-docs-batch-v29-download.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: album-v29-docs-candidates
+          path: album-docs-out
+          if-no-files-found: warn
