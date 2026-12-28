@@ -1,0 +1,27 @@
+name: V29 file complète - métadonnées Vikidia
+on:
+  push:
+    branches: [gpt-v29-vikidia-file-complete]
+jobs:
+  metadata:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          set -o pipefail
+          mkdir -p vikidia-meta
+          for f in outils/vikidia-v29-file-*.json; do
+            log="vikidia-meta/$(basename "$f" .json).log"
+            python outils/vikidia-v29-file-meta.py "$f" | tee "$log"
+            if grep -Eq '^VIK_META_(HTTP|ERROR)' "$log"; then
+              echo "Interruption respectueuse de la limite Wikimedia ; reprendre depuis le lot indéterminé."
+              break
+            fi
+            sleep 20
+          done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: vikidia-meta-file-complete
+          path: vikidia-meta/
