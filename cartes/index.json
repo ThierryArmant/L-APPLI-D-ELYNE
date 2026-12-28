@@ -20,7 +20,10 @@
       "auteur": "Jean-Pierre Houël",
       "credit": "Sujet : Prise de la Bastille, œuvre historique de Jean-Pierre Houël ; représentation peinte, pas photographie. — Jean-Pierre Houël — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Prise_de_la_Bastille.jpg — Image redimensionnée, sans recadrage",
       "sha256": "1333d1b2280874062859e51ec6b16651165f6c342fa0e4d194a662e9657d83b5",
-      "pack": "lot-18-001.json"
+      "pack": "lot-18-001.json",
+      "alias": [
+        "v-revolution-francaise.webp"
+      ]
     },
     {
       "fichier": "1870-1905-l-ecole-de-la-republique.webp",
@@ -1735,7 +1738,10 @@
       "auteur": "",
       "credit": "Sujet : Représentation peinte de la Déclaration des droits de l’homme et du citoyen de 1789 : document historique. — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Declaration_of_the_Rights_of_Man_and_of_the_Citizen_in_1789.jpg — Image redimensionnée, sans recadrage",
       "sha256": "cd6743f25e38ca9626971a7c8f4b8b2e34cdc3a6dc0caef909ec79802daceda8",
-      "pack": "lot-19-008.json"
+      "pack": "lot-19-008.json",
+      "alias": [
+        "v-declaration-des-droits-de-l-homme-et-du-citoyen-de-1789.webp"
+      ]
     },
     {
       "fichier": "centrales-electriques.webp",
@@ -2198,7 +2204,10 @@
       "auteur": "Bart Braun",
       "credit": "Sujet : Homard européen vivant (Homarus gammarus), photographie sous-marine. — Bart Braun — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:KreeftbijDenOsse.jpg — Image redimensionnée, sans recadrage",
       "sha256": "c008c9eef183ded21c676eccb16bf73ad9d7c2cc289f1a86093389ff2fc0ff63",
-      "pack": "lot-17-007.json"
+      "pack": "lot-17-007.json",
+      "alias": [
+        "v-photographie-sous-marine.webp"
+      ]
     },
     {
       "fichier": "cmp-homme-de-flores.webp",
@@ -3505,7 +3514,10 @@
       "auteur": "Mirej",
       "credit": "Sujet : Place Stanislas — Place Stanislas à Nancy — Mirej — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:La_Place_Stanislas_-_nancy.jpg — Image redimensionnée / recadrée",
       "sha256": "6fda2316749e89703fc59f279d83fdc4318cb6cf2cd5f895ce5469eec41aa6d9",
-      "pack": "lot-09-012.json"
+      "pack": "lot-09-012.json",
+      "alias": [
+        "v-place-stanislas.webp"
+      ]
     },
     {
       "fichier": "departement-meuse.webp",
@@ -4042,7 +4054,10 @@
       "auteur": "Chimpanz APe",
       "credit": "Sujet : Paysage urbain de Quito, capitale de l’Équateur. — Chimpanz APe — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Quito,_Ecuador,_Panorama_urbano.jpg — Image redimensionnée, sans recadrage",
       "sha256": "0aee5259c67e0692f16d9b39dc43d634c283f1a74536275420136bf9cb3ad9e7",
-      "pack": "lot-21b-002.json"
+      "pack": "lot-21b-002.json",
+      "alias": [
+        "v-quito.webp"
+      ]
     },
     {
       "fichier": "escargot.webp",
@@ -4075,7 +4090,10 @@
       "auteur": "CT Snow from Hsinchu, Taiwan",
       "credit": "Sujet : Vestiges de la cité de Nan Madol, sur l’île de Pohnpei, dans les États fédérés de Micronésie. — CT Snow from Hsinchu, Taiwan — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Nan_Madol_2.jpg — Image redimensionnée, sans recadrage",
       "sha256": "7ffef7706b4c0fb5f2224e91b82d98200e29795c2e86582f6faeaacc6d4897bf",
-      "pack": "lot-21-018.json"
+      "pack": "lot-21-018.json",
+      "alias": [
+        "v-micronesie-pays.webp"
+      ]
     },
     {
       "fichier": "etoiles-celebres.webp",
@@ -4488,7 +4506,10 @@
       "auteur": "Raymond Ostertag",
       "credit": "Sujet : Temple I de la cité maya de Tikal, au Guatemala. — Raymond Ostertag — CC BY-SA 2.5 — https://creativecommons.org/licenses/by-sa/2.5 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Tikal_Temple1_2006_08_11.JPG — Image redimensionnée, sans recadrage",
       "sha256": "aacb0593593fd305b7c3fd3f7998e4dc17071ef4dfd7fd3efae0380fe4fdc737",
-      "pack": "lot-21-004.json"
+      "pack": "lot-21-004.json",
+      "alias": [
+        "v-tikal.webp"
+      ]
     },
     {
       "fichier": "guerre-d-algerie.webp",
@@ -4543,7 +4564,10 @@
       "auteur": "U.S. Army Signal Corps Collection",
       "credit": "Sujet : Conférence de Yalta, février 1945 : photographie des dirigeants alliés avant la fin de la guerre, prélude à la réorganisation internationale. — U.S. Army Signal Corps Collection — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Yalta_Conference_1945_Churchill,_Stalin,_Roosevelt.jpg — Image redimensionnée, sans recadrage",
       "sha256": "44ef1b10cec072fc8ef9e95f71f4b7572c20f171dbf62e03b3a440fe8b700b92",
-      "pack": "lot-19-002.json"
+      "pack": "lot-19-002.json",
+      "alias": [
+        "v-conference-de-yalta.webp"
+      ]
     },
     {
       "fichier": "guerres-de-religion-et-l-edit-de-nantes.webp",
@@ -5140,7 +5164,10 @@
       "auteur": "qiv",
       "credit": "Sujet : Vue nocturne de Pristina en 2008, avec le monument NEWBORN photographié de dos. — qiv — CC BY-SA 2.0 — https://creativecommons.org/licenses/by-sa/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Geb%C3%A4ude_der_UNMIK_NEW_BORN_SIGN_PRISTINA_KOSOVO_Giv_Owned_Image_23_August_2008.jpg — Image redimensionnée / recadrée",
       "sha256": "f82015a2b485e9ba063dc8d324199445a383ac8f2c1f5114d407c9f836b5d949",
-      "pack": "lot-22-001.json"
+      "pack": "lot-22-001.json",
+      "alias": [
+        "v-pristina.webp"
+      ]
     },
     {
       "fichier": "koweit.webp",
@@ -5700,7 +5727,8 @@
       "auteur": "Fcb981",
       "credit": "Sujet : Temple de Kukulcán, site maya de Chichén Itzá, Mexique. — Fcb981 — CC BY-SA 3.0 — http://creativecommons.org/licenses/by-sa/3.0/ — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:El_Castillo_Stitch_2008_Edit_1.jpg — Image redimensionnée, sans recadrage",
       "alias": [
-        "1492-des-continents-deja-habites"
+        "1492-des-continents-deja-habites",
+        "v-chichen-itza.webp"
       ],
       "sha256": "ab6eb1bda64815e812287640245a6c03f59a6b862992df6fc7a2779e259e716e",
       "pack": "lot-19-009.json"
@@ -5760,7 +5788,10 @@
       "auteur": "PHGCOM",
       "credit": "Sujet : Copie matérielle du sceau de Childéric Ier, issu du mobilier de sa tombe découverte à Tournai. Témoignage de l’époque mérovingienne. — PHGCOM — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Seal_of_Childeric_I_Tournai_tomb.jpg — Image redimensionnée, sans recadrage",
       "sha256": "01042c39bd7f5d5b14570e2f0008f190cc70b3049335fb5a8817d7634303fc0d",
-      "pack": "lot-20-006.json"
+      "pack": "lot-20-006.json",
+      "alias": [
+        "v-childeric-ier.webp"
+      ]
     },
     {
       "fichier": "microraptor.webp",
@@ -5926,7 +5957,10 @@
       "auteur": "MAREK SZAREJKO from CLONMEL, IRELAND - POLAND",
       "credit": "Sujet : Grande Mosquée de Kairouan en Tunisie, fondée au VIIe siècle et largement reconstruite au IXe siècle : architecture historique du monde musulman. — MAREK SZAREJKO from CLONMEL, IRELAND - POLAND — CC BY-SA 2.0 — https://creativecommons.org/licenses/by-sa/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Great_Mosque_of_Kairouan_Panorama_-_Grande_Mosqu%C3%A9e_de_Kairouan_Panorama.jpg — Image redimensionnée, sans recadrage",
       "sha256": "65fe3e635cf264be2ef6501cc38a9ad5b241e7edce013440964870376270d3d5",
-      "pack": "lot-19-002.json"
+      "pack": "lot-19-002.json",
+      "alias": [
+        "v-mosquee.webp"
+      ]
     },
     {
       "fichier": "namibie.webp",
@@ -6358,7 +6392,8 @@
       "sha256": "a33f05f80c97e7889d1dcee1cf0314942b0e26a3b3fba02261d6b6a8427819fb",
       "pack": "lot-20-003.json",
       "alias": [
-        "v-vie-des-paysans-au-moyen-age.webp"
+        "v-vie-des-paysans-au-moyen-age.webp",
+        "v-tres-riches-heures-du-duc-de-berry.webp"
       ]
     },
     {
@@ -12003,7 +12038,10 @@
       "auteur": "Fritz Luckhardt",
       "credit": "Sujet : Johann Strauss. Johann Strauss II (or Johann Strauss the Younger, or Johann Strauss Jr.) (October 25, 1825 - June 3, 1899) (Copyright expired) — Fritz Luckhardt — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Johann_Strauss_II_(3).jpg — Image redimensionnée sans recadrage.",
       "sha256": "b5239b074a7e042d5ad2b4798bcb5cbb5e0f9ba7740700d2e4130f0c49b9cf0b",
-      "pack": "lot-33-docs-004.json"
+      "pack": "lot-33-docs-004.json",
+      "alias": [
+        "v-johann-strauss-ii.webp"
+      ]
     },
     {
       "fichier": "camille-saint-saens.webp",
@@ -12498,7 +12536,10 @@
       "auteur": "Vyacheslav Argenberg",
       "credit": "Sujet : La Vallée des Rois. Valley of the the Kings, a valley in Egypt where, for a period of 500+ years from the 16th to 11th century BC, rock cut tombs were excavated for the Pharaohs and powerful nobles of the New Kingdom of Ancient Egypt. Theban Plateau, Theban Hi — Vyacheslav Argenberg — CC BY 4.0 — https://creativecommons.org/licenses/by/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Thebes,_Luxor,_Egypt,_Panoramic_view_of_the_Valley_of_the_Kings.jpg — Image redimensionnée et centrée sans recadrage.",
       "sha256": "c511e3455e306f374af3c60fce0088530c0391520cc3b7dc227c1b0f24cb7082",
-      "pack": "livret-egypte-suite-006.json"
+      "pack": "livret-egypte-suite-006.json",
+      "alias": [
+        "v-vallee-des-rois.webp"
+      ]
     },
     {
       "fichier": "livret-egypte-momie.webp",
@@ -13363,6 +13404,39 @@
         }
       ],
       "genre": "histoire"
+    },
+    {
+      "fichier": "pont-du-gard-et-le-colisee.webp",
+      "titre": "Le pont du Gard et le Colisée",
+      "genre": "histoire",
+      "elements": [
+        {
+          "fichier": "gallo-romains.webp",
+          "nom": "Pont du Gard",
+          "detail": "Aqueduc romain dans le Gard, construit au Ier siècle."
+        },
+        {
+          "fichier": "colisee-de-rome.webp",
+          "nom": "Colisée de Rome",
+          "detail": "Amphithéâtre romain, inauguré en 80 après J.-C."
+        }
+      ]
+    },
+    {
+      "fichier": "v-milan-oiseau.webp",
+      "titre": "Milan (oiseau)",
+      "elements": [
+        {
+          "fichier": "v-milan-noir.webp",
+          "nom": "Milan noir",
+          "detail": "Queue légèrement fourchue, plumage brun sombre."
+        },
+        {
+          "fichier": "v-milan-royal.webp",
+          "nom": "Milan royal",
+          "detail": "Queue profondément fourchue et plumage roux."
+        }
+      ]
     }
   ]
 }
