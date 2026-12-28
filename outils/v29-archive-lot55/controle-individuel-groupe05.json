@@ -1,0 +1,368 @@
+{
+  "lot": 55,
+  "groupe": 5,
+  "statut": "Contrôle individuel de candidats réservés, sans intégration",
+  "controle": "Lecture des pixels WebP archivés et rapprochement avec les métadonnées source ; licence déclarée, non libération du lot.",
+  "fichiers": [
+    {
+      "fichier": "v-otto-dix.webp",
+      "titre": "Otto Dix",
+      "source": "https://commons.wikimedia.org/wiki/File:Otto_Dix,_May_1955,_by_Hans-Joachim_Koch_(2).jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Hans-Joachim Koch",
+      "credit": "Portrait photographique d'Otto Dix en mai 1955. — Hans-Joachim Koch — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Otto_Dix,_May_1955,_by_Hans-Joachim_Koch_(2).jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "c2b5bb29a3c9081e2f46c52d3cff817b7c7ae1e048698ad55d6946d16c39c6c6",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-oyonnax.webp",
+      "titre": "Oyonnax",
+      "source": "https://commons.wikimedia.org/wiki/File:Mairie_d%27Oyonnax.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "Jinemon",
+      "credit": "Hôtel de ville d'Oyonnax. — Jinemon — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Mairie_d%27Oyonnax.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "79f7065c0f9211a7d3bb57399edc0dbf8c560242d6fd1e21bbf25baa1eb81693",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-palawan.webp",
+      "titre": "Palawan",
+      "source": "https://commons.wikimedia.org/wiki/File:El_Nido_Bay,_islands,_Palawan,_Philippines.jpg",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "auteur": "Vyacheslav Argenberg",
+      "credit": "Plage et reliefs karstiques d'El Nido à Palawan. — Vyacheslav Argenberg — CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:El_Nido_Bay,_islands,_Palawan,_Philippines.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "f595cc2e5b7c61014d72fc77aae1c1c307f71c8f971df68ebfdfffd5f595ae78",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-panettone.webp",
+      "titre": "Panettone",
+      "source": "https://commons.wikimedia.org/wiki/File:Panettone_-_Nicolettone_2017_-_IMG_7092_(31752504105).jpg",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "auteur": "N i c o l a  from Fiumicino (Rome), Italy",
+      "credit": "Panettone entamé et tranche de brioche. — N i c o l a  from Fiumicino (Rome), Italy — CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Panettone_-_Nicolettone_2017_-_IMG_7092_(31752504105).jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "9713e79a8d48ce138d8b364f90f0db089cdabaf33d95aba25cd2c16c378aca30",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-phocas.webp",
+      "titre": "Phocas",
+      "source": "https://commons.wikimedia.org/wiki/File:Phocas_cons.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "auteur": "Wikipedia",
+      "credit": "Solidus d'or au nom de l'empereur Phocas. — Wikipedia — CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Phocas_cons.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "0deed0ac2b019c5247b8150124bcde29971de9047d3ea4026fb36294b635198c",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "à vérifier : Auteur indiqué « Wikipedia » : remonter au photographe de la monnaie."
+    },
+    {
+      "fichier": "v-pico-da-neblina.webp",
+      "titre": "Pico da Neblina",
+      "source": "https://commons.wikimedia.org/wiki/File:Pico_da_Neblina_(FAB).jpg",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "auteur": "Força Aérea do Brasil",
+      "credit": "Sommet du Pico da Neblina. — Força Aérea do Brasil — CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Pico_da_Neblina_(FAB).jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "5a3c605e1af86a3031a013548474e388d6889c052747e873cfa1f740ebef6ecd",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-pierre-elie-ferrier.webp",
+      "titre": "Pierre Élie Ferrier",
+      "source": "https://commons.wikimedia.org/wiki/File:Pierre_Elie_Ferrier.jpg",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "auteur": "Leblogdedarcy",
+      "credit": "Pierre Élie Ferrier, dit Pef, dans une bibliothèque. — Leblogdedarcy — CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Pierre_Elie_Ferrier.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "f3866f648bcec3941c009af3096b71ce5de06b2eefb7f311776bf821eb0ff7da",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-pierre-henry.webp",
+      "titre": "Pierre Henry",
+      "source": "https://commons.wikimedia.org/wiki/File:Pierre_Henry_(cropped).jpg",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "auteur": "jean-christophe windland",
+      "credit": "Portrait de Pierre Henry. — jean-christophe windland — CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Pierre_Henry_(cropped).jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "ab0a3018e54e158c224ff05c1572c1231fc1aa475c8025ecfe0f6f8d88173b0e",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-pont-des-arts.webp",
+      "titre": "Pont des Arts",
+      "source": "https://commons.wikimedia.org/wiki/File:Pont_des_Arts,_6e_Arrondissement,_Paris_(HDR)_20140320_1.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "DXR",
+      "credit": "Pont des Arts sur la Seine, Institut de France en arrière-plan. — DXR — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Pont_des_Arts,_6e_Arrondissement,_Paris_(HDR)_20140320_1.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "f17e6baee98e90f564fa08e414e502463fa99086cb43a3823adc9786abc5d22d",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-prince-de-monaco.webp",
+      "titre": "Prince de Monaco",
+      "source": "https://commons.wikimedia.org/wiki/File:Prince_Albert_II_of_Monaco_at_the_Enthronement_of_Naruhito_(1).jpg",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "auteur": "内閣官房内閣広報室",
+      "credit": "Albert II de Monaco en 2019. — 内閣官房内閣広報室 — CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Prince_Albert_II_of_Monaco_at_the_Enthronement_of_Naruhito_(1).jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "e106c2fe58c31a6d6032a06e2a888e1f10dce37fb5c30cf2f1f2a52018d71412",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-prison-de-la-sante.webp",
+      "titre": "Prison de la Santé",
+      "source": "https://commons.wikimedia.org/wiki/File:La-Sante-Prison-MCB.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "Michael C. Berch ( User:MCB )",
+      "credit": "Vue extérieure de la prison de la Santé. — Michael C. Berch ( User:MCB ) — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:La-Sante-Prison-MCB.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "74567abf4ac4ff07b5cfb6e03d4b18944e97a785df115711f5550f20e5c3ed57",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-puncak-jaya.webp",
+      "titre": "Puncak Jaya",
+      "source": "https://commons.wikimedia.org/wiki/File:Puncakjaya.jpg",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "auteur": "Alfindra Primaldhi",
+      "credit": "Sommet rocheux du Puncak Jaya. — Alfindra Primaldhi — CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Puncakjaya.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "9fef1afe31e7791a33e4637a67609cb6f75f1c47bcdc3fa0994f6bfe06992f8b",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-raqqa.webp",
+      "titre": "Raqqa",
+      "source": "https://commons.wikimedia.org/wiki/File:Raqqa_2003-12-31.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "auteur": "User  Zeledi  on  en.wikipedia",
+      "credit": "Raqqa en 2003 au coucher du soleil. — User  Zeledi  on  en.wikipedia — CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Raqqa_2003-12-31.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "c1f8b0d5e432dca01044d22927035b9c43229deb882516d5672ef372c209c954",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-ratatouille.webp",
+      "titre": "Ratatouille",
+      "source": "https://commons.wikimedia.org/wiki/File:Ratatouille_001.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Arnaud 25",
+      "credit": "Ratatouille de légumes cuits. — Arnaud 25 — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Ratatouille_001.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "64c476a1c30eed1f343e85040f5efed66a939bef06b6e11c39ba32c51e2f8bcd",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-ray-bradbury.webp",
+      "titre": "Ray Bradbury",
+      "source": "https://commons.wikimedia.org/wiki/File:Ray_Bradbury_(1975)_-cropped-.jpg",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "auteur": "Alan Light",
+      "credit": "Ray Bradbury en 1975. — Alan Light — CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Ray_Bradbury_(1975)_-cropped-.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "5c85f5d66255b956834fdbf6099f4bc83992f8e73c80b4063165182ba26989e1",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-rio-parana.webp",
+      "titre": "Rio Paraná",
+      "source": "https://commons.wikimedia.org/wiki/File:Paran%C3%A1_River.jpg",
+      "licence": "CC BY-SA 2.5",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "auteur": "Original uploader was  בן הטבע  at  he.wikipedia",
+      "credit": "Vue du fleuve Paraná. — Original uploader was  בן הטבע  at  he.wikipedia — CC BY-SA 2.5 (https://creativecommons.org/licenses/by-sa/2.5) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Paran%C3%A1_River.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "2bde09209ad21bf09e5d0f3822a3c9cc73a6398178e23a8aae7dabe28ad3bb91",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "à vérifier : Source indique un téléverseur, vérifier qu'il est le photographe."
+    },
+    {
+      "fichier": "v-rio-purus.webp",
+      "titre": "Rio Purus",
+      "source": "https://commons.wikimedia.org/wiki/File:Purus.jpg",
+      "licence": "CC BY-SA 2.5",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "auteur": "The original uploader was  בן הטבע  at  Hebrew Wikipedia .",
+      "credit": "Plage fluviale du Purus. — The original uploader was  בן הטבע  at  Hebrew Wikipedia . — CC BY-SA 2.5 (https://creativecommons.org/licenses/by-sa/2.5) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Purus.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "8abfe5ef65c2789b8a85319ff01ffc159f026e43047c1da2c876998c70511197",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "à vérifier : Source indique un téléverseur, vérifier qu'il est le photographe."
+    },
+    {
+      "fichier": "v-rio-sao-francisco.webp",
+      "titre": "Rio São Francisco",
+      "source": "https://commons.wikimedia.org/wiki/File:Canind%C3%A9_de_S%C3%A3o_Francisco-002.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "Cleferson Comarela",
+      "credit": "Canyon du fleuve São Francisco. — Cleferson Comarela — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Canind%C3%A9_de_S%C3%A3o_Francisco-002.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "b8c68570fe88ec439ecec9e17f222dac5c4cfc59da98aff743f428a6f6903d7e",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-robert-desnos.webp",
+      "titre": "Robert Desnos",
+      "source": "https://commons.wikimedia.org/wiki/File:Robert_Desnos3.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "Menerbes",
+      "credit": "Portrait ancien de Robert Desnos. — Menerbes — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Robert_Desnos3.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "3de98975f8fdff6f859ae69f13784049b505d296ec406aecb0f27c6d215ea786",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "à vérifier : Image dérivée, auteur de l'original à établir avant usage."
+    },
+    {
+      "fichier": "v-rosette-de-lyon.webp",
+      "titre": "Rosette de Lyon",
+      "source": "https://commons.wikimedia.org/wiki/File:Rosettes_de_Lyon.jpg",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "auteur": "INRA DIST",
+      "credit": "Rosettes de Lyon et tranches de saucisson. — INRA DIST — CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Rosettes_de_Lyon.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "400dd963f34f4fe42e82edf095d17adb7137ec238f89f161a72131500e4b202d",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-saint-amand-les-eaux.webp",
+      "titre": "Saint-Amand-les-Eaux",
+      "source": "https://commons.wikimedia.org/wiki/File:Tour_Abbatiale_de_Saint-Amand-les-Eaux.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "JackyM59",
+      "credit": "Tour abbatiale de Saint-Amand-les-Eaux. — JackyM59 — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Tour_Abbatiale_de_Saint-Amand-les-Eaux.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "6c8da103aea8dd596bf3d91a2815606c6f45d99b344773183e53426adef36b26",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-sakurajima.webp",
+      "titre": "Sakurajima",
+      "source": "https://commons.wikimedia.org/wiki/File:Sakurajima_at_Sunset.jpg",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "auteur": "Kimon Berlin",
+      "credit": "Éruption du Sakurajima, vue depuis Kagoshima. — Kimon Berlin — CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Sakurajima_at_Sunset.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "2a9c54616b8d226a877e8a4c15c15db702027e25e6e8a76e8288a9f6d9bd4188",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-salome-zourabichvili.webp",
+      "titre": "Salomé Zourabichvili",
+      "source": "https://commons.wikimedia.org/wiki/File:Salome_Zourabichvili_in_2024_(cropped).jpg",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "auteur": "The Administration of the President of Georgia",
+      "credit": "Portrait de Salomé Zourabichvili. — The Administration of the President of Georgia — CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Salome_Zourabichvili_in_2024_(cropped).jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "59d58210112ec147c53e5d9ae7e88e9b99c3fcb6708e7320fcaa0b729bdd4f28",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-sangay.webp",
+      "titre": "Sangay",
+      "source": "https://commons.wikimedia.org/wiki/File:Sangay2.jpg",
+      "licence": "CC BY 2.5",
+      "licence_url": "https://creativecommons.org/licenses/by/2.5",
+      "auteur": "Albert Backer",
+      "credit": "Volcan Sangay enneigé. — Albert Backer — CC BY 2.5 (https://creativecommons.org/licenses/by/2.5) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Sangay2.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "f364c77f7c953140755eb9266d6e0f1ee2753e0da47a43dbd03be72e352e55d3",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    }
+  ]
+}
