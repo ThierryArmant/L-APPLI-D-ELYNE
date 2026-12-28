@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "lot": 95,
+  "images": [
+    {
+      "fichier": "v-race-chat.webp",
+      "titre": "Race (chat)",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Cornish_Rex.jpg",
+      "licence": "CC BY 3.0",
+      "auteur": "Desaix83, d'après le travail d'Heikki Siltala",
+      "credit": "Un chat de race Cornish Rex, caractérisé notamment par son pelage ondulé ; exemple d'une race féline, non représentation de toutes les races. — Desaix83, d'après le travail d'Heikki Siltala — CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) — https://commons.wikimedia.org/wiki/File:Cornish_Rex.jpg — Vignette redimensionnée/convertie en WebP, licence conservée.",
+      "sha256": "35b0e310d52517d96f7190c8b573b72613882da09c96c57ee5af85921dac6392",
+      "pack": "vikidia-docs-v29-lot95-001.json"
+    },
+    {
+      "fichier": "v-mathilde-d-ecosse.webp",
+      "titre": "Mathilde d'Écosse",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:EditeMatildeEsc%C3%B3cia.jpg",
+      "licence": "Public domain",
+      "auteur": "W. H. Mote (graveur, 1803-1871), d'après J. W. Wright ; ouvrage de Mary Howitt, XIXe siècle",
+      "credit": "Représentation de Mathilde d'Écosse (Edith Maud), reine d'Angleterre, gravée au XIXe siècle ; portrait rétrospectif et non témoignage contemporain. — W. H. Mote (graveur, 1803-1871), d'après J. W. Wright ; ouvrage de Mary Howitt, XIXe siècle — Public domain — https://commons.wikimedia.org/wiki/File:EditeMatildeEsc%C3%B3cia.jpg — Vignette redimensionnée/convertie en WebP, licence conservée.",
+      "sha256": "04968a83e87104d311a6fc13934683e19c85b41e4728a81831d55bc4cfed152e",
+      "pack": "vikidia-docs-v29-lot95-002.json"
+    },
+    {
+      "fichier": "v-louis-de-buade-de-frontenac.webp",
+      "titre": "Louis de Buade de Frontenac",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Louis_de_Buade_de_Frontenac.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Jean Gagnon (photographe) ; Louis-Philippe Hébert (sculpteur)",
+      "credit": "Statue de Frontenac sur la façade de l'hôtel du Parlement, à Québec ; œuvre commémorative de la fin du XIXe siècle. — Jean Gagnon (photographe) ; Louis-Philippe Hébert (sculpteur) — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — https://commons.wikimedia.org/wiki/File:Louis_de_Buade_de_Frontenac.jpg — Vignette redimensionnée/convertie en WebP, licence conservée.",
+      "sha256": "635b66a1246c85e3dce4c9874d4f57b036e0b83a92a46017b01e19ffb53ed21d",
+      "pack": "vikidia-docs-v29-lot95-003.json"
+    },
+    {
+      "fichier": "v-lance-pierre.webp",
+      "titre": "Lance-pierre",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Slingshot_(weapon).jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Made by my grandfather, photographed by myself  Yug , improved by  Roby .  Yug   talk  22:14, 14 Jun 2005 (UTC)",
+      "credit": "Photographie documentaire d'un lance-pierre, sans mode d'emploi. — Made by my grandfather, photographed by myself  Yug , improved by  Roby .  Yug   talk  22:14, 14 Jun 2005 (UTC) — CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) — https://commons.wikimedia.org/wiki/File:Slingshot_(weapon).jpg — Vignette redimensionnée/convertie en WebP, licence conservée.",
+      "sha256": "76209f82bad63219a88dd5ac10121e2ccea2a771214643d1adff6bf044984dfb",
+      "pack": "vikidia-docs-v29-lot95-004.json"
+    },
+    {
+      "fichier": "v-t-34.webp",
+      "titre": "T-34",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:T-34-85_tank_at_the_Imperial_War_Museum_London.jpg",
+      "licence": "CC BY-SA 2.0",
+      "auteur": "Andrew Gray",
+      "credit": "Char soviétique T-34 exposé à l'Imperial War Museum de Londres, exemple historique de matériel militaire de la Seconde Guerre mondiale. — Andrew Gray — CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) — https://commons.wikimedia.org/wiki/File:T-34-85_tank_at_the_Imperial_War_Museum_London.jpg — Vignette redimensionnée/convertie en WebP, licence conservée.",
+      "sha256": "d0775d42bc672c82058b19d7bd6949bb615f9a4b119fe34911f6045b3d324d17",
+      "pack": "vikidia-docs-v29-lot95-005.json"
+    },
+    {
+      "fichier": "v-persecution-des-chretiens-dans-la-rome-antique.webp",
+      "titre": "Persécution des chrétiens dans la Rome antique",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Catacombe.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "User  GerardM  on  nl.wikipedia",
+      "credit": "Catacombes de Saint-Calixte à Rome, ancien lieu de sépulture chrétien où reposèrent notamment des martyrs ; témoignage historique, non scène de persécution. — User  GerardM  on  nl.wikipedia — CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) — https://commons.wikimedia.org/wiki/File:Catacombe.jpg — Vignette redimensionnée/convertie en WebP, licence conservée.",
+      "sha256": "64fe5104406092827298fe2840b18f97f1fc0565bb355c7ebd90cdefe7bbb581",
+      "pack": "vikidia-docs-v29-lot95-006.json"
+    },
+    {
+      "fichier": "v-duncan-ier.webp",
+      "titre": "Duncan Ier",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Jacob_Jacobsz_de_Wet_II_(Haarlem_1641-2_-_Amsterdam_1697)_-_Duncan_I%2C_King_of_Scotland_(1034-40)_-_RCIN_403308_-_Royal_Collection.jpg",
+      "licence": "Public domain",
+      "auteur": "Jacob de Wet II ; Royal Collection, RCIN 403308",
+      "credit": "Portrait rétrospectif de Duncan Ier d'Écosse, peint au XVIIe siècle par Jacob de Wet II ; il ne s'agit pas d'une représentation contemporaine du roi. — Jacob de Wet II ; Royal Collection, RCIN 403308 — Public domain — https://commons.wikimedia.org/wiki/File:Jacob_Jacobsz_de_Wet_II_(Haarlem_1641-2_-_Amsterdam_1697)_-_Duncan_I%2C_King_of_Scotland_(1034-40)_-_RCIN_403308_-_Royal_Collection.jpg — Vignette redimensionnée/convertie en WebP, licence conservée.",
+      "sha256": "79a6a42eadef47f04e30e9652826dd1e5ddec8812e61e53170850b622a9ef637",
+      "pack": "vikidia-docs-v29-lot95-007.json"
+    },
+    {
+      "fichier": "v-eudes-iii-de-bourgogne.webp",
+      "titre": "Eudes III de Bourgogne",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Sceau_de_Eudes_III_Duc_de_Bourgogne.png",
+      "licence": "Public domain",
+      "auteur": "Marquis de Migieu",
+      "credit": "Reproduction du sceau d'Eudes III de Bourgogne dans le Recueil des sceaux du Moyen-Âge dits sceaux gothiques (Paris, 1779). Document rare de taille native modeste (322 × 361), motifs et légende lisibles ; aucun agrandissement artificiel. — Marquis de Migieu — Public domain — https://commons.wikimedia.org/wiki/File:Sceau_de_Eudes_III_Duc_de_Bourgogne.png — Vignette redimensionnée/convertie en WebP, licence conservée.",
+      "sha256": "9d7b750c58402711e3ede1180f101c5d6e6b5c58082615dc80c4e5f151f29c62",
+      "pack": "vikidia-docs-v29-lot95-008.json"
+    },
+    {
+      "fichier": "v-bataille-de-kiev-2022.webp",
+      "titre": "Bataille de Kiev (2022)",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:House_in_Kyiv_(Podilskyi_District)_after_shelling_on_15_March_2022_(03).jpg",
+      "licence": "CC BY 4.0",
+      "auteur": "State Emergency Service of Ukraine",
+      "credit": "Photographie documentaire des dégâts subis par un immeuble résidentiel à Kyiv pendant la guerre en 2022 ; illustration des conséquences civiles du conflit. — State Emergency Service of Ukraine — CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) — https://commons.wikimedia.org/wiki/File:House_in_Kyiv_(Podilskyi_District)_after_shelling_on_15_March_2022_(03).jpg — Vignette redimensionnée/convertie en WebP, licence conservée.",
+      "sha256": "8ab7ffb942b2eb6051c1b930fbaccac7df758ff775b8289f44fbe1a66320cd2c",
+      "pack": "vikidia-docs-v29-lot95-009.json"
+    }
+  ]
+}

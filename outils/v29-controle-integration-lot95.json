@@ -1,0 +1,39 @@
+{
+  "statut": "contrôle isolé, non officiel",
+  "avant": {
+    "total": 4828,
+    "examines": 3603,
+    "school": 1993,
+    "schoolValid": 1993,
+    "viki": 2835,
+    "vikiValid": 1610
+  },
+  "apres": {
+    "total": 4828,
+    "examines": 3612,
+    "school": 1993,
+    "schoolValid": 1993,
+    "viki": 2835,
+    "vikiValid": 1619
+  },
+  "ajouts": 9,
+  "lots": {
+    "95": 9
+  },
+  "fichiers": [
+    "v-race-chat.webp",
+    "v-mathilde-d-ecosse.webp",
+    "v-louis-de-buade-de-frontenac.webp",
+    "v-lance-pierre.webp",
+    "v-t-34.webp",
+    "v-persecution-des-chretiens-dans-la-rome-antique.webp",
+    "v-duncan-ier.webp",
+    "v-eudes-iii-de-bourgogne.webp",
+    "v-bataille-de-kiev-2022.webp"
+  ],
+  "second_passage": 0,
+  "index_preexistant_preserve": true,
+  "compilation": false,
+  "test_tablette": false,
+  "sha256_index": "76efa59d0f1dc5ca7187b150ce5b7ec39468edb80258c85275e030512084c846"
+}
