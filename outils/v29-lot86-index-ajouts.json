@@ -1,0 +1,204 @@
+{
+  "version": 1,
+  "lot": 86,
+  "images": [
+    {
+      "fichier": "v-morgiane.webp",
+      "titre": "Morgiane",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Godefroy_Durand_-_Morgiane.jpg",
+      "licence": "Public domain",
+      "auteur": "Godefroy Durand (1832–1896)",
+      "credit": "Gravure ancienne de Morgiane, personnage du conte d’Ali Baba (Godefroy Durand, XIXe siècle). — Godefroy Durand (1832–1896) — Public domain — https://commons.wikimedia.org/wiki/File:Godefroy_Durand_-_Morgiane.jpg — Vignette redimensionnée/convertie en WebP, licence conservée.",
+      "sha256": "62843ece8f86a895a42ebfba8379968710392bb2d04107f44231382061c2a778",
+      "pack": "vikidia-docs-v29-lot86-001.json"
+    },
+    {
+      "fichier": "v-pays-dogon.webp",
+      "titre": "Pays Dogon",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Village_du_plateau_Dogon.jpg",
+      "licence": "Public domain",
+      "auteur": "Burenunoie (auteur-déposant Commons, indiqué « Personnel »)",
+      "credit": "Village du plateau Dogon au Mali, photographie de 1998. — Burenunoie (auteur-déposant Commons, indiqué « Personnel ») — Public domain — https://commons.wikimedia.org/wiki/File:Village_du_plateau_Dogon.jpg — Vignette redimensionnée/convertie en WebP, licence conservée.",
+      "sha256": "de536f72237770c789ef4f83b41f5262f87393ae1aab3ce86e717412d45339c9",
+      "pack": "vikidia-docs-v29-lot86-002.json"
+    },
+    {
+      "fichier": "v-tatar-de-crimee.webp",
+      "titre": "Tatar de Crimée",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Ba%C4%9F%C3%A7asaray_Devlet_Tarihiy-Medeniy_Qorumas%C4%B1.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Terek",
+      "credit": "Plaque bilingue ukrainien et tatar de Crimée au palais des khans de Bakhtchyssaraï. — Terek — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — https://commons.wikimedia.org/wiki/File:Ba%C4%9F%C3%A7asaray_Devlet_Tarihiy-Medeniy_Qorumas%C4%B1.jpg — Vignette redimensionnée/convertie en WebP, licence conservée.",
+      "sha256": "95562368740d523c80b60e8321b95d63eab558360dcd1c580d6e7c79f65d80c0",
+      "pack": "vikidia-docs-v29-lot86-003.json"
+    },
+    {
+      "fichier": "v-tribunat.webp",
+      "titre": "Tribunat",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Napol%C3%A9on_Tribunat.jpg",
+      "licence": "Public domain",
+      "auteur": "Merry-Joseph Blondel",
+      "credit": "Peinture de Blondel : Napoléon au Palais-Royal après la suppression du Tribunat en 1807. — Merry-Joseph Blondel — Public domain — https://commons.wikimedia.org/wiki/File:Napol%C3%A9on_Tribunat.jpg — Vignette redimensionnée/convertie en WebP, licence conservée.",
+      "sha256": "0944d125031e933307ec95238603a0e39e0d17a9306bb3df39457b29f0c1a053",
+      "pack": "vikidia-docs-v29-lot86-004.json"
+    },
+    {
+      "fichier": "v-ukraine-libertaire.webp",
+      "titre": "Ukraine libertaire",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:1921._%D0%9D%D0%B5%D1%81%D1%82%D0%BE%D1%80_%D0%9C%D0%B0%D1%85%D0%BD%D0%BE_%D0%B2_%D0%BB%D0%B0%D0%B3%D0%B5%D1%80%D0%B5_%D0%B4%D0%BB%D1%8F_%D0%BF%D0%B5%D1%80%D0%B5%D0%BC%D0%B5%D1%89%D0%B5%D0%BD%D0%BD%D1%8B%D1%85_%D0%BB%D0%B8%D1%86_%D0%B2_%D0%A0%D1%83%D0%BC%D1%8B%D0%BD%D0%B8%D0%B8.jpg",
+      "licence": "Public domain",
+      "auteur": "Photographe inconnu ; fonds IISG",
+      "credit": "Nestor Makhno, figure du mouvement, en Roumanie en 1921 ; fonds IISG BG A8/730. — Photographe inconnu ; fonds IISG — Public domain — https://commons.wikimedia.org/wiki/File:1921._%D0%9D%D0%B5%D1%81%D1%82%D0%BE%D1%80_%D0%9C%D0%B0%D1%85%D0%BD%D0%BE_%D0%B2_%D0%BB%D0%B0%D0%B3%D0%B5%D1%80%D0%B5_%D0%B4%D0%BB%D1%8F_%D0%BF%D0%B5%D1%80%D0%B5%D0%BC%D0%B5%D1%89%D0%B5%D0%BD%D0%BD%D1%8B%D1%85_%D0%BB%D0%B8%D1%86_%D0%B2_%D0%A0%D1%83%D0%BC%D1%8B%D0%BD%D0%B8%D0%B8.jpg — Vignette redimensionnée/convertie en WebP, licence conservée.",
+      "sha256": "4aa4ccfa664a8926971e1a66b029f895fefa64b546512af38ef8b05294213927",
+      "pack": "vikidia-docs-v29-lot86-005.json"
+    },
+    {
+      "fichier": "v-clodomir.webp",
+      "titre": "Clodomir",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Clotilde_partageant_le_royaume_entre_ses_fils.jpg",
+      "licence": "Public domain",
+      "auteur": "Enlumineur inconnu",
+      "credit": "Miniature médiévale des Grandes Chroniques montrant le partage du royaume entre les quatre fils de Clovis ; Clodomir n’est pas individualisé. Bibliothèque municipale de Toulouse. — Enlumineur inconnu — Public domain — https://commons.wikimedia.org/wiki/File:Clotilde_partageant_le_royaume_entre_ses_fils.jpg — Vignette redimensionnée/convertie en WebP, licence conservée.",
+      "sha256": "fd12bcec5474c1ce98c1409400a032bb59acbfde3538e97eb0b0172084a4c5df",
+      "pack": "vikidia-docs-v29-lot86-006.json"
+    },
+    {
+      "fichier": "v-cuirasse.webp",
+      "titre": "Cuirassé",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Arizona_(BB39)_Port_Bow,_Underway_-_NARA_-_5900075_-_1930.jpg",
+      "licence": "Public domain",
+      "auteur": "US Navy, photographe inconnu ; retouche Mmxx",
+      "credit": "Photographie d’archive d’un cuirassé américain en mer, vers 1930 ; National Archives and Records Administration, document 5900075. — US Navy, photographe inconnu ; retouche Mmxx — Public domain — https://commons.wikimedia.org/wiki/File:Arizona_(BB39)_Port_Bow,_Underway_-_NARA_-_5900075_-_1930.jpg — Vignette redimensionnée/convertie en WebP, licence conservée.",
+      "sha256": "159f9fa2631b02f59957bc26b52bbbbbdb1fcbe32c6fcf47ed44442f24904b4b",
+      "pack": "vikidia-docs-v29-lot86-007.json"
+    },
+    {
+      "fichier": "v-phalange-macedonienne.webp",
+      "titre": "Phalange macédonienne",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Macedonian_phalanx.jpg",
+      "licence": "Public domain",
+      "auteur": "Edmund Ollier (ouvrage, 1882)",
+      "credit": "Gravure de reconstitution de 1882, Cassell’s Illustrated Universal History ; pas un document antique. — Edmund Ollier (ouvrage, 1882) — Public domain — https://commons.wikimedia.org/wiki/File:Macedonian_phalanx.jpg — Vignette redimensionnée/convertie en WebP, licence conservée.",
+      "sha256": "eee87b3b5840db69e72359829e768e559af8f0328ae122cb31403f57da11beaa",
+      "pack": "vikidia-docs-v29-lot86-008.json"
+    },
+    {
+      "fichier": "v-blaniule-mouchetee.webp",
+      "titre": "Blaniule mouchetée",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Blaniulus_guttulatus_(26468991025).jpg",
+      "licence": "CC BY 2.0",
+      "auteur": "Donald Hobern  from Copenhagen, Denmark",
+      "credit": "Blaniulus guttulatus photographiée à Søborg, Danemark, 2016. — Donald Hobern  from Copenhagen, Denmark — CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) — https://commons.wikimedia.org/wiki/File:Blaniulus_guttulatus_(26468991025).jpg — Vignette redimensionnée/convertie en WebP, licence conservée.",
+      "sha256": "4f80bf8b349d92ea5bd8693f944f07f3735d1f17ab269213abccebe4fdc39574",
+      "pack": "vikidia-docs-v29-lot86-009.json"
+    },
+    {
+      "fichier": "v-laurier.webp",
+      "titre": "Laurier",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Starr_071024-0194_Laurus_nobilis.jpg",
+      "licence": "CC BY 3.0",
+      "auteur": "Forest & Kim Starr",
+      "credit": "Feuilles de laurier-sauce (Laurus nobilis). — Forest & Kim Starr — CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) — https://commons.wikimedia.org/wiki/File:Starr_071024-0194_Laurus_nobilis.jpg — Vignette redimensionnée/convertie en WebP, licence conservée.",
+      "sha256": "9cbf28c62037be5954edc0b5044a7e2038d7528a1000ac47de743b0ba13b647f",
+      "pack": "vikidia-docs-v29-lot86-010.json"
+    },
+    {
+      "fichier": "v-programme-vostok.webp",
+      "titre": "Programme Vostok",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Vostok-1_Spacecraft_01.jpg",
+      "licence": "CC BY 4.0",
+      "auteur": "Stolbovsky",
+      "credit": "Photographie d’une réplique muséale de Vostok-1, musée Tsiolkovski. — Stolbovsky — CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) — https://commons.wikimedia.org/wiki/File:Vostok-1_Spacecraft_01.jpg — Vignette redimensionnée/convertie en WebP, licence conservée.",
+      "sha256": "ccbfae19a66548b9530a441f03d66dc81d27a9a00d01ee9de5515db3fde51ffa",
+      "pack": "vikidia-docs-v29-lot86-011.json"
+    },
+    {
+      "fichier": "v-casablanca.webp",
+      "titre": "Casablanca",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Casablanca_(1).jpg",
+      "licence": "CC BY-SA 2.0",
+      "auteur": "elchicogris",
+      "credit": "Vue de Casablanca et du minaret de la mosquée Hassan II. — elchicogris — CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) — https://commons.wikimedia.org/wiki/File:Casablanca_(1).jpg — Vignette redimensionnée/convertie en WebP, licence conservée.",
+      "sha256": "dc2074b64759a8e0f77a07385fa3d1c5314c3f0b6a2b38811f9e55717ac83312",
+      "pack": "vikidia-docs-v29-lot86-012.json"
+    },
+    {
+      "fichier": "v-ebeniste.webp",
+      "titre": "Ébéniste",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Cabinetmaker_in_workshop.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "B. Askholm foto, 2006",
+      "credit": "Ébéniste dans son atelier ; photographie de 2006. — B. Askholm foto, 2006 — CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) — https://commons.wikimedia.org/wiki/File:Cabinetmaker_in_workshop.jpg — Vignette redimensionnée/convertie en WebP, licence conservée.",
+      "sha256": "8040bd2db74bed27ce9bea996b64462fad90e51179f229a488fe642222b7851b",
+      "pack": "vikidia-docs-v29-lot86-013.json"
+    },
+    {
+      "fichier": "v-eclipse-solaire-du-20-mars-2015.webp",
+      "titre": "Éclipse solaire du 20 mars 2015",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Solar_eclipse_of_20_March_2015_13.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Photograph by  Mike Peel  ( www.mikepeel.net ).",
+      "credit": "Éclipse partielle vue à Manchester, 20 mars 2015 ; croissant visible à travers les nuages. — Photograph by  Mike Peel  ( www.mikepeel.net ). — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:Solar_eclipse_of_20_March_2015_13.jpg — Vignette redimensionnée/convertie en WebP, licence conservée.",
+      "sha256": "cf2620989792fc9388301f8f3c2197cc983b7d65e8ae4619469a384a2f2e15a6",
+      "pack": "vikidia-docs-v29-lot86-014.json"
+    },
+    {
+      "fichier": "v-printemps-de-prague.webp",
+      "titre": "Printemps de Prague",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:%C5%98%C3%ADp%2C_10._5._1968.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Marie Čcheidzeová",
+      "credit": "Rassemblement du 10 mai 1968 au mont Říp, avec les représentants tchécoslovaques. — Marie Čcheidzeová — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:%C5%98%C3%ADp%2C_10._5._1968.jpg — Vignette redimensionnée/convertie en WebP, licence conservée.",
+      "sha256": "ae826e84dbcce6ea4cc9b0205ebc89cf63ae61c5159c9042806c34ef3cb5f000",
+      "pack": "vikidia-docs-v29-lot86-015.json"
+    },
+    {
+      "fichier": "v-tellure.webp",
+      "titre": "Tellure",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Tellurium-tmu07a.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Rob Lavinsky,  iRocks.com  – CC-BY-SA-3.0",
+      "credit": "Cristal de tellure natif, mine Emperor, Fidji (1,8 cm de longueur). — Rob Lavinsky,  iRocks.com  – CC-BY-SA-3.0 — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — https://commons.wikimedia.org/wiki/File:Tellurium-tmu07a.jpg — Vignette redimensionnée/convertie en WebP, licence conservée.",
+      "sha256": "7c7e30f854b0b7f3c2081ae9d5af0668dce94760ce4a690e4fc9e1df292aea96",
+      "pack": "vikidia-docs-v29-lot86-016.json"
+    },
+    {
+      "fichier": "v-pierre-lescot.webp",
+      "titre": "Pierre Lescot",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:LouvreLescot.jpg",
+      "licence": "Public domain",
+      "auteur": "Jacques Androuet Du Cerceau",
+      "credit": "Façade du Louvre conçue par Pierre Lescot, gravure publiée en 1576 par Jacques Androuet du Cerceau. — Jacques Androuet Du Cerceau — Public domain — https://commons.wikimedia.org/wiki/File:LouvreLescot.jpg — Vignette redimensionnée/convertie en WebP, licence conservée.",
+      "sha256": "de8d8738f9c905c573f4e582c2d326dbc1f3e76ac5446a8e02d0a75c74d5a7b8",
+      "pack": "vikidia-docs-v29-lot86-017.json"
+    },
+    {
+      "fichier": "v-prix-nobel-de-la-paix.webp",
+      "titre": "Prix Nobel de la paix",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Bertha_von_Suttner_portrait.jpg",
+      "licence": "Public domain",
+      "auteur": "Photographe inconnu ; Review of Reviews and World's Work, 1911",
+      "credit": "Bertha von Suttner, lauréate du prix Nobel de la paix de 1905 ; portrait publié en 1911. — Photographe inconnu ; Review of Reviews and World's Work, 1911 — Public domain — https://commons.wikimedia.org/wiki/File:Bertha_von_Suttner_portrait.jpg — Vignette redimensionnée/convertie en WebP, licence conservée.",
+      "sha256": "5f17f6fb179419eb21301ea52adfbe794ccc5832020b27b84116d5efb6849cca",
+      "pack": "vikidia-docs-v29-lot86-018.json"
+    }
+  ]
+}
