@@ -9610,5 +9610,203 @@
     "signatureSchema": "bbf27cdc90be9f6142ae3f15b445909993490d28e6ec3c141fd88b6debafa2d7",
     "decision": "schéma pédagogique validé",
     "note": "Schéma original relu après rendu GitHub Actions à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Avoir peur du noir",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "dac584803cc991d03b4bc56d75d4a603dfa153e09371d2a1766195c4ebaa7ccd",
+    "signatureSchema": "1814593a93ce0ff21a2a99ac35b64db5dc4c32688d077e74b9270266c1302a86",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Un bon mot de passe",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "2a2f29e697021062d7aaed14719b0f143f8c2764997dc8f66925b4f7037bc29f",
+    "signatureSchema": "96ce6f82c3b4cbee15c60b108beba57884a8028dd2ce785baeaf162334060605",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "La mythologie grecque",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "d705c8f63cf53bce91f749f4f2578772a7c9e8ea4b02d5857e7fd43250abc311",
+    "signatureSchema": "0cabc233c486f2b3a1d2e27f30235ed7c9d9260c2aa5716b3166b46b36efc6f6",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Les chevaliers et les châteaux forts",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "a8884efede059cfd6b1d412e7219ef1a9b77848ef9dea21f1d555d35ae872c5e",
+    "signatureSchema": "a98d8e37d2530f81845a86cd9e86636f5a8e8580024f43441ca6947ba19b6dee",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Les pirates et les corsaires",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "168ff76d09e296034ef61d5d7453371542af68b388d053b8faf9eaef5b4e4fe6",
+    "signatureSchema": "6dd31cdb7774d7edd28d76a92dd54fa31a2170710d74cacd33650f73ac773726",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Pourquoi certaines personnes sont pauvres",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "a5961cefa7502648d285dddfdcf36e50f7efd8ca4e7efe403fdd5feb98e9e2d4",
+    "signatureSchema": "5d0d4e4b860ad0861ceaa50cd6af64697022045ca91ec7518c6b6b8738995097",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Être amoureux",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "8b172a7dd0629fa2a1f6d408517ff9a10a24579de2735d1e9b77d4c249f1adf4",
+    "signatureSchema": "9dd57fb88cf372e0ec134f766167363290a7f1cca51b5cfbdb61261a3ae9872e",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "La petite souris",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "97243126095d3ac94a8d3a273547213b6e658b1a6c92a06c2e3223ef853ec5cc",
+    "signatureSchema": "d7188d3ff8539db9df3cd10ddc7907561eae7fa775c9adfc6939bddda11230f0",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Le lapin et les cloches de Pâques",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "53d88a7e87d6fe6f8d2e75c0b08be52e8308d54dcc257af192914d8a0e4aa9be",
+    "signatureSchema": "a6f3641fa0a25f99f39112726c58ebd8590a74e1ad73d76882cf286d5f576376",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Le Père Noël",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "7017de170008afb5aedbcf6fa9b10711379ec4711d6e9e6da65d77abd1b5f2c1",
+    "signatureSchema": "7df23c62692d7b6683f1ce7e2796a600a102a746fde5631e1c29a1b869d11eab",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Les fantômes et les monstres",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "b67ff11dfabd10ad6a36ae601532c01b96930dd7830e656338cf6a5563d94317",
+    "signatureSchema": "e7cc75791e1eab08bc2f05cb11168ace6b6770db32531e5d8f94c8a17ee1f850",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Le métier de vétérinaire",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "303c62517d9efbcbaf7141b81cba425735bd5bf8c492702278663a7912efaed7",
+    "signatureSchema": "576ecfef35fbc75f030d5b75d6a6388fd0ccd319b7c039f6be63d7a3b5f743ba",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Devenir professeur",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "87f4e1aa2e05a74e93d16f302c7ab72d69a3a4fa994a0ca800a83dee13616406",
+    "signatureSchema": "74453c826af1f9556621927b61ed2f1a9671116e53b9565fdaa7f445a30736f5",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "L’équitation",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "cc3ceadb4267ecdcd73c912e0d3ea0b9e2d91c03e368bb1cc1fc9e41cd7f58c1",
+    "signatureSchema": "29a056e79a41c24617ed381e82973c0450f50d97031d428e8dd4b44558c088ea",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Le surf",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "84f7390b7dac2e303bb7877e48cfdabf5c73b1701f70bc205528450b592bd0d9",
+    "signatureSchema": "f3505a3c9756cea54c273b9eef01bd880293fda6d161830473f872098954132b",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Le ski et les sports d’hiver",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "d3c30b9c68e93a0583fff0dfe363b4d4d3812264556b77c875f32fbd78698271",
+    "signatureSchema": "98e2e5497ff11d5dfd9808e237c4a352b493fa64afba15a3a7b657c82d53dea0",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "La philosophie",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "5b6e68b2e3006a48aedd44b83a4f26a5d66f3cca4dab7fc00a6a101a407f9a34",
+    "signatureSchema": "09cbe5aafa62ca028bdd28324f955ee20b3cac23cb59faff39332c319cde4a2f",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Les syndicats et la grève",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "d6a060f44ceaa8b8b455bd1a675017445c4522a1ad9e28d0fc50293f772cc38e",
+    "signatureSchema": "f7c8e25e9cd604ea5ab34b6391498ffe4206fec8f589fabd2d200f290aa52c59",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "La licorne",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "cce372c65fee6ddab53197eea32fcc77590b4466a5786ec28738543a666497ee",
+    "signatureSchema": "ba548f22c18ce83d4c24f4c6e3bd91ba0cc01514b56b0fe7dc4d8369a5b1fafe",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Le dragon",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "9ced19566c3a5fe09c79303c8a7a75bb44c37fddb9def45489e754efe4025d83",
+    "signatureSchema": "1809b4a6f9bee307e99be70156e6ee27b7b2b455ea4a2318f71d10702ec7e162",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Le Minotaure",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "22b99096fc25cc04b1f72ca137a4b8d9bc289744170f491c2fd3c53c19814379",
+    "signatureSchema": "cdb80450a67d65c1344f553f30957b260490a542f0be16cf2920b152fb3a4175",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Le hip-hop",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "dbf6559672b139139151bf12d315a2142afb204fc73f8ffef18cb81a67a6adaf",
+    "signatureSchema": "184001d0693fcb3322a15fa363a88938377269af35b615957972bd5e82704d8c",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu à 480 × 300 ; aucun fichier externe."
   }
 ]
