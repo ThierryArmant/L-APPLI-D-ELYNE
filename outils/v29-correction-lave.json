@@ -1,0 +1,29 @@
+{
+  "fichier": "livret-volcans-coulee.webp",
+  "accord_claude": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/issues/1#issuecomment-8161587030",
+  "source": "https://www.usgs.gov/media/images/kilauea-volcano-drone-over-lava-channel",
+  "licence": "Public domain",
+  "ancien_sha256": "9812c6f36d03aac68ffe8e57e9e58c8ed0c9410a8a7e5155119b843f5cbb4621",
+  "nouveau_sha256": "4c242d8052dcf80b1abfb5957229d0269ade8b27ca659dfa8b04e2aa9a4f61c9",
+  "empreinte_ancienne_verifiee": true,
+  "autres_images_pack_preservees": 6,
+  "legende_livret_inchangee": true,
+  "compilation": false,
+  "test_tablette": false,
+  "avant": {
+    "total": 4828,
+    "examines": 3445,
+    "school": 1993,
+    "schoolValid": 1993,
+    "viki": 2835,
+    "vikiValid": 1452
+  },
+  "apres": {
+    "total": 4828,
+    "examines": 3445,
+    "school": 1993,
+    "schoolValid": 1993,
+    "viki": 2835,
+    "vikiValid": 1452
+  }
+}

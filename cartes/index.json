@@ -13757,11 +13757,11 @@
       "fichier": "livret-volcans-coulee.webp",
       "titre": "La coulée de lave",
       "type": "photo",
-      "source": "https://commons.wikimedia.org/wiki/File:Kilauea_Lava_Flow_-_panoramio.jpg",
-      "licence": "CC BY-SA 3.0",
-      "auteur": "Steve Hedin",
-      "credit": "Sujet : Coulée de lave du Kilauea. — Steve Hedin — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Kilauea_Lava_Flow_-_panoramio.jpg — Image redimensionnée et centrée sans recadrage.",
-      "sha256": "9812c6f36d03aac68ffe8e57e9e58c8ed0c9410a8a7e5155119b843f5cbb4621",
+      "source": "https://www.usgs.gov/media/images/kilauea-volcano-drone-over-lava-channel",
+      "licence": "Public domain",
+      "auteur": "USGS / Hawaiian Volcano Observatory",
+      "credit": "Coulée incandescente du Kīlauea vue par drone, 2 juillet 2018 — USGS / Hawaiian Volcano Observatory — Domaine public : https://www.usgs.gov/media/images/kilauea-volcano-drone-over-lava-channel — Photographie documentaire, mise à l’échelle.",
+      "sha256": "4c242d8052dcf80b1abfb5957229d0269ade8b27ca659dfa8b04e2aa9a4f61c9",
       "pack": "livret-v29-lot37-016.json"
     },
     {
