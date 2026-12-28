@@ -1,0 +1,31 @@
+name: V29 Lot 83 - vignettes standard conformes
+on:
+  push:
+    branches: [gpt-v29-lot83-vignettes-standard]
+    paths: ['.github/workflows/v29-collecte-lot83.yml']
+permissions:
+  contents: write
+jobs:
+  collecte:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install Pillow
+      - run: python outils/v29-lot83-collecte.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: v29-lot83-candidats
+          path: candidats-lot83/
+      - name: Sauvegarder les planches et résultats sans intégrer
+        run: |
+          test "$GITHUB_REF_NAME" = gpt-v29-lot83-vignettes-standard
+          cp candidats-lot83/records.json outils/v29-lot83-inspection/records.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add outils/v29-lot83-inspection
+          git commit -m "V29 lot 83 : candidats et planches à examiner"
+          git push origin HEAD:refs/heads/gpt-v29-lot83-vignettes-standard
