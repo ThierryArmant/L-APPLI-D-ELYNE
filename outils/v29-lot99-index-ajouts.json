@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "lot": 99,
+  "images": [
+    {
+      "fichier": "v-clotaire-iv.webp",
+      "titre": "Clotaire IV",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Portret_van_Chlotarius_IV,_koning_van_Frankrijk,_RP-P-1920-1177.jpg",
+      "licence": "CC0 / domaine public",
+      "auteur": "Graveur anonyme, éditeur Balthazar Moncornet / Rijksmuseum",
+      "credit": "Gravure historique de Clotaire IV, éditée par Balthazar Moncornet entre 1610 et 1668 ; représentation réalisée neuf siècles après le règne, non portrait d'époque. Rijksmuseum RP-P-1920-1177. — Graveur anonyme, éditeur Balthazar Moncornet / Rijksmuseum — CC0 / domaine public — https://commons.wikimedia.org/wiki/File:Portret_van_Chlotarius_IV,_koning_van_Frankrijk,_RP-P-1920-1177.jpg — https://www.rijksmuseum.nl/nl/collectie/object/Portret-van-Chlotarius-IV%2C-koning-van-Frankrijk--762d2d25db789dc85032e729031913f9 — Recadrage du document numérisé et conversion WebP.",
+      "sha256": "f3894fde192012515d368e1d00e460e2f306f0a1e29aa76791fc71b51987268e",
+      "pack": "vikidia-docs-v29-lot99-001.json"
+    },
+    {
+      "fichier": "v-philippe-de-france-1209-1218.webp",
+      "titre": "Philippe de France (1209-1218)",
+      "type": "document",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/3/30/Bulletin_de_la_Soci%C3%A9t%C3%A9_nivernaise_des_sciences%2C_lettres_et_arts_%28IA_bulletindelasoc00sciegoog%29.pdf#page=191",
+      "licence": "Domaine public (publication de 1869)",
+      "auteur": "Société nivernaise des sciences, lettres et arts, 1869, seconde série tome III",
+      "credit": "Extrait authentique du Bulletin de la Société nivernaise des sciences, lettres et arts (1869), seconde série, tome III, p. 177 : mention de Philippe, fils aîné de Louis VIII et époux d'Agnès, dans une notice d'acte de juillet 1218 (Archives de l'Empire, J.256 n°2). Extrait documentaire, non portrait. — Société nivernaise des sciences, lettres et arts, 1869, seconde série tome III — Domaine public (publication de 1869) — https://upload.wikimedia.org/wikipedia/commons/3/30/Bulletin_de_la_Soci%C3%A9t%C3%A9_nivernaise_des_sciences%2C_lettres_et_arts_%28IA_bulletindelasoc00sciegoog%29.pdf#page=191 — Recadrage du document numérisé et conversion WebP.",
+      "sha256": "d222c24396a46186b7cca736bab3bf3ad2fc3f81fc195b283ecfd6b1b1678926",
+      "pack": "vikidia-docs-v29-lot99-002.json"
+    }
+  ]
+}
