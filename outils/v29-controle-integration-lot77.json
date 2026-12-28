@@ -1,0 +1,41 @@
+{
+  "statut": "contrôle isolé, non officiel",
+  "avant": {
+    "total": 4828,
+    "examines": 3422,
+    "school": 1993,
+    "schoolValid": 1993,
+    "viki": 2835,
+    "vikiValid": 1429
+  },
+  "apres": {
+    "total": 4828,
+    "examines": 3435,
+    "school": 1993,
+    "schoolValid": 1993,
+    "viki": 2835,
+    "vikiValid": 1442
+  },
+  "ajouts": 13,
+  "deja_presents": [],
+  "fichiers": [
+    "v-conseil-de-l-union-europeenne.webp",
+    "v-institutions-de-l-union-europeenne.webp",
+    "v-oeil.webp",
+    "v-imagerie-par-resonance-magnetique.webp",
+    "v-fermentation.webp",
+    "v-medicament.webp",
+    "v-diarrhee.webp",
+    "v-psychologue.webp",
+    "v-misogynie.webp",
+    "v-transphobie.webp",
+    "v-islamophobie.webp",
+    "v-religions-abrahamiques.webp",
+    "v-mail.webp"
+  ],
+  "second_passage": 0,
+  "index_preexistant_preserve": true,
+  "compilation": false,
+  "test_tablette": false,
+  "sha256_index": "07c54d767f09b0b246279d5738c38fe01f5a7554ab18f2349dcae607d8bbfdb2"
+}

@@ -1,0 +1,155 @@
+{
+  "lot": 77,
+  "statut": "contrôle à taille réelle des 13 schémas pédagogiques originaux",
+  "retenues": [
+    {
+      "titre": "Conseil de l'Union européenne",
+      "fichier": "v-conseil-de-l-union-europeenne.webp",
+      "sha256": "8b19c5d3e0f5d2d6885ea216a198f9fe0113fdb1c0ea3130df1ba930333ef098",
+      "largeur": 960,
+      "hauteur": 600,
+      "source_documentaire": "https://european-union.europa.eu/institutions-law-budget/institutions-and-bodies/search-all-eu-institutions-and-bodies/council-european-union_fr",
+      "licence": "CC0 1.0",
+      "statut": "validé visuellement",
+      "controle": "Texte, disposition, relation illustrée, références et pixels relus ; aucun document photographique simulé."
+    },
+    {
+      "titre": "Institutions de l'Union européenne",
+      "fichier": "v-institutions-de-l-union-europeenne.webp",
+      "sha256": "7e60af53c79185e01f05337b996e66fca186b97be1a80c44f5f5abf3101f7ca8",
+      "largeur": 960,
+      "hauteur": 600,
+      "source_documentaire": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=LEGISSUM%3Aeu_institutions",
+      "licence": "CC0 1.0",
+      "statut": "validé visuellement",
+      "controle": "Texte, disposition, relation illustrée, références et pixels relus ; aucun document photographique simulé."
+    },
+    {
+      "titre": "Œil",
+      "fichier": "v-oeil.webp",
+      "sha256": "e4b62d63c42ce6cf0d78f72b44ea8109049d61d1deade05931fb616cc7a6fa50",
+      "largeur": 960,
+      "hauteur": 600,
+      "source_documentaire": "https://www.nei.nih.gov/eye-health-information/healthy-vision/how-eyes-work",
+      "licence": "CC0 1.0",
+      "statut": "validé visuellement",
+      "controle": "Texte, disposition, relation illustrée, références et pixels relus ; aucun document photographique simulé."
+    },
+    {
+      "titre": "Imagerie par résonance magnétique",
+      "fichier": "v-imagerie-par-resonance-magnetique.webp",
+      "sha256": "f26fd3a86b18c1bc83a3d922a30d395e361541d3a310d0db191a2bfa19e1a819",
+      "largeur": 960,
+      "hauteur": 600,
+      "source_documentaire": "https://www.ameli.fr/assure/sante/examen/imagerie-medicale/deroulement-irm",
+      "licence": "CC0 1.0",
+      "statut": "validé visuellement",
+      "controle": "Texte, disposition, relation illustrée, références et pixels relus ; aucun document photographique simulé."
+    },
+    {
+      "titre": "Fermentation",
+      "fichier": "v-fermentation.webp",
+      "sha256": "522b4a2c97fa19963cbf4ba6e10c96ccf09138839d8aeb3288502f8516996dbe",
+      "largeur": 960,
+      "hauteur": 600,
+      "source_documentaire": "https://openstax.org/books/microbiology/pages/1-1-what-our-ancestors-knew",
+      "licence": "CC0 1.0",
+      "statut": "validé visuellement",
+      "controle": "Texte, disposition, relation illustrée, références et pixels relus ; aucun document photographique simulé."
+    },
+    {
+      "titre": "Médicament",
+      "fichier": "v-medicament.webp",
+      "sha256": "058bc503e678214ff2b84fcb767958f0a7c5186e264acf24faa5909fccd1bff6",
+      "largeur": 960,
+      "hauteur": 600,
+      "source_documentaire": "https://www.ameli.fr/assure/sante/medicaments/comprendre-les-differents-medicaments/medicament",
+      "licence": "CC0 1.0",
+      "statut": "validé visuellement",
+      "controle": "Texte, disposition, relation illustrée, références et pixels relus ; aucun document photographique simulé."
+    },
+    {
+      "titre": "Diarrhée",
+      "fichier": "v-diarrhee.webp",
+      "sha256": "8d69dccb5434377d66b282d83282d91fb2b28f29ff95a68606c337d2c02e558d",
+      "largeur": 960,
+      "hauteur": 600,
+      "source_documentaire": "https://www.who.int/fr/news-room/fact-sheets/detail/diarrhoeal-disease",
+      "licence": "CC0 1.0",
+      "statut": "validé visuellement",
+      "controle": "Texte, disposition, relation illustrée, références et pixels relus ; aucun document photographique simulé."
+    },
+    {
+      "titre": "Psychologue",
+      "fichier": "v-psychologue.webp",
+      "sha256": "fc78756fd88551b4aa8fd4ec74c59db3a6f3720fe1ec58ed49e34874e7dff0c4",
+      "largeur": 960,
+      "hauteur": 600,
+      "source_documentaire": "https://www.ameli.fr/psychologue/exercice-professionnel/parcours-prise-en-charge-patient-mon-soutien-psy",
+      "licence": "CC0 1.0",
+      "statut": "validé visuellement",
+      "controle": "Texte, disposition, relation illustrée, références et pixels relus ; aucun document photographique simulé."
+    },
+    {
+      "titre": "Misogynie",
+      "fichier": "v-misogynie.webp",
+      "sha256": "58c0a17346406850fa2322c532078219c8597c2d25fb7fb3ead365be5355ef72",
+      "largeur": 960,
+      "hauteur": 600,
+      "source_documentaire": "https://www.coe.int/fr/web/gender-matters/glossary",
+      "licence": "CC0 1.0",
+      "statut": "validé visuellement",
+      "controle": "Texte, disposition, relation illustrée, références et pixels relus ; aucun document photographique simulé."
+    },
+    {
+      "titre": "Transphobie",
+      "fichier": "v-transphobie.webp",
+      "sha256": "ac955e9745df06077eb92f44b99c9d27eb70ab4f1e15112410521578b85cee04",
+      "largeur": 960,
+      "hauteur": 600,
+      "source_documentaire": "https://juridique.defenseurdesdroits.fr/doc_num.php?explnum_id=22780#page=7",
+      "licence": "CC0 1.0",
+      "statut": "validé visuellement",
+      "controle": "Texte, disposition, relation illustrée, références et pixels relus ; aucun document photographique simulé."
+    },
+    {
+      "titre": "Islamophobie",
+      "fichier": "v-islamophobie.webp",
+      "sha256": "25b281018ad3d598ade995e90cad3e1a5997851d0bb6f7d9d77d7bb1fe8a4107",
+      "largeur": 960,
+      "hauteur": 600,
+      "source_documentaire": "https://indonesia.un.org/en/263088-international-day-combat-islamophobia-15-march",
+      "licence": "CC0 1.0",
+      "statut": "validé visuellement",
+      "controle": "Texte, disposition, relation illustrée, références et pixels relus ; aucun document photographique simulé."
+    },
+    {
+      "titre": "Religions abrahamiques",
+      "fichier": "v-religions-abrahamiques.webp",
+      "sha256": "fb7245074e58f06232a8383c4df9e2b11cb2b303db16f24dc412c28c4f51f085",
+      "largeur": 960,
+      "hauteur": 600,
+      "source_documentaire": "https://www.larousse.fr/dictionnaires/college/Abraham/117",
+      "licence": "CC0 1.0",
+      "statut": "validé visuellement",
+      "controle": "Texte, disposition, relation illustrée, références et pixels relus ; aucun document photographique simulé."
+    },
+    {
+      "titre": "Mail",
+      "fichier": "v-mail.webp",
+      "sha256": "f95441721d7fd34baf51383ff646e5d1893b9b324d55af3fb6a5a2b8e46327f9",
+      "largeur": 960,
+      "hauteur": 600,
+      "source_documentaire": "https://cnil.fr/fr/phishing-detecter-un-message-malveillant",
+      "licence": "CC0 1.0",
+      "statut": "validé visuellement",
+      "controle": "Texte, disposition, relation illustrée, références et pixels relus ; aucun document photographique simulé."
+    }
+  ],
+  "retouches": [
+    "Œil : légende cristallin déplacée",
+    "IRM : patient symbolique allongé",
+    "Diarrhée : précision définition",
+    "Religions abrahamiques : liens non orientés pour éviter une généalogie erronée"
+  ]
+}
