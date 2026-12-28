@@ -1,0 +1,152 @@
+[
+  {
+    "titre": "Glande thyroïde",
+    "fichier": "v-glande-thyroide.webp",
+    "sha256": "bf4bacc40b51c94863ac7ecefad719dfd871f3ddd0f00baa5d57cd5821aa0cbe",
+    "largeur": 960,
+    "hauteur": 600,
+    "source_documentaire": "https://www.christie.nhs.uk/your-treatment-and-care/services/endocrinology/what-is-endocrinology/thyroid-gland-issues",
+    "statut": "validé visuellement à taille réelle",
+    "controle": "WebP 960×600 décodé, lisibilité, source vérifiée ou convention chronologique explicite, schéma original, empreinte SHA-256"
+  },
+  {
+    "titre": "Immunosuppression",
+    "fichier": "v-immunosuppression.webp",
+    "sha256": "bb3a9fa790e2363d033afe259f59d3a314cba5f6ff51ab3cd6925610d399274a",
+    "largeur": 960,
+    "hauteur": 600,
+    "source_documentaire": "https://www.inserm.fr/dossier/transplantation-organes-greffe/",
+    "statut": "validé visuellement à taille réelle",
+    "controle": "WebP 960×600 décodé, lisibilité, source vérifiée ou convention chronologique explicite, schéma original, empreinte SHA-256"
+  },
+  {
+    "titre": "Maladie des os de verre",
+    "fichier": "v-maladie-des-os-de-verre.webp",
+    "sha256": "1a0c182ceb09e6b1efe78a9d471a178199b2831ae16f57a58a7cde073c467c10",
+    "largeur": 960,
+    "hauteur": 600,
+    "source_documentaire": "https://ipubli.inserm.fr/bitstream/handle/10608/5646/MS_2005_12_1034.html",
+    "statut": "validé visuellement à taille réelle",
+    "controle": "WebP 960×600 décodé, lisibilité, source vérifiée ou convention chronologique explicite, schéma original, empreinte SHA-256"
+  },
+  {
+    "titre": "Mucoviscidose",
+    "fichier": "v-mucoviscidose.webp",
+    "sha256": "411265d9ba0dbb404118f787ba0f4d2412ad67d0ab45daccbb9fbae6008d3a63",
+    "largeur": 960,
+    "hauteur": 600,
+    "source_documentaire": "https://www.inserm.fr/dossier/mucoviscidose/",
+    "statut": "validé visuellement à taille réelle",
+    "controle": "WebP 960×600 décodé, lisibilité, source vérifiée ou convention chronologique explicite, schéma original, empreinte SHA-256"
+  },
+  {
+    "titre": "Péril fécal",
+    "fichier": "v-peril-fecal.webp",
+    "sha256": "0dec12e2f372a7678ed1781da7e81fe78901aceee9c4ecef43aaff03ee9bd729",
+    "largeur": 960,
+    "hauteur": 600,
+    "source_documentaire": "https://www.who.int/news-room/fact-sheets/detail/E-Coli",
+    "statut": "validé visuellement à taille réelle",
+    "controle": "WebP 960×600 décodé, lisibilité, source vérifiée ou convention chronologique explicite, schéma original, empreinte SHA-256"
+  },
+  {
+    "titre": "Phobie",
+    "fichier": "v-phobie.webp",
+    "sha256": "c7d8acf1f138c3e541062d3f45b62dea247efd75a4226117bafdd9855df266ba",
+    "largeur": 960,
+    "hauteur": 600,
+    "source_documentaire": "https://www.nhs.uk/mental-health/conditions/phobias/",
+    "statut": "validé visuellement à taille réelle",
+    "controle": "WebP 960×600 décodé, lisibilité, source vérifiée ou convention chronologique explicite, schéma original, empreinte SHA-256"
+  },
+  {
+    "titre": "Maladie chronique",
+    "fichier": "v-maladie-chronique.webp",
+    "sha256": "d3c1ed4881943216fbcb364cd0229cdc8ce878a5ac3f73fb487ca6e1f01270ae",
+    "largeur": 960,
+    "hauteur": 600,
+    "source_documentaire": "https://www.has-sante.fr/upload/docs/application/pdf/2023-02/argumentaire._parcours_de_sante_dune_personne_presentant_une_douleur_chronique.pdf",
+    "statut": "validé visuellement à taille réelle",
+    "controle": "WebP 960×600 décodé, lisibilité, source vérifiée ou convention chronologique explicite, schéma original, empreinte SHA-256"
+  },
+  {
+    "titre": "Être vivant",
+    "fichier": "v-etre-vivant.webp",
+    "sha256": "d015323fd5e0de28ac2dbf0e7c47c8676e15f965257b0f769ef1a9d1c3bcdf5f",
+    "largeur": 960,
+    "hauteur": 600,
+    "source_documentaire": "https://eduscol.education.gouv.fr/6066/focus-sur-la-cellule-unite-du-vivant",
+    "statut": "validé visuellement à taille réelle",
+    "controle": "WebP 960×600 décodé, lisibilité, source vérifiée ou convention chronologique explicite, schéma original, empreinte SHA-256"
+  },
+  {
+    "titre": "Langues celtiques",
+    "fichier": "v-langues-celtiques.webp",
+    "sha256": "9dab30af50d4393ba0868bf2334722716b3b43be601308d9bbf0522da12fb868",
+    "largeur": 960,
+    "hauteur": 600,
+    "source_documentaire": "https://axl.cefan.ulaval.ca/monde/langues_celtiques.htm",
+    "statut": "validé visuellement à taille réelle",
+    "controle": "WebP 960×600 décodé, lisibilité, source vérifiée ou convention chronologique explicite, schéma original, empreinte SHA-256"
+  },
+  {
+    "titre": "Polyester",
+    "fichier": "v-polyester.webp",
+    "sha256": "cbbc74844c705260e23cc53da9130cebc2e4136ed42e1c3c913e3b356382b1ff",
+    "largeur": 960,
+    "hauteur": 600,
+    "source_documentaire": "https://goldbook.iupac.org/terms/view/15278",
+    "statut": "validé visuellement à taille réelle",
+    "controle": "WebP 960×600 décodé, lisibilité, source vérifiée ou convention chronologique explicite, schéma original, empreinte SHA-256"
+  },
+  {
+    "titre": "Pochoir",
+    "fichier": "v-pochoir.webp",
+    "sha256": "357450d6fddb32f29b24ebb6855600ab8562f9c08d9952ab513d7c3d05e231f9",
+    "largeur": 960,
+    "hauteur": 600,
+    "source_documentaire": "https://www.cnrtl.fr/definition/pochoir",
+    "statut": "validé visuellement à taille réelle",
+    "controle": "WebP 960×600 décodé, lisibilité, source vérifiée ou convention chronologique explicite, schéma original, empreinte SHA-256"
+  },
+  {
+    "titre": "Frazione",
+    "fichier": "v-frazione.webp",
+    "sha256": "a33bbfe60c67f88cd8ce62d89432b2ff0957c1e652eb89d9d9106d15098cf04c",
+    "largeur": 960,
+    "hauteur": 600,
+    "source_documentaire": "https://www.treccani.it/enciclopedia/frazione/",
+    "statut": "validé visuellement à taille réelle",
+    "controle": "WebP 960×600 décodé, lisibilité, source vérifiée ou convention chronologique explicite, schéma original, empreinte SHA-256"
+  },
+  {
+    "titre": "Paroisse civile",
+    "fichier": "v-paroisse-civile.webp",
+    "sha256": "d2c4e369eb5dead813bec366316e773fb5f9114240d9d2ad43f4b8661f5cbb79",
+    "largeur": 960,
+    "hauteur": 600,
+    "source_documentaire": "https://www.ribblevalley.gov.uk/county-town-parish-councils/information-town-parish-councils",
+    "statut": "validé visuellement à taille réelle",
+    "controle": "WebP 960×600 décodé, lisibilité, source vérifiée ou convention chronologique explicite, schéma original, empreinte SHA-256"
+  },
+  {
+    "titre": "IIe siècle av. J.-C.",
+    "fichier": "v-iie-siecle-av-j-c.webp",
+    "sha256": "1173150ae6a6e82f6b99791478914e62e602b1bc93d18e2a380dcc2602a904bf",
+    "largeur": 960,
+    "hauteur": 600,
+    "source_documentaire": "Convention chronologique : deuxième siècle avant notre ère = années 200 à 101, incluses.",
+    "statut": "validé visuellement à taille réelle",
+    "controle": "WebP 960×600 décodé, lisibilité, source vérifiée ou convention chronologique explicite, schéma original, empreinte SHA-256"
+  },
+  {
+    "titre": "Laniakea",
+    "fichier": "v-laniakea.webp",
+    "sha256": "678baccc5647088aee99fdb629c7b1ce2933387d59aede6cb0cbbbf83a239576",
+    "largeur": 960,
+    "hauteur": 600,
+    "source_documentaire": "https://lejournal.cnrs.fr/articles/le-big-bang-a-portee-de-telescope",
+    "statut": "validé visuellement à taille réelle",
+    "controle": "WebP 960×600 décodé, lisibilité, source vérifiée ou convention chronologique explicite, schéma original, empreinte SHA-256"
+  }
+]
