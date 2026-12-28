@@ -10015,5 +10015,167 @@
     "signatureSchema": "4256ed498bf0a534438d2193d07e7a26d6814bc1632d93afac8d4bd045c611a5",
     "decision": "schéma pédagogique validé",
     "note": "Schéma original relu après rendu à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "La mort",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "672f449b6dbd2e14e960f7d25935419e9ee0f560b56ea79f5c1a807fcf14623d",
+    "signatureSchema": "d2555a0365ac0a001cf4d883f16a9f3c33e962498cf73d75d929ff46b35b332c",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Qui a gagné les guerres mondiales",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "c06652b466924a00b67dc7da6d95c44a5208fae944a1da4198375b45a719c98f",
+    "signatureSchema": "364e4bb5015490b37ddee4112d1f4acec880332b1c5f540a5e2ea4ea9d986090",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Qui a découvert l’Amérique",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "1758597d3b689bed5f55838d4af6d102e733424b268e28589029a33b3e69784f",
+    "signatureSchema": "00417b124bc78f6fd2fc99a757519d8bfd600b6a5e0d163b7620205753863ede",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Le petit prince et les livres célèbres",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "a2015e12e6fa478154d82375149a157fa83266d01c27d5ef692dd3df719bbc7c",
+    "signatureSchema": "d5c1c0916e1adcb054e8a56ed6578f36586456751a188fc8d5da8308a3499ce9",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Les sept merveilles du monde antique",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "6bf313a7bacbe9cdbaeae39573316ee86c7f91cfc85a3db133fea5537e00011d",
+    "signatureSchema": "8900a14b8188ed6726a0d5144d57871a5faff0e3191b5f29d8ee8acaa262f836",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Les contes de Perrault et de Grimm",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "faae5eabd1e6851f9e420e23186e8b7e463716dd0cf43b760595970be7fd5e55",
+    "signatureSchema": "d3808f530bc90766a26f727835426ce2f5bfc4abf22fb283d54191bec6f74ebd",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "La cuisine française et du monde",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "decfae13165915cb784808fa2520ea70375d268beddeeef8dbdbbdad01e4aa81",
+    "signatureSchema": "e9198d3e1761972e6ebd52dcac20f62fb3052e73b9ed4eea2af8b52a25e11c55",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Minecraft",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "3aa5d9a6ee81d5fb7fb67328a4c371006389027dc6029313e0117c4bfab4ca33",
+    "signatureSchema": "d80c8cafbc1a8a71ba914a039f188e13ea1e0fb3526d4b0675bc9f7929d58f8d",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Devenir médecin",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "526e66eebd2cad580cdb5bd4eeb2286a2de5d531fcfebceb1470ae6fe9dbc6a1",
+    "signatureSchema": "b9e65067d6b23e8741af73f169370775cb39f3e47b4201aeead72e3be677bb91",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Naruto",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "c1946368fe327a256a02196e903602b18b766a44a0e8554d6a82807d7b09a2e9",
+    "signatureSchema": "a445f01614cc5e9f6dac2bbe2b50fd12bddb1a2398928274fb900f5395629a21",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Les animes japonais",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "7f4dfa5657219bacf674795d22afaa3448732505f7bcd44be8b8ab60c98ce1d2",
+    "signatureSchema": "e6824ed749164b5f65588456627f05e558fc892ffa22e660f4ce614861498836",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Les Lego",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "48e887a2b137a3ddb84e1fa22a52af5f9ea788b282ec4cb1cea781993101e058",
+    "signatureSchema": "f58c3b67f9598fd8c395db02788661889c1d376e6ed62d80ffc61807161c7d4e",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Barbie",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "a5b6429469870bd2c215954c464b63fa174bb8d15953261135c20fd61d2d4657",
+    "signatureSchema": "130ae32b7f223778317d4a2d676944d0f0557bcf1312bf6dbf52943df562bef6",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Miraculous",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "17c2abebf585fb4241188c227fdd18ca92fe53d7e4efad0498cc9d6e1fb2afe9",
+    "signatureSchema": "cc9f94c6a87438801e89c527f4814b032f12e396505ffcb469680b53ed8c0ee6",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Instagram, Snapchat et WhatsApp",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "49ca36128902ae78e2cd959f41390642cbecf96f0a18b9f13a4242159b8a2800",
+    "signatureSchema": "831924c51fd39253b4635c2606da339e7ac517b56111ef63212cf6daca7fe8a2",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "La Petite Sirène",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "1f75d498a62ec9382c9201c662a6aed5b01f442853bdf0c35e5792a27d93883b",
+    "signatureSchema": "e1158ed1a5816075c55e0d3549c15656e37700f30db4d7621bc638df09fcd01e",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "La Reine des neiges",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "365946ad3268f61d7133ac5ee79c35503b918390e20bbd3b81407db3893020c0",
+    "signatureSchema": "7a394a9e38fb026440e3edf96ce169d8fc865ecca4c972caae9894b2f9d27464",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu à 480 × 300 ; aucun fichier externe."
+  },
+  {
+    "theme": "Culture générale",
+    "titre": "Les super-héros",
+    "niveau": "CM,6e,5e,4e,3e",
+    "signatureFiche": "a0945b472c4fd8d37629cdac48f14d9ad414a8596fdef8e1c909f2657a7c3ca7",
+    "signatureSchema": "3ad86c6fe4245727ca2a1f5b8bf5df54e763ac426a37139606aa4b2c54e3d26a",
+    "decision": "schéma pédagogique validé",
+    "note": "Schéma original relu après rendu à 480 × 300 ; aucun fichier externe."
   }
 ]

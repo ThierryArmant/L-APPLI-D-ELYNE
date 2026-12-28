@@ -3735,7 +3735,105 @@ const liloDessins=(()=>{
   });
   return s+L(12,256,468,256,'#d7d4cb',1)+write(foot,240,277,446,34,14,C.rose,C.gris,'middle');
  }
- function choix(c){const maths=mathIllustration(c);if(maths)return maths;const science=scienceIllustration(c);if(science)return science;const espace=scienceSpaceIllustration(c);if(espace)return espace;const paleo=paleoIllustration(c);if(paleo)return paleo;const hist=historyIllustration(c);if(hist)return hist;const geo=geoIllustration(c);if(geo)return geo;const art=artsSportIllustration(c);if(art)return art;const culture=cultureIllustration(c);if(culture)return culture;const fr=francaisIllustration(c);if(fr)return fr;if(c.s==='Vikidia'){const q=scene(c.title);return q||vikimage(c)}if(LIEU[c.title]&&typeof liloCartes!=='undefined'){const v=liloCartes.vignette(LIEU[c.title],c.title.replace(/^Département : /,''));if(v)return v}if(EMO[c.title])return affiche(c,EMO[c.title]);if(ETAPES[c.title])return etapes(c.title,ETAPES[c.title]);if(DUOS[c.title])return duo(DUOS[c.title],c.title.replace(/^Ne plus confondre (.)/,(m,a)=>a.toUpperCase()));
+ 
+ // Dernières fiches scolaires : scènes explicatives originales, sans personnages ni visuels de franchises.
+ function cultureFinalV29(c){
+  if(c.s!=='Culture générale')return '';
+  const box=(x,y,w,h,fill='#fff',stroke='#d9e3eb')=>R(x,y,w,h,fill,'rx="12" stroke="'+stroke+'" stroke-width="1.5"');
+  const txt=(x,y,lines,sz=15,color=C.encre)=>lines.map((l,i)=>T(x,y+i*(sz+5),l,sz,{f:color})).join('');
+  const head=t=>R(0,0,W,H,'#f8fafc')+T(240,29,t,22,{w:800});
+  const foot=t=>L(18,260,462,260,'#cad5e0',1)+T(240,281,t,14,{f:C.gris,w:600});
+  const line=(x,y,a,b)=>fleche(x,y,a,b,C.gris,2);
+  const pill=(x,y,w,t,col=C.bleu)=>box(x,y,w,30,'#fff',col)+T(x+w/2,y+20,t,15,{f:col,w:800});
+  const book=(x,y,col)=>P('M'+x+' '+y+'q25 -10 46 2v64q-22 -13 -46 -3z',col,C.encre,1.5)+P('M'+(x+46)+' '+(y+2)+'q22 -12 47 -2v63q-25 -9 -47 3z','#fff',C.encre,1.5)+L(x+46,y+2,x+46,y+65,C.encre,1.4);
+  const snow=(x,y,r)=>[0,60,120].map(a=>{const t=a*Math.PI/180,dx=r*Math.cos(t),dy=r*Math.sin(t);return L(x-dx,y-dy,x+dx,y+dy,'#78bbdf',4)}).join('')+O(x,y,5,'#c7e9f8');
+  const person=(x,y,col)=>O(x,y,18,col)+P('M'+(x-28)+' '+(y+58)+'Q'+(x-26)+' '+(y+19)+' '+x+' '+(y+20)+'Q'+(x+26)+' '+(y+19)+' '+(x+28)+' '+(y+58)+'Z',col,col,1);
+  const tile=(x,y,w,h,col,top,lines)=>box(x,y,w,h,'#fff',col)+R(x+1,y+1,w-2,7,col,'rx="4"')+T(x+w/2,y+30,top,17,{f:col,w:800})+txt(x+w/2,y+52,lines,14);
+  let s='';
+  switch(c.title){
+   case 'La mort':{
+    s=head('Le cycle d’une vie');
+    const xs=[65,180,295,410];const cols=[C.vert,C.bleu,C.orange,C.gris];
+    for(let i=0;i<4;i++){s+=box(xs[i]-48,59,96,164,'#fff',cols[i]);if(i<3)s+=line(xs[i]+48,136,xs[i+1]-49,136)}
+    s+=O(65,118,20,'#b5dfc4')+P('M65 131V104Q42 95 50 80Q68 82 65 104Q88 83 92 100Q87 112 65 112','none',C.vert,3)+person(180,105,C.bleu)+person(295,105,C.orange)+O(410,122,28,'#edf0f4')+P('M389 123h11l7-13 9 23 7-10h8','none',C.gris,2)+L(381,151,439,151,C.gris,3);
+    s+=['Naître','Grandir','Vieillir','Mourir'].map((t,i)=>T(xs[i],196,t,16,{f:cols[i],w:800})).join('')+foot('Parler à un adulte de confiance peut aider.');break;}
+   case 'Qui a gagné les guerres mondiales':{
+    s=head('Les deux fins de guerre');
+    for(const [i,y,d,ally,other] of [[0,49,'1918','France • Royaume-Uni • États-Unis','Allemagne et ses alliés'],[1,151,'1945','États-Unis • URSS • Royaume-Uni','Allemagne nazie et Japon']]){s+=box(18,y,444,91,'#fff')+box(29,y+12,68,67,'#e1efff')+T(63,y+38,d,22,{f:C.bleu,w:800})+T(63,y+60,'Victoire',13,{f:C.bleu})+T(109,y+26,ally,14,{a:'start',w:800})+T(109,y+49,'Alliés victorieux',13,{a:'start',f:C.vert})+T(109,y+73,other,14,{a:'start',f:C.gris})}
+    s+=foot('Deux conflits mondiaux : de très lourdes souffrances.');break;}
+   case 'Qui a découvert l’Amérique':{
+    s=head('L’Amérique était déjà habitée')+L(56,119,424,119,C.bleu,4);
+    for(const [x,col,date,lines] of [[73,C.vert,'Il y a ≥15 000 ans',['Peuples','autochtones']],[240,C.orange,'Vers 1000',['Voyages','vikings']],[405,C.violet,'1492',['Arrivée de','Christophe Colomb']]]){s+=O(x,119,9,col)+T(x,88,date,14,{f:col,w:800})+txt(x,152,lines,15)}
+    s+=box(30,211,420,36,'#e2f2e7',C.vert)+T(240,234,'Les premiers habitants sont les peuples autochtones.',15,{f:C.vert,w:800})+foot('Une arrivée européenne n’est pas une première découverte.');break;}
+   case 'Le petit prince et les livres célèbres':{
+    s=head('Des livres et leurs créateurs');
+    for(const [i,x,y,t,a,col] of [[0,18,49,'Le Petit Prince','Saint-Exupéry',C.bleu],[1,246,49,'Harry Potter','J. K. Rowling',C.violet],[2,18,151,'Astérix','Goscinny et Uderzo',C.orange],[3,246,151,'Tintin','Hergé',C.vert]]){s+=box(x,y,216,90,'#fff',col)+book(x+11,y+10,col)+T(x+155,y+32,t,14,{w:800})+T(x+155,y+56,a,12,{f:C.gris})}
+    s+=foot('Chaque livre a un auteur ou des créateurs.');break;}
+   case 'Les sept merveilles du monde antique':{
+    s=head('Sept merveilles de l’Antiquité');const data=[['Khéops','Pyramide',C.vert],['Babylone','Jardins',C.bleu],['Olympie','Zeus',C.bleu],['Éphèse','Temple',C.bleu],['Halicarnasse','Mausolée',C.bleu],['Rhodes','Colosse',C.bleu],['Alexandrie','Phare',C.bleu]];
+    for(let i=0;i<data.length;i++){const [a,b,col]=data[i],x=10+(i%4)*116,y=50+Math.floor(i/4)*96;s+=box(x,y,108,87,i===0?'#e1f4e7':'#fff',col);const cx=x+54;if(i===0)s+=P('M'+(cx-24)+' '+(y+41)+'L'+cx+' '+(y+9)+'L'+(cx+24)+' '+(y+41)+'Z','#d4b16a',col,1.5);else if(i===1)s+=R(cx-24,y+31,48,9,'#b8d7a3')+R(cx-18,y+21,36,9,'#79b883')+R(cx-11,y+12,22,9,'#448e63');else if(i===2||i===5)s+=O(cx,y+14,6,'#a4b5c8')+L(cx,y+21,cx,y+37,C.gris,7)+L(cx-12,y+27,cx+12,y+27,C.gris,3);else if(i===3||i===4)s+=P('M'+(cx-22)+' '+(y+19)+'L'+cx+' '+(y+6)+'L'+(cx+22)+' '+(y+19)+'Z','#b7c6d4',C.gris,1)+[cx-15,cx,cx+15].map(a=>R(a-3,y+21,6,18,'#b7c6d4')).join('')+R(cx-25,y+40,50,5,'#b7c6d4');else s+=R(cx-12,y+19,24,24,'#c5d0dc')+R(cx-6,y+9,12,10,'#c5d0dc')+O(cx,y+7,4,C.jaune);s+=T(cx,y+62,a,13,{w:800})+T(cx,y+79,b,13,{f:col})}
+    s+=foot('Seule la grande pyramide de Khéops subsiste.');break;}
+   case 'Les contes de Perrault et de Grimm':{
+    s=head('Trois grandes traditions du conte');
+    for(const [i,x,name,date,ex,col] of [[0,10,'Perrault','1697',['Cendrillon','Chaperon rouge'],C.bleu],[1,166,'Frères Grimm','XIXe siècle',['Blanche-Neige','Hansel et Gretel'],C.orange],[2,322,'Andersen','XIXe siècle',['La Petite','Sirène'],C.violet]]){s+=box(x,49,148,190,'#fff',col)+book(x+28,68,col)+T(x+74,154,name,16,{w:800})+T(x+74,176,date,14,{f:col})+txt(x+74,199,ex,13)}
+    s+=foot('Les contes se transmettent et se réécrivent.');break;}
+   case 'La cuisine française et du monde':{
+    s=head('Des plats de différents pays');
+    for(const [i,x,y,a,b,col] of [[0,17,50,'Provence','Ratatouille',C.vert],[1,173,50,'Bretagne','Crêpes',C.orange],[2,329,50,'Italie','Pizza',C.rose],[3,17,150,'Maghreb','Couscous',C.orange],[4,173,150,'Japon','Sushis',C.bleu],[5,329,150,'France','Baguette',C.violet]]){s+=box(x,y,134,92,'#fff',col);const cx=x+67,cy=y+31;if(i===2){s+=O(cx,cy,20,'#eac06d')+O(cx,cy,16,'#e99b72')+[-7,6].map(a=>O(cx+a,cy-4,4,'#b3423f')).join('')+O(cx,cy+8,4,'#b3423f')}else if(i===4){s+=R(cx-23,cy-10,46,22,'#425c52','rx="6"')+R(cx-16,cy-7,32,14,'#f4f2e4','rx="5"')+R(cx-7,cy-5,14,10,'#ec9d91','rx="4"')}else if(i===5){s+=R(cx-25,cy-9,50,18,'#dca95e','rx="9"')+[-14,0,14].map(a=>L(cx+a-4,cy-5,cx+a+4,cy+4,'#f6d29c',2)).join('')}else{s+=O(cx,cy,23,'#e2e8ee')+O(cx,cy,18,i===0?'#c98658':'#e5bf7c');[[-7,-5],[6,-7],[0,7]].forEach(([a,b])=>{s+=O(cx+a,cy+b,4,i===0?'#57925b':'#f0d7a4')})}s+=T(cx,y+65,a,13,{f:col,w:800})+T(cx,y+82,b,14)}
+    s+=foot('Les cuisines racontent des histoires et des savoir-faire.');break;}
+   case 'Minecraft':{
+    s=head('Construire dans un monde de cubes');
+    const cube=(x,y,a,col)=>P('M'+x+' '+y+'l'+a+' '+(-a/2)+' '+a+' '+(a/2)+' '+(-a)+' '+(a/2)+'Z',col,C.encre,1)+P('M'+x+' '+y+'l'+a+' '+(a/2)+'v'+a+'l'+(-a)+' '+(-a/2)+'Z','#9fb4ca',C.encre,1)+P('M'+(x+a)+' '+(y+a/2)+'l'+a+' '+(-a/2)+'v'+a+'l'+(-a)+' '+(a/2)+'Z','#c6d6e5',C.encre,1);
+    s+=box(20,50,218,197,'#fff')+cube(43,142,40,'#bce3ba')+cube(123,142,40,'#d8c3a2')+cube(83,83,40,'#c4d9ec')+T(129,228,'Concept : blocs géométriques',14,{f:C.bleu,w:800})+tile(253,50,207,58,C.bleu,'Explorer',[])+tile(253,119,207,58,C.vert,'Construire',[])+tile(253,188,207,58,C.orange,'Survivre',[])+foot('Jeu en ligne : uniquement avec des personnes connues.');break;}
+   case 'Devenir médecin':{
+    s=head('Le parcours des études médicales');
+    const stages=[['Bac','Départ',C.bleu],['Études','Sciences et soins',C.vert],['Stages','Hôpital',C.orange],['Médecin','Plusieurs années',C.violet]];
+    for(let i=0;i<4;i++){const [a,b,col]=stages[i],x=12+i*117;s+=box(x,73,106,145,'#fff',col)+O(x+53,105,19,col)+T(x+53,111,String(i+1),18,{f:'#fff',w:800})+T(x+53,150,a,17,{w:800})+T(x+53,177,b,12,{f:col});if(i<3)s+=line(x+106,126,x+117,126)}
+    s+=T(240,244,'Environ 9 à 12 ans après le bac selon le parcours.',15,{f:C.bleu,w:800})+foot('Écouter, apprendre et prendre soin des autres.');break;}
+   case 'Naruto':{
+    s=head('Du manga au dessin animé');
+    s+=box(18,53,206,184,'#fff',C.bleu)+book(74,76,'#e4edf7')+T(121,173,'Manga',22,{w:800})+txt(121,197,['1999–2014','Masashi Kishimoto'],14,C.bleu);
+    s+=line(225,137,255,137)+box(256,53,206,184,'#fff',C.violet)+R(294,79,130,76,'#dce5ef','rx="7" stroke="#45576e" stroke-width="3"')+P('M341 98L341 137 379 118Z',C.violet,C.violet,1)+T(359,173,'Anime',22,{w:800})+txt(359,197,['Adaptation','en dessin animé'],14,C.violet)+foot('Le récit suit un jeune ninja et son rêve.');break;}
+   case 'Les animes japonais':{
+    s=head('Comment une histoire devient un anime');
+    for(const [i,x,a,col] of [[0,17,'Manga',C.bleu],[1,174,'Storyboard',C.orange],[2,331,'Animation',C.violet]]){s+=box(x,54,132,180,'#fff',col);if(i===0)s+=book(x+19,73,'#e2effd');if(i===1){for(let n=0;n<6;n++){const xx=x+18+n%2*47,yy=73+Math.floor(n/2)*28;s+=R(xx,yy,42,23,'#f2e7dd','rx="3" stroke="#b5a091"')+L(xx+6,yy+17,xx+31,yy+7,C.gris,2)}}if(i===2)s+=R(x+15,83,102,70,'#e0e5f7','rx="6" stroke="#6b76a7"')+P('M'+(x+53)+' 97V140L'+(x+83)+' 119Z',C.violet,C.violet,1);s+=T(x+66,185,a,17,{w:800});if(i<2)s+=line(x+132,127,x+157,127)}
+    s+=foot('Au Japon, de nombreux animes sont adaptés de mangas.');break;}
+   case 'Les Lego':{
+    s=head('Le principe des briques emboîtables');
+    s+=box(21,51,438,190,'#fff')+R(76,156,135,48,'#9bbedc','rx="5" stroke="#587e9d"')+R(95,141,25,15,'#9bbedc','rx="4"')+R(165,141,25,15,'#9bbedc','rx="4"')+R(269,89,135,48,'#f0c482','rx="5" stroke="#b78742"')+R(288,74,25,15,'#f0c482','rx="4"')+R(358,74,25,15,'#f0c482','rx="4"')+P('M285 137v-10h31v10M356 137v-10h31v10','none','#b78742',3)+line(275,137,214,158)+T(144,226,'Reliefs',16,{f:C.bleu,w:800})+T(337,172,'Creux',16,{f:C.orange,w:800})+T(337,197,'Les pièces s’emboîtent.',14)+foot('1958 : le principe de la brique moderne.');break;}
+   case 'Barbie':{
+    s=head('Une poupée, des métiers');
+    for(const [i,x,a,col] of [[0,15,'Médecin',C.bleu],[1,170,'Astronaute',C.violet],[2,325,'Pompière',C.orange]]){s+=box(x,53,140,183,'#fff',col)+person(x+70,104,col);if(i===0)s+=R(x+55,140,30,22,'#fff','rx="3"')+L(x+70,143,x+70,159,C.rose,3)+L(x+62,151,x+78,151,C.rose,3);if(i===1)s+=O(x+70,104,24,'none','stroke="#aab9d5" stroke-width="5"');if(i===2)s+=P('M'+(x+50)+' 103q20 -30 40 0z','#f4be68',C.orange,2);s+=T(x+70,199,a,16,{w:800})}
+    s+=foot('1959 : une poupée-jouet, pas un modèle de corps réel.');break;}
+   case 'Miraculous':{
+    s=head('Une histoire de double identité');
+    s+=box(20,54,440,187,'#fff');
+    for(const [y,col,a,b] of [[88,C.bleu,'Vie quotidienne','Identité secrète'],[161,C.violet,'Vie quotidienne','Identité secrète']]){s+=O(67,y+17,20,col)+O(67,y+13,7,'#fff')+P('M54 '+(y+29)+'Q67 '+(y+12)+' 80 '+(y+29),'#fff','#fff',1)+T(157,y+21,a,15,{w:800})+line(230,y+17,265,y+17)+box(280,y,160,40,'#edf2f8',col)+T(360,y+25,b,15,{f:col,w:800})}
+    s+=foot('Série française : Paris, deux héros et leurs secrets.');break;}
+   case 'Instagram, Snapchat et WhatsApp':{
+    s=head('Partager en ligne : trois règles');
+    for(const [i,x,a,b,col] of [[0,15,'Contacts',['Je connais','la personne'],C.bleu],[1,170,'Vie privée',['Pas d’adresse','ni photo intime'],C.vert],[2,325,'Inquiétude',['J’en parle','à un adulte'],C.orange]]){s+=box(x,52,140,192,'#fff',col)+O(x+70,99,31,'#eef4f7');if(i===0)s+=O(x+70,90,10,col)+P('M'+(x+50)+' 120Q'+(x+70)+' 89 '+(x+90)+' 120Z',col,col,1);if(i===1)s+=R(x+54,93,32,28,col,'rx="5"')+P('M'+(x+60)+' 93v-8a10 10 0 0 1 20 0v8','none',col,4);if(i===2)s+=R(x+51,80,40,28,'#fff','rx="6" stroke="'+col+'" stroke-width="2"')+T(x+71,101,'!',20,{f:col,w:800});s+=T(x+70,154,a,18,{f:col,w:800})+txt(x+70,184,b,14)}
+    s+=foot('L’âge minimum dépend du service ; demande à tes parents.');break;}
+   case 'La Petite Sirène':{
+    s=head('Le conte original d’Andersen');
+    s+=box(20,49,440,198,'#fff')+R(27,58,426,108,'#e7f2f8','rx="9"');for(let i=0;i<3;i++)s+=P('M30 '+(110+i*18)+'Q65 '+(97+i*18)+' 100 '+(110+i*18)+'T170 '+(110+i*18)+'T240 '+(110+i*18)+'T310 '+(110+i*18)+'T380 '+(110+i*18)+'T450 '+(110+i*18),'none','#91c3df',3);
+    s+=book(48,70,'#e9d5ae')+T(310,86,'1837',26,{f:C.bleu,w:800})+txt(310,125,['Une sirène rêve de vivre sur terre.','Le conte diffère du film.'],13)+T(240,203,'Hans Christian Andersen',19,{w:800})+foot('Lire la version originale permet de comparer les fins.');break;}
+   case 'La Reine des neiges':{
+    s=head('Du conte au film d’animation');
+    s+=box(20,51,200,189,'#fff',C.bleu)+book(73,75,'#cbdceb')+T(120,176,'Conte d’Andersen',17,{w:800})+T(120,204,'Inspirateur',14,{f:C.bleu});
+    s+=line(225,143,255,143)+box(260,51,200,189,'#fff',C.violet)+snow(360,111,42)+T(360,176,'Film de 2013',17,{w:800})+T(360,204,'Deux sœurs',14,{f:C.violet})+foot('Une adaptation peut modifier une histoire.');break;}
+   case 'Les super-héros':{
+    s=head('Des héros de bande dessinée');
+    const a=[['1938','Superman',C.bleu],['1939','Batman',C.violet],['1962','Spider-Man',C.orange]];
+    s+=L(60,140,420,140,C.gris,3);
+    a.forEach(([date,t,col],i)=>{const x=75+i*165;s+=O(x,140,9,col)+box(x-62,56,124,70,'#fff',col)+R(x-35,65,70,25,'#e9eef4','rx="4"')+T(x,83,'BD',16,{f:col,w:800})+T(x,108,date,16,{f:col,w:800})+T(x,174,t,17,{w:800})});
+    s+=box(42,208,396,37,'#eaf0f6')+T(240,232,'Personnages inventés • aventures • responsabilités',14,{w:700})+foot('Les héros vivent des aventures imaginaires.');break;}
+   default:return '';
+  }
+  return s;
+ }
+
+ function choix(c){const finalV29=cultureFinalV29(c);if(finalV29)return finalV29;const maths=mathIllustration(c);if(maths)return maths;const science=scienceIllustration(c);if(science)return science;const espace=scienceSpaceIllustration(c);if(espace)return espace;const paleo=paleoIllustration(c);if(paleo)return paleo;const hist=historyIllustration(c);if(hist)return hist;const geo=geoIllustration(c);if(geo)return geo;const art=artsSportIllustration(c);if(art)return art;const culture=cultureIllustration(c);if(culture)return culture;const fr=francaisIllustration(c);if(fr)return fr;if(c.s==='Vikidia'){const q=scene(c.title);return q||vikimage(c)}if(LIEU[c.title]&&typeof liloCartes!=='undefined'){const v=liloCartes.vignette(LIEU[c.title],c.title.replace(/^Département : /,''));if(v)return v}if(EMO[c.title])return affiche(c,EMO[c.title]);if(ETAPES[c.title])return etapes(c.title,ETAPES[c.title]);if(DUOS[c.title])return duo(DUOS[c.title],c.title.replace(/^Ne plus confondre (.)/,(m,a)=>a.toUpperCase()));
   const sc=scene(c.title);if(sc)return sc;
   const x=Object.prototype.hasOwnProperty.call(EXACT,c.title)?EXACT[c.title]:null;if(x)return x();
   if(c.conjugation)return conjugaison(c);
