@@ -1,0 +1,42 @@
+name: V29 - Inspection individuelle correctifs 58
+on:
+  push:
+    branches: [gpt-v29-lot60-licences]
+    paths: ['.github/workflows/v29-verification-correctifs58.yml']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  inspection:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: v29-lots58-60-candidats
+          run-id: 52346461162
+          github-token: ${{ github.token }}
+          path: candidats
+      - name: Conserver exactement les fichiers a remplacer
+        run: |
+          python - <<'PY'
+          import json,hashlib,base64
+          from pathlib import Path
+          rows=json.loads(Path('outils/v29-lots58-60-index-ajouts.json').read_text())['remplacements']
+          assert len(rows)==6
+          dest=Path('outils/v29-lot58-individuel')
+          dest.mkdir(exist_ok=True)
+          for r in rows:
+              p=Path('candidats')/r['fichier_candidat']
+              raw=p.read_bytes()
+              assert raw[:4]==b'RIFF' and raw[8:12]==b'WEBP'
+              assert hashlib.sha256(raw).hexdigest()==r['sha256']
+              (dest/(r['fichier_candidat']+'.b64')).write_text(base64.b64encode(raw).decode())
+          PY
+      - run: |
+          test "$GITHUB_REF_NAME" = gpt-v29-lot60-licences
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add outils/v29-lot58-individuel
+          git commit -m "V29 lot58 : fichiers exacts des six correctifs pour inspection"
+          git push origin HEAD:refs/heads/gpt-v29-lot60-licences
