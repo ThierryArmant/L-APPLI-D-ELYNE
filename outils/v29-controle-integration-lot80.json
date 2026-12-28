@@ -1,0 +1,35 @@
+{
+  "statut": "contrôle isolé, non officiel",
+  "avant": {
+    "total": 4828,
+    "examines": 3435,
+    "school": 1993,
+    "schoolValid": 1993,
+    "viki": 2835,
+    "vikiValid": 1442
+  },
+  "apres": {
+    "total": 4828,
+    "examines": 3442,
+    "school": 1993,
+    "schoolValid": 1993,
+    "viki": 2835,
+    "vikiValid": 1449
+  },
+  "ajouts": 7,
+  "deja_presents": [],
+  "fichiers": [
+    "v-classification-classique.webp",
+    "v-biome.webp",
+    "v-commune-france.webp",
+    "v-carte-de-paiement.webp",
+    "v-astrobiologie.webp",
+    "v-butane.webp",
+    "v-europeana.webp"
+  ],
+  "second_passage": 0,
+  "index_preexistant_preserve": true,
+  "compilation": false,
+  "test_tablette": false,
+  "sha256_index": "921980b76da77bf6df5425626d8810300a1afb282c5ecf12618956ba15494b3d"
+}
