@@ -1,0 +1,30 @@
+# V29 — lot 49
+
+24 ajouts effectifs : 21 fiches Vikidia (19 schémas originaux et deux documents authentiques) et trois illustrations de livrets avec crédits confirmés sur les notices Wikimedia. Les WebP ont été décodés, comparés aux empreintes et contrôlés visuellement. Les 3 packs et l’index ont été vérifiés sans collision au moment de la préparation. 2 778/4 828 (57,54 %) sur bilan additif : 1 991/1 993 scolaires et 787/2 835 Vikidia ; livrets 641/642, 203/204 nouvelles images. Recalcul intégral et test tablette non effectués.
+
+- livret-revolution-bonnet.webp — Sujet : Détail de La Liberté guidant le peuple, peinture de 1830 illustrant le bonnet phrygien ; ce n’est pas une scène de 1789. — Eugène Delacroix (tableau, 1830) ; photographie : Larry, Charlottetown, 2012 — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Detail_from_%22Liberty_Leading_the_People%22_at_the_Louvre_(cropped).jpg — Image redimensionnée sans recadrage supplémentaire
+- livret-volcans-puy-de-dome.webp — Sujet : Photographie du puy de Dôme, 16 mai 2004. — Fabien1309 — CC BY-SA 3.0 — http://creativecommons.org/licenses/by-sa/3.0/ — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Puy_de_Dome_(volcano).jpg — Image redimensionnée sans recadrage supplémentaire
+- livret-corps-neurone.webp — Sujet : Préparation histologique de moelle épinière humaine au microscope, grossissement indiqué 2 000×. — Gribkov — CC BY 4.0 — https://creativecommons.org/licenses/by/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:%D0%9E%D0%B4%D0%B8%D0%BD%D0%BE%D1%87%D0%BD%D1%8B%D0%B9_%D0%BD%D0%B5%D0%B9%D1%80%D0%BE%D0%BD_%D1%87%D0%B5%D0%BB%D0%BE%D0%B2%D0%B5%D0%BA%D0%B0.jpg — Image redimensionnée sans recadrage supplémentaire
+- v-bellerophon.webp — Sujet : Bellérophon et la Chimère sur un épinétron attique, vers 425–420 av. J.-C., musée archéologique national d’Athènes. — Artiste antique inconnu ; photographie : Marsyas (2005) — CC BY-SA 2.5 — https://creativecommons.org/licenses/by-sa/2.5 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:NAMA_Epinetron_Bell%C3%A9rophon.jpg — Image redimensionnée sans recadrage supplémentaire
+- v-congres-de-vienne.webp — Sujet : Gravure représentant le congrès de Vienne ; les numéros sont des annotations modernes. — Jean Godefroy, d’après Jean-Baptiste Isabey ; numéros ajoutés par Maciej Szczepańczyk (Mathiasrex) — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Congress_of_Vienna.PNG — Image redimensionnée sans recadrage supplémentaire
+- v-acetylene.webp — Schéma pédagogique original, CC0 https://creativecommons.org/publicdomain/zero/1.0/ ; exemple simplifié, pas une photographie.
+- v-monoxyde-de-carbone.webp — Schéma pédagogique original, CC0 https://creativecommons.org/publicdomain/zero/1.0/ ; exemple simplifié, pas une photographie.
+- v-accumulateur-electrique.webp — Schéma pédagogique original, CC0 https://creativecommons.org/publicdomain/zero/1.0/ ; exemple simplifié, pas une photographie.
+- v-particule-elementaire.webp — Schéma pédagogique original, CC0 https://creativecommons.org/publicdomain/zero/1.0/ ; exemple simplifié, pas une photographie.
+- v-guanine.webp — Schéma pédagogique original, CC0 https://creativecommons.org/publicdomain/zero/1.0/ ; exemple simplifié, pas une photographie.
+- v-dialogue.webp — Schéma pédagogique original, CC0 https://creativecommons.org/publicdomain/zero/1.0/ ; exemple simplifié, pas une photographie.
+- v-clair-obscur.webp — Schéma pédagogique original, CC0 https://creativecommons.org/publicdomain/zero/1.0/ ; exemple simplifié, pas une photographie.
+- v-destruction-des-habitats.webp — Schéma pédagogique original, CC0 https://creativecommons.org/publicdomain/zero/1.0/ ; exemple simplifié, pas une photographie.
+- v-gestion-des-ressources-en-eau.webp — Schéma pédagogique original, CC0 https://creativecommons.org/publicdomain/zero/1.0/ ; exemple simplifié, pas une photographie.
+- v-pollution-aquatique.webp — Schéma pédagogique original, CC0 https://creativecommons.org/publicdomain/zero/1.0/ ; exemple simplifié, pas une photographie.
+- v-agriculture-vivriere.webp — Schéma pédagogique original, CC0 https://creativecommons.org/publicdomain/zero/1.0/ ; exemple simplifié, pas une photographie.
+- v-prevision-meteorologique.webp — Schéma pédagogique original, CC0 https://creativecommons.org/publicdomain/zero/1.0/ ; exemple simplifié, pas une photographie.
+- v-pluviometre.webp — Schéma pédagogique original, CC0 https://creativecommons.org/publicdomain/zero/1.0/ ; exemple simplifié, pas une photographie.
+- v-systeme-nerveux-peripherique.webp — Schéma pédagogique original, CC0 https://creativecommons.org/publicdomain/zero/1.0/ ; exemple simplifié, pas une photographie.
+- v-mode-mineur.webp — Schéma pédagogique original, CC0 https://creativecommons.org/publicdomain/zero/1.0/ ; exemple simplifié, pas une photographie.
+- v-tourbillon.webp — Schéma pédagogique original, CC0 https://creativecommons.org/publicdomain/zero/1.0/ ; exemple simplifié, pas une photographie.
+- v-triathlon.webp — Schéma pédagogique original, CC0 https://creativecommons.org/publicdomain/zero/1.0/ ; exemple simplifié, pas une photographie.
+- v-curling.webp — Schéma pédagogique original, CC0 https://creativecommons.org/publicdomain/zero/1.0/ ; exemple simplifié, pas une photographie.
+- v-tirs-au-but.webp — Schéma pédagogique original, CC0 https://creativecommons.org/publicdomain/zero/1.0/ ; exemple simplifié, pas une photographie.
+
+Collecte 170 en cours ; collecte 350 en attente run 52282747989, aucun candidat compté avant validation. Les présélections automatiques peuvent contenir des homonymes (Childebert IV / III, Clydesdale district / cheval) à écarter après contrôle.
