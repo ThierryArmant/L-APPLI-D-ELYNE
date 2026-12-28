@@ -1,0 +1,303 @@
+[
+  {
+    "title": "Aveyron (rivière)",
+    "layer": "rivers",
+    "selectors": [
+      "Aveyron"
+    ],
+    "type": "river",
+    "sub": "Rivière du sud-ouest de la France ; repère de localisation.",
+    "bbox": [
+      0,
+      42,
+      4,
+      46
+    ]
+  },
+  {
+    "title": "Basilicate",
+    "layer": "states",
+    "selectors": [
+      "Basilicata"
+    ],
+    "type": "region",
+    "sub": "Région du sud de l’Italie.",
+    "bbox": [
+      13,
+      39,
+      18,
+      42
+    ]
+  },
+  {
+    "title": "Chimborazo",
+    "layer": "points",
+    "selectors": [
+      "Chimborazo"
+    ],
+    "type": "city",
+    "sub": "Volcan de la cordillère des Andes en Équateur.",
+    "bbox": [
+      -80,
+      -3,
+      -77,
+      0
+    ]
+  },
+  {
+    "title": "Dépression bétique",
+    "layer": "regions",
+    "selectors": [
+      "Guadalquivir Basin",
+      "Guadalquivir Depression",
+      "Baetic Depression",
+      "Guadalquivir Valley"
+    ],
+    "type": "region",
+    "sub": "Bassin du Guadalquivir, dans le sud de l’Espagne ; limite indicative.",
+    "bbox": [
+      -8,
+      35,
+      -2,
+      39
+    ]
+  },
+  {
+    "title": "Dépression de l'Èbre",
+    "layer": "regions",
+    "selectors": [
+      "Ebro Basin",
+      "Ebro Depression",
+      "Ebro Valley"
+    ],
+    "type": "region",
+    "sub": "Bassin de l’Èbre dans le nord-est de l’Espagne ; limite indicative.",
+    "bbox": [
+      -5,
+      39,
+      2,
+      44
+    ]
+  },
+  {
+    "title": "Gao",
+    "layer": "cities",
+    "selectors": [
+      "Gao"
+    ],
+    "type": "city",
+    "sub": "Ville du Mali, au bord du fleuve Niger.",
+    "bbox": [
+      -2,
+      15,
+      2,
+      18
+    ],
+    "height": 6
+  },
+  {
+    "title": "Golfe Saronique",
+    "layer": "marine",
+    "selectors": [
+      "Saronic Gulf",
+      "Gulf of Aegina",
+      "Saronikos Kolpos"
+    ],
+    "type": "water",
+    "sub": "Golfe grec, entre l’Attique et le Péloponnèse.",
+    "bbox": [
+      22,
+      36,
+      25,
+      39
+    ]
+  },
+  {
+    "title": "Kita",
+    "layer": "cities",
+    "selectors": [
+      "Kita"
+    ],
+    "type": "city",
+    "sub": "Ville de l’ouest du Mali.",
+    "bbox": [
+      -11,
+      12,
+      -8,
+      15
+    ],
+    "height": 6
+  },
+  {
+    "title": "Latium",
+    "layer": "states",
+    "selectors": [
+      "Lazio",
+      "Latium"
+    ],
+    "type": "region",
+    "sub": "Région d’Italie centrale où se trouve Rome.",
+    "bbox": [
+      10,
+      40,
+      15,
+      44
+    ]
+  },
+  {
+    "title": "Meseta Central",
+    "layer": "regions",
+    "selectors": [
+      "Meseta Central",
+      "Meseta",
+      "Central Meseta",
+      "Spanish Meseta"
+    ],
+    "type": "region",
+    "sub": "Haut plateau de l’intérieur de l’Espagne ; contour indicatif.",
+    "bbox": [
+      -10,
+      36,
+      1,
+      44
+    ]
+  },
+  {
+    "title": "Monts de León",
+    "layer": "regions",
+    "selectors": [
+      "Montes de León",
+      "Montes de Leon",
+      "León Mountains",
+      "Leon Mountains"
+    ],
+    "type": "region",
+    "sub": "Ensemble montagneux du nord-ouest de l’Espagne.",
+    "bbox": [
+      -8,
+      40,
+      -4,
+      45
+    ]
+  },
+  {
+    "title": "Pic d’Aneto",
+    "layer": "points",
+    "selectors": [
+      "Aneto",
+      "Pico Aneto",
+      "Pico de Aneto"
+    ],
+    "type": "city",
+    "sub": "Sommet des Pyrénées espagnoles.",
+    "bbox": [
+      -1,
+      41,
+      2,
+      44
+    ],
+    "height": 3
+  },
+  {
+    "title": "Pic Simón Bolivar",
+    "layer": "points",
+    "selectors": [
+      "Pico Bolívar",
+      "Pico Bolivar",
+      "Simón Bolívar"
+    ],
+    "type": "city",
+    "sub": "Sommet de la Sierra Nevada de Mérida, au Venezuela.",
+    "bbox": [
+      -73,
+      7,
+      -69,
+      10
+    ],
+    "height": 3
+  },
+  {
+    "title": "Plateaux (département du Congo)",
+    "layer": "states",
+    "selectors": [
+      "Plateaux"
+    ],
+    "type": "region",
+    "sub": "Département de la République du Congo.",
+    "bbox": [
+      13,
+      -5,
+      18,
+      1
+    ]
+  },
+  {
+    "title": "Plessisville",
+    "layer": "cities",
+    "selectors": [
+      "Plessisville"
+    ],
+    "type": "city",
+    "sub": "Ville du Québec, au Canada.",
+    "bbox": [
+      -74,
+      45,
+      -70,
+      48
+    ],
+    "height": 3
+  },
+  {
+    "title": "Santa María (volcan)",
+    "layer": "points",
+    "selectors": [
+      "Santa María",
+      "Santa Maria",
+      "Volcán Santa María"
+    ],
+    "type": "city",
+    "sub": "Volcan de l’ouest du Guatemala.",
+    "bbox": [
+      -93,
+      13,
+      -90,
+      16
+    ],
+    "height": 3
+  },
+  {
+    "title": "Système pénibétique",
+    "layer": "regions",
+    "selectors": [
+      "Penibetic System",
+      "Penibaetic System",
+      "Cordillera Penibetica",
+      "Sistema Penibético",
+      "Penibética"
+    ],
+    "type": "region",
+    "sub": "Ensemble montagneux du sud de l’Espagne.",
+    "bbox": [
+      -7,
+      35,
+      -1,
+      39
+    ]
+  },
+  {
+    "title": "Volgograd",
+    "layer": "cities",
+    "selectors": [
+      "Volgograd"
+    ],
+    "type": "city",
+    "sub": "Ville russe sur la Volga.",
+    "bbox": [
+      42,
+      47,
+      46,
+      50
+    ],
+    "height": 5
+  }
+]
