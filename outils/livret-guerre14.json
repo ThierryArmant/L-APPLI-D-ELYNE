@@ -1,0 +1,95 @@
+{
+ "consigne": "Vraies photos libres (objets de musée, monuments, œuvres anciennes). Vignette affichée en carré : centrer le sujet, sans couper la tête ni le sommet. Vérifier que l'image montre bien ce que dit la légende, musée compris ; sinon, le signaler. Aucune image générée, aucun visage de momie à découvert. Une reconstruction d'archéologues (maison, fortification) doit être signalée dans le crédit.",
+ "images": [
+  {
+   "sujet": "L’affiche de mobilisation",
+   "fichier": "livret-guerre14-mobilisation.webp",
+   "recherche": "Ordre de mobilisation générale 2 août 1914 affiche",
+   "legende_affichee": "Le 1er août 1914, elle est collée dans toutes les communes. Des millions d’hommes doivent rejoindre l’armée."
+  },
+  {
+   "sujet": "Les taxis de la Marne",
+   "fichier": "livret-guerre14-taxis.webp",
+   "recherche": "Taxi de la Marne Renault AG musée Invalides",
+   "legende_affichee": "En septembre 1914, environ 600 taxis parisiens emmènent des soldats vers le front. Leur rôle militaire est modeste, mais leur image est restée."
+  },
+  {
+   "sujet": "La tranchée",
+   "fichier": "livret-guerre14-tranchee.webp",
+   "recherche": "Soldats français tranchée 1915 OR 1916 photographie (sans blessé ni mort)",
+   "legende_affichee": "Les soldats vivent dans ces fossés, dans la boue, le froid et le bruit. Entre les deux camps s’étend le no man’s land."
+  },
+  {
+   "sujet": "Le casque Adrian",
+   "fichier": "livret-guerre14-casque.webp",
+   "recherche": "Casque Adrian 1915",
+   "legende_affichee": "Au début, les soldats français n’avaient qu’un képi en tissu. Ce casque d’acier arrive en 1915 et sauve des vies."
+  },
+  {
+   "sujet": "Le masque à gaz",
+   "fichier": "livret-guerre14-masque.webp",
+   "recherche": "Masque à gaz ARS OR M2 français 1917",
+   "legende_affichee": "Des gaz de combat sont utilisés à grande échelle à partir d’avril 1915. Chacun doit garder un masque près de lui."
+  },
+  {
+   "sujet": "Le canon de 75",
+   "fichier": "livret-guerre14-canon.webp",
+   "recherche": "Canon de 75 modèle 1897",
+   "legende_affichee": "Rapide et précis, il est célèbre dans l’armée française. L’artillerie cause la plupart des pertes de cette guerre."
+  },
+  {
+   "sujet": "Le char Renault",
+   "fichier": "livret-guerre14-char.webp",
+   "recherche": "Renault FT musée",
+   "legende_affichee": "Petit et léger, avec une tourelle qui tourne, le FT de 1917 a servi de modèle à de nombreux chars."
+  },
+  {
+   "sujet": "L’avion",
+   "fichier": "livret-guerre14-avion.webp",
+   "recherche": "SPAD VII Guynemer Vieux Charles musée du Bourget",
+   "legende_affichee": "D’abord utilisé pour observer, l’avion devient une arme. Georges Guynemer est l’un des pilotes français les plus connus."
+  },
+  {
+   "sujet": "Le pigeon Vaillant",
+   "fichier": "livret-guerre14-pigeon.webp",
+   "recherche": "Pigeon Vaillant plaque Fort de Vaux OR pigeon voyageur 1914-1918",
+   "legende_affichee": "En juin 1916, il porte le dernier message du fort de Vaux, près de Verdun. Quand les téléphones sont coupés, les pigeons sont précieux."
+  },
+  {
+   "sujet": "Les objets des poilus",
+   "fichier": "livret-guerre14-artisanat.webp",
+   "recherche": "Artisanat de tranchée douille gravée",
+   "legende_affichee": "Pour s’occuper, des soldats fabriquent des bagues, des vases ou des briquets avec des douilles d’obus."
+  },
+  {
+   "sujet": "Les soldats des colonies",
+   "fichier": "livret-guerre14-tirailleurs.webp",
+   "recherche": "Tirailleurs sénégalais 1914-1918 photographie autochrome Castelnau OR Cuville",
+   "legende_affichee": "Des centaines de milliers d’hommes venus d’Afrique, d’Indochine et de Madagascar servent la France. Beaucoup ont été recrutés de force."
+  },
+  {
+   "sujet": "Le Soldat inconnu",
+   "fichier": "livret-guerre14-soldat-inconnu.webp",
+   "recherche": "Tombe du Soldat inconnu Arc de triomphe flamme",
+   "legende_affichee": "Depuis 1920, il repose sous l’Arc de triomphe et représente tous les morts sans nom. La flamme est ranimée chaque soir."
+  },
+  {
+   "sujet": "Le monument aux morts",
+   "fichier": "livret-guerre14-monument.webp",
+   "recherche": "Monument aux morts village français 1914-1918",
+   "legende_affichee": "Presque toutes les communes de France en ont un. Lis les noms de celui de ton village : on y voit souvent plusieurs frères."
+  },
+  {
+   "sujet": "Les villages détruits",
+   "fichier": "livret-guerre14-villages.webp",
+   "recherche": "Fleury-devant-Douaumont village détruit",
+   "legende_affichee": "Autour de Verdun, neuf villages ont été rayés de la carte. Certains ont encore un maire, pour garder leur mémoire."
+  },
+  {
+   "sujet": "Le bleuet",
+   "fichier": "livret-guerre14-bleuet.webp",
+   "recherche": "Bleuet de France insigne OR Cyanus segetum",
+   "legende_affichee": "Cette fleur bleue poussait encore dans les champs de bataille. C’est le symbole français du souvenir, comme le coquelicot pour les Britanniques."
+  }
+ ]
+}

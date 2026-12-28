@@ -1,0 +1,95 @@
+{
+ "consigne": "Vraies photos libres (objets de musée, monuments, œuvres anciennes). Vignette affichée en carré : centrer le sujet, sans couper la tête ni le sommet. Vérifier que l'image montre bien ce que dit la légende, musée compris ; sinon, le signaler. Aucune image générée, aucun visage de momie à découvert. Une reconstruction d'archéologues (maison, fortification) doit être signalée dans le crédit.",
+ "images": [
+  {
+   "sujet": "Les trois ordres",
+   "fichier": "livret-revolution-trois-ordres.webp",
+   "recherche": "A faut espérer q'eu se jeu la finira bentôt caricature 1789",
+   "legende_affichee": "Sur cette caricature, un paysan porte sur son dos un prêtre et un noble. Le tiers état payait l’essentiel des impôts."
+  },
+  {
+   "sujet": "Les cahiers de doléances",
+   "fichier": "livret-revolution-doleances.webp",
+   "recherche": "Cahier de doléances 1789",
+   "legende_affichee": "Au printemps 1789, les habitants écrivent leurs plaintes et leurs souhaits pour le roi. On en garde des dizaines de milliers."
+  },
+  {
+   "sujet": "Le serment du Jeu de paume",
+   "fichier": "livret-revolution-jeu-de-paume.webp",
+   "recherche": "Serment du Jeu de paume David",
+   "legende_affichee": "Le 20 juin, des députés jurent de ne pas se séparer avant d’avoir donné une constitution à la France."
+  },
+  {
+   "sujet": "La nuit du 4 août",
+   "fichier": "livret-revolution-quatre-aout.webp",
+   "recherche": "Nuit du 4 août 1789 gravure Helman Monnet",
+   "legende_affichee": "Les députés suppriment les privilèges : la noblesse et le clergé perdent leurs droits particuliers."
+  },
+  {
+   "sujet": "La marche des femmes",
+   "fichier": "livret-revolution-marche-des-femmes.webp",
+   "recherche": "Marche des femmes sur Versailles 5 octobre 1789 gravure",
+   "legende_affichee": "Le 5 octobre, des milliers de Parisiennes marchent jusqu’à Versailles pour réclamer du pain. Le roi doit venir vivre à Paris."
+  },
+  {
+   "sujet": "La prise des Tuileries",
+   "fichier": "livret-revolution-tuileries.webp",
+   "recherche": "Prise des Tuileries 10 août 1792 Duplessis-Bertaux",
+   "legende_affichee": "Le 10 août 1792, le peuple attaque le palais du roi. Louis XVI est emprisonné peu après."
+  },
+  {
+   "sujet": "Valmy",
+   "fichier": "livret-revolution-valmy.webp",
+   "recherche": "Bataille de Valmy Horace Vernet OR Mauzaisse",
+   "legende_affichee": "Le 20 septembre 1792, l’armée française arrête les Prussiens. Le lendemain, la royauté est abolie."
+  },
+  {
+   "sujet": "La guerre de Vendée",
+   "fichier": "livret-revolution-vendee.webp",
+   "recherche": "Henri de La Rochejaquelein Guérin portrait",
+   "legende_affichee": "À partir de 1793, dans l’Ouest, des paysans se soulèvent contre la République. Cette guerre civile fait des dizaines de milliers de morts, au moins."
+  },
+  {
+   "sujet": "La cocarde",
+   "fichier": "livret-revolution-cocarde.webp",
+   "recherche": "Cocarde tricolore Révolution Carnavalet",
+   "legende_affichee": "Le bleu et le rouge sont les couleurs de Paris, et le blanc celle du roi. Elles donnent ensuite le drapeau français."
+  },
+  {
+   "sujet": "Le bonnet phrygien",
+   "fichier": "livret-revolution-bonnet.webp",
+   "recherche": "Bonnet phrygien Révolution Carnavalet",
+   "legende_affichee": "Ce bonnet rouge rappelle celui des esclaves libérés dans l’Antiquité. Marianne le porte encore."
+  },
+  {
+   "sujet": "Le sans-culotte",
+   "fichier": "livret-revolution-sans-culotte.webp",
+   "recherche": "Sans-culotte Boilly Chenard porte-drapeau",
+   "legende_affichee": "Il porte un pantalon rayé, et non la culotte courte des nobles. D’où son nom !"
+  },
+  {
+   "sujet": "La Marseillaise",
+   "fichier": "livret-revolution-marseillaise.webp",
+   "recherche": "Rouget de Lisle chantant la Marseillaise Pils",
+   "legende_affichee": "Rouget de Lisle l’écrit à Strasbourg en avril 1792. Des volontaires de Marseille la chantent à Paris, et elle garde leur nom."
+  },
+  {
+   "sujet": "L’assignat",
+   "fichier": "livret-revolution-assignat.webp",
+   "recherche": "Assignat 1792",
+   "legende_affichee": "Ce papier-monnaie est imprimé en trop grand nombre. Il perd presque toute sa valeur."
+  },
+  {
+   "sujet": "Le mètre",
+   "fichier": "livret-revolution-metre.webp",
+   "recherche": "Mètre étalon rue de Vaugirard Paris",
+   "legende_affichee": "La même mesure pour tous : le mètre et le kilogramme naissent sous la Révolution. Un mètre étalon en marbre se voit encore à Paris, rue de Vaugirard."
+  },
+  {
+   "sujet": "Le calendrier républicain",
+   "fichier": "livret-revolution-calendrier.webp",
+   "recherche": "Calendrier républicain Debucourt",
+   "legende_affichee": "Les mois prennent des noms de saison : brumaire, nivôse, germinal, thermidor… Il est abandonné en 1806."
+  }
+ ]
+}

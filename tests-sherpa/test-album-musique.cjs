@@ -3,7 +3,7 @@ const fs=require('fs'),path=require('path'),assert=require('assert/strict'),root
 const {A,J,K,D,V}=new Function(['tess-study.js','stitch-remediation.js','stitch-dialogue.js'].map(lis).join('\n')+'\n'+src+';return {A:liloAlbum,J:liloJeux,K:stitchKnowledge,D:liloDessins,V:liloVikidia}')();
 // Toutes les fiches sont rangées, illustrées, et une collection n'est jamais vide.
 V.charger(JSON.parse(lis('vikidia-fiches.json')));const C=A.collections(),vues=new Set(C.flatMap(c=>A.cartes(c.nom)));
-for(const c of C)assert(c.nombre>=10,c.nom);for(const c of K.fiches()){assert(vues.has(c.title),'non rangée : '+c.title);assert(D.draw(c),'sans dessin : '+c.title)}
+for(const c of C)assert(c.nombre>=10,c.nom);for(const c of K.fiches()){if(c.s==='Allemand'){assert(!vues.has(c.title),'allemand dans l’album actif : '+c.title);continue;}assert(vues.has(c.title),'non rangée : '+c.title);assert(D.draw(c),'sans dessin : '+c.title)}
 assert(A.cartes('Dinosaures').length>=48);assert.equal(A.cartes('Capitales').length,81);assert(A.cartes('Départements').length>=100);
 // Sujets réservés au collège : absents de l'encyclopédie feuilletable. Coupure parentale respectée.
 const reserves=JSON.parse(lis('vikidia-fiches.json')).articles.filter(a=>a[2]==='c').map(a=>a[0]);for(const t of reserves)assert(!A.cartes('Encyclopédie de A à Z').includes(t),t);
