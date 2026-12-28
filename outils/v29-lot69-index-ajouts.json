@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "images": [
+    {
+      "fichier": "v-affaire-des-poisons.webp",
+      "titre": "Affaire des Poisons",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Catherine_Deshayes_(Monvoisin,_dite_%C2%ABLa_Voisin%C2%BB)_1680.jpg",
+      "licence": "Public domain",
+      "auteur": "Antoine Coypel",
+      "credit": "Gravure ancienne à caractère allégorique représentant Catherine Deshayes, dite La Voisin, au cœur de l’affaire des Poisons. Les figures monstrueuses relèvent de la représentation symbolique. — Antoine Coypel — Public domain  — This file comes from  Gallica Digital Library  and is available under the digital ID  btv1b8405424d/f1 — Wikimedia Commons. Mise à l’échelle sans recadrage supplémentaire.",
+      "sha256": "276f396d496765a88ee00aaf55d8edfde6189f084bc376547024115fd99da348",
+      "pack": "vikidia-docs-v29-lot69-001.json"
+    },
+    {
+      "fichier": "v-eclipse-solaire-du-12-aout-2026.webp",
+      "titre": "Éclipse solaire du 12 août 2026",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Eclipse_totale_du_12_ao%C3%BBt_2026_enregistr%C3%A9e_depuis_Palencia_en_Espagne._Couronne_solaire._Photo_Photo_Sa%C3%A2d_A._Tazi.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Saâd A. Tazi (Saadtazi)",
+      "credit": "Éclipse solaire totale du 12 août 2026, photographiée depuis Palencia (Espagne), au voisinage de la totalité. — Saâd A. Tazi (Saadtazi) — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 — Own work — Wikimedia Commons. Mise à l’échelle sans recadrage supplémentaire.",
+      "sha256": "e065ba5b488f580612585c0db39350f98ad094eaa90c4c4bd850bed30add28f5",
+      "pack": "vikidia-docs-v29-lot69-002.json"
+    },
+    {
+      "fichier": "v-emigration-1789-1815.webp",
+      "titre": "Émigration (1789-1815)",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Cathelin_after_Lenoir_-_Louis_Joseph_de_Bourbon,_Prince_of_Cond%C3%A9.jpg",
+      "licence": "Public domain",
+      "auteur": "Louis-Jacques Cathelin    /  After   Simon-Bernard Lenoir",
+      "credit": "Portrait gravé de Louis-Joseph de Bourbon, prince de Condé, figure de l’émigration aristocratique de la Révolution française. — Louis-Jacques Cathelin    /  After   Simon-Bernard Lenoir — Public domain  — Transferred from  fr.wikipedia — Wikimedia Commons. Mise à l’échelle sans recadrage supplémentaire.",
+      "sha256": "ebe57e1d69d3355afcae21030ff1f0e8650a3371388a48d33460a41bfbde5153",
+      "pack": "vikidia-docs-v29-lot69-003.json"
+    },
+    {
+      "fichier": "v-epoque-moderne.webp",
+      "titre": "Époque moderne",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Columbus_landing_on_Hispaniola_adj.jpg",
+      "licence": "Public domain",
+      "auteur": "Theodor de Bry",
+      "credit": "Gravure de Théodore de Bry représentant l’arrivée de Christophe Colomb à Hispaniola en 1492, événement marquant du début de l’époque moderne. Représentation artistique postérieure. — Theodor de Bry — Public domain  — This image  is available from the United States  Library of Congress 's  Prints and Photographs division   under the digital ID  cph.3b07443 .  This tag does not indicate the copyright status of the attached work.  A normal  copyright tag  is still required.   See  Commons:Licensing . — Wikimedia Commons. Mise à l’échelle sans recadrage supplémentaire.",
+      "sha256": "79ef709d75abc53a53dd8fa85a668dccfab857f09b6cc0ffb66a778df1066c5f",
+      "pack": "vikidia-docs-v29-lot69-004.json"
+    },
+    {
+      "fichier": "v-exmoor.webp",
+      "titre": "Exmoor",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Exmoor_national_park.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "ModificateurFédéral",
+      "credit": "Paysage côtier du parc national d’Exmoor, sud-ouest de l’Angleterre. — ModificateurFédéral — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 — Own work — Wikimedia Commons. Mise à l’échelle sans recadrage supplémentaire.",
+      "sha256": "fe899b58ead4ded9210a0e5c7b650e403626aea5cc5bc469cb137e2d41def7dc",
+      "pack": "vikidia-docs-v29-lot69-005.json"
+    },
+    {
+      "fichier": "v-fauconnerie.webp",
+      "titre": "Fauconnerie",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Falconry_Dubai.jpg",
+      "licence": "CC BY 2.0",
+      "auteur": "Flickr user  el7bara",
+      "credit": "Faucons dressés pour la fauconnerie, au repos avec leurs chaperons, à Dubaï. — Flickr user  el7bara — CC BY 2.0 https://creativecommons.org/licenses/by/2.0 — Flickr  here — Wikimedia Commons. Mise à l’échelle sans recadrage supplémentaire.",
+      "sha256": "57d0cb770e7c9dfb5b809b0760e8c43986d71d9f4af992ce9e25186ba849581a",
+      "pack": "vikidia-docs-v29-lot69-006.json"
+    },
+    {
+      "fichier": "v-gojoseon.webp",
+      "titre": "Gojoseon",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Bronze_mirror._Gojoseon_period._D._11.2_cm._National_Museum_of_Korea.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Prof. Gary Lee Todd",
+      "credit": "Miroir de bronze de la période Gojoseon, début de l’âge du Fer, conservé au Musée national de Corée. — Prof. Gary Lee Todd — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 — [1] — Wikimedia Commons. Mise à l’échelle sans recadrage supplémentaire.",
+      "sha256": "c5c0b19bfca03bfc4d969bbc14989835a162c94789436134a369c3eb339f7ebe",
+      "pack": "vikidia-docs-v29-lot69-007.json"
+    },
+    {
+      "fichier": "v-grand-schisme-d-occident.webp",
+      "titre": "Grand schisme d'Occident",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Couronnement_de_Beno%C3%AEt_XIII.jpg",
+      "licence": "Public domain",
+      "auteur": "Peintre des Chroniques de Froissart",
+      "credit": "Miniature des Chroniques de Froissart montrant le couronnement de Benoît XIII en 1394, durant le Grand Schisme d’Occident. — Peintre des Chroniques de Froissart — Public domain  — Bibliothèque nationale de France FR 2646, Folio 190,   verso — Wikimedia Commons. Mise à l’échelle sans recadrage supplémentaire.",
+      "sha256": "313664907744c468c30cbb35ddcb70c473c71d019627ee01db735d764c626a48",
+      "pack": "vikidia-docs-v29-lot69-008.json"
+    }
+  ]
+}
