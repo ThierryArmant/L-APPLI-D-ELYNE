@@ -1,0 +1,20 @@
+{
+  "51": {
+    "artifact": 18045243118,
+    "run": 52274055005,
+    "candidats": 170,
+    "empreintes_exactes": 170,
+    "auteurs_absents": 0,
+    "credits_source_absents": 2,
+    "statut": "conservation technique, lot reserve, non integre, validation visuelle non effectuee"
+  },
+  "55": {
+    "artifact": 18049128736,
+    "run": 52282747989,
+    "candidats": 350,
+    "empreintes_exactes": 350,
+    "auteurs_absents": 0,
+    "credits_source_absents": 3,
+    "statut": "conservation technique, lot reserve, non integre, validation visuelle non effectuee"
+  }
+}
