@@ -1,0 +1,81 @@
+{
+  "images": [
+    {
+      "fichier": "v-classification-classique.webp",
+      "titre": "Classification classique",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot80-schemas-pedagogiques/outils/v29-schemas-lot80.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Classification classique — Schéma pédagogique original simplifié, sans photographie simulée. — Album d’Élyne — CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/ — Référence documentaire : https://openstax.org/books/concepts-biology/pages/1-1-themes-and-concepts-of-biology",
+      "sha256": "3c42a03f57708e429fbd735c950851a462450d3baf0dcafb5637c38846ebf94e",
+      "pack": "vikidia-docs-v29-lot80-001.json"
+    },
+    {
+      "fichier": "v-biome.webp",
+      "titre": "Biome",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot80-schemas-pedagogiques/outils/v29-schemas-lot80.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Biome — Schéma pédagogique original simplifié, sans photographie simulée. — Album d’Élyne — CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/ — Référence documentaire : https://education.nationalgeographic.org/resource/biomes/",
+      "sha256": "cbe270acf07d2aea569a9c143b198a59ef53f248e1d910217e066d32f590f791",
+      "pack": "vikidia-docs-v29-lot80-002.json"
+    },
+    {
+      "fichier": "v-commune-france.webp",
+      "titre": "Commune (France)",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot80-schemas-pedagogiques/outils/v29-schemas-lot80.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Commune (France) — Schéma pédagogique original simplifié, sans photographie simulée. — Album d’Élyne — CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/ — Référence documentaire : https://www.vie-publique.fr/fiches/19615-quel-est-le-role-du-conseil-municipal",
+      "sha256": "4a15dfb9a549535c942ad5ee0da0f914674713a6718733a2fe901a15b84bc5d4",
+      "pack": "vikidia-docs-v29-lot80-003.json"
+    },
+    {
+      "fichier": "v-carte-de-paiement.webp",
+      "titre": "Carte de paiement",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot80-schemas-pedagogiques/outils/v29-schemas-lot80.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Carte de paiement — Schéma pédagogique original simplifié, sans photographie simulée. — Album d’Élyne — CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/ — Référence documentaire : https://www.banque-france.fr/fr/a-votre-service/particuliers/mieux-connaitre-moyens-paiement/carte-paiement",
+      "sha256": "e89824daeb64a94f9025112d94f498e4d623921cf5d9c0a0e28e0da7b0c8cebc",
+      "pack": "vikidia-docs-v29-lot80-004.json"
+    },
+    {
+      "fichier": "v-astrobiologie.webp",
+      "titre": "Astrobiologie",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot80-schemas-pedagogiques/outils/v29-schemas-lot80.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Astrobiologie — Schéma pédagogique original simplifié, sans photographie simulée. — Album d’Élyne — CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/ — Référence documentaire : https://astrobiology.nasa.gov/about/",
+      "sha256": "8fa39db415f4dd9b53fe0959c57406c952dffd6b889ba13de6ec85799be2b816",
+      "pack": "vikidia-docs-v29-lot80-005.json"
+    },
+    {
+      "fichier": "v-butane.webp",
+      "titre": "Butane",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot80-schemas-pedagogiques/outils/v29-schemas-lot80.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Butane — Schéma pédagogique original simplifié, sans photographie simulée. — Album d’Élyne — CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/ — Référence documentaire : https://pubchem.ncbi.nlm.nih.gov/compound/butane",
+      "sha256": "8ecd81e52fa280154470402b56a9e5d76ae1af6eaf68df39415fbc8b9cf6915c",
+      "pack": "vikidia-docs-v29-lot80-006.json"
+    },
+    {
+      "fichier": "v-europeana.webp",
+      "titre": "Europeana",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot80-schemas-pedagogiques/outils/v29-schemas-lot80.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Europeana — Schéma pédagogique original simplifié, sans photographie simulée. — Album d’Élyne — CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/ — Référence documentaire : https://www.europeana.eu/fr/about-us",
+      "sha256": "39ef96c5124954a5cf3dafc309eb5d5d01da3630a64de0c7c7bccccd50386389",
+      "pack": "vikidia-docs-v29-lot80-007.json"
+    }
+  ]
+}
