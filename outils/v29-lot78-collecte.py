@@ -27,9 +27,9 @@ if not stop:
             assert lic==row['licence'] and author, (lic,row['licence'],author)
             url=v.get('thumburl')
             assert url and '/thumb/' in url and '/960px-' in url, 'pas de vignette standard 960px; aucun original téléchargé'
-            assert url and urllib.parse.urlparse(url).hostname=='upload.wikimedia.org',url
+            assert url and urllib.parse.urlparse(url).hostname in {'upload.wikimedia.org','thumb.wikimedia.org'},url
             with req(url) as f:
-                assert urllib.parse.urlparse(f.geturl()).hostname=='upload.wikimedia.org'
+                assert urllib.parse.urlparse(f.geturl()).hostname in {'upload.wikimedia.org','thumb.wikimedia.org'}
                 assert f.headers.get('Content-Type','').startswith('image/')
                 raw=f.read(40*1024*1024+1)
             assert len(raw)<=40*1024*1024
