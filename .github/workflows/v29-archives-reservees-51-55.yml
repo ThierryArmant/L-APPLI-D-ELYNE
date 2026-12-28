@@ -1,0 +1,67 @@
+name: V29 - Conservation des archives reservees 51 et 55
+on:
+  push:
+    branches: [gpt-v29-archives-reservees-51-55]
+    paths: ['.github/workflows/v29-archives-reservees-51-55.yml']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  conservation:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            /.github/workflows/v29-archives-reservees-51-55.yml
+          sparse-checkout-cone-mode: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: v29-scolaires-vikidia-suite-02-candidats
+          run-id: 52274055005
+          github-token: ${{ github.token }}
+          path: /tmp/lot51
+      - uses: actions/download-artifact@v4
+        with:
+          name: v29-vikidia-suite-03-candidats
+          run-id: 52282747989
+          github-token: ${{ github.token }}
+          path: /tmp/lot55
+      - run: python -m pip install Pillow
+      - name: Conserver les fichiers et controler leurs empreintes
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF_NAME" = gpt-v29-archives-reservees-51-55
+          python - <<'PY'
+          from pathlib import Path
+          import json,base64,hashlib
+          from PIL import Image
+          summary={}
+          for lot,expected,artifact,run in [(51,170,18045243118,52274055005),(55,350,18049128736,52282747989)]:
+              root=Path(f'/tmp/lot{lot}')
+              out=Path(f'outils/v29-archive-lot{lot}');out.mkdir(parents=True,exist_ok=True)
+              rows=json.loads((root/'records.json').read_text())
+              assert len(rows)==expected,(lot,len(rows))
+              seen=set()
+              for row in rows:
+                  name=row['fichier']
+                  assert name not in seen and '/' not in name and name.endswith('.webp')
+                  seen.add(name)
+                  raw=(root/name).read_bytes()
+                  assert hashlib.sha256(raw).hexdigest()==row['sha256']
+                  with Image.open(root/name) as im:
+                      im.load();assert im.format=='WEBP';row['dimensions']=list(im.size)
+                  (out/(name+'.b64')).write_text(base64.b64encode(raw).decode()+'\n')
+              for sheet in sorted(root.glob('sheet-*.jpg')):
+                  (out/(sheet.name+'.b64')).write_text(base64.b64encode(sheet.read_bytes()).decode()+'\n')
+              (out/'records.json').write_text(json.dumps(rows,ensure_ascii=False,indent=2)+'\n')
+              summary[lot]={'artifact':artifact,'run':run,'candidats':len(rows),'empreintes_exactes':len(rows),'auteurs_absents':sum(not r.get('auteur') for r in rows),'credits_source_absents':sum(not r.get('credit_source') for r in rows),'statut':'conservation technique, lot reserve, non integre, validation visuelle non effectuee'}
+          Path('outils/v29-archives-reservees-51-55.json').write_text(json.dumps(summary,ensure_ascii=False,indent=2)+'\n')
+          print(summary)
+          PY
+          git add --sparse outils/v29-archive-lot51/ outils/v29-archive-lot55/ outils/v29-archives-reservees-51-55.json
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git commit -m "V29 : conservation technique des 520 candidats reserves sans integration"
+          git push origin HEAD:refs/heads/gpt-v29-archives-reservees-51-55
