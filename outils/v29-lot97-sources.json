@@ -1,0 +1,46 @@
+[
+  {
+    "titre": "Proche-Orient",
+    "fichier": "v-proche-orient.webp",
+    "commons": "Map-World-Near-East.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Map-World-Near-East.png"
+  },
+  {
+    "titre": "Troubadour",
+    "fichier": "v-troubadour.webp",
+    "commons": "BnF ms. 12473 fol. 102v - Jaufré Rudel (1).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:BnF_ms._12473_fol._102v_-_Jaufr%C3%A9_Rudel_(1).jpg",
+    "auteur_documente": "Enlumineur anonyme du XIIIe siècle, Bibliothèque nationale de France, Français 12473, fol. 107v",
+    "preuve_auteur": "https://gallica.bnf.fr/ark:/12148/btv1b60007960"
+  },
+  {
+    "titre": "Hunter (cheval)",
+    "fichier": "v-hunter-cheval.webp",
+    "commons": "Chippison (ISH) – Dublin 2008.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Chippison_(ISH)_%E2%80%93_Dublin_2008.jpg"
+  },
+  {
+    "titre": "Volkssturm",
+    "fichier": "v-volkssturm.webp",
+    "commons": "Bundesarchiv Bild 146-1974-120-20A, Alter Mann mit Armbinde \"Deutscher Volkssturm\".jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1974-120-20A%2C_Alter_Mann_mit_Armbinde_%22Deutscher_Volkssturm%22.jpg"
+  },
+  {
+    "titre": "Bataille d'Alep",
+    "fichier": "v-bataille-d-alep.webp",
+    "commons": "Aleppo in the war 2016.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Aleppo_in_the_war_2016.jpg"
+  },
+  {
+    "titre": "Première guerre de Tchétchénie",
+    "fichier": "v-premiere-guerre-de-tchetchenie.webp",
+    "commons": "Evstafiev-chechnya-boy-house-burns.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Evstafiev-chechnya-boy-house-burns.jpg"
+  },
+  {
+    "titre": "Sergueï Korolev",
+    "fichier": "v-serguei-korolev.webp",
+    "commons": "Korolev, Serge Paulovich (SDASM Archives).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Korolev%2C_Serge_Paulovich_(SDASM_Archives).jpg"
+  }
+]
