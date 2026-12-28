@@ -1,0 +1,31 @@
+{
+  "statut": "contrôle isolé, non officiel",
+  "avant": {
+    "total": 4828,
+    "examines": 3442,
+    "school": 1993,
+    "schoolValid": 1993,
+    "viki": 2835,
+    "vikiValid": 1449
+  },
+  "apres": {
+    "total": 4828,
+    "examines": 3445,
+    "school": 1993,
+    "schoolValid": 1993,
+    "viki": 2835,
+    "vikiValid": 1452
+  },
+  "ajouts": 3,
+  "deja_presents": [],
+  "fichiers": [
+    "v-chouette-de-tengmalm.webp",
+    "v-cephalopode.webp",
+    "v-monts-hengduan.webp"
+  ],
+  "second_passage": 0,
+  "index_preexistant_preserve": true,
+  "compilation": false,
+  "test_tablette": false,
+  "sha256_index": "bc75b240b60bdd375533d4ba4e9a9b2fcae7cc9b743a0e2b58ec94f7e3aa919d"
+}

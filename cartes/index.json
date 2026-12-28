@@ -25869,6 +25869,39 @@
       "credit": "Europeana — Schéma pédagogique original simplifié, sans photographie simulée. — Album d’Élyne — CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/ — Référence documentaire : https://www.europeana.eu/fr/about-us",
       "sha256": "39ef96c5124954a5cf3dafc309eb5d5d01da3630a64de0c7c7bccccd50386389",
       "pack": "vikidia-docs-v29-lot80-007.json"
+    },
+    {
+      "fichier": "v-chouette-de-tengmalm.webp",
+      "titre": "Chouette de Tengmalm",
+      "type": "photo",
+      "source": "https://www.fws.gov/media/boreal-owl-2",
+      "licence": "Public domain",
+      "auteur": "Courtney Celley / USFWS",
+      "credit": "Chouette de Tengmalm (Aegolius funereus), photo du 20 janvier 2025. — Courtney Celley / USFWS — Domaine public : https://www.fws.gov/media/boreal-owl-2 — Photographie documentaire, mise à l’échelle.",
+      "sha256": "a5b610c10d2e14aee71e0c6a900426399b6b588eff2a8a5e10a178aaae9a78f8",
+      "pack": "vikidia-docs-v29-lot79-001.json"
+    },
+    {
+      "fichier": "v-cephalopode.webp",
+      "titre": "Céphalopode",
+      "type": "photo",
+      "source": "https://oceanexplorer.noaa.gov/multimedia/daily-image-media-20211217/",
+      "licence": "Public domain",
+      "auteur": "NOAA Ocean Exploration, Exploration of the Gulf of Mexico 2014",
+      "credit": "Une pieuvre dumbo (octopode cirrate), exemple de céphalopode photographié lors de l’expédition de 2014 dans le golfe du Mexique. — NOAA Ocean Exploration, Exploration of the Gulf of Mexico 2014 — Domaine public : https://oceanexplorer.noaa.gov/faqs/ — Photographie documentaire, mise à l’échelle.",
+      "sha256": "b2cc13b8b2ee808675ecba29d205b0407c8032296a1e679363ef2243fbaee762",
+      "pack": "vikidia-docs-v29-lot79-002.json"
+    },
+    {
+      "fichier": "v-monts-hengduan.webp",
+      "titre": "Monts Hengduan",
+      "type": "photo",
+      "source": "https://science.nasa.gov/earth/earth-observatory/hengduan-mountains-china-8098/",
+      "licence": "Public domain",
+      "auteur": "Jesse Allen / NASA Earth Observatory, données MODIS/LAADS",
+      "credit": "Monts Hengduan en Chine, sommets enneigés, image satellite Terra MODIS du 25 décembre 2000. — Jesse Allen / NASA Earth Observatory, données MODIS/LAADS — Domaine public : https://science.nasa.gov/earth/faq/ — Photographie documentaire, mise à l’échelle.",
+      "sha256": "5ac773f0cf144121c58baa49e21140f7330d0ccd4c07239a011fdb2b4640781e",
+      "pack": "vikidia-docs-v29-lot79-003.json"
     }
   ],
   "comparaisons": [
