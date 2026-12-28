@@ -1,0 +1,16 @@
+{
+  "titres_total": 707,
+  "titres_examines": 707,
+  "statuts": {
+    "image_libre_non_trouvee": 120,
+    "page_absente": 141,
+    "candidat_a_verifier": 258,
+    "auteur_a_reexaminer": 34,
+    "homonymie": 80,
+    "absent_commons_ou_local": 29,
+    "format_a_reexaminer": 10,
+    "licence_a_reexaminer": 35
+  },
+  "non_examines": [],
+  "avertissement": "Tous les résultats restent des candidats ; validation visuelle et licence requises."
+}
