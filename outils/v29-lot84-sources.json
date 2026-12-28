@@ -1,0 +1,61 @@
+[
+  {
+    "titre": "Léopold II du Saint-Empire",
+    "fichier": "v-leopold-ii-du-saint-empire.webp",
+    "source": "https://www.metmuseum.org/art/collection/search/399832",
+    "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/399832/785279/main-image",
+    "auteur": "Carlo Faucci, d’après Giuseppe Zocchi / The Met, Bequest of Phyllis Massar, 2011",
+    "legende": "Portrait gravé du futur empereur Léopold II, alors archiduc d’Autriche et grand-duc de Toscane, vers 1760–1767.",
+    "licence": "CC0",
+    "preuve_droits": "https://www.metmuseum.org/policies/image-resources",
+    "type": "document"
+  },
+  {
+    "titre": "Jardins suspendus de Babylone",
+    "fichier": "v-jardins-suspendus-de-babylone.webp",
+    "source": "https://www.metmuseum.org/art/collection/search/891628",
+    "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/891628/2259477/main-image",
+    "auteur": "Fabrication britannique, 1898 / The Metropolitan Museum of Art, 2023.668",
+    "legende": "Plat en porcelaine de 1898 représentant une vision imaginaire des jardins de Babylone. Leur emplacement et leur aspect exact ne sont pas établis par l’archéologie.",
+    "licence": "CC0",
+    "preuve_droits": "https://www.metmuseum.org/policies/image-resources",
+    "type": "document"
+  },
+  {
+    "titre": "Concombre",
+    "fichier": "v-concombre.webp",
+    "source": "https://www.ars.usda.gov/oc/images/photos/mar07/d730-30/",
+    "mode": "usda",
+    "image_id": "D730-30",
+    "match": "Cucumber fruit developing",
+    "author_match": "Stephen Ausmus",
+    "auteur": "Stephen Ausmus, USDA Agricultural Research Service",
+    "legende": "Fruits de concombre en développement sur les plants, photographie de l’USDA-ARS.",
+    "licence": "Public domain",
+    "preuve_droits": "https://www.ars.usda.gov/oc/images/copyright/",
+    "type": "photo"
+  },
+  {
+    "titre": "Jean de La Bruyère",
+    "fichier": "v-jean-de-la-bruyere.webp",
+    "source": "https://www.rijksmuseum.nl/en/collection/object/Portret-van-Jean-de-la-Bruyere--df90fc74d17885ee65ac50a920a64dd8",
+    "mode": "rijks",
+    "auteur": "Atelier de Bernard Picart, d’après Jean de Saint-Jean / Rijksmuseum, RP-P-OB-51.032",
+    "legende": "Portrait gravé de l’écrivain Jean de La Bruyère, entre 1696 et 1733.",
+    "licence": "Public domain",
+    "preuve_droits": "https://www.rijksmuseum.nl/en/collection/object/Portret-van-Jean-de-la-Bruyere--df90fc74d17885ee65ac50a920a64dd8",
+    "type": "document"
+  },
+  {
+    "titre": "Illusionnisme",
+    "fichier": "v-illusionnisme.webp",
+    "source": "https://www.loc.gov/item/2014636963/",
+    "mode": "loc",
+    "match": "Magician pulling roses",
+    "auteur": "Calvert Lithographic Co. / Library of Congress, Prints & Photographs Division, LC-DIG-var-1681",
+    "legende": "Affiche de spectacle de magie de 1892 figurant un illusionniste et son chapeau. Illustration publicitaire ancienne, pas une photographie de phénomène réel.",
+    "licence": "Public domain",
+    "preuve_droits": "https://www.loc.gov/pictures/item/2014636963/",
+    "type": "document"
+  }
+]
