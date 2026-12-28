@@ -1,0 +1,124 @@
+[
+  {
+    "titre": "Clotaire IV",
+    "fichier": "v-clotaire-iv.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Portret_van_Chlotarius_IV,_koning_van_Frankrijk,_RP-P-1920-1177.jpg",
+    "auteur": "Graveur anonyme, éditeur Balthazar Moncornet / Rijksmuseum",
+    "licence": "CC0 / domaine public",
+    "notice": "https://www.rijksmuseum.nl/nl/collectie/object/Portret-van-Chlotarius-IV%2C-koning-van-Frankrijk--762d2d25db789dc85032e729031913f9",
+    "metadata": {
+      "DateTime": {
+        "value": "2024-08-21 20:33:12",
+        "source": "mediawiki-metadata",
+        "hidden": ""
+      },
+      "ObjectName": {
+        "value": "Portret van Chlotarius IV, koning van Frankrijk, RP-P-1920-1177",
+        "source": "mediawiki-metadata"
+      },
+      "CommonsMetadataExtension": {
+        "value": 1.2,
+        "source": "extension",
+        "hidden": ""
+      },
+      "Categories": {
+        "value": "CC-Zero|Chlothar IV|17th-century portrait engravings in the Rijksmuseum Amsterdam",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "Assessments": {
+        "value": "",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "ImageDescription": {
+        "value": "<br><br><big><b>Identificatie</b></big><br><b>Titel(s):</b> Portret van Chlotarius IV, koning van Frankrijk<br><b>Objecttype:</b> prent <br><b>Objectnummer:</b> RP-P-1920-1177<br><b>Opschriften / Merken:</b> verzamelaarsmerk, verso, gestempeld: Lugt 2228 <br><b>Omschrijving:</b> Onderaan genummerd: 19.<br><br><big><b>Vervaardiging</b></big><br><b>Vervaardiger:</b> prentmaker: anoniem, uitgever: Balthazar Moncornet (vermeld op object) <br><b>Plaats vervaardiging:</b> Parijs<br><b>Datering:</b> 1610 - 1668<br><br><big><b>Materiaal en Techniek</b></big><br><b>Materiaal:</b> papier <br><b>Techniek:</b> graveren (drukprocedé)<br><b>Afmetingen:</b> plaatrand: hoogte 160 mm × breedte 115 mm<br><br><big><b>Onderwerp</b></big><br><b>Wat:</b> historical persons, king <br><b>Wie:</b> Chlotharius IV (koning van Austrasië) <br><br><big><b>Verwerving en rechten:</b></big><br><b>Verwerving:</b> aankoop 1905<br><b>Copyright:</b> Publiek domein",
+        "source": "commons-desc-page"
+      },
+      "DateTimeOriginal": {
+        "value": "between 1610 and 1668<div style=\"display: none;\">date QS:P,+1650-00-00T00:00:00Z/7,P1319,+1610-00-00T00:00:00Z/9,P1326,+1668-00-00T00:00:00Z/9</div>",
+        "source": "commons-desc-page"
+      },
+      "Credit": {
+        "value": "<a rel=\"nofollow\" class=\"external free\" href=\"http://hdl.handle.net/10934/RM0001.COLLECT.155179\">http://hdl.handle.net/10934/RM0001.COLLECT.155179</a>",
+        "source": "commons-desc-page"
+      },
+      "Artist": {
+        "value": "Rijksmuseum",
+        "source": "commons-desc-page"
+      },
+      "LicenseShortName": {
+        "value": "CC0",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "UsageTerms": {
+        "value": "Creative Commons Zero, Public Domain Dedication",
+        "source": "commons-desc-page"
+      },
+      "AttributionRequired": {
+        "value": "false",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "LicenseUrl": {
+        "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "commons-desc-page"
+      },
+      "Copyrighted": {
+        "value": "True",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "License": {
+        "value": "cc0",
+        "source": "commons-templates",
+        "hidden": ""
+      }
+    },
+    "url_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Portret_van_Chlotarius_IV%2C_koning_van_Frankrijk%2C_RP-P-1920-1177.jpg/960px-Portret_van_Chlotarius_IV%2C_koning_van_Frankrijk%2C_RP-P-1920-1177.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "dimensions_original": [
+      960,
+      1221
+    ],
+    "statut": "candidat à vérifier",
+    "dimensions": [
+      708,
+      900
+    ],
+    "sha256": "5de4f63c16eca897e130064b767787baa762e6c0c7d1e08a2c9f87937665fbd0",
+    "sha256_original": "6601ac85a0e4e825994facebebafa012fb0eeb63e3a6696abe9e0d96d166cd16"
+  },
+  {
+    "titre": "Philippe de France (1209-1218)",
+    "fichier": "v-philippe-de-france-1209-1218.webp",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/3/30/Bulletin_de_la_Soci%C3%A9t%C3%A9_nivernaise_des_sciences%2C_lettres_et_arts_%28IA_bulletindelasoc00sciegoog%29.pdf#page=191",
+    "auteur": "Société nivernaise des sciences, lettres et arts, 1869, seconde série tome III",
+    "licence": "Domaine public (publication de 1869)",
+    "notice": "Document historique imprimé, mention de Philippe fils aîné de Louis VIII en juillet 1218 ; non portrait.",
+    "page": 191,
+    "texte_ocr": "",
+    "rognage": [
+      0.0,
+      0.0,
+      425.0,
+      660.0
+    ],
+    "dimensions_original": [
+      1063,
+      1650
+    ],
+    "statut": "candidat à vérifier",
+    "dimensions": [
+      580,
+      900
+    ],
+    "sha256": "9050bfd4bd7a46eec649a25635900ab3673bc47e26287853a1177a9471037792",
+    "sha256_original": "0fc37ff0486ddba842fee31b97c6c2b9e15991f7def38089cf1ed7c9f3b800de"
+  }
+]
