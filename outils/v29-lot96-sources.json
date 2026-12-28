@@ -1,0 +1,66 @@
+[
+  {
+    "titre": "Che Guevara",
+    "fichier": "v-che-guevara.webp",
+    "commons": "Bundesarchiv Bild 183-78854-0008, Heinrich Rau und Dr. Ernesto Guevara.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-78854-0008%2C_Heinrich_Rau_und_Dr._Ernesto_Guevara.jpg"
+  },
+  {
+    "titre": "Lèvre",
+    "fichier": "v-levre.webp",
+    "commons": "Lips 2023.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Lips_2023.jpg"
+  },
+  {
+    "titre": "Guerre d'Hiver",
+    "fichier": "v-guerre-d-hiver.webp",
+    "commons": "Talvisodan vääpeli SA-kuva.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Talvisodan_v%C3%A4%C3%A4peli_SA-kuva.jpg"
+  },
+  {
+    "titre": "Pactole",
+    "fichier": "v-pactole.webp",
+    "commons": "Πακτωλός.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:%CE%A0%CE%B1%CE%BA%CF%84%CF%89%CE%BB%CF%8C%CF%82.jpg",
+    "exception_resolution": "Unique photo authentique trouvée dans la catégorie du cours d'eau, format natif 294x226 ; contrôle individuel et pas d'agrandissement artificiel."
+  },
+  {
+    "titre": "Paul-Émile Victor",
+    "fichier": "v-paul-emile-victor.webp",
+    "commons": "Signature P.E. Victor.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Signature_P.E._Victor.jpg"
+  },
+  {
+    "titre": "Bataille du Bosphore",
+    "fichier": "v-bataille-du-bosphore.webp",
+    "commons": "Siege of Constantinople BnF MS Fr 9087.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Siege_of_Constantinople_BnF_MS_Fr_9087.jpg"
+  },
+  {
+    "titre": "Colonie de vacances",
+    "fichier": "v-colonie-de-vacances.webp",
+    "commons": "Ymca wanakita cabin.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ymca_wanakita_cabin.jpg"
+  },
+  {
+    "titre": "Tigron",
+    "fichier": "v-tigron.webp",
+    "commons": "Tigon2 (cropped).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tigon2_(cropped).jpg"
+  },
+  {
+    "titre": "Vol Air France 447",
+    "fichier": "v-vol-air-france-447.webp",
+    "commons": "Af447 rio.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Af447_rio.jpg"
+  },
+  {
+    "titre": "Clovis III",
+    "fichier": "v-clovis-iii.webp",
+    "commons": "Clovis III coin.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Clovis_III_coin.png",
+    "exception_resolution": "Monnaie reproduite dans Prou, catalogue BnF 1892, 448x219 ; contrôle visuel natif.",
+    "auteur_documente": "Maurice Prou, Catalogue des monnaies mérovingiennes, BnF 1892",
+    "preuve_auteur": "https://comitehistoire.bnf.fr/repertoire_catalogues_imprimes?page=27"
+  }
+]
