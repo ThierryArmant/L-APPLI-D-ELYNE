@@ -1,0 +1,308 @@
+{
+  "lot": 51,
+  "groupe": 1,
+  "statut": "Contrôle individuel de candidats réservés, sans intégration",
+  "controle": "Lecture des pixels WebP archivés et rapprochement avec les métadonnées source ; licence déclarée, non libération du lot.",
+  "fichiers": [
+    {
+      "fichier": "v-abbaye-d-hautecombe.webp",
+      "titre": "Abbaye d'Hautecombe",
+      "source": "https://commons.wikimedia.org/wiki/File:Hautecombe.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "Martin Leveneur",
+      "credit": "Abbaye d'Hautecombe au bord du lac du Bourget, en Savoie. — Martin Leveneur — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Hautecombe.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "4aee224a6f4813bc4403ffa101ea2ef69bcf3deff6b72013bc1082ca0eb6907e",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-acadie-francaise.webp",
+      "titre": "Acadie française",
+      "source": "https://commons.wikimedia.org/wiki/File:Acadie_1754.png",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "Mikmaq",
+      "credit": "Carte de l'Acadie en 1754, distinguant les territoires et revendications. — Mikmaq — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Acadie_1754.png — adaptation de format WebP, licence conservée.",
+      "sha256": "9cf2c9dd4119cf101d049abccf34a45428c87631e7a7906d85854c83e454cd98",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "à vérifier : Carte : fonds et données cartographiques à vérifier."
+    },
+    {
+      "fichier": "v-accelerateur-de-particules.webp",
+      "titre": "Accélérateur de particules",
+      "source": "https://commons.wikimedia.org/wiki/File:2mv_accelerator-MJC01.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "auteur": "Martin Conway",
+      "credit": "Accélérateur linéaire de Van de Graaff des années 1960. — Martin Conway — CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:2mv_accelerator-MJC01.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "676286b8ddde5146f22cecd74fff70b3214eaf443ea57c8d772ead2171152858",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-accords-d-helsinki.webp",
+      "titre": "Accords d'Helsinki",
+      "source": "https://commons.wikimedia.org/wiki/File:Schlussakte_Helsinki_1975_(KSZE).jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Rabax63",
+      "credit": "Page de titre multilingue de l'Acte final d'Helsinki de 1975. — Rabax63 — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Schlussakte_Helsinki_1975_(KSZE).jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "210acdb8a41586cb071293e44f6ba2589759454d50670ebc1288ca1a3646945d",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-actinium.webp",
+      "titre": "Actinium",
+      "source": "https://commons.wikimedia.org/wiki/File:Actinium_sample_(31481701837).png",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "auteur": "Oak Ridge National Laboratory",
+      "credit": "Échantillon d'actinium 225 conservé dans un flacon de laboratoire. — Oak Ridge National Laboratory — CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Actinium_sample_(31481701837).png — adaptation de format WebP, licence conservée.",
+      "sha256": "680c250e545580d1b24aed0e10ca3504ef2c192ef9a9c5f4436a9524e9cdf43a",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-agriculture-commerciale.webp",
+      "titre": "Agriculture commerciale",
+      "source": "https://commons.wikimedia.org/wiki/File:Harvesting_tea_in_Bogor,_West_Java.jpg",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "auteur": "Danumurthi Mahendra  from Jakarta, Indonesia",
+      "credit": "Récolte commerciale du thé à Bogor, Java occidental. — Danumurthi Mahendra  from Jakarta, Indonesia — CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Harvesting_tea_in_Bogor,_West_Java.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "776cda614e4e99b1c546a226302a6e70475b1221c787c93a590aec2bdcc2b451",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-aigue-marine.webp",
+      "titre": "Aigue-marine",
+      "source": "https://commons.wikimedia.org/wiki/File:Berry_bleu2.jpg",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "auteur": "Didier Descouens",
+      "credit": "Cristal d'aigue-marine et albite, Minas Gerais, Brésil. — Didier Descouens — CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Berry_bleu2.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "a81176a6925264973a0408db7e394ccb868f41a5d86efb5af185f2339d89fe40",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-airbus-a380.webp",
+      "titre": "Airbus A380",
+      "source": "https://commons.wikimedia.org/wiki/File:A6-EDY_A380_Emirates_31_jan_2013_jfk_(8442269364)_(cropped).jpg",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "auteur": "Maarten Visser  from Capelle aan den IJssel, Nederland",
+      "credit": "Airbus A380 de la compagnie Emirates en vol. — Maarten Visser  from Capelle aan den IJssel, Nederland — CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:A6-EDY_A380_Emirates_31_jan_2013_jfk_(8442269364)_(cropped).jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "7414a5ac28bbf2302357300e63f2f5a0c4817c7d4a2917cdb0381536b706f11b",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-aire-d-autoroute.webp",
+      "titre": "Aire d'autoroute",
+      "source": "https://commons.wikimedia.org/wiki/File:BAB_13_Freienhufen_Ost_(01)_2006-09-17.JPG",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "auteur": "Norbert Kaiser",
+      "credit": "Aire de repos Freienhufener Eck Ost sur l'autoroute A13 en Allemagne. — Norbert Kaiser — CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:BAB_13_Freienhufen_Ost_(01)_2006-09-17.JPG — adaptation de format WebP, licence conservée.",
+      "sha256": "20024afc3c2a68ca18a65c55e0039124bff6ed89c1d05eb1e1d44f454f26916e",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-akhal-teke.webp",
+      "titre": "Akhal-Teké",
+      "source": "https://commons.wikimedia.org/wiki/File:Studfarm_in_Turkmenistan_-_Flickr_-_Kerri-Jo_(106).jpg",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "auteur": "Kerri-Jo Stewart  from Vancouver, Canada",
+      "credit": "Cheval photographié dans un haras du Turkménistan. — Kerri-Jo Stewart  from Vancouver, Canada — CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Studfarm_in_Turkmenistan_-_Flickr_-_Kerri-Jo_(106).jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "176c47d485f29da650900c0d7de91bdbd1b4008abaada8776545f38ef791f631",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "à vérifier : Haras identifié mais race non précisée dans la description ; confirmer Akhal-Teké."
+    },
+    {
+      "fichier": "v-alain-conan.webp",
+      "titre": "Alain Conan",
+      "source": "https://commons.wikimedia.org/wiki/File:AssociationSalomon-AlainConan.jpg",
+      "licence": "CC BY-SA 2.5",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "auteur": "Association Salomon",
+      "credit": "Portrait d'Alain Conan, Association Salomon. — Association Salomon — CC BY-SA 2.5 (https://creativecommons.org/licenses/by-sa/2.5) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:AssociationSalomon-AlainConan.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "7718896489e7e10e6d95c883229d7fe70443c9a772692fa73941be45fda3c6f2",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "à vérifier : Confirmer la licence accordée par l’association titulaire des droits."
+    },
+    {
+      "fichier": "v-alliage-a-haute-entropie.webp",
+      "titre": "Alliage à haute entropie",
+      "source": "https://commons.wikimedia.org/wiki/File:Atomic_structure_model_of_fcc_CoCrFeMnNi.png",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "auteur": "Shaoqing Wang",
+      "credit": "Modèle atomique d'un alliage à haute entropie Fe-Co-Cr-Ni-Mn ; couleurs différentes selon les éléments. — Shaoqing Wang — CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Atomic_structure_model_of_fcc_CoCrFeMnNi.png — adaptation de format WebP, licence conservée.",
+      "sha256": "c86f24b44a349dd6378d812436223986403404f03053d590bfc907e3bc5c59b7",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-alliance-francaise.webp",
+      "titre": "Alliance française",
+      "source": "https://commons.wikimedia.org/wiki/File:Alian%C3%A7afrancesa.JPG",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "auteur": "Andrevruas",
+      "credit": "Entrée de l'Alliance française à Belo Horizonte, Brésil. — Andrevruas — CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Alian%C3%A7afrancesa.JPG — adaptation de format WebP, licence conservée.",
+      "sha256": "2976eaeb86b346a669f752c3f62f22a8ea842b1ccfbb7c7db8cd478ee0eab5fa",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "à vérifier : Logo et affiche publicitaire au premier plan : droits des éléments reproduits à vérifier."
+    },
+    {
+      "fichier": "v-allumette.webp",
+      "titre": "Allumette",
+      "source": "https://commons.wikimedia.org/wiki/File:Streichholz.jpg",
+      "licence": "CC BY-SA 2.5",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "auteur": "Sebastian Ritter ( Rise0011 )",
+      "credit": "Allumette en train de brûler. — Sebastian Ritter ( Rise0011 ) — CC BY-SA 2.5 (https://creativecommons.org/licenses/by-sa/2.5) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Streichholz.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "a915381a16092f2900b4d55d057fe6c3a6373a17c3f9d06fbca45744fdf5a7f1",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-altermondialisme.webp",
+      "titre": "Altermondialisme",
+      "source": "https://commons.wikimedia.org/wiki/File:Manifestation_anti-G8_au_Havre_-_21_mai_2011_-_025_v1.jpg",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "auteur": "Guillaume Paumier",
+      "credit": "Rubans de slogans altermondialistes lors de la manifestation anti-G8 au Havre en 2011. — Guillaume Paumier — CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Manifestation_anti-G8_au_Havre_-_21_mai_2011_-_025_v1.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "9da5d811121cb846e394411d2a02ef560b5451436f1017d3d256fb8131bbe9ab",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "à vérifier : Slogans sur supports imprimés au premier plan : confirmer droits des graphismes."
+    },
+    {
+      "fichier": "v-amanite-rougissante.webp",
+      "titre": "Amanite rougissante",
+      "source": "https://commons.wikimedia.org/wiki/File:2011-07-30_Amanita_rubescens_1.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "Andreas Kunze",
+      "credit": "Deux amanites rougissantes (Amanita rubescens) ; ne pas utiliser l'image seule pour identifier un champignon comestible. — Andreas Kunze — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:2011-07-30_Amanita_rubescens_1.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "64f1b8e4b02d2a5ce3c15bf7379686f5d44493017024b9d5643aef29e80f0bbf",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-ambassade.webp",
+      "titre": "Ambassade",
+      "source": "https://commons.wikimedia.org/wiki/File:Ambassade_de_France_Rabat_Maroc1-photo_Bertrand_SOUBEYRAND.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Bertrand SOUBEYRAND",
+      "credit": "Ambassade de France à Rabat, Maroc. — Bertrand SOUBEYRAND — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Ambassade_de_France_Rabat_Maroc1-photo_Bertrand_SOUBEYRAND.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "5cb00d96c7d71e8453db8ff4b2adf0c839a1f7fa2f2bb52848b8866640637c44",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-ambre.webp",
+      "titre": "Ambre",
+      "source": "https://commons.wikimedia.org/wiki/File:Ambre_Moustique.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Didier Desouens",
+      "credit": "Deux morceaux d'ambre contenant des inclusions d'insectes. — Didier Desouens — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Ambre_Moustique.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "04f54cbb8af6a88e5e5db54e259b7ec28fb27beb07d9b4ddf572664c63a0526a",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "à vérifier : Auteur transcrit « Didier Desouens » : contrôler graphie exacte à la source."
+    },
+    {
+      "fichier": "v-amulette.webp",
+      "titre": "Amulette",
+      "source": "https://commons.wikimedia.org/wiki/File:AMG_-_Amulett.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "Wolfgang Sauber",
+      "credit": "Amulette de la période de La Tène, musée archéologique de Gunzenhausen. — Wolfgang Sauber — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:AMG_-_Amulett.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "8fb649b21f85ba1466667c3db31b73f0e0ed32a025d76d3cc00c744f9755c58b",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-andouille.webp",
+      "titre": "Andouille",
+      "source": "https://commons.wikimedia.org/wiki/File:AndouilleDeVire.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Ikmo-ned",
+      "credit": "Andouille de Vire coupée en tranches. — Ikmo-ned — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:AndouilleDeVire.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "baddbe19aa593e5b13a66900d208cc6f661c83160c6ba9679ebd54c5677d7f6d",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "à vérifier : Source dérivée d'une autre image Commons ; confirmer chaîne de crédit."
+    }
+  ]
+}
