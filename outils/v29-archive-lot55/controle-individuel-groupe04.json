@@ -1,0 +1,458 @@
+{
+  "lot": 55,
+  "groupe": 4,
+  "statut": "préparation isolée ; aucune intégration autorisée",
+  "controle": "30 fichiers vus individuellement à la résolution de livraison ; cinq points de provenance ou droits à compléter",
+  "fichiers": [
+    {
+      "fichier": "v-inoxtag.webp",
+      "titre": "Inoxtag",
+      "source": "https://commons.wikimedia.org/wiki/File:Inoxtag-2023.jpg",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "auteur": "ZACK",
+      "credit": "Inoxtag lors d’une interview en 2023. — ZACK — CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Inoxtag-2023.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "ca849a1ec47e83c0634499307d9376110a73634938eddb528b23e532e330be6f",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-iron-bridge.webp",
+      "titre": "Iron Bridge",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Iron_Bridge_(8542).jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Nilfanion",
+      "credit": "Le pont historique en fonte Iron Bridge, au-dessus de la Severn. — Nilfanion — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:The_Iron_Bridge_(8542).jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "bccf41307be39aacc001af15917a154e8cf9ba2450c4ec9c0181108a48870677",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-j-k-rowling.webp",
+      "titre": "J. K. Rowling",
+      "source": "https://commons.wikimedia.org/wiki/File:J._K._Rowling_2010.jpg",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "auteur": "Daniel Ogren",
+      "credit": "J.K. Rowling lors d’une lecture à la Maison-Blanche en 2010. — Daniel Ogren — CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:J._K._Rowling_2010.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "9dc665bdb04f5f794f35368faf491994f53471895253a39325a7b286f62a3e50",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-jengish-chokusu.webp",
+      "titre": "Jengish Chokusu",
+      "source": "https://commons.wikimedia.org/wiki/File:Jengish_Chokusu_from_BC.jpg",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "auteur": "Chen Zhao",
+      "credit": "Le massif du Jengish Chokusu, vu depuis son camp de base. — Chen Zhao — CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Jengish_Chokusu_from_BC.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "183317b0e31d3e2bdc80b370fcf495b99f7f9dbf7abea6c1daf7dcaa4ea98692",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-jimin.webp",
+      "titre": "Jimin",
+      "source": "https://commons.wikimedia.org/wiki/File:Jimin_on_the_way_to_SBS_Radio,_31_March_2023_(2).jpg",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "auteur": "K-POPIT 케이팝잇  TV10",
+      "credit": "Jimin du groupe BTS en mars 2023, lors de son passage à la radio SBS. — K-POPIT 케이팝잇  TV10 ; attribution : K-POPIT 케이팝잇 — CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Jimin_on_the_way_to_SBS_Radio,_31_March_2023_(2).jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "5314ee934b7f36fea3375b58d5c53ad5218a5d2c23967a2ba25668c1f7371e7d",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-kim-jong-un.webp",
+      "titre": "Kim Jong-un",
+      "source": "https://commons.wikimedia.org/wiki/File:Kim_Jong-un_and_Vladimir_Putin_(2023-09-13)_12_(cropped).jpg",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "auteur": "Владимир Смирнов / ТАСС",
+      "credit": "Portrait de Kim Jong-un en 2023 ; attribution Mil.ru mais cliché crédité TASS : vérifier la chaîne d’autorisation avant diffusion. — Владимир Смирнов / ТАСС ; attribution : Mil.ru — CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Kim_Jong-un_and_Vladimir_Putin_(2023-09-13)_12_(cropped).jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "cf8c34e094f1d13a1b248f2cc9076cac0e40bb023098a733ac279597e72211c8",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "à compléter avant validation"
+    },
+    {
+      "fichier": "v-ferrassie.webp",
+      "titre": "La Ferrassie",
+      "source": "https://commons.wikimedia.org/wiki/File:La_Ferrassie.JPG",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "auteur": "Vincent Mourre (user  120 )",
+      "credit": "Coupe archéologique du Grand abri de La Ferrassie, Dordogne. — Vincent Mourre (user  120 ) — CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:La_Ferrassie.JPG — adaptation de format WebP, licence conservée.",
+      "sha256": "20fb92fe63730c0ca052095b67cd2df3e1a3b7d6c7615661b346b5c841302b42",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-lac-de-neuchatel.webp",
+      "titre": "Lac de Neuchâtel",
+      "source": "https://commons.wikimedia.org/wiki/File:Lac_de_Neuchatel.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "auteur": "Jean-Claude Collaud",
+      "credit": "Lac de Neuchâtel depuis le port de Vaumarcus. — Jean-Claude Collaud — CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Lac_de_Neuchatel.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "cf2dba7cfbb3e5355bea611e8a35de057ea600d57c6569218dc1101089cdb181",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-lebron-james.webp",
+      "titre": "LeBron James",
+      "source": "https://commons.wikimedia.org/wiki/File:Lebron_James_2022small.jpg",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "auteur": "Erik Drost",
+      "credit": "LeBron James sous le maillot des Lakers en 2022. — Erik Drost — CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Lebron_James_2022small.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "52c8cedb9dc25a2070ca0dbeb9053e191e6d0b2074a5580d6f4e477ea45d712d",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-leeds.webp",
+      "titre": "Leeds",
+      "source": "https://commons.wikimedia.org/wiki/File:Leedstownhall2.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "Andrew roberts uk",
+      "credit": "Hôtel de ville de Leeds, exemple architectural de la ville. — Andrew roberts uk — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Leedstownhall2.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "2d5537d9d09cf52c3fa2d740bc5c6b3c736ff16d88dd49129e129eb1db8502c3",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-lerot.webp",
+      "titre": "Lérot",
+      "source": "https://commons.wikimedia.org/wiki/File:L%C3%A9rot.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "Jctramasure",
+      "credit": "Lérot sauvage photographié en Bresse ; masque sombre et oreilles visibles. — Jctramasure — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:L%C3%A9rot.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "e58aeeec799deabfe8e30a1ab1d6d81750876862dd002bb56f8c317d4439c38f",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-m4-sherman.webp",
+      "titre": "M4 Sherman",
+      "source": "https://commons.wikimedia.org/wiki/File:Sherman_A4_-_JPG1a.jpg",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "auteur": "Jean-Pol GRANDMONT",
+      "credit": "Chars Sherman en déplacement lors d’une présentation historique à Hyon, Belgique. — Jean-Pol GRANDMONT — CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Sherman_A4_-_JPG1a.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "d9c3f492d546cfd7b96d3ff2419d866498a3af2c79b426654b527b09068c8ae4",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-maraichage.webp",
+      "titre": "Maraîchage",
+      "source": "https://commons.wikimedia.org/wiki/File:Mara%C3%AEchage.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "Goéland",
+      "credit": "Cultures maraîchères dans la vallée du Durdent, Normandie. — Goéland — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Mara%C3%AEchage.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "3aecc3d8e1eb04acb3633672751f1ede542cb20e2db4c1444801b0ebd09039de",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-massif-central.webp",
+      "titre": "Massif central",
+      "source": "https://commons.wikimedia.org/wiki/File:France_Massif_central.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "Technob105",
+      "credit": "Carte de relief du Massif central en vert ; vérifier le fond cartographique. — Technob105 — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:France_Massif_central.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "78dc1478343c3894815289abf6a287d718007b98c507cc204a7ef1f028cff89a",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "à compléter avant validation"
+    },
+    {
+      "fichier": "v-mer-du-nord.webp",
+      "titre": "Mer du Nord",
+      "source": "https://commons.wikimedia.org/wiki/File:Carte_de_la_mer_du_Nord.png",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "auteur": "User  Idarvol  on  fr.wikipedia",
+      "credit": "Carte de la mer du Nord et de ses principaux ports, données 2005 ; vérifier la carte source et ses crédits. — User  Idarvol  on  fr.wikipedia — CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Carte_de_la_mer_du_Nord.png — adaptation de format WebP, licence conservée.",
+      "sha256": "1620a8937c562ae6bfcf1ed278eb61b4ffe697a4423d110bf93967b2dd100c29",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "à compléter avant validation"
+    },
+    {
+      "fichier": "v-michael-schumacher.webp",
+      "titre": "Michael Schumacher",
+      "source": "https://commons.wikimedia.org/wiki/File:Michael_Schumacher,_September_2005.jpg",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "auteur": "Original:    Aécio Neves  – Wellington Pedro/Imprensa MG /  Derivative work:    F1fans ,  FMSky",
+      "credit": "Michael Schumacher lors d’un match de football caritatif au Brésil, 2005. — Original:    Aécio Neves  – Wellington Pedro/Imprensa MG /  Derivative work:    F1fans ,  FMSky ; attribution : Aécio Neves  – Wellington Pedro/Imprensa MG — CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Michael_Schumacher,_September_2005.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "eaa93683f1b7deaaa460045c1268887f657d6678f84b7c389a9535628b6aab81",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-michel-vinaver.webp",
+      "titre": "Michel Vinaver",
+      "source": "https://commons.wikimedia.org/wiki/File:Michel_Vinaver_-_2006.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Wikinade",
+      "credit": "Portrait de Michel Vinaver en juin 2006 : apparence de capture vidéo, provenance originale à confirmer. — Wikinade — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Michel_Vinaver_-_2006.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "f8c03b5bfe8ada6bf922de64b2fe1b0f6a9db54a38e253737c4222accbec5786",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "à compléter avant validation"
+    },
+    {
+      "fichier": "v-microsoft.webp",
+      "titre": "Microsoft",
+      "source": "https://commons.wikimedia.org/wiki/File:Building92microsoft.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Coolcaesar",
+      "credit": "Bâtiment 92 du siège Microsoft à Redmond ; logo documentaire. — Coolcaesar — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Building92microsoft.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "e64f39f19243ca2d91dc472103353aba3a8567363c056d6bd81290aff4262917",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-mihrab.webp",
+      "titre": "Mihrab",
+      "source": "https://commons.wikimedia.org/wiki/File:Mihrab_de_la_mosqu%C3%A9e_de_Sidi_Belhassen.jpg",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "auteur": "Riad Salih",
+      "credit": "Mihrab décoré de la mosquée de Sidi Belhassen (Tlemcen). — Riad Salih — CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Mihrab_de_la_mosqu%C3%A9e_de_Sidi_Belhassen.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "358c658028366b5cb096d1172a64ae663d37893b467ceebdaf8c01e8f78453d3",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-millie-bobby-brown.webp",
+      "titre": "Millie Bobby Brown",
+      "source": "https://commons.wikimedia.org/wiki/File:Millie_Bobby_Brown_2025_(1).png",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "auteur": "TheWrap",
+      "credit": "Millie Bobby Brown en 2025 ; arrière-plan promotionnel protégé, vérifier la licence vidéo et privilégier un recadrage du portrait. — TheWrap — CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Millie_Bobby_Brown_2025_(1).png — adaptation de format WebP, licence conservée.",
+      "sha256": "5c7f6c9cd03035ed953e10e326dded40f03643911279375e66dd6ece286dbc61",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "à compléter avant validation"
+    },
+    {
+      "fichier": "v-mulhacen.webp",
+      "titre": "Mulhacén",
+      "source": "https://commons.wikimedia.org/wiki/File:2395mulhacenFromAlcazaba.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "David Edgar",
+      "credit": "Sommet du Mulhacén vu depuis l’Alcazaba, Sierra Nevada. — David Edgar — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:2395mulhacenFromAlcazaba.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "251ace8ec3e1a09dfba9535c9f12d74c9275f054cbf10c22009d28ab887e1234",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-musee-matisse-de-nice.webp",
+      "titre": "Musée Matisse de Nice",
+      "source": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_Matisse_Nice_Front.jpg",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "auteur": "takato marui",
+      "credit": "Façade historique du musée Matisse de Nice. — takato marui — CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_Matisse_Nice_Front.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "edb96f82451cc11f89b3fcecf8fd623c82c96dd783b9fddc0b6dbe87aa9831fa",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-naadam.webp",
+      "titre": "Naadam",
+      "source": "https://commons.wikimedia.org/wiki/File:Naadam_Festival_2024_Opening_Ceremony.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Chongkian",
+      "credit": "Cérémonie d’ouverture du Naadam à Oulan-Bator en 2024. — Chongkian — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Naadam_Festival_2024_Opening_Ceremony.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "2459a0593061c13dcf5a5814c5f422237159b11609ba77317cf1d08f357bf6db",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-nanga-parbat.webp",
+      "titre": "Nanga Parbat",
+      "source": "https://commons.wikimedia.org/wiki/File:Nanga_Parbat_from_air.jpg",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "auteur": "Guilhem Vellut ( *_* ) on Flickr",
+      "credit": "Nanga Parbat, face ouest, vue aérienne. — Guilhem Vellut ( *_* ) on Flickr — CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Nanga_Parbat_from_air.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "36fc2e936969cbc2f8f2fe6aacdfd16f5e495e83c4616eddbe2575102f7f31fe",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-nintendo.webp",
+      "titre": "Nintendo",
+      "source": "https://commons.wikimedia.org/wiki/File:Headquarters_of_Nintendo_Co.,_Ltd.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Tokumeigakarinoaoshima",
+      "credit": "Siège de Nintendo à Kyoto en 2020. — Tokumeigakarinoaoshima — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Headquarters_of_Nintendo_Co.,_Ltd.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "e3c026dda2f76f9ec62505854e9a9de94824f51fe00eab79aa89dc3ef4ac5bb9",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-nouakchott.webp",
+      "titre": "Nouakchott",
+      "source": "https://commons.wikimedia.org/wiki/File:Nouakchott.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Laminesall96",
+      "credit": "Vue aérienne de Nouakchott, capitale de la Mauritanie. — Laminesall96 — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Nouakchott.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "e9f7c7d95265df624ec79fd6e6064a5dbfe37f7241991c185555c10318414062",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-nougat.webp",
+      "titre": "Nougat",
+      "source": "https://commons.wikimedia.org/wiki/File:Nougat.jpg",
+      "licence": "CC BY 2.5",
+      "licence_url": "https://creativecommons.org/licenses/by/2.5",
+      "auteur": "The original uploader was  Gregory  at  Finnish Wikipedia .",
+      "credit": "Deux barres de nougat avec fruits secs, l’une dans son emballage. — The original uploader was  Gregory  at  Finnish Wikipedia . — CC BY 2.5 (https://creativecommons.org/licenses/by/2.5) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Nougat.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "bd3177bbbc9d7198d7b7fbc545b801fb4da59b1dbd55f09ef1be00ed48b7bbfd",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-nyiragongo.webp",
+      "titre": "Nyiragongo",
+      "source": "https://commons.wikimedia.org/wiki/File:An_aerial_view_of_the_towering_volcanic_peak_of_Mt._Nyiragongo.jpg",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "auteur": "MONUSCO / Neil Wetmore",
+      "credit": "Cratère du Nyiragongo photographié depuis les airs. — MONUSCO / Neil Wetmore ; attribution : MONUSCO/Neil Wetmore — CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:An_aerial_view_of_the_towering_volcanic_peak_of_Mt._Nyiragongo.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "5dc19ce78c301ed3632f65fa6fc46466e6b17a4564aa802360be1706a11114ce",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-olive.webp",
+      "titre": "Olive",
+      "source": "https://commons.wikimedia.org/wiki/File:Des_olives_vertes_sur_leur_branche..jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "VautrinThomas",
+      "credit": "Olives vertes sur une branche d’olivier. — VautrinThomas — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Des_olives_vertes_sur_leur_branche..jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "c5842164e18f3ea47c48b08278daa3ad0886910f5a787fdecee94c72cb801998",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    },
+    {
+      "fichier": "v-olympias.webp",
+      "titre": "Olympias",
+      "source": "https://commons.wikimedia.org/wiki/File:Coin_olympias_mus_theski.JPG",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "Fotogeniss",
+      "credit": "Effigie attribuée à Olympias, mère d’Alexandre le Grand, sur un médaillon antique postérieur à sa vie. — Fotogeniss — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Coin_olympias_mus_theski.JPG — adaptation de format WebP, licence conservée.",
+      "sha256": "99ca7e28d285f19c21127b4923e76aca2ca5879517f34dff0a2826db7ee5b05a",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel"
+    }
+  ]
+}
