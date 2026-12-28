@@ -1,4 +1,4 @@
-name: V29 - Lot 60 - notices et licences nationales
+name: V29 - Lots 58 et 60 - correctifs et licences nationales
 on:
   push:
     branches: [gpt-v29-lot60-licences]
@@ -20,6 +20,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: v29-lot60-candidats
+          name: v29-lots58-60-candidats
           path: livrets-candidats/
           retention-days: 7

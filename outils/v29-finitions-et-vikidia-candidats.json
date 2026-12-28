@@ -1,5 +1,104 @@
 [
   {
+    "sujet": "Les vaisseaux",
+    "fichier": "livret-corps-vaisseaux.webp",
+    "cible": "livret-corps-vaisseaux.webp",
+    "ancienne_empreinte": "029818b33a55995005002257c7f695d6cf7f4587db6b3a63da1af3a60273a8b6",
+    "commons": "Blood vessels fr.svg",
+    "recherche": "Les vaisseaux",
+    "type_souhaite": "schema",
+    "legende_affichee": "Schéma français des vaisseaux sanguins, fond blanc opaque.",
+    "statut": "Correctif candidat, contrôler pixels et crédits avant le remplacement."
+  },
+  {
+    "sujet": "Acide désoxyribonucléique",
+    "fichier": "v-acide-desoxyribonucleique.webp",
+    "cible": "v-acide-desoxyribonucleique.webp",
+    "ancienne_empreinte": "26d7c8bbea42c2439af5fcf9bf483c40d77de32411f2079f0f7a34270812760b",
+    "commons": "DNA structure and bases FR.svg",
+    "recherche": "Acide désoxyribonucléique",
+    "type_souhaite": "schema",
+    "legende_affichee": "Schéma moléculaire de la structure de l’ADN, fond blanc opaque.",
+    "statut": "Correctif candidat, contrôler pixels et crédits avant le remplacement."
+  },
+  {
+    "sujet": "Aspirine",
+    "fichier": "v-aspirine.webp",
+    "cible": "v-aspirine.webp",
+    "ancienne_empreinte": "1e1652d15d4ea3824884f4630da179c50fe29ae41e59356c17fc78813e09e795",
+    "commons": "Aspirin-3D-vdW.png",
+    "recherche": "Aspirine",
+    "type_souhaite": "schema",
+    "legende_affichee": "Modèle moléculaire de l’aspirine, fond blanc opaque.",
+    "statut": "Correctif candidat, contrôler pixels et crédits avant le remplacement."
+  },
+  {
+    "sujet": "La Maison carrée",
+    "fichier": "livret-gaulois-maison-carree.webp",
+    "cible": "livret-gaulois-maison-carree.webp",
+    "ancienne_empreinte": "a0de9390219537a7ff59418ecb78177f2ed39e27be483b66feb0316fbe4fecc0",
+    "commons": "MaisonCarréeFace.JPG",
+    "recherche": "La Maison carrée",
+    "type_souhaite": "photo",
+    "legende_affichee": "Façade de la Maison Carrée à Nîmes, vue de face, janvier 2011.",
+    "statut": "Correctif candidat, contrôler pixels et crédits avant le remplacement."
+  },
+  {
+    "sujet": "Le mur d’Hadrien",
+    "fichier": "livret-rome-mur-d-hadrien.webp",
+    "cible": "livret-rome-mur-d-hadrien.webp",
+    "ancienne_empreinte": "0f231404458f222aa80de62456f33e614204dbb8d8eb73e6028fce34e66c034a",
+    "commons": "Hadrian's Wall Housesteads.jpg",
+    "recherche": "Le mur d’Hadrien",
+    "type_souhaite": "photo",
+    "legende_affichee": "Mur d’Hadrien près du fort romain de Housesteads.",
+    "statut": "Correctif candidat, contrôler pixels et crédits avant le remplacement."
+  },
+  {
+    "sujet": "La coulée de lave",
+    "fichier": "livret-volcans-coulee.webp",
+    "cible": "livret-volcans-coulee.webp",
+    "ancienne_empreinte": "9812c6f36d03aac68ffe8e57e9e58c8ed0c9410a8a7e5155119b843f5cbb4621",
+    "commons": "Kilauea July 27 2010 USGS 1.jpg",
+    "recherche": "La coulée de lave",
+    "type_souhaite": "photo",
+    "legende_affichee": "Coulée de lave du Kilauea, photographie USGS, 27 juillet 2010.",
+    "statut": "Correctif candidat, contrôler pixels et crédits avant le remplacement."
+  },
+  {
+    "sujet": "Minijupe",
+    "fichier": "v-minijupe.webp",
+    "cible": "v-minijupe.webp",
+    "ancienne_empreinte": "83650628eb98aa7e9cfc78cfec65ce3f89306472e2e7dfc46c90777e0638c5b9",
+    "commons": "Girl in Kensington 2.jpg",
+    "recherche": "Minijupe",
+    "type_souhaite": "photo",
+    "legende_affichee": "Photographie de mode de 1971, minijupe en daim.",
+    "statut": "Correctif candidat, contrôler pixels et crédits avant le remplacement."
+  },
+  {
+    "sujet": "Minijupe",
+    "fichier": "v-minijupe-alt58.webp",
+    "cible": "v-minijupe.webp",
+    "ancienne_empreinte": "83650628eb98aa7e9cfc78cfec65ce3f89306472e2e7dfc46c90777e0638c5b9",
+    "commons": "Azzedine alaia 1985 mini skirt.jpg",
+    "recherche": "Minijupe",
+    "type_souhaite": "photo",
+    "legende_affichee": "Vêtement d’Azzedine Alaïa, 1985, collection Victoria and Albert Museum.",
+    "statut": "Correctif candidat, contrôler pixels et crédits avant le remplacement."
+  },
+  {
+    "sujet": "Minijupe",
+    "fichier": "v-minijupe-doc58.webp",
+    "cible": "v-minijupe.webp",
+    "ancienne_empreinte": "83650628eb98aa7e9cfc78cfec65ce3f89306472e2e7dfc46c90777e0638c5b9",
+    "commons": "Mini skirt.jpg",
+    "recherche": "Minijupe",
+    "type_souhaite": "document",
+    "legende_affichee": "Dessin documentaire de David Ring conservé au MoMu, musée de la mode d’Anvers.",
+    "statut": "Correctif candidat, contrôler pixels et crédits avant le remplacement."
+  },
+  {
     "sujet": "ABBA",
     "fichier": "v-abba.webp",
     "commons": "ABBA_-_TopPop_1974_5.png",
