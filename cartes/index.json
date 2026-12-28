@@ -27937,6 +27937,17 @@
       "credit": "Extrait authentique du Bulletin de la Société nivernaise des sciences, lettres et arts (1869), seconde série, tome III, p. 177 : mention de Philippe, fils aîné de Louis VIII et époux d'Agnès, dans une notice d'acte de juillet 1218 (Archives de l'Empire, J.256 n°2). Extrait documentaire, non portrait. — Société nivernaise des sciences, lettres et arts, 1869, seconde série tome III — Domaine public (publication de 1869) — https://upload.wikimedia.org/wikipedia/commons/3/30/Bulletin_de_la_Soci%C3%A9t%C3%A9_nivernaise_des_sciences%2C_lettres_et_arts_%28IA_bulletindelasoc00sciegoog%29.pdf#page=191 — Recadrage du document numérisé et conversion WebP.",
       "sha256": "d222c24396a46186b7cca736bab3bf3ad2fc3f81fc195b283ecfd6b1b1678926",
       "pack": "vikidia-docs-v29-lot99-002.json"
+    },
+    {
+      "fichier": "v-serguei-korolev.webp",
+      "titre": "Sergueï Korolev",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Soviet_Union_1969_CPA_3731_stamp_(Sergei_Korolev).jpg",
+      "licence": "Domaine public (timbre officiel soviétique, reproduit intégralement)",
+      "auteur": "Poste de l’URSS (Почта СССР), reproduction numérisée par le contributeur Commons",
+      "credit": "Timbre officiel soviétique de 1969 à l'effigie de Sergueï Korolev, émis par la Poste de l'URSS ; document philatélique reproduit dans son intégralité, non portrait photographique isolé. — Poste de l’URSS (Почта СССР), reproduction numérisée par le contributeur Commons — Domaine public (timbre officiel soviétique, reproduit intégralement), article 1259 du code civil russe et notice Commons — https://commons.wikimedia.org/wiki/File:The_Soviet_Union_1969_CPA_3731_stamp_(Sergei_Korolev).jpg — Conversion WebP du timbre entier, sans extraction de son illustration.",
+      "sha256": "30f445095b3167e602a80eb484129c66445fca9f5ff8ac0712c1489933a4fd78",
+      "pack": "vikidia-docs-v29-lot100-001.json"
     }
   ],
   "comparaisons": [

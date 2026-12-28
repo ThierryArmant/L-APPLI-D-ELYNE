@@ -1,0 +1,31 @@
+{
+  "statut": "contrôle isolé, non officiel",
+  "avant": {
+    "total": 4828,
+    "examines": 3630,
+    "school": 1993,
+    "schoolValid": 1993,
+    "viki": 2835,
+    "vikiValid": 1637
+  },
+  "apres": {
+    "total": 4828,
+    "examines": 3631,
+    "school": 1993,
+    "schoolValid": 1993,
+    "viki": 2835,
+    "vikiValid": 1638
+  },
+  "ajouts": 1,
+  "lots": {
+    "100": 1
+  },
+  "fichiers": [
+    "v-serguei-korolev.webp"
+  ],
+  "second_passage": 0,
+  "index_preexistant_preserve": true,
+  "compilation": false,
+  "test_tablette": false,
+  "sha256_index": "d8820e4b41bf404cbdcc158b69a2af154418e2227ae3d5504fc7d895ec7ecee5"
+}
