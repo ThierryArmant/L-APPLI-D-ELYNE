@@ -1,0 +1,31 @@
+{
+  "statut": "contrôle isolé, non officiel",
+  "avant": {
+    "total": 4828,
+    "examines": 3373,
+    "school": 1993,
+    "schoolValid": 1993,
+    "viki": 2835,
+    "vikiValid": 1380
+  },
+  "apres": {
+    "total": 4828,
+    "examines": 3376,
+    "school": 1993,
+    "schoolValid": 1993,
+    "viki": 2835,
+    "vikiValid": 1383
+  },
+  "ajouts": 3,
+  "deja_presents": [],
+  "fichiers": [
+    "v-quentin-metsys.webp",
+    "v-epee.webp",
+    "v-vespasien.webp"
+  ],
+  "second_passage": 0,
+  "index_preexistant_preserve": true,
+  "compilation": false,
+  "test_tablette": false,
+  "sha256_index": "83562a22442332e311989e3ade74ad90d757675e6bc770bdfe3ef1d5e7e7333d"
+}

@@ -25110,6 +25110,39 @@
       "credit": "Airbus A350 XWB en vol de démonstration. — FlugKerl2 — Own work — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 — Mise à l’échelle et marges ajoutées, sans recadrage — Wikimedia Commons.",
       "sha256": "2f08ff64a3c062bdc397938c5c1ade4d3b81a7acbedd0e6549fde032e3f5043e",
       "pack": "vikidia-docs-v29-lot61-020.json"
+    },
+    {
+      "fichier": "v-quentin-metsys.webp",
+      "titre": "Quentin Metsys",
+      "type": "photo",
+      "source": "https://www.metmuseum.org/art/collection/search/436986",
+      "licence": "CC0",
+      "auteur": "Quinten Massys / The Metropolitan Museum of Art, The Friedsam Collection, Bequest of Michael Friedsam, 1931",
+      "credit": "Portrait d’une femme, peint vers 1520 par Quentin Metsys. Exemple de son œuvre, et non portrait du peintre. — Quinten Massys / The Metropolitan Museum of Art, The Friedsam Collection, Bequest of Michael Friedsam, 1931 — CC0 https://www.metmuseum.org/policies/image-resources — Photographie institutionnelle, mise à l’échelle sans recadrage.",
+      "sha256": "fdad57a209689f7858282148a432c37820e7f81a171fb4a0529ceb2e3914a0ff",
+      "pack": "vikidia-docs-v29-lot68-001.json"
+    },
+    {
+      "fichier": "v-epee.webp",
+      "titre": "Épée",
+      "type": "photo",
+      "source": "https://www.metmuseum.org/art/collection/search/32782",
+      "licence": "CC0",
+      "auteur": "Artisan inconnu / The Metropolitan Museum of Art, Gift of George D. Pratt, 1925",
+      "credit": "Épée française du XIIIe siècle, objet historique conservé au Metropolitan Museum of Art. — Artisan inconnu / The Metropolitan Museum of Art, Gift of George D. Pratt, 1925 — CC0 https://www.metmuseum.org/policies/image-resources — Photographie institutionnelle, mise à l’échelle sans recadrage.",
+      "sha256": "f93ef479c8c3451acbee34e657526b32fe903e83e8515fef4d5a311b9d1862be",
+      "pack": "vikidia-docs-v29-lot68-002.json"
+    },
+    {
+      "fichier": "v-vespasien.webp",
+      "titre": "Vespasien",
+      "type": "photo",
+      "source": "https://www.metmuseum.org/art/collection/search/246876",
+      "licence": "CC0",
+      "auteur": "Artisan romain inconnu / The Metropolitan Museum of Art, Gift of Joseph H. Durkee, 1899",
+      "credit": "Aureus romain frappé en 70, montrant la tête de l’empereur Vespasien. — Artisan romain inconnu / The Metropolitan Museum of Art, Gift of Joseph H. Durkee, 1899 — CC0 https://www.metmuseum.org/policies/image-resources — Photographie institutionnelle, mise à l’échelle sans recadrage.",
+      "sha256": "0b64113dc5274e420a42d7e8da054b2399a6cbf0bbce50a0bb180d1ded1657ec",
+      "pack": "vikidia-docs-v29-lot68-003.json"
     }
   ],
   "comparaisons": [
