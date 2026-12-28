@@ -1,0 +1,79 @@
+name: V29 - Controle isole du lot 68
+on:
+  push:
+    branches: [gpt-v29-controle-integration-53-56]
+    paths: ['.github/workflows/v29-controle-integration-lot68.yml']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Importer exclusivement le lot 68
+        run: |
+          set -euo pipefail
+          git fetch --no-tags --depth=1 origin 230dfcc408949bbeb33342bbda3584a5c836bda9
+          git checkout 230dfcc408949bbeb33342bbda3584a5c836bda9 -- outils/v29-lot68-index-ajouts.json outils/v29-lot68-validation.json
+          node outils/v29-lot56-audit.cjs > /tmp/avant.json
+          cp cartes/index.json /tmp/avant-index.json
+          python - <<'PY'
+          import json,base64,hashlib
+          from pathlib import Path
+          patch=json.loads(Path('outils/v29-lot68-index-ajouts.json').read_text())
+          assert len(patch['images'])==3
+          old=json.loads(Path('cartes/index.json').read_text())
+          keys={k for z in old['images'] for k in [z['fichier'],*z.get('alias',[])]}|{z['fichier'] for z in old['comparaisons']}
+          hashes={z.get('sha256') for z in old['images']}
+          skipped=[];added=[]
+          for row in patch['images']:
+              name=row['fichier']
+              import subprocess
+              b64=subprocess.check_output(['git','show','230dfcc408949bbeb33342bbda3584a5c836bda9:outils/v29-lot68-inspection/'+name+'.b64']).decode().strip()
+              raw=base64.b64decode(b64,validate=True)
+              assert raw[:4]==b'RIFF' and raw[8:12]==b'WEBP'
+              assert hashlib.sha256(raw).hexdigest()==row['sha256']
+              assert row['credit'] and row['source'] and row['licence'] and row['auteur']
+              if name in keys or row['sha256'] in hashes:
+                  skipped.append(name);continue
+              dest=Path('cartes/packs')/row['pack']
+              assert not dest.exists()
+              dest.write_text(json.dumps({'version':1,'images':{name:base64.b64encode(raw).decode()}},separators=(',',':'))+'\n')
+              keys.add(name);hashes.add(row['sha256']);old['images'].append(row);added.append(name)
+          Path('cartes/index.json').write_text(json.dumps(old,ensure_ascii=False,indent=2)+'\n')
+          Path('/tmp/ajout.json').write_text(json.dumps({'ajouts':len(added),'deja_presents':skipped,'fichiers':added}))
+          PY
+          node outils/v29-lot56-audit.cjs > /tmp/apres.json
+          python - <<'PY'
+          import json,hashlib
+          from pathlib import Path
+          def load(p): return json.loads(Path(p).read_text())
+          before,after=load('/tmp/avant.json'),load('/tmp/apres.json')
+          changes=load('/tmp/ajout.json')
+          assert changes['ajouts']==3 and not changes['deja_presents'],changes
+          assert before['examines']==3373 and before['total']==4828,before
+          assert after['examines']==before['examines']+changes['ajouts'] and after['vikiValid']==before['vikiValid']+changes['ajouts'] and after['schoolValid']==1993,after
+          idx,old=load('cartes/index.json'),load('/tmp/avant-index.json')
+          assert idx['images'][:len(old['images'])]==old['images']
+          assert {k:v for k,v in idx.items() if k!='images'}=={k:v for k,v in old.items() if k!='images'}
+          patch=load('outils/v29-lot68-index-ajouts.json')['images']
+          assert idx['images'][len(old['images']):]==[x for x in patch if x['fichier'] in changes['fichiers']]
+          keys={k for z in idx['images'] for k in [z['fichier'],*z.get('alias',[])]}|{z['fichier'] for z in idx['comparaisons']}
+          hashes={z.get('sha256') for z in idx['images']}
+          assert all(x['fichier'] in keys or x['sha256'] in hashes for x in patch)
+          report={'statut':'contrôle isolé, non officiel','avant':before,'apres':after,**changes,'second_passage':0,'index_preexistant_preserve':True,'compilation':False,'test_tablette':False,'sha256_index':hashlib.sha256(Path('cartes/index.json').read_bytes()).hexdigest()}
+          Path('outils/v29-controle-integration-lot68.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
+          print(report)
+          PY
+      - name: Sauvegarder exclusivement sur la branche de controle
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF_NAME" = gpt-v29-controle-integration-53-56
+          git add cartes/index.json cartes/packs/vikidia-docs-v29-lot68-*.json outils/v29-lot68-index-ajouts.json outils/v29-lot68-validation.json outils/v29-controle-integration-lot68.json
+          git diff --cached --check -- cartes/index.json outils/v29-controle-integration-lot68.json
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git commit -m "V29 : contrôle isolé des documents authentiques lot 68"
+          git push origin HEAD:refs/heads/gpt-v29-controle-integration-53-56
