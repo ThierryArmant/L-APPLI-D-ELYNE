@@ -1,0 +1,530 @@
+{
+  "lot": 55,
+  "groupe": "07-pd",
+  "statut": "préparation hors compteur officiel, réservation maintenue",
+  "controle": "29 fichiers WebP examinés visuellement individuellement ; empreintes reprises du manifeste d'archive ; droits distingués entre étiquette Commons et confirmation institutionnelle. Aucun fichier intégré.",
+  "fichiers": [
+    {
+      "fichier": "v-felix-vallotton.webp",
+      "titre": "Félix Vallotton",
+      "source": "https://commons.wikimedia.org/wiki/File:Autoportrait,_par_F%C3%A9lix_Vallotton.jpg",
+      "source_institutionnelle": "https://www.musee-orsay.fr/fr/oeuvres/autoportrait-146426",
+      "licence_archive": "Public domain",
+      "licence_source": null,
+      "licence_url": null,
+      "auteur": "Félix Vallotton",
+      "provenance": "https://cdn.mediatheque.epmoo.fr/link/3c9igq/jey1butr4ar4o1s.jpg",
+      "sha256": "a36fd7be36cf799184e631eafbe561e9de155cef1120cbd063233d2bea76f7b8",
+      "dimensions": [
+        960,
+        600
+      ],
+      "justification_domaine_public": "Œuvre de 1897, peintre mort en 1925 ; reproduction moderne du musée d’Orsay créditée à Stéphane Maréchalle, statut à confirmer.",
+      "statut": "à corriger ou vérifier"
+    },
+    {
+      "fichier": "v-george-sand.webp",
+      "titre": "George Sand",
+      "source": "https://commons.wikimedia.org/wiki/File:George_Sand.PNG",
+      "source_institutionnelle": "https://www.parismuseescollections.paris.fr/fr/musee-de-la-vie-romantique/oeuvres/portrait-de-george-sand-5",
+      "licence_archive": "Public domain",
+      "licence_source": "CC0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "auteur": "Auguste Charpentier",
+      "provenance": "Musée de la Vie romantique  - Hôtel Scheffer-Renan - 16 rue Chaptal 75009 Paris  Portrait de George Sand sur le site de paris Musées .",
+      "sha256": "c1f0ccc1dce646bf958306709dfbabce802354dde1685269e534d49fb0eb57b6",
+      "dimensions": [
+        960,
+        600
+      ],
+      "justification_domaine_public": "Portrait par Auguste Charpentier, musée de la Vie romantique ; notice Paris Musées CC0.",
+      "statut": "source primaire confirmée, prêt sous réserve de libération"
+    },
+    {
+      "fichier": "v-gerard-de-nerval.webp",
+      "titre": "Gérard de Nerval",
+      "source": "https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Nadar_1820-1910_portraits_G%C3%A9rard_de_Nerval.jpg",
+      "source_institutionnelle": null,
+      "licence_archive": "Public domain",
+      "licence_source": null,
+      "licence_url": null,
+      "auteur": "Nadar    /    Adrien Alban Tournachon",
+      "provenance": "This file comes from  Gallica Digital Library  and is available under the digital ID  btv1b10547584p/f1",
+      "sha256": "c3f59401c5d2706a486b925a6970a03c77641e47c2d01517bd95d91b9e73f440",
+      "dimensions": [
+        960,
+        600
+      ],
+      "justification_domaine_public": "Portrait ancien attribué à Nadar / Adrien Alban Tournachon ; Gallica btv1b10547584p, attribution précise à contrôler.",
+      "statut": "à corriger ou vérifier"
+    },
+    {
+      "fichier": "v-harriet-tubman.webp",
+      "titre": "Harriet Tubman",
+      "source": "https://commons.wikimedia.org/wiki/File:Harriet_Tubman_(circa_1885).jpg",
+      "source_institutionnelle": "https://npg.si.edu/object/npg_NPG.2006.86",
+      "licence_archive": "Public domain",
+      "licence_source": "CC0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "auteur": "Horatio Seymour Squyer",
+      "provenance": "National Portrait Gallery:  https://npg.si.edu/object/npg_NPG.2006.86",
+      "sha256": "5da9226d17223a47cc51cceba9f3e1d37536dee94c940f2dc27cd6f56838e5cd",
+      "dimensions": [
+        960,
+        600
+      ],
+      "justification_domaine_public": "Notice NPG.2006.86 : H. Seymour Squyer (1848–1905), vers 1885, CC0.",
+      "statut": "source primaire confirmée, prêt sous réserve de libération"
+    },
+    {
+      "fichier": "v-hector-malot.webp",
+      "titre": "Hector Malot",
+      "source": "https://commons.wikimedia.org/wiki/File:Malot,_Hector,_Nadar,_Gallica.jpg",
+      "source_institutionnelle": null,
+      "licence_archive": "Public domain",
+      "licence_source": null,
+      "licence_url": null,
+      "auteur": "Nadar",
+      "provenance": "Bibliothèque nationale de France",
+      "sha256": "78897a1ec2c4b3898da553b1b2c3cb1e4023f5af717c189f16e8503082a283fe",
+      "dimensions": [
+        960,
+        600
+      ],
+      "justification_domaine_public": "Nadar (1820–1910), photographie ancienne, reproduction BnF ; vérifier notice.",
+      "statut": "base PD plausible ; confirmer notice et reproduction avant intégration"
+    },
+    {
+      "fichier": "v-indira-gandhi.webp",
+      "titre": "Indira Gandhi",
+      "source": "https://commons.wikimedia.org/wiki/File:Prime_Minister_Indira_Gandhi_in_the_US_enhanced.jpg",
+      "source_institutionnelle": null,
+      "licence_archive": "Public domain",
+      "licence_source": null,
+      "licence_url": null,
+      "auteur": "Series: Reagan White House Photographs, 1/20/1981 - 1/20/1989\n \nCollection: White House Photographic Collection, 1/20/1981 - 1/20/1989",
+      "provenance": "https://catalog.archives.gov/id/75856937",
+      "sha256": "8c515e7d6885ccae195fe8b0a98477a89a902b8760e2b20816f70aea90213b50",
+      "dimensions": [
+        960,
+        600
+      ],
+      "justification_domaine_public": "Archives NARA 75856937, Maison Blanche 1982 ; version enhanced, nature des retouches à établir.",
+      "statut": "à corriger ou vérifier"
+    },
+    {
+      "fichier": "v-jane-austen.webp",
+      "titre": "Jane Austen",
+      "source": "https://commons.wikimedia.org/wiki/File:Jane_Austen,_from_A_Memoir_of_Jane_Austen_(1870).jpg",
+      "source_institutionnelle": null,
+      "licence_archive": "Public domain",
+      "licence_source": null,
+      "licence_url": null,
+      "auteur": "From a watercolour by James Andrews of Maidenhead based on an unfinished work by Cassandra Austen. Engraving by William Home Lizars.",
+      "provenance": "A Memoir of Jane Austen  by her nephew J. E. Austen-Leigh, Vicar of Bray, Berks. London: Richard Bentley, New Burlington Street, Publisher in Ordinary to her Majesty, 1870",
+      "sha256": "2b22003370482b5b3628cda5bfc30d91df5a172d7a29d948db751be37fac72fa",
+      "dimensions": [
+        960,
+        600
+      ],
+      "justification_domaine_public": "Gravure publiée en 1870 d'après James Andrews et Cassandra Austen ; portrait interprété, pas photographie.",
+      "statut": "base PD plausible ; confirmer notice et reproduction avant intégration"
+    },
+    {
+      "fichier": "v-jane-eyre.webp",
+      "titre": "Jane Eyre",
+      "source": "https://commons.wikimedia.org/wiki/File:Jane_Eyre_title_page.jpg",
+      "source_institutionnelle": null,
+      "licence_archive": "Public domain",
+      "licence_source": null,
+      "licence_url": null,
+      "auteur": "Unknown author Unknown author",
+      "provenance": "wikisource:Page:Jane Eyre (1st edition), Volume 1.djvu/7",
+      "sha256": "b43063b5bef096f95c6336f6c7aa5dd2bb1e3115a1857cbdef1c52dc811ef171",
+      "dimensions": [
+        960,
+        600
+      ],
+      "justification_domaine_public": "Page de titre de l'édition de 1847 ; document historique, pas adaptation contemporaine.",
+      "statut": "base PD plausible ; confirmer notice et reproduction avant intégration"
+    },
+    {
+      "fichier": "v-jane-goodall.webp",
+      "titre": "Jane Goodall",
+      "source": "https://commons.wikimedia.org/wiki/File:Deputy_Secretary_Higginbottom_Poses_for_a_Photo_With_Dr._Jane_Goodall_and_the_State_Department%27s_Global_Health_Diplomacy_Director_Jordan_in_Washington_(22365513310)_(2)_(cropped_2).jpg",
+      "source_institutionnelle": null,
+      "licence_archive": "Public domain",
+      "licence_source": null,
+      "licence_url": null,
+      "auteur": "U.S. Department of State  from United States",
+      "provenance": "Deputy Secretary Higginbottom Poses for a Photo With Dr. Jane Goodall and the State Department's Global Health Diplomacy Director Jordan in Washington",
+      "sha256": "fcbbb62c2ea5137537f48af058f72133b510043b90b1a7b5f78ebfd46e589f73",
+      "dimensions": [
+        960,
+        600
+      ],
+      "justification_domaine_public": "Photographie officielle US Department of State, 27 octobre 2015, explicitement Public Domain ; recadrage.",
+      "statut": "base PD plausible ; confirmer notice et reproduction avant intégration"
+    },
+    {
+      "fichier": "v-jean-casimir-perier.webp",
+      "titre": "Jean Casimir-Perier",
+      "source": "https://commons.wikimedia.org/wiki/File:Jean_Casimir-Perier(1847-1907)_(cropped).jpg",
+      "source_institutionnelle": null,
+      "licence_archive": "Public domain",
+      "licence_source": null,
+      "licence_url": null,
+      "auteur": "Nadar",
+      "provenance": "Médiathèque de l'architecture et du patrimoine",
+      "sha256": "1d9de7cadf5fc50cb91b15425765603cb171f52f2529aa75d1d22fd6df89466a",
+      "dimensions": [
+        960,
+        600
+      ],
+      "justification_domaine_public": "Nadar (1820–1910), Médiathèque du patrimoine ; vérifier notice.",
+      "statut": "base PD plausible ; confirmer notice et reproduction avant intégration"
+    },
+    {
+      "fichier": "v-jean-francois-champollion.webp",
+      "titre": "Jean-François Champollion",
+      "source": "https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Champollion,_by_L%C3%A9on_Cogniet.jpg",
+      "source_institutionnelle": null,
+      "licence_archive": "Public domain",
+      "licence_source": null,
+      "licence_url": null,
+      "auteur": "Léon Cogniet",
+      "provenance": "Musée du Louvre",
+      "sha256": "1740043d4f3dd750287f6913849ae8cb7b6a1988cf8fb813d9705e88314211fa",
+      "dimensions": [
+        960,
+        600
+      ],
+      "justification_domaine_public": "Peinture de Léon Cogniet, reproduction Louvre ; droits de reproduction moderne à vérifier.",
+      "statut": "à corriger ou vérifier"
+    },
+    {
+      "fichier": "v-jeanne-iii-d-albret.webp",
+      "titre": "Jeanne III d'Albret",
+      "source": "https://commons.wikimedia.org/wiki/File:Jeanne-albret-navarre.jpg",
+      "source_institutionnelle": null,
+      "licence_archive": "Public domain",
+      "licence_source": null,
+      "licence_url": null,
+      "auteur": "School of   François Clouet",
+      "provenance": "This file comes from  Gallica Digital Library  and is available under the digital ID  btv1b10544063g/f1",
+      "sha256": "327a3964446e5d4c9f4741678dd4435a6fac105f6e9ab445888ddfa1c55dceac",
+      "dimensions": [
+        960,
+        600
+      ],
+      "justification_domaine_public": "Portrait XVIe siècle, école de François Clouet ; Gallica btv1b10544063g.",
+      "statut": "base PD plausible ; confirmer notice et reproduction avant intégration"
+    },
+    {
+      "fichier": "v-katherine-johnson.webp",
+      "titre": "Katherine Johnson",
+      "source": "https://commons.wikimedia.org/wiki/File:Katherine_Johnson_in_2008.jpg",
+      "source_institutionnelle": "https://www.nasa.gov/centers-and-facilities/langley/she-was-a-computer-when-computers-wore-skirts/",
+      "licence_archive": "Public domain",
+      "licence_source": "Photo officielle NASA",
+      "licence_url": null,
+      "auteur": "NASA/Sean Smith",
+      "provenance": "http://www.nasa.gov/centers/langley/news/researchernews/rn_kjohnson.html",
+      "sha256": "4373205bd18f2e50cf3a673f0a96c3222eb6bdd49434d7b3c611286ecc4eef2a",
+      "dimensions": [
+        960,
+        600
+      ],
+      "justification_domaine_public": "NASA/Sean Smith, photo 2008, source institutionnelle NASA retrouvée.",
+      "statut": "source primaire confirmée, prêt sous réserve de libération"
+    },
+    {
+      "fichier": "v-l-astree.webp",
+      "titre": "L'Astrée",
+      "source": "https://commons.wikimedia.org/wiki/File:Astree_N0119168_JPEG_2_2DM.jpg",
+      "source_institutionnelle": null,
+      "licence_archive": "Public domain",
+      "licence_source": null,
+      "licence_url": null,
+      "auteur": "Firens, graveur",
+      "provenance": "Bibliothèque nationale de France",
+      "sha256": "c4cf2c1e1986c582a515824c9ec4986b446fe7dade451f2ad58e636d5ed60e2e",
+      "dimensions": [
+        960,
+        600
+      ],
+      "justification_domaine_public": "Frontispice 1612, graveur Firens, BnF ; conserver crédit et mention édition.",
+      "statut": "base PD plausible ; confirmer notice et reproduction avant intégration"
+    },
+    {
+      "fichier": "v-louis-iv-henri-de-bourbon-conde.webp",
+      "titre": "Louis IV Henri de Bourbon-Condé",
+      "source": "https://commons.wikimedia.org/wiki/File:Portrait_de_Louis-Henri_de_Bourbon,_prince_de_Cond%C3%A9_par_Pierre_Gobert.jpg",
+      "source_institutionnelle": null,
+      "licence_archive": "Public domain",
+      "licence_source": null,
+      "licence_url": null,
+      "auteur": "Pierre Gobert",
+      "provenance": "https://collections.chateauversailles.fr/#/query/65e78482-5884-4458-a3e1-44caa338fc7f",
+      "sha256": "7af7ac35f96538d560ac7299dcf2ca70ca4d0810cab778e746305b528ef7b41f",
+      "dimensions": [
+        960,
+        600
+      ],
+      "justification_domaine_public": "Pierre Gobert, vers 1725, château de Versailles ; vérifier reproduction.",
+      "statut": "à corriger ou vérifier"
+    },
+    {
+      "fichier": "v-manmohan-singh.webp",
+      "titre": "Manmohan Singh",
+      "source": "https://commons.wikimedia.org/wiki/File:Manmohan_Singh_in_2009.jpg",
+      "source_institutionnelle": null,
+      "licence_archive": "Public domain",
+      "licence_source": null,
+      "licence_url": null,
+      "auteur": "The White House  from Washington, DC. Official White House Photo by Pete Souza",
+      "provenance": "P112409PS-0434",
+      "sha256": "10325c41bf7ffb73786fb3980486799b4b1ddc03ccdbe9f366df187926d755a8",
+      "dimensions": [
+        960,
+        600
+      ],
+      "justification_domaine_public": "Photo officielle Maison Blanche Pete Souza P112409PS-0434 (2009).",
+      "statut": "base PD plausible ; confirmer notice et reproduction avant intégration"
+    },
+    {
+      "fichier": "v-marie-de-gournay.webp",
+      "titre": "Marie de Gournay",
+      "source": "https://commons.wikimedia.org/wiki/File:Portrait_Marie_de_Gournay.png",
+      "source_institutionnelle": null,
+      "licence_archive": "Public domain",
+      "licence_source": null,
+      "licence_url": null,
+      "auteur": "Jean Matheus",
+      "provenance": "This file comes from  Gallica Digital Library  and is available under the digital ID  bpt6k8720865z/f9",
+      "sha256": "861f5e3f811ae979f81f23d0f89b1e9d09336f3e2e2f77e2abca316efc33aaec",
+      "dimensions": [
+        960,
+        600
+      ],
+      "justification_domaine_public": "Jean Matheus, édition 1641, BnF bpt6k8720865z ; portrait gravé.",
+      "statut": "base PD plausible ; confirmer notice et reproduction avant intégration"
+    },
+    {
+      "fichier": "v-nadar.webp",
+      "titre": "Nadar",
+      "source": "https://commons.wikimedia.org/wiki/File:Autoportrait_de_F%C3%A9lix_Nadar_-_edit.jpg",
+      "source_institutionnelle": null,
+      "licence_archive": "Public domain",
+      "licence_source": null,
+      "licence_url": null,
+      "auteur": "Nadar",
+      "provenance": "This file comes from  Gallica Digital Library  and is available under the digital ID  btv1b10535530t",
+      "sha256": "1444750c620bb842adf8784a1db485198825fce513d3b76de525db91e1f9e7bd",
+      "dimensions": [
+        960,
+        600
+      ],
+      "justification_domaine_public": "Autoportrait Nadar, Gallica btv1b10535530t ; version éditée, préciser retouches.",
+      "statut": "à corriger ou vérifier"
+    },
+    {
+      "fichier": "v-pocahontas.webp",
+      "titre": "Pocahontas",
+      "source": "https://commons.wikimedia.org/wiki/File:Pocahontas_by_Simon_van_de_Passe_(1616).png",
+      "source_institutionnelle": null,
+      "licence_archive": "Public domain",
+      "licence_source": null,
+      "licence_url": null,
+      "auteur": "Simon van de Passe",
+      "provenance": "National Portrait Gallery, Smithsonian Institution\n \n   Image description  \n  Image file   \n \n\n  \n        \n \n This  is a      retouched picture     , which means that it has been digitally altered from its original version. Modifications:  contrast enhanced .  Modifications made by  Wikipetzi . The original can be found here:  National Portrait Gallery .",
+      "sha256": "af61b77a070617038c604f4b6ca50460f98c3748c9e2ef298abd6505324123b1",
+      "dimensions": [
+        960,
+        600
+      ],
+      "justification_domaine_public": "Gravure 1616, Simon van de Passe (1595–1647) ; contraste ajusté par Wikipetzi, préciser retouche.",
+      "statut": "base PD plausible ; confirmer notice et reproduction avant intégration"
+    },
+    {
+      "fichier": "v-sarah-bernhardt.webp",
+      "titre": "Sarah Bernhardt",
+      "source": "https://commons.wikimedia.org/wiki/File:Sarah_Bernhardt,_par_Nadar,_1864.jpg",
+      "source_institutionnelle": "https://www.getty.edu/art/collection/object/1045A6",
+      "licence_archive": "Public domain",
+      "licence_source": null,
+      "licence_url": null,
+      "auteur": "Félix Nadar et Paul Nadar",
+      "provenance": "The Getty Center, Object 45995 \n \n \n  \n      \n \n  This image was taken from the  Getty Research Institute 's  Open Content Program , which states the following regarding their assessment that  no known copyright restrictions  exist: \n  Open content images are digital surrogates of works of art that are in the Getty's collections and in the public domain, for which we hold all rights, or for which we are not aware of any rights restrictions.  \n While the Getty Research Institute cannot make an absolute statement on the copyright status of a given image, \"Open content images can be used for any purpose without first seeking permission from the Getty.\"\n  More information can be found at  http://www.getty.edu/about/opencontent.html . No known copyright restrictions  No restrictions  http://www.getty.edu/about/opencontent.html  false",
+      "sha256": "8125841fa611fd179d3cbdd5f5122f0b305dc106549c517371a08f509c738377",
+      "dimensions": [
+        960,
+        600
+      ],
+      "justification_domaine_public": "Getty 84.XM.436.494 : négatif vers 1864, tirage vers 1924 ; corriger auteur Nadar ET Paul Nadar (mort 1939), Open Content annoncé dans notice Commons.",
+      "statut": "à corriger ou vérifier"
+    },
+    {
+      "fichier": "v-semeru.webp",
+      "titre": "Semeru",
+      "source": "https://commons.wikimedia.org/wiki/File:Semeru.jpg",
+      "source_institutionnelle": "https://volcano.si.edu/volcano.cfm?vn=263300",
+      "licence_archive": "Public domain",
+      "licence_source": null,
+      "licence_url": null,
+      "auteur": "Thomas J. Casadevall,  USGS",
+      "provenance": "Smithsonian - Global Volcanism Program",
+      "sha256": "ef84037be364ae5e41bfbbd91260a166e5b63636aaebe8e5036075bd96cf3df7",
+      "dimensions": [
+        960,
+        600
+      ],
+      "justification_domaine_public": "USGS Thomas Casadevall, Smithsonian GVP, Semeru. Les notices GVP 00734–00737 indiquent domaine public ; correspondance exacte de la vue à confirmer.",
+      "statut": "à corriger ou vérifier"
+    },
+    {
+      "fichier": "v-terreur-blanche-de-1815.webp",
+      "titre": "Terreur blanche de 1815",
+      "source": "https://commons.wikimedia.org/wiki/File:Terreur_blanche_(1815)_par_Cordova.jpg",
+      "source_institutionnelle": null,
+      "licence_archive": "Public domain",
+      "licence_source": null,
+      "licence_url": null,
+      "auteur": "Fernand Pelez de Cordova (1820-1899)",
+      "provenance": "Musée Carnavalet  https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/de-cordova-episode-de-ka-terreur-blanche-1815#infos-principales",
+      "sha256": "4f2bf97f5692ef6be562ffcd9d489e1f8270b8bd6f72e01963adedd220471d88",
+      "dimensions": [
+        960,
+        600
+      ],
+      "justification_domaine_public": "Estampe d'après Pelez de Cordova (1820–1899), Carnavalet ; vérifier auteur de la gravure et licence de reproduction.",
+      "statut": "à corriger ou vérifier"
+    },
+    {
+      "fichier": "v-thanksgiving.webp",
+      "titre": "Thanksgiving",
+      "source": "https://commons.wikimedia.org/wiki/File:Thanksgiving_grace_1942.jpg",
+      "source_institutionnelle": "https://www.loc.gov/pictures/item/2017840713/",
+      "licence_archive": "Public domain",
+      "licence_source": "Aucune restriction connue",
+      "licence_url": null,
+      "auteur": "Marjory Collins, photographer for Farm Security Administration.",
+      "provenance": "Photo by Marjory Collins. Farm Security Administration - Office of War Information Photograph Collection (Library of Congress)",
+      "sha256": "0d73747ad48d7bb6e05b0e4fc6e2651258ef8c9bc0d3ed417a3335e0f867cfeb",
+      "dimensions": [
+        960,
+        600
+      ],
+      "justification_domaine_public": "Library of Congress 2017840713, Marjory Collins, novembre 1942, FSA/OWI, aucune restriction connue.",
+      "statut": "source primaire confirmée, prêt sous réserve de libération"
+    },
+    {
+      "fichier": "v-theophraste-renaudot.webp",
+      "titre": "Théophraste Renaudot",
+      "source": "https://commons.wikimedia.org/wiki/File:Theophraste_Renaudot.jpg",
+      "source_institutionnelle": null,
+      "licence_archive": "Public domain",
+      "licence_source": null,
+      "licence_url": null,
+      "auteur": "Unknown author Unknown author",
+      "provenance": "Recueil des Gazettes de l'année 1631  via  Gallica",
+      "sha256": "ed452c0187da892b1ccb460f5d5c37714fea16c0b4358990f0e2b49839f8b894",
+      "dimensions": [
+        960,
+        600
+      ],
+      "justification_domaine_public": "Gravure datée 1644 selon inscription visible ; recueil des Gazettes de 1631 via Gallica ; identifier graveur.",
+      "statut": "à corriger ou vérifier"
+    },
+    {
+      "fichier": "v-thomas-jefferson.webp",
+      "titre": "Thomas Jefferson",
+      "source": "https://commons.wikimedia.org/wiki/File:Official_Presidential_portrait_of_Thomas_Jefferson_(by_Rembrandt_Peale,_1800).jpg",
+      "source_institutionnelle": null,
+      "licence_archive": "Public domain",
+      "licence_source": null,
+      "licence_url": null,
+      "auteur": "Rembrandt Peale",
+      "provenance": "https://www.whitehousehistory.org/galleries/presidential-portraits",
+      "sha256": "4097184001a502366c4cb39e8ff102c6fccc5f47fe7953c44207794668ed0c6d",
+      "dimensions": [
+        960,
+        600
+      ],
+      "justification_domaine_public": "Rembrandt Peale, portrait peint 1800 ; provenance White House Historical Association, vérifier reproduction.",
+      "statut": "à corriger ou vérifier"
+    },
+    {
+      "fichier": "v-uther-pendragon.webp",
+      "titre": "Uther Pendragon",
+      "source": "https://commons.wikimedia.org/wiki/File:Pyle_Uther_Pendragon.jpg",
+      "source_institutionnelle": null,
+      "licence_archive": "Public domain",
+      "licence_source": null,
+      "licence_url": null,
+      "auteur": "Howard Pyle",
+      "provenance": "Scanned from  The Story of King Arthur and His Knights  by  Howard Pyle , Charles Scribners, 1903.",
+      "sha256": "2040d5a9e839eb546454bb2330c39d248653f64d4be87581edd625b34282bdac",
+      "dimensions": [
+        960,
+        600
+      ],
+      "justification_domaine_public": "Howard Pyle, édition de 1903 ; figure du personnage légendaire, non portrait historique.",
+      "statut": "base PD plausible ; confirmer notice et reproduction avant intégration"
+    },
+    {
+      "fichier": "v-robinson-crusoe.webp",
+      "titre": "Robinson Crusoé",
+      "source": "https://commons.wikimedia.org/wiki/File:Robinson_Crusoe_1719_1st_edition.jpg",
+      "source_institutionnelle": null,
+      "licence_archive": "Public domain",
+      "licence_source": null,
+      "licence_url": null,
+      "auteur": "Unknown author Unknown author",
+      "provenance": "First edition of  Robinson Cruose",
+      "sha256": "d6034109ee24ccf8a3ade2fb81f133f19604b61e7279c672c06442c2889c88f0",
+      "dimensions": [
+        960,
+        600
+      ],
+      "justification_domaine_public": "Frontispice et page de titre de l'édition 1719 ; crédit Clark & Pine.",
+      "statut": "base PD plausible ; confirmer notice et reproduction avant intégration"
+    },
+    {
+      "fichier": "v-roman-de-renart.webp",
+      "titre": "Roman de Renart",
+      "source": "https://commons.wikimedia.org/wiki/File:Roman.de.renart.2.jpg",
+      "source_institutionnelle": null,
+      "licence_archive": "Public domain",
+      "licence_source": null,
+      "licence_url": null,
+      "auteur": "Jacquemart Gielée",
+      "provenance": "BNF, Paris, Ms fr. 1581f. 6v \n \n https://gallica.bnf.fr/ark:/12148/btv1b60009654/f22.item",
+      "sha256": "38e82cfe4b39cf8a86c4ca7e441fe178888e4e211b4fca2b59a805563c138090",
+      "dimensions": [
+        960,
+        600
+      ],
+      "justification_domaine_public": "Renart le nouvel de Jacquemart Giélée, pas le Roman de Renart lui-même ; choisir manuscrit exact ou légender comme œuvre dérivée.",
+      "statut": "à corriger ou vérifier"
+    },
+    {
+      "fichier": "v-trotteur-norfolk.webp",
+      "titre": "Trotteur Norfolk",
+      "source": "https://commons.wikimedia.org/wiki/File:Trotteur_de_Norfolk.jpg",
+      "source_institutionnelle": null,
+      "licence_archive": "Public domain",
+      "licence_source": null,
+      "licence_url": null,
+      "auteur": "Louis Moll; Eugène Nicolas Gayot; François Hippolyte Lalaisse",
+      "provenance": "Louis Moll; Eugène Nicolas Gayot; François Hippolyte Lalaisse; Fairman Rogers Collection (University of Pennsylvania) Paris : Librairie de Firmin Didot frères, fils et cie., 1861.",
+      "sha256": "7f82839b182b425a92c5031bc47704d223e971222690b379c3add01af1bd3dad",
+      "dimensions": [
+        960,
+        600
+      ],
+      "justification_domaine_public": "Gravure Trotteur du Norfolk, fig. 98, Moll/Gayot/Lalaisse, édition 1861, Fairman Rogers Collection ; image adéquate.",
+      "statut": "base PD plausible ; confirmer notice et reproduction avant intégration"
+    }
+  ]
+}
