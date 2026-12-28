@@ -1,22 +1,31 @@
 [
 {
-"nom": "Van Gogh",
+"nom": "Les requins",
 "dits": [
-"tu connais Vincent van Gogh ?",
-"il était fou ?",
-"c'est quoi son tableau le plus connu ?",
-"moi je sais dessiner",
-"il gagnait beaucoup d'argent ?"
+"c'est vrai que les requins mangent les gens ?",
+"c'est lequel le plus gros ?",
+"il a combien de dents ?",
+"ils dorment ?",
+"trop stylé"
 ]
 },
 {
-"nom": "La Lune",
+"nom": "Les Romains",
 "dits": [
-"pourquoi la lune elle change de forme ?",
-"des gens y sont allés ?",
-"ils ont vu des extraterrestres ?",
-"on pourrait habiter là-bas ?",
-"ce serait trop bien"
+"parle moi des gladiateurs",
+"ils mouraient à chaque fois ?",
+"c'était qui le plus connu ?",
+"et les femmes elles pouvaient y aller ?",
+"moi j'aurais eu trop peur"
+]
+},
+{
+"nom": "Le cœur",
+"dits": [
+"pourquoi mon cœur il bat plus vite quand je cours ?",
+"il bat combien de fois par minute ?",
+"et quand je dors ?",
+"ça peut s'arrêter ?"
 ]
 },
 {
@@ -25,18 +34,7 @@
 "je me demande si les baleines sont des poissons",
 "elles respirent comment alors ?",
 "c'est laquelle la plus grosse ?",
-"elle mange quoi ?",
-"il y en a combien dans le monde ?"
-]
-},
-{
-"nom": "Les chevaliers",
-"dits": [
-"raconte moi les chevaliers",
-"ils avaient quel âge ?",
-"les filles pouvaient être chevalier ?",
-"et leurs chevaux ?",
-"c'était lourd une armure ?"
+"elle mange quoi ?"
 ]
 },
 {
@@ -47,6 +45,16 @@
 "bon parlons du Japon",
 "ils mangent quoi là-bas ?",
 "il y a des volcans ?"
+]
+},
+{
+"nom": "Beethoven",
+"dits": [
+"tu connais Beethoven ?",
+"il était sourd non ?",
+"comment il faisait pour composer alors ?",
+"c'est quoi son morceau le plus célèbre ?",
+"je voudrais apprendre à le jouer"
 ]
 },
 {
@@ -64,7 +72,6 @@
 "les abeilles elles meurent quand elles piquent ?",
 "et les guêpes ?",
 "la reine elle fait quoi ?",
-"tu crois qu'elles sont tristes ?",
 "merci lilo"
 ]
 }
