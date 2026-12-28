@@ -279,3 +279,13 @@ Contrôle : `node tests-sherpa/test-piano.cjs`. Rien n'a été essayé sur la ta
 - Contrôle : `node tests-sherpa/test-livret.cjs`.
 - Quiz de fin de livret (`liloLivret.quiz('egypte')`) : dix vignettes au hasard, d'abord celles qui ont une photo ; quatre réponses, un indice, la légende après chaque réponse, sans chronomètre. Une question ratée revient une fois, sans compter dans le score. Rien n'est enregistré.
 - Dans la vue d'une vignette, « En savoir plus » affiche sur place la fiche de Lilo (même titre, sinon celle dont vient la photo) et sa suite « Dis-m'en plus » quand elle existe.
+
+## Causerie avec Ministral (V29)
+- **But** : converser librement à partir des savoirs de Lilo, sans aucun accès réseau. Le modèle, sa quantification et le contexte de 2 048 jetons ne changent pas.
+- `lilo-conversation.js` : `memoire` (recherche dans les fiches, récits, « Dis-m'en plus » et fiches Vikidia autorisées ; environ 5 Mo), `sujetDe` (le sujet en cours, pour comprendre « elle », « lui », « et le plus petit ? »), `passages` (trois extraits au plus), `prefere` (la relance passe avant « de quoi parles-tu ? »).
+- **Contrôle avant la voix** (`fidele`) : une phrase est écartée si elle contient un nom, un nombre ou une citation absents des passages, si elle s'en éloigne trop, ou si elle invente un souvenir. Si trop peu de choses restent, Lilo lit le passage relu. Ce contrôle réduit les erreurs, il ne les supprime pas toutes.
+- **Savoir absent** (`absente`) : le modèle reçoit la consigne de dire « Ça, je ne sais pas ».
+- **Sujets graves** (`GRAVE`) : le texte relu est lu tel quel, sans modèle. **Questions sur Lilo** (`personnel`) : réponse écrite d'avance ; elle dit toujours qu'elle est un programme.
+- **Exercices** : rien ne change, la causerie n'y est pas active (`exercice:true`).
+- `outils/ministral/PilotActivity-causerie.patch` : proposition pour la partie Android (nouvelle consigne et mise en forme du message). Sans elle, la causerie fonctionne avec l'ancienne consigne, moins naturelle.
+- **Essais** : `tests-sherpa/test-causerie.cjs` (sans modèle) ; `tests-sherpa/banc-causerie.cjs` (vrai modèle, sur ordinateur).
