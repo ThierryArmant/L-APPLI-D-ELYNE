@@ -41,7 +41,7 @@ _(brut : Oui, c’est possible ! Les alliances politiques et les liens personnel
 
 **Elle :** tu préfères Cléopâtre ou Néfertiti ?
 
-**Lilo :** Néfertiti, c’est une reine encore plus mystérieuse ! Ça donne une idée de son style, non ?
+**Lilo :** Néfertiti, c’est une reine encore plus mystérieuse ! Cléopâtre est la dernière reine d’Égypte. Elle est née en 69 avant Jésus-Christ dans une famille d’origine grecque.
 
 _(Ministral, Cléopâtre + Cléopâtre + Cléopâtre)_
 
@@ -83,11 +83,11 @@ _(brut : Oh, ça, c’est génial ! Tu as raison, ils dorment souvent comme ça 
 
 **Elle :** lequel est le plus grand ?
 
-**Lilo :** Sans les grands dinosaures, ils se diversifient : chevaux, baleines, singes, puis nous. Le mégalodon, un requin géant, a vécu bien après les dinosaures et a disparu il y a environ 3,6 millions d’années.
+**Lilo :** Le Falabella est un cheval miniature qui mesure moins d'un mètre au garrot, soit la taille d'un gros chien, et qui pèse entre 40 et 80 kg. C'est la race la plus petite du monde, ce qui la rend très connue.
 
-_(Ministral, Le cheval + Le cheval + Après les dinosaures : les mammifères)_
+_(Ministral, Le cheval + Le cheval + Falabella)_
 
-_(brut : Le plus grand des équidés, c’est le zèbre, avec des mâchoires qui peuvent mesurer jusqu’à 2 mètres de long ! Tu imagines un animal aussi long que ça, qui galope aussi vite ?)_
+_(brut : Le plus grand cheval connu est le *Shagya*, avec des mesures impressionnantes. Imagine un cheval qui dépasse les 2 mètres au garrot, comme un géant de la nature !)_
 
 **Elle :** tu as déjà fait du cheval toi ?
 
@@ -105,7 +105,7 @@ _(fiche lue)_
 
 **Elle :** on peut tomber dedans ?
 
-**Lilo :** Mais non, ça, c’est trop dangereux ! Imagine si tu tombais dedans, tu serais étiré comme un spaghetti, c’est ça ?
+**Lilo :** Mais non, ça, c’est trop dangereux ! Ah oui ? Raconte-moi !
 
 _(Ministral, Les trous noirs + Que se passe-t-il dans un trou noir ? + Les trous noirs)_
 
@@ -113,67 +113,69 @@ _(brut : Oh, mais non, ça, c’est trop dangereux ! Imagine si tu tombais dedan
 
 **Elle :** et si le soleil devenait un trou noir ?
 
-**Lilo :** C’est une bonne question ! Le Soleil, c’est une étoile normale, pas un trou noir.
+**Lilo :** Le Soleil, c’est une étoile géante, pas un trou noir. Tu penses à un scénario de film, hein ?
 
 _(Ministral, Les trous noirs + Le Soleil + Les trous noirs)_
 
-_(brut : Oh, c’est une bonne question ! Le Soleil, c’est une étoile normale, pas un trou noir. Si une étoile comme lui s’effondçait, ça deviendrait un *nain blanc* ou une *géante blanche* – des restes très denses, mais pas un trou noir. *(Indice pour toi : quelle étoile, plus grosse, pourrait devenir un trou noir ?)*)_
+_(brut : Oh, tu penses à un scénario de film, hein ? Le Soleil, c’est une étoile géante, pas un trou noir. Si elle devenait une autre étoile, ça changerait pas notre lumière, non ? *(Pourquoi pas ?)* Tu veux que je te parle des étoiles qui deviennent des supernovas ? Elles explosent super brillantes avant de s’effondrer en quelque chose d’autre.)_
 
 **Elle :** ça me fait un peu peur
 
-**Lilo :** Tu as raison de te poser la question, ça peut impressionner. Le Soleil, lui, est une étoile qui brille, pas un trou noir qui avale tout. On peut en parler avec un adulte si ça te stresse, ça va bien. Tu veux que je te parle d’un autre truc qui fait peur, ou d’un truc qui fascine au lieu ?
+**Lilo :** Tu as raison de te poser la question, ça peut impressionner. Mais rassure-toi : même si une étoile comme le Soleil était à la fin de sa vie, il ne deviendrait pas un trou noir.
 
 _(Ministral, Les trous noirs + Que se passe-t-il dans un trou noir ? + Les trous noirs)_
 
-_(brut : Tu as raison de te poser la question, ça peut impressionner. Mais rassure-toi : même si un trou noir existe, il faut qu’il soit *super* proche pour poser un danger. Le Soleil, lui, est une étoile qui brille, pas un trou noir qui avale tout. On peut en parler avec un adulte si ça te stresse, ça va bien. Tu veux que je te parle d’un autre truc qui fait peur, ou d’un truc qui fascine au lieu ?)_
+_(brut : Tu as raison de te poser la question, ça peut impressionner. Mais rassure-toi : même si une étoile comme le Soleil était à la fin de sa vie, il ne deviendrait pas un trou noir. C’est comme quand on écrase une balle de ping-pong, elle ne devient pas un trou noir, non ? *(Tu veux en parler à un adulte pour te sentir mieux ?)*)_
 
 **Elle :** raconte moi un truc rigolo sur l'espace
 
-**Lilo :** Trop rigolo ! Non, l’espace est presque vide : on ne peut pas y respirer. Sans combinaison, on perdrait connaissance en une quinzaine de secondes.
+**Lilo :** Un truc rigolo ?! Non, l’espace est presque vide : on ne peut pas y respirer. Sans combinaison, on perdrait connaissance en une quinzaine de secondes.
 
 _(Ministral, L’espace + Y a-t-il de l’air dans l’espace ? + Le premier animal dans l’espace)_
 
-_(brut : Oh, trop rigolo ! Imagine si les planètes étaient des ballons : la Terre, c’est notre gros ballon bleu avec des nuages, et Mars, c’est un tout petit point rouge qui tourne autour en dansant sans jamais s’arrêter ! Tu sais, les étoiles, elles dansent aussi, mais en plus loin, comme des danseurs dans une grande salle vide. Et si tu regardais le ciel la nuit, tu verrais leur mouvement lent, comme des pas de ballet.)_
+_(brut : Oh, un truc rigolo ?! Les étoiles font des *gloups* quand elles s’allument, tu vois ? Comme des bougies qui s’éteignent en riant. *(Elle te regarde, intriguée)* Tu veux que je te parle des étoiles qui *pleurent* en mourant ? Ou des galaxies qui dansent comme des danseuses ?)_
 
 ## Les dinosaures
 
 **Elle :** est-ce que les dinosaures avaient des plumes ?
 
-**Lilo :** Oui, certaines avaient des plumes, mais pas toutes ! Les plus petites, comme le vrai vélociraptor, en avaient probablement. Les grandes comme le spinosaure, peut-être pas. Tu imagines leur queue en forme de voile ?
+**Lilo :** Oui, certaines avaient des plumes, mais pas toutes ! Les plus petites, comme le vrai vélociraptor, en avaient probablement. Les grandes comme le spinosaure, peut-être pas. On a trouvé en Chine de nombreux dinosaures à plumes. Elles servaient à tenir chaud ou à séduire, avant de servir à voler.
 
 _(Ministral, Vélociraptor et spinosaure + Les dinosaures + Les dinosaures)_
 
+_(brut : Oui, certaines avaient des plumes, mais pas toutes ! Les plus petites, comme le vrai vélociraptor, en avaient probablement. Les grandes comme le spinosaure, peut-être pas. Tu imagines leur queue en forme de voile ?)_
+
 **Elle :** le t-rex aussi ?
 
-**Lilo :** Oui, le tyrannosaure aussi ! Sûrement les deux : on a trouvé des os d’herbivores guéris après une morsure de tyrannosaure.
+**Lilo :** Oui, le tyrannosaure aussi ! Imagine un vrai T-Rex avec des plumes comme des plumes de paon, mais plus discrètes.
 
 _(Ministral, Le tyrannosaure + Le tyrannosaure + Le tyrannosaure)_
 
-_(brut : Oui, le tyrannosaure aussi ! Ses plumes étaient probablement fines et peut-être même colorées, comme celles des oiseaux aujourd’hui. Imagine sa crête rougeoyante qui brillerait dans la forêt.)_
+_(brut : Oui, le tyrannosaure aussi ! Ses plumes étaient probablement plus fines et moins visibles, mais elles existaient. Imagine un vrai T-Rex avec des plumes comme des plumes de paon, mais plus discrètes.)_
 
 **Elle :** c'est vrai que les oiseaux sont des dinosaures ?
 
-**Lilo :** Exactement ! Les oiseaux sont les seuls dinosaures encore vivants aujourd’hui.
+**Lilo :** Oui, c’est exact ! Les oiseaux sont les seuls dinosaures encore vivants aujourd’hui.
 
 _(Ministral, Le tyrannosaure + Les dinosaures + Le tyrannosaure)_
 
-_(brut : Exactement ! Les oiseaux sont les seuls dinosaures encore vivants aujourd’hui. Leur squelette est presque identique, même si leur peau est couverte de plumes, pas de peau lisse comme les autres animaux. *(Tu veux qu’on parle des plumes des oiseaux ou des autres dinosaures qui en avaient ?)*)_
+_(brut : Oui, c’est exact ! Les oiseaux sont les seuls dinosaures encore vivants aujourd’hui. Ils descendent de petits théropodes comme le *Compsognathus*, qui avait des griffes acérées. *(Tu veux que je te parle d’un autre dinosaure qui ressemble un peu à un oiseau ?)*)_
 
 **Elle :** alors une poule c'est un dinosaure !
 
-**Lilo :** Oui, une poule, c’est bien un dinosaure ! Elle porte même des plumes, comme les plus petits dinosaures carnivores.
+**Lilo :** Exactement ! Une poule, c’est une vraie cousine du tyrannosaure, même si elle ne ressemble pas du tout.
 
 _(Ministral, Le tyrannosaure + Les dinosaures + Les dinosaures)_
 
-_(brut : Oui, une poule, c’est bien un dinosaure ! Elle porte même des plumes, comme les plus petits dinosaures carnivores. *(Tu veux que je te parle d’autres dinosaures qui avaient des plumes, ou des oiseaux qui volent encore ?)*)_
+_(brut : Exactement ! Une poule, c’est une vraie cousine du tyrannosaure, même si elle ne ressemble pas du tout. Elle a hérité de la même famille, juste en version "petite et volante".)_
 
 **Elle :** les hommes préhistoriques chassaient les dinosaures ?
 
-**Lilo :** Les hommes préhistoriques ont chassé des animaux plus petits, comme les mammouths, pas des dinosaures géants. Les dinosaures ont disparu il y a très longtemps, avant qu’ils ne vivent.
+**Lilo :** Les hommes préhistoriques ont chassé des mammifères, pas des dinosaures.
 
 _(Ministral, Le tyrannosaure + Les dinosaures + Les humains ont-ils connu les dinosaures ?)_
 
-_(brut : Les hommes préhistoriques ont chassé des animaux plus petits, comme les mammouths, pas des dinosaures géants. Les dinosaures ont disparu il y a très longtemps, avant qu’ils ne vivent. *(Tu peux imaginer que les hommes préhistoriques ont peut-être vu des oiseaux très grands, comme les dinosaures, mais pas les autres.)*)_
+_(brut : Les hommes préhistoriques ont chassé des mammifères, pas des dinosaures. Ils ont peut-être croisé des animaux proches, comme des grands singes ou des rhinocéros, mais pas des dinosaures. *(Indice pour toi : pense à ce qui a survécu après la disparition des grands dinosaures.)*)_
 
 ## La Révolution
 
@@ -203,53 +205,53 @@ _(brut : La reine est née dans une famille très puissante, mais elle n’a pas
 
 **Elle :** ils sont morts tous les deux ?
 
-**Lilo :** Non, ils ne sont pas tous morts ensemble ! Mais leur fils, Louis XVII, est mort en prison avant même qu’ils ne le voient.
+**Lilo :** Oui, ils ont tous deux été jugés et exécutés en 1793. Mais ce n’est pas la fin de leur histoire, non…
 
-_(Ministral, Pourquoi la Révolution a éclaté + Marie-Antoinette + Louis XVII)_
+_(Ministral, Pourquoi la Révolution a éclaté + Louis XVI + Marie-Antoinette)_
 
-_(brut : Non, ils ne sont pas tous morts ensemble ! Marie-Antoinette a vécu jusqu’à sa mort en 1793, et Louis XVI a été exécuté la même année. Mais leur fils, Louis XVII, est mort en prison avant même qu’ils ne le voient.)_
+_(brut : Oui, ils ont tous deux été jugés et exécutés en 1793. Mais ce n’est pas la fin de leur histoire, non… Les idées qu’ils ont portées ont changé la France pour toujours, même si leur fin a été tragique. *(Tu veux qu’on parle des idées qui ont fait la Révolution ensuite ?)*)_
 
 ## Sans sujet
 
 **Elle :** on discute ?
 
-**Lilo :** Avec plaisir ! On peut parler de ce que tu veux. Si tu cherches une idée : Cléopâtre, les trous noirs ou les abeilles ?
+**Lilo :** Avec plaisir ! On peut parler de ce que tu veux. Si tu cherches une idée : les volcans, Cléopâtre ou les chevaux ?
 
 _(réponse immédiate, sans modèle)_
 
 **Elle :** de quoi tu veux parler toi ?
 
-**Lilo :** J’ai envie de te proposer les volcans, le Japon ou les chevaliers. Qu’est-ce qui te tente ?
+**Lilo :** J’ai envie de te proposer le Japon, les pirates ou les abeilles. Qu’est-ce qui te tente ?
 
 _(réponse immédiate, sans modèle)_
 
 **Elle :** les volcans
 
-**Lilo :** Les volcans, c’est génial ! Elle a raison, les volcans effusifs font des rivières de lave fluide, comme à La Réunion, et les explosifs envoient des nuages de cendres. Tu sais, quand le magma monte, c’est comme quand tu fais un gâteau et que la pâte gonfle ?
+**Lilo :** Les volcans, c’est génial ! Les volcans effusifs laissent couler une lave fluide, comme à La Réunion. Les volcans explosifs projettent des cendres et des blocs.
 
 _(Ministral, Les volcans + Les volcans + Les volcans)_
 
-_(brut : Ah, les volcans, c’est génial ! Tu sais, quand le magma monte, c’est comme quand tu fais un gâteau et que la pâte gonfle ? Elle a raison, les volcans effusifs font des rivières de lave fluide, comme à La Réunion, et les explosifs envoient des nuages de cendres.)_
+_(brut : Ah, les volcans, c’est génial ! Tu sais, le magma monte comme une bulle dans une limonade, mais au lieu de faire des bulles, il fait des montagnes géantes. Tu imagines la lave qui coule comme du miel chaud ? Ou alors des nuages de cendres qui te couvrent la tête ?)_
 
 **Elle :** tu en connais un en france ?
 
-**Lilo :** Oui, en France, la chaîne des Puys est un super exemple !
+**Lilo :** Oui, la chaîne des Puys en Auvergne ! Tu imagines comment ça sentirait, la lave qui coule près de toi ?
 
 _(Ministral, Les volcans + Les volcans)_
 
-_(brut : Oui, en France, la chaîne des Puys est un super exemple ! Elle est endormie, mais elle a des volcans en forme de dôme, comme des montagnes plates et rondes. Tu imagines, comme des boules de neige qui ont fondu et gardé leur forme.)_
+_(brut : Oui, la chaîne des Puys en Auvergne ! Elle est endormie, mais elle a façonné des paysages uniques avec ses volcans à cônes. Tu imagines comment ça sentirait, la lave qui coule près de toi ?)_
 
 **Elle :** il va exploser bientôt ?
 
-**Lilo :** Les volcans explosifs projettent des cendres et des blocs.
+**Lilo :** C’est une bonne question, mais je ne sais pas si un volcan va bientôt exploser en France. Tu préfères l’un ou l’autre style ?
 
 _(Ministral, Les volcans + Les volcans + Les volcans)_
 
-_(brut : Oh, là, ça dépend de la pression à l’intérieur ! Les volcans ne se déclenchent pas comme un ballon qui éclate tout seul. *Sourit en secouant la tête* Mais écoute, la pression monte souvent des années avant… comme quand tu attends trop longtemps pour manger ton dessert préféré ! *(Indice pour toi : pense à ce qui arrive quand la lave est très chaude et qu’elle sort lentement.)*)_
+_(brut : Oh, c’est une bonne question, mais je ne sais pas si un volcan va *bientôt* exploser en France. En général, ça dépend de la pression accumulée, comme un ballon qui gonfle trop. Savais-tu que la lave effusive peut former des champs de lave, comme des terrains plats et rouges, mais que les explosions créent des cônes volcaniques ? Tu préfères l’un ou l’autre style ?)_
 
 **Elle :** bof, je m'ennuie
 
-**Lilo :** D’accord, on change ! Tu préfères le Japon, les abeilles ou les pyramides ? Ou bien un jeu ?
+**Lilo :** D’accord, on change ! Tu préfères les châteaux forts, les abeilles ou Cléopâtre ? Ou bien un jeu ?
 
 _(réponse immédiate, sans modèle)_
 
@@ -309,7 +311,7 @@ _(fiche lue)_
 
 **Elle :** il a commencé à quel âge ?
 
-**Lilo :** À cinq ans, il a déjà composé des morceaux. Tu imagines, c’est très jeune pour un artiste !
+**Lilo :** Tu imagines, c’est très jeune pour un artiste ! Il meurt à 35 ans, en 1791, sans l’avoir terminé. Son élève Süssmayr l’achève.
 
 _(Ministral, Mozart + Mozart + Mozart)_
 
@@ -317,28 +319,28 @@ _(brut : À cinq ans, il a déjà composé des morceaux. Tu imagines, c’est tr
 
 **Elle :** moi aussi je joue du piano
 
-**Lilo :** Super ! Tu joues du piano, c’est génial. Si tu appuies sur une touche noire entre deux blanches, quelle note est juste au-dessus de la blanche ?
+**Lilo :** Trop cool ! Ah oui ? Raconte-moi !
 
 _(Ministral, Mozart + Le piano + Mozart)_
 
-_(brut : Oh, super ! Tu joues du piano, c’est génial. Les touches blanches correspondent aux notes comme *Do*, *Ré*, et les noires aux intervalles entre elles. *(Indice pour toi :)* Si tu appuies sur une touche noire entre deux blanches, quelle note est juste au-dessus de la blanche ?)_
+_(brut : Oh, trop cool ! Les touches blanches, c’est comme les notes de base, et les noires, elles ajoutent les accents. Tu sais que chaque marteau frappe une corde différente pour faire des sons variés ? *(Indice pour toi : si tu veux explorer, imagine un piano sans touches noires, ça sonnerait plus doux, non ?)*)_
 
 **Elle :** il était riche ?
 
-**Lilo :** Ça, je ne sais pas !
+**Lilo :** Ça, je ne sais pas ! Tu veux qu’on parle d’un autre artiste qui a vécu comme lui ?
 
 _(Ministral, réponse absente, Mozart + Mozart + Mozart)_
 
-_(brut : Ça, je ne sais pas ! Mais je sais que les musiciens célèbres comme Mozart voyageaient souvent avec des instruments légers pour jouer partout. Tu imagines un piano qui pèse moins qu’un sac de pommes de terre ?)_
+_(brut : Ça, je ne sais pas ! Mais tu sais que les musiciens célèbres comme Mozart n’avaient pas toujours les mêmes moyens que nous aujourd’hui. Certains vivaient très modestement, même s’ils étaient très talentueux. Tu veux qu’on parle d’un autre artiste qui a vécu comme lui ?)_
 
 **Elle :** à ton avis je peux devenir comme lui ?
 
-**Lilo :** Tu as raison, il a commencé très tôt. Mais devenir comme lui, c’est trop grand un rêve ! Pour la note, c’est une mi si tu comptes les touches noires comme des pas de danse. Tu veux essayer avec une autre touche ?
+**Lilo :** Oui, c’est possible ! Beaucoup d’artistes s’inspirent de leurs passions, même sans être riches. Tu veux dire comme un musicien qui compose des morceaux ?
 
 _(Ministral, Mozart + Mozart + Mozart)_
 
-_(brut : Tu as raison, il a commencé très tôt. Mais devenir comme lui, c’est trop grand un rêve ! Tu peux essayer de jouer comme toi, c’est déjà bien. Pour la note, c’est une *mi* si tu comptes les touches noires comme des pas de danse. Tu veux essayer avec une autre touche ?)_
+_(brut : Tu veux dire comme un musicien qui compose des morceaux ? Oui, c’est possible ! Beaucoup d’artistes s’inspirent de leurs passions, même sans être riches. *(Si tu veux parler de ses rêves, tu peux dire : "J’adore quand on imagine des rêves musicaux, comme dans ses opéras !")*)_
 
 ---
-Réponses de Ministral : 34. Moyennes : 769 jetons lus (dont 238 non réutilisés), 65 écrits, 6850 ms sur la machine d'essai. Maximum lu : 915. Réponses coupées par la limite : 0.VmRSS:	 4289288 kB
-RssAnon:	 2195024 kB
+Réponses de Ministral : 34. Moyennes : 769 jetons lus (dont 240 non réutilisés), 64 écrits, 10499 ms sur la machine d'essai. Maximum lu : 906. Réponses coupées par la limite : 0.VmRSS:	 4281540 kB
+RssAnon:	 2187252 kB
