@@ -1,0 +1,186 @@
+[
+  {
+    "titre": "Cratère météoritique",
+    "fichier": "v-cratere-meteoritique.webp",
+    "source": "https://www.usgs.gov/media/images/aerial-view-meteor-crater-color-coconino-county-arizona",
+    "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/thumbnails/image/rdj00001_cp.jpg",
+    "auteur": "David John Roddy / USGS",
+    "licence": "Public Domain",
+    "legende": "Vue aérienne de Meteor Crater, Arizona.",
+    "preuve_droits": "https://www.usgs.gov/media/images/aerial-view-meteor-crater-color-coconino-county-arizona",
+    "statut": "telecharge_a_controler_visuellement",
+    "alternative_lot61": false,
+    "dimensions_original": [
+      4157,
+      2845
+    ],
+    "dimensions": [
+      1200,
+      821
+    ],
+    "sha256_original": "a06d378a9845efcc69e3b9138f69e58858f3a693eeb3a8a1e9715f508a510285",
+    "sha256": "4144b4f7f3fe030c22ec0f7425b255f65421e0cba9452315d79e2a40af1df95d",
+    "octets": 136302
+  },
+  {
+    "titre": "Monts San Gabriel",
+    "fichier": "v-monts-san-gabriel.webp",
+    "source": "https://www.usgs.gov/media/images/san-gabriel-mountains-southern-california",
+    "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/PasadenaGlenFigure1.jpg",
+    "auteur": "Matthew A. Thomas / USGS",
+    "licence": "Public Domain",
+    "legende": "Versants des monts San Gabriel dans la forêt nationale d’Angeles, Californie.",
+    "preuve_droits": "https://www.usgs.gov/media/images/san-gabriel-mountains-southern-california",
+    "statut": "telecharge_a_controler_visuellement",
+    "alternative_lot61": false,
+    "dimensions_original": [
+      4000,
+      2517
+    ],
+    "dimensions": [
+      1200,
+      755
+    ],
+    "sha256_original": "d85f5326645f5a22e51add5dabd6f3b2a88bf6d9a155847dabd81967723ae922",
+    "sha256": "f1458949236086eba7defb283ff03096fed7d16142d1b5e9555923d3bb3199fd",
+    "octets": 293220
+  },
+  {
+    "titre": "Lamantin des Caraïbes",
+    "fichier": "v-lamantin-des-caraibes.webp",
+    "source": "https://www.fws.gov/media/florida-manatee-29",
+    "url": "https://www.fws.gov/sites/default/files/styles/max_1300x1300/public/images/2019-03/32813.jpg?itok=hm4BR0Qr",
+    "auteur": "Grayson Smith / USFWS",
+    "licence": "Public Domain",
+    "legende": "Lamantin de Floride, sous-espèce du lamantin des Caraïbes (Trichechus manatus latirostris).",
+    "preuve_droits": "https://www.fws.gov/media/florida-manatee-29",
+    "statut": "telecharge_a_controler_visuellement",
+    "alternative_lot61": true,
+    "dimensions_original": [
+      1300,
+      731
+    ],
+    "dimensions": [
+      1200,
+      675
+    ],
+    "sha256_original": "2863afd5452c6778e11a733ca11f82fd8e730d8404d3e0b910eff7b70a61dcd8",
+    "sha256": "03c95c202ea56427595b2fee1e5b0c55c58d632481b7ace1775b69d13c768bab",
+    "octets": 67556
+  },
+  {
+    "titre": "Milan des marais",
+    "fichier": "v-milan-des-marais.webp",
+    "source": "https://www.fws.gov/media/snail-kite-1",
+    "url": "https://www.fws.gov/sites/default/files/styles/max_1300x1300/public/images/2019-03/32811.jpg?itok=MUaJytqb",
+    "auteur": "Grayson Smith / USFWS",
+    "licence": "Public Domain",
+    "legende": "Milan des marais (Rostrhamus sociabilis).",
+    "preuve_droits": "https://www.fws.gov/media/snail-kite-1",
+    "statut": "telecharge_a_controler_visuellement",
+    "alternative_lot61": true,
+    "dimensions_original": [
+      1300,
+      1300
+    ],
+    "dimensions": [
+      900,
+      900
+    ],
+    "sha256_original": "e8b3f4d5db61ee6eb28a0ad5e1b93e36be7cdc1406f05a7c60553d1ae25f6006",
+    "sha256": "7308993a74e70abfc68753346b52c5640e69f437879327da63f2f226481ef458",
+    "octets": 55018
+  },
+  {
+    "titre": "Exploration sous-marine",
+    "fichier": "v-exploration-sous-marine.webp",
+    "source": "https://oceanexplorer.noaa.gov/multimedia/deep-discoverer-at-work/",
+    "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2026/09/ex2603-deep-discoverer-at-work.jpg",
+    "auteur": "NOAA Ocean Exploration, 2026 ROV Shakedown",
+    "licence": "Public Domain",
+    "legende": "Robot télécommandé Deep Discoverer explorant le mont sous-marin Dutton, près de Hawaï.",
+    "preuve_droits": "https://oceanexplorer.noaa.gov/faqs/",
+    "statut": "telecharge_a_controler_visuellement",
+    "alternative_lot61": false,
+    "dimensions_original": [
+      3000,
+      1948
+    ],
+    "dimensions": [
+      1200,
+      779
+    ],
+    "sha256_original": "70558ec5fcc2ff818a62f72543ab8960ba092f278b4c086d7745325b8c557d9c",
+    "sha256": "5482aa7b80f48f7255f6d255ed0231737399aac24dbe2541b7463b79e93be904",
+    "octets": 60006
+  },
+  {
+    "titre": "Klioutchevskoï",
+    "fichier": "v-klioutchevskoi.webp",
+    "source": "https://science.nasa.gov/earth/earth-observatory/ash-plume-from-klyuchevskaya-volcano-36882/",
+    "url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/36000/36882/kamchatka_amo_2009027_lrg.jpg",
+    "auteur": "Jeff Schmaltz / MODIS Rapid Response / NASA Goddard Space Flight Center",
+    "licence": "Public Domain",
+    "legende": "Panache de cendres du Klioutchevskoï photographié par le satellite Aqua en janvier 2009.",
+    "preuve_droits": "https://science.nasa.gov/earth/faq/",
+    "statut": "telecharge_a_controler_visuellement",
+    "alternative_lot61": false,
+    "dimensions_original": [
+      2400,
+      1800
+    ],
+    "dimensions": [
+      1200,
+      900
+    ],
+    "sha256_original": "be4dfcf0fc8d36fffad1ba0b013573b841cd6f21a474494701c5a85cdab81108",
+    "sha256": "118787716a66cbd0705787262fe95aec182c98ef34c9e23efb5234b053e1a314",
+    "octets": 352806
+  },
+  {
+    "titre": "Perseverance (rover)",
+    "fichier": "v-perseverance-rover.webp",
+    "source": "https://www.jpl.nasa.gov/images/pia26344-perseverances-selfie-with-cheyava-falls/",
+    "url": "https://d2pn8kiwq2w21t.cloudfront.net/original_images/PIA26344-Perseverance-selfie-at-Cheyava-web.jpg",
+    "auteur": "NASA/JPL-Caltech/MSSS",
+    "licence": "NASA/JPL Image Use Policy",
+    "legende": "Autoportrait du rover Perseverance sur Mars, assemblage de 62 photographies, juillet 2024.",
+    "preuve_droits": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+    "statut": "telecharge_a_controler_visuellement",
+    "alternative_lot61": false,
+    "dimensions_original": [
+      8192,
+      5818
+    ],
+    "dimensions": [
+      1200,
+      852
+    ],
+    "sha256_original": "34665192b047bcf47e0bd2db3fe2ec530081d56ac2e3755ee63f569d8b2606c7",
+    "sha256": "47622aab9b72108517fd6a4c5338da297e43f339012be612845194fb1ae0f43f",
+    "octets": 232472
+  },
+  {
+    "titre": "Mars Exploration Rover",
+    "fichier": "v-mars-exploration-rover.webp",
+    "source": "https://www.jpl.nasa.gov/images/pia07372-opportunity-self-portrait-sols-322-323/",
+    "url": "https://d2pn8kiwq2w21t.cloudfront.net/original_images/jpegPIA07372.jpg",
+    "auteur": "NASA/JPL/Cornell",
+    "licence": "NASA/JPL Image Use Policy",
+    "legende": "Autoportrait photographique du rover Opportunity montrant ses panneaux solaires, décembre 2004.",
+    "preuve_droits": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+    "statut": "telecharge_a_controler_visuellement",
+    "alternative_lot61": false,
+    "dimensions_original": [
+      8000,
+      7253
+    ],
+    "dimensions": [
+      993,
+      900
+    ],
+    "sha256_original": "59ca39652ba51241ba52eae022bf6da419e65e8d7ee8feb6eb87e432ff418028",
+    "sha256": "3fb6e75f0868b7da40e58ac8027def5cace72642912101659a39a7a7c14aff2e",
+    "octets": 94332
+  }
+]
