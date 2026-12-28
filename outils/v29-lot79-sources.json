@@ -1,0 +1,46 @@
+[
+  {
+    "titre": "Chouette de Tengmalm",
+    "fichier": "v-chouette-de-tengmalm.webp",
+    "source": "https://www.fws.gov/media/boreal-owl-2",
+    "url": "https://www.fws.gov/sites/default/files/styles/max_1300x1300/public/images/2025-02/boreal-owl-courtney-celley-4.jpg?itok=a1oNNIE0",
+    "auteur": "Courtney Celley / USFWS",
+    "legende": "Chouette de Tengmalm (Aegolius funereus), photo du 20 janvier 2025.",
+    "licence": "Public domain",
+    "preuve_droits": "https://www.fws.gov/media/boreal-owl-2",
+    "type": "photo"
+  },
+  {
+    "titre": "Céphalopode",
+    "fichier": "v-cephalopode.webp",
+    "source": "https://oceanexplorer.noaa.gov/multimedia/daily-image-media-20211217/",
+    "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2021/12/20211217-hires.jpg",
+    "auteur": "NOAA Ocean Exploration, Exploration of the Gulf of Mexico 2014",
+    "legende": "Une pieuvre dumbo (octopode cirrate), exemple de céphalopode photographié lors de l’expédition de 2014 dans le golfe du Mexique.",
+    "licence": "Public domain",
+    "preuve_droits": "https://oceanexplorer.noaa.gov/faqs/",
+    "type": "photo"
+  },
+  {
+    "titre": "Monts Hengduan",
+    "fichier": "v-monts-hengduan.webp",
+    "source": "https://science.nasa.gov/earth/earth-observatory/hengduan-mountains-china-8098/",
+    "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/8000/8098/hengduan_tmo_2000360_lrg.jpg?fit=clip&h=1200&w=1200",
+    "auteur": "Jesse Allen / NASA Earth Observatory, données MODIS/LAADS",
+    "legende": "Monts Hengduan en Chine, sommets enneigés, image satellite Terra MODIS du 25 décembre 2000.",
+    "licence": "Public domain",
+    "preuve_droits": "https://science.nasa.gov/earth/faq/",
+    "type": "photo"
+  },
+  {
+    "titre": "Rosetta (sonde spatiale)",
+    "fichier": "v-rosetta-sonde-spatiale.webp",
+    "source": "https://www.esa.int/media/rosetta-and-philae-at-comet-en-375271",
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2013/12/rosetta_and_philae_at_comet/13435611-1-eng-GB/Rosetta_and_Philae_at_comet.jpg?dl=",
+    "auteur": "ESA–C. Carreau/ATG medialab",
+    "legende": "Vue d’artiste officielle de l’ESA : Rosetta libérant Philae près de la comète 67P, schéma d’anticipation publié en 2013, pas une photographie ni une vue à l’échelle.",
+    "licence": "CC BY-SA 3.0 IGO",
+    "preuve_droits": "https://creativecommons.org/licenses/by-sa/3.0/igo/",
+    "type": "document"
+  }
+]
