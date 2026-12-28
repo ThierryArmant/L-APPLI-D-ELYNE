@@ -30,11 +30,21 @@ for i,x in enumerate(items):
     val=lambda k:clean(ii.get('extmetadata',{}).get(k,{}).get('value',''))
     licence=val('LicenseShortName')
     row={**x,'source':ii.get('descriptionurl'),'thumb':ii.get('thumburl'),'mime':ii.get('mime'),'auteur':val('Artist'),'licence':licence,'licence_url':val('LicenseUrl'),'credit_source':val('Credit'),'attribution':val('Attribution'),'description':val('ImageDescription')[:1000]}
-    if not ii.get('thumburl') or not (licence in ['Public domain','CC0'] or re.fullmatch(r'CC BY(?:-SA)? [0-9.]+',licence)) or not ii.get('mime','').startswith('image/') or ii.get('mime')=='image/svg+xml':
+    # Only an explicitly reviewed documentary diagram can use an SVG source.
+    # Wikimedia must supply a PNG thumbnail; never execute or render arbitrary SVG locally.
+    svg_source=ii.get('mime')=='image/svg+xml'
+    thumb_url=urllib.parse.urlparse(ii.get('thumburl') or '')
+    schema_png=(x.get('type_souhaite')=='schema' and thumb_url.scheme=='https'
+                and thumb_url.hostname in ('thumb.wikimedia.org','upload.wikimedia.org')
+                and thumb_url.path.lower().endswith('.png'))
+    if not ii.get('thumburl') or not (licence in ['Public domain','CC0'] or re.fullmatch(r'CC BY(?:-SA)? [0-9.]+',licence)) or not ii.get('mime','').startswith('image/') or (svg_source and not schema_png):
         print('V29_SKIPPED:'+json.dumps(row,ensure_ascii=False));continue
     try:
         raw=request(ii['thumburl'],'image/*')
-        im=ImageOps.exif_transpose(Image.open(io.BytesIO(raw))).convert('RGB')
+        with Image.open(io.BytesIO(raw)) as opened:
+            if svg_source and opened.format!='PNG':
+                raise ValueError('Le schéma SVG doit être fourni sous forme de PNG par Wikimedia')
+            im=ImageOps.exif_transpose(opened).convert('RGB')
         size=(720,720) if x['fichier'].startswith('livret-') else (960,600)
         im.thumbnail(size,Image.Resampling.LANCZOS)
         bg=Image.new('RGB',size,'#e8dfd1');bg.paste(im,((size[0]-im.width)//2,(size[1]-im.height)//2))
