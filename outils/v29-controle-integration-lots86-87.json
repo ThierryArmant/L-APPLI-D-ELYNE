@@ -1,0 +1,59 @@
+{
+  "statut": "contrôle isolé, non officiel",
+  "avant": {
+    "total": 4828,
+    "examines": 3502,
+    "school": 1993,
+    "schoolValid": 1993,
+    "viki": 2835,
+    "vikiValid": 1509
+  },
+  "apres": {
+    "total": 4828,
+    "examines": 3530,
+    "school": 1993,
+    "schoolValid": 1993,
+    "viki": 2835,
+    "vikiValid": 1537
+  },
+  "ajouts": 28,
+  "lots": {
+    "86": 18,
+    "87": 10
+  },
+  "fichiers": [
+    "v-morgiane.webp",
+    "v-pays-dogon.webp",
+    "v-tatar-de-crimee.webp",
+    "v-tribunat.webp",
+    "v-ukraine-libertaire.webp",
+    "v-clodomir.webp",
+    "v-cuirasse.webp",
+    "v-phalange-macedonienne.webp",
+    "v-blaniule-mouchetee.webp",
+    "v-laurier.webp",
+    "v-programme-vostok.webp",
+    "v-casablanca.webp",
+    "v-ebeniste.webp",
+    "v-eclipse-solaire-du-20-mars-2015.webp",
+    "v-printemps-de-prague.webp",
+    "v-tellure.webp",
+    "v-pierre-lescot.webp",
+    "v-prix-nobel-de-la-paix.webp",
+    "v-regle-de-saint-benoit.webp",
+    "v-extreme-droite.webp",
+    "v-genocide-culturel.webp",
+    "v-messie.webp",
+    "v-mafia.webp",
+    "v-enfant-illegitime.webp",
+    "v-ostracisme-grece-antique.webp",
+    "v-querelle-des-bouffons.webp",
+    "v-projet-de-troisieme-restauration.webp",
+    "v-kodomo.webp"
+  ],
+  "second_passage": 0,
+  "index_preexistant_preserve": true,
+  "compilation": false,
+  "test_tablette": false,
+  "sha256_index": "1033cb9bdf22a1c08845bf4390ead11a48c04ff75096cde6ec754d9cd7bb38c4"
+}

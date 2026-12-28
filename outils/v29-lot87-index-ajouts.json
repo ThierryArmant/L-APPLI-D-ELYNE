@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "lot": 87,
+  "images": [
+    {
+      "fichier": "v-regle-de-saint-benoit.webp",
+      "titre": "Règle de saint Benoît",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot87-schemas-pedagogiques/outils/v29-schemas-lot87.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Schéma pédagogique original : Règle de saint Benoît. Référence documentaire : https://www.abbayedesolesmes.fr/prier-lire-travailler — CC0 1.0 — représentation symbolique, non photographique.",
+      "sha256": "75b1f35f00fb5eb98cbf6ab9cd6e15be4b8b7e881c512c9e98d221d85aa0783d",
+      "pack": "vikidia-docs-v29-lot87-001.json"
+    },
+    {
+      "fichier": "v-extreme-droite.webp",
+      "titre": "Extrême droite",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot87-schemas-pedagogiques/outils/v29-schemas-lot87.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Schéma pédagogique original : Extrême droite. Référence documentaire : https://junior.universalis.fr/encyclopedie/extreme-droite-politique-francaise — CC0 1.0 — représentation symbolique, non photographique.",
+      "sha256": "ba4de96650f6bebd539513c167055c5403d44b82f8e09fa83180e1aef49b93fc",
+      "pack": "vikidia-docs-v29-lot87-002.json"
+    },
+    {
+      "fichier": "v-genocide-culturel.webp",
+      "titre": "Génocide culturel",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot87-schemas-pedagogiques/outils/v29-schemas-lot87.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Schéma pédagogique original : Génocide culturel. Référence documentaire : https://www.larousse.fr/dictionnaires/francais/ethnocide/31407 ; https://ich.unesco.org/doc/src/Guidance_note_on_ICH_policy_advice-FR.pdf#page=36 — CC0 1.0 — représentation symbolique, non photographique.",
+      "sha256": "70fd37809cb090784a39edbb81c7072e4694700ff9343102f5d0dcb34ccc3e28",
+      "pack": "vikidia-docs-v29-lot87-003.json"
+    },
+    {
+      "fichier": "v-messie.webp",
+      "titre": "Messie",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot87-schemas-pedagogiques/outils/v29-schemas-lot87.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Schéma pédagogique original : Messie. Référence documentaire : https://www.larousse.fr/dictionnaires/college/messie/25899 — CC0 1.0 — représentation symbolique, non photographique.",
+      "sha256": "8e3b62a2129b9764d0946619ec005f51e017b7c8e947896029dd47939354fefe",
+      "pack": "vikidia-docs-v29-lot87-004.json"
+    },
+    {
+      "fichier": "v-mafia.webp",
+      "titre": "Mafia",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot87-schemas-pedagogiques/outils/v29-schemas-lot87.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Schéma pédagogique original : Mafia. Référence documentaire : https://www.larousse.fr/dictionnaires/francais/mafia/48508 ; https://www.unodc.org/e4j/fr/organized-crime/module-1/key-issues/summary.html — CC0 1.0 — représentation symbolique, non photographique.",
+      "sha256": "6ecd3a2b5fd8f472fa1009ff89b08a4d672b81d80674a133866f976a13fa3ca7",
+      "pack": "vikidia-docs-v29-lot87-005.json"
+    },
+    {
+      "fichier": "v-enfant-illegitime.webp",
+      "titre": "Enfant illégitime",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot87-schemas-pedagogiques/outils/v29-schemas-lot87.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Schéma pédagogique original : Enfant illégitime. Référence documentaire : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000046371989/2026-07-24 ; https://www.vie-publique.fr/files/rapport/pdf/144000203.pdf#page=53 — CC0 1.0 — représentation symbolique, non photographique.",
+      "sha256": "00f89f6eb1fefbca411fb4ea00fa74800f63b821c6a2e12758148957ccb9aefd",
+      "pack": "vikidia-docs-v29-lot87-006.json"
+    },
+    {
+      "fichier": "v-ostracisme-grece-antique.webp",
+      "titre": "Ostracisme (Grèce antique)",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot87-schemas-pedagogiques/outils/v29-schemas-lot87.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Schéma pédagogique original : Ostracisme (Grèce antique). Référence documentaire : https://www.dictionnaire-academie.fr/article/A9O0903 — CC0 1.0 — représentation symbolique, non photographique.",
+      "sha256": "5336172d4a80bb15cab3dec41f7d745eab1af527590e704b7e11f5ad473ccdb4",
+      "pack": "vikidia-docs-v29-lot87-007.json"
+    },
+    {
+      "fichier": "v-querelle-des-bouffons.webp",
+      "titre": "Querelle des Bouffons",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot87-schemas-pedagogiques/outils/v29-schemas-lot87.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Schéma pédagogique original : Querelle des Bouffons. Référence documentaire : https://catalogue.bnf.fr/ark:/12148/cb12132184v ; https://www.operadeparis.fr/apropos/histoire/premiere-salle-du-palais-royal — CC0 1.0 — représentation symbolique, non photographique.",
+      "sha256": "cb75e41988930dc9a0da83a625881159bb7cfb6f2246d299c73e25f9e759d347",
+      "pack": "vikidia-docs-v29-lot87-008.json"
+    },
+    {
+      "fichier": "v-projet-de-troisieme-restauration.webp",
+      "titre": "Projet de Troisième Restauration",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot87-schemas-pedagogiques/outils/v29-schemas-lot87.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Schéma pédagogique original : Projet de Troisième Restauration. Référence documentaire : https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/troisieme-republique/la-crise-du-16-mai-1877 — CC0 1.0 — représentation symbolique, non photographique.",
+      "sha256": "cd853c42da11a34dba6ba3ea2556d84d53f16440f1dc9d4a0a013b5786810bb5",
+      "pack": "vikidia-docs-v29-lot87-009.json"
+    },
+    {
+      "fichier": "v-kodomo.webp",
+      "titre": "Kodomo",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot87-schemas-pedagogiques/outils/v29-schemas-lot87.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Schéma pédagogique original : Kodomo. Référence documentaire : https://md17.charente-maritime.fr/images/Anim-Outils/expositions/Par_le_pouvoir_du_manga/livret_pouvoir_du_Manga_types_lexique_1.pdf#page=3 — CC0 1.0 — représentation symbolique, non photographique.",
+      "sha256": "ef12ff6deefd7b50036e3d05dc0c911b0dc256bf7037d0d312b6b318acf35812",
+      "pack": "vikidia-docs-v29-lot87-010.json"
+    }
+  ]
+}
