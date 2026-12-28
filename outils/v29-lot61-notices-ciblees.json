@@ -1,0 +1,441 @@
+[
+  {
+    "titre": "Le Monde de Sophie",
+    "fichier": "v-monde-de-sophie.webp",
+    "commons": "Jostein Gaarder 2019.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Jostein_Gaarder_2019.jpg",
+    "legende_proposee": "Auteur du roman, Jostein Gaarder, au salon du livre de Francfort en 2019.",
+    "licence_notice": "CC BY-SA 4.0",
+    "auteur_notice": "Christoph Kockelmann",
+    "type_document": "contexte",
+    "statut": "notice_a_verifier",
+    "controle_requis": [
+      "fichier téléchargé et décodable",
+      "auteur et licence exacte vérifiés en API/notice primaire",
+      "contrôle visuel sujet et lisibilité",
+      "SHA-256",
+      "aucune collision avec index et réservations",
+      "valider intérêt documentaire, légende précise ; ne pas présenter comme portrait du personnage fictif"
+    ]
+  },
+  {
+    "titre": "Le Lac des cygnes",
+    "fichier": "v-lac-des-cygnes.webp",
+    "commons": "Swanlake001.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Swanlake001.jpg",
+    "legende_proposee": "Zenaida Yanowsky dans le rôle d’Odette, Royal Opera House, 2007.",
+    "licence_notice": "CC BY 2.0",
+    "auteur_notice": "scillystuff",
+    "type_document": "spectacle",
+    "statut": "notice_a_verifier",
+    "controle_requis": [
+      "fichier téléchargé et décodable",
+      "auteur et licence exacte vérifiés en API/notice primaire",
+      "contrôle visuel sujet et lisibilité",
+      "SHA-256",
+      "aucune collision avec index et réservations"
+    ]
+  },
+  {
+    "titre": "L'Enfant et les Sortilèges",
+    "fichier": "v-l-enfant-et-les-sortileges.webp",
+    "commons": "Colette and Maurice Ravel's L'enfant et les sortilèges, 1st scene.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Colette_and_Maurice_Ravel's_L'enfant_et_les_sortil%C3%A8ges%2C_1st_scene.jpg",
+    "legende_proposee": "Première scène de la production parisienne de 1926, document Gallica restauré.",
+    "licence_notice": "Public domain",
+    "auteur_notice": "Anonyme, Durand et Cie ; restauration Adam Cuerden",
+    "type_document": "archive",
+    "statut": "notice_a_verifier",
+    "controle_requis": [
+      "fichier téléchargé et décodable",
+      "auteur et licence exacte vérifiés en API/notice primaire",
+      "contrôle visuel sujet et lisibilité",
+      "SHA-256",
+      "aucune collision avec index et réservations"
+    ]
+  },
+  {
+    "titre": "Le Petit Nicolas",
+    "fichier": "v-petit-nicolas.webp",
+    "commons": "René Goscinny.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ren%C3%A9_Goscinny.jpg",
+    "legende_proposee": "René Goscinny, auteur des récits du Petit Nicolas.",
+    "licence_notice": "CC0",
+    "auteur_notice": "Nationaal Archief (photographe à confirmer)",
+    "type_document": "contexte",
+    "statut": "notice_a_verifier",
+    "controle_requis": [
+      "fichier téléchargé et décodable",
+      "auteur et licence exacte vérifiés en API/notice primaire",
+      "contrôle visuel sujet et lisibilité",
+      "SHA-256",
+      "aucune collision avec index et réservations",
+      "valider intérêt documentaire, légende précise ; ne pas présenter comme portrait du personnage fictif"
+    ]
+  },
+  {
+    "titre": "Marsupilami",
+    "fichier": "v-marsupilami.webp",
+    "commons": "André Franquin, tekenaar strip Guust Flater, 1979 - 29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Andr%C3%A9_Franquin%2C_tekenaar_strip_Guust_Flater%2C_1979_-_29.jpg",
+    "legende_proposee": "André Franquin, créateur du Marsupilami, photographié en 1979.",
+    "licence_notice": "CC0",
+    "auteur_notice": "Noord-Hollands Archief / Fotoburo de Boer",
+    "type_document": "contexte",
+    "statut": "notice_a_verifier",
+    "controle_requis": [
+      "fichier téléchargé et décodable",
+      "auteur et licence exacte vérifiés en API/notice primaire",
+      "contrôle visuel sujet et lisibilité",
+      "SHA-256",
+      "aucune collision avec index et réservations",
+      "valider intérêt documentaire, légende précise ; ne pas présenter comme portrait du personnage fictif"
+    ]
+  },
+  {
+    "titre": "James Bond",
+    "fichier": "v-james-bond.webp",
+    "commons": "Ian Fleming Blue Plaquet.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ian_Fleming_Blue_Plaquet.jpg",
+    "legende_proposee": "Plaque commémorative de l’écrivain Ian Fleming, créateur de James Bond, à Londres.",
+    "licence_notice": "CC BY-SA 3.0",
+    "auteur_notice": "Iomega",
+    "type_document": "contexte",
+    "statut": "notice_a_verifier",
+    "controle_requis": [
+      "fichier téléchargé et décodable",
+      "auteur et licence exacte vérifiés en API/notice primaire",
+      "contrôle visuel sujet et lisibilité",
+      "SHA-256",
+      "aucune collision avec index et réservations",
+      "valider intérêt documentaire, légende précise ; ne pas présenter comme portrait du personnage fictif"
+    ]
+  },
+  {
+    "titre": "Le Seigneur des anneaux",
+    "fichier": "v-seigneur-des-anneaux.webp",
+    "commons": "JRR Tolkien plaque Jan 2022.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:JRR_Tolkien_plaque_Jan_2022.jpg",
+    "legende_proposee": "Plaque de la maison de J. R. R. Tolkien à Leeds, rappelant l’auteur du Seigneur des anneaux.",
+    "licence_notice": "CC BY-SA 4.0",
+    "auteur_notice": "Chemical Engineer",
+    "type_document": "contexte",
+    "statut": "notice_a_verifier",
+    "controle_requis": [
+      "fichier téléchargé et décodable",
+      "auteur et licence exacte vérifiés en API/notice primaire",
+      "contrôle visuel sujet et lisibilité",
+      "SHA-256",
+      "aucune collision avec index et réservations",
+      "valider intérêt documentaire, légende précise ; ne pas présenter comme portrait du personnage fictif"
+    ]
+  },
+  {
+    "titre": "Oui-Oui",
+    "fichier": "v-oui-oui.webp",
+    "commons": "Blyton blue plaque.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Blyton_blue_plaque.jpg",
+    "legende_proposee": "Plaque commémorative d’Enid Blyton, créatrice de Oui-Oui.",
+    "licence_notice": "CC BY-SA 3.0",
+    "auteur_notice": "Ash",
+    "type_document": "contexte",
+    "statut": "notice_a_verifier",
+    "controle_requis": [
+      "fichier téléchargé et décodable",
+      "auteur et licence exacte vérifiés en API/notice primaire",
+      "contrôle visuel sujet et lisibilité",
+      "SHA-256",
+      "aucune collision avec index et réservations",
+      "valider intérêt documentaire, légende précise ; ne pas présenter comme portrait du personnage fictif"
+    ]
+  },
+  {
+    "titre": "Le Chant des partisans",
+    "fichier": "v-chant-des-partisans.webp",
+    "commons": "2015-11-21 10-29-08 commemo-71e.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:2015-11-21_10-29-08_commemo-71e.jpg",
+    "legende_proposee": "Interprétation du Chant des partisans lors de la commémoration de la Libération de Belfort en 2015 (photo silencieuse).",
+    "licence_notice": "CC BY-SA 4.0",
+    "auteur_notice": "à confirmer",
+    "type_document": "contexte",
+    "statut": "notice_a_verifier",
+    "controle_requis": [
+      "fichier téléchargé et décodable",
+      "auteur et licence exacte vérifiés en API/notice primaire",
+      "contrôle visuel sujet et lisibilité",
+      "SHA-256",
+      "aucune collision avec index et réservations",
+      "valider intérêt documentaire, légende précise ; ne pas présenter comme portrait du personnage fictif"
+    ]
+  },
+  {
+    "titre": "Aigle des singes",
+    "fichier": "v-aigle-des-singes.webp",
+    "commons": "Philippine eagle Pithecophaga jefferyi.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Philippine_eagle_Pithecophaga_jefferyi.jpg",
+    "legende_proposee": "Aigle des singes (Pithecophaga jefferyi).",
+    "licence_notice": "CC BY 2.0",
+    "auteur_notice": "shankar s.",
+    "type_document": "photo",
+    "statut": "notice_a_verifier",
+    "controle_requis": [
+      "fichier téléchargé et décodable",
+      "auteur et licence exacte vérifiés en API/notice primaire",
+      "contrôle visuel sujet et lisibilité",
+      "SHA-256",
+      "aucune collision avec index et réservations"
+    ]
+  },
+  {
+    "titre": "Chinchard",
+    "fichier": "v-chinchard.webp",
+    "commons": "Trachurus trachurus at Whirlpool cove.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Trachurus_trachurus_at_Whirlpool_cove.jpg",
+    "legende_proposee": "Chinchard commun (Trachurus trachurus).",
+    "licence_notice": "CC BY-SA 4.0",
+    "auteur_notice": "à confirmer",
+    "type_document": "photo",
+    "statut": "notice_a_verifier",
+    "controle_requis": [
+      "fichier téléchargé et décodable",
+      "auteur et licence exacte vérifiés en API/notice primaire",
+      "contrôle visuel sujet et lisibilité",
+      "SHA-256",
+      "aucune collision avec index et réservations"
+    ]
+  },
+  {
+    "titre": "Coati brun",
+    "fichier": "v-coati-brun.webp",
+    "commons": "South American coati (Nasua nasua).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:South_American_coati_(Nasua_nasua).jpg",
+    "legende_proposee": "Coati brun (Nasua nasua).",
+    "licence_notice": "CC BY-SA (version à confirmer)",
+    "auteur_notice": "à confirmer",
+    "type_document": "photo",
+    "statut": "notice_a_verifier",
+    "controle_requis": [
+      "fichier téléchargé et décodable",
+      "auteur et licence exacte vérifiés en API/notice primaire",
+      "contrôle visuel sujet et lisibilité",
+      "SHA-256",
+      "aucune collision avec index et réservations"
+    ]
+  },
+  {
+    "titre": "Couleuvre à collier",
+    "fichier": "v-couleuvre-a-collier.webp",
+    "commons": "Grass Snake - Natrix natrix.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Grass_Snake_-_Natrix_natrix.jpg",
+    "legende_proposee": "Couleuvre à collier (Natrix natrix) ; vérifier taxonomie actualisée et lieu de prise de vue.",
+    "licence_notice": "CC BY 2.0",
+    "auteur_notice": "à confirmer",
+    "type_document": "photo",
+    "statut": "notice_a_verifier",
+    "controle_requis": [
+      "fichier téléchargé et décodable",
+      "auteur et licence exacte vérifiés en API/notice primaire",
+      "contrôle visuel sujet et lisibilité",
+      "SHA-256",
+      "aucune collision avec index et réservations"
+    ]
+  },
+  {
+    "titre": "Fou de Grant",
+    "fichier": "v-fou-de-grant.webp",
+    "commons": "Nazca Booby (Sula granti) (20481484549).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Nazca_Booby_(Sula_granti)_(20481484549).jpg",
+    "legende_proposee": "Fou de Grant (Sula granti) aux Galápagos.",
+    "licence_notice": "à confirmer",
+    "auteur_notice": "Lip Kee",
+    "type_document": "photo",
+    "statut": "notice_a_verifier",
+    "controle_requis": [
+      "fichier téléchargé et décodable",
+      "auteur et licence exacte vérifiés en API/notice primaire",
+      "contrôle visuel sujet et lisibilité",
+      "SHA-256",
+      "aucune collision avec index et réservations"
+    ]
+  },
+  {
+    "titre": "Milan des marais",
+    "fichier": "v-milan-des-marais.webp",
+    "commons": "Rostrhamus sociabilis.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Rostrhamus_sociabilis.jpg",
+    "legende_proposee": "Milan des marais (Rostrhamus sociabilis), Brésil.",
+    "licence_notice": "CC BY-SA 2.0",
+    "auteur_notice": "à confirmer",
+    "type_document": "photo",
+    "statut": "notice_a_verifier",
+    "controle_requis": [
+      "fichier téléchargé et décodable",
+      "auteur et licence exacte vérifiés en API/notice primaire",
+      "contrôle visuel sujet et lisibilité",
+      "SHA-256",
+      "aucune collision avec index et réservations"
+    ]
+  },
+  {
+    "titre": "Triton ponctué",
+    "fichier": "v-triton-ponctue.webp",
+    "commons": "TriturusVulgarisLarva2.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:TriturusVulgarisLarva2.JPG",
+    "legende_proposee": "Larve du triton ponctué (Lissotriton vulgaris) — à retenir seulement si suffisamment détaillée.",
+    "licence_notice": "CC BY-SA 2.5",
+    "auteur_notice": "à confirmer",
+    "type_document": "photo",
+    "statut": "notice_a_verifier",
+    "controle_requis": [
+      "fichier téléchargé et décodable",
+      "auteur et licence exacte vérifiés en API/notice primaire",
+      "contrôle visuel sujet et lisibilité",
+      "SHA-256",
+      "aucune collision avec index et réservations"
+    ]
+  },
+  {
+    "titre": "Iguane rose",
+    "fichier": "v-iguane-rose.webp",
+    "commons": "Foto de Iguana terrestre rosada (Conolophus marthae).png",
+    "source": "https://commons.wikimedia.org/wiki/File:Foto_de_Iguana_terrestre_rosada_(Conolophus_marthae).png",
+    "legende_proposee": "Iguane rose des Galápagos — identification et provenance récente à contrôler.",
+    "licence_notice": "CC BY-SA (version à confirmer)",
+    "auteur_notice": "ZOOVANCHO180",
+    "type_document": "photo",
+    "statut": "notice_a_verifier",
+    "controle_requis": [
+      "fichier téléchargé et décodable",
+      "auteur et licence exacte vérifiés en API/notice primaire",
+      "contrôle visuel sujet et lisibilité",
+      "SHA-256",
+      "aucune collision avec index et réservations"
+    ]
+  },
+  {
+    "titre": "Durian",
+    "fichier": "v-durian.webp",
+    "commons": "Malvales - Durio zibethinus - 2.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Malvales_-_Durio_zibethinus_-_2.jpg",
+    "legende_proposee": "Durians (Durio zibethinus) sur un marché de Londres.",
+    "licence_notice": "CC BY-SA 4.0",
+    "auteur_notice": "Emőke Dénes",
+    "type_document": "photo",
+    "statut": "notice_a_verifier",
+    "controle_requis": [
+      "fichier téléchargé et décodable",
+      "auteur et licence exacte vérifiés en API/notice primaire",
+      "contrôle visuel sujet et lisibilité",
+      "SHA-256",
+      "aucune collision avec index et réservations"
+    ]
+  },
+  {
+    "titre": "Figuier",
+    "fichier": "v-figuier.webp",
+    "commons": "Common Fig 01.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Common_Fig_01.jpg",
+    "legende_proposee": "Figuier commun (Ficus carica) portant des fruits.",
+    "licence_notice": "CC BY-SA 3.0",
+    "auteur_notice": "à confirmer",
+    "type_document": "photo",
+    "statut": "notice_a_verifier",
+    "controle_requis": [
+      "fichier téléchargé et décodable",
+      "auteur et licence exacte vérifiés en API/notice primaire",
+      "contrôle visuel sujet et lisibilité",
+      "SHA-256",
+      "aucune collision avec index et réservations"
+    ]
+  },
+  {
+    "titre": "Noyer",
+    "fichier": "v-noyer.webp",
+    "commons": "Juglans regia young.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Juglans_regia_young.jpg",
+    "legende_proposee": "Jeune noyer commun (Juglans regia).",
+    "licence_notice": "CC BY-SA (version à confirmer)",
+    "auteur_notice": "Moinats",
+    "type_document": "photo",
+    "statut": "notice_a_verifier",
+    "controle_requis": [
+      "fichier téléchargé et décodable",
+      "auteur et licence exacte vérifiés en API/notice primaire",
+      "contrôle visuel sujet et lisibilité",
+      "SHA-256",
+      "aucune collision avec index et réservations"
+    ]
+  },
+  {
+    "titre": "Palmier à huile",
+    "fichier": "v-palmier-a-huile.webp",
+    "commons": "Elaeis guineensis MS 4765.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Elaeis_guineensis_MS_4765.JPG",
+    "legende_proposee": "Fruits du palmier à huile (Elaeis guineensis), Sénégal.",
+    "licence_notice": "CC BY-SA 2.5",
+    "auteur_notice": "à confirmer",
+    "type_document": "photo",
+    "statut": "notice_a_verifier",
+    "controle_requis": [
+      "fichier téléchargé et décodable",
+      "auteur et licence exacte vérifiés en API/notice primaire",
+      "contrôle visuel sujet et lisibilité",
+      "SHA-256",
+      "aucune collision avec index et réservations"
+    ]
+  },
+  {
+    "titre": "Poisson-loup",
+    "fichier": "v-poisson-loup.webp",
+    "commons": "Anarhichas lupus 2.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Anarhichas_lupus_2.jpg",
+    "legende_proposee": "Poisson-loup (Anarhichas lupus), Cornouailles.",
+    "licence_notice": "CC BY-SA 4.0",
+    "auteur_notice": "Emőke Dénes",
+    "type_document": "photo",
+    "statut": "notice_a_verifier",
+    "controle_requis": [
+      "fichier téléchargé et décodable",
+      "auteur et licence exacte vérifiés en API/notice primaire",
+      "contrôle visuel sujet et lisibilité",
+      "SHA-256",
+      "aucune collision avec index et réservations"
+    ]
+  },
+  {
+    "titre": "Airbus A350 XWB",
+    "fichier": "v-airbus-a350-xwb.webp",
+    "commons": "A350XWB-Demo.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:A350XWB-Demo.jpg",
+    "legende_proposee": "Airbus A350 XWB.",
+    "licence_notice": "CC BY-SA 4.0",
+    "auteur_notice": "FlugKerl2",
+    "type_document": "photo",
+    "statut": "notice_a_verifier",
+    "controle_requis": [
+      "fichier téléchargé et décodable",
+      "auteur et licence exacte vérifiés en API/notice primaire",
+      "contrôle visuel sujet et lisibilité",
+      "SHA-256",
+      "aucune collision avec index et réservations"
+    ]
+  },
+  {
+    "titre": "Lamantin des Caraïbes",
+    "fichier": "v-lamantin-des-caraibes.webp",
+    "commons": "Zooparc de Beauval Lamantin.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Zooparc_de_Beauval_Lamantin.jpg",
+    "legende_proposee": "Jeune lamantin des Caraïbes au zoo de Beauval.",
+    "licence_notice": "CC BY-SA 3.0",
+    "auteur_notice": "à confirmer",
+    "type_document": "photo",
+    "statut": "notice_a_verifier",
+    "controle_requis": [
+      "fichier téléchargé et décodable",
+      "auteur et licence exacte vérifiés en API/notice primaire",
+      "contrôle visuel sujet et lisibilité",
+      "SHA-256",
+      "aucune collision avec index et réservations"
+    ]
+  }
+]
