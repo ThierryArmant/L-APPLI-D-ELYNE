@@ -14,5 +14,5 @@ jobs:
           node tests-sherpa/test-album-culture-lot34.cjs
           node tests-sherpa/test-album-culture-lot32.cjs
           node tests-sherpa/test-livret.cjs
-          node tests-sherpa/test-livret-egypte.cjs
-          ls tests-sherpa/test-album*.cjs
+          node tests-sherpa/test-livret-egypte-photos-lot1.cjs
+          node tests-sherpa/test-album-culture-lot28.cjs
