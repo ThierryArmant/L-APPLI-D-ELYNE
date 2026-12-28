@@ -1,0 +1,1833 @@
+{
+  "lot": 54,
+  "statut": "Précontrôle automatique des notices archivées ; pas une validation juridique ou visuelle individuelle",
+  "total": 114,
+  "domaine_public": 56,
+  "signalements": 73,
+  "visuels_signales": 80,
+  "fichiers": [
+    {
+      "sujet": "Ansériforme",
+      "fichier": "v-anseriforme.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Netta_rufina_m2.jpg",
+      "auteur": "",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "",
+      "sha256": "508fcfe4f6aa5dc749dbcac6e9a77c4e3367f3b32ade65aa75690bf94f7c4ef8",
+      "pretri_visuel": [
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle.",
+        "Provenance de la copie numérique à compléter sur la notice."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "provenance originale absente",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Autriche-Hongrie",
+      "fichier": "v-autriche-hongrie.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Austro-Hungarian_Monarchy_(1914).svg",
+      "auteur": "TRAJAN 117",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "provenance": "This  vector image  includes elements that have been taken or adapted from this file:",
+      "sha256": "bbb6980ca5264d6934887552541523d05a4bdfcf0878de3a59dbb3dfdf1c7347",
+      "pretri_visuel": [
+        "Fond noir sur rendu de SVG : vérifier la transparence d’origine et refaire sur blanc si nécessaire."
+      ],
+      "flags": []
+    },
+    {
+      "sujet": "Averroès",
+      "fichier": "v-averroes.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:AverroesColor.jpg",
+      "auteur": "",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "",
+      "sha256": "63a86b32c4aa7afbdc185d89c03383c88ad0f224e53e960ac6564ecb3eec8762",
+      "pretri_visuel": [
+        "Sujet de petite taille au centre d'un cadre beige ; vérifier la résolution du fichier d'origine et recadrer/redimensionner si possible.",
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle.",
+        "Provenance de la copie numérique à compléter sur la notice."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "provenance originale absente",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Bac à sable",
+      "fichier": "v-bac-a-sable.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Sandpit.jpg",
+      "auteur": "",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "",
+      "sha256": "231fe18e15b3a985976bc5f09eb464ec369f32f750a129c0548a67a720acb755",
+      "pretri_visuel": [
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle.",
+        "Provenance de la copie numérique à compléter sur la notice."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "provenance originale absente",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Baie de Baffin",
+      "fichier": "v-baie-de-baffin.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Baffin_Bay_map-fr.svg",
+      "auteur": "Sardon",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "travail personnel (own work) from  Image:Canada (geolocalisation).svg",
+      "sha256": "12d1836256cd1684d6078f270810e2242c3b0c8aa82d8f73597ce8e18f05ae0f",
+      "pretri_visuel": [],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Banc (siège)",
+      "fichier": "v-banc-siege.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Settle_of_Carved_Oak.jpg",
+      "auteur": "",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "",
+      "sha256": "65263eb6ce346121c89f8e56e3f8aea28ba558a94b9b452df41b21a573e824e0",
+      "pretri_visuel": [
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle.",
+        "Provenance de la copie numérique à compléter sur la notice."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "provenance originale absente",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Bantoustan",
+      "fichier": "v-bantoustan.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:South_Africa_%26_South_West_Africa_Bantustans_Map.svg",
+      "auteur": "DrRandomFactor",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "provenance": "Own work",
+      "sha256": "49ecac0f395f793c671de0a7b58565434cf1f156ee3df7ad185445ab4e78f7f4",
+      "pretri_visuel": [
+        "Fond noir sur rendu de SVG : vérifier la transparence d’origine et refaire sur blanc si nécessaire."
+      ],
+      "flags": []
+    },
+    {
+      "sujet": "Basque",
+      "fichier": "v-basque.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Basque_%25_(most_recent).svg",
+      "auteur": "Enekorga",
+      "licence": "CC0",
+      "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "provenance": "Own work",
+      "sha256": "45a4291db4ec0145f6a13e860be3f011c70137643ec1db346b76d0c798c64342",
+      "pretri_visuel": [
+        "Fond noir sur rendu de SVG : vérifier la transparence d’origine et refaire sur blanc si nécessaire."
+      ],
+      "flags": [
+        "CC0 : confirmer que le déposant a les droits sur l'œuvre reproduite"
+      ]
+    },
+    {
+      "sujet": "Bataille de Salamine",
+      "fichier": "v-bataille-de-salamine.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Salamine_battle_map-fr.svg",
+      "auteur": "Pinpin",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "provenance": "Own Work made with Inkscape from  Image:Salamine.png  and  Image:Saronic Gulf map-fr.svg",
+      "sha256": "0248e370b2a87f129e04d22efb09b3be3c17167f9118dff97fd68d1429692b53",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Bathyscaphe",
+      "fichier": "v-bathyscaphe.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Bathyscaphe_Trieste_thumbnail.png",
+      "auteur": "",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "",
+      "sha256": "5e5ee2521fa547c9e3835b4945010eb89108323cbb80994cd2d429ae4e2f36fe",
+      "pretri_visuel": [
+        "Sujet de petite taille au centre d'un cadre beige ; vérifier la résolution du fichier d'origine et recadrer/redimensionner si possible.",
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle.",
+        "Provenance de la copie numérique à compléter sur la notice."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "provenance originale absente",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Benito Mussolini",
+      "fichier": "v-benito-mussolini.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Mussolini_mezzobusto.jpg",
+      "auteur": "",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "",
+      "sha256": "4d5e8f51264ae7625390e056f54620c25b04a55ad37cd8ac7b2e243d5efec784",
+      "pretri_visuel": [
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle.",
+        "Provenance de la copie numérique à compléter sur la notice."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "provenance originale absente",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Bouenza",
+      "fichier": "v-bouenza.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Bouenza_in_Congo.svg",
+      "auteur": "TUBS",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "provenance": "This  vector image  includes elements that have been taken or adapted from this file:",
+      "sha256": "a16644fb38b19cfc4c8ba95655623592a52556d0ed4a857d36f2a9131c62122d",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Capitale-Nationale",
+      "fichier": "v-capitale-nationale.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Capitale-Nationale_in_Quebec.svg",
+      "auteur": "Judicieux",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "provenance": "Own work",
+      "sha256": "6f8b1e40219573b0631a90232b9835116a2eeb59a1d761e7e3742846615a2920",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Chaîne des Cascades",
+      "fichier": "v-chaine-des-cascades.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Cascade_Range_topographic_map-fr.svg",
+      "auteur": "Bourrichon  -  fr:Bourrichon",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "provenance": "Own work ;\n  Coast :  NASA Shuttle Radar Topography Mission  (SRTM3 v.2) (public domain) edited with  3DEM , vectorized with  Inkscape  ; \n Rivers :  USGS Hydro1K  édited with  Quantum GIS  \n Topography and bathymetry : NGDC  ETOPO1  edited with  Global Mapper 9  (dlgv32pro limited edition), de l'United States Geological Survey (USGS); \n Cities, roads, lakes :  Demis  add-on for World Wind (see the  approval e-mail  and the  Demis forum ) ; \n Scale symbol :  Image:Scale_kilometres_miles_svg.svg  de  Sémhur , under \"Public domain\" \n Locator map from  File:United States (orthographic projection).svg  \n Others symbols from  File:Maps template-fr.svg  \n Equidistant conic Albers projection ; WGS84 datum ; shaded relief (image of N-W lightning position) ; \n  Note  : The shaded relief is a raster image embedded in the SVG file.",
+      "sha256": "7b0879fd608b2f005b8a7435c7e1212a8f66732875da3566971751594348c703",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Charles d'Orléans (1394-1465)",
+      "fichier": "v-charles-d-orleans-1394-1465.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Charles_d%27Orl%C3%A9ans.png",
+      "auteur": "",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "Archives Nationales",
+      "sha256": "95378fe7fda75572a043a257713261399c76ab7a2b03ce093bfa1ce840bfebdb",
+      "pretri_visuel": [
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Charte constitutionnelle de 1814",
+      "fichier": "v-charte-constitutionnelle-de-1814.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Charte_constitutionnelle_du_4_juin_1814._Page_1_-_Archives_Nationales_-_AE-I-29.jpg",
+      "auteur": "",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "This file was provided to Wikimedia Commons by the  Archives Nationales  as part of a cooperation project with  Wikimédia France .",
+      "sha256": "3fc9b11cd51e7afe218d5837a6768588b022987f8ae71c4eca858c3eed56267e",
+      "pretri_visuel": [
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Chongqing",
+      "fichier": "v-chongqing.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Chongqing_in_China_(%2Ball_claims_hatched).svg",
+      "auteur": "TUBS",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "provenance": "This  vector image  includes elements that have been taken or adapted from this file:",
+      "sha256": "8aa6bdb7ea6da9bfd316085c5205c02e9b1837efa8e065a31b50f21380f93397",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Comté de Nice",
+      "fichier": "v-comte-de-nice.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Comt%C3%A9_de_Nice.svg",
+      "auteur": "Notscott  pour la version initiale,  Theon  pour la présente version modifiée.",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "provenance": "File:County_of_nice.svg",
+      "sha256": "903e9bbf514ceacdee393744acefe21b21dc6c24234d75bedc3c8445e3a7dcf2",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Conférence de Bandung",
+      "fichier": "v-conference-de-bandung.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Bandung-Staaten_1955.svg",
+      "auteur": "Furfur",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "provenance": "This file was derived from:   Afghanistan on the globe (Afro-Eurasia centered).svg",
+      "sha256": "f3b2e233c296b7b8ef6667bf058c841f29d94e32f675d4ad7014d85836aee1f3",
+      "pretri_visuel": [
+        "Fond noir sur rendu de SVG : vérifier la transparence d’origine et refaire sur blanc si nécessaire."
+      ],
+      "flags": []
+    },
+    {
+      "sujet": "Confucius",
+      "fichier": "v-confucius.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Konfuzius-1770.jpg",
+      "auteur": "",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "Confucius, gouache on paper, c. 1770 . Encyclopedia Britannica.",
+      "sha256": "5b22eae82c670d54ecc97a35cfb6d2aa3bc9211cdbf3948394bf1805411cfc96",
+      "pretri_visuel": [
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Constitution de l'an I",
+      "fichier": "v-constitution-de-l-an-i.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Constitution_de_1793._Page_4_-_Archives_Nationales_-_AE-I-10-4.jpg",
+      "auteur": "",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "This file was provided to Wikimedia Commons by the  Archives Nationales  as part of a cooperation project with  Wikimédia France .",
+      "sha256": "4e17dc9161d511583a798803dbf5ff4d8e774d4567ff6fa1c97a70020b91f549",
+      "pretri_visuel": [
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Constitution française de 1791",
+      "fichier": "v-constitution-francaise-de-1791.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Constitution_de_1791._Page_1_-_Archives_Nationales_-_AE-I-10-1.jpg",
+      "auteur": "",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "This file was provided to Wikimedia Commons by the  Archives Nationales  as part of a cooperation project with  Wikimédia France .",
+      "sha256": "541ee2f7ff8f16882489887fe824753b31bb15270fabd503b5c6e985aa2ffa7b",
+      "pretri_visuel": [
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Convention internationale des droits de l'enfant",
+      "fichier": "v-convention-internationale-des-droits-de-l-enfant.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Convention_on_the_Rights_of_the_Child.svg",
+      "auteur": "L.tak",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "provenance": "Own work",
+      "sha256": "894cdc758c93060e6c8eec5329b8e8bed30b3ca25b34acd29c9bbc7571118dc0",
+      "pretri_visuel": [
+        "Fond noir sur rendu de SVG : vérifier la transparence d’origine et refaire sur blanc si nécessaire."
+      ],
+      "flags": []
+    },
+    {
+      "sujet": "Croix (symbole)",
+      "fichier": "v-croix-symbole.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Cross2.svg",
+      "auteur": "Users  Eliashc ,  Reddi ,  Nixdorf  on  en.wikipedia .  Shizhao  to svg;  Indolences  svg manually",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "Image:Cross2.png",
+      "sha256": "5676bf6bf5bc15b77eb5b4d280b1b98a5d9cf69c40f05392d8aefd96d3930084",
+      "pretri_visuel": [
+        "Fond noir sur rendu de SVG : vérifier la transparence d’origine et refaire sur blanc si nécessaire.",
+        "Croix invisible sur fond entièrement noir ; reprendre le PNG d'origine et composer sur fond blanc."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Cuvette (département)",
+      "fichier": "v-cuvette-departement.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Cuvette_in_Congo.svg",
+      "auteur": "TUBS",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "provenance": "This  vector image  includes elements that have been taken or adapted from this file:",
+      "sha256": "6b3544ffdce75943c4bc95def2ebc09dd08062eaf004533cfbf6cbc586241299",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Cuvette-Ouest",
+      "fichier": "v-cuvette-ouest.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Cuvette-Ouest_in_Congo.svg",
+      "auteur": "TUBS",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "provenance": "This  vector image  includes elements that have been taken or adapted from this file:",
+      "sha256": "b67f87e385bf0a52a45f19d618c77ab240233696d366cedd8aa074bfc1588b0b",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Despotat de Morée",
+      "fichier": "v-despotat-de-moree.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Despotate_of_Morea_1450.svg",
+      "auteur": "MapMaster",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "provenance": "Own work",
+      "sha256": "a8529c8a289297177e7ef0f14b973f4a49887a30923ecea2f8a07fcf2760f9b6",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Douze tribus d'Israël",
+      "fichier": "v-douze-tribus-d-israel.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:12_tribus_de_Israel_fr.svg",
+      "auteur": "Translated by   Chamberi",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "provenance": "File:12 tribus de Israel.svg",
+      "sha256": "2292f18c812d771d74c72717c8be5ec52c44b50116bd58416e330ba3abce7158",
+      "pretri_visuel": [
+        "Fond noir sur rendu de SVG : vérifier la transparence d’origine et refaire sur blanc si nécessaire."
+      ],
+      "flags": []
+    },
+    {
+      "sujet": "Drapeau du Portugal",
+      "fichier": "v-drapeau-du-portugal.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Portugal_(official).svg",
+      "auteur": "Original:   Columbano Bordalo Pinheiro   Vector:    Vítor Luís Rodrigues, António Martins-Tuválkin",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "Símbolos Nacionais",
+      "sha256": "151c691b1dcde784aa0175b5fa14c2c83767002665e73aa90707e661587d03d7",
+      "pretri_visuel": [],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Duché de Bourgogne",
+      "fichier": "v-duche-de-bourgogne.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Bourgogne_in_France_(1789).svg",
+      "auteur": "Milenioscuro",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "provenance": "Own work",
+      "sha256": "7f6bf02c0e0e60ae13d40732ac699c1e071ed72c073bd4424f28459857c2a26f",
+      "pretri_visuel": [
+        "Carte de la province de Bourgogne en 1789, différente du duché médiéval (IXe–XVe siècles)."
+      ],
+      "flags": [
+        "droits des éléments d'origine/œuvre dérivée à contrôler"
+      ]
+    },
+    {
+      "sujet": "Duché de Brabant",
+      "fichier": "v-duche-de-brabant.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Locator_Duchy_of_Brabant_(1350).svg",
+      "auteur": "Sir Iain",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "provenance": "Based on the map 'Lage landen omsteeks 1350' in the  De bosatlas van de geschiedenis van Nederland , p. 145 (2011).",
+      "sha256": "ec0aa73d4f3d73f36486b968aee241e8bad087d51565bad433c9f50d44bf7989",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Elbourz",
+      "fichier": "v-elbourz.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Carte_Elbourz.svg",
+      "auteur": "Boldair",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "provenance": "Own work , Relief : STRM3 v2\nHydrologie, routes et limites administratives : Openstreetmap, Free Gis Data, diva-gis.org\n \nProjection : WGS 84 / UTM zone 39N (EPSG 32639)",
+      "sha256": "4968dd7696bc5a08022f3dc07e4f34b15797bdbc62b0511b05b41fb1fd32682f",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Élections régionales françaises de 2015",
+      "fichier": "v-elections-regionales-francaises-de-2015.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:French_regional_elections_2015.svg",
+      "auteur": "Superbenjamin",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "provenance": "Own work",
+      "sha256": "99256abe36ec754d55ba5566696e23140894b66e58fa3f70ca72b970884f1cf3",
+      "pretri_visuel": [
+        "Fond noir sur rendu de SVG : vérifier la transparence d’origine et refaire sur blanc si nécessaire."
+      ],
+      "flags": []
+    },
+    {
+      "sujet": "Evangelista Torricelli",
+      "fichier": "v-evangelista-torricelli.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Torricelli.jpg",
+      "auteur": "",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "",
+      "sha256": "5c3eb2ddb0b7a4c6cdbe0430ccece1899441f46d8440e9b9afd458675513f456",
+      "pretri_visuel": [
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle.",
+        "Provenance de la copie numérique à compléter sur la notice."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "provenance originale absente",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Fossile vivant",
+      "fichier": "v-fossile-vivant.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Nautilus_pompilius.jpg",
+      "auteur": "",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "",
+      "sha256": "c3cd8aa889c95343c212531a319c61382cdb3744a2a83b82ab382f5eb45acfa5",
+      "pretri_visuel": [
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle.",
+        "Provenance de la copie numérique à compléter sur la notice."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "provenance originale absente",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Francisco Ferrer",
+      "fichier": "v-francisco-ferrer.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Francisco_Ferrer_Guardia.jpg",
+      "auteur": "",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "",
+      "sha256": "68ef4fdd7df319de4af4a33835875bef8ff70840ef1d0c5493bed7f48f1376a4",
+      "pretri_visuel": [
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle.",
+        "Provenance de la copie numérique à compléter sur la notice."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "provenance originale absente",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Frédéric-Guillaume de Brandebourg",
+      "fichier": "v-frederic-guillaume-de-brandebourg.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:FWvBrandenburg.jpg",
+      "auteur": "",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "",
+      "sha256": "1ae178e17f7f566d7b8659dbea2515f51b3a2e0bd589a3af77f72926d4e8ae58",
+      "pretri_visuel": [
+        "Sujet de petite taille au centre d'un cadre beige ; vérifier la résolution du fichier d'origine et recadrer/redimensionner si possible.",
+        "Le fichier représente Friedrich Wilhelm Graf von Brandenburg (XIXe siècle), pas l'électeur Frédéric-Guillaume (1620–1688).",
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle.",
+        "Provenance de la copie numérique à compléter sur la notice."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "provenance originale absente",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Frédéric III du Saint-Empire",
+      "fichier": "v-frederic-iii-du-saint-empire.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Hans_Burgkmair_d._%C3%84._005.jpg",
+      "auteur": "",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "",
+      "sha256": "f55f75924e7a1368911d947305e610d35abcbf734e6462e0a1e7de1dd92c12b4",
+      "pretri_visuel": [
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle.",
+        "Provenance de la copie numérique à compléter sur la notice."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "provenance originale absente",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Gaspésie",
+      "fichier": "v-gaspesie.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:GaspePeninsula23.jpg",
+      "auteur": "",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "",
+      "sha256": "7e89110c06beff936ebe103df9052287d6c372262fff554d5522938029fb2400",
+      "pretri_visuel": [
+        "Sujet de petite taille au centre d'un cadre beige ; vérifier la résolution du fichier d'origine et recadrer/redimensionner si possible.",
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle.",
+        "Provenance de la copie numérique à compléter sur la notice."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "provenance originale absente",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Golfe de Californie",
+      "fichier": "v-golfe-de-californie.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Baja_peninsula_(mexico)_250m.jpg",
+      "auteur": "",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "",
+      "sha256": "9cb2516ad155e38f51c3e70318387c31f3ca00ec82e81bdaa2607deab4657001",
+      "pretri_visuel": [
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle.",
+        "Provenance de la copie numérique à compléter sur la notice."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "provenance originale absente",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Golfe de Gascogne",
+      "fichier": "v-golfe-de-gascogne.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Celtic_Sea_and_Bay_of_Biscay_bathymetric_map-fr.svg",
+      "auteur": "Eric Gaba ( Sting  -  fr:Sting )",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "provenance": "Own work \n \n  Sources used: \n  GEBCO_2019 Grid (public domain)  \n NGDC GSHHS (public domain)  \n EEA ECRINS (free)  \n IHO:   Limits of oceans and seas  , 4th edition in force in 2019    \n References: \n  IHO-IOC GEBCO  Undersea Feature Names Gazetteer  (on NGDC's Website)  \n  Marine Regions Gazetteer   \n IFREMER: Menot Lénaik et Van den Beld Inge,  Nature, distribution et diversité des habitats de substrats durs du golfe de Gascogne , 2013  \n Université de Bretagne Occidentale: Charefeddine Assassi,   Variabilité interannuelle et analyse de la turbulence géostrophique dans le golfe de Gascogne à partir de simulations  , thèse, 2015  \n IFREMER: Sibuet Jean-Claude  et al. ,   Carte bathymétrique de l'Atlantique nord-est et du golfe de Gascogne  , 2003-2004  \n IFREMER: Le Suavé Raymond  et al. ,   La marge nord du golfe de Gascogne  , 2000  \n Université de Bretagne Occidentale: Mansor Sandra,   Faciès sismiques et architecture du système turbiditique armoricain  , 2004  \n Deep Sea Drilling Project: Montadert L.  et al. ,   Rifting and subsidence of the northern continental margin of the Bay of Biscay    \n Géosciences Montpellier: Lallemand Serge and Sibuet Jean-Claude,   Tectonic implications of canyon directions over the northeast Atlantic continental margin  , 1986  \n Université Bordeaux 1: Mas Virginie,   Processus sédimentaires et conditions environnementales enregistrées sur la pente continentale du Golfe de Gascogne  , 2004 \n Search and Discovery: D. Van Rooij  et al. ,   Neogene sedimentary processes of submarine channels, West off Ireland  , 2009  \n NGA:   Undersea features gazetteer  , 2009  \n European Commission:  Maratlas",
+      "sha256": "5346f2cd13394b2fd201559e7be85d9fa9d60759f001a11f4410462f59f1f9fa",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Golfe de Guinée",
+      "fichier": "v-golfe-de-guinee.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Limites_du_golfe_de_Guin%C3%A9e-fr.svg",
+      "auteur": "Africa_topography_map_with_borders.png :  Bamse  \n derivative work:  Sémhur",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "provenance": "This file was derived from:   Africa topography map with borders.png :",
+      "sha256": "87f05f571cada832c79561711ff13d29050d8ba467e4b854ed844183bb6df7a1",
+      "pretri_visuel": [],
+      "flags": [
+        "droits des éléments d'origine/œuvre dérivée à contrôler"
+      ]
+    },
+    {
+      "sujet": "Golfe Saronique",
+      "fichier": "v-golfe-saronique.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Saronic_Gulf_map-fr.svg",
+      "auteur": "Eric Gaba ( Sting  -  fr:Sting )",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "provenance": "Own work ; Background map :  NASA Shuttle Radar Topography Mission  (SRTM3 v.2) data (public domain) edited with  3DEM  from Visualization Software LLC ; UTM projection, WGS84 datum ; Compass rose :  Image:Brújula.svg  (modified) created by  Serg!o  under GFDL",
+      "sha256": "ad8a15cfe81dd4a91af0aadeae79bd5a2cf2fd732fb47d79c66ed39450f65bca",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Guerres médiques",
+      "fichier": "v-guerres-mediques.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Map_Greco-Persian_Wars-fr.svg",
+      "auteur": "User:Bibi Saint-Pol",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "provenance": "Création personnelle. Données basées sur  Image:Perserkriege.jpg  par  Captain Blood , qui reprend le  dtv-Atlas Weltgeschichte. Von den Anfängen bis zur Gegenwart , p. 56. Fond de carte de  Image:Map greek sanctuaries-fr.svg .",
+      "sha256": "383e176922b60085d278c0f7b58ed2ae0c0390c1ff4bd866b6f87ed617265baf",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Guitare basse",
+      "fichier": "v-guitare-basse.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Fender_Precision_Bass.jpg",
+      "auteur": "",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "Own work",
+      "sha256": "beeac37fae37f771a69476ad0df4b2e63e025931329b0955e1013102156d8186",
+      "pretri_visuel": [
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "James Prescott Joule",
+      "fichier": "v-james-prescott-joule.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:SS-joule.jpg",
+      "auteur": "",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "",
+      "sha256": "eb1ea9b25eec0621cc4e4c8673f7c28c0afaaa924599cec7edd7b893d58706e2",
+      "pretri_visuel": [
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle.",
+        "Provenance de la copie numérique à compléter sur la notice."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "provenance originale absente",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Jean-Baptiste de Machault d'Arnouville",
+      "fichier": "v-jean-baptiste-de-machault-d-arnouville.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Jean-Baptiste_de_Machault_d%27Arnouville.jpg",
+      "auteur": "",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "",
+      "sha256": "f2263bdee478cf328aafaf3464ac5cd219af1b6a983b5ccda5d8a93714a88b6a",
+      "pretri_visuel": [
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle.",
+        "Provenance de la copie numérique à compléter sur la notice."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "provenance originale absente",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Jean-Dominique Cassini (1625-1712)",
+      "fichier": "v-jean-dominique-cassini-1625-1712.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Giovanni_Cassini.jpg",
+      "auteur": "",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "",
+      "sha256": "90f97d9c84cebb8e909b06d4079e7b2c4930c971ff9f1c16e84bbb4d6af2cb16",
+      "pretri_visuel": [
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle.",
+        "Provenance de la copie numérique à compléter sur la notice."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "provenance originale absente",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Jean-Henri Fabre",
+      "fichier": "v-jean-henri-fabre.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Jean-henri_fabre.jpg",
+      "auteur": "",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "http://www.adapt.snes.edu/produits/fabrejh.htm  also  https://biodiversitylibrary.org/page/6199673",
+      "sha256": "ba44863dd2c98c5ddebccee7279b1fd913e463b535084a63e0102c7dc88c79d5",
+      "pretri_visuel": [
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Jeanne de Castille",
+      "fichier": "v-jeanne-de-castille.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Juana_la_Beltraneja.jpg",
+      "auteur": "",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "",
+      "sha256": "4ef026644eff43467ab5438ce170f2c2dd4519e4ae6b0328ee6888ccaf82f2fc",
+      "pretri_visuel": [
+        "Juana la Beltraneja n'est pas Jeanne Ire dite la Folle (1479–1555) : remplacer.",
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle.",
+        "Provenance de la copie numérique à compléter sur la notice."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "provenance originale absente",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Joachim du Bellay",
+      "fichier": "v-joachim-du-bellay.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Joachim_du_Bellay.png",
+      "auteur": "",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "",
+      "sha256": "02eed814a71ecd7f48aea3459c7c6166c94ae801b083bacf467c5826e178768f",
+      "pretri_visuel": [
+        "Portrait avec artefacts multicolores sur l'arrière-plan, à reprendre ou remplacer.",
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle.",
+        "Provenance de la copie numérique à compléter sur la notice."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "provenance originale absente",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Johannes Gutenberg",
+      "fichier": "v-johannes-gutenberg.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Gutenberg.jpg",
+      "auteur": "",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "http://www.sru.edu/depts/cisba/compsci/dailey/217students/sgm8660/Final/",
+      "sha256": "e4fe22aedcb4b4ac1134fd0540cdcd20185a7b93ac4d2b148b11da72c9f010b1",
+      "pretri_visuel": [
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Karl Weierstrass",
+      "fichier": "v-karl-weierstrass.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Karl_Weierstrass.jpg",
+      "auteur": "",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "",
+      "sha256": "eeee9fb5c833789806560e2bbae2be9f996b3e87369d5a303ecdb7b502db0c9e",
+      "pretri_visuel": [
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle.",
+        "Provenance de la copie numérique à compléter sur la notice."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "provenance originale absente",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Kita",
+      "fichier": "v-kita.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Map_commune_Mali_-_KITA.svg",
+      "auteur": "Michiel1972",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "provenance": "Own work , using public sources",
+      "sha256": "e9fe53b83bb62d53e74f5e83f18e2ac7d7d75f67587b01b651ca74c48380f5a7",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Lac Balkhach",
+      "fichier": "v-lac-balkhach.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:LakeBalkhash-EO.jpg",
+      "auteur": "",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "http://earthobservatory.nasa.gov/Newsroom/NewImages/images.php3?img_id=4435  ( archived )    https://web.archive.org/web/20010629131930/http://earthobservatory.nasa.gov/Newsroom/NewImages/Images/seawifs_balkhash_lrg.jpg",
+      "sha256": "a5ae0f43a1a0b234dacb52ce8012ffe98a90d9439e9df79e7a9a26d6497da49d",
+      "pretri_visuel": [
+        "Sujet de petite taille au centre d'un cadre beige ; vérifier la résolution du fichier d'origine et recadrer/redimensionner si possible.",
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Lac Érié",
+      "fichier": "v-lac-erie.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Lake-Erie.svg",
+      "auteur": "Phizzy  ( talk )",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "provenance": "Own work  ( Original text:   I created this work entirely by myself.   )",
+      "sha256": "e68864f4a5b1e917579bb777da178670b55038e0ed75dd9cc8ee0239bf79dba0",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Languedoc-Roussillon",
+      "fichier": "v-languedoc-roussillon.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Languedoc-Roussillon_region_locator_map.svg",
+      "auteur": "Original map:  Sting , modifications by Wikialine",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "provenance": "File:France_location_map-Regions.svg",
+      "sha256": "6c2b399321137f3e23fd6ee69a63973c2246a9dbfb7088255d33c3db46c4f472",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Langues régionales de France",
+      "fichier": "v-langues-regionales-de-france.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Langues_de_la_France.svg",
+      "auteur": "Langues de la France1.gif : Taken from  Lexilogos.com  with permission from the copyright holder: \"oui pour wikipedia! je vous demanderais de préciser la source en plaçant un lien vers cette page\" \n  Départements de France-simple.svg :  SuperManu  \n  File:France map Lambert-93 with regions and departments-blank.svg : Eric Gaba ( Sting  -  fr:Sting ) \n derivative work:  Hellotheworld",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "provenance": "Langues de la France1.gif  \n  Départements de France-simple.svg",
+      "sha256": "b2d9797ebaa97b40e8514430bf0d37cec4dbf5996652dc652c8afe5f74eca631",
+      "pretri_visuel": [],
+      "flags": [
+        "droits des éléments d'origine/œuvre dérivée à contrôler"
+      ]
+    },
+    {
+      "sujet": "Levée en masse",
+      "fichier": "v-levee-en-masse.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Levee_en_masse.jpg",
+      "auteur": "",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/joyeux-depart-des-volontaires-aux-armees",
+      "sha256": "9f9cab0f6e90d614a7ca219a54eecc2017b08ef0c273ab59fb3ca2f165aed6e5",
+      "pretri_visuel": [
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Likouala (département)",
+      "fichier": "v-likouala-departement.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Likouala_in_Congo.svg",
+      "auteur": "TUBS",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "provenance": "This  vector image  includes elements that have been taken or adapted from this file:",
+      "sha256": "237f555d343a10a1c1b070cbd79aa933a8d373ccdeb163ad0fc21aad5d43c54d",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Lotharingie",
+      "fichier": "v-lotharingie.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Empire_carolingien_855-fr.svg",
+      "auteur": "Trasamundo",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "provenance": "This  is a      retouched picture     , which means that it has been digitally altered from its original version.  The original can be viewed here:   Carolingian empire 855.svg :       .",
+      "sha256": "6ffb7b6457a1a0ba4e233f2de1a95bae78b40b7f31df620bead22662f5eb7f8e",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Mahâbhârata",
+      "fichier": "v-mahabharata.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Kurukshetra.jpg",
+      "auteur": "",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "http://www.atributetohinduism.com/Hindu_Scriptures.htm",
+      "sha256": "983a2bbc598e380cb5933b3835b65bf70505392a3dc7fee8c99fbc618aac8f39",
+      "pretri_visuel": [
+        "Sujet de petite taille au centre d'un cadre beige ; vérifier la résolution du fichier d'origine et recadrer/redimensionner si possible.",
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Mandchoukouo",
+      "fichier": "v-mandchoukouo.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Manchukuo_in_the_Greater_East_Asia_Co-Prosperity_Sphere_(orthographic_projection).svg",
+      "auteur": "Lilauid  ( talk    ·    contribs )",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "provenance": "Own work     File:Japanese Empire (orthographic projection).svg           This  W3C-unspecified   vector image  was created with   QGIS  .",
+      "sha256": "15a79ab6c7de5d26458db448cbcb942b7ae72e4f91b7b0aa5d2b0a2b14cfeaaa",
+      "pretri_visuel": [
+        "Fond noir sur rendu de SVG : vérifier la transparence d’origine et refaire sur blanc si nécessaire."
+      ],
+      "flags": []
+    },
+    {
+      "sujet": "Médée",
+      "fichier": "v-medee.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Jason_Medea_Altemps_Inv8647-8648.jpg",
+      "auteur": "",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "Jastrow  (September 2006)",
+      "sha256": "921fe35820955fdeee668eba5a97c7b1d236fc6a6cd872bbb0b8b7f0476636c3",
+      "pretri_visuel": [
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Mer d'Arabie",
+      "fichier": "v-mer-d-arabie.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Arabian_Sea_in_its_region.svg",
+      "auteur": "Aplaice",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "provenance": "Own work",
+      "sha256": "dc3675332765917a3a779f5668c95fae3d0022b5ec78256684d7d044012c718e",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Mer d'Arafura",
+      "fichier": "v-mer-d-arafura.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Arafura_Sea_map.png",
+      "auteur": "",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "",
+      "sha256": "6ebbb2f9f1fb5fb2c23c0b16ed0d7c00f8ae50ef936cfa966491caf7a3fd8d2b",
+      "pretri_visuel": [
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle.",
+        "Provenance de la copie numérique à compléter sur la notice."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "provenance originale absente",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Mer de Bali",
+      "fichier": "v-mer-de-bali.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Bali_Sea_location.svg",
+      "auteur": "GrandEscogriffe",
+      "licence": "CC0",
+      "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "provenance": "Own work based on:  Southeast Asia plus Timor Leste location map.svg",
+      "sha256": "a5a60780dc966f7c17b318cdd50330b901628f1a463401794c01794598452ac8",
+      "pretri_visuel": [],
+      "flags": [
+        "CC0 : confirmer que le déposant a les droits sur l'œuvre reproduite"
+      ]
+    },
+    {
+      "sujet": "Mer de Java",
+      "fichier": "v-mer-de-java.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Java_sea.jpg",
+      "auteur": "",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "",
+      "sha256": "69d00b44f7142e2501a2fbb66e6ddab145e009ec92526af09f88fd5c897d28cd",
+      "pretri_visuel": [
+        "Sujet de petite taille au centre d'un cadre beige ; vérifier la résolution du fichier d'origine et recadrer/redimensionner si possible.",
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle.",
+        "Provenance de la copie numérique à compléter sur la notice."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "provenance originale absente",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Mer de Tasman",
+      "fichier": "v-mer-de-tasman.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Tasman_sea.jpg",
+      "auteur": "",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "",
+      "sha256": "88a16a3225fc60a7b5c98d3f3d0215c160fbaeb3930660ba43d8093c479da59b",
+      "pretri_visuel": [
+        "Couverture nuageuse importante ; mer peu identifiable sans situation ni légende.",
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle.",
+        "Provenance de la copie numérique à compléter sur la notice."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "provenance originale absente",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Mer des Philippines",
+      "fichier": "v-mer-des-philippines.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:MAP_Philippine_sea.jpg",
+      "auteur": "",
+      "licence": "CC0",
+      "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "provenance": "http://www.lib.utexas.edu/maps/  (see  http://navalhistory.flixco.info/H/118421x19817/8330/a0.htm )\n \nThis file was derived from:   MAP Central Pacific.jpg",
+      "sha256": "1aba2532f8d8eabfc0fb6cdbf6922d137dae837cec3df4fe9a47f997244387c8",
+      "pretri_visuel": [
+        "Sujet de petite taille au centre d'un cadre beige ; vérifier la résolution du fichier d'origine et recadrer/redimensionner si possible.",
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle."
+      ],
+      "flags": [
+        "CC0 : confirmer que le déposant a les droits sur l'œuvre reproduite",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Mer Jaune",
+      "fichier": "v-mer-jaune.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Bohai_map-fr.svg",
+      "auteur": "Sardon",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "travail personnel (own work) from  File:China,_610.svg",
+      "sha256": "d2297801dc590d953ef47d6f5c5de9ac770bba23abf176fe3529b4ae769bce81",
+      "pretri_visuel": [],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Mer Rouge",
+      "fichier": "v-mer-rouge.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Red_Sea_topographic_map-fr.svg",
+      "auteur": "Eric Gaba ( Sting  -  fr:Sting )",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "provenance": "Own work ; \n \n  Topographic data :  NASA Shuttle Radar Topography Mission  (SRTM30 v.2) (public domain) edited with  3DEM  and  dlgv32 Pro  ; UTM projection ; WGS84 datum ; shaded relief (composite image of N-W, W and N lightning positions) ;  \n Bathymetric data : NGDC ETOPO1 ;  \n Shorelines and additional data : USGov public domain data  VMap-0  ;  \n Locator map :  Image:World_map_with_nations.svg  (modified) created by  User:STyx  under PD.",
+      "sha256": "e000090739a452af47bdfb5a83ed90f63ff0f9e27e132402b189b8ad38606521",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Michel Chasles",
+      "fichier": "v-michel-chasles.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Michel_Chasles.jpg",
+      "auteur": "",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "",
+      "sha256": "27fd288494336b768369737dbb386a53c30d8c6b1101cc8899762daec59907f6",
+      "pretri_visuel": [
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle.",
+        "Provenance de la copie numérique à compléter sur la notice."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "provenance originale absente",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Monnaie grecque antique",
+      "fichier": "v-monnaie-grecque-antique.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Tetradrachm_Athens_reverse_CdM_Paris.jpg",
+      "auteur": "",
+      "licence": "CC BY 2.5",
+      "licence_url": "https://creativecommons.org/licenses/by/2.5",
+      "provenance": "Marie-Lan Nguyen  (2011)",
+      "sha256": "53340a3850c3546f16c2e0bb4d164332cb8493db98af5b0592654d324ae0e1ad",
+      "pretri_visuel": [
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle."
+      ],
+      "flags": [
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Monophysisme",
+      "fichier": "v-monophysisme.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Nature_christologique3.svg",
+      "auteur": "Raminagrobis",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "provenance": "Own work",
+      "sha256": "344ff96e712969491a2938c5b709635f5baa4993ff094eb2a1de8a28f5bf3da6",
+      "pretri_visuel": [
+        "Fond noir sur rendu de SVG : vérifier la transparence d’origine et refaire sur blanc si nécessaire.",
+        "Texte vert/bleu quasi illisible sur fond noir, à refaire."
+      ],
+      "flags": []
+    },
+    {
+      "sujet": "Niari",
+      "fichier": "v-niari.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Niari_in_Congo.svg",
+      "auteur": "TUBS",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "provenance": "This  vector image  includes elements that have been taken or adapted from this file:",
+      "sha256": "d512a6eeb455aa13534d4cd7b5a985743a4bfccf47a8f8b6ab605e1fdcbcb26f",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Océanie",
+      "fichier": "v-oceanie.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Oceania_(centered_orthographic_projection).svg",
+      "auteur": "M.Bitton",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "provenance": "Own work",
+      "sha256": "de221a2af70426ccceebaf45fedb6ec91297de67ee8e4e0b10fdddccfeb6fe11",
+      "pretri_visuel": [
+        "Fond noir sur rendu de SVG : vérifier la transparence d’origine et refaire sur blanc si nécessaire."
+      ],
+      "flags": []
+    },
+    {
+      "sujet": "OMC",
+      "fichier": "v-omc.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:WTO_members_and_observers.svg",
+      "auteur": "BlankMap-World6.svg :  Happenstance  et al / derivative work:  Danlaycock",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "This file was derived from:   BlankMap-World6.svg :       original upload date: 2013-02-14 07:31 (UTC)\n \nThis file was derived from:   United Nations (Member States and Territories).svg :       original upload date: 2022-7-14 18:24 (UTC)",
+      "sha256": "620d487096d313351b70b8070bf6077a649aadd22d88a85e268c88b0033592b5",
+      "pretri_visuel": [
+        "Fond noir sur rendu de SVG : vérifier la transparence d’origine et refaire sur blanc si nécessaire."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "droits des éléments d'origine/œuvre dérivée à contrôler",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Otton Ier du Saint-Empire",
+      "fichier": "v-otton-ier-du-saint-empire.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Siegel_Otto_I_968.jpg",
+      "auteur": "",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "",
+      "sha256": "e1018bc60a1862fc15a20c2904be00b528edff7af73bc3796bf9559f05ab3276",
+      "pretri_visuel": [
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle.",
+        "Provenance de la copie numérique à compléter sur la notice."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "provenance originale absente",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Pascal Paoli",
+      "fichier": "v-pascal-paoli.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Richard_Cosway_-_Pasquale_Paoli.png",
+      "auteur": "",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "",
+      "sha256": "5dceba89bfd12aa6bc3096f40b7d1e04d62708e049faedeadd87fca7ca9fdee5",
+      "pretri_visuel": [
+        "Sujet de petite taille au centre d'un cadre beige ; vérifier la résolution du fichier d'origine et recadrer/redimensionner si possible.",
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle.",
+        "Provenance de la copie numérique à compléter sur la notice."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "provenance originale absente",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Passage du Nord-Ouest",
+      "fichier": "v-passage-du-nord-ouest.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Northwest_passage.jpg",
+      "auteur": "",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "",
+      "sha256": "9193f7f65a150699555609e6db891132303e33b337fdef7c89815ff7332cc19c",
+      "pretri_visuel": [
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle.",
+        "Provenance de la copie numérique à compléter sur la notice."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "provenance originale absente",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Paul Dukas",
+      "fichier": "v-paul-dukas.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Paul_Dukas_01.jpg",
+      "auteur": "",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "Own work",
+      "sha256": "a4ff8fc7c7b71d91fdc7dc55b4f9137a4d995bfdd806f44316c823abd9fe5ad5",
+      "pretri_visuel": [
+        "Sujet de petite taille au centre d'un cadre beige ; vérifier la résolution du fichier d'origine et recadrer/redimensionner si possible.",
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Pays-Bas espagnols",
+      "fichier": "v-pays-bas-espagnols.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Spanish_Netherlands.svg",
+      "auteur": "David Descamps",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "provenance": "Own work",
+      "sha256": "592f56b7840b6156790c2084bcc5722418db99336ca4a84bde13aa88f509ae3b",
+      "pretri_visuel": [
+        "Fond noir sur rendu de SVG : vérifier la transparence d’origine et refaire sur blanc si nécessaire."
+      ],
+      "flags": []
+    },
+    {
+      "sujet": "Petit Pingouin",
+      "fichier": "v-petit-pingouin.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Razorbill_iceland.JPG",
+      "auteur": "",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "",
+      "sha256": "d5555a63e53bc9cc052cf9190cccced61c85048c71a00bbadb7dd58700f6cba3",
+      "pretri_visuel": [
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle.",
+        "Provenance de la copie numérique à compléter sur la notice."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "provenance originale absente",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Portugais",
+      "fichier": "v-portugais.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Portuguese_Speaking_Countries_Detailed_SVG.svg",
+      "auteur": "Filipe Fortes de Oliveira Portela 16",
+      "licence": "CC0",
+      "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "provenance": "Own work , based on file and sources of data listed below",
+      "sha256": "9f4f3fece3af67abf96fd7da027417c2750164920eb8b5ae24fe4738179b4cef",
+      "pretri_visuel": [
+        "Fond noir sur rendu de SVG : vérifier la transparence d’origine et refaire sur blanc si nécessaire."
+      ],
+      "flags": [
+        "CC0 : confirmer que le déposant a les droits sur l'œuvre reproduite"
+      ]
+    },
+    {
+      "sujet": "Prusse",
+      "fichier": "v-prusse.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Map-DR-Prussia.svg",
+      "auteur": "User:52 Pickup",
+      "licence": "CC BY-SA 2.5",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "provenance": "Based on map data of the IEG-Maps project (Andreas Kunz, B. Johnen and Joachim Robert Moeschl: University of Mainz) —  http://www.ieg-maps.uni-mainz.de",
+      "sha256": "6bf1ab3bdb0265485218a2cff4e06882b832f6cc5f08a4e65ce8afeb68e02c34",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Régime de Vichy",
+      "fichier": "v-regime-de-vichy.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:French_State_1942.svg",
+      "auteur": "Blank_map_of_Europe.svg :  maix   ¿?   \n  Europe 1942.svg :  Alphathon  \n derivative work:  DIREKTOR",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "provenance": "This file was derived from:   Europe 1942.svg :",
+      "sha256": "f4119f62bdd83d732611bb88cf5df3abbdec7f5da19c9bb873fe852df8d98c47",
+      "pretri_visuel": [
+        "Fond noir sur rendu de SVG : vérifier la transparence d’origine et refaire sur blanc si nécessaire."
+      ],
+      "flags": [
+        "droits des éléments d'origine/œuvre dérivée à contrôler"
+      ]
+    },
+    {
+      "sujet": "Région italienne",
+      "fichier": "v-region-italienne.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Italian_regions_provinces_white_no_labels.svg",
+      "auteur": "Italian regions provinces white.svg :  Kat888",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "Italian regions provinces white.svg",
+      "sha256": "02eb69d3b12b52bc43b8a2e33fecf1465d2b54a055d5a3d4a464bcc57db7095d",
+      "pretri_visuel": [
+        "Fond noir sur rendu de SVG : vérifier la transparence d’origine et refaire sur blanc si nécessaire."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "République arabe unie",
+      "fichier": "v-republique-arabe-unie.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:United_Arab_Republic_(orthographic_projection).svg",
+      "auteur": "L'Américain",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "Own work based on:  Turkey (orthographic projection).svg   by   The Emirr",
+      "sha256": "bf9cded4346b7f41cdaeb29bba49fa8730187496cf5c6534abde7b7b18b633b8",
+      "pretri_visuel": [
+        "Fond noir sur rendu de SVG : vérifier la transparence d’origine et refaire sur blanc si nécessaire."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "République d'Irlande",
+      "fichier": "v-republique-d-irlande.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:EU-Ireland.svg",
+      "auteur": "NuclearVacuum",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "provenance": "File:Locauropean nation states.svg  yw",
+      "sha256": "49381c1c1eef5f9e0e040a303fa0f03b239847e0a55836a2e8f4d61fa5f63c8c",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "République populaire de Hongrie",
+      "fichier": "v-republique-populaire-de-hongrie.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Hungary_1956-1990.svg",
+      "auteur": "Blank_map_of_Europe_1956-1990.svg : * Blank_map_of_Europe.svg :  maix   ¿?   \n derivative work:     Alphathon     /'æɫfə.θɒn/  (  talk  )    \n derivative work:  StalwartUK  (  talk  )",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "provenance": "Blank_map_of_Europe_1956-1990.svg",
+      "sha256": "c4c337b3965bcabe3893cdc03305877df84ab461f8d6cb76a7f3881d3296db00",
+      "pretri_visuel": [
+        "Fond noir sur rendu de SVG : vérifier la transparence d’origine et refaire sur blanc si nécessaire."
+      ],
+      "flags": [
+        "droits des éléments d'origine/œuvre dérivée à contrôler"
+      ]
+    },
+    {
+      "sujet": "République populaire de Pologne",
+      "fichier": "v-republique-populaire-de-pologne.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Poland_1956-1990.svg",
+      "auteur": "Blank_map_of_Europe.svg :  maix   ¿?  \n   Blank_map_of_Europe_1956-1990.svg ; derivative work:     Alphathon     /'æɫfə.θɒn/  (  talk  )   \n  derivative work:  StalwartUK  (  talk  )",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "provenance": "Blank_map_of_Europe_1956-1990.svg",
+      "sha256": "df86d9e930c3a18cb29637787a3b78d0b9117ae3e325582a200cd3f453d4810b",
+      "pretri_visuel": [
+        "Fond noir sur rendu de SVG : vérifier la transparence d’origine et refaire sur blanc si nécessaire."
+      ],
+      "flags": [
+        "droits des éléments d'origine/œuvre dérivée à contrôler"
+      ]
+    },
+    {
+      "sujet": "Révolution verte",
+      "fichier": "v-revolution-verte.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Index-of-cereal-production-yield-and-land-use_World.svg",
+      "auteur": "Hannah Ritchie",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "provenance": "https://ourworldindata.org/yields-vs-land-use-how-has-the-world-produced-enough-food-for-a-growing-population",
+      "sha256": "1b5e3036f1b3d23cb0cb5bf2af6074652526d7b21291b849efcf6cff558500a2",
+      "pretri_visuel": [
+        "Fond noir sur rendu de SVG : vérifier la transparence d’origine et refaire sur blanc si nécessaire.",
+        "Courbes et légendes en anglais peu contrastées sur fond noir ; privilégier un schéma en français et sourcé."
+      ],
+      "flags": []
+    },
+    {
+      "sujet": "Royaume de Sicile",
+      "fichier": "v-royaume-de-sicile.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Kingdom_of_Sicily_1190.svg",
+      "auteur": "Blank map of Europe.svg :  maix   ¿?  \n  derivative work:  Alphathon",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "provenance": "This file was derived from:   Blank map of Europe.svg :       \n   Primary data source: \n \n   Europe mediterranean 1190.jpg",
+      "sha256": "359948914cd71900ffc1624319076b7d98f215f3f79ddd3118aeda54d0f51689",
+      "pretri_visuel": [
+        "Fond noir sur rendu de SVG : vérifier la transparence d’origine et refaire sur blanc si nécessaire."
+      ],
+      "flags": [
+        "droits des éléments d'origine/œuvre dérivée à contrôler"
+      ]
+    },
+    {
+      "sujet": "Sabot (chaussure)",
+      "fichier": "v-sabot-chaussure.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Wooden_Shoes-willow-plain_wood.jpg",
+      "auteur": "",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "provenance": "Transferred from Dutch Wikipedia. Photographed by  User Rasbak .",
+      "sha256": "8fe3f9a5a38d8f0a90f88a65566844d534ce2a68323505d95b06c81962c717b1",
+      "pretri_visuel": [
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle."
+      ],
+      "flags": [
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Sangha (département congolais)",
+      "fichier": "v-sangha-departement-congolais.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Sangha_in_Congo.svg",
+      "auteur": "TUBS",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "provenance": "This  vector image  includes elements that have been taken or adapted from this file:",
+      "sha256": "abd0dbf687f7cc5d392bcaaa3ac8c08107729268ee9b59314e407d5d4051339f",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Scandinavie",
+      "fichier": "v-scandinavie.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Scandinavia.jpg",
+      "auteur": "",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "",
+      "sha256": "7dbc39c4dd7bc1777ddb77b11250742996a6a57c3b6752c6b8309939b6e441a7",
+      "pretri_visuel": [
+        "Sujet de petite taille au centre d'un cadre beige ; vérifier la résolution du fichier d'origine et recadrer/redimensionner si possible.",
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle.",
+        "Provenance de la copie numérique à compléter sur la notice."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "provenance originale absente",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Sextant",
+      "fichier": "v-sextant.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Sextant-2.jpg",
+      "auteur": "",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "",
+      "sha256": "4a5d7f21364df3692cf95983651f91ebb1dfeb88749529ba53102f1021f3cabe",
+      "pretri_visuel": [
+        "Sujet de petite taille au centre d'un cadre beige ; vérifier la résolution du fichier d'origine et recadrer/redimensionner si possible.",
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle.",
+        "Provenance de la copie numérique à compléter sur la notice."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "provenance originale absente",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "SMIC",
+      "fichier": "v-smic.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:SMIC_horaire_brut_depuis_1980.svg",
+      "auteur": "Teek36",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "provenance": "Own work  d'après données  Insee",
+      "sha256": "b3f700b72584e03cd1b9acc6f8034f3d9a44648e28eaa8ddc026cb449faffc95",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Sourate",
+      "fichier": "v-sourate.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Blue_Qur%27an_-_Qur%27anic_Manuscript.jpg",
+      "auteur": "",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "https://www.islamic-awareness.org/Quran/Text/Mss/blue.html",
+      "sha256": "04ff324bd00a3b8891b4cfe18144d8242ac0de9f06ecfc4aafe084e6338409a5",
+      "pretri_visuel": [
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Sun Yat-sen",
+      "fichier": "v-sun-yat-sen.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Sun_Yat-sen_2.jpg",
+      "auteur": "",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "",
+      "sha256": "cd43a0f305af4f962933fce97c2750b209fae344c76f690f96a71727c9f4d456",
+      "pretri_visuel": [
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle.",
+        "Provenance de la copie numérique à compléter sur la notice."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "provenance originale absente",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Swahili",
+      "fichier": "v-swahili.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Maeneo_penye_wasemaji_wa_Kiswahili.svg",
+      "auteur": "Hogweard",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "provenance": "Africa map with inset.svg",
+      "sha256": "e2a148e3c8b6a0f04630158d26a8df1086bd13085698c6fad7298581a84d393a",
+      "pretri_visuel": [],
+      "flags": []
+    },
+    {
+      "sujet": "Télescope spatial James-Webb",
+      "fichier": "v-telescope-spatial-james-webb.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:James_Webb_Space_Telescope.jpg",
+      "auteur": "",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "",
+      "sha256": "150a6cb1af3a0aed150f9ff1248cc9f2a961aa488f76e8887bd72bdab522e082",
+      "pretri_visuel": [
+        "Vue d'artiste ou modèle, pas une photographie réelle du télescope James-Webb ; remplacer par une photographie NASA de l’instrument.",
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle.",
+        "Provenance de la copie numérique à compléter sur la notice."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "provenance originale absente",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Terre de Feu",
+      "fichier": "v-terre-de-feu.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:NASA_Tierra_del_Fuego_image.jpg",
+      "auteur": "",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "",
+      "sha256": "c363b2fa1a1974b5f237d381c18d349b6af414f9d24014cb63ad10f3279bd35f",
+      "pretri_visuel": [
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle.",
+        "Provenance de la copie numérique à compléter sur la notice."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "provenance originale absente",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Titre de transport",
+      "fichier": "v-titre-de-transport.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Billet_STIB.svg",
+      "auteur": "Pypaertv",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "provenance": "Own work  with Inkscape",
+      "sha256": "3634c52d59a3be9639a86115acbe2154a0934137bc1473beff308b3b514c5eae",
+      "pretri_visuel": [
+        "Ticket recréé en SVG ; vérifier les droits du design STIB et privilégier une photo de ticket authentique."
+      ],
+      "flags": []
+    },
+    {
+      "sujet": "Troisième République (France)",
+      "fichier": "v-troisieme-republique-france.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:France_1939.svg",
+      "auteur": "+JMJ+",
+      "licence": "CC0",
+      "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "provenance": "Own work  ( based upon:  File:France 1939.png  +  File:1937 world map (Winkel tripel projection).svg  )",
+      "sha256": "491ba2fe7b31560d749ea44ed7f6b21e6739b54c51d230f1a5f968118b543fa9",
+      "pretri_visuel": [
+        "Fond noir sur rendu de SVG : vérifier la transparence d’origine et refaire sur blanc si nécessaire."
+      ],
+      "flags": [
+        "CC0 : confirmer que le déposant a les droits sur l'œuvre reproduite"
+      ]
+    },
+    {
+      "sujet": "Unification italienne",
+      "fichier": "v-unification-italienne.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Italy_1796_AD-fr.svg",
+      "auteur": "Italia_1796.png :  MapMaster  \n  Italy 1796 AD.svg  (derivative work):  Setreset  \n  Italy 1796 AD-he.svg  (derivative work):  Odedee  \n derivative work:  Ælfgar",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "provenance": "Italy 1796 AD-he.svg",
+      "sha256": "f54b869b538955399edb99e3ac0e9e9c4943458084ccac7c79bf75293fff2f27",
+      "pretri_visuel": [
+        "Carte de 1796, bien antérieure à l’unification 1859–1870 ; choisir une carte montrant les étapes ou l'aboutissement."
+      ],
+      "flags": [
+        "droits des éléments d'origine/œuvre dérivée à contrôler"
+      ]
+    },
+    {
+      "sujet": "Union des républiques socialistes soviétiques",
+      "fichier": "v-union-des-republiques-socialistes-sovietiques.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Union_of_Soviet_Socialist_Republics_(orthographic_projection).svg",
+      "auteur": "Ssolbergj",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "provenance": "Own work,        This  W3C-unspecified   vector image  was created with  Inkscape  .   Aquarius.geomar.de  \n \n  \n        \n \n  The map has been created with the  Generic Mapping Tools :  https://www.generic-mapping-tools.org/  using one or more of these  public-domain  datasets for the relief:\n  ETOPO2 ( topography / bathymetry ):  http://www.ngdc.noaa.gov/mgg/global/global.html  \n GLOBE ( topography ):  http://www.ngdc.noaa.gov/mgg/topo/gltiles.html  \n SRTM ( topography ):  http://www2.jpl.nasa.gov/srtm/    \n \n    বাংলা    ∙    English    ∙    español    ∙    français    ∙    italiano    ∙    日本語    ∙    македонски    ∙    sicilianu    ∙    中文（简体）    ∙    中文（繁體）    ∙    +/−   \n \n    \n \n  \n      \n \n Permission is granted to copy, distribute and/or modify this document under the terms of the   GNU Free Documentation License  , Version 1.2 or any later version published by the  Free Software Foundation ; with no Invariant Sections, no Front-Cover Texts, and no Back-Cover Texts. A copy of the license is included in the section entitled   GNU Free Documentation License  . http://www.gnu.org/copyleft/fdl.html  GFDL  GNU Free Documentation License  true  true",
+      "sha256": "3f94d5d6cf430dbab57d03d7181b224f0a5aeb85df67440dc08bb68e01d61c40",
+      "pretri_visuel": [
+        "Fond noir sur rendu de SVG : vérifier la transparence d’origine et refaire sur blanc si nécessaire."
+      ],
+      "flags": []
+    },
+    {
+      "sujet": "Université Duke",
+      "fichier": "v-universite-duke.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Duke_Chapel_4_16_05.jpg",
+      "auteur": "",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "",
+      "sha256": "7649d1fa4b43abcfd70b7312837dabbea3874cf4ab8bc2e011ca599db3641030",
+      "pretri_visuel": [
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle.",
+        "Provenance de la copie numérique à compléter sur la notice."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "provenance originale absente",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Utah Beach",
+      "fichier": "v-utah-beach.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:DD_tanks_on_Utah_beach.jpg",
+      "auteur": "",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "ibiblio.org  a collaboration of the  centerforthepublicdomain.org . Also available from  https://history.army.mil/html/books/100/100-12/CMH_Pub_100-12.pdf  p. 44\n \n  Post-Work:  none",
+      "sha256": "a77f5760c17041304b53a90318c0f81167b2fb1af9ad534e18e0abd8a6d6b28c",
+      "pretri_visuel": [
+        "Sujet de petite taille au centre d'un cadre beige ; vérifier la résolution du fichier d'origine et recadrer/redimensionner si possible.",
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Venice (Los Angeles)",
+      "fichier": "v-venice-los-angeles.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Beach_bikepath_in_the_Venice_Beach_park,_California.jpg",
+      "auteur": "",
+      "licence": "Public domain",
+      "licence_url": "",
+      "provenance": "",
+      "sha256": "b6cefb79a5f00157be1cb1d7a218dff1d3c329e8083432ceeb80f83153cc4d3e",
+      "pretri_visuel": [
+        "Sujet de petite taille au centre d'un cadre beige ; vérifier la résolution du fichier d'origine et recadrer/redimensionner si possible.",
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle.",
+        "Provenance de la copie numérique à compléter sur la notice."
+      ],
+      "flags": [
+        "domaine public déclaré : confirmer motif exact, juridiction, auteur et date ou renonciation explicite",
+        "provenance originale absente",
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Vénus (mythologie)",
+      "fichier": "v-venus-mythologie.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Venus_Arles.jpg",
+      "auteur": "",
+      "licence": "CC BY-SA 2.5",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "provenance": "Eric Gaba ( User:Sting ), July 2005.",
+      "sha256": "977ea8e578de1cd2f6286db79972a415ff932d144f0b881f0c3179ad041c380d",
+      "pretri_visuel": [
+        "Auteur absent dans métadonnées téléchargées ; identifier crédit ou mention précise auteur inconnu/source institutionnelle."
+      ],
+      "flags": [
+        "métadonnées essentielles manquantes"
+      ]
+    },
+    {
+      "sujet": "Virus de l'immunodéficience humaine",
+      "fichier": "v-virus-de-l-immunodeficience-humaine.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:HI-Virion-fr.svg",
+      "auteur": "HIV_Virion.svg : * MHC_Class_1.svg : User  atropos235  on  en.wikipedia  \n derivative work:  Zionlion77  (  talk  ) \n derivative work:  Michał Komorniczak  (  talk  )  \n \n\n  \n        \n \n This  is a      retouched picture     , which means that it has been digitally altered from its original version. Modifications:  Translation . The original can be viewed here:   HIV Virion.svg :       . Modifications made by  M.Komorniczak .",
+      "licence": "CC BY 2.5",
+      "licence_url": "https://creativecommons.org/licenses/by/2.5",
+      "provenance": "HIV_Virion.svg",
+      "sha256": "2a4e777818e719846b0f415b8645e74ac6873355217d829e12027e84c59b5624",
+      "pretri_visuel": [
+        "Fond noir sur rendu de SVG : vérifier la transparence d’origine et refaire sur blanc si nécessaire.",
+        "Légendes noires perdues sur le fond noir ; rendre sur blanc et vérifier que les annotations restent lisibles."
+      ],
+      "flags": [
+        "droits des éléments d'origine/œuvre dérivée à contrôler"
+      ]
+    },
+    {
+      "sujet": "Zambèze",
+      "fichier": "v-zambeze.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Zambezi_river_basin-fr.svg",
+      "auteur": "Eric Gaba ( Sting  -  fr:Sting )",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "provenance": "Own work  ( Original text:   Own work ; Topographic background map :  NASA Shuttle Radar Topography Mission  (SRTM30 v.2) (public domain) edited with  MicroDEM  and  dlgv32 Pro / Global Mapper  ; UTM projection ; WGS84 datum ; References for the additional data :  Demis World Map data  (see the  approval e-mail  and the  Demis forum ) and  UNESCO map  ; Locator map :  File:Africa map blank.svg  (modified) created by myself.   )",
+      "sha256": "9c2a1e2d0fc155151227db182b6ee73d2b675470813d10f935f0dc5e2f09a7e3",
+      "pretri_visuel": [],
+      "flags": []
+    }
+  ]
+}
