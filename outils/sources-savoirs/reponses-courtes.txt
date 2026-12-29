@@ -198,9 +198,9 @@ Est-elle loin|La Lune est à environ 384 000 kilomètres de la Terre.
 Comment elles font le miel|Les abeilles récoltent le nectar des fleurs, se le passent de bouche en bouche, puis le font sécher dans la ruche : il devient du miel.
 # Le cœur
 Où est-il|Le cœur est dans la poitrine, entre les deux poumons, un peu vers la gauche.
-Le sang est-il bleu|Notre sang est toujours rouge. Les veines paraissent bleues à travers la peau, à cause de la lumière.
+Le sang est-il bleu|Notre sang est toujours rouge : ce sont les veines qui paraissent bleues à travers la peau, à cause de la lumière.
 # Le sang
-Le sang est-il bleu|Notre sang est toujours rouge. Les veines paraissent bleues à travers la peau, à cause de la lumière.
+Le sang est-il bleu|Notre sang est toujours rouge : ce sont les veines qui paraissent bleues à travers la peau, à cause de la lumière.
 # Les volcans
 La lave est-elle chaude|La lave est très chaude : souvent autour de 1 000 degrés.
 # La baleine est un mammifère
