@@ -1,0 +1,135 @@
+[
+  {
+    "fichier": "v-armee-carolingienne.webp",
+    "titre": "Armée carolingienne",
+    "source": "https://commons.wikimedia.org/wiki/File:Carolingian_cavalry_from_the_Stuttgart_Psalter.jpg",
+    "sha256": "829274ad50da1e6bfdee8e37ad73b261a581e73c02691ae37641aa0d842e4e3a",
+    "caption": "Cavaliers carolingiens dans une enluminure du Psautier de Stuttgart"
+  },
+  {
+    "fichier": "v-banquet-au-moyen-age.webp",
+    "titre": "Banquet au Moyen Âge",
+    "source": "https://commons.wikimedia.org/wiki/File:15th_century_French_banqueting.jpg",
+    "sha256": "60aa0f1044d823ee58786adf3bc4aeea8d117a7badcab7e14e9ce09917d1733f",
+    "caption": "Banquet médiéval, enluminure d’Histoire d’Olivier de Castille et d’Artus d’Algarbe"
+  },
+  {
+    "fichier": "v-calendrier-grec-antique.webp",
+    "titre": "Calendrier grec antique",
+    "source": "https://commons.wikimedia.org/wiki/File:Ancient_Greek_royal_dating%2C_223_B.C.%2C_Archaeological_Museum_of_Thessaloniki.jpg",
+    "sha256": "38758fee47ade2df91f1d681671e0490ba411551a5256222d8f5c14aab265810",
+    "caption": "Exemple d’inscription grecque datée du règne d’Antigonos III, 223 av. J.-C."
+  },
+  {
+    "fichier": "v-communaute-economique-europeenne.webp",
+    "titre": "Communauté économique européenne",
+    "source": "https://commons.wikimedia.org/wiki/File:Treaty_of_Rome_Commemoration_1957%2C_Point_of_three_frontiers%2C_Luxembourg_May_1995%2C_%285454541086%29.jpg",
+    "sha256": "578440ab4a23cf17d62f84e1b2701391164eeb8b95d916b1e6300b808f550cef",
+    "caption": "Plaque commémorative du traité de Rome, à l’origine de la CEE en 1957"
+  },
+  {
+    "fichier": "v-conquete-de-la-nouvelle-france.webp",
+    "titre": "Conquête de la Nouvelle-France",
+    "source": "https://commons.wikimedia.org/wiki/File:Nouvelle-France1750.png",
+    "sha256": "a6218b04783ca5b9e0d2090f381a2edab4ad79db7121775d39739ed6377bd715",
+    "caption": "Carte de la Nouvelle-France vers 1750, avant la conquête britannique"
+  },
+  {
+    "fichier": "v-crise-de-1923-en-allemagne.webp",
+    "titre": "Crise de 1923 en Allemagne",
+    "source": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-00104%2C_Inflation%2C_Tapezieren_mit_Geldscheinen.jpg",
+    "sha256": "b22254522460d319bade93cb5f4ce468e232f171eb22cab4c5a6c856e50d2e9b",
+    "caption": "Archive de l’hyperinflation allemande de 1923 : billets utilisés comme papier peint"
+  },
+  {
+    "fichier": "v-culture-amazighe-au-maroc.webp",
+    "titre": "Culture amazighe au Maroc",
+    "source": "https://commons.wikimedia.org/wiki/File:%D9%90Amazigh_Home.jpg",
+    "sha256": "8b6bd7774661b6351cd70f964ff1570a025cc0ebed3676f60415189c531fa4ea",
+    "caption": "Scène de vie dans un foyer amazigh au Maroc"
+  },
+  {
+    "fichier": "v-duche-de-bourgogne.webp",
+    "titre": "Duché de Bourgogne",
+    "source": "https://commons.wikimedia.org/wiki/File:Burgundian_lands.jpg",
+    "sha256": "d56b191898d2b30d06b06efd0d073a7c82753d6626a06293c28c0d0f43f6bfe4",
+    "caption": "Carte historique des possessions bourguignonnes en 1477"
+  },
+  {
+    "fichier": "v-duche-de-brabant.webp",
+    "titre": "Duché de Brabant",
+    "source": "https://commons.wikimedia.org/wiki/File:Justus_Danckerts_-_Ducatus_Brabantiae_tabula_180_MP_hand-colored_map_of_the_Duchy_of_Brabant_%28Amsterdam_ca._1680%2C_Polona_ZZK_4_016%29.jpg",
+    "sha256": "6a1b867d3c4e876b45c3a00948b291376a6d0d1c8a30fd5c7a8df740b70adbfd",
+    "caption": "Carte du duché de Brabant, Justus Danckerts, vers 1680"
+  },
+  {
+    "fichier": "v-etablissements-vikings-au-groenland.webp",
+    "titre": "Établissements vikings au Groenland",
+    "source": "https://commons.wikimedia.org/wiki/File:Hvalsey_Church.jpg",
+    "sha256": "d73c69d9ed8bbe08883fe32c32ec34d4c9f3d596a39bef7be8649e23e2173970",
+    "caption": "Ruines de l’église de Hvalsey, établissement nordique du Groenland"
+  },
+  {
+    "fichier": "v-forces-francaises-libres.webp",
+    "titre": "Forces Françaises Libres",
+    "source": "https://commons.wikimedia.org/wiki/File:Visit_To_Unit_of_Free_French_Forces_E765.jpg",
+    "sha256": "2ce6dcc6c0b4086889a7f751d4bc64486dcdfcd2e32c9de8b0829d26d6340699",
+    "caption": "Soldats des Forces françaises libres en déplacement, Imperial War Museums E765, photographie de la Couronne expirée"
+  },
+  {
+    "fichier": "v-forces-navales-francaises-libres.webp",
+    "titre": "Forces navales françaises libres",
+    "source": "https://commons.wikimedia.org/wiki/File:Insigne_des_FNFL.jpg",
+    "sha256": "71fff454f0ed0a1b67faf1373ec25e9ae4b32ef99b4f2637a0ae699b1657c182",
+    "caption": "Insigne de poitrine historique des Forces navales françaises libres"
+  },
+  {
+    "fichier": "v-histoire-de-lille.webp",
+    "titre": "Histoire de Lille",
+    "source": "https://commons.wikimedia.org/wiki/File:Plan_de_Lille_1717.jpg",
+    "sha256": "20353680f8f0c8065ec659037a436ac91c3d69a8aa03c66d24504ca41f41a746",
+    "caption": "Plan de Lille en 1717, Bibliothèque nationale de France"
+  },
+  {
+    "fichier": "v-histoire-de-la-scolarisation-en-france.webp",
+    "titre": "Histoire de la scolarisation en France",
+    "source": "https://commons.wikimedia.org/wiki/File:Massip_fr%C3%A8res_Toulouse_%C3%A9cole_primaire_vers_1890_detail.jpg",
+    "sha256": "358f1fb296ab59467a3163c2a4a1ee9eaa7f765b45c7ddf5b8b9508111901549",
+    "caption": "Classe primaire vers 1890 dans la région de Toulouse, photographie Massip frères"
+  },
+  {
+    "fichier": "v-histoire-du-maghreb-jusqu-au-xixe-siecle.webp",
+    "titre": "Histoire du Maghreb jusqu'au XIXe siècle",
+    "source": "https://commons.wikimedia.org/wiki/File:T_K_Empire_of_Morocco.jpg",
+    "sha256": "1bf174a34d243c7481f526b210e0c3f5c2520e583f3ed1800b57c240fac743ce",
+    "caption": "Carte du Maroc de Thomas Kitchin, 1760, exemple historique du Maghreb"
+  },
+  {
+    "fichier": "v-jeune-genevois.webp",
+    "titre": "Jeûne genevois",
+    "source": "https://commons.wikimedia.org/wiki/File:Tarte_pruneaux_2.jpg",
+    "sha256": "5cb7f38cb54a9f5eed52e74fc55a8722b33a7bf0c8008aa3c07e88da3f664104",
+    "caption": "Tarte aux pruneaux associée à la tradition du Jeûne genevois"
+  },
+  {
+    "fichier": "v-manifeste-du-duc-de-brunswick.webp",
+    "titre": "Manifeste du duc de Brunswick",
+    "source": "https://commons.wikimedia.org/wiki/File:Manifeste_de_Brunswick_caricature_1792.jpg",
+    "sha256": "0b28b2baa35011eecce02827c7d702f3488226232875919dc0784cdf71f9c42f",
+    "caption": "Caricature de 1792 sur la réception du manifeste du duc de Brunswick, Library of Congress"
+  },
+  {
+    "fichier": "v-mots-des-poilus.webp",
+    "titre": "Mots des poilus",
+    "source": "https://commons.wikimedia.org/wiki/File:Le_poilu%2C_journal_des_tranch%C3%A9es_de_Champagne.jpg",
+    "sha256": "3582125f76366153beee45023c6878759b53464dae549bf0334e6c1fdacc4690",
+    "caption": "Première page du journal des tranchées Le Poilu, 26 mai 1915"
+  },
+  {
+    "fichier": "v-premier-empire-babylonien.webp",
+    "titre": "Premier Empire babylonien",
+    "source": "https://commons.wikimedia.org/wiki/File:F0182_Louvre_Code_Hammourabi_Bas-relief_Sb8_rwk.jpg",
+    "sha256": "f59d7e90003b255aa0e342eea2db1bc065d84bf0ccb4df0fb3abb45ad1bd16e4",
+    "caption": "Stèle du Code de Hammurabi, roi de Babylone, musée du Louvre"
+  }
+]
