@@ -1,0 +1,79 @@
+[
+  {
+    "fichier": "v-erec-et-enide.webp",
+    "titre": "Érec et Énide",
+    "source": "https://commons.wikimedia.org/wiki/File:ErecMS-hunt.jpg",
+    "sha256": "cfb92bfb9877c72485d849d020b397397b2b4d7315149e22bd0ac9edb20c81b7",
+    "caption": "Enluminure du manuscrit Érec et Énide de Chrétien de Troyes, BnF français 24403, folio 119"
+  },
+  {
+    "fichier": "v-fantome-de-l-opera.webp",
+    "titre": "Le Fantôme de l'Opéra",
+    "source": "https://commons.wikimedia.org/wiki/File:Gaston_Leroux_-_Le_Fant%C3%B4me_de_l%27Op%C3%A9ra.jpg",
+    "sha256": "1d971ae02c83e46ca46f437e5db19c0c45a8fccc78018f189271bc3841f5b8dc",
+    "caption": "Couverture authentique de l’édition de 1910 du Fantôme de l’Opéra"
+  },
+  {
+    "fichier": "v-l-oeil-du-loup.webp",
+    "titre": "L'Œil du loup",
+    "source": "https://commons.wikimedia.org/wiki/File:Daniel_Pennac_%282017%29.jpg",
+    "sha256": "59c8c476f2acb95ff7d82ee76869f642ba9f919e3e2ae3975b346f2557e10653",
+    "caption": "Daniel Pennac, auteur de L’Œil du loup, au Salon du livre de Paris en 2017"
+  },
+  {
+    "fichier": "v-grange-comedien.webp",
+    "titre": "La Grange (comédien)",
+    "source": "https://commons.wikimedia.org/wiki/File:Registre_La_Grange.jpg",
+    "sha256": "751f0a0957f07b5a247ca41496abe70399a24aad15dbfea8730a505e5f0055a4",
+    "caption": "Registre original du comédien La Grange, page de 1673 relatant la mort de Molière"
+  },
+  {
+    "fichier": "v-peinture-symboliste.webp",
+    "titre": "Peinture symboliste",
+    "source": "https://commons.wikimedia.org/wiki/File:Head_of_Orpheus.jpg",
+    "sha256": "02ba317dad8bbf6796aab6a3f6dccd390b7013e93d7562b271d6af36ac3985c0",
+    "caption": "Orphée de Gustave Moreau, exemple de peinture symboliste"
+  },
+  {
+    "fichier": "v-musique-antique.webp",
+    "titre": "Musique antique",
+    "source": "https://commons.wikimedia.org/wiki/File:Oionokles_Painter_ARV_648_28_music_lesson.jpg",
+    "sha256": "f7a6b9b9194cb89bf0a93e84c25ee0b55e1fd20e9714423fd188a0c2ca96f5d0",
+    "caption": "Vase grec antique représentant une leçon de musique"
+  },
+  {
+    "fichier": "v-tango.webp",
+    "titre": "Tango",
+    "source": "https://commons.wikimedia.org/wiki/File:Dancing_tango_palermo_1890.jpg",
+    "sha256": "7bc7224f06f8359d9b409eb92abc247c7193071ce9a22f33f7c983ad0da1e5a4",
+    "caption": "Danseurs de tango à Palermo, Buenos Aires, vers 1890, Archivo General de la Nación"
+  },
+  {
+    "fichier": "v-gorillaz.webp",
+    "titre": "Gorillaz",
+    "source": "https://commons.wikimedia.org/wiki/File:Gorillaz_live_2010.jpg",
+    "sha256": "7edbf9ea262d7ceb2d216c5cf0a0ec2182da4a344d69b5f2356c7acb638e8e2e",
+    "caption": "Gorillaz en concert au Roundhouse à Londres en 2010 (photographie, sans musique)"
+  },
+  {
+    "fichier": "v-mika.webp",
+    "titre": "Mika",
+    "source": "https://commons.wikimedia.org/wiki/File:Mika3.jpg",
+    "sha256": "7397cba85f05ad1a101c656fbc2669309efd2e4368f1ca9feb72fc5856440bb1",
+    "caption": "Mika en concert en mars 2007"
+  },
+  {
+    "fichier": "v-charles-leclerc.webp",
+    "titre": "Charles Leclerc",
+    "source": "https://commons.wikimedia.org/wiki/File:Charles-Leclerc.jpg",
+    "sha256": "d0fdb71e7db09143e49809d8dd53273cbee522ec51d5d9e9dc55d4b232c46980",
+    "caption": "Photographie du pilote automobile Charles Leclerc"
+  },
+  {
+    "fichier": "v-michou.webp",
+    "titre": "Michou",
+    "source": "https://commons.wikimedia.org/wiki/File:Michou_2023.jpg",
+    "sha256": "4d0c9a21e818609ebc245fbe26d37943bdda67f56e4a8c6163c219a6481be2a2",
+    "caption": "Photographie du vidéaste Michou en 2023"
+  }
+]
