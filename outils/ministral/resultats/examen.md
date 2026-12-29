@@ -3,20 +3,20 @@
 
 **Elle :** j'aime trop les éléphants
 
-**Lilo :** Super sujet ! Ce sont des dents très longues. On a tué beaucoup d’éléphants pour leur ivoire, et ce commerce est presque partout interdit.
+**Lilo :** Ah, j’aime bien quand on parle de ça ! « Les défenses ». Ce sont des dents très longues. On a tué beaucoup d’éléphants pour leur ivoire, et ce commerce est presque partout interdit.
 
 _(réponse immédiate, sans modèle)_
 
 <details>
-1) Ce sont des dents très longues.
-2) Ce sont des dents très longues. On a tué beaucoup d’éléphants pour leur ivoire, et ce commerce est presque partout interdit.
+1) « Les défenses ». Ce sont des dents très longues.
+2) « Les défenses ». Ce sont des dents très longues. On a tué beaucoup d’éléphants pour leur ivoire, et ce commerce est presque partout interdit.
 3) Afrique ou Asie ? L’éléphant d’Afrique a de grandes oreilles et le dos creux.
 4) Afrique ou Asie ? L’éléphant d’Afrique a de grandes oreilles et le dos creux. Celui d’Asie est plus petit, avec de petites oreilles et le dos arrondi.
 5) L’éléphant est le plus gros animal terrestre : un mâle d’Afrique peut peser environ six tonnes.
 6) L’éléphant est le plus gros animal terrestre : un mâle d’Afrique peut peser environ six tonnes. Sa trompe lui sert à respirer, à sentir, à boire et à attraper.
 7) L’éléphant est le plus gros animal terrestre : un mâle d’Afrique peut peser environ six tonnes. Sa trompe lui sert à respirer, à sentir, à boire et à attraper. Il mange des plantes.
 8) L’éléphant est le plus gros animal terrestre : un mâle d’Afrique peut peser environ six tonnes. Sa trompe lui sert à respirer, à sentir, à boire et à attraper. Il mange des plantes. Celui d’Afrique a de plus grandes oreilles que celui d’Asie.
-9) C’est un nez et une lèvre réunis.
+9) « La trompe ». C’est un nez et une lèvre réunis.
 10) Avec ses milliers de petits muscles, elle ramasse une cacahuète ou arrache une branche.
 11) Le groupe est guidé par une femelle âgée, la matriarche.
 12) Le groupe est guidé par une femelle âgée, la matriarche. Elle se souvient des points d’eau pendant les sécheresses.
@@ -25,21 +25,21 @@ _(réponse immédiate, sans modèle)_
 
 **Elle :** ils ont vraiment peur des souris ?
 
-**Lilo :** Bonne question… mais je ne connais pas la réponse. Et si on continuait avec : « La trompe » ?
+**Lilo :** Ça, je ne sais pas, et je préfère ne pas inventer. Je peux aussi te parler de : « La trompe ». Ça te dit ?
 
 _(choix de Ministral : 0 sur 13)_
 
 <details>
 1) [Le tricératops] Avec 8 mètres de long, il pesait plus lourd qu’un éléphant. Il mangeait des plantes avec son bec. Il a vécu en même temps que le tyrannosaure, juste avant la grande extinction.
-2) Ce sont des dents très longues.
-3) Ce sont des dents très longues. On a tué beaucoup d’éléphants pour leur ivoire, et ce commerce est presque partout interdit.
+2) « Les défenses ». Ce sont des dents très longues.
+3) « Les défenses ». Ce sont des dents très longues. On a tué beaucoup d’éléphants pour leur ivoire, et ce commerce est presque partout interdit.
 4) Afrique ou Asie ? L’éléphant d’Afrique a de grandes oreilles et le dos creux.
 5) Afrique ou Asie ? L’éléphant d’Afrique a de grandes oreilles et le dos creux. Celui d’Asie est plus petit, avec de petites oreilles et le dos arrondi.
 6) L’éléphant est le plus gros animal terrestre : un mâle d’Afrique peut peser environ six tonnes.
 7) L’éléphant est le plus gros animal terrestre : un mâle d’Afrique peut peser environ six tonnes. Sa trompe lui sert à respirer, à sentir, à boire et à attraper.
 8) L’éléphant est le plus gros animal terrestre : un mâle d’Afrique peut peser environ six tonnes. Sa trompe lui sert à respirer, à sentir, à boire et à attraper. Il mange des plantes.
 9) L’éléphant est le plus gros animal terrestre : un mâle d’Afrique peut peser environ six tonnes. Sa trompe lui sert à respirer, à sentir, à boire et à attraper. Il mange des plantes. Celui d’Afrique a de plus grandes oreilles que celui d’Asie.
-10) C’est un nez et une lèvre réunis.
+10) « La trompe ». C’est un nez et une lèvre réunis.
 11) Avec ses milliers de petits muscles, elle ramasse une cacahuète ou arrache une branche.
 12) Le groupe est guidé par une femelle âgée, la matriarche.
 13) Le groupe est guidé par une femelle âgée, la matriarche. Elle se souvient des points d’eau pendant les sécheresses.
@@ -48,17 +48,17 @@ _(choix de Ministral : 0 sur 13)_
 
 **Elle :** ils vivent combien de temps ?
 
-**Lilo :** Je n’ai pas la réponse dans mes fiches. Tu veux que je te raconte : « La trompe » ?
+**Lilo :** Le groupe est guidé par une femelle âgée, la matriarche. Elle se souvient des points d’eau pendant les sécheresses.
 
-_(choix de Ministral : 0 sur 14)_
+_(choix de Ministral : 12, 13 sur 14)_
 
 <details>
-1) L’éléphant est le plus gros animal terrestre : un mâle d’Afrique peut peser environ six tonnes. Sa trompe lui sert à respirer, à sentir, à boire et à attraper.
-2) [Éléphant de mer] Les éléphants de mer sont de grands phoques dont le mâle porte une petite trompe, un peu comme l'éléphant, ce qui leur a valu leur nom.
-3) C’est un nez et une lèvre réunis.
-4) Avec ses milliers de petits muscles, elle ramasse une cacahuète ou arrache une branche.
-5) Ce sont des dents très longues.
-6) Ce sont des dents très longues. On a tué beaucoup d’éléphants pour leur ivoire, et ce commerce est presque partout interdit.
+1) « La trompe ». C’est un nez et une lèvre réunis.
+2) Avec ses milliers de petits muscles, elle ramasse une cacahuète ou arrache une branche.
+3) L’éléphant est le plus gros animal terrestre : un mâle d’Afrique peut peser environ six tonnes. Sa trompe lui sert à respirer, à sentir, à boire et à attraper.
+4) [Éléphant de mer] Les éléphants de mer sont de grands phoques dont le mâle porte une petite trompe, un peu comme l'éléphant, ce qui leur a valu leur nom.
+5) « Les défenses ». Ce sont des dents très longues.
+6) « Les défenses ». Ce sont des dents très longues. On a tué beaucoup d’éléphants pour leur ivoire, et ce commerce est presque partout interdit.
 7) Le groupe est guidé par une femelle âgée, la matriarche.
 8) Le groupe est guidé par une femelle âgée, la matriarche. Elle se souvient des points d’eau pendant les sécheresses.
 9) « Le bébé ». Il naît après environ 22 mois de grossesse et pèse déjà une centaine de kilos.
@@ -71,20 +71,20 @@ _(choix de Ministral : 0 sur 14)_
 
 **Elle :** pourquoi ils ont une trompe ?
 
-**Lilo :** Alors, voilà. L’éléphant est le plus gros animal terrestre : un mâle d’Afrique peut peser environ six tonnes. Sa trompe lui sert à respirer, à sentir, à boire et à attraper. Je peux aussi te parler de : « Afrique ou Asie ? ». Ça te dit ?
+**Lilo :** Voilà ce que je sais. L’éléphant est le plus gros animal terrestre : un mâle d’Afrique peut peser environ six tonnes. Sa trompe lui sert à respirer, à sentir, à boire et à attraper. Et si on continuait avec : « Afrique ou Asie ? » ?
 
-_(choix de Ministral : 1, 11 sur 14)_
+_(choix de Ministral : 3, 11 sur 14)_
 
 <details>
-1) Ce sont des dents très longues.
-2) Ce sont des dents très longues. On a tué beaucoup d’éléphants pour leur ivoire, et ce commerce est presque partout interdit.
+1) « Les défenses ». Ce sont des dents très longues.
+2) « Les défenses ». Ce sont des dents très longues. On a tué beaucoup d’éléphants pour leur ivoire, et ce commerce est presque partout interdit.
 3) Afrique ou Asie ? L’éléphant d’Afrique a de grandes oreilles et le dos creux.
 4) Afrique ou Asie ? L’éléphant d’Afrique a de grandes oreilles et le dos creux. Celui d’Asie est plus petit, avec de petites oreilles et le dos arrondi.
 5) L’éléphant est le plus gros animal terrestre : un mâle d’Afrique peut peser environ six tonnes.
 6) L’éléphant est le plus gros animal terrestre : un mâle d’Afrique peut peser environ six tonnes. Sa trompe lui sert à respirer, à sentir, à boire et à attraper.
 7) L’éléphant est le plus gros animal terrestre : un mâle d’Afrique peut peser environ six tonnes. Sa trompe lui sert à respirer, à sentir, à boire et à attraper. Il mange des plantes.
 8) L’éléphant est le plus gros animal terrestre : un mâle d’Afrique peut peser environ six tonnes. Sa trompe lui sert à respirer, à sentir, à boire et à attraper. Il mange des plantes. Celui d’Afrique a de plus grandes oreilles que celui d’Asie.
-9) C’est un nez et une lèvre réunis.
+9) « La trompe ». C’est un nez et une lèvre réunis.
 10) Avec ses milliers de petits muscles, elle ramasse une cacahuète ou arrache une branche.
 11) Le groupe est guidé par une femelle âgée, la matriarche.
 12) Le groupe est guidé par une femelle âgée, la matriarche. Elle se souvient des points d’eau pendant les sécheresses.
@@ -93,28 +93,17 @@ _(choix de Ministral : 1, 11 sur 14)_
 
 **Elle :** ils sont en danger ?
 
-**Lilo :** Ce sont des dents très longues. On a tué beaucoup d’éléphants pour leur ivoire, et ce commerce est presque partout interdit.
+**Lilo :** « Les défenses ». Ce sont des dents très longues. On a tué beaucoup d’éléphants pour leur ivoire, et ce commerce est presque partout interdit. Afrique ou Asie ? L’éléphant d’Afrique a de grandes oreilles et le dos creux. Celui d’Asie est plus petit, avec de petites oreilles et le dos arrondi.
 
-_(choix de Ministral : 2, 0 sur 13)_
+_(choix de Ministral : 2, 4 sur 13)_
 
 ## Toutankhamon
 
-<details>
-1) Toutânkhamon est un pharaon d’Égypte qui a régné très jeune, il y a environ 3 300 ans.
-2) Toutânkhamon est un pharaon d’Égypte qui a régné très jeune, il y a environ 3 300 ans. Il est devenu célèbre grâce à son tombeau, découvert presque intact en 1922.
-3) En or massif, il pèse environ 10 kilos.
-4) La malédiction ? Les journaux en ont beaucoup parlé, mais la plupart des membres de l’équipe ont vécu longtemps.
-5) En 1922, l’archéologue Howard Carter trouve son tombeau presque intact, avec plus de 5 000 objets.
-6) « Un pharaon très jeune ». Il monte sur le trône vers 8 ou 9 ans et meurt vers 18 ou 19 ans.
-7) [Trésor de Toutânkhamon] Le trésor de Toutânkhamon, découvert en 1922 par l'égyptologue britannique Howard Carter, occupe une grande partie du Musée égyptien du Caire.
-8) [Trésor de Toutânkhamon] Le trésor de Toutânkhamon, découvert en 1922 par l'égyptologue britannique Howard Carter, occupe une grande partie du Musée égyptien du Caire. La tombe de Toutânkhamon a été découverte par Howard Carter en novembre 1922.
-</details>
-
 **Elle :** c'était qui Toutankhamon ?
 
-**Lilo :** Écoute ça. Toutânkhamon est un pharaon d’Égypte qui a régné très jeune, il y a environ 3 300 ans. « Un pharaon très jeune ». Il monte sur le trône vers 8 ou 9 ans et meurt vers 18 ou 19 ans.
+**Lilo :** Toutânkhamon est un pharaon d’Égypte qui a régné très jeune, il y a environ 3 300 ans. Il est devenu célèbre grâce à son tombeau, découvert presque intact en 1922. Et si on continuait avec : « Un pharaon très jeune » ?
 
-_(choix de Ministral : 1, 6 sur 8)_
+_(réponse immédiate, sans modèle)_
 
 <details>
 1) « Un pharaon très jeune ». Il monte sur le trône vers 8 ou 9 ans et meurt vers 18 ou 19 ans.
@@ -127,7 +116,7 @@ _(choix de Ministral : 1, 6 sur 8)_
 
 **Elle :** il est mort à quel âge ?
 
-**Lilo :** Toutânkhamon est un pharaon d’Égypte qui a régné très jeune, il y a environ 3 300 ans. En 1922, l’archéologue Howard Carter trouve son tombeau presque intact, avec plus de 5 000 objets. Et si on continuait avec : « Son masque » ?
+**Lilo :** Toutânkhamon est un pharaon d’Égypte qui a régné très jeune, il y a environ 3 300 ans. En 1922, l’archéologue Howard Carter trouve son tombeau presque intact, avec plus de 5 000 objets. Tu veux que je te raconte : « Son masque » ?
 
 _(choix de Ministral : 2, 6 sur 6)_
 
@@ -161,35 +150,86 @@ _(choix de Ministral : 2, 8 sur 8)_
 
 **Elle :** il y avait une malédiction ?
 
-**Lilo :** Voilà ce que je sais. La malédiction ? Les journaux en ont beaucoup parlé, mais la plupart des membres de l’équipe ont vécu longtemps. Toutânkhamon est un pharaon d’Égypte qui a régné très jeune, il y a environ 3 300 ans.
+**Lilo :** Alors, voilà. La malédiction ? Les journaux en ont beaucoup parlé, mais la plupart des membres de l’équipe ont vécu longtemps. Toutânkhamon est un pharaon d’Égypte qui a régné très jeune, il y a environ 3 300 ans.
 
 _(choix de Ministral : 1, 2 sur 8)_
 
 ## La Seconde Guerre mondiale
 
+<details>
+1) La Seconde Guerre mondiale commence en Europe en 1939 et prend fin en 1945.
+2) [Bataille d'El Alamein] La bataille d'El Alamein se déroule en Égypte, à une centaine de kilomètres d'Alexandrie, durant la Seconde Guerre mondiale.
+3) [Bataille du golfe de Leyte] La bataille du golfe de Leyte est une grande bataille navale qui a eu lieu du 23 au 26 octobre 1944, durant la guerre du Pacifique entre le Japon et les États-Unis. C'est la plus grande bataille navale de la Seconde Guerre mondiale, et peut-être la plus grande de tous les temps.
+4) [Bataille de Normandie] La bataille de Normandie est une des plus grandes batailles qui a opposé les Allemands aux Alliés pendant la Seconde Guerre mondiale.
+5) [T-34] Le T-34 est un char moyen de l'armée soviétique qui fut le char le plus produit de la Seconde Guerre mondiale, avec un total de 84 070 exemplaires construits.
+6) [Panzerkampfwagen V Panther] Le Panzerkampfwagen V Panther est un char de combat allemand de la Seconde Guerre mondiale, lancé en 1942 en réponse au char russe T-34.
+7) [Le 11 novembre et le 8 mai] Le 11 novembre 1918, l’armistice met fin aux combats de la Première Guerre mondiale.
+8) [Guerre d'Hiver] La guerre d'Hiver est un conflit durant la Seconde Guerre mondiale qui oppose l'URSS à la Finlande.
+9) [La Shoah] La Shoah désigne le génocide des Juifs d’Europe perpétré par le régime nazi et ses complices durant la Seconde Guerre mondiale.
+10) [Guerre du Pacifique] La guerre du Pacifique est un épisode de la Seconde Guerre mondiale.
+11) [Organisation des Nations unies] L'Organisation des Nations Unies est une organisation mondiale chargée de faire respecter la paix dans le monde et de calmer les conflits et les guerres. Son siège est à New York, aux États-Unis. Elle existe depuis la fin de la Seconde Guerre mondiale, le 24 octobre 1945.
+12) [Omaha Beach] Omaha Beach est l'une des plages du débarquement de Normandie des Alliés, pendant la Seconde Guerre mondiale.
+13) [Les guerres mondiales en bref] La Première Guerre mondiale dure de 1914 à 1918 : on se bat surtout dans des tranchées.
+14) [Organisation des Nations unies] L'Organisation des Nations Unies est une organisation mondiale chargée de faire respecter la paix dans le monde et de calmer les conflits et les guerres.
+</details>
+
 **Elle :** elle a commencé quand la seconde guerre mondiale ?
 
-**Lilo :** La Seconde Guerre mondiale commence en Europe en 1939 et prend fin en 1945. Le régime nazi organise la persécution et l’assassinat systématique des Juifs d’Europe et persécute également d’autres populations. En France, la Résistance lutte contre l’occupation et le régime de Vichy.
+**Lilo :** La Seconde Guerre mondiale commence en Europe en 1939 et prend fin en 1945.
 
-_(réponse immédiate, sans modèle)_
+_(choix de Ministral : 1, 2 sur 14)_
 
 **Elle :** c'était qui de Gaulle ?
 
-**Lilo :** Mes fiches n’en disent pas plus. C’est un sujet grave : parles-en avec tes parents ou un professeur, ils sauront t’expliquer.
+**Lilo :** En juin 1940, l’armée française est battue et le maréchal Pétain demande l’armistice. Un général presque inconnu, Charles de Gaulle, refuse d’abandonner. Il part à Londres. Le 18 juin, au micro de la radio anglaise, il appelle les Français à continuer le combat. Peu de gens l’entendent ce jour-là, mais son appel devient célèbre. Il dirige la France libre, puis entre dans Paris libéré en août 1944. En 1958, il fonde la Ve République et en devient le premier président, jusqu’en 1969. Et si on continuait avec : « L’appel du 18 juin » ?
 
 _(réponse immédiate, sans modèle)_
+
+<details>
+1) « La France libre ». Il réunit des combattants en Angleterre et dans les colonies, puis fait unir la Résistance.
+2) « La Ve République ». Il revient au pouvoir en 1958 et devient président en janvier 1959.
+3) En avril 1969, les Français votent non à son référendum, et il part aussitôt.
+4) En avril 1969, les Français votent non à son référendum, et il part aussitôt. Il meurt en 1970.
+5) En 1940, depuis Londres, il demande à la radio de continuer le combat contre l’Allemagne nazie.
+6) En juin 1940, l’armée française est battue et le maréchal Pétain demande l’armistice.
+7) Un général presque inconnu, Charles de Gaulle, refuse d’abandonner.
+8) Un général presque inconnu, Charles de Gaulle, refuse d’abandonner. Il part à Londres.
+9) Le 18 juin, au micro de la radio anglaise, il appelle les Français à continuer le combat.
+10) Peu de gens l’entendent ce jour-là, mais son appel devient célèbre.
+11) Peu de gens l’entendent ce jour-là, mais son appel devient célèbre. Il dirige la France libre, puis entre dans Paris libéré en août 1944.
+12) En 1958, il fonde la Ve République et en devient le premier président, jusqu’en 1969.
+13) [Jean Moulin] Envoyé par de Gaulle, il réunit les mouvements dans le Conseil national de la Résistance, en mai 1943.
+14) [Le droit de vote des femmes] Le 21 avril, le gouvernement provisoire du général de Gaulle donne enfin ce droit aux Françaises.
+</details>
 
 **Elle :** le débarquement c'était où ?
 
-**Lilo :** Mes fiches n’en disent pas plus. C’est un sujet grave : parles-en avec tes parents ou un professeur, ils sauront t’expliquer.
+**Lilo :** Là, tu me poses une colle ! Je peux aussi te parler de : « L’appel du 18 juin ». Ça te dit ?
 
-_(réponse immédiate, sans modèle)_
+_(choix de Ministral : 0 sur 14)_
+
+<details>
+1) « La France libre ». Il réunit des combattants en Angleterre et dans les colonies, puis fait unir la Résistance.
+2) [Jean Moulin] Envoyé par de Gaulle, il réunit les mouvements dans le Conseil national de la Résistance, en mai 1943.
+3) [Jean Moulin] Envoyé par de Gaulle, il réunit les mouvements de Résistance en 1943.
+4) [France libre] Durant l'Occupation allemande de la France, la France libre est le regroupement de militaires en rupture avec l'armée française aux ordres du maréchal Philippe Pétain, autour du général de Gaulle. La France libre fut une résistance extérieure.
+5) « La Ve République ». Il revient au pouvoir en 1958 et devient président en janvier 1959.
+6) En avril 1969, les Français votent non à son référendum, et il part aussitôt.
+7) En avril 1969, les Français votent non à son référendum, et il part aussitôt. Il meurt en 1970.
+8) En 1940, depuis Londres, il demande à la radio de continuer le combat contre l’Allemagne nazie.
+9) En juin 1940, l’armée française est battue et le maréchal Pétain demande l’armistice.
+10) Un général presque inconnu, Charles de Gaulle, refuse d’abandonner.
+11) Un général presque inconnu, Charles de Gaulle, refuse d’abandonner. Il part à Londres.
+12) Le 18 juin, au micro de la radio anglaise, il appelle les Français à continuer le combat.
+13) Peu de gens l’entendent ce jour-là, mais son appel devient célèbre.
+14) Peu de gens l’entendent ce jour-là, mais son appel devient célèbre. Il dirige la France libre, puis entre dans Paris libéré en août 1944.
+</details>
 
 **Elle :** et la résistance c'est quoi ?
 
-**Lilo :** Le Centre d'histoire de la résistance et de la déportation est un musée situé dans le 7e arrondissement de Lyon, consacré à l'histoire de la Seconde Guerre mondiale. Il se trouve dans les anciens locaux de la Gestapo de Lyon.
+**Lilo :** Alors, voilà. Un général presque inconnu, Charles de Gaulle, refuse d’abandonner. Tu veux que je te raconte : « La Ve République » ?
 
-_(réponse immédiate, sans modèle)_
+_(choix de Ministral : 2, 10, 11 sur 14)_
 
 ## Les planètes
 
@@ -212,7 +252,7 @@ _(réponse immédiate, sans modèle)_
 
 **Elle :** il y a combien de planètes ?
 
-**Lilo :** Bonne question ! En partant du Soleil : Mercure, Vénus, Terre, Mars, Jupiter, Saturne, Uranus, Neptune.
+**Lilo :** Alors, voilà. En partant du Soleil : Mercure, Vénus, Terre, Mars, Jupiter, Saturne, Uranus, Neptune.
 
 _(choix de Ministral : 1, 9 sur 14)_
 
@@ -226,7 +266,7 @@ _(fiche lue)_
 1) Jupiter est plus massive que toutes les autres planètes réunies.
 2) Jupiter est plus massive que toutes les autres planètes réunies. Elle n’a pas de sol dur : c’est une boule de gaz.
 3) « Une journée courte ». Elle tourne sur elle-même en moins de dix heures.
-4) C’est une tempête plus large que la Terre, observée depuis au moins 150 ans.
+4) « La Grande Tache rouge ». C’est une tempête plus large que la Terre, observée depuis au moins 150 ans.
 5) Galilée en découvre quatre en 1610 : Io, Europe, Ganymède et Callisto.
 6) Sous la glace d’Europe se cache sans doute un océan.
 7) Jupiter est la reine des planètes par sa taille : on pourrait aligner onze Terres d’un bord à l’autre.
@@ -239,7 +279,7 @@ _(fiche lue)_
 
 **Elle :** et la plus chaude ?
 
-**Lilo :** Bonne question… mais je ne connais pas la réponse. Et si on continuait avec : « La géante » ?
+**Lilo :** Je n’ai pas la réponse dans mes fiches. Je peux aussi te parler de : « La géante ». Ça te dit ?
 
 _(choix de Ministral : 0 sur 12)_
 
@@ -252,19 +292,19 @@ _(choix de Ministral : 0 sur 12)_
 6) Les anneaux sont très larges, environ 280 000 kilomètres d’un bord à l’autre, mais très minces : souvent quelques dizaines de mètres. On ne sait pas encore bien quel âge ils ont.
 7) [Encelade (satellite)] Plusieurs sondes ont été envoyées pour explorer les anneaux de Saturne et les satellites qui s'y trouvent, notamment Titan.
 8) [Saturne] « Les anneaux ». Ils sont faits de milliards de morceaux de glace et de roche.
-9) [Saturne] Saturne est la sixième planète, une géante faite surtout de gaz.
-10) [Saturne] Saturne est la sixième planète, une géante faite surtout de gaz. Ce qui la rend si belle, ce sont ses anneaux.
-11) [Saturne] De loin, on dirait un disque plein. Mais si tu t’approches, tu découvres des milliers d’anneaux fins.
-12) [Encelade (satellite)] Encelade est un petit satellite de Saturne.
-13) [Encelade (satellite)] Encelade est un petit satellite de Saturne. Il est environ dix fois plus petit que Titan, le plus gros des satellites de Saturne.
-14) [Les Jeux olympiques] Cinq anneaux pour cinq continents réunis.
+9) [Saturne] Très larges, ils n’ont souvent que quelques dizaines de mètres d’épaisseur.
+10) [Saturne] Saturne est la sixième planète, une géante faite surtout de gaz.
+11) [Saturne] Saturne est la sixième planète, une géante faite surtout de gaz. Ce qui la rend si belle, ce sont ses anneaux.
+12) [Saturne] De loin, on dirait un disque plein. Mais si tu t’approches, tu découvres des milliers d’anneaux fins.
+13) [Encelade (satellite)] Encelade est un petit satellite de Saturne.
+14) [Encelade (satellite)] Encelade est un petit satellite de Saturne. Il est environ dix fois plus petit que Titan, le plus gros des satellites de Saturne.
 </details>
 
 **Elle :** pourquoi Saturne elle a des anneaux ?
 
-**Lilo :** Pourquoi Saturne a-t-elle des anneaux ? Ils sont faits d’innombrables morceaux de glace, avec un peu de roche. L’idée la plus courante : une lune ou une comète s’est trop approchée, et l’attraction de Saturne l’a mise en morceaux.
+**Lilo :** Pourquoi Saturne a-t-elle des anneaux ? Ils sont faits d’innombrables morceaux de glace, avec un peu de roche.
 
-_(choix de Ministral : 2, 5, 8 sur 14)_
+_(choix de Ministral : 1, 5, 8 sur 14)_
 
 <details>
 1) [Pluton] Depuis 2006, les astronomes classent Pluton parmi les planètes naines.
@@ -293,7 +333,7 @@ _(choix de Ministral : 12, 1 sur 14)_
 
 **Elle :** tu connais Picasso ?
 
-**Lilo :** Né en Espagne en 1881, Picasso invente le cubisme avec Georges Braque : un objet est montré sous plusieurs points de vue à la fois. En 1937, Guernica dénonce le bombardement d’une ville espagnole. Je peux aussi te parler de : « Des périodes ». Ça te dit ?
+**Lilo :** Né en Espagne en 1881, Picasso invente le cubisme avec Georges Braque : un objet est montré sous plusieurs points de vue à la fois. En 1937, Guernica dénonce le bombardement d’une ville espagnole. Et si on continuait avec : « Des périodes » ?
 
 _(réponse immédiate, sans modèle)_
 
@@ -325,11 +365,11 @@ _(choix de Ministral : 3 sur 8)_
 <details>
 1) L’araignée n’est pas un insecte : elle a 8 pattes, alors qu’un insecte en a 6.
 2) « Pas des insectes ». Elles ont huit pattes, et les insectes en ont six.
-3) Faut-il en avoir peur ? En France, presque toutes sont inoffensives. Elles nous débarrassent de beaucoup d’insectes.
-4) Beaucoup d’araignées bondissent, courent ou attendent cachées dans une fleur.
-5) L’araignée n’est pas un insecte : elle a 8 pattes, alors qu’un insecte en a 6. Elle fabrique une soie très solide.
-6) En France, presque toutes sont sans danger pour nous.
-7) « Pas des insectes ». Elles ont huit pattes, et les insectes en ont six. Elles sont cousines des scorpions.
+3) « Pas des insectes ». Elles ont huit pattes, et les insectes en ont six. Elles sont cousines des scorpions.
+4) Faut-il en avoir peur ? En France, presque toutes sont inoffensives. Elles nous débarrassent de beaucoup d’insectes.
+5) Beaucoup d’araignées bondissent, courent ou attendent cachées dans une fleur.
+6) L’araignée n’est pas un insecte : elle a 8 pattes, alors qu’un insecte en a 6. Elle fabrique une soie très solide.
+7) En France, presque toutes sont sans danger pour nous.
 8) Faut-il en avoir peur ? En France, presque toutes sont inoffensives.
 9) À grosseur égale, certains fils sont aussi résistants que l’acier, et beaucoup plus légers.
 10) [Crabe-araignée géant du Japon] Le crabe-araignée géant du Japon est une araignée de mer, qui vit sur les fonds marins, à grande profondeur, au large du Japon.
@@ -341,9 +381,9 @@ _(choix de Ministral : 3 sur 8)_
 
 **Elle :** les araignées c'est des insectes ?
 
-**Lilo :** Alors, voilà. L’araignée n’est pas un insecte : elle a 8 pattes, alors qu’un insecte en a 6. « Pas des insectes ». Elles ont huit pattes, et les insectes en ont six. Elles sont cousines des scorpions.
+**Lilo :** Écoute ça. L’araignée n’est pas un insecte : elle a 8 pattes, alors qu’un insecte en a 6. Elle fabrique une soie très solide.
 
-_(choix de Ministral : 1, 7 sur 14)_
+_(choix de Ministral : 1, 6 sur 14)_
 
 <details>
 1) L’araignée n’est pas un insecte : elle a 8 pattes, alors qu’un insecte en a 6.
@@ -361,7 +401,7 @@ _(choix de Ministral : 1, 7 sur 14)_
 
 **Elle :** elles ont combien de pattes ?
 
-**Lilo :** L’araignée n’est pas un insecte : elle a 8 pattes, alors qu’un insecte en a 6. Tu veux que je te raconte : « La soie » ?
+**Lilo :** L’araignée n’est pas un insecte : elle a 8 pattes, alors qu’un insecte en a 6. Tu veux que je te raconte : « Pas des insectes » ?
 
 _(choix de Ministral : 1, 3 sur 11)_
 
@@ -384,13 +424,13 @@ _(choix de Ministral : 1, 3 sur 11)_
 
 **Elle :** comment elles font leur toile ?
 
-**Lilo :** À grosseur égale, certains fils sont aussi résistants que l’acier, et beaucoup plus légers.
+**Lilo :** Beaucoup d’araignées bondissent, courent ou attendent cachées dans une fleur.
 
 _(choix de Ministral : 6 sur 14)_
 
 **Elle :** j'en ai trop peur
 
-**Lilo :** Je comprends. Faut-il en avoir peur ? En France, presque toutes sont inoffensives. Je peux aussi te parler de : « Chasser sans toile ». Ça te dit ?
+**Lilo :** Je comprends. Faut-il en avoir peur ? En France, presque toutes sont inoffensives. Je peux aussi te parler de : « La soie ». Ça te dit ?
 
 _(réponse immédiate, sans modèle)_
 
@@ -415,7 +455,7 @@ _(réponse immédiate, sans modèle)_
 
 **Elle :** il a vraiment inventé l'école Charlemagne ?
 
-**Lilo :** Je te raconte. Le pape Léon III pose une couronne sur sa tête : le voilà empereur. Il gouverne depuis Aix-la-Chapelle et envoie des inspecteurs partout. Il encourage les écoles, mais il ne les a pas inventées.
+**Lilo :** Écoute ça. Le pape Léon III pose une couronne sur sa tête : le voilà empereur. Il gouverne depuis Aix-la-Chapelle et envoie des inspecteurs partout. Il encourage les écoles, mais il ne les a pas inventées.
 
 _(choix de Ministral : 2, 4 sur 14)_
 
@@ -438,7 +478,7 @@ _(choix de Ministral : 2, 4 sur 14)_
 
 **Elle :** il était roi de quoi ?
 
-**Lilo :** Charlemagne est le roi des Francs. Son nom veut dire « Charles le Grand ». Il conquiert un immense territoire, qui couvre une bonne partie de l’Europe. Et si on continuait avec : « Un très grand roi » ?
+**Lilo :** Charlemagne est le roi des Francs. Son nom veut dire « Charles le Grand ». Il conquiert un immense territoire, qui couvre une bonne partie de l’Europe. Tu veux que je te raconte : « Un très grand roi » ?
 
 _(choix de Ministral : 2, 5 sur 14)_
 
@@ -468,8 +508,8 @@ _(choix de Ministral : 1, 4 sur 13)_
 
 <details>
 1) Pendant le sommeil, le corps se répare, grandit et le cerveau range les souvenirs.
-2) Entre 6 et 12 ans, il faut environ 9 à 12 heures par nuit ; à l’adolescence, 8 à 10.
-3) [La girafe] Dans la nature, elle dort souvent moins de deux heures par jour, par petits moments.
+2) [La girafe] Dans la nature, elle dort souvent moins de deux heures par jour, par petits moments.
+3) Entre 6 et 12 ans, il faut environ 9 à 12 heures par nuit ; à l’adolescence, 8 à 10.
 4) [Vivre dans la Station spatiale] Les toilettes aspirent, car rien ne tombe ; l’urine est nettoyée et redevient de l’eau potable. On dort dans un sac attaché au mur, on se lave avec des lingettes et on fait environ 2 heures de sport par jour pour garder ses muscles et ses os.
 5) [Le cheval] Le cheval marche sur un seul doigt, protégé par le sabot. Il dort souvent debout, grâce à un système qui bloque ses jambes, mais il doit s’allonger un peu pour bien rêver.
 6) [Le koala] Le koala vit en Australie. Ce n’est pas un ours, mais un marsupial : le petit grandit dans la poche de sa mère. Il mange presque seulement des feuilles d’eucalyptus, difficiles à digérer. Il dort donc jusqu’à vingt heures par jour.
@@ -483,15 +523,15 @@ _(choix de Ministral : 1, 4 sur 13)_
 
 **Elle :** pourquoi on dort ?
 
-**Lilo :** Écoute ça. Pendant le sommeil, le corps se répare, grandit et le cerveau range les souvenirs. Entre 6 et 12 ans, il faut environ 9 à 12 heures par nuit ; à l’adolescence, 8 à 10.
+**Lilo :** Ah, ça m’intéresse aussi ! Pendant le sommeil, le corps se répare, grandit et le cerveau range les souvenirs. Entre 6 et 12 ans, il faut environ 9 à 12 heures par nuit ; à l’adolescence, 8 à 10.
 
-_(choix de Ministral : 1, 2 sur 12)_
+_(choix de Ministral : 1, 2, 3 sur 12)_
 
 <details>
 1) Entre 6 et 12 ans, il faut environ 9 à 12 heures par nuit ; à l’adolescence, 8 à 10.
-2) Pendant le sommeil, le corps se répare, grandit et le cerveau range les souvenirs.
-3) [Vivre dans la Station spatiale] Les toilettes aspirent, car rien ne tombe ; l’urine est nettoyée et redevient de l’eau potable. On dort dans un sac attaché au mur, on se lave avec des lingettes et on fait environ 2 heures de sport par jour pour garder ses muscles et ses os.
-4) [La girafe] Dans la nature, elle dort souvent moins de deux heures par jour, par petits moments.
+2) [La girafe] Dans la nature, elle dort souvent moins de deux heures par jour, par petits moments.
+3) Pendant le sommeil, le corps se répare, grandit et le cerveau range les souvenirs.
+4) [Vivre dans la Station spatiale] Les toilettes aspirent, car rien ne tombe ; l’urine est nettoyée et redevient de l’eau potable. On dort dans un sac attaché au mur, on se lave avec des lingettes et on fait environ 2 heures de sport par jour pour garder ses muscles et ses os.
 5) [Vivre dans la Station spatiale] Les astronautes s’entraînent environ deux heures par jour.
 6) [Le koala] Le koala vit en Australie. Ce n’est pas un ours, mais un marsupial : le petit grandit dans la poche de sa mère. Il mange presque seulement des feuilles d’eucalyptus, difficiles à digérer. Il dort donc jusqu’à vingt heures par jour.
 7) [Le chat] Le chat dort souvent douze à seize heures par jour.
@@ -506,15 +546,15 @@ _(choix de Ministral : 1, 2 sur 12)_
 
 **Elle :** il faut dormir combien d'heures ?
 
-**Lilo :** Pendant le sommeil, le corps se répare, grandit et le cerveau range les souvenirs. Entre 6 et 12 ans, il faut environ 9 à 12 heures par nuit ; à l’adolescence, 8 à 10.
+**Lilo :** Entre 6 et 12 ans, il faut environ 9 à 12 heures par nuit ; à l’adolescence, 8 à 10.
 
 _(choix de Ministral : 1, 2 sur 14)_
 
 <details>
 1) Pendant le sommeil, le corps se répare, grandit et le cerveau range les souvenirs.
-2) Entre 6 et 12 ans, il faut environ 9 à 12 heures par nuit ; à l’adolescence, 8 à 10.
-3) [Vivre dans la Station spatiale] Les toilettes aspirent, car rien ne tombe ; l’urine est nettoyée et redevient de l’eau potable. On dort dans un sac attaché au mur, on se lave avec des lingettes et on fait environ 2 heures de sport par jour pour garder ses muscles et ses os.
-4) [La girafe] Dans la nature, elle dort souvent moins de deux heures par jour, par petits moments.
+2) [La girafe] Dans la nature, elle dort souvent moins de deux heures par jour, par petits moments.
+3) Entre 6 et 12 ans, il faut environ 9 à 12 heures par nuit ; à l’adolescence, 8 à 10.
+4) [Vivre dans la Station spatiale] Les toilettes aspirent, car rien ne tombe ; l’urine est nettoyée et redevient de l’eau potable. On dort dans un sac attaché au mur, on se lave avec des lingettes et on fait environ 2 heures de sport par jour pour garder ses muscles et ses os.
 5) [La girafe] La girafe est le plus grand animal terrestre : le mâle peut dépasser cinq mètres. Elle vit en Afrique et mange des feuilles d’arbres, surtout d’acacia, avec une langue d’environ 45 centimètres. Elle dort très peu.
 6) [Vivre dans la Station spatiale] Les toilettes aspirent, car rien ne tombe ; l’urine est nettoyée et redevient de l’eau potable.
 7) [Le cheval] Le cheval marche sur un seul doigt, protégé par le sabot. Il dort souvent debout, grâce à un système qui bloque ses jambes, mais il doit s’allonger un peu pour bien rêver.
@@ -529,18 +569,18 @@ _(choix de Ministral : 1, 2 sur 14)_
 
 **Elle :** et si on dort pas ?
 
-**Lilo :** Pendant le sommeil, le corps se répare, grandit et le cerveau range les souvenirs.
+**Lilo :** « Un laboratoire ». La station tourne à environ 400 kilomètres au-dessus de nous. « Vivre dans la Station spatiale ». En apesanteur, les muscles et les os s’affaiblissent.
 
-_(choix de Ministral : 1, 14 sur 14)_
+_(choix de Ministral : 12, 14 sur 14)_
 
 ## Les Vikings
 
 <details>
-1) n les imagine seulement guerriers, mais beaucoup sont paysans, artisans ou marchands. Ce sont surtout des marins extraordinaires. Ils atteignent l’Islande, le Groenland, et même l’Amérique vers l’an 1000, cinq siècles avant Christophe Colomb. Leurs casques n’avaient pas de cornes : c’est une invention d’artistes, bien plus tard.
-2) C’est une invention du 19e siècle, pour l’opéra. Leurs casques étaient simples et ronds.
-3) Les Vikings viennent de Scandinavie : la Norvège, la Suède et le Danemark d’aujourd’hui.
-4) Vers l’an 1000, des Vikings ont atteint l’Amérique du Nord.
-5) C’est une invention du 19e siècle, pour l’opéra.
+1) « Pas de casques à cornes ». C’est une invention du 19e siècle, pour l’opéra.
+2) « Pas de casques à cornes ». C’est une invention du 19e siècle, pour l’opéra. Leurs casques étaient simples et ronds.
+3) n les imagine seulement guerriers, mais beaucoup sont paysans, artisans ou marchands. Ce sont surtout des marins extraordinaires. Ils atteignent l’Islande, le Groenland, et même l’Amérique vers l’an 1000, cinq siècles avant Christophe Colomb. Leurs casques n’avaient pas de cornes : c’est une invention d’artistes, bien plus tard.
+4) Les Vikings viennent de Scandinavie : la Norvège, la Suède et le Danemark d’aujourd’hui.
+5) Vers l’an 1000, des Vikings ont atteint l’Amérique du Nord.
 6) Les Vikings viennent de Scandinavie : la Norvège, la Suède et le Danemark d’aujourd’hui. On les imagine seulement guerriers, mais beaucoup sont paysans, artisans ou marchands.
 7) Les Vikings viennent de Scandinavie : la Norvège, la Suède et le Danemark d’aujourd’hui. On les imagine seulement guerriers, mais beaucoup sont paysans, artisans ou marchands. Ce sont surtout des marins extraordinaires.
 8) s Vikings viennent de Scandinavie : la Norvège, la Suède et le Danemark d’aujourd’hui. On les imagine seulement guerriers, mais beaucoup sont paysans, artisans ou marchands. Ce sont surtout des marins extraordinaires. Ils atteignent l’Islande, le Groenland, et même l’Amérique vers l’an 1000, cinq siècles avant Christophe Colomb.
@@ -554,15 +594,15 @@ _(choix de Ministral : 1, 14 sur 14)_
 
 **Elle :** les vikings ils avaient des casques à cornes ?
 
-**Lilo :** Ça, je ne sais pas, et je préfère ne pas inventer. Tu veux que je te raconte : « Des marins » ?
+**Lilo :** Je te raconte. On les imagine seulement guerriers, mais beaucoup sont paysans, artisans ou marchands. Ce sont surtout des marins extraordinaires. Ils atteignent l’Islande, le Groenland, et même l’Amérique vers l’an 1000, cinq siècles avant Christophe Colomb. Leurs casques n’avaient pas de cornes : c’est une invention d’artistes, bien plus tard.
 
-_(choix de Ministral : 0 sur 14)_
+_(choix de Ministral : 3 sur 14)_
 
 <details>
 1) Vers l’an 1000, des Vikings ont atteint l’Amérique du Nord.
 2) « Des marins ». Leurs bateaux légers, les langskips, naviguaient en mer comme sur les rivières.
-3) C’est une invention du 19e siècle, pour l’opéra.
-4) C’est une invention du 19e siècle, pour l’opéra. Leurs casques étaient simples et ronds.
+3) « Pas de casques à cornes ». C’est une invention du 19e siècle, pour l’opéra.
+4) « Pas de casques à cornes ». C’est une invention du 19e siècle, pour l’opéra. Leurs casques étaient simples et ronds.
 5) « Commerçants et pillards ». Ils attaquent des villes et des monastères, mais vendent aussi des fourrures jusqu’à Constantinople.
 6) Les Vikings viennent de Scandinavie : la Norvège, la Suède et le Danemark d’aujourd’hui.
 7) Les Vikings viennent de Scandinavie : la Norvège, la Suède et le Danemark d’aujourd’hui. On les imagine seulement guerriers, mais beaucoup sont paysans, artisans ou marchands.
@@ -590,8 +630,8 @@ _(choix de Ministral : 6, 7, 8, 9 sur 14)_
 6) n les imagine seulement guerriers, mais beaucoup sont paysans, artisans ou marchands. Ce sont surtout des marins extraordinaires. Ils atteignent l’Islande, le Groenland, et même l’Amérique vers l’an 1000, cinq siècles avant Christophe Colomb. Leurs casques n’avaient pas de cornes : c’est une invention d’artistes, bien plus tard.
 7) En France, ils ont donné leur nom à la Normandie.
 8) « Des marins ». Leurs bateaux légers, les langskips, naviguaient en mer comme sur les rivières.
-9) C’est une invention du 19e siècle, pour l’opéra.
-10) C’est une invention du 19e siècle, pour l’opéra. Leurs casques étaient simples et ronds.
+9) « Pas de casques à cornes ». C’est une invention du 19e siècle, pour l’opéra.
+10) « Pas de casques à cornes ». C’est une invention du 19e siècle, pour l’opéra. Leurs casques étaient simples et ronds.
 11) « Commerçants et pillards ». Ils attaquent des villes et des monastères, mais vendent aussi des fourrures jusqu’à Constantinople.
 12) En 911, le roi de France donne des terres au chef Rollon.
 13) Les « hommes du Nord » ont laissé leur nom à la région.
@@ -607,8 +647,8 @@ _(choix de Ministral : 2, 6, 14 sur 14)_
 <details>
 1) Vers l’an 1000, des Vikings ont atteint l’Amérique du Nord.
 2) « Des marins ». Leurs bateaux légers, les langskips, naviguaient en mer comme sur les rivières.
-3) C’est une invention du 19e siècle, pour l’opéra.
-4) C’est une invention du 19e siècle, pour l’opéra. Leurs casques étaient simples et ronds.
+3) « Pas de casques à cornes ». C’est une invention du 19e siècle, pour l’opéra.
+4) « Pas de casques à cornes ». C’est une invention du 19e siècle, pour l’opéra. Leurs casques étaient simples et ronds.
 5) « Commerçants et pillards ». Ils attaquent des villes et des monastères, mais vendent aussi des fourrures jusqu’à Constantinople.
 6) Les Vikings viennent de Scandinavie : la Norvège, la Suède et le Danemark d’aujourd’hui.
 7) Les Vikings viennent de Scandinavie : la Norvège, la Suède et le Danemark d’aujourd’hui. On les imagine seulement guerriers, mais beaucoup sont paysans, artisans ou marchands.
@@ -623,9 +663,9 @@ _(choix de Ministral : 2, 6, 14 sur 14)_
 
 **Elle :** c'était des méchants ?
 
-**Lilo :** Je te raconte. « Commerçants et pillards ». Ils attaquent des villes et des monastères, mais vendent aussi des fourrures jusqu’à Constantinople. En 911, le roi de France donne des terres au chef Rollon. Et si on continuait avec : « Avant Colomb » ?
+**Lilo :** Ah, ça m’intéresse aussi ! Vers l’an 1000, des Vikings ont atteint l’Amérique du Nord. « Commerçants et pillards ». Ils attaquent des villes et des monastères, mais vendent aussi des fourrures jusqu’à Constantinople. Et si on continuait avec : « En Normandie » ?
 
-_(choix de Ministral : 5, 12 sur 14)_
+_(choix de Ministral : 1,5 sur 14)_
 
 ## Le chocolat
 
@@ -648,7 +688,7 @@ _(choix de Ministral : 5, 12 sur 14)_
 
 **Elle :** ça vient d'où le chocolat ?
 
-**Lilo :** Voilà ce que je sais. Le chocolat vient des graines du cacaoyer, un arbre d’Amérique ; on les fermente, les torréfie et les broie. Le cacaoyer donne de gros fruits, les cabosses.
+**Lilo :** Ah, ça m’intéresse aussi ! Le chocolat vient des graines du cacaoyer, un arbre d’Amérique ; on les fermente, les torréfie et les broie. Le cacaoyer donne de gros fruits, les cabosses.
 
 _(choix de Ministral : 1, 7, 8 sur 14)_
 
@@ -671,15 +711,15 @@ _(choix de Ministral : 1, 7, 8 sur 14)_
 
 **Elle :** qui l'a inventé ?
 
-**Lilo :** Ça, je ne sais pas, et je préfère ne pas inventer. Et si on continuait avec : « La fève » ?
+**Lilo :** Je n’ai pas la réponse dans mes fiches. Et si on continuait avec : « La fève » ?
 
 _(choix de Ministral : 0 sur 14)_
 
 <details>
 1) Chien guide, de berger, d’avalanche, de police : on lui apprend un travail comme un jeu, avec des récompenses.
-2) Le chien descend du loup.
-3) Une queue qui remue ne veut pas toujours dire qu’il est content : regarde tout son corps.
-4) Demande toujours à son maître avant de le caresser.
+2) Une queue qui remue ne veut pas toujours dire qu’il est content : regarde tout son corps.
+3) Demande toujours à son maître avant de le caresser.
+4) Le chien descend du loup.
 5) Le chien descend du loup. Il vit avec les humains depuis plus de quinze mille ans.
 6) Le chien descend du loup. Il vit avec les humains depuis plus de quinze mille ans. Son odorat est bien plus puissant que le nôtre : il aide à retrouver des personnes.
 7) Le petit est le chiot.
@@ -719,7 +759,7 @@ _(choix de Ministral : 8, 12 sur 14)_
 
 **Elle :** les pingouins ils vivent au pôle nord ?
 
-**Lilo :** Bonne question… mais je ne connais pas la réponse. On continue ?
+**Lilo :** Je n’ai pas la réponse dans mes fiches. On continue ?
 
 _(choix de Ministral : 0 sur 14)_
 
@@ -744,7 +784,7 @@ _(choix de Ministral : 0 sur 14)_
 
 **Lilo :** Le manchot vit dans l’hémisphère Sud et ne vole pas, mais il nage très bien.
 
-_(choix de Ministral : 1, 9 sur 14)_
+_(choix de Ministral : 1, 2, 9 sur 14)_
 
 <details>
 1) Le pingouin vit dans l’hémisphère Nord et il vole.
@@ -771,48 +811,31 @@ _(choix de Ministral : 1, 4 sur 14)_
 
 ## Molière
 
-<details>
-1) Molière s’appelle en réalité Jean-Baptiste Poquelin.
-2) C’est ainsi qu’on appelle parfois le français.
-3) « Rire pour critiquer ». Il se moque des avares, des faux dévots, des médecins et des prétentieux.
-4) « Sur les routes ». Sa troupe voyage pendant treize ans en province avant de réussir à Paris.
-5) « Un nom de scène ». Il s’appelle Jean-Baptiste Poquelin.
-6) « Un nom de scène ». Il s’appelle Jean-Baptiste Poquelin. Son père fournissait les tapis et les meubles du roi.
-7) En février 1673, il se sent mal en jouant Le Malade imaginaire et meurt chez lui quelques heures plus tard.
-8) Molière s’appelle en réalité Jean-Baptiste Poquelin. Il naît à Paris en 1622.
-9) Molière s’appelle en réalité Jean-Baptiste Poquelin. Il naît à Paris en 1622. Son père veut qu’il soit tapissier, mais il préfère le théâtre.
-10) Molière s’appelle en réalité Jean-Baptiste Poquelin. Il naît à Paris en 1622. Son père veut qu’il soit tapissier, mais il préfère le théâtre. Il parcourt la France avec sa troupe pendant plus de douze ans.
-11) Il naît à Paris en 1622. Son père veut qu’il soit tapissier, mais il préfère le théâtre. Il parcourt la France avec sa troupe pendant plus de douze ans. Puis il joue devant Louis XIV, qui l’adore.
-12) Son père veut qu’il soit tapissier, mais il préfère le théâtre. Il parcourt la France avec sa troupe pendant plus de douze ans. Puis il joue devant Louis XIV, qui l’adore. Ses pièces font rire, mais elles critiquent aussi les avares, les hypocrites et les mauvais médecins.
-13) En 1673, il se sent mal en jouant Le Malade imaginaire et meurt quelques heures plus tard, chez lui.
-14) [Louis XIV] Molière, Lully et Racine travaillent pour lui, et il aime danser lui-même.
-</details>
-
 **Elle :** c'était qui Molière ?
 
-**Lilo :** Alors, voilà. Molière s’appelle en réalité Jean-Baptiste Poquelin.
+**Lilo :** Molière s’appelle en réalité Jean-Baptiste Poquelin. Il naît à Paris en 1622. Son père veut qu’il soit tapissier, mais il préfère le théâtre. Il parcourt la France avec sa troupe pendant plus de douze ans. Puis il joue devant Louis XIV, qui l’adore. Ses pièces font rire, mais elles critiquent aussi les avares, les hypocrites et les mauvais médecins. En 1673, il se sent mal en jouant Le Malade imaginaire et meurt quelques heures plus tard, chez lui. Et si on continuait avec : « Un nom de scène » ?
 
-_(choix de Ministral : 1, 8, 10, 11 sur 14)_
+_(réponse immédiate, sans modèle)_
 
 <details>
-1) « Un nom de scène ». Il s’appelle Jean-Baptiste Poquelin.
-2) En février 1673, il se sent mal en jouant Le Malade imaginaire et meurt chez lui quelques heures plus tard.
-3) En 1673, il se sent mal en jouant Le Malade imaginaire et meurt quelques heures plus tard, chez lui.
-4) « Un nom de scène ». Il s’appelle Jean-Baptiste Poquelin. Son père fournissait les tapis et les meubles du roi.
+1) En février 1673, il se sent mal en jouant Le Malade imaginaire et meurt chez lui quelques heures plus tard.
+2) « Un nom de scène ». Il s’appelle Jean-Baptiste Poquelin.
+3) « Un nom de scène ». Il s’appelle Jean-Baptiste Poquelin. Son père fournissait les tapis et les meubles du roi.
+4) En 1673, il se sent mal en jouant Le Malade imaginaire et meurt quelques heures plus tard, chez lui.
 5) Molière s’appelle en réalité Jean-Baptiste Poquelin.
 6) Molière s’appelle en réalité Jean-Baptiste Poquelin. Il naît à Paris en 1622.
 7) Molière s’appelle en réalité Jean-Baptiste Poquelin. Il naît à Paris en 1622. Son père veut qu’il soit tapissier, mais il préfère le théâtre.
 8) Molière s’appelle en réalité Jean-Baptiste Poquelin. Il naît à Paris en 1622. Son père veut qu’il soit tapissier, mais il préfère le théâtre. Il parcourt la France avec sa troupe pendant plus de douze ans.
 9) Il naît à Paris en 1622. Son père veut qu’il soit tapissier, mais il préfère le théâtre. Il parcourt la France avec sa troupe pendant plus de douze ans. Puis il joue devant Louis XIV, qui l’adore.
 10) Son père veut qu’il soit tapissier, mais il préfère le théâtre. Il parcourt la France avec sa troupe pendant plus de douze ans. Puis il joue devant Louis XIV, qui l’adore. Ses pièces font rire, mais elles critiquent aussi les avares, les hypocrites et les mauvais médecins.
-11) C’est ainsi qu’on appelle parfois le français.
+11) « La langue de Molière ». C’est ainsi qu’on appelle parfois le français.
 12) « Rire pour critiquer ». Il se moque des avares, des faux dévots, des médecins et des prétentieux.
 13) « Sur les routes ». Sa troupe voyage pendant treize ans en province avant de réussir à Paris.
 </details>
 
 **Elle :** il est mort sur scène ?
 
-**Lilo :** Bonne question… mais je ne connais pas la réponse. Tu veux que je te raconte : « Un nom de scène » ?
+**Lilo :** En février 1673, il se sent mal en jouant Le Malade imaginaire et meurt chez lui quelques heures plus tard. Je peux aussi te parler de : « Un nom de scène ». Ça te dit ?
 
 _(choix de Ministral : 0 sur 13)_
 
@@ -824,7 +847,7 @@ _(choix de Ministral : 0 sur 13)_
 5) Molière s’appelle en réalité Jean-Baptiste Poquelin. Il naît à Paris en 1622. Son père veut qu’il soit tapissier, mais il préfère le théâtre. Il parcourt la France avec sa troupe pendant plus de douze ans.
 6) Il naît à Paris en 1622. Son père veut qu’il soit tapissier, mais il préfère le théâtre. Il parcourt la France avec sa troupe pendant plus de douze ans. Puis il joue devant Louis XIV, qui l’adore.
 7) En 1673, il se sent mal en jouant Le Malade imaginaire et meurt quelques heures plus tard, chez lui.
-8) C’est ainsi qu’on appelle parfois le français.
+8) « La langue de Molière ». C’est ainsi qu’on appelle parfois le français.
 9) « Rire pour critiquer ». Il se moque des avares, des faux dévots, des médecins et des prétentieux.
 10) « Sur les routes ». Sa troupe voyage pendant treize ans en province avant de réussir à Paris.
 11) « Un nom de scène ». Il s’appelle Jean-Baptiste Poquelin.
@@ -834,9 +857,9 @@ _(choix de Ministral : 0 sur 13)_
 
 **Elle :** c'est quoi sa pièce la plus connue ?
 
-**Lilo :** Son père veut qu’il soit tapissier, mais il préfère le théâtre. Il parcourt la France avec sa troupe pendant plus de douze ans. Puis il joue devant Louis XIV, qui l’adore. Ses pièces font rire, mais elles critiquent aussi les avares, les hypocrites et les mauvais médecins. « Rire pour critiquer ». Il se moque des avares, des faux dévots, des médecins et des prétentieux.
+**Lilo :** Bonne question… mais je ne connais pas la réponse. Tu veux que je te raconte : « Sur les routes » ?
 
-_(choix de Ministral : 1, 9 sur 13)_
+_(choix de Ministral : 0 sur 13)_
 
 ## L'Amazonie
 
@@ -859,53 +882,53 @@ _(choix de Ministral : 1, 9 sur 13)_
 
 **Elle :** c'est où l'Amazonie ?
 
-**Lilo :** Voilà ce que je sais. L’Amazonie est la plus grande forêt tropicale du monde, surtout au Brésil.
+**Lilo :** Bonne question ! L’Amazonie est la plus grande forêt tropicale du monde, surtout au Brésil.
 
-_(choix de Ministral : 1, 2, 6 sur 14)_
+_(choix de Ministral : 1, 2, 5, 6 sur 14)_
 
 <details>
 1) [La forêt] Mousses, herbes, arbustes, grands arbres : chaque niveau abrite ses propres animaux.
 2) [Quand les animaux sont sortis de l’eau] Avant les dinosaures, il y avait déjà les trilobites, les poissons, puis des forêts et des insectes géants. Il y a environ 370 millions d’années, des animaux à quatre pattes proches des poissons gagnent la terre ferme.
 3) [La forêt] La forêt abrite une grande partie des animaux et des plantes terrestres.
 4) [Le tigre] « Un animal menacé ». Il n’en reste que quelques milliers dans la nature, à cause du braconnage et des forêts détruites.
-5) [Aigle des singes] L'aigle des singes ou aigle des Philippines est un grand rapace, originaire des Philippines. Il vit dans la forêt dense, où il chasse des grands animaux dans les arbres, notamment, comme son nom l'indique, des singes.
-6) L’Amazonie est la plus grande forêt tropicale du monde, surtout au Brésil.
-7) L’Amazonie est la plus grande forêt tropicale du monde, surtout au Brésil. Elle abrite une quantité immense d’espèces et stocke du carbone.
-8) L’Amazonie est la plus grande forêt tropicale du monde, surtout au Brésil. Elle abrite une quantité immense d’espèces et stocke du carbone. On dit « poumon », mais elle consomme presque tout l’oxygène qu’elle produit.
-9) [Quand les animaux sont sortis de l’eau] Avant les dinosaures, il y avait déjà les trilobites, les poissons, puis des forêts et des insectes géants.
-10) [La forêt] La forêt abrite une grande partie des animaux et des plantes terrestres. Ses arbres captent du gaz carbonique, gardent l’eau et retiennent le sol.
-11) [La forêt] En France, elle couvre près d’un tiers du territoire métropolitain.
-12) [La forêt] En France, elle couvre près d’un tiers du territoire métropolitain. On y évite le feu et les déchets.
-13) [Le tigre] « Un animal menacé ». Il n’en reste que quelques milliers dans la nature, à cause du braconnage et des forêts détruites. Leur nombre remonte un peu en Inde.
+5) [Le tigre] « Un animal menacé ». Il n’en reste que quelques milliers dans la nature, à cause du braconnage et des forêts détruites. Leur nombre remonte un peu en Inde.
+6) [Aigle des singes] L'aigle des singes ou aigle des Philippines est un grand rapace, originaire des Philippines. Il vit dans la forêt dense, où il chasse des grands animaux dans les arbres, notamment, comme son nom l'indique, des singes.
+7) L’Amazonie est la plus grande forêt tropicale du monde, surtout au Brésil.
+8) L’Amazonie est la plus grande forêt tropicale du monde, surtout au Brésil. Elle abrite une quantité immense d’espèces et stocke du carbone.
+9) L’Amazonie est la plus grande forêt tropicale du monde, surtout au Brésil. Elle abrite une quantité immense d’espèces et stocke du carbone. On dit « poumon », mais elle consomme presque tout l’oxygène qu’elle produit.
+10) [Quand les animaux sont sortis de l’eau] Avant les dinosaures, il y avait déjà les trilobites, les poissons, puis des forêts et des insectes géants.
+11) [La forêt] La forêt abrite une grande partie des animaux et des plantes terrestres. Ses arbres captent du gaz carbonique, gardent l’eau et retiennent le sol.
+12) [La forêt] En France, elle couvre près d’un tiers du territoire métropolitain.
+13) [La forêt] En France, elle couvre près d’un tiers du territoire métropolitain. On y évite le feu et les déchets.
 14) [Camouflage] Dans les forêts européennes, cerfs et biches se réfugient sous les feuillages.
 </details>
 
 **Elle :** il y a quoi comme animaux ?
 
-**Lilo :** L’Amazonie est la plus grande forêt tropicale du monde, surtout au Brésil. Elle abrite une quantité immense d’espèces et stocke du carbone.
+**Lilo :** La forêt abrite une grande partie des animaux et des plantes terrestres. Ses arbres captent du gaz carbonique, gardent l’eau et retiennent le sol.
 
-_(choix de Ministral : 7, 10 sur 14)_
+_(choix de Ministral : 6, 11 sur 14)_
 
 <details>
 1) [La forêt] La forêt abrite une grande partie des animaux et des plantes terrestres. Ses arbres captent du gaz carbonique, gardent l’eau et retiennent le sol.
 2) [La forêt] Mousses, herbes, arbustes, grands arbres : chaque niveau abrite ses propres animaux.
 3) [Aigle des singes] L'aigle des singes ou aigle des Philippines est un grand rapace, originaire des Philippines. Il vit dans la forêt dense, où il chasse des grands animaux dans les arbres, notamment, comme son nom l'indique, des singes.
-4) [L’orage, l’éclair et le tonnerre] Ne reste pas sous un arbre isolé ni dans l’eau.
-5) [Le tricératops] Des traces de coups prouvent que ces animaux se battaient entre eux.
-6) [Les tsunamis] Un séisme sous la mer soulève d’un coup une énorme masse d’eau.
-7) L’Amazonie est la plus grande forêt tropicale du monde, surtout au Brésil.
-8) L’Amazonie est la plus grande forêt tropicale du monde, surtout au Brésil. Elle abrite une quantité immense d’espèces et stocke du carbone.
-9) L’Amazonie est la plus grande forêt tropicale du monde, surtout au Brésil. Elle abrite une quantité immense d’espèces et stocke du carbone. On dit « poumon », mais elle consomme presque tout l’oxygène qu’elle produit.
-10) [La forêt] La forêt abrite une grande partie des animaux et des plantes terrestres.
-11) [La forêt] En France, elle couvre près d’un tiers du territoire métropolitain.
-12) [La forêt] En France, elle couvre près d’un tiers du territoire métropolitain. On y évite le feu et les déchets.
-13) [Le castor] Le castor est un gros rongeur qui coupe des arbres avec ses dents. Il construit des barrages de branches et de boue pour garder l’eau autour de sa hutte.
-14) [Le castor] Le castor est un gros rongeur qui coupe des arbres avec ses dents. Il construit des barrages de branches et de boue pour garder l’eau autour de sa hutte. Sa queue plate lui sert à nager et à donner l’alerte.
+4) [Les champignons] Beaucoup échangent avec les racines : de l’eau et des minéraux contre du sucre.
+5) [L’orage, l’éclair et le tonnerre] Ne reste pas sous un arbre isolé ni dans l’eau.
+6) [Le tricératops] Des traces de coups prouvent que ces animaux se battaient entre eux.
+7) [Les tsunamis] Un séisme sous la mer soulève d’un coup une énorme masse d’eau.
+8) L’Amazonie est la plus grande forêt tropicale du monde, surtout au Brésil.
+9) L’Amazonie est la plus grande forêt tropicale du monde, surtout au Brésil. Elle abrite une quantité immense d’espèces et stocke du carbone.
+10) L’Amazonie est la plus grande forêt tropicale du monde, surtout au Brésil. Elle abrite une quantité immense d’espèces et stocke du carbone. On dit « poumon », mais elle consomme presque tout l’oxygène qu’elle produit.
+11) [La forêt] La forêt abrite une grande partie des animaux et des plantes terrestres.
+12) [La forêt] En France, elle couvre près d’un tiers du territoire métropolitain.
+13) [La forêt] En France, elle couvre près d’un tiers du territoire métropolitain. On y évite le feu et les déchets.
+14) [Le castor] Le castor est un gros rongeur qui coupe des arbres avec ses dents. Il construit des barrages de branches et de boue pour garder l’eau autour de sa hutte.
 </details>
 
 **Elle :** pourquoi on coupe les arbres ?
 
-**Lilo :** Je ne sais pas encore te répondre. Tu veux savoir autre chose ?
+**Lilo :** Là, tu me poses une colle ! Tu veux savoir autre chose ?
 
 _(choix de Ministral : 0 sur 14)_
 
@@ -930,7 +953,7 @@ _(choix de Ministral : 0 sur 14)_
 
 **Elle :** les astronautes ils mangent quoi ?
 
-**Lilo :** Là, tu me poses une colle ! Tu veux savoir autre chose ?
+**Lilo :** Bonne question… mais je ne connais pas la réponse. On continue ?
 
 _(choix de Ministral : 0 sur 14)_
 
@@ -999,7 +1022,7 @@ _(choix de Ministral : 2, 1 sur 14)_
 
 **Elle :** ils dorment comment ?
 
-**Lilo :** Alors, voilà. « Vivre dans la Station spatiale ». Les toilettes aspirent, car rien ne tombe ; l’urine est nettoyée et redevient de l’eau potable. On dort dans un sac attaché au mur, on se lave avec des lingettes et on fait environ 2 heures de sport par jour pour garder ses muscles et ses os.
+**Lilo :** Je te raconte. « Vivre dans la Station spatiale ». Les toilettes aspirent, car rien ne tombe ; l’urine est nettoyée et redevient de l’eau potable. On dort dans un sac attaché au mur, on se lave avec des lingettes et on fait environ 2 heures de sport par jour pour garder ses muscles et ses os.
 
 _(choix de Ministral : 9 sur 14)_
 
@@ -1013,43 +1036,43 @@ _(choix de Ministral : 9 sur 14)_
 5) La lumière du Soleil paraît blanche, mais elle contient toutes les couleurs de l’arc-en-ciel. Quand elle traverse l’air, elle rencontre des milliards de particules minuscules.
 6) Le soir, le Soleil est bas et sa lumière traverse beaucoup plus d’air.
 7) Voilà pourquoi les couchers de soleil sont si beaux.
-8) [Pourquoi la mer est bleue] L’eau absorbe un peu le rouge et laisse mieux passer le bleu.
-9) [Pourquoi la mer est bleue] Le reflet du ciel joue aussi.
-10) [L’arc-en-ciel] De l’extérieur vers l’intérieur : rouge, orange, jaune, vert, bleu, indigo, violet.
-11) [Pourquoi le ciel est rouge au coucher du soleil] Le bleu s’est éparpillé en chemin.
-12) [Orion, la constellation de l’hiver] En haut, Bételgeuse est rouge ; en bas, Rigel est bleue.
-13) [L’arc-en-ciel] Pour voir un arc-en-ciel, il faut du soleil derrière toi et de la pluie devant toi.
-14) [L’arc-en-ciel] Chaque goutte d’eau agit comme un petit prisme. La lumière blanche y entre, se courbe, rebondit au fond, puis ressort séparée en couleurs. On cite souvent sept couleurs : rouge, orange, jaune, vert, bleu, indigo et violet.
+8) [Pourquoi la mer est bleue] Le reflet du ciel joue aussi.
+9) [L’arc-en-ciel] De l’extérieur vers l’intérieur : rouge, orange, jaune, vert, bleu, indigo, violet.
+10) [Pourquoi le ciel est rouge au coucher du soleil] Le bleu s’est éparpillé en chemin.
+11) [L’arc-en-ciel] Pour voir un arc-en-ciel, il faut du soleil derrière toi et de la pluie devant toi.
+12) [L’arc-en-ciel] Chaque goutte d’eau agit comme un petit prisme. La lumière blanche y entre, se courbe, rebondit au fond, puis ressort séparée en couleurs. On cite souvent sept couleurs : rouge, orange, jaune, vert, bleu, indigo et violet.
+13) [L’arc-en-ciel] L’arc-en-ciel n’est pas un objet : si tu avances, il recule avec toi.
+14) [L’arc-en-ciel] Depuis un avion, on peut parfois voir l’arc-en-ciel en cercle complet.
 </details>
 
 **Elle :** pourquoi le ciel est bleu ?
 
-**Lilo :** Alors, voilà. La lumière du Soleil paraît blanche, mais elle contient toutes les couleurs de l’arc-en-ciel. Quand elle traverse l’air, elle rencontre des milliards de particules minuscules. Le bleu est beaucoup plus dévié que le rouge : il part dans tous les sens.
+**Lilo :** Ah, ça m’intéresse aussi ! La lumière du Soleil paraît blanche, mais elle contient toutes les couleurs de l’arc-en-ciel. Quand elle traverse l’air, elle rencontre des milliards de particules minuscules. Le bleu est beaucoup plus dévié que le rouge : il part dans tous les sens.
 
-_(choix de Ministral : 1, 2, 8, 11 sur 14)_
+_(choix de Ministral : 1, 2, 5, 10 sur 14)_
 
 <details>
-1) [Mélanger les couleurs] Bleu + jaune : vert.
-2) [L’arc-en-ciel] De l’extérieur vers l’intérieur : rouge, orange, jaune, vert, bleu, indigo, violet.
-3) [Serpentine (minéral)] La serpentine n'est pas une espèce minérale, mais une famille de minéraux du groupe des silicates. Elle peut être de diverses couleurs : vert, brun, gris, bleu-vert, vert pomme, beige, jaune, noir, blanc voire incolore.
-4) [L’arc-en-ciel] Chaque goutte d’eau agit comme un petit prisme. La lumière blanche y entre, se courbe, rebondit au fond, puis ressort séparée en couleurs. On cite souvent sept couleurs : rouge, orange, jaune, vert, bleu, indigo et violet.
-5) [Couleurs chaudes et froides] Le bleu, le vert et le violet sont plutôt froides.
-6) [La télévision et les écrans] Un écran est fait de milliers de points, les pixels, qui mélangent rouge, vert et bleu.
-7) [Le ski et les sports d’hiver] En France, les pistes de ski vont de la plus facile à la plus difficile : verte, bleue, rouge, noire.
-8) [Animaux et couleurs en italien] Rosso signifie rouge, verde vert et blu bleu.
-9) [Maquereau commun] Le maquereau a un corps fuselé, avec un dos bleu-vert à rayures noires, et un ventre argenté.
-10) La lumière du Soleil paraît blanche, mais elle contient toutes les couleurs de l’arc-en-ciel.
-11) La lumière du Soleil paraît blanche, mais elle contient toutes les couleurs de l’arc-en-ciel. Quand elle traverse l’air, elle rencontre des milliards de particules minuscules.
-12) Le bleu est beaucoup plus dévié que le rouge : il part dans tous les sens.
-13) Où que tu regardes, un peu de bleu arrive donc à tes yeux.
-14) Le soir, le Soleil est bas et sa lumière traverse beaucoup plus d’air.
+1) [L’arc-en-ciel] De l’extérieur vers l’intérieur : rouge, orange, jaune, vert, bleu, indigo, violet.
+2) [L’arc-en-ciel] Chaque goutte d’eau agit comme un petit prisme. La lumière blanche y entre, se courbe, rebondit au fond, puis ressort séparée en couleurs. On cite souvent sept couleurs : rouge, orange, jaune, vert, bleu, indigo et violet.
+3) La lumière du Soleil paraît blanche, mais elle contient toutes les couleurs de l’arc-en-ciel.
+4) La lumière du Soleil paraît blanche, mais elle contient toutes les couleurs de l’arc-en-ciel. Quand elle traverse l’air, elle rencontre des milliards de particules minuscules.
+5) Le bleu est beaucoup plus dévié que le rouge : il part dans tous les sens.
+6) Où que tu regardes, un peu de bleu arrive donc à tes yeux.
+7) Le soir, le Soleil est bas et sa lumière traverse beaucoup plus d’air.
+8) Le bleu s’est dispersé en route, et il reste surtout de l’orange et du rouge.
+9) Voilà pourquoi les couchers de soleil sont si beaux.
+10) [Pourquoi la mer est bleue] L’eau absorbe un peu le rouge et laisse mieux passer le bleu.
+11) [Pourquoi la mer est bleue] Dans un verre, on ne le voit pas ; dans une grande épaisseur d’eau, oui.
+12) [Pourquoi la mer est bleue] Le reflet du ciel joue aussi.
+13) [L’arc-en-ciel] Pour voir un arc-en-ciel, il faut du soleil derrière toi et de la pluie devant toi.
+14) [L’arc-en-ciel] Chaque goutte d’eau agit comme un petit prisme.
 </details>
 
 **Elle :** et pourquoi l'herbe est verte ?
 
-**Lilo :** « Mélanger les couleurs ». Bleu + jaune : vert.
+**Lilo :** Ça, je ne sais pas, et je préfère ne pas inventer. On continue ?
 
-_(choix de Ministral : 1, 3 sur 14)_
+_(choix de Ministral : 0 sur 14)_
 
 <details>
 1) Voilà pourquoi les couchers de soleil sont si beaux.
@@ -1059,13 +1082,13 @@ _(choix de Ministral : 1, 3 sur 14)_
 5) Le bleu s’est dispersé en route, et il reste surtout de l’orange et du rouge.
 6) [Pourquoi le ciel est rouge au coucher du soleil] Le soir, la lumière du Soleil traverse beaucoup plus d’air pour arriver jusqu’à nous.
 7) [Pourquoi le ciel est rouge au coucher du soleil] Le bleu s’est éparpillé en chemin. Il reste surtout le rouge et l’orange.
-8) [Uranus] Uranus est une géante glacée, d’un beau bleu-vert. Cette couleur vient d’un gaz, le méthane, qui absorbe la lumière rouge.
-9) [Uranus] Uranus est une géante glacée, d’un beau bleu-vert. Cette couleur vient d’un gaz, le méthane, qui absorbe la lumière rouge. Elle a une particularité amusante : elle est couchée sur le côté.
-10) [Uranus] Uranus est une géante glacée, d’un beau bleu-vert. Cette couleur vient d’un gaz, le méthane, qui absorbe la lumière rouge. Elle a une particularité amusante : elle est couchée sur le côté. On dirait qu’elle roule autour du Soleil comme une balle.
-11) [L’arc-en-ciel] Pour voir un arc-en-ciel, il faut du soleil derrière toi et de la pluie devant toi.
-12) [L’arc-en-ciel] Chaque goutte d’eau agit comme un petit prisme. La lumière blanche y entre, se courbe, rebondit au fond, puis ressort séparée en couleurs. On cite souvent sept couleurs : rouge, orange, jaune, vert, bleu, indigo et violet.
-13) [L’arc-en-ciel] De l’extérieur vers l’intérieur : rouge, orange, jaune, vert, bleu, indigo, violet.
-14) [Mélanger les couleurs] En peinture, on part souvent du bleu, du jaune et du rouge.
+8) [L’arc-en-ciel] Pour voir un arc-en-ciel, il faut du soleil derrière toi et de la pluie devant toi.
+9) [L’arc-en-ciel] Chaque goutte d’eau agit comme un petit prisme. La lumière blanche y entre, se courbe, rebondit au fond, puis ressort séparée en couleurs. On cite souvent sept couleurs : rouge, orange, jaune, vert, bleu, indigo et violet.
+10) [Pourquoi la mer est bleue] L’eau absorbe un peu le rouge et laisse mieux passer le bleu.
+11) [L’arc-en-ciel] De l’extérieur vers l’intérieur : rouge, orange, jaune, vert, bleu, indigo, violet.
+12) [Mélanger les couleurs] En peinture, on part souvent du bleu, du jaune et du rouge.
+13) [Mélanger les couleurs] Jaune + rouge : orange.
+14) [Mélanger les couleurs] Rouge + bleu : violet.
 </details>
 
 **Elle :** et le coucher de soleil rouge ?
@@ -1079,13 +1102,13 @@ _(choix de Ministral : 6,7 sur 14)_
 <details>
 1) Victor Hugo est l’un des plus grands écrivains français.
 2) Victor Hugo est l’un des plus grands écrivains français. Il écrit des poèmes, des pièces et de grands romans.
-3) Hugo veut montrer la misère pour qu’on la combatte.
-4) Dans Les Misérables, on suit Jean Valjean, un homme envoyé au bagne pour avoir volé du pain, et la petite Cosette, une enfant maltraitée.
-5) Hugo veut montrer la misère pour qu’on la combatte. Il lutte aussi contre la peine de mort.
-6) Quand Napoléon III prend le pouvoir, il part en exil pendant près de vingt ans.
-7) À sa mort, en 1885, une foule immense suit son cercueil jusqu’au Panthéon.
-8) [Paul-Émile Victor] Paul-Émile Victor ou PEV, est un explorateur français, un scientifique et écrivain.
-9) Poèmes, théâtre, romans : on lui doit Notre-Dame de Paris et Les Misérables.
+3) Poèmes, théâtre, romans : on lui doit Notre-Dame de Paris et Les Misérables.
+4) Hugo veut montrer la misère pour qu’on la combatte.
+5) Dans Les Misérables, on suit Jean Valjean, un homme envoyé au bagne pour avoir volé du pain, et la petite Cosette, une enfant maltraitée.
+6) Hugo veut montrer la misère pour qu’on la combatte. Il lutte aussi contre la peine de mort.
+7) Quand Napoléon III prend le pouvoir, il part en exil pendant près de vingt ans.
+8) À sa mort, en 1885, une foule immense suit son cercueil jusqu’au Panthéon.
+9) [Paul-Émile Victor] Paul-Émile Victor ou PEV, est un explorateur français, un scientifique et écrivain.
 10) En 1885, une foule immense le suit jusqu’au Panthéon.
 11) « Un homme engagé ». Il se bat contre la peine de mort et contre la misère, et défend l’école pour tous.
 12) « Léopoldine ». Sa fille se noie à 19 ans, en 1843.
@@ -1095,9 +1118,9 @@ _(choix de Ministral : 6,7 sur 14)_
 
 **Elle :** Victor Hugo il a écrit quoi ?
 
-**Lilo :** Écoute ça. Victor Hugo est l’un des plus grands écrivains français. Il écrit des poèmes, des pièces et de grands romans. Poèmes, théâtre, romans : on lui doit Notre-Dame de Paris et Les Misérables.
+**Lilo :** Bonne question ! Victor Hugo est l’un des plus grands écrivains français. Il écrit des poèmes, des pièces et de grands romans. Poèmes, théâtre, romans : on lui doit Notre-Dame de Paris et Les Misérables.
 
-_(choix de Ministral : 2, 9, 11 sur 14)_
+_(choix de Ministral : 2, 3 sur 14)_
 
 <details>
 1) Poèmes, théâtre, romans : on lui doit Notre-Dame de Paris et Les Misérables.
@@ -1118,7 +1141,7 @@ _(choix de Ministral : 2, 9, 11 sur 14)_
 
 **Elle :** ça parle de quoi les Misérables ?
 
-**Lilo :** Dans Les Misérables, on suit Jean Valjean, un homme envoyé au bagne pour avoir volé du pain, et la petite Cosette, une enfant maltraitée. Hugo veut montrer la misère pour qu’on la combatte. Et si on continuait avec : « Un homme engagé » ?
+**Lilo :** Dans Les Misérables, on suit Jean Valjean, un homme envoyé au bagne pour avoir volé du pain, et la petite Cosette, une enfant maltraitée. Hugo veut montrer la misère pour qu’on la combatte. Tu veux que je te raconte : « Un homme engagé » ?
 
 _(choix de Ministral : 2, 10, 11 sur 14)_
 
@@ -1157,9 +1180,9 @@ _(choix de Ministral : 1, 9, 11 sur 14)_
 
 **Elle :** ils sautent loin les kangourous ?
 
-**Lilo :** Alors, voilà. À la naissance, le petit est minuscule et finit de grandir dans la poche ventrale de sa mère. Il se déplace par bonds, avec sa longue queue pour s’équilibrer.
+**Lilo :** Alors, voilà. À la naissance, le petit est minuscule et finit de grandir dans la poche ventrale de sa mère.
 
-_(choix de Ministral : 3, 4 sur 5)_
+_(choix de Ministral : 2, 3 sur 5)_
 
 <details>
 1) À la naissance, le petit est minuscule et finit de grandir dans la poche ventrale de sa mère.
@@ -1203,7 +1226,7 @@ _(choix de Ministral : 2, 4 sur 14)_
 
 **Elle :** ils vivent où ?
 
-**Lilo :** « L’Australie ». « Les Aborigènes ». Ils y vivent depuis au moins 50 000 ans. « L’Australie ». Kangourous, koalas, ornithorynques : l’île est restée isolée très longtemps.
+**Lilo :** « Les Aborigènes ». Ils y vivent depuis au moins 50 000 ans. « L’Australie ». Kangourous, koalas, ornithorynques : l’île est restée isolée très longtemps.
 
 _(choix de Ministral : 1, 9 sur 14)_
 
@@ -1211,7 +1234,7 @@ _(choix de Ministral : 1, 9 sur 14)_
 
 **Elle :** c'est qui Rosa Parks ?
 
-**Lilo :** Rosa Parks est une couturière américaine. En 1955, elle refuse de céder sa place à un Blanc dans un bus. Son courage lance une grande lutte contre le racisme. Et si on continuait avec : « La ségrégation » ?
+**Lilo :** Rosa Parks est une couturière américaine. En 1955, elle refuse de céder sa place à un Blanc dans un bus. Son courage lance une grande lutte contre le racisme. Je peux aussi te parler de : « La ségrégation ». Ça te dit ?
 
 _(réponse immédiate, sans modèle)_
 
@@ -1234,7 +1257,7 @@ _(réponse immédiate, sans modèle)_
 
 **Elle :** pourquoi elle voulait pas se lever ?
 
-**Lilo :** En 1955, elle refuse de céder sa place à un Blanc dans un bus. Je peux aussi te parler de : « 1er décembre 1955 ». Ça te dit ?
+**Lilo :** En 1955, elle refuse de céder sa place à un Blanc dans un bus. Tu veux que je te raconte : « 1er décembre 1955 » ?
 
 _(choix de Ministral : 2, 12, 13 sur 14)_
 
@@ -1257,9 +1280,9 @@ _(choix de Ministral : 2, 12, 13 sur 14)_
 
 **Elle :** et Martin Luther King il a fait quoi ?
 
-**Lilo :** Dans les années 1950 et 1960, il lutte sans violence pour que les Noirs aient les mêmes droits que les Blancs. Pasteur, il lutte contre le racisme par des marches et des boycotts, en refusant de rendre les coups.
+**Lilo :** Dans les années 1950 et 1960, il lutte sans violence pour que les Noirs aient les mêmes droits que les Blancs.
 
-_(choix de Ministral : 2, 4, 7, 8, sur 14)_
+_(choix de Ministral : 13, 2, 4, 7 sur 14)_
 
 ## Le Mont Blanc
 
@@ -1268,23 +1291,18 @@ _(choix de Ministral : 2, 4, 7, 8, sur 14)_
 2) [Les plus hauts sommets] Le mont Blanc, dans les Alpes, atteint environ 4 806 mètres, et sa hauteur change un peu avec la neige.
 3) La plus haute du monde est l’Everest, dans l’Himalaya : 8 849 mètres.
 4) [Le Japon] Le plus célèbre est le mont Fuji, qui est aussi la plus haute montagne du pays, avec 3 776 mètres.
-5) [Le brachiosaure] Le brachiosaure avait les pattes avant plus longues que les pattes arrière, un peu comme une girafe. La tête haute, il pouvait atteindre 12 mètres : la hauteur d’un immeuble de quatre étages.
-6) [Pic d’Aneto] Le pic Aneto, anciennement pic de Néthou) est le plus haut sommet des Pyrénées et de l'Aragon, et la troisième plus haute montagne d'Espagne, atteignant une hauteur de 3 404 mètres.
-7) [Les plus hauts sommets] L’Everest est le plus haut sommet au-dessus de la mer : environ 8 849 mètres.
-8) [Les plus hauts sommets] En Afrique, le Kilimandjaro monte à 5 895 mètres.
-9) [Grand requin blanc] Le grand requin blanc ou Requin Grand Blanc est une espèce de requin.
-10) [Les merveilles de Provence] En Provence, le mont Ventoux culmine à environ 1 910 mètres.
-11) [Thabana Ntlenyana] La Thabana Ntlenyana est un sommet du Lesotho. Il est le plus haut sommet d'Afrique australe avec une altitude de 3 482 mètres.
-12) [Mont Rainier] Le mont Rainier, en anglais Mount Rainier, est un volcan actif des États-Unis situé dans l'État de Washington, dans la région du Puget Sound et appartenant à l'arc volcanique des Hautes Cascades.
-13) [Grand requin blanc] Le grand requin blanc ou Requin Grand Blanc est une espèce de requin. Il mesure de 4 à 7 mètres de long.
-14) [Le brachiosaure] Le brachiosaure avait les pattes avant plus longues que les pattes arrière, un peu comme une girafe. La tête haute, il pouvait atteindre 12 mètres : la hauteur d’un immeuble de quatre étages. Il mangeait les feuilles des grands arbres.
+5) [Les plus hauts sommets] En Afrique, le Kilimandjaro monte à 5 895 mètres.
+6) [Les merveilles de Provence] En Provence, le mont Ventoux culmine à environ 1 910 mètres.
+7) [Mont Rainier] Le mont Rainier, en anglais Mount Rainier, est un volcan actif des États-Unis situé dans l'État de Washington, dans la région du Puget Sound et appartenant à l'arc volcanique des Hautes Cascades.
+8) [Les marées] Comme la Terre tourne, la mer monte et descend, en général deux fois par jour sur nos côtes atlantiques.
+9) [Thabana Ntlenyana] La Thabana Ntlenyana est un sommet du Lesotho. Il est le plus haut sommet d'Afrique australe avec une altitude de 3 482 mètres. Il se situe dans l'Est du pays, au sein des monts Maloti, un massif du Drakensberg, chaîne dont il est par ailleurs le point culminant.
 </details>
 
 **Elle :** c'est haut comment le Mont Blanc ?
 
-**Lilo :** Je te raconte. « Les plus hauts sommets ». Le mont Blanc, dans les Alpes, atteint environ 4 806 mètres, et sa hauteur change un peu avec la neige.
+**Lilo :** Écoute ça. « Les plus hauts sommets ». Le mont Blanc, dans les Alpes, atteint environ 4 806 mètres, et sa hauteur change un peu avec la neige.
 
-_(choix de Ministral : 2, 10 sur 14)_
+_(choix de Ministral : 2, 4 sur 9)_
 
 <details>
 1) La plus haute du monde est l’Everest, dans l’Himalaya : 8 849 mètres.
@@ -1292,15 +1310,13 @@ _(choix de Ministral : 2, 10 sur 14)_
 3) [Les plus hauts sommets] Le mont Blanc, dans les Alpes, atteint environ 4 806 mètres, et sa hauteur change un peu avec la neige.
 4) [Les plus hauts sommets] L’Everest est le plus haut sommet au-dessus de la mer : environ 8 849 mètres.
 5) [Les plus hauts sommets] En Afrique, le Kilimandjaro monte à 5 895 mètres.
-6) [Le plus gros animal] Sur terre, le plus lourd est l’éléphant d’Afrique et le plus haut est la girafe.
-7) [Les étoiles célèbres] Véga brille haut en été.
 </details>
 
 **Elle :** c'est le plus haut du monde ?
 
 **Lilo :** L’Everest est le plus haut sommet au-dessus de la mer : environ 8 849 mètres.
 
-_(choix de Ministral : 4 sur 7)_
+_(choix de Ministral : 4 sur 5)_
 
 <details>
 1) [Le premier animal dans l’espace] La chienne Laïka est le premier animal à tourner autour de la Terre, en 1957 ; elle n’y a pas survécu.
@@ -1313,15 +1329,15 @@ _(choix de Ministral : 4 sur 7)_
 8) [Les plus hauts sommets] En Afrique, le Kilimandjaro monte à 5 895 mètres.
 9) [Le plus gros animal] C’est la baleine bleue : elle peut dépasser 25 mètres et peser plus de 100 tonnes.
 10) [Le plus gros animal] Sur terre, le plus lourd est l’éléphant d’Afrique et le plus haut est la girafe.
-11) [Les premiers pas sur la Lune] Des miroirs posés là-haut renvoient encore des lasers tirés depuis la Terre.
-12) [Le premier animal dans l’espace] Des mouches avaient déjà fait un saut dans l’espace en 1947.
-13) [Le premier animal dans l’espace] En 1963, la France y a envoyé une chatte, Félicette, revenue vivante.
-14) [L’œuf ou la poule] Des animaux pondaient des œufs bien avant l’existence des poules, par exemple les poissons et les dinosaures.
+11) [Le premier animal dans l’espace] Des mouches avaient déjà fait un saut dans l’espace en 1947.
+12) [Le premier animal dans l’espace] En 1963, la France y a envoyé une chatte, Félicette, revenue vivante.
+13) [L’œuf ou la poule] Des animaux pondaient des œufs bien avant l’existence des poules, par exemple les poissons et les dinosaures.
+14) [Quand les animaux sont sortis de l’eau] Avant les dinosaures, il y avait déjà les trilobites, les poissons, puis des forêts et des insectes géants.
 </details>
 
 **Elle :** qui l'a grimpé en premier ?
 
-**Lilo :** Ça, je ne sais pas, et je préfère ne pas inventer. Tu as une autre question ?
+**Lilo :** Bonne question… mais je ne connais pas la réponse. On continue ?
 
 _(choix de Ministral : 0 sur 14)_
 
@@ -1346,9 +1362,9 @@ _(choix de Ministral : 0 sur 14)_
 
 **Elle :** pourquoi on perd ses dents de lait ?
 
-**Lilo :** Voilà ce que je sais. « La petite souris ». Quand une dent de lait tombe, on la glisse sous l’oreiller.
+**Lilo :** Bonne question ! On a 20 dents de lait, puis jusqu’à 32 dents définitives.
 
-_(choix de Ministral : 3 sur 14)_
+_(choix de Ministral : 1, 2 sur 14)_
 
 <details>
 1) On a 20 dents de lait, puis jusqu’à 32 dents définitives.
@@ -1399,7 +1415,7 @@ _(fiche lue)_
 
 **Elle :** avant on faisait comment les livres ?
 
-**Lilo :** Ah, ça m’intéresse aussi ! Avant Gutenberg, on copie presque tous les livres à la main en Europe, et ils coûtent très cher.
+**Lilo :** Écoute ça. Avant Gutenberg, on copie presque tous les livres à la main en Europe, et ils coûtent très cher.
 
 _(choix de Ministral : 1, 7 sur 7)_
 
@@ -1431,19 +1447,19 @@ _(choix de Ministral : 5, 11 sur 14)_
 <details>
 1) Le caméléon change de couleur surtout pour communiquer, selon son humeur, et pour régler sa température.
 2) En s’écartant, ils renvoient d’autres couleurs.
-3) Le caméléon change de couleur surtout pour communiquer, selon son humeur, et pour régler sa température. Il ne copie pas n’importe quel décor.
-4) De minuscules cristaux de sa peau renvoient la lumière autrement.
-5) « Des cristaux ». Sa peau contient de minuscules cristaux.
-6) « Une langue catapulte ». Elle peut être plus longue que son corps et part en une fraction de seconde.
-7) Surtout pour montrer son humeur, attirer une femelle ou régler sa température, et pas seulement pour se cacher.
+3) Surtout pour montrer son humeur, attirer une femelle ou régler sa température, et pas seulement pour se cacher.
+4) Le caméléon change de couleur surtout pour communiquer, selon son humeur, et pour régler sa température. Il ne copie pas n’importe quel décor.
+5) De minuscules cristaux de sa peau renvoient la lumière autrement.
+6) « Des cristaux ». Sa peau contient de minuscules cristaux.
+7) « Une langue catapulte ». Elle peut être plus longue que son corps et part en une fraction de seconde.
 8) Chaque œil bouge seul : il regarde devant et derrière en même temps.
 </details>
 
 **Elle :** comment il change de couleur le caméléon ?
 
-**Lilo :** Écoute ça. Le caméléon change de couleur surtout pour communiquer, selon son humeur, et pour régler sa température.
+**Lilo :** Bonne question ! Le caméléon change de couleur surtout pour communiquer, selon son humeur, et pour régler sa température. Surtout pour montrer son humeur, attirer une femelle ou régler sa température, et pas seulement pour se cacher.
 
-_(choix de Ministral : 1, 3, 7 sur 8)_
+_(choix de Ministral : 1, 3, 4 sur 8)_
 
 <details>
 1) Le caméléon change de couleur surtout pour communiquer, selon son humeur, et pour régler sa température.
@@ -1458,13 +1474,13 @@ _(choix de Ministral : 1, 3, 7 sur 8)_
 
 **Elle :** il mange quoi ?
 
-**Lilo :** Là, tu me poses une colle ! Tu veux que je te raconte : « Pourquoi il change » ?
+**Lilo :** Bonne question… mais je ne connais pas la réponse. Tu veux que je te raconte : « Des cristaux » ?
 
 _(choix de Ministral : 0 sur 8)_
 
 **Elle :** trop beau
 
-**Lilo :** Et attends, il y a mieux. Le caméléon change de couleur surtout pour communiquer, selon son humeur, et pour régler sa température. Il ne copie pas n’importe quel décor.
+**Lilo :** Ça surprend, hein ? Le caméléon change de couleur surtout pour communiquer, selon son humeur, et pour régler sa température. Il ne copie pas n’importe quel décor.
 
 _(réponse immédiate, sans modèle)_
 
@@ -1475,10 +1491,10 @@ _(réponse immédiate, sans modèle)_
 2) [Premier voyage de Christophe Colomb] Christophe Colomb fit quatre voyages maritimes vers l'Amérique et dans la mer des Caraïbes entre 1492 et 1504.
 3) [Les vikings] s Vikings viennent de Scandinavie : la Norvège, la Suède et le Danemark d’aujourd’hui. On les imagine seulement guerriers, mais beaucoup sont paysans, artisans ou marchands. Ce sont surtout des marins extraordinaires. Ils atteignent l’Islande, le Groenland, et même l’Amérique vers l’an 1000, cinq siècles avant Christophe Colomb.
 4) [Saint-Christophe-et-Niévès] Saint-Christophe-et-Niévès est un pays des Antilles, en Amérique.
-5) Des peuples y vivaient depuis au moins 15 000 ans : ce sont eux les premiers.
-6) Les Vikings y sont passés vers l’an 1000.
-7) [Christophe Colomb] Pour les peuples d’Amérique, c’est une catastrophe : maladies, violences et esclavage tuent des millions de personnes.
-8) [Les vikings] Vers l’an 1000, des Vikings ont atteint l’Amérique du Nord.
+5) [Les vikings] Vers l’an 1000, des Vikings ont atteint l’Amérique du Nord.
+6) Des peuples y vivaient depuis au moins 15 000 ans : ce sont eux les premiers.
+7) Les Vikings y sont passés vers l’an 1000.
+8) [Christophe Colomb] Pour les peuples d’Amérique, c’est une catastrophe : maladies, violences et esclavage tuent des millions de personnes.
 9) [Toutânkhamon] Toutânkhamon est un pharaon d’Égypte qui a régné très jeune, il y a environ 3 300 ans. Il est devenu célèbre grâce à son tombeau, découvert presque intact en 1922.
 10) [Lucy l’australopithèque] Son squelette a été découvert en Éthiopie en 1974 et a environ 3,2 millions d’années.
 11) [Isaac Newton] En 1665, la peste ferme son université. Il fait chez lui une partie de ses découvertes.
@@ -1489,9 +1505,9 @@ _(réponse immédiate, sans modèle)_
 
 **Elle :** il a découvert l'Amérique Christophe Colomb ?
 
-**Lilo :** Écoute ça. Christophe Colomb fit quatre voyages maritimes vers l'Amérique et dans la mer des Caraïbes entre 1492 et 1504.
+**Lilo :** Alors, voilà. Christophe Colomb fit quatre voyages maritimes vers l'Amérique et dans la mer des Caraïbes entre 1492 et 1504.
 
-_(choix de Ministral : 2, 8 sur 14)_
+_(choix de Ministral : 2, 5 sur 14)_
 
 <details>
 1) Des peuples y vivaient depuis au moins 15 000 ans : ce sont eux les premiers.
@@ -1512,7 +1528,7 @@ _(choix de Ministral : 2, 8 sur 14)_
 
 **Elle :** il cherchait quoi ?
 
-**Lilo :** « Christophe Colomb ». « Son idée ». Il veut rejoindre l’Asie en partant vers l’ouest.
+**Lilo :** « Son idée ». Il veut rejoindre l’Asie en partant vers l’ouest.
 
 _(choix de Ministral : 10, 11 sur 14)_
 
@@ -1542,15 +1558,15 @@ _(choix de Ministral : 4, 2 sur 14)_
 ## Le violon
 
 <details>
-1) Ce luthier de Crémone, mort en 1737, a fabriqué des violons encore joués aujourd’hui.
+1) « Stradivarius ». Ce luthier de Crémone, mort en 1737, a fabriqué des violons encore joués aujourd’hui.
 2) Le violon est un instrument de musique de la famille des instruments à cordes frottées.
 3) Le violon est un instrument de musique de la famille des instruments à cordes frottées. Il possède quatre cordes qui sont frottées grâce à un archet, mais que l'on peut aussi pincer.
-4) C’est quand on pince les cordes au lieu de les frotter.
+4) « Pizzicato ». C’est quand on pince les cordes au lieu de les frotter.
 5) « Trouver la note ». Il n’y a pas de repères sur le manche : le violoniste place ses doigts à l’oreille.
 6) Sol, ré, la, mi.
 7) Sol, ré, la, mi. On les frotte avec un archet tendu de crin de cheval.
 8) [Le violon et sa famille] Du plus aigu au plus grave, il y a le violon, l’alto, le violoncelle et la contrebasse.
-9) [Bach, Vivaldi et Chopin] Ce prêtre roux de Venise enseignait le violon à des orphelines, qui formaient un orchestre célèbre.
+9) [Bach, Vivaldi et Chopin] « Vivaldi ». Ce prêtre roux de Venise enseignait le violon à des orphelines, qui formaient un orchestre célèbre.
 10) [Les familles d’instruments] Cordes : violon, guitare, harpe.
 11) [Le violon et sa famille] Du plus aigu au plus grave, il y a le violon, l’alto, le violoncelle et la contrebasse. Ils ont quatre cordes, que l’on frotte avec un archet.
 12) [Le violon et sa famille] Du plus aigu au plus grave, il y a le violon, l’alto, le violoncelle et la contrebasse. Ils ont quatre cordes, que l’on frotte avec un archet. On peut aussi les pincer avec le doigt : ce sont des pizzicatos.
@@ -1558,32 +1574,32 @@ _(choix de Ministral : 4, 2 sur 14)_
 
 **Elle :** c'est dur le violon ?
 
-**Lilo :** Voilà ce que je sais. « Les familles d’instruments ». Cordes : violon, guitare, harpe.
+**Lilo :** Je te raconte. Du plus aigu au plus grave, il y a le violon, l’alto, le violoncelle et la contrebasse. Ils ont quatre cordes, que l’on frotte avec un archet.
 
-_(choix de Ministral : 10 sur 12)_
+_(choix de Ministral : 11 sur 12)_
 
 <details>
 1) Le violon est un instrument de musique de la famille des instruments à cordes frottées.
 2) Le violon est un instrument de musique de la famille des instruments à cordes frottées. Il possède quatre cordes qui sont frottées grâce à un archet, mais que l'on peut aussi pincer.
-3) [Le violon et sa famille] C’est quand on pince les cordes au lieu de les frotter.
+3) [Le violon et sa famille] « Pizzicato ». C’est quand on pince les cordes au lieu de les frotter.
 4) [Le violon et sa famille] Du plus aigu au plus grave, il y a le violon, l’alto, le violoncelle et la contrebasse. Ils ont quatre cordes, que l’on frotte avec un archet.
-5) [Les familles d’instruments] Cordes : violon, guitare, harpe.
-6) [Les familles d’instruments] Le piano a des cordes frappées.
-7) [Cymbalum] Le cymbalum est un instrument de musique à cordes frappées.
-8) [Fado] Le fado est un genre musical portugais qui prend la forme d'un chant mélancolique généralement accompagné par des instruments à cordes pincées.
-9) [Guitare basse] La basse, aussi appelée guitare basse ou basse électrique, est un instrument de musique rythmique à cordes pincées, conçu de la même façon que la guitare électrique, mais avec un registre plus grave que celle-ci.
-10) [Le violon et sa famille] Du plus aigu au plus grave, il y a le violon, l’alto, le violoncelle et la contrebasse.
-11) [Le violon et sa famille] Du plus aigu au plus grave, il y a le violon, l’alto, le violoncelle et la contrebasse. Ils ont quatre cordes, que l’on frotte avec un archet. On peut aussi les pincer avec le doigt : ce sont des pizzicatos.
-12) [Le violon et sa famille] Sol, ré, la, mi.
-13) [Le violon et sa famille] Sol, ré, la, mi. On les frotte avec un archet tendu de crin de cheval.
-14) [Les familles d’instruments] Vents : bois, comme la flûte, et cuivres, comme la trompette.
+5) [Le violon et sa famille] Sol, ré, la, mi.
+6) [Le violon et sa famille] Sol, ré, la, mi. On les frotte avec un archet tendu de crin de cheval.
+7) [Les familles d’instruments] Cordes : violon, guitare, harpe.
+8) [Les familles d’instruments] Le piano a des cordes frappées.
+9) [Le violon et sa famille] Du plus aigu au plus grave, il y a le violon, l’alto, le violoncelle et la contrebasse.
+10) [Le violon et sa famille] Du plus aigu au plus grave, il y a le violon, l’alto, le violoncelle et la contrebasse. Ils ont quatre cordes, que l’on frotte avec un archet. On peut aussi les pincer avec le doigt : ce sont des pizzicatos.
+11) [Le violon et sa famille] « Stradivarius ». Ce luthier de Crémone, mort en 1737, a fabriqué des violons encore joués aujourd’hui.
+12) [Le violon et sa famille] « Trouver la note ». Il n’y a pas de repères sur le manche : le violoniste place ses doigts à l’oreille.
+13) [Les familles d’instruments] Vents : bois, comme la flûte, et cuivres, comme la trompette.
+14) [Les familles d’instruments] Percussions : tambour, triangle.
 </details>
 
 **Elle :** il a combien de cordes ?
 
-**Lilo :** Le violon est un instrument de musique de la famille des instruments à cordes frottées. Je peux aussi te parler de : « Quatre cordes ». Ça te dit ?
+**Lilo :** Le violon est un instrument de musique de la famille des instruments à cordes frottées. Et si on continuait avec : « Trouver la note » ?
 
-_(choix de Ministral : 1, 4, 11 sur 14)_
+_(choix de Ministral : 1, 10 sur 14)_
 
 **Elle :** c'est qui Vivaldi ?
 
@@ -1607,7 +1623,7 @@ _(réponse immédiate, sans modèle)_
 
 **Elle :** il y en a en France ?
 
-**Lilo :** Je n’ai pas la réponse dans mes fiches. Tu veux savoir autre chose ?
+**Lilo :** Je ne sais pas encore te répondre. Tu veux savoir autre chose ?
 
 _(choix de Ministral : 0 sur 3)_
 
@@ -1658,16 +1674,16 @@ _(choix de Ministral : 1, 3 sur 14)_
 7) [Cycle de l’eau] Le Soleil chauffe la mer, et une partie de l’eau s’évapore : elle devient un gaz invisible.
 8) [Cycle de l’eau] L’eau ruisselle dans les rivières, ou s’enfonce dans le sol, puis retourne à la mer.
 9) [Le sel] Le sel de cuisine est du chlorure de sodium, NaCl. On le récolte dans des marais salants, où l’eau de mer s’évapore, ou dans des mines.
-10) Le corps est fait d’environ 60 % d’eau.
-11) Le corps est fait d’environ 60 % d’eau. On en perd en transpirant, en respirant et en urinant. Il faut donc boire dans la journée, surtout quand il fait chaud ou qu’on fait du sport.
-12) Le corps est fait d’environ 60 % d’eau. On en perd en transpirant, en respirant et en urinant.
-13) [La girafe] « Boire, c’est risqué ». Elle doit écarter les pattes avant pour atteindre l’eau.
-14) [Les reins et l’urine] Boire de l’eau régulièrement les aide.
+10) [Le réchauffement climatique] Les glaces fondent sur les continents, et l’eau chaude prend plus de place.
+11) Le corps est fait d’environ 60 % d’eau.
+12) Le corps est fait d’environ 60 % d’eau. On en perd en transpirant, en respirant et en urinant. Il faut donc boire dans la journée, surtout quand il fait chaud ou qu’on fait du sport.
+13) Le corps est fait d’environ 60 % d’eau. On en perd en transpirant, en respirant et en urinant.
+14) [La girafe] « Boire, c’est risqué ». Elle doit écarter les pattes avant pour atteindre l’eau.
 </details>
 
 **Elle :** on peut boire l'eau de mer ?
 
-**Lilo :** Je n’ai pas la réponse dans mes fiches. Tu veux savoir autre chose ?
+**Lilo :** Je ne sais pas encore te répondre. Tu as une autre question ?
 
 _(choix de Ministral : 0 sur 14)_
 
@@ -1692,8 +1708,8 @@ _(choix de Ministral : 0 sur 14)_
 
 **Lilo :** « Les exoplanètes ». Ce sont des planètes qui tournent autour d’une autre étoile que le Soleil. On en connaît plus de 6 000. La première, autour d’une étoile comme la nôtre, a été annoncée en 1995 par Michel Mayor et Didier Queloz. Certaines pourraient avoir de l’eau, mais on n’y a pas trouvé la vie.
 
-_(choix de Ministral : 10, 11 sur 14)_
+_(choix de Ministral : 10 sur 14)_
 
 ---
-Réponses de Ministral : 72. Moyennes : 808 jetons lus (dont 467 non réutilisés), 5 écrits, 5725 ms sur la machine d'essai. Maximum lu : 985. Réponses coupées par la limite : 2.VmRSS:	 3887184 kB
-RssAnon:	 1792832 kB
+Réponses de Ministral : 73. Moyennes : 808 jetons lus (dont 467 non réutilisés), 5 écrits, 5498 ms sur la machine d'essai. Maximum lu : 971. Réponses coupées par la limite : 0.VmRSS:	 4570584 kB
+RssAnon:	 2475924 kB
