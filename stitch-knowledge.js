@@ -7406,6 +7406,27 @@ Sa mort|Marie-Antoinette est morte guillotinée à Paris, le 16 octobre 1793, pe
 Ses enfants|Marie-Antoinette a eu quatre enfants. Une seule, Marie-Thérèse, est devenue adulte.
 # Léonard de Vinci
 Sa mort|Léonard de Vinci est mort en France, à Amboise, en 1519. Il avait 67 ans.
+# Révolution
+Quand|La Révolution française commence en 1789.
+Pourquoi les gens étaient en colère|En 1789, le pain est très cher, et le peuple paie beaucoup d’impôts alors que les nobles et l’Église en paient peu. Cette injustice met les gens en colère.
+La mort du roi|Le roi Louis XVI est guillotiné le 21 janvier 1793, à Paris.
+# Révolution française et République
+Quand|La Révolution française commence en 1789.
+Pourquoi les gens étaient en colère|En 1789, le pain est très cher, et le peuple paie beaucoup d’impôts alors que les nobles et l’Église en paient peu. Cette injustice met les gens en colère.
+La mort du roi|Le roi Louis XVI est guillotiné le 21 janvier 1793, à Paris.
+# Le chien
+Comprend-il quand on parle|Un chien peut apprendre des mots, comme « assis » ou son nom. Il est aussi très attentif à ta voix et à tes gestes, mais il ne comprend pas tout ce que tu dis.
+Voit-il les couleurs|Le chien voit des couleurs, surtout le bleu et le jaune. Il distingue mal le rouge et le vert.
+# Les pirates et les corsaires
+La jambe de bois|Certains marins blessés portaient une jambe de bois, car être blessé en mer était fréquent. Mais l’image du pirate à jambe de bois vient surtout des histoires, comme L’Île au trésor.
+# De la chenille au papillon
+Combien de temps ils vivent|Beaucoup de papillons adultes vivent seulement quelques semaines. Certains vivent plusieurs mois.
+Leur repas|Les papillons boivent surtout le nectar des fleurs, avec une longue trompe. Les chenilles, elles, mangent surtout des feuilles.
+# Les étoiles
+Combien y en a-t-il|Il y a au moins cent milliards d’étoiles rien que dans notre galaxie. Personne ne connaît le nombre exact.
+Pourquoi elles brillent|Une étoile brille parce qu’elle est très chaude. En son centre, l’hydrogène se transforme en hélium, et cela produit énormément d’énergie.
+# Victor Hugo
+Ses enfants|Victor Hugo a eu cinq enfants avec sa femme, Adèle. Sa fille Léopoldine est morte jeune, et il a écrit de très beaux poèmes pour elle.
 `.split(/\n# /).slice(1)){const [t,...L]=b.trim().split('\n');R.set(nn(t),[...(R.get(nn(t))||[]),...L.map(l=>{const i=l.indexOf('|');return [l.slice(0,i),l.slice(i+1)]})])}
  const reponses=c=>c&&R.get(nn(c.title))||[];
  const DEMANDE=/^(?:(?:oui|ok|lilo|et|alors|s il te plait|stp|allez)\s+)*(?:(?:dis|raconte|explique|donne|parle)(?:\s+(?:moi|m|nous))?\s+(?:en\s+)?(?:plus|encore|davantage|la suite)(?:\s+(?:de choses|encore|sur (?:ca|lui|elle|ce sujet)))?|(?:je (?:veux|voudrais) |j aimerais )?(?:en )?savoir plus(?:\s+(?:sur (?:ca|ce sujet)))?|(?:et )?(?:la suite|quoi d autre|quoi encore)|tu (?:en )?sais (?:plus|autre chose))(?:\s+(?:lilo|s il te plait|stp))?$/;

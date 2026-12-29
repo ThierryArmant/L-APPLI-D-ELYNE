@@ -16,7 +16,7 @@ const D=JSON.parse(fs.readFileSync(path.join(R,process.env.DIALOGUES||'outils/mi
   for(const t of d.dits){req=null;const h=ctl.hasHistory(sc);let school=K.isRequest(t)||s.accepts(t,'6e',1)?s.answer(t,'6e',1):null,out='',par='';
    const passe=C.prefere?.(t,school,h);if(passe)school=null;
    const direct=school&&(school.quiz||school.reserve||school.calcul||school.precision||school.vikidia||school.suite||school.sansFiche||school.outil||school.geo!==undefined||school.jeu||school.besoin);
-   if(direct){out=school.text;par='réponse toute faite'}
+   if(direct){if(school.vikidia)ctl.rememberDirect({scope:sc,text:t,school,grade:'6e',knowledge:K});out=school.text;par='réponse toute faite'}
    else if(C.directRecit(t,school)){ctl.rememberDirect({scope:sc,text:t,school,grade:'6e',knowledge:K});out=school.text;par='fiche lue'}
    else if(C.eligible(t,{school,hasHistory:h})){
     const p=ctl.run({text:t,scope:sc,grade:'6e',subject:school?.card?.s,topic:school?.card?.title,card:school?.card,school,knowledge:K});

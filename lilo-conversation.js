@@ -159,16 +159,19 @@ const liloConversation=(()=>{
  // Une partie sur les proches (« Ses enfants ») : son « il est mort jeune » ne parle pas du sujet. Elle ne sert que si l'enfant demande la famille.
  const PROCHES=/\b(?:enfants?|fils|filles?|bebes?|femmes?|maris?|epou\w+|parents?|peres?|meres?|freres?|soeurs?|famille|amis?|amies?|neveux?|rivaux|rival\w*|ennemis?|petits?|cousin\w*|mariage|amour\w*|amoureu\w+|maries?|mariee?s?)\b/;
  const horsSujet=(x,q)=>x.part>=0&&PROCHES.test(plat(morceaux(x.card,x.part).titre))&&!PROCHES.test(q);
+ // « Il avait des enfants ? » : seule une phrase qui parle vraiment de la famille peut répondre, pas un personnage de roman.
+ const LIEN=/\b(?:epous\w*|mari(?:e|ee|es|age)|veu(?:f|ve)|(?:ses|sa|son|leurs?|deux|trois|quatre|cinq|six|sept|huit|neuf|dix|un|des|pas d|premiere|seconde) (?:enfants?|fils|filles?|femmes?|mari|freres?|soeurs?|parents?|pere|mere|epouse|neveu)|fils de|fille de|frere de|soeur de|la famille)\b/;
+ const demandeFamille=q=>/(?<!y )\b(?:a|ont|avait|avaient|eu) (?:(?:eu|deja|des|de|d|un|une|combien|plusieurs) )*(?:enfants?|femme|mari|freres?|soeurs?|fils|filles?|amoureu\w+|famille)\b|\b(?:ses|sa|son|leurs?) (?:enfants?|femme|mari|freres?|soeurs?|parents|fils|filles?|famille)\b|\b(?:est|etait|etaient) (?:deja )?marie(?:e|s|es)?\b/.test(q);
  function candidats(k,text,{grade='',sujet=null,avant=[],recents=[],max=14}={}){
   const Q=new Map;for(const w of mots(text)){Q.set(w,1);for(const v of VOISINS[w]||[])if(!Q.has(v))Q.set(v,.6)}
   const R=memoire.chercher(k,text,{grade,sujet,limite:30,avant,recents}).filter(lieA(sujet,avant,mots(text),text)),vus=new Set(R.map(x=>x.card.id+'#'+x.part));
   if(sujet)for(let n=-1;n<memoire.longs(sujet).length;n++)if(!vus.has(sujet.id+'#'+n))R.push({card:sujet,part:n,score:0});
-  const top=Math.max(1,...R.map(x=>x.score)),T=new Set(sujet?themeDe(sujet):[]),liens=new Set([...T,...avant].filter(w=>!VAGUES.has(w)&&(!FAIBLES.has(w)||T.size===1))),pron=PRONOM.test(plat(text).replace(/\bil y (?:a|en a)\b/,'')),nommees=new Set(R.filter(x=>couvre(x.card,mots(text))&&!pron).map(x=>x.card.id)),out=[],pris=new Set,plus=/\ble plus\b|\bla plus\b|\bles plus\b/.test(plat(text)),SUPER=/^(?:gros|grand|petit|long|haut|rapid|celebr|connu)/;
-  for(const x of R.slice(0,16)){if(OUTILS.test(x.card.s)&&x.card.id!==sujet?.id||horsSujet(x,plat(text)))continue;morceaux(x.card,x.part).P.forEach((t,i)=>{const cle=plat(t);if(pris.has(cle)||unsafe(x.card.title+' '+t)||t.length>420)return;pris.add(cle);
+  const top=Math.max(1,...R.map(x=>x.score)),T=new Set(sujet?themeDe(sujet):[]),liens=new Set([...T,...avant].filter(w=>!VAGUES.has(w)&&(!FAIBLES.has(w)||T.size===1))),pron=PRONOM.test(plat(text).replace(/\bil y (?:a|en a)\b/,'')),nommees=new Set(R.filter(x=>couvre(x.card,mots(text))&&!pron).map(x=>x.card.id)),out=[],pris=new Set,famille=demandeFamille(plat(text)),nue=mots(text).filter(w=>!T.has(w)).length?null:(plat(text).match(/\b(?:combien|quand)\b/)||[])[0],plus=/\ble plus\b|\bla plus\b|\bles plus\b/.test(plat(text)),SUPER=/^(?:gros|grand|petit|long|haut|rapid|celebr|connu)/;
+  for(const x of R.slice(0,16)){if(OUTILS.test(x.card.s)&&x.card.id!==sujet?.id||horsSujet(x,plat(text)))continue;morceaux(x.card,x.part).P.forEach((t,i)=>{const cle=plat(t);if(pris.has(cle)||unsafe(x.card.title+' '+t)||t.length>420||famille&&!LIEN.test(cle)&&!(x.part>=0&&PROCHES.test(plat(morceaux(x.card,x.part).titre))))return;pris.add(cle);
    // Une phrase d'une autre fiche doit nommer le sujet en cours, ou venir d'une fiche que l'enfant vient de nommer.
    if(sujet&&x.card.id!==sujet.id&&!nommees.has(x.card.id)&&![...mots(x.card.title),...mots(t)].some(w=>liens.has(w)))return;
    if(sujet&&plus&&x.card.id!==sujet.id&&!mots(x.card.title).some(w=>T.has(w)||SUPER.test(w)))return;
-   const W=new Set(mots(t)),Z=new Set(x.part>=0?mots(morceaux(x.card,x.part).titre):[]);let n=0;for(const [w,p] of Q)if(W.has(w)||Z.has(w))n+=T.has(w)?p*.35:p;
+   const W=new Set(mots(t)),Z=new Set(x.part>=0?mots(morceaux(x.card,x.part).titre):[]);let n=0;for(const [w,p] of Q)if(W.has(w)||Z.has(w))n+=T.has(w)?p*.35:p;if(nue&&plat(x.part>=0?morceaux(x.card,x.part).titre:x.card.title).startsWith(nue)&&!x.i)n+=1;
    out.push({card:x.card,part:x.part,i,t,mots:n,note:n+x.score/top*.8+(x.card.id===sujet?.id?.35:0)+(x.part>=memoire.courantes(x.card)&&x.part>=0?.3:0)})})}
   // La fiche du sujet répond aussi bien : pas besoin d'aller chercher ailleurs (« le sang est bleu ? » n'appelle pas la pieuvre).
   const propre=sujet?Math.max(0,...out.filter(x=>x.card.id===sujet.id).map(x=>x.mots)):0;
@@ -289,7 +292,7 @@ const liloConversation=(()=>{
   function ensure(s){if(scope!==s)reset(s)}
   function hasHistory(s){return scope===s&&history.length>0}
   function remember(s,question,answer,sources){if(scope!==s)return;history.push({role:'user',text:clean(question,220)},{role:'assistant',text:clean(answer,420)});history=history.slice(-6);lastSources=[...sources,...lastSources.filter(x=>!sources.some(y=>y.id===x.id))].slice(0,5)}
-  function rememberDirect(o){if(!o?.scope||!directRecit(o.text,o.school))return;ensure(o.scope);cancel();sujet=avecTheme(o.school.card,o.text);remember(o.scope,o.text,o.school.text,sourcesFor(o.knowledge,o.text,{grade:o.grade,card:o.school.card}))}
+  function rememberDirect(o){const vik=!!o?.school?.vikidia;if(!o?.scope||!vik&&!directRecit(o.text,o.school))return;ensure(o.scope);cancel();const c=o.school.card||(riche(o.knowledge)?sujetDe(o.knowledge,o.text,o.grade,null):null);sujet=c?avecTheme(c,o.text):null;if(vik){remember(o.scope,o.text,o.school.text,[]);return}remember(o.scope,o.text,o.school.text,sourcesFor(o.knowledge,o.text,{grade:o.grade,card:o.school.card}))}
   function finish(r,status){
    if(active!==r)return;
    active=null;clearTimer(r.timer);r.timer=null;
@@ -433,6 +436,8 @@ const liloConversation=(()=>{
    // « Parle-moi de X », « et X ? » : le début de la fiche, sans détour.
    if(sujet&&(NOUVEAU.test(q)||mots(question).length&&q.split(' ').length<=4&&!estQ)&&mots(question).every(w=>mots(sujet.title+' '+(sujet.alias||'')).includes(w))||sujet&&/^et (?:l |le |la |les )?[a-z ]{3,30}$/.test(q)&&neuf&&!lastSources.length)return ouvrir(o,question,sources,{debut:r=>{const m=morceaux(sujet,-1),t=m.P.slice(0,sujet.recit?9:4).join(' ');r.sources=src([{card:sujet,part:-1,texte:t}]);const p=pisteDe(sujet,[...dits,t]);if(p&&libre)attente=p;dire(r,t+(p&&libre?' '+formule('suite',p.titre):''))}});
    if(!C.length)return libre||fil||!demande(question)?ouvrir(o,question,sources,{debut:avouer}):Promise.resolve({status:'fallback',text:''});
+   // « Le roi, il est mort ? » sans sujet connu : on ne devine pas de qui il s'agit.
+   if(!sujet&&/\b(?:il|elle|ils|elles) (?!y |existe|faut|pleut|neige)/.test(q)&&!C.some(x=>couvre(x.card,mots(question))))return ouvrir(o,question,sources,{debut:avouer});
    // Le modèle choisit ; il ne parle pas.
    const liste=C.map((x,i)=>(i+1)+') '+(x.card.id!==sujet?.id?'['+clean(x.card.title,60)+'] ':'')+ensemble(x.card,x.part,x.i).texte.slice(-330)).join('\n'),dit=history.slice(-2).map(h=>(h.role==='user'?'Elle':'Lilo')+' : '+wordClip(h.text,140)).join('\n');
    const envoi=[{id:'phrases',title:'Phrases'+(sujet?' sur '+clean(sujet.title,60):''),g:'',s:'',rule:'',ex:'',recit:liste,src:''}];

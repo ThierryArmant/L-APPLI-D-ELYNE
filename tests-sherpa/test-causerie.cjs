@@ -39,6 +39,10 @@ const relu=(t,x)=>{const v=C.estRelue(K,x.r.text);assert(v.ok,t+' → non relu :
  const per=new Function('window','globalThis','document','navigator',fs.readFileSync(path.join(root,'lilo-persistence.js'),'utf8').match(/const allowed=[^\n]+/)[0]+'return allowed')({}, {}, {}, {});assert(!per(C.carnet.CLE),'jamais dans la sauvegarde');
  // « Il est mort où ? » ne doit jamais répondre avec la mort de son fils, quel que soit le choix du modèle
  for(const m of ['0','1','1, 2','3','5, 6','9',null]){s=salon(()=>m);await s.dit('parle moi de Léonard de Vinci');x=await s.dit('il est mort en France ?');assert.match(x.sujet,/Vinci/);assert(!/victime de guerre/.test(x.r.text));s=salon(()=>m);await s.dit('parle moi de Napoléon');for(const t of ['il est mort où ?','il était petit ?','il est mort à quel âge ?']){x=await s.dit(t);assert(!/21 ans|roi de Rome|un fils/.test(x.r.text),t+' / '+m+' → '+x.r.text)}}
+ // « Le roi il est mort ? » sans sujet : on ne parle pas d'un autre roi. Après la Révolution : jamais de Clovis.
+ for(const m of ['0','1','1, 2','4','9',null]){s=salon(()=>m);x=await s.dit('le roi il est mort ?');assert(!/Clovis|Louis|Henri/.test(x.r.text),x.r.text);
+  s=salon(()=>m);await s.dit('parle moi de la Révolution');x=await s.dit('le roi il est mort ?');assert(!/Clovis/.test(x.r.text),m+' → '+x.r.text);relu('roi',x);
+  s=salon(()=>m);await s.dit('c’est qui Victor Hugo ?');x=await s.dit('il avait des enfants ?');assert(!/Cosette|Valjean/.test(x.r.text),m+' → '+x.r.text)}
  // « Oui » après une proposition : la partie annoncée est lue, sans modèle ni erreur
  s=salon();await s.dit('parle moi de Cléopâtre');x=await s.dit('elle avait un chien ?');const pp=x.r.text.match(/« ([^»]+) »/)[1].trim();x=await s.dit('oui');assert(!x.q);assert(x.r.text.length>40);assert(C.memoire.longs(C.sujetDe(K,'Cléopâtre','6e',null)).some(l=>l[0]===pp&&x.r.text.includes(C.phrasesDe(l[1])[0])),'oui → '+pp);relu('oui',x);
  // Rien trouvé : on l'avoue, jamais de réponse vide
