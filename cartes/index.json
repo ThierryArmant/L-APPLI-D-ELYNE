@@ -39541,6 +39541,193 @@
       "credit": "Silvio Berlusconi, photographie de Lorenza et Vincenzo Iaconianni — Lorenza e Vincenzo Iaconianni — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Silvio_Berlusconi.jpg — source originelle : Fotoguru.it ; adaptation WebP, licence conservée.",
       "sha256": "4a29dcf022e932283baa53561aa7bad9f2206c8069f7c480b3cafa0bb6d3500e",
       "pack": "v29-lot145-documents-01.json"
+    },
+    {
+      "fichier": "v-deuxieme-guerre-balkanique.webp",
+      "titre": "Deuxième Guerre balkanique",
+      "type": "schema",
+      "source": "https://fr.vikidia.org/wiki/Deuxi%C3%A8me_Guerre_balkanique",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Mon Carnet Élyne — schéma original",
+      "credit": "La question des frontières reste une source de tensions. — Schéma pédagogique original, non photographique. Source documentaire : https://fr.vikidia.org/wiki/Deuxi%C3%A8me_Guerre_balkanique ; CC BY-SA 3.0.",
+      "sha256": "134044a792ecd774b0a1cabd4571626aab3fe0f6d8968f13227780d94fa89e3d",
+      "pack": "v29-lot146-schemas.json"
+    },
+    {
+      "fichier": "v-dictature-des-colonels.webp",
+      "titre": "Dictature des colonels",
+      "type": "schema",
+      "source": "https://fr.vikidia.org/wiki/Dictature_des_colonels",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Mon Carnet Élyne — schéma original",
+      "credit": "La démocratie grecque est rétablie en 1974. — Schéma pédagogique original, non photographique. Source documentaire : https://fr.vikidia.org/wiki/Dictature_des_colonels ; CC BY-SA 3.0.",
+      "sha256": "d01703817cb5fa61c1e62375182434474f8fbf1aa0e3882dbd0d405064d48fda",
+      "pack": "v29-lot146-schemas.json"
+    },
+    {
+      "fichier": "v-crise-du-6-fevrier-1934.webp",
+      "titre": "Crise du 6 février 1934",
+      "type": "schema",
+      "source": "https://fr.vikidia.org/wiki/Crise_du_6_f%C3%A9vrier_1934",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Mon Carnet Élyne — schéma original",
+      "credit": "La crise montre les fragilités de la démocratie parlementaire. — Schéma pédagogique original, non photographique. Source documentaire : https://fr.vikidia.org/wiki/Crise_du_6_f%C3%A9vrier_1934 ; CC BY-SA 3.0.",
+      "sha256": "957c5df31792470a2bd067b839f9f699f66aceea8c1476690475a7679ecf30e2",
+      "pack": "v29-lot146-schemas.json"
+    },
+    {
+      "fichier": "v-guerres-de-religion-en-france.webp",
+      "titre": "Guerres de Religion en France",
+      "type": "schema",
+      "source": "https://fr.vikidia.org/wiki/Guerres_de_Religion_en_France",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Mon Carnet Élyne — schéma original",
+      "credit": "L’édit de Nantes accorde certains droits aux protestants. — Schéma pédagogique original, non photographique. Source documentaire : https://fr.vikidia.org/wiki/Guerres_de_Religion_en_France ; CC BY-SA 3.0.",
+      "sha256": "1360388330e2f406b9a69062671766578599ec6179b541d13fee54acc19c57c7",
+      "pack": "v29-lot146-schemas.json"
+    },
+    {
+      "fichier": "v-guerres-mediques.webp",
+      "titre": "Guerres médiques",
+      "type": "schema",
+      "source": "https://fr.vikidia.org/wiki/Guerres_M%C3%A9diques",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Mon Carnet Élyne — schéma original",
+      "credit": "Les guerres médiques marquent l’histoire de la Grèce antique. — Schéma pédagogique original, non photographique. Source documentaire : https://fr.vikidia.org/wiki/Guerres_M%C3%A9diques ; CC BY-SA 3.0.",
+      "sha256": "e04ef78db09253b57ff41479e1108357fa228644221827b9da6c36f09fb434de",
+      "pack": "v29-lot146-schemas.json"
+    },
+    {
+      "fichier": "v-etats-du-pape.webp",
+      "titre": "États du pape",
+      "type": "schema",
+      "source": "https://fr.vikidia.org/wiki/%C3%89tats_du_pape",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Mon Carnet Élyne — schéma original",
+      "credit": "Les États pontificaux ne sont pas l’actuel État du Vatican. — Schéma pédagogique original, non photographique. Source documentaire : https://fr.vikidia.org/wiki/%C3%89tats_du_pape ; CC BY-SA 3.0.",
+      "sha256": "689269b0fc48814a6ae56d5294e16626b5141a5569a2038f59ef11c620a0f743",
+      "pack": "v29-lot146-schemas.json"
+    },
+    {
+      "fichier": "v-loi-des-garanties.webp",
+      "titre": "Loi des Garanties",
+      "type": "schema",
+      "source": "https://fr.vikidia.org/wiki/Loi_des_Garanties",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Mon Carnet Élyne — schéma original",
+      "credit": "Le pape n’accepte pas la loi de 1871, imposée sans accord. — Schéma pédagogique original, non photographique. Source documentaire : https://fr.vikidia.org/wiki/Loi_des_Garanties ; CC BY-SA 3.0.",
+      "sha256": "4f44fb3a6832048b35d1a7014135ae4d08d74b6ce8c167c66c7b5801cc84bee5",
+      "pack": "v29-lot146-schemas.json"
+    },
+    {
+      "fichier": "v-industrialisation-de-l-urss-avant-la-seconde-guerre-mondiale.webp",
+      "titre": "Industrialisation de l'URSS avant la Seconde Guerre mondiale",
+      "type": "schema",
+      "source": "https://fr.vikidia.org/wiki/Industrialisation_de_l%27URSS_avant_la_Seconde_Guerre_mondiale",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Mon Carnet Élyne — schéma original",
+      "credit": "L’industrialisation rapide s’accompagne de graves souffrances. — Schéma pédagogique original, non photographique. Source documentaire : https://fr.vikidia.org/wiki/Industrialisation_de_l%27URSS_avant_la_Seconde_Guerre_mondiale ; CC BY-SA 3.0.",
+      "sha256": "b796b2198cd26c54a465e35212f9c4f35e48210bec54b0cbdee524abd18909ed",
+      "pack": "v29-lot146-schemas.json"
+    },
+    {
+      "fichier": "v-prusse.webp",
+      "titre": "Prusse",
+      "type": "schema",
+      "source": "https://fr.vikidia.org/wiki/Prussiens",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Mon Carnet Élyne — schéma original",
+      "credit": "Son territoire s’étendait au-delà de l’Allemagne actuelle. — Schéma pédagogique original, non photographique. Source documentaire : https://fr.vikidia.org/wiki/Prussiens ; CC BY-SA 3.0.",
+      "sha256": "aaec7d1174715a256a6fe92de663b3c0e43b8f895287b4e24541d54debbe1a0c",
+      "pack": "v29-lot146-schemas.json"
+    },
+    {
+      "fichier": "v-religion-des-sumeriens.webp",
+      "titre": "Religion des Sumériens",
+      "type": "schema",
+      "source": "https://fr.vikidia.org/wiki/Religion_des_Sum%C3%A9riens",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Mon Carnet Élyne — schéma original",
+      "credit": "Chaque cité pouvait honorer une divinité protectrice. — Schéma pédagogique original, non photographique. Source documentaire : https://fr.vikidia.org/wiki/Religion_des_Sum%C3%A9riens ; CC BY-SA 3.0.",
+      "sha256": "5da8d2aaf0341b87a6c946e6636fc0e71fee35fde7731d3e57d1f42c184ab7bc",
+      "pack": "v29-lot146-schemas.json"
+    },
+    {
+      "fichier": "v-romanche-grison.webp",
+      "titre": "Romanche grison",
+      "type": "schema",
+      "source": "https://fr.vikidia.org/wiki/Romanche_%28langue%29",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Mon Carnet Élyne — schéma original",
+      "credit": "Le romanche est une langue nationale de Suisse. — Schéma pédagogique original, non photographique. Source documentaire : https://fr.vikidia.org/wiki/Romanche_%28langue%29 ; CC BY-SA 3.0.",
+      "sha256": "4c4f15a5cc7f084f2e97a954e5bb7e1856188e267bfe2e5bd882ac217b400c50",
+      "pack": "v29-lot146-schemas.json"
+    },
+    {
+      "fichier": "v-rastafari.webp",
+      "titre": "Rastafari",
+      "type": "schema",
+      "source": "https://fr.vikidia.org/wiki/Rastafari",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Mon Carnet Élyne — schéma original",
+      "credit": "Le mouvement regroupe des pratiques et convictions diverses. — Schéma pédagogique original, non photographique. Source documentaire : https://fr.vikidia.org/wiki/Rastafari ; CC BY-SA 3.0.",
+      "sha256": "6cc03a1bacfcaf2f48cab59a2090ec98fea6159413472638bb8d5fb6a71fdf98",
+      "pack": "v29-lot146-schemas.json"
+    },
+    {
+      "fichier": "v-opposition-politique-en-allemagne-pendant-le-troisieme-reich.webp",
+      "titre": "Opposition politique en Allemagne pendant le Troisième Reich",
+      "type": "schema",
+      "source": "https://fr.vikidia.org/wiki/Opposition_politique_en_Allemagne_durant_le_Troisi%C3%A8me_Reich",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Mon Carnet Élyne — schéma original",
+      "credit": "Les opposants risquaient la persécution et l’emprisonnement. — Schéma pédagogique original, non photographique. Source documentaire : https://fr.vikidia.org/wiki/Opposition_politique_en_Allemagne_durant_le_Troisi%C3%A8me_Reich ; CC BY-SA 3.0.",
+      "sha256": "3696e7282814117a6a1d7892544d6f713106b323f8ad71b7506c986d94f1fd2e",
+      "pack": "v29-lot146-schemas.json"
+    },
+    {
+      "fichier": "v-histoire-du-maghreb-pendant-la-colonisation-francaise.webp",
+      "titre": "Histoire du Maghreb pendant la colonisation française",
+      "type": "schema",
+      "source": "https://fr.vikidia.org/wiki/Histoire_du_Maghreb_depuis_le_XIX_%C3%A8me_si%C3%A8cle",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Mon Carnet Élyne — schéma original",
+      "credit": "Indépendances : Tunisie et Maroc en 1956, Algérie en 1962. — Schéma pédagogique original, non photographique. Source documentaire : https://fr.vikidia.org/wiki/Histoire_du_Maghreb_depuis_le_XIX_%C3%A8me_si%C3%A8cle ; CC BY-SA 3.0.",
+      "sha256": "707ac9aa3bcf10dbf2a4aacb9ada650ee46439ed16f82489a45c8e3d17d5e65f",
+      "pack": "v29-lot146-schemas.json"
+    },
+    {
+      "fichier": "v-armeniens-dans-l-empire-ottoman.webp",
+      "titre": "Arméniens dans l'Empire ottoman",
+      "type": "schema",
+      "source": "https://fr.vikidia.org/wiki/Arm%C3%A9niens_dans_l%27Empire_ottoman",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Mon Carnet Élyne — schéma original",
+      "credit": "La mémoire du génocide arménien est un devoir de transmission. — Schéma pédagogique original, non photographique. Source documentaire : https://fr.vikidia.org/wiki/Arm%C3%A9niens_dans_l%27Empire_ottoman ; CC BY-SA 3.0.",
+      "sha256": "eff01d47d678942d8dbb1594ef717325365c1453343efa82603e070b7efaa23e",
+      "pack": "v29-lot146-schemas.json"
+    },
+    {
+      "fichier": "v-relations-entre-la-coree-du-nord-et-la-coree-du-sud.webp",
+      "titre": "Relations entre la Corée du Nord et la Corée du Sud",
+      "type": "schema",
+      "source": "https://fr.vikidia.org/wiki/Relations_entre_la_Cor%C3%A9e_du_Nord_et_la_Cor%C3%A9e_du_Sud",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Mon Carnet Élyne — schéma original",
+      "credit": "L’armistice n’est pas un traité de paix. — Schéma pédagogique original, non photographique. Source documentaire : https://fr.vikidia.org/wiki/Relations_entre_la_Cor%C3%A9e_du_Nord_et_la_Cor%C3%A9e_du_Sud ; CC BY-SA 3.0.",
+      "sha256": "be064f173485ebd2716dcf405664a3005974902b70c9ecf60809b76ef241dca4",
+      "pack": "v29-lot146-schemas.json"
+    },
+    {
+      "fichier": "v-politique-exterieure-de-l-italie-fasciste.webp",
+      "titre": "Politique extérieure de l'Italie fasciste",
+      "type": "schema",
+      "source": "https://fr.vikidia.org/wiki/Politique_ext%C3%A9rieure_de_l%27Italie_fasciste",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Mon Carnet Élyne — schéma original",
+      "credit": "La politique fasciste participe à l’aggravation des tensions. — Schéma pédagogique original, non photographique. Source documentaire : https://fr.vikidia.org/wiki/Politique_ext%C3%A9rieure_de_l%27Italie_fasciste ; CC BY-SA 3.0.",
+      "sha256": "f0657f44a4963fae936fd9f46ad3624c4debcfa4f2a0936a6e5ff031e4b4b193",
+      "pack": "v29-lot146-schemas.json"
     }
   ],
   "comparaisons": [
