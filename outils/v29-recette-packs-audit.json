@@ -1,0 +1,12 @@
+{
+  "packs_verifies": 1053,
+  "images_referencees_verifiees": 3546,
+  "packs_reconcilies": [
+    {
+      "pack": "vikidia-docs-v29-lot56-016.json",
+      "entrees_non_referencees_retirees": [
+        "v-minijupe.webp"
+      ]
+    }
+  ]
+}
