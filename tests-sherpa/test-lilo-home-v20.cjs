@@ -18,11 +18,16 @@ for(const route of ['primary','college']){
  H.play('menu:Géographie',route);H.ask('C’est quoi un aqueduc ?',route);
  assert.deepEqual(calls.splice(0),[[route,'game','menu:Géographie'],[route,'ask','C’est quoi un aqueduc ?']]);
  const html=read(route==='college'?'college.html':'index.html');
- const home=html.slice(html.indexOf('function home(){'),html.indexOf('\nfunction ',html.indexOf('function home(){')+10));
- const a=home.indexOf('liloV19.home('),b=home.indexOf('liloHomeV20.explore('),c=home.indexOf('liloHomeV20.lessons(');
- assert.ok(a>=0&&a<b&&b<c);
+ const home=html.slice(html.indexOf('function home(initialWorld'),html.indexOf('\nfunction ',html.indexOf('function home(initialWorld')+10));
+ assert.match(home,/liloHomeV20\.worlds\(/);
+ const worlds=H.worlds(route,'<b>cours existants</b>',{journalAvailable:true,lessonsExtra:'<b>devoirs</b>'});
+ assert.equal((worlds.match(/class="lh-world-card"/g)||[]).length,4);
+ assert.equal((worlds.match(/aria-expanded="false"/g)||[]).length,4);
+ assert.equal((worlds.match(/role="region" aria-labelledby="lh-world-[^"]+" hidden/g)||[]).length,4);
+ for(const label of ['Je travaille mes leçons','J’explore le monde','J’apprends en jouant','Mon espace personnel','Mon journal secret','Mon karaoké','Ma musique','Mes lectures plaisir','Mes récompenses','Suivi de mes progrès','devoirs','cours existants'])assert.ok(worlds.includes(label),label);
  assert.match(html,/ask:(?:async )?text=>/);assert.match(html,/game:id=>openGame/);
  for(const m of html.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/gi))if(m[1].trim())new vm.Script(m[1]);
 }
 assert.match(read('sw.js'),/lilo-home-v20\.js/);
-console.log('Accueil V20 : trois entrées dans le bon ordre, 10 univers, fondamentaux, routage local, scripts CM et collège : OK (test structurel).');
+console.log('Accueil V30 : quatre univers repliés, raccourcis personnels, 10 domaines de jeu, fondamentaux, routage local, scripts CM et collège : OK (test structurel).');
+

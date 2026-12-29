@@ -63,7 +63,7 @@ const profileLock=(()=>{
   window.addEventListener('pagehide',lock)
   refresh()
  }
- function refresh(){$('#lockNow').hidden=!has(active)}
+ function refresh(){const b=$('#lockNow');b.hidden=false;b.textContent=has(active)?'🔒 Verrouiller':'🔒 Protéger'}
  function dismiss(){
   epoch++
   if(box){box.close();box.remove();box=null}
@@ -77,7 +77,7 @@ const profileLock=(()=>{
   const el=box=document.createElement('dialog')
   el.id='pinPanel'
   el.setAttribute('aria-labelledby','pinTitle')
-  el.innerHTML='<form autocomplete=off><h2 id=pinTitle>'+title+'</h2><div class=pinFields>'+body+'</div><div class=pinPad aria-label="Pavé numérique"></div><p role=alert></p><div class="row pinActions"><button type=submit class=go>'+action+'</button><button type=button>'+ (locked?'Changer de profil':'Annuler')+'</button></div></form>'
+  el.innerHTML='<form autocomplete=off><h2 id=pinTitle>'+title+'</h2><div class=pinFields>'+body+'</div><div class=pinPad aria-label="Pavé numérique"></div><p role=alert></p><div class="row pinActions"><button type=submit class=go>'+action+'</button><button type=button>'+ (locked?'Retour au carnet verrouillé':'Annuler')+'</button></div></form>'
   document.body.append(el)
   const form=el.querySelector('form'),error=el.querySelector('[role=alert]'),go=el.querySelector('.go')
   const leave=()=>{if(locked)location.reload();else{dismiss();cancel?.()}}
@@ -144,7 +144,7 @@ const profileLock=(()=>{
  }
  function request(i,onSuccess,onCancel){
   if(!has(i))return onSuccess()
-  panel('Profil '+(i+1),field('Code du profil (4 chiffres) ou code parent (6 chiffres)','access',6).replace('{6}','{4,6}'),'Ouvrir',async(get,report,turn)=>{
+  panel('Déverrouiller mon carnet',field('Code du profil (4 chiffres) ou code parent (6 chiffres)','access',6).replace('{6}','{4,6}'),'Ouvrir',async(get,report,turn)=>{
    if(!await verify(get('access'),i,report,turn))return
    locked=false;dismiss();onSuccess()
   },onCancel)
