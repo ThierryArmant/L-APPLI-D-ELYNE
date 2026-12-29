@@ -1,0 +1,104 @@
+{
+  "version": 1,
+  "images": [
+    {
+      "fichier": "v-vetement-antique.webp",
+      "titre": "Vêtement antique",
+      "type": "photo",
+      "source": "https://www.metmuseum.org/art/collection/search/444377",
+      "licence": "CC0",
+      "auteur": "Artiste non identifié",
+      "credit": "Tunique en lin et laine, Égypte, IVe siècle. — Artiste non identifié — The Metropolitan Museum of Art — Gift of George F. Baker, 1890 — 90.5.904 — CC0 https://www.metmuseum.org/policies/image-resources — Image redimensionnée sans recadrage.",
+      "sha256": "4c072cfda61a95d0f657bb22e704d243b9f89b9318046b77c03af095ec6eb382",
+      "pack": "vikidia-docs-v29-lot65-001.json"
+    },
+    {
+      "fichier": "v-tapis-de-selle.webp",
+      "titre": "Tapis de selle",
+      "type": "photo",
+      "source": "https://www.metmuseum.org/art/collection/search/70554",
+      "licence": "CC0",
+      "auteur": "Artiste non identifié",
+      "credit": "Tapis de selle chinois du XVIIIe siècle, dynastie Qing. — Artiste non identifié — The Metropolitan Museum of Art — Bequest of Joseph V. McMullan, 1973 — 1974.160.5 — CC0 https://www.metmuseum.org/policies/image-resources — Image redimensionnée sans recadrage.",
+      "sha256": "68bde0bf617bb1fecd828a840747a70e1bc84094c21454fb09b891fc46c2df1d",
+      "pack": "vikidia-docs-v29-lot65-002.json"
+    },
+    {
+      "fichier": "v-kappa-mythologie.webp",
+      "titre": "Kappa (mythologie)",
+      "type": "photo",
+      "source": "https://www.metmuseum.org/art/collection/search/59126",
+      "licence": "CC0",
+      "auteur": "Artiste non identifié",
+      "credit": "Netsuke japonais en bois représentant un kappa avec un concombre, XIXe siècle ; représentation traditionnelle, créature mythologique. — Artiste non identifié — The Metropolitan Museum of Art — Gift of Mrs. Russell Sage, 1910 — 10.211.1961 — CC0 https://www.metmuseum.org/policies/image-resources — Image redimensionnée sans recadrage.",
+      "sha256": "2a057fc659531e8f980a0be844a2fd1e92fa7c5fdca95b943b83c53e92182b32",
+      "pack": "vikidia-docs-v29-lot65-003.json"
+    },
+    {
+      "fichier": "v-hieroglyphes-egyptiens.webp",
+      "titre": "Hiéroglyphes égyptiens",
+      "type": "photo",
+      "source": "https://www.metmuseum.org/art/collection/search/545752",
+      "licence": "CC0",
+      "auteur": "Artiste non identifié",
+      "credit": "Stèle égyptienne du Nouvel Empire portant des inscriptions hiéroglyphiques. — Artiste non identifié — The Metropolitan Museum of Art — Rogers Fund, 1920 — 20.2.6 — CC0 https://www.metmuseum.org/policies/image-resources — Image redimensionnée sans recadrage.",
+      "sha256": "dccfae845bed2e4a872e3d87ca0e434b1b8577a79dde2029cffbb78415320570",
+      "pack": "vikidia-docs-v29-lot65-004.json"
+    },
+    {
+      "fichier": "v-empire-ottoman.webp",
+      "titre": "Empire ottoman",
+      "type": "document",
+      "source": "https://www.metmuseum.org/art/collection/search/457787",
+      "licence": "CC0",
+      "auteur": "Artiste non identifié",
+      "credit": "Portrait postérieur du sultan ottoman Mustafa Ier, exemple de la dynastie ; non réalisé de son vivant. — Artiste non identifié — The Metropolitan Museum of Art — Purchase, Friends of Islamic Art Gifts, 2012 — 2012.135 — CC0 https://www.metmuseum.org/policies/image-resources — Image redimensionnée sans recadrage.",
+      "sha256": "23c62562e9ba8a7f478874d5de86c476cbc6f77fdd81e256bf662e6f18ae12ec",
+      "pack": "vikidia-docs-v29-lot65-005.json"
+    },
+    {
+      "fichier": "v-histoire-de-l-ecriture.webp",
+      "titre": "Histoire de l'écriture",
+      "type": "photo",
+      "source": "https://www.metmuseum.org/art/collection/search/327385",
+      "licence": "CC0",
+      "auteur": "Scribe non identifié",
+      "credit": "Tablette mésopotamienne ancienne, registre de céréales en écriture cunéiforme. — Scribe non identifié — The Metropolitan Museum of Art — The Metropolitan Museum of Art — Objet 327385 — CC0 https://www.metmuseum.org/policies/image-resources — Image redimensionnée sans recadrage.",
+      "sha256": "b4df5a067ac7d62bd58986ce8008c26d0a4a454bac75ed32c90e50daecb4e96e",
+      "pack": "vikidia-docs-v29-lot65-006.json"
+    },
+    {
+      "fichier": "v-masque-mortuaire.webp",
+      "titre": "Masque mortuaire",
+      "type": "photo",
+      "source": "https://www.metmuseum.org/art/collection/search/188829",
+      "licence": "CC0",
+      "auteur": "Francesco Antommarchi",
+      "credit": "Masque mortuaire de Napoléon Ier, moulage en plâtre de 1821, réalisation en bronze vers 1833. — Francesco Antommarchi — The Metropolitan Museum of Art — Gift of Mrs. Robert W. de Forest, 1903 — 03.13 — CC0 https://www.metmuseum.org/policies/image-resources — Image redimensionnée sans recadrage.",
+      "sha256": "0f4aeb8abc0da5b5d5ef3da0dce61260515cd84c7bc3b4d14a1b3886a50d5049",
+      "pack": "vikidia-docs-v29-lot65-007.json"
+    },
+    {
+      "fichier": "v-pierre-breughel-l-ancien.webp",
+      "titre": "Pierre Breughel l'Ancien",
+      "type": "document",
+      "source": "https://www.metmuseum.org/art/collection/search/435809",
+      "licence": "CC0",
+      "auteur": "Pieter Bruegel l’Ancien",
+      "credit": "Les Moissonneurs, tableau de Pieter Bruegel l’Ancien, 1565 ; exemple de son œuvre, pas son portrait. — Pieter Bruegel l’Ancien — The Metropolitan Museum of Art — The Metropolitan Museum of Art — Objet 435809 — CC0 https://www.metmuseum.org/policies/image-resources — Image redimensionnée sans recadrage.",
+      "sha256": "5c2bba261a8b39cabe36ea19d5cc6a4d42d894093d01e5a77521823df55a7f4b",
+      "pack": "vikidia-docs-v29-lot65-008.json"
+    },
+    {
+      "fichier": "v-instrument-de-musique.webp",
+      "titre": "Instrument de musique",
+      "type": "photo",
+      "source": "https://www.metmuseum.org/art/collection/search/503045",
+      "licence": "CC0",
+      "auteur": "Antonio Stradivari",
+      "credit": "Violon « Gould », Antonio Stradivari, 1693 ; exemple d’instrument à cordes frottées. — Antonio Stradivari — The Metropolitan Museum of Art — The Metropolitan Museum of Art — Objet 503045 — CC0 https://www.metmuseum.org/policies/image-resources — Image redimensionnée sans recadrage.",
+      "sha256": "1b630c0f860e3cd0aea5aead7b66046406d184249e1f8150c38999765242ab95",
+      "pack": "vikidia-docs-v29-lot65-009.json"
+    }
+  ]
+}

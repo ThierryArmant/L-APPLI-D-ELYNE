@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "images": [
+    {
+      "fichier": "v-rwenzori.webp",
+      "titre": "Rwenzori",
+      "type": "photo",
+      "source": "https://science.nasa.gov/earth/earth-observatory/mountains-of-the-moon-154313/",
+      "licence": "Public domain",
+      "auteur": "Lauren Dauphin / NASA Earth Observatory, données Landsat USGS",
+      "credit": "Vue satellite en couleurs naturelles des monts Rwenzori, mars 2024. — Lauren Dauphin / NASA Earth Observatory, données Landsat USGS — Domaine public ; https://science.nasa.gov/earth/faq/ — Image redimensionnée sans recadrage.",
+      "sha256": "3f9a6164f1e2d1bc587fa54dc370ffd3e0a8c4fde51b8b6aec3d95089066f514",
+      "pack": "vikidia-docs-v29-lot66-001.json"
+    },
+    {
+      "fichier": "v-tibet.webp",
+      "titre": "Tibet",
+      "type": "photo",
+      "source": "https://science.nasa.gov/earth/earth-observatory/tibet-36252/",
+      "licence": "Public domain",
+      "auteur": "Jeff Schmaltz / NASA GSFC MODIS Rapid Response Team",
+      "credit": "Vue satellite du haut plateau tibétain, décembre 2008. — Jeff Schmaltz / NASA GSFC MODIS Rapid Response Team — Domaine public ; https://science.nasa.gov/earth/faq/ — Image redimensionnée sans recadrage.",
+      "sha256": "9832e9f90ec5be5529431a10f1cae6d111627538cc6b2f0f1c14e8d2d2f25980",
+      "pack": "vikidia-docs-v29-lot66-002.json"
+    },
+    {
+      "fichier": "v-lancon-poisson.webp",
+      "titre": "Lançon (poisson)",
+      "type": "photo",
+      "source": "https://www.usgs.gov/media/images/pacific-sand-lance-beach-seine",
+      "licence": "Public domain",
+      "auteur": "David Ayers / USGS",
+      "credit": "Lançon du Pacifique photographié sur un filet, État de Washington. — David Ayers / USGS — Domaine public ; https://www.usgs.gov/media/images/pacific-sand-lance-beach-seine — Image redimensionnée sans recadrage.",
+      "sha256": "a04163a9ae7dd1b4b63fe4eb0fc9a8ddee353d4269018b37a76a68b15b4aabc0",
+      "pack": "vikidia-docs-v29-lot66-003.json"
+    },
+    {
+      "fichier": "v-paleontologie.webp",
+      "titre": "Paléontologie",
+      "type": "photo",
+      "source": "https://www.usgs.gov/media/images/fossil-carnivore-skull",
+      "licence": "Public domain",
+      "auteur": "USGS / Geology and Ecology of National Parks",
+      "credit": "Moulage d’un crâne fossile de carnivore provenant de la formation de John Day, présenté au musée paléontologique. — USGS / Geology and Ecology of National Parks — Domaine public ; https://www.usgs.gov/media/images/fossil-carnivore-skull — Image redimensionnée sans recadrage.",
+      "sha256": "b4a22986d4460df3a2db9c216e1cccf35bc1298adf78af217291e8f2d74a5ebd",
+      "pack": "vikidia-docs-v29-lot66-004.json"
+    },
+    {
+      "fichier": "v-poisson-loup.webp",
+      "titre": "Poisson-loup",
+      "type": "photo",
+      "source": "https://www.fisheries.noaa.gov/species/atlantic-wolffish",
+      "licence": "Public domain",
+      "auteur": "NOAA Fisheries / Woods Hole Science Aquarium",
+      "credit": "Poisson-loup de l’Atlantique (Anarhichas lupus), photographie en aquarium. — NOAA Fisheries / Woods Hole Science Aquarium — Domaine public ; https://cd2-www.fisheries.noaa.gov/national/about-us/website-policies-and-disclaimers — Image redimensionnée sans recadrage.",
+      "sha256": "745370aecce8da940731b3b1460cc9fcf4a7aa4a4692248cb2a1dbe283439f2a",
+      "pack": "vikidia-docs-v29-lot66-005.json"
+    },
+    {
+      "fichier": "v-sierra-nevada-etats-unis.webp",
+      "titre": "Sierra Nevada (États-Unis)",
+      "type": "photo",
+      "source": "https://www.usgs.gov/media/images/sierraescarpmentcajpg",
+      "licence": "Public domain",
+      "auteur": "G. Thomas / Wikimedia Commons, reproduit par USGS",
+      "credit": "Panorama de la Sierra Nevada en Californie. — G. Thomas / Wikimedia Commons, reproduit par USGS — Domaine public ; https://www.usgs.gov/media/images/sierraescarpmentcajpg — Image redimensionnée sans recadrage.",
+      "sha256": "2e072ef2aee496fd2555bab33c9c302f04519ef4046646b6a313b3a4431ebd0c",
+      "pack": "vikidia-docs-v29-lot66-006.json"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "lot": 92,
+  "valides": [
+    {
+      "titre": "Charles III le Gros",
+      "fichier": "v-charles-iii-le-gros.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Emperor_Charles_III_the_Fat.jpg",
+      "auteur": "Johannes Berardi (Johannes Berardus) ; Bibliothèque nationale de France",
+      "licence": "Public domain",
+      "sha256": "a608bea75fe1c2505809628e6e288679ba6748dddd61f434a98a1b4bacf23382",
+      "statut": "contrôle visuel individuel OK, empreinte à comparer à l'intégration",
+      "caption": "Détail d'une représentation de l'empereur dans un manuscrit conservé à la Bibliothèque nationale de France, Latin 5411, folio 118 ; non portrait photographique."
+    },
+    {
+      "titre": "Carloman II",
+      "fichier": "v-carloman-ii.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Denier_sous_Carloman_II.jpg",
+      "auteur": "cgb.fr",
+      "licence": "CC BY-SA 3.0",
+      "sha256": "f01d0f08198397da0fd6374ad59d6354911dc1be6fbc1faf4e7650ff0bff8d53",
+      "statut": "contrôle visuel individuel OK, empreinte à comparer à l'intégration",
+      "caption": "Denier d'argent frappé sous Carloman II, atelier de Limoges, avers et revers."
+    },
+    {
+      "titre": "Imam",
+      "fichier": "v-imam.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Kocatepe_Mosque_friday_prayers_imam_DSCF8868.jpg",
+      "auteur": "R Prazeres",
+      "licence": "CC BY-SA 4.0",
+      "sha256": "82b628eb1d16c32e2bb952e2cf9c67bffc76b8fe432e8c169f096c9cd843c51e",
+      "statut": "contrôle visuel individuel OK, empreinte à comparer à l'intégration",
+      "caption": "Imam assis sur le minbar (chaire) de la mosquée Kocatepe, à Ankara ; exemple de fonction religieuse."
+    },
+    {
+      "titre": "Attentat contre Charlie Hebdo",
+      "fichier": "v-attentat-contre-charlie-hebdo.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Recueillement_charlie_hebdo_place_de_la_republique_2.JPG",
+      "auteur": "lepipou",
+      "licence": "CC BY-SA 4.0",
+      "sha256": "79a434b19f7cf1d04372a4654a3cf66a08079ab36e7b58dc185ce682d7eef8d6",
+      "statut": "contrôle visuel individuel OK, empreinte à comparer à l'intégration",
+      "caption": "Bougies, fleurs et messages de recueillement en hommage aux victimes ; photographie du mémorial spontané, sans représentation de la violence."
+    },
+    {
+      "titre": "Anti-Liban",
+      "fichier": "v-anti-liban.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Aarsal_Landscape_001.jpg",
+      "auteur": "SamerofNyx",
+      "licence": "CC BY 4.0",
+      "sha256": "62da125103986f1e56ee2f07f0f7982930f4cf8d7be4ea79823893add384e0bc",
+      "statut": "contrôle visuel individuel OK, empreinte à comparer à l'intégration",
+      "caption": "Aarsal, localité libanaise située sur les pentes de la chaîne de l'Anti-Liban."
+    },
+    {
+      "titre": "Hébertistes",
+      "fichier": "v-hebertistes.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Jacques_Ren%C3%A9_H%C3%A9bert._G.39980.jpg",
+      "auteur": "Edme Bovinet (graveur), François Bonneville (dessinateur) ; Musée Carnavalet, Paris Musées",
+      "licence": "CC0",
+      "sha256": "a1726fa3ca4a37a2ebf755f3aa46132f8b74eeb53a4998b43f01e86cc5c0a259",
+      "statut": "contrôle visuel individuel OK, empreinte à comparer à l'intégration",
+      "caption": "Portrait gravé de Jacques-René Hébert, figure du courant hébertiste, conservé au musée Carnavalet (G.39980)."
+    },
+    {
+      "titre": "Rosetta (sonde spatiale)",
+      "fichier": "v-rosetta-sonde-spatiale.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Model_of_the_Rosetta_satellite.jpg",
+      "auteur": "Photograph by  Mike Peel  ( www.mikepeel.net ).",
+      "licence": "CC BY-SA 4.0",
+      "sha256": "883f5beb58215989aadebe99607aae8876c5c7cebe87c4bb27194e5f0db6249e",
+      "statut": "contrôle visuel individuel OK, empreinte à comparer à l'intégration",
+      "caption": "Photographie de la maquette de la sonde Rosetta (échelle 1:4), exposée au festival Bluedot à Jodrell Bank, avec panneau solaire et antenne ; la sonde réelle n'est pas photographiée ici."
+    }
+  ],
+  "non_retenus": [
+    {
+      "titre": "Iguane rose",
+      "fichier": "v-iguane-rose.webp",
+      "raison": "KeyError('Foto de Iguana terrestre rosada (Conolophus marthae).png')"
+    },
+    {
+      "titre": "Proche-Orient",
+      "fichier": "v-proche-orient.webp",
+      "raison": "AssertionError((443, 247))"
+    },
+    {
+      "titre": "Troubadour",
+      "fichier": "v-troubadour.webp",
+      "raison": "AssertionError((344, 446))"
+    },
+    {
+      "titre": "Mathilde d'Écosse",
+      "fichier": "v-mathilde-d-ecosse.webp",
+      "raison": "AssertionError((323, 331))"
+    },
+    {
+      "titre": "Péninsule de Kola",
+      "fichier": "v-peninsule-de-kola.webp",
+      "raison": "Carte déjà rejetée lot 88, tracé non légendé."
+    },
+    {
+      "titre": "Sergueï Korolev",
+      "fichier": "v-serguei-korolev.webp",
+      "raison": "AssertionError(('No restrictions', None, 'SDASM Archives'))"
+    },
+    {
+      "titre": "Paul-Émile Victor",
+      "fichier": "v-paul-emile-victor.webp",
+      "raison": "Véhicule d'expédition exposé par l'institut homonyme ; pas de lien personnel précis établi avec l'explorateur."
+    },
+    {
+      "titre": "Carolyn Carlson",
+      "fichier": "v-carolyn-carlson.webp",
+      "raison": "Même photo rejetée au lot 88; mention Public domain automatique insuffisante pour photo d'une photographe vivante, droits non établis."
+    },
+    {
+      "titre": "Louis de Buade de Frontenac",
+      "fichier": "v-louis-de-buade-de-frontenac.webp",
+      "raison": "Photographie de peinture dont auteur et époque ne sont pas établis dans la notice ; droits de l'œuvre originale non démontrés."
+    },
+    {
+      "titre": "Mer de Seram",
+      "fichier": "v-mer-de-seram.webp",
+      "raison": "Carte ancienne des îles Seram et Buru, la mer n'est pas clairement identifiée."
+    },
+    {
+      "titre": "Mer des Moluques",
+      "fichier": "v-mer-des-moluques.webp",
+      "raison": "Carte muette de limites numérotées, ne permet pas à l'enfant d'identifier la mer."
+    },
+    {
+      "titre": "Marc-Antoine Charpentier",
+      "fichier": "v-marc-antoine-charpentier.webp",
+      "raison": "Même portrait seulement présumé rejeté lot 88; alternative documentaire en collecte."
+    }
+  ]
+}

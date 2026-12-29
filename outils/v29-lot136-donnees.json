@@ -1,0 +1,484 @@
+[
+  {
+    "titre": "Axe Rome-Berlin-Tokyo",
+    "sub": "Une alliance de régimes pendant la Seconde Guerre mondiale",
+    "mode": "merge",
+    "nodes": [
+      [
+        "1936",
+        "Rapprochement Italie–Allemagne"
+      ],
+      [
+        "1940",
+        "Pacte tripartite avec le Japon"
+      ],
+      [
+        "Forces de l’Axe",
+        "Opposées aux Alliés pendant la guerre"
+      ]
+    ],
+    "note": "L’alliance est défaite en 1945.",
+    "source": "https://fr.vikidia.org/wiki/Forces_de_l%27Axe"
+  },
+  {
+    "titre": "Autres voyages de Christophe Colomb",
+    "sub": "Trois voyages après la traversée de 1492",
+    "mode": "time",
+    "nodes": [
+      [
+        "1493–1496",
+        "Deuxième voyage",
+        "Antilles, expansion coloniale"
+      ],
+      [
+        "1498–1500",
+        "Troisième voyage",
+        "Côte de l’Amérique du Sud"
+      ],
+      [
+        "1502–1504",
+        "Quatrième voyage",
+        "Côtes de l’Amérique centrale"
+      ]
+    ],
+    "note": "Ces voyages s’accompagnent de la colonisation de territoires déjà habités.",
+    "source": "https://fr.vikidia.org/wiki/Autres_voyages_de_Christophe_Colomb"
+  },
+  {
+    "titre": "Déclaration de guerre (Rome antique)",
+    "sub": "Un rituel politique et religieux de la Rome antique",
+    "mode": "flow",
+    "nodes": [
+      [
+        "Litige",
+        "Rome estime avoir une raison de se plaindre"
+      ],
+      [
+        "Fétiaux",
+        "Prêtres chargés des démarches rituelles"
+      ],
+      [
+        "Déclaration",
+        "Guerre annoncée selon des règles de l’époque"
+      ]
+    ],
+    "note": "Le rituel cherchait à légitimer la guerre aux yeux des dieux.",
+    "source": "https://fr.vikidia.org/wiki/D%C3%A9claration_de_guerre_%28Rome_antique%29"
+  },
+  {
+    "titre": "Histoire de la Chine communiste",
+    "sub": "Des changements politiques et économiques depuis 1949",
+    "mode": "time",
+    "nodes": [
+      [
+        "1949",
+        "République populaire",
+        "Proclamation sous Mao Zedong"
+      ],
+      [
+        "1949–1976",
+        "Époque de Mao",
+        "Économie planifiée, révolution culturelle"
+      ],
+      [
+        "Dès 1978",
+        "Réformes",
+        "Ouverture économique, maintien du parti unique"
+      ]
+    ],
+    "note": "Une histoire marquée par de profondes transformations.",
+    "source": "https://fr.vikidia.org/wiki/Histoire_de_la_Chine_communiste"
+  },
+  {
+    "titre": "Histoire de la Chine impériale du VIe au début du XXe siècle",
+    "sub": "Une succession de dynasties et de périodes de division",
+    "mode": "time",
+    "nodes": [
+      [
+        "VIe–XIIIe s.",
+        "Sui, Tang, Song",
+        "Réunifications et périodes de division"
+      ],
+      [
+        "XIIIe–XVIIe s.",
+        "Yuan, Ming",
+        "Empire mongol puis dynastie Ming"
+      ],
+      [
+        "1644–1912",
+        "Qing",
+        "Dernière dynastie impériale"
+      ]
+    ],
+    "note": "La République de Chine succède à l’empire au début du XXe siècle.",
+    "source": "https://fr.vikidia.org/wiki/Histoire_de_la_Chine_imp%C3%A9riale_du_VIe_au_d%C3%A9but_du_XXe_si%C3%A8cle",
+    "titreCourt": "La Chine impériale du VIe au XXe siècle"
+  },
+  {
+    "titre": "Louis XI contre Charles le Téméraire",
+    "sub": "Une rivalité politique au XVe siècle",
+    "mode": "compare",
+    "nodes": [
+      [
+        "Louis XI",
+        "Roi de France ; renforcement du pouvoir royal"
+      ],
+      [
+        "Charles le Téméraire",
+        "Duc de Bourgogne ; affirmation de ses territoires"
+      ]
+    ],
+    "note": "La rivalité se termine avec la mort du duc en 1477.",
+    "source": "https://fr.vikidia.org/wiki/Louis_XI_contre_Charles_le_T%C3%A9m%C3%A9raire"
+  },
+  {
+    "titre": "Louis XIV contre les jansénistes",
+    "sub": "Une opposition religieuse et politique",
+    "mode": "time",
+    "nodes": [
+      [
+        "XVIIe siècle",
+        "Jansénisme",
+        "Courant catholique rigoureux"
+      ],
+      [
+        "Dès 1679",
+        "Louis XIV",
+        "Pressions sur les institutions jansénistes"
+      ],
+      [
+        "Début XVIIIe s.",
+        "Port-Royal",
+        "Dispersion puis destruction de l’abbaye"
+      ]
+    ],
+    "note": "Le mouvement janséniste ne disparaît pas immédiatement.",
+    "source": "https://fr.vikidia.org/wiki/Louis_XIV_contre_les_jans%C3%A9nistes"
+  },
+  {
+    "titre": "Paix de Dieu",
+    "sub": "Une tentative de limiter les violences seigneuriales vers l’an mil",
+    "mode": "fork",
+    "nodes": [
+      [
+        "Évêques et moines",
+        "Mouvement de la paix de Dieu"
+      ],
+      [
+        "Paysans",
+        "Protection des non-combattants"
+      ],
+      [
+        "Clergé",
+        "Protection des personnes religieuses"
+      ],
+      [
+        "Biens",
+        "Protection de certaines possessions"
+      ]
+    ],
+    "note": "Des assemblées et engagements cherchent à imposer ces protections.",
+    "source": "https://fr.vikidia.org/wiki/Paix_de_Dieu"
+  },
+  {
+    "titre": "Premier voyage de Christophe Colomb",
+    "sub": "Une traversée atlantique partie d’Espagne en 1492",
+    "mode": "time",
+    "nodes": [
+      [
+        "Août 1492",
+        "Départ",
+        "Palos, Espagne"
+      ],
+      [
+        "Oct. 1492",
+        "Arrivée",
+        "Îles des Bahamas, déjà habitées"
+      ],
+      [
+        "Mars 1493",
+        "Retour",
+        "Retour en Espagne"
+      ]
+    ],
+    "note": "Colomb croyait avoir atteint l’Asie par l’ouest.",
+    "source": "https://fr.vikidia.org/wiki/Premier_voyage_de_Christophe_Colomb"
+  },
+  {
+    "titre": "Prospérité américaine des années 1920",
+    "sub": "Une période de croissance économique aux États-Unis",
+    "mode": "fork",
+    "nodes": [
+      [
+        "Années 1920",
+        "Croissance et consommation"
+      ],
+      [
+        "Industrie",
+        "Production en série"
+      ],
+      [
+        "Ménages",
+        "Achats à crédit"
+      ],
+      [
+        "Villes",
+        "Urbanisation et nouveaux usages"
+      ]
+    ],
+    "note": "Cette période se termine avec la crise de 1929.",
+    "source": "https://fr.vikidia.org/wiki/Prosp%C3%A9rit%C3%A9_am%C3%A9ricaine_des_ann%C3%A9es_1920"
+  },
+  {
+    "titre": "Révolution anglaise de 1688",
+    "sub": "Un changement de monarchie en Angleterre",
+    "mode": "time",
+    "nodes": [
+      [
+        "1685",
+        "Jacques II",
+        "Montée des tensions politiques"
+      ],
+      [
+        "1688",
+        "Glorieuse Révolution",
+        "Départ du roi Jacques II"
+      ],
+      [
+        "1689",
+        "Guillaume et Marie",
+        "Déclaration des droits"
+      ]
+    ],
+    "note": "Le rôle du Parlement est renforcé.",
+    "source": "https://fr.vikidia.org/wiki/R%C3%A9volution_anglaise_de_1688"
+  },
+  {
+    "titre": "Rivalité franco-anglaise de 1688 à 1815",
+    "sub": "Une rivalité européenne, commerciale et coloniale",
+    "mode": "time",
+    "nodes": [
+      [
+        "1688–1714",
+        "Conflits européens",
+        "Guerres de succession et alliances"
+      ],
+      [
+        "XVIIIe siècle",
+        "Rivalités coloniales",
+        "Commerce et colonies"
+      ],
+      [
+        "1793–1815",
+        "Révolution et Empire",
+        "Guerres contre des coalitions"
+      ]
+    ],
+    "note": "La période se termine par la défaite napoléonienne.",
+    "source": "https://fr.vikidia.org/wiki/Rivalit%C3%A9_franco-anglaise_de_1688_%C3%A0_1815"
+  },
+  {
+    "titre": "Tentatives de réformes sous Louis XVI",
+    "sub": "La difficulté de réformer les finances du royaume",
+    "mode": "flow",
+    "nodes": [
+      [
+        "Déficit",
+        "Dettes et recettes insuffisantes"
+      ],
+      [
+        "Réformes proposées",
+        "Modifier les impôts et les dépenses"
+      ],
+      [
+        "Résistances",
+        "Opposition d’une partie des privilégiés"
+      ]
+    ],
+    "note": "La crise financière contribue à la convocation des États généraux en 1789.",
+    "source": "https://fr.vikidia.org/wiki/Tentatives_de_r%C3%A9formes_sous_Louis_XVI"
+  },
+  {
+    "titre": "Traite orientale des esclaves",
+    "sub": "Des déplacements forcés de personnes sur plusieurs siècles",
+    "mode": "flow",
+    "nodes": [
+      [
+        "Régions d’origine",
+        "Afrique subsaharienne, Europe et Caucase"
+      ],
+      [
+        "Routes",
+        "Sahara, mer Rouge, océan Indien"
+      ],
+      [
+        "Destinations",
+        "Afrique du Nord, Moyen-Orient et autres régions"
+      ]
+    ],
+    "note": "Des systèmes d’esclavage ont privé les personnes de liberté et de droits.",
+    "source": "https://fr.vikidia.org/wiki/Traite_orientale_des_esclaves"
+  },
+  {
+    "titre": "Traité de Lisbonne",
+    "sub": "Un traité relatif au fonctionnement de l’Union européenne",
+    "mode": "time",
+    "nodes": [
+      [
+        "2007",
+        "Signature",
+        "À Lisbonne"
+      ],
+      [
+        "2007–2009",
+        "Ratification",
+        "Dans chaque État membre"
+      ],
+      [
+        "2009",
+        "Entrée en vigueur",
+        "Institutions et règles adaptées"
+      ]
+    ],
+    "note": "Le traité modifie les traités existants de l’Union européenne.",
+    "source": "https://fr.vikidia.org/wiki/Trait%C3%A9_de_Lisbonne"
+  },
+  {
+    "titre": "Traité de Neuilly (1919)",
+    "sub": "Un traité de paix conclu après la Première Guerre mondiale",
+    "mode": "flow2",
+    "nodes": [
+      [
+        "1919",
+        "Puissances alliées et Bulgarie"
+      ],
+      [
+        "Traité de Neuilly",
+        "Nouvelles frontières et obligations"
+      ]
+    ],
+    "note": "La Bulgarie perd notamment son accès à la mer Égée.",
+    "source": "https://fr.vikidia.org/wiki/Trait%C3%A9_de_Neuilly_%281919%29"
+  },
+  {
+    "titre": "XXe congrès du Parti communiste de l'URSS",
+    "sub": "Une rupture partielle avec l’ère stalinienne, février 1956",
+    "mode": "fork",
+    "nodes": [
+      [
+        "XXe congrès",
+        "Nikita Khrouchtchev"
+      ],
+      [
+        "Critique",
+        "Dénonciation du culte de Staline"
+      ],
+      [
+        "Politique",
+        "Coexistence pacifique affirmée"
+      ],
+      [
+        "Limites",
+        "Le parti unique demeure"
+      ]
+    ],
+    "note": "Le congrès marque une étape de la déstalinisation.",
+    "source": "https://fr.vikidia.org/wiki/XXe_congr%C3%A8s_du_parti_communiste_de_l%27URSS",
+    "titreCourt": "XXe congrès du Parti communiste de l’URSS"
+  },
+  {
+    "titre": "Quatrième maison d'Orléans",
+    "sub": "Une branche de la famille royale française",
+    "mode": "time",
+    "nodes": [
+      [
+        "1640–1701",
+        "Philippe d’Orléans",
+        "Frère de Louis XIV, fondateur de la branche"
+      ],
+      [
+        "XVIIIe siècle",
+        "Descendance",
+        "Ducs d’Orléans"
+      ],
+      [
+        "1830",
+        "Louis-Philippe",
+        "Roi des Français"
+      ]
+    ],
+    "note": "La maison d’Orléans descend de Philippe, fils de Louis XIII.",
+    "source": "https://fr.vikidia.org/wiki/Quatri%C3%A8me_maison_d%27Orl%C3%A9ans"
+  },
+  {
+    "titre": "OMC",
+    "sub": "L’Organisation mondiale du commerce",
+    "mode": "fork",
+    "nodes": [
+      [
+        "OMC · 1995",
+        "Coopération commerciale entre États"
+      ],
+      [
+        "Règles",
+        "Accords commerciaux"
+      ],
+      [
+        "Négociations",
+        "Discussions entre membres"
+      ],
+      [
+        "Différends",
+        "Résolution des désaccords commerciaux"
+      ]
+    ],
+    "note": "L’OMC succède au GATT, accord créé en 1947.",
+    "source": "https://fr.vikidia.org/wiki/Omc"
+  },
+  {
+    "titre": "Fondation Wikimédia",
+    "sub": "Un organisme à but non lucratif créé en 2003",
+    "mode": "fork",
+    "nodes": [
+      [
+        "Fondation Wikimédia",
+        "Soutien aux projets de connaissance libre"
+      ],
+      [
+        "Wikipédia",
+        "Encyclopédie collaborative"
+      ],
+      [
+        "Wikimedia Commons",
+        "Bibliothèque de médias libres"
+      ],
+      [
+        "Autres projets",
+        "Wiktionnaire, Wikisource, etc."
+      ]
+    ],
+    "note": "Les contenus sont notamment produits par des contributeurs bénévoles.",
+    "source": "https://fr.vikidia.org/wiki/Fondation_Wikimedia"
+  },
+  {
+    "titre": "WikiKids",
+    "sub": "Une encyclopédie collaborative pour les jeunes en néerlandais",
+    "mode": "flow",
+    "nodes": [
+      [
+        "Enfants et adultes",
+        "Collaborent à l’écriture"
+      ],
+      [
+        "Articles",
+        "Expliquent des sujets variés"
+      ],
+      [
+        "WikiKids",
+        "Encyclopédie accessible aux jeunes"
+      ]
+    ],
+    "note": "Le projet vise aussi à encourager la participation des enfants.",
+    "source": "https://fr.vikidia.org/wiki/WikiKids"
+  }
+]

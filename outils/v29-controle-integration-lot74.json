@@ -1,0 +1,30 @@
+{
+  "statut": "contrôle isolé, non officiel",
+  "avant": {
+    "total": 4828,
+    "examines": 3407,
+    "school": 1993,
+    "schoolValid": 1993,
+    "viki": 2835,
+    "vikiValid": 1414
+  },
+  "apres": {
+    "total": 4828,
+    "examines": 3409,
+    "school": 1993,
+    "schoolValid": 1993,
+    "viki": 2835,
+    "vikiValid": 1416
+  },
+  "ajouts": 2,
+  "deja_presents": [],
+  "fichiers": [
+    "v-plongeon-oiseau.webp",
+    "v-paludisme.webp"
+  ],
+  "second_passage": 0,
+  "index_preexistant_preserve": true,
+  "compilation": false,
+  "test_tablette": false,
+  "sha256_index": "651ec214ade1246ad5f743339a245ea4d6ef44462f2e175930000f053db80e4e"
+}

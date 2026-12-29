@@ -1,0 +1,24 @@
+{
+  "lot": 100,
+  "acceptes": 1,
+  "refuses": 1,
+  "decisions": [
+    {
+      "titre": "Sergueï Korolev",
+      "fichier": "v-serguei-korolev.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Soviet_Union_1969_CPA_3731_stamp_(Sergei_Korolev).jpg",
+      "sha256": "30f445095b3167e602a80eb484129c66445fca9f5ff8ac0712c1489933a4fd78",
+      "dimensions": [
+        960,
+        692
+      ],
+      "decision": "accepté",
+      "observation": "Timbre officiel soviétique de 1969 à l'effigie de Sergueï Korolev, émis par la Poste de l'URSS ; document philatélique reproduit dans son intégralité, non portrait photographique isolé."
+    },
+    {
+      "titre": "Iguane rose",
+      "decision": "non intégré",
+      "observation": "L'accès au PDF de l'éditeur renvoie HTTP 403. La licence scientifique CC BY est établie mais les pixels n'ont pas été téléchargés et contrôlés. Ne pas substituer une autre espèce."
+    }
+  ]
+}

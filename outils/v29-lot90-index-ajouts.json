@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "lot": 90,
+  "images": [
+    {
+      "fichier": "v-western.webp",
+      "titre": "Western",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Speed_Maniac_(1919)_poster.jpg",
+      "licence": "Public domain",
+      "auteur": "H. C. Miner Litho Co.",
+      "credit": "Affiche américaine du western muet The Speed Maniac (1919). — H. C. Miner Litho Co. — Public domain — https://commons.wikimedia.org/wiki/File:The_Speed_Maniac_(1919)_poster.jpg — Vignette redimensionnée/convertie en WebP, licence conservée.",
+      "sha256": "428e3214b2bb8d3dee67f8ad4459bb24404747915c4265940b37c95334f350c0",
+      "pack": "vikidia-docs-v29-lot90-001.json"
+    },
+    {
+      "fichier": "v-cinema-muet.webp",
+      "titre": "Cinéma muet",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Camera%2C_motion_picture_(silent)_(AM_1974.103.2-8).jpg",
+      "licence": "CC BY 4.0",
+      "auteur": "Auckland Museum (photographie) ; W. Butcher & Sons Ltd (objet)",
+      "credit": "Caméra de cinéma muet Empire, vers 1910, conservée à l'Auckland Museum. — Auckland Museum (photographie) ; W. Butcher & Sons Ltd (objet) — CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) — https://commons.wikimedia.org/wiki/File:Camera%2C_motion_picture_(silent)_(AM_1974.103.2-8).jpg — Vignette redimensionnée/convertie en WebP, licence conservée.",
+      "sha256": "2b49c2a5f44587ed1d33fe1f162c52852f4c27c9a54f0b60cdf449ae29e41e1b",
+      "pack": "vikidia-docs-v29-lot90-002.json"
+    },
+    {
+      "fichier": "v-freyja.webp",
+      "titre": "Freyja",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Freyja.png",
+      "licence": "Public domain",
+      "auteur": "Johannes Gehrts (1855–1921)",
+      "credit": "Gravure de Johannes Gehrts (1888) : représentation artistique de la déesse mythologique, avec ses chats. — Johannes Gehrts (1855–1921) — Public domain — https://commons.wikimedia.org/wiki/File:Freyja.png — Vignette redimensionnée/convertie en WebP, licence conservée.",
+      "sha256": "74159af5789cee34e99396e5b8aec531d39ba98910af455d32df615e7843086b",
+      "pack": "vikidia-docs-v29-lot90-003.json"
+    },
+    {
+      "fichier": "v-valhalla.webp",
+      "titre": "Valhalla",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Valhalla_by_Hoffmann.jpg",
+      "licence": "Public domain",
+      "auteur": "Credited to \"Hoffmann\".",
+      "credit": "Illustration de la mythologie nordique publiée en 1895, et non représentation d'un lieu réel. — Credited to \"Hoffmann\". — Public domain — https://commons.wikimedia.org/wiki/File:Valhalla_by_Hoffmann.jpg — Vignette redimensionnée/convertie en WebP, licence conservée.",
+      "sha256": "e0fa0e479fa59b4dc5edcfaf082d1e617ad41a42c094e3aad0722cef550b8827",
+      "pack": "vikidia-docs-v29-lot90-004.json"
+    },
+    {
+      "fichier": "v-thanatos.webp",
+      "titre": "Thanatos",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Hypnos_Thanatos_BM_Vase_D56.jpg",
+      "licence": "CC BY 2.5",
+      "auteur": "Marie-Lan Nguyen (Jastrow), photographie ; peintre de Thanatos (œuvre antique)",
+      "credit": "Détail d'un lécythe attique vers 440 av. J.-C. représentant Hypnos et Thanatos ; photographie de Marie-Lan Nguyen (Jastrow), 2007. — Marie-Lan Nguyen (Jastrow), photographie ; peintre de Thanatos (œuvre antique) — CC BY 2.5 (https://creativecommons.org/licenses/by/2.5) — https://commons.wikimedia.org/wiki/File:Hypnos_Thanatos_BM_Vase_D56.jpg — Vignette redimensionnée/convertie en WebP, licence conservée.",
+      "sha256": "1980a2bf5c134a417d5b86cbfa9a8f90ccc4208d81fb538656501ba45f17d729",
+      "pack": "vikidia-docs-v29-lot90-005.json"
+    },
+    {
+      "fichier": "v-erik-le-rouge.webp",
+      "titre": "Erik le Rouge",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Eric_the_Red.png",
+      "licence": "Public domain",
+      "auteur": "Arngrímur Jónsson",
+      "credit": "Gravure publiée en 1688 dans Gronlandia : représentation bien postérieure au personnage, non portrait contemporain. — Arngrímur Jónsson — Public domain — https://commons.wikimedia.org/wiki/File:Eric_the_Red.png — Vignette redimensionnée/convertie en WebP, licence conservée.",
+      "sha256": "789ff8413b3e3d783a723f3e990a32af1ea628a978e940b46ade9fad9e85584d",
+      "pack": "vikidia-docs-v29-lot90-006.json"
+    },
+    {
+      "fichier": "v-empire-du-monomotapa.webp",
+      "titre": "Empire du Monomotapa",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Monomotapa_Map.jpg",
+      "licence": "Public domain",
+      "auteur": "Willem Blaeu",
+      "credit": "Carte historique de l'Afrique australe de Willem Blaeu, où est nommé le Monomotapa ; limites anciennes non exactes. — Willem Blaeu — Public domain — https://commons.wikimedia.org/wiki/File:Monomotapa_Map.jpg — Vignette redimensionnée/convertie en WebP, licence conservée.",
+      "sha256": "1f2edf37ecd2e4175a17862394bf12daf3083366625775614948ae5af837d538",
+      "pack": "vikidia-docs-v29-lot90-007.json"
+    }
+  ]
+}

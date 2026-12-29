@@ -1,0 +1,2455 @@
+{
+  "statut": "consolidation isolée, sans modification des branches partenaires ni de la branche commune",
+  "archives_epinglees": "9c5e6f7dd0b8e036fda6b3e9db3bf278ddf14ace",
+  "socle": "98ba27752abe4606ef0555f6ed83b5d3527bb867",
+  "candidats": 154,
+  "acceptes": [
+    {
+      "fichier": "v-abbaye-d-hautecombe.webp",
+      "titre": "Abbaye d'Hautecombe",
+      "source": "https://commons.wikimedia.org/wiki/File:Hautecombe.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "Martin Leveneur",
+      "credit": "Abbaye d'Hautecombe au bord du lac du Bourget, en Savoie. — Martin Leveneur — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Hautecombe.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "4aee224a6f4813bc4403ffa101ea2ef69bcf3deff6b72013bc1082ca0eb6907e",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot51/v-abbaye-d-hautecombe.webp.b64"
+    },
+    {
+      "fichier": "v-accelerateur-de-particules.webp",
+      "titre": "Accélérateur de particules",
+      "source": "https://commons.wikimedia.org/wiki/File:2mv_accelerator-MJC01.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "auteur": "Martin Conway",
+      "credit": "Accélérateur linéaire de Van de Graaff des années 1960. — Martin Conway — CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:2mv_accelerator-MJC01.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "676286b8ddde5146f22cecd74fff70b3214eaf443ea57c8d772ead2171152858",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot51/v-accelerateur-de-particules.webp.b64"
+    },
+    {
+      "fichier": "v-accords-d-helsinki.webp",
+      "titre": "Accords d'Helsinki",
+      "source": "https://commons.wikimedia.org/wiki/File:Schlussakte_Helsinki_1975_(KSZE).jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Rabax63",
+      "credit": "Page de titre multilingue de l'Acte final d'Helsinki de 1975. — Rabax63 — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Schlussakte_Helsinki_1975_(KSZE).jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "210acdb8a41586cb071293e44f6ba2589759454d50670ebc1288ca1a3646945d",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot51/v-accords-d-helsinki.webp.b64"
+    },
+    {
+      "fichier": "v-actinium.webp",
+      "titre": "Actinium",
+      "source": "https://commons.wikimedia.org/wiki/File:Actinium_sample_(31481701837).png",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "auteur": "Oak Ridge National Laboratory",
+      "credit": "Échantillon d'actinium 225 conservé dans un flacon de laboratoire. — Oak Ridge National Laboratory — CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Actinium_sample_(31481701837).png — adaptation de format WebP, licence conservée.",
+      "sha256": "680c250e545580d1b24aed0e10ca3504ef2c192ef9a9c5f4436a9524e9cdf43a",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot51/v-actinium.webp.b64"
+    },
+    {
+      "fichier": "v-agriculture-commerciale.webp",
+      "titre": "Agriculture commerciale",
+      "source": "https://commons.wikimedia.org/wiki/File:Harvesting_tea_in_Bogor,_West_Java.jpg",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "auteur": "Danumurthi Mahendra  from Jakarta, Indonesia",
+      "credit": "Récolte commerciale du thé à Bogor, Java occidental. — Danumurthi Mahendra  from Jakarta, Indonesia — CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Harvesting_tea_in_Bogor,_West_Java.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "776cda614e4e99b1c546a226302a6e70475b1221c787c93a590aec2bdcc2b451",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot51/v-agriculture-commerciale.webp.b64"
+    },
+    {
+      "fichier": "v-aigue-marine.webp",
+      "titre": "Aigue-marine",
+      "source": "https://commons.wikimedia.org/wiki/File:Berry_bleu2.jpg",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "auteur": "Didier Descouens",
+      "credit": "Cristal d'aigue-marine et albite, Minas Gerais, Brésil. — Didier Descouens — CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Berry_bleu2.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "a81176a6925264973a0408db7e394ccb868f41a5d86efb5af185f2339d89fe40",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot51/v-aigue-marine.webp.b64"
+    },
+    {
+      "fichier": "v-airbus-a380.webp",
+      "titre": "Airbus A380",
+      "source": "https://commons.wikimedia.org/wiki/File:A6-EDY_A380_Emirates_31_jan_2013_jfk_(8442269364)_(cropped).jpg",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "auteur": "Maarten Visser  from Capelle aan den IJssel, Nederland",
+      "credit": "Airbus A380 de la compagnie Emirates en vol. — Maarten Visser  from Capelle aan den IJssel, Nederland — CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:A6-EDY_A380_Emirates_31_jan_2013_jfk_(8442269364)_(cropped).jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "7414a5ac28bbf2302357300e63f2f5a0c4817c7d4a2917cdb0381536b706f11b",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot51/v-airbus-a380.webp.b64"
+    },
+    {
+      "fichier": "v-aire-d-autoroute.webp",
+      "titre": "Aire d'autoroute",
+      "source": "https://commons.wikimedia.org/wiki/File:BAB_13_Freienhufen_Ost_(01)_2006-09-17.JPG",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "auteur": "Norbert Kaiser",
+      "credit": "Aire de repos Freienhufener Eck Ost sur l'autoroute A13 en Allemagne. — Norbert Kaiser — CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:BAB_13_Freienhufen_Ost_(01)_2006-09-17.JPG — adaptation de format WebP, licence conservée.",
+      "sha256": "20024afc3c2a68ca18a65c55e0039124bff6ed89c1d05eb1e1d44f454f26916e",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot51/v-aire-d-autoroute.webp.b64"
+    },
+    {
+      "fichier": "v-alliage-a-haute-entropie.webp",
+      "titre": "Alliage à haute entropie",
+      "source": "https://commons.wikimedia.org/wiki/File:Atomic_structure_model_of_fcc_CoCrFeMnNi.png",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "auteur": "Shaoqing Wang",
+      "credit": "Modèle atomique d'un alliage à haute entropie Fe-Co-Cr-Ni-Mn ; couleurs différentes selon les éléments. — Shaoqing Wang — CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Atomic_structure_model_of_fcc_CoCrFeMnNi.png — adaptation de format WebP, licence conservée.",
+      "sha256": "c86f24b44a349dd6378d812436223986403404f03053d590bfc907e3bc5c59b7",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot51/v-alliage-a-haute-entropie.webp.b64"
+    },
+    {
+      "fichier": "v-allumette.webp",
+      "titre": "Allumette",
+      "source": "https://commons.wikimedia.org/wiki/File:Streichholz.jpg",
+      "licence": "CC BY-SA 2.5",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "auteur": "Sebastian Ritter ( Rise0011 )",
+      "credit": "Allumette en train de brûler. — Sebastian Ritter ( Rise0011 ) — CC BY-SA 2.5 (https://creativecommons.org/licenses/by-sa/2.5) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Streichholz.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "a915381a16092f2900b4d55d057fe6c3a6373a17c3f9d06fbca45744fdf5a7f1",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot51/v-allumette.webp.b64"
+    },
+    {
+      "fichier": "v-amanite-rougissante.webp",
+      "titre": "Amanite rougissante",
+      "source": "https://commons.wikimedia.org/wiki/File:2011-07-30_Amanita_rubescens_1.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "Andreas Kunze",
+      "credit": "Deux amanites rougissantes (Amanita rubescens) ; ne pas utiliser l'image seule pour identifier un champignon comestible. — Andreas Kunze — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:2011-07-30_Amanita_rubescens_1.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "64f1b8e4b02d2a5ce3c15bf7379686f5d44493017024b9d5643aef29e80f0bbf",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot51/v-amanite-rougissante.webp.b64"
+    },
+    {
+      "fichier": "v-ambassade.webp",
+      "titre": "Ambassade",
+      "source": "https://commons.wikimedia.org/wiki/File:Ambassade_de_France_Rabat_Maroc1-photo_Bertrand_SOUBEYRAND.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Bertrand SOUBEYRAND",
+      "credit": "Ambassade de France à Rabat, Maroc. — Bertrand SOUBEYRAND — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Ambassade_de_France_Rabat_Maroc1-photo_Bertrand_SOUBEYRAND.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "5cb00d96c7d71e8453db8ff4b2adf0c839a1f7fa2f2bb52848b8866640637c44",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot51/v-ambassade.webp.b64"
+    },
+    {
+      "fichier": "v-amulette.webp",
+      "titre": "Amulette",
+      "source": "https://commons.wikimedia.org/wiki/File:AMG_-_Amulett.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "Wolfgang Sauber",
+      "credit": "Amulette de la période de La Tène, musée archéologique de Gunzenhausen. — Wolfgang Sauber — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:AMG_-_Amulett.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "8fb649b21f85ba1466667c3db31b73f0e0ed32a025d76d3cc00c744f9755c58b",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot51/v-amulette.webp.b64"
+    },
+    {
+      "fichier": "v-andromede-mythologie.webp",
+      "titre": "Andromède (mythologie)",
+      "source": "https://commons.wikimedia.org/wiki/File:Corinthian_Vase_depicting_Perseus,_Andromeda_and_Ketos.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "auteur": "BishkekRocks",
+      "credit": "Vase corinthien antique représentant Persée, Andromède et le monstre marin Kétos. — BishkekRocks — CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Corinthian_Vase_depicting_Perseus,_Andromeda_and_Ketos.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "aeabef7babb9270583b240c259c57912066bb9847e9fc4a6785c052cdcde9b99",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot51/v-andromede-mythologie.webp.b64"
+    },
+    {
+      "fichier": "v-anemone-fraise.webp",
+      "titre": "Anémone fraise",
+      "source": "https://commons.wikimedia.org/wiki/File:Actinia_fragacea_%C3%A0_mar%C3%A9e_basse.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Patrice78500",
+      "credit": "Anémone fraise (Actinia fragacea) à marée basse. — Patrice78500 — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Actinia_fragacea_%C3%A0_mar%C3%A9e_basse.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "7b6cfa216d018180579e07dd489bbd30939ad0988fb58cb47b0709e64d0daa09",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot51/v-anemone-fraise.webp.b64"
+    },
+    {
+      "fichier": "v-anniversaire.webp",
+      "titre": "Anniversaire",
+      "source": "https://commons.wikimedia.org/wiki/File:Birthday_cake.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "auteur": "Fir0002  at the English Wikipedia project",
+      "credit": "Gâteau d'anniversaire avec quinze bougies. — Fir0002  at the English Wikipedia project — CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Birthday_cake.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "976a6075f3db61e39a29591f0bd0bfbf90c1b9d2b514e260a874825917c87975",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot51/v-anniversaire.webp.b64"
+    },
+    {
+      "fichier": "v-aphrodite-epineuse.webp",
+      "titre": "Aphrodite épineuse",
+      "source": "https://commons.wikimedia.org/wiki/File:Aphrodita_aculeata2.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "Anevrisme",
+      "credit": "Aphrodita aculeata photographiée à Oye-Plage. — Anevrisme — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Aphrodita_aculeata2.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "54759e4880e2c54d0537e794b617ff969118ecf7d9e7446d3b0d28a007dc2634",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot51/v-aphrodite-epineuse.webp.b64"
+    },
+    {
+      "fichier": "v-aquaponie.webp",
+      "titre": "Aquaponie",
+      "source": "https://commons.wikimedia.org/wiki/File:Portable_fish_farm_at_growing_power.jpg",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "auteur": "charlie vinz  from chicago",
+      "credit": "Installation aquaponique portable cultivant du cresson. — charlie vinz  from chicago — CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Portable_fish_farm_at_growing_power.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "cadb76d3032612f430e1dbfc67701b4967d403929f36d5a57e3a734423bdcc40",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot51/v-aquaponie.webp.b64"
+    },
+    {
+      "fichier": "v-architecture-gothique.webp",
+      "titre": "Architecture gothique",
+      "source": "https://commons.wikimedia.org/wiki/File:Reims_Cathedral.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Balise42",
+      "credit": "Façade gothique de la cathédrale de Reims. — Balise42 — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Reims_Cathedral.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "74f74522fd3b0a32ebafb5567c5077431f3a8df2666ba60a6b631c86c473c933",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot51/v-architecture-gothique.webp.b64"
+    },
+    {
+      "fichier": "v-ardoise.webp",
+      "titre": "Ardoise",
+      "source": "https://commons.wikimedia.org/wiki/File:Fumayschistewiki.jpg",
+      "licence": "CC BY 2.5",
+      "licence_url": "https://creativecommons.org/licenses/by/2.5",
+      "auteur": "Vincent Anciaux",
+      "credit": "Fragments de schistes ardoisiers. — Vincent Anciaux — CC BY 2.5 (https://creativecommons.org/licenses/by/2.5) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Fumayschistewiki.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "bbe899528226c376bf9fab20d427cff1036bb0bf4f3f3bc9eec0f196255c140a",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot51/v-ardoise.webp.b64"
+    },
+    {
+      "fichier": "v-arenes-de-lutece.webp",
+      "titre": "Arènes de Lutèce",
+      "source": "https://commons.wikimedia.org/wiki/File:P1090451_Paris_V_arenes_de_Lut%C3%A8ce_rwk.JPG",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "auteur": "Mbzt",
+      "credit": "Arènes de Lutèce, à Paris. — Mbzt — CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:P1090451_Paris_V_arenes_de_Lut%C3%A8ce_rwk.JPG — adaptation de format WebP, licence conservée.",
+      "sha256": "77b9ea0dc74b97f527be11a7b934796bb62678d396211ac4e51e10d702ade927",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot51/v-arenes-de-lutece.webp.b64"
+    },
+    {
+      "fichier": "v-arret-de-bus.webp",
+      "titre": "Arrêt de bus",
+      "source": "https://commons.wikimedia.org/wiki/File:R%C3%A9seau_TUB_-_Arr%C3%AAt_Hillion_Centre.1.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Kev22",
+      "credit": "Arrêt de bus Hillion Centre, réseau TUB. — Kev22 — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:R%C3%A9seau_TUB_-_Arr%C3%AAt_Hillion_Centre.1.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "31cca7d06dd7c7741a3a078ba7e63e4bfa401dadda498c7fcf94d33f2a249c32",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot51/v-arret-de-bus.webp.b64"
+    },
+    {
+      "fichier": "v-aurignacien.webp",
+      "titre": "Aurignacien",
+      "source": "https://commons.wikimedia.org/wiki/File:Lame_Aurignac_Lartet_global_N%C2%B0II.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Didier Descouens",
+      "credit": "Grattoir sur lame aurignacien, trois vues du même spécimen. — Didier Descouens — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Lame_Aurignac_Lartet_global_N%C2%B0II.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "555670b07fcddeba11f5c9ca7c2075d870bab7cd0062cf653967404e8b330ddc",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot51/v-aurignacien.webp.b64"
+    },
+    {
+      "fichier": "v-avenue-des-champs-elysees.webp",
+      "titre": "Avenue des Champs-Élysées",
+      "source": "https://commons.wikimedia.org/wiki/File:Avenue_des_Champs-%C3%89lys%C3%A9es,_Paris_3_October_2010.jpg",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "auteur": "SoWhat",
+      "credit": "Avenue des Champs-Élysées et Arc de Triomphe, Paris. — SoWhat — CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Avenue_des_Champs-%C3%89lys%C3%A9es,_Paris_3_October_2010.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "e5d27df9cfb205034e92f8ea45d082721d4d5c15250af576f575f37baba52db0",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot51/v-avenue-des-champs-elysees.webp.b64"
+    },
+    {
+      "fichier": "v-classe-agosta.webp",
+      "titre": "Classe Agosta",
+      "source": "https://commons.wikimedia.org/wiki/File:OuessantBrest2005.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "auteur": "Yannick Le Bris",
+      "credit": "Sous-marin Ouessant en rade de Brest en 2005. — Yannick Le Bris — CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:OuessantBrest2005.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "ec3d9b12e7b60f9e68a180987274ca8a4e957b5ae79fc625efa5db31b48ca4c7",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot51/v-classe-agosta.webp.b64"
+    },
+    {
+      "fichier": "v-consulat-diplomatie.webp",
+      "titre": "Consulat (diplomatie)",
+      "source": "https://commons.wikimedia.org/wiki/File:General_consulate_of_France_in_St.-Petersburg.jpg",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "auteur": "Oleg Kovalenko (Mirabo)",
+      "credit": "Consulat général de France à Saint-Pétersbourg. — Oleg Kovalenko (Mirabo) — CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:General_consulate_of_France_in_St.-Petersburg.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "aa681dd669956846f655e7da67009d142aac1bc3cfa0996b0c21045476a6f4e8",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot51/v-consulat-diplomatie.webp.b64"
+    },
+    {
+      "fichier": "v-conventions-de-geneve.webp",
+      "titre": "Conventions de Genève",
+      "source": "https://commons.wikimedia.org/wiki/File:Original_Geneva_Conventions.jpg",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "auteur": "Kevin Quinn, Ohio, US",
+      "credit": "Fac-similé de la première Convention de Genève de 1864, musée international de la Croix-Rouge. — Kevin Quinn, Ohio, US — CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Original_Geneva_Conventions.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "6ee11f6e127a9d3ff54903d5c2ea286232f4aa4ab7fefaf4b15a895c07e46d0a",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot51/v-conventions-de-geneve.webp.b64"
+    },
+    {
+      "fichier": "v-cordonnier.webp",
+      "titre": "Cordonnier",
+      "source": "https://commons.wikimedia.org/wiki/File:Swanson_Shoe_Repair_18.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "auteur": "Joe Mabel",
+      "credit": "Cordonnier dans son atelier de réparation de chaussures à Seattle. — Joe Mabel — CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Swanson_Shoe_Repair_18.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "54b0922d8112e923f944252649678444ea2d3a6119d05de55439b462a7aa6da4",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot51/v-cordonnier.webp.b64"
+    },
+    {
+      "fichier": "v-cormoran-huppe.webp",
+      "titre": "Cormoran huppé",
+      "source": "https://commons.wikimedia.org/wiki/File:Cormorans_Hupp%C3%A9s.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Alexis Minano",
+      "credit": "Cormorans huppés en plumage nuptial et juvénile. — Alexis Minano — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Cormorans_Hupp%C3%A9s.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "30f1691091b3587d777075cc60d058e5dabf2cee75c37fbf3d137b79155bbeb0",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot51/v-cormoran-huppe.webp.b64"
+    },
+    {
+      "fichier": "v-corneille-mantelee.webp",
+      "titre": "Corneille mantelée",
+      "source": "https://commons.wikimedia.org/wiki/File:Wrona_siwa_na_drzewie_w_Krakowie,_20260321_1652_5025.jpg",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "auteur": "Jakub Hałun",
+      "credit": "Corneille mantelée (Corvus cornix) perchée à Cracovie. — Jakub Hałun — CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Wrona_siwa_na_drzewie_w_Krakowie,_20260321_1652_5025.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "4c7f782e79c30ff8a4e17f652363563cead11e0010e034e10c87c0f0a3150f4e",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot51/v-corneille-mantelee.webp.b64"
+    },
+    {
+      "fichier": "v-coronelle-girondine.webp",
+      "titre": "Coronelle girondine",
+      "source": "https://commons.wikimedia.org/wiki/File:BennyTrapp_Coronella_girondica.jpg",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "auteur": "Benny Trapp",
+      "credit": "Coronelle girondine (Coronella girondica). — Benny Trapp — CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:BennyTrapp_Coronella_girondica.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "a6daca14339db6f51ea7da2d8a799468368becfdba34f1df6af7dc3533c010c6",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot51/v-coronelle-girondine.webp.b64"
+    },
+    {
+      "fichier": "v-coronelle-lisse.webp",
+      "titre": "Coronelle lisse",
+      "source": "https://commons.wikimedia.org/wiki/File:CoronellaAustriaca2.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "Christian Fischer",
+      "credit": "Jeune coronelle lisse (Coronella austriaca). — Christian Fischer — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:CoronellaAustriaca2.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "2bc4936a185108ac5a081f49b1bdefab2e9e620f318820bf3eac60924e9064df",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot51/v-coronelle-lisse.webp.b64"
+    },
+    {
+      "fichier": "v-couleuvre-viperine.webp",
+      "titre": "Couleuvre vipérine",
+      "source": "https://commons.wikimedia.org/wiki/File:Natrix_maura_(cropped).jpg",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "auteur": "Bernard DUPONT  from FRANCE",
+      "credit": "Couleuvre vipérine (Natrix maura), Avène, Hérault. — Bernard DUPONT  from FRANCE — CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Natrix_maura_(cropped).jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "a163b432856b80cee1f3c068180400cb11ab0866bf1f22a19d8f0b31cca09e5c",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot51/v-couleuvre-viperine.webp.b64"
+    },
+    {
+      "fichier": "v-cours-d-eau.webp",
+      "titre": "Cours d'eau",
+      "source": "https://commons.wikimedia.org/wiki/File:Ruisseau_de_la_source_Bergeret._(1).jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Espirat",
+      "credit": "Ruisseau de la source Bergeret. — Espirat — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Ruisseau_de_la_source_Bergeret._(1).jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "b8f889d6ae23c15bffad54e1c030493de5b4df0296602198ebcb1841a15d9ba5",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot51/v-cours-d-eau.webp.b64"
+    },
+    {
+      "fichier": "v-cristiano-ronaldo.webp",
+      "titre": "Cristiano Ronaldo",
+      "source": "https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_(cropped).jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Bryan Berlin",
+      "credit": "Cristiano Ronaldo lors du match Portugal-Croatie en juillet 2026. — Bryan Berlin — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_(cropped).jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "df0a2307ae7e6eafad7ad6a85758071323db4f67ff183166a361bf7008fd9db4",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot51/v-cristiano-ronaldo.webp.b64"
+    },
+    {
+      "fichier": "v-cross-country-equitation.webp",
+      "titre": "Cross-country (équitation)",
+      "source": "https://commons.wikimedia.org/wiki/File:Blenheim_Horse_Trials_2.jpg",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "auteur": "Thowra_uk",
+      "credit": "Cavalier franchissant un obstacle de cross à Blenheim en 2006. — Thowra_uk — CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Blenheim_Horse_Trials_2.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "0c2bc2c0242bb499454c207b7fdb042a3817ab06065da10ecd41abff9b8129a2",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot51/v-cross-country-equitation.webp.b64"
+    },
+    {
+      "fichier": "v-crossope-de-miller.webp",
+      "titre": "Crossope de Miller",
+      "source": "https://commons.wikimedia.org/wiki/File:Neomys_anomalus.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "auteur": "Mnolf  ( talk    ·    contribs )",
+      "credit": "Crossope de Miller (Neomys anomalus) à Innsbruck. — Mnolf  ( talk    ·    contribs ) — CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Neomys_anomalus.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "cff88096ac9a12c906c3182f1fcde4b8a937d949f8570452440fb322cb5a7566",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot51/v-crossope-de-miller.webp.b64"
+    },
+    {
+      "fichier": "v-cuisine-coreenne.webp",
+      "titre": "Cuisine coréenne",
+      "source": "https://commons.wikimedia.org/wiki/File:Korean.food-Bulgogi-02.jpg",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "auteur": "nate steiner  (a flickr user)",
+      "credit": "Bulgogi accompagné de petits plats coréens (banchan). — nate steiner  (a flickr user) — CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Korean.food-Bulgogi-02.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "8f85c64fa3ad14b6f61af7c885fd9991f8efde0c5c7656af69280504a593aa4a",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot51/v-cuisine-coreenne.webp.b64"
+    },
+    {
+      "fichier": "v-cuisine-hongroise.webp",
+      "titre": "Cuisine hongroise",
+      "source": "https://commons.wikimedia.org/wiki/File:Hungarian_Guly%C3%A1s.jpg",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "auteur": "m.louis",
+      "credit": "Goulasch hongrois préparé à Osaka. — m.louis — CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Hungarian_Guly%C3%A1s.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "6d27085aaf2959053793dde8afa202ec99ae435e28c8559fcd2c1db64920da69",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot51/v-cuisine-hongroise.webp.b64"
+    },
+    {
+      "fichier": "v-cuisine-portugaise.webp",
+      "titre": "Cuisine portugaise",
+      "source": "https://commons.wikimedia.org/wiki/File:Bacalhau_desfiado_com_migas_e_grelos_(9374133341).jpg",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "auteur": "silvar.net",
+      "credit": "Morue émiettée avec migas et pousses de navet, plat portugais. — silvar.net — CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Bacalhau_desfiado_com_migas_e_grelos_(9374133341).jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "eb3d842762918813ba6909abfcdff7ba0a77a7dc79768cebed84866f1dfbd7ea",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot51/v-cuisine-portugaise.webp.b64"
+    },
+    {
+      "fichier": "v-culture-de-la-slovenie.webp",
+      "titre": "Culture de la Slovénie",
+      "source": "https://commons.wikimedia.org/wiki/File:Rogatec_stiskalnica.jpg",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "auteur": "Janez Novak, Ljubljana, Slovenija",
+      "credit": "Ancien pressoir au musée de plein air de Rogatec, patrimoine slovène. — Janez Novak, Ljubljana, Slovenija — CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Rogatec_stiskalnica.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "6982cc533a2eb82677694887acc62bbd0172afefa1266ce88ba1b316b5fdc24d",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot51/v-culture-de-la-slovenie.webp.b64"
+    },
+    {
+      "fichier": "v-cyclisme.webp",
+      "titre": "Cyclisme",
+      "source": "https://commons.wikimedia.org/wiki/File:V%C3%A9lo_de_route.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "VautrinThomas",
+      "credit": "Cycliste sur un vélo de route. — VautrinThomas — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:V%C3%A9lo_de_route.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "c3b8df5ca3e9a31b41f1b40d9668d337c04d44e6630191c8133c08dda4f0d7e0",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot51/v-cyclisme.webp.b64"
+    },
+    {
+      "fichier": "v-cymbalum.webp",
+      "titre": "Cymbalum",
+      "source": "https://commons.wikimedia.org/wiki/File:Cimbalom_(from_Emil_Richards_Collection).jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "Xylosmygame",
+      "credit": "Cymbalum de la collection Emil Richards. — Xylosmygame — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Cimbalom_(from_Emil_Richards_Collection).jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "b81e4988935049af83a4007768c0c0022750d8679ffdb5cd713b2ad66529e135",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot51/v-cymbalum.webp.b64"
+    },
+    {
+      "fichier": "v-cymric.webp",
+      "titre": "Cymric",
+      "source": "https://commons.wikimedia.org/wiki/File:Cymric_-_Norwegian_forest_cat_presentation_show_Kotka_2009-02-01_IMG_0687.JPG",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "auteur": "Heikki Siltala",
+      "credit": "Chat Cymric présenté lors d'une exposition féline. — Heikki Siltala — CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Cymric_-_Norwegian_forest_cat_presentation_show_Kotka_2009-02-01_IMG_0687.JPG — adaptation de format WebP, licence conservée.",
+      "sha256": "34403c18e253c64ac4568f39c79ee59a865c4781cf6efd6b310b7af5e747e218",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot51/v-cymric.webp.b64"
+    },
+    {
+      "fichier": "v-dance-punk.webp",
+      "titre": "Dance-punk",
+      "source": "https://commons.wikimedia.org/wiki/File:LCD_Soundsystem_-_Roskilde_Festival_2010.jpg",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "auteur": "Bill Ebbesen",
+      "credit": "LCD Soundsystem en concert au festival de Roskilde en 2010. — Bill Ebbesen — CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:LCD_Soundsystem_-_Roskilde_Festival_2010.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "8538091e628a32def1472c0eb6e5f4336b425c470bd96bbf4766c80e85dfce3f",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot51/v-dance-punk.webp.b64"
+    },
+    {
+      "fichier": "v-danois-sang-chaud.webp",
+      "titre": "Danois sang-chaud",
+      "source": "https://commons.wikimedia.org/wiki/File:Dansky-teplokrevnik_jak41op.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Nicole Slanařová",
+      "credit": "Cheval danois sang-chaud. — Nicole Slanařová — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Dansky-teplokrevnik_jak41op.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "c7b487f5b1f385ca5ddfa2d5e1018ae62ee34a1fc306929d39495744763a458e",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot51/v-danois-sang-chaud.webp.b64"
+    },
+    {
+      "fichier": "v-danse-bretonne.webp",
+      "titre": "Danse bretonne",
+      "source": "https://commons.wikimedia.org/wiki/File:Fest_Noz_Langon_2.jpg",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "auteur": "muffinn  from Worcester, UK",
+      "credit": "Danse collective lors d'un fest-noz à Langon. — muffinn  from Worcester, UK — CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Fest_Noz_Langon_2.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "4d02086b516ee0a9b248e883f262c3cad72893b2734ca559aa423ee682b19271",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot51/v-danse-bretonne.webp.b64"
+    },
+    {
+      "fichier": "v-dermoptere.webp",
+      "titre": "Dermoptère",
+      "source": "https://commons.wikimedia.org/wiki/File:Galeopterus_variegatus_(Taxidermied)_at_G%C3%B6teborgs_Naturhistoriska_Museum_8078.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Gunnar Creutz",
+      "credit": "Spécimen naturalisé de Galeopterus variegatus, musée d'histoire naturelle de Göteborg. — Gunnar Creutz — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Galeopterus_variegatus_(Taxidermied)_at_G%C3%B6teborgs_Naturhistoriska_Museum_8078.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "33c36cfb7532526e11c2c29c0af28a37014a7f9447a1a7591471bec0d9a5a4a6",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot51/v-dermoptere.webp.b64"
+    },
+    {
+      "fichier": "v-arche-de-noe-coquillage.webp",
+      "titre": "Arche de Noé (coquillage)",
+      "source": "https://commons.wikimedia.org/wiki/File:Arca_noae_0001.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "H. Zell",
+      "credit": "Valve d’Arca noae d’un spécimen de collection ; plusieurs vues de la coquille, non animal vivant. — H. Zell — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Arca_noae_0001.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "e2a7f11fa6facdddcf1e892d8b3e663b492acc1a47cfea271ffa1c40f5dc3937",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-arche-de-noe-coquillage.webp.b64"
+    },
+    {
+      "fichier": "v-bourdon-terrestre.webp",
+      "titre": "Bourdon terrestre",
+      "source": "https://commons.wikimedia.org/wiki/File:Bourdon_terrestre_(Bombus_terrestris)_(1).jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Gzen92",
+      "credit": "Bombus terrestris photographié à Colmar, corps et pilosité clairement visibles. — Gzen92 — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Bourdon_terrestre_(Bombus_terrestris)_(1).jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "09e89b699af87284b7f11c519dcf4133d408e8ec6339bb99e5a82651dd3af957",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-bourdon-terrestre.webp.b64"
+    },
+    {
+      "fichier": "v-canaroie-semipalmee.webp",
+      "titre": "Canaroie semipalmée",
+      "source": "https://commons.wikimedia.org/wiki/File:Anseranas_semipalmata_352517994.jpg",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "auteur": "Ben Johnson",
+      "credit": "Portrait photographique d’une canaroie semipalmée (Anseranas semipalmata), observation australienne. — Ben Johnson — CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Anseranas_semipalmata_352517994.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "00dcfeb7fa8aadb6242b8cfab1cec1c773f16952db034952a82fb368b4b34b4c",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-canaroie-semipalmee.webp.b64"
+    },
+    {
+      "fichier": "v-castagnole.webp",
+      "titre": "Castagnole",
+      "source": "https://commons.wikimedia.org/wiki/File:Chromis_chromis.jpg",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "auteur": "Anders Finn Jørgensen  from Copenhagen, Denmark",
+      "credit": "Deux poissons Chromis chromis photographiés dans leur milieu aquatique. — Anders Finn Jørgensen  from Copenhagen, Denmark — CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Chromis_chromis.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "2633613ce15657264e7686b9ef71ed947b4269252d5094243f9bf314ff676bc2",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-castagnole.webp.b64"
+    },
+    {
+      "fichier": "v-chauve-souris-spectre.webp",
+      "titre": "Chauve-souris spectre",
+      "source": "https://commons.wikimedia.org/wiki/File:Spectral_bat_photo.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "Marco Tschapka",
+      "credit": "Vampyrum spectrum photographiée lors d’une manipulation de recherche ; ne pas manipuler soi-même les animaux sauvages. — Marco Tschapka — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Spectral_bat_photo.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "68816b4c08d6b361b2cc898ae356016f32621962b256e97c5f9a5d47e679270b",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-chauve-souris-spectre.webp.b64"
+    },
+    {
+      "fichier": "v-faucon-hobereau.webp",
+      "titre": "Faucon hobereau",
+      "source": "https://commons.wikimedia.org/wiki/File:Hobby_-_Falco_subbuteo.jpg",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "auteur": "Andy Morffew  from Itchen Abbas, Hampshire, UK",
+      "credit": "Falco subbuteo perché sur une branche. — Andy Morffew  from Itchen Abbas, Hampshire, UK — CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Hobby_-_Falco_subbuteo.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "2b1179c62d6456ea2aca41ef64f90b032003d748cfe8edeeef729e6ee193ef8c",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-faucon-hobereau.webp.b64"
+    },
+    {
+      "fichier": "v-hydre-animal.webp",
+      "titre": "Hydre (animal)",
+      "source": "https://commons.wikimedia.org/wiki/File:Hydravulgaris.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "Corvana",
+      "credit": "Hydra vulgaris, exemple d’hydre vu au microscope optique. — Corvana — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Hydravulgaris.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "143744bdab9f75295698d9c41dd98c83487f7db74e9eecc0227cc8ed6d6ff86d",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-hydre-animal.webp.b64"
+    },
+    {
+      "fichier": "v-labride.webp",
+      "titre": "Labridé",
+      "source": "https://commons.wikimedia.org/wiki/File:Labridae_Cheilinus_trilobatus_1.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "NasserHalaweh",
+      "credit": "Cheilinus trilobatus, exemple de la famille des Labridés, photographié en aquarium. — NasserHalaweh — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Labridae_Cheilinus_trilobatus_1.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "248b27095eee64b120875044141b99d71a4fb03120bda62ff1e8552c9046e67b",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-labride.webp.b64"
+    },
+    {
+      "fichier": "v-iguane-marin.webp",
+      "titre": "Iguane marin",
+      "source": "https://commons.wikimedia.org/wiki/File:Amblyrhynchus_cristatus_813.jpg",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "auteur": "Putneymark",
+      "credit": "Iguanes marins de l’île Española, Galápagos. — Putneymark — CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Amblyrhynchus_cristatus_813.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "3cb881f4c04886ea75fc4223ea121a0d0b3703a565ad098cbf1846cea150b589",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-iguane-marin.webp.b64"
+    },
+    {
+      "fichier": "v-ours-noir.webp",
+      "titre": "Ours noir",
+      "source": "https://commons.wikimedia.org/wiki/File:Ours_noir_(Ursus_americanus).jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Laurent Bélanger",
+      "credit": "Ours noir (Ursus americanus) au Zoo sauvage de Saint-Félicien au Québec. — Laurent Bélanger — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Ours_noir_(Ursus_americanus).jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "89bf83bb3917bacfe2532c1cdc9295fbe17bcf507ffda0ae15541ee761e4f982",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-ours-noir.webp.b64"
+    },
+    {
+      "fichier": "v-musaraigne-aquatique.webp",
+      "titre": "Musaraigne aquatique",
+      "source": "https://commons.wikimedia.org/wiki/File:Neomys_fodiens_(Arendal,_Norway).jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Jostein Austevik",
+      "credit": "Individu de Neomys fodiens photographié à Arendal (Norvège) ; posture identifiable, absence de certitude sur l’état de l’animal. — Jostein Austevik — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Neomys_fodiens_(Arendal,_Norway).jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "513275009f559a6a36caada4c30a1c24dac62e0a585c9dc7f9826819a2de0db4",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-musaraigne-aquatique.webp.b64"
+    },
+    {
+      "fichier": "v-bigorneau-commun.webp",
+      "titre": "Bigorneau commun",
+      "source": "https://commons.wikimedia.org/wiki/File:Bigorneau_Littorina_littorea_Wimereux_F_Lamiot_a_01.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Lamiot",
+      "credit": "Littorina littorea dans une mare à marée basse, Wimereux. — Lamiot — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Bigorneau_Littorina_littorea_Wimereux_F_Lamiot_a_01.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "fdc4b419d7c60435803b68cd61da6084af9a515b2787209573f8d63d0c273baf",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-bigorneau-commun.webp.b64"
+    },
+    {
+      "fichier": "v-sangsue-d-amerique-du-nord.webp",
+      "titre": "Sangsue d'Amérique du Nord",
+      "source": "https://commons.wikimedia.org/wiki/File:North_American_Medicinal_Leech_imported_from_iNaturalist_photo_56392667_on_4_December_2022.jpg",
+      "licence": "CC0",
+      "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "auteur": "krisskinou (iNaturalist)",
+      "credit": "Macrobdella decora, observation iNaturalist. — krisskinou (iNaturalist) — CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:North_American_Medicinal_Leech_imported_from_iNaturalist_photo_56392667_on_4_December_2022.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "18fa9e2f01f5a3a2c72004f119f71ebf5bdd4af0eef6f15f35fb5df8217b531f",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-sangsue-d-amerique-du-nord.webp.b64"
+    },
+    {
+      "fichier": "v-eclipse-lunaire.webp",
+      "titre": "Éclipse lunaire",
+      "source": "https://commons.wikimedia.org/wiki/File:%C3%89clipse_Lunaire_14_mars_2025.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "PineappleV034",
+      "credit": "Photographie du début de l’éclipse lunaire du 14 mars 2025. — PineappleV034 — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:%C3%89clipse_Lunaire_14_mars_2025.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "c7bedcb7c3ff8ba4d2db46d0bb69bda4d4c44da1d8ed8b7149bfece06c643b46",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-eclipse-lunaire.webp.b64"
+    },
+    {
+      "fichier": "v-ellis-island.webp",
+      "titre": "Ellis Island",
+      "source": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Ellis_Island,_Jersey_City,_New_Jersey_LCCN2011635626_-_cropped_balance.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Carol M. Highsmith",
+      "credit": "Vue aérienne d’Ellis Island, photographie de Carol M. Highsmith conservée à la Library of Congress. — Carol M. Highsmith — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Aerial_view_of_Ellis_Island,_Jersey_City,_New_Jersey_LCCN2011635626_-_cropped_balance.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "0074e76f354384a473533d7f4da8eea458aa6f83513d0e3e01272e6d6a4c6002",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-ellis-island.webp.b64"
+    },
+    {
+      "fichier": "v-elton-john.webp",
+      "titre": "Elton John",
+      "source": "https://commons.wikimedia.org/wiki/File:Elton_John_in_Nederland_(cropped).jpg",
+      "licence": "CC0",
+      "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "auteur": "Bert Verhoeff  for  Anefo",
+      "credit": "Elton John aux Pays-Bas, photographie d’archives de 1971, Anefo/Nationaal Archief. — Bert Verhoeff  for  Anefo — CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Elton_John_in_Nederland_(cropped).jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "b763d601eabfa427ca07dc8736ae445c8d6329af2a8e8fda6d6c90d631046003",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-elton-john.webp.b64"
+    },
+    {
+      "fichier": "v-emma-watson.webp",
+      "titre": "Emma Watson",
+      "source": "https://commons.wikimedia.org/wiki/File:Emma_Watson_ONU_2017.jpg",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "auteur": "ONU Brasil",
+      "credit": "Emma Watson dans une campagne des Nations unies de 2017 ; image extraite d’une vidéo publiée sous CC BY 3.0, licence revue par Commons le 6 avril 2025. — ONU Brasil — CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Emma_Watson_ONU_2017.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "d1934c7c51aa588ce1e2004c87c38165612d5a7fdd714b6d161be2f3d3badd5e",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-emma-watson.webp.b64"
+    },
+    {
+      "fichier": "v-euphrate.webp",
+      "titre": "Euphrate",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Euphrates_River_in_Turkey,_Rumkale_(52031477798).jpg",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "auteur": "Carole Raddato  from Frankfurt, Germany",
+      "credit": "Le fleuve Euphrate à Rumkale, en Turquie. — Carole Raddato  from Frankfurt, Germany — CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:The_Euphrates_River_in_Turkey,_Rumkale_(52031477798).jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "4fca5f56fd934c095d1e3a16ad9a0b4b8f786f284e097b9bb1a0e8b7408e6570",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-euphrate.webp.b64"
+    },
+    {
+      "fichier": "v-fernando-arrabal.webp",
+      "titre": "Fernando Arrabal",
+      "source": "https://commons.wikimedia.org/wiki/File:Fernando_Arrabal,_2012.JPG",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "Fernando Arrabal",
+      "credit": "Autoportrait photographique de Fernando Arrabal, 2012. — Fernando Arrabal — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Fernando_Arrabal,_2012.JPG — adaptation de format WebP, licence conservée.",
+      "sha256": "66e3bb5d46f1999a55f3481df21b4913aaa50bbc94c74073d99bd9404430e40d",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-fernando-arrabal.webp.b64"
+    },
+    {
+      "fichier": "v-fernando-botero.webp",
+      "titre": "Fernando Botero",
+      "source": "https://commons.wikimedia.org/wiki/File:Fernando_Botero_(2018).jpg",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "auteur": "Culturespaces",
+      "credit": "Portrait de Fernando Botero, 2018. — Culturespaces — CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Fernando_Botero_(2018).jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "9472d81a0086d0d4287bcb6d2bca2991ea6ae9c2e49f3d551edf72e3c5cf6b7d",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-fernando-botero.webp.b64"
+    },
+    {
+      "fichier": "v-fish-eye.webp",
+      "titre": "Fish-eye",
+      "source": "https://commons.wikimedia.org/wiki/File:Nikon_Fisheye_2,8_10,5_DSC7316EC.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "JPRoche",
+      "credit": "Objectif photographique fisheye monté sur un appareil ; exemple réel. — JPRoche — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Nikon_Fisheye_2,8_10,5_DSC7316EC.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "ae92190da6b042383ef9417d977369e23901e569598f13c5d81b61f2f581ad9e",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-fish-eye.webp.b64"
+    },
+    {
+      "fichier": "v-fort-de-france.webp",
+      "titre": "Fort-de-France",
+      "source": "https://commons.wikimedia.org/wiki/File:Fort-de-france-harbor.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Scott S Bateman",
+      "credit": "Le front de mer et le port de Fort-de-France, en Martinique. — Scott S Bateman — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Fort-de-france-harbor.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "68fb5114bd43b0602263a1a2082690daced75053866bf7b8ab58309d09c73e95",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-fort-de-france.webp.b64"
+    },
+    {
+      "fichier": "v-forteresse-de-salses.webp",
+      "titre": "Forteresse de Salses",
+      "source": "https://commons.wikimedia.org/wiki/File:Forteresse_de_Salses_-_C%C3%B4t%C3%A9_Ouest.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "Groumfy69",
+      "credit": "Vue extérieure de la forteresse de Salses, côté ouest. — Groumfy69 — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Forteresse_de_Salses_-_C%C3%B4t%C3%A9_Ouest.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "0125cec469f7bc06701102e3380e2e860824ed4522ca6f51dcc4904a9120bebc",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-forteresse-de-salses.webp.b64"
+    },
+    {
+      "fichier": "v-fourviere.webp",
+      "titre": "Fourvière",
+      "source": "https://commons.wikimedia.org/wiki/File:France-003038_-_Basilica_of_Notre-Dame_de_Fourvi%C3%A8re_(15939822990).jpg",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "auteur": "Dennis G. Jarvis",
+      "credit": "Basilique Notre-Dame de Fourvière dominant Lyon ; vue depuis la ville. — Dennis G. Jarvis — CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:France-003038_-_Basilica_of_Notre-Dame_de_Fourvi%C3%A8re_(15939822990).jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "db1eb41654d88247458830ce880b159d2e06b7c71d9c3c8c150c588a689bb154",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-fourviere.webp.b64"
+    },
+    {
+      "fichier": "v-francis-cabrel.webp",
+      "titre": "Francis Cabrel",
+      "source": "https://commons.wikimedia.org/wiki/File:Francis_Cabrel_Brussels.jpg",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "auteur": "sally-rose",
+      "credit": "Francis Cabrel sur scène à Bruxelles, 2008. — sally-rose — CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Francis_Cabrel_Brussels.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "773e7374ce44cdbf692994a53a63c576d2317663e7e6e1bcb7a98df3035c8149",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-francis-cabrel.webp.b64"
+    },
+    {
+      "fichier": "v-francois-rude.webp",
+      "titre": "François Rude",
+      "source": "https://commons.wikimedia.org/wiki/File:Buste_Fran%C3%A7ois_Rude.JPG",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "Arnaud 25",
+      "credit": "Buste de François Rude par le sculpteur Paul Cabet, vers 1852–1855, musée des Beaux-Arts de Dijon. — Arnaud 25 — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Buste_Fran%C3%A7ois_Rude.JPG — adaptation de format WebP, licence conservée.",
+      "sha256": "70b59ee3147e330982360133845f768ea085909f16d8f6708203659c5d6b3e34",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-francois-rude.webp.b64"
+    },
+    {
+      "fichier": "v-galba.webp",
+      "titre": "Galba",
+      "source": "https://commons.wikimedia.org/wiki/File:Bronze_Galba_MBA_Lyon.JPG",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "Ursus",
+      "credit": "Sesterce de Galba (68–69), portrait de profil de l'empereur romain. — Ursus — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Bronze_Galba_MBA_Lyon.JPG — adaptation de format WebP, licence conservée.",
+      "sha256": "127ec64e9c047285e072944c795089aaf599b7a6b00e08b585fdc7d5ba7a593b",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-galba.webp.b64"
+    },
+    {
+      "fichier": "v-gaspard-monge.webp",
+      "titre": "Gaspard Monge",
+      "source": "https://commons.wikimedia.org/wiki/File:Jean-Baptiste_Mauzaisse_%E2%80%93_Gaspard_Monge,_Comte_de_Peluse_(1746-1818)_Ch%C3%A2teau_de_Versailles.png",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Мурад Зиналиев",
+      "credit": "Portrait peint de Gaspard Monge par Jean-Baptiste Mauzaisse, conservé à Versailles ; photographie par Мурад Зиналиев. — Мурад Зиналиев — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Jean-Baptiste_Mauzaisse_%E2%80%93_Gaspard_Monge,_Comte_de_Peluse_(1746-1818)_Ch%C3%A2teau_de_Versailles.png — adaptation de format WebP, licence conservée.",
+      "sha256": "63b399837074a24602f71becaf73f1904c9eff871cb2a75f4c46c0abd3142a9e",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-gaspard-monge.webp.b64"
+    },
+    {
+      "fichier": "v-gims.webp",
+      "titre": "Gims",
+      "source": "https://commons.wikimedia.org/wiki/File:NDLE2025Gims_1.jpg",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "auteur": "Selbymay",
+      "credit": "Gims sur scène au festival La Nuit de l'Erdre en 2025. — Selbymay — CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:NDLE2025Gims_1.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "73e115c6aaaf2046c0a96148d11479c6d657011d52277baace980a5c95594bff",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-gims.webp.b64"
+    },
+    {
+      "fichier": "v-gnocchi.webp",
+      "titre": "Gnocchi",
+      "source": "https://commons.wikimedia.org/wiki/File:Gnocchi_di_ricotta_burro_e_salvia.jpg",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "auteur": "Paoletta S.",
+      "credit": "Gnocchi à la ricotta. — Paoletta S. — CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Gnocchi_di_ricotta_burro_e_salvia.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "2d9e5e1a6f3f1de75c874e04afe490f100545c4769aabf06da983dbcdf1e302f",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-gnocchi.webp.b64"
+    },
+    {
+      "fichier": "v-goma.webp",
+      "titre": "Goma",
+      "source": "https://commons.wikimedia.org/wiki/File:Ville_de_Goma_vue_a%C3%A9rienne.png",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Dieulaisevambesa",
+      "credit": "Vue aérienne de Goma et du lac Kivu. — Dieulaisevambesa — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Ville_de_Goma_vue_a%C3%A9rienne.png — adaptation de format WebP, licence conservée.",
+      "sha256": "964d36e2d5189ac2227b4e6d6159d1448a46e5e631e3dae66d9fdc1d6c55a1e6",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-goma.webp.b64"
+    },
+    {
+      "fichier": "v-google.webp",
+      "titre": "Google",
+      "source": "https://commons.wikimedia.org/wiki/File:Googleplex_HQ_(cropped).jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Asoundd",
+      "credit": "Siège de Google à Mountain View ; logo visible sur le bâtiment à titre documentaire. — Asoundd — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Googleplex_HQ_(cropped).jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "c575251cf09e574829b735ebbba1a42a32e42e3352c1ab94827f7cf0753afad5",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-google.webp.b64"
+    },
+    {
+      "fichier": "v-greenpeace.webp",
+      "titre": "Greenpeace",
+      "source": "https://commons.wikimedia.org/wiki/File:Greenpeace_Climate_March_2015_Madrid.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "OsvaldoGago",
+      "credit": "Manifestation de Greenpeace pour le climat, photographiée en 2015 ; les panneaux illustrent l'activité publique de l'association. — OsvaldoGago — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Greenpeace_Climate_March_2015_Madrid.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "ab07cd03c09000b0caffe5657f40ea2cf90151531151ea3bdd9afab800a8b162",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-greenpeace.webp.b64"
+    },
+    {
+      "fichier": "v-greta-thunberg.webp",
+      "titre": "Greta Thunberg",
+      "source": "https://commons.wikimedia.org/wiki/File:Greta_Thunberg_in_November_in_Stockholm_(cropped)(2).jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Kushal Das",
+      "credit": "Greta Thunberg à Stockholm en novembre 2025. — Kushal Das — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Greta_Thunberg_in_November_in_Stockholm_(cropped)(2).jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "cb69ae7a36177131698fedbe842ada6e0f004e7991fa12b404e330b47c4adaa1",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-greta-thunberg.webp.b64"
+    },
+    {
+      "fichier": "v-griffith-park.webp",
+      "titre": "Griffith Park",
+      "source": "https://commons.wikimedia.org/wiki/File:Griffith_Park_welcome_sign.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "auteur": "Coolcaesar  at  English Wikipedia",
+      "credit": "Entrée du Griffith Park, Los Angeles ; le nom du parc est visible. — Coolcaesar  at  English Wikipedia — CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Griffith_Park_welcome_sign.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "19e650debabd1962e64c8ac65f4b838b5ff4455d804d1b008a715cbc053abab5",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-griffith-park.webp.b64"
+    },
+    {
+      "fichier": "v-griot.webp",
+      "titre": "Griot",
+      "source": "https://commons.wikimedia.org/wiki/File:Diffa_Niger_Griot_DSC_0177.jpg",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "auteur": "Roland",
+      "credit": "Griot en train de chanter et de jouer d'un instrument à cordes à Diffa, Niger ; type précis d'instrument incertain. — Roland — CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Diffa_Niger_Griot_DSC_0177.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "96d3d6d740585464bc1e629122ce6b2a3c15d86025e4ea51d248b1178ff3f55c",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-griot.webp.b64"
+    },
+    {
+      "fichier": "v-hampton-court.webp",
+      "titre": "Hampton Court",
+      "source": "https://commons.wikimedia.org/wiki/File:Hampton_Court_Palace,_Base_Court,_Main_Entrance_Tower,_Richmond_upon_Thames_1193127_20230823_0072.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Tilman2007",
+      "credit": "Cour et tour d'entrée du palais de Hampton Court, Royaume-Uni. — Tilman2007 — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Hampton_Court_Palace,_Base_Court,_Main_Entrance_Tower,_Richmond_upon_Thames_1193127_20230823_0072.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "5903b02729188e7245fbd04fb3e862a80005d180172a8b584146db6bf3b544e2",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-hampton-court.webp.b64"
+    },
+    {
+      "fichier": "v-hassan-ii.webp",
+      "titre": "Hassan II",
+      "source": "https://commons.wikimedia.org/wiki/File:Hassan_II_(1983).jpg",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "auteur": "Christian Lambiotte",
+      "credit": "Hassan II, roi du Maroc, lors de sa rencontre avec Gaston Thorn en 1983 ; © Communautés européennes 1983. — Christian Lambiotte — CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Hassan_II_(1983).jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "2d47a6e71496232a2ff1dd6517ec1250aa64d01a54074f9c5e5eea0fed103b35",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-hassan-ii.webp.b64"
+    },
+    {
+      "fichier": "v-helmut-schmidt.webp",
+      "titre": "Helmut Schmidt",
+      "source": "https://commons.wikimedia.org/wiki/File:Bundeskanzler_Helmut_Schmidt_(cropped,_ratio_2_to_3).jpg",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "auteur": "Hans Schafgans",
+      "credit": "Portrait du chancelier allemand Helmut Schmidt en 1977, photographie Hans Schafgans. — Hans Schafgans — CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Bundeskanzler_Helmut_Schmidt_(cropped,_ratio_2_to_3).jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "7c43cc8221ffa5b60afa1426b4cd6a36bce9a7c2185117db6432599dd5e93247",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-helmut-schmidt.webp.b64"
+    },
+    {
+      "fichier": "v-heron-garde-boeufs.webp",
+      "titre": "Héron garde-bœufs",
+      "source": "https://commons.wikimedia.org/wiki/File:H%C3%A9ron_garde_boeufs_lac_sud_de_Tunis.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "El Golli Mohamed",
+      "credit": "Héron garde-bœufs photographié au lac sud de Tunis ; bec et plumage bien visibles. — El Golli Mohamed — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:H%C3%A9ron_garde_boeufs_lac_sud_de_Tunis.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "3a04de4ae9bd75398d81d2b443bbd43536250502f2952ba559e7a96f0be63408",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-heron-garde-boeufs.webp.b64"
+    },
+    {
+      "fichier": "v-horse-ball.webp",
+      "titre": "Horse-ball",
+      "source": "https://commons.wikimedia.org/wiki/File:Horseball-2.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "Goéland",
+      "credit": "Deux cavaliers effectuent une passe avec la balle à anses lors d'un match de horse-ball. — Goéland — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Horseball-2.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "7d4ddaed8115ecd362d94ade7f97567fbf5c21c3ffdb1c517c7466c5d03e7f33",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-horse-ball.webp.b64"
+    },
+    {
+      "fichier": "v-huile-d-olive.webp",
+      "titre": "Huile d'olive",
+      "source": "https://commons.wikimedia.org/wiki/File:Huile_d%27olive_04.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Arnaud 25",
+      "credit": "Huile d'olive provençale en carafe, avec olives et branche d'olivier. — Arnaud 25 — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Huile_d%27olive_04.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "7acdf0e6ebff3937027c7a02f64f67e0922bd5954af47f0e38985ec4eb84deee",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-huile-d-olive.webp.b64"
+    },
+    {
+      "fichier": "v-iannis-xenakis.webp",
+      "titre": "Iannis Xenakis",
+      "source": "https://commons.wikimedia.org/wiki/File:Iannis_Xenakis_1975.jpg",
+      "licence": "CC BY 2.5",
+      "licence_url": "https://creativecommons.org/licenses/by/2.5",
+      "auteur": "The Friends of Xenakis",
+      "credit": "Portrait de Iannis Xenakis, 1975 ; crédit The Friends of Xenakis, autorisation consignée sur Commons. — The Friends of Xenakis — CC BY 2.5 (https://creativecommons.org/licenses/by/2.5) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Iannis_Xenakis_1975.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "e85467bf94f8f6c01887fb6686a570d399eefd63ff866bd0fb6c074c60f66622",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-iannis-xenakis.webp.b64"
+    },
+    {
+      "fichier": "v-indri.webp",
+      "titre": "Indri",
+      "source": "https://commons.wikimedia.org/wiki/File:Indri_indri_by_Frank_Vassen.jpg",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "auteur": "Frank Vassen",
+      "credit": "Indri (Indri indri), lémurien de Madagascar, perché sur une branche. — Frank Vassen — CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Indri_indri_by_Frank_Vassen.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "a3eb67056c2d0704736fc52c5829c736080b3f1b8b45936cba684678b511e81d",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-indri.webp.b64"
+    },
+    {
+      "fichier": "v-inoxtag.webp",
+      "titre": "Inoxtag",
+      "source": "https://commons.wikimedia.org/wiki/File:Inoxtag-2023.jpg",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "auteur": "ZACK",
+      "credit": "Inoxtag lors d’une interview en 2023. — ZACK — CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Inoxtag-2023.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "ca849a1ec47e83c0634499307d9376110a73634938eddb528b23e532e330be6f",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-inoxtag.webp.b64"
+    },
+    {
+      "fichier": "v-iron-bridge.webp",
+      "titre": "Iron Bridge",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Iron_Bridge_(8542).jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Nilfanion",
+      "credit": "Le pont historique en fonte Iron Bridge, au-dessus de la Severn. — Nilfanion — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:The_Iron_Bridge_(8542).jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "bccf41307be39aacc001af15917a154e8cf9ba2450c4ec9c0181108a48870677",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-iron-bridge.webp.b64"
+    },
+    {
+      "fichier": "v-j-k-rowling.webp",
+      "titre": "J. K. Rowling",
+      "source": "https://commons.wikimedia.org/wiki/File:J._K._Rowling_2010.jpg",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "auteur": "Daniel Ogren",
+      "credit": "J.K. Rowling lors d’une lecture à la Maison-Blanche en 2010. — Daniel Ogren — CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:J._K._Rowling_2010.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "9dc665bdb04f5f794f35368faf491994f53471895253a39325a7b286f62a3e50",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-j-k-rowling.webp.b64"
+    },
+    {
+      "fichier": "v-jengish-chokusu.webp",
+      "titre": "Jengish Chokusu",
+      "source": "https://commons.wikimedia.org/wiki/File:Jengish_Chokusu_from_BC.jpg",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "auteur": "Chen Zhao",
+      "credit": "Le massif du Jengish Chokusu, vu depuis son camp de base. — Chen Zhao — CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Jengish_Chokusu_from_BC.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "183317b0e31d3e2bdc80b370fcf495b99f7f9dbf7abea6c1daf7dcaa4ea98692",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-jengish-chokusu.webp.b64"
+    },
+    {
+      "fichier": "v-jimin.webp",
+      "titre": "Jimin",
+      "source": "https://commons.wikimedia.org/wiki/File:Jimin_on_the_way_to_SBS_Radio,_31_March_2023_(2).jpg",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "auteur": "K-POPIT 케이팝잇  TV10",
+      "credit": "Jimin du groupe BTS en mars 2023, lors de son passage à la radio SBS. — K-POPIT 케이팝잇  TV10 ; attribution : K-POPIT 케이팝잇 — CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Jimin_on_the_way_to_SBS_Radio,_31_March_2023_(2).jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "5314ee934b7f36fea3375b58d5c53ad5218a5d2c23967a2ba25668c1f7371e7d",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-jimin.webp.b64"
+    },
+    {
+      "fichier": "v-ferrassie.webp",
+      "titre": "La Ferrassie",
+      "source": "https://commons.wikimedia.org/wiki/File:La_Ferrassie.JPG",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "auteur": "Vincent Mourre (user  120 )",
+      "credit": "Coupe archéologique du Grand abri de La Ferrassie, Dordogne. — Vincent Mourre (user  120 ) — CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:La_Ferrassie.JPG — adaptation de format WebP, licence conservée.",
+      "sha256": "20fb92fe63730c0ca052095b67cd2df3e1a3b7d6c7615661b346b5c841302b42",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-ferrassie.webp.b64"
+    },
+    {
+      "fichier": "v-lac-de-neuchatel.webp",
+      "titre": "Lac de Neuchâtel",
+      "source": "https://commons.wikimedia.org/wiki/File:Lac_de_Neuchatel.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "auteur": "Jean-Claude Collaud",
+      "credit": "Lac de Neuchâtel depuis le port de Vaumarcus. — Jean-Claude Collaud — CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Lac_de_Neuchatel.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "cf2dba7cfbb3e5355bea611e8a35de057ea600d57c6569218dc1101089cdb181",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-lac-de-neuchatel.webp.b64"
+    },
+    {
+      "fichier": "v-lebron-james.webp",
+      "titre": "LeBron James",
+      "source": "https://commons.wikimedia.org/wiki/File:Lebron_James_2022small.jpg",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "auteur": "Erik Drost",
+      "credit": "LeBron James sous le maillot des Lakers en 2022. — Erik Drost — CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Lebron_James_2022small.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "52c8cedb9dc25a2070ca0dbeb9053e191e6d0b2074a5580d6f4e477ea45d712d",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-lebron-james.webp.b64"
+    },
+    {
+      "fichier": "v-leeds.webp",
+      "titre": "Leeds",
+      "source": "https://commons.wikimedia.org/wiki/File:Leedstownhall2.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "Andrew roberts uk",
+      "credit": "Hôtel de ville de Leeds, exemple architectural de la ville. — Andrew roberts uk — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Leedstownhall2.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "2d5537d9d09cf52c3fa2d740bc5c6b3c736ff16d88dd49129e129eb1db8502c3",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-leeds.webp.b64"
+    },
+    {
+      "fichier": "v-lerot.webp",
+      "titre": "Lérot",
+      "source": "https://commons.wikimedia.org/wiki/File:L%C3%A9rot.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "Jctramasure",
+      "credit": "Lérot sauvage photographié en Bresse ; masque sombre et oreilles visibles. — Jctramasure — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:L%C3%A9rot.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "e58aeeec799deabfe8e30a1ab1d6d81750876862dd002bb56f8c317d4439c38f",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-lerot.webp.b64"
+    },
+    {
+      "fichier": "v-m4-sherman.webp",
+      "titre": "M4 Sherman",
+      "source": "https://commons.wikimedia.org/wiki/File:Sherman_A4_-_JPG1a.jpg",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "auteur": "Jean-Pol GRANDMONT",
+      "credit": "Chars Sherman en déplacement lors d’une présentation historique à Hyon, Belgique. — Jean-Pol GRANDMONT — CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Sherman_A4_-_JPG1a.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "d9c3f492d546cfd7b96d3ff2419d866498a3af2c79b426654b527b09068c8ae4",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-m4-sherman.webp.b64"
+    },
+    {
+      "fichier": "v-maraichage.webp",
+      "titre": "Maraîchage",
+      "source": "https://commons.wikimedia.org/wiki/File:Mara%C3%AEchage.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "Goéland",
+      "credit": "Cultures maraîchères dans la vallée du Durdent, Normandie. — Goéland — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Mara%C3%AEchage.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "3aecc3d8e1eb04acb3633672751f1ede542cb20e2db4c1444801b0ebd09039de",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-maraichage.webp.b64"
+    },
+    {
+      "fichier": "v-michael-schumacher.webp",
+      "titre": "Michael Schumacher",
+      "source": "https://commons.wikimedia.org/wiki/File:Michael_Schumacher,_September_2005.jpg",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "auteur": "Original:    Aécio Neves  – Wellington Pedro/Imprensa MG /  Derivative work:    F1fans ,  FMSky",
+      "credit": "Michael Schumacher lors d’un match de football caritatif au Brésil, 2005. — Original:    Aécio Neves  – Wellington Pedro/Imprensa MG /  Derivative work:    F1fans ,  FMSky ; attribution : Aécio Neves  – Wellington Pedro/Imprensa MG — CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Michael_Schumacher,_September_2005.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "eaa93683f1b7deaaa460045c1268887f657d6678f84b7c389a9535628b6aab81",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-michael-schumacher.webp.b64"
+    },
+    {
+      "fichier": "v-microsoft.webp",
+      "titre": "Microsoft",
+      "source": "https://commons.wikimedia.org/wiki/File:Building92microsoft.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Coolcaesar",
+      "credit": "Bâtiment 92 du siège Microsoft à Redmond ; logo documentaire. — Coolcaesar — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Building92microsoft.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "e64f39f19243ca2d91dc472103353aba3a8567363c056d6bd81290aff4262917",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-microsoft.webp.b64"
+    },
+    {
+      "fichier": "v-mihrab.webp",
+      "titre": "Mihrab",
+      "source": "https://commons.wikimedia.org/wiki/File:Mihrab_de_la_mosqu%C3%A9e_de_Sidi_Belhassen.jpg",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "auteur": "Riad Salih",
+      "credit": "Mihrab décoré de la mosquée de Sidi Belhassen (Tlemcen). — Riad Salih — CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Mihrab_de_la_mosqu%C3%A9e_de_Sidi_Belhassen.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "358c658028366b5cb096d1172a64ae663d37893b467ceebdaf8c01e8f78453d3",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-mihrab.webp.b64"
+    },
+    {
+      "fichier": "v-mulhacen.webp",
+      "titre": "Mulhacén",
+      "source": "https://commons.wikimedia.org/wiki/File:2395mulhacenFromAlcazaba.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "David Edgar",
+      "credit": "Sommet du Mulhacén vu depuis l’Alcazaba, Sierra Nevada. — David Edgar — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:2395mulhacenFromAlcazaba.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "251ace8ec3e1a09dfba9535c9f12d74c9275f054cbf10c22009d28ab887e1234",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-mulhacen.webp.b64"
+    },
+    {
+      "fichier": "v-musee-matisse-de-nice.webp",
+      "titre": "Musée Matisse de Nice",
+      "source": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_Matisse_Nice_Front.jpg",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "auteur": "takato marui",
+      "credit": "Façade historique du musée Matisse de Nice. — takato marui — CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_Matisse_Nice_Front.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "edb96f82451cc11f89b3fcecf8fd623c82c96dd783b9fddc0b6dbe87aa9831fa",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-musee-matisse-de-nice.webp.b64"
+    },
+    {
+      "fichier": "v-naadam.webp",
+      "titre": "Naadam",
+      "source": "https://commons.wikimedia.org/wiki/File:Naadam_Festival_2024_Opening_Ceremony.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Chongkian",
+      "credit": "Cérémonie d’ouverture du Naadam à Oulan-Bator en 2024. — Chongkian — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Naadam_Festival_2024_Opening_Ceremony.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "2459a0593061c13dcf5a5814c5f422237159b11609ba77317cf1d08f357bf6db",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-naadam.webp.b64"
+    },
+    {
+      "fichier": "v-nanga-parbat.webp",
+      "titre": "Nanga Parbat",
+      "source": "https://commons.wikimedia.org/wiki/File:Nanga_Parbat_from_air.jpg",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "auteur": "Guilhem Vellut ( *_* ) on Flickr",
+      "credit": "Nanga Parbat, face ouest, vue aérienne. — Guilhem Vellut ( *_* ) on Flickr — CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Nanga_Parbat_from_air.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "36fc2e936969cbc2f8f2fe6aacdfd16f5e495e83c4616eddbe2575102f7f31fe",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-nanga-parbat.webp.b64"
+    },
+    {
+      "fichier": "v-nintendo.webp",
+      "titre": "Nintendo",
+      "source": "https://commons.wikimedia.org/wiki/File:Headquarters_of_Nintendo_Co.,_Ltd.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Tokumeigakarinoaoshima",
+      "credit": "Siège de Nintendo à Kyoto en 2020. — Tokumeigakarinoaoshima — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Headquarters_of_Nintendo_Co.,_Ltd.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "e3c026dda2f76f9ec62505854e9a9de94824f51fe00eab79aa89dc3ef4ac5bb9",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-nintendo.webp.b64"
+    },
+    {
+      "fichier": "v-nouakchott.webp",
+      "titre": "Nouakchott",
+      "source": "https://commons.wikimedia.org/wiki/File:Nouakchott.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Laminesall96",
+      "credit": "Vue aérienne de Nouakchott, capitale de la Mauritanie. — Laminesall96 — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Nouakchott.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "e9f7c7d95265df624ec79fd6e6064a5dbfe37f7241991c185555c10318414062",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-nouakchott.webp.b64"
+    },
+    {
+      "fichier": "v-nougat.webp",
+      "titre": "Nougat",
+      "source": "https://commons.wikimedia.org/wiki/File:Nougat.jpg",
+      "licence": "CC BY 2.5",
+      "licence_url": "https://creativecommons.org/licenses/by/2.5",
+      "auteur": "The original uploader was  Gregory  at  Finnish Wikipedia .",
+      "credit": "Deux barres de nougat avec fruits secs, l’une dans son emballage. — The original uploader was  Gregory  at  Finnish Wikipedia . — CC BY 2.5 (https://creativecommons.org/licenses/by/2.5) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Nougat.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "bd3177bbbc9d7198d7b7fbc545b801fb4da59b1dbd55f09ef1be00ed48b7bbfd",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-nougat.webp.b64"
+    },
+    {
+      "fichier": "v-nyiragongo.webp",
+      "titre": "Nyiragongo",
+      "source": "https://commons.wikimedia.org/wiki/File:An_aerial_view_of_the_towering_volcanic_peak_of_Mt._Nyiragongo.jpg",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "auteur": "MONUSCO / Neil Wetmore",
+      "credit": "Cratère du Nyiragongo photographié depuis les airs. — MONUSCO / Neil Wetmore ; attribution : MONUSCO/Neil Wetmore — CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:An_aerial_view_of_the_towering_volcanic_peak_of_Mt._Nyiragongo.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "5dc19ce78c301ed3632f65fa6fc46466e6b17a4564aa802360be1706a11114ce",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-nyiragongo.webp.b64"
+    },
+    {
+      "fichier": "v-olive.webp",
+      "titre": "Olive",
+      "source": "https://commons.wikimedia.org/wiki/File:Des_olives_vertes_sur_leur_branche..jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "VautrinThomas",
+      "credit": "Olives vertes sur une branche d’olivier. — VautrinThomas — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Des_olives_vertes_sur_leur_branche..jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "c5842164e18f3ea47c48b08278daa3ad0886910f5a787fdecee94c72cb801998",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-olive.webp.b64"
+    },
+    {
+      "fichier": "v-olympias.webp",
+      "titre": "Olympias",
+      "source": "https://commons.wikimedia.org/wiki/File:Coin_olympias_mus_theski.JPG",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "Fotogeniss",
+      "credit": "Effigie attribuée à Olympias, mère d’Alexandre le Grand, sur un médaillon antique postérieur à sa vie. — Fotogeniss — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Coin_olympias_mus_theski.JPG — adaptation de format WebP, licence conservée.",
+      "sha256": "99ca7e28d285f19c21127b4923e76aca2ca5879517f34dff0a2826db7ee5b05a",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-olympias.webp.b64"
+    },
+    {
+      "fichier": "v-otto-dix.webp",
+      "titre": "Otto Dix",
+      "source": "https://commons.wikimedia.org/wiki/File:Otto_Dix,_May_1955,_by_Hans-Joachim_Koch_(2).jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Hans-Joachim Koch",
+      "credit": "Portrait photographique d'Otto Dix en mai 1955. — Hans-Joachim Koch — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Otto_Dix,_May_1955,_by_Hans-Joachim_Koch_(2).jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "c2b5bb29a3c9081e2f46c52d3cff817b7c7ae1e048698ad55d6946d16c39c6c6",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-otto-dix.webp.b64"
+    },
+    {
+      "fichier": "v-oyonnax.webp",
+      "titre": "Oyonnax",
+      "source": "https://commons.wikimedia.org/wiki/File:Mairie_d%27Oyonnax.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "Jinemon",
+      "credit": "Hôtel de ville d'Oyonnax. — Jinemon — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Mairie_d%27Oyonnax.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "79f7065c0f9211a7d3bb57399edc0dbf8c560242d6fd1e21bbf25baa1eb81693",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-oyonnax.webp.b64"
+    },
+    {
+      "fichier": "v-palawan.webp",
+      "titre": "Palawan",
+      "source": "https://commons.wikimedia.org/wiki/File:El_Nido_Bay,_islands,_Palawan,_Philippines.jpg",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "auteur": "Vyacheslav Argenberg",
+      "credit": "Plage et reliefs karstiques d'El Nido à Palawan. — Vyacheslav Argenberg — CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:El_Nido_Bay,_islands,_Palawan,_Philippines.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "f595cc2e5b7c61014d72fc77aae1c1c307f71c8f971df68ebfdfffd5f595ae78",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-palawan.webp.b64"
+    },
+    {
+      "fichier": "v-panettone.webp",
+      "titre": "Panettone",
+      "source": "https://commons.wikimedia.org/wiki/File:Panettone_-_Nicolettone_2017_-_IMG_7092_(31752504105).jpg",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "auteur": "N i c o l a  from Fiumicino (Rome), Italy",
+      "credit": "Panettone entamé et tranche de brioche. — N i c o l a  from Fiumicino (Rome), Italy — CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Panettone_-_Nicolettone_2017_-_IMG_7092_(31752504105).jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "9713e79a8d48ce138d8b364f90f0db089cdabaf33d95aba25cd2c16c378aca30",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-panettone.webp.b64"
+    },
+    {
+      "fichier": "v-pico-da-neblina.webp",
+      "titre": "Pico da Neblina",
+      "source": "https://commons.wikimedia.org/wiki/File:Pico_da_Neblina_(FAB).jpg",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "auteur": "Força Aérea do Brasil",
+      "credit": "Sommet du Pico da Neblina. — Força Aérea do Brasil — CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Pico_da_Neblina_(FAB).jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "5a3c605e1af86a3031a013548474e388d6889c052747e873cfa1f740ebef6ecd",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-pico-da-neblina.webp.b64"
+    },
+    {
+      "fichier": "v-pierre-elie-ferrier.webp",
+      "titre": "Pierre Élie Ferrier",
+      "source": "https://commons.wikimedia.org/wiki/File:Pierre_Elie_Ferrier.jpg",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "auteur": "Leblogdedarcy",
+      "credit": "Pierre Élie Ferrier, dit Pef, dans une bibliothèque. — Leblogdedarcy — CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Pierre_Elie_Ferrier.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "f3866f648bcec3941c009af3096b71ce5de06b2eefb7f311776bf821eb0ff7da",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-pierre-elie-ferrier.webp.b64"
+    },
+    {
+      "fichier": "v-pierre-henry.webp",
+      "titre": "Pierre Henry",
+      "source": "https://commons.wikimedia.org/wiki/File:Pierre_Henry_(cropped).jpg",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "auteur": "jean-christophe windland",
+      "credit": "Portrait de Pierre Henry. — jean-christophe windland — CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Pierre_Henry_(cropped).jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "ab0a3018e54e158c224ff05c1572c1231fc1aa475c8025ecfe0f6f8d88173b0e",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-pierre-henry.webp.b64"
+    },
+    {
+      "fichier": "v-pont-des-arts.webp",
+      "titre": "Pont des Arts",
+      "source": "https://commons.wikimedia.org/wiki/File:Pont_des_Arts,_6e_Arrondissement,_Paris_(HDR)_20140320_1.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "DXR",
+      "credit": "Pont des Arts sur la Seine, Institut de France en arrière-plan. — DXR — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Pont_des_Arts,_6e_Arrondissement,_Paris_(HDR)_20140320_1.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "f17e6baee98e90f564fa08e414e502463fa99086cb43a3823adc9786abc5d22d",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-pont-des-arts.webp.b64"
+    },
+    {
+      "fichier": "v-prince-de-monaco.webp",
+      "titre": "Prince de Monaco",
+      "source": "https://commons.wikimedia.org/wiki/File:Prince_Albert_II_of_Monaco_at_the_Enthronement_of_Naruhito_(1).jpg",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "auteur": "内閣官房内閣広報室",
+      "credit": "Albert II de Monaco en 2019. — 内閣官房内閣広報室 — CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Prince_Albert_II_of_Monaco_at_the_Enthronement_of_Naruhito_(1).jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "e106c2fe58c31a6d6032a06e2a888e1f10dce37fb5c30cf2f1f2a52018d71412",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-prince-de-monaco.webp.b64"
+    },
+    {
+      "fichier": "v-prison-de-la-sante.webp",
+      "titre": "Prison de la Santé",
+      "source": "https://commons.wikimedia.org/wiki/File:La-Sante-Prison-MCB.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "Michael C. Berch ( User:MCB )",
+      "credit": "Vue extérieure de la prison de la Santé. — Michael C. Berch ( User:MCB ) — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:La-Sante-Prison-MCB.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "74567abf4ac4ff07b5cfb6e03d4b18944e97a785df115711f5550f20e5c3ed57",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-prison-de-la-sante.webp.b64"
+    },
+    {
+      "fichier": "v-puncak-jaya.webp",
+      "titre": "Puncak Jaya",
+      "source": "https://commons.wikimedia.org/wiki/File:Puncakjaya.jpg",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "auteur": "Alfindra Primaldhi",
+      "credit": "Sommet rocheux du Puncak Jaya. — Alfindra Primaldhi — CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Puncakjaya.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "9fef1afe31e7791a33e4637a67609cb6f75f1c47bcdc3fa0994f6bfe06992f8b",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-puncak-jaya.webp.b64"
+    },
+    {
+      "fichier": "v-raqqa.webp",
+      "titre": "Raqqa",
+      "source": "https://commons.wikimedia.org/wiki/File:Raqqa_2003-12-31.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "auteur": "User  Zeledi  on  en.wikipedia",
+      "credit": "Raqqa en 2003 au coucher du soleil. — User  Zeledi  on  en.wikipedia — CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Raqqa_2003-12-31.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "c1f8b0d5e432dca01044d22927035b9c43229deb882516d5672ef372c209c954",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-raqqa.webp.b64"
+    },
+    {
+      "fichier": "v-ratatouille.webp",
+      "titre": "Ratatouille",
+      "source": "https://commons.wikimedia.org/wiki/File:Ratatouille_001.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Arnaud 25",
+      "credit": "Ratatouille de légumes cuits. — Arnaud 25 — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Ratatouille_001.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "64c476a1c30eed1f343e85040f5efed66a939bef06b6e11c39ba32c51e2f8bcd",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-ratatouille.webp.b64"
+    },
+    {
+      "fichier": "v-ray-bradbury.webp",
+      "titre": "Ray Bradbury",
+      "source": "https://commons.wikimedia.org/wiki/File:Ray_Bradbury_(1975)_-cropped-.jpg",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "auteur": "Alan Light",
+      "credit": "Ray Bradbury en 1975. — Alan Light — CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Ray_Bradbury_(1975)_-cropped-.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "5c85f5d66255b956834fdbf6099f4bc83992f8e73c80b4063165182ba26989e1",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-ray-bradbury.webp.b64"
+    },
+    {
+      "fichier": "v-rio-sao-francisco.webp",
+      "titre": "Rio São Francisco",
+      "source": "https://commons.wikimedia.org/wiki/File:Canind%C3%A9_de_S%C3%A3o_Francisco-002.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "Cleferson Comarela",
+      "credit": "Canyon du fleuve São Francisco. — Cleferson Comarela — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Canind%C3%A9_de_S%C3%A3o_Francisco-002.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "b8c68570fe88ec439ecec9e17f222dac5c4cfc59da98aff743f428a6f6903d7e",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-rio-sao-francisco.webp.b64"
+    },
+    {
+      "fichier": "v-rosette-de-lyon.webp",
+      "titre": "Rosette de Lyon",
+      "source": "https://commons.wikimedia.org/wiki/File:Rosettes_de_Lyon.jpg",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "auteur": "INRA DIST",
+      "credit": "Rosettes de Lyon et tranches de saucisson. — INRA DIST — CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Rosettes_de_Lyon.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "400dd963f34f4fe42e82edf095d17adb7137ec238f89f161a72131500e4b202d",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-rosette-de-lyon.webp.b64"
+    },
+    {
+      "fichier": "v-saint-amand-les-eaux.webp",
+      "titre": "Saint-Amand-les-Eaux",
+      "source": "https://commons.wikimedia.org/wiki/File:Tour_Abbatiale_de_Saint-Amand-les-Eaux.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "JackyM59",
+      "credit": "Tour abbatiale de Saint-Amand-les-Eaux. — JackyM59 — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Tour_Abbatiale_de_Saint-Amand-les-Eaux.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "6c8da103aea8dd596bf3d91a2815606c6f45d99b344773183e53426adef36b26",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-saint-amand-les-eaux.webp.b64"
+    },
+    {
+      "fichier": "v-sakurajima.webp",
+      "titre": "Sakurajima",
+      "source": "https://commons.wikimedia.org/wiki/File:Sakurajima_at_Sunset.jpg",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "auteur": "Kimon Berlin",
+      "credit": "Éruption du Sakurajima, vue depuis Kagoshima. — Kimon Berlin — CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Sakurajima_at_Sunset.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "2a9c54616b8d226a877e8a4c15c15db702027e25e6e8a76e8288a9f6d9bd4188",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-sakurajima.webp.b64"
+    },
+    {
+      "fichier": "v-salome-zourabichvili.webp",
+      "titre": "Salomé Zourabichvili",
+      "source": "https://commons.wikimedia.org/wiki/File:Salome_Zourabichvili_in_2024_(cropped).jpg",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "auteur": "The Administration of the President of Georgia",
+      "credit": "Portrait de Salomé Zourabichvili. — The Administration of the President of Georgia — CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Salome_Zourabichvili_in_2024_(cropped).jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "59d58210112ec147c53e5d9ae7e88e9b99c3fcb6708e7320fcaa0b729bdd4f28",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-salome-zourabichvili.webp.b64"
+    },
+    {
+      "fichier": "v-sangay.webp",
+      "titre": "Sangay",
+      "source": "https://commons.wikimedia.org/wiki/File:Sangay2.jpg",
+      "licence": "CC BY 2.5",
+      "licence_url": "https://creativecommons.org/licenses/by/2.5",
+      "auteur": "Albert Backer",
+      "credit": "Volcan Sangay enneigé. — Albert Backer — CC BY 2.5 (https://creativecommons.org/licenses/by/2.5) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Sangay2.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "f364c77f7c953140755eb9266d6e0f1ee2753e0da47a43dbd03be72e352e55d3",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-sangay.webp.b64"
+    },
+    {
+      "fichier": "v-sorraia.webp",
+      "titre": "Sorraia",
+      "source": "https://commons.wikimedia.org/wiki/File:Altamiro,_Purebred_Sorraia_Stallion.jpg",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "auteur": "Selona",
+      "credit": "Étalon de race Sorraia, Altamiro. — Selona — CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Altamiro,_Purebred_Sorraia_Stallion.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "9bedb53471221ac7eb930243f19f0fb9ad9473386bc979490a4be8ab69c2b506",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-sorraia.webp.b64"
+    },
+    {
+      "fichier": "v-taipei-101.webp",
+      "titre": "Taipei 101",
+      "source": "https://commons.wikimedia.org/wiki/File:Taipei_101_in_2019.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "James Tang",
+      "credit": "Taipei 101, photographie d'octobre 2019. — James Tang — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Taipei_101_in_2019.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "a484695bdab8276c6906561b6e812fa2d9006d47f1e3083075a561737744dee6",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-taipei-101.webp.b64"
+    },
+    {
+      "fichier": "v-tayra.webp",
+      "titre": "Tayra",
+      "source": "https://commons.wikimedia.org/wiki/File:DirkvdM_tayra.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "auteur": "Dirk van der Made",
+      "credit": "Tayra (Eira barbara) au zoo de Summit, Panama. — Dirk van der Made — CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:DirkvdM_tayra.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "a98d1428a3bfb5e0c4edbba5644b025c918a7a8218caac7ba47d2bc24ff702e7",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-tayra.webp.b64"
+    },
+    {
+      "fichier": "v-tony-parker.webp",
+      "titre": "Tony Parker",
+      "source": "https://commons.wikimedia.org/wiki/File:Tony_Parker_ASVEL_Basket_Euroleague_20261117_(6)_(cropped).JPG",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "User:Zafer",
+      "credit": "Tony Parker pendant un événement de l'ASVEL en 2026. — User:Zafer — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Tony_Parker_ASVEL_Basket_Euroleague_20261117_(6)_(cropped).JPG — adaptation de format WebP, licence conservée.",
+      "sha256": "f094be67a472ee122de02b827d122736a8c834acf9b4a4e8ba21abfa9c587ecb",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-tony-parker.webp.b64"
+    },
+    {
+      "fichier": "v-trafalgar-square.webp",
+      "titre": "Trafalgar Square",
+      "source": "https://commons.wikimedia.org/wiki/File:Trafalgar_Square,_London_2_-_Jun_2009.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "Diliff",
+      "credit": "Trafalgar Square, Londres, en juin 2009. — Diliff — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Trafalgar_Square,_London_2_-_Jun_2009.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "414ea7199c694a0ff36a057398ff2fe1097ced8eff00cde39cbb7dde6b2d8908",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-trafalgar-square.webp.b64"
+    },
+    {
+      "fichier": "v-triglav.webp",
+      "titre": "Triglav",
+      "source": "https://commons.wikimedia.org/wiki/File:Triglav.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "auteur": "Andrej Jakobčič",
+      "credit": "Le Triglav vu de l'est. — Andrej Jakobčič — CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Triglav.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "9444483c7044e3b9bcb6b4a11216142ec351c5c794aa200205698ab03cb62321",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-triglav.webp.b64"
+    },
+    {
+      "fichier": "v-val-sans-retour.webp",
+      "titre": "Val sans retour",
+      "source": "https://commons.wikimedia.org/wiki/File:Val_sans_retour_automne_2017.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Tsaag Valren",
+      "credit": "Le Val sans retour derrière le Miroir aux fées, en automne. — Tsaag Valren — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Val_sans_retour_automne_2017.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "52868398eb1b6508d7ce8d43b40c503f37059744ed6e0d9ccac4e1065e1357cb",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-val-sans-retour.webp.b64"
+    },
+    {
+      "fichier": "v-vitrail.webp",
+      "titre": "Vitrail",
+      "source": "https://commons.wikimedia.org/wiki/File:Vitrail_Notre-Dame_du_Sablon.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "auteur": "Photo et montage :  fr:User:Roby",
+      "credit": "Vitrail de Samuel Coucke, 1861, Notre-Dame du Sablon. — Photo et montage :  fr:User:Roby — CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Vitrail_Notre-Dame_du_Sablon.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "6d2086c456d97f1a3d8847b02d1c745a80ca8a71bbb97429e208cfad863820c9",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-vitrail.webp.b64"
+    },
+    {
+      "fichier": "v-vladimir-cosma.webp",
+      "titre": "Vladimir Cosma",
+      "source": "https://commons.wikimedia.org/wiki/File:Vladimir_Cosma,_2007_(cropped).jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Fbernaud",
+      "credit": "Vladimir Cosma en 2007. — Fbernaud — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Vladimir_Cosma,_2007_(cropped).jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "53365ca9ee2aeac6e9d75102d75b27f6b5b29121d643a8e7b6b01d13ba6564ae",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-vladimir-cosma.webp.b64"
+    },
+    {
+      "fichier": "v-wikimedia-france.webp",
+      "titre": "Wikimédia France",
+      "source": "https://commons.wikimedia.org/wiki/File:Conf%C3%A9rence_de_presse_Wikim%C3%A9dia_France_13_janvier_2026_7410.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Michael Barbereau WMFr",
+      "credit": "Équipe de Wikimédia France lors d'une conférence de presse en janvier 2026. — Michael Barbereau WMFr — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Conf%C3%A9rence_de_presse_Wikim%C3%A9dia_France_13_janvier_2026_7410.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "23a95ae8a6846c60a2886b29c0d4d15375c6d10e6defa960dab807509beec1ed",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-wikimedia-france.webp.b64"
+    },
+    {
+      "fichier": "v-zugspitze.webp",
+      "titre": "Zugspitze",
+      "source": "https://commons.wikimedia.org/wiki/File:ZugspitzeJubilaeumsgratHoellental.JPG",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "Christian Nawroth",
+      "credit": "Le Zugspitze vu de l'Alpspitze. — Christian Nawroth — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:ZugspitzeJubilaeumsgratHoellental.JPG — adaptation de format WebP, licence conservée.",
+      "sha256": "98cddf41017c0ebd19a3109111fc2e0d72cfc74945361ea983640926fe6c9c39",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-zugspitze.webp.b64"
+    },
+    {
+      "fichier": "v-minute-de-silence.webp",
+      "titre": "Minute de silence",
+      "source": "https://commons.wikimedia.org/wiki/File:Opening_MEPs_held_minute_of_silence_in_memory_of_the_victims_of_the_earthquakes_(52704397641).jpg",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "auteur": "European Parliament  from EU",
+      "credit": "Minute de silence au Parlement européen. — European Parliament  from EU — CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Opening_MEPs_held_minute_of_silence_in_memory_of_the_victims_of_the_earthquakes_(52704397641).jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "3b444743d3cb18a1007e2827dd48e5c03eeaf67dd949440be379c5a0dd86e6f3",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-minute-de-silence.webp.b64"
+    },
+    {
+      "fichier": "v-acra.webp",
+      "titre": "Acra",
+      "source": "https://commons.wikimedia.org/wiki/File:Acra_fortress_-_Givati_Parking_Lot_dig_1.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "אסף פרץ",
+      "credit": "Vestiges identifiés comme ceux de l'Acra, site archéologique de Jérusalem. — אסף פרץ — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Acra_fortress_-_Givati_Parking_Lot_dig_1.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "5ce81bb796493e948b0125770873a62e7c12915e7c790886d178e6c0234663ef",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-acra.webp.b64"
+    },
+    {
+      "fichier": "v-dukono.webp",
+      "titre": "Dukono",
+      "source": "https://commons.wikimedia.org/wiki/File:Mt_Dukono.jpg",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "auteur": "Grant Davey",
+      "credit": "Cratère du volcan Dukono. — Grant Davey — CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Mt_Dukono.jpg — adaptation de format WebP, licence conservée.",
+      "sha256": "5185c2f77117ffdfa7086c5c709591fab8c1927e2ada7f141480cd31a5092d5f",
+      "dimensions": [
+        960,
+        600
+      ],
+      "statut": "visuel contrôlé, candidat à intégration après libération et rapprochement avec l'index officiel",
+      "archive": "outils/v29-archive-lot55/v-dukono.webp.b64"
+    }
+  ],
+  "refuses": [
+    {
+      "fichier": "v-ardennais.webp",
+      "titre": "Ardennais",
+      "raison": "attribution divergente",
+      "licence_observee": "CC BY 2.0",
+      "auteur_observe": "Ardennaispoussay.jpg : jean-louis zimmermann derivative work: Tsaag Valren ( talk )",
+      "source": "https://commons.wikimedia.org/wiki/File:ArdennaisAlezan.jpg"
+    },
+    {
+      "fichier": "v-tapir-malais.webp",
+      "titre": "Tapir malais",
+      "raison": "attribution divergente",
+      "licence_observee": "CC BY-SA 4.0",
+      "auteur_observe": "Another one of my pictures: This photograph was taken by Medium69 (William Crochot) and released under the license stated below. You are free to use it for any purpose as long as you credit the author (William Crochot), the Source (Wikimedia Commons) and the license (CC-BY-SA 4.0) in close relation to the image. Please do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source RAW. This ensures that the changes are preserved. Please if you think that any changes should be required, please inform the author. Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract .",
+      "source": "https://commons.wikimedia.org/wiki/File:Tapirus_indicus_(Tapir_de_Malaisie)_-_450.jpg"
+    },
+    {
+      "fichier": "v-gabriel-faure.webp",
+      "titre": "Gabriel Fauré",
+      "raison": "licence composée ou particulière : contrôle manuel",
+      "licence_observee": "CC BY-SA 3.0",
+      "auteur_observe": "Paul Nadar",
+      "source": "https://commons.wikimedia.org/wiki/File:Gabriel_Faur%C3%A9_Paul_Nadar_1905.JPG"
+    }
+  ],
+  "non_controles_metadata": [],
+  "index_preexistant_preserve": true,
+  "compilation": false,
+  "avant": 3631,
+  "apres": 3782
+}

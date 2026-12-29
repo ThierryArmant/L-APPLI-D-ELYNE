@@ -1,0 +1,26 @@
+[
+  {
+    "titre": "Yves Saint Laurent",
+    "sub": "Un créateur français de haute couture",
+    "mode": "time",
+    "nodes": [
+      [
+        "1936",
+        "Naissance",
+        "Oran"
+      ],
+      [
+        "1961",
+        "Maison de couture",
+        "Création avec Pierre Bergé"
+      ],
+      [
+        "2002",
+        "Fin de carrière",
+        "Retrait de la haute couture"
+      ]
+    ],
+    "note": "Repère biographique et historique : ni portrait ni modèle original reproduit.",
+    "source": "https://fr.vikidia.org/wiki/Yves_Saint_Laurent"
+  }
+]

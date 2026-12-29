@@ -1,0 +1,52 @@
+[
+  {
+    "titre": "Biotechnologie",
+    "fichier": "v-biotechnologie.webp",
+    "sha256": "69107aeff5faea92b1e57e912fa49c0581156bcb088cd2f857ba425d261d9c55",
+    "largeur": 960,
+    "hauteur": 600,
+    "source_documentaire": "https://www.inrae.fr/actualites/biotechnologies-agro-industries-bioeconomie-quels-enjeux-deploiement-europe",
+    "statut": "validé visuellement",
+    "controle": "WebP 960×600 décodé, lisibilité, source vérifiée, schéma explicite, empreinte SHA-256"
+  },
+  {
+    "titre": "Plasma sanguin",
+    "fichier": "v-plasma-sanguin.webp",
+    "sha256": "ee0f805b43dba7b87dcce604c18ec807903dca336d45dfeb0bd83abbe2dac866",
+    "largeur": 960,
+    "hauteur": 600,
+    "source_documentaire": "https://dondesang.efs.sante.fr/sites/default/files/2022-04/D%C3%A9pliant_Plasma_BD_0.pdf",
+    "statut": "validé visuellement",
+    "controle": "WebP 960×600 décodé, lisibilité, source vérifiée, schéma explicite, empreinte SHA-256"
+  },
+  {
+    "titre": "Maladie auto-immune",
+    "fichier": "v-maladie-auto-immune.webp",
+    "sha256": "7c3e5103a81b2cff3945219bef37edba2c774a55f2e95da3acce37ffe21c9d45",
+    "largeur": 960,
+    "hauteur": 600,
+    "source_documentaire": "https://www.inserm.fr/dossier/maladies-auto-immunes/",
+    "statut": "validé visuellement",
+    "controle": "WebP 960×600 décodé, lisibilité, source vérifiée, schéma explicite, empreinte SHA-256"
+  },
+  {
+    "titre": "Test du miroir",
+    "fichier": "v-test-du-miroir.webp",
+    "sha256": "5d7a426a38f69a6a978e73af3bf218b66a390c9131a1e61b36b3e3bd699d002b",
+    "largeur": 960,
+    "hauteur": 600,
+    "source_documentaire": "https://evoanth.cnrs.fr/2025/05/05/wild-recognition-conducting-the-mark-test-for-mirror-self-recognition-on-wild-baboons/",
+    "statut": "validé visuellement",
+    "controle": "WebP 960×600 décodé, lisibilité, source vérifiée, schéma explicite, empreinte SHA-256"
+  },
+  {
+    "titre": "Bégaiement",
+    "fichier": "v-begaiement.webp",
+    "sha256": "74da3b23b274daf5e5a4ede6cea90b077b5a5ceae048b45eb5d6ea9ef4d7c6da",
+    "largeur": 960,
+    "hauteur": 600,
+    "source_documentaire": "https://www.ameli.fr/assure/sante/themes/trouble-expression-langage-oral-enfant/comprendre-troubles-langage-oral",
+    "statut": "validé visuellement",
+    "controle": "WebP 960×600 décodé, lisibilité, source vérifiée, schéma explicite, empreinte SHA-256"
+  }
+]

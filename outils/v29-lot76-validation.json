@@ -1,0 +1,103 @@
+{
+  "lot": 76,
+  "statut": "contrôle visuel à taille réelle",
+  "retenues": [
+    {
+      "titre": "Sierra Nevada (Espagne)",
+      "fichier": "v-sierra-nevada-espagne.webp",
+      "source": "https://science.nasa.gov/earth/earth-observatory/sierra-nevada-spain-6237/",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/6000/6237/ISS012-E-11144_lrg.jpg?fit=clip&h=1200&w=1200",
+      "auteur": "NASA / ISS Crew Earth Observations, Johnson Space Center",
+      "legende": "Région du sommet Veleta, chaîne de la Sierra Nevada en Espagne, photographiée depuis l’ISS le 11 décembre 2005.",
+      "preuve_droits": "https://science.nasa.gov/earth/faq/",
+      "licence": "Public domain",
+      "url_finale": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/6000/6237/ISS012-E-11144_lrg.jpg?fit=clip&h=1200&w=1200",
+      "content_type": "image/jpeg",
+      "statut": "valide",
+      "dimensions_original": [
+        1200,
+        794
+      ],
+      "dimensions": [
+        1200,
+        794
+      ],
+      "sha256_original": "57ab0d0bef885d4332a216ecf7476206c8618db69b260d961cba1f9f1bbd8833",
+      "sha256": "12988ab315349b5ea0deb81b9796eab6c8c643f98bcd0bd7de7b580e6c9593b0",
+      "controle": "Image nette, concordance avec sujet et légende institutionnelle, droits vérifiés, empreinte du WebP préservée."
+    },
+    {
+      "titre": "Mogadiscio",
+      "fichier": "v-mogadiscio.webp",
+      "source": "https://science.nasa.gov/earth/earth-observatory/mogadishu-somalia-146868/",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/146000/146868/iss062e039375_lrg.jpg?fit=clip&h=1200&w=1200",
+      "auteur": "NASA / Expedition 62, ISS Crew Earth Observations, Johnson Space Center",
+      "legende": "Mogadiscio, capitale de la Somalie et port de l’océan Indien, photographiée depuis l’ISS le 19 février 2020. La zone urbanisée est visible dans la partie supérieure, au bord de la mer.",
+      "preuve_droits": "https://science.nasa.gov/earth/faq/",
+      "licence": "Public domain",
+      "url_finale": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/146000/146868/iss062e039375_lrg.jpg?fit=clip&h=1200&w=1200",
+      "content_type": "image/jpeg",
+      "statut": "valide",
+      "dimensions_original": [
+        1200,
+        800
+      ],
+      "dimensions": [
+        1200,
+        800
+      ],
+      "sha256_original": "41e0d183c0e259b426371aeb4bec5ca279625fb775acdef96a15e107f4b2c947",
+      "sha256": "04908811178205fdee1474f48121347e0ff8af9605aac6b8fd9b9c075cfca99b",
+      "controle": "Image nette, concordance avec sujet et légende institutionnelle, droits vérifiés, empreinte du WebP préservée."
+    },
+    {
+      "titre": "Grand lac de l'Ours",
+      "fichier": "v-grand-lac-de-l-ours.webp",
+      "source": "https://science.nasa.gov/earth/earth-observatory/lakes-and-rivers-have-ice-too-90504/",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/90000/90504/amundsengulf_tmo_2017149_lrg.jpg?fit=clip&h=1200&w=1200",
+      "auteur": "Joshua Stevens / NASA Earth Observatory, données MODIS LANCE/EOSDIS",
+      "legende": "Grand lac de l’Ours pris dans les glaces (en bas à gauche), et golfe d’Amundsen (au nord), observés par MODIS sur Terra le 29 mai 2017.",
+      "preuve_droits": "https://science.nasa.gov/earth/faq/",
+      "licence": "Public domain",
+      "url_finale": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/90000/90504/amundsengulf_tmo_2017149_lrg.jpg?fit=clip&h=1200&w=1200",
+      "content_type": "image/jpeg",
+      "statut": "valide",
+      "dimensions_original": [
+        929,
+        1200
+      ],
+      "dimensions": [
+        697,
+        900
+      ],
+      "sha256_original": "2fd6e96ef4ef632d2fc49fa208d633b207448f33c67610bbfbe1da8e4b54355d",
+      "sha256": "e1904f39a02114b9f7788d35c6bb7b03db442bace785c2d859b1f4904d0236f9",
+      "controle": "Image nette, concordance avec sujet et légende institutionnelle, droits vérifiés, empreinte du WebP préservée."
+    },
+    {
+      "titre": "Extrêmophile",
+      "fichier": "v-extremophile.webp",
+      "source": "https://www.usgs.gov/media/images/vibrant-multicolored-extremophilic-bacteria-outflow-grand-prismatic-spring-yellowstone",
+      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/grandRunoff.jpg",
+      "auteur": "Elizabeth Mordensky / USGS",
+      "legende": "Tapis de bactéries extrêmophiles aux couleurs variées dans l’écoulement de la source chaude Grand Prismatic Spring, Yellowstone, 12 mai 2024.",
+      "preuve_droits": "https://www.usgs.gov/media/images/vibrant-multicolored-extremophilic-bacteria-outflow-grand-prismatic-spring-yellowstone",
+      "licence": "Public domain",
+      "url_finale": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/grandRunoff.jpg",
+      "content_type": "image/jpeg",
+      "statut": "valide",
+      "dimensions_original": [
+        2556,
+        1667
+      ],
+      "dimensions": [
+        1200,
+        783
+      ],
+      "sha256_original": "c4f329cdbf925afae9e75f473abb2498dfd7ed0d30102af3ce5cc100df21ba8b",
+      "sha256": "94153adae44a7d2b5a65dd1ee42e2ad907d56ec4a46023bd7ecbacb4ccef03fe",
+      "controle": "Image nette, concordance avec sujet et légende institutionnelle, droits vérifiés, empreinte du WebP préservée."
+    }
+  ],
+  "rejetees": []
+}

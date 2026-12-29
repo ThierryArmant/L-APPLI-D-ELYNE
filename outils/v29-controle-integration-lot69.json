@@ -1,0 +1,36 @@
+{
+  "statut": "contrôle isolé, non officiel",
+  "avant": {
+    "total": 4828,
+    "examines": 3381,
+    "school": 1993,
+    "schoolValid": 1993,
+    "viki": 2835,
+    "vikiValid": 1388
+  },
+  "apres": {
+    "total": 4828,
+    "examines": 3389,
+    "school": 1993,
+    "schoolValid": 1993,
+    "viki": 2835,
+    "vikiValid": 1396
+  },
+  "ajouts": 8,
+  "deja_presents": [],
+  "fichiers": [
+    "v-affaire-des-poisons.webp",
+    "v-eclipse-solaire-du-12-aout-2026.webp",
+    "v-emigration-1789-1815.webp",
+    "v-epoque-moderne.webp",
+    "v-exmoor.webp",
+    "v-fauconnerie.webp",
+    "v-gojoseon.webp",
+    "v-grand-schisme-d-occident.webp"
+  ],
+  "second_passage": 0,
+  "index_preexistant_preserve": true,
+  "compilation": false,
+  "test_tablette": false,
+  "sha256_index": "2cc229dfc421caca0e98bf0138d3d7087515370fcc5b31389d6a05c2a292005b"
+}

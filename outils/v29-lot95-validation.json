@@ -1,0 +1,407 @@
+{
+  "lot": 95,
+  "candidats": 15,
+  "acceptes": 9,
+  "rejetes": 6,
+  "controle": "2 planches et chacun des documents retenus contrôlés individuellement ; exception de résolution du sceau documentée ; refus du crédit contradictoire à Alep.",
+  "decisions": [
+    {
+      "titre": "Race (chat)",
+      "fichier": "v-race-chat.webp",
+      "commons": "Cornish Rex.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Cornish_Rex.jpg",
+      "licence": "CC BY 3.0",
+      "auteur": "Desaix83, d'après le travail d'Heikki Siltala",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "description": "Cornish rex sur fond blanc",
+      "credit_source": "http://catza.net/en193321/view/breed/CRX/200113/",
+      "attribution": "",
+      "statut": "telecharge_a_controler_visuellement",
+      "url_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Cornish_Rex.jpg/960px-Cornish_Rex.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "auteur_verifie": "Desaix83, d'après le travail d'Heikki Siltala",
+      "licence_verifiee": "CC BY 3.0",
+      "licence_url_verifiee": "https://creativecommons.org/licenses/by/3.0",
+      "dimensions_original": [
+        960,
+        1176
+      ],
+      "dimensions": [
+        735,
+        900
+      ],
+      "sha256_original": "99ccaab3ddf95db777b7bef0ddd339c342ed4682e7888061f06ae41ead700dc6",
+      "sha256": "35b0e310d52517d96f7190c8b573b72613882da09c96c57ee5af85921dac6392",
+      "decision": "accepte_visuellement",
+      "motif": "Un chat de race Cornish Rex, caractérisé notamment par son pelage ondulé ; exemple d'une race féline, non représentation de toutes les races."
+    },
+    {
+      "titre": "Proche-Orient",
+      "fichier": "v-proche-orient.webp",
+      "commons": "East coast of Mediterranean sea location map.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:East_coast_of_Mediterranean_sea_location_map.svg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Edouard-rainaut",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "description": "East coast of mediterranean sea ( Near East ) including Cyprus island. *Top = 37.46 *Bottom = 30.16 *Left = 32.07 *Right = 38.89",
+      "credit_source": "Own work",
+      "attribution": "",
+      "statut": "telecharge_a_controler_visuellement",
+      "url_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/East_coast_of_Mediterranean_sea_location_map.svg/960px-East_coast_of_Mediterranean_sea_location_map.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "auteur_verifie": "Edouard-rainaut",
+      "licence_verifiee": "CC BY-SA 3.0",
+      "licence_url_verifiee": "https://creativecommons.org/licenses/by-sa/3.0",
+      "dimensions_original": [
+        960,
+        1229
+      ],
+      "dimensions": [
+        703,
+        900
+      ],
+      "sha256_original": "9dc4e9fcaa1246d21d5d93b0764eaa5a97075fdd6a1985296a4ab2af19d8ee6f",
+      "sha256": "cde5e88ebf73bf128580c2eee992c8a4d8cd5cde9b80258527a23f3a1da6fe73",
+      "decision": "ecarte",
+      "motif": "Carte muette non légendée, périmètre bien plus étroit que la définition de la fiche."
+    },
+    {
+      "titre": "Troubadour",
+      "fichier": "v-troubadour.webp",
+      "commons": "Bertran de Lamanon.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Bertran_de_Lamanon.png",
+      "statut": "echec",
+      "erreur": "AssertionError(('Public domain', None, ''))",
+      "decision": "ecarte",
+      "motif": "Auteur absent dans métadonnées ; identifier manuscrit et folio ou nouvelle source."
+    },
+    {
+      "titre": "Mathilde d'Écosse",
+      "fichier": "v-mathilde-d-ecosse.webp",
+      "commons": "EditeMatildeEscócia.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:EditeMatildeEsc%C3%B3cia.jpg",
+      "licence": "Public domain",
+      "auteur": "version of engraving published in 1875 book \"The Queens of England or Royal Book of Beauty\" edited by Mary Howitt (see  here ) or 1851 book \"Biographical Sketches of the Queens of England\" also by Mary Howitt \n \nengraved by W. H. Mote (1803-1871) after an illustration by J.W. Wright",
+      "licence_url": "",
+      "description": "Edith Maud of Scotland, Queen of England",
+      "credit_source": "http://womenshistory.about.com/od/medbritishqueens/  \n \n https://www.flickr.com/photos/thelostgallery/",
+      "attribution": "",
+      "statut": "telecharge_a_controler_visuellement",
+      "url_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/EditeMatildeEsc%C3%B3cia.jpg/960px-EditeMatildeEsc%C3%B3cia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "auteur_verifie": "version of engraving published in 1875 book \"The Queens of England or Royal Book of Beauty\" edited by Mary Howitt (see  here ) or 1851 book \"Biographical Sketches of the Queens of England\" also by Mary Howitt \n \nengraved by W. H. Mote (1803-1871) after an illustration by J.W. Wright",
+      "licence_verifiee": "Public domain",
+      "licence_url_verifiee": "",
+      "dimensions_original": [
+        960,
+        1394
+      ],
+      "dimensions": [
+        620,
+        900
+      ],
+      "sha256_original": "27375f97e678764199e0e5c90ab9bd4dfcc35fa282e64fb432ceae148f2c709f",
+      "sha256": "04968a83e87104d311a6fc13934683e19c85b41e4728a81831d55bc4cfed152e",
+      "decision": "accepte_visuellement",
+      "motif": "Représentation de Mathilde d'Écosse (Edith Maud), reine d'Angleterre, gravée au XIXe siècle ; portrait rétrospectif et non témoignage contemporain."
+    },
+    {
+      "titre": "Hunter (cheval)",
+      "fichier": "v-hunter-cheval.webp",
+      "commons": "Irish Sport Horse - Assagart Lord Lancer.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Irish_Sport_Horse_-_Assagart_Lord_Lancer.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Wasechun tashunka",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "description": "Assagart Lord Lancer at the 2016 Dublin Horse Show, Young Horses (Two Year Olds) class. Grey Irish Sport Horse Gelding. (IHR 10062014)",
+      "credit_source": "Own work",
+      "attribution": "",
+      "statut": "telecharge_a_controler_visuellement",
+      "url_image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Irish_Sport_Horse_-_Assagart_Lord_Lancer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "auteur_verifie": "Wasechun tashunka",
+      "licence_verifiee": "CC BY-SA 4.0",
+      "licence_url_verifiee": "https://creativecommons.org/licenses/by-sa/4.0",
+      "dimensions_original": [
+        480,
+        640
+      ],
+      "dimensions": [
+        480,
+        640
+      ],
+      "sha256_original": "2a94c020b773dafffe716ae32b57a0ccbfd359b107d7228f791b74ff9e9c6203",
+      "sha256": "451a4b89bba44e400a971938f84abcfa9c83f485b08644f1716d5dcbe3a4fdd9",
+      "decision": "ecarte",
+      "motif": "Cheval photographié de biais et de dos, identification Hunter non démontrée (Irish Sport Horse ne signifie pas automatiquement Hunter)."
+    },
+    {
+      "titre": "Sergueï Korolev",
+      "fichier": "v-serguei-korolev.webp",
+      "commons": "Korolyov (1927).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Korolyov_(1927).jpg",
+      "licence": "Public domain",
+      "auteur": "Unknown Soviet photographer",
+      "licence_url": "",
+      "description": "Сергей Королев. Москва,весна 1927 г",
+      "credit_source": "source",
+      "attribution": "",
+      "statut": "telecharge_a_controler_visuellement",
+      "url_image": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Korolyov_%281927%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "auteur_verifie": "Unknown Soviet photographer",
+      "licence_verifiee": "Public domain",
+      "licence_url_verifiee": "",
+      "dimensions_original": [
+        398,
+        500
+      ],
+      "dimensions": [
+        398,
+        500
+      ],
+      "sha256_original": "ca966b2798805a00803c786f1aa6b08fd4cf08b3f70dac629d451db6f7de1f53",
+      "sha256": "8a4a9e80a5a7cecced9cd2db7c5a3dfd93f2f6debd033df3f167236401c26d8b",
+      "decision": "ecarte",
+      "motif": "Photographie de 1927 authentique présumée, crédit source 'source' non exploitable, domaine public en Russie seul ne suffit pas à documenter la réutilisation en France."
+    },
+    {
+      "titre": "Louis de Buade de Frontenac",
+      "fichier": "v-louis-de-buade-de-frontenac.webp",
+      "commons": "Louis de Buade de Frontenac.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Louis_de_Buade_de_Frontenac.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Photo: Jean Gagnon",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "description": "Louis de Buade de Frontenac, statue de la façade de l'hôtel du Parlement, Québec",
+      "credit_source": "J'ai pris moi-même ce cliché",
+      "attribution": "",
+      "statut": "telecharge_a_controler_visuellement",
+      "url_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Louis_de_Buade_de_Frontenac.jpg/960px-Louis_de_Buade_de_Frontenac.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "auteur_verifie": "Photo: Jean Gagnon",
+      "licence_verifiee": "CC BY-SA 3.0",
+      "licence_url_verifiee": "https://creativecommons.org/licenses/by-sa/3.0",
+      "dimensions_original": [
+        960,
+        1280
+      ],
+      "dimensions": [
+        675,
+        900
+      ],
+      "sha256_original": "f413d445e02659dbe19d3ba25e7694271e92b2d412656cd05395dfc6730b8cc9",
+      "sha256": "635b66a1246c85e3dce4c9874d4f57b036e0b83a92a46017b01e19ffb53ed21d",
+      "decision": "accepte_visuellement",
+      "motif": "Statue de Frontenac sur la façade de l'hôtel du Parlement, à Québec ; œuvre commémorative de la fin du XIXe siècle."
+    },
+    {
+      "titre": "Lance-pierre",
+      "fichier": "v-lance-pierre.webp",
+      "commons": "Slingshot (weapon).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Slingshot_(weapon).jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Made by my grandfather, photographed by myself  Yug , improved by  Roby .  Yug   talk  22:14, 14 Jun 2005 (UTC)",
+      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "description": "Slingshot, made (a little too fast) by a Spanish native, who learned to hunt with this in Morocco. Roots of this kind of slingshot are not clear, possible from Spain or Morocco.",
+      "credit_source": "Own work",
+      "attribution": "",
+      "statut": "telecharge_a_controler_visuellement",
+      "url_image": "https://upload.wikimedia.org/wikipedia/commons/5/52/Slingshot_%28weapon%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "auteur_verifie": "Made by my grandfather, photographed by myself  Yug , improved by  Roby .  Yug   talk  22:14, 14 Jun 2005 (UTC)",
+      "licence_verifiee": "CC BY-SA 3.0",
+      "licence_url_verifiee": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "dimensions_original": [
+        700,
+        900
+      ],
+      "dimensions": [
+        700,
+        900
+      ],
+      "sha256_original": "4cf2894884c4450ec90a9b7d753e8a78ef647f8adda367e7fe95d269542c9171",
+      "sha256": "76209f82bad63219a88dd5ac10121e2ccea2a771214643d1adff6bf044984dfb",
+      "decision": "accepte_visuellement",
+      "motif": "Photographie documentaire d'un lance-pierre, sans mode d'emploi."
+    },
+    {
+      "titre": "Volkssturm",
+      "fichier": "v-volkssturm.webp",
+      "commons": "Bundesarchiv Bild 146-1974-120-20A, Alter Mann mit Armbinde \"Deutscher Volkssturm\".jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1974-120-20A%2C_Alter_Mann_mit_Armbinde_%22Deutscher_Volkssturm%22.jpg",
+      "statut": "echec",
+      "erreur": "AssertionError(('CC BY-SA 3.0 de', None, 'Falkowski'))",
+      "decision": "ecarte",
+      "motif": "Licence CC BY-SA 3.0 DE non reconnue dans le collecteur précédent ; aucun pixel contrôlé, reprise avec licence localisée."
+    },
+    {
+      "titre": "T-34",
+      "fichier": "v-t-34.webp",
+      "commons": "T-34-85 tank at the Imperial War Museum London.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:T-34-85_tank_at_the_Imperial_War_Museum_London.jpg",
+      "licence": "CC BY-SA 2.0",
+      "auteur": "Andrew Gray",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "description": "T-34-85 tank at the Imperial War Museum London.",
+      "credit_source": "p1150307",
+      "attribution": "",
+      "statut": "telecharge_a_controler_visuellement",
+      "url_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/T-34-85_tank_at_the_Imperial_War_Museum_London.jpg/960px-T-34-85_tank_at_the_Imperial_War_Museum_London.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "auteur_verifie": "Andrew Gray",
+      "licence_verifiee": "CC BY-SA 2.0",
+      "licence_url_verifiee": "https://creativecommons.org/licenses/by-sa/2.0",
+      "dimensions_original": [
+        960,
+        720
+      ],
+      "dimensions": [
+        960,
+        720
+      ],
+      "sha256_original": "3e5c2754e4d5a9c399a05d579fd3cbd9e6ec4dcdfd423430c6b6a29e81d3bccf",
+      "sha256": "d0775d42bc672c82058b19d7bd6949bb615f9a4b119fe34911f6045b3d324d17",
+      "decision": "accepte_visuellement",
+      "motif": "Char soviétique T-34 exposé à l'Imperial War Museum de Londres, exemple historique de matériel militaire de la Seconde Guerre mondiale."
+    },
+    {
+      "titre": "Persécution des chrétiens dans la Rome antique",
+      "fichier": "v-persecution-des-chretiens-dans-la-rome-antique.webp",
+      "commons": "Catacombe.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Catacombe.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "User  GerardM  on  nl.wikipedia",
+      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "description": "St. Callixtus catacombe, Rome",
+      "credit_source": "Originally from  nl.wikipedia ; description page is (was)  here \n \n  10 jul 2004 22:19  GerardM  1600x1200 (585.737 bytes)  (eigen foto)",
+      "attribution": "",
+      "statut": "telecharge_a_controler_visuellement",
+      "url_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Catacombe.jpg/960px-Catacombe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "auteur_verifie": "User  GerardM  on  nl.wikipedia",
+      "licence_verifiee": "CC BY-SA 3.0",
+      "licence_url_verifiee": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "dimensions_original": [
+        960,
+        720
+      ],
+      "dimensions": [
+        960,
+        720
+      ],
+      "sha256_original": "2fefb0ebe069dd77826038aaa0cd5bb9f1d2ad49f20ad8d788d0187249a98229",
+      "sha256": "64fe5104406092827298fe2840b18f97f1fc0565bb355c7ebd90cdefe7bbb581",
+      "decision": "accepte_visuellement",
+      "motif": "Catacombes de Saint-Calixte à Rome, ancien lieu de sépulture chrétien où reposèrent notamment des martyrs ; témoignage historique, non scène de persécution."
+    },
+    {
+      "titre": "Duncan Ier",
+      "fichier": "v-duncan-ier.webp",
+      "commons": "Jacob Jacobsz de Wet II (Haarlem 1641-2 - Amsterdam 1697) - Duncan I, King of Scotland (1034-40) - RCIN 403308 - Royal Collection.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Jacob_Jacobsz_de_Wet_II_(Haarlem_1641-2_-_Amsterdam_1697)_-_Duncan_I%2C_King_of_Scotland_(1034-40)_-_RCIN_403308_-_Royal_Collection.jpg",
+      "licence": "Public domain",
+      "auteur": "Jacob de Wet II",
+      "licence_url": "",
+      "description": "",
+      "credit_source": "Royal Collection",
+      "attribution": "",
+      "statut": "telecharge_a_controler_visuellement",
+      "url_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Jacob_Jacobsz_de_Wet_II_%28Haarlem_1641-2_-_Amsterdam_1697%29_-_Duncan_I%2C_King_of_Scotland_%281034-40%29_-_RCIN_403308_-_Royal_Collection.jpg/960px-Jacob_Jacobsz_de_Wet_II_%28Haarlem_1641-2_-_Amsterdam_1697%29_-_Duncan_I%2C_King_of_Scotland_%281034-40%29_-_RCIN_403308_-_Royal_Collection.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "auteur_verifie": "Jacob de Wet II",
+      "licence_verifiee": "Public domain",
+      "licence_url_verifiee": "",
+      "dimensions_original": [
+        960,
+        1010
+      ],
+      "dimensions": [
+        855,
+        900
+      ],
+      "sha256_original": "53e4f545c702c44eaf273efc1dd53e6046a42b8f250bb3961801e4024376bdf6",
+      "sha256": "79a6a42eadef47f04e30e9652826dd1e5ddec8812e61e53170850b622a9ef637",
+      "decision": "accepte_visuellement",
+      "motif": "Portrait rétrospectif de Duncan Ier d'Écosse, peint au XVIIe siècle par Jacob de Wet II ; il ne s'agit pas d'une représentation contemporaine du roi."
+    },
+    {
+      "titre": "Bataille d'Alep",
+      "fichier": "v-bataille-d-alep.webp",
+      "commons": "Aleppo old city after war.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Aleppo_old_city_after_war.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Taher Almahmoud",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "description": "من البيوت القديمة في حلب بعد المعركة",
+      "credit_source": "Own work",
+      "attribution": "",
+      "statut": "telecharge_a_controler_visuellement",
+      "url_image": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Aleppo_old_city_after_war.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "auteur_verifie": "Taher Almahmoud",
+      "licence_verifiee": "CC BY-SA 4.0",
+      "licence_url_verifiee": "https://creativecommons.org/licenses/by-sa/4.0",
+      "dimensions_original": [
+        960,
+        540
+      ],
+      "dimensions": [
+        960,
+        540
+      ],
+      "sha256_original": "d4f4aacbe694320d48aaf0fa0e31ac3e577ac3320e376f4369548e4bb27386f2",
+      "sha256": "21088418e9c29030a27aa2a6d6578d16083e67872c4bca4d1bd43c34be3b4a3c",
+      "decision": "ecarte",
+      "motif": "Filigrane visible 'Photographed by Ali Omar', incompatible avec le crédit Commons Taher Almahmoud et déclaration own work. Écarter faute de preuve de licence."
+    },
+    {
+      "titre": "Eudes III de Bourgogne",
+      "fichier": "v-eudes-iii-de-bourgogne.webp",
+      "commons": "Sceau de Eudes III Duc de Bourgogne.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Sceau_de_Eudes_III_Duc_de_Bourgogne.png",
+      "exception_resolution": "Document ancien rare : sceau reproduit en 1779, taille native, inspection individuelle obligatoire",
+      "licence": "Public domain",
+      "auteur": "Marquis de Migieu",
+      "licence_url": "",
+      "description": "This image comes from : Recueil des sceaux du Moyen-Âge dits sceaux gothiques, Année MDCCLXXIX (1779). Édité à Paris. 1779.",
+      "credit_source": "Recueil des sceaux du Moyen-Âge dits sceaux gothiques, Année MDCCLXXIX (1779)",
+      "attribution": "",
+      "statut": "telecharge_a_controler_visuellement",
+      "url_image": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Sceau_de_Eudes_III_Duc_de_Bourgogne.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "auteur_verifie": "Marquis de Migieu",
+      "licence_verifiee": "Public domain",
+      "licence_url_verifiee": "",
+      "dimensions_original": [
+        322,
+        361
+      ],
+      "dimensions": [
+        322,
+        361
+      ],
+      "sha256_original": "eb201f2c1e5e50b60ee7ee891d5d4fa1e436ac9ce953dd25535b6d8f31bc758e",
+      "sha256": "9d7b750c58402711e3ede1180f101c5d6e6b5c58082615dc80c4e5f151f29c62",
+      "decision": "accepte_visuellement",
+      "motif": "Reproduction du sceau d'Eudes III de Bourgogne dans le Recueil des sceaux du Moyen-Âge dits sceaux gothiques (Paris, 1779). Document rare de taille native modeste (322 × 361), motifs et légende lisibles ; aucun agrandissement artificiel."
+    },
+    {
+      "titre": "Bataille de Kiev (2022)",
+      "fichier": "v-bataille-de-kiev-2022.webp",
+      "commons": "House in Kyiv (Podilskyi District) after shelling on 15 March 2022 (03).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:House_in_Kyiv_(Podilskyi_District)_after_shelling_on_15_March_2022_(03).jpg",
+      "licence": "CC BY 4.0",
+      "auteur": "State Emergency Service of Ukraine",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "description": "10-storey apartment building in Kyiv ( Podilskyi District ) after shelling on 15 March 2022 during  Russian invasion of Ukraine . The  Emergency service  reports about fire on the floors 1-5.",
+      "credit_source": "https://www.facebook.com/photo/?fbid=332944665540096&set=pcb.332944848873411  ( the whole post )",
+      "attribution": "Dsns.gov.ua",
+      "statut": "telecharge_a_controler_visuellement",
+      "url_image": "https://upload.wikimedia.org/wikipedia/commons/9/91/House_in_Kyiv_%28Podilskyi_District%29_after_shelling_on_15_March_2022_%2803%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "auteur_verifie": "State Emergency Service of Ukraine",
+      "licence_verifiee": "CC BY 4.0",
+      "licence_url_verifiee": "https://creativecommons.org/licenses/by/4.0",
+      "dimensions_original": [
+        960,
+        720
+      ],
+      "dimensions": [
+        960,
+        720
+      ],
+      "sha256_original": "7d562da183f3dcd5cda3d26f62eaaf52ce0a291a660b089f41ac017f5d4407e4",
+      "sha256": "8ab7ffb942b2eb6051c1b930fbaccac7df758ff775b8289f44fbe1a66320cd2c",
+      "decision": "accepte_visuellement",
+      "motif": "Photographie documentaire des dégâts subis par un immeuble résidentiel à Kyiv pendant la guerre en 2022 ; illustration des conséquences civiles du conflit."
+    }
+  ]
+}

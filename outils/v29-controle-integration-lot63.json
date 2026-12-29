@@ -1,0 +1,25 @@
+{
+  "statut": "contrôle isolé, non officiel",
+  "avant": {
+    "total": 4828,
+    "examines": 3106,
+    "school": 1993,
+    "schoolValid": 1993,
+    "viki": 2835,
+    "vikiValid": 1113
+  },
+  "apres": {
+    "total": 4828,
+    "examines": 3119,
+    "school": 1993,
+    "schoolValid": 1993,
+    "viki": 2835,
+    "vikiValid": 1126
+  },
+  "ajouts": 13,
+  "second_passage": 0,
+  "index_preexistant_preserve": true,
+  "compilation": false,
+  "test_tablette": false,
+  "sha256_index": "58c205b5de01c691df2397d38b4d8922b5d67e0a6c7cf5b4ace667898344a393"
+}

@@ -1,0 +1,50 @@
+name: V29 - Lot 56 - publication et audit perimetre lot 50
+on:
+  push:
+    branches: [gpt-v29-lot56-validation]
+    paths: ['.github/workflows/v29-lot56-publication.yml']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: v29-vikidia-lot56-candidats
+          run-id: 52298827096
+          github-token: ${{ github.token }}
+          path: lot56/images
+      - run: python -m pip install pillow
+      - name: Reproduire les packs controles
+        run: |
+          python outils/v29-lot56-preparer.py
+          cmp lot56/publish/outils/v29-lot56-index-ajouts.json outils/v29-lot56-index-ajouts.json
+          cmp lot56/publish/outils/v29-lot56-validation.json outils/v29-lot56-validation.json
+          cp lot56/publish/cartes/packs/*.json cartes/packs/
+          cp cartes/index.json /tmp/index-avant.json
+          node outils/v29-lot56-audit.cjs > /tmp/avant.json
+          python outils/v29-appliquer-lot56.py
+          node outils/v29-lot56-audit.cjs > /tmp/apres.json
+          python - <<'PY'
+          import json
+          a=json.load(open('/tmp/avant.json')); b=json.load(open('/tmp/apres.json'))
+          print('Audit avant:', a['examines'], '/', a['total'])
+          print('Audit apres:', b['examines'], '/', b['total'])
+          assert b['examines']-a['examines']==283
+          assert a['total']==b['total']==4828
+          assert a['examines']==2780 and b['examines']==3063
+          PY
+          python outils/v29-appliquer-lot56.py
+          cp /tmp/index-avant.json cartes/index.json
+          git diff --exit-code -- cartes/index.json
+      - name: Sauvegarder exclusivement les packs sur la branche de validation
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add cartes/packs/vikidia-docs-v29-lot56-*.json
+          git commit -m "V29 lot 56 : 283 illustrations documentaires controlees, packs additifs"
+          git push origin HEAD:refs/heads/gpt-v29-lot56-validation

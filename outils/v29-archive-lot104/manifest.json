@@ -1,0 +1,985 @@
+{
+  "fichiers": [
+    {
+      "n": 1,
+      "fichier": "v-achaz.webp",
+      "titre": "Achaz",
+      "commons": "Ahaz.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Ahaz.png",
+      "auteur": "Published by Guillaume Rouille (1518?-1589)",
+      "lot": 51,
+      "sha256": "87cf728fd3a9ccd4f1fc638ff7f5ae40e40ff7737c7854a82a3320a5c5abb1b1",
+      "credit_source": "Promptuarii Iconum Insigniorum",
+      "description": "Ahaz, king of Judah, the son and successor of Jotham",
+      "legende": "Gravure imaginée du roi Achaz de Juda, publiée par Guillaume Rouillé au XVIe siècle.",
+      "justification": "Édition du XVIe siècle, éditeur mort en 1589.",
+      "licence": "Public domain",
+      "archive": "outils/v29-archive-lot104/v-achaz.webp.b64",
+      "dimensions": [
+        960,
+        600
+      ]
+    },
+    {
+      "n": 2,
+      "fichier": "v-amour-courtois.webp",
+      "titre": "Amour courtois",
+      "commons": "Codex Manesse Der von Kürenberg.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Codex_Manesse_Der_von_K%C3%BCrenberg.jpg",
+      "auteur": "Meister des Codex Manesse",
+      "lot": 51,
+      "sha256": "ef2b28da88999e527b2b59385cda013600620202b496cc06b9de887d83473b41",
+      "credit_source": "http://digi.ub.uni-heidelberg.de/diglit/cpg848/0121",
+      "description": "Codex Manesse , UB Heidelberg, Cod. Pal. germ. 848, fol. 63r,  Der von Kürenberg",
+      "legende": "Miniature médiévale du Codex Manesse montrant le poète Der von Kürenberg ; illustration de l’amour courtois.",
+      "justification": "Manuscrit médiéval, bibliothèque de Heidelberg.",
+      "licence": "Public domain",
+      "archive": "outils/v29-archive-lot104/v-amour-courtois.webp.b64",
+      "dimensions": [
+        960,
+        600
+      ]
+    },
+    {
+      "n": 4,
+      "fichier": "v-anarchisme.webp",
+      "titre": "Anarchisme",
+      "commons": "Louise.Michel.A.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Louise.Michel.A.jpg",
+      "auteur": "Ernest Appert",
+      "lot": 51,
+      "sha256": "1862d034a434be9fda5e6a7a15a1f7346b42bf04226bae6c03b71fa3b6cf21e7",
+      "credit_source": "http://media-2.web.britannica.com/eb-media/53/36853-004-6E671A07.jpg",
+      "description": "Louise Michel, anarchist, feminist, teacher, communard and revolutionary. Prison photo.",
+      "legende": "Photographie historique de Louise Michel, figure de l’anarchisme français, par Ernest Appert.",
+      "justification": "Photographe Ernest Appert mort en 1890 ; photographie du XIXe siècle.",
+      "licence": "Public domain",
+      "archive": "outils/v29-archive-lot104/v-anarchisme.webp.b64",
+      "dimensions": [
+        960,
+        600
+      ]
+    },
+    {
+      "n": 5,
+      "fichier": "v-bakeneko.webp",
+      "titre": "Bakeneko",
+      "commons": "Buson Bakeneko.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Buson_Bakeneko.jpg",
+      "auteur": "Yosa Buson  ( 与謝蕪村 , Japanese, *1716, †1784))",
+      "lot": 51,
+      "sha256": "5bf2e502882fedba312918cd10e37ce12d52ae179a23b2f79bda5f986da15000",
+      "credit_source": "scanned from    ISBN     4-3360-4547-X .",
+      "description": "Bakeneko  ( 化け猫 , monster cat) from the Buson Yōkai Emaki ( 蕪村妖怪絵巻 )",
+      "legende": "Bakeneko, chat surnaturel du folklore japonais, dans une illustration de Yosa Buson.",
+      "justification": "Artiste 1716–1784, œuvre du XVIIIe siècle.",
+      "licence": "Public domain",
+      "archive": "outils/v29-archive-lot104/v-bakeneko.webp.b64",
+      "dimensions": [
+        960,
+        600
+      ]
+    },
+    {
+      "n": 6,
+      "fichier": "v-baku.webp",
+      "titre": "Baku",
+      "commons": "Baku encyclopédie japonaise (1875), illustration from kinmō zui.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Baku_encyclop%C3%A9die_japonaise_(1875),_illustration_from_kinm%C5%8D_zui.jpg",
+      "auteur": "中村 惕斎, 1629-1702\n \n/ Nakamura, Tekisai, 下河辺 拾水 / Shimokōbe, Shūsui",
+      "lot": 51,
+      "sha256": "6f1c374b36228e8947f14c3adbd75c716fe82957e865adbdfbc48ceb0c6391a8",
+      "credit_source": "Encyclopédie japonaise : le chapitre des quadrupèdes avec la première partie de celui des oiseaux ; Serrurier, L. (Lindor), Publication info: Leyde Netherlands, Brill 1875,  https://www.biodiversitylibrary.org/bibliography/61838",
+      "description": "Illustration of Baku (獏) in l’encyclopédie Japonaise published by Serrurier, L. (Lindor) in 1875, from a copy of the Kinmō zui, written by nakamura, tekisai and shimokōbe, shūsui.",
+      "legende": "Baku, créature légendaire japonaise, dans une illustration reproduite dans une encyclopédie publiée en 1875.",
+      "justification": "Illustration ancienne publiée en 1875 ; auteurs historiques cités.",
+      "licence": "Public domain",
+      "archive": "outils/v29-archive-lot104/v-baku.webp.b64",
+      "dimensions": [
+        960,
+        600
+      ]
+    },
+    {
+      "n": 7,
+      "fichier": "v-chasse.webp",
+      "titre": "Chasse",
+      "commons": "Pieter Bruegel the Elder - Hunters in the Snow (Winter) - Google Art Project.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_(Winter)_-_Google_Art_Project.jpg",
+      "auteur": "Pieter Bruegel the Elder",
+      "lot": 51,
+      "sha256": "a00d4eb778ea41090c41465f16c602ff9e8fe12ef133782e3b10c2b83bfac958",
+      "credit_source": "WgFmzFNNN74nUg at Google Cultural Institute  maximum zoom level",
+      "description": "\" The Hunters in the Snow \"  by  Pieter Bruegel the Elder . 1565.  oil on panel , 117 cm × 162 cm.  Kunsthistorisches Museum ,  Vienna",
+      "legende": "Les Chasseurs dans la neige, tableau de Pieter Bruegel l’Ancien (1565), illustrant la chasse dans l’art.",
+      "justification": "Œuvre peinte en 1565, artiste mort en 1569.",
+      "licence": "Public domain",
+      "archive": "outils/v29-archive-lot104/v-chasse.webp.b64",
+      "dimensions": [
+        960,
+        600
+      ]
+    },
+    {
+      "n": 8,
+      "fichier": "v-controleur-de-la-navigation-aerienne.webp",
+      "titre": "Contrôleur de la navigation aérienne",
+      "commons": "Air traffic controllers at the Washington ARTCC.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Air_traffic_controllers_at_the_Washington_ARTCC.jpg",
+      "auteur": "Work of the United States Federal Government under the terms of 17 U.S.C. § 105",
+      "lot": 51,
+      "sha256": "093c8438969753d912062067d9dcc0c6af78d77fc8afa5ba855b2ca3d12458a3",
+      "credit_source": "http://www.faa.gov/airports_airtraffic/air_traffic/controller_staffing/images/AirTraffic-8.jpg    [   dead link   ]",
+      "description": "Air route traffic controllers at work at the  Washington ARTCC .",
+      "legende": "Contrôleurs de la circulation aérienne au travail au centre de Washington ARTCC.",
+      "justification": "Photographie du gouvernement fédéral américain, FAA, 17 USC §105.",
+      "licence": "Public domain",
+      "archive": "outils/v29-archive-lot104/v-controleur-de-la-navigation-aerienne.webp.b64",
+      "dimensions": [
+        960,
+        600
+      ]
+    },
+    {
+      "n": 9,
+      "fichier": "v-ctesiphon.webp",
+      "titre": "Ctésiphon",
+      "commons": "ArchOfCtesiphon.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:ArchOfCtesiphon.jpg",
+      "auteur": "Sgt. Rebecca Schwab, 2nd Brigade Combat Team, 10th Mountain Division, USD-C",
+      "lot": 51,
+      "sha256": "3616fdca42755db1456ae170e7ccb722be2d74ad1c7dc9fb9bb50119cae16540",
+      "credit_source": "http://www.army.mil/media/131315",
+      "description": "A soldier stands in front of the Arch of Ctesiphon, built by the Persians nearly 1,500 years ago. The arch used to be an important tourist attraction, and Iraqi authorities hope to revive that tourism in the coming years.",
+      "legende": "Arc de Ctésiphon, vestige monumental de l’architecture sassanide, photographié en Irak.",
+      "justification": "Photographie officielle de l’armée américaine, Sgt. Rebecca Schwab, source army.mil.",
+      "licence": "Public domain",
+      "archive": "outils/v29-archive-lot104/v-ctesiphon.webp.b64",
+      "dimensions": [
+        960,
+        600
+      ]
+    },
+    {
+      "n": 10,
+      "fichier": "v-cyclone-tropical.webp",
+      "titre": "Cyclone tropical",
+      "commons": "Ivan 2004-09-07 1945Z.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Ivan_2004-09-07_1945Z.jpg",
+      "auteur": "NOAA",
+      "lot": 51,
+      "sha256": "2927f1bd6b14f55caaf5052b4cd716bc9f87f7d3f0b9a6ffdbb4bf9e08a6b8e6",
+      "credit_source": "NOAA,  http://www.nnvl.noaa.gov/cgi-bin/index.cgi?page=items&ser=108174&large=1",
+      "description": "Hurricane Ivan  just west of  Grenada  in the  Caribbean Sea  on September 7, 2004 at 19:45 UTC (15:45 AST). At the time, Ivan had maximum sustained winds of 120 mi/h (195 km/h), placing it at Category 3 on the  Saffir-Simpson Hurricane Scale . At the time, Ivan was located at about 11.9° N, 61.2° W. Photo as taken from a satellite with the GOES-12 1 km visible imagery.",
+      "legende": "Image satellite du cyclone Ivan près de Grenade, le 7 septembre 2004 ; le tourbillon et son œil sont visibles.",
+      "justification": "Image NOAA, agence fédérale américaine.",
+      "licence": "Public domain",
+      "archive": "outils/v29-archive-lot104/v-cyclone-tropical.webp.b64",
+      "dimensions": [
+        960,
+        600
+      ]
+    },
+    {
+      "n": 11,
+      "fichier": "v-danaides.webp",
+      "titre": "Danaïdes",
+      "commons": "Danaides Waterhouse 1903.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Danaides_Waterhouse_1903.jpg",
+      "auteur": "John William Waterhouse",
+      "lot": 51,
+      "sha256": "327a76ab44e9cd3736ec7f908eaa71d8d3eeb6cd0d6c4a89dfed070676891fa5",
+      "credit_source": "http://www.art-reproductions.net/images/Artists/James-Waterhouse/The-Danaides.jpg",
+      "description": "",
+      "legende": "Les Danaïdes, représentation artistique de la légende grecque, par John William Waterhouse (1903).",
+      "justification": "Peintre mort en 1917 ; tableau de 1903.",
+      "licence": "Public domain",
+      "archive": "outils/v29-archive-lot104/v-danaides.webp.b64",
+      "dimensions": [
+        960,
+        600
+      ]
+    },
+    {
+      "n": 12,
+      "fichier": "v-dante-alighieri.webp",
+      "titre": "Dante Alighieri",
+      "commons": "Portrait de Dante.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Portrait_de_Dante.jpg",
+      "auteur": "Sandro Botticelli",
+      "lot": 51,
+      "sha256": "1f210ad807d4b858d1e187ab864536991aedc92571d3aeece899e4a071ffaa0e",
+      "credit_source": "telegraph    http://www.pileface.com/sollers/article.php3?id_article=312",
+      "description": "",
+      "legende": "Portrait de Dante Alighieri peint par Sandro Botticelli après la mort du poète.",
+      "justification": "Peintre mort en 1510.",
+      "licence": "Public domain",
+      "archive": "outils/v29-archive-lot104/v-dante-alighieri.webp.b64",
+      "dimensions": [
+        960,
+        600
+      ]
+    },
+    {
+      "n": 13,
+      "fichier": "v-decalogue.webp",
+      "titre": "Décalogue",
+      "commons": "Decalogue parchment by Jekuthiel Sofer 1768.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Decalogue_parchment_by_Jekuthiel_Sofer_1768.jpg",
+      "auteur": "Jekuthiel Sofer",
+      "lot": 51,
+      "sha256": "84bb885d7c5492f7cfc8964c79486796ef1360e4a264188a30aef82490f5ab23",
+      "credit_source": "en:Image:Decalogue parchment by Jekuthiel Sofer 1768.jpg",
+      "description": "In this 1768 parchment, Jekuthiel Sofer emulated decalogue at the Esnoga Size: 612 x 502 mm Source:  [1]  at Bibliotheca Rosenthaliana, Amsterdam HS.ROS.PL.a-33",
+      "legende": "Parchemin du Décalogue en hébreu réalisé par Jekuthiel Sofer en 1768.",
+      "justification": "Document daté de 1768.",
+      "licence": "Public domain",
+      "archive": "outils/v29-archive-lot104/v-decalogue.webp.b64",
+      "dimensions": [
+        960,
+        600
+      ]
+    },
+    {
+      "n": 14,
+      "fichier": "v-defense-et-illustration-de-la-langue-francaise.webp",
+      "titre": "Défense et illustration de la langue française",
+      "commons": "La Deffence et Illustration de la Langue Francoyse.png",
+      "source": "https://commons.wikimedia.org/wiki/File:La_Deffence_et_Illustration_de_la_Langue_Francoyse.png",
+      "auteur": "Joachim Du Bellay",
+      "lot": 51,
+      "sha256": "321c9e82af55e0153995ba55524de6e5493052e3a8997f2e5d77a714646ddfae",
+      "credit_source": "This file comes from  Gallica Digital Library  and is available under the digital ID  btv1b8609518r/f7",
+      "description": "Front page of the first edition of   La Défense et illustration de la langue française   (1549) by  Joachim du Bellay .",
+      "legende": "Page de titre de la première édition de La Défense et illustration de la langue française de Joachim Du Bellay (1549).",
+      "justification": "Édition de 1549, Gallica, auteur mort en 1560.",
+      "licence": "Public domain",
+      "archive": "outils/v29-archive-lot104/v-defense-et-illustration-de-la-langue-francaise.webp.b64",
+      "dimensions": [
+        960,
+        600
+      ]
+    },
+    {
+      "n": 16,
+      "fichier": "v-detroit-de-gibraltar.webp",
+      "titre": "Détroit de Gibraltar",
+      "commons": "Strait of Gibraltar 5.53940W 35.97279N.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Strait_of_Gibraltar_5.53940W_35.97279N.jpg",
+      "auteur": "NASA",
+      "lot": 51,
+      "sha256": "ed64ab768fecb64085b6827f115c7f52a8ee36f49bd132691d9c53c066940d43",
+      "credit_source": "Satellite imagery taken by screenshot from NASA World Wind software",
+      "description": "The Strait of Gibraltar",
+      "legende": "Vue satellite du détroit de Gibraltar entre l’Europe et l’Afrique.",
+      "justification": "Image satellite NASA, World Wind.",
+      "licence": "Public domain",
+      "archive": "outils/v29-archive-lot104/v-detroit-de-gibraltar.webp.b64",
+      "dimensions": [
+        960,
+        600
+      ]
+    },
+    {
+      "n": 17,
+      "fichier": "v-dictionnaire-de-l-academie-francaise.webp",
+      "titre": "Dictionnaire de l'Académie française",
+      "commons": "DAF3 frontispice.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:DAF3_frontispice.jpg",
+      "auteur": "Académie française",
+      "lot": 51,
+      "sha256": "576fbfa24e1902c2a60d3a0f393765c8ca253bfb33fcf5b81d8b5eef8f2e2e18",
+      "credit_source": "https://gallica.bnf.fr/ark:/12148/bpt6k12803887/f7.item#",
+      "description": "Frontispice de la troisième édition du Dictionnaire de l'Académie française",
+      "legende": "Frontispice illustré de la troisième édition du Dictionnaire de l’Académie française.",
+      "justification": "Troisième édition de 1740, Gallica.",
+      "licence": "Public domain",
+      "archive": "outils/v29-archive-lot104/v-dictionnaire-de-l-academie-francaise.webp.b64",
+      "dimensions": [
+        960,
+        600
+      ]
+    },
+    {
+      "n": 18,
+      "fichier": "v-flora-tristan.webp",
+      "titre": "Flora Tristan",
+      "commons": "Flora Tristan 1838.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Flora_Tristan_1838.JPG",
+      "auteur": "Unknown author Unknown author",
+      "lot": 55,
+      "sha256": "2eb1f3fa25cab2bcea80ef6e0c0cde02a4326a368d074a74e371789d8538a895",
+      "credit_source": "https://www.liberation.fr/france/2018/10/10/flora-tristan-une-ouvriere-victime-de-feminicide_1684545  and  https://gallica.bnf.fr/ark:/12148/bpt6k30494211/f3.item.zoom",
+      "description": "Flora Tristan (1803-1844), woman of letters, socialist and French feminist. Lithograph published by Aubert in 1838, published in Le Charivari n ° 53, February 22, 1839.",
+      "legende": "Portrait de Flora Tristan, lithographie publiée en 1838.",
+      "justification": "Lithographie anonyme publiée en 1838.",
+      "licence": "Public domain",
+      "archive": "outils/v29-archive-lot104/v-flora-tristan.webp.b64",
+      "dimensions": [
+        960,
+        600
+      ]
+    },
+    {
+      "n": 19,
+      "fichier": "v-fontaine-wallace.webp",
+      "titre": "Fontaine Wallace",
+      "commons": "Fontaine Wallace, Paris, 1911.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Fontaine_Wallace,_Paris,_1911.jpg",
+      "auteur": "Agence Rol",
+      "lot": 55,
+      "sha256": "ad18a1965b6fa3e3cc3d57d0dc2d0ef68b917366e0f2444d50a4a625dc9c38e7",
+      "credit_source": "Bibliothèque nationale de France",
+      "description": "Personnes se désaltèrant à une fontaine Wallace à Paris lors de la revue du 14 juillet 1911",
+      "legende": "Des Parisiens se désaltèrent à une fontaine Wallace le 14 juillet 1911.",
+      "justification": "Photographie Agence Rol, fonds BnF, 1911 ; notice publique à vérifier.",
+      "licence": "Public domain",
+      "archive": "outils/v29-archive-lot104/v-fontaine-wallace.webp.b64",
+      "dimensions": [
+        960,
+        600
+      ]
+    },
+    {
+      "n": 20,
+      "fichier": "v-france-preseren.webp",
+      "titre": "France Prešeren",
+      "commons": "France Prešeren - lithograph (1866, Preširnove poezije) 02.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:France_Pre%C5%A1eren_-_lithograph_(1866,_Pre%C5%A1irnove_poezije)_02.jpg",
+      "auteur": "Unknown author Unknown author",
+      "lot": 55,
+      "sha256": "c19718a561ce0fdf04723f57283d98e5787b54bdd57c67437e24b26dcc8cbcea",
+      "credit_source": "Book: Pesnikova podoba by Damir Globočnik, originally  Preširnove poezije  (1866, published by O. Wagner and F. Levstik)",
+      "description": "A lithograph of France Prešeren, published in the 1866 edition of Prešeren's Poems (the so-called Wagner's Lithograph)",
+      "legende": "France Prešeren, lithographie parue dans l’édition de ses poèmes de 1866.",
+      "justification": "Lithographie anonyme publiée en 1866.",
+      "licence": "Public domain",
+      "archive": "outils/v29-archive-lot104/v-france-preseren.webp.b64",
+      "dimensions": [
+        960,
+        600
+      ]
+    },
+    {
+      "n": 21,
+      "fichier": "v-george-sand.webp",
+      "titre": "George Sand",
+      "commons": "George Sand.PNG",
+      "source": "https://commons.wikimedia.org/wiki/File:George_Sand.PNG",
+      "auteur": "Auguste Charpentier",
+      "lot": 55,
+      "sha256": "c1f0ccc1dce646bf958306709dfbabce802354dde1685269e534d49fb0eb57b6",
+      "credit_source": "Musée de la Vie romantique  - Hôtel Scheffer-Renan - 16 rue Chaptal 75009 Paris  Portrait de George Sand sur le site de paris Musées .",
+      "description": "Portrait of George Sand",
+      "legende": "Portrait peint de George Sand par Auguste Charpentier.",
+      "justification": "Peintre mort en 1880, musée de la Vie romantique.",
+      "licence": "Public domain",
+      "archive": "outils/v29-archive-lot104/v-george-sand.webp.b64",
+      "dimensions": [
+        960,
+        600
+      ]
+    },
+    {
+      "n": 22,
+      "fichier": "v-gerard-de-nerval.webp",
+      "titre": "Gérard de Nerval",
+      "commons": "Félix Nadar 1820-1910 portraits Gérard de Nerval.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Nadar_1820-1910_portraits_G%C3%A9rard_de_Nerval.jpg",
+      "auteur": "Nadar    /    Adrien Alban Tournachon",
+      "lot": 55,
+      "sha256": "c3f59401c5d2706a486b925a6970a03c77641e47c2d01517bd95d91b9e73f440",
+      "credit_source": "This file comes from  Gallica Digital Library  and is available under the digital ID  btv1b10547584p/f1",
+      "description": "Photography of Gérard de Nerval by Félix Nadar.",
+      "legende": "Portrait photographique de Gérard de Nerval, attribué à Nadar dans le fonds Gallica.",
+      "justification": "Nadar mort en 1910, Adrien Tournachon mort en 1903.",
+      "licence": "Public domain",
+      "archive": "outils/v29-archive-lot104/v-gerard-de-nerval.webp.b64",
+      "dimensions": [
+        960,
+        600
+      ]
+    },
+    {
+      "n": 23,
+      "fichier": "v-jane-eyre.webp",
+      "titre": "Jane Eyre",
+      "commons": "Jane Eyre title page.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Jane_Eyre_title_page.jpg",
+      "auteur": "Unknown author Unknown author",
+      "lot": 55,
+      "sha256": "b43063b5bef096f95c6336f6c7aa5dd2bb1e3115a1857cbdef1c52dc811ef171",
+      "credit_source": "wikisource:Page:Jane Eyre (1st edition), Volume 1.djvu/7",
+      "description": "Title page, first edition,  w:en:Jane Eyre .",
+      "legende": "Page de titre de Jane Eyre, première édition de 1847 signée Currer Bell, pseudonyme de Charlotte Brontë.",
+      "justification": "Édition de 1847, page de titre anonyme.",
+      "licence": "Public domain",
+      "archive": "outils/v29-archive-lot104/v-jane-eyre.webp.b64",
+      "dimensions": [
+        960,
+        600
+      ]
+    },
+    {
+      "n": 24,
+      "fichier": "v-jean-francois-champollion.webp",
+      "titre": "Jean-François Champollion",
+      "commons": "Jean-François Champollion, by Léon Cogniet.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Champollion,_by_L%C3%A9on_Cogniet.jpg",
+      "auteur": "Léon Cogniet",
+      "lot": 55,
+      "sha256": "1740043d4f3dd750287f6913849ae8cb7b6a1988cf8fb813d9705e88314211fa",
+      "credit_source": "Musée du Louvre",
+      "description": "Jean-François Champollion",
+      "legende": "Portrait de Jean-François Champollion peint par Léon Cogniet, musée du Louvre.",
+      "justification": "Peintre mort en 1880.",
+      "licence": "Public domain",
+      "archive": "outils/v29-archive-lot104/v-jean-francois-champollion.webp.b64",
+      "dimensions": [
+        960,
+        600
+      ]
+    },
+    {
+      "n": 25,
+      "fichier": "v-jeanne-iii-d-albret.webp",
+      "titre": "Jeanne III d'Albret",
+      "commons": "Jeanne-albret-navarre.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Jeanne-albret-navarre.jpg",
+      "auteur": "School of   François Clouet",
+      "lot": 55,
+      "sha256": "327a3964446e5d4c9f4741678dd4435a6fac105f6e9ab445888ddfa1c55dceac",
+      "credit_source": "This file comes from  Gallica Digital Library  and is available under the digital ID  btv1b10544063g/f1",
+      "description": "Portrait au crayon de Jeanne d'Albret, reine de Navarre. Recueil. Portraits dessinés de la Cour de France.",
+      "legende": "Dessin ancien de Jeanne d’Albret, reine de Navarre, école de François Clouet.",
+      "justification": "Dessin de la cour de France du XVIe siècle, Gallica.",
+      "licence": "Public domain",
+      "archive": "outils/v29-archive-lot104/v-jeanne-iii-d-albret.webp.b64",
+      "dimensions": [
+        960,
+        600
+      ]
+    },
+    {
+      "n": 26,
+      "fichier": "v-joseph-paris-duverney.webp",
+      "titre": "Joseph Pâris Duverney",
+      "commons": "Joseph Pâris-Duverney.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Joseph_P%C3%A2ris-Duverney.jpg",
+      "auteur": "Louis Michel van Loo",
+      "lot": 55,
+      "sha256": "3f77ed7fe1de0752f7bef60ed92f7b9793e4d458ffa47443ff41c17b14a380d7",
+      "credit_source": "artnet",
+      "description": "Joseph Pâris-Duverney, fondateur de l'École militaire",
+      "legende": "Portrait de Joseph Pâris-Duverney peint par Louis Michel van Loo.",
+      "justification": "Peintre mort en 1771.",
+      "licence": "Public domain",
+      "archive": "outils/v29-archive-lot104/v-joseph-paris-duverney.webp.b64",
+      "dimensions": [
+        960,
+        600
+      ]
+    },
+    {
+      "n": 27,
+      "fichier": "v-katherine-johnson.webp",
+      "titre": "Katherine Johnson",
+      "commons": "Katherine Johnson in 2008.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Katherine_Johnson_in_2008.jpg",
+      "auteur": "NASA/Sean Smith",
+      "lot": 55,
+      "sha256": "4373205bd18f2e50cf3a673f0a96c3222eb6bdd49434d7b3c611286ecc4eef2a",
+      "credit_source": "http://www.nasa.gov/centers/langley/news/researchernews/rn_kjohnson.html",
+      "description": "Katherine Johnson's work at NASA's Langley Research Center spanned 1953 to 1986 and included calculating the trajectory of the early space launches.",
+      "legende": "Katherine Johnson, mathématicienne de la NASA, photographiée en 2008.",
+      "justification": "NASA/Sean Smith, photographie institutionnelle NASA.",
+      "licence": "Public domain",
+      "archive": "outils/v29-archive-lot104/v-katherine-johnson.webp.b64",
+      "dimensions": [
+        960,
+        600
+      ]
+    },
+    {
+      "n": 28,
+      "fichier": "v-l-astree.webp",
+      "titre": "L'Astrée",
+      "commons": "Astree N0119168 JPEG 2 2DM.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Astree_N0119168_JPEG_2_2DM.jpg",
+      "auteur": "Firens, graveur",
+      "lot": 55,
+      "sha256": "c4cf2c1e1986c582a515824c9ec4986b446fe7dade451f2ad58e636d5ed60e2e",
+      "credit_source": "Bibliothèque nationale de France",
+      "description": "Frontispice du premier volume de L'Astrée, roman d'Honoré d'Urfé, édition Le Bray, Paris, 1612",
+      "legende": "Frontispice du premier volume de L’Astrée d’Honoré d’Urfé, édition de 1612.",
+      "justification": "Édition de 1612, graveur Firens, Bibliothèque nationale de France.",
+      "licence": "Public domain",
+      "archive": "outils/v29-archive-lot104/v-l-astree.webp.b64",
+      "dimensions": [
+        960,
+        600
+      ]
+    },
+    {
+      "n": 29,
+      "fichier": "v-l-humanite.webp",
+      "titre": "L'Humanité",
+      "commons": "L'Humanité 18-04-1904.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:L%27Humanit%C3%A9_18-04-1904.jpg",
+      "auteur": "Redaction of   L'Humanité",
+      "lot": 55,
+      "sha256": "16f85bfa9a018eb66998260dfabf63f71acd9251259c9492ddec6409610ecba6",
+      "credit_source": "www.jaures.eu , on  an article dedicated to the first issue of the newspaper .",
+      "description": "Front page of the first issue of  l'Humanité , 18 April 1904.",
+      "legende": "Une du premier numéro du journal L’Humanité, daté du 18 avril 1904.",
+      "justification": "Document de presse publié en 1904 ; auteur collectif.",
+      "licence": "Public domain",
+      "archive": "outils/v29-archive-lot104/v-l-humanite.webp.b64",
+      "dimensions": [
+        960,
+        600
+      ]
+    },
+    {
+      "n": 31,
+      "fichier": "v-leopoldine-hugo.webp",
+      "titre": "Léopoldine Hugo",
+      "commons": "Auguste de Chatillon - Léopoldine Hugo.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Auguste_de_Chatillon_-_L%C3%A9opoldine_Hugo.jpg",
+      "auteur": "Auguste de Châtillon",
+      "lot": 55,
+      "sha256": "eb2127e532f9725aa3c4f64cbfcfef02b139849768962308352386bf5f1e1e32",
+      "credit_source": "http://pages.globetrotter.net/pcbcr/hugo.html",
+      "description": "Victor Hugo's daughter Léopoldine on the day of her first communion.",
+      "legende": "Léopoldine Hugo lors de sa première communion, tableau d’Auguste de Châtillon.",
+      "justification": "Peintre mort en 1881.",
+      "licence": "Public domain",
+      "archive": "outils/v29-archive-lot104/v-leopoldine-hugo.webp.b64",
+      "dimensions": [
+        960,
+        600
+      ]
+    },
+    {
+      "n": 32,
+      "fichier": "v-louis-iv-henri-de-bourbon-conde.webp",
+      "titre": "Louis IV Henri de Bourbon-Condé",
+      "commons": "Portrait de Louis-Henri de Bourbon, prince de Condé par Pierre Gobert.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Portrait_de_Louis-Henri_de_Bourbon,_prince_de_Cond%C3%A9_par_Pierre_Gobert.jpg",
+      "auteur": "Pierre Gobert",
+      "lot": 55,
+      "sha256": "7af7ac35f96538d560ac7299dcf2ca70ca4d0810cab778e746305b528ef7b41f",
+      "credit_source": "https://collections.chateauversailles.fr/#/query/65e78482-5884-4458-a3e1-44caa338fc7f",
+      "description": "Portrait de Louis-Henri de Bourbon, prince de Condé peint par Pierre Gobert (vers 1725).",
+      "legende": "Portrait de Louis-Henri de Bourbon, prince de Condé, peint par Pierre Gobert vers 1725.",
+      "justification": "Peintre mort en 1744, collection de Versailles.",
+      "licence": "Public domain",
+      "archive": "outils/v29-archive-lot104/v-louis-iv-henri-de-bourbon-conde.webp.b64",
+      "dimensions": [
+        960,
+        600
+      ]
+    },
+    {
+      "n": 33,
+      "fichier": "v-marie-de-gournay.webp",
+      "titre": "Marie de Gournay",
+      "commons": "Portrait Marie de Gournay.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Portrait_Marie_de_Gournay.png",
+      "auteur": "Jean Matheus",
+      "lot": 55,
+      "sha256": "861f5e3f811ae979f81f23d0f89b1e9d09336f3e2e2f77e2abca316efc33aaec",
+      "credit_source": "This file comes from  Gallica Digital Library  and is available under the digital ID  bpt6k8720865z/f9",
+      "description": "Portrait de Marie de Gournay gravé par Jean Mathieu dit Matheus, extrait de l'édition de 1641 de  Les advis ou Les présens de la demoiselle de Gournay  à disposition sur Gallica (Bibliothèque nationale de France, département Littérature et art, Z-4003)",
+      "legende": "Portrait gravé de Marie de Gournay dans l’édition de 1641 de ses écrits.",
+      "justification": "Gravure de Jean Matheus publiée en 1641.",
+      "licence": "Public domain",
+      "archive": "outils/v29-archive-lot104/v-marie-de-gournay.webp.b64",
+      "dimensions": [
+        960,
+        600
+      ]
+    },
+    {
+      "n": 34,
+      "fichier": "v-nadar.webp",
+      "titre": "Nadar",
+      "commons": "Autoportrait de Félix Nadar - edit.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Autoportrait_de_F%C3%A9lix_Nadar_-_edit.jpg",
+      "auteur": "Nadar",
+      "lot": 55,
+      "sha256": "1444750c620bb842adf8784a1db485198825fce513d3b76de525db91e1f9e7bd",
+      "credit_source": "This file comes from  Gallica Digital Library  and is available under the digital ID  btv1b10535530t",
+      "description": "Self portrait of Félix Nadar, bearded, half-length, from the front",
+      "legende": "Autoportrait photographique du photographe Félix Nadar.",
+      "justification": "Photographe mort en 1910, Gallica.",
+      "licence": "Public domain",
+      "archive": "outils/v29-archive-lot104/v-nadar.webp.b64",
+      "dimensions": [
+        960,
+        600
+      ]
+    },
+    {
+      "n": 35,
+      "fichier": "v-nadia-boulanger.webp",
+      "titre": "Nadia Boulanger",
+      "commons": "Nadia Boulanger 1925.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Nadia_Boulanger_1925.jpg",
+      "auteur": "Edmond Joaillier (1886-1939), Paris  http://data.bnf.fr/14764348/edmond_joaillier/",
+      "lot": 55,
+      "sha256": "bff43cf40c0827e70fce41de1371412b959890f13588471b66b7c37253ce39fa",
+      "credit_source": "Bibliothèque nationale de France",
+      "description": "French composer Nadia Boulanger (1887-1979) in 1925.",
+      "legende": "Photographie de Nadia Boulanger en 1925, par Edmond Joaillier.",
+      "justification": "Photographe 1886–1939, fonds BnF.",
+      "licence": "Public domain",
+      "archive": "outils/v29-archive-lot104/v-nadia-boulanger.webp.b64",
+      "dimensions": [
+        960,
+        600
+      ]
+    },
+    {
+      "n": 37,
+      "fichier": "v-pierre-ii-de-courtenay.webp",
+      "titre": "Pierre II de Courtenay",
+      "commons": "Couronnement de Pierre II de Courtenay - Latin 4915.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Couronnement_de_Pierre_II_de_Courtenay_-_Latin_4915.jpg",
+      "auteur": "Master of Jouvenel des Ursins",
+      "lot": 55,
+      "sha256": "ed9f9e2df218dfbeab2c18469a43a07274fc0a1ad17bb3b5913373530d26128c",
+      "credit_source": "BnF Latin 4915 f.400",
+      "description": "Élection et couronnement de Pierre II de Courtenay. BnF, Département des manuscrits, Latin 4915 f.400)",
+      "legende": "Miniature de l’élection et du couronnement de Pierre II de Courtenay, manuscrit BnF Latin 4915.",
+      "justification": "Miniature médiévale, manuscrit BnF.",
+      "licence": "Public domain",
+      "archive": "outils/v29-archive-lot104/v-pierre-ii-de-courtenay.webp.b64",
+      "dimensions": [
+        960,
+        600
+      ]
+    },
+    {
+      "n": 38,
+      "fichier": "v-pierre-jules-hetzel.webp",
+      "titre": "Pierre-Jules Hetzel",
+      "commons": "Pierre-Jules Hetzel - photographie Nadar.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Pierre-Jules_Hetzel_-_photographie_Nadar.jpg",
+      "auteur": "Nadar",
+      "lot": 55,
+      "sha256": "87b980f78cd3191e56653031b3045436514039f1134019c18796f904ef2d5cd3",
+      "credit_source": "https://www.expertissim.com/hetzel-pierre-jules-1814-1886-photographie-par-nadar-12150454",
+      "description": "Pierre-Jules Hetzel photographié par Nadar, vers 1875.",
+      "legende": "Portrait photographique de Pierre-Jules Hetzel par Nadar, vers 1875.",
+      "justification": "Photographe mort en 1910.",
+      "licence": "Public domain",
+      "archive": "outils/v29-archive-lot104/v-pierre-jules-hetzel.webp.b64",
+      "dimensions": [
+        960,
+        600
+      ]
+    },
+    {
+      "n": 39,
+      "fichier": "v-pinocchio.webp",
+      "titre": "Pinocchio",
+      "commons": "Pinocchio.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Pinocchio.jpg",
+      "auteur": "Enrico Mazzanti (1852-1910)",
+      "lot": 55,
+      "sha256": "6cdd1892b609bb47483ab63fc9173906ab947671c19e63a88b4cfb416101f333",
+      "credit_source": "http://www.linguaggioglobale.com/Pinocchio/menu_pinocchio.htm",
+      "description": "Pinocchio by Enrico Mazzanti (1852-1910) - the first illustrator (1883) of  Le avventure di Pinocchio. Storia di un burattino  - colored by Daniel DONNA",
+      "legende": "Pinocchio dans une illustration d’Enrico Mazzanti pour la première édition de 1883 du roman de Collodi ; pas une adaptation moderne.",
+      "justification": "Illustrateur 1852–1910, première édition de 1883.",
+      "licence": "Public domain",
+      "archive": "outils/v29-archive-lot104/v-pinocchio.webp.b64",
+      "dimensions": [
+        960,
+        600
+      ]
+    },
+    {
+      "n": 40,
+      "fichier": "v-pocahontas.webp",
+      "titre": "Pocahontas",
+      "commons": "Pocahontas by Simon van de Passe (1616).png",
+      "source": "https://commons.wikimedia.org/wiki/File:Pocahontas_by_Simon_van_de_Passe_(1616).png",
+      "auteur": "Simon van de Passe",
+      "lot": 55,
+      "sha256": "af61b77a070617038c604f4b6ca50460f98c3748c9e2ef298abd6505324123b1",
+      "credit_source": "National Portrait Gallery, Smithsonian Institution\n \n   Image description  \n  Image file   \n \n\n  \n        \n \n This  is a      retouched picture     , which means that it has been digitally altered from its original version. Modifications:  contrast enhanced .  Modifications made by  Wikipetzi . The original can be found here:  National Portrait Gallery .",
+      "description": "Engraved portrait of Matoaks or Rebecka, the Native American woman better known as  Pocahontas , made in 1616 during her trip in England, where she died shortly after. It is the only known representation of her made during her lifetime.\n  It is believed that Simon van de Passe (1595-1647), the Dutch engraver, sketched her likeness in an actual sitting, then created the engraving for the Virginia Company to use in their publicity campaign. This is the  closest we'll ever get to knowing what Pocahontas looked like. […] The clothes that Pocahontas is wearing in the portrait are meant to show how well integrated she was into English life in order to reassure investors that the natives could be made to adopt English ways.  — Kevin Miller, in:  Miller, Kevin (2018).  Portraits .  Pocahontas Lives! .",
+      "legende": "Portrait gravé de Pocahontas, dite Matoaka ou Rebecca, par Simon van de Passe en 1616.",
+      "justification": "Gravure de 1616, Smithsonian Institution.",
+      "licence": "Public domain",
+      "archive": "outils/v29-archive-lot104/v-pocahontas.webp.b64",
+      "dimensions": [
+        960,
+        600
+      ]
+    },
+    {
+      "n": 41,
+      "fichier": "v-robert-guiscard.webp",
+      "titre": "Robert Guiscard",
+      "commons": "Robert Guiscard (by Merry-Joseph Blondel).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Robert_Guiscard_(by_Merry-Joseph_Blondel).jpg",
+      "auteur": "Merry-Joseph Blondel",
+      "lot": 55,
+      "sha256": "54469dbe780d54e87846ee5c3614b3a4f6809a44ec2c954e3937906c4525600e",
+      "credit_source": "http://www.palermoviva.it/una-via-al-giorno-via-roberto-il-guiscardo/",
+      "description": "Imaginary portrait of Robert Guiscard by Merry-Joseph Blondel (1781–1853)",
+      "legende": "Portrait imaginé de Robert Guiscard par Merry-Joseph Blondel, plusieurs siècles après sa vie.",
+      "justification": "Peintre 1781–1853.",
+      "licence": "Public domain",
+      "archive": "outils/v29-archive-lot104/v-robert-guiscard.webp.b64",
+      "dimensions": [
+        960,
+        600
+      ]
+    },
+    {
+      "n": 42,
+      "fichier": "v-sarah-bernhardt.webp",
+      "titre": "Sarah Bernhardt",
+      "commons": "Sarah Bernhardt, par Nadar, 1864.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Sarah_Bernhardt,_par_Nadar,_1864.jpg",
+      "auteur": "Nadar",
+      "lot": 55,
+      "sha256": "8125841fa611fd179d3cbdd5f5122f0b305dc106549c517371a08f509c738377",
+      "credit_source": "The Getty Center, Object 45995 \n \n \n  \n      \n \n  This image was taken from the  Getty Research Institute 's  Open Content Program , which states the following regarding their assessment that  no known copyright restrictions  exist: \n  Open content images are digital surrogates of works of art that are in the Getty's collections and in the public domain, for which we hold all rights, or for which we are not aware of any rights restrictions.  \n While the Getty Research Institute cannot make an absolute statement on the copyright status of a given image, \"Open content images can be used for any purpose without first seeking permission from the Getty.\"\n  More information can be found at  http://www.getty.edu/about/opencontent.html . No known copyright restrictions  No restrictions  http://www.getty.edu/about/opencontent.html  false",
+      "description": "Félix Nadar  (1820-1910); French actress  Sarah Bernhardt  (1844-1923) around 1864 (8 5/16 x 6 3/8 in).",
+      "legende": "Sarah Bernhardt photographiée vers 1864 par Félix Nadar, collection Getty.",
+      "justification": "Photographe mort en 1910.",
+      "licence": "Public domain",
+      "archive": "outils/v29-archive-lot104/v-sarah-bernhardt.webp.b64",
+      "dimensions": [
+        960,
+        600
+      ]
+    },
+    {
+      "n": 43,
+      "fichier": "v-saturn-v.webp",
+      "titre": "Saturn V",
+      "commons": "Apollo 4 Saturn V, s67-50531.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Apollo_4_Saturn_V,_s67-50531.jpg",
+      "auteur": "NASA",
+      "lot": 55,
+      "sha256": "6666c1411c8ef75b9430a74e7f9cc11be77da103cc44ddf765f21ce33ced7610",
+      "credit_source": "High-resolution image  from  Apollo Image Archive",
+      "description": "Early morning view on  November 9 ,  1967  of Pad A, Launch Complex 39,  Kennedy Space Center , showing  Apollo 4   Saturn V  (Spacecraft 017/Saturn 501) prior to launch later that day. This was the first launch of the Saturn V.",
+      "legende": "Fusée Saturn V sur son pas de tir avant le lancement d’Apollo 4, novembre 1967.",
+      "justification": "Photographie NASA, Apollo Image Archive.",
+      "licence": "Public domain",
+      "archive": "outils/v29-archive-lot104/v-saturn-v.webp.b64",
+      "dimensions": [
+        960,
+        600
+      ]
+    },
+    {
+      "n": 44,
+      "fichier": "v-semeru.webp",
+      "titre": "Semeru",
+      "commons": "Semeru.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Semeru.jpg",
+      "auteur": "Thomas J. Casadevall,  USGS",
+      "lot": 55,
+      "sha256": "ef84037be364ae5e41bfbbd91260a166e5b63636aaebe8e5036075bd96cf3df7",
+      "credit_source": "Smithsonian - Global Volcanism Program",
+      "description": "Semeru  volcano, Java, Indonesia. View from the south-east.",
+      "legende": "Volcan Semeru à Java, photographié depuis le sud-est.",
+      "justification": "Photographie Thomas J. Casadevall, USGS, Smithsonian Global Volcanism Program.",
+      "licence": "Public domain",
+      "archive": "outils/v29-archive-lot104/v-semeru.webp.b64",
+      "dimensions": [
+        960,
+        600
+      ]
+    },
+    {
+      "n": 45,
+      "fichier": "v-terreur-blanche-de-1815.webp",
+      "titre": "Terreur blanche de 1815",
+      "commons": "Terreur blanche (1815) par Cordova.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Terreur_blanche_(1815)_par_Cordova.jpg",
+      "auteur": "Fernand Pelez de Cordova (1820-1899)",
+      "lot": 55,
+      "sha256": "4f2bf97f5692ef6be562ffcd9d489e1f8270b8bd6f72e01963adedd220471d88",
+      "credit_source": "Musée Carnavalet  https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/de-cordova-episode-de-ka-terreur-blanche-1815#infos-principales",
+      "description": "Episode de la Terreur blanche (1815) . Estampe reproduisant une huile sur toile.",
+      "legende": "Représentation historique de la Terreur blanche par Fernand Pelez de Cordova, conservée au musée Carnavalet.",
+      "justification": "Artiste 1820–1899 ; estampe reproduisant son tableau.",
+      "licence": "Public domain",
+      "archive": "outils/v29-archive-lot104/v-terreur-blanche-de-1815.webp.b64",
+      "dimensions": [
+        960,
+        600
+      ]
+    },
+    {
+      "n": 46,
+      "fichier": "v-theophraste-renaudot.webp",
+      "titre": "Théophraste Renaudot",
+      "commons": "Theophraste Renaudot.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Theophraste_Renaudot.jpg",
+      "auteur": "Unknown author Unknown author",
+      "lot": 55,
+      "sha256": "ed452c0187da892b1ccb460f5d5c37714fea16c0b4358990f0e2b49839f8b894",
+      "credit_source": "Recueil des Gazettes de l'année 1631  via  Gallica",
+      "description": "en:Théophraste Renaudot  (1586–1653)",
+      "legende": "Portrait gravé de Théophraste Renaudot, document ancien.",
+      "justification": "Gravure ancienne, recueil des Gazettes, Gallica.",
+      "licence": "Public domain",
+      "archive": "outils/v29-archive-lot104/v-theophraste-renaudot.webp.b64",
+      "dimensions": [
+        960,
+        600
+      ]
+    },
+    {
+      "n": 47,
+      "fichier": "v-thomas-jefferson.webp",
+      "titre": "Thomas Jefferson",
+      "commons": "Official Presidential portrait of Thomas Jefferson (by Rembrandt Peale, 1800).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Official_Presidential_portrait_of_Thomas_Jefferson_(by_Rembrandt_Peale,_1800).jpg",
+      "auteur": "Rembrandt Peale",
+      "lot": 55,
+      "sha256": "4097184001a502366c4cb39e8ff102c6fccc5f47fe7953c44207794668ed0c6d",
+      "credit_source": "https://www.whitehousehistory.org/galleries/presidential-portraits",
+      "description": "Official Presidential portrait of Thomas Jefferson",
+      "legende": "Portrait officiel de Thomas Jefferson peint par Rembrandt Peale en 1800.",
+      "justification": "Peintre mort en 1860, White House Historical Association.",
+      "licence": "Public domain",
+      "archive": "outils/v29-archive-lot104/v-thomas-jefferson.webp.b64",
+      "dimensions": [
+        960,
+        600
+      ]
+    },
+    {
+      "n": 48,
+      "fichier": "v-uther-pendragon.webp",
+      "titre": "Uther Pendragon",
+      "commons": "Pyle Uther Pendragon.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Pyle_Uther_Pendragon.jpg",
+      "auteur": "Howard Pyle",
+      "lot": 55,
+      "sha256": "2040d5a9e839eb546454bb2330c39d248653f64d4be87581edd625b34282bdac",
+      "credit_source": "Scanned from  The Story of King Arthur and His Knights  by  Howard Pyle , Charles Scribners, 1903.",
+      "description": "Uther Pendragon, father of King Arthur, by Howard Pyle, from  The Story of King Arthur and His Knights  by Howard Pyle, Charles Scribners, New York, 1903.",
+      "legende": "Uther Pendragon, roi légendaire et père du roi Arthur, dans une illustration originale de Howard Pyle.",
+      "justification": "Illustrateur mort en 1911, ouvrage publié au début du XXe siècle.",
+      "licence": "Public domain",
+      "archive": "outils/v29-archive-lot104/v-uther-pendragon.webp.b64",
+      "dimensions": [
+        960,
+        600
+      ]
+    },
+    {
+      "n": 49,
+      "fichier": "v-vortigern.webp",
+      "titre": "Vortigern",
+      "commons": "Cotton Claudius B VII f.224 Merlin Vortigern.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Cotton_Claudius_B_VII_f.224_Merlin_Vortigern.jpg",
+      "auteur": "Unknown illustrator. Per Nigel Morgan Survey, probably London, 1250 or earlier. Style of Matthew Paris, but not him.",
+      "lot": 55,
+      "sha256": "a258dae7a83309c926a9c0324c113ca388790bc88a6bd7c59ce2ade8a3b37954",
+      "credit_source": "http://www.vortigernstudies.org.uk/artlit/image1.htm",
+      "description": "Merlin reads his prophecies to King Vortigern. British Library MS Cotton Claudius B VII f.224, Geoffrey of Monmouth's  Prophetiae Merlini .",
+      "legende": "Merlin annonçant ses prophéties au roi Vortigern, miniature du manuscrit Cotton Claudius B VII conservé à la British Library.",
+      "justification": "Manuscrit médiéval, vers 1250 ou antérieur.",
+      "licence": "Public domain",
+      "archive": "outils/v29-archive-lot104/v-vortigern.webp.b64",
+      "dimensions": [
+        960,
+        600
+      ]
+    },
+    {
+      "n": 50,
+      "fichier": "v-walter-crane.webp",
+      "titre": "Walter Crane",
+      "commons": "Walter crane small.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Walter_crane_small.jpg",
+      "auteur": "Frederick Hollyer",
+      "lot": 55,
+      "sha256": "b45f03b7735f20e65e77f2b6660d839034d6f477ee749623c41b4f8b3fc8a7ea",
+      "credit_source": "Portraits of Many Persons of Note , 1886 (Based on image at  http://www.vam.ac.uk/images/image/9059-popup.html )",
+      "description": "Photograph of illustrator, designer and painter,  Walter Crane  (1845-1915). Detail of photo by  Frederick Hollyer  (1837-1933) Platinum print Width 14.5 cm x height 10.3 cm Victoria & Albert Museum Museum no. 7725-1938 Given by Eleanor M. Hollyer, 1938.",
+      "legende": "Portrait photographique de Walter Crane par Frederick Hollyer, publié en 1886.",
+      "justification": "Photographe 1838–1933 ; publication 1886.",
+      "licence": "Public domain",
+      "archive": "outils/v29-archive-lot104/v-walter-crane.webp.b64",
+      "dimensions": [
+        960,
+        600
+      ]
+    },
+    {
+      "n": 51,
+      "fichier": "v-yuki-onna.webp",
+      "titre": "Yuki-onna",
+      "commons": "Suushi Yuki-onna.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Suushi_Yuki-onna.jpg",
+      "auteur": "Sawaki Suushi (佐脇嵩之)",
+      "lot": 55,
+      "sha256": "b259fb2551a3408310ab4eba69f9237282a2bbbeee0210a4e8ec0a129d3961fd",
+      "credit_source": "scanned from    ISBN     4-3360-4187-3 .",
+      "description": "Yuki-onna  ( 雪女 , the snow woman) from the  Hyakkai-Zukan  (百怪図巻)",
+      "legende": "Yuki-onna, femme des neiges du folklore japonais, dessinée par Sawaki Sūshi dans le Hyakkai Zukan.",
+      "justification": "Œuvre japonaise du XVIIIe siècle, artiste mort en 1772.",
+      "licence": "Public domain",
+      "archive": "outils/v29-archive-lot104/v-yuki-onna.webp.b64",
+      "dimensions": [
+        960,
+        600
+      ]
+    },
+    {
+      "n": 52,
+      "fichier": "v-robinson-crusoe.webp",
+      "titre": "Robinson Crusoé",
+      "commons": "Robinson Crusoe 1719 1st edition.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Robinson_Crusoe_1719_1st_edition.jpg",
+      "auteur": "Unknown author Unknown author",
+      "lot": 55,
+      "sha256": "d6034109ee24ccf8a3ade2fb81f133f19604b61e7279c672c06442c2889c88f0",
+      "credit_source": "First edition of  Robinson Cruose",
+      "description": "Frontispiece of 1st edition of Robinson Cruose by Daniel Defoe from 1719. The artist who created the image is unknown but the engravers are \"Clark & Pine\", eg. John Clark and John Pine",
+      "legende": "Frontispice et page de titre de la première édition de Robinson Crusoé, par Daniel Defoe (1719).",
+      "justification": "Édition de 1719, illustration ancienne.",
+      "licence": "Public domain",
+      "archive": "outils/v29-archive-lot104/v-robinson-crusoe.webp.b64",
+      "dimensions": [
+        960,
+        600
+      ]
+    },
+    {
+      "n": 53,
+      "fichier": "v-roman-de-renart.webp",
+      "titre": "Roman de Renart",
+      "commons": "Roman.de.renart.2.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Roman.de.renart.2.jpg",
+      "auteur": "Jacquemart Gielée",
+      "lot": 55,
+      "sha256": "38e82cfe4b39cf8a86c4ca7e441fe178888e4e211b4fca2b59a805563c138090",
+      "credit_source": "BNF, Paris, Ms fr. 1581f. 6v \n \n https://gallica.bnf.fr/ark:/12148/btv1b60009654/f22.item",
+      "description": "Jacquemart Giélée :  Renart le nouvel",
+      "legende": "Miniature du Renart le Nouvel, manuscrit médiéval du cycle du Roman de Renart.",
+      "justification": "Manuscrit médiéval BnF français 1581.",
+      "licence": "Public domain",
+      "archive": "outils/v29-archive-lot104/v-roman-de-renart.webp.b64",
+      "dimensions": [
+        960,
+        600
+      ]
+    }
+  ],
+  "stade": "49 candidats anciens ou gouvernementaux; visuels contrôlés, licence à confirmer via notice actuelle"
+}

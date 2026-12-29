@@ -1,0 +1,36 @@
+{
+  "statut": "contrôle isolé, non officiel",
+  "avant": {
+    "total": 4828,
+    "examines": 3622,
+    "school": 1993,
+    "schoolValid": 1993,
+    "viki": 2835,
+    "vikiValid": 1629
+  },
+  "apres": {
+    "total": 4828,
+    "examines": 3628,
+    "school": 1993,
+    "schoolValid": 1993,
+    "viki": 2835,
+    "vikiValid": 1635
+  },
+  "ajouts": 6,
+  "lots": {
+    "97": 6
+  },
+  "fichiers": [
+    "v-proche-orient.webp",
+    "v-troubadour.webp",
+    "v-hunter-cheval.webp",
+    "v-volkssturm.webp",
+    "v-bataille-d-alep.webp",
+    "v-premiere-guerre-de-tchetchenie.webp"
+  ],
+  "second_passage": 0,
+  "index_preexistant_preserve": true,
+  "compilation": false,
+  "test_tablette": false,
+  "sha256_index": "61cbbd5631d40f428156ef6bf0d74aaa24309b2f6650c86b6e4a39b64133ccfe"
+}

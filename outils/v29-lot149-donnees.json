@@ -1,0 +1,611 @@
+[
+  {
+    "titre": "Among Us",
+    "sub": "Jeu vidéo multijoueur",
+    "medium": "jeu",
+    "nodes": [
+      [
+        "Création",
+        "InnerSloth · 2018"
+      ],
+      [
+        "Genre",
+        "Déduction sociale"
+      ],
+      [
+        "Principe",
+        "Observer, discuter et coopérer"
+      ]
+    ],
+    "note": "Repères sur le jeu, sans reproduction de ses visuels.",
+    "source": "https://fr.vikidia.org/wiki/Among_Us"
+  },
+  {
+    "titre": "Astérix et Obélix",
+    "sub": "Bande dessinée historique et humoristique",
+    "medium": "bd",
+    "nodes": [
+      [
+        "Création",
+        "Goscinny et Uderzo · 1959"
+      ],
+      [
+        "Époque fictive",
+        "Gaule romaine"
+      ],
+      [
+        "Genre",
+        "Aventures et parodie historique"
+      ]
+    ],
+    "note": "L’univers est une fiction : il ne remplace pas l’histoire.",
+    "source": "https://fr.vikidia.org/wiki/Ast%C3%A9rix_et_Ob%C3%A9lix"
+  },
+  {
+    "titre": "Balthazar Picsou",
+    "sub": "Personnage de bande dessinée",
+    "medium": "bd",
+    "nodes": [
+      [
+        "Création",
+        "Carl Barks · 1947"
+      ],
+      [
+        "Support",
+        "BD et animation"
+      ],
+      [
+        "Thème",
+        "Aventures et rapport à l’argent"
+      ]
+    ],
+    "note": "Personnage fictif ; aucun dessin du personnage reproduit.",
+    "source": "https://fr.vikidia.org/wiki/Balthazar_Picsou"
+  },
+  {
+    "titre": "Beyblade",
+    "sub": "Manga et univers de jeu",
+    "medium": "bd",
+    "nodes": [
+      [
+        "Création",
+        "Takao Aoki"
+      ],
+      [
+        "Premier manga",
+        "2001"
+      ],
+      [
+        "Support",
+        "Manga, animation et jeu de toupies"
+      ]
+    ],
+    "note": "Repères documentaires, sans reproduire logos ni jouets.",
+    "source": "https://fr.vikidia.org/wiki/Beyblade"
+  },
+  {
+    "titre": "Bob l'éponge",
+    "sub": "Série d’animation américaine",
+    "medium": "film",
+    "nodes": [
+      [
+        "Création",
+        "Stephen Hillenburg"
+      ],
+      [
+        "Début",
+        "1999"
+      ],
+      [
+        "Genre",
+        "Comédie dans un monde marin fictif"
+      ]
+    ],
+    "note": "Les aventures sont imaginaires.",
+    "source": "https://fr.vikidia.org/wiki/Bob_l%27%C3%A9ponge"
+  },
+  {
+    "titre": "Brawl Stars",
+    "sub": "Jeu vidéo pour appareils mobiles",
+    "medium": "jeu",
+    "nodes": [
+      [
+        "Studio",
+        "Supercell"
+      ],
+      [
+        "Format",
+        "Multijoueur"
+      ],
+      [
+        "Genre",
+        "Action et compétition"
+      ]
+    ],
+    "note": "Repères documentaires, sans reproduire le jeu.",
+    "source": "https://fr.vikidia.org/wiki/Brawl_Stars"
+  },
+  {
+    "titre": "Demon Slayer",
+    "sub": "Manga japonais",
+    "medium": "bd",
+    "nodes": [
+      [
+        "Autrice",
+        "Koyoharu Gotōge"
+      ],
+      [
+        "Publication",
+        "2016–2020"
+      ],
+      [
+        "Support",
+        "23 volumes puis adaptation animée"
+      ]
+    ],
+    "note": "Manga d’aventure fantastique ; repères documentaires.",
+    "source": "https://fr.vikidia.org/wiki/Demon_Slayer"
+  },
+  {
+    "titre": "Don Camillo",
+    "sub": "Personnage de fiction littéraire",
+    "medium": "livre",
+    "nodes": [
+      [
+        "Cadre",
+        "Village italien de Brescello"
+      ],
+      [
+        "Genre",
+        "Comédie sociale"
+      ],
+      [
+        "Adaptations",
+        "Récits puis cinéma"
+      ]
+    ],
+    "note": "Les personnages sont fictifs ; Brescello existe réellement.",
+    "source": "https://fr.vikidia.org/wiki/Don_Camillo"
+  },
+  {
+    "titre": "Dragon Ball Z",
+    "sub": "Série d’animation japonaise",
+    "medium": "film",
+    "nodes": [
+      [
+        "Origine",
+        "Manga d’Akira Toriyama"
+      ],
+      [
+        "Production",
+        "Tōei Animation"
+      ],
+      [
+        "Genre",
+        "Aventures fantastiques"
+      ]
+    ],
+    "note": "Repères documentaires, sans reproduction des personnages.",
+    "source": "https://fr.vikidia.org/wiki/DBZ"
+  },
+  {
+    "titre": "Dune (roman)",
+    "sub": "Roman de science-fiction",
+    "medium": "livre",
+    "nodes": [
+      [
+        "Auteur",
+        "Frank Herbert"
+      ],
+      [
+        "Publication",
+        "1965"
+      ],
+      [
+        "Thèmes",
+        "Écologie, pouvoir et ressources"
+      ]
+    ],
+    "note": "Le récit se déroule dans un univers fictif.",
+    "source": "https://fr.vikidia.org/wiki/Dune_roman"
+  },
+  {
+    "titre": "Fahrenheit 451",
+    "sub": "Roman d’anticipation",
+    "medium": "livre",
+    "nodes": [
+      [
+        "Auteur",
+        "Ray Bradbury"
+      ],
+      [
+        "Publication",
+        "1953"
+      ],
+      [
+        "Thèmes",
+        "Censure et liberté de lire"
+      ]
+    ],
+    "note": "Une fiction dystopique invite à réfléchir sur la société.",
+    "source": "https://fr.vikidia.org/wiki/Fahrenheit_451"
+  },
+  {
+    "titre": "Fortnite (jeu vidéo)",
+    "sub": "Jeu vidéo en ligne",
+    "medium": "jeu",
+    "nodes": [
+      [
+        "Studio",
+        "Epic Games"
+      ],
+      [
+        "Lancement",
+        "2017"
+      ],
+      [
+        "Formats",
+        "Survie, création et jeu collectif"
+      ]
+    ],
+    "note": "Repères documentaires, sans reproduction d’éléments du jeu.",
+    "source": "https://fr.vikidia.org/wiki/Fortnite_%28jeu_vid%C3%A9o%29"
+  },
+  {
+    "titre": "Jurassic World",
+    "sub": "Film de science-fiction",
+    "medium": "film",
+    "nodes": [
+      [
+        "Réalisation",
+        "Colin Trevorrow"
+      ],
+      [
+        "Sortie",
+        "2015"
+      ],
+      [
+        "Genre",
+        "Aventure et science-fiction"
+      ]
+    ],
+    "note": "Les dinosaures du film relèvent de la fiction cinématographique.",
+    "source": "https://fr.vikidia.org/wiki/Jurassic_World"
+  },
+  {
+    "titre": "Kirikou",
+    "sub": "Personnage de film d’animation",
+    "medium": "film",
+    "nodes": [
+      [
+        "Création",
+        "Michel Ocelot"
+      ],
+      [
+        "Premier film",
+        "1998"
+      ],
+      [
+        "Genre",
+        "Conte animé"
+      ]
+    ],
+    "note": "Le village et le héros appartiennent à un récit imaginaire.",
+    "source": "https://fr.vikidia.org/wiki/Kirikou"
+  },
+  {
+    "titre": "La Rose de Versailles",
+    "sub": "Manga historique japonais",
+    "medium": "bd",
+    "nodes": [
+      [
+        "Autrice",
+        "Riyoko Ikeda"
+      ],
+      [
+        "Publication",
+        "1972"
+      ],
+      [
+        "Contexte",
+        "Fin de l’Ancien Régime en France"
+      ]
+    ],
+    "note": "Les événements historiques se mêlent à des personnages fictifs.",
+    "source": "https://fr.vikidia.org/wiki/La_Rose_de_Versailles"
+  },
+  {
+    "titre": "Le Cheval et son écuyer",
+    "sub": "Roman de littérature fantastique",
+    "medium": "livre",
+    "nodes": [
+      [
+        "Auteur",
+        "C. S. Lewis"
+      ],
+      [
+        "Publication",
+        "1954"
+      ],
+      [
+        "Cycle",
+        "Le Monde de Narnia"
+      ]
+    ],
+    "note": "Repères sur l’ouvrage, sans reproduire sa couverture.",
+    "source": "https://fr.vikidia.org/wiki/Le_Cheval_et_son_%C3%A9cuyer"
+  },
+  {
+    "titre": "Le Tour de Gaule d'Astérix",
+    "sub": "Album de bande dessinée",
+    "medium": "bd",
+    "nodes": [
+      [
+        "Auteurs",
+        "Goscinny et Uderzo"
+      ],
+      [
+        "Album",
+        "5e de la série · 1965"
+      ],
+      [
+        "Genre",
+        "Voyage et humour historique"
+      ]
+    ],
+    "note": "Le récit est fictif ; il ne constitue pas un document antique.",
+    "source": "https://fr.vikidia.org/wiki/Le_Tour_de_Gaule_d%27Ast%C3%A9rix"
+  },
+  {
+    "titre": "Les Aventures de Tintin",
+    "sub": "Série de bandes dessinées",
+    "medium": "bd",
+    "nodes": [
+      [
+        "Créateur",
+        "Hergé · 1929"
+      ],
+      [
+        "Genre",
+        "Aventures"
+      ],
+      [
+        "Thèmes",
+        "Voyages et enquêtes"
+      ]
+    ],
+    "note": "Repères documentaires, sans reproduction des planches.",
+    "source": "https://fr.vikidia.org/wiki/Les_Aventures_de_Tintin"
+  },
+  {
+    "titre": "Les Schtroumpfs",
+    "sub": "Série de bandes dessinées belges",
+    "medium": "bd",
+    "nodes": [
+      [
+        "Créateur",
+        "Peyo"
+      ],
+      [
+        "Support",
+        "BD et animation"
+      ],
+      [
+        "Genre",
+        "Contes, humour et aventure"
+      ]
+    ],
+    "note": "Peuple imaginaire ; aucun dessin des personnages reproduit.",
+    "source": "https://fr.vikidia.org/wiki/Les_Schtroumpfs"
+  },
+  {
+    "titre": "Les Simpson",
+    "sub": "Série d’animation américaine",
+    "medium": "film",
+    "nodes": [
+      [
+        "Diffusion",
+        "Depuis 1989"
+      ],
+      [
+        "Genre",
+        "Comédie et satire"
+      ],
+      [
+        "Thème",
+        "Vie familiale et société"
+      ]
+    ],
+    "note": "La série est une fiction humoristique.",
+    "source": "https://fr.vikidia.org/wiki/Les_Simpson"
+  },
+  {
+    "titre": "Mario",
+    "sub": "Personnage de jeu vidéo",
+    "medium": "jeu",
+    "nodes": [
+      [
+        "Créateur",
+        "Shigeru Miyamoto"
+      ],
+      [
+        "Éditeur",
+        "Nintendo"
+      ],
+      [
+        "Supports",
+        "Jeux de plateforme et de course"
+      ]
+    ],
+    "note": "Repères documentaires, sans reproduction du personnage.",
+    "source": "https://fr.vikidia.org/wiki/Mario"
+  },
+  {
+    "titre": "Pif Gadget",
+    "sub": "Magazine français de bande dessinée",
+    "medium": "bd",
+    "nodes": [
+      [
+        "Création",
+        "1969"
+      ],
+      [
+        "Public",
+        "Jeunesse"
+      ],
+      [
+        "Particularité",
+        "Histoires complètes et gadget"
+      ]
+    ],
+    "note": "Repères sur le magazine, sans reproduction de couverture.",
+    "source": "https://fr.vikidia.org/wiki/Pif_Gadget"
+  },
+  {
+    "titre": "Pokémon",
+    "sub": "Ensemble d’œuvres et de jeux",
+    "medium": "jeu",
+    "nodes": [
+      [
+        "Créateur",
+        "Satoshi Tajiri"
+      ],
+      [
+        "Origine",
+        "Jeux vidéo japonais"
+      ],
+      [
+        "Supports",
+        "Jeux, cartes et animation"
+      ]
+    ],
+    "note": "Les créatures sont imaginaires ; aucun visuel reproduit.",
+    "source": "https://fr.vikidia.org/wiki/Pok%C3%A9mon"
+  },
+  {
+    "titre": "Roblox",
+    "sub": "Plateforme de création et de jeux en ligne",
+    "medium": "jeu",
+    "nodes": [
+      [
+        "Lancement",
+        "2006"
+      ],
+      [
+        "Création",
+        "Expériences proposées par les utilisateurs"
+      ],
+      [
+        "Format",
+        "Jeux en ligne"
+      ]
+    ],
+    "note": "Repères documentaires, sans reproduction d’interface.",
+    "source": "https://fr.vikidia.org/wiki/Rainbow_friends"
+  },
+  {
+    "titre": "Super Mario Kart",
+    "sub": "Jeu vidéo de course",
+    "medium": "jeu",
+    "nodes": [
+      [
+        "Éditeur",
+        "Nintendo"
+      ],
+      [
+        "Sortie initiale",
+        "1992"
+      ],
+      [
+        "Console",
+        "Super Nintendo"
+      ]
+    ],
+    "note": "Repères historiques, sans reproduction des circuits.",
+    "source": "https://fr.vikidia.org/wiki/Super_Mario_Kart"
+  },
+  {
+    "titre": "Superman",
+    "sub": "Personnage de comics",
+    "medium": "bd",
+    "nodes": [
+      [
+        "Support",
+        "Bande dessinée américaine"
+      ],
+      [
+        "Genre",
+        "Super-héros"
+      ],
+      [
+        "Adaptations",
+        "Films, séries et animation"
+      ]
+    ],
+    "note": "Personnage de fiction ; aucun visuel du héros reproduit.",
+    "source": "https://fr.vikidia.org/wiki/Superman_%28homonymie%29"
+  },
+  {
+    "titre": "The Legend of Zelda",
+    "sub": "Série de jeux vidéo d’aventure",
+    "medium": "jeu",
+    "nodes": [
+      [
+        "Éditeur",
+        "Nintendo"
+      ],
+      [
+        "Genre",
+        "Aventure et exploration"
+      ],
+      [
+        "Univers",
+        "Fantastique"
+      ]
+    ],
+    "note": "Repères documentaires, sans reproduction de cartes ou personnages.",
+    "source": "https://fr.vikidia.org/wiki/The_Legend_of_Zelda"
+  },
+  {
+    "titre": "Tom et Jerry",
+    "sub": "Série de courts métrages d’animation",
+    "medium": "film",
+    "nodes": [
+      [
+        "Début",
+        "1940"
+      ],
+      [
+        "Genre",
+        "Comédie visuelle"
+      ],
+      [
+        "Support",
+        "Cinéma puis télévision"
+      ]
+    ],
+    "note": "Personnages fictifs ; aucun dessin reproduit.",
+    "source": "https://fr.vikidia.org/wiki/Tom_et_Jerry"
+  },
+  {
+    "titre": "Yoshi",
+    "sub": "Personnage de jeu vidéo",
+    "medium": "jeu",
+    "nodes": [
+      [
+        "Apparition",
+        "1990"
+      ],
+      [
+        "Création",
+        "Shigefumi Hino"
+      ],
+      [
+        "Support",
+        "Jeux Nintendo"
+      ]
+    ],
+    "note": "Repères documentaires, sans reproduction du personnage.",
+    "source": "https://fr.vikidia.org/wiki/Yoshi"
+  }
+]

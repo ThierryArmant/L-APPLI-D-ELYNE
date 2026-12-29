@@ -1,0 +1,69 @@
+name: V29 - Correction photo de lave approuvee par Claude
+on:
+  push:
+    branches: [gpt-v29-controle-integration-53-56]
+    paths: ['.github/workflows/v29-correction-lave.yml']
+permissions:
+  contents: write
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Remplacer une seule image sous condition
+        run: |
+          set -euo pipefail
+          git fetch --no-tags --depth=1 origin 230dfcc408949bbeb33342bbda3584a5c836bda9
+          node outils/v29-lot56-audit.cjs > /tmp/avant.json
+          python - <<'PY'
+          import json,hashlib,base64,subprocess,copy
+          from pathlib import Path
+          key='livret-volcans-coulee.webp'
+          oldsha='9812c6f36d03aac68ffe8e57e9e58c8ed0c9410a8a7e5155119b843f5cbb4621'
+          newsha='4c242d8052dcf80b1abfb5957229d0269ade8b27ca659dfa8b04e2aa9a4f61c9'
+          ip=Path('cartes/index.json')
+          idx=json.loads(ip.read_text())
+          before=copy.deepcopy(idx)
+          matches=[i for i,row in enumerate(idx['images']) if row['fichier']==key]
+          assert len(matches)==1
+          i=matches[0];row=idx['images'][i]
+          assert row['sha256']==oldsha and row['pack']=='livret-v29-lot37-016.json',row
+          assert not any(x.get('sha256')==newsha for x in idx['images'])
+          pp=Path('cartes/packs')/row['pack']
+          pack=json.loads(pp.read_text());oldpack=copy.deepcopy(pack)
+          assert hashlib.sha256(base64.b64decode(pack['images'][key],validate=True)).hexdigest()==oldsha
+          b64=subprocess.check_output(['git','show','230dfcc408949bbeb33342bbda3584a5c836bda9:outils/v29-lot68-inspection/'+key+'.b64']).decode().strip()
+          raw=base64.b64decode(b64,validate=True)
+          assert raw[:4]==b'RIFF' and raw[8:12]==b'WEBP' and hashlib.sha256(raw).hexdigest()==newsha
+          row.update(source='https://www.usgs.gov/media/images/kilauea-volcano-drone-over-lava-channel',licence='Public domain',auteur='USGS / Hawaiian Volcano Observatory',credit='Coulée incandescente du Kīlauea vue par drone, 2 juillet 2018 — USGS / Hawaiian Volcano Observatory — Domaine public : https://www.usgs.gov/media/images/kilauea-volcano-drone-over-lava-channel — Photographie documentaire, mise à l’échelle.',sha256=newsha)
+          pack['images'][key]=b64
+          assert idx['images'][:i]==before['images'][:i] and idx['images'][i+1:]==before['images'][i+1:]
+          assert {k:v for k,v in idx.items() if k!='images'}=={k:v for k,v in before.items() if k!='images'}
+          assert {k:v for k,v in pack['images'].items() if k!=key}=={k:v for k,v in oldpack['images'].items() if k!=key}
+          assert {k:v for k,v in pack.items() if k!='images'}=={k:v for k,v in oldpack.items() if k!='images'}
+          ip.write_text(json.dumps(idx,ensure_ascii=False,indent=2)+'\n')
+          pp.write_text(json.dumps(pack,separators=(',',':'))+'\n')
+          report={'fichier':key,'accord_claude':'https://github.com/ThierryArmant/L-APPLI-D-ELYNE/issues/1#issuecomment-8161587030','source':row['source'],'licence':row['licence'],'ancien_sha256':oldsha,'nouveau_sha256':newsha,'empreinte_ancienne_verifiee':True,'autres_images_pack_preservees':len(pack['images'])-1,'legende_livret_inchangee':True,'compilation':False,'test_tablette':False}
+          Path('outils/v29-correction-lave.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
+          PY
+          node outils/v29-lot56-audit.cjs > /tmp/apres.json
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          a=json.loads(Path('/tmp/avant.json').read_text());b=json.loads(Path('/tmp/apres.json').read_text())
+          assert a==b and a['examines']==3445,a
+          p=Path('outils/v29-correction-lave.json');r=json.loads(p.read_text());r.update(avant=a,apres=b)
+          p.write_text(json.dumps(r,ensure_ascii=False,indent=2)+'\n')
+          print(r)
+          PY
+      - name: Sauvegarder exclusivement sur la branche de controle
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF_NAME" = gpt-v29-controle-integration-53-56
+          git add cartes/index.json cartes/packs/livret-v29-lot37-016.json outils/v29-correction-lave.json
+          git diff --cached --check
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "V29 : remplacement conditionnel de la photo de lave approuvee par Claude"
+          git push origin HEAD:refs/heads/gpt-v29-controle-integration-53-56

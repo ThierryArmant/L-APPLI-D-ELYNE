@@ -1,0 +1,44 @@
+[
+  {
+    "titre": "Gâteau de riz gluant",
+    "fichier": "v-gateau-de-riz-gluant.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Banh_chung_1.JPG",
+    "sha256": "107904e4c6cef8350ca86dffe2bcdab6f227f4a7d97cb44a036193a5cd7cdb77",
+    "caption": "Bánh chưng, gâteau vietnamien carré de riz gluant enveloppé de feuilles de dong"
+  },
+  {
+    "titre": "Dépression de l'Èbre",
+    "fichier": "v-depression-de-l-ebre.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Ebro_en_Escatr%C3%B3n.JPG",
+    "sha256": "50db907cc1b8d5f62ef7f75122576bc092f77b8252aab6f1741960cc0eefd459",
+    "caption": "Le fleuve Èbre et son paysage de vallée près d’Escatrón, Aragon"
+  },
+  {
+    "titre": "Country",
+    "fichier": "v-country.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Dolly_Parton_Tour_2011.jpg",
+    "sha256": "d32e53daf4b9ba5692163a87c0ca142117a4e99076f172cbe284ded81cd722a5",
+    "caption": "Dolly Parton en concert en 2011, chanteuse de musique country"
+  },
+  {
+    "titre": "Ballets russes",
+    "fichier": "v-ballets-russes.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Comoedia_Illustre_by_L._Bakst_01.jpg",
+    "sha256": "a43c4a68537ec7fed2ff6f9ac55d1dc4235d64fad405586b45d398dc6292a015",
+    "caption": "Programme historique des Ballets russes, costume dessiné par Léon Bakst pour Shéhérazade, 1910"
+  },
+  {
+    "titre": "Armée byzantine",
+    "fichier": "v-armee-byzantine.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Byzantine_Greek_Soldiers_Alexander_Manuscript.JPG",
+    "sha256": "1c755f81df71b06a82fa841844dbb8320eb107a27d5547448358a9cc07111d55",
+    "caption": "Miniature byzantine du XIVe siècle du Roman d’Alexandre, représentation médiévale de soldats"
+  },
+  {
+    "titre": "Charybde et Scylla",
+    "fichier": "v-charybde-et-scylla.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Scylla_Louvre_CA1341.jpg",
+    "sha256": "e0fb39c0931830ed202a430a6f7d5a84e8d95b669ee37339fd30de7ca0f100bd",
+    "caption": "Scylla, détail d’un cratère béotien à figures rouges, vers 450–425 avant notre ère"
+  }
+]

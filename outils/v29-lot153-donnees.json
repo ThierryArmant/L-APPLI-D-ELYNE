@@ -1,0 +1,530 @@
+[
+  {
+    "titre": "CBS",
+    "sub": "Réseau audiovisuel américain",
+    "medium": "media",
+    "nodes": [
+      [
+        "Création",
+        "1927, comme réseau de radio"
+      ],
+      [
+        "Télévision",
+        "Développement à partir de 1939"
+      ],
+      [
+        "Pays",
+        "États-Unis"
+      ]
+    ],
+    "note": "Repères documentaires, sans reproduire le logo ou l’interface.",
+    "source": "https://fr.vikidia.org/wiki/CBS"
+  },
+  {
+    "titre": "Chant de Ralliement",
+    "sub": "Hymne national du Cameroun",
+    "medium": "musique",
+    "nodes": [
+      [
+        "Pays",
+        "Cameroun"
+      ],
+      [
+        "Origine",
+        "École normale de Foulassi"
+      ],
+      [
+        "Fonction",
+        "Hymne national et symbole collectif"
+      ]
+    ],
+    "note": "Repères historiques uniquement ; aucune partition ni musique.",
+    "source": "https://fr.vikidia.org/wiki/Chant_de_Ralliement"
+  },
+  {
+    "titre": "Chant du départ",
+    "sub": "Chant de la Révolution française",
+    "medium": "musique",
+    "nodes": [
+      [
+        "Époque",
+        "1794"
+      ],
+      [
+        "Contexte",
+        "Révolution française"
+      ],
+      [
+        "Fonction",
+        "Chant patriotique historique"
+      ]
+    ],
+    "note": "Repères historiques uniquement ; aucune partition ni musique.",
+    "source": "https://fr.vikidia.org/wiki/Chant_du_d%C3%A9part"
+  },
+  {
+    "titre": "Dicoado",
+    "sub": "Dictionnaire collaboratif pour la jeunesse",
+    "medium": "livre",
+    "nodes": [
+      [
+        "Format",
+        "Dictionnaire en ligne"
+      ],
+      [
+        "Public",
+        "Adolescents"
+      ],
+      [
+        "Principe",
+        "Définitions écrites simplement"
+      ]
+    ],
+    "note": "Repères documentaires, sans reproduction de la mascotte.",
+    "source": "https://fr.vikidia.org/wiki/Le_Dico_des_Ados",
+    "medium_label": "Dictionnaire"
+  },
+  {
+    "titre": "Disney+",
+    "sub": "Service de vidéo à la demande",
+    "medium": "media",
+    "nodes": [
+      [
+        "Support",
+        "Plateforme numérique"
+      ],
+      [
+        "Contenu",
+        "Films et séries"
+      ],
+      [
+        "France",
+        "Lancement en 2020"
+      ]
+    ],
+    "note": "Repères documentaires, sans reproduire l’interface.",
+    "source": "https://fr.vikidia.org/wiki/Disney%2B"
+  },
+  {
+    "titre": "France Inter",
+    "sub": "Station française de radio publique",
+    "medium": "media",
+    "nodes": [
+      [
+        "Groupe",
+        "Radio France"
+      ],
+      [
+        "Support",
+        "Radio et diffusion numérique"
+      ],
+      [
+        "Programmes",
+        "Information et culture"
+      ]
+    ],
+    "note": "Repères sur la station, sans reprendre son logo.",
+    "source": "https://fr.vikidia.org/wiki/Radio_France"
+  },
+  {
+    "titre": "Gangnam Style",
+    "sub": "Chanson de musique populaire sud-coréenne",
+    "medium": "musique",
+    "nodes": [
+      [
+        "Interprète",
+        "Psy"
+      ],
+      [
+        "Sortie",
+        "2012"
+      ],
+      [
+        "Référence",
+        "Gangnam, quartier de Séoul"
+      ]
+    ],
+    "note": "Repères culturels uniquement ; ni musique, ni paroles, ni chorégraphie.",
+    "source": "https://fr.vikidia.org/wiki/Gangnam_style"
+  },
+  {
+    "titre": "Hymne national de la Slovénie",
+    "sub": "Un hymne issu d’un poème",
+    "medium": "musique",
+    "nodes": [
+      [
+        "Titre",
+        "Zdravljica"
+      ],
+      [
+        "Poète",
+        "France Prešeren"
+      ],
+      [
+        "Origine",
+        "Poème de 1844"
+      ]
+    ],
+    "note": "Repères historiques uniquement ; aucune partition ni musique.",
+    "source": "https://fr.vikidia.org/wiki/Hymne_national_de_la_Slov%C3%A9nie"
+  },
+  {
+    "titre": "La Congolaise",
+    "sub": "Hymne national de la République du Congo",
+    "medium": "musique",
+    "nodes": [
+      [
+        "Pays",
+        "République du Congo"
+      ],
+      [
+        "Fonction",
+        "Hymne national"
+      ],
+      [
+        "Rétablissement",
+        "1991"
+      ]
+    ],
+    "note": "Repères historiques uniquement ; aucune partition ni musique.",
+    "source": "https://fr.vikidia.org/wiki/La_Congolaise"
+  },
+  {
+    "titre": "Le Carnaval des animaux",
+    "sub": "Suite musicale de Camille Saint-Saëns",
+    "medium": "musique",
+    "nodes": [
+      [
+        "Compositeur",
+        "Camille Saint-Saëns"
+      ],
+      [
+        "Création",
+        "1886"
+      ],
+      [
+        "Genre",
+        "Suite musicale inspirée des animaux"
+      ]
+    ],
+    "note": "Repères sur l’œuvre, sans reproduire sa musique.",
+    "source": "https://fr.vikidia.org/wiki/Le_carnaval_des_animaux"
+  },
+  {
+    "titre": "Les Écologistes",
+    "sub": "Parti politique français",
+    "medium": "institution",
+    "nodes": [
+      [
+        "Origines",
+        "Les Verts · 1984"
+      ],
+      [
+        "Nom actuel",
+        "Les Écologistes depuis 2023"
+      ],
+      [
+        "Orientation",
+        "Écologie politique"
+      ]
+    ],
+    "note": "Repère civique neutre, sans logo ni message électoral.",
+    "source": "https://fr.vikidia.org/wiki/Les_%C3%89cologistes"
+  },
+  {
+    "titre": "Lutte ouvrière",
+    "sub": "Parti politique français",
+    "medium": "institution",
+    "nodes": [
+      [
+        "Création",
+        "1968"
+      ],
+      [
+        "Orientation",
+        "Extrême gauche"
+      ],
+      [
+        "Courant",
+        "Trotskisme"
+      ]
+    ],
+    "note": "Repère civique neutre, sans logo ni message électoral.",
+    "source": "https://fr.vikidia.org/wiki/Lutte_ouvri%C3%A8re"
+  },
+  {
+    "titre": "Wikipédia",
+    "sub": "Encyclopédie libre et collaborative",
+    "medium": "livre",
+    "nodes": [
+      [
+        "Fondation",
+        "2001"
+      ],
+      [
+        "Contributions",
+        "Rédaction collaborative"
+      ],
+      [
+        "Vérification",
+        "Sources et amélioration des articles"
+      ]
+    ],
+    "note": "Comme toute encyclopédie, ses articles se lisent avec esprit critique.",
+    "source": "https://wikimediafoundation.org/wikipedia25/",
+    "medium_label": "Encyclopédie"
+  },
+  {
+    "titre": "La Guerre des clans",
+    "sub": "Série de romans animaliers fantastiques",
+    "medium": "livre",
+    "nodes": [
+      [
+        "Signature",
+        "Erin Hunter"
+      ],
+      [
+        "Titre anglais",
+        "Warriors"
+      ],
+      [
+        "Genre",
+        "Aventures de chats fictifs"
+      ]
+    ],
+    "note": "Repères sur la saga, sans reproduction des couvertures.",
+    "source": "https://fr.vikidia.org/wiki/Guerre_des_clans"
+  },
+  {
+    "titre": "Dol Amroth",
+    "sub": "Lieu imaginaire de la Terre du Milieu",
+    "medium": "livre",
+    "nodes": [
+      [
+        "Auteur",
+        "J. R. R. Tolkien"
+      ],
+      [
+        "Type",
+        "Ville côtière fictive"
+      ],
+      [
+        "Œuvre",
+        "Le Seigneur des anneaux"
+      ]
+    ],
+    "note": "Repères littéraires ; pas de carte ou d’illustration de l’univers.",
+    "source": "https://fr.vikidia.org/wiki/Dol_Amroth"
+  },
+  {
+    "titre": "Erebor",
+    "sub": "Lieu imaginaire de la Terre du Milieu",
+    "medium": "livre",
+    "nodes": [
+      [
+        "Auteur",
+        "J. R. R. Tolkien"
+      ],
+      [
+        "Type",
+        "Montagne et royaume fictifs"
+      ],
+      [
+        "Œuvre",
+        "Le Hobbit"
+      ]
+    ],
+    "note": "Repère littéraire ; pas de représentation du lieu.",
+    "source": "https://fr.vikidia.org/wiki/Erebor"
+  },
+  {
+    "titre": "Gollum",
+    "sub": "Personnage de fiction littéraire",
+    "medium": "livre",
+    "nodes": [
+      [
+        "Auteur",
+        "J. R. R. Tolkien"
+      ],
+      [
+        "Autre nom",
+        "Sméagol"
+      ],
+      [
+        "Œuvres",
+        "Le Hobbit et Le Seigneur des anneaux"
+      ]
+    ],
+    "note": "Repère littéraire ; aucun dessin du personnage reproduit.",
+    "source": "https://fr.vikidia.org/wiki/Gollum"
+  },
+  {
+    "titre": "Minas Tirith",
+    "sub": "Ville fictive de la Terre du Milieu",
+    "medium": "livre",
+    "nodes": [
+      [
+        "Auteur",
+        "J. R. R. Tolkien"
+      ],
+      [
+        "Type",
+        "Capitale imaginaire du Gondor"
+      ],
+      [
+        "Œuvre",
+        "Le Seigneur des anneaux"
+      ]
+    ],
+    "note": "Repère littéraire ; pas de plan ou d’image de la ville.",
+    "source": "https://fr.vikidia.org/wiki/Minas_Tirith"
+  },
+  {
+    "titre": "Rohan (Terre du Milieu)",
+    "sub": "Royaume fictif de la Terre du Milieu",
+    "medium": "livre",
+    "nodes": [
+      [
+        "Auteur",
+        "J. R. R. Tolkien"
+      ],
+      [
+        "Type",
+        "Royaume imaginaire"
+      ],
+      [
+        "Œuvre",
+        "Le Seigneur des anneaux"
+      ]
+    ],
+    "note": "Repère littéraire ; aucune carte de l’univers reproduite.",
+    "source": "https://fr.vikidia.org/wiki/Rohan_%28Terre_du_Milieu%29"
+  },
+  {
+    "titre": "Royaume Champignon",
+    "sub": "Lieu fictif de jeu vidéo",
+    "medium": "jeu",
+    "nodes": [
+      [
+        "Créateur",
+        "Shigeru Miyamoto"
+      ],
+      [
+        "Univers",
+        "Série Mario de Nintendo"
+      ],
+      [
+        "Type",
+        "Royaume imaginaire"
+      ]
+    ],
+    "note": "Repères documentaires, sans reproduire le décor ou les personnages.",
+    "source": "https://fr.vikidia.org/wiki/Royaume_Champignon"
+  },
+  {
+    "titre": "Thingol",
+    "sub": "Personnage de fiction littéraire",
+    "medium": "livre",
+    "nodes": [
+      [
+        "Auteur",
+        "J. R. R. Tolkien"
+      ],
+      [
+        "Type",
+        "Roi elfe imaginaire"
+      ],
+      [
+        "Œuvre",
+        "Le Silmarillion"
+      ]
+    ],
+    "note": "Repère littéraire ; aucun dessin du personnage reproduit.",
+    "source": "https://fr.vikidia.org/wiki/Thingol"
+  },
+  {
+    "titre": "Triton (Les Royaumes de Feu)",
+    "sub": "Personnage de roman fantastique",
+    "medium": "livre",
+    "nodes": [
+      [
+        "Autrice",
+        "Tui T. Sutherland"
+      ],
+      [
+        "Œuvre",
+        "Les Royaumes de Feu"
+      ],
+      [
+        "Place",
+        "Deuxième cycle"
+      ]
+    ],
+    "note": "Repère littéraire ; aucun dessin du dragon reproduit.",
+    "source": "https://fr.vikidia.org/wiki/Triton_%28Les_Royaumes_de_Feu%29"
+  },
+  {
+    "titre": "Lune Claire",
+    "sub": "Personnage de roman fantastique",
+    "medium": "livre",
+    "nodes": [
+      [
+        "Série",
+        "Les Royaumes de Feu"
+      ],
+      [
+        "Place",
+        "Deuxième cycle"
+      ],
+      [
+        "Apparition",
+        "La Montagne de Jade"
+      ]
+    ],
+    "note": "Repère littéraire ; aucun dessin du dragon reproduit.",
+    "source": "https://fr.vikidia.org/wiki/Lune_Claire"
+  },
+  {
+    "titre": "Playmobil",
+    "sub": "Marque allemande de jouets",
+    "medium": "jouet",
+    "nodes": [
+      [
+        "Origine",
+        "Allemagne"
+      ],
+      [
+        "Concepteur",
+        "Hans Beck"
+      ],
+      [
+        "Format",
+        "Figurines et univers de jeu"
+      ]
+    ],
+    "note": "Repère culturel, sans reproduire les figurines ou le logo.",
+    "source": "https://fr.vikidia.org/wiki/Playmobil",
+    "medium_label": "Culture du jouet"
+  },
+  {
+    "titre": "Zorro",
+    "sub": "Personnage de fiction littéraire",
+    "medium": "livre",
+    "nodes": [
+      [
+        "Auteur",
+        "Johnston McCulley"
+      ],
+      [
+        "Première parution",
+        "1919"
+      ],
+      [
+        "Genre",
+        "Récit d’aventure"
+      ]
+    ],
+    "note": "Repères littéraires, sans reproduction de l’apparence du héros.",
+    "source": "https://fr.vikidia.org/wiki/Zorro"
+  }
+]

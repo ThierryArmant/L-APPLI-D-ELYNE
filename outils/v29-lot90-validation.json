@@ -1,0 +1,248 @@
+{
+  "lot": 90,
+  "valides": [
+    {
+      "titre": "Western",
+      "fichier": "v-western.webp",
+      "commons": "The Speed Maniac (1919) poster.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Speed_Maniac_(1919)_poster.jpg",
+      "licence": "Public domain",
+      "auteur": "H. C. Miner Litho Co.",
+      "licence_url": "",
+      "description": "This is a poster for the 1919 American silent Western film  The Speed Maniac .",
+      "credit_source": "https://www.imdb.com/title/tt0010725/mediaviewer/rm1159673600",
+      "attribution": "",
+      "statut": "controle_visuel_et_empreinte_ok",
+      "url_image": "https://upload.wikimedia.org/wikipedia/commons/5/5f/The_Speed_Maniac_%281919%29_poster.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "auteur_verifie": "H. C. Miner Litho Co.",
+      "licence_verifiee": "Public domain",
+      "licence_url_verifiee": "",
+      "dimensions_original": [
+        580,
+        880
+      ],
+      "dimensions": [
+        580,
+        880
+      ],
+      "sha256_original": "dcb938c9aa6c3f143c818495d31453fb4758e9e0a445e3f907ec61336f8effe5",
+      "sha256": "428e3214b2bb8d3dee67f8ad4459bb24404747915c4265940b37c95334f350c0",
+      "caption": "Affiche américaine du western muet The Speed Maniac (1919)."
+    },
+    {
+      "titre": "Cinéma muet",
+      "fichier": "v-cinema-muet.webp",
+      "commons": "Camera, motion picture (silent) (AM 1974.103.2-8).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Camera%2C_motion_picture_(silent)_(AM_1974.103.2-8).jpg",
+      "licence": "CC BY 4.0",
+      "auteur": "W Butcher & Sons Ltd",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "description": "Empire silent motion picture camera and case Camera used by Rudall Hayward to film Te Kooti's Trail, 1927 and the silent version of Rewi's Last Stand, 1925. brand name- Empire No 3 Cinematograph camera maker- W. Butcher and Sons Ltd. London maker (movement)- Prestwich Manfg Co. London date- circa 1910 camera type- cinematograph film type- 35mm number of lenses on camera- one (missing) film magazines- two camera body- camera with rectangular wooden body, and original leather case materials- brand name- Empire No 3 Cinematograph camera maker- W. Butcher and Sons Ltd. London maker (movement)- Prestwich Manfg Co. London date- circa 1910 camera type- cinematograph film type- 35mm number of lenses on camera- one (missing) film magazines- two camera body- camera with rectangular wooden body, and original leather case materials- mahogany, brass, aluminium, glass, leather, corduroy case- leather with brass fittings",
+      "credit_source": "API data  \n Catalogue record \n \n Photo",
+      "attribution": "Auckland Museum",
+      "statut": "controle_visuel_et_empreinte_ok",
+      "url_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Camera%2C_motion_picture_%28silent%29_%28AM_1974.103.2-8%29.jpg/960px-Camera%2C_motion_picture_%28silent%29_%28AM_1974.103.2-8%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "auteur_verifie": "W Butcher & Sons Ltd",
+      "licence_verifiee": "CC BY 4.0",
+      "licence_url_verifiee": "https://creativecommons.org/licenses/by/4.0",
+      "dimensions_original": [
+        960,
+        1279
+      ],
+      "dimensions": [
+        676,
+        900
+      ],
+      "sha256_original": "5b0ec1df335cb64a18a738076c7db201187224b824419127f204618f46a0a663",
+      "sha256": "2b49c2a5f44587ed1d33fe1f162c52852f4c27c9a54f0b60cdf449ae29e41e1b",
+      "caption": "Caméra de cinéma muet Empire, vers 1910, conservée à l'Auckland Museum."
+    },
+    {
+      "titre": "Freyja",
+      "fichier": "v-freyja.webp",
+      "commons": "Freyja.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Freyja.png",
+      "licence": "Public domain",
+      "auteur": "Johannes Gehrts (1855–1921)",
+      "licence_url": "",
+      "description": "Freyja with her cats.",
+      "credit_source": "https://archive.org/details/walhallgermanisc1888dahn/",
+      "attribution": "",
+      "statut": "controle_visuel_et_empreinte_ok",
+      "url_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Freyja.png/960px-Freyja.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "auteur_verifie": "Johannes Gehrts (1855–1921)",
+      "licence_verifiee": "Public domain",
+      "licence_url_verifiee": "",
+      "dimensions_original": [
+        960,
+        1183
+      ],
+      "dimensions": [
+        730,
+        900
+      ],
+      "sha256_original": "ec00d8c1f210479b41567b5ddaa3ec6bbc902d6c6bba28ef92513b61d7bb905d",
+      "sha256": "74159af5789cee34e99396e5b8aec531d39ba98910af455d32df615e7843086b",
+      "caption": "Gravure de Johannes Gehrts (1888) : représentation artistique de la déesse mythologique, avec ses chats."
+    },
+    {
+      "titre": "Valhalla",
+      "fichier": "v-valhalla.webp",
+      "commons": "Valhalla by Hoffmann.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Valhalla_by_Hoffmann.jpg",
+      "licence": "Public domain",
+      "auteur": "Credited to \"Hoffmann\".",
+      "licence_url": "",
+      "description": "Image is captioned as \"Valhalla\".",
+      "credit_source": "Guerber, Hélène Adeline (1895).  Myths of the Northern Lands: Narrated with Special Reference to Literature and Art . American Book Company. Between pages 24 and 25.",
+      "attribution": "",
+      "statut": "controle_visuel_et_empreinte_ok",
+      "url_image": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Valhalla_by_Hoffmann.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "auteur_verifie": "Credited to \"Hoffmann\".",
+      "licence_verifiee": "Public domain",
+      "licence_url_verifiee": "",
+      "dimensions_original": [
+        715,
+        546
+      ],
+      "dimensions": [
+        715,
+        546
+      ],
+      "sha256_original": "227c0bf41c3d6e47b5aa94033042828330846a3c1b5cbfff2aeef81f01825121",
+      "sha256": "e0fa0e479fa59b4dc5edcfaf082d1e617ad41a42c094e3aad0722cef550b8827",
+      "caption": "Illustration de la mythologie nordique publiée en 1895, et non représentation d'un lieu réel."
+    },
+    {
+      "titre": "Thanatos",
+      "fichier": "v-thanatos.webp",
+      "commons": "Hypnos Thanatos BM Vase D56.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Hypnos_Thanatos_BM_Vase_D56.jpg",
+      "licence": "CC BY 2.5",
+      "auteur": "Thanatos Painter (eponymous vase)",
+      "licence_url": "https://creativecommons.org/licenses/by/2.5",
+      "description": "Hypnos and Thanatos carrying the body of Sarpedon from the battlefield of Troy. Detail from an Attic white-ground lekythos, ca. 440 BC.",
+      "credit_source": "Marie-Lan Nguyen ( User:Jastrow ), 2007",
+      "attribution": "",
+      "statut": "controle_visuel_et_empreinte_ok",
+      "url_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Hypnos_Thanatos_BM_Vase_D56.jpg/960px-Hypnos_Thanatos_BM_Vase_D56.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "auteur_verifie": "Thanatos Painter (eponymous vase)",
+      "licence_verifiee": "CC BY 2.5",
+      "licence_url_verifiee": "https://creativecommons.org/licenses/by/2.5",
+      "dimensions_original": [
+        960,
+        1457
+      ],
+      "dimensions": [
+        593,
+        900
+      ],
+      "sha256_original": "a491b93e2ad7a9d90f25b4859b3d923122554774e43f3308bf4d12760ae26523",
+      "sha256": "1980a2bf5c134a417d5b86cbfa9a8f90ccc4208d81fb538656501ba45f17d729",
+      "caption": "Détail d'un lécythe attique vers 440 av. J.-C. représentant Hypnos et Thanatos ; photographie de Marie-Lan Nguyen (Jastrow), 2007."
+    },
+    {
+      "titre": "Erik le Rouge",
+      "fichier": "v-erik-le-rouge.webp",
+      "commons": "Eric the Red.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Eric_the_Red.png",
+      "licence": "Public domain",
+      "auteur": "Arngrímur Jónsson",
+      "licence_url": "",
+      "description": "Eric the Red  ( Eiríkur rauði ). Woodcut frontispiece from the 1688 Icelandic publication of  Arngrímur Jónsson 's Gronlandia (Greenland). Fiske Icelandic Collection.\n \n   EIREKUR hinn Ravde/, fyrste Ladnams madr Grænlands. Hop bygd i Grænlande, ANNO 986.",
+      "credit_source": "http://rmc.library.cornell.edu/exhibits/sagas/eric.html",
+      "attribution": "",
+      "statut": "controle_visuel_et_empreinte_ok",
+      "url_image": "https://upload.wikimedia.org/wikipedia/commons/7/73/Eric_the_Red.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "auteur_verifie": "Arngrímur Jónsson",
+      "licence_verifiee": "Public domain",
+      "licence_url_verifiee": "",
+      "dimensions_original": [
+        339,
+        480
+      ],
+      "dimensions": [
+        339,
+        480
+      ],
+      "sha256_original": "a8af15a08b6f29ac7ba1791515d7e2fff65fd731e1267970e70b1ec91729b134",
+      "sha256": "789ff8413b3e3d783a723f3e990a32af1ea628a978e940b46ade9fad9e85584d",
+      "caption": "Gravure publiée en 1688 dans Gronlandia : représentation bien postérieure au personnage, non portrait contemporain."
+    },
+    {
+      "titre": "Empire du Monomotapa",
+      "fichier": "v-empire-du-monomotapa.webp",
+      "commons": "Monomotapa Map.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Monomotapa_Map.jpg",
+      "licence": "Public domain",
+      "auteur": "Willem Blaeu",
+      "licence_url": "",
+      "description": "'Aethiopia inferior, vel exterior'; copperplate map from 'Theatrum orbis terrarum sive atlas novus' Published in Amsterdam.",
+      "credit_source": "Evolution of the Map of Southern Africa - Monomotapa   http://libweb5.princeton.edu/visual_materials/maps/websites/africa/maps-southern/southern.html",
+      "attribution": "",
+      "statut": "controle_visuel_et_empreinte_ok",
+      "url_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Monomotapa_Map.jpg/960px-Monomotapa_Map.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "auteur_verifie": "Willem Blaeu",
+      "licence_verifiee": "Public domain",
+      "licence_url_verifiee": "",
+      "dimensions_original": [
+        960,
+        745
+      ],
+      "dimensions": [
+        960,
+        745
+      ],
+      "sha256_original": "b83e5f4d516bd5c325cc406f3ee5546689826a7ff5eebd1dcfb01533a09adcd9",
+      "sha256": "1f2edf37ecd2e4175a17862394bf12daf3083366625775614948ae5af837d538",
+      "caption": "Carte historique de l'Afrique australe de Willem Blaeu, où est nommé le Monomotapa ; limites anciennes non exactes."
+    }
+  ],
+  "non_retenus": [
+    {
+      "titre": "Eudes III de Bourgogne",
+      "fichier": "v-eudes-iii-de-bourgogne.webp",
+      "raison": "AssertionError((502, 160))"
+    },
+    {
+      "titre": "Tigron",
+      "fichier": "v-tigron.webp",
+      "raison": "AssertionError((417, 335))"
+    },
+    {
+      "titre": "Catharisme",
+      "fichier": "v-catharisme.webp",
+      "raison": "Enluminure d'expulsion et de personnes dénudées ; à remplacer par un document plus adapté au jeune public."
+    },
+    {
+      "titre": "Colonie de vacances",
+      "fichier": "v-colonie-de-vacances.webp",
+      "raison": "Auteur et provenance non renseignés."
+    },
+    {
+      "titre": "Hébertistes",
+      "fichier": "v-hebertistes.webp",
+      "raison": "KeyError('Hebert-1.jpg')"
+    },
+    {
+      "titre": "Plan XVII",
+      "fichier": "v-plan-xvii.webp",
+      "raison": "Carte trop peu lisible à la taille de l'album ; privilégier un repère historique non opérationnel."
+    },
+    {
+      "titre": "Pactole",
+      "fichier": "v-pactole.webp",
+      "raison": "AssertionError((294, 226))"
+    },
+    {
+      "titre": "Valse",
+      "fichier": "v-valse.webp",
+      "raison": "Couple trop petit, image sombre."
+    },
+    {
+      "titre": "Rosetta (sonde spatiale)",
+      "fichier": "v-rosetta-sonde-spatiale.webp",
+      "raison": "AssertionError(('CC BY-SA 3.0 igo', None, 'ESA/Rosetta/NAVCAM -  CC BY-SA IGO 3.0'))"
+    }
+  ]
+}

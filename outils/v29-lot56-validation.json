@@ -1,0 +1,194 @@
+{
+  "lot": 56,
+  "source": "GitHub Actions 52298827096, artifact 18058948124",
+  "reception": 320,
+  "retenues": 283,
+  "rejets": [
+    {
+      "titre": "Corse (langue)",
+      "fichier": "v-corse-langue.webp",
+      "raison": "carte trop petite"
+    },
+    {
+      "titre": "Durian",
+      "fichier": "v-durian.webp",
+      "raison": "planche botanique plutôt que photo"
+    },
+    {
+      "titre": "Empire ottoman",
+      "fichier": "v-empire-ottoman.webp",
+      "raison": "notice avertissant de frontières inexactes"
+    },
+    {
+      "titre": "Eudes III de Bourgogne",
+      "fichier": "v-eudes-iii-de-bourgogne.webp",
+      "raison": "sceau trop petit"
+    },
+    {
+      "titre": "Exploration sous-marine",
+      "fichier": "v-exploration-sous-marine.webp",
+      "raison": "navire de surface, pas une exploration sous-marine visible"
+    },
+    {
+      "titre": "Extrêmophile",
+      "fichier": "v-extremophile.webp",
+      "raison": "lieu sans organisme visible"
+    },
+    {
+      "titre": "Fermentation",
+      "fichier": "v-fermentation.webp",
+      "raison": "vignette très petite et fermentation peu reconnaissable"
+    },
+    {
+      "titre": "Figuier",
+      "fichier": "v-figuier.webp",
+      "raison": "planche botanique plutôt que photo"
+    },
+    {
+      "titre": "Fourches caudines",
+      "fichier": "v-fourches-caudines.webp",
+      "raison": "attribution du sujet historique à confirmer"
+    },
+    {
+      "titre": "Freyja",
+      "fichier": "v-freyja.webp",
+      "raison": "illustration de Wagner, identification ambiguë"
+    },
+    {
+      "titre": "Géolocalisation",
+      "fichier": "v-geolocalisation.webp",
+      "raison": "schéma difficile à lire et technique datée"
+    },
+    {
+      "titre": "GIEC",
+      "fichier": "v-giec.webp",
+      "raison": "logo plutôt que document explicatif"
+    },
+    {
+      "titre": "Grand lac de l'Ours",
+      "fichier": "v-grand-lac-de-l-ours.webp",
+      "raison": "carte légendée en allemand, à remplacer"
+    },
+    {
+      "titre": "Hiéroglyphes égyptiens",
+      "fichier": "v-hieroglyphes-egyptiens.webp",
+      "raison": "inscription trop petite"
+    },
+    {
+      "titre": "Iguane rose",
+      "fichier": "v-iguane-rose.webp",
+      "raison": "photo trop petite"
+    },
+    {
+      "titre": "Informaticien",
+      "fichier": "v-informaticien.webp",
+      "raison": "description ne confirme pas le métier"
+    },
+    {
+      "titre": "Infrarouge",
+      "fichier": "v-infrarouge.webp",
+      "raison": "thermogramme trop petit"
+    },
+    {
+      "titre": "Institutions de l'Union européenne",
+      "fichier": "v-institutions-de-l-union-europeenne.webp",
+      "raison": "organigramme trop dense"
+    },
+    {
+      "titre": "Instrument de musique",
+      "fichier": "v-instrument-de-musique.webp",
+      "raison": "fresque éloignée du sujet principal"
+    },
+    {
+      "titre": "Kappa (mythologie)",
+      "fichier": "v-kappa-mythologie.webp",
+      "raison": "illustration très petite"
+    },
+    {
+      "titre": "Langues celtiques",
+      "fichier": "v-langues-celtiques.webp",
+      "raison": "carte trop petite"
+    },
+    {
+      "titre": "Les Aventures d'Alice au pays des merveilles",
+      "fichier": "v-aventures-d-alice-au-pays-des-merveilles.webp",
+      "raison": "page de titre trop petite"
+    },
+    {
+      "titre": "Lymphe",
+      "fichier": "v-lymphe.webp",
+      "raison": "schéma anglais trop petit"
+    },
+    {
+      "titre": "Marc-Antoine Charpentier",
+      "fichier": "v-marc-antoine-charpentier.webp",
+      "raison": "portrait seulement présumé"
+    },
+    {
+      "titre": "Mars Exploration Rover",
+      "fichier": "v-mars-exploration-rover.webp",
+      "raison": "vue d’artiste, non photographie du rover"
+    },
+    {
+      "titre": "Mathilde d'Écosse",
+      "fichier": "v-mathilde-d-ecosse.webp",
+      "raison": "sceau trop petit"
+    },
+    {
+      "titre": "Mer de Seram",
+      "fichier": "v-mer-de-seram.webp",
+      "raison": "carte très petite"
+    },
+    {
+      "titre": "Mer des Moluques",
+      "fichier": "v-mer-des-moluques.webp",
+      "raison": "carte très petite"
+    },
+    {
+      "titre": "Mont Rose",
+      "fichier": "v-mont-rose.webp",
+      "raison": "préférer une photographie du massif"
+    },
+    {
+      "titre": "Monts San Gabriel",
+      "fichier": "v-monts-san-gabriel.webp",
+      "raison": "carte très petite"
+    },
+    {
+      "titre": "Myxine",
+      "fichier": "v-myxine.webp",
+      "raison": "dessin plutôt que photographie"
+    },
+    {
+      "titre": "Nitrate",
+      "fichier": "v-nitrate.webp",
+      "raison": "schéma sombre, difficilement lisible"
+    },
+    {
+      "titre": "Noyer",
+      "fichier": "v-noyer.webp",
+      "raison": "planche botanique plutôt que photo"
+    },
+    {
+      "titre": "Ostracisme (Grèce antique)",
+      "fichier": "v-ostracisme-grece-antique.webp",
+      "raison": "objet à réexaminer : inscription antique à confirmer"
+    },
+    {
+      "titre": "Pactole",
+      "fichier": "v-pactole.webp",
+      "raison": "photo trop petite"
+    },
+    {
+      "titre": "Paléontologie",
+      "fichier": "v-paleontologie.webp",
+      "raison": "fronton du musée, ne montre pas les fossiles"
+    },
+    {
+      "titre": "Palmier à huile",
+      "fichier": "v-palmier-a-huile.webp",
+      "raison": "planche botanique plutôt que photo"
+    }
+  ],
+  "validation": "36 planches inspectées, notices et légendes contrôlées ; empreintes SHA-256 et décodage WebP vérifiés pour 320 fichiers. Patch additif, hors compteur tant que non fusionné."
+}

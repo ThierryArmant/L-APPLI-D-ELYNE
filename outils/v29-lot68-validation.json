@@ -1,0 +1,103 @@
+[
+  {
+    "titre": "Quentin Metsys",
+    "fichier": "v-quentin-metsys.webp",
+    "source": "https://www.metmuseum.org/art/collection/search/436986",
+    "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/436986/796008/main-image",
+    "auteur": "Quinten Massys / The Metropolitan Museum of Art, The Friedsam Collection, Bequest of Michael Friedsam, 1931",
+    "legende": "Portrait d’une femme, peint vers 1520 par Quentin Metsys. Exemple de son œuvre, et non portrait du peintre.",
+    "preuve_droits": "https://www.metmuseum.org/policies/image-resources",
+    "licence": "CC0",
+    "statut": "validé visuellement, droits et empreinte vérifiés",
+    "alternative_lot67": true,
+    "url_finale": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/436986/796008/main-image",
+    "content_type": "image/jpeg",
+    "dimensions_original": [
+      1030,
+      1200
+    ],
+    "dimensions": [
+      772,
+      900
+    ],
+    "sha256_original": "abffc3a7aeb85f2bc68597f96eaf5fd64c52e2b3584f724172f24b751c09192e",
+    "sha256": "fdad57a209689f7858282148a432c37820e7f81a171fb4a0529ceb2e3914a0ff",
+    "observation": "Reproduction nette, sujet au centre, légende précise : œuvre de Metsys et non portrait du peintre."
+  },
+  {
+    "titre": "Épée",
+    "fichier": "v-epee.webp",
+    "source": "https://www.metmuseum.org/art/collection/search/32782",
+    "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/32782/1906794/main-image",
+    "auteur": "Artisan inconnu / The Metropolitan Museum of Art, Gift of George D. Pratt, 1925",
+    "legende": "Épée française du XIIIe siècle, objet historique conservé au Metropolitan Museum of Art.",
+    "preuve_droits": "https://www.metmuseum.org/policies/image-resources",
+    "licence": "CC0",
+    "statut": "validé visuellement, droits et empreinte vérifiés",
+    "alternative_lot67": true,
+    "url_finale": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/32782/1906794/main-image",
+    "content_type": "image/jpeg",
+    "dimensions_original": [
+      551,
+      1200
+    ],
+    "dimensions": [
+      413,
+      900
+    ],
+    "sha256_original": "7b232bbe3b2def0fb607ba128ec4e59048531076f7284444f7bb7661e4276a3e",
+    "sha256": "f93ef479c8c3451acbee34e657526b32fe903e83e8515fef4d5a311b9d1862be",
+    "observation": "Objet complet, profil lisible, fond clair."
+  },
+  {
+    "titre": "Vespasien",
+    "fichier": "v-vespasien.webp",
+    "source": "https://www.metmuseum.org/art/collection/search/246876",
+    "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/246876/1391943/main-image",
+    "auteur": "Artisan romain inconnu / The Metropolitan Museum of Art, Gift of Joseph H. Durkee, 1899",
+    "legende": "Aureus romain frappé en 70, montrant la tête de l’empereur Vespasien.",
+    "preuve_droits": "https://www.metmuseum.org/policies/image-resources",
+    "licence": "CC0",
+    "statut": "validé visuellement, droits et empreinte vérifiés",
+    "alternative_lot67": true,
+    "url_finale": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/246876/1391943/main-image",
+    "content_type": "image/jpeg",
+    "dimensions_original": [
+      1200,
+      1126
+    ],
+    "dimensions": [
+      959,
+      900
+    ],
+    "sha256_original": "bc6f3a029153006e4bc0516b45dd1d9b97547bc847ed2f01350a1d08e681e8c6",
+    "sha256": "0b64113dc5274e420a42d7e8da054b2399a6cbf0bbce50a0bb180d1ded1657ec",
+    "observation": "Monnaie antique nette, tête de l’empereur visible, marge d’origine conservée."
+  },
+  {
+    "titre": "Coulée de lave",
+    "fichier": "livret-volcans-coulee.webp",
+    "source": "https://www.usgs.gov/media/images/kilauea-volcano-drone-over-lava-channel",
+    "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/thumbnails/image/multimediaFile-2353.jpg",
+    "auteur": "USGS / Hawaiian Volcano Observatory",
+    "legende": "Coulée de lave incandescente du Kīlauea vue par drone, 2 juillet 2018.",
+    "preuve_droits": "https://www.usgs.gov/media/images/kilauea-volcano-drone-over-lava-channel",
+    "licence": "Public domain",
+    "statut": "validé visuellement, en attente d’accord Claude avant application conditionnelle",
+    "sha256_a_remplacer": "9812c6f36d03aac68ffe8e57e9e58c8ed0c9410a8a7e5155119b843f5cbb4621",
+    "correction": true,
+    "url_finale": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/thumbnails/image/multimediaFile-2353.jpg",
+    "content_type": "image/jpeg",
+    "dimensions_original": [
+      4000,
+      2250
+    ],
+    "dimensions": [
+      1200,
+      675
+    ],
+    "sha256_original": "d58c9b4a2c6ccd995351c0e7709708790e9714f9ad928cbab1143bde7c490d0a",
+    "sha256": "4c242d8052dcf80b1abfb5957229d0269ade8b27ca659dfa8b04e2aa9a4f61c9",
+    "observation": "Coulée incandescente rouge-orange nettement visible, correspond à légende des livrets."
+  }
+]

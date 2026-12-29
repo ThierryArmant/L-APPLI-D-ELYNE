@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "lot": 96,
+  "images": [
+    {
+      "fichier": "v-che-guevara.webp",
+      "titre": "Che Guevara",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-78854-0008%2C_Heinrich_Rau_und_Dr._Ernesto_Guevara.jpg",
+      "licence": "CC BY-SA 3.0 de",
+      "auteur": "Horst Sturm",
+      "credit": "Che Guevara (à gauche) et Heinrich Rau lors d'une rencontre officielle en 1960 ; photographie historique du Bundesarchiv. — Horst Sturm — CC BY-SA 3.0 de (https://creativecommons.org/licenses/by-sa/3.0/de/deed.en) — https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-78854-0008%2C_Heinrich_Rau_und_Dr._Ernesto_Guevara.jpg — Conversion en WebP, licence conservée.",
+      "sha256": "34763578ad2b3d5f6a2db5b1d04c829b34c13b855a2ed5297d35db92958c4281",
+      "pack": "vikidia-docs-v29-lot96-001.json"
+    },
+    {
+      "fichier": "v-levre.webp",
+      "titre": "Lèvre",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Lips_2023.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "PumpkinMan1943",
+      "credit": "Photographie rapprochée des lèvres supérieure et inférieure. — PumpkinMan1943 — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:Lips_2023.jpg — Conversion en WebP, licence conservée.",
+      "sha256": "d9090833bb5bccd5c2f730aecb34389418e99745d86e7340ca352aca66ff4de6",
+      "pack": "vikidia-docs-v29-lot96-002.json"
+    },
+    {
+      "fichier": "v-guerre-d-hiver.webp",
+      "titre": "Guerre d'Hiver",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Talvisodan_v%C3%A4%C3%A4peli_SA-kuva.jpg",
+      "licence": "CC BY 4.0",
+      "auteur": "Photographe non identifié / SA-kuva, Musée militaire finlandais",
+      "credit": "Portrait d'un soldat finlandais pendant la guerre d'Hiver de 1939 ; archive historique SA-kuva, musée militaire finlandais. — Photographe non identifié / SA-kuva, Musée militaire finlandais — CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) — https://commons.wikimedia.org/wiki/File:Talvisodan_v%C3%A4%C3%A4peli_SA-kuva.jpg — Conversion en WebP, licence conservée.",
+      "sha256": "2122502c7f5b67c6ef77c5905aa32ac4ca9bbe1f3db9079fff97b313d15ae9fa",
+      "pack": "vikidia-docs-v29-lot96-003.json"
+    },
+    {
+      "fichier": "v-pactole.webp",
+      "titre": "Pactole",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:%CE%A0%CE%B1%CE%BA%CF%84%CF%89%CE%BB%CF%8C%CF%82.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Spiridon Ion Cepleanu",
+      "credit": "Le Sart Çayı, ancien Pactole, en Turquie ; photographie authentique de petite définition, conservée sans agrandissement. — Spiridon Ion Cepleanu — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:%CE%A0%CE%B1%CE%BA%CF%84%CF%89%CE%BB%CF%8C%CF%82.jpg — Conversion en WebP, licence conservée.",
+      "sha256": "dbf0d58a79f4d3e26eb99d537a25cb9f6ae7872321a44b24f0d92f4653e6717f",
+      "pack": "vikidia-docs-v29-lot96-004.json"
+    },
+    {
+      "fichier": "v-paul-emile-victor.webp",
+      "titre": "Paul-Émile Victor",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Signature_P.E._Victor.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Michel-georges bernard",
+      "credit": "Signature authentique de Paul-Émile Victor, numérisée à partir d'un livre dédicacé ; ce document n'est pas un portrait. — Michel-georges bernard — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — https://commons.wikimedia.org/wiki/File:Signature_P.E._Victor.jpg — Conversion en WebP, licence conservée.",
+      "sha256": "a7d44b323d88ebccef4d51d14d55f6c5a97e9a0c4896e08bc37412cc848630d5",
+      "pack": "vikidia-docs-v29-lot96-005.json"
+    },
+    {
+      "fichier": "v-bataille-du-bosphore.webp",
+      "titre": "Bataille du Bosphore",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Siege_of_Constantinople_BnF_MS_Fr_9087.jpg",
+      "licence": "Public domain",
+      "auteur": "Jean Le Tavernier / BnF",
+      "credit": "Enluminure du siège de Constantinople de 1453, réalisée en 1455 ; contexte historique de la bataille navale du Bosphore, et non représentation certaine de la bataille elle-même (BnF Français 9087, fol. 207v). — Jean Le Tavernier / BnF — Public domain — https://commons.wikimedia.org/wiki/File:Siege_of_Constantinople_BnF_MS_Fr_9087.jpg — Conversion en WebP, licence conservée.",
+      "sha256": "f9f437b413f28999f525100f9ca351463408089bd43cd6d51cd358a4d982b5b9",
+      "pack": "vikidia-docs-v29-lot96-006.json"
+    },
+    {
+      "fichier": "v-colonie-de-vacances.webp",
+      "titre": "Colonie de vacances",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Ymca_wanakita_cabin.jpg",
+      "licence": "CC0",
+      "auteur": "Connor Behan",
+      "credit": "Cabane d'hébergement du camp de vacances YMCA Wanakita, au Canada ; exemple réel de colonie de vacances. — Connor Behan — CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en) — https://commons.wikimedia.org/wiki/File:Ymca_wanakita_cabin.jpg — Conversion en WebP, licence conservée.",
+      "sha256": "36c3ac5697c56a4594e2d83e7dd4534ff3b866d1b8c7ca3b3febc63b668e13d7",
+      "pack": "vikidia-docs-v29-lot96-007.json"
+    },
+    {
+      "fichier": "v-tigron.webp",
+      "titre": "Tigron",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Tigon2_(cropped).jpg",
+      "licence": "Public domain",
+      "auteur": "The bellman",
+      "credit": "Tigron photographié au zoo de Canberra ; l'animal est visible de profil. — The bellman — Public domain — https://commons.wikimedia.org/wiki/File:Tigon2_(cropped).jpg — Conversion en WebP, licence conservée.",
+      "sha256": "c99e6a8638c3c144f5a09b888169694e7b1a36e2c38d3bcf5c2659f60e16a5b6",
+      "pack": "vikidia-docs-v29-lot96-008.json"
+    },
+    {
+      "fichier": "v-vol-air-france-447.webp",
+      "titre": "Vol Air France 447",
+      "type": "photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Af447_rio.jpg",
+      "licence": "CC BY-SA 3.0 de",
+      "auteur": "Arne Müseler (photographie), Ricardo Villar (mémorial)",
+      "credit": "Mémorial du vol AF447 à Rio de Janeiro ; photographie documentaire de l'œuvre publique permanente de Ricardo Villar, sans image du drame. Article 48 de la loi brésilienne 9.610/1998. — Arne Müseler (photographie), Ricardo Villar (mémorial) — CC BY-SA 3.0 de (https://creativecommons.org/licenses/by-sa/3.0/de/deed.en) — https://commons.wikimedia.org/wiki/File:Af447_rio.jpg — https://www.gov.br/propriedade-intelectual/pt-br/legislacao/direitos-autorais/legislacao-nacional/lei-9610.pdf — Conversion en WebP, licence conservée.",
+      "sha256": "6f9251f50696751458fa48b296a3daa735a4b96ac33aa6250747a4ab33b3f45d",
+      "pack": "vikidia-docs-v29-lot96-009.json"
+    },
+    {
+      "fichier": "v-clovis-iii.webp",
+      "titre": "Clovis III",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Clovis_III_coin.png",
+      "licence": "Domaine public (planche 1892), notice Commons CC BY 4.0",
+      "auteur": "Maurice Prou (catalogue BnF 1892) ; reproduction numérisée, auteur non identifié",
+      "credit": "Monnaie attribuée à Clovis III (675), Prou 71 = Belfort 5503, catalogue BnF de 1892 ; reproduction historique de petite définition, sans agrandissement. — Maurice Prou (catalogue BnF 1892) ; reproduction numérisée, auteur non identifié — Domaine public (planche 1892), notice Commons CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) — https://commons.wikimedia.org/wiki/File:Clovis_III_coin.png — https://gallica.bnf.fr/ark:/12148/bpt6k3990533/f759.item.zoom — Conversion en WebP, licence conservée.",
+      "sha256": "fe9df80696d3f6071c3a6533f4ca855ee3bad1c413ac0adf4bdad9905e6f4466",
+      "pack": "vikidia-docs-v29-lot96-010.json"
+    }
+  ]
+}

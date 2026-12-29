@@ -1,0 +1,32 @@
+{
+  "statut": "contrôle isolé, non officiel",
+  "avant": {
+    "total": 4828,
+    "examines": 3418,
+    "school": 1993,
+    "schoolValid": 1993,
+    "viki": 2835,
+    "vikiValid": 1425
+  },
+  "apres": {
+    "total": 4828,
+    "examines": 3422,
+    "school": 1993,
+    "schoolValid": 1993,
+    "viki": 2835,
+    "vikiValid": 1429
+  },
+  "ajouts": 4,
+  "deja_presents": [],
+  "fichiers": [
+    "v-sierra-nevada-espagne.webp",
+    "v-mogadiscio.webp",
+    "v-grand-lac-de-l-ours.webp",
+    "v-extremophile.webp"
+  ],
+  "second_passage": 0,
+  "index_preexistant_preserve": true,
+  "compilation": false,
+  "test_tablette": false,
+  "sha256_index": "d710f2d5bdbe2354a04670fac653615b9d562d2b5aacf03dd315412f06c22a6e"
+}

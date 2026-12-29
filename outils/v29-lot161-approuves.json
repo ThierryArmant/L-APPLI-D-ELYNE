@@ -1,0 +1,30 @@
+[
+  {
+    "titre": "Claude Roy",
+    "fichier": "v-claude-roy.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:ClaudeR.jpg",
+    "sha256": "a4bdc9a2d84909d65a33dfed29d3e27bd7e43e7548feb7e79f385638cf2902cb",
+    "caption": "Claude Roy dans sa maison de campagne, photographie de Menerbes"
+  },
+  {
+    "titre": "Jef Aérosol",
+    "fichier": "v-jef-aerosol.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Jef_A%C3%A9rosol_in_2010.jpg",
+    "sha256": "1d1dfcc2b423da771441c75c4aee4ac24376bc0ec42f7400808ebf9f8bd2dcd6",
+    "caption": "Photographie de Jef Aérosol en 2010 par Helen Gordon, portrait de l’artiste"
+  },
+  {
+    "titre": "Jeux olympiques d'été de 1936",
+    "fichier": "v-jeux-olympiques-d-ete-de-1936.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_B_145_Bild-P017213%2C_Berlin%2C_Olympiade%2C_Reichssportfeld.jpg",
+    "sha256": "9ddacb5d5b31eb05ca5fd53974149f72d9c06d62ed5800933c1ea3c3937e1320",
+    "caption": "Photographie d’archive du Reichssportfeld de Berlin en 1936, Bundesarchiv B 145 Bild-P017213 ; espace d’accueil des spectateurs"
+  },
+  {
+    "titre": "Pierre Schaeffer",
+    "fichier": "v-pierre-schaeffer.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:DEROULEMENTPSCHAEFFER1986.jpg",
+    "sha256": "40ce8c0f30a4b9b78d9b949093373055efc900e4e97e3e86a07ec9e42efdd02b",
+    "caption": "Pierre Schaeffer lors du Déroulement de Michel Haumant, Paris, 1986 ; photographie d’archive de l’auteur"
+  }
+]

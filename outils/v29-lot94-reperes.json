@@ -1,0 +1,27 @@
+{
+  "L'Or du Rhin": {
+    "fichier": "v-l-or-du-rhin.webp",
+    "source": "https://www.operadeparis.fr/apropos/ressources/le-vocabulaire-de-lopera ; https://www.operadeparis.fr/saison-26-27/opera/lor-du-rhin",
+    "caption": "Repère bibliographique : prologue de la tétralogie de Richard Wagner créé en 1869. Aucune musique ni image de mise en scène reproduite."
+  },
+  "Plan XVII": {
+    "fichier": "v-plan-xvii.webp",
+    "source": "https://www.musee-du-genie-angers.fr/fpdb/19771022-10-aout1914%E2%80%93lamobilisationetlaconcentrationdesforces.pdf#page=3",
+    "caption": "Repère historique non opérationnel : plan français adopté en 1913, au contexte de l'entrée en guerre en 1914."
+  },
+  "Encerclement": {
+    "fichier": "v-encerclement.webp",
+    "source": "https://www.larousse.fr/dictionnaires/college/encerclement/14205",
+    "caption": "Définition visuelle générale du terme, sans manœuvre militaire, carte tactique ou instruction."
+  },
+  "Mer de Seram": {
+    "fichier": "v-mer-de-seram.webp",
+    "source": "https://journal.iagi.or.id/index.php/FOSI/article/view/190 ; https://sharkrayareas.org/portfolio-item/seram-sea-isra/",
+    "caption": "Repères de situation géographique en Indonésie entre Seram, Misool et l'ouest de la Papouasie. Disposition indicative, pas carte de navigation."
+  },
+  "Mer des Moluques": {
+    "fichier": "v-mer-des-moluques.webp",
+    "source": "https://www.pemsea.org/sites/default/files/2023-11/Regional%20State%20of%20Ocean%20and%20Coasts%202021%20The%20East%20Asian%20Seas%20Region%20VOLUME%201.pdf#page=41",
+    "caption": "Repères de situation de la mer des Moluques entre Sulawesi, Halmahera et les îles Sula. Disposition indicative, pas carte de navigation."
+  }
+}

@@ -1,0 +1,235 @@
+[
+  {
+    "titre": "Broncho-pneumopathie chronique obstructive",
+    "sub": "Dans la BPCO, le passage de l’air dans les bronches se rétrécit",
+    "mode": "airway",
+    "nodes": [
+      [
+        "Bronche normale",
+        "Passage de l’air dégagé"
+      ],
+      [
+        "Bronche obstruée",
+        "Paroi épaissie et passage réduit"
+      ]
+    ],
+    "note": "Schéma simplifié : la BPCO est une maladie respiratoire chronique.",
+    "source": "https://www.ameli.fr/assure/sante/themes/bpco-bronchite-chronique/comprendre-bpco",
+    "titreCourt": "BPCO : des bronches obstruées"
+  },
+  {
+    "titre": "Constipation",
+    "sub": "Le transit dans le gros intestin est ralenti",
+    "mode": "flow",
+    "nodes": [
+      [
+        "Transit ralenti",
+        "Le contenu progresse moins vite"
+      ],
+      [
+        "Selles plus dures",
+        "Eau davantage réabsorbée"
+      ],
+      [
+        "Évacuation difficile",
+        "Parfois moins fréquente"
+      ]
+    ],
+    "note": "Les causes sont variées. En cas de gêne persistante, en parler à un professionnel.",
+    "source": "https://www.ameli.fr/assure/sante/themes/constipation-enfant/savoir-identifier-enfant-constipe"
+  },
+  {
+    "titre": "Dengue",
+    "sub": "Une maladie virale transmise par certains moustiques infectés",
+    "mode": "flow",
+    "nodes": [
+      [
+        "Moustique infecté",
+        "Vecteur du virus"
+      ],
+      [
+        "Piqûre",
+        "Transmission possible"
+      ],
+      [
+        "Personne infectée",
+        "Symptômes parfois absents ou sévères"
+      ]
+    ],
+    "note": "Protection contre les piqûres et lutte contre les moustiques contribuent à la prévention.",
+    "source": "https://www.who.int/fr/news-room/fact-sheets/detail/dengue-and-severe-dengue"
+  },
+  {
+    "titre": "Insuffisance rénale",
+    "sub": "Les reins filtrent moins efficacement le sang",
+    "mode": "renal",
+    "nodes": [
+      [
+        "Rein",
+        "Filtre le sang"
+      ],
+      [
+        "Déchets",
+        "Élimination dans l’urine"
+      ],
+      [
+        "Insuffisance",
+        "Filtration réduite"
+      ]
+    ],
+    "note": "Représentation simplifiée de la fonction de filtration, non un outil diagnostique.",
+    "source": "https://www.ameli.fr/assure/sante/themes/maladie-renale-chronique/comprendre-maladie-renale-chronique"
+  },
+  {
+    "titre": "Hypnose",
+    "sub": "Une pratique qui mobilise notamment l’attention et la suggestion",
+    "mode": "fork",
+    "nodes": [
+      [
+        "Hypnose",
+        "État d’attention et d’expérience modifiée"
+      ],
+      [
+        "Attention",
+        "Focalisation sur certains éléments"
+      ],
+      [
+        "Suggestion",
+        "Indications proposées par un praticien"
+      ],
+      [
+        "Recherche",
+        "Efficacité variable selon les situations"
+      ]
+    ],
+    "note": "Elle est étudiée pour certaines indications, sans remplacer toutes les autres prises en charge.",
+    "source": "https://presse.inserm.fr/comment-evaluer-lefficacite-de-lhypnose/20504/"
+  },
+  {
+    "titre": "Neuropsychologie",
+    "sub": "Étudier les liens entre le cerveau et les fonctions cognitives",
+    "mode": "fork",
+    "nodes": [
+      [
+        "Neuropsychologie",
+        "Fonctionnement cognitif et cerveau"
+      ],
+      [
+        "Mémoire",
+        "Retenir et rappeler"
+      ],
+      [
+        "Attention",
+        "Se concentrer et sélectionner"
+      ],
+      [
+        "Langage",
+        "Comprendre et s’exprimer"
+      ]
+    ],
+    "note": "Des bilans peuvent aider à comprendre les difficultés d’une personne.",
+    "source": "https://www.chu-lyon.fr/service-neuropsychologie"
+  },
+  {
+    "titre": "Placebo",
+    "sub": "Comparer un traitement et un placebo dans certaines recherches",
+    "mode": "merge",
+    "nodes": [
+      [
+        "Groupe A",
+        "Traitement étudié"
+      ],
+      [
+        "Groupe B",
+        "Placebo sans effet spécifique sur le trouble"
+      ],
+      [
+        "Comparaison",
+        "Mesurer les résultats des deux groupes"
+      ]
+    ],
+    "note": "Un placebo ne remplace pas un traitement nécessaire ; le contexte peut influencer le ressenti.",
+    "source": "https://www.inserm.fr/c-est-quoi/sans-brian-molko-cest-quoi-un-placebo/"
+  },
+  {
+    "titre": "Virus de l'immunodéficience humaine",
+    "sub": "Le VIH s’attaque à des cellules du système immunitaire",
+    "mode": "flow",
+    "nodes": [
+      [
+        "VIH",
+        "Un virus"
+      ],
+      [
+        "Cellules immunitaires",
+        "Le virus affecte notamment les cellules CD4"
+      ],
+      [
+        "Traitements",
+        "Limitent fortement la multiplication du virus"
+      ]
+    ],
+    "note": "Les traitements permettent de vivre longtemps et en bonne santé.",
+    "source": "https://www.who.int/fr/news-room/fact-sheets/detail/hiv-aids",
+    "titreCourt": "Virus de l’immunodéficience humaine (VIH)"
+  },
+  {
+    "titre": "Test d'Ishihara",
+    "sub": "Des planches de points colorés pour examiner la vision des couleurs",
+    "mode": "ishihara",
+    "nodes": [
+      [
+        "Pastilles de couleurs",
+        "Un motif se détache du fond"
+      ],
+      [
+        "Examen professionnel",
+        "Repère certaines difficultés de discrimination des couleurs"
+      ]
+    ],
+    "note": "Exemple graphique original, NON diagnostique ; ce n’est pas une vraie planche d’Ishihara.",
+    "source": "https://www.msdmanuals.com/fr/accueil/troubles-oculaires/diagnostic-des-maladies-des-yeux/examens-ophtalmologiques"
+  },
+  {
+    "titre": "Peste de l'écrevisse",
+    "sub": "Une maladie des écrevisses causée par Aphanomyces astaci",
+    "mode": "flow",
+    "nodes": [
+      [
+        "Agent pathogène",
+        "Aphanomyces astaci"
+      ],
+      [
+        "Milieux aquatiques",
+        "Transmission possible entre écrevisses"
+      ],
+      [
+        "Écrevisses sensibles",
+        "Maladie potentiellement mortelle"
+      ]
+    ],
+    "note": "Une menace pour les populations d’écrevisses européennes.",
+    "source": "https://ofb.gouv.fr/sites/ofb-gouv-fr/files/pdf/EEE-Vol2-Faune.pdf#page=15"
+  },
+  {
+    "titre": "Massage cardiaque",
+    "sub": "En cas d’arrêt cardiaque : alerter et aider à maintenir la circulation",
+    "mode": "flow",
+    "nodes": [
+      [
+        "Alerter",
+        "Appeler le 112 si la personne est inconsciente et ne respire pas normalement"
+      ],
+      [
+        "Compressions",
+        "Suivre les instructions des secours"
+      ],
+      [
+        "Défibrillateur",
+        "Utiliser dès qu’il est disponible, en suivant ses indications"
+      ]
+    ],
+    "note": "Ne pas attendre le défibrillateur pour débuter les compressions guidées par les secours.",
+    "source": "https://www.croix-rouge.fr/les-gestes-de-premiers-secours/arret-cardiaque"
+  }
+]

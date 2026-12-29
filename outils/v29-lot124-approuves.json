@@ -1,0 +1,128 @@
+[
+  {
+    "fichier": "v-antoine-pinay.webp",
+    "titre": "Antoine Pinay",
+    "source": "https://commons.wikimedia.org/wiki/File:Antoine_Pinay_1952.jpg",
+    "sha256": "d83682ef623cba199187f8af0af555292d30496bcbb85a579de81ed13b9e5dac",
+    "caption": "Photographie d’archive : Antoine Pinay"
+  },
+  {
+    "fichier": "v-cyrille-adoula.webp",
+    "titre": "Cyrille Adoula",
+    "source": "https://commons.wikimedia.org/wiki/File:Cyrille_Adoula_1963.jpg",
+    "sha256": "15f684368f91a00ed7cf4ee7d727fa40c3c94b156e904ece761b5300f98d2226",
+    "caption": "Photographie d’archive : Cyrille Adoula"
+  },
+  {
+    "fichier": "v-francois-viete.webp",
+    "titre": "François Viète",
+    "source": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Vi%C3%A8te_MET_DP813249.jpg",
+    "sha256": "8167a74e14854fae0a7258a06daa9454f5692798421d240c6506084d7b43dd20",
+    "caption": "Gravure historique de Charles Méryon représentant François Viète, XIXe siècle"
+  },
+  {
+    "fichier": "v-francoise-hardy.webp",
+    "titre": "Françoise Hardy",
+    "source": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7oise_Hardy_2012.jpg",
+    "sha256": "7f5c9590e2251b265a5c0e607a7a10d49582fe841237c6fdc18f4881bb2aef24",
+    "caption": "Photographie d’archive : Françoise Hardy"
+  },
+  {
+    "fichier": "v-frantisek-kupka.webp",
+    "titre": "František Kupka",
+    "source": "https://commons.wikimedia.org/wiki/File:Frantisek_Kupka_1928.jpg",
+    "sha256": "d7299ac182c9d84291ad7f407e52bed472773b1995dd54061c25de52b0116d6a",
+    "caption": "Photographie d’archive : František Kupka"
+  },
+  {
+    "fichier": "v-jean-dominique-cassini-1625-1712.webp",
+    "titre": "Jean-Dominique Cassini (1625-1712)",
+    "source": "https://commons.wikimedia.org/wiki/File:Portrait_de_J._D._Cassini%2C_en_buste%2C_de_3-4_dirig%C3%A9_%C3%A0_gauche.jpg",
+    "sha256": "5e75fde784d5e519cb6d1db0784c35a83bea654d17212d806fb4164be8aa7c3a",
+    "caption": "Gravure historique de Jean-Dominique Cassini"
+  },
+  {
+    "fichier": "v-isabelle-de-castille.webp",
+    "titre": "Isabelle de Castille",
+    "source": "https://commons.wikimedia.org/wiki/File:Isabella_I_%281451-1504%29.jpg",
+    "sha256": "35dcaa58070c50badc16ccc1d59cde498cb6b1e12b64d41a0e454a28a3758939",
+    "caption": "Portrait peint d’Isabelle de Castille par Juan de Flandes"
+  },
+  {
+    "fichier": "v-jean-baptiste-de-machault-d-arnouville.webp",
+    "titre": "Jean-Baptiste de Machault d'Arnouville",
+    "source": "https://commons.wikimedia.org/wiki/File:Portret_van_Jean-Baptiste_de_Machault_d%27Arnouville%2C_RP-P-1910-5504.jpg",
+    "sha256": "7aeb30834d313eac0246fc669ccce0ace081f1c2fe42c679d301ecf747cdfb99",
+    "caption": "Gravure historique de Jean-Baptiste de Machault d’Arnouville"
+  },
+  {
+    "fichier": "v-john-mccain.webp",
+    "titre": "John McCain",
+    "source": "https://commons.wikimedia.org/wiki/File:Senator_John_McCain_official_portrait_2006.jpg",
+    "sha256": "7e623d4e1f12412fd2912dda4459405c486b63c7477c7bff63c392704ec7a551",
+    "caption": "Photographie d’archive : John McCain"
+  },
+  {
+    "fichier": "v-judith-de-baviere.webp",
+    "titre": "Judith de Bavière",
+    "source": "https://commons.wikimedia.org/wiki/File:Judith_of_Bavaria_%28cropped%29.jpg",
+    "sha256": "c9f45a217fa42748459af3d905eade8edbd6155a8071eed8c1e78757b43815b3",
+    "caption": "Enluminure historique de Judith de Bavière, épouse de Louis le Pieux (représentation postérieure)"
+  },
+  {
+    "fichier": "v-karl-weierstrass.webp",
+    "titre": "Karl Weierstrass",
+    "source": "https://commons.wikimedia.org/wiki/File:Karl_Weierstrass_1.jpg",
+    "sha256": "f361e2a7bfa28e575bb7b4222e6c64154cc5f84afcb4d34d359360d9ddd8b6b6",
+    "caption": "Lithographie historique de Karl Weierstrass"
+  },
+  {
+    "fichier": "v-louis-de-saint-simon.webp",
+    "titre": "Louis de Saint-Simon",
+    "source": "https://commons.wikimedia.org/wiki/File:Saint-Simon_portrait_officiel_1728.png",
+    "sha256": "4b5466764da644fcf0fe36069376b7f5487717460ee093bf7bb77be2d73b8423",
+    "caption": "Portrait peint du duc de Saint-Simon, 1728"
+  },
+  {
+    "fichier": "v-marguerite-de-valois.webp",
+    "titre": "Marguerite de Valois",
+    "source": "https://commons.wikimedia.org/wiki/File:MargueritedeValois.jpg",
+    "sha256": "96edba9e82030c839bea8e4c8d9ba4e8a6d528076cdbf735343a299423813e2f",
+    "caption": "Portrait historique de Marguerite de Valois"
+  },
+  {
+    "fichier": "v-neville-chamberlain.webp",
+    "titre": "Neville Chamberlain",
+    "source": "https://commons.wikimedia.org/wiki/File:Neville-Chamberlain_%282x3_cropped%29.jpg",
+    "sha256": "b4af19ee7c3dd2d19c4034832589066483c4eabdff2325a84f8f22b4a52cf01c",
+    "caption": "Photographie d’archive : Neville Chamberlain"
+  },
+  {
+    "fichier": "v-philippe-d-orleans-regent.webp",
+    "titre": "Philippe d'Orléans (Régent)",
+    "source": "https://commons.wikimedia.org/wiki/File:Portrait_de_Philippe%2C_duc_d%27Orl%C3%A9ans%2C_r%C3%A9gent_de_France_-_Mus%C3%A9e_Cond%C3%A9.jpg",
+    "sha256": "0c3c2eca912419b3934897733e3450e69112d4faad8ce1619ff27d13a5e99a4b",
+    "caption": "Portrait équestre historique de Philippe d’Orléans, régent"
+  },
+  {
+    "fichier": "v-samuel-beckett.webp",
+    "titre": "Samuel Beckett",
+    "source": "https://commons.wikimedia.org/wiki/File:Samuel_Beckett_1922.png",
+    "sha256": "eb29ab9f53d1ac86527214323895d66e02eec15a1509a37a94d52975266d8e88",
+    "caption": "Photographie d’archive : Samuel Beckett"
+  },
+  {
+    "fichier": "v-thomas-sankara.webp",
+    "titre": "Thomas Sankara",
+    "source": "https://commons.wikimedia.org/wiki/File:CIA_photo_of_Thomas_Sankara.png",
+    "sha256": "3ed18f789bc1b1ca88fcf768e9832bf275c4300971569e6426401e5629b450ea",
+    "caption": "Photographie d’archive : Thomas Sankara"
+  },
+  {
+    "fichier": "v-marie-d-angleterre.webp",
+    "titre": "Marie d'Angleterre",
+    "source": "https://commons.wikimedia.org/wiki/File:MaryTudor111.jpg",
+    "sha256": "badc64b6e5bdbff555a488faa5ecefac181a01de9f3643da05a4fad44ad7f000",
+    "caption": "Portrait historique de Marie Tudor, épouse de Louis XII"
+  }
+]

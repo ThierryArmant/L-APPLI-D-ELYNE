@@ -1,0 +1,467 @@
+[
+  {
+    "titre": "ABC-Alpin",
+    "sub": "Une tentative ancienne de réunir les parlers romanches",
+    "mode": "merge",
+    "nodes": [
+      [
+        "Idiomes romanches",
+        "Plusieurs variétés dans les Grisons"
+      ],
+      [
+        "Placidus a Spescha",
+        "Projet de langue commune"
+      ],
+      [
+        "ABC-Alpin",
+        "Une langue construite au XVIIIe siècle"
+      ]
+    ],
+    "note": "Ce projet n’a pas remplacé les langues locales.",
+    "source": "https://fr.vikidia.org/wiki/ABC-Alpin"
+  },
+  {
+    "titre": "Anglo-normand",
+    "sub": "Une langue du Moyen Âge en Angleterre",
+    "mode": "time",
+    "nodes": [
+      [
+        "1066",
+        "Conquête normande",
+        "Arrivée de locuteurs du français"
+      ],
+      [
+        "Moyen Âge",
+        "Anglo-normand",
+        "Variété d’ancien français en Angleterre"
+      ],
+      [
+        "XVe siècle",
+        "Recul",
+        "L’anglais devient dominant"
+      ]
+    ],
+    "note": "L’anglo-normand a évolué différemment du français parlé en France.",
+    "source": "https://fr.vikidia.org/wiki/Anglo-normand"
+  },
+  {
+    "titre": "Athéophobie",
+    "sub": "La discrimination fondée sur l’absence de croyance religieuse",
+    "mode": "compare",
+    "nodes": [
+      [
+        "Discrimination",
+        "Exclure une personne parce qu’elle est athée"
+      ],
+      [
+        "Respect",
+        "Accepter la liberté de croire ou de ne pas croire"
+      ]
+    ],
+    "note": "Une différence de conviction ne justifie aucune exclusion.",
+    "source": "https://fr.vikidia.org/wiki/Ath%C3%A9ophobie"
+  },
+  {
+    "titre": "Caste",
+    "sub": "Une organisation sociale fondée sur l’appartenance héritée",
+    "mode": "flow2",
+    "nodes": [
+      [
+        "Naissance",
+        "Appartenance à un groupe social"
+      ],
+      [
+        "Vie adulte",
+        "Appartenance souvent maintenue"
+      ]
+    ],
+    "note": "Les systèmes de castes limitent la mobilité sociale.",
+    "source": "https://fr.vikidia.org/wiki/Castes"
+  },
+  {
+    "titre": "Drame bourgeois",
+    "sub": "Un genre théâtral du siècle des Lumières",
+    "mode": "fork",
+    "nodes": [
+      [
+        "XVIIIe siècle",
+        "Diderot et le drame bourgeois"
+      ],
+      [
+        "Personnages",
+        "Familles et milieux bourgeois"
+      ],
+      [
+        "Intrigue",
+        "Conflits de la vie quotidienne"
+      ],
+      [
+        "Écriture",
+        "Prose et liberté dramatique"
+      ]
+    ],
+    "note": "Ce genre remet en cause les règles classiques du théâtre.",
+    "source": "https://fr.vikidia.org/wiki/Drame_bourgeois"
+  },
+  {
+    "titre": "Drame romantique",
+    "sub": "Une forme de théâtre qui se développe au XIXe siècle",
+    "mode": "fork",
+    "nodes": [
+      [
+        "Drame romantique",
+        "Rupture avec le théâtre classique"
+      ],
+      [
+        "Lieux",
+        "Décors et lieux variés"
+      ],
+      [
+        "Tons",
+        "Mélange du grave et du comique"
+      ],
+      [
+        "Époque",
+        "Importance de la couleur locale"
+      ]
+    ],
+    "note": "Les auteurs romantiques s’affranchissent des anciennes règles.",
+    "source": "https://fr.vikidia.org/wiki/Drame_romantique"
+  },
+  {
+    "titre": "Français canadien",
+    "sub": "Des variétés du français parlées au Canada",
+    "mode": "fork",
+    "nodes": [
+      [
+        "Français du Canada",
+        "Histoire et usages locaux"
+      ],
+      [
+        "Québec",
+        "Français québécois"
+      ],
+      [
+        "Atlantique",
+        "Variétés acadiennes"
+      ],
+      [
+        "Autres provinces",
+        "Communautés francophones"
+      ]
+    ],
+    "note": "Le français canadien partage une origine avec le français de France.",
+    "source": "https://fr.vikidia.org/wiki/Fran%C3%A7ais_du_Canada"
+  },
+  {
+    "titre": "Hiérarchie militaire de la légion romaine",
+    "sub": "Des exemples de grades de la Rome antique",
+    "mode": "flow",
+    "nodes": [
+      [
+        "Légat",
+        "Commandement de la légion"
+      ],
+      [
+        "Tribuns",
+        "Officiers supérieurs"
+      ],
+      [
+        "Centurions",
+        "Officiers de proximité des soldats"
+      ]
+    ],
+    "note": "Organisation simplifiée sous l’Empire ; les légionnaires forment les unités.",
+    "source": "https://fr.vikidia.org/wiki/Hi%C3%A9rarchie_militaire_de_la_l%C3%A9gion_romaine"
+  },
+  {
+    "titre": "Indulgence (religion)",
+    "sub": "Une notion de la tradition catholique",
+    "mode": "flow",
+    "nodes": [
+      [
+        "Péché pardonné",
+        "Dans la doctrine catholique"
+      ],
+      [
+        "Acte de piété",
+        "Ou de charité ; conditions de l’Église"
+      ],
+      [
+        "Indulgence",
+        "Remise partielle ou totale d’une peine temporelle"
+      ]
+    ],
+    "note": "La controverse sur leur commerce contribue à la Réforme du XVIe siècle.",
+    "source": "https://fr.vikidia.org/wiki/Indulgence_%28religion%29"
+  },
+  {
+    "titre": "Interdit alimentaire",
+    "sub": "Des règles ou choix alimentaires liés à la culture",
+    "mode": "fork",
+    "nodes": [
+      [
+        "Interdit alimentaire",
+        "Ne pas consommer un aliment"
+      ],
+      [
+        "Religion",
+        "Règles propres à une tradition"
+      ],
+      [
+        "Culture",
+        "Habitudes transmises"
+      ],
+      [
+        "Convictions",
+        "Choix philosophiques"
+      ]
+    ],
+    "note": "Les restrictions médicales répondent à d’autres raisons.",
+    "source": "https://fr.vikidia.org/wiki/Interdit_alimentaire"
+  },
+  {
+    "titre": "Lycée napoléonien",
+    "sub": "Le lycée créé sous le Consulat",
+    "mode": "time",
+    "nodes": [
+      [
+        "1795",
+        "Écoles centrales",
+        "Enseignement secondaire"
+      ],
+      [
+        "1802",
+        "Création des lycées",
+        "Établissements d’État pour garçons"
+      ],
+      [
+        "XIXe siècle",
+        "Développement",
+        "Formation des futurs cadres"
+      ]
+    ],
+    "note": "Le système scolaire français évoluera ensuite.",
+    "source": "https://fr.vikidia.org/wiki/Lyc%C3%A9e_napol%C3%A9onien"
+  },
+  {
+    "titre": "Maison de Guise",
+    "sub": "Une famille noble issue de la Lorraine",
+    "mode": "fork",
+    "nodes": [
+      [
+        "Maison de Guise",
+        "Branche de la maison de Lorraine"
+      ],
+      [
+        "François de Guise",
+        "Duc et chef militaire"
+      ],
+      [
+        "Charles de Lorraine",
+        "Cardinal"
+      ],
+      [
+        "Henri de Guise",
+        "Figure de la Ligue catholique"
+      ]
+    ],
+    "note": "La famille joue un rôle majeur pendant les guerres de Religion.",
+    "source": "https://fr.vikidia.org/wiki/Maison_de_Guise"
+  },
+  {
+    "titre": "Maison de Hauteville",
+    "sub": "Une dynastie normande dans le sud de l’Italie",
+    "mode": "time",
+    "nodes": [
+      [
+        "XIe siècle",
+        "Normandie",
+        "Famille de Tancrède de Hauteville"
+      ],
+      [
+        "XIe siècle",
+        "Italie du Sud",
+        "Conquêtes et implantation"
+      ],
+      [
+        "1130",
+        "Roger II",
+        "Royaume de Sicile"
+      ]
+    ],
+    "note": "La dynastie gouverne un territoire méditerranéen.",
+    "source": "https://fr.vikidia.org/wiki/Maison_de_Hauteville"
+  },
+  {
+    "titre": "Monophysisme",
+    "sub": "Un débat théologique du christianisme ancien",
+    "mode": "compare",
+    "nodes": [
+      [
+        "Monophysisme",
+        "Une seule nature du Christ après l’union"
+      ],
+      [
+        "Chalcédoine · 451",
+        "Deux natures, humaine et divine"
+      ]
+    ],
+    "note": "Les traditions orientales ont des formulations théologiques propres, à ne pas confondre.",
+    "source": "https://fr.vikidia.org/wiki/Monophysisme"
+  },
+  {
+    "titre": "Parenté à plaisanterie",
+    "sub": "Un lien social entretenu par des plaisanteries amicales",
+    "mode": "merge",
+    "nodes": [
+      [
+        "Familles ou groupes",
+        "Liens et alliances symboliques"
+      ],
+      [
+        "Taquineries",
+        "Humour et respect mutuel"
+      ],
+      [
+        "Solidarité",
+        "Prévention des conflits et entraide"
+      ]
+    ],
+    "note": "Une pratique transmise notamment dans plusieurs pays d’Afrique de l’Ouest.",
+    "source": "https://ich.unesco.org/fr/RL/pratiques-et-expressions-de-la-parente-a-plaisanterie-au-niger-01009"
+  },
+  {
+    "titre": "Question irlandaise",
+    "sub": "Une question politique au Royaume-Uni aux XIXe et XXe siècles",
+    "mode": "time",
+    "nodes": [
+      [
+        "1801",
+        "Union",
+        "Irlande intégrée au Royaume-Uni"
+      ],
+      [
+        "XIXe siècle",
+        "Mobilisations",
+        "Terres, autonomie, droits"
+      ],
+      [
+        "Années 1920",
+        "Partition",
+        "État libre d’Irlande et Irlande du Nord"
+      ]
+    ],
+    "note": "L’histoire politique irlandaise se poursuit après la partition.",
+    "source": "https://fr.vikidia.org/wiki/Question_irlandaise"
+  },
+  {
+    "titre": "Romanche fusionné",
+    "sub": "Une tentative de rapprochement des idiomes romanches",
+    "mode": "merge",
+    "nodes": [
+      [
+        "Idiomes locaux",
+        "Sursilvan, vallader, putér et autres"
+      ],
+      [
+        "Gion Antoni Bühler",
+        "Projet d’unification au XIXe siècle"
+      ],
+      [
+        "Romanche fusionné",
+        "Une forme commune expérimentale"
+      ]
+    ],
+    "note": "Les variétés historiques restent parlées dans les Grisons.",
+    "source": "https://fr.vikidia.org/wiki/Romanche_fusionn%C3%A9"
+  },
+  {
+    "titre": "Sinophobie",
+    "sub": "Une forme de discrimination visant les personnes chinoises",
+    "mode": "compare",
+    "nodes": [
+      [
+        "Préjugé",
+        "Viser une personne parce qu’elle est chinoise ou perçue comme telle"
+      ],
+      [
+        "Respect",
+        "Juger chacun selon ses actes, non son origine"
+      ]
+    ],
+    "note": "Critiquer un gouvernement n’est pas discriminer une population.",
+    "source": "https://fr.vikidia.org/wiki/Sinophobie"
+  },
+  {
+    "titre": "Subprime",
+    "sub": "Un type de crédit immobilier associé à la crise de 2007–2008",
+    "mode": "flow",
+    "nodes": [
+      [
+        "Crédits à risque",
+        "Emprunteurs plus exposés aux difficultés"
+      ],
+      [
+        "Baisse immobilière",
+        "Défauts de remboursement"
+      ],
+      [
+        "Crise financière",
+        "Pertes et difficultés bancaires"
+      ]
+    ],
+    "note": "Le mécanisme représenté fait partie des causes de la crise.",
+    "source": "https://www.federalreservehistory.org/essays/subprime-mortgage-crisis"
+  },
+  {
+    "titre": "Transhumanisme",
+    "sub": "Un courant de réflexion sur l’être humain et les technologies",
+    "mode": "fork",
+    "nodes": [
+      [
+        "Transhumanisme",
+        "Projets d’amélioration des capacités humaines"
+      ],
+      [
+        "Corps",
+        "Technologies et capacités physiques"
+      ],
+      [
+        "Esprit",
+        "Technologies et capacités cognitives"
+      ],
+      [
+        "Éthique",
+        "Accès, risques et limites"
+      ]
+    ],
+    "note": "Ces projets suscitent des débats scientifiques et philosophiques.",
+    "source": "https://fr.vikidia.org/wiki/Transhumanisme"
+  },
+  {
+    "titre": "Victimologie",
+    "sub": "Une discipline qui étudie les situations vécues par les victimes",
+    "mode": "fork",
+    "nodes": [
+      [
+        "Victimologie",
+        "Étude des victimes et de leurs besoins"
+      ],
+      [
+        "Prévention",
+        "Comprendre les situations à risque"
+      ],
+      [
+        "Conséquences",
+        "Effets et traumatismes possibles"
+      ],
+      [
+        "Soutien",
+        "Accompagnement et accès aux droits"
+      ]
+    ],
+    "note": "Comprendre pour mieux aider les personnes victimes.",
+    "source": "https://fr.vikidia.org/wiki/Victimologie"
+  }
+]

@@ -1,0 +1,104 @@
+{
+  "version": 1,
+  "images": [
+    {
+      "fichier": "v-mecanique-quantique.webp",
+      "titre": "Mécanique quantique",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot75-schemas-pedagogiques/outils/v29-schemas-lot75.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Mécanique quantique — Schéma pédagogique original simplifié, sans photographie simulée. — Album d’Élyne — CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/ — Référence documentaire : https://www.energy.gov/science/doe-explainsquantum-mechanics",
+      "sha256": "10b1339eb2dc8a80fe99103ed77621c21252d8661ce3f1fd25c34d8d0e1c0c11",
+      "pack": "vikidia-docs-v29-lot75-001.json"
+    },
+    {
+      "fichier": "v-proteine.webp",
+      "titre": "Protéine",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot75-schemas-pedagogiques/outils/v29-schemas-lot75.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Protéine — Schéma pédagogique original simplifié, sans photographie simulée. — Album d’Élyne — CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/ — Référence documentaire : https://www.genome.gov/genetics-glossary/Protein",
+      "sha256": "8e8698a7cd886730ebaeba7adb4e924b1f596514c6ec9e672511416683898f78",
+      "pack": "vikidia-docs-v29-lot75-002.json"
+    },
+    {
+      "fichier": "v-giec.webp",
+      "titre": "GIEC",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot75-schemas-pedagogiques/outils/v29-schemas-lot75.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "GIEC — Schéma pédagogique original simplifié, sans photographie simulée. — Album d’Élyne — CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/ — Référence documentaire : https://www.ipcc.ch/about/",
+      "sha256": "4d8369ff5f8886eed6f00faad37b8e0fab5b5fcff67d4943c69360944fc38203",
+      "pack": "vikidia-docs-v29-lot75-003.json"
+    },
+    {
+      "fichier": "v-couche-d-ozone.webp",
+      "titre": "Couche d'ozone",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot75-schemas-pedagogiques/outils/v29-schemas-lot75.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Couche d'ozone — Schéma pédagogique original simplifié, sans photographie simulée. — Album d’Élyne — CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/ — Référence documentaire : https://science.nasa.gov/mission/aura/ozone/",
+      "sha256": "b8d8a93064a2bf63e4eab12c4f604be453bc4dc678a8eb22bb91b2af8e44cf3b",
+      "pack": "vikidia-docs-v29-lot75-004.json"
+    },
+    {
+      "fichier": "v-resistance-composant.webp",
+      "titre": "Résistance (composant)",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot75-schemas-pedagogiques/outils/v29-schemas-lot75.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Résistance (composant) — Schéma pédagogique original simplifié, sans photographie simulée. — Album d’Élyne — CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/ — Référence documentaire : https://openstax.org/books/college-physics/pages/20-2-ohms-law-resistance-and-simple-circuits",
+      "sha256": "d608ed3bdbfcffa21f4c3028e9d53c3c7fe62fccd4081b5e7f3754bb70ff3831",
+      "pack": "vikidia-docs-v29-lot75-005.json"
+    },
+    {
+      "fichier": "v-lymphe.webp",
+      "titre": "Lymphe",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot75-schemas-pedagogiques/outils/v29-schemas-lot75.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Lymphe — Schéma pédagogique original simplifié, sans photographie simulée. — Album d’Élyne — CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/ — Référence documentaire : https://www.cancer.gov/publications/dictionaries/cancer-terms/def/lymph",
+      "sha256": "a9d809da2d71bc8e40ac392e49199f633aca1cc3e49957d6ae7729dba9dfbcc4",
+      "pack": "vikidia-docs-v29-lot75-006.json"
+    },
+    {
+      "fichier": "v-webradio.webp",
+      "titre": "Webradio",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot75-schemas-pedagogiques/outils/v29-schemas-lot75.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Webradio — Schéma pédagogique original simplifié, sans photographie simulée. — Album d’Élyne — CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/ — Référence documentaire : https://www.arcom.fr/assistance/faq/radio",
+      "sha256": "3eb0a497efa586a0d9a4e813df2fb756fe2081d3eece956918f78cc5a2b2fac7",
+      "pack": "vikidia-docs-v29-lot75-007.json"
+    },
+    {
+      "fichier": "v-nitrate.webp",
+      "titre": "Nitrate",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot75-schemas-pedagogiques/outils/v29-schemas-lot75.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Nitrate — Schéma pédagogique original simplifié, sans photographie simulée. — Album d’Élyne — CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/ — Référence documentaire : https://pubchem.ncbi.nlm.nih.gov/compound/Nitrate",
+      "sha256": "b56a80edaeea40a1ce9b8b8ffbbac91a527df3f3503bc2518b751492bed6fc18",
+      "pack": "vikidia-docs-v29-lot75-008.json"
+    },
+    {
+      "fichier": "v-eucaryote.webp",
+      "titre": "Eucaryote",
+      "type": "schema",
+      "source": "https://github.com/ThierryArmant/L-APPLI-D-ELYNE/blob/gpt-v29-lot75-schemas-pedagogiques/outils/v29-schemas-lot75.py",
+      "licence": "CC0 1.0",
+      "auteur": "Album d’Élyne — schéma pédagogique original",
+      "credit": "Eucaryote — Schéma pédagogique original simplifié, sans photographie simulée. — Album d’Élyne — CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/ — Référence documentaire : https://www.genome.gov/genetics-glossary/Cell",
+      "sha256": "2e81e825c6c636e16c7a87576d41c3d83aed253d299118dc57d11379c96814cc",
+      "pack": "vikidia-docs-v29-lot75-009.json"
+    }
+  ]
+}

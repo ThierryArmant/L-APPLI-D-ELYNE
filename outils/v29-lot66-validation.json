@@ -1,0 +1,157 @@
+{
+  "statut": "6 photographies validées visuellement et juridiquement, à intégrer sur branche isolée",
+  "images": [
+    {
+      "titre": "Rwenzori",
+      "fichier": "v-rwenzori.webp",
+      "source": "https://science.nasa.gov/earth/earth-observatory/mountains-of-the-moon-154313/",
+      "url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/154000/154313/rwenzori_oli2_20240313_lrg.jpg",
+      "auteur": "Lauren Dauphin / NASA Earth Observatory, données Landsat USGS",
+      "legende": "Vue satellite en couleurs naturelles des monts Rwenzori, mars 2024.",
+      "preuve_droits": "https://science.nasa.gov/earth/faq/",
+      "licence": "Public domain",
+      "statut": "validé",
+      "alternative_lot61": false,
+      "url_finale": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/154000/154313/rwenzori_oli2_20240313_lrg.jpg",
+      "content_type": "image/jpeg",
+      "dimensions_original": [
+        9800,
+        8453
+      ],
+      "dimensions": [
+        1043,
+        900
+      ],
+      "sha256_original": "01c7130deadbbb547bcd6ddbb140e55476cd34c1248a24e69d11e64b12533f43",
+      "sha256": "3f9a6164f1e2d1bc587fa54dc370ffd3e0a8c4fde51b8b6aec3d95089066f514",
+      "controle_visuel": "Massif identifiable au centre ; bords noirs de la scène satellite d’origine."
+    },
+    {
+      "titre": "Tibet",
+      "fichier": "v-tibet.webp",
+      "source": "https://science.nasa.gov/earth/earth-observatory/tibet-36252/",
+      "url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/36000/36252/tibet_tmo_2008353_lrg.jpg",
+      "auteur": "Jeff Schmaltz / NASA GSFC MODIS Rapid Response Team",
+      "legende": "Vue satellite du haut plateau tibétain, décembre 2008.",
+      "preuve_droits": "https://science.nasa.gov/earth/faq/",
+      "licence": "Public domain",
+      "statut": "validé",
+      "alternative_lot61": false,
+      "url_finale": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/36000/36252/tibet_tmo_2008353_lrg.jpg",
+      "content_type": "image/jpeg",
+      "dimensions_original": [
+        6400,
+        5000
+      ],
+      "dimensions": [
+        1152,
+        900
+      ],
+      "sha256_original": "9cf51a545dce3bf36b6dc46aadad5f00198e455c3e51065dd9bef29597a1a6a7",
+      "sha256": "9832e9f90ec5be5529431a10f1cae6d111627538cc6b2f0f1c14e8d2d2f25980",
+      "controle_visuel": "Plateau et chaînes enneigées clairement visibles."
+    },
+    {
+      "titre": "Lançon (poisson)",
+      "fichier": "v-lancon-poisson.webp",
+      "source": "https://www.usgs.gov/media/images/pacific-sand-lance-beach-seine",
+      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/thumbnails/image/sand%20lance.JPG",
+      "auteur": "David Ayers / USGS",
+      "legende": "Lançon du Pacifique photographié sur un filet, État de Washington.",
+      "preuve_droits": "https://www.usgs.gov/media/images/pacific-sand-lance-beach-seine",
+      "licence": "Public domain",
+      "statut": "validé",
+      "alternative_lot61": false,
+      "url_finale": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/thumbnails/image/sand%20lance.JPG",
+      "content_type": "image/jpeg",
+      "dimensions_original": [
+        1920,
+        1080
+      ],
+      "dimensions": [
+        1200,
+        675
+      ],
+      "sha256_original": "f904153c932a663018f3670c5aece43a21f1f8f9b7fa53dc905608014acd139c",
+      "sha256": "a04163a9ae7dd1b4b63fe4eb0fc9a8ddee353d4269018b37a76a68b15b4aabc0",
+      "controle_visuel": "Lançon du Pacifique visible en gros plan, photo exacte USGS."
+    },
+    {
+      "titre": "Paléontologie",
+      "fichier": "v-paleontologie.webp",
+      "source": "https://www.usgs.gov/media/images/fossil-carnivore-skull",
+      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/thumbnails/image/jd323.jpg",
+      "auteur": "USGS / Geology and Ecology of National Parks",
+      "legende": "Moulage d’un crâne fossile de carnivore provenant de la formation de John Day, présenté au musée paléontologique.",
+      "preuve_droits": "https://www.usgs.gov/media/images/fossil-carnivore-skull",
+      "licence": "Public domain",
+      "statut": "validé",
+      "alternative_lot61": false,
+      "url_finale": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/thumbnails/image/jd323.jpg",
+      "content_type": "image/jpeg",
+      "dimensions_original": [
+        800,
+        600
+      ],
+      "dimensions": [
+        800,
+        600
+      ],
+      "sha256_original": "986cf6d8341d019c64d3a7da3d7ffaa51749257137b56fc6477e62071f1f33e8",
+      "sha256": "b4a22986d4460df3a2db9c216e1cccf35bc1298adf78af217291e8f2d74a5ebd",
+      "controle_visuel": "Scientifique présentant un moulage de crâne fossile ; légende explicite."
+    },
+    {
+      "titre": "Poisson-loup",
+      "fichier": "v-poisson-loup.webp",
+      "source": "https://www.fisheries.noaa.gov/species/atlantic-wolffish",
+      "url": "https://www.fisheries.noaa.gov/s3/styles/full_width/s3/dam-migration/wolffish_woods_hole_aquarium.jpg?itok=XM8NaJS9",
+      "auteur": "NOAA Fisheries / Woods Hole Science Aquarium",
+      "legende": "Poisson-loup de l’Atlantique (Anarhichas lupus), photographie en aquarium.",
+      "preuve_droits": "https://cd2-www.fisheries.noaa.gov/national/about-us/website-policies-and-disclaimers",
+      "licence": "Public domain",
+      "statut": "validé",
+      "alternative_lot61": true,
+      "url_finale": "https://www.fisheries.noaa.gov/s3/styles/full_width/s3/dam-migration/wolffish_woods_hole_aquarium.jpg?itok=XM8NaJS9",
+      "content_type": "image/jpeg",
+      "dimensions_original": [
+        750,
+        500
+      ],
+      "dimensions": [
+        750,
+        500
+      ],
+      "sha256_original": "d630b6e0213fe42fb7f18d34f4bfec2503e5643e7b6c2ce9812b5006d6e7ab53",
+      "sha256": "745370aecce8da940731b3b1460cc9fcf4a7aa4a4692248cb2a1dbe283439f2a",
+      "controle_visuel": "Animal en aquarium vu de face, dents visibles."
+    },
+    {
+      "titre": "Sierra Nevada (États-Unis)",
+      "fichier": "v-sierra-nevada-etats-unis.webp",
+      "source": "https://www.usgs.gov/media/images/sierraescarpmentcajpg",
+      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/thumbnails/image/SierraEscarpmentCA.jpg",
+      "auteur": "G. Thomas / Wikimedia Commons, reproduit par USGS",
+      "legende": "Panorama de la Sierra Nevada en Californie.",
+      "preuve_droits": "https://www.usgs.gov/media/images/sierraescarpmentcajpg",
+      "licence": "Public domain",
+      "statut": "validé",
+      "alternative_lot61": false,
+      "url_finale": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/thumbnails/image/SierraEscarpmentCA.jpg",
+      "content_type": "image/jpeg",
+      "dimensions_original": [
+        2359,
+        600
+      ],
+      "dimensions": [
+        1200,
+        305
+      ],
+      "sha256_original": "bc34e1fe998d93c6a22a7b157687f2e269468f297377bb15f7b5d41b44620b6e",
+      "sha256": "2e072ef2aee496fd2555bab33c9c302f04519ef4046646b6a313b3a4431ebd0c",
+      "controle_visuel": "Panorama étendu et net de la Sierra Nevada, largeur 1200 px."
+    }
+  ],
+  "rejetees": [],
+  "compteur_officiel_modifie": false
+}

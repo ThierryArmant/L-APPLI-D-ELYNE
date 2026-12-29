@@ -1,0 +1,111 @@
+{
+  "lot": 75,
+  "statut": "contrôle à taille réelle des 9 schémas pédagogiques originaux",
+  "retenues": [
+    {
+      "titre": "Mécanique quantique",
+      "fichier": "v-mecanique-quantique.webp",
+      "sha256": "10b1339eb2dc8a80fe99103ed77621c21252d8661ce3f1fd25c34d8d0e1c0c11",
+      "largeur": 960,
+      "hauteur": 600,
+      "source_documentaire": "https://www.energy.gov/science/doe-explainsquantum-mechanics",
+      "licence": "CC0 1.0",
+      "statut": "validé visuellement",
+      "controle": "Texte, disposition, relation illustrée, références et pixels relus ; aucun document photographique simulé."
+    },
+    {
+      "titre": "Protéine",
+      "fichier": "v-proteine.webp",
+      "sha256": "8e8698a7cd886730ebaeba7adb4e924b1f596514c6ec9e672511416683898f78",
+      "largeur": 960,
+      "hauteur": 600,
+      "source_documentaire": "https://www.genome.gov/genetics-glossary/Protein",
+      "licence": "CC0 1.0",
+      "statut": "validé visuellement",
+      "controle": "Texte, disposition, relation illustrée, références et pixels relus ; aucun document photographique simulé."
+    },
+    {
+      "titre": "GIEC",
+      "fichier": "v-giec.webp",
+      "sha256": "4d8369ff5f8886eed6f00faad37b8e0fab5b5fcff67d4943c69360944fc38203",
+      "largeur": 960,
+      "hauteur": 600,
+      "source_documentaire": "https://www.ipcc.ch/about/",
+      "licence": "CC0 1.0",
+      "statut": "validé visuellement",
+      "controle": "Texte, disposition, relation illustrée, références et pixels relus ; aucun document photographique simulé."
+    },
+    {
+      "titre": "Couche d'ozone",
+      "fichier": "v-couche-d-ozone.webp",
+      "sha256": "b8d8a93064a2bf63e4eab12c4f604be453bc4dc678a8eb22bb91b2af8e44cf3b",
+      "largeur": 960,
+      "hauteur": 600,
+      "source_documentaire": "https://science.nasa.gov/mission/aura/ozone/",
+      "licence": "CC0 1.0",
+      "statut": "validé visuellement",
+      "controle": "Texte, disposition, relation illustrée, références et pixels relus ; aucun document photographique simulé."
+    },
+    {
+      "titre": "Résistance (composant)",
+      "fichier": "v-resistance-composant.webp",
+      "sha256": "d608ed3bdbfcffa21f4c3028e9d53c3c7fe62fccd4081b5e7f3754bb70ff3831",
+      "largeur": 960,
+      "hauteur": 600,
+      "source_documentaire": "https://openstax.org/books/college-physics/pages/20-2-ohms-law-resistance-and-simple-circuits",
+      "licence": "CC0 1.0",
+      "statut": "validé visuellement",
+      "controle": "Texte, disposition, relation illustrée, références et pixels relus ; aucun document photographique simulé."
+    },
+    {
+      "titre": "Lymphe",
+      "fichier": "v-lymphe.webp",
+      "sha256": "a9d809da2d71bc8e40ac392e49199f633aca1cc3e49957d6ae7729dba9dfbcc4",
+      "largeur": 960,
+      "hauteur": 600,
+      "source_documentaire": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/lymph",
+      "licence": "CC0 1.0",
+      "statut": "validé visuellement",
+      "controle": "Texte, disposition, relation illustrée, références et pixels relus ; aucun document photographique simulé."
+    },
+    {
+      "titre": "Webradio",
+      "fichier": "v-webradio.webp",
+      "sha256": "3eb0a497efa586a0d9a4e813df2fb756fe2081d3eece956918f78cc5a2b2fac7",
+      "largeur": 960,
+      "hauteur": 600,
+      "source_documentaire": "https://www.arcom.fr/assistance/faq/radio",
+      "licence": "CC0 1.0",
+      "statut": "validé visuellement",
+      "controle": "Texte, disposition, relation illustrée, références et pixels relus ; aucun document photographique simulé."
+    },
+    {
+      "titre": "Nitrate",
+      "fichier": "v-nitrate.webp",
+      "sha256": "b56a80edaeea40a1ce9b8b8ffbbac91a527df3f3503bc2518b751492bed6fc18",
+      "largeur": 960,
+      "hauteur": 600,
+      "source_documentaire": "https://pubchem.ncbi.nlm.nih.gov/compound/Nitrate",
+      "licence": "CC0 1.0",
+      "statut": "validé visuellement",
+      "controle": "Texte, disposition, relation illustrée, références et pixels relus ; aucun document photographique simulé."
+    },
+    {
+      "titre": "Eucaryote",
+      "fichier": "v-eucaryote.webp",
+      "sha256": "2e81e825c6c636e16c7a87576d41c3d83aed253d299118dc57d11379c96814cc",
+      "largeur": 960,
+      "hauteur": 600,
+      "source_documentaire": "https://www.genome.gov/genetics-glossary/Cell",
+      "licence": "CC0 1.0",
+      "statut": "validé visuellement",
+      "controle": "Texte, disposition, relation illustrée, références et pixels relus ; aucun document photographique simulé."
+    }
+  ],
+  "retouches": [
+    "Repliement : même nombre et ordre d’acides aminés",
+    "Électron : légende du noyau",
+    "Webradio : texte dans l’écran",
+    "Eucaryote : position de la mitochondrie et flèche de membrane"
+  ]
+}

@@ -1,0 +1,248 @@
+[
+  {
+    "titre": "Démétrius Paléologue Cantacuzène",
+    "sub": "Un haut responsable de l’Empire byzantin",
+    "mode": "fork",
+    "nodes": [
+      [
+        "Démétrius",
+        "XVe siècle"
+      ],
+      [
+        "Empire",
+        "Byzance"
+      ],
+      [
+        "Fonction",
+        "Mésazon, haut dignitaire"
+      ],
+      [
+        "Époque",
+        "Dernières années de l’Empire"
+      ]
+    ],
+    "note": "Repère historique ; aucun portrait d’époque identifié.",
+    "source": "https://fr.vikidia.org/wiki/D%C3%A9m%C3%A9trius_Pal%C3%A9ologue_Cantacuz%C3%A8ne"
+  },
+  {
+    "titre": "Guillaume de La Marck",
+    "sub": "Un seigneur du XVe siècle dans la principauté de Liège",
+    "mode": "fork",
+    "nodes": [
+      [
+        "Guillaume de La Marck",
+        "Le « Sanglier des Ardennes »"
+      ],
+      [
+        "Origine",
+        "Noblesse"
+      ],
+      [
+        "Liège",
+        "Rivalités politiques"
+      ],
+      [
+        "France",
+        "Alliance avec le roi"
+      ]
+    ],
+    "note": "Repère historique ; aucun portrait authentifié.",
+    "source": "https://fr.vikidia.org/wiki/Guillaume_de_La_Marck"
+  },
+  {
+    "titre": "Kateb Yacine",
+    "sub": "Un écrivain algérien du XXe siècle",
+    "mode": "time",
+    "nodes": [
+      [
+        "1929",
+        "Naissance",
+        "Constantine"
+      ],
+      [
+        "1956",
+        "Roman",
+        "Nedjma"
+      ],
+      [
+        "1989",
+        "Décès",
+        "Grenoble"
+      ]
+    ],
+    "note": "Repère biographique et littéraire ; pas un portrait.",
+    "source": "https://www.larousse.fr/encyclopedie/litterature/Yacine_Kateb/174408"
+  },
+  {
+    "titre": "Luis Buñuel",
+    "sub": "Un cinéaste espagnol et mexicain",
+    "mode": "fork",
+    "nodes": [
+      [
+        "Luis Buñuel",
+        "1900–1983"
+      ],
+      [
+        "Origine",
+        "Espagne"
+      ],
+      [
+        "Art",
+        "Réalisation de films"
+      ],
+      [
+        "Carrière",
+        "Mexique et Europe"
+      ]
+    ],
+    "note": "Repère biographique ; aucun extrait de film ni portrait inventé.",
+    "source": "https://fr.vikidia.org/wiki/Luis_Bu%C3%B1uel"
+  },
+  {
+    "titre": "Marie-Christine Helgerson",
+    "sub": "Une autrice franco-américaine pour la jeunesse",
+    "mode": "fork",
+    "nodes": [
+      [
+        "Marie-Christine Helgerson",
+        "Romans pour jeunes lecteurs"
+      ],
+      [
+        "Œuvre",
+        "Claudine de Lyon"
+      ],
+      [
+        "Genre",
+        "Roman historique"
+      ],
+      [
+        "Public",
+        "Jeunesse"
+      ]
+    ],
+    "note": "Repère littéraire ; pas un portrait ni une couverture reproduite.",
+    "source": "https://fr.vikidia.org/wiki/Marie-Christine_Helgerson"
+  },
+  {
+    "titre": "Peyo",
+    "sub": "Un auteur belge de bandes dessinées",
+    "mode": "time",
+    "nodes": [
+      [
+        "1928",
+        "Naissance",
+        "Schaerbeek"
+      ],
+      [
+        "XXe siècle",
+        "Métier",
+        "Scénario et dessin de BD"
+      ],
+      [
+        "1992",
+        "Décès",
+        "Bruxelles"
+      ]
+    ],
+    "note": "Repère biographique ; aucun personnage ou dessin de BD reproduit.",
+    "source": "https://fr.vikidia.org/wiki/Peyo"
+  },
+  {
+    "titre": "Rutebeuf",
+    "sub": "Un poète français du Moyen Âge",
+    "mode": "fork",
+    "nodes": [
+      [
+        "Rutebeuf",
+        "Vers 1230–1285"
+      ],
+      [
+        "Époque",
+        "XIIIe siècle"
+      ],
+      [
+        "Art",
+        "Poésie en ancien français"
+      ],
+      [
+        "Sources",
+        "Biographie peu connue"
+      ]
+    ],
+    "note": "Repère littéraire ; les dates sont approximatives.",
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb11923150t"
+  },
+  {
+    "titre": "Seydou Badian",
+    "sub": "Un écrivain et homme politique malien",
+    "mode": "time",
+    "nodes": [
+      [
+        "1928",
+        "Naissance",
+        "Bamako"
+      ],
+      [
+        "1960",
+        "Indépendance",
+        "Engagement politique au Mali"
+      ],
+      [
+        "2018",
+        "Décès",
+        "Bamako"
+      ]
+    ],
+    "note": "Repère biographique ; aucun portrait inventé.",
+    "source": "https://fr.vikidia.org/wiki/Seydou_Badian"
+  },
+  {
+    "titre": "Théophile Paléologue",
+    "sub": "Un membre de la famille impériale byzantine",
+    "mode": "fork",
+    "nodes": [
+      [
+        "Théophile Paléologue",
+        "XVe siècle"
+      ],
+      [
+        "Parenté",
+        "Cousin de Constantin XI"
+      ],
+      [
+        "Ville",
+        "Constantinople"
+      ],
+      [
+        "1453",
+        "Fin de l’Empire byzantin"
+      ]
+    ],
+    "note": "Repère historique ; aucun portrait d’époque authentifié.",
+    "source": "https://fr.vikidia.org/wiki/Th%C3%A9ophile_Pal%C3%A9ologue"
+  },
+  {
+    "titre": "Thierry Ier",
+    "sub": "Un roi franc de la dynastie mérovingienne",
+    "mode": "time",
+    "nodes": [
+      [
+        "Avant 511",
+        "Famille",
+        "Fils aîné de Clovis Ier"
+      ],
+      [
+        "511",
+        "Règne",
+        "Roi franc après Clovis"
+      ],
+      [
+        "534",
+        "Succession",
+        "Mort de Thierry Ier"
+      ]
+    ],
+    "note": "Repère historique ; aucun portrait d’époque identifié.",
+    "source": "https://fr.vikidia.org/wiki/Thierry_Ier"
+  }
+]

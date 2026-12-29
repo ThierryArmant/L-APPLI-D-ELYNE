@@ -1,0 +1,128 @@
+[
+  {
+    "titre": "Frédéric-Guillaume de Brandebourg",
+    "fichier": "v-frederic-guillaume-de-brandebourg.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Friedrich_Wilhelm_(1620-1688),_61_Jahre.jpg",
+    "auteur": "Anonyme",
+    "licence": "Public domain",
+    "licence_url": "",
+    "credit_source": "Brandenburgia, Berlin, 1914, p. 439",
+    "sha256": "0a5766d0eefca3d4680a54ea184eb8efb173ae1e91bbde3a82bc1e75f9e94836",
+    "caption": "Portrait gravé en 1681 de l'électeur Frédéric-Guillaume (1620–1688).",
+    "origine": "remplacement"
+  },
+  {
+    "titre": "Jeanne de Castille",
+    "fichier": "v-jeanne-de-castille.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Anonymous_-_K%C3%B6nigin_Juana_%22Die_Wahnsinnige%22_(1479-1555)_-_GG_4450_-_Kunsthistorisches_Museum.jpg",
+    "auteur": "Anonyme",
+    "licence": "Public domain",
+    "licence_url": "",
+    "credit_source": "Kunsthistorisches Museum, GG 4450",
+    "sha256": "0995bfa8e66813a57eaa1d04ba4e3ad47f507b1721d4f4c1feb97e39392ca93e",
+    "caption": "Portrait de Jeanne Ire de Castille (1479–1555), peint après 1495.",
+    "origine": "remplacement"
+  },
+  {
+    "titre": "Joachim du Bellay",
+    "fichier": "v-joachim-du-bellay.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Joachim_Du_Bellay.jpeg",
+    "auteur": "Anonyme (signature B., non identifiée)",
+    "licence": "Public domain",
+    "licence_url": "",
+    "credit_source": "New York Public Library, S. P. Avery Collection",
+    "sha256": "3e25687dbe17e0e1fd4e1f9ccd438342a8e8fe2f7154a5fb899275425669c10c",
+    "caption": "Portrait gravé de Joachim du Bellay reproduit en frontispice en 1868.",
+    "origine": "remplacement"
+  },
+  {
+    "sujet": "Bantoustan",
+    "fichier": "v-bantoustan.webp",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/South_Africa_%26_South_West_Africa_Bantustans_Map.svg/960px-South_Africa_%26_South_West_Africa_Bantustans_Map.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:South_Africa_%26_South_West_Africa_Bantustans_Map.svg",
+    "auteur": "DrRandomFactor",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit_source": "Own work",
+    "sha256_ancien": "49ecac0f395f793c671de0a7b58565434cf1f156ee3df7ad185445ab4e78f7f4",
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "taille_source": [
+      960,
+      847
+    ],
+    "statut": "rendu_corrige_a_controler",
+    "sha256": "90b739641910e4f34aa0a776edf7148928c7e1d735dbe4e003e2531d34065e3f",
+    "bytes": 26870,
+    "dimensions": [
+      960,
+      600
+    ],
+    "modification": "Composition du PNG transparent sur fond blanc puis conversion WebP ; aucune modification du contenu cartographique.",
+    "titre": "Bantoustan",
+    "caption": "Carte historique des bantoustans en Afrique du Sud et en Afrique du Sud-Ouest (Namibie actuelle) : territoires de couleurs différentes réservés par le régime d’apartheid.",
+    "origine": "alpha"
+  },
+  {
+    "sujet": "Croix (symbole)",
+    "fichier": "v-croix-symbole.webp",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Cross2.svg/960px-Cross2.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Cross2.svg",
+    "auteur": "Users  Eliashc ,  Reddi ,  Nixdorf  on  en.wikipedia .  Shizhao  to svg;  Indolences  svg manually",
+    "licence": "Public domain",
+    "licence_url": "",
+    "credit_source": "Image:Cross2.png",
+    "sha256_ancien": "5676bf6bf5bc15b77eb5b4d280b1b98a5d9cf69c40f05392d8aefd96d3930084",
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "taille_source": [
+      960,
+      1952
+    ],
+    "statut": "rendu_corrige_a_controler",
+    "sha256": "d6834e95c9967559a7624ea38b20625c7a46cc1dcb7b7b4d22c4d0d84074f20e",
+    "bytes": 4202,
+    "dimensions": [
+      960,
+      600
+    ],
+    "modification": "Composition du PNG transparent sur fond blanc puis conversion WebP ; aucune modification du contenu cartographique.",
+    "titre": "Croix (symbole)",
+    "caption": "Deux formes géométriques de croix : droite et oblique.",
+    "origine": "alpha"
+  },
+  {
+    "sujet": "République arabe unie",
+    "fichier": "v-republique-arabe-unie.webp",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/United_Arab_Republic_%28orthographic_projection%29.svg/960px-United_Arab_Republic_%28orthographic_projection%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:United_Arab_Republic_(orthographic_projection).svg",
+    "auteur": "L'Américain",
+    "licence": "Public domain",
+    "licence_url": "",
+    "credit_source": "Own work based on:  Turkey (orthographic projection).svg   by   The Emirr",
+    "sha256_ancien": "bf9cded4346b7f41cdaeb29bba49fa8730187496cf5c6534abde7b7b18b633b8",
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "taille_source": [
+      960,
+      960
+    ],
+    "statut": "rendu_corrige_a_controler",
+    "sha256": "e657dcf9a2d845911a48b9130dc9c8d949b85e4c9a839a12dd7e13e3fae28267",
+    "bytes": 33962,
+    "dimensions": [
+      960,
+      600
+    ],
+    "modification": "Composition du PNG transparent sur fond blanc puis conversion WebP ; aucune modification du contenu cartographique.",
+    "titre": "République arabe unie",
+    "caption": "L’Égypte et la Syrie, en vert, qui formaient la République arabe unie entre 1958 et 1961.",
+    "origine": "alpha"
+  }
+]

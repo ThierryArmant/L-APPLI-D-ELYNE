@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "images": [
+    {
+      "fichier": "v-tracteur.webp",
+      "titre": "Tracteur",
+      "type": "photo",
+      "source": "https://www.usgs.gov/media/images/farmers-application-fertilizer",
+      "licence": "Public domain",
+      "auteur": "USGS / Water Resources Mission Area",
+      "credit": "Tracteur agricole tirant un appareil d’épandage dans une parcelle cultivée. — USGS / Water Resources Mission Area — Public domain https://www.usgs.gov/media/images/farmers-application-fertilizer — Photographie institutionnelle, mise à l’échelle sans recadrage.",
+      "sha256": "a482509101d9b88fcaf9521cd5780a0b4b3af01a145b21c607b1ef77056077e5",
+      "pack": "vikidia-docs-v29-lot71-001.json"
+    }
+  ]
+}

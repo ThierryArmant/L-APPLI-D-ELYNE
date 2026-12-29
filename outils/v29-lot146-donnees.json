@@ -1,0 +1,411 @@
+[
+  {
+    "titre": "Deuxième Guerre balkanique",
+    "sub": "La redéfinition des frontières en Europe du Sud-Est",
+    "mode": "time",
+    "nodes": [
+      [
+        "1912–1913",
+        "Première guerre",
+        "L’Empire ottoman perd des territoires"
+      ],
+      [
+        "1913",
+        "Désaccords",
+        "Les anciens alliés se disputent les territoires"
+      ],
+      [
+        "Août 1913",
+        "Traité de Bucarest",
+        "Nouvelles frontières dans les Balkans"
+      ]
+    ],
+    "note": "La question des frontières reste une source de tensions.",
+    "source": "https://fr.vikidia.org/wiki/Deuxi%C3%A8me_Guerre_balkanique"
+  },
+  {
+    "titre": "Dictature des colonels",
+    "sub": "La Grèce sous un régime militaire (1967–1974)",
+    "mode": "time",
+    "nodes": [
+      [
+        "1967",
+        "Coup d’État",
+        "Le régime militaire s’installe"
+      ],
+      [
+        "1967–1974",
+        "Dictature",
+        "Libertés politiques restreintes"
+      ],
+      [
+        "1974",
+        "Démocratie",
+        "Retour d’un régime parlementaire"
+      ]
+    ],
+    "note": "La démocratie grecque est rétablie en 1974.",
+    "source": "https://fr.vikidia.org/wiki/Dictature_des_colonels"
+  },
+  {
+    "titre": "Crise du 6 février 1934",
+    "sub": "Une crise politique de la Troisième République",
+    "mode": "flow",
+    "nodes": [
+      [
+        "Contexte",
+        "Crise économique et défiance politique"
+      ],
+      [
+        "Crise de 1934",
+        "Manifestations violentes et tensions"
+      ],
+      [
+        "Suite politique",
+        "Démission du gouvernement Daladier"
+      ]
+    ],
+    "note": "La crise montre les fragilités de la démocratie parlementaire.",
+    "source": "https://fr.vikidia.org/wiki/Crise_du_6_f%C3%A9vrier_1934"
+  },
+  {
+    "titre": "Guerres de Religion en France",
+    "sub": "Les conflits entre catholiques et protestants au XVIe siècle",
+    "mode": "time",
+    "nodes": [
+      [
+        "1562",
+        "Début des guerres",
+        "Conflits religieux et politiques"
+      ],
+      [
+        "1562–1598",
+        "Guerres civiles",
+        "Huit guerres et des périodes de trêve"
+      ],
+      [
+        "1598",
+        "Édit de Nantes",
+        "Henri IV cherche à rétablir la paix"
+      ]
+    ],
+    "note": "L’édit de Nantes accorde certains droits aux protestants.",
+    "source": "https://fr.vikidia.org/wiki/Guerres_de_Religion_en_France"
+  },
+  {
+    "titre": "Guerres médiques",
+    "sub": "Les conflits opposant les cités grecques à l’Empire perse",
+    "mode": "time",
+    "nodes": [
+      [
+        "Ve s. av. J.-C.",
+        "Conflits",
+        "Les cités grecques et l’Empire perse"
+      ],
+      [
+        "479 av. J.-C.",
+        "Victoire grecque",
+        "Les cités grecques repoussent l’invasion"
+      ],
+      [
+        "Après 479",
+        "Ligue de Délos",
+        "Athènes accroît son influence"
+      ]
+    ],
+    "note": "Les guerres médiques marquent l’histoire de la Grèce antique.",
+    "source": "https://fr.vikidia.org/wiki/Guerres_M%C3%A9diques"
+  },
+  {
+    "titre": "États du pape",
+    "sub": "Des territoires d’Italie gouvernés par la papauté",
+    "mode": "time",
+    "nodes": [
+      [
+        "756",
+        "Formation",
+        "Des territoires sont donnés à la papauté"
+      ],
+      [
+        "Moyen Âge",
+        "États pontificaux",
+        "Le pape exerce un pouvoir politique"
+      ],
+      [
+        "1870",
+        "Unification",
+        "Rome est intégrée à l’Italie"
+      ]
+    ],
+    "note": "Les États pontificaux ne sont pas l’actuel État du Vatican.",
+    "source": "https://fr.vikidia.org/wiki/%C3%89tats_du_pape"
+  },
+  {
+    "titre": "Loi des Garanties",
+    "sub": "Une tentative de régler la question de la papauté en Italie",
+    "mode": "time",
+    "nodes": [
+      [
+        "1870",
+        "Unification",
+        "Rome rejoint le royaume d’Italie"
+      ],
+      [
+        "1871",
+        "Loi italienne",
+        "Garanties accordées au pape"
+      ],
+      [
+        "1929",
+        "Accords du Latran",
+        "Création de l’État du Vatican"
+      ]
+    ],
+    "note": "Le pape n’accepte pas la loi de 1871, imposée sans accord.",
+    "source": "https://fr.vikidia.org/wiki/Loi_des_Garanties"
+  },
+  {
+    "titre": "Industrialisation de l'URSS avant la Seconde Guerre mondiale",
+    "sub": "L’économie soviétique sous Staline",
+    "mode": "fork",
+    "nodes": [
+      [
+        "Économie planifiée",
+        "L’État fixe des objectifs"
+      ],
+      [
+        "Industrie lourde",
+        "Développement des usines"
+      ],
+      [
+        "Plans",
+        "Objectifs de production"
+      ],
+      [
+        "Coût humain",
+        "Contraintes et répression"
+      ]
+    ],
+    "note": "L’industrialisation rapide s’accompagne de graves souffrances.",
+    "source": "https://fr.vikidia.org/wiki/Industrialisation_de_l%27URSS_avant_la_Seconde_Guerre_mondiale",
+    "titreCourt": "Industrialisation de l’URSS avant 1939"
+  },
+  {
+    "titre": "Prusse",
+    "sub": "Un ancien État d’Europe",
+    "mode": "time",
+    "nodes": [
+      [
+        "1701",
+        "Royaume",
+        "La Prusse devient un royaume"
+      ],
+      [
+        "1871",
+        "Empire allemand",
+        "La Prusse joue un rôle majeur"
+      ],
+      [
+        "1947",
+        "Dissolution",
+        "La Prusse cesse d’exister comme État"
+      ]
+    ],
+    "note": "Son territoire s’étendait au-delà de l’Allemagne actuelle.",
+    "source": "https://fr.vikidia.org/wiki/Prussiens"
+  },
+  {
+    "titre": "Religion des Sumériens",
+    "sub": "Les croyances de la Mésopotamie ancienne",
+    "mode": "fork",
+    "nodes": [
+      [
+        "Polythéisme",
+        "Croyance en plusieurs dieux"
+      ],
+      [
+        "Divinités",
+        "Dieux liés aux forces du monde"
+      ],
+      [
+        "Temples",
+        "Lieux de culte"
+      ],
+      [
+        "Mythes",
+        "Récits religieux et traditions"
+      ]
+    ],
+    "note": "Chaque cité pouvait honorer une divinité protectrice.",
+    "source": "https://fr.vikidia.org/wiki/Religion_des_Sum%C3%A9riens"
+  },
+  {
+    "titre": "Romanche grison",
+    "sub": "Une forme écrite commune du romanche",
+    "mode": "merge",
+    "nodes": [
+      [
+        "Idiomes",
+        "Variétés régionales du romanche"
+      ],
+      [
+        "Langue écrite",
+        "Communication entre régions"
+      ],
+      [
+        "Romanche grison",
+        "Forme commune standardisée"
+      ]
+    ],
+    "note": "Le romanche est une langue nationale de Suisse.",
+    "source": "https://fr.vikidia.org/wiki/Romanche_%28langue%29"
+  },
+  {
+    "titre": "Rastafari",
+    "sub": "Un mouvement spirituel et culturel né au XXe siècle",
+    "mode": "fork",
+    "nodes": [
+      [
+        "Rastafari",
+        "Jamaïque, années 1930"
+      ],
+      [
+        "Spiritualité",
+        "Place d’Hailé Sélassié"
+      ],
+      [
+        "Identité",
+        "Lien avec l’Afrique"
+      ],
+      [
+        "Culture",
+        "Musique, traditions et communauté"
+      ]
+    ],
+    "note": "Le mouvement regroupe des pratiques et convictions diverses.",
+    "source": "https://fr.vikidia.org/wiki/Rastafari"
+  },
+  {
+    "titre": "Opposition politique en Allemagne pendant le Troisième Reich",
+    "sub": "Des résistances face à la dictature nazie",
+    "mode": "fork",
+    "nodes": [
+      [
+        "Opposition au nazisme",
+        "1933–1945"
+      ],
+      [
+        "Milieux religieux",
+        "Refus de certaines politiques"
+      ],
+      [
+        "Étudiants",
+        "Diffusion d’idées opposées au régime"
+      ],
+      [
+        "Militants",
+        "Résistance politique"
+      ]
+    ],
+    "note": "Les opposants risquaient la persécution et l’emprisonnement.",
+    "source": "https://fr.vikidia.org/wiki/Opposition_politique_en_Allemagne_durant_le_Troisi%C3%A8me_Reich",
+    "titreCourt": "Résistance allemande au nazisme"
+  },
+  {
+    "titre": "Histoire du Maghreb pendant la colonisation française",
+    "sub": "Des situations coloniales distinctes",
+    "mode": "fork",
+    "nodes": [
+      [
+        "Maghreb",
+        "Colonisation française"
+      ],
+      [
+        "Algérie",
+        "Colonisation à partir de 1830"
+      ],
+      [
+        "Tunisie",
+        "Protectorat à partir de 1881"
+      ],
+      [
+        "Maroc",
+        "Protectorat à partir de 1912"
+      ]
+    ],
+    "note": "Indépendances : Tunisie et Maroc en 1956, Algérie en 1962.",
+    "source": "https://fr.vikidia.org/wiki/Histoire_du_Maghreb_depuis_le_XIX_%C3%A8me_si%C3%A8cle",
+    "titreCourt": "Maghreb : colonisation française"
+  },
+  {
+    "titre": "Arméniens dans l'Empire ottoman",
+    "sub": "Une communauté confrontée à des persécutions",
+    "mode": "flow",
+    "nodes": [
+      [
+        "Communauté",
+        "Présence arménienne ancienne"
+      ],
+      [
+        "Inégalités",
+        "Droits politiques et sociaux inégaux"
+      ],
+      [
+        "Persécutions",
+        "Violences et génocide de 1915"
+      ]
+    ],
+    "note": "La mémoire du génocide arménien est un devoir de transmission.",
+    "source": "https://fr.vikidia.org/wiki/Arm%C3%A9niens_dans_l%27Empire_ottoman"
+  },
+  {
+    "titre": "Relations entre la Corée du Nord et la Corée du Sud",
+    "sub": "Une péninsule divisée depuis le milieu du XXe siècle",
+    "mode": "time",
+    "nodes": [
+      [
+        "1948",
+        "Deux États",
+        "Corée du Nord et Corée du Sud"
+      ],
+      [
+        "1950–1953",
+        "Guerre de Corée",
+        "Armistice en 1953"
+      ],
+      [
+        "Depuis 1953",
+        "Relations",
+        "Tensions et tentatives de dialogue"
+      ]
+    ],
+    "note": "L’armistice n’est pas un traité de paix.",
+    "source": "https://fr.vikidia.org/wiki/Relations_entre_la_Cor%C3%A9e_du_Nord_et_la_Cor%C3%A9e_du_Sud",
+    "titreCourt": "Relations entre les deux Corées"
+  },
+  {
+    "titre": "Politique extérieure de l'Italie fasciste",
+    "sub": "Une politique de puissance qui devient expansionniste",
+    "mode": "time",
+    "nodes": [
+      [
+        "1922",
+        "Fascisme",
+        "Mussolini arrive au pouvoir"
+      ],
+      [
+        "Années 1930",
+        "Expansion",
+        "Politique impérialiste et alliances"
+      ],
+      [
+        "1940",
+        "Guerre",
+        "Entrée de l’Italie dans la guerre mondiale"
+      ]
+    ],
+    "note": "La politique fasciste participe à l’aggravation des tensions.",
+    "source": "https://fr.vikidia.org/wiki/Politique_ext%C3%A9rieure_de_l%27Italie_fasciste",
+    "titreCourt": "Politique extérieure de l’Italie fasciste"
+  }
+]

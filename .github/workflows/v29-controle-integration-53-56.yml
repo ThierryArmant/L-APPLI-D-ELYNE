@@ -1,0 +1,52 @@
+name: V29 - Controle isole integration lots 53 et 56
+on:
+  push:
+    branches: [gpt-v29-controle-integration-53-56]
+    paths: ['.github/workflows/v29-controle-integration-53-56.yml']
+permissions:
+  contents: write
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Importer exclusivement les preuves et packs du lot 53
+        run: |
+          set -euo pipefail
+          lot53=ed912d6085077bf0ff76ed830891ae3b71899640
+          git fetch --no-tags --depth=1 origin "$lot53"
+          files=(
+            cartes/packs/vikidia-schemas-v29-lot53-001.json
+            cartes/packs/vikidia-schemas-v29-lot53-002.json
+            cartes/packs/vikidia-schemas-v29-lot53-003.json
+            outils/v29-appliquer-lot53.py
+            outils/v29-lot53-index-ajouts.json
+            outils/v29-schemas-vikidia-lot53-titres.json
+            outils/v29-schemas-vikidia-lot53-validation.json
+            outils/v29-schemas-vikidia-lot53.py
+          )
+          for f in "${files[@]}"; do test ! -e "$f"; done
+          git checkout "$lot53" -- "${files[@]}"
+      - name: Audit sans compilation
+        run: |
+          python -m py_compile outils/v29-controle-integration-53-56.py
+          python outils/v29-controle-integration-53-56.py
+          git diff --check
+      - name: Sauvegarder exclusivement sur la branche de controle
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF_NAME" = gpt-v29-controle-integration-53-56
+          git add cartes/index.json outils/v29-controle-integration-53-56.json
+          git diff --cached --check -- cartes/index.json outils/v29-controle-integration-53-56.json
+          # Les objets importés sont épinglés au commit lot 53 et ne sont pas modifiés.
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git commit -m "V29 : contrôle isolé 312 ajouts des lots 53 et 56, sans Minijupe"
+          git push origin HEAD:refs/heads/gpt-v29-controle-integration-53-56
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v29-audit-controle-integration-53-56
+          path: outils/v29-controle-integration-53-56.json
+          if-no-files-found: warn

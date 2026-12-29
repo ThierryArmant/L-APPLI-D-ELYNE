@@ -1,0 +1,32 @@
+{
+  "statut": "contrôle isolé, non officiel",
+  "avant": {
+    "total": 4828,
+    "examines": 3628,
+    "school": 1993,
+    "schoolValid": 1993,
+    "viki": 2835,
+    "vikiValid": 1635
+  },
+  "apres": {
+    "total": 4828,
+    "examines": 3630,
+    "school": 1993,
+    "schoolValid": 1993,
+    "viki": 2835,
+    "vikiValid": 1637
+  },
+  "ajouts": 2,
+  "lots": {
+    "99": 2
+  },
+  "fichiers": [
+    "v-clotaire-iv.webp",
+    "v-philippe-de-france-1209-1218.webp"
+  ],
+  "second_passage": 0,
+  "index_preexistant_preserve": true,
+  "compilation": false,
+  "test_tablette": false,
+  "sha256_index": "df5753690c0135c75db254d4599c23cfb76038fc2224be9c1ba5667c990ef3b9"
+}

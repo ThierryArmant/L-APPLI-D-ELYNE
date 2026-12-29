@@ -1,0 +1,86 @@
+{
+  "acceptes": [
+    {
+      "fichier": "v-frederic-guillaume-de-brandebourg.webp",
+      "titre": "Frédéric-Guillaume de Brandebourg",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Friedrich_Wilhelm_(1620-1688),_61_Jahre.jpg",
+      "licence": "Public domain",
+      "licence_url": "",
+      "auteur": "Unknown author Unknown author",
+      "credit": "Portrait gravé en 1681 de l'électeur Frédéric-Guillaume (1620–1688). — Unknown author Unknown author — Public domain () — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Friedrich_Wilhelm_(1620-1688),_61_Jahre.jpg — source originelle : „Brandenburgia“. Monatsblatt der Gesellschaft für Heimatkunde der Provinz Brandenburg . 12. Jahrgang, Berlin 1914, S. 439 ; Brandenburgia, Berlin, 1914, p. 439 ; modèle de licence Commons : PD-Art ; adaptation WebP, licence conservée.",
+      "sha256": "0a5766d0eefca3d4680a54ea184eb8efb173ae1e91bbde3a82bc1e75f9e94836",
+      "pack": "v29-lot120-documents-01.json"
+    },
+    {
+      "fichier": "v-jeanne-de-castille.webp",
+      "titre": "Jeanne de Castille",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Anonymous_-_K%C3%B6nigin_Juana_%22Die_Wahnsinnige%22_(1479-1555)_-_GG_4450_-_Kunsthistorisches_Museum.jpg",
+      "licence": "Public domain",
+      "licence_url": "",
+      "auteur": "anonymous",
+      "credit": "Portrait de Jeanne Ire de Castille (1479–1555), peint après 1495. — anonymous — Public domain () — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Anonymous_-_K%C3%B6nigin_Juana_%22Die_Wahnsinnige%22_(1479-1555)_-_GG_4450_-_Kunsthistorisches_Museum.jpg — source originelle : Kunsthistorisches Museum ; Kunsthistorisches Museum, GG 4450 ; modèle de licence Commons : PD-Art ; adaptation WebP, licence conservée.",
+      "sha256": "0995bfa8e66813a57eaa1d04ba4e3ad47f507b1721d4f4c1feb97e39392ca93e",
+      "pack": "v29-lot120-documents-01.json"
+    },
+    {
+      "fichier": "v-joachim-du-bellay.webp",
+      "titre": "Joachim du Bellay",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Joachim_Du_Bellay.jpeg",
+      "licence": "Public domain",
+      "licence_url": "",
+      "auteur": "Unknown author Unknown author",
+      "credit": "Portrait gravé de Joachim du Bellay reproduit en frontispice en 1868. — Unknown author Unknown author — Public domain () — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Joachim_Du_Bellay.jpeg — source originelle : http://digitalgallery.nypl.org/nypldigital/dgkeysearchdetail.cfm?...ID=179002&imageID=1129373&k=0&print=small ; New York Public Library, S. P. Avery Collection ; modèle de licence Commons : PD-Art ; adaptation WebP, licence conservée.",
+      "sha256": "3e25687dbe17e0e1fd4e1f9ccd438342a8e8fe2f7154a5fb899275425669c10c",
+      "pack": "v29-lot120-documents-01.json"
+    },
+    {
+      "fichier": "v-bantoustan.webp",
+      "titre": "Bantoustan",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:South_Africa_%26_South_West_Africa_Bantustans_Map.svg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "DrRandomFactor",
+      "credit": "Carte historique des bantoustans en Afrique du Sud et en Afrique du Sud-Ouest (Namibie actuelle) : territoires de couleurs différentes réservés par le régime d’apartheid. — DrRandomFactor — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:South_Africa_%26_South_West_Africa_Bantustans_Map.svg — source originelle : Own work ; PNG transparent composé sur fond blanc, sans altération du dessin ; adaptation WebP, licence conservée.",
+      "sha256": "90b739641910e4f34aa0a776edf7148928c7e1d735dbe4e003e2531d34065e3f",
+      "pack": "v29-lot120-documents-01.json"
+    },
+    {
+      "fichier": "v-croix-symbole.webp",
+      "titre": "Croix (symbole)",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Cross2.svg",
+      "licence": "Public domain",
+      "licence_url": "",
+      "auteur": "Users Eliashc , Reddi , Nixdorf on en.wikipedia . Shizhao to svg; Indolences svg manually",
+      "credit": "Deux formes géométriques de croix : droite et oblique. — Users Eliashc , Reddi , Nixdorf on en.wikipedia . Shizhao to svg; Indolences svg manually — Public domain () — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Cross2.svg — source originelle : Image:Cross2.png ; PNG transparent composé sur fond blanc, sans altération du dessin ; modèle de licence Commons : PD-self ; adaptation WebP, licence conservée.",
+      "sha256": "d6834e95c9967559a7624ea38b20625c7a46cc1dcb7b7b4d22c4d0d84074f20e",
+      "pack": "v29-lot120-documents-01.json"
+    },
+    {
+      "fichier": "v-republique-arabe-unie.webp",
+      "titre": "République arabe unie",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:United_Arab_Republic_(orthographic_projection).svg",
+      "licence": "Public domain",
+      "licence_url": "",
+      "auteur": "L'Américain",
+      "credit": "L’Égypte et la Syrie, en vert, qui formaient la République arabe unie entre 1958 et 1961. — L'Américain — Public domain () — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:United_Arab_Republic_(orthographic_projection).svg — source originelle : Own work based on: Turkey (orthographic projection).svg by The Emirr ; PNG transparent composé sur fond blanc, sans altération du dessin ; modèle de licence Commons : PD-self ; adaptation WebP, licence conservée.",
+      "sha256": "e657dcf9a2d845911a48b9130dc9c8d949b85e4c9a839a12dd7e13e3fae28267",
+      "pack": "v29-lot120-documents-01.json"
+    }
+  ],
+  "remplacements": [],
+  "ecartes": [],
+  "total_candidats": 6,
+  "contrôle_visuel": 6,
+  "nature": "documents et photos authentiques ; licences revérifiées et modèles PD exigés",
+  "avant": 4403,
+  "apres": 4409,
+  "ajouts": 6,
+  "nb_remplacements": 0,
+  "restants": 419
+}

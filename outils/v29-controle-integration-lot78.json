@@ -1,0 +1,39 @@
+{
+  "statut": "contrôle isolé, non officiel",
+  "avant": {
+    "total": 4828,
+    "examines": 3457,
+    "school": 1993,
+    "schoolValid": 1993,
+    "viki": 2835,
+    "vikiValid": 1464
+  },
+  "apres": {
+    "total": 4828,
+    "examines": 3468,
+    "school": 1993,
+    "schoolValid": 1993,
+    "viki": 2835,
+    "vikiValid": 1475
+  },
+  "ajouts": 11,
+  "deja_presents": [],
+  "fichiers": [
+    "v-heros.webp",
+    "v-homme-au-masque-de-fer.webp",
+    "v-lapin-angora.webp",
+    "v-lisiere.webp",
+    "v-louis-de-france-1707-1712.webp",
+    "v-louis-v-le-faineant.webp",
+    "v-matthias-grunewald.webp",
+    "v-ogooue.webp",
+    "v-pelagornis-sandersi.webp",
+    "v-piment.webp",
+    "v-premiere-revolution-anglaise.webp"
+  ],
+  "second_passage": 0,
+  "index_preexistant_preserve": true,
+  "compilation": false,
+  "test_tablette": false,
+  "sha256_index": "556a0f6d208de057f5349885d465e2b355b3b270992ae6c8dbf3d8721b09ddc3"
+}

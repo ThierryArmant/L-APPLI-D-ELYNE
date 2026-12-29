@@ -1,0 +1,44 @@
+{
+  "statut": "contrôle isolé, non officiel",
+  "avant": {
+    "total": 4828,
+    "examines": 3549,
+    "school": 1993,
+    "schoolValid": 1993,
+    "viki": 2835,
+    "vikiValid": 1556
+  },
+  "apres": {
+    "total": 4828,
+    "examines": 3563,
+    "school": 1993,
+    "schoolValid": 1993,
+    "viki": 2835,
+    "vikiValid": 1570
+  },
+  "ajouts": 14,
+  "lots": {
+    "88": 14
+  },
+  "fichiers": [
+    "v-maladie-du-charbon.webp",
+    "v-chinchard.webp",
+    "v-michel-viii-paleologue.webp",
+    "v-jean-de-la-bruyere.webp",
+    "v-royaume-d-italie-1861-1946.webp",
+    "v-jeanne-grey.webp",
+    "v-christian-dior.webp",
+    "v-chirurgien.webp",
+    "v-vin.webp",
+    "v-code-justinien.webp",
+    "v-expedition-du-mexique.webp",
+    "v-garde-nationale-revolution-francaise.webp",
+    "v-systeme-central.webp",
+    "v-plateau-du-golan.webp"
+  ],
+  "second_passage": 0,
+  "index_preexistant_preserve": true,
+  "compilation": false,
+  "test_tablette": false,
+  "sha256_index": "c699a772fa4d6784e971102c0d7a0a7a3ddfcdba03ae5b5fdc42aa64595aa8c2"
+}

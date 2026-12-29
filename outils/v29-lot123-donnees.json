@@ -1,0 +1,486 @@
+[
+  {
+    "titre": "Abolitionnisme",
+    "sub": "Le mouvement pour mettre fin à l’esclavage",
+    "mode": "time",
+    "nodes": [
+      [
+        "1848",
+        "France",
+        "Abolition définitive"
+      ],
+      [
+        "1865",
+        "États-Unis",
+        "13e amendement"
+      ],
+      [
+        "1888",
+        "Brésil",
+        "Loi d’abolition"
+      ]
+    ],
+    "note": "Des étapes historiques, à des dates différentes selon les pays.",
+    "source": "https://fr.vikidia.org/wiki/Abolitionnisme"
+  },
+  {
+    "titre": "Administration royale en France sous l'Ancien Régime",
+    "sub": "Le gouvernement du royaume avant 1789",
+    "mode": "fork",
+    "nodes": [
+      [
+        "Roi",
+        "Décide et nomme"
+      ],
+      [
+        "Conseils",
+        "Aident le roi"
+      ],
+      [
+        "Intendants",
+        "Administrent les généralités"
+      ],
+      [
+        "Gouverneurs",
+        "Représentent le roi en province"
+      ]
+    ],
+    "note": "Selon les provinces, d’autres institutions se superposent.",
+    "source": "https://fr.vikidia.org/wiki/Administration_royale_sous_l%27Ancien_R%C3%A9gime",
+    "titreCourt": "Administration royale sous l’Ancien Régime"
+  },
+  {
+    "titre": "Anticléricalisme",
+    "sub": "La distinction entre religion et pouvoir politique",
+    "mode": "compare",
+    "nodes": [
+      [
+        "Croyances personnelles",
+        "Liberté de croire ou non"
+      ],
+      [
+        "Influence du clergé",
+        "Influence politique et sociale contestée"
+      ]
+    ],
+    "note": "L’anticléricalisme ne signifie pas nécessairement le rejet des croyants.",
+    "source": "https://fr.vikidia.org/wiki/Anticl%C3%A9ricalisme"
+  },
+  {
+    "titre": "Autorité de régulation de la communication audiovisuelle et numérique",
+    "sub": "La création de l’Arcom",
+    "mode": "merge",
+    "nodes": [
+      [
+        "CSA",
+        "Radio et télévision"
+      ],
+      [
+        "Hadopi",
+        "Protection des œuvres en ligne"
+      ],
+      [
+        "Arcom · 2022",
+        "Régulation audiovisuelle et numérique"
+      ]
+    ],
+    "note": "Les deux autorités fusionnent le 1er janvier 2022.",
+    "source": "https://fr.vikidia.org/wiki/Autorit%C3%A9_de_r%C3%A9gulation_de_la_communication_audiovisuelle_et_num%C3%A9rique",
+    "titreCourt": "Arcom : régulation des médias et du numérique"
+  },
+  {
+    "titre": "Conseil supérieur de l'audiovisuel",
+    "sub": "L’ancienne autorité française de régulation",
+    "mode": "time",
+    "nodes": [
+      [
+        "1989",
+        "Création du CSA",
+        "Radio et télévision"
+      ],
+      [
+        "1989–2021",
+        "Missions",
+        "Pluralisme, respect des règles"
+      ],
+      [
+        "2022",
+        "Arcom",
+        "Fusion avec la Hadopi"
+      ]
+    ],
+    "note": "Le CSA est remplacé par l’Arcom en 2022.",
+    "source": "https://fr.vikidia.org/wiki/Conseil_sup%C3%A9rieur_de_l%27audiovisuel"
+  },
+  {
+    "titre": "Comices centuriates",
+    "sub": "Une assemblée de citoyens dans la Rome antique",
+    "mode": "merge",
+    "nodes": [
+      [
+        "Citoyens riches",
+        "Davantage de centuries"
+      ],
+      [
+        "Autres citoyens",
+        "Moins de centuries"
+      ],
+      [
+        "Vote par centurie",
+        "Lois et élections de magistrats"
+      ]
+    ],
+    "note": "Chaque centurie dispose d’une voix : les plus riches ont l’avantage.",
+    "source": "https://fr.vikidia.org/wiki/Comices_centuriates"
+  },
+  {
+    "titre": "Constitution de l'an X",
+    "sub": "Le Consulat évolue en 1802",
+    "mode": "time",
+    "nodes": [
+      [
+        "1799",
+        "Consulat",
+        "Bonaparte, premier consul"
+      ],
+      [
+        "1802",
+        "Constitution de l’an X",
+        "Premier consul à vie"
+      ],
+      [
+        "1804",
+        "Empire",
+        "Napoléon devient empereur"
+      ]
+    ],
+    "note": "Le pouvoir de Bonaparte se renforce.",
+    "source": "https://fr.vikidia.org/wiki/Constitution_de_l%27an_X"
+  },
+  {
+    "titre": "Corps législatif (époque napoléonienne)",
+    "sub": "La fabrication des lois sous le Consulat",
+    "mode": "flow",
+    "nodes": [
+      [
+        "Gouvernement",
+        "Propose le texte"
+      ],
+      [
+        "Tribunat",
+        "Discute, donne son avis"
+      ],
+      [
+        "Corps législatif",
+        "Vote sans débattre"
+      ]
+    ],
+    "note": "La Constitution de l’an VIII sépare discussion et vote.",
+    "source": "https://fr.vikidia.org/wiki/Corps_l%C3%A9gislatif_%28%C3%A9poque_napol%C3%A9onienne%29"
+  },
+  {
+    "titre": "Coup de Prague",
+    "sub": "Un tournant politique en Tchécoslovaquie",
+    "mode": "time",
+    "nodes": [
+      [
+        "1946",
+        "Gouvernement",
+        "Communistes et autres partis"
+      ],
+      [
+        "Février 1948",
+        "Crise politique",
+        "Démissions de ministres"
+      ],
+      [
+        "1948",
+        "Pouvoir communiste",
+        "Fin du pluralisme politique"
+      ]
+    ],
+    "note": "La Tchécoslovaquie entre dans le bloc de l’Est.",
+    "source": "https://fr.vikidia.org/wiki/Coup_de_Prague"
+  },
+  {
+    "titre": "Déchristianisation (Révolution française)",
+    "sub": "Des actions contre les pratiques religieuses publiques",
+    "mode": "fork",
+    "nodes": [
+      [
+        "1793–1794",
+        "Campagnes de déchristianisation"
+      ],
+      [
+        "Églises",
+        "Fermetures ou réaffectations"
+      ],
+      [
+        "Symboles",
+        "Retrait de signes religieux"
+      ],
+      [
+        "Cultes",
+        "Promotions de cultes nouveaux"
+      ]
+    ],
+    "note": "Ces actions rencontrent des résistances et varient selon les lieux.",
+    "source": "https://fr.vikidia.org/wiki/D%C3%A9christianisation_%28R%C3%A9volution_fran%C3%A7aise%29"
+  },
+  {
+    "titre": "Déstalinisation",
+    "sub": "Un changement partiel de politique en URSS",
+    "mode": "time",
+    "nodes": [
+      [
+        "1953",
+        "Mort de Staline",
+        "Changements à la direction"
+      ],
+      [
+        "1956",
+        "XXe congrès",
+        "Khrouchtchev critique le culte de Staline"
+      ],
+      [
+        "Après 1956",
+        "Réformes",
+        "Libérations, contrôle encore présent"
+      ]
+    ],
+    "note": "L’URSS reste un régime à parti unique.",
+    "source": "https://fr.vikidia.org/wiki/D%C3%A9stalinisation"
+  },
+  {
+    "titre": "École centrale (Révolution française)",
+    "sub": "Une forme d’enseignement secondaire créée en 1795",
+    "mode": "time",
+    "nodes": [
+      [
+        "1795",
+        "Écoles centrales",
+        "En principe une par département"
+      ],
+      [
+        "1795–1802",
+        "Garçons de 12 à 17 ans",
+        "Sciences, lettres, langues, droit"
+      ],
+      [
+        "1802",
+        "Lycées",
+        "Remplacent les écoles centrales"
+      ]
+    ],
+    "note": "Les écoles centrales n’ont existé que quelques années.",
+    "source": "https://fr.vikidia.org/wiki/%C3%89cole_centrale_%28R%C3%A9volution_fran%C3%A7aise%29"
+  },
+  {
+    "titre": "Jeunisme",
+    "sub": "Un exemple de préjugé lié à l’âge",
+    "mode": "compare",
+    "nodes": [
+      [
+        "Préjugé",
+        "« Seuls les jeunes savent s’adapter »"
+      ],
+      [
+        "Égalité",
+        "Évaluer les compétences de chacun"
+      ]
+    ],
+    "note": "Valoriser la jeunesse au point d’exclure les plus âgés peut discriminer.",
+    "source": "https://fr.vikidia.org/wiki/Jeunisme"
+  },
+  {
+    "titre": "Libéralisme",
+    "sub": "Plusieurs courants qui accordent de l’importance aux libertés",
+    "mode": "fork",
+    "nodes": [
+      [
+        "Libéralisme",
+        "La liberté de l’individu"
+      ],
+      [
+        "Politique",
+        "Droits et libertés publiques"
+      ],
+      [
+        "Économie",
+        "Liberté d’entreprendre"
+      ],
+      [
+        "Courants",
+        "Différents rôles pour l’État"
+      ]
+    ],
+    "note": "Les formes de libéralisme ne sont pas toutes identiques.",
+    "source": "https://fr.vikidia.org/wiki/Lib%C3%A9ralisme"
+  },
+  {
+    "titre": "Loi du Maximum général",
+    "sub": "Une mesure de la Convention en septembre 1793",
+    "mode": "merge",
+    "nodes": [
+      [
+        "Prix",
+        "Plafonds sur des produits essentiels"
+      ],
+      [
+        "Salaires",
+        "Limites fixées également"
+      ],
+      [
+        "Maximum général",
+        "Mesure contre la cherté et les pénuries"
+      ]
+    ],
+    "note": "Une tentative de régulation pendant la Révolution.",
+    "source": "https://fr.wikipedia.org/wiki/Loi_du_Maximum_g%C3%A9n%C3%A9ral"
+  },
+  {
+    "titre": "Montagnards (Révolution française)",
+    "sub": "Deux groupes de députés à la Convention",
+    "mode": "compare",
+    "nodes": [
+      [
+        "Montagnards",
+        "Bancs les plus hauts, proches des sans-culottes"
+      ],
+      [
+        "Girondins",
+        "Groupe républicain rival"
+      ]
+    ],
+    "note": "La rivalité politique s’accentue en 1792–1793.",
+    "source": "https://fr.vikidia.org/wiki/Montagne_%28R%C3%A9volution_fran%C3%A7aise%29"
+  },
+  {
+    "titre": "Ordonnance de Villers-Cotterêts",
+    "sub": "François Ier, 1539 : une règle pour les actes officiels",
+    "mode": "flow2",
+    "nodes": [
+      [
+        "Avant",
+        "Actes souvent rédigés en latin"
+      ],
+      [
+        "1539",
+        "Actes judiciaires et administratifs en français"
+      ]
+    ],
+    "note": "L’ordonnance ne prescrit pas la langue parlée au quotidien.",
+    "source": "https://fr.vikidia.org/wiki/Ordonnance_de_Villers-Cotterets"
+  },
+  {
+    "titre": "Plébéien romain",
+    "sub": "Un statut dans la société romaine antique",
+    "mode": "compare",
+    "nodes": [
+      [
+        "Patriciens",
+        "Familles aristocratiques"
+      ],
+      [
+        "Plébéiens",
+        "Citoyens libres non patriciens"
+      ]
+    ],
+    "note": "Les plébéiens obtiennent progressivement davantage de droits politiques.",
+    "source": "https://fr.vikidia.org/wiki/Pl%C3%A8be_romaine"
+  },
+  {
+    "titre": "Réforme clunisienne",
+    "sub": "Un réseau de monastères réformés au Moyen Âge",
+    "mode": "fork",
+    "nodes": [
+      [
+        "Cluny · 910",
+        "Abbaye à l’origine du mouvement"
+      ],
+      [
+        "Pape",
+        "Protection face aux seigneurs laïcs"
+      ],
+      [
+        "Abbayes",
+        "Réseau de monastères"
+      ],
+      [
+        "Moines",
+        "Place centrale de la prière"
+      ]
+    ],
+    "note": "Le mouvement se développe au Xe siècle.",
+    "source": "https://fr.vikidia.org/wiki/R%C3%A9forme_clunisienne"
+  },
+  {
+    "titre": "Réforme du collège de 2016",
+    "sub": "Une réforme de l’enseignement en France",
+    "mode": "time",
+    "nodes": [
+      [
+        "2015",
+        "Préparation",
+        "Projet et textes"
+      ],
+      [
+        "Sept. 2016",
+        "Entrée en vigueur",
+        "Organisation des enseignements"
+      ],
+      [
+        "Dès 2016",
+        "Nouvelles modalités",
+        "Accompagnement personnalisé et projets interdisciplinaires"
+      ]
+    ],
+    "note": "Une réforme historique : les dispositifs ont ensuite évolué.",
+    "source": "https://fr.vikidia.org/wiki/R%C3%A9forme_du_coll%C3%A8ge_de_2016"
+  },
+  {
+    "titre": "Social-démocratie",
+    "sub": "Des réformes sociales par la démocratie",
+    "mode": "merge",
+    "nodes": [
+      [
+        "Démocratie",
+        "Élections et libertés"
+      ],
+      [
+        "Réformes sociales",
+        "Protection et réduction des inégalités"
+      ],
+      [
+        "Social-démocratie",
+        "Action politique réformiste"
+      ]
+    ],
+    "note": "Une famille politique, souvent située au centre gauche.",
+    "source": "https://fr.vikidia.org/wiki/Social-d%C3%A9mocrate"
+  },
+  {
+    "titre": "Tribunal révolutionnaire (Révolution française)",
+    "sub": "Une juridiction d’exception pendant la Révolution",
+    "mode": "time",
+    "nodes": [
+      [
+        "Mars 1793",
+        "Création",
+        "Décision de la Convention"
+      ],
+      [
+        "1793–1794",
+        "Terreur",
+        "Justice politique d’exception"
+      ],
+      [
+        "1795",
+        "Suppression",
+        "Fin du tribunal"
+      ]
+    ],
+    "note": "Il ne s’agit pas d’un tribunal ordinaire.",
+    "source": "https://fr.vikidia.org/wiki/Tribunal_r%C3%A9volutionnaire_%28R%C3%A9volution_fran%C3%A7aise%29"
+  }
+]

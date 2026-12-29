@@ -1,0 +1,336 @@
+[
+  {
+    "titre": "Êta² Hydri",
+    "sub": "Une étoile géante de la constellation de l’Hydre mâle",
+    "mode": "fork",
+    "nodes": [
+      [
+        "Êta² Hydri",
+        "HD 11977"
+      ],
+      [
+        "Nature",
+        "Étoile géante jaune"
+      ],
+      [
+        "Constellation",
+        "Hydre mâle"
+      ],
+      [
+        "Découverte",
+        "Une exoplanète en orbite"
+      ]
+    ],
+    "note": "Schéma de repères astronomiques, pas une photographie de l’étoile.",
+    "source": "https://fr.vikidia.org/wiki/Eta2_Hydri"
+  },
+  {
+    "titre": "Irlandais",
+    "sub": "Une langue celtique parlée en Irlande",
+    "mode": "fork",
+    "nodes": [
+      [
+        "Gaeilge",
+        "Nom irlandais de la langue"
+      ],
+      [
+        "Famille",
+        "Langues celtiques"
+      ],
+      [
+        "République d’Irlande",
+        "Langue officielle"
+      ],
+      [
+        "Irlande du Nord",
+        "Langue régionale"
+      ]
+    ],
+    "note": "L’irlandais et l’anglais sont deux langues distinctes.",
+    "source": "https://fr.vikidia.org/wiki/Irlandais"
+  },
+  {
+    "titre": "Kazakh",
+    "sub": "Une langue de la famille turcique",
+    "mode": "fork",
+    "nodes": [
+      [
+        "Kazakh",
+        "Langue du Kazakhstan"
+      ],
+      [
+        "Famille",
+        "Langues turciques"
+      ],
+      [
+        "Écriture",
+        "Alphabet cyrillique utilisé notamment au Kazakhstan"
+      ],
+      [
+        "Usage",
+        "Vie quotidienne, culture et enseignement"
+      ]
+    ],
+    "note": "Plusieurs communautés kazakhes vivent aussi hors du Kazakhstan.",
+    "source": "https://fr.vikidia.org/wiki/Kazakhsthan"
+  },
+  {
+    "titre": "Mont Bamba",
+    "sub": "Un relief du massif du Mayombe, en République du Congo",
+    "mode": "flow",
+    "nodes": [
+      [
+        "Pays",
+        "République du Congo"
+      ],
+      [
+        "Massif",
+        "Mayombe"
+      ],
+      [
+        "Sommet",
+        "Altitude de 810 m"
+      ]
+    ],
+    "note": "Repères géographiques : ce schéma ne représente pas un paysage réel.",
+    "source": "https://fr.vikidia.org/wiki/Mont_Bamba"
+  },
+  {
+    "titre": "Usine d'alumine de Fria",
+    "sub": "Une industrie liée aux ressources minières de Guinée",
+    "mode": "flow",
+    "nodes": [
+      [
+        "Bauxite",
+        "Minerai extrait du sol"
+      ],
+      [
+        "Usine de Fria",
+        "Transformation industrielle"
+      ],
+      [
+        "Alumine",
+        "Matière première de l’aluminium"
+      ]
+    ],
+    "note": "Schéma de principe, et non photographie de l’usine.",
+    "source": "https://fr.vikidia.org/wiki/Usine_d%27alumine_de_Fria"
+  },
+  {
+    "titre": "Tamboho",
+    "sub": "Les murs anciens des hautes terres de Madagascar",
+    "mode": "fork",
+    "nodes": [
+      [
+        "Tamboho",
+        "Mur traditionnel en terre"
+      ],
+      [
+        "Matériaux",
+        "Terre et fibres végétales"
+      ],
+      [
+        "Lieu",
+        "Hautes terres malgaches"
+      ],
+      [
+        "Histoire",
+        "Patrimoine du royaume Merina"
+      ]
+    ],
+    "note": "Schéma patrimonial ; ne représente pas un mur particulier.",
+    "source": "https://fr.vikidia.org/wiki/Tamboho"
+  },
+  {
+    "titre": "Poney celte",
+    "sub": "Un ancien groupe de poneys aujourd’hui disparu",
+    "mode": "flow",
+    "nodes": [
+      [
+        "Origine",
+        "Îles britanniques"
+      ],
+      [
+        "Histoire",
+        "Domestication probable par des Celtes"
+      ],
+      [
+        "Aujourd’hui",
+        "Groupe chevalin disparu"
+      ]
+    ],
+    "note": "L’apparence et la domestication anciennes restent discutées.",
+    "source": "https://fr.vikidia.org/wiki/Poney_Celte"
+  },
+  {
+    "titre": "Narragansett Pacer",
+    "sub": "Une race chevaline disparue des États-Unis",
+    "mode": "fork",
+    "nodes": [
+      [
+        "Narragansett Pacer",
+        "Race ancienne américaine"
+      ],
+      [
+        "Origine",
+        "Rhode Island"
+      ],
+      [
+        "Caractère",
+        "Cheval ambleur"
+      ],
+      [
+        "Disparition",
+        "Fin du XIXe siècle"
+      ]
+    ],
+    "note": "Repère historique, sans reconstitution prétendument exacte.",
+    "source": "https://fr.vikidia.org/wiki/Narragansett_Pacer"
+  },
+  {
+    "titre": "Gua (chimpanzé)",
+    "sub": "Une étude historique du développement des primates",
+    "mode": "flow",
+    "nodes": [
+      [
+        "Années 1930",
+        "Recherche de psychologie comparée"
+      ],
+      [
+        "Gua",
+        "Chimpanzé élevée auprès d’un enfant humain"
+      ],
+      [
+        "Résultat",
+        "Pas d’apprentissage de la parole humaine"
+      ]
+    ],
+    "note": "Repères sur l’étude ; aucun portrait inventé de Gua.",
+    "source": "https://www.smithsonianmag.com/smart-news/guy-simultaneously-raised-chimp-and-baby-exactly-same-way-see-what-would-happen-180952171/"
+  },
+  {
+    "titre": "Washoe",
+    "sub": "Une étude historique de la communication animale",
+    "mode": "flow",
+    "nodes": [
+      [
+        "Recherche",
+        "Communication des chimpanzés"
+      ],
+      [
+        "Washoe",
+        "Apprentissage de signes gestuels"
+      ],
+      [
+        "Discussion scientifique",
+        "Étude des capacités de communication"
+      ]
+    ],
+    "note": "L’interprétation du langage animal reste débattue ; aucun portrait inventé.",
+    "source": "https://fr.vikidia.org/wiki/Washoe"
+  },
+  {
+    "titre": "Invasion de l'Ukraine par la Russie",
+    "sub": "Un conflit international et les principes du droit des États",
+    "mode": "flow",
+    "nodes": [
+      [
+        "Contexte",
+        "Tensions russo-ukrainiennes"
+      ],
+      [
+        "2022",
+        "Invasion russe de l’Ukraine"
+      ],
+      [
+        "ONU",
+        "Respect de la souveraineté ukrainienne"
+      ]
+    ],
+    "note": "Les populations civiles subissent les conséquences de la guerre.",
+    "source": "https://mandates.un.org/mandate/A/RES/ES-11/1",
+    "titreCourt": "Invasion de l’Ukraine par la Russie"
+  },
+  {
+    "titre": "Abu l-Wafa",
+    "sub": "Un savant persan du Xe siècle",
+    "mode": "fork",
+    "nodes": [
+      [
+        "Abu l-Wafa",
+        "940 – 997 ou 998"
+      ],
+      [
+        "Mathématiques",
+        "Travaux de trigonométrie"
+      ],
+      [
+        "Astronomie",
+        "Observation du ciel"
+      ],
+      [
+        "Bagdad",
+        "Activité scientifique"
+      ]
+    ],
+    "note": "Repère biographique et scientifique, pas un portrait inventé.",
+    "source": "https://fr.vikidia.org/wiki/Abu%27l%27Wafa"
+  },
+  {
+    "titre": "Armée rouge",
+    "sub": "Les forces armées de la Russie soviétique puis de l’URSS",
+    "mode": "time",
+    "nodes": [
+      [
+        "1918",
+        "Création",
+        "Contexte de guerre civile"
+      ],
+      [
+        "1939–1945",
+        "Seconde Guerre mondiale",
+        "Rôle majeur contre l’Allemagne nazie"
+      ],
+      [
+        "1946",
+        "Après-guerre",
+        "Appellation Armée soviétique"
+      ]
+    ],
+    "note": "Repère historique général, sans représentation d’armes ou de combat.",
+    "source": "https://fr.vikidia.org/wiki/Arm%C3%A9e_rouge"
+  },
+  {
+    "titre": "Stances à Marquise",
+    "sub": "Un poème de Pierre Corneille",
+    "mode": "fork",
+    "nodes": [
+      [
+        "Stances à Marquise",
+        "Poème de 1658"
+      ],
+      [
+        "Auteur",
+        "Pierre Corneille"
+      ],
+      [
+        "Destinataire",
+        "Mademoiselle Du Parc"
+      ],
+      [
+        "Thème",
+        "Le passage du temps"
+      ]
+    ],
+    "note": "Repères littéraires, sans reproduire le texte du poème.",
+    "source": "https://fr.vikidia.org/wiki/Stances_%C3%A0_Marquise"
+  },
+  {
+    "titre": "Pyramide alimentaire",
+    "sub": "Un modèle visuel de repères alimentaires",
+    "mode": "pyramid",
+    "nodes": [],
+    "note": "Les modèles varient ; manger de façon variée et écouter ses sensations.",
+    "source": "https://www.one.be/fileadmin/user_upload/siteone/PRO/Brochures/dossier-pedagogique-alimentation-et-sante.pdf#page=3"
+  }
+]

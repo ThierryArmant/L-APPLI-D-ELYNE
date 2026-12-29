@@ -1,0 +1,110 @@
+{
+  "acceptes": [
+    {
+      "fichier": "v-borzguen.webp",
+      "titre": "Borzguen",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Borzgene_Kefois%2C_Kef%2C_Tunisia.JPG",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Fares Rjeibi",
+      "credit": "Borzguen, couscous sucré-salé traditionnel du Kef, Tunisie — Fares Rjeibi — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Borzgene_Kefois%2C_Kef%2C_Tunisia.JPG — source originelle : Own work ; adaptation WebP, licence conservée.",
+      "sha256": "b994a2b65d16b16054f39c1a6754e745e64f1eab68ad5b6a8d388bdc16b52c18",
+      "pack": "v29-lot141-documents-01.json"
+    },
+    {
+      "fichier": "v-nkongui-owondo.webp",
+      "titre": "Nkongui Owondo",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Nkongui_Owondo_%28Mets_d%27arachide%29_Ep_Obala_1.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "E82MAA",
+      "credit": "Nkongui Owondo, mets camerounais à base d’arachide, emballé en feuilles de bananier pour la cuisson — E82MAA — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Nkongui_Owondo_%28Mets_d%27arachide%29_Ep_Obala_1.jpg — source originelle : Own work ; adaptation WebP, licence conservée.",
+      "sha256": "9f7e1376c060d316ff8bc644897a695a15b89b5bb095ee0b2f90fc1bd9c6edbf",
+      "pack": "v29-lot141-documents-01.json"
+    },
+    {
+      "fichier": "v-daurade.webp",
+      "titre": "Daurade",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Oniria_-_Poisson_22.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Tylwyth Eldar",
+      "credit": "Daurade royale (Sparus aurata), aquarium Oniria de Canet-en-Roussillon — Tylwyth Eldar — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Oniria_-_Poisson_22.jpg — source originelle : Own work ; adaptation WebP, licence conservée.",
+      "sha256": "818f20a66a744c5c6a588ef30721fe6c716377466c38aa77953c736a64e03f71",
+      "pack": "v29-lot141-documents-01.json"
+    },
+    {
+      "fichier": "v-ecureuil-a-ventre-rouge.webp",
+      "titre": "Écureuil à ventre rouge",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Callosciurus_erythraeus_176661742.jpg",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "auteur": "Rejoice Gassah",
+      "credit": "Écureuil à ventre rouge (Callosciurus erythraeus) — Rejoice Gassah — CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Callosciurus_erythraeus_176661742.jpg — source originelle : https://www.inaturalist.org/photos/176661742 ; adaptation WebP, licence conservée.",
+      "sha256": "899cdf2b7dce13464c1880fd6fd462fbd3bb04514a467c9a0ef8ae1361985554",
+      "pack": "v29-lot141-documents-01.json"
+    },
+    {
+      "fichier": "v-petit-pingouin.webp",
+      "titre": "Petit Pingouin",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Razorbill_%28Alca_torda%29-RWD.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "DickDaniels ( http://theworldbirds.org/ )",
+      "credit": "Petit Pingouin (Alca torda) sur les falaises de Fowlsheugh, Écosse — DickDaniels ( http://theworldbirds.org/ ) — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Razorbill_%28Alca_torda%29-RWD.jpg — source originelle : Own work ; adaptation WebP, licence conservée.",
+      "sha256": "949529441df0af3d64c6d8e1674c33908261f2132117d61a6b35bb957f0a4515",
+      "pack": "v29-lot141-documents-01.json"
+    },
+    {
+      "fichier": "v-bernacle.webp",
+      "titre": "Bernacle",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Northern_Acorn_Barnacles_%28Semibalanus_balanoides%29_-_Mobile%2C_Newfoundland_2019-08-12_%2802%29.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "auteur": "Ryan Hodnett",
+      "credit": "Bernacles (Semibalanus balanoides) sur un rocher à Terre-Neuve — Ryan Hodnett — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Northern_Acorn_Barnacles_%28Semibalanus_balanoides%29_-_Mobile%2C_Newfoundland_2019-08-12_%2802%29.jpg — source originelle : Own work ; adaptation WebP, licence conservée.",
+      "sha256": "545a6598919d8c513a1c7e8740c40fcd0d9ef0c2894c1d6750cb5957f813cba5",
+      "pack": "v29-lot141-documents-01.json"
+    },
+    {
+      "fichier": "v-silesien.webp",
+      "titre": "Silésien",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:08845_%C5%9Al%C5%AFnski_k%C5%AF%C5%84_in_Rudawka_Rymanowska%2C_2011.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "Silar",
+      "credit": "Cheval Silésien, Rudawka Rymanowska, Pologne — Silar — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:08845_%C5%9Al%C5%AFnski_k%C5%AF%C5%84_in_Rudawka_Rymanowska%2C_2011.jpg — source originelle : Own work ; adaptation WebP, licence conservée.",
+      "sha256": "dd8951b307d800464f3508d78561df13d835465573483abbf2b69f19d3f6e249",
+      "pack": "v29-lot141-documents-01.json"
+    },
+    {
+      "fichier": "v-enigma.webp",
+      "titre": "Enigma",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Enigma_Machine.jpg",
+      "licence": "CC0",
+      "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "auteur": "Joshbressers",
+      "credit": "Machine de chiffrement Enigma de la période de la Seconde Guerre mondiale — Joshbressers — CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Enigma_Machine.jpg — source originelle : Own work ; adaptation WebP, licence conservée.",
+      "sha256": "c1a62b08aa44af803f7611f84c9e2d1c232cd025258908a9d82d99afb617a4f3",
+      "pack": "v29-lot141-documents-01.json"
+    }
+  ],
+  "remplacements": [],
+  "ecartes": [],
+  "total_candidats": 11,
+  "contrôle_visuel": 8,
+  "nature": "documents et photos authentiques ; licences revérifiées et modèles PD exigés",
+  "avant": 4612,
+  "apres": 4620,
+  "ajouts": 8,
+  "nb_remplacements": 0,
+  "restants": 208
+}
