@@ -5829,7 +5829,7 @@ Que faire s’il y a le feu|S’il y a le feu, sors tout de suite sans rien empo
 Peut-elle sortir de sa carapace|Une tortue ne peut pas sortir de sa carapace : elle est soudée à son squelette.
 Son repas|Les tortues de terre mangent surtout des plantes. Les tortues d’eau et de mer mangent aussi des petits animaux, selon les espèces.
 # Pingouin et manchot
-Où vit le pingouin|Le pingouin vit sur les côtes froides de l’Atlantique Nord. Il n’y a pas de manchots au pôle Nord, seulement dans l’hémisphère Sud.
+Où vit le pingouin|Le pingouin vit sur les côtes froides de l’Atlantique Nord. Il n’y a pas de manchots au pôle Nord : presque tous vivent dans l’hémisphère Sud.
 # Les vikings
 Les casques à cornes|Les Vikings ne portaient pas de casques à cornes au combat. Cette image a été inventée bien plus tard, au XIXe siècle.
 # L’éléphant
@@ -5851,7 +5851,7 @@ La phrase d’Armstrong|En posant le pied sur la Lune, Neil Armstrong a dit que 
 La durée du voyage|Les astronautes d’Apollo 11 ont mis environ quatre jours pour aller de la Terre à la surface de la Lune.
 # Les chauves-souris
 Sont-elles aveugles|Les chauves-souris ne sont pas aveugles : elles ont des yeux et elles voient. Dans le noir, la plupart se repèrent surtout avec des ultrasons.
-Boivent-elles du sang|Seules trois espèces de chauves-souris boivent du sang, en Amérique. Celles de France mangent des insectes.
+Boivent-elles du sang|Seules trois espèces de chauves-souris boivent du sang, en Amérique. Celles de France mangent surtout des insectes.
 # Albert Einstein
 À l’école|Albert Einstein n’était pas nul à l’école : il était très bon en mathématiques. C’est une légende.
 # Le château de Versailles
@@ -5892,7 +5892,7 @@ Pourquoi l’herbe est verte|L’herbe et les feuilles sont vertes parce qu’el
 # Vénus
 La plus chaude|Vénus est la planète la plus chaude du système solaire, avec environ 465 degrés. Son air très épais garde la chaleur.
 # Le chocolat et le pain
-Qui a inventé le chocolat|Les peuples d’Amérique centrale, comme les Mayas et les Aztèques, préparaient déjà une boisson au cacao. Les premières tablettes de chocolat datent du XIXe siècle, en Europe.
+Qui a inventé le chocolat|Les peuples du Mexique et d’Amérique centrale, comme les Aztèques et les Mayas, préparaient déjà une boisson au cacao. Les premières tablettes de chocolat datent du XIXe siècle, en Europe.
 # Les araignées
 Comment elles tissent|L’araignée fabrique sa soie dans son ventre. Le fil sort par de petits organes, au bout de son abdomen, et elle le tend avec ses pattes pour faire sa toile.
 # Toutânkhamon
@@ -5938,7 +5938,7 @@ Qui y habitait|Dans un château fort vivaient le seigneur, sa famille, des servi
 # Le Brésil
 Ses animaux|Au Brésil vivent des jaguars, des toucans, des perroquets, des singes, des paresseux et des capybaras.
 # Louis XIV
-Ses perruques|Louis XIV portait de grandes perruques. Il les a mises à la mode à la cour.
+Ses perruques|Louis XIV portait de grandes perruques, et les nobles de la cour l’imitaient.
 # Les gladiateurs
 Où ils combattaient|Les gladiateurs combattaient dans des amphithéâtres. Le plus célèbre est le Colisée, à Rome. Il y en avait aussi en Gaule, comme à Nîmes et à Arles.
 # Le cerveau
@@ -5965,7 +5965,7 @@ Voit-il les couleurs|Le chien voit des couleurs, surtout le bleu et le jaune. Il
 La jambe de bois|Certains marins blessés portaient une jambe de bois, car être blessé en mer était fréquent. Mais l’image du pirate à jambe de bois vient surtout des histoires, comme L’Île au trésor.
 # De la chenille au papillon
 Combien de temps ils vivent|Beaucoup de papillons adultes vivent seulement quelques semaines. Certains vivent plusieurs mois.
-Leur repas|Les papillons boivent surtout le nectar des fleurs, avec une longue trompe. Les chenilles, elles, mangent surtout des feuilles.
+Leur repas|La plupart des papillons boivent le nectar des fleurs, avec une longue trompe. Les chenilles, elles, mangent surtout des feuilles.
 # Les étoiles
 Combien y en a-t-il|Il y a au moins cent milliards d’étoiles rien que dans notre galaxie. Personne ne connaît le nombre exact.
 Pourquoi elles brillent|Une étoile brille parce qu’elle est très chaude. En son centre, l’hydrogène se transforme en hélium, et cela produit énormément d’énergie.
