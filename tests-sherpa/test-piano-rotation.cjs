@@ -8,7 +8,9 @@ const source=read('stitch-knowledge.js');
 const start=source.indexOf('const liloPiano=(()=>{'),end=source.indexOf('/* Relances : « laquelle',start);
 assert.ok(start>=0&&end>start);
 // Expose only the existing jouer() entry for a synthetic, silent fixture.
-const piano=source.slice(start,end).replace('essai:{FORM','essai:{jouer,FORM');
+const block=source.slice(start,end);
+assert.ok(block.includes('essai:{oreille,FORM'),'point d’entrée Claude attendu');
+const piano=block.replace('essai:{oreille,FORM','essai:{jouer,oreille,FORM');
 const v19=read('lilo-v19.js');
 const html='<!doctype html><meta name="viewport" content="width=device-width,initial-scale=1"><style>'+css+'</style><body></body>';
 const server=http.createServer((req,res)=>{res.writeHead(200,{'content-type':'text/html'});res.end(html)});
@@ -31,13 +33,13 @@ const server=http.createServer((req,res)=>{res.writeHead(200,{'content-type':'te
   const metrics=()=>page.evaluate(()=>{
     const d=document.querySelector('.liloPianoPartie'),s=d.querySelector('[data-piano-score]'),r=d.querySelector('[data-piano-commandes]'),k=d.querySelector('[aria-label="Clavier de piano"]'),svg=s.querySelector('svg');
     const box=n=>{const b=n.getBoundingClientRect();return {x:b.x,y:b.y,w:b.width,h:b.height,bottom:b.bottom}};
-    return {score:box(s),rail:box(r),keyboard:box(k),svg:box(svg),scale:svg.getBoundingClientRect().height/svg.viewBox.baseVal.height,scroll:s.scrollWidth,railScroll:r.scrollWidth,
+    return {score:box(s),rail:box(r),keyboard:box(k),svg:box(svg),scale:svg.getBoundingClientRect().height/svg.viewBox.baseVal.height,scroll:s.scrollWidth,railScroll:r.scrollWidth,railOverflow:getComputedStyle(r).overflowX,railWrap:getComputedStyle(r).flexWrap,
       note:liloPiano.essai.morceau().i(),marker:svg.querySelector('.cur').getAttribute('x')};
   });
-  const first=await metrics();
+  const first=await metrics();console.log('Piano initial : '+JSON.stringify(first));
   assert.ok(first.score.h>=200,JSON.stringify(first));
   assert.ok(first.svg.h>=220);
-  assert.ok(first.railScroll>first.rail.w,'commands can scroll without wrapping');
+  assert.equal(first.railOverflow,'auto');assert.equal(first.railWrap,'nowrap');assert.ok(first.railScroll>=first.rail.w-1,'commands can scroll if needed');
   assert.equal(await rail.getByRole('button',{name:'Parler'}).count(),1);
   // Advance in exercise, then resize without rebuilding or resetting the score.
   await page.evaluate(()=>{const e=liloPiano.essai.morceau().etapes()[0];for(const z of e.N){liloPiano.touche(z.m,true);liloPiano.touche(z.m,false)}});

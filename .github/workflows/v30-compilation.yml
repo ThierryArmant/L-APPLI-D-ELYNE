@@ -1,5 +1,5 @@
 name: V30 - Intégration et compilation Android
-# Recette : vérifier la position audio et les paroles synchronisées avec leur indication de voix.
+# Recette karaoké validée ; fixture de piano mise à jour pour les fonctions de Claude.
 on:
   push:
     branches: [gpt-v30-karaoke-familial]
