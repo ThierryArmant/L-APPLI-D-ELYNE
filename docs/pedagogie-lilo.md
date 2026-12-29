@@ -293,3 +293,13 @@ Contrôle : `node tests-sherpa/test-piano.cjs`. Rien n'a été essayé sur la ta
 - `outils/ministral/PilotActivity-causerie.patch` : proposition Android (consigne « choisir des numéros »). Sans elle, le modèle répond avec l'ancienne consigne : ses phrases sont ignorées et la recherche seule choisit, avec moins de bonnes réponses.
 - **Limites** : une phrase vraie peut répondre à côté ; une erreur dans une fiche source serait répétée.
 - **Essais** : `tests-sherpa/test-causerie.cjs` (sans modèle, choix hostiles et au hasard) ; `tests-sherpa/banc-causerie.cjs` (vrai modèle, sur ordinateur).
+
+## Mon vrai piano (pour la version qui suit la V29)
+
+Dans un morceau, le bouton **🎹 Mon vrai piano** écoute un piano acoustique avec le micro de la tablette posée sur le pupitre. Une main à la fois.
+- La bonne note fait avancer. Une autre note est seulement nommée : aucune faute n'est comptée, aucune étoile n'est donnée, rien n'est ajouté au suivi. « Passer ▶ » évite de rester bloqué.
+- Le son est analysé image par image dans la page : jamais gardé, jamais envoyé. Le micro se ferme en quittant l'écran, en passant à « Deux mains » ou quand l'application passe en arrière-plan. La veille « Coucou Lilo » est suspendue pendant l'écoute.
+- `liloPiano.essai.oreille(frequence)` : vérifie surtout la ou les notes attendues (hauteur stable, attaque nette, pas l'harmonique d'une note plus grave). Notes suivies : du mi grave (40) au do aigu (96). Sous la 57, on suit les harmoniques 2 et 3.
+- Tolérance : un tiers de demi-ton. Un piano nettement désaccordé ne sera pas reconnu.
+- Android : appliquer `outils/piano/android-vrai-piano.patch`. Sans lui, la page reçoit un refus et le dit.
+- Limite connue : quelqu'un qui parle longtemps à côté peut faire avancer une note à tort.

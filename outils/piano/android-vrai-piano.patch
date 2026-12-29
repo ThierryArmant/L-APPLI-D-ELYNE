@@ -1,0 +1,55 @@
+diff --git a/tests-sherpa/PilotActivity.kt b/tests-sherpa/PilotActivity.kt
+index 9e2fca9..563398b 100644
+--- a/tests-sherpa/PilotActivity.kt
++++ b/tests-sherpa/PilotActivity.kt
+@@ -70,6 +70,7 @@ class MainActivity : AppCompatActivity() {
+     private var pending: Session? = null
+     private var current: Session? = null
+     @Volatile private var foreground = false
++    private var pianoMicUntil = 0L // UI thread; the piano workshop asks just before getUserMedia
+     private var familyOpening = false // Lilo family-calls
+     private var familyReturnPending = false
+     private var familyReturnAuthorized = false
+@@ -177,7 +178,19 @@ class MainActivity : AppCompatActivity() {
+             }
+         }
+         web.webChromeClient = object : WebChromeClient() {
+-            override fun onPermissionRequest(request: PermissionRequest) { request.deny() }
++            // Real piano: microphone only, for our own page, right after an explicit request.
++            override fun onPermissionRequest(request: PermissionRequest) {
++                val asked = SystemClock.elapsedRealtime() < pianoMicUntil
++                pianoMicUntil = 0L
++                val audioOnly = request.resources.size == 1 &&
++                    request.resources[0] == PermissionRequest.RESOURCE_AUDIO_CAPTURE
++                if (asked && audioOnly && foreground && !familyOpening &&
++                    request.origin.scheme == "https" && request.origin.host == HOST &&
++                    ActivityCompat.checkSelfPermission(this@MainActivity, Manifest.permission.RECORD_AUDIO) == PackageManager.PERMISSION_GRANTED) {
++                    cancelAll()
++                    request.grant(arrayOf(PermissionRequest.RESOURCE_AUDIO_CAPTURE))
++                } else request.deny()
++            }
+             override fun onShowFileChooser(view: WebView, callback: ValueCallback<Array<Uri>>,
+                 params: WebChromeClient.FileChooserParams): Boolean {
+                 picker?.onReceiveValue(null)
+@@ -215,6 +228,7 @@ class MainActivity : AppCompatActivity() {
+                             val event = obj.optString("event")
+                             if (event in setOf("candidate-partial", "candidate-short", "candidate-command", "no-match-final", "accepted", "gate-blocked", "restart-heartbeat", "restart-end", "restart-capture")) Log.d("StitchWake", event)
+                         }
++                        "piano" -> if (id == "vrai-piano" && foreground) pianoMicUntil = SystemClock.elapsedRealtime() + 5000L
+                         "stop" -> if (current?.id == id) halt(current, false)
+                         "abort" -> {
+                             if (pending?.id == id) pending = null
+diff --git a/tests-sherpa/build-android36.sh b/tests-sherpa/build-android36.sh
+index ecd96c2..6201644 100644
+--- a/tests-sherpa/build-android36.sh
++++ b/tests-sherpa/build-android36.sh
+@@ -168,6 +168,9 @@ assert 'android.permission.CALL_PHONE' not in s
+ if 'android.permission.ACCESS_NETWORK_STATE' not in s:
+     assert s.count('<application')==1
+     s=s.replace('<application','<uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />\n    <application',1)
++# WebView demande aussi ce droit (sans fenêtre d'autorisation) pour ouvrir le micro : atelier « Mon vrai piano ».
++if 'android.permission.MODIFY_AUDIO_SETTINGS' not in s:
++    s=s.replace('<application','<uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />\n    <application',1)
+ if 'fr.carnet.famille' not in s:
+     if '<queries>' in s:
+         s=s.replace('<queries>','<queries>\n        <package android:name="fr.carnet.famille" />',1)
