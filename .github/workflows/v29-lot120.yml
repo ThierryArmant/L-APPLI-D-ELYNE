@@ -1,0 +1,72 @@
+name: V29 lot 120 - remplacement et correction alpha
+on:
+  push:
+    branches: [gpt-v29-consolidation-archives-101]
+    paths: ['.github/workflows/v29-lot120.yml']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: gpt-v29-consolidation-archives-101
+      - uses: actions/checkout@v4
+        with:
+          ref: gpt-v29-lot54-audit-lecture-seule
+          path: archive54
+          sparse-checkout: outils/v29-lot54-audit-lecture-seule/remplacements
+      - uses: actions/download-artifact@v4
+        with:
+          name: lot54-correction-alpha
+          run-id: 52392388743
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: alpha54
+      - run: python -m pip install pillow
+      - run: |
+          mkdir candidats120
+          python - <<'PY'
+          import json,base64,hashlib
+          from pathlib import Path
+          rows=json.load(open('outils/v29-lot120-approuves.json'))
+          out=Path('candidats120')
+          for r in rows:
+              f=r['fichier']
+              if r['origine']=='alpha':
+                  raw=(Path('alpha54')/f).read_bytes()
+              else:
+                  raw=base64.b64decode((Path('archive54/outils/v29-lot54-audit-lecture-seule/remplacements')/(f+'.b64')).read_text(),validate=True)
+              assert hashlib.sha256(raw).hexdigest()==r['sha256']
+              (out/f).write_bytes(raw)
+          (out/'records.json').write_text(json.dumps(rows,ensure_ascii=False))
+          PY
+          node tests-sherpa/test-v29-inventaire.cjs > avant.json
+          python outils/v29-lot120-integrer.py
+          node tests-sherpa/test-v29-inventaire.cjs > apres.json
+          node tests-sherpa/test-album-images.cjs
+          node tests-sherpa/test-livret.cjs
+          python - <<'PY'
+          import json
+          a=json.load(open('avant.json'));b=json.load(open('apres.json'))
+          p='outils/v29-lot120-audit.json';r=json.load(open(p))
+          assert b['done']==a['done']+len(r['acceptes']) and b['school']==1993 and b['livres']==a['livres']
+          assert set(a['missingV'])-set(b['missingV'])=={x['titre'] for x in r['acceptes']}
+          r.update(avant=a['done'],apres=b['done'],ajouts=len(r['acceptes']),nb_remplacements=len(r['remplacements']),restants=b['total']-b['done'])
+          open(p,'w').write(json.dumps(r,ensure_ascii=False,indent=2)+'\n')
+          print('INVENTAIRE',a['done'],b['done'])
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: v29-lot120-audit
+          path: |
+            apres.json
+            outils/v29-lot120-audit.json
+      - run: |
+          git config user.name "GPT V29"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add cartes/index.json cartes/packs/v29-lot120-documents-*.json outils/v29-lot120-audit.json
+          git commit -m "V29 lot 120 : corrections historiques et cartes contrôlées"
+          git push origin HEAD:refs/heads/gpt-v29-consolidation-archives-101
