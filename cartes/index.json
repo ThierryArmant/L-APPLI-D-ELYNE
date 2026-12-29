@@ -41534,6 +41534,54 @@
       "credit": "Repère historique ; aucun portrait d’époque identifié. — Schéma pédagogique original, non photographique. Source documentaire : https://fr.vikidia.org/wiki/Thierry_Ier ; CC BY-SA 3.0.",
       "sha256": "3bef616393aff6771b8be528cb2c26e50b22a1a5dda440d6ce0f291424d59fd4",
       "pack": "v29-lot159-schemas.json"
+    },
+    {
+      "fichier": "v-claude-roy.webp",
+      "titre": "Claude Roy",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:ClaudeR.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "Menerbes",
+      "credit": "Claude Roy dans sa maison de campagne, photographie de Menerbes — Menerbes — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:ClaudeR.jpg — source originelle : Own work ; adaptation WebP, licence conservée.",
+      "sha256": "a4bdc9a2d84909d65a33dfed29d3e27bd7e43e7548feb7e79f385638cf2902cb",
+      "pack": "v29-lot161-documents-01.json"
+    },
+    {
+      "fichier": "v-jef-aerosol.webp",
+      "titre": "Jef Aérosol",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Jef_A%C3%A9rosol_in_2010.jpg",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "auteur": "Helen Gordon",
+      "credit": "Photographie de Jef Aérosol en 2010 par Helen Gordon, portrait de l’artiste — Helen Gordon — CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Jef_A%C3%A9rosol_in_2010.jpg — source originelle : https://www.flickr.com/photos/helldini/4872825810/in/album-72157623998118459/ ; adaptation WebP, licence conservée.",
+      "sha256": "1d1dfcc2b423da771441c75c4aee4ac24376bc0ec42f7400808ebf9f8bd2dcd6",
+      "pack": "v29-lot161-documents-01.json"
+    },
+    {
+      "fichier": "v-jeux-olympiques-d-ete-de-1936.webp",
+      "titre": "Jeux olympiques d'été de 1936",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_B_145_Bild-P017213%2C_Berlin%2C_Olympiade%2C_Reichssportfeld.jpg",
+      "licence": "CC BY-SA 3.0 de",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "auteur": "Bundesarchiv, B 145 Bild-P017213 / photographe non identifié",
+      "credit": "Photographie d’archive du Reichssportfeld de Berlin en 1936, Bundesarchiv B 145 Bild-P017213 ; espace d’accueil des spectateurs — Bundesarchiv, B 145 Bild-P017213 / photographe non identifié — CC BY-SA 3.0 de (https://creativecommons.org/licenses/by-sa/3.0/de/deed.en) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Bundesarchiv_B_145_Bild-P017213%2C_Berlin%2C_Olympiade%2C_Reichssportfeld.jpg — source originelle : This image was provided to Wikimedia Commons by the German Federal Archive (Deutsches Bundesarchiv) as part of a cooperation project . The German Federal Archive guarantees an authentic representation only using the originals (negative and/or positive), resp. the digitalization of the originals as provided by the Digital Image Archive . ; adaptation WebP, licence conservée.",
+      "sha256": "9ddacb5d5b31eb05ca5fd53974149f72d9c06d62ed5800933c1ea3c3937e1320",
+      "pack": "v29-lot161-documents-01.json"
+    },
+    {
+      "fichier": "v-pierre-schaeffer.webp",
+      "titre": "Pierre Schaeffer",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:DEROULEMENTPSCHAEFFER1986.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "Haumant",
+      "credit": "Pierre Schaeffer lors du Déroulement de Michel Haumant, Paris, 1986 ; photographie d’archive de l’auteur — Haumant — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:DEROULEMENTPSCHAEFFER1986.jpg — source originelle : Self-photographed ; adaptation WebP, licence conservée.",
+      "sha256": "40ce8c0f30a4b9b78d9b949093373055efc900e4e97e3e86a07ec9e42efdd02b",
+      "pack": "v29-lot161-documents-01.json"
     }
   ],
   "comparaisons": [
