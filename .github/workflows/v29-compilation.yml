@@ -1,0 +1,132 @@
+name: V29 - intégration et compilation Android
+on:
+  push:
+    branches: [integration-lilo-v29-recette]
+    paths: ['.github/workflows/v29-compilation.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: v29-compilation
+  cancel-in-progress: false
+jobs:
+  assemble:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    outputs:
+      sha: ${{ steps.integration.outputs.sha }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - id: integration
+        name: Assembler album et Claude, appliquer le patch Android
+        run: |
+          set -euo pipefail
+          git config user.name "GPT intégration V29"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git merge-base --is-ancestor 177924ffdf3429f876ac6b6938bc44d013967eaf HEAD
+          git fetch origin refs/heads/claude-livrets-v29
+          git merge-base --is-ancestor a5e7925b9d416eae019b8cdad84d61c33e157a30 FETCH_HEAD
+          git merge --no-ff --no-edit a5e7925b9d416eae019b8cdad84d61c33e157a30
+          if git apply --check outils/ministral/PilotActivity-causerie.patch; then
+            git apply outils/ministral/PilotActivity-causerie.patch
+          else
+            git apply --reverse --check outils/ministral/PilotActivity-causerie.patch
+          fi
+          python3 - <<'PY'
+          from pathlib import Path
+          for name in ['index.html','tests-sherpa/native-start-v14.html','tests-sherpa/test-native-update.cjs']:
+              p=Path(name);s=p.read_text()
+              if 'native=29' not in s:
+                  assert 'native=28' in s, name
+                  s=s.replace('native=28','native=29')
+                  if name.endswith('test-native-update.cjs'):
+                      s=s.replace("await check(false);","await check('sw.js?native=28');await check(false);").replace('Démarrage natif V28','Démarrage natif V29')
+                  p.write_text(s)
+          p=Path('sw.js');s=p.read_text()
+          if '113-integration-v28' in s:p.write_text(s.replace('113-integration-v28','114-integration-v29'))
+          assert '20261249' in Path('tests-sherpa/build-android36.sh').read_text()
+          assert '2.0.9-natif29-famille' in Path('tests-sherpa/build-android36.sh').read_text()
+          PY
+          node tests-sherpa/test-v29-inventaire.cjs --complet
+          node tests-sherpa/test-album-images.cjs
+          node tests-sherpa/test-livret.cjs
+          node tests-sherpa/test-native-update.cjs "$PWD"
+          node tests-sherpa/test-causerie.cjs
+          git add tests-sherpa/PilotActivity.kt index.html sw.js tests-sherpa/native-start-v14.html tests-sherpa/test-native-update.cjs
+          if ! git diff --cached --quiet; then git commit -m "V29 : correctif Android mode choix et migration du cache natif"; fi
+          git push origin HEAD:refs/heads/integration-lilo-v29-recette
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+  pin-ui:
+    needs: assemble
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.assemble.outputs.sha }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Préflight album, livrets et migration V29
+        run: |
+          node tests-sherpa/test-v29-inventaire.cjs --complet
+          node tests-sherpa/test-causerie.cjs
+          node tests-sherpa/test-album-comparaisons.cjs
+          node tests-sherpa/test-album-langues.cjs
+          node tests-sherpa/test-album-methodes-emc.cjs
+          node tests-sherpa/test-album-italien-latin.cjs
+          node tests-sherpa/test-livret.cjs
+          node tests-sherpa/test-suite.cjs
+          node tests-sherpa/test-plan-album.cjs
+          node tests-sherpa/test-native-update.cjs "$PWD"
+      - name: Tester les dialogues PIN, la récupération et la géométrie
+        run: |
+          cd tests-sherpa
+          npm install --no-save playwright@1.62.1
+          npx playwright install --with-deps chromium
+          node test-journal-recovery.cjs
+          node test-profile-pin-viewport.mjs
+          node test-journal-recovery-browser.mjs
+          node test-journal-ui.cjs
+  build:
+    needs: [assemble, pin-ui]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.assemble.outputs.sha }}
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: android-actions/setup-android@v3
+        with:
+          packages: 'platform-tools'
+          log-accepted-android-sdk-licenses: 'false'
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "8.11.1"
+      - name: Préparer le SDK et les sources officielles
+        run: |
+          sdkmanager "platforms;android-36" "build-tools;35.0.0" "ndk;27.2.12479018"
+          bash tests-sherpa/build-android36.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: V29-Carnet-CANDIDAT
+          path: out/*
+          if-no-files-found: error
+          retention-days: 7
