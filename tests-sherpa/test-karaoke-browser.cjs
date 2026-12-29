@@ -38,7 +38,7 @@ function silentWav(){
  page.once('dialog',d=>d.accept());await page.locator('#kBulkSave').click();
  await page.waitForFunction(()=>document.querySelector('#kBulkStatus').textContent==='1 installé(s) · 1 doublon(s) ignoré(s) · 0 erreur(s).');
  await page.locator('#kManageList').getByText('Exercice groupé',{exact:true}).waitFor();
- await page.locator('#kAdminClose').click();await page.locator('#kSearch').fill('Exercice local');let row=page.locator('.ksong').filter({hasText:'Exercice local'});
+ await page.locator('#kAdminClose').click();await page.locator('#kSearch').fill('Exercice local');let row=page.locator('#kResults .ksong').filter({hasText:'Exercice local'});
  await row.getByRole('button',{name:'Ajouter aux favoris : Exercice local'}).click();await page.getByRole('button',{name:'♥ Favoris'}).click();assert.equal(await row.count(),1);
  await row.getByRole('button',{name:'＋'}).click();assert.equal(await page.locator('#kQueue').getByText('Exercice local',{exact:false}).count(),1);
  await row.getByRole('button',{name:'▶',exact:true}).click();
@@ -49,7 +49,7 @@ function silentWav(){
  await page.locator('#kFull').click();await page.locator('#kSources').getByRole('button',{name:'Avec voix'}).click();await page.waitForFunction(()=>document.querySelector('#kDuration').textContent==='0:08');
  await page.locator('#kSkip').click();await page.waitForFunction(()=>document.querySelector('#kQueue').textContent.includes('Aucun titre'));
  await page.getByRole('button',{name:'Disponibles',exact:true}).click();await page.locator('#kSearch').fill('Exercice groupé');
- await page.locator('.ksong').filter({hasText:'Exercice groupé'}).getByRole('button',{name:'▶',exact:true}).click();
+ await page.locator('#kResults .ksong').filter({hasText:'Exercice groupé'}).getByRole('button',{name:'▶',exact:true}).click();
  assert.equal(await page.locator('#kCredit').textContent(),'Crédit : Test synthétique · attribution fictive');
  await page.locator('#kClose').click();await page.evaluate(()=>start(0));await page.locator('.ktabs').getByRole('button',{name:'Maman',exact:true}).click();await page.locator('#kResults').getByText('Exercice local',{exact:true}).waitFor();
  // Favorites are private to the collection; family shares the song but not the star.

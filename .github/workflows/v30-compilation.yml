@@ -1,4 +1,5 @@
 name: V30 - Intégration et compilation Android
+# Recette relancée après correction du sélecteur de la liste de chansons.
 on:
   push:
     branches: [gpt-v30-karaoke-familial]
