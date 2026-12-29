@@ -41,7 +41,7 @@ jobs:
       - name: Conversations
         run: |
           export LD_LIBRARY_PATH=/tmp/llama
-          /tmp/llama/llama-server -m /tmp/m.gguf -c 2048 -np 1 -t 4 --no-jinja --port 8080 > /tmp/srv.log 2>&1 &
+          /tmp/llama/llama-server -m /tmp/m.gguf -c 2048 -np 1 -t 4 --cache-ram 0 --no-jinja --port 8080 > /tmp/srv.log 2>&1 &
           for i in $(seq 90); do curl -fs http://127.0.0.1:8080/health && break; sleep 2; done || true
           mkdir -p /tmp/out
           DIALOGUES=${{ matrix.dialogues }} TEMP=${{ matrix.temp }} node tests-sherpa/banc-causerie.cjs . ${{ matrix.mode }} /tmp/out/${{ matrix.nom }}.md || { tail -40 /tmp/srv.log; exit 1; }
