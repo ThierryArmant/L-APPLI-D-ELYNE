@@ -1,0 +1,27 @@
+name: V29 lot 134 - recherches ciblées des photos rares
+on:
+  push:
+    branches: [gpt-v29-recherche-lot134]
+    paths: ['.github/workflows/v29-lot134.yml']
+permissions:
+  contents: read
+jobs:
+  collecte:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -m pip install pillow
+      - run: |
+          node tests-sherpa/test-v29-inventaire.cjs > avant134.json
+          node - <<'JS'
+          const fs=require('fs');const src=fs.readFileSync('stitch-knowledge.js','utf8');
+          const A=new Function(src+'\nreturn liloAlbum')();
+          let m=JSON.parse(fs.readFileSync('avant134.json')).missingV;
+          fs.writeFileSync('cles134.json',JSON.stringify(Object.fromEntries(m.map(t=>[t,'v-'+A.slug(t)+'.webp']))));
+          JS
+          python outils/v29-lot134-collecter.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: v29-lot134-candidats
+          path: lot134-candidats/
