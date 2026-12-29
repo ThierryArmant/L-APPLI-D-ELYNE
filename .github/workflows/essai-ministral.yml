@@ -16,7 +16,7 @@ jobs:
       matrix:
         include:
           - {nom: examen-2, mode: choix, temp: '0.25', dialogues: outils/ministral/examen-2.json}
-          - {nom: reglage-c, mode: choix, temp: '0.25', dialogues: outils/ministral/dialogues-100.json}
+          - {nom: examen-3, mode: choix, temp: '0.25', dialogues: outils/ministral/examen-3.json}
           - {nom: examen, mode: choix, temp: '0.25', dialogues: outils/ministral/examen.json}
     steps:
       - uses: actions/checkout@v4

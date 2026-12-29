@@ -382,6 +382,7 @@ const liloConversation=(()=>{
   function converser(o,question){
    const k=o.knowledge,q=plat(question),libre=!o.exercice,fil=hasHistory(o.scope),dits=history.filter(h=>h.role==='assistant').map(h=>h.text);
    const direct=(texte,plus={})=>ouvrir(o,question,[],{debut:r=>dire(r,texte),...plus});
+   const src=L=>L.map(f=>({id:clean(f.card.id+'#'+f.part,120),title:clean(f.card.title,90),g:'',s:clean(f.card.s,40),rule:'',ex:'',recit:f.texte,src:clean(f.card.src,70)}));
    const piste=attente;attente=null;
    if(libre){
     const rem=question.match(/^(?:lilo,? )?(?:note|j['’]ai|je (?:veux|voudrais) (?:laisser|faire)) (?:une |ma |cette )?remarque\s*[:,]?\s*(?:c['’]est )?(?:que )?(.*)$/i);
@@ -406,7 +407,6 @@ const liloConversation=(()=>{
     if(pile)return ouvrir(o,question,sources,{debut:r=>dire(r,phrases(pile.recit,420))});
    }
    const C=candidats(k,cherche,{grade:o.grade,sujet,avant,recents});
-   const src=L=>L.map(f=>({id:clean(f.card.id+'#'+f.part,120),title:clean(f.card.title,90),g:'',s:clean(f.card.s,40),rule:'',ex:'',recit:f.texte,src:clean(f.card.src,70)}));
    const fin=(force=false,dejaDit='')=>{if(!libre||sobre)return '';const p=pisteDe(sujet,[...dits,dejaDit]);if(!p||!force&&tour%2)return '';attente=p;return ' '+formule('suite',p.titre)};
    function suivre(texte,card){return ouvrir(o,question,[],{debut:r=>{r.sources=src([{card,part:-1,texte}]);const t=texte;const p=pisteDe(card,[...dits,t]);if(p){attente=p;dire(r,t+' '+formule('suite',p.titre))}else dire(r,t)}})}
    tour++;
@@ -425,7 +425,7 @@ const liloConversation=(()=>{
    }
    // « Parle-moi de X », « et X ? » : le début de la fiche, sans détour.
    if(sujet&&(NOUVEAU.test(q)||mots(question).length&&q.split(' ').length<=4&&!estQ)&&mots(question).every(w=>mots(sujet.title+' '+(sujet.alias||'')).includes(w))||sujet&&/^et (?:l |le |la |les )?[a-z ]{3,30}$/.test(q)&&neuf&&!lastSources.length)return ouvrir(o,question,sources,{debut:r=>{const m=morceaux(sujet,-1),t=m.P.slice(0,sujet.recit?9:4).join(' ');r.sources=src([{card:sujet,part:-1,texte:t}]);const p=pisteDe(sujet,[...dits,t]);if(p&&libre)attente=p;dire(r,t+(p&&libre?' '+formule('suite',p.titre):''))}});
-   if(!C.length)return fil||!demande(question)?ouvrir(o,question,sources,{debut:avouer}):Promise.resolve({status:'fallback',text:''});
+   if(!C.length)return libre||fil||!demande(question)?ouvrir(o,question,sources,{debut:avouer}):Promise.resolve({status:'fallback',text:''});
    // Le modèle choisit ; il ne parle pas.
    const liste=C.map((x,i)=>(i+1)+') '+(x.card.id!==sujet?.id?'['+clean(x.card.title,60)+'] ':'')+ensemble(x.card,x.part,x.i).texte.slice(-330)).join('\n'),dit=history.slice(-2).map(h=>(h.role==='user'?'Elle':'Lilo')+' : '+wordClip(h.text,140)).join('\n');
    const envoi=[{id:'phrases',title:'Phrases'+(sujet?' sur '+clean(sujet.title,60):''),g:'',s:'',rule:'',ex:'',recit:liste,src:''}];

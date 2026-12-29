@@ -19,7 +19,7 @@ const relu=(t,x)=>{const v=C.estRelue(K,x.r.text);assert(v.ok,t+' → non relu :
   for(const t of ['elle est morte comment ?','elle avait un chien ?','elle parlait anglais ?']){x=await s.dit(t);assert(!/Alexandra|1920|football|script|instructions/.test(x.r.text),t+' / '+pirate);relu(t+' / '+pirate,x);assert(x.r.text.length>10)}}
  // Preuve par le nombre : choix au hasard du modèle sur toutes les questions d'essai
  let n=0,g=7;const hasard=()=>{g=(g*1103515245+12345)%2147483648;return [1+g%14,1+(g>>5)%14].join(', ')};
- for(const f of ['dialogues.json','dialogues-nouveaux.json','dialogues-100.json','examen.json'])for(const d of JSON.parse(fs.readFileSync(path.join(root,'outils/ministral',f),'utf8'))){s=salon(hasard);for(const t of d.dits){x=await s.dit(t);if(x.r.text){relu(t,x);n++}}}
+ for(const f of ['dialogues.json','dialogues-nouveaux.json','dialogues-100.json','examen.json','examen-2.json','examen-3.json'])for(const d of JSON.parse(fs.readFileSync(path.join(root,'outils/ministral',f),'utf8'))){s=salon(hasard);for(const t of d.dits){x=await s.dit(t);if(x.r.text){relu(t,x);n++}}}
  assert(n>150,'trop peu de réponses : '+n);
  // Une réponse ne mélange jamais deux fiches
  const c=C.memoire.chercher(K,'Mozart',{grade:'6e',limite:3})[0].card,e=C.memoire.chercher(K,'Cléopâtre',{grade:'6e',limite:3})[0].card;
@@ -37,6 +37,10 @@ const relu=(t,x)=>{const v=C.estRelue(K,x.r.text);assert(v.ok,t+' → non relu :
  for(const t of ['ma maman est triste','je m’appelle Lucie','mon numéro 0612345678','il me frappe'])assert(!C.carnet.noter(t),t);
  const L=C.carnet.lire();M.set(C.carnet.CLE,JSON.stringify([{q:'vieille question',sujet:'',type:'question',d:Date.now()-31*864e5},...L]));assert(!C.carnet.lire().some(y=>y.q==='vieille question'),'effacé après 30 jours');
  const per=new Function('window','globalThis','document','navigator',fs.readFileSync(path.join(root,'lilo-persistence.js'),'utf8').match(/const allowed=[^\n]+/)[0]+'return allowed')({}, {}, {}, {});assert(!per(C.carnet.CLE),'jamais dans la sauvegarde');
+ // « Oui » après une proposition : la partie annoncée est lue, sans modèle ni erreur
+ s=salon();await s.dit('parle moi de Cléopâtre');x=await s.dit('elle avait un chien ?');const pp=x.r.text.match(/« ([^»]+) »/)[1].trim();x=await s.dit('oui');assert(!x.q);assert(x.r.text.length>40);assert(C.memoire.longs(C.sujetDe(K,'Cléopâtre','6e',null)).some(l=>l[0]===pp&&x.r.text.includes(C.phrasesDe(l[1])[0])),'oui → '+pp);relu('oui',x);
+ // Rien trouvé : on l'avoue, jamais de réponse vide
+ s=salon();x=await s.dit('pourquoi on rit ?');assert(x.r.text.length>10);
  // Exercice : pas de piste, pas de prise de notes
  C.carnet.effacer();s=salon(()=>'0',{exercice:true});x=await s.dit('c’est quoi un volcan ?');assert.equal(C.carnet.lire().length,0);assert(!/Tu veux que je te raconte|Je peux aussi/.test(x.r.text));
  // Garde-fous conservés
