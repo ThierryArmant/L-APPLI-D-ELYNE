@@ -19,7 +19,7 @@ _(réponse immédiate, sans modèle)_
 
 **Elle :** ils mangent quoi ?
 
-**Lilo :** Le panda mange surtout du bambou, une dizaine d’heures par jour ou plus. Et si on continuait avec : « Un faux pouce » ?
+**Lilo :** Le panda mange surtout du bambou, une dizaine d’heures par jour ou plus. Tu veux que je te raconte : « Un faux pouce » ?
 
 _(choix de Ministral : 1, 2 sur 7)_
 
@@ -53,7 +53,7 @@ _(choix de Ministral : 4, 3 sur 9)_
 
 **Elle :** ils sont en danger ?
 
-**Lilo :** Écoute ça. Protégé en Chine avec ses forêts, il n’est plus classé « en danger » depuis 2016, mais il reste vulnérable. Tu veux que je te raconte : « Le bébé » ?
+**Lilo :** Voilà ce que je sais. Protégé en Chine avec ses forêts, il n’est plus classé « en danger » depuis 2016, mais il reste vulnérable. Et si on continuait avec : « Le bébé » ?
 
 _(choix de Ministral : 1 sur 7)_
 
@@ -84,7 +84,7 @@ _(fiche lue)_
 
 **Elle :** qui l'a tué ?
 
-**Lilo :** Voilà ce que je sais. Nommé dictateur à vie, il est assassiné par des sénateurs le 15 mars 44 avant Jésus-Christ.
+**Lilo :** Écoute ça. Nommé dictateur à vie, il est assassiné par des sénateurs le 15 mars 44 avant Jésus-Christ.
 
 _(choix de Ministral : 8, 13 sur 14)_
 
@@ -103,7 +103,7 @@ _(choix de Ministral : 8, 13 sur 14)_
 
 **Elle :** il était empereur ?
 
-**Lilo :** César n’a donc jamais été empereur : le premier empereur sera Auguste, son fils adoptif. Tu veux que je te raconte : « Le conquérant » ?
+**Lilo :** César n’a donc jamais été empereur : le premier empereur sera Auguste, son fils adoptif. Et si on continuait avec : « Le conquérant » ?
 
 _(choix de Ministral : 1, 3 sur 10)_
 
@@ -153,7 +153,7 @@ _(fiche lue)_
 
 **Elle :** pourquoi elle est rouge ?
 
-**Lilo :** Bonne question ! « La planète rouge ». Sa couleur vient de la rouille : son sol contient beaucoup de fer.
+**Lilo :** Voilà ce que je sais. « La planète rouge ». Sa couleur vient de la rouille : son sol contient beaucoup de fer.
 
 _(choix de Ministral : 1, 11, 12, 1 sur 14)_
 
@@ -176,7 +176,7 @@ _(choix de Ministral : 1, 11, 12, 1 sur 14)_
 
 **Elle :** il y a de l'eau ?
 
-**Lilo :** On y voit d’anciens lits de rivières, et il reste de la glace aux pôles et sous le sol. Je peux aussi te parler de : « Des records ». Ça te dit ?
+**Lilo :** On y voit d’anciens lits de rivières, et il reste de la glace aux pôles et sous le sol. Tu veux que je te raconte : « Des records » ?
 
 _(choix de Ministral : 1, 10 sur 14)_
 
@@ -201,67 +201,24 @@ _(choix de Ministral : 1, 10 sur 14)_
 
 **Lilo :** On y trouve Olympus Mons, un volcan gigantesque, plus de deux fois plus haut que l’Everest. Il y a très longtemps, de l’eau y coulait. C’est pour cela que des robots roulent sur son sol : ils cherchent si une vie minuscule a pu y exister. Aucun humain n’y est encore allé.
 
-_(choix de Ministral : 11 sur 14)_
+_(choix de Ministral : 11, 13 sur 14)_
 
 ## Les chiens
 
 **Elle :** j'adore les chiens
 
-**Lilo :** Super sujet ! Chien guide, de berger, d’avalanche, de police : on lui apprend un travail comme un jeu, avec des récompenses.
+**Lilo :** Ah, j’aime bien quand on parle de ça ! Un chien peut apprendre des mots, comme « assis » ou son nom.
 
 _(réponse immédiate, sans modèle)_
 
 <details>
-1) Chien guide, de berger, d’avalanche, de police : on lui apprend un travail comme un jeu, avec des récompenses.
-2) Une queue qui remue ne veut pas toujours dire qu’il est content : regarde tout son corps.
-3) Demande toujours à son maître avant de le caresser.
-4) Le chien descend du loup.
-5) Le chien descend du loup. Il vit avec les humains depuis plus de quinze mille ans.
-6) Le chien descend du loup. Il vit avec les humains depuis plus de quinze mille ans. Son odorat est bien plus puissant que le nôtre : il aide à retrouver des personnes.
-7) Le petit est le chiot.
-8) Le chocolat et le raisin sont dangereux pour lui.
-9) Le chien descend du loup. Il vit avec les humains depuis au moins 15 000 ans : c’est le premier animal domestiqué.
-10) « Un nez extraordinaire ». Son museau compte bien plus de cellules pour sentir que le nôtre.
-11) « Un nez extraordinaire ». Son museau compte bien plus de cellules pour sentir que le nôtre. Il peut suivre une trace vieille de plusieurs heures.
-12) [Pourquoi le chien halète] Le chien transpire très peu.
-13) [Pourquoi le chien halète] Pour se rafraîchir, il respire vite, langue sortie : l’eau de sa langue s’évapore et le refroidit.
-14) [Le chien et le loup] Le chien descend d’anciens loups que les humains ont apprivoisés il y a plus de 15 000 ans.
-</details>
-
-**Elle :** ils comprennent quand on parle ?
-
-**Lilo :** Chien guide, de berger, d’avalanche, de police : on lui apprend un travail comme un jeu, avec des récompenses. Tu veux que je te raconte : « D’où il vient » ?
-
-_(choix de Ministral : 1, 14 sur 14)_
-
-<details>
-1) Une queue qui remue ne veut pas toujours dire qu’il est content : regarde tout son corps.
-2) Demande toujours à son maître avant de le caresser.
-3) Chien guide, de berger, d’avalanche, de police : on lui apprend un travail comme un jeu, avec des récompenses.
-4) Le chien descend du loup.
-5) Le chien descend du loup. Il vit avec les humains depuis plus de quinze mille ans.
-6) Le chien descend du loup. Il vit avec les humains depuis plus de quinze mille ans. Son odorat est bien plus puissant que le nôtre : il aide à retrouver des personnes.
-7) Le petit est le chiot.
-8) Le chocolat et le raisin sont dangereux pour lui.
-9) Le chien descend du loup. Il vit avec les humains depuis au moins 15 000 ans : c’est le premier animal domestiqué.
-10) « Un nez extraordinaire ». Son museau compte bien plus de cellules pour sentir que le nôtre.
-11) « Un nez extraordinaire ». Son museau compte bien plus de cellules pour sentir que le nôtre. Il peut suivre une trace vieille de plusieurs heures.
-</details>
-
-**Elle :** pourquoi ils remuent la queue ?
-
-**Lilo :** Une queue qui remue ne veut pas toujours dire qu’il est content : regarde tout son corps.
-
-_(choix de Ministral : 1 sur 11)_
-
-<details>
-1) Une queue qui remue ne veut pas toujours dire qu’il est content : regarde tout son corps.
-2) Demande toujours à son maître avant de le caresser.
-3) Chien guide, de berger, d’avalanche, de police : on lui apprend un travail comme un jeu, avec des récompenses.
-4) [Pourquoi le chien remue la queue] Il communique.
-5) [Pourquoi le chien remue la queue] Une queue qui remue largement montre souvent la joie, mais elle peut aussi montrer l’excitation ou l’inquiétude.
-6) [Pourquoi le chien remue la queue] Regarde tout son corps, et demande au maître avant de le caresser.
-7) [Animaux et couleurs en italien] Un cavallo est un cheval, un gatto un chat, un cane un chien.
+1) Un chien peut apprendre des mots, comme « assis » ou son nom.
+2) Un chien peut apprendre des mots, comme « assis » ou son nom. Il est aussi très attentif à ta voix et à tes gestes, mais il ne comprend pas tout ce que tu dis.
+3) Le chien voit des couleurs, surtout le bleu et le jaune.
+4) Le chien voit des couleurs, surtout le bleu et le jaune. Il distingue mal le rouge et le vert.
+5) Chien guide, de berger, d’avalanche, de police : on lui apprend un travail comme un jeu, avec des récompenses.
+6) Une queue qui remue ne veut pas toujours dire qu’il est content : regarde tout son corps.
+7) Demande toujours à son maître avant de le caresser.
 8) Le chien descend du loup.
 9) Le chien descend du loup. Il vit avec les humains depuis plus de quinze mille ans.
 10) Le chien descend du loup. Il vit avec les humains depuis plus de quinze mille ans. Son odorat est bien plus puissant que le nôtre : il aide à retrouver des personnes.
@@ -271,11 +228,57 @@ _(choix de Ministral : 1 sur 11)_
 14) « Un nez extraordinaire ». Son museau compte bien plus de cellules pour sentir que le nôtre.
 </details>
 
+**Elle :** ils comprennent quand on parle ?
+
+**Lilo :** Un chien peut apprendre des mots, comme « assis » ou son nom. Il est aussi très attentif à ta voix et à tes gestes, mais il ne comprend pas tout ce que tu dis. Tu veux que je te raconte : « D’où il vient » ?
+
+_(choix de Ministral : 2, 10 sur 14)_
+
+<details>
+1) Une queue qui remue ne veut pas toujours dire qu’il est content : regarde tout son corps.
+2) Demande toujours à son maître avant de le caresser.
+3) Un chien peut apprendre des mots, comme « assis » ou son nom.
+4) Un chien peut apprendre des mots, comme « assis » ou son nom. Il est aussi très attentif à ta voix et à tes gestes, mais il ne comprend pas tout ce que tu dis.
+5) Le chien voit des couleurs, surtout le bleu et le jaune.
+6) Le chien voit des couleurs, surtout le bleu et le jaune. Il distingue mal le rouge et le vert.
+7) Chien guide, de berger, d’avalanche, de police : on lui apprend un travail comme un jeu, avec des récompenses.
+8) Le chien descend du loup.
+9) Le chien descend du loup. Il vit avec les humains depuis plus de quinze mille ans.
+10) Le chien descend du loup. Il vit avec les humains depuis plus de quinze mille ans. Son odorat est bien plus puissant que le nôtre : il aide à retrouver des personnes.
+11) Le petit est le chiot.
+12) Le chocolat et le raisin sont dangereux pour lui.
+13) Le chien descend du loup. Il vit avec les humains depuis au moins 15 000 ans : c’est le premier animal domestiqué.
+14) « Un nez extraordinaire ». Son museau compte bien plus de cellules pour sentir que le nôtre.
+</details>
+
+**Elle :** pourquoi ils remuent la queue ?
+
+**Lilo :** Une queue qui remue ne veut pas toujours dire qu’il est content : regarde tout son corps.
+
+_(choix de Ministral : 1, 2 sur 14)_
+
+<details>
+1) Le chien voit des couleurs, surtout le bleu et le jaune.
+2) Le chien voit des couleurs, surtout le bleu et le jaune. Il distingue mal le rouge et le vert.
+3) Un chien peut apprendre des mots, comme « assis » ou son nom.
+4) Un chien peut apprendre des mots, comme « assis » ou son nom. Il est aussi très attentif à ta voix et à tes gestes, mais il ne comprend pas tout ce que tu dis.
+5) Une queue qui remue ne veut pas toujours dire qu’il est content : regarde tout son corps.
+6) Demande toujours à son maître avant de le caresser.
+7) Le chien descend du loup.
+8) Le chien descend du loup. Il vit avec les humains depuis plus de quinze mille ans.
+9) Le chien descend du loup. Il vit avec les humains depuis plus de quinze mille ans. Son odorat est bien plus puissant que le nôtre : il aide à retrouver des personnes.
+10) Le petit est le chiot.
+11) Le chocolat et le raisin sont dangereux pour lui.
+12) Le chien descend du loup. Il vit avec les humains depuis au moins 15 000 ans : c’est le premier animal domestiqué.
+13) « Un nez extraordinaire ». Son museau compte bien plus de cellules pour sentir que le nôtre.
+14) « Un nez extraordinaire ». Son museau compte bien plus de cellules pour sentir que le nôtre. Il peut suivre une trace vieille de plusieurs heures.
+</details>
+
 **Elle :** ils voient les couleurs ?
 
-**Lilo :** Je ne sais pas encore te répondre. Je peux aussi te parler de : « Un nez extraordinaire ». Ça te dit ?
+**Lilo :** Alors, voilà. Le chien voit des couleurs, surtout le bleu et le jaune. Il distingue mal le rouge et le vert. Je peux aussi te parler de : « Un nez extraordinaire ». Ça te dit ?
 
-_(choix de Ministral : 0 sur 14)_
+_(choix de Ministral : 2, 14 sur 14)_
 
 ## Van Gogh
 
@@ -304,7 +307,7 @@ _(fiche lue)_
 
 **Elle :** pourquoi il s'est coupé l'oreille ?
 
-**Lilo :** Bonne question… mais je ne connais pas la réponse. Et si on continuait avec : « Une courte carrière » ?
+**Lilo :** Je ne sais pas encore te répondre. Et si on continuait avec : « Une courte carrière » ?
 
 _(choix de Ministral : 0 sur 14)_
 
@@ -366,45 +369,47 @@ _(réponse immédiate, sans modèle)_
 1) Les pirates volaient surtout des marchandises : du sucre, du tissu, des armes, parfois de l’or et de l’argent.
 2) Les pirates volaient surtout des marchandises : du sucre, du tissu, des armes, parfois de l’or et de l’argent. Ils se partageaient le butin et le dépensaient vite.
 3) Les trésors enterrés viennent surtout des romans.
-4) « Les cartes au trésor ». Elles viennent surtout du roman L’Île au trésor, de Stevenson.
-5) Les pirates dépensaient vite leur butin.
-6) Les pirates ont vraiment existé, et il en existe encore aujourd’hui sur certaines mers.
-7) « Le plus célèbre pirate ». L’un des pirates les plus célèbres est l’Anglais Edward Teach, surnommé Barbe-Noire.
-8) « Le plus célèbre pirate ». L’un des pirates les plus célèbres est l’Anglais Edward Teach, surnommé Barbe-Noire. Il attaquait les navires dans les Caraïbes et sur les côtes d’Amérique, et il est mort en 1718.
-9) Le corsaire attaque les ennemis avec l’autorisation de son roi.
-10) Le pirate vole pour lui-même.
-11) Un pirate attaque les navires pour lui-même : il est hors la loi.
-12) Un corsaire a une lettre du roi qui l’autorise à attaquer les navires ennemis en temps de guerre, comme Surcouf, de Saint-Malo.
-13) Jean Bart à Dunkerque, Surcouf et Duguay-Trouin à Saint-Malo.
+4) « La jambe de bois ». Certains marins blessés portaient une jambe de bois, car être blessé en mer était fréquent. Mais l’image du pirate à jambe de bois vient surtout des histoires, comme L’Île au trésor.
+5) « Les cartes au trésor ». Elles viennent surtout du roman L’Île au trésor, de Stevenson.
+6) Les pirates dépensaient vite leur butin.
+7) « La jambe de bois ». Certains marins blessés portaient une jambe de bois, car être blessé en mer était fréquent.
+8) Les pirates ont vraiment existé, et il en existe encore aujourd’hui sur certaines mers.
+9) « Le plus célèbre pirate ». L’un des pirates les plus célèbres est l’Anglais Edward Teach, surnommé Barbe-Noire.
+10) « Le plus célèbre pirate ». L’un des pirates les plus célèbres est l’Anglais Edward Teach, surnommé Barbe-Noire. Il attaquait les navires dans les Caraïbes et sur les côtes d’Amérique, et il est mort en 1718.
+11) Le corsaire attaque les ennemis avec l’autorisation de son roi.
+12) Le pirate vole pour lui-même.
+13) Un pirate attaque les navires pour lui-même : il est hors la loi.
+14) Un corsaire a une lettre du roi qui l’autorise à attaquer les navires ennemis en temps de guerre, comme Surcouf, de Saint-Malo.
 </details>
 
 **Elle :** ils avaient des trésors ?
 
-**Lilo :** Les pirates volaient surtout des marchandises : du sucre, du tissu, des armes, parfois de l’or et de l’argent. Et si on continuait avec : « Des corsaires français » ?
+**Lilo :** Les pirates volaient surtout des marchandises : du sucre, du tissu, des armes, parfois de l’or et de l’argent. Je peux aussi te parler de : « Des corsaires français ». Ça te dit ?
 
-_(choix de Ministral : 1, 2 sur 13)_
+_(choix de Ministral : 0 sur 14)_
 
 <details>
-1) Les pirates ont vraiment existé, et il en existe encore aujourd’hui sur certaines mers.
-2) « Le plus célèbre pirate ». L’un des pirates les plus célèbres est l’Anglais Edward Teach, surnommé Barbe-Noire.
-3) « Le plus célèbre pirate ». L’un des pirates les plus célèbres est l’Anglais Edward Teach, surnommé Barbe-Noire. Il attaquait les navires dans les Caraïbes et sur les côtes d’Amérique, et il est mort en 1718.
-4) Les pirates volaient surtout des marchandises : du sucre, du tissu, des armes, parfois de l’or et de l’argent.
-5) Les pirates volaient surtout des marchandises : du sucre, du tissu, des armes, parfois de l’or et de l’argent. Ils se partageaient le butin et le dépensaient vite.
-6) Les trésors enterrés viennent surtout des romans.
-7) Le corsaire attaque les ennemis avec l’autorisation de son roi.
-8) Le pirate vole pour lui-même.
-9) « Les cartes au trésor ». Elles viennent surtout du roman L’Île au trésor, de Stevenson.
-10) Les pirates dépensaient vite leur butin.
-11) Un pirate attaque les navires pour lui-même : il est hors la loi.
-12) Un corsaire a une lettre du roi qui l’autorise à attaquer les navires ennemis en temps de guerre, comme Surcouf, de Saint-Malo.
-13) Jean Bart à Dunkerque, Surcouf et Duguay-Trouin à Saint-Malo.
+1) « La jambe de bois ». Certains marins blessés portaient une jambe de bois, car être blessé en mer était fréquent.
+2) « La jambe de bois ». Certains marins blessés portaient une jambe de bois, car être blessé en mer était fréquent. Mais l’image du pirate à jambe de bois vient surtout des histoires, comme L’Île au trésor.
+3) Les pirates ont vraiment existé, et il en existe encore aujourd’hui sur certaines mers.
+4) « Le plus célèbre pirate ». L’un des pirates les plus célèbres est l’Anglais Edward Teach, surnommé Barbe-Noire.
+5) « Le plus célèbre pirate ». L’un des pirates les plus célèbres est l’Anglais Edward Teach, surnommé Barbe-Noire. Il attaquait les navires dans les Caraïbes et sur les côtes d’Amérique, et il est mort en 1718.
+6) Les pirates volaient surtout des marchandises : du sucre, du tissu, des armes, parfois de l’or et de l’argent.
+7) Les pirates volaient surtout des marchandises : du sucre, du tissu, des armes, parfois de l’or et de l’argent. Ils se partageaient le butin et le dépensaient vite.
+8) Les trésors enterrés viennent surtout des romans.
+9) Le corsaire attaque les ennemis avec l’autorisation de son roi.
+10) Le pirate vole pour lui-même.
+11) « Les cartes au trésor ». Elles viennent surtout du roman L’Île au trésor, de Stevenson.
+12) Les pirates dépensaient vite leur butin.
+13) Un pirate attaque les navires pour lui-même : il est hors la loi.
+14) Un corsaire a une lettre du roi qui l’autorise à attaquer les navires ennemis en temps de guerre, comme Surcouf, de Saint-Malo.
 </details>
 
 **Elle :** ils avaient une jambe de bois ?
 
-**Lilo :** Bonne question… mais je ne connais pas la réponse. Je peux aussi te parler de : « Des corsaires français ». Ça te dit ?
+**Lilo :** « La jambe de bois ». Certains marins blessés portaient une jambe de bois, car être blessé en mer était fréquent. Mais l’image du pirate à jambe de bois vient surtout des histoires, comme L’Île au trésor.
 
-_(choix de Ministral : 0 sur 13)_
+_(choix de Ministral : 1, 2 sur 14)_
 
 <details>
 1) Anne Bonny et Mary Read ont navigué avec Jack Rackham, dans les Caraïbes, vers 1720.
@@ -414,20 +419,20 @@ _(choix de Ministral : 0 sur 13)_
 5) Les pirates volaient surtout des marchandises : du sucre, du tissu, des armes, parfois de l’or et de l’argent.
 6) Les pirates volaient surtout des marchandises : du sucre, du tissu, des armes, parfois de l’or et de l’argent. Ils se partageaient le butin et le dépensaient vite.
 7) Les trésors enterrés viennent surtout des romans.
-8) Le pirate vole pour lui-même.
-9) Les pirates dépensaient vite leur butin.
-10) Un pirate attaque les navires pour lui-même : il est hors la loi.
-11) Le corsaire attaque les ennemis avec l’autorisation de son roi.
-12) « Les cartes au trésor ». Elles viennent surtout du roman L’Île au trésor, de Stevenson.
-13) Un corsaire a une lettre du roi qui l’autorise à attaquer les navires ennemis en temps de guerre, comme Surcouf, de Saint-Malo.
-14) Jean Bart à Dunkerque, Surcouf et Duguay-Trouin à Saint-Malo.
+8) « La jambe de bois ». Certains marins blessés portaient une jambe de bois, car être blessé en mer était fréquent. Mais l’image du pirate à jambe de bois vient surtout des histoires, comme L’Île au trésor.
+9) Le pirate vole pour lui-même.
+10) Les pirates dépensaient vite leur butin.
+11) Un pirate attaque les navires pour lui-même : il est hors la loi.
+12) « La jambe de bois ». Certains marins blessés portaient une jambe de bois, car être blessé en mer était fréquent.
+13) Le corsaire attaque les ennemis avec l’autorisation de son roi.
+14) « Les cartes au trésor ». Elles viennent surtout du roman L’Île au trésor, de Stevenson.
 </details>
 
 **Elle :** il y avait des femmes pirates ?
 
-**Lilo :** Alors, voilà. Anne Bonny et Mary Read ont navigué avec Jack Rackham, dans les Caraïbes, vers 1720. Et si on continuait avec : « Les cartes au trésor » ?
+**Lilo :** Je te raconte. Anne Bonny et Mary Read ont navigué avec Jack Rackham, dans les Caraïbes, vers 1720. Et si on continuait avec : « Les cartes au trésor » ?
 
-_(choix de Ministral : 1, 2 sur 14)_
+_(choix de Ministral : 1 sur 14)_
 
 ## La Révolution
 
@@ -438,138 +443,142 @@ _(choix de Ministral : 1, 2 sur 14)_
 _(réponse toute faite)_
 
 <details>
-1) [Le loup] Le loup se méfie des humains et les évite.
-2) [Le loup] Les attaques sur des personnes sont extrêmement rares.
-3) [La baleine est un mammifère] Les baleines ne mangent pas les gens.
-4) [La baleine est un mammifère] Les plus grandes avalent surtout du krill et des petits poissons.
-5) [Les émotions] La peur prévient d’un danger, la colère dit qu’une limite est dépassée, la tristesse qu’on a perdu quelque chose.
-6) [Repérer une fausse information] Une info qui met très en colère mérite une vérification avant d’être partagée.
-7) [Le terrorisme et les attentats] Des terroristes attaquent des gens pour faire peur à tout un pays et imposer leurs idées, politiques ou religieuses.
-8) [Chatbot] Un Chatbot ou agent conversationnel est un logiciel qui discute avec les gens pour les aider.
-9) [Gros mot] Les « gros mots » ou mots grossiers sont des mots « à ne pas dire ou ne pas écrire » Le juron est une expression de colère, de douleur ou de surprise qui nous échappe.
-10) [Le loup] Le méchant loup des contes est un personnage inventé.
-11) [Pourquoi certaines personnes sont pauvres] Le 115 aide les personnes sans abri.
-12) [Vivre au Paléolithique] Au Paléolithique, les humains ne cultivent rien et n’ont pas de maison fixe.
-13) [Le retour vers la Lune] Douze hommes ont marché sur la Lune entre 1969 et 1972.
-14) [Le retour vers la Lune] En avril 2026, avec la mission Artemis II, quatre astronautes, dont Christina Koch, la première femme, en ont fait le tour sans se poser.
+1) [Révolution française et République] En 1789, le pain est très cher, et le peuple paie beaucoup d’impôts alors que les nobles et l’Église en paient peu.
+2) [Révolution française et République] En 1789, le pain est très cher, et le peuple paie beaucoup d’impôts alors que les nobles et l’Église en paient peu. Cette injustice met les gens en colère.
+3) La Déclaration des droits de l’homme et du citoyen affirme que les hommes naissent libres et égaux en droits.
+4) De 1793 à 1794, des milliers de personnes sont condamnées à mort.
+5) Les femmes, elles, n’obtiennent pas le droit de vote.
+6) La révolution française de 1789, couramment nommée simplement la Révolution française, est un événement fondateur de la France moderne.
+7) Pourquoi 1789 ? Le royaume est ruiné, le pain est cher, et le peuple paie presque tous les impôts.
+8) Les Parisiens prennent la Bastille, une prison qui représentait le pouvoir du roi.
+9) « La République ». Elle est proclamée en septembre 1792.
+10) Louis XVI est exécuté en janvier 1793.
 </details>
 
 **Elle :** pourquoi les gens étaient en colère ?
 
-**Lilo :** Écoute ça. La peur prévient d’un danger, la colère dit qu’une limite est dépassée, la tristesse qu’on a perdu quelque chose.
+**Lilo :** Ah, ça m’intéresse aussi ! Pourquoi 1789 ? Le royaume est ruiné, le pain est cher, et le peuple paie presque tous les impôts.
 
-_(choix de Ministral : 5, 9 sur 14)_
+_(choix de Ministral : 2, 7 sur 10)_
 
 <details>
-1) [Le loup] Le loup se méfie des humains et les évite.
-2) [Le loup] Les attaques sur des personnes sont extrêmement rares.
-3) [La baleine est un mammifère] Les baleines ne mangent pas les gens.
-4) [La baleine est un mammifère] Les plus grandes avalent surtout du krill et des petits poissons.
-5) [Les émotions] La peur prévient d’un danger, la colère dit qu’une limite est dépassée, la tristesse qu’on a perdu quelque chose.
-6) [Repérer une fausse information] Une info qui met très en colère mérite une vérification avant d’être partagée.
-7) [Le terrorisme et les attentats] Des terroristes attaquent des gens pour faire peur à tout un pays et imposer leurs idées, politiques ou religieuses.
-8) [Chatbot] Un Chatbot ou agent conversationnel est un logiciel qui discute avec les gens pour les aider.
-9) [Gros mot] Les « gros mots » ou mots grossiers sont des mots « à ne pas dire ou ne pas écrire » Le juron est une expression de colère, de douleur ou de surprise qui nous échappe.
-10) [Le loup] Le méchant loup des contes est un personnage inventé.
-11) [Pourquoi certaines personnes sont pauvres] Le 115 aide les personnes sans abri.
-12) [Vivre au Paléolithique] Au Paléolithique, les humains ne cultivent rien et n’ont pas de maison fixe.
-13) [Le retour vers la Lune] Douze hommes ont marché sur la Lune entre 1969 et 1972.
-14) [Le retour vers la Lune] En avril 2026, avec la mission Artemis II, quatre astronautes, dont Christina Koch, la première femme, en ont fait le tour sans se poser.
+1) [Révolution française et République] En 1789, le pain est très cher, et le peuple paie beaucoup d’impôts alors que les nobles et l’Église en paient peu.
+2) [Révolution française et République] En 1789, le pain est très cher, et le peuple paie beaucoup d’impôts alors que les nobles et l’Église en paient peu. Cette injustice met les gens en colère.
+3) La Déclaration des droits de l’homme et du citoyen affirme que les hommes naissent libres et égaux en droits.
+4) De 1793 à 1794, des milliers de personnes sont condamnées à mort.
+5) [Les étapes de la Révolution française] 1789 : les états généraux deviennent Assemblée nationale, la Bastille est prise, les privilèges sont abolis le 4 août, les droits de l’homme sont proclamés le 26 août.
+6) Les femmes, elles, n’obtiennent pas le droit de vote.
+7) « La République ». Elle est proclamée en septembre 1792.
+8) Louis XVI est exécuté en janvier 1793.
+9) La révolution française de 1789, couramment nommée simplement la Révolution française, est un événement fondateur de la France moderne.
+10) [Révolution française et République] La Révolution française commence en 1789.
+11) Pourquoi 1789 ? Le royaume est ruiné, le pain est cher, et le peuple paie presque tous les impôts.
+12) Les Parisiens prennent la Bastille, une prison qui représentait le pouvoir du roi.
+13) [Révolution française et République] Le roi Louis XVI est guillotiné le 21 janvier 1793, à Paris.
+14) [Révolution française et République] En 1789, la Révolution française remet en cause les privilèges et l’Ancien Régime.
 </details>
 
 **Elle :** c'était quand ?
 
-**Lilo :** Je ne sais pas encore te répondre. Tu veux savoir autre chose ?
+**Lilo :** « Révolution française et République ». En 1789, le pain est très cher, et le peuple paie beaucoup d’impôts alors que les nobles et l’Église en paient peu. Et si on continuait avec : « 14 juillet » ?
 
-_(choix de Ministral : 0 sur 14)_
+_(choix de Ministral : 10, 11 sur 14)_
 
 <details>
-1) [Matthias du Saint-Empire] Matthias de Habsbourg, né en 1557 à Vienne et mort en 1619 dans la même ville. Il fut roi de Bohême à partir de 1611, souverain de Hongrie et archiduc d’Autriche à partir de 1608 et empereur du Saint-Empire romain germanique de 1612 jusqu’à sa mort en 1619.
-2) [Claude de France (1499-1524)] Duchesse de Bretagne de 1514 jusqu'à sa mort, elle est aussi reine de France par son mariage avec le roi François Ier.
-3) [Le roi du Royaume-Uni] Charles III est devenu roi du Royaume-Uni en septembre 2022, à la mort de sa mère.
-4) [Marie-Antoinette] Marie-Antoinette est morte guillotinée à Paris, le 16 octobre 1793, pendant la Révolution.
-5) [Childebert Ier] Childebert Ier, né vers 497 et mort en 558, est un roi franc de la dynastie des Mérovingiens.
-6) [Philippe V d'Espagne] Philippe V de Bourbon, né le 19 décembre 1683 à Versailles et mort le 9 juillet 1746 à Madrid, est un roi d'Espagne qui a régné de 1700 à 1746.
-7) [Clodomir] Clodomir, né en 495 et mort en 524, est un roi franc de la dynastie des Mérovingiens.
-8) [Marie Ire d'Angleterre] Marie Ire Tudor, née le 18 février 1516 à Greenwich et morte le 17 novembre 1558 à Londres, est une souveraine d'Angleterre qui a régné de 1553 à 1558.
-9) Tous les êtres vivants meurent un jour : le corps s’arrête et ne ressent plus rien.
-10) Sur ce qu’il y a après, chaque famille et chaque religion a ses réponses.
-11) Sur ce qu’il y a après, chaque famille et chaque religion a ses réponses. C’est normal d’être triste ou d’y penser.
-12) En parler à un adulte de confiance fait du bien.
-13) [Clovis] Clovis est devenu roi des Francs vers 481. Il est mort en 511.
-14) [Clovis] À sa mort, en 511, ses fils partagent le royaume.
+1) [Révolution française et République] Le roi Louis XVI est guillotiné le 21 janvier 1793, à Paris.
+2) [Marie-Antoinette] Marie-Antoinette est morte guillotinée à Paris, le 16 octobre 1793, pendant la Révolution.
+3) Les Parisiens prennent la Bastille, une prison qui représentait le pouvoir du roi.
+4) De 1793 à 1794, des milliers de personnes sont condamnées à mort.
+5) Louis XVI est exécuté en janvier 1793.
+6) « La République ». Elle est proclamée en septembre 1792.
+7) Les femmes, elles, n’obtiennent pas le droit de vote.
+8) La révolution française de 1789, couramment nommée simplement la Révolution française, est un événement fondateur de la France moderne.
+9) Pourquoi 1789 ? Le royaume est ruiné, le pain est cher, et le peuple paie presque tous les impôts.
+10) La Déclaration des droits de l’homme et du citoyen affirme que les hommes naissent libres et égaux en droits.
 </details>
 
 **Elle :** le roi il est mort ?
 
-**Lilo :** Clovis est devenu roi des Francs vers 481. Il est mort en 511. « Clovis ». À sa mort, en 511, ses fils partagent le royaume.
+**Lilo :** Louis XVI est exécuté en janvier 1793.
 
-_(choix de Ministral : 13, 14 sur 14)_
+_(choix de Ministral : 5, 1 sur 10)_
 
 ## Les papillons
 
 **Elle :** parle moi des papillons
 
-**Lilo :** La chenille sort d’un œuf, mange beaucoup, puis se transforme dans une chrysalide et devient papillon. Ce grand changement s’appelle une métamorphose. Le têtard qui devient grenouille en vit une aussi. Et si on continuait avec : « La métamorphose » ?
+**Lilo :** La chenille sort d’un œuf, mange beaucoup, puis se transforme dans une chrysalide et devient papillon. Ce grand changement s’appelle une métamorphose. Le têtard qui devient grenouille en vit une aussi. Tu veux que je te raconte : « La métamorphose » ?
 
 _(réponse immédiate, sans modèle)_
 
 <details>
 1) La chenille sort d’un œuf, mange beaucoup, puis se transforme dans une chrysalide et devient papillon.
 2) L’œuf donne une chenille, qui mange sans arrêt. Elle devient chrysalide, puis son corps se transforme entièrement en papillon.
-3) L’œuf donne une chenille, qui mange sans arrêt.
-4) Le têtard qui devient grenouille en vit une aussi.
-5) Beaucoup de papillons goûtent les plantes avec leurs pattes.
-6) Le papillon monarque d’Amérique du Nord parcourt jusqu’à 4 000 kilomètres pour passer l’hiver au Mexique.
-7) La chenille sort d’un œuf, mange beaucoup, puis se transforme dans une chrysalide et devient papillon. Ce grand changement s’appelle une métamorphose.
-8) Beaucoup de papillons goûtent les plantes avec leurs pattes. Ils boivent le nectar avec une trompe enroulée.
-9) Les couleurs viennent de minuscules écailles.
-10) Les couleurs viennent de minuscules écailles. Si tu touches ses ailes, elles se détachent comme une poudre.
+3) Les chenilles, elles, mangent surtout des feuilles.
+4) L’œuf donne une chenille, qui mange sans arrêt.
+5) Le têtard qui devient grenouille en vit une aussi.
+6) Les papillons boivent surtout le nectar des fleurs, avec une longue trompe.
+7) Beaucoup de papillons adultes vivent seulement quelques semaines.
+8) Beaucoup de papillons goûtent les plantes avec leurs pattes.
+9) Le papillon monarque d’Amérique du Nord parcourt jusqu’à 4 000 kilomètres pour passer l’hiver au Mexique.
+10) Beaucoup de papillons adultes vivent seulement quelques semaines. Certains vivent plusieurs mois.
+11) La chenille sort d’un œuf, mange beaucoup, puis se transforme dans une chrysalide et devient papillon. Ce grand changement s’appelle une métamorphose.
+12) Beaucoup de papillons goûtent les plantes avec leurs pattes. Ils boivent le nectar avec une trompe enroulée.
+13) Les couleurs viennent de minuscules écailles.
+14) Les couleurs viennent de minuscules écailles. Si tu touches ses ailes, elles se détachent comme une poudre.
 </details>
 
 **Elle :** comment la chenille devient papillon ?
 
 **Lilo :** L’œuf donne une chenille, qui mange sans arrêt. Elle devient chrysalide, puis son corps se transforme entièrement en papillon. Je peux aussi te parler de : « Des ailes en écailles ». Ça te dit ?
 
-_(choix de Ministral : 2, 7 sur 10)_
+_(choix de Ministral : 2, 11 sur 14)_
 
 <details>
-1) Beaucoup de papillons goûtent les plantes avec leurs pattes.
-2) Beaucoup de papillons goûtent les plantes avec leurs pattes. Ils boivent le nectar avec une trompe enroulée.
-3) L’œuf donne une chenille, qui mange sans arrêt.
-4) L’œuf donne une chenille, qui mange sans arrêt. Elle devient chrysalide, puis son corps se transforme entièrement en papillon.
-5) Le papillon monarque d’Amérique du Nord parcourt jusqu’à 4 000 kilomètres pour passer l’hiver au Mexique.
-6) La chenille sort d’un œuf, mange beaucoup, puis se transforme dans une chrysalide et devient papillon.
-7) La chenille sort d’un œuf, mange beaucoup, puis se transforme dans une chrysalide et devient papillon. Ce grand changement s’appelle une métamorphose.
-8) Le têtard qui devient grenouille en vit une aussi.
-9) Les couleurs viennent de minuscules écailles.
-10) Les couleurs viennent de minuscules écailles. Si tu touches ses ailes, elles se détachent comme une poudre.
+1) Beaucoup de papillons adultes vivent seulement quelques semaines.
+2) Beaucoup de papillons adultes vivent seulement quelques semaines. Certains vivent plusieurs mois.
+3) Les papillons boivent surtout le nectar des fleurs, avec une longue trompe.
+4) Les chenilles, elles, mangent surtout des feuilles.
+5) Beaucoup de papillons goûtent les plantes avec leurs pattes.
+6) Beaucoup de papillons goûtent les plantes avec leurs pattes. Ils boivent le nectar avec une trompe enroulée.
+7) L’œuf donne une chenille, qui mange sans arrêt.
+8) L’œuf donne une chenille, qui mange sans arrêt. Elle devient chrysalide, puis son corps se transforme entièrement en papillon.
+9) Le papillon monarque d’Amérique du Nord parcourt jusqu’à 4 000 kilomètres pour passer l’hiver au Mexique.
+10) La chenille sort d’un œuf, mange beaucoup, puis se transforme dans une chrysalide et devient papillon.
+11) La chenille sort d’un œuf, mange beaucoup, puis se transforme dans une chrysalide et devient papillon. Ce grand changement s’appelle une métamorphose.
+12) Le têtard qui devient grenouille en vit une aussi.
+13) Les couleurs viennent de minuscules écailles.
+14) Les couleurs viennent de minuscules écailles. Si tu touches ses ailes, elles se détachent comme une poudre.
 </details>
 
 **Elle :** ils vivent longtemps ?
 
-**Lilo :** Je ne sais pas encore te répondre. Tu veux que je te raconte : « Goûter avec les pattes » ?
+**Lilo :** Beaucoup de papillons adultes vivent seulement quelques semaines. Certains vivent plusieurs mois.
 
-_(choix de Ministral : 0 sur 10)_
+_(choix de Ministral : 2, 9 sur 14)_
 
 <details>
-1) L’œuf donne une chenille, qui mange sans arrêt.
-2) La chenille sort d’un œuf, mange beaucoup, puis se transforme dans une chrysalide et devient papillon.
-3) L’œuf donne une chenille, qui mange sans arrêt. Elle devient chrysalide, puis son corps se transforme entièrement en papillon.
-4) La chenille sort d’un œuf, mange beaucoup, puis se transforme dans une chrysalide et devient papillon. Ce grand changement s’appelle une métamorphose.
-5) Le têtard qui devient grenouille en vit une aussi.
-6) Beaucoup de papillons goûtent les plantes avec leurs pattes.
-7) Beaucoup de papillons goûtent les plantes avec leurs pattes. Ils boivent le nectar avec une trompe enroulée.
-8) Le papillon monarque d’Amérique du Nord parcourt jusqu’à 4 000 kilomètres pour passer l’hiver au Mexique.
-9) Les couleurs viennent de minuscules écailles.
-10) Les couleurs viennent de minuscules écailles. Si tu touches ses ailes, elles se détachent comme une poudre.
+1) Les chenilles, elles, mangent surtout des feuilles.
+2) Les papillons boivent surtout le nectar des fleurs, avec une longue trompe.
+3) L’œuf donne une chenille, qui mange sans arrêt.
+4) La chenille sort d’un œuf, mange beaucoup, puis se transforme dans une chrysalide et devient papillon.
+5) Beaucoup de papillons adultes vivent seulement quelques semaines.
+6) Beaucoup de papillons adultes vivent seulement quelques semaines. Certains vivent plusieurs mois.
+7) L’œuf donne une chenille, qui mange sans arrêt. Elle devient chrysalide, puis son corps se transforme entièrement en papillon.
+8) La chenille sort d’un œuf, mange beaucoup, puis se transforme dans une chrysalide et devient papillon. Ce grand changement s’appelle une métamorphose.
+9) Le têtard qui devient grenouille en vit une aussi.
+10) Beaucoup de papillons goûtent les plantes avec leurs pattes.
+11) Beaucoup de papillons goûtent les plantes avec leurs pattes. Ils boivent le nectar avec une trompe enroulée.
+12) Le papillon monarque d’Amérique du Nord parcourt jusqu’à 4 000 kilomètres pour passer l’hiver au Mexique.
+13) Les couleurs viennent de minuscules écailles.
+14) Les couleurs viennent de minuscules écailles. Si tu touches ses ailes, elles se détachent comme une poudre.
 </details>
 
 **Elle :** ils mangent quoi ?
 
-**Lilo :** Alors, voilà. La chenille sort d’un œuf, mange beaucoup, puis se transforme dans une chrysalide et devient papillon. Je peux aussi te parler de : « Un grand voyageur ». Ça te dit ?
+**Lilo :** Bonne question ! L’œuf donne une chenille, qui mange sans arrêt. Et si on continuait avec : « Goûter avec les pattes » ?
 
-_(choix de Ministral : 2, 3 sur 10)_
+_(choix de Ministral : 3, 7 sur 14)_
 
 ## Le chocolat et le sucre
 
@@ -592,7 +601,7 @@ _(choix de Ministral : 2, 3 sur 10)_
 
 **Elle :** ça vient d'où le chocolat ?
 
-**Lilo :** Alors, voilà. Le chocolat vient des graines du cacaoyer, un arbre d’Amérique ; on les fermente, les torréfie et les broie.
+**Lilo :** Voilà ce que je sais. Le chocolat vient des graines du cacaoyer, un arbre d’Amérique ; on les fermente, les torréfie et les broie.
 
 _(choix de Ministral : 1, 2, 9, 10 sur 14)_
 
@@ -658,7 +667,7 @@ _(réponse immédiate, sans modèle)_
 
 **Lilo :** L’Italie est un pays d’Europe. Sa capitale est Rome. Tu veux que je te raconte : « Un pays jeune » ?
 
-_(choix de Ministral : 2, 3 sur 10)_
+_(choix de Ministral : 1, 3 sur 10)_
 
 <details>
 1) L’Etna et le Stromboli sont actifs.
@@ -698,7 +707,7 @@ _(choix de Ministral : 1, 2 sur 10)_
 
 **Elle :** la pizza ça vient de là ?
 
-**Lilo :** Écoute ça. La pizza vient de Naples, en Italie. Je peux aussi te parler de : « Un pays d’art ». Ça te dit ?
+**Lilo :** Alors, voilà. La pizza vient de Naples, en Italie. Je peux aussi te parler de : « Un pays d’art ». Ça te dit ?
 
 _(choix de Ministral : 1, 2 sur 14)_
 
@@ -728,31 +737,21 @@ _(fiche lue)_
 
 **Elle :** il a écrit quoi ?
 
-**Lilo :** Alors, voilà. Poèmes, théâtre, romans : on lui doit Notre-Dame de Paris et Les Misérables.
+**Lilo :** Je te raconte. Poèmes, théâtre, romans : on lui doit Notre-Dame de Paris et Les Misérables.
 
-_(choix de Ministral : 3, 4, 10 sur 13)_
+_(choix de Ministral : 3, 10 sur 13)_
 
 <details>
-1) Dans Les Misérables, on suit Jean Valjean, un homme envoyé au bagne pour avoir volé du pain, et la petite Cosette, une enfant maltraitée.
-2) « Léopoldine ». Sa fille se noie à 19 ans, en 1843.
-3) « Léopoldine ». Sa fille se noie à 19 ans, en 1843. Il lui consacre des poèmes parmi les plus beaux.
-4) Victor Hugo est l’un des plus grands écrivains français.
-5) Victor Hugo est l’un des plus grands écrivains français. Il écrit des poèmes, des pièces et de grands romans.
-6) Hugo veut montrer la misère pour qu’on la combatte.
-7) Hugo veut montrer la misère pour qu’on la combatte. Il lutte aussi contre la peine de mort.
-8) Quand Napoléon III prend le pouvoir, il part en exil pendant près de vingt ans.
-9) À sa mort, en 1885, une foule immense suit son cercueil jusqu’au Panthéon.
-10) En 1885, une foule immense le suit jusqu’au Panthéon.
-11) Poèmes, théâtre, romans : on lui doit Notre-Dame de Paris et Les Misérables.
-12) « Un homme engagé ». Il se bat contre la peine de mort et contre la misère, et défend l’école pour tous.
-13) Opposé à Napoléon III, il vit presque vingt ans loin de France, surtout à Guernesey.
+1) Victor Hugo a eu cinq enfants avec sa femme, Adèle. Sa fille Léopoldine est morte jeune, et il a écrit de très beaux poèmes pour elle.
+2) Victor Hugo a eu cinq enfants avec sa femme, Adèle.
+3) « Léopoldine ». Sa fille se noie à 19 ans, en 1843.
 </details>
 
 **Elle :** il avait des enfants ?
 
-**Lilo :** Dans Les Misérables, on suit Jean Valjean, un homme envoyé au bagne pour avoir volé du pain, et la petite Cosette, une enfant maltraitée. Je peux aussi te parler de : « Un homme engagé ». Ça te dit ?
+**Lilo :** Victor Hugo a eu cinq enfants avec sa femme, Adèle. Sa fille Léopoldine est morte jeune, et il a écrit de très beaux poèmes pour elle. Et si on continuait avec : « Un homme engagé » ?
 
-_(choix de Ministral : 0 sur 13)_
+_(choix de Ministral : 2, 1 sur 3)_
 
 <details>
 1) En 1885, une foule immense le suit jusqu’au Panthéon.
@@ -781,50 +780,53 @@ _(choix de Ministral : 13 sur 14)_
 
 **Elle :** c'est quoi une étoile ?
 
-**Lilo :** Une étoile est une énorme boule de gaz très chaud qui produit sa propre lumière. Au centre, des noyaux d’hydrogène fusionnent en hélium et libèrent beaucoup d’énergie. Je peux aussi te parler de : « Leur couleur ». Ça te dit ?
+**Lilo :** Une étoile est une énorme boule de gaz très chaud qui produit sa propre lumière. Au centre, des noyaux d’hydrogène fusionnent en hélium et libèrent beaucoup d’énergie. Tu veux que je te raconte : « Leur couleur » ?
 
 _(réponse immédiate, sans modèle)_
 
 <details>
-1) Une étoile est une énorme boule de gaz très chaud qui produit sa propre lumière.
-2) Le fer de ton sang et le calcium de tes os se sont formés dans des étoiles anciennes.
-3) Les étoiles bleues sont les plus chaudes, les rouges les plus froides.
-4) La lumière de certaines étoiles voyage pendant des siècles.
-5) Au centre, des noyaux d’hydrogène fusionnent en hélium et libèrent beaucoup d’énergie.
-6) Le Soleil est entre les deux.
-7) La lumière de certaines étoiles voyage pendant des siècles. On les voit telles qu’elles étaient autrefois.
-8) [Vincent van Gogh] Les tableaux les plus connus de Vincent van Gogh sont La Nuit étoilée et Les Tournesols.
-9) « Leur vie ». Elles naissent dans des nuages de gaz, brillent très longtemps, puis s’éteignent.
-10) Les plus grosses explosent en supernova.
-11) [Ne plus confondre étoile et planète] Une étoile est une énorme boule de gaz très chaud qui fabrique sa lumière.
-12) [Ne plus confondre étoile et planète] Une planète est plus petite, tourne autour d’une étoile et ne fait que renvoyer sa lumière.
-13) [Pourquoi les étoiles scintillent] Leur lumière traverse notre air qui bouge : elle tremble, et l’étoile clignote.
-14) [Pourquoi les étoiles scintillent] Le jour, les étoiles sont là, mais la lumière du Soleil nous les cache.
+1) « Combien y en a-t-il ». Il y a au moins cent milliards d’étoiles rien que dans notre galaxie.
+2) Personne ne connaît le nombre exact.
+3) Une étoile brille parce qu’elle est très chaude.
+4) Une étoile est une énorme boule de gaz très chaud qui produit sa propre lumière.
+5) Le fer de ton sang et le calcium de tes os se sont formés dans des étoiles anciennes.
+6) Les étoiles bleues sont les plus chaudes, les rouges les plus froides.
+7) La lumière de certaines étoiles voyage pendant des siècles.
+8) En son centre, l’hydrogène se transforme en hélium, et cela produit énormément d’énergie.
+9) Au centre, des noyaux d’hydrogène fusionnent en hélium et libèrent beaucoup d’énergie.
+10) Le Soleil est entre les deux.
+11) La lumière de certaines étoiles voyage pendant des siècles. On les voit telles qu’elles étaient autrefois.
+12) « Leur vie ». Elles naissent dans des nuages de gaz, brillent très longtemps, puis s’éteignent.
+13) Les plus grosses explosent en supernova.
 </details>
 
 **Elle :** il y en a combien ?
 
-**Lilo :** Je n’ai pas la réponse dans mes fiches. Et si on continuait avec : « Leur vie » ?
+**Lilo :** « Combien y en a-t-il ». Il y a au moins cent milliards d’étoiles rien que dans notre galaxie. Personne ne connaît le nombre exact. Et si on continuait avec : « Leur vie » ?
 
-_(choix de Ministral : 0 sur 14)_
+_(choix de Ministral : 1, 2 sur 13)_
 
 <details>
-1) « Leur vie ». Elles naissent dans des nuages de gaz, brillent très longtemps, puis s’éteignent.
-2) Les plus grosses explosent en supernova.
-3) Le fer de ton sang et le calcium de tes os se sont formés dans des étoiles anciennes.
-4) Les étoiles bleues sont les plus chaudes, les rouges les plus froides.
-5) Le Soleil est entre les deux.
-6) La lumière de certaines étoiles voyage pendant des siècles.
-7) La lumière de certaines étoiles voyage pendant des siècles. On les voit telles qu’elles étaient autrefois.
-8) Une étoile est une énorme boule de gaz très chaud qui produit sa propre lumière.
-9) Au centre, des noyaux d’hydrogène fusionnent en hélium et libèrent beaucoup d’énergie.
+1) Une étoile brille parce qu’elle est très chaude.
+2) En son centre, l’hydrogène se transforme en hélium, et cela produit énormément d’énergie.
+3) « Leur vie ». Elles naissent dans des nuages de gaz, brillent très longtemps, puis s’éteignent.
+4) « Combien y en a-t-il ». Il y a au moins cent milliards d’étoiles rien que dans notre galaxie.
+5) Personne ne connaît le nombre exact.
+6) Les plus grosses explosent en supernova.
+7) Le fer de ton sang et le calcium de tes os se sont formés dans des étoiles anciennes.
+8) Les étoiles bleues sont les plus chaudes, les rouges les plus froides.
+9) Le Soleil est entre les deux.
+10) La lumière de certaines étoiles voyage pendant des siècles.
+11) La lumière de certaines étoiles voyage pendant des siècles. On les voit telles qu’elles étaient autrefois.
+12) Une étoile est une énorme boule de gaz très chaud qui produit sa propre lumière.
+13) Au centre, des noyaux d’hydrogène fusionnent en hélium et libèrent beaucoup d’énergie.
 </details>
 
 **Elle :** pourquoi elles brillent ?
 
-**Lilo :** « Leur vie ». Elles naissent dans des nuages de gaz, brillent très longtemps, puis s’éteignent.
+**Lilo :** Une étoile brille parce qu’elle est très chaude. En son centre, l’hydrogène se transforme en hélium, et cela produit énormément d’énergie.
 
-_(choix de Ministral : 9, 8 sur 9)_
+_(choix de Ministral : 1, 2, 12, 13 sur 13)_
 
 **Elle :** c'est quoi une étoile filante ?
 
@@ -833,5 +835,5 @@ _(choix de Ministral : 9, 8 sur 9)_
 _(réponse immédiate, sans modèle)_
 
 ---
-Réponses de Ministral : 35. Moyennes : 734 jetons lus (dont 387 non réutilisés), 5 écrits, 4631 ms sur la machine d'essai. Maximum lu : 986. Réponses coupées par la limite : 1.VmRSS:	 4570564 kB
-RssAnon:	 2475844 kB
+Réponses de Ministral : 35. Moyennes : 728 jetons lus (dont 390 non réutilisés), 5 écrits, 8531 ms sur la machine d'essai. Maximum lu : 983. Réponses coupées par la limite : 2.VmRSS:	 3887084 kB
+RssAnon:	 1792792 kB

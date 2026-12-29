@@ -3,7 +3,7 @@
 
 **Elle :** parle moi des dauphins
 
-**Lilo :** Le dauphin est un mammifère marin, pas un poisson : il respire de l’air et allaite son petit. Il se repère grâce à des sons qui rebondissent, l’écholocalisation. Il vit en groupe, communique par des sifflements et des clics, et mange des poissons. Je peux aussi te parler de : « Voir avec ses oreilles ». Ça te dit ?
+**Lilo :** Le dauphin est un mammifère marin, pas un poisson : il respire de l’air et allaite son petit. Il se repère grâce à des sons qui rebondissent, l’écholocalisation. Il vit en groupe, communique par des sifflements et des clics, et mange des poissons. Tu veux que je te raconte : « Voir avec ses oreilles » ?
 
 _(réponse immédiate, sans modèle)_
 
@@ -26,7 +26,7 @@ _(réponse immédiate, sans modèle)_
 
 **Elle :** ils dorment comment ?
 
-**Lilo :** Une moitié de son cerveau se repose pendant que l’autre surveille et pense à respirer. Et si on continuait avec : « La vie en groupe » ?
+**Lilo :** Une moitié de son cerveau se repose pendant que l’autre surveille et pense à respirer. Je peux aussi te parler de : « La vie en groupe ». Ça te dit ?
 
 _(choix de Ministral : 1, 7 sur 14)_
 
@@ -51,7 +51,7 @@ _(choix de Ministral : 1, 7 sur 14)_
 
 **Lilo :** Les dauphins communiquent entre eux par des sifflements et des clics.
 
-_(choix de Ministral : 1, 2, 11, 10 sur 14)_
+_(choix de Ministral : 1, 10, 11 sur 14)_
 
 <details>
 1) Le dauphin n’est pas un poisson, c’est un mammifère : il respire de l’air et allaite son petit.
@@ -72,7 +72,7 @@ _(choix de Ministral : 1, 2, 11, 10 sur 14)_
 
 **Elle :** c'est un poisson ?
 
-**Lilo :** Bonne question ! Le dauphin n’est pas un poisson, c’est un mammifère : il respire de l’air et allaite son petit. Tu veux que je te raconte : « Les dangers » ?
+**Lilo :** Alors, voilà. Le dauphin n’est pas un poisson, c’est un mammifère : il respire de l’air et allaite son petit. Et si on continuait avec : « Les dangers » ?
 
 _(choix de Ministral : 0 sur 14)_
 
@@ -103,7 +103,7 @@ _(fiche lue)_
 
 **Elle :** pourquoi on l'appelle le roi soleil ?
 
-**Lilo :** Je te raconte. « Louis XIV ». À 22 ans, il décide de gouverner seul. Il choisit le Soleil comme emblème, car tout doit tourner autour de lui.
+**Lilo :** Ah, ça m’intéresse aussi ! « Louis XIV ». À 22 ans, il décide de gouverner seul. Il choisit le Soleil comme emblème, car tout doit tourner autour de lui.
 
 _(choix de Ministral : 12 sur 14)_
 
@@ -140,7 +140,7 @@ _(choix de Ministral : 1, 3 sur 3)_
 
 **Lilo :** Louis XIV portait de grandes perruques. Il les a mises à la mode à la cour.
 
-_(choix de Ministral : 2, 6 sur 14)_
+_(choix de Ministral : 2, 7 sur 14)_
 
 ## Le Soleil
 
@@ -192,7 +192,7 @@ _(choix de Ministral : 1, 3, 6, 9, sur 14)_
 
 **Elle :** il va s'éteindre un jour ?
 
-**Lilo :** « Sa vie ». Il a 4,6 milliards d’années et brillera encore environ cinq milliards d’années. Je peux aussi te parler de : « Son énergie ». Ça te dit ?
+**Lilo :** « Sa vie ». Il a 4,6 milliards d’années et brillera encore environ cinq milliards d’années. Tu veux que je te raconte : « Son énergie » ?
 
 _(choix de Ministral : 4, 14 sur 14)_
 
@@ -223,7 +223,7 @@ _(choix de Ministral : 1, 4 sur 14)_
 
 **Elle :** j'aime trop les chats
 
-**Lilo :** Génial, on y va ! Un chat domestique vit souvent entre 12 et 18 ans.
+**Lilo :** Super sujet ! Un chat domestique vit souvent entre 12 et 18 ans.
 
 _(réponse immédiate, sans modèle)_
 
@@ -246,7 +246,7 @@ _(réponse immédiate, sans modèle)_
 
 **Elle :** pourquoi ils ronronnent ?
 
-**Lilo :** Le chat fait vibrer son larynx en respirant. Il ronronne souvent quand il est bien, mais parfois aussi quand il est stressé ou malade, sans doute pour s’apaiser. Et si on continuait avec : « Un chasseur » ?
+**Lilo :** Le chat fait vibrer son larynx en respirant. Il ronronne souvent quand il est bien, mais parfois aussi quand il est stressé ou malade, sans doute pour s’apaiser. Je peux aussi te parler de : « Un chasseur ». Ça te dit ?
 
 _(choix de Ministral : 1, 4 sur 14)_
 
@@ -271,7 +271,7 @@ _(choix de Ministral : 1, 4 sur 14)_
 
 **Lilo :** Une couche au fond de ses yeux renvoie la lumière. Il voit bien quand il fait sombre, mais pas dans le noir complet.
 
-_(choix de Ministral : 1, 2 sur 14)_
+_(choix de Ministral : 2, 1 sur 14)_
 
 <details>
 1) En tombant, il se retourne en l’air pour retomber sur ses pattes, mais il peut quand même se blesser.
@@ -292,7 +292,7 @@ _(choix de Ministral : 1, 2 sur 14)_
 
 **Elle :** ils retombent toujours sur leurs pattes ?
 
-**Lilo :** Alors, voilà. En tombant, il se retourne en l’air pour retomber sur ses pattes, mais il peut quand même se blesser. Je peux aussi te parler de : « Ses moustaches ». Ça te dit ?
+**Lilo :** Bonne question ! En tombant, il se retourne en l’air pour retomber sur ses pattes, mais il peut quand même se blesser. Tu veux que je te raconte : « Ses moustaches » ?
 
 _(choix de Ministral : 1, 11 sur 14)_
 
@@ -323,7 +323,7 @@ _(fiche lue)_
 
 **Elle :** il a peint quoi ?
 
-**Lilo :** Bonne question ! Léonard de Vinci naît en Italie en 1452. Il est curieux de tout. Il peint la Joconde, cette femme au sourire mystérieux que l’on voit au Louvre.
+**Lilo :** Ah, ça m’intéresse aussi ! Léonard de Vinci naît en Italie en 1452. Il est curieux de tout. Il peint la Joconde, cette femme au sourire mystérieux que l’on voit au Louvre.
 
 _(choix de Ministral : 1, 12 sur 14)_
 
@@ -346,7 +346,7 @@ _(choix de Ministral : 1, 12 sur 14)_
 
 **Elle :** il a inventé des machines ?
 
-**Lilo :** Dans ses carnets, il dessine des machines volantes, un char, un parachute : la plupart n’ont pas été construites de son temps. Je peux aussi te parler de : « L’écriture en miroir ». Ça te dit ?
+**Lilo :** Dans ses carnets, il dessine des machines volantes, un char, un parachute : la plupart n’ont pas été construites de son temps. Et si on continuait avec : « L’écriture en miroir » ?
 
 _(choix de Ministral : 3, 10 sur 14)_
 
@@ -377,7 +377,7 @@ _(choix de Ministral : 2, 4 sur 14)_
 
 **Elle :** parle moi des châteaux forts
 
-**Lilo :** Pour devenir chevalier, il faut des années. Vers 7 ans, le garçon est envoyé chez un seigneur comme page. Puis il devient écuyer : il s’occupe des chevaux et des armes. Un jour vient l’adoubement. Il se met à genoux, reçoit son épée, et le seigneur le frappe sur l’épaule ou la nuque. Il est chevalier ! Il combat à cheval et sert son seigneur. Celui-ci vit dans un château fort, protégé par des remparts, des tours et un pont-levis. Je peux aussi te parler de : « Se défendre ». Ça te dit ?
+**Lilo :** Pour devenir chevalier, il faut des années. Vers 7 ans, le garçon est envoyé chez un seigneur comme page. Puis il devient écuyer : il s’occupe des chevaux et des armes. Un jour vient l’adoubement. Il se met à genoux, reçoit son épée, et le seigneur le frappe sur l’épaule ou la nuque. Il est chevalier ! Il combat à cheval et sert son seigneur. Celui-ci vit dans un château fort, protégé par des remparts, des tours et un pont-levis. Tu veux que je te raconte : « Se défendre » ?
 
 _(réponse immédiate, sans modèle)_
 
@@ -446,7 +446,7 @@ _(choix de Ministral : 1, 2 sur 14)_
 
 **Elle :** qui habitait dedans ?
 
-**Lilo :** Je te raconte. Dans un château fort vivaient le seigneur, sa famille, des serviteurs et des soldats. Tu veux que je te raconte : « Le donjon » ?
+**Lilo :** Alors, voilà. Dans un château fort vivaient le seigneur, sa famille, des serviteurs et des soldats. Je peux aussi te parler de : « Le donjon ». Ça te dit ?
 
 _(choix de Ministral : 1, 4 sur 14)_
 
@@ -471,7 +471,7 @@ _(choix de Ministral : 1, 4 sur 14)_
 
 **Elle :** comment marche le cerveau ?
 
-**Lilo :** Bonne question ! Le cerveau contient des milliards de cellules, les neurones, qui s’envoient des messages électriques et chimiques.
+**Lilo :** Alors, voilà. Le cerveau contient des milliards de cellules, les neurones, qui s’envoient des messages électriques et chimiques.
 
 _(choix de Ministral : 1, 2, 5, 8, sur 14)_
 
@@ -494,9 +494,9 @@ _(choix de Ministral : 1, 2, 5, 8, sur 14)_
 
 **Elle :** il pèse combien ?
 
-**Lilo :** Ton cerveau pèse un peu plus d’un kilo et commande tout : bouger, parler, respirer, rêver, se souvenir. Je peux aussi te parler de : « Un réseau géant ». Ça te dit ?
+**Lilo :** Ton cerveau pèse un peu plus d’un kilo et commande tout : bouger, parler, respirer, rêver, se souvenir. Tu veux que je te raconte : « Un réseau géant » ?
 
-_(choix de Ministral : 1, 3 sur 14)_
+_(choix de Ministral : 1, 2 sur 14)_
 
 <details>
 1) On n’utilise pas « 10 % de son cerveau » : toutes ses parties servent.
@@ -540,7 +540,7 @@ _(choix de Ministral : 1, 2 sur 14)_
 
 **Elle :** pourquoi on rêve ?
 
-**Lilo :** Voilà ce que je sais. On rêve surtout pendant le sommeil paradoxal, quand le cerveau est très actif. Les rêves pourraient aider à trier souvenirs et émotions, mais on ne sait pas encore tout. Tu veux que je te raconte : « Quand rêve-t-on ? » ?
+**Lilo :** Bonne question ! On rêve surtout pendant le sommeil paradoxal, quand le cerveau est très actif. Les rêves pourraient aider à trier souvenirs et émotions, mais on ne sait pas encore tout. Et si on continuait avec : « Quand rêve-t-on ? » ?
 
 _(choix de Ministral : 3, 4 sur 14)_
 
@@ -565,7 +565,7 @@ _(choix de Ministral : 3, 4 sur 14)_
 
 **Elle :** pourquoi il y a des arcs-en-ciel ?
 
-**Lilo :** Voilà ce que je sais. Pour voir un arc-en-ciel, il faut du soleil derrière toi et de la pluie devant toi.
+**Lilo :** Alors, voilà. Pour voir un arc-en-ciel, il faut du soleil derrière toi et de la pluie devant toi.
 
 _(choix de Ministral : 7, 12 sur 14)_
 
@@ -588,9 +588,9 @@ _(choix de Ministral : 7, 12 sur 14)_
 
 **Elle :** il y a combien de couleurs ?
 
-**Lilo :** « L’arc-en-ciel ». Chaque goutte sépare la lumière blanche en couleurs. « L’arc-en-ciel ». De l’extérieur vers l’intérieur : rouge, orange, jaune, vert, bleu, indigo, violet.
+**Lilo :** « L’arc-en-ciel ». De l’extérieur vers l’intérieur : rouge, orange, jaune, vert, bleu, indigo, violet. « L’arc-en-ciel ». La lumière blanche y entre, se courbe, rebondit au fond, puis ressort séparée en couleurs. On cite souvent sept couleurs : rouge, orange, jaune, vert, bleu, indigo et violet.
 
-_(choix de Ministral : 2, 3 sur 14)_
+_(choix de Ministral : 3,5 sur 14)_
 
 <details>
 1) [L’arc-en-ciel] On ne peut pas toucher un arc-en-ciel : c’est de la lumière, pas un objet.
@@ -611,7 +611,7 @@ _(choix de Ministral : 2, 3 sur 14)_
 
 **Elle :** on peut le toucher ?
 
-**Lilo :** Là, tu me poses une colle ! Tu as une autre question ?
+**Lilo :** Je ne sais pas encore te répondre. Tu as une autre question ?
 
 _(choix de Ministral : 0 sur 14)_
 
@@ -642,7 +642,7 @@ _(réponse immédiate, sans modèle)_
 
 **Elle :** ils mouraient toujours ?
 
-**Lilo :** Les gladiateurs ne mouraient pas à chaque combat. Beaucoup de combats finissaient sans mort. Tu veux que je te raconte : « Des spécialités » ?
+**Lilo :** Les gladiateurs ne mouraient pas à chaque combat. Beaucoup de combats finissaient sans mort. Je peux aussi te parler de : « Des spécialités ». Ça te dit ?
 
 _(choix de Ministral : 1, 3 sur 14)_
 
@@ -688,7 +688,7 @@ _(choix de Ministral : 5, 6 sur 14)_
 
 **Elle :** il y avait des filles ?
 
-**Lilo :** Alors, voilà. Des femmes gladiateurs ont existé, mais elles étaient rares. Je peux aussi te parler de : « Pas toujours la mort ». Ça te dit ?
+**Lilo :** Ah, ça m’intéresse aussi ! Des femmes gladiateurs ont existé, mais elles étaient rares. Tu veux que je te raconte : « Pas toujours la mort » ?
 
 _(choix de Ministral : 6 sur 14)_
 
@@ -696,7 +696,7 @@ _(choix de Ministral : 6 sur 14)_
 
 **Elle :** parle moi des fourmis
 
-**Lilo :** Les fourmis vivent en colonie avec une ou plusieurs reines qui pondent et des ouvrières. Elles suivent des traces d’odeur et peuvent porter plusieurs fois leur poids. Et si on continuait avec : « Une société » ?
+**Lilo :** Les fourmis vivent en colonie avec une ou plusieurs reines qui pondent et des ouvrières. Elles suivent des traces d’odeur et peuvent porter plusieurs fois leur poids. Je peux aussi te parler de : « Une société ». Ça te dit ?
 
 _(réponse immédiate, sans modèle)_
 
@@ -716,7 +716,7 @@ _(réponse immédiate, sans modèle)_
 
 **Elle :** elles sont fortes ?
 
-**Lilo :** Beaucoup de fourmis portent plusieurs dizaines de fois leur propre poids. Tu veux que je te raconte : « Parler avec des odeurs » ?
+**Lilo :** Beaucoup de fourmis portent plusieurs dizaines de fois leur propre poids. Et si on continuait avec : « Parler avec des odeurs » ?
 
 _(choix de Ministral : 1, 7 sur 11)_
 
@@ -756,7 +756,7 @@ _(choix de Ministral : 2, 5 sur 11)_
 
 **Elle :** elles vivent combien de temps ?
 
-**Lilo :** Bonne question ! Une ouvrière vit souvent quelques mois, parfois un à trois ans. Une reine peut vivre bien plus longtemps, parfois plus de dix ans. Je peux aussi te parler de : « Des éleveuses ». Ça te dit ?
+**Lilo :** Écoute ça. Une ouvrière vit souvent quelques mois, parfois un à trois ans. Une reine peut vivre bien plus longtemps, parfois plus de dix ans. Tu veux que je te raconte : « Des éleveuses » ?
 
 _(choix de Ministral : 1, 2 sur 11)_
 
@@ -764,7 +764,7 @@ _(choix de Ministral : 1, 2 sur 11)_
 
 **Elle :** parle moi du Brésil
 
-**Lilo :** Le Brésil est un pays d’Amérique du Sud. Sa capitale est Brasilia. Attention, ce n’est pas Rio de Janeiro. C’est un pays environ 15 fois plus grand que la France métropolitaine. Je peux aussi te parler de : « Un géant ». Ça te dit ?
+**Lilo :** Le Brésil est un pays d’Amérique du Sud. Sa capitale est Brasilia. Attention, ce n’est pas Rio de Janeiro. C’est un pays environ 15 fois plus grand que la France métropolitaine. Tu veux que je te raconte : « Un géant » ?
 
 _(réponse immédiate, sans modèle)_
 
@@ -821,7 +821,7 @@ _(choix de Ministral : 1, 2 sur 10)_
 
 **Elle :** il y a quoi comme animaux ?
 
-**Lilo :** Alors, voilà. Au Brésil vivent des jaguars, des toucans, des perroquets, des singes, des paresseux et des capybaras. Tu veux que je te raconte : « Cinq étoiles » ?
+**Lilo :** Alors, voilà. Au Brésil vivent des jaguars, des toucans, des perroquets, des singes, des paresseux et des capybaras. Je peux aussi te parler de : « Cinq étoiles ». Ça te dit ?
 
 _(choix de Ministral : 1, 2 sur 10)_
 
@@ -847,7 +847,7 @@ _(réponse immédiate, sans modèle)_
 
 **Elle :** elle est morte comment ?
 
-**Lilo :** Après la fuite manquée à Varennes, en 1791, elle est emprisonnée, puis guillotinée le 16 octobre 1793. Autrichienne, elle épouse le futur Louis XVI à 14 ans. Ses dépenses la rendent impopulaire. Elle est guillotinée le 16 octobre 1793. Tu veux que je te raconte : « Le hameau » ?
+**Lilo :** Après la fuite manquée à Varennes, en 1791, elle est emprisonnée, puis guillotinée le 16 octobre 1793. Autrichienne, elle épouse le futur Louis XVI à 14 ans. Ses dépenses la rendent impopulaire. Elle est guillotinée le 16 octobre 1793. Je peux aussi te parler de : « Le hameau ». Ça te dit ?
 
 _(choix de Ministral : 2, 3 sur 9)_
 
@@ -858,20 +858,14 @@ _(choix de Ministral : 2, 3 sur 9)_
 4) Fille de l’impératrice Marie-Thérèse, elle se marie à 14 ans avec le futur Louis XVI, en 1770.
 5) [Napoléon II] Napoléon II est le fils de Napoléon Ier, empereur des Français et de Marie-Louise d'Autriche, fille de l'empereur d'Autriche François Ier.
 6) Marie-Antoinette est morte guillotinée à Paris, le 16 octobre 1793, pendant la Révolution.
-7) « Qu’ils mangent de la brioche ! » : rien ne prouve qu’elle l’ait dit.
-8) « Le hameau ». Elle fait construire un petit village à Versailles, pour fuir les règles de la cour.
-9) Autrichienne, elle épouse le futur Louis XVI à 14 ans.
-10) Autrichienne, elle épouse le futur Louis XVI à 14 ans. Ses dépenses la rendent impopulaire.
-11) Autrichienne, elle épouse le futur Louis XVI à 14 ans. Ses dépenses la rendent impopulaire. Elle est guillotinée le 16 octobre 1793.
-12) La phrase « qu’ils mangent de la brioche » n’est sans doute pas d’elle.
-13) Après la fuite manquée à Varennes, en 1791, elle est emprisonnée, puis guillotinée le 16 octobre 1793.
+7) Autrichienne, elle épouse le futur Louis XVI à 14 ans.
 </details>
 
 **Elle :** elle avait des enfants ?
 
 **Lilo :** Marie-Antoinette a eu quatre enfants.
 
-_(choix de Ministral : 1, 3 sur 13)_
+_(choix de Ministral : 1, 3 sur 7)_
 
 <details>
 1) « Qu’ils mangent de la brioche ! » : rien ne prouve qu’elle l’ait dit.
@@ -887,10 +881,10 @@ _(choix de Ministral : 1, 3 sur 13)_
 
 **Elle :** elle a vraiment dit qu'ils mangent de la brioche ?
 
-**Lilo :** Écoute ça. « Qu’ils mangent de la brioche ! » : rien ne prouve qu’elle l’ait dit.
+**Lilo :** Je te raconte. « Qu’ils mangent de la brioche ! » : rien ne prouve qu’elle l’ait dit. La phrase « qu’ils mangent de la brioche » n’est sans doute pas d’elle.
 
-_(choix de Ministral : 1 sur 9)_
+_(choix de Ministral : 1, 2 sur 9)_
 
 ---
-Réponses de Ministral : 37. Moyennes : 758 jetons lus (dont 417 non réutilisés), 5 écrits, 5177 ms sur la machine d'essai. Maximum lu : 905. Réponses coupées par la limite : 3.VmRSS:	 3886756 kB
-RssAnon:	 1792748 kB
+Réponses de Ministral : 37. Moyennes : 753 jetons lus (dont 412 non réutilisés), 5 écrits, 14288 ms sur la machine d'essai. Maximum lu : 902. Réponses coupées par la limite : 2.VmRSS:	 3886880 kB
+RssAnon:	 1792728 kB

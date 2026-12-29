@@ -3,7 +3,7 @@
 
 **Elle :** parle moi des requins
 
-**Lilo :** Les requins sont des poissons, avec un squelette de cartilage. Les attaques sur les humains sont très rares, alors que les humains en pêchent des millions chaque année. Beaucoup d’espèces sont menacées. Je peux aussi te parler de : « Un squelette souple ». Ça te dit ?
+**Lilo :** Les requins sont des poissons, avec un squelette de cartilage. Les attaques sur les humains sont très rares, alors que les humains en pêchent des millions chaque année. Beaucoup d’espèces sont menacées. Et si on continuait avec : « Un squelette souple » ?
 
 _(réponse immédiate, sans modèle)_
 
@@ -72,7 +72,7 @@ _(choix de Ministral : 2, 5 sur 14)_
 
 **Elle :** c'est quoi le plus grand ?
 
-**Lilo :** Voilà ce que je sais. Le plus gros requin est le requin-baleine, qui peut dépasser 12 mètres. Et si on continuait avec : « Dangereux ? » ?
+**Lilo :** Je te raconte. Le plus gros requin est le requin-baleine, qui peut dépasser 12 mètres. Je peux aussi te parler de : « Dangereux ? ». Ça te dit ?
 
 _(choix de Ministral : 2, 3 sur 14)_
 
@@ -158,23 +158,13 @@ _(choix de Ministral : 1, 3, 5 sur 14)_
 2) Napoléon a eu un fils avec l’impératrice Marie-Louise, né en 1811.
 3) Napoléon a eu un fils avec l’impératrice Marie-Louise, né en 1811. On l’appelait le roi de Rome.
 4) Napoléon a eu un fils avec l’impératrice Marie-Louise, né en 1811. On l’appelait le roi de Rome. Il est mort jeune, à 21 ans.
-5) À Waterloo, Napoléon affronte les Anglais et leurs alliés.
-6) L’arrivée des Prussiens, en renfort, le fait perdre.
-7) Napoléon Bonaparte est un général français né en Corse en 1769.
-8) Napoléon Bonaparte est un général français né en Corse en 1769. Il prend le pouvoir en 1799 et devient empereur des Français en 1804.
-9) Napoléon n’était pas petit : il mesurait environ 1 mètre 69, une taille normale pour un homme de son époque.
-10) La légende vient des caricatures anglaises et d’une confusion entre les pouces français et les pouces anglais.
-11) Napoléon a perdu la bataille de Waterloo, le 18 juin 1815, contre les Anglais, les Prussiens et leurs alliés.
-12) Napoléon a perdu la bataille de Waterloo, le 18 juin 1815, contre les Anglais, les Prussiens et leurs alliés. Il est ensuite envoyé en exil sur l’île de Sainte-Hélène, où il meurt en 1821.
-13) Napoléon est mort le 5 mai 1821 à Sainte-Hélène, une île perdue dans l’océan Atlantique.
-14) Napoléon est mort le 5 mai 1821 à Sainte-Hélène, une île perdue dans l’océan Atlantique. Il avait 51 ans.
 </details>
 
 **Elle :** il avait une femme ?
 
 **Lilo :** Napoléon s’est marié deux fois : avec Joséphine, puis avec Marie-Louise d’Autriche.
 
-_(choix de Ministral : 1, 2 sur 14)_
+_(choix de Ministral : 1, 2 sur 4)_
 
 <details>
 1) À Waterloo, Napoléon affronte les Anglais et leurs alliés.
@@ -226,9 +216,9 @@ _(fiche lue)_
 
 **Elle :** pourquoi elle change de forme ?
 
-**Lilo :** Écoute ça. La Lune est toujours ronde. Elle semble changer de forme parce qu’on ne voit que la partie éclairée par le Soleil, et cette partie change pendant que la Lune tourne autour de nous.
+**Lilo :** Je te raconte. La Lune est toujours ronde. Elle semble changer de forme parce qu’on ne voit que la partie éclairée par le Soleil, et cette partie change pendant que la Lune tourne autour de nous.
 
-_(choix de Ministral : 2, 11, 12, 1 sur 14)_
+_(choix de Ministral : 2, 11 sur 14)_
 
 <details>
 1) Personne n’habite sur la Lune. Il n’y a pas d’air à respirer, il faudrait donc vivre dans une base bien fermée.
@@ -280,7 +270,7 @@ _(choix de Ministral : 1, 13 sur 14)_
 
 **Elle :** parle moi des abeilles
 
-**Lilo :** Les abeilles récoltent le nectar des fleurs. À la ruche, elles le transforment et le font sécher : c’est le miel, leur réserve pour l’hiver. En passant de fleur en fleur, elles transportent le pollen et aident les plantes à faire des graines. Je peux aussi te parler de : « La danse ». Ça te dit ?
+**Lilo :** Les abeilles récoltent le nectar des fleurs. À la ruche, elles le transforment et le font sécher : c’est le miel, leur réserve pour l’hiver. En passant de fleur en fleur, elles transportent le pollen et aident les plantes à faire des graines. Et si on continuait avec : « La danse » ?
 
 _(réponse immédiate, sans modèle)_
 
@@ -303,7 +293,7 @@ _(réponse immédiate, sans modèle)_
 
 **Elle :** comment elles font le miel ?
 
-**Lilo :** Les abeilles récoltent le nectar des fleurs, se le passent de bouche en bouche, puis le font sécher dans la ruche : il devient du miel. Tu veux que je te raconte : « Du nectar au miel » ?
+**Lilo :** Les abeilles récoltent le nectar des fleurs, se le passent de bouche en bouche, puis le font sécher dans la ruche : il devient du miel. Je peux aussi te parler de : « Du nectar au miel ». Ça te dit ?
 
 _(choix de Ministral : 1, 4, 6 sur 14)_
 
@@ -349,7 +339,7 @@ _(choix de Ministral : 4, 5 sur 14)_
 
 **Elle :** c'est vrai qu'elles dansent ?
 
-**Lilo :** Bonne question ! De retour à la ruche, l’ouvrière danse en huit. Elle indique ainsi la direction et la distance des fleurs. Et si on continuait avec : « Pourquoi elles comptent » ?
+**Lilo :** Écoute ça. De retour à la ruche, l’ouvrière danse en huit. Elle indique ainsi la direction et la distance des fleurs. Tu veux que je te raconte : « Pourquoi elles comptent » ?
 
 _(choix de Ministral : 2, 12 sur 14)_
 
@@ -374,7 +364,7 @@ _(choix de Ministral : 2, 12 sur 14)_
 
 **Elle :** il sert à quoi le cœur ?
 
-**Lilo :** Je te raconte. Le cœur est un muscle qui pompe le sang pour l’envoyer dans tout le corps.
+**Lilo :** Bonne question ! Le cœur est un muscle qui pompe le sang pour l’envoyer dans tout le corps.
 
 _(choix de Ministral : 1, 3, 9 sur 14)_
 
@@ -443,15 +433,15 @@ _(choix de Ministral : 2, 3 sur 14)_
 
 **Elle :** et le sang il est bleu ?
 
-**Lilo :** Voilà ce que je sais. Les veines paraissent bleues à travers la peau, à cause de la lumière. Je peux aussi te parler de : « Cent mille fois par jour ». Ça te dit ?
+**Lilo :** Je te raconte. Les veines paraissent bleues à travers la peau, à cause de la lumière. Et si on continuait avec : « Cent mille fois par jour » ?
 
-_(choix de Ministral : 2 sur 14)_
+_(choix de Ministral : 2, 10 sur 14)_
 
 ## Les volcans
 
 **Elle :** parle moi des volcans
 
-**Lilo :** Sous nos pieds, très profond, une partie des roches fond et devient du magma. Ce magma est plus léger que la roche autour, alors il monte et s’accumule dans une sorte de réservoir. Quand la pression des gaz devient trop forte, il sort : c’est l’éruption. Une fois dehors, il s’appelle la lave. Certains volcans laissent couler de longues rivières rouges, comme le Piton de la Fournaise, à La Réunion. D’autres explosent et envoient des cendres brûlantes, comme le Vésuve, qui a enseveli Pompéi en 79. Des scientifiques les surveillent pour prévenir les habitants. Tu veux que je te raconte : « D’où vient le magma » ?
+**Lilo :** Sous nos pieds, très profond, une partie des roches fond et devient du magma. Ce magma est plus léger que la roche autour, alors il monte et s’accumule dans une sorte de réservoir. Quand la pression des gaz devient trop forte, il sort : c’est l’éruption. Une fois dehors, il s’appelle la lave. Certains volcans laissent couler de longues rivières rouges, comme le Piton de la Fournaise, à La Réunion. D’autres explosent et envoient des cendres brûlantes, comme le Vésuve, qui a enseveli Pompéi en 79. Des scientifiques les surveillent pour prévenir les habitants. Je peux aussi te parler de : « D’où vient le magma ». Ça te dit ?
 
 _(réponse immédiate, sans modèle)_
 
@@ -474,7 +464,7 @@ _(réponse immédiate, sans modèle)_
 
 **Elle :** la lave elle est chaude comment ?
 
-**Lilo :** La lave est très chaude : souvent autour de 1 000 degrés. Je peux aussi te parler de : « D’où vient le magma ». Ça te dit ?
+**Lilo :** La lave est très chaude : souvent autour de 1 000 degrés. Et si on continuait avec : « D’où vient le magma » ?
 
 _(choix de Ministral : 1, 5 sur 14)_
 
@@ -520,7 +510,7 @@ _(choix de Ministral : 1, 2 sur 14)_
 
 **Elle :** on peut savoir quand il va exploser ?
 
-**Lilo :** Voilà ce que je sais. Une fois dehors, il s’appelle la lave. Certains volcans laissent couler de longues rivières rouges, comme le Piton de la Fournaise, à La Réunion. D’autres explosent et envoient des cendres brûlantes, comme le Vésuve, qui a enseveli Pompéi en 79. Et si on continuait avec : « Deux grands types » ?
+**Lilo :** Alors, voilà. Une fois dehors, il s’appelle la lave. Certains volcans laissent couler de longues rivières rouges, comme le Piton de la Fournaise, à La Réunion. D’autres explosent et envoient des cendres brûlantes, comme le Vésuve, qui a enseveli Pompéi en 79. Tu veux que je te raconte : « Deux grands types » ?
 
 _(choix de Ministral : 10, 12 sur 14)_
 
@@ -574,7 +564,7 @@ _(choix de Ministral : 2, 13, 14 sur 14)_
 
 **Elle :** pourquoi on l'a brûlée ?
 
-**Lilo :** Capturée puis vendue aux Anglais, elle est condamnée et brûlée à Rouen en 1431. Jugée à Rouen, elle est brûlée en 1431, à 19 ans environ. Tu veux que je te raconte : « Le sacre » ?
+**Lilo :** Capturée puis vendue aux Anglais, elle est condamnée et brûlée à Rouen en 1431. Jugée à Rouen, elle est brûlée en 1431, à 19 ans environ. Je peux aussi te parler de : « Le sacre ». Ça te dit ?
 
 _(choix de Ministral : 2, 3 sur 14)_
 
@@ -599,7 +589,7 @@ _(choix de Ministral : 2, 3 sur 14)_
 
 **Lilo :** Jeanne d’Arc ne savait sans doute ni lire ni écrire, mais elle a appris à signer son nom.
 
-_(choix de Ministral : 1 sur 14)_
+_(choix de Ministral : 1, sur 14)_
 
 ## Les baleines
 
@@ -668,7 +658,7 @@ _(choix de Ministral : 1, 2 sur 12)_
 
 **Elle :** elles mangent des gens ?
 
-**Lilo :** Bonne question ! Les baleines ne mangent pas les gens.
+**Lilo :** Écoute ça. Les baleines ne mangent pas les gens.
 
 _(choix de Ministral : 0 sur 12)_
 
@@ -676,7 +666,7 @@ _(choix de Ministral : 0 sur 12)_
 
 **Elle :** parle moi de Beethoven
 
-**Lilo :** Compositeur allemand né en 1770. Devenu sourd, il continue à composer. Son Ode à la joie, dans la Neuvième Symphonie, est devenue l’hymne européen. Tu veux que je te raconte : « Une enfance dure » ?
+**Lilo :** Compositeur allemand né en 1770. Devenu sourd, il continue à composer. Son Ode à la joie, dans la Neuvième Symphonie, est devenue l’hymne européen. Et si on continuait avec : « Une enfance dure » ?
 
 _(réponse immédiate, sans modèle)_
 
@@ -696,7 +686,7 @@ _(réponse immédiate, sans modèle)_
 
 **Elle :** il était sourd ?
 
-**Lilo :** Devenu sourd, il continue à composer. Et si on continuait avec : « La surdité » ?
+**Lilo :** Devenu sourd, il continue à composer. Tu veux que je te raconte : « La surdité » ?
 
 _(choix de Ministral : 1, 9, 10, 11 sur 11)_
 
@@ -718,35 +708,25 @@ _(choix de Ministral : 1, 9, 10, 11 sur 11)_
 
 **Lilo :** Les morceaux les plus célèbres de Beethoven sont la Lettre à Élise, le début de la Cinquième Symphonie et l’Ode à la joie.
 
-_(choix de Ministral : 1, 4, 8, 11 sur 11)_
+_(choix de Ministral : 1, 4, 8, 10, sur 11)_
 
 <details>
 1) Beethoven ne s’est jamais marié et on ne lui connaît pas d’enfant.
 2) Beethoven ne s’est jamais marié et on ne lui connaît pas d’enfant. Il s’est occupé de son neveu Karl.
-3) Les morceaux les plus célèbres de Beethoven sont la Lettre à Élise, le début de la Cinquième Symphonie et l’Ode à la joie.
-4) Beethoven entendait la musique dans sa tête.
-5) Beethoven entendait la musique dans sa tête. Il notait ses idées dans des carnets, et il connaissait si bien les notes qu’il pouvait composer sans les entendre.
-6) La Lettre à Élise, la Cinquième Symphonie, la Sonate au clair de lune.
-7) Né à Bonn en 1770, il travaille très jeune, poussé par un père sévère.
-8) Quand on la joue pour la première fois, en 1824, on doit le tourner vers le public pour qu’il voie les applaudissements.
-9) « La surdité ». Il commence à perdre l’ouïe avant 30 ans.
-10) « La surdité ». Il commence à perdre l’ouïe avant 30 ans. Il compose pourtant jusqu’à la fin de sa vie.
-11) Compositeur allemand né en 1770.
-12) Devenu sourd, il continue à composer.
-13) Devenu sourd, il continue à composer. Son Ode à la joie, dans la Neuvième Symphonie, est devenue l’hymne européen.
+3) Né à Bonn en 1770, il travaille très jeune, poussé par un père sévère.
 </details>
 
 **Elle :** il avait des enfants ?
 
-**Lilo :** Alors, voilà. Beethoven ne s’est jamais marié et on ne lui connaît pas d’enfant. Je peux aussi te parler de : « À écouter ». Ça te dit ?
+**Lilo :** Voilà ce que je sais. Beethoven ne s’est jamais marié et on ne lui connaît pas d’enfant. Je peux aussi te parler de : « À écouter ». Ça te dit ?
 
-_(choix de Ministral : 1 sur 13)_
+_(choix de Ministral : 0 sur 3)_
 
 ## Le Japon
 
 **Elle :** parle moi du Japon
 
-**Lilo :** Le Japon est un pays d’Asie. Sa capitale est Tokyo. C’est un pays plus petit que la France métropolitaine. Tu veux que je te raconte : « Des îles » ?
+**Lilo :** Le Japon est un pays d’Asie. Sa capitale est Tokyo. C’est un pays plus petit que la France métropolitaine. Et si on continuait avec : « Des îles » ?
 
 _(réponse immédiate, sans modèle)_
 
@@ -769,7 +749,7 @@ _(réponse immédiate, sans modèle)_
 
 **Elle :** ils mangent quoi ?
 
-**Lilo :** Au Japon, on mange beaucoup de riz, de poisson, de nouilles et de soupe miso. Les sushis sont faits de riz vinaigré, souvent avec du poisson cru. Je peux aussi te parler de : « La terre qui bouge ». Ça te dit ?
+**Lilo :** Au Japon, on mange beaucoup de riz, de poisson, de nouilles et de soupe miso. Les sushis sont faits de riz vinaigré, souvent avec du poisson cru. Tu veux que je te raconte : « La terre qui bouge » ?
 
 _(choix de Ministral : 1, 2 sur 14)_
 
@@ -815,7 +795,7 @@ _(choix de Ministral : 1, 3 sur 14)_
 
 **Elle :** il y a des tremblements de terre ?
 
-**Lilo :** Voilà ce que je sais. Les séismes sont très fréquents. On apprend aux élèves à réagir, et les immeubles sont conçus pour résister. Et si on continuait avec : « À l’école » ?
+**Lilo :** Bonne question ! Les séismes sont très fréquents. On apprend aux élèves à réagir, et les immeubles sont conçus pour résister. Je peux aussi te parler de : « À l’école ». Ça te dit ?
 
 _(choix de Ministral : 2, 1 sur 14)_
 
@@ -823,7 +803,7 @@ _(choix de Ministral : 2, 1 sur 14)_
 
 **Elle :** j'adore les loups
 
-**Lilo :** Bon choix ! Le loup se méfie des humains et les évite.
+**Lilo :** Génial, on y va ! Le loup se méfie des humains et les évite.
 
 _(réponse immédiate, sans modèle)_
 
@@ -846,7 +826,7 @@ _(réponse immédiate, sans modèle)_
 
 **Elle :** pourquoi ils hurlent ?
 
-**Lilo :** Le hurlement rassemble la meute et prévient les autres loups que le territoire est occupé. Le loup vit en meute, une famille menée par les parents. Il chasse des cerfs, des chevreuils et des sangliers. Il hurle pour communiquer. Et si on continuait avec : « Son retour en France » ?
+**Lilo :** Le hurlement rassemble la meute et prévient les autres loups que le territoire est occupé. Le loup vit en meute, une famille menée par les parents. Il chasse des cerfs, des chevreuils et des sangliers. Il hurle pour communiquer. Tu veux que je te raconte : « Son retour en France » ?
 
 _(choix de Ministral : 1, 3 sur 14)_
 
@@ -874,28 +854,28 @@ _(choix de Ministral : 1, 3 sur 14)_
 _(choix de Ministral : 1, 2 sur 14)_
 
 <details>
-1) Chien guide, de berger, d’avalanche, de police : on lui apprend un travail comme un jeu, avec des récompenses.
-2) Une queue qui remue ne veut pas toujours dire qu’il est content : regarde tout son corps.
-3) Demande toujours à son maître avant de le caresser.
-4) Le chien descend du loup.
-5) Le chien descend du loup. Il vit avec les humains depuis plus de quinze mille ans.
-6) Le chien descend du loup. Il vit avec les humains depuis plus de quinze mille ans. Son odorat est bien plus puissant que le nôtre : il aide à retrouver des personnes.
-7) Le petit est le chiot.
-8) Le chocolat et le raisin sont dangereux pour lui.
-9) Le chien descend du loup. Il vit avec les humains depuis au moins 15 000 ans : c’est le premier animal domestiqué.
-10) « Un nez extraordinaire ». Son museau compte bien plus de cellules pour sentir que le nôtre.
-11) « Un nez extraordinaire ». Son museau compte bien plus de cellules pour sentir que le nôtre. Il peut suivre une trace vieille de plusieurs heures.
-12) [Pourquoi le chien halète] Le chien transpire très peu.
-13) [Le chien et le loup] Le chien descend d’anciens loups que les humains ont apprivoisés il y a plus de 15 000 ans.
-14) [Chien de traîneau] Traditionnellement, les chiens de traîneau sont des chiens tirant des traîneaux sur la neige ou la glace.
+1) Un chien peut apprendre des mots, comme « assis » ou son nom.
+2) Le chien voit des couleurs, surtout le bleu et le jaune.
+3) Chien guide, de berger, d’avalanche, de police : on lui apprend un travail comme un jeu, avec des récompenses.
+4) Une queue qui remue ne veut pas toujours dire qu’il est content : regarde tout son corps.
+5) Demande toujours à son maître avant de le caresser.
+6) Le chien descend du loup.
+7) Un chien peut apprendre des mots, comme « assis » ou son nom. Il est aussi très attentif à ta voix et à tes gestes, mais il ne comprend pas tout ce que tu dis.
+8) Le chien voit des couleurs, surtout le bleu et le jaune. Il distingue mal le rouge et le vert.
+9) Le chien descend du loup. Il vit avec les humains depuis plus de quinze mille ans.
+10) Le chien descend du loup. Il vit avec les humains depuis plus de quinze mille ans. Son odorat est bien plus puissant que le nôtre : il aide à retrouver des personnes.
+11) Le petit est le chiot.
+12) Le chocolat et le raisin sont dangereux pour lui.
+13) Le chien descend du loup. Il vit avec les humains depuis au moins 15 000 ans : c’est le premier animal domestiqué.
+14) « Un nez extraordinaire ». Son museau compte bien plus de cellules pour sentir que le nôtre.
 </details>
 
 **Elle :** c'est l'ancêtre du chien ?
 
-**Lilo :** Ah, ça m’intéresse aussi ! Chien guide, de berger, d’avalanche, de police : on lui apprend un travail comme un jeu, avec des récompenses. Le chien descend du loup. Je peux aussi te parler de : « D’où il vient ». Ça te dit ?
+**Lilo :** Ah, ça m’intéresse aussi ! Le chien descend du loup. Il vit avec les humains depuis au moins 15 000 ans : c’est le premier animal domestiqué. Et si on continuait avec : « Un nez extraordinaire » ?
 
-_(choix de Ministral : 1, 4, 9, 13 sur 14)_
+_(choix de Ministral : 13, 9 sur 14)_
 
 ---
-Réponses de Ministral : 36. Moyennes : 765 jetons lus (dont 433 non réutilisés), 6 écrits, 5149 ms sur la machine d'essai. Maximum lu : 952. Réponses coupées par la limite : 2.VmRSS:	 3887084 kB
-RssAnon:	 1792740 kB
+Réponses de Ministral : 36. Moyennes : 749 jetons lus (dont 416 non réutilisés), 6 écrits, 14456 ms sur la machine d'essai. Maximum lu : 952. Réponses coupées par la limite : 2.VmRSS:	 3886640 kB
+RssAnon:	 1792744 kB
