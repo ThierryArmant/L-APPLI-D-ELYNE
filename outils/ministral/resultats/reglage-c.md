@@ -1,32 +1,15 @@
 
 ## Napoléon
 
-<details>
-1) Napoléon Bonaparte est un général français né en Corse en 1769.
-2) Napoléon a eu un fils avec l’impératrice Marie-Louise, né en 1811.
-3) Napoléon a perdu la bataille de Waterloo, le 18 juin 1815, contre les Anglais, les Prussiens et leurs alliés.
-4) Napoléon n’était pas petit : il mesurait environ 1 mètre 69, une taille normale pour un homme de son époque.
-5) Napoléon Bonaparte est un général français né en Corse en 1769. Il prend le pouvoir en 1799 et devient empereur des Français en 1804.
-6) Napoléon a eu un fils avec l’impératrice Marie-Louise, né en 1811. On l’appelait le roi de Rome.
-7) Napoléon a eu un fils avec l’impératrice Marie-Louise, né en 1811. On l’appelait le roi de Rome. Il est mort jeune, à 21 ans.
-8) Napoléon a perdu la bataille de Waterloo, le 18 juin 1815, contre les Anglais, les Prussiens et leurs alliés. Il est ensuite envoyé en exil sur l’île de Sainte-Hélène, où il meurt en 1821.
-9) Napoléon n’était pas petit : il mesurait environ 1 mètre 69, une taille normale pour un homme de son époque. La légende vient des caricatures anglaises et d’une confusion entre les pouces français et les pouces anglais.
-10) Napoléon naît en Corse en 1769.
-11) Napoléon naît en Corse en 1769. Il devient général très jeune, pendant la Révolution.
-12) En 1799, il prend le pouvoir, et en 1804 il se couronne lui-même empereur, devant le pape.
-13) En 1799, il prend le pouvoir, et en 1804 il se couronne lui-même empereur, devant le pape. Il crée les lycées, les préfets et le Code civil, un grand livre de lois.
-14) En 1799, il prend le pouvoir, et en 1804 il se couronne lui-même empereur, devant le pape. Il crée les lycées, les préfets et le Code civil, un grand livre de lois. Mais il gouverne seul, surveille les journaux et rétablit l’esclavage.
-</details>
-
 **Elle :** c'était qui Napoléon ?
 
-**Lilo :** Je te raconte. Napoléon Bonaparte est un général français né en Corse en 1769. Il prend le pouvoir en 1799 et devient empereur des Français en 1804.
+**Lilo :** Napoléon naît en Corse en 1769. Il devient général très jeune, pendant la Révolution. En 1799, il prend le pouvoir, et en 1804 il se couronne lui-même empereur, devant le pape. Il crée les lycées, les préfets et le Code civil, un grand livre de lois. Mais il gouverne seul, surveille les journaux et rétablit l’esclavage. Il gagne à Austerlitz, puis perd une immense armée en Russie, en 1812. Battu à Waterloo en 1815, il est envoyé sur une île perdue, Sainte-Hélène, où il meurt en 1821. Ses guerres ont fait des millions de morts.
 
-_(choix de Ministral : 1, 5, 10, 11 sur 14)_
+_(réponse immédiate, sans modèle)_
 
 <details>
-1) Napoléon n’était pas petit : il mesurait environ 1 mètre 69, une taille normale pour un homme de son époque.
-2) Napoléon a eu un fils avec l’impératrice Marie-Louise, né en 1811.
+1) Napoléon a eu un fils avec l’impératrice Marie-Louise, né en 1811.
+2) Napoléon n’était pas petit : il mesurait environ 1 mètre 69, une taille normale pour un homme de son époque.
 3) Napoléon a eu un fils avec l’impératrice Marie-Louise, né en 1811. On l’appelait le roi de Rome.
 4) Napoléon a eu un fils avec l’impératrice Marie-Louise, né en 1811. On l’appelait le roi de Rome. Il est mort jeune, à 21 ans.
 5) [Napoléon II] Napoléon II est le fils de Napoléon Ier, empereur des Français et de Marie-Louise d'Autriche, fille de l'empereur d'Autriche François Ier.
@@ -45,7 +28,7 @@ _(choix de Ministral : 1, 5, 10, 11 sur 14)_
 
 **Lilo :** Napoléon n’était pas petit : il mesurait environ 1 mètre 69, une taille normale pour un homme de son époque. La légende vient des caricatures anglaises et d’une confusion entre les pouces français et les pouces anglais.
 
-_(choix de Ministral : 6 sur 14)_
+_(choix de Ministral : 2,6 sur 14)_
 
 <details>
 1) Napoléon a perdu la bataille de Waterloo, le 18 juin 1815, contre les Anglais, les Prussiens et leurs alliés.
@@ -89,15 +72,15 @@ _(choix de Ministral : 1, 2, 11, 12 sur 14)_
 
 **Elle :** il est mort où ?
 
-**Lilo :** Ah, ça m’intéresse aussi ! Napoléon a perdu la bataille de Waterloo, le 18 juin 1815, contre les Anglais, les Prussiens et leurs alliés. Il est ensuite envoyé en exil sur l’île de Sainte-Hélène, où il meurt en 1821.
+**Lilo :** Napoléon a perdu la bataille de Waterloo, le 18 juin 1815, contre les Anglais, les Prussiens et leurs alliés. Il est ensuite envoyé en exil sur l’île de Sainte-Hélène, où il meurt en 1821.
 
-_(choix de Ministral : 2, 3, 9, 10 sur 14)_
+_(choix de Ministral : 2, 3, 9 sur 14)_
 
 <details>
 1) Napoléon a eu un fils avec l’impératrice Marie-Louise, né en 1811.
-2) Napoléon n’était pas petit : il mesurait environ 1 mètre 69, une taille normale pour un homme de son époque.
-3) Napoléon a eu un fils avec l’impératrice Marie-Louise, né en 1811. On l’appelait le roi de Rome.
-4) Napoléon a eu un fils avec l’impératrice Marie-Louise, né en 1811. On l’appelait le roi de Rome. Il est mort jeune, à 21 ans.
+2) Napoléon a eu un fils avec l’impératrice Marie-Louise, né en 1811. On l’appelait le roi de Rome.
+3) Napoléon a eu un fils avec l’impératrice Marie-Louise, né en 1811. On l’appelait le roi de Rome. Il est mort jeune, à 21 ans.
+4) Napoléon n’était pas petit : il mesurait environ 1 mètre 69, une taille normale pour un homme de son époque.
 5) [Napoléon II] Napoléon II est le fils de Napoléon Ier, empereur des Français et de Marie-Louise d'Autriche, fille de l'empereur d'Autriche François Ier.
 6) Napoléon n’était pas petit : il mesurait environ 1 mètre 69, une taille normale pour un homme de son époque. La légende vient des caricatures anglaises et d’une confusion entre les pouces français et les pouces anglais.
 7) Napoléon Bonaparte est un général français né en Corse en 1769.
@@ -114,13 +97,13 @@ _(choix de Ministral : 2, 3, 9, 10 sur 14)_
 
 **Lilo :** Napoléon a eu un fils avec l’impératrice Marie-Louise, né en 1811.
 
-_(choix de Ministral : 1, 3 sur 14)_
+_(choix de Ministral : 1, 5 sur 14)_
 
 ## Les chats
 
 **Elle :** j'adore les chats
 
-**Lilo :** Ah, j’aime bien quand on parle de ça ! Un chat domestique vit souvent entre 12 et 18 ans.
+**Lilo :** Super sujet ! Un chat domestique vit souvent entre 12 et 18 ans.
 
 _(réponse immédiate, sans modèle)_
 
@@ -143,9 +126,9 @@ _(réponse immédiate, sans modèle)_
 
 **Elle :** pourquoi ils ronronnent ?
 
-**Lilo :** « Ses moustaches ». Elles sentent les mouvements d’air et l’aident à savoir s’il passe dans un trou. Et si on continuait avec : « Un chasseur » ?
+**Lilo :** Le chat fait vibrer son larynx en respirant. Il ronronne souvent quand il est bien, mais parfois aussi quand il est stressé ou malade, sans doute pour s’apaiser. Je peux aussi te parler de : « Un chasseur ». Ça te dit ?
 
-_(choix de Ministral : 4, 13 sur 14)_
+_(choix de Ministral : 4, 3 sur 14)_
 
 <details>
 1) Une couche au fond de ses yeux renvoie la lumière. Il voit bien quand il fait sombre, mais pas dans le noir complet.
@@ -189,7 +172,7 @@ _(choix de Ministral : 1, 4 sur 14)_
 
 **Elle :** ça vit combien de temps ?
 
-**Lilo :** Ah, ça m’intéresse aussi ! Un chat domestique vit souvent entre 12 et 18 ans. Quelques-uns dépassent 20 ans. Je peux aussi te parler de : « Son histoire ». Ça te dit ?
+**Lilo :** Je te raconte. Un chat domestique vit souvent entre 12 et 18 ans. Quelques-uns dépassent 20 ans. Tu veux que je te raconte : « Ses moustaches » ?
 
 _(choix de Ministral : 1, 2 sur 14)_
 
@@ -237,7 +220,7 @@ _(choix de Ministral : 2, 9 sur 14)_
 
 **Elle :** pourquoi il pleut ?
 
-**Lilo :** Voilà ce que je sais. Dans un nuage, les gouttelettes se rassemblent et grossissent. Quand elles deviennent trop lourdes pour être portées par l’air, elles tombent : il pleut.
+**Lilo :** Alors, voilà. Dans un nuage, les gouttelettes se rassemblent et grossissent. Quand elles deviennent trop lourdes pour être portées par l’air, elles tombent : il pleut.
 
 _(choix de Ministral : 1, 3 sur 14)_
 
@@ -266,7 +249,7 @@ _(réponse immédiate, sans modèle)_
 
 **Elle :** la foudre c'est quoi ?
 
-**Lilo :** Bonne question… mais je ne connais pas la réponse. Tu veux que je te raconte : « La recette » ?
+**Lilo :** Là, tu me poses une colle ! Tu veux que je te raconte : « La recette » ?
 
 _(choix de Ministral : 0 sur 14)_
 
@@ -289,7 +272,7 @@ _(choix de Ministral : 0 sur 14)_
 
 **Elle :** c'est dangereux ?
 
-**Lilo :** Ça, je ne sais pas, et je préfère ne pas inventer. Et si on continuait avec : « La recette » ?
+**Lilo :** Je ne sais pas encore te répondre. Et si on continuait avec : « La recette » ?
 
 _(choix de Ministral : 0 sur 14)_
 
@@ -312,7 +295,7 @@ _(choix de Ministral : 0 sur 14)_
 
 **Elle :** comment on fait pour se protéger ?
 
-**Lilo :** Je ne sais pas encore te répondre. Et si on continuait avec : « L’ordre des couleurs » ?
+**Lilo :** Je n’ai pas la réponse dans mes fiches. Je peux aussi te parler de : « L’ordre des couleurs ». Ça te dit ?
 
 _(choix de Ministral : 0 sur 14)_
 
@@ -366,7 +349,7 @@ _(choix de Ministral : 2, 12, 13 sur 14)_
 
 **Elle :** pourquoi ils l'ont brûlée ?
 
-**Lilo :** Capturée puis vendue aux Anglais, elle est condamnée et brûlée à Rouen en 1431. Jugée à Rouen, elle est brûlée en 1431, à 19 ans environ. Je peux aussi te parler de : « Le sacre ». Ça te dit ?
+**Lilo :** Capturée puis vendue aux Anglais, elle est condamnée et brûlée à Rouen en 1431. Jugée à Rouen, elle est brûlée en 1431, à 19 ans environ. Tu veux que je te raconte : « Le sacre » ?
 
 _(choix de Ministral : 2, 3 sur 14)_
 
@@ -414,7 +397,7 @@ _(choix de Ministral : 1, 6 sur 14)_
 
 **Elle :** qui a construit les pyramides ?
 
-**Lilo :** Écoute ça. Qui les a construites ? Pas des esclaves enchaînés, comme dans les films, mais des milliers d’ouvriers nourris et logés sur place. Ce sont les tombeaux de pharaons. La plus grande, celle de Khéops, a environ 4 500 ans et mesurait près de 147 mètres. Elles ont été bâties par des ouvriers organisés et nourris, pas par des foules d’esclaves comme on l’a longtemps cru.
+**Lilo :** Qui les a construites ? Pas des esclaves enchaînés, comme dans les films, mais des milliers d’ouvriers nourris et logés sur place. Ce sont les tombeaux de pharaons. La plus grande, celle de Khéops, a environ 4 500 ans et mesurait près de 147 mètres. Elles ont été bâties par des ouvriers organisés et nourris, pas par des foules d’esclaves comme on l’a longtemps cru.
 
 _(choix de Ministral : 1, 9 sur 14)_
 
@@ -434,7 +417,7 @@ _(choix de Ministral : 1, 9 sur 14)_
 
 **Elle :** ça a pris combien de temps ?
 
-**Lilo :** « La durée du chantier ». La construction de la grande pyramide de Khéops a duré une vingtaine d’années, selon les estimations. Les grandes pyramides de Gizeh ont été bâties pour Khéops, Khéphren et Mykérinos, il y a environ 4 500 ans. Tu veux que je te raconte : « Un chantier immense » ?
+**Lilo :** « La durée du chantier ». La construction de la grande pyramide de Khéops a duré une vingtaine d’années, selon les estimations. Les grandes pyramides de Gizeh ont été bâties pour Khéops, Khéphren et Mykérinos, il y a environ 4 500 ans.
 
 _(choix de Ministral : 1, 4 sur 11)_
 
@@ -479,7 +462,7 @@ _(choix de Ministral : 2, 3 sur 14)_
 
 **Elle :** c'est quoi la plus grande ?
 
-**Lilo :** Ah, ça m’intéresse aussi ! Ce sont les tombeaux de pharaons. La plus grande, celle de Khéops, a environ 4 500 ans et mesurait près de 147 mètres. Je peux aussi te parler de : « Et les pharaons d’après ? ». Ça te dit ?
+**Lilo :** Ce sont les tombeaux de pharaons. La plus grande, celle de Khéops, a environ 4 500 ans et mesurait près de 147 mètres.
 
 _(choix de Ministral : 1, 9 sur 13)_
 
@@ -487,9 +470,9 @@ _(choix de Ministral : 1, 9 sur 13)_
 
 <details>
 1) Aujourd’hui, on ne peut pas vivre sur Mars sans équipement.
-2) Vivre là-bas ? L’air y est très mince et irrespirable, et il fait environ −60 degrés en moyenne.
-3) L’air y est très fin, presque sans oxygène, et il y fait très froid.
-4) L’air y est très fin, presque sans oxygène, et il y fait très froid. Il faudrait une combinaison et une base bien fermée.
+2) L’air y est très fin, presque sans oxygène, et il y fait très froid.
+3) L’air y est très fin, presque sans oxygène, et il y fait très froid. Il faudrait une combinaison et une base bien fermée.
+4) Vivre là-bas ? L’air y est très mince et irrespirable, et il fait environ −60 degrés en moyenne.
 5) Mars est la planète rouge.
 6) « La planète rouge ». Sa couleur vient de la rouille : son sol contient beaucoup de fer.
 7) On y voit d’anciens lits de rivières, et il reste de la glace aux pôles et sous le sol.
@@ -504,9 +487,9 @@ _(choix de Ministral : 1, 9 sur 13)_
 
 **Elle :** on peut vivre sur Mars ?
 
-**Lilo :** Bonne question ! Vivre là-bas ? L’air y est très mince et irrespirable, et il fait environ −60 degrés en moyenne. L’air y est très fin, presque sans oxygène, et il y fait très froid. Il faudrait une combinaison et une base bien fermée.
+**Lilo :** Je te raconte. L’air y est très fin, presque sans oxygène, et il y fait très froid. Il faudrait une combinaison et une base bien fermée.
 
-_(choix de Ministral : 2, 4 sur 14)_
+_(choix de Ministral : 2, 3 sur 14)_
 
 <details>
 1) L’air y est très fin, presque sans oxygène, et il y fait très froid.
@@ -527,9 +510,9 @@ _(choix de Ministral : 2, 4 sur 14)_
 
 **Elle :** il fait froid là-bas ?
 
-**Lilo :** Vivre là-bas ? L’air y est très mince et irrespirable, et il fait environ −60 degrés en moyenne. Mars est la planète rouge. Sa couleur vient de la rouille : son sol contient beaucoup de fer. Elle est deux fois moins large que la Terre et il y fait très froid, environ moins 60 degrés en moyenne. Tu veux que je te raconte : « Des records » ?
+**Lilo :** Vivre là-bas ? L’air y est très mince et irrespirable, et il fait environ −60 degrés en moyenne. Mars est la planète rouge. Sa couleur vient de la rouille : son sol contient beaucoup de fer. Elle est deux fois moins large que la Terre et il y fait très froid, environ moins 60 degrés en moyenne. Et si on continuait avec : « Des records » ?
 
-_(choix de Ministral : 2, 3, 8, 9, sur 14)_
+_(choix de Ministral : 2, 3, 5, 8, sur 14)_
 
 <details>
 1) « La planète rouge ». Sa couleur vient de la rouille : son sol contient beaucoup de fer.
@@ -552,7 +535,7 @@ _(choix de Ministral : 2, 3, 8, 9, sur 14)_
 
 **Lilo :** « La planète rouge ». Sa couleur vient de la rouille : son sol contient beaucoup de fer.
 
-_(choix de Ministral : 1, 13 sur 14)_
+_(choix de Ministral : 1, 13, 14 sur 14)_
 
 <details>
 1) [Aller sur Mars] Le voyage dure environ 6 à 9 mois. Aucun humain n’y est encore allé.
@@ -573,7 +556,7 @@ _(choix de Ministral : 1, 13 sur 14)_
 
 **Elle :** on y est déjà allé ?
 
-**Lilo :** Je ne sais pas encore te répondre. Et si on continuait avec : « De l’eau » ?
+**Lilo :** Bonne question… mais je ne connais pas la réponse. Tu veux que je te raconte : « De l’eau » ?
 
 _(choix de Ministral : 0 sur 14)_
 
@@ -582,35 +565,35 @@ _(choix de Ministral : 0 sur 14)_
 <details>
 1) Les pirates ont vraiment existé, et il en existe encore aujourd’hui sur certaines mers.
 2) « Le plus célèbre pirate ». L’un des pirates les plus célèbres est l’Anglais Edward Teach, surnommé Barbe-Noire.
-3) Les pirates volaient surtout des marchandises : du sucre, du tissu, des armes, parfois de l’or et de l’argent.
-4) « Le plus célèbre pirate ». L’un des pirates les plus célèbres est l’Anglais Edward Teach, surnommé Barbe-Noire. Il attaquait les navires dans les Caraïbes et sur les côtes d’Amérique, et il est mort en 1718.
+3) « Le plus célèbre pirate ». L’un des pirates les plus célèbres est l’Anglais Edward Teach, surnommé Barbe-Noire. Il attaquait les navires dans les Caraïbes et sur les côtes d’Amérique, et il est mort en 1718.
+4) Les pirates volaient surtout des marchandises : du sucre, du tissu, des armes, parfois de l’or et de l’argent.
 5) Les pirates volaient surtout des marchandises : du sucre, du tissu, des armes, parfois de l’or et de l’argent. Ils se partageaient le butin et le dépensaient vite.
 6) Les trésors enterrés viennent surtout des romans.
 7) Le pirate vole pour lui-même.
-8) Les pirates dépensaient vite leur butin.
-9) Un pirate attaque les navires pour lui-même : il est hors la loi.
-10) [Les gladiateurs] Des femmes gladiateurs ont existé, mais elles étaient rares.
-11) Le corsaire attaque les ennemis avec l’autorisation de son roi.
-12) Anne Bonny et Mary Read ont navigué avec Jack Rackham, dans les Caraïbes, vers 1720.
+8) Anne Bonny et Mary Read ont navigué avec Jack Rackham, dans les Caraïbes, vers 1720.
+9) Les pirates dépensaient vite leur butin.
+10) Un pirate attaque les navires pour lui-même : il est hors la loi.
+11) [Les gladiateurs] Des femmes gladiateurs ont existé, mais elles étaient rares.
+12) Le corsaire attaque les ennemis avec l’autorisation de son roi.
 13) « Les cartes au trésor ». Elles viennent surtout du roman L’Île au trésor, de Stevenson.
 14) Un corsaire a une lettre du roi qui l’autorise à attaquer les navires ennemis en temps de guerre, comme Surcouf, de Saint-Malo.
 </details>
 
 **Elle :** les pirates ils ont vraiment existé ?
 
-**Lilo :** Alors, voilà. Les pirates ont vraiment existé, et il en existe encore aujourd’hui sur certaines mers. « Le plus célèbre pirate ». L’un des pirates les plus célèbres est l’Anglais Edward Teach, surnommé Barbe-Noire.
+**Lilo :** Écoute ça. Les pirates ont vraiment existé, et il en existe encore aujourd’hui sur certaines mers. « Le plus célèbre pirate ». L’un des pirates les plus célèbres est l’Anglais Edward Teach, surnommé Barbe-Noire.
 
-_(choix de Ministral : 1, 2 sur 14)_
+_(choix de Ministral : 1, 2, 3 sur 14)_
 
 <details>
 1) Les pirates volaient surtout des marchandises : du sucre, du tissu, des armes, parfois de l’or et de l’argent.
-2) Les trésors enterrés viennent surtout des romans.
-3) « Les cartes au trésor ». Elles viennent surtout du roman L’Île au trésor, de Stevenson.
-4) Les pirates volaient surtout des marchandises : du sucre, du tissu, des armes, parfois de l’or et de l’argent. Ils se partageaient le butin et le dépensaient vite.
-5) Les pirates ont vraiment existé, et il en existe encore aujourd’hui sur certaines mers.
-6) « Le plus célèbre pirate ». L’un des pirates les plus célèbres est l’Anglais Edward Teach, surnommé Barbe-Noire.
-7) « Le plus célèbre pirate ». L’un des pirates les plus célèbres est l’Anglais Edward Teach, surnommé Barbe-Noire. Il attaquait les navires dans les Caraïbes et sur les côtes d’Amérique, et il est mort en 1718.
-8) Les pirates dépensaient vite leur butin.
+2) Les pirates volaient surtout des marchandises : du sucre, du tissu, des armes, parfois de l’or et de l’argent. Ils se partageaient le butin et le dépensaient vite.
+3) Les trésors enterrés viennent surtout des romans.
+4) « Les cartes au trésor ». Elles viennent surtout du roman L’Île au trésor, de Stevenson.
+5) Les pirates dépensaient vite leur butin.
+6) Les pirates ont vraiment existé, et il en existe encore aujourd’hui sur certaines mers.
+7) « Le plus célèbre pirate ». L’un des pirates les plus célèbres est l’Anglais Edward Teach, surnommé Barbe-Noire.
+8) « Le plus célèbre pirate ». L’un des pirates les plus célèbres est l’Anglais Edward Teach, surnommé Barbe-Noire. Il attaquait les navires dans les Caraïbes et sur les côtes d’Amérique, et il est mort en 1718.
 9) [Ballon d'or] Des journalistes votent. Il existe aussi un Ballon d'or féminin depuis 2018.
 10) Le corsaire attaque les ennemis avec l’autorisation de son roi.
 11) Le pirate vole pour lui-même.
@@ -621,22 +604,22 @@ _(choix de Ministral : 1, 2 sur 14)_
 
 **Elle :** ils avaient des trésors ?
 
-**Lilo :** Les pirates volaient surtout des marchandises : du sucre, du tissu, des armes, parfois de l’or et de l’argent. « Les cartes au trésor ». Elles viennent surtout du roman L’Île au trésor, de Stevenson. Et si on continuait avec : « La différence » ?
+**Lilo :** Les pirates volaient surtout des marchandises : du sucre, du tissu, des armes, parfois de l’or et de l’argent. Je peux aussi te parler de : « La différence ». Ça te dit ?
 
-_(choix de Ministral : 1, 3 sur 14)_
+_(choix de Ministral : 0 sur 14)_
 
 <details>
 1) Les pirates ont vraiment existé, et il en existe encore aujourd’hui sur certaines mers.
 2) « Le plus célèbre pirate ». L’un des pirates les plus célèbres est l’Anglais Edward Teach, surnommé Barbe-Noire.
-3) Les pirates volaient surtout des marchandises : du sucre, du tissu, des armes, parfois de l’or et de l’argent.
-4) « Le plus célèbre pirate ». L’un des pirates les plus célèbres est l’Anglais Edward Teach, surnommé Barbe-Noire. Il attaquait les navires dans les Caraïbes et sur les côtes d’Amérique, et il est mort en 1718.
+3) « Le plus célèbre pirate ». L’un des pirates les plus célèbres est l’Anglais Edward Teach, surnommé Barbe-Noire. Il attaquait les navires dans les Caraïbes et sur les côtes d’Amérique, et il est mort en 1718.
+4) Les pirates volaient surtout des marchandises : du sucre, du tissu, des armes, parfois de l’or et de l’argent.
 5) Les pirates volaient surtout des marchandises : du sucre, du tissu, des armes, parfois de l’or et de l’argent. Ils se partageaient le butin et le dépensaient vite.
 6) Les trésors enterrés viennent surtout des romans.
 7) Le pirate vole pour lui-même.
-8) Les pirates dépensaient vite leur butin.
-9) Un pirate attaque les navires pour lui-même : il est hors la loi.
-10) Le corsaire attaque les ennemis avec l’autorisation de son roi.
-11) Anne Bonny et Mary Read ont navigué avec Jack Rackham, dans les Caraïbes, vers 1720.
+8) Anne Bonny et Mary Read ont navigué avec Jack Rackham, dans les Caraïbes, vers 1720.
+9) Les pirates dépensaient vite leur butin.
+10) Un pirate attaque les navires pour lui-même : il est hors la loi.
+11) Le corsaire attaque les ennemis avec l’autorisation de son roi.
 12) « Les cartes au trésor ». Elles viennent surtout du roman L’Île au trésor, de Stevenson.
 13) Un corsaire a une lettre du roi qui l’autorise à attaquer les navires ennemis en temps de guerre, comme Surcouf, de Saint-Malo.
 14) Jean Bart à Dunkerque, Surcouf et Duguay-Trouin à Saint-Malo.
@@ -646,7 +629,7 @@ _(choix de Ministral : 1, 3 sur 14)_
 
 **Lilo :** Anne Bonny et Mary Read ont navigué avec Jack Rackham, dans les Caraïbes, vers 1720.
 
-_(choix de Ministral : 11 sur 14)_
+_(choix de Ministral : 8 sur 14)_
 
 <details>
 1) « Le plus célèbre pirate ». L’un des pirates les plus célèbres est l’Anglais Edward Teach, surnommé Barbe-Noire.
@@ -667,7 +650,7 @@ _(choix de Ministral : 11 sur 14)_
 
 **Elle :** c'est qui le plus célèbre ?
 
-**Lilo :** Ah, ça m’intéresse aussi ! « Le plus célèbre pirate ». L’un des pirates les plus célèbres est l’Anglais Edward Teach, surnommé Barbe-Noire. Il attaquait les navires dans les Caraïbes et sur les côtes d’Amérique, et il est mort en 1718. Je peux aussi te parler de : « Des corsaires français ». Ça te dit ?
+**Lilo :** Bonne question ! « Le plus célèbre pirate ». L’un des pirates les plus célèbres est l’Anglais Edward Teach, surnommé Barbe-Noire. Il attaquait les navires dans les Caraïbes et sur les côtes d’Amérique, et il est mort en 1718. Et si on continuait avec : « Des corsaires français » ?
 
 _(choix de Ministral : 1, 2 sur 14)_
 
@@ -680,7 +663,7 @@ _(choix de Ministral : 1, 2 sur 14)_
 
 **Elle :** pourquoi on baille ?
 
-**Lilo :** Ah, ça m’intéresse aussi ! On bâille quand on est fatigué, qu’on s’ennuie, ou parce qu’on voit quelqu’un bâiller. Cela pourrait aider le cerveau à rester éveillé, mais les scientifiques cherchent encore la raison exacte.
+**Lilo :** Bonne question ! On bâille quand on est fatigué, qu’on s’ennuie, ou parce qu’on voit quelqu’un bâiller. Cela pourrait aider le cerveau à rester éveillé, mais les scientifiques cherchent encore la raison exacte.
 
 _(choix de Ministral : 2,1 sur 2)_
 
@@ -698,25 +681,25 @@ _(réponse immédiate, sans modèle)_
 
 **Elle :** c'est quoi le plus gros os ?
 
-**Lilo :** Bonne question… mais je ne connais pas la réponse. Tu veux savoir autre chose ?
+**Lilo :** Ça, je ne sais pas, et je préfère ne pas inventer. On continue ?
 
 _(choix de Ministral : 0 sur 3)_
 
 <details>
 1) [Les os] Le plus grand os du corps est le fémur, l’os de la cuisse.
-2) [Les os] Un adulte a 206 os.
-3) [Les os] Un adulte a environ 206 os.
-4) [Les os] Un os est vivant : il se répare.
-5) [Les os] À l’intérieur de certains os, elle fabrique les globules du sang.
-6) [Les os] Un os cassé se répare en quelques semaines ou quelques mois.
-7) [Les articulations] Une articulation relie deux os et permet de bouger : genou, coude, épaule.
-8) [Les articulations] Le cartilage évite que les os frottent.
-9) [Les articulations] Les ligaments tiennent les os ensemble, les tendons attachent les muscles aux os.
-10) [Maladie des os de verre] La maladie des os de verre ou ostéogenèse imparfaite, est une maladie caractérisée par une fragilité des os, ce qui rend possible des fractures à répétition, survenant à la suite de blessures sans gravité.
-11) [Les muscles et les courbatures] Nous avons plus de 600 muscles. Ils tirent sur les os pour nous faire bouger.
-12) [L’ankylosaure] L’ankylosaure était un vrai char d’assaut : il était couvert de plaques d’os.
-13) [L’ankylosaure] Au bout de sa queue, une massue très lourde pouvait briser les os d’un attaquant.
-14) [L’argentinosaure] L’argentinosaure est un des plus grands animaux terrestres de tous les temps : 30 à 35 mètres de long. Il pesait sans doute autant que dix éléphants. On ne connaît que quelques os, alors sa taille exacte reste incertaine.
+2) [Les os] Le plus petit est l’étrier, au fond de l’oreille.
+3) [Les os] Un adulte a 206 os.
+4) [Les os] Un adulte a environ 206 os.
+5) [Les os] Un os est vivant : il se répare.
+6) [Les os] À l’intérieur de certains os, elle fabrique les globules du sang.
+7) [Les os] « 206 os ». C’est le nombre chez l’adulte.
+8) [Les os] Un bébé en a beaucoup plus, car certains se soudent en grandissant.
+9) [Les os] Un os cassé se répare en quelques semaines ou quelques mois.
+10) [Les articulations] Une articulation relie deux os et permet de bouger : genou, coude, épaule.
+11) [Les articulations] Le cartilage évite que les os frottent.
+12) [Les articulations] Les ligaments tiennent les os ensemble, les tendons attachent les muscles aux os.
+13) [Maladie des os de verre] La maladie des os de verre ou ostéogenèse imparfaite, est une maladie caractérisée par une fragilité des os, ce qui rend possible des fractures à répétition, survenant à la suite de blessures sans gravité.
+14) [Les muscles et les courbatures] Nous avons plus de 600 muscles. Ils tirent sur les os pour nous faire bouger.
 </details>
 
 **Elle :** on a combien d'os ?
@@ -744,7 +727,7 @@ _(choix de Ministral : 2, 3 sur 6)_
 
 **Elle :** tu connais Marie Curie ?
 
-**Lilo :** Marie Curie naît en Pologne en 1867. Là-bas, l’université est interdite aux femmes. Elle vient donc étudier à Paris. Avec son mari Pierre, dans un vieux hangar, elle traite des tonnes de minerai pour découvrir deux éléments nouveaux : le polonium et le radium. Elle reçoit deux prix Nobel, en physique et en chimie. Pendant la Première Guerre mondiale, elle équipe des camions d’appareils de radiographie pour soigner les blessés. On ne connaissait pas encore bien le danger de la radioactivité, qui a abîmé sa santé. Tu veux que je te raconte : « Étudier malgré tout » ?
+**Lilo :** Marie Curie naît en Pologne en 1867. Là-bas, l’université est interdite aux femmes. Elle vient donc étudier à Paris. Avec son mari Pierre, dans un vieux hangar, elle traite des tonnes de minerai pour découvrir deux éléments nouveaux : le polonium et le radium. Elle reçoit deux prix Nobel, en physique et en chimie. Pendant la Première Guerre mondiale, elle équipe des camions d’appareils de radiographie pour soigner les blessés. On ne connaissait pas encore bien le danger de la radioactivité, qui a abîmé sa santé. Je peux aussi te parler de : « Étudier malgré tout ». Ça te dit ?
 
 _(réponse immédiate, sans modèle)_
 
@@ -767,7 +750,7 @@ _(réponse immédiate, sans modèle)_
 
 **Elle :** elle a découvert quoi ?
 
-**Lilo :** Avec son mari Pierre, elle découvre le polonium et le radium en 1898. Physique en 1903 et chimie en 1911. Et si on continuait avec : « Étudier malgré tout » ?
+**Lilo :** Avec son mari Pierre, elle découvre le polonium et le radium en 1898. Physique en 1903 et chimie en 1911. Tu veux que je te raconte : « Étudier malgré tout » ?
 
 _(choix de Ministral : 5, 10 sur 14)_
 
@@ -813,9 +796,9 @@ _(choix de Ministral : 2, 8 sur 14)_
 
 **Elle :** elle était française ?
 
-**Lilo :** Alors, voilà. Marie Curie est née polonaise, à Varsovie. Elle est devenue française en épousant Pierre Curie, en 1895. Je peux aussi te parler de : « Pendant la guerre ». Ça te dit ?
+**Lilo :** Je te raconte. Marie Curie est née polonaise, à Varsovie. Elle est devenue française en épousant Pierre Curie, en 1895. Et si on continuait avec : « Pendant la guerre » ?
 
-_(choix de Ministral : 1, 3 sur 14)_
+_(choix de Ministral : 1, 2 sur 14)_
 
 ## Les dauphins
 
@@ -838,9 +821,9 @@ _(choix de Ministral : 1, 3 sur 14)_
 
 **Elle :** les dauphins sont intelligents ?
 
-**Lilo :** Alors, voilà. Les dauphins font partie des animaux les plus intelligents. Ils apprennent vite, coopèrent pour chasser et peuvent se reconnaître dans un miroir. Le dauphin est un mammifère marin, pas un poisson : il respire de l’air et allaite son petit. Il se repère grâce à des sons qui rebondissent, l’écholocalisation.
+**Lilo :** Écoute ça. Les dauphins font partie des animaux les plus intelligents. Ils apprennent vite, coopèrent pour chasser et peuvent se reconnaître dans un miroir.
 
-_(choix de Ministral : 3, 8, 9 sur 14)_
+_(choix de Ministral : 1, 3 sur 14)_
 
 <details>
 1) Le dauphin n’est pas un poisson, c’est un mammifère : il respire de l’air et allaite son petit.
@@ -861,9 +844,9 @@ _(choix de Ministral : 3, 8, 9 sur 14)_
 
 **Elle :** ils parlent entre eux ?
 
-**Lilo :** Le groupe chasse ensemble et aide parfois un blessé à remonter respirer. Le dauphin est un mammifère marin, pas un poisson : il respire de l’air et allaite son petit. Il se repère grâce à des sons qui rebondissent, l’écholocalisation. Il vit en groupe, communique par des sifflements et des clics, et mange des poissons. Et si on continuait avec : « Voir avec ses oreilles » ?
+**Lilo :** Le dauphin n’est pas un poisson, c’est un mammifère : il respire de l’air et allaite son petit. Chaque grand dauphin a son propre sifflement, un peu comme un prénom. Et si on continuait avec : « Voir avec ses oreilles » ?
 
-_(choix de Ministral : 10, 8 sur 14)_
+_(choix de Ministral : 1, 9 sur 14)_
 
 <details>
 1) Le dauphin n’est pas un poisson, c’est un mammifère : il respire de l’air et allaite son petit.
@@ -907,7 +890,7 @@ _(choix de Ministral : 11 sur 14)_
 
 **Elle :** c'est un poisson ?
 
-**Lilo :** Ah, ça m’intéresse aussi ! Le dauphin n’est pas un poisson, c’est un mammifère : il respire de l’air et allaite son petit. Tu veux que je te raconte : « La vie en groupe » ?
+**Lilo :** Alors, voilà. Le dauphin n’est pas un poisson, c’est un mammifère : il respire de l’air et allaite son petit. Tu veux que je te raconte : « Les dangers » ?
 
 _(choix de Ministral : 0 sur 14)_
 
@@ -921,26 +904,26 @@ _(fiche lue)_
 
 <details>
 1) [Louis XIV] On appelle Louis XIV le Roi-Soleil parce qu’il avait choisi le Soleil comme emblème.
-2) C’est Louis XIV. Il règne de 1643 à 1715, l’un des plus longs règnes de l’Histoire. Il choisit le Soleil comme emblème et installe la cour à Versailles en 1682.
-3) [François II] Roi à 15 ans, mari de Marie Stuart, reine d’Écosse, il meurt au bout d’un an et demi.
-4) [Aliénor d’Aquitaine] « Deux fois reine ». Elle épouse Louis VII, roi de France, puis Henri Plantagenêt, futur roi d’Angleterre.
-5) [Louis XIV] « Le Roi-Soleil ». Il décide seul : c’est la monarchie absolue.
-6) [Louis XIV] On appelle Louis XIV le Roi-Soleil parce qu’il avait choisi le Soleil comme emblème. Il voulait montrer que tout tournait autour de lui.
-7) C’est Louis XIV.
-8) C’est Louis XIV. Il règne de 1643 à 1715, l’un des plus longs règnes de l’Histoire.
-9) [Grieg] Edvard Grieg est un compositeur norvégien, né en 1843 et mort en 1907. Sa musique pour la pièce Peer Gynt est très connue : « Au matin » évoque un lever de soleil, et « Dans l’antre du roi de la montagne », des trolls.
-10) [Louis XIV] Le Soleil est son emblème.
+2) [Louis XIV] On appelle Louis XIV le Roi-Soleil parce qu’il avait choisi le Soleil comme emblème. Il voulait montrer que tout tournait autour de lui.
+3) C’est Louis XIV. Il règne de 1643 à 1715, l’un des plus longs règnes de l’Histoire. Il choisit le Soleil comme emblème et installe la cour à Versailles en 1682.
+4) [François II] Roi à 15 ans, mari de Marie Stuart, reine d’Écosse, il meurt au bout d’un an et demi.
+5) [Aliénor d’Aquitaine] « Deux fois reine ». Elle épouse Louis VII, roi de France, puis Henri Plantagenêt, futur roi d’Angleterre.
+6) [Louis XIV] « Le Roi-Soleil ». Il décide seul : c’est la monarchie absolue.
+7) [Louis XIV] Le Soleil est son emblème.
+8) C’est Louis XIV.
+9) C’est Louis XIV. Il règne de 1643 à 1715, l’un des plus longs règnes de l’Histoire.
+10) [Grieg] Edvard Grieg est un compositeur norvégien, né en 1843 et mort en 1907. Sa musique pour la pièce Peer Gynt est très connue : « Au matin » évoque un lever de soleil, et « Dans l’antre du roi de la montagne », des trolls.
 11) [Louis XIV] « Roi à 4 ans ». Il devient roi en 1643 et règne 72 ans, un record en France.
-12) [Louis XIV] Louis XIV devient roi à 4 ans, en 1643.
-13) [Louis XIV] À 22 ans, il décide de gouverner seul. Il choisit le Soleil comme emblème, car tout doit tourner autour de lui.
-14) [Molière] « Un nom de scène ». Il s’appelle Jean-Baptiste Poquelin. Son père fournissait les tapis et les meubles du roi.
+12) [Louis XIV] « Roi à 4 ans ». Il devient roi en 1643 et règne 72 ans, un record en France. Sa mère gouverne d’abord avec Mazarin.
+13) [Louis XIV] Louis XIV devient roi à 4 ans, en 1643.
+14) [Louis XIV] À 22 ans, il décide de gouverner seul. Il choisit le Soleil comme emblème, car tout doit tourner autour de lui.
 </details>
 
 **Elle :** pourquoi on l'appelle le roi soleil ?
 
-**Lilo :** Bonne question ! C’est Louis XIV. Il règne de 1643 à 1715, l’un des plus longs règnes de l’Histoire. Il choisit le Soleil comme emblème et installe la cour à Versailles en 1682.
+**Lilo :** Bonne question ! On appelle Louis XIV le Roi-Soleil parce qu’il avait choisi le Soleil comme emblème.
 
-_(choix de Ministral : 2, 6, 10 sur 14)_
+_(choix de Ministral : 1, 7, 14 sur 14)_
 
 <details>
 1) C’est Louis XIV.
@@ -963,7 +946,7 @@ _(choix de Ministral : 2, 6, 10 sur 14)_
 
 **Lilo :** C’est Louis XIV.
 
-_(choix de Ministral : 1,8,9 sur 14)_
+_(choix de Ministral : 1, 9 sur 14)_
 
 <details>
 1) C’est Louis XIV. Il règne de 1643 à 1715, l’un des plus longs règnes de l’Histoire.
@@ -984,7 +967,7 @@ _(choix de Ministral : 1,8,9 sur 14)_
 
 **Elle :** il a régné combien de temps ?
 
-**Lilo :** Louis XIV a régné 72 ans, de 1643 à 1715. « Louis XIV ». « Roi à 4 ans ». Il devient roi en 1643 et règne 72 ans, un record en France.
+**Lilo :** Louis XIV a régné 72 ans, de 1643 à 1715. « Roi à 4 ans ». Il devient roi en 1643 et règne 72 ans, un record en France.
 
 _(choix de Ministral : 2, 4 sur 14)_
 
@@ -1007,39 +990,39 @@ _(choix de Ministral : 2, 4 sur 14)_
 
 **Elle :** il se lavait ?
 
-**Lilo :** Alors, voilà. « Louis XIV ». À son époque, on se méfiait de l’eau. On se frottait avec un linge propre, on changeait souvent de chemise et on se parfumait. On appelle Louis XIV le Roi-Soleil parce qu’il avait choisi le Soleil comme emblème.
+**Lilo :** Voilà ce que je sais. Louis XIV se lavait, mais pas comme nous. À son époque, on se méfiait de l’eau. On se frottait avec un linge propre, on changeait souvent de chemise et on se parfumait.
 
-_(choix de Ministral : 3, 8 sur 14)_
+_(choix de Ministral : 1, 3 sur 14)_
 
 ## Les séismes
 
 <details>
-1) La surface de la Terre est comme un puzzle de grandes plaques qui bougent de quelques centimètres par an.
-2) Les roches se déforment, comme une règle en plastique qu’on plie. Puis, d’un coup, elles cassent : le sol tremble, c’est un séisme.
-3) On ne sait pas prévoir le jour ni l’heure d’un séisme.
-4) On ne sait pas prévoir le jour ni l’heure d’un séisme. On sait seulement dans quelles régions il risque de s’en produire.
-5) « Les séismes en France ». Il y a des séismes en France, mais la plupart sont trop faibles pour être ressentis.
-6) Les régions les plus concernées sont les Antilles, les Pyrénées, les Alpes, la Provence et l’Alsace.
-7) [Séisme du 1er novembre 1755 à Lisbonne] Le tremblement de terre de Lisbonne est un grand séisme survenu à Lisbonne, au Portugal en 1755.
-8) [Séisme du 1er novembre 1755 à Lisbonne] Le tremblement de terre de Lisbonne est un grand séisme survenu à Lisbonne, au Portugal en 1755. Ce tremblement de terre a été ressenti jusqu'au Maroc, en Suisse et même en Écosse.
-9) Les plaques de la croûte terrestre bougent lentement et se bloquent.
-10) Quand la roche casse, l’énergie part en ondes.
-11) [Séismes de 2023 en Turquie et Syrie] Le 6 février 2023, il y a eu une série de très forts tremblements de terre dans la province de Gaziantep dans le sud-est de la Turquie, et à Ekinözü, proche de la frontière entre la Turquie et la Syrie.
-12) « La magnitude ». Elle mesure l’énergie libérée.
-13) Un degré de plus représente environ 32 fois plus d’énergie.
-14) Que faire ? À l’intérieur, abrite-toi sous une table solide, loin des fenêtres.
+1) Les plaques de la croûte terrestre bougent lentement et se bloquent.
+2) Quand la roche casse, l’énergie part en ondes.
+3) La surface de la Terre est comme un puzzle de grandes plaques qui bougent de quelques centimètres par an.
+4) Les roches se déforment, comme une règle en plastique qu’on plie. Puis, d’un coup, elles cassent : le sol tremble, c’est un séisme.
+5) On ne sait pas prévoir le jour ni l’heure d’un séisme.
+6) On ne sait pas prévoir le jour ni l’heure d’un séisme. On sait seulement dans quelles régions il risque de s’en produire.
+7) « Les séismes en France ». Il y a des séismes en France, mais la plupart sont trop faibles pour être ressentis.
+8) Les régions les plus concernées sont les Antilles, les Pyrénées, les Alpes, la Provence et l’Alsace.
+9) [Séisme du 1er novembre 1755 à Lisbonne] Le tremblement de terre de Lisbonne est un grand séisme survenu à Lisbonne, au Portugal en 1755.
+10) [Séisme du 1er novembre 1755 à Lisbonne] Le tremblement de terre de Lisbonne est un grand séisme survenu à Lisbonne, au Portugal en 1755. Ce tremblement de terre a été ressenti jusqu'au Maroc, en Suisse et même en Écosse.
+11) [Le Japon] Les séismes sont très fréquents.
+12) [Le Japon] Les séismes sont très fréquents. On apprend aux élèves à réagir, et les immeubles sont conçus pour résister.
+13) [Séismes de 2023 en Turquie et Syrie] Le 6 février 2023, il y a eu une série de très forts tremblements de terre dans la province de Gaziantep dans le sud-est de la Turquie, et à Ekinözü, proche de la frontière entre la Turquie et la Syrie.
+14) « La magnitude ». Elle mesure l’énergie libérée.
 </details>
 
 **Elle :** pourquoi la terre elle tremble ?
 
-**Lilo :** Voilà ce que je sais. Les roches se déforment, comme une règle en plastique qu’on plie. Puis, d’un coup, elles cassent : le sol tremble, c’est un séisme. Les plaques de la croûte terrestre bougent lentement et se bloquent.
+**Lilo :** Voilà ce que je sais. Quand la roche casse, l’énergie part en ondes. Les roches se déforment, comme une règle en plastique qu’on plie. Puis, d’un coup, elles cassent : le sol tremble, c’est un séisme.
 
-_(choix de Ministral : 2, 9, 10 sur 14)_
+_(choix de Ministral : 2, 4 sur 14)_
 
 <details>
 1) « Les séismes en France ». Il y a des séismes en France, mais la plupart sont trop faibles pour être ressentis.
-2) Le point en surface, juste au-dessus de la cassure, s’appelle l’épicentre. C’est souvent là qu’on ressent le plus les secousses. Si cela arrive, on se met à l’abri sous une table solide, loin des fenêtres, et on attend la fin avant de sortir.
-3) Les régions les plus concernées sont les Antilles, les Pyrénées, les Alpes, la Provence et l’Alsace.
+2) Les régions les plus concernées sont les Antilles, les Pyrénées, les Alpes, la Provence et l’Alsace.
+3) Le point en surface, juste au-dessus de la cassure, s’appelle l’épicentre. C’est souvent là qu’on ressent le plus les secousses. Si cela arrive, on se met à l’abri sous une table solide, loin des fenêtres, et on attend la fin avant de sortir.
 4) On ne sait pas prévoir le jour ni l’heure d’un séisme.
 5) On ne sait pas prévoir le jour ni l’heure d’un séisme. On sait seulement dans quelles régions il risque de s’en produire.
 6) La surface de la Terre est comme un puzzle de grandes plaques qui bougent de quelques centimètres par an.
@@ -1055,9 +1038,9 @@ _(choix de Ministral : 2, 9, 10 sur 14)_
 
 **Elle :** ça peut arriver en France ?
 
-**Lilo :** « Les séismes en France ». Il y a des séismes en France, mais la plupart sont trop faibles pour être ressentis. Les régions les plus concernées sont les Antilles, les Pyrénées, les Alpes, la Provence et l’Alsace. Tu veux que je te raconte : « Foyer et épicentre » ?
+**Lilo :** « Les séismes en France ». Il y a des séismes en France, mais la plupart sont trop faibles pour être ressentis. Les régions les plus concernées sont les Antilles, les Pyrénées, les Alpes, la Provence et l’Alsace. Tu veux que je te raconte : « Pourquoi la terre tremble » ?
 
-_(choix de Ministral : 1, 3 sur 14)_
+_(choix de Ministral : 1, 2 sur 14)_
 
 <details>
 1) On ne sait pas prévoir le jour ni l’heure d’un séisme.
@@ -1101,7 +1084,7 @@ _(choix de Ministral : 2 sur 14)_
 
 **Elle :** il faut faire quoi ?
 
-**Lilo :** Je te raconte. Que faire ? À l’intérieur, abrite-toi sous une table solide, loin des fenêtres. Dehors, éloigne-toi des bâtiments. Je peux aussi te parler de : « La magnitude ». Ça te dit ?
+**Lilo :** Ah, ça m’intéresse aussi ! Que faire ? À l’intérieur, abrite-toi sous une table solide, loin des fenêtres. Dehors, éloigne-toi des bâtiments. Et si on continuait avec : « Foyer et épicentre » ?
 
 _(choix de Ministral : 7, 8 sur 14)_
 
@@ -1120,7 +1103,7 @@ _(choix de Ministral : 7, 8 sur 14)_
 
 **Elle :** le Titanic il a coulé comment ?
 
-**Lilo :** Voilà ce que je sais. « La nuit du 14 avril ». Il heurte un iceberg peu avant minuit et coule en moins de trois heures. « Trop peu de canots ». Il n’y avait de la place que pour la moitié des passagers environ.
+**Lilo :** Bonne question ! « La nuit du 14 avril ». Il heurte un iceberg peu avant minuit et coule en moins de trois heures. « Trop peu de canots ». Il n’y avait de la place que pour la moitié des passagers environ.
 
 _(choix de Ministral : 1, 4 sur 8)_
 
@@ -1137,7 +1120,7 @@ _(choix de Ministral : 1, 4 sur 8)_
 
 **Elle :** il y a eu combien de morts ?
 
-**Lilo :** Environ 1 500 personnes meurent. Environ 1 500 personnes meurent, notamment parce qu’il manquait des canots. Je peux aussi te parler de : « Un géant ». Ça te dit ?
+**Lilo :** Environ 1 500 personnes meurent. Environ 1 500 personnes meurent, notamment parce qu’il manquait des canots. Tu veux que je te raconte : « Un géant » ?
 
 _(choix de Ministral : 4, 6 sur 8)_
 
@@ -1166,10 +1149,10 @@ _(choix de Ministral : 1 sur 8)_
 3) Un virus et une bactérie ne sont pas la même chose.
 4) Une bactérie est une cellule vivante, qui peut se multiplier seule.
 5) Un virus est bien plus petit, et il a besoin d’entrer dans une cellule pour se multiplier.
-6) Louis Pasteur montre que des êtres minuscules, les microbes, peuvent gâter les aliments et donner des maladies.
-7) Pasteur n’est pas médecin, alors un docteur fait les piqûres du nouveau vaccin.
-8) L’Institut Pasteur existe encore aujourd’hui.
-9) Ouvert en 1888, il fait toujours de la recherche dans le monde entier.
+6) Ouvert en 1888, il fait toujours de la recherche dans le monde entier.
+7) Louis Pasteur montre que des êtres minuscules, les microbes, peuvent gâter les aliments et donner des maladies.
+8) Pasteur n’est pas médecin, alors un docteur fait les piqûres du nouveau vaccin.
+9) L’Institut Pasteur existe encore aujourd’hui.
 10) Pour protéger les boissons, il les chauffe un peu : c’est la pasteurisation.
 11) En juillet 1885, on lui amène Joseph Meister, un garçon de 9 ans mordu par un chien enragé.
 12) En juillet 1885, on lui amène Joseph Meister, un garçon de 9 ans mordu par un chien enragé. La rage est mortelle.
@@ -1179,9 +1162,9 @@ _(choix de Ministral : 1 sur 8)_
 
 **Elle :** il a fait quoi Pasteur ?
 
-**Lilo :** Écoute ça. Louis Pasteur a montré le rôle des microbes dans certaines maladies. Il a aussi mis au point le vaccin contre la rage en 1885 et la pasteurisation. Pour protéger les boissons, il les chauffe un peu : c’est la pasteurisation.
+**Lilo :** Écoute ça. Louis Pasteur a montré le rôle des microbes dans certaines maladies. Il a aussi mis au point le vaccin contre la rage en 1885 et la pasteurisation.
 
-_(choix de Ministral : 2, 10, 11, 1 sur 14)_
+_(choix de Ministral : 1, 2, 10, 11 sur 14)_
 
 **Elle :** c'est quoi un microbe ?
 
@@ -1191,11 +1174,11 @@ _(fiche lue)_
 
 <details>
 1) [Louis Pasteur] Un virus et une bactérie ne sont pas la même chose.
-2) [Louis Pasteur] Un virus est bien plus petit, et il a besoin d’entrer dans une cellule pour se multiplier.
-3) Un virus est encore plus petit : il doit entrer dans une cellule pour se multiplier.
-4) Le rhume et la grippe sont causés par des virus.
-5) Les antibiotiques agissent contre les bactéries, jamais contre les virus.
-6) [Louis Pasteur] Une bactérie est une cellule vivante, qui peut se multiplier seule.
+2) [Louis Pasteur] Une bactérie est une cellule vivante, qui peut se multiplier seule.
+3) [Louis Pasteur] Un virus est bien plus petit, et il a besoin d’entrer dans une cellule pour se multiplier.
+4) Un virus est encore plus petit : il doit entrer dans une cellule pour se multiplier.
+5) Le rhume et la grippe sont causés par des virus.
+6) Les antibiotiques agissent contre les bactéries, jamais contre les virus.
 7) On les appelle souvent des microbes, mais ils sont très différents.
 8) Une bactérie est un être vivant fait d’une seule cellule.
 9) Beaucoup sont utiles : celles de ton ventre t’aident à digérer, d’autres servent à faire le yaourt.
@@ -1208,9 +1191,9 @@ _(fiche lue)_
 
 **Elle :** et un virus c'est pareil ?
 
-**Lilo :** Le rhume et la grippe sont causés par des virus. Les antibiotiques agissent contre les bactéries, jamais contre les virus.
+**Lilo :** « Louis Pasteur ». Un virus est bien plus petit, et il a besoin d’entrer dans une cellule pour se multiplier.
 
-_(choix de Ministral : 2, 4, 5 sur 14)_
+_(choix de Ministral : 3, 12 sur 14)_
 
 <details>
 1) [Louis Pasteur] Louis Pasteur a montré le rôle des microbes dans certaines maladies. Il a aussi mis au point le vaccin contre la rage en 1885 et la pasteurisation.
@@ -1231,9 +1214,9 @@ _(choix de Ministral : 2, 4, 5 sur 14)_
 
 **Elle :** un vaccin ça marche comment ?
 
-**Lilo :** Louis Pasteur a montré le rôle des microbes dans certaines maladies. Il a aussi mis au point le vaccin contre la rage en 1885 et la pasteurisation.
+**Lilo :** Louis Pasteur a montré le rôle des microbes dans certaines maladies. Il a aussi mis au point le vaccin contre la rage en 1885 et la pasteurisation. « Louis Pasteur ». En 1885, il fait vacciner Joseph Meister, un garçon de 9 ans mordu par un chien.
 
-_(choix de Ministral : 1, 3 sur 14)_
+_(choix de Ministral : 1, 2 sur 14)_
 
 ## Les pandas
 
@@ -1253,7 +1236,7 @@ _(choix de Ministral : 1, 3 sur 14)_
 
 **Elle :** les pandas ils mangent quoi ?
 
-**Lilo :** Voilà ce que je sais. Le panda mange surtout du bambou, une dizaine d’heures par jour ou plus.
+**Lilo :** Bonne question ! Le panda mange surtout du bambou, une dizaine d’heures par jour ou plus.
 
 _(choix de Ministral : 1, 3, 10 sur 11)_
 
@@ -1272,7 +1255,7 @@ _(choix de Ministral : 1, 3, 10 sur 11)_
 
 **Elle :** ils vivent où ?
 
-**Lilo :** Le panda géant vit dans les montagnes de Chine. C’est un ours, mais il se nourrit presque seulement de bambou, pendant une bonne partie de la journée. Et si on continuait avec : « Un faux pouce » ?
+**Lilo :** Le panda géant vit dans les montagnes de Chine. C’est un ours, mais il se nourrit presque seulement de bambou, pendant une bonne partie de la journée. Je peux aussi te parler de : « Un faux pouce ». Ça te dit ?
 
 _(choix de Ministral : 4, 3 sur 10)_
 
@@ -1289,13 +1272,13 @@ _(choix de Ministral : 4, 3 sur 10)_
 
 **Elle :** ils sont en danger ?
 
-**Lilo :** Protégé en Chine avec ses forêts, il n’est plus classé « en danger » depuis 2016, mais il reste vulnérable.
+**Lilo :** Protégé en Chine avec ses forêts, il n’est plus classé « en danger » depuis 2016, mais il reste vulnérable. Le panda mange surtout du bambou, une dizaine d’heures par jour ou plus.
 
-_(choix de Ministral : 1 sur 8)_
+_(choix de Ministral : 1, 2 sur 8)_
 
 **Elle :** trop mignon
 
-**Lilo :** Ça surprend, hein ? Le panda mange surtout du bambou, une dizaine d’heures par jour ou plus. C’est peu nourrissant, alors il en avale de grandes quantités. Je peux aussi te parler de : « Le bébé ». Ça te dit ?
+**Lilo :** Ça surprend, hein ? Le panda mange surtout du bambou, une dizaine d’heures par jour ou plus. C’est peu nourrissant, alors il en avale de grandes quantités. Tu veux que je te raconte : « Le bébé » ?
 
 _(réponse immédiate, sans modèle)_
 
@@ -1312,7 +1295,7 @@ _(réponse immédiate, sans modèle)_
 8) Construite pour l’Exposition universelle de 1889, à Paris, par l’entreprise de Gustave Eiffel.
 9) [Gratte-ciel] Un gratte-ciel, aussi appelé tour, est un immeuble très haut et doté de nombreux étages.
 10) Avec ses antennes, elle atteint 330 mètres. On la repeint environ tous les sept ans.
-11) [Londres] C’est d’abord le nom de la grosse cloche, pas de la tour.
+11) [Londres] « Big Ben ». C’est d’abord le nom de la grosse cloche, pas de la tour.
 12) [Tour Montparnasse] La Tour Montparnasse est un monument édifié en 1973, symbolique de Paris notamment par sa hauteur qui a longtemps fait l'objet d'un record national, avant que la tour First ne soit érigée.
 13) Construite pour l’Exposition universelle de 1889, à Paris, par l’entreprise de Gustave Eiffel. Elle est en fer et mesure 330 mètres avec ses antennes. Elle devait être démontée après 20 ans !
 14) Le fer se dilate avec la chaleur : elle gagne quelques centimètres.
@@ -1320,15 +1303,15 @@ _(réponse immédiate, sans modèle)_
 
 **Elle :** elle fait combien de mètres la tour Eiffel ?
 
-**Lilo :** Je te raconte. Construite pour l’Exposition universelle de 1889, à Paris, par l’entreprise de Gustave Eiffel. Elle est en fer et mesure 330 mètres avec ses antennes. Avec ses antennes, elle atteint 330 mètres. On la repeint environ tous les sept ans.
+**Lilo :** Voilà ce que je sais. Construite pour l’Exposition universelle de 1889, à Paris, par l’entreprise de Gustave Eiffel. Elle est en fer et mesure 330 mètres avec ses antennes. Avec ses antennes, elle atteint 330 mètres. On la repeint environ tous les sept ans.
 
 _(choix de Ministral : 5, 10 sur 14)_
 
 <details>
 1) « Pourquoi on l’a construite ». La tour Eiffel a été construite pour l’Exposition universelle de 1889, à Paris.
-2) Construite pour l’Exposition universelle de 1889, à Paris, par l’entreprise de Gustave Eiffel.
-3) « Une fête ». Elle est construite pour l’Exposition universelle de 1889, cent ans après la Révolution.
-4) « Pourquoi on l’a construite ». La tour Eiffel a été construite pour l’Exposition universelle de 1889, à Paris. Elle devait montrer ce qu’on savait faire avec le fer.
+2) « Pourquoi on l’a construite ». La tour Eiffel a été construite pour l’Exposition universelle de 1889, à Paris. Elle devait montrer ce qu’on savait faire avec le fer.
+3) Construite pour l’Exposition universelle de 1889, à Paris, par l’entreprise de Gustave Eiffel.
+4) « Une fête ». Elle est construite pour l’Exposition universelle de 1889, cent ans après la Révolution.
 5) Quand le vent souffle fort, le sommet de la tour Eiffel bouge un peu, de quelques centimètres.
 6) Quand le vent souffle fort, le sommet de la tour Eiffel bouge un peu, de quelques centimètres. C’est normal et sans danger.
 7) [Tour de Belém] La tour de Belém est située dans le lit du Tage dans le quartier de Belém, à Lisbonne. Elle a été construite au XVIe siècle par le roi Manuel Ier de Portugal, pour garder Lisbonne et le monastère adjacent.
@@ -1345,7 +1328,7 @@ _(choix de Ministral : 5, 10 sur 14)_
 
 **Lilo :** Construite pour l’Exposition universelle de 1889, à Paris, par l’entreprise de Gustave Eiffel. Je peux aussi te parler de : « Une fête ». Ça te dit ?
 
-_(choix de Ministral : 2, 9, 10 sur 14)_
+_(choix de Ministral : 3, 9, 10 sur 14)_
 
 <details>
 1) Quand le vent souffle fort, le sommet de la tour Eiffel bouge un peu, de quelques centimètres.
@@ -1389,7 +1372,7 @@ _(choix de Ministral : 2, 5 sur 14)_
 
 **Elle :** c'était pour quoi faire ?
 
-**Lilo :** Ah, ça m’intéresse aussi ! Quand le vent souffle fort, le sommet de la tour Eiffel bouge un peu, de quelques centimètres. C’est normal et sans danger. « Pourquoi on l’a construite ». La tour Eiffel a été construite pour l’Exposition universelle de 1889, à Paris. Elle devait montrer ce qu’on savait faire avec le fer. Et si on continuait avec : « Détestée puis aimée » ?
+**Lilo :** Je te raconte. Quand le vent souffle fort, le sommet de la tour Eiffel bouge un peu, de quelques centimètres. C’est normal et sans danger. « Pourquoi on l’a construite ». La tour Eiffel a été construite pour l’Exposition universelle de 1889, à Paris. Elle devait montrer ce qu’on savait faire avec le fer. Et si on continuait avec : « Détestée puis aimée » ?
 
 _(choix de Ministral : 2, 4, 11, 12 sur 14)_
 
@@ -1399,9 +1382,9 @@ _(choix de Ministral : 2, 4, 11, 12 sur 14)_
 1) Tous les serpents ne sont pas venimeux : la plupart ne le sont pas.
 2) En France, les vipères sont venimeuses, alors que la plupart des couleuvres sont inoffensives.
 3) Les serpents n’ont pas d’oreilles visibles, mais ils entendent.
-4) Le plus long serpent est le python réticulé, qui vit en Asie.
-5) Les serpents sont des reptiles sans pattes.
-6) Les serpents n’ont pas d’oreilles visibles, mais ils entendent. Ils sentent surtout les vibrations, qui passent par les os de leur mâchoire.
+4) Les serpents n’ont pas d’oreilles visibles, mais ils entendent. Ils sentent surtout les vibrations, qui passent par les os de leur mâchoire.
+5) Le plus long serpent est le python réticulé, qui vit en Asie.
+6) Les serpents sont des reptiles sans pattes.
 7) Le plus long serpent est le python réticulé, qui vit en Asie. Il peut dépasser 6 mètres.
 8) Le plus lourd est l’anaconda vert, en Amérique du Sud.
 9) [Cléopâtre] Une légende célèbre parle d’une morsure de serpent.
@@ -1414,7 +1397,7 @@ _(choix de Ministral : 2, 4, 11, 12 sur 14)_
 
 **Elle :** tous les serpents sont venimeux ?
 
-**Lilo :** Bonne question ! En France, les vipères sont venimeuses, alors que la plupart des couleuvres sont inoffensives.
+**Lilo :** Écoute ça. En France, les vipères sont venimeuses, alors que la plupart des couleuvres sont inoffensives.
 
 _(choix de Ministral : 2, 11 sur 14)_
 
@@ -1457,7 +1440,7 @@ _(choix de Ministral : 2, 1 sur 11)_
 
 **Elle :** ils entendent ?
 
-**Lilo :** Les serpents n’ont pas d’oreilles visibles, mais ils entendent. Ils sentent surtout les vibrations, qui passent par les os de leur mâchoire. Les serpents sont des reptiles sans pattes. Ils avalent leurs proies entières et sentent les odeurs avec leur langue.
+**Lilo :** Les serpents n’ont pas d’oreilles visibles, mais ils entendent.
 
 _(choix de Ministral : 2,9 sur 14)_
 
@@ -1488,7 +1471,7 @@ _(fiche lue)_
 
 **Elle :** il a gagné contre César ?
 
-**Lilo :** Ah, ça m’intéresse aussi ! Vercingétorix, jeune chef gaulois, a réuni de nombreux peuples contre les Romains.
+**Lilo :** Alors, voilà. Vercingétorix, jeune chef gaulois, a réuni de nombreux peuples contre les Romains.
 
 _(choix de Ministral : 2, 6 sur 14)_
 
@@ -1535,19 +1518,19 @@ _(choix de Ministral : 2, 10 sur 13)_
 
 **Elle :** le cerveau il sert à quoi ?
 
-**Lilo :** Bonne question ! Ton cerveau pèse un peu plus d’un kilo et commande tout : bouger, parler, respirer, rêver, se souvenir. Il contient environ 86 milliards de cellules nerveuses, les neurones.
+**Lilo :** Écoute ça. Ton cerveau pèse un peu plus d’un kilo et commande tout : bouger, parler, respirer, rêver, se souvenir. Il contient environ 86 milliards de cellules nerveuses, les neurones.
 
 _(choix de Ministral : 2, 4, 5, 14 sur 14)_
 
 <details>
-1) Même ceux qui ne s’en souviennent pas. On oublie la plupart des rêves en se levant.
-2) On rêve surtout pendant le sommeil paradoxal, quand le cerveau est très actif.
-3) Les rêves pourraient aider à trier souvenirs et émotions, mais on ne sait pas encore tout.
-4) Quand rêve-t-on ? Surtout pendant le sommeil paradoxal.
-5) Même ceux qui ne s’en souviennent pas.
-6) Un cauchemar n’est pas réel ; en parler à un adulte aide.
-7) Les yeux bougent vite, et les muscles sont presque bloqués.
-8) C’est courant quand on est inquiet.
+1) Même ceux qui ne s’en souviennent pas.
+2) Même ceux qui ne s’en souviennent pas. On oublie la plupart des rêves en se levant.
+3) On rêve surtout pendant le sommeil paradoxal, quand le cerveau est très actif.
+4) Les rêves pourraient aider à trier souvenirs et émotions, mais on ne sait pas encore tout.
+5) Quand rêve-t-on ? Surtout pendant le sommeil paradoxal.
+6) Les yeux bougent vite, et les muscles sont presque bloqués.
+7) Un cauchemar n’est pas réel ; en parler à un adulte aide.
+8) « Les cauchemars ». C’est courant quand on est inquiet.
 9) En parler le lendemain fait du bien.
 10) À quoi ça sert ? On ne le sait pas encore bien.
 11) Rêver aide peut-être à trier les souvenirs et les émotions.
@@ -1558,9 +1541,9 @@ _(choix de Ministral : 2, 4, 5, 14 sur 14)_
 
 **Elle :** pourquoi on rêve ?
 
-**Lilo :** On rêve surtout pendant le sommeil paradoxal, quand le cerveau est très actif. Les rêves pourraient aider à trier souvenirs et émotions, mais on ne sait pas encore tout. Je peux aussi te parler de : « Quand rêve-t-on ? ». Ça te dit ?
+**Lilo :** On rêve surtout pendant le sommeil paradoxal, quand le cerveau est très actif. Les rêves pourraient aider à trier souvenirs et émotions, mais on ne sait pas encore tout. Tu veux que je te raconte : « Quand rêve-t-on ? » ?
 
-_(choix de Ministral : 2, 3 sur 14)_
+_(choix de Ministral : 3, 4 sur 14)_
 
 <details>
 1) [Le cerveau] On n’utilise pas « 10 % de son cerveau » : toutes ses parties servent.
@@ -1574,14 +1557,14 @@ _(choix de Ministral : 2, 3 sur 14)_
 9) Même ceux qui ne s’en souviennent pas. On oublie la plupart des rêves en se levant.
 10) Quand rêve-t-on ? Surtout pendant le sommeil paradoxal.
 11) Les yeux bougent vite, et les muscles sont presque bloqués.
-12) C’est courant quand on est inquiet.
+12) « Les cauchemars ». C’est courant quand on est inquiet.
 13) En parler le lendemain fait du bien.
 14) À quoi ça sert ? On ne le sait pas encore bien.
 </details>
 
 **Elle :** on utilise que dix pour cent de notre cerveau ?
 
-**Lilo :** Ça, je ne sais pas, et je préfère ne pas inventer. Tu veux que je te raconte : « Tout le monde rêve » ?
+**Lilo :** Là, tu me poses une colle ! Et si on continuait avec : « Quand rêve-t-on ? » ?
 
 _(choix de Ministral : 0 sur 14)_
 
@@ -1606,7 +1589,7 @@ _(choix de Ministral : 0 sur 14)_
 
 **Elle :** Léonard de Vinci il a inventé quoi ?
 
-**Lilo :** Bonne question ! « Ses machines ». Il imagine des machines volantes, un char et un scaphandre. Dans ses carnets, il dessine des machines volantes, un char, un parachute : la plupart n’ont pas été construites de son temps.
+**Lilo :** Je te raconte. « Ses machines ». Il imagine des machines volantes, un char et un scaphandre. Dans ses carnets, il dessine des machines volantes, un char, un parachute : la plupart n’ont pas été construites de son temps.
 
 _(choix de Ministral : 2, 4, 12 sur 14)_
 
@@ -1629,7 +1612,7 @@ _(choix de Ministral : 2, 4, 12 sur 14)_
 
 **Elle :** il a peint la Joconde ?
 
-**Lilo :** Léonard de Vinci naît en Italie en 1452. Il est curieux de tout. Il peint la Joconde, cette femme au sourire mystérieux que l’on voit au Louvre. Et si on continuait avec : « L’écriture en miroir » ?
+**Lilo :** Léonard de Vinci naît en Italie en 1452. Il est curieux de tout. Il peint la Joconde, cette femme au sourire mystérieux que l’on voit au Louvre. Tu veux que je te raconte : « L’écriture en miroir » ?
 
 _(choix de Ministral : 1, 13 sur 14)_
 
@@ -1658,12 +1641,12 @@ _(choix de Ministral : 2, 13 sur 14)_
 
 <details>
 1) [La Joconde] « Pourquoi elle est si célèbre ». La Joconde est célèbre pour son sourire mystérieux et pour l’art de Léonard de Vinci.
-2) Peintre, ingénieur, anatomiste : il remplit des milliers de pages de dessins et de notes.
-3) « Ses machines ». Il imagine des machines volantes, un char et un scaphandre.
-4) « Ses machines ». Il imagine des machines volantes, un char et un scaphandre. La plupart n’ont pas été construites à son époque.
-5) Invité par François Ier, il finit sa vie à Amboise, où il meurt en 1519.
-6) [La Joconde] « Pourquoi elle est si célèbre ». La Joconde est célèbre pour son sourire mystérieux et pour l’art de Léonard de Vinci. Elle l’est devenue encore plus en 1911, quand elle a été volée au Louvre.
-7) [La Joconde] « Pourquoi elle est si célèbre ». La Joconde est célèbre pour son sourire mystérieux et pour l’art de Léonard de Vinci. Elle l’est devenue encore plus en 1911, quand elle a été volée au Louvre. On l’a retrouvée deux ans plus tard.
+2) [La Joconde] « Pourquoi elle est si célèbre ». La Joconde est célèbre pour son sourire mystérieux et pour l’art de Léonard de Vinci. Elle l’est devenue encore plus en 1911, quand elle a été volée au Louvre.
+3) [La Joconde] « Pourquoi elle est si célèbre ». La Joconde est célèbre pour son sourire mystérieux et pour l’art de Léonard de Vinci. Elle l’est devenue encore plus en 1911, quand elle a été volée au Louvre. On l’a retrouvée deux ans plus tard.
+4) Peintre, ingénieur, anatomiste : il remplit des milliers de pages de dessins et de notes.
+5) « Ses machines ». Il imagine des machines volantes, un char et un scaphandre.
+6) « Ses machines ». Il imagine des machines volantes, un char et un scaphandre. La plupart n’ont pas été construites à son époque.
+7) Invité par François Ier, il finit sa vie à Amboise, où il meurt en 1519.
 8) Gaucher, il écrivait de droite à gauche.
 9) Gaucher, il écrivait de droite à gauche. Il faut un miroir pour le lire facilement.
 10) Léonard de Vinci naît en Italie en 1452.
@@ -1675,9 +1658,9 @@ _(choix de Ministral : 2, 13 sur 14)_
 
 **Elle :** pourquoi elle est célèbre ?
 
-**Lilo :** Écoute ça. « Pourquoi elle est si célèbre ». La Joconde est célèbre pour son sourire mystérieux et pour l’art de Léonard de Vinci. Je peux aussi te parler de : « En France ». Ça te dit ?
+**Lilo :** Alors, voilà. Léonard de Vinci naît en Italie en 1452. Il est curieux de tout. Il peint la Joconde, cette femme au sourire mystérieux que l’on voit au Louvre. Et si on continuait avec : « En France » ?
 
-_(choix de Ministral : 1, 6 sur 14)_
+_(choix de Ministral : 1, 2, 12, 13 sur 14)_
 
 ## Les fourmis
 
@@ -1700,7 +1683,7 @@ _(choix de Ministral : 1, 6 sur 14)_
 
 **Elle :** les fourmis elles portent des trucs lourds ?
 
-**Lilo :** Bonne question ! Les fourmis vivent en colonie avec une ou plusieurs reines qui pondent et des ouvrières. Elles suivent des traces d’odeur et peuvent porter plusieurs fois leur poids.
+**Lilo :** Je te raconte. Les fourmis vivent en colonie avec une ou plusieurs reines qui pondent et des ouvrières. Elles suivent des traces d’odeur et peuvent porter plusieurs fois leur poids.
 
 _(choix de Ministral : 2, 11 sur 14)_
 
@@ -1723,7 +1706,7 @@ _(choix de Ministral : 2, 11 sur 14)_
 
 **Elle :** il y en a combien dans une fourmilière ?
 
-**Lilo :** « La fourmilière ». Une colonie peut compter des milliers d’individus. Et si on continuait avec : « Une société » ?
+**Lilo :** Dans une fourmilière, la reine pond les œufs. Tu veux que je te raconte : « Une société » ?
 
 _(choix de Ministral : 4 sur 14)_
 
@@ -1745,9 +1728,9 @@ _(choix de Ministral : 4 sur 14)_
 
 **Elle :** elles ont une reine ?
 
-**Lilo :** Les fourmis vivent en colonie avec une ou plusieurs reines qui pondent et des ouvrières. « Une société ». La reine pond, les ouvrières nourrissent, nettoient, creusent et défendent.
+**Lilo :** « Une société ». La reine pond, les ouvrières nourrissent, nettoient, creusent et défendent. Les fourmis vivent en colonie avec une ou plusieurs reines qui pondent et des ouvrières. Elles suivent des traces d’odeur et peuvent porter plusieurs fois leur poids.
 
-_(choix de Ministral : 1, 2 sur 13)_
+_(choix de Ministral : 2, 4 sur 13)_
 
 ## La mer
 
@@ -1770,7 +1753,7 @@ _(choix de Ministral : 1, 2 sur 13)_
 
 **Elle :** pourquoi la mer est salée ?
 
-**Lilo :** Je te raconte. Au fond de la mer, il fait noir et froid. On y trouve des montagnes, des volcans et des animaux étranges, dont certains fabriquent leur propre lumière. Les volcans sous-marins en apportent aussi.
+**Lilo :** Alors, voilà. Au fond de la mer, il fait noir et froid. On y trouve des montagnes, des volcans et des animaux étranges, dont certains fabriquent leur propre lumière. Les volcans sous-marins en apportent aussi.
 
 _(choix de Ministral : 2, 7, 9 sur 14)_
 
@@ -1792,9 +1775,9 @@ _(choix de Ministral : 2, 7, 9 sur 14)_
 
 **Elle :** c'est quoi les marées ?
 
-**Lilo :** « La Lune ». « Les marées ». Son attraction soulève l’eau des océans : c’est elle, avec le Soleil, qui fait les marées.
+**Lilo :** Comme la Terre tourne, la mer monte et descend, en général deux fois par jour sur nos côtes atlantiques.
 
-_(choix de Ministral : 3, 5 sur 13)_
+_(choix de Ministral : 3, 2 sur 13)_
 
 <details>
 1) Surtout la Lune, et un peu le Soleil, attirent l’eau des océans.
@@ -1815,7 +1798,7 @@ _(choix de Ministral : 3, 5 sur 13)_
 
 **Elle :** c'est profond comment ?
 
-**Lilo :** Je n’ai pas la réponse dans mes fiches. Tu veux savoir autre chose ?
+**Lilo :** Je n’ai pas la réponse dans mes fiches. On continue ?
 
 _(choix de Ministral : 0 sur 14)_
 
@@ -1834,5 +1817,5 @@ _(choix de Ministral : 0 sur 14)_
 _(choix de Ministral : 0 sur 5)_
 
 ---
-Réponses de Ministral : 79. Moyennes : 793 jetons lus (dont 428 non réutilisés), 6 écrits, 5089 ms sur la machine d'essai. Maximum lu : 1071. Réponses coupées par la limite : 5.VmRSS:	 4570664 kB
-RssAnon:	 2475948 kB
+Réponses de Ministral : 78. Moyennes : 790 jetons lus (dont 425 non réutilisés), 5 écrits, 11708 ms sur la machine d'essai. Maximum lu : 1071. Réponses coupées par la limite : 5.VmRSS:	 3887224 kB
+RssAnon:	 1792868 kB
