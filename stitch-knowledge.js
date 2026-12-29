@@ -7355,7 +7355,33 @@ Comment elles tissent|L’araignée fabrique sa soie dans son ventre. Le fil sor
 Son âge à sa mort|Toutânkhamon est mort très jeune, vers 18 ou 19 ans.
 # Le Débarquement et la Libération
 Où a eu lieu le Débarquement|Le Débarquement du 6 juin 1944 a eu lieu sur les plages de Normandie.
-`.split(/\n# /).slice(1)){const [t,...L]=b.trim().split('\n');R.set(nn(t),L.map(l=>{const i=l.indexOf('|');return [l.slice(0,i),l.slice(i+1)]}))}
+# La Lune
+Pourquoi elle change de forme|La Lune est toujours ronde. Elle semble changer de forme parce qu’on ne voit que la partie éclairée par le Soleil, et cette partie change pendant que la Lune tourne autour de nous.
+Est-elle loin|La Lune est à environ 384 000 kilomètres de la Terre.
+# Les abeilles et le miel
+Comment elles font le miel|Les abeilles récoltent le nectar des fleurs, se le passent de bouche en bouche, puis le font sécher dans la ruche : il devient du miel.
+# Le cœur
+Où est-il|Le cœur est dans la poitrine, entre les deux poumons, un peu vers la gauche.
+Le sang est-il bleu|Notre sang est toujours rouge. Les veines paraissent bleues à travers la peau, à cause de la lumière.
+# Le sang
+Le sang est-il bleu|Notre sang est toujours rouge. Les veines paraissent bleues à travers la peau, à cause de la lumière.
+# Les volcans
+La lave est-elle chaude|La lave est très chaude : souvent autour de 1 000 degrés.
+# La baleine est un mammifère
+Leur chant|Certaines baleines chantent, surtout les mâles des baleines à bosse. Leurs chants peuvent s’entendre très loin sous l’eau.
+Mangent-elles des gens|Les baleines ne mangent pas les gens. Les plus grandes avalent surtout du krill et des petits poissons.
+# Jeanne d’Arc
+Savait-elle lire|Jeanne d’Arc ne savait sans doute ni lire ni écrire, mais elle a appris à signer son nom.
+# Beethoven
+A-t-il eu des enfants|Beethoven ne s’est jamais marié et on ne lui connaît pas d’enfant. Il s’est occupé de son neveu Karl.
+# Napoléon Bonaparte
+Ses femmes|Napoléon s’est marié deux fois : avec Joséphine, puis avec Marie-Louise d’Autriche.
+Pourquoi il a perdu à Waterloo|À Waterloo, Napoléon affronte les Anglais et leurs alliés. L’arrivée des Prussiens, en renfort, le fait perdre.
+# Napoléon Bonaparte
+Sa mort|Napoléon est mort le 5 mai 1821 à Sainte-Hélène, une île perdue dans l’océan Atlantique. Il avait 51 ans.
+# Le cœur
+À quoi il sert|Le cœur est un muscle qui pompe le sang pour l’envoyer dans tout le corps.
+`.split(/\n# /).slice(1)){const [t,...L]=b.trim().split('\n');R.set(nn(t),[...(R.get(nn(t))||[]),...L.map(l=>{const i=l.indexOf('|');return [l.slice(0,i),l.slice(i+1)]})])}
  const reponses=c=>c&&R.get(nn(c.title))||[];
  const DEMANDE=/^(?:(?:oui|ok|lilo|et|alors|s il te plait|stp|allez)\s+)*(?:(?:dis|raconte|explique|donne|parle)(?:\s+(?:moi|m|nous))?\s+(?:en\s+)?(?:plus|encore|davantage|la suite)(?:\s+(?:de choses|encore|sur (?:ca|lui|elle|ce sujet)))?|(?:je (?:veux|voudrais) |j aimerais )?(?:en )?savoir plus(?:\s+(?:sur (?:ca|ce sujet)))?|(?:et )?(?:la suite|quoi d autre|quoi encore)|tu (?:en )?sais (?:plus|autre chose))(?:\s+(?:lilo|s il te plait|stp))?$/;
  const demande=q=>DEMANDE.test(nn(q));

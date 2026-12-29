@@ -17,7 +17,7 @@ jobs:
         include:
           - {nom: examen-2, mode: choix, temp: '0.25', dialogues: outils/ministral/examen-2.json}
           - {nom: examen-3, mode: choix, temp: '0.25', dialogues: outils/ministral/examen-3.json}
-          - {nom: examen, mode: choix, temp: '0.25', dialogues: outils/ministral/examen.json}
+          - {nom: examen-4, mode: choix, temp: '0.25', dialogues: outils/ministral/examen-4.json}
     steps:
       - uses: actions/checkout@v4
         with:
