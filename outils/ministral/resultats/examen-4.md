@@ -51,7 +51,7 @@ _(choix de Ministral : 1, 7 sur 14)_
 
 **Lilo :** Les dauphins communiquent entre eux par des sifflements et des clics.
 
-_(choix de Ministral : 1, 10, 11 sur 14)_
+_(choix de Ministral : 1, 11, 14 sur 14)_
 
 <details>
 1) Le dauphin n’est pas un poisson, c’est un mammifère : il respire de l’air et allaite son petit.
@@ -103,7 +103,7 @@ _(fiche lue)_
 
 **Elle :** pourquoi on l'appelle le roi soleil ?
 
-**Lilo :** Ah, ça m’intéresse aussi ! « Louis XIV ». À 22 ans, il décide de gouverner seul. Il choisit le Soleil comme emblème, car tout doit tourner autour de lui.
+**Lilo :** Alors, voilà. « Louis XIV ». À 22 ans, il décide de gouverner seul. Il choisit le Soleil comme emblème, car tout doit tourner autour de lui.
 
 _(choix de Ministral : 12 sur 14)_
 
@@ -140,7 +140,7 @@ _(choix de Ministral : 1, 3 sur 3)_
 
 **Lilo :** Louis XIV portait de grandes perruques. Il les a mises à la mode à la cour.
 
-_(choix de Ministral : 2, 7 sur 14)_
+_(choix de Ministral : 2, 6 sur 14)_
 
 ## Le Soleil
 
@@ -169,9 +169,9 @@ _(fiche lue)_
 
 **Elle :** il est chaud comment ?
 
-**Lilo :** Je te raconte. En son centre, il fait environ quinze millions de degrés.
+**Lilo :** Bonne question ! En son centre, il fait environ quinze millions de degrés.
 
-_(choix de Ministral : 1, 3, 6, 9, sur 14)_
+_(choix de Ministral : 1, 3, 5, 6, sur 14)_
 
 <details>
 1) [Le Soleil va-t-il s’éteindre ?] Le Soleil va-t-il s’éteindre ? Oui, mais dans environ 5 milliards d’années : tu peux dormir tranquille.
@@ -223,7 +223,7 @@ _(choix de Ministral : 1, 4 sur 14)_
 
 **Elle :** j'aime trop les chats
 
-**Lilo :** Super sujet ! Un chat domestique vit souvent entre 12 et 18 ans.
+**Lilo :** Ah, j’aime bien quand on parle de ça ! Un chat domestique vit souvent entre 12 et 18 ans.
 
 _(réponse immédiate, sans modèle)_
 
@@ -246,7 +246,7 @@ _(réponse immédiate, sans modèle)_
 
 **Elle :** pourquoi ils ronronnent ?
 
-**Lilo :** Le chat fait vibrer son larynx en respirant. Il ronronne souvent quand il est bien, mais parfois aussi quand il est stressé ou malade, sans doute pour s’apaiser. Je peux aussi te parler de : « Un chasseur ». Ça te dit ?
+**Lilo :** Le chat fait vibrer son larynx en respirant. Il ronronne souvent quand il est bien, mais parfois aussi quand il est stressé ou malade, sans doute pour s’apaiser. Tu veux que je te raconte : « Un chasseur » ?
 
 _(choix de Ministral : 1, 4 sur 14)_
 
@@ -292,7 +292,7 @@ _(choix de Ministral : 2, 1 sur 14)_
 
 **Elle :** ils retombent toujours sur leurs pattes ?
 
-**Lilo :** Bonne question ! En tombant, il se retourne en l’air pour retomber sur ses pattes, mais il peut quand même se blesser. Tu veux que je te raconte : « Ses moustaches » ?
+**Lilo :** Bonne question ! En tombant, il se retourne en l’air pour retomber sur ses pattes, mais il peut quand même se blesser. Je peux aussi te parler de : « Ses moustaches ». Ça te dit ?
 
 _(choix de Ministral : 1, 11 sur 14)_
 
@@ -323,7 +323,7 @@ _(fiche lue)_
 
 **Elle :** il a peint quoi ?
 
-**Lilo :** Ah, ça m’intéresse aussi ! Léonard de Vinci naît en Italie en 1452. Il est curieux de tout. Il peint la Joconde, cette femme au sourire mystérieux que l’on voit au Louvre.
+**Lilo :** Alors, voilà. Léonard de Vinci naît en Italie en 1452. Il est curieux de tout. Il peint la Joconde, cette femme au sourire mystérieux que l’on voit au Louvre.
 
 _(choix de Ministral : 1, 12 sur 14)_
 
@@ -377,7 +377,7 @@ _(choix de Ministral : 2, 4 sur 14)_
 
 **Elle :** parle moi des châteaux forts
 
-**Lilo :** Pour devenir chevalier, il faut des années. Vers 7 ans, le garçon est envoyé chez un seigneur comme page. Puis il devient écuyer : il s’occupe des chevaux et des armes. Un jour vient l’adoubement. Il se met à genoux, reçoit son épée, et le seigneur le frappe sur l’épaule ou la nuque. Il est chevalier ! Il combat à cheval et sert son seigneur. Celui-ci vit dans un château fort, protégé par des remparts, des tours et un pont-levis. Tu veux que je te raconte : « Se défendre » ?
+**Lilo :** Pour devenir chevalier, il faut des années. Vers 7 ans, le garçon est envoyé chez un seigneur comme page. Puis il devient écuyer : il s’occupe des chevaux et des armes. Un jour vient l’adoubement. Il se met à genoux, reçoit son épée, et le seigneur le frappe sur l’épaule ou la nuque. Il est chevalier ! Il combat à cheval et sert son seigneur. Celui-ci vit dans un château fort, protégé par des remparts, des tours et un pont-levis. Et si on continuait avec : « Se défendre » ?
 
 _(réponse immédiate, sans modèle)_
 
@@ -400,7 +400,7 @@ _(réponse immédiate, sans modèle)_
 
 **Elle :** il y avait des toilettes ?
 
-**Lilo :** Dans les châteaux forts, il y avait des latrines : un siège percé dans le mur, qui se vidait souvent dehors ou dans une fosse. Et si on continuait avec : « Se défendre » ?
+**Lilo :** Dans les châteaux forts, il y avait des latrines : un siège percé dans le mur, qui se vidait souvent dehors ou dans une fosse. Je peux aussi te parler de : « Se défendre ». Ça te dit ?
 
 _(choix de Ministral : 1, 10 sur 14)_
 
@@ -446,7 +446,7 @@ _(choix de Ministral : 1, 2 sur 14)_
 
 **Elle :** qui habitait dedans ?
 
-**Lilo :** Alors, voilà. Dans un château fort vivaient le seigneur, sa famille, des serviteurs et des soldats. Je peux aussi te parler de : « Le donjon ». Ça te dit ?
+**Lilo :** Alors, voilà. Dans un château fort vivaient le seigneur, sa famille, des serviteurs et des soldats. Tu veux que je te raconte : « Le donjon » ?
 
 _(choix de Ministral : 1, 4 sur 14)_
 
@@ -494,7 +494,7 @@ _(choix de Ministral : 1, 2, 5, 8, sur 14)_
 
 **Elle :** il pèse combien ?
 
-**Lilo :** Ton cerveau pèse un peu plus d’un kilo et commande tout : bouger, parler, respirer, rêver, se souvenir. Tu veux que je te raconte : « Un réseau géant » ?
+**Lilo :** Ton cerveau pèse un peu plus d’un kilo et commande tout : bouger, parler, respirer, rêver, se souvenir. Je peux aussi te parler de : « Un réseau géant ». Ça te dit ?
 
 _(choix de Ministral : 1, 2 sur 14)_
 
@@ -540,7 +540,7 @@ _(choix de Ministral : 1, 2 sur 14)_
 
 **Elle :** pourquoi on rêve ?
 
-**Lilo :** Bonne question ! On rêve surtout pendant le sommeil paradoxal, quand le cerveau est très actif. Les rêves pourraient aider à trier souvenirs et émotions, mais on ne sait pas encore tout. Et si on continuait avec : « Quand rêve-t-on ? » ?
+**Lilo :** Voilà ce que je sais. On rêve surtout pendant le sommeil paradoxal, quand le cerveau est très actif. Les rêves pourraient aider à trier souvenirs et émotions, mais on ne sait pas encore tout. Tu veux que je te raconte : « Quand rêve-t-on ? » ?
 
 _(choix de Ministral : 3, 4 sur 14)_
 
@@ -565,7 +565,7 @@ _(choix de Ministral : 3, 4 sur 14)_
 
 **Elle :** pourquoi il y a des arcs-en-ciel ?
 
-**Lilo :** Alors, voilà. Pour voir un arc-en-ciel, il faut du soleil derrière toi et de la pluie devant toi.
+**Lilo :** Je te raconte. Pour voir un arc-en-ciel, il faut du soleil derrière toi et de la pluie devant toi.
 
 _(choix de Ministral : 7, 12 sur 14)_
 
@@ -588,9 +588,9 @@ _(choix de Ministral : 7, 12 sur 14)_
 
 **Elle :** il y a combien de couleurs ?
 
-**Lilo :** « L’arc-en-ciel ». De l’extérieur vers l’intérieur : rouge, orange, jaune, vert, bleu, indigo, violet. « L’arc-en-ciel ». La lumière blanche y entre, se courbe, rebondit au fond, puis ressort séparée en couleurs. On cite souvent sept couleurs : rouge, orange, jaune, vert, bleu, indigo et violet.
+**Lilo :** « L’arc-en-ciel ». Chaque goutte sépare la lumière blanche en couleurs. « L’arc-en-ciel ». De l’extérieur vers l’intérieur : rouge, orange, jaune, vert, bleu, indigo, violet.
 
-_(choix de Ministral : 3,5 sur 14)_
+_(choix de Ministral : 2, 3 sur 14)_
 
 <details>
 1) [L’arc-en-ciel] On ne peut pas toucher un arc-en-ciel : c’est de la lumière, pas un objet.
@@ -611,7 +611,7 @@ _(choix de Ministral : 3,5 sur 14)_
 
 **Elle :** on peut le toucher ?
 
-**Lilo :** Je ne sais pas encore te répondre. Tu as une autre question ?
+**Lilo :** Là, tu me poses une colle ! On continue ?
 
 _(choix de Ministral : 0 sur 14)_
 
@@ -696,7 +696,7 @@ _(choix de Ministral : 6 sur 14)_
 
 **Elle :** parle moi des fourmis
 
-**Lilo :** Les fourmis vivent en colonie avec une ou plusieurs reines qui pondent et des ouvrières. Elles suivent des traces d’odeur et peuvent porter plusieurs fois leur poids. Je peux aussi te parler de : « Une société ». Ça te dit ?
+**Lilo :** Les fourmis vivent en colonie avec une ou plusieurs reines qui pondent et des ouvrières. Elles suivent des traces d’odeur et peuvent porter plusieurs fois leur poids. Tu veux que je te raconte : « Une société » ?
 
 _(réponse immédiate, sans modèle)_
 
@@ -716,7 +716,7 @@ _(réponse immédiate, sans modèle)_
 
 **Elle :** elles sont fortes ?
 
-**Lilo :** Beaucoup de fourmis portent plusieurs dizaines de fois leur propre poids. Et si on continuait avec : « Parler avec des odeurs » ?
+**Lilo :** Beaucoup de fourmis portent plusieurs dizaines de fois leur propre poids. Je peux aussi te parler de : « Parler avec des odeurs ». Ça te dit ?
 
 _(choix de Ministral : 1, 7 sur 11)_
 
@@ -756,7 +756,7 @@ _(choix de Ministral : 2, 5 sur 11)_
 
 **Elle :** elles vivent combien de temps ?
 
-**Lilo :** Écoute ça. Une ouvrière vit souvent quelques mois, parfois un à trois ans. Une reine peut vivre bien plus longtemps, parfois plus de dix ans. Tu veux que je te raconte : « Des éleveuses » ?
+**Lilo :** Je te raconte. Une ouvrière vit souvent quelques mois, parfois un à trois ans. Une reine peut vivre bien plus longtemps, parfois plus de dix ans. Et si on continuait avec : « Des éleveuses » ?
 
 _(choix de Ministral : 1, 2 sur 11)_
 
@@ -764,7 +764,7 @@ _(choix de Ministral : 1, 2 sur 11)_
 
 **Elle :** parle moi du Brésil
 
-**Lilo :** Le Brésil est un pays d’Amérique du Sud. Sa capitale est Brasilia. Attention, ce n’est pas Rio de Janeiro. C’est un pays environ 15 fois plus grand que la France métropolitaine. Tu veux que je te raconte : « Un géant » ?
+**Lilo :** Le Brésil est un pays d’Amérique du Sud. Sa capitale est Brasilia. Attention, ce n’est pas Rio de Janeiro. C’est un pays environ 15 fois plus grand que la France métropolitaine. Je peux aussi te parler de : « Un géant ». Ça te dit ?
 
 _(réponse immédiate, sans modèle)_
 
@@ -783,7 +783,7 @@ _(réponse immédiate, sans modèle)_
 
 **Elle :** ils parlent quelle langue ?
 
-**Lilo :** « Un géant ». Il occupe presque la moitié de l’Amérique du Sud. Et si on continuait avec : « Le carnaval » ?
+**Lilo :** « Un géant ». Il occupe presque la moitié de l’Amérique du Sud. Tu veux que je te raconte : « Le carnaval » ?
 
 _(choix de Ministral : 2, 3 sur 10)_
 
@@ -821,7 +821,7 @@ _(choix de Ministral : 1, 2 sur 10)_
 
 **Elle :** il y a quoi comme animaux ?
 
-**Lilo :** Alors, voilà. Au Brésil vivent des jaguars, des toucans, des perroquets, des singes, des paresseux et des capybaras. Je peux aussi te parler de : « Cinq étoiles ». Ça te dit ?
+**Lilo :** Écoute ça. Au Brésil vivent des jaguars, des toucans, des perroquets, des singes, des paresseux et des capybaras. Et si on continuait avec : « Cinq étoiles » ?
 
 _(choix de Ministral : 1, 2 sur 10)_
 
@@ -847,7 +847,7 @@ _(réponse immédiate, sans modèle)_
 
 **Elle :** elle est morte comment ?
 
-**Lilo :** Après la fuite manquée à Varennes, en 1791, elle est emprisonnée, puis guillotinée le 16 octobre 1793. Autrichienne, elle épouse le futur Louis XVI à 14 ans. Ses dépenses la rendent impopulaire. Elle est guillotinée le 16 octobre 1793. Je peux aussi te parler de : « Le hameau ». Ça te dit ?
+**Lilo :** Après la fuite manquée à Varennes, en 1791, elle est emprisonnée, puis guillotinée le 16 octobre 1793. Autrichienne, elle épouse le futur Louis XVI à 14 ans. Ses dépenses la rendent impopulaire. Elle est guillotinée le 16 octobre 1793. Tu veux que je te raconte : « Le hameau » ?
 
 _(choix de Ministral : 2, 3 sur 9)_
 
@@ -881,10 +881,10 @@ _(choix de Ministral : 1, 3 sur 7)_
 
 **Elle :** elle a vraiment dit qu'ils mangent de la brioche ?
 
-**Lilo :** Je te raconte. « Qu’ils mangent de la brioche ! » : rien ne prouve qu’elle l’ait dit. La phrase « qu’ils mangent de la brioche » n’est sans doute pas d’elle.
+**Lilo :** Bonne question ! « Qu’ils mangent de la brioche ! » : rien ne prouve qu’elle l’ait dit.
 
-_(choix de Ministral : 1, 2 sur 9)_
+_(choix de Ministral : 1 sur 9)_
 
 ---
-Réponses de Ministral : 37. Moyennes : 753 jetons lus (dont 412 non réutilisés), 5 écrits, 14288 ms sur la machine d'essai. Maximum lu : 902. Réponses coupées par la limite : 2.VmRSS:	 3886880 kB
-RssAnon:	 1792728 kB
+Réponses de Ministral : 37. Moyennes : 753 jetons lus (dont 412 non réutilisés), 5 écrits, 4996 ms sur la machine d'essai. Maximum lu : 905. Réponses coupées par la limite : 2.VmRSS:	 4570440 kB
+RssAnon:	 2475800 kB

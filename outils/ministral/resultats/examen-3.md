@@ -72,7 +72,7 @@ _(choix de Ministral : 2, 5 sur 14)_
 
 **Elle :** c'est quoi le plus grand ?
 
-**Lilo :** Je te raconte. Le plus gros requin est le requin-baleine, qui peut dépasser 12 mètres. Je peux aussi te parler de : « Dangereux ? ». Ça te dit ?
+**Lilo :** Écoute ça. Le plus gros requin est le requin-baleine, qui peut dépasser 12 mètres. Je peux aussi te parler de : « Dangereux ? ». Ça te dit ?
 
 _(choix de Ministral : 2, 3 sur 14)_
 
@@ -216,9 +216,9 @@ _(fiche lue)_
 
 **Elle :** pourquoi elle change de forme ?
 
-**Lilo :** Je te raconte. La Lune est toujours ronde. Elle semble changer de forme parce qu’on ne voit que la partie éclairée par le Soleil, et cette partie change pendant que la Lune tourne autour de nous.
+**Lilo :** Voilà ce que je sais. La Lune est toujours ronde. Elle semble changer de forme parce qu’on ne voit que la partie éclairée par le Soleil, et cette partie change pendant que la Lune tourne autour de nous.
 
-_(choix de Ministral : 2, 11 sur 14)_
+_(choix de Ministral : 2, 11, 12, 1 sur 14)_
 
 <details>
 1) Personne n’habite sur la Lune. Il n’y a pas d’air à respirer, il faudrait donc vivre dans une base bien fermée.
@@ -239,7 +239,7 @@ _(choix de Ministral : 2, 11 sur 14)_
 
 **Elle :** on peut y respirer ?
 
-**Lilo :** Personne n’habite sur la Lune. Il n’y a pas d’air à respirer, il faudrait donc vivre dans une base bien fermée. Je peux aussi te parler de : « Sa naissance ». Ça te dit ?
+**Lilo :** Personne n’habite sur la Lune. Il n’y a pas d’air à respirer, il faudrait donc vivre dans une base bien fermée. Et si on continuait avec : « Sa naissance » ?
 
 _(choix de Ministral : 0 sur 14)_
 
@@ -264,7 +264,7 @@ _(choix de Ministral : 0 sur 14)_
 
 **Lilo :** La Lune est à environ 384 000 kilomètres de la Terre.
 
-_(choix de Ministral : 1, 13 sur 14)_
+_(choix de Ministral : 1, 2 sur 14)_
 
 ## Les abeilles
 
@@ -339,7 +339,7 @@ _(choix de Ministral : 4, 5 sur 14)_
 
 **Elle :** c'est vrai qu'elles dansent ?
 
-**Lilo :** Écoute ça. De retour à la ruche, l’ouvrière danse en huit. Elle indique ainsi la direction et la distance des fleurs. Tu veux que je te raconte : « Pourquoi elles comptent » ?
+**Lilo :** Ah, ça m’intéresse aussi ! De retour à la ruche, l’ouvrière danse en huit. Elle indique ainsi la direction et la distance des fleurs. Tu veux que je te raconte : « Pourquoi elles comptent » ?
 
 _(choix de Ministral : 2, 12 sur 14)_
 
@@ -357,14 +357,14 @@ _(choix de Ministral : 2, 12 sur 14)_
 9) Le cœur est un muscle qui pompe le sang vers tout le corps.
 10) Quand tu cours, tes muscles ont besoin de plus d’oxygène.
 11) Quand tu te reposes, il ralentit.
-12) Notre sang est toujours rouge.
-13) Les veines paraissent bleues à travers la peau, à cause de la lumière.
-14) À cause d’une maladie ou d’un accident, il peut s’arrêter : c’est une urgence, il faut appeler le 15 ou le 112.
+12) Notre sang est toujours rouge : ce sont les veines qui paraissent bleues à travers la peau, à cause de la lumière.
+13) À cause d’une maladie ou d’un accident, il peut s’arrêter : c’est une urgence, il faut appeler le 15 ou le 112.
+14) À cause d’une maladie ou d’un accident, il peut s’arrêter : c’est une urgence, il faut appeler le 15 ou le 112. C’est très rare chez les enfants en bonne santé.
 </details>
 
 **Elle :** il sert à quoi le cœur ?
 
-**Lilo :** Bonne question ! Le cœur est un muscle qui pompe le sang pour l’envoyer dans tout le corps.
+**Lilo :** Alors, voilà. Le cœur est un muscle qui pompe le sang pour l’envoyer dans tout le corps.
 
 _(choix de Ministral : 1, 3, 9 sur 14)_
 
@@ -380,14 +380,14 @@ _(choix de Ministral : 1, 3, 9 sur 14)_
 9) Le cœur est un muscle qui pompe le sang pour l’envoyer dans tout le corps.
 10) À cause d’une maladie ou d’un accident, il peut s’arrêter : c’est une urgence, il faut appeler le 15 ou le 112.
 11) À cause d’une maladie ou d’un accident, il peut s’arrêter : c’est une urgence, il faut appeler le 15 ou le 112. C’est très rare chez les enfants en bonne santé.
-12) Notre sang est toujours rouge.
-13) Les veines paraissent bleues à travers la peau, à cause de la lumière.
-14) Le cœur est un muscle qui pompe le sang vers tout le corps.
+12) Notre sang est toujours rouge : ce sont les veines qui paraissent bleues à travers la peau, à cause de la lumière.
+13) Le cœur est un muscle qui pompe le sang vers tout le corps.
+14) Bouger chaque jour, bien dormir et ne pas fumer le protègent.
 </details>
 
 **Elle :** il bat combien de fois ?
 
-**Lilo :** Au repos, il bat environ 70 à 100 fois par minute chez un enfant, et plus vite pendant l’effort. Tu veux que je te raconte : « Une double pompe » ?
+**Lilo :** Au repos, il bat environ 70 à 100 fois par minute chez un enfant, et plus vite pendant l’effort. Je peux aussi te parler de : « Une double pompe ». Ça te dit ?
 
 _(choix de Ministral : 5, 7 sur 14)_
 
@@ -401,11 +401,11 @@ _(choix de Ministral : 5, 7 sur 14)_
 7) Le cœur bat sans pause pendant toute la vie.
 8) À cause d’une maladie ou d’un accident, il peut s’arrêter : c’est une urgence, il faut appeler le 15 ou le 112.
 9) À cause d’une maladie ou d’un accident, il peut s’arrêter : c’est une urgence, il faut appeler le 15 ou le 112. C’est très rare chez les enfants en bonne santé.
-10) Notre sang est toujours rouge.
-11) Les veines paraissent bleues à travers la peau, à cause de la lumière.
-12) Le « boum-boum » vient des valves qui se ferment.
-13) Le « boum-boum » vient des valves qui se ferment. Elles empêchent le sang de repartir en arrière.
-14) Le cœur est un muscle qui pompe le sang vers tout le corps.
+10) Notre sang est toujours rouge : ce sont les veines qui paraissent bleues à travers la peau, à cause de la lumière.
+11) Le « boum-boum » vient des valves qui se ferment.
+12) Le « boum-boum » vient des valves qui se ferment. Elles empêchent le sang de repartir en arrière.
+13) Le cœur est un muscle qui pompe le sang vers tout le corps.
+14) Au repos, il bat environ 70 à 100 fois par minute chez un enfant, et plus vite pendant l’effort.
 </details>
 
 **Elle :** il est où exactement ?
@@ -415,33 +415,33 @@ _(choix de Ministral : 5, 7 sur 14)_
 _(choix de Ministral : 2, 3 sur 14)_
 
 <details>
-1) Notre sang est toujours rouge.
-2) Les veines paraissent bleues à travers la peau, à cause de la lumière.
-3) Le cœur est un muscle qui pompe le sang pour l’envoyer dans tout le corps.
-4) Ton cœur bat plus vite pour leur envoyer plus de sang.
-5) Le « boum-boum » vient des valves qui se ferment. Elles empêchent le sang de repartir en arrière.
-6) Le côté droit envoie le sang aux poumons, le côté gauche vers tout le corps.
-7) Le cœur est un muscle qui pompe le sang vers tout le corps.
-8) Quand tu cours, tes muscles ont besoin de plus d’oxygène.
-9) Quand tu te reposes, il ralentit.
-10) Le « boum-boum » vient des valves qui se ferment.
-11) Une cloison les sépare.
-12) Au repos, il bat environ 70 à 100 fois par minute chez un enfant, et plus vite pendant l’effort.
-13) Quand tu dors, ton cœur bat plus lentement, mais il ne s’arrête pas.
-14) Le cœur bat sans pause pendant toute la vie.
+1) Notre sang est toujours rouge : ce sont les veines qui paraissent bleues à travers la peau, à cause de la lumière.
+2) Le cœur est un muscle qui pompe le sang pour l’envoyer dans tout le corps.
+3) Ton cœur bat plus vite pour leur envoyer plus de sang.
+4) Le « boum-boum » vient des valves qui se ferment. Elles empêchent le sang de repartir en arrière.
+5) Le côté droit envoie le sang aux poumons, le côté gauche vers tout le corps.
+6) Le cœur est un muscle qui pompe le sang vers tout le corps.
+7) Quand tu cours, tes muscles ont besoin de plus d’oxygène.
+8) Quand tu te reposes, il ralentit.
+9) Le « boum-boum » vient des valves qui se ferment.
+10) Une cloison les sépare.
+11) Au repos, il bat environ 70 à 100 fois par minute chez un enfant, et plus vite pendant l’effort.
+12) Quand tu dors, ton cœur bat plus lentement, mais il ne s’arrête pas.
+13) Le cœur bat sans pause pendant toute la vie.
+14) À cause d’une maladie ou d’un accident, il peut s’arrêter : c’est une urgence, il faut appeler le 15 ou le 112.
 </details>
 
 **Elle :** et le sang il est bleu ?
 
-**Lilo :** Je te raconte. Les veines paraissent bleues à travers la peau, à cause de la lumière. Et si on continuait avec : « Cent mille fois par jour » ?
+**Lilo :** Ah, ça m’intéresse aussi ! Notre sang est toujours rouge : ce sont les veines qui paraissent bleues à travers la peau, à cause de la lumière. Et si on continuait avec : « Cent mille fois par jour » ?
 
-_(choix de Ministral : 2, 10 sur 14)_
+_(choix de Ministral : 1, 2 sur 14)_
 
 ## Les volcans
 
 **Elle :** parle moi des volcans
 
-**Lilo :** Sous nos pieds, très profond, une partie des roches fond et devient du magma. Ce magma est plus léger que la roche autour, alors il monte et s’accumule dans une sorte de réservoir. Quand la pression des gaz devient trop forte, il sort : c’est l’éruption. Une fois dehors, il s’appelle la lave. Certains volcans laissent couler de longues rivières rouges, comme le Piton de la Fournaise, à La Réunion. D’autres explosent et envoient des cendres brûlantes, comme le Vésuve, qui a enseveli Pompéi en 79. Des scientifiques les surveillent pour prévenir les habitants. Je peux aussi te parler de : « D’où vient le magma ». Ça te dit ?
+**Lilo :** Sous nos pieds, très profond, une partie des roches fond et devient du magma. Ce magma est plus léger que la roche autour, alors il monte et s’accumule dans une sorte de réservoir. Quand la pression des gaz devient trop forte, il sort : c’est l’éruption. Une fois dehors, il s’appelle la lave. Certains volcans laissent couler de longues rivières rouges, comme le Piton de la Fournaise, à La Réunion. D’autres explosent et envoient des cendres brûlantes, comme le Vésuve, qui a enseveli Pompéi en 79. Des scientifiques les surveillent pour prévenir les habitants. Tu veux que je te raconte : « D’où vient le magma » ?
 
 _(réponse immédiate, sans modèle)_
 
@@ -464,7 +464,7 @@ _(réponse immédiate, sans modèle)_
 
 **Elle :** la lave elle est chaude comment ?
 
-**Lilo :** La lave est très chaude : souvent autour de 1 000 degrés. Et si on continuait avec : « D’où vient le magma » ?
+**Lilo :** La lave est très chaude : souvent autour de 1 000 degrés. Je peux aussi te parler de : « D’où vient le magma ». Ça te dit ?
 
 _(choix de Ministral : 1, 5 sur 14)_
 
@@ -489,7 +489,7 @@ _(choix de Ministral : 1, 5 sur 14)_
 
 **Lilo :** La chaîne des Puys, en Auvergne, est endormie. Le piton de la Fournaise, à La Réunion, est l’un des plus actifs du monde.
 
-_(choix de Ministral : 1, 2 sur 14)_
+_(choix de Ministral : 1, 2, 11 sur 14)_
 
 <details>
 1) Une fois dehors, il s’appelle la lave. Certains volcans laissent couler de longues rivières rouges, comme le Piton de la Fournaise, à La Réunion. D’autres explosent et envoient des cendres brûlantes, comme le Vésuve, qui a enseveli Pompéi en 79.
@@ -510,7 +510,7 @@ _(choix de Ministral : 1, 2 sur 14)_
 
 **Elle :** on peut savoir quand il va exploser ?
 
-**Lilo :** Alors, voilà. Une fois dehors, il s’appelle la lave. Certains volcans laissent couler de longues rivières rouges, comme le Piton de la Fournaise, à La Réunion. D’autres explosent et envoient des cendres brûlantes, comme le Vésuve, qui a enseveli Pompéi en 79. Tu veux que je te raconte : « Deux grands types » ?
+**Lilo :** Écoute ça. Une fois dehors, il s’appelle la lave. Certains volcans laissent couler de longues rivières rouges, comme le Piton de la Fournaise, à La Réunion. D’autres explosent et envoient des cendres brûlantes, comme le Vésuve, qui a enseveli Pompéi en 79. Et si on continuait avec : « Deux grands types » ?
 
 _(choix de Ministral : 10, 12 sur 14)_
 
@@ -541,9 +541,9 @@ _(fiche lue)_
 
 **Elle :** elle avait quel âge ?
 
-**Lilo :** Ah, ça m’intéresse aussi ! Jeanne est une jeune paysanne de Lorraine, d’environ 17 ans.
+**Lilo :** Bonne question ! Nous sommes pendant la guerre de Cent Ans.
 
-_(choix de Ministral : 2, 13, 14 sur 14)_
+_(choix de Ministral : 13, 14 sur 14)_
 
 <details>
 1) Jeanne d’Arc est jugée par un tribunal d’Église favorable aux Anglais. Il l’accuse d’hérésie, c’est-à-dire de croyances interdites, et elle est brûlée à Rouen en 1431.
@@ -564,7 +564,7 @@ _(choix de Ministral : 2, 13, 14 sur 14)_
 
 **Elle :** pourquoi on l'a brûlée ?
 
-**Lilo :** Capturée puis vendue aux Anglais, elle est condamnée et brûlée à Rouen en 1431. Jugée à Rouen, elle est brûlée en 1431, à 19 ans environ. Je peux aussi te parler de : « Le sacre ». Ça te dit ?
+**Lilo :** Capturée puis vendue aux Anglais, elle est condamnée et brûlée à Rouen en 1431. Jugée à Rouen, elle est brûlée en 1431, à 19 ans environ. Tu veux que je te raconte : « Le sacre » ?
 
 _(choix de Ministral : 2, 3 sur 14)_
 
@@ -589,7 +589,7 @@ _(choix de Ministral : 2, 3 sur 14)_
 
 **Lilo :** Jeanne d’Arc ne savait sans doute ni lire ni écrire, mais elle a appris à signer son nom.
 
-_(choix de Ministral : 1, sur 14)_
+_(choix de Ministral : 1 sur 14)_
 
 ## Les baleines
 
@@ -658,7 +658,7 @@ _(choix de Ministral : 1, 2 sur 12)_
 
 **Elle :** elles mangent des gens ?
 
-**Lilo :** Écoute ça. Les baleines ne mangent pas les gens.
+**Lilo :** Bonne question ! Les baleines ne mangent pas les gens.
 
 _(choix de Ministral : 0 sur 12)_
 
@@ -726,7 +726,7 @@ _(choix de Ministral : 0 sur 3)_
 
 **Elle :** parle moi du Japon
 
-**Lilo :** Le Japon est un pays d’Asie. Sa capitale est Tokyo. C’est un pays plus petit que la France métropolitaine. Et si on continuait avec : « Des îles » ?
+**Lilo :** Le Japon est un pays d’Asie. Sa capitale est Tokyo. C’est un pays plus petit que la France métropolitaine. Je peux aussi te parler de : « Des îles ». Ça te dit ?
 
 _(réponse immédiate, sans modèle)_
 
@@ -749,7 +749,7 @@ _(réponse immédiate, sans modèle)_
 
 **Elle :** ils mangent quoi ?
 
-**Lilo :** Au Japon, on mange beaucoup de riz, de poisson, de nouilles et de soupe miso. Les sushis sont faits de riz vinaigré, souvent avec du poisson cru. Tu veux que je te raconte : « La terre qui bouge » ?
+**Lilo :** Au Japon, on mange beaucoup de riz, de poisson, de nouilles et de soupe miso. Les sushis sont faits de riz vinaigré, souvent avec du poisson cru. Et si on continuait avec : « La terre qui bouge » ?
 
 _(choix de Ministral : 1, 2 sur 14)_
 
@@ -795,7 +795,7 @@ _(choix de Ministral : 1, 3 sur 14)_
 
 **Elle :** il y a des tremblements de terre ?
 
-**Lilo :** Bonne question ! Les séismes sont très fréquents. On apprend aux élèves à réagir, et les immeubles sont conçus pour résister. Je peux aussi te parler de : « À l’école ». Ça te dit ?
+**Lilo :** Voilà ce que je sais. Les séismes sont très fréquents. On apprend aux élèves à réagir, et les immeubles sont conçus pour résister. Tu veux que je te raconte : « À l’école » ?
 
 _(choix de Ministral : 2, 1 sur 14)_
 
@@ -803,7 +803,7 @@ _(choix de Ministral : 2, 1 sur 14)_
 
 **Elle :** j'adore les loups
 
-**Lilo :** Génial, on y va ! Le loup se méfie des humains et les évite.
+**Lilo :** Bon choix ! Le loup se méfie des humains et les évite.
 
 _(réponse immédiate, sans modèle)_
 
@@ -826,7 +826,7 @@ _(réponse immédiate, sans modèle)_
 
 **Elle :** pourquoi ils hurlent ?
 
-**Lilo :** Le hurlement rassemble la meute et prévient les autres loups que le territoire est occupé. Le loup vit en meute, une famille menée par les parents. Il chasse des cerfs, des chevreuils et des sangliers. Il hurle pour communiquer. Tu veux que je te raconte : « Son retour en France » ?
+**Lilo :** Le hurlement rassemble la meute et prévient les autres loups que le territoire est occupé. Le loup vit en meute, une famille menée par les parents. Il chasse des cerfs, des chevreuils et des sangliers. Il hurle pour communiquer. Je peux aussi te parler de : « Son retour en France ». Ça te dit ?
 
 _(choix de Ministral : 1, 3 sur 14)_
 
@@ -872,10 +872,10 @@ _(choix de Ministral : 1, 2 sur 14)_
 
 **Elle :** c'est l'ancêtre du chien ?
 
-**Lilo :** Ah, ça m’intéresse aussi ! Le chien descend du loup. Il vit avec les humains depuis au moins 15 000 ans : c’est le premier animal domestiqué. Et si on continuait avec : « Un nez extraordinaire » ?
+**Lilo :** Écoute ça. Le chien descend du loup. Il vit avec les humains depuis au moins 15 000 ans : c’est le premier animal domestiqué. Et si on continuait avec : « Un nez extraordinaire » ?
 
-_(choix de Ministral : 13, 9 sur 14)_
+_(choix de Ministral : 13 sur 14)_
 
 ---
-Réponses de Ministral : 36. Moyennes : 749 jetons lus (dont 416 non réutilisés), 6 écrits, 14456 ms sur la machine d'essai. Maximum lu : 952. Réponses coupées par la limite : 2.VmRSS:	 3886640 kB
-RssAnon:	 1792744 kB
+Réponses de Ministral : 36. Moyennes : 752 jetons lus (dont 420 non réutilisés), 6 écrits, 5580 ms sur la machine d'essai. Maximum lu : 952. Réponses coupées par la limite : 3.VmRSS:	 4570560 kB
+RssAnon:	 2475808 kB

@@ -3,7 +3,7 @@
 
 **Elle :** parle moi des pandas
 
-**Lilo :** Le panda géant vit dans les montagnes de Chine. C’est un ours, mais il se nourrit presque seulement de bambou, pendant une bonne partie de la journée. À la naissance, il pèse à peine plus de cent grammes. Je peux aussi te parler de : « Son repas ». Ça te dit ?
+**Lilo :** Le panda géant vit dans les montagnes de Chine. C’est un ours, mais il se nourrit presque seulement de bambou, pendant une bonne partie de la journée. À la naissance, il pèse à peine plus de cent grammes. Et si on continuait avec : « Son repas » ?
 
 _(réponse immédiate, sans modèle)_
 
@@ -19,7 +19,7 @@ _(réponse immédiate, sans modèle)_
 
 **Elle :** ils mangent quoi ?
 
-**Lilo :** Le panda mange surtout du bambou, une dizaine d’heures par jour ou plus. Tu veux que je te raconte : « Un faux pouce » ?
+**Lilo :** Le panda mange surtout du bambou, une dizaine d’heures par jour ou plus. Je peux aussi te parler de : « Un faux pouce ». Ça te dit ?
 
 _(choix de Ministral : 1, 2 sur 7)_
 
@@ -53,7 +53,7 @@ _(choix de Ministral : 4, 3 sur 9)_
 
 **Elle :** ils sont en danger ?
 
-**Lilo :** Voilà ce que je sais. Protégé en Chine avec ses forêts, il n’est plus classé « en danger » depuis 2016, mais il reste vulnérable. Et si on continuait avec : « Le bébé » ?
+**Lilo :** Alors, voilà. Protégé en Chine avec ses forêts, il n’est plus classé « en danger » depuis 2016, mais il reste vulnérable. Tu veux que je te raconte : « Le bébé » ?
 
 _(choix de Ministral : 1 sur 7)_
 
@@ -84,7 +84,7 @@ _(fiche lue)_
 
 **Elle :** qui l'a tué ?
 
-**Lilo :** Écoute ça. Nommé dictateur à vie, il est assassiné par des sénateurs le 15 mars 44 avant Jésus-Christ.
+**Lilo :** Bonne question ! Nommé dictateur à vie, il est assassiné par des sénateurs le 15 mars 44 avant Jésus-Christ.
 
 _(choix de Ministral : 8, 13 sur 14)_
 
@@ -153,7 +153,7 @@ _(fiche lue)_
 
 **Elle :** pourquoi elle est rouge ?
 
-**Lilo :** Voilà ce que je sais. « La planète rouge ». Sa couleur vient de la rouille : son sol contient beaucoup de fer.
+**Lilo :** Alors, voilà. « La planète rouge ». Sa couleur vient de la rouille : son sol contient beaucoup de fer.
 
 _(choix de Ministral : 1, 11, 12, 1 sur 14)_
 
@@ -176,9 +176,9 @@ _(choix de Ministral : 1, 11, 12, 1 sur 14)_
 
 **Elle :** il y a de l'eau ?
 
-**Lilo :** On y voit d’anciens lits de rivières, et il reste de la glace aux pôles et sous le sol. Tu veux que je te raconte : « Des records » ?
+**Lilo :** On y voit d’anciens lits de rivières, et il reste de la glace aux pôles et sous le sol. Je peux aussi te parler de : « Des records ». Ça te dit ?
 
-_(choix de Ministral : 1, 10 sur 14)_
+_(choix de Ministral : 1, 10, 11 sur 14)_
 
 <details>
 1) Aujourd’hui, on ne peut pas vivre sur Mars sans équipement.
@@ -201,7 +201,7 @@ _(choix de Ministral : 1, 10 sur 14)_
 
 **Lilo :** On y trouve Olympus Mons, un volcan gigantesque, plus de deux fois plus haut que l’Everest. Il y a très longtemps, de l’eau y coulait. C’est pour cela que des robots roulent sur son sol : ils cherchent si une vie minuscule a pu y exister. Aucun humain n’y est encore allé.
 
-_(choix de Ministral : 11, 13 sur 14)_
+_(choix de Ministral : 11 sur 14)_
 
 ## Les chiens
 
@@ -276,7 +276,7 @@ _(choix de Ministral : 1, 2 sur 14)_
 
 **Elle :** ils voient les couleurs ?
 
-**Lilo :** Alors, voilà. Le chien voit des couleurs, surtout le bleu et le jaune. Il distingue mal le rouge et le vert. Je peux aussi te parler de : « Un nez extraordinaire ». Ça te dit ?
+**Lilo :** Ah, ça m’intéresse aussi ! Le chien voit des couleurs, surtout le bleu et le jaune. Il distingue mal le rouge et le vert. Je peux aussi te parler de : « Un nez extraordinaire ». Ça te dit ?
 
 _(choix de Ministral : 2, 14 sur 14)_
 
@@ -307,7 +307,7 @@ _(fiche lue)_
 
 **Elle :** pourquoi il s'est coupé l'oreille ?
 
-**Lilo :** Je ne sais pas encore te répondre. Et si on continuait avec : « Une courte carrière » ?
+**Lilo :** Je ne sais pas encore te répondre. Je peux aussi te parler de : « Une courte carrière ». Ça te dit ?
 
 _(choix de Ministral : 0 sur 14)_
 
@@ -330,9 +330,9 @@ _(choix de Ministral : 0 sur 14)_
 
 **Elle :** c'est quoi son tableau le plus connu ?
 
-**Lilo :** Les tableaux les plus connus de Vincent van Gogh sont La Nuit étoilée et Les Tournesols. Aujourd’hui, ses tableaux sont parmi les plus connus du monde. Je peux aussi te parler de : « Sa touche ». Ça te dit ?
+**Lilo :** Aujourd’hui, ses tableaux sont parmi les plus connus du monde. Les tableaux les plus connus de Vincent van Gogh sont La Nuit étoilée et Les Tournesols. Tu veux que je te raconte : « Sa touche » ?
 
-_(choix de Ministral : 1, 2 sur 14)_
+_(choix de Ministral : 2, 1 sur 14)_
 
 <details>
 1) Vincent van Gogh a vendu très peu de tableaux de son vivant.
@@ -384,7 +384,7 @@ _(réponse immédiate, sans modèle)_
 
 **Elle :** ils avaient des trésors ?
 
-**Lilo :** Les pirates volaient surtout des marchandises : du sucre, du tissu, des armes, parfois de l’or et de l’argent. Je peux aussi te parler de : « Des corsaires français ». Ça te dit ?
+**Lilo :** Les pirates volaient surtout des marchandises : du sucre, du tissu, des armes, parfois de l’or et de l’argent. Et si on continuait avec : « Des corsaires français » ?
 
 _(choix de Ministral : 0 sur 14)_
 
@@ -430,7 +430,7 @@ _(choix de Ministral : 1, 2 sur 14)_
 
 **Elle :** il y avait des femmes pirates ?
 
-**Lilo :** Je te raconte. Anne Bonny et Mary Read ont navigué avec Jack Rackham, dans les Caraïbes, vers 1720. Et si on continuait avec : « Les cartes au trésor » ?
+**Lilo :** Bonne question ! Anne Bonny et Mary Read ont navigué avec Jack Rackham, dans les Caraïbes, vers 1720. Je peux aussi te parler de : « Les cartes au trésor ». Ça te dit ?
 
 _(choix de Ministral : 1 sur 14)_
 
@@ -457,7 +457,7 @@ _(réponse toute faite)_
 
 **Elle :** pourquoi les gens étaient en colère ?
 
-**Lilo :** Ah, ça m’intéresse aussi ! Pourquoi 1789 ? Le royaume est ruiné, le pain est cher, et le peuple paie presque tous les impôts.
+**Lilo :** Bonne question ! Pourquoi 1789 ? Le royaume est ruiné, le pain est cher, et le peuple paie presque tous les impôts.
 
 _(choix de Ministral : 2, 7 sur 10)_
 
@@ -507,7 +507,7 @@ _(choix de Ministral : 5, 1 sur 10)_
 
 **Elle :** parle moi des papillons
 
-**Lilo :** La chenille sort d’un œuf, mange beaucoup, puis se transforme dans une chrysalide et devient papillon. Ce grand changement s’appelle une métamorphose. Le têtard qui devient grenouille en vit une aussi. Tu veux que je te raconte : « La métamorphose » ?
+**Lilo :** La chenille sort d’un œuf, mange beaucoup, puis se transforme dans une chrysalide et devient papillon. Ce grand changement s’appelle une métamorphose. Le têtard qui devient grenouille en vit une aussi. Je peux aussi te parler de : « La métamorphose ». Ça te dit ?
 
 _(réponse immédiate, sans modèle)_
 
@@ -530,7 +530,7 @@ _(réponse immédiate, sans modèle)_
 
 **Elle :** comment la chenille devient papillon ?
 
-**Lilo :** L’œuf donne une chenille, qui mange sans arrêt. Elle devient chrysalide, puis son corps se transforme entièrement en papillon. Je peux aussi te parler de : « Des ailes en écailles ». Ça te dit ?
+**Lilo :** L’œuf donne une chenille, qui mange sans arrêt. Elle devient chrysalide, puis son corps se transforme entièrement en papillon. Tu veux que je te raconte : « Des ailes en écailles » ?
 
 _(choix de Ministral : 2, 11 sur 14)_
 
@@ -576,7 +576,7 @@ _(choix de Ministral : 2, 9 sur 14)_
 
 **Elle :** ils mangent quoi ?
 
-**Lilo :** Bonne question ! L’œuf donne une chenille, qui mange sans arrêt. Et si on continuait avec : « Goûter avec les pattes » ?
+**Lilo :** Voilà ce que je sais. L’œuf donne une chenille, qui mange sans arrêt. Et si on continuait avec : « Goûter avec les pattes » ?
 
 _(choix de Ministral : 3, 7 sur 14)_
 
@@ -601,7 +601,7 @@ _(choix de Ministral : 3, 7 sur 14)_
 
 **Elle :** ça vient d'où le chocolat ?
 
-**Lilo :** Voilà ce que je sais. Le chocolat vient des graines du cacaoyer, un arbre d’Amérique ; on les fermente, les torréfie et les broie.
+**Lilo :** Écoute ça. Le chocolat vient des graines du cacaoyer, un arbre d’Amérique ; on les fermente, les torréfie et les broie.
 
 _(choix de Ministral : 1, 2, 9, 10 sur 14)_
 
@@ -667,7 +667,7 @@ _(réponse immédiate, sans modèle)_
 
 **Lilo :** L’Italie est un pays d’Europe. Sa capitale est Rome. Tu veux que je te raconte : « Un pays jeune » ?
 
-_(choix de Ministral : 1, 3 sur 10)_
+_(choix de Ministral : 2, 3 sur 10)_
 
 <details>
 1) L’Etna et le Stromboli sont actifs.
@@ -707,7 +707,7 @@ _(choix de Ministral : 1, 2 sur 10)_
 
 **Elle :** la pizza ça vient de là ?
 
-**Lilo :** Alors, voilà. La pizza vient de Naples, en Italie. Je peux aussi te parler de : « Un pays d’art ». Ça te dit ?
+**Lilo :** Je te raconte. La pizza vient de Naples, en Italie. Je peux aussi te parler de : « Un pays d’art ». Ça te dit ?
 
 _(choix de Ministral : 1, 2 sur 14)_
 
@@ -737,9 +737,9 @@ _(fiche lue)_
 
 **Elle :** il a écrit quoi ?
 
-**Lilo :** Je te raconte. Poèmes, théâtre, romans : on lui doit Notre-Dame de Paris et Les Misérables.
+**Lilo :** Écoute ça. Poèmes, théâtre, romans : on lui doit Notre-Dame de Paris et Les Misérables.
 
-_(choix de Ministral : 3, 10 sur 13)_
+_(choix de Ministral : 3, 4, 10 sur 13)_
 
 <details>
 1) Victor Hugo a eu cinq enfants avec sa femme, Adèle. Sa fille Léopoldine est morte jeune, et il a écrit de très beaux poèmes pour elle.
@@ -749,7 +749,7 @@ _(choix de Ministral : 3, 10 sur 13)_
 
 **Elle :** il avait des enfants ?
 
-**Lilo :** Victor Hugo a eu cinq enfants avec sa femme, Adèle. Sa fille Léopoldine est morte jeune, et il a écrit de très beaux poèmes pour elle. Et si on continuait avec : « Un homme engagé » ?
+**Lilo :** Victor Hugo a eu cinq enfants avec sa femme, Adèle. Sa fille Léopoldine est morte jeune, et il a écrit de très beaux poèmes pour elle. Je peux aussi te parler de : « Un homme engagé ». Ça te dit ?
 
 _(choix de Ministral : 2, 1 sur 3)_
 
@@ -774,13 +774,13 @@ _(choix de Ministral : 2, 1 sur 3)_
 
 **Lilo :** À sa mort, en 1885, une foule immense suit son cercueil jusqu’au Panthéon.
 
-_(choix de Ministral : 13 sur 14)_
+_(choix de Ministral : 13, 1 sur 14)_
 
 ## Les étoiles
 
 **Elle :** c'est quoi une étoile ?
 
-**Lilo :** Une étoile est une énorme boule de gaz très chaud qui produit sa propre lumière. Au centre, des noyaux d’hydrogène fusionnent en hélium et libèrent beaucoup d’énergie. Tu veux que je te raconte : « Leur couleur » ?
+**Lilo :** Une étoile est une énorme boule de gaz très chaud qui produit sa propre lumière. Au centre, des noyaux d’hydrogène fusionnent en hélium et libèrent beaucoup d’énergie. Et si on continuait avec : « Leur couleur » ?
 
 _(réponse immédiate, sans modèle)_
 
@@ -802,9 +802,9 @@ _(réponse immédiate, sans modèle)_
 
 **Elle :** il y en a combien ?
 
-**Lilo :** « Combien y en a-t-il ». Il y a au moins cent milliards d’étoiles rien que dans notre galaxie. Personne ne connaît le nombre exact. Et si on continuait avec : « Leur vie » ?
+**Lilo :** Personne ne connaît le nombre exact. Je peux aussi te parler de : « Leur vie ». Ça te dit ?
 
-_(choix de Ministral : 1, 2 sur 13)_
+_(choix de Ministral : 2, 7, 11 sur 13)_
 
 <details>
 1) Une étoile brille parce qu’elle est très chaude.
@@ -835,5 +835,5 @@ _(choix de Ministral : 1, 2, 12, 13 sur 13)_
 _(réponse immédiate, sans modèle)_
 
 ---
-Réponses de Ministral : 35. Moyennes : 728 jetons lus (dont 390 non réutilisés), 5 écrits, 8531 ms sur la machine d'essai. Maximum lu : 983. Réponses coupées par la limite : 2.VmRSS:	 3887084 kB
-RssAnon:	 1792792 kB
+Réponses de Ministral : 35. Moyennes : 727 jetons lus (dont 389 non réutilisés), 6 écrits, 5222 ms sur la machine d'essai. Maximum lu : 986. Réponses coupées par la limite : 2.VmRSS:	 4570556 kB
+RssAnon:	 2475848 kB
