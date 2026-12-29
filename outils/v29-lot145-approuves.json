@@ -1,0 +1,44 @@
+[
+  {
+    "titre": "Averroès",
+    "fichier": "v-averroes.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Statue_of_Averroes_in_C%C3%B3rdoba%2C_Spain.jpg",
+    "sha256": "e79e12bacf0ddd56a8e6e9fad58f106b164ec297b5e8269f900916f380182c6b",
+    "caption": "Statue commémorative d’Averroès à Cordoue (Espagne), représentation postérieure"
+  },
+  {
+    "titre": "Emmanuel-Armand de Vignerot du Plessis de Richelieu",
+    "fichier": "v-emmanuel-armand-de-vignerot-du-plessis-de-richelieu.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:%28Agen%29_Emmanuel-Amand_de_Vignerot_du_Plessis-Richelieu%2C_duc_d%27Aiguillon_-_Mus%C3%A9e_des_Beaux-Arts_d%27Agen.jpg",
+    "sha256": "37dd105165da3386ffe0069cf35ec02fcd5215e13bff95a4aa8b14dc2b5c30f6",
+    "caption": "Portrait historique du duc d’Aiguillon, musée des Beaux-Arts d’Agen"
+  },
+  {
+    "titre": "Irène Joliot-Curie",
+    "fichier": "v-irene-joliot-curie.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Irena_Joliot-Curie_%281-E-3962-1%29.jpg",
+    "sha256": "7a12f17357a7c1c6a59b879091f7b7f7a9e8cd1dbbc299f48cdbe2052b25ea2c",
+    "caption": "Irène Joliot-Curie au laboratoire, photographie de 1927, Archives nationales numériques de Pologne"
+  },
+  {
+    "titre": "Jeanne de France",
+    "fichier": "v-jeanne-de-france.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:St._Jeanne_de_Valois.jpg",
+    "sha256": "be7b48657e61e49f404a01f2c8f8eec4bf8a72a29127c02f0aabf59cd3e33dbf",
+    "caption": "Portrait historique de Jeanne de Valois (1464–1505), attribué à Jean Perréal"
+  },
+  {
+    "titre": "Marie-Thérèse de France",
+    "fichier": "v-marie-therese-de-france.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Marie_therese_charlotte_de_france.png",
+    "sha256": "4b065cf31621ed34a5e9e58f4b4634500e7bc6928ab1f78bfd53554b9d8f0fc7",
+    "caption": "Marie-Thérèse Charlotte de France, duchesse d’Angoulême, tableau de Caminade (1827), photographie Loicwood, musée du Louvre"
+  },
+  {
+    "titre": "Silvio Berlusconi",
+    "fichier": "v-silvio-berlusconi.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Silvio_Berlusconi.jpg",
+    "sha256": "4a29dcf022e932283baa53561aa7bad9f2206c8069f7c480b3cafa0bb6d3500e",
+    "caption": "Silvio Berlusconi, photographie de Lorenza et Vincenzo Iaconianni"
+  }
+]
