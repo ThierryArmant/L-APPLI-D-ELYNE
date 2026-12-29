@@ -41582,6 +41582,17 @@
       "credit": "Pierre Schaeffer lors du Déroulement de Michel Haumant, Paris, 1986 ; photographie d’archive de l’auteur — Haumant — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:DEROULEMENTPSCHAEFFER1986.jpg — source originelle : Self-photographed ; adaptation WebP, licence conservée.",
       "sha256": "40ce8c0f30a4b9b78d9b949093373055efc900e4e97e3e86a07ec9e42efdd02b",
       "pack": "v29-lot161-documents-01.json"
+    },
+    {
+      "fichier": "v-yves-saint-laurent.webp",
+      "titre": "Yves Saint Laurent",
+      "type": "schema",
+      "source": "https://fr.vikidia.org/wiki/Yves_Saint_Laurent",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Mon Carnet Élyne — schéma original",
+      "credit": "Repère biographique et historique : ni portrait ni modèle original reproduit. — Schéma pédagogique original, non photographique. Source documentaire : https://fr.vikidia.org/wiki/Yves_Saint_Laurent ; CC BY-SA 3.0.",
+      "sha256": "0b960cbe29c75c0b35b4382bfae5a52dec52db418f3484a96079c1f08db1a179",
+      "pack": "v29-lot163-schemas.json"
     }
   ],
   "comparaisons": [
