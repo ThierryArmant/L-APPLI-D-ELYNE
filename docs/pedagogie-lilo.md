@@ -281,11 +281,15 @@ Contrôle : `node tests-sherpa/test-piano.cjs`. Rien n'a été essayé sur la ta
 - Dans la vue d'une vignette, « En savoir plus » affiche sur place la fiche de Lilo (même titre, sinon celle dont vient la photo) et sa suite « Dis-m'en plus » quand elle existe.
 
 ## Causerie avec Ministral (V29)
-- **But** : converser librement à partir des savoirs de Lilo, sans aucun accès réseau. Le modèle, sa quantification et le contexte de 2 048 jetons ne changent pas.
-- `lilo-conversation.js` : `memoire` (recherche dans les fiches, récits, « Dis-m'en plus » et fiches Vikidia autorisées ; environ 5 Mo), `sujetDe` (le sujet en cours, pour comprendre « elle », « lui », « et le plus petit ? »), `passages` (trois extraits au plus), `prefere` (la relance passe avant « de quoi parles-tu ? »).
-- **Contrôle avant la voix** (`fidele`) : une phrase est écartée si elle contient un nom, un nombre ou une citation absents des passages, si elle s'en éloigne trop, ou si elle invente un souvenir. Si trop peu de choses restent, Lilo lit le passage relu. Ce contrôle réduit les erreurs, il ne les supprime pas toutes.
-- **Savoir absent** (`absente`) : le modèle reçoit la consigne de dire « Ça, je ne sais pas ».
-- **Sujets graves** (`GRAVE`) : le texte relu est lu tel quel, sans modèle. **Questions sur Lilo** (`personnel`) : réponse écrite d'avance ; elle dit toujours qu'elle est un programme.
-- **Exercices** : rien ne change, la causerie n'y est pas active (`exercice:true`).
-- `outils/ministral/PilotActivity-causerie.patch` : proposition pour la partie Android (nouvelle consigne et mise en forme du message). Sans elle, la causerie fonctionne avec l'ancienne consigne, moins naturelle.
-- **Essais** : `tests-sherpa/test-causerie.cjs` (sans modèle) ; `tests-sherpa/banc-causerie.cjs` (vrai modèle, sur ordinateur).
+**Priorité 1 : aucune réponse inventée. Priorité 2 : répondre le plus souvent possible.** Aucun accès réseau. Le modèle, sa quantification et le contexte de 2 048 jetons ne changent pas.
+
+- **Le modèle ne rédige aucun fait.** Il reçoit au plus 14 phrases relues, numérotées, et répond par des numéros (`mode:'choix'`, 12 jetons). Lilo prononce ces phrases mot pour mot. Tout ce que le modèle écrirait d'autre est ignoré.
+- Les formules de conversation (`FORMULES`, `personnel`) sont écrites d'avance et n'affirment rien sur le monde. `estRelue` vérifie que chaque réponse ne contient que des phrases relues, des formules et des titres.
+- `memoire` : recherche dans les fiches, récits, « Dis-m'en plus », réponses courtes et fiches Vikidia autorisées (environ 5 Mo). `sujetDe` : le sujet en cours, pour comprendre « elle » ou « et le plus petit ? ».
+- `compose` : une seule fiche par réponse. `horsSujet` : une partie sur les proches (« Ses enfants ») ne sert que si l'enfant demande la famille.
+- **Réponses courtes** : `longs/reponses.txt` dans les sources, repris par `liloLongs.reponses(c)`. Elles servent à la conversation et ne s'affichent pas dans « Dis-m'en plus ». Une même fiche peut avoir plusieurs séries.
+- **Sujets graves** : texte relu, sans modèle. **Exercices** : la causerie n'y est pas active (`exercice:true`).
+- **Carnet local** (`liloConversation.carnet`, clé `lilo:a-apprendre:v1`) : questions sans réponse, réponses jugées à côté (« c'est pas ça ») et remarques (« note une remarque »). Il reste sur la tablette : ni sauvegarde, ni export, ni pont natif, ni messagerie, ni réseau. 200 entrées au plus, 30 jours. Les confidences repérées ne sont pas gardées, mais ce tri par mots-clés peut en laisser passer. Lecture, copie et effacement dans la fenêtre parents, derrière le code. **Son contenu ne doit jamais aller dans ce dépôt ni dans le journal.**
+- `outils/ministral/PilotActivity-causerie.patch` : proposition Android (consigne « choisir des numéros »). Sans elle, le modèle répond avec l'ancienne consigne : ses phrases sont ignorées et la recherche seule choisit, avec moins de bonnes réponses.
+- **Limites** : une phrase vraie peut répondre à côté ; une erreur dans une fiche source serait répétée.
+- **Essais** : `tests-sherpa/test-causerie.cjs` (sans modèle, choix hostiles et au hasard) ; `tests-sherpa/banc-causerie.cjs` (vrai modèle, sur ordinateur).
