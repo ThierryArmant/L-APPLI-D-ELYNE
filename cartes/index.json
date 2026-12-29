@@ -41019,6 +41019,171 @@
       "credit": "Drapeau officiel du Portugal, dessin officiel adopté en 1911, version vectorielle convertie en WebP — Original: Columbano Bordalo Pinheiro (1910; generic design) Vector: Vítor Luís Rodrigues; António Martins-Tuválkin (2004; this specific vector set: see sources) — Public domain () — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Flag_of_Portugal.svg — source originelle : Own work using: http://jorgesampaio.arquivo.presidencia.pt/pt/republica/simbolos/bandeiras/index.html#imgs see construction sheet. ; modèle de licence Commons : PD-old-auto-expired, PD-EUGov ; adaptation WebP, licence conservée.",
       "sha256": "a3a4d736299edaa7cc254b30d8e4c60b5c99cbe520f58077fd865f7609930e0d",
       "pack": "v29-lot155-documents-02.json"
+    },
+    {
+      "fichier": "v-eta-hydri.webp",
+      "titre": "Êta² Hydri",
+      "type": "schema",
+      "source": "https://fr.vikidia.org/wiki/Eta2_Hydri",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Mon Carnet Élyne — schéma original",
+      "credit": "Schéma de repères astronomiques, pas une photographie de l’étoile. — Schéma pédagogique original, non photographique. Source documentaire : https://fr.vikidia.org/wiki/Eta2_Hydri ; CC BY-SA 3.0.",
+      "sha256": "826e49c0304e73d8a5a4de2fc285c6db46fce9aa5f33501039693731ff8ccc78",
+      "pack": "v29-lot157-schemas.json"
+    },
+    {
+      "fichier": "v-irlandais.webp",
+      "titre": "Irlandais",
+      "type": "schema",
+      "source": "https://fr.vikidia.org/wiki/Irlandais",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Mon Carnet Élyne — schéma original",
+      "credit": "L’irlandais et l’anglais sont deux langues distinctes. — Schéma pédagogique original, non photographique. Source documentaire : https://fr.vikidia.org/wiki/Irlandais ; CC BY-SA 3.0.",
+      "sha256": "b3284f4aad6bcbb5318489934e6469ca16628abcf51ae1549164f178f911740d",
+      "pack": "v29-lot157-schemas.json"
+    },
+    {
+      "fichier": "v-kazakh.webp",
+      "titre": "Kazakh",
+      "type": "schema",
+      "source": "https://fr.vikidia.org/wiki/Kazakhsthan",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Mon Carnet Élyne — schéma original",
+      "credit": "Plusieurs communautés kazakhes vivent aussi hors du Kazakhstan. — Schéma pédagogique original, non photographique. Source documentaire : https://fr.vikidia.org/wiki/Kazakhsthan ; CC BY-SA 3.0.",
+      "sha256": "6279c52f2abeb07e8f7a64a11784f07826436704007cc35eb89de00eba7ea839",
+      "pack": "v29-lot157-schemas.json"
+    },
+    {
+      "fichier": "v-mont-bamba.webp",
+      "titre": "Mont Bamba",
+      "type": "schema",
+      "source": "https://fr.vikidia.org/wiki/Mont_Bamba",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Mon Carnet Élyne — schéma original",
+      "credit": "Repères géographiques : ce schéma ne représente pas un paysage réel. — Schéma pédagogique original, non photographique. Source documentaire : https://fr.vikidia.org/wiki/Mont_Bamba ; CC BY-SA 3.0.",
+      "sha256": "4d11b50cb92e611776918748e03eb4a533f690eedc35b9db4b4eb20919e21967",
+      "pack": "v29-lot157-schemas.json"
+    },
+    {
+      "fichier": "v-usine-d-alumine-de-fria.webp",
+      "titre": "Usine d'alumine de Fria",
+      "type": "schema",
+      "source": "https://fr.vikidia.org/wiki/Usine_d%27alumine_de_Fria",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Mon Carnet Élyne — schéma original",
+      "credit": "Schéma de principe, et non photographie de l’usine. — Schéma pédagogique original, non photographique. Source documentaire : https://fr.vikidia.org/wiki/Usine_d%27alumine_de_Fria ; CC BY-SA 3.0.",
+      "sha256": "0e6a72f810e681e9b5a40ec663900d53604eab4b831f032c7b7c77c53d3ddec7",
+      "pack": "v29-lot157-schemas.json"
+    },
+    {
+      "fichier": "v-tamboho.webp",
+      "titre": "Tamboho",
+      "type": "schema",
+      "source": "https://fr.vikidia.org/wiki/Tamboho",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Mon Carnet Élyne — schéma original",
+      "credit": "Schéma patrimonial ; ne représente pas un mur particulier. — Schéma pédagogique original, non photographique. Source documentaire : https://fr.vikidia.org/wiki/Tamboho ; CC BY-SA 3.0.",
+      "sha256": "54e4bbb2fdecb4e31fefcddf076b33ad950cb238f0dae6751c1ca96346aa6acd",
+      "pack": "v29-lot157-schemas.json"
+    },
+    {
+      "fichier": "v-poney-celte.webp",
+      "titre": "Poney celte",
+      "type": "schema",
+      "source": "https://fr.vikidia.org/wiki/Poney_Celte",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Mon Carnet Élyne — schéma original",
+      "credit": "L’apparence et la domestication anciennes restent discutées. — Schéma pédagogique original, non photographique. Source documentaire : https://fr.vikidia.org/wiki/Poney_Celte ; CC BY-SA 3.0.",
+      "sha256": "39995b964f34c4b70805044d1f6bf21bdf13029d323fc392fbd9532d5113d7de",
+      "pack": "v29-lot157-schemas.json"
+    },
+    {
+      "fichier": "v-narragansett-pacer.webp",
+      "titre": "Narragansett Pacer",
+      "type": "schema",
+      "source": "https://fr.vikidia.org/wiki/Narragansett_Pacer",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Mon Carnet Élyne — schéma original",
+      "credit": "Repère historique, sans reconstitution prétendument exacte. — Schéma pédagogique original, non photographique. Source documentaire : https://fr.vikidia.org/wiki/Narragansett_Pacer ; CC BY-SA 3.0.",
+      "sha256": "92ec13eb68d73f5eede54fac1340c1f5315b7b91510ac28f56716b6a6ec022f7",
+      "pack": "v29-lot157-schemas.json"
+    },
+    {
+      "fichier": "v-gua-chimpanze.webp",
+      "titre": "Gua (chimpanzé)",
+      "type": "schema",
+      "source": "https://www.smithsonianmag.com/smart-news/guy-simultaneously-raised-chimp-and-baby-exactly-same-way-see-what-would-happen-180952171/",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Mon Carnet Élyne — schéma original",
+      "credit": "Repères sur l’étude ; aucun portrait inventé de Gua. — Schéma pédagogique original, non photographique. Source documentaire : https://www.smithsonianmag.com/smart-news/guy-simultaneously-raised-chimp-and-baby-exactly-same-way-see-what-would-happen-180952171/ ; CC BY-SA 3.0.",
+      "sha256": "35f6abc05e9474dd1359e9888b3d64599397df06e01082ec69dcaa5d6f2324fd",
+      "pack": "v29-lot157-schemas.json"
+    },
+    {
+      "fichier": "v-washoe.webp",
+      "titre": "Washoe",
+      "type": "schema",
+      "source": "https://fr.vikidia.org/wiki/Washoe",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Mon Carnet Élyne — schéma original",
+      "credit": "L’interprétation du langage animal reste débattue ; aucun portrait inventé. — Schéma pédagogique original, non photographique. Source documentaire : https://fr.vikidia.org/wiki/Washoe ; CC BY-SA 3.0.",
+      "sha256": "33247f8c8a0141c60f8d850271b2a8a8d3815820f9c01f1214d45dce625048ef",
+      "pack": "v29-lot157-schemas.json"
+    },
+    {
+      "fichier": "v-invasion-de-l-ukraine-par-la-russie.webp",
+      "titre": "Invasion de l'Ukraine par la Russie",
+      "type": "schema",
+      "source": "https://mandates.un.org/mandate/A/RES/ES-11/1",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Mon Carnet Élyne — schéma original",
+      "credit": "Les populations civiles subissent les conséquences de la guerre. — Schéma pédagogique original, non photographique. Source documentaire : https://mandates.un.org/mandate/A/RES/ES-11/1 ; CC BY-SA 3.0.",
+      "sha256": "5bdb811f6a97e207b10dcbec03284ad475389ed725d4ed950c1032648d5cdcd2",
+      "pack": "v29-lot157-schemas.json"
+    },
+    {
+      "fichier": "v-abu-l-wafa.webp",
+      "titre": "Abu l-Wafa",
+      "type": "schema",
+      "source": "https://fr.vikidia.org/wiki/Abu%27l%27Wafa",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Mon Carnet Élyne — schéma original",
+      "credit": "Repère biographique et scientifique, pas un portrait inventé. — Schéma pédagogique original, non photographique. Source documentaire : https://fr.vikidia.org/wiki/Abu%27l%27Wafa ; CC BY-SA 3.0.",
+      "sha256": "82d6585b5b57ce4d9406b018ca9c4e518e8908b23a31a5ec65dd105f8cbf0dcd",
+      "pack": "v29-lot157-schemas.json"
+    },
+    {
+      "fichier": "v-armee-rouge.webp",
+      "titre": "Armée rouge",
+      "type": "schema",
+      "source": "https://fr.vikidia.org/wiki/Arm%C3%A9e_rouge",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Mon Carnet Élyne — schéma original",
+      "credit": "Repère historique général, sans représentation d’armes ou de combat. — Schéma pédagogique original, non photographique. Source documentaire : https://fr.vikidia.org/wiki/Arm%C3%A9e_rouge ; CC BY-SA 3.0.",
+      "sha256": "dec036561a09d7ee1f0cdec07bcbe0b810ede2a8df5c31c3e238700f5e6faaa8",
+      "pack": "v29-lot157-schemas.json"
+    },
+    {
+      "fichier": "v-stances-a-marquise.webp",
+      "titre": "Stances à Marquise",
+      "type": "schema",
+      "source": "https://fr.vikidia.org/wiki/Stances_%C3%A0_Marquise",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Mon Carnet Élyne — schéma original",
+      "credit": "Repères littéraires, sans reproduire le texte du poème. — Schéma pédagogique original, non photographique. Source documentaire : https://fr.vikidia.org/wiki/Stances_%C3%A0_Marquise ; CC BY-SA 3.0.",
+      "sha256": "9c19cc7f6d5672b0f8371f6908c23d44e19b3431864f2d75776e209e11e9cad5",
+      "pack": "v29-lot157-schemas.json"
+    },
+    {
+      "fichier": "v-pyramide-alimentaire.webp",
+      "titre": "Pyramide alimentaire",
+      "type": "schema",
+      "source": "https://www.one.be/fileadmin/user_upload/siteone/PRO/Brochures/dossier-pedagogique-alimentation-et-sante.pdf#page=3",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Mon Carnet Élyne — schéma original",
+      "credit": "Les modèles varient ; manger de façon variée et écouter ses sensations. — Schéma pédagogique original, non photographique. Source documentaire : https://www.one.be/fileadmin/user_upload/siteone/PRO/Brochures/dossier-pedagogique-alimentation-et-sante.pdf#page=3 ; CC BY-SA 3.0.",
+      "sha256": "29781fb44f87d77f6e89a41d2cfbdd04e8e6fa43a3bea86d6a27b692605ed9ae",
+      "pack": "v29-lot157-schemas.json"
     }
   ],
   "comparaisons": [
