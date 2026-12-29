@@ -1,0 +1,51 @@
+name: V29 lot 130 - validation documents du lot 125
+on:
+  push:
+    branches: [gpt-v29-consolidation-archives-101]
+    paths: ['.github/workflows/v29-lot130.yml']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: gpt-v29-consolidation-archives-101
+      - uses: actions/download-artifact@v4
+        with:
+          name: v29-lot125-candidats
+          run-id: 52469710408
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: candidats130
+      - run: python -m pip install pillow
+      - run: |
+          node tests-sherpa/test-v29-inventaire.cjs > avant.json
+          python outils/v29-lot130-integrer.py
+          node tests-sherpa/test-v29-inventaire.cjs > apres.json
+          node tests-sherpa/test-album-images.cjs
+          node tests-sherpa/test-livret.cjs
+          python - <<'PY'
+          import json
+          a=json.load(open('avant.json'));b=json.load(open('apres.json'))
+          p='outils/v29-lot130-audit.json';r=json.load(open(p))
+          assert b['done']==a['done']+len(r['acceptes']) and b['school']==1993 and b['livres']==a['livres']
+          assert set(a['missingV'])-set(b['missingV'])=={x['titre'] for x in r['acceptes']}
+          r.update(avant=a['done'],apres=b['done'],ajouts=len(r['acceptes']),nb_remplacements=len(r['remplacements']),restants=b['total']-b['done'])
+          open(p,'w').write(json.dumps(r,ensure_ascii=False,indent=2)+'\n')
+          print('INVENTAIRE',a['done'],b['done'])
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: v29-lot130-audit
+          path: |
+            apres.json
+            outils/v29-lot130-audit.json
+      - run: |
+          git config user.name "GPT V29"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add cartes/index.json cartes/packs/v29-lot130-documents-*.json outils/v29-lot130-audit.json
+          git commit -m "V29 lot 130 : portraits et documents historiques contrôlés et intégrés"
+          git push origin HEAD:refs/heads/gpt-v29-consolidation-archives-101
