@@ -1,0 +1,163 @@
+[
+  {
+    "fichier": "v-aldous-huxley.webp",
+    "titre": "Aldous Huxley",
+    "source": "https://commons.wikimedia.org/wiki/File:Huxley_1926.jpg",
+    "sha256": "ac64832b3046e08caaf03522956ff86d3e43e61ac32f7e36b6ea931c50c08219",
+    "caption": "Photographie d’Aldous Huxley en 1926"
+  },
+  {
+    "fichier": "v-charles-iii-de-france.webp",
+    "titre": "Charles III de France",
+    "source": "https://commons.wikimedia.org/wiki/File:Charles_III_le_Simple.jpg",
+    "sha256": "f33e1a482ebaea65a81008e83166d6e6c0aeb30c3406ae6afd66d08e5c6e93f4",
+    "caption": "Représentation historique de Charles III le Simple"
+  },
+  {
+    "fichier": "v-gabriel-ier-de-montgommery.webp",
+    "titre": "Gabriel Ier de Montgommery",
+    "source": "https://commons.wikimedia.org/wiki/File:Gabriel_I_de_Montgommery.jpg",
+    "sha256": "511fc75730c9cbeb15c48a1d09405a1e23bc221cd368591c4d93d21d59abac54",
+    "caption": "Portrait historique de Gabriel Ier de Montgommery, copie commandée en 1834"
+  },
+  {
+    "fichier": "v-john-tanner.webp",
+    "titre": "John Tanner",
+    "source": "https://commons.wikimedia.org/wiki/File:John_Tanner_narrative.jpg",
+    "sha256": "8dcd0d3d337070341a5419e1b3a36cf5dafa8a39931fe66bb8135f807b344e82",
+    "caption": "Portrait gravé de John Tanner, publié en 1830 dans le récit de ses aventures"
+  },
+  {
+    "fichier": "v-lady-montagu.webp",
+    "titre": "Lady Montagu",
+    "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Lady_Mary_Wortley_Montagu_%28by_Joseph_Highmore%29.jpg",
+    "sha256": "f9677a9b12fbee31f901c9c2fab2f3b63a547b73690dd0bd86fa4f4aea3307f3",
+    "caption": "Portrait de Lady Mary Wortley Montagu par Joseph Highmore"
+  },
+  {
+    "fichier": "v-louis-ii-de-baviere.webp",
+    "titre": "Louis II de Bavière",
+    "source": "https://commons.wikimedia.org/wiki/File:King_Ludwig_II_of_Bavaria.jpg",
+    "sha256": "0b1fe5f0dcb2d962716a0838096dbf33205315ffae4abafabc47b6867ca7ee0a",
+    "caption": "Portrait historique de Louis II de Bavière, publié en 1898"
+  },
+  {
+    "fichier": "v-louis-le-vau.webp",
+    "titre": "Louis Le Vau",
+    "source": "https://commons.wikimedia.org/wiki/File:Louis_Le_Vau_-_Dev%C3%AAche_1981_p3.jpg",
+    "sha256": "b8393e18ffb4f69bbe564e808dc609ddf5870dbfcf479df720024138f17ee587",
+    "caption": "Portrait ancien de l’architecte Louis Le Vau"
+  },
+  {
+    "fichier": "v-mademoiselle-rachel.webp",
+    "titre": "Mademoiselle Rachel",
+    "source": "https://commons.wikimedia.org/wiki/File:Rachel-F%C3%A9lix.jpg",
+    "sha256": "b493da7ee65482ad85cbd7f8bae1fbabe91045fdafc241709f2d7efd1d0dc734",
+    "caption": "Rachel Félix en costume de Chimène, estampe historique"
+  },
+  {
+    "fichier": "v-manfred-von-richthofen.webp",
+    "titre": "Manfred von Richthofen",
+    "source": "https://commons.wikimedia.org/wiki/File:Manfred_von_Richthofen.jpg",
+    "sha256": "6474484d3dfcc7abb4d4cd0c0db8669a0bd00c70e14c8655c449009190201545",
+    "caption": "Photographie d’archive de Manfred von Richthofen"
+  },
+  {
+    "fichier": "v-marguerite-durand.webp",
+    "titre": "Marguerite Durand",
+    "source": "https://commons.wikimedia.org/wiki/File:Marguerite_Durand.jpg",
+    "sha256": "d8395e2bde9d5e992b13dc3dab75bc5bf42ad4dad5b23e4cca2a1a1a2457db0d",
+    "caption": "Photographie de Marguerite Durand, 1910, Library of Congress (Bain, aucune restriction connue)"
+  },
+  {
+    "fichier": "v-matthias-du-saint-empire.webp",
+    "titre": "Matthias du Saint-Empire",
+    "source": "https://commons.wikimedia.org/wiki/File:Matthias%2C_Holy_Roman_Emperor.jpg",
+    "sha256": "e0facaa72c289aa4202823f6fcfa7183e599bd30af1ea58d643dd82a94f19760",
+    "caption": "Portrait peint de Matthias du Saint-Empire"
+  },
+  {
+    "fichier": "v-michael-collins.webp",
+    "titre": "Michael Collins",
+    "source": "https://commons.wikimedia.org/wiki/File:Michael_Collins_Commander-in-Chief_of_the_Irish_National_Forces.jpg",
+    "sha256": "c80ae09f506b548f8d8f93c15b7df15b5cf17a8afd66c7a954cd572e91816727",
+    "caption": "Photographie historique de Michael Collins"
+  },
+  {
+    "fichier": "v-nefertari.webp",
+    "titre": "Néfertari",
+    "source": "https://commons.wikimedia.org/wiki/File:QV66_Nefertari.jpg",
+    "sha256": "862fdc816d1c74909ac817adb9ee1942b793206075788448b13546ab999e222d",
+    "caption": "Peintures et piliers de la tombe de la reine Néfertari"
+  },
+  {
+    "fichier": "v-otton-ier-du-saint-empire.webp",
+    "titre": "Otton Ier du Saint-Empire",
+    "source": "https://commons.wikimedia.org/wiki/File:Otto_I%2C_Holy_Roman_Emperor.jpg",
+    "sha256": "5d187b39473b13d0b78b4303fe3ab55536625512e5435456399481a7de725ab1",
+    "caption": "Représentation historique de l’empereur Otton Ier"
+  },
+  {
+    "fichier": "v-paul-dukas.webp",
+    "titre": "Paul Dukas",
+    "source": "https://commons.wikimedia.org/wiki/File:Kaufmann-Dukas.jpg",
+    "sha256": "d732e04e70e7841057e360b9b4b91154ca4f7d85c77c7546a3b2c123c2b0f0cc",
+    "caption": "Portrait du compositeur Paul Dukas"
+  },
+  {
+    "fichier": "v-snefrou.webp",
+    "titre": "Snéfrou",
+    "source": "https://commons.wikimedia.org/wiki/File:Sneferu_at_GEM_%2854980316854%29.jpg",
+    "sha256": "b177f9f78cf7dd842ea97b534dafe535737e01b95d62caefbed2019dff33ca3a",
+    "caption": "Photographie d’une sculpture attribuée à Snéfrou au Grand Musée égyptien"
+  },
+  {
+    "fichier": "v-sun-yat-sen.webp",
+    "titre": "Sun Yat-sen",
+    "source": "https://commons.wikimedia.org/wiki/File:Sun_Yat-sen_1924_Guangzhou.jpg",
+    "sha256": "b7f3720710e51ba277be32aff9dd68ffdfcbef857bbb993dfc8aff981f456958",
+    "caption": "Photographie de Sun Yat-sen à Canton, 1924"
+  },
+  {
+    "fichier": "v-titus.webp",
+    "titre": "Titus",
+    "source": "https://commons.wikimedia.org/wiki/File:Titus_%28Capitoline_Museums%29.jpg",
+    "sha256": "669447bdfd9a081af63c93aaf01adb7ea6145ca40671ddc53c8eee85bc78606f",
+    "caption": "Buste antique de l’empereur Titus, musées du Capitole"
+  },
+  {
+    "fichier": "v-victor-vasarely.webp",
+    "titre": "Victor Vasarely",
+    "source": "https://commons.wikimedia.org/wiki/File:Victor_Vasarely.jpg",
+    "sha256": "c99e4b7a3aa7719e72d6a793e9dbbaa6413651c2ec5ac058b29d806b65e68380",
+    "caption": "Portrait photographique ancien de Victor Vasarely, vers 1930, auteur inconnu, PD-France"
+  },
+  {
+    "fichier": "v-virginia-woolf.webp",
+    "titre": "Virginia Woolf",
+    "source": "https://commons.wikimedia.org/wiki/File:Woolf_by_Beresford.jpg",
+    "sha256": "ce5bac30454c338509c9f1e161065ae4eac1723ac0e55dd12649789dbcf42160",
+    "caption": "Portrait de Virginia Woolf par George Charles Beresford"
+  },
+  {
+    "fichier": "v-willem-de-kooning.webp",
+    "titre": "Willem de Kooning",
+    "source": "https://commons.wikimedia.org/wiki/File:Willem_de_Kooning_%281968%29.jpg",
+    "sha256": "55568ab88b08d06668ccd845b5cf75313df2c073767ace070cf8ed278f8e3d68",
+    "caption": "Willem de Kooning, remise du Prix Talens en 1968"
+  },
+  {
+    "fichier": "v-marguerite-de-navarre.webp",
+    "titre": "Marguerite de Navarre",
+    "source": "https://commons.wikimedia.org/wiki/File:Portrait_de_Marguerite_de_Navarre%2C_attribu%C3%A9_%C3%A0_Fran%C3%A7ois_Clouet%2C_mus%C3%A9e_Cond%C3%A9_%28cropped%29.jpg",
+    "sha256": "d87cfc2a3deae2c42b0c30538dc68654e5e05a34aaf0db3376f504ebf30b6b40",
+    "caption": "Portrait de Marguerite de Navarre attribué à François Clouet, musée Condé"
+  },
+  {
+    "fichier": "v-benito-mussolini.webp",
+    "titre": "Benito Mussolini",
+    "source": "https://commons.wikimedia.org/wiki/File:Benito_Mussolini_LCCN2014717611.jpg",
+    "sha256": "afb373e4673999eeea151655f4eeeea7efdebf43ec41469e7320244fb56446a9",
+    "caption": "Photographie historique de Benito Mussolini, Library of Congress"
+  }
+]
