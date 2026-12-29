@@ -1,0 +1,523 @@
+[
+  {
+    "titre": "Bataille d'El Alamein",
+    "sub": "Un tournant de la Seconde Guerre mondiale en Afrique",
+    "mode": "flow",
+    "nodes": [
+      [
+        "Contexte",
+        "Guerre en Afrique du Nord"
+      ],
+      [
+        "El Alamein",
+        "Conflit en Égypte en 1942"
+      ],
+      [
+        "Conséquence",
+        "Recul des forces de l’Axe en Afrique"
+      ]
+    ],
+    "note": "Cette bataille contribue à la victoire des Alliés en Afrique du Nord.",
+    "source": "https://fr.vikidia.org/wiki/Bataille_d%27El-Alamein"
+  },
+  {
+    "titre": "Bataille de Cos (262-261 av. J.-C)",
+    "sub": "Un conflit naval de l’époque hellénistique",
+    "mode": "compare",
+    "nodes": [
+      [
+        "Antigonides",
+        "Royaume de Macédoine"
+      ],
+      [
+        "Lagides",
+        "Royaume d’Égypte"
+      ]
+    ],
+    "note": "Victoire antigonide ; date discutée par les historiens.",
+    "source": "https://fr.vikidia.org/wiki/Bataille_de_Cos",
+    "titreCourt": "Bataille de Cos"
+  },
+  {
+    "titre": "Bataille du delta du Nil (1180 av. J.-C)",
+    "sub": "Un épisode de l’histoire de l’Égypte ancienne",
+    "mode": "compare",
+    "nodes": [
+      [
+        "Égypte",
+        "Règne de Ramsès III"
+      ],
+      [
+        "Peuples de la mer",
+        "Groupes d’origine discutée"
+      ]
+    ],
+    "note": "Vers la fin de l’âge du bronze ; chronologie antique approximative.",
+    "source": "https://fr.vikidia.org/wiki/Bataille_du_delta_du_Nil_%281180_av._J.-C%29",
+    "titreCourt": "Bataille du delta du Nil"
+  },
+  {
+    "titre": "Bataille du golfe de Leyte",
+    "sub": "Un conflit de la guerre du Pacifique",
+    "mode": "flow",
+    "nodes": [
+      [
+        "Contexte",
+        "Seconde Guerre mondiale"
+      ],
+      [
+        "Leyte",
+        "Bataille navale près des Philippines"
+      ],
+      [
+        "Conséquence",
+        "Affaiblissement de la marine japonaise"
+      ]
+    ],
+    "note": "La bataille s’inscrit dans la guerre du Pacifique en 1944.",
+    "source": "https://fr.vikidia.org/wiki/Bataille_du_golfe_de_Leyte"
+  },
+  {
+    "titre": "Gerboise bleue",
+    "sub": "Premier essai nucléaire français",
+    "mode": "flow",
+    "nodes": [
+      [
+        "Contexte",
+        "Guerre froide"
+      ],
+      [
+        "1960",
+        "Essai nucléaire en Algérie"
+      ],
+      [
+        "Mémoire",
+        "Conséquences humaines et environnementales"
+      ]
+    ],
+    "note": "Les essais nucléaires posent des questions de santé et d’environnement.",
+    "source": "https://fr.vikidia.org/wiki/Gerboise_bleue"
+  },
+  {
+    "titre": "Bébé romain",
+    "sub": "La petite enfance dans la Rome antique",
+    "mode": "fork",
+    "nodes": [
+      [
+        "Enfance romaine",
+        "Une société très différente"
+      ],
+      [
+        "Famille",
+        "Autorité du chef de famille"
+      ],
+      [
+        "Soins",
+        "Mère ou nourrice"
+      ],
+      [
+        "Éducation",
+        "Rôles sociaux différenciés"
+      ]
+    ],
+    "note": "Les droits de l’enfant ont profondément évolué depuis l’Antiquité.",
+    "source": "https://fr.vikidia.org/wiki/Jeune_enfant_romain"
+  },
+  {
+    "titre": "Flamen Dialis",
+    "sub": "Un prêtre de la religion romaine antique",
+    "mode": "fork",
+    "nodes": [
+      [
+        "Flamen Dialis",
+        "Prêtre de Jupiter"
+      ],
+      [
+        "Cultes",
+        "Cérémonies religieuses"
+      ],
+      [
+        "Fêtes",
+        "Participation aux fêtes officielles"
+      ],
+      [
+        "Règles",
+        "Obligations rituelles"
+      ]
+    ],
+    "note": "Il s’agit d’une fonction religieuse de la Rome antique.",
+    "source": "https://fr.vikidia.org/wiki/Flamen_Dialis"
+  },
+  {
+    "titre": "Marine de guerre romaine",
+    "sub": "Les forces navales de Rome dans l’Antiquité",
+    "mode": "time",
+    "nodes": [
+      [
+        "IIIe s. av. J.-C.",
+        "Développement",
+        "Conflits avec les puissances maritimes"
+      ],
+      [
+        "République",
+        "Méditerranée",
+        "Rome étend son contrôle"
+      ],
+      [
+        "Empire",
+        "Flottes",
+        "Surveillance des espaces maritimes"
+      ]
+    ],
+    "note": "La marine contribue à l’histoire de la Méditerranée romaine.",
+    "source": "https://fr.vikidia.org/wiki/Marine_de_guerre_romaine"
+  },
+  {
+    "titre": "Milice française",
+    "sub": "Une organisation collaborationniste du régime de Vichy",
+    "mode": "flow",
+    "nodes": [
+      [
+        "1943",
+        "Organisation créée par Vichy"
+      ],
+      [
+        "Persécutions",
+        "Répression des Juifs et résistants"
+      ],
+      [
+        "Après-guerre",
+        "Dissolution et poursuites judiciaires"
+      ]
+    ],
+    "note": "La collaboration et les persécutions sont étudiées pour transmettre leur mémoire.",
+    "source": "https://fr.vikidia.org/wiki/Milice_fran%C3%A7aise"
+  },
+  {
+    "titre": "Offensive à outrance",
+    "sub": "Une doctrine militaire historique, aujourd'hui étudiée",
+    "mode": "flow",
+    "nodes": [
+      [
+        "Avant 1914",
+        "Doctrine militaire française"
+      ],
+      [
+        "1914–1918",
+        "Confrontation à la guerre industrielle"
+      ],
+      [
+        "Enseignement",
+        "Remise en question face aux pertes"
+      ]
+    ],
+    "note": "Ce repère historique ne décrit pas de méthode de combat.",
+    "source": "https://fr.vikidia.org/wiki/Offensive_%C3%A0_outrance"
+  },
+  {
+    "titre": "Opération Barkhane",
+    "sub": "Une opération militaire française au Sahel",
+    "mode": "flow",
+    "nodes": [
+      [
+        "Contexte",
+        "Crises de sécurité au Sahel"
+      ],
+      [
+        "Barkhane",
+        "Opération française de 2014 à 2022"
+      ],
+      [
+        "Enjeux",
+        "Sécurité et relations avec les États de la région"
+      ]
+    ],
+    "note": "Ce schéma reste un repère historique général.",
+    "source": "https://fr.vikidia.org/wiki/Op%C3%A9ration_Barkhane"
+  },
+  {
+    "titre": "Torpillage du Lusitania",
+    "sub": "Une tragédie maritime de la Première Guerre mondiale",
+    "mode": "flow",
+    "nodes": [
+      [
+        "Contexte",
+        "Guerre et navigation civile"
+      ],
+      [
+        "Tragédie",
+        "Naufrage d’un paquebot britannique"
+      ],
+      [
+        "Conséquence",
+        "Indignation et tensions diplomatiques"
+      ]
+    ],
+    "note": "La mémoire des victimes civiles demeure essentielle.",
+    "source": "https://fr.vikidia.org/wiki/Torpillage_du_Lusitania"
+  },
+  {
+    "titre": "Eldorado (mythe)",
+    "sub": "La légende d'une cité riche en or",
+    "mode": "flow",
+    "nodes": [
+      [
+        "Origines",
+        "Récits liés à l’Amérique du Sud"
+      ],
+      [
+        "Légende",
+        "Cité merveilleuse et richesses"
+      ],
+      [
+        "Histoire",
+        "Expéditions motivées par la quête d’or"
+      ]
+    ],
+    "note": "L’Eldorado est un mythe, pas une cité dont l’existence est prouvée.",
+    "source": "https://fr.vikidia.org/wiki/Mythe_de_l%27Eldorado"
+  },
+  {
+    "titre": "Enfers des Grecs",
+    "sub": "Les lieux du monde des morts dans les récits antiques",
+    "mode": "fork",
+    "nodes": [
+      [
+        "Enfers",
+        "Royaume mythologique des morts"
+      ],
+      [
+        "Élysée",
+        "Séjour heureux selon certains récits"
+      ],
+      [
+        "Tartare",
+        "Lieu profond de châtiment"
+      ],
+      [
+        "Autres lieux",
+        "Séjours des âmes selon les traditions"
+      ]
+    ],
+    "note": "Les représentations varient selon les auteurs grecs anciens.",
+    "source": "https://fr.vikidia.org/wiki/Enfers_des_Grecs"
+  },
+  {
+    "titre": "Érèbe",
+    "sub": "Les ténèbres dans la mythologie grecque",
+    "mode": "compare",
+    "nodes": [
+      [
+        "Érèbe",
+        "Personnification des ténèbres"
+      ],
+      [
+        "Nyx",
+        "Personnification de la nuit"
+      ]
+    ],
+    "note": "Dans certains récits grecs, Érèbe et Nyx sont issus du Chaos.",
+    "source": "https://fr.vikidia.org/wiki/%C3%89r%C3%A8be"
+  },
+  {
+    "titre": "Tartare (mythologie grecque)",
+    "sub": "Un lieu du monde souterrain mythologique",
+    "mode": "flow",
+    "nodes": [
+      [
+        "Mythologie",
+        "Récits grecs anciens"
+      ],
+      [
+        "Tartare",
+        "Profondeurs des Enfers"
+      ],
+      [
+        "Récits",
+        "Châtiment de figures mythiques"
+      ]
+    ],
+    "note": "Le Tartare est un lieu imaginaire des récits antiques.",
+    "source": "https://fr.vikidia.org/wiki/Tartare_%28mythologie_grecque%29"
+  },
+  {
+    "titre": "Gavage des canards et des oies",
+    "sub": "Une pratique agricole discutée pour le bien-être animal",
+    "mode": "fork",
+    "nodes": [
+      [
+        "Gavage",
+        "Alimentation forcée de certains oiseaux"
+      ],
+      [
+        "Animaux",
+        "Canards et oies"
+      ],
+      [
+        "Production",
+        "Foie gras"
+      ],
+      [
+        "Débat",
+        "Bien-être des animaux"
+      ]
+    ],
+    "note": "Il s’agit d’une explication, pas d’un mode d’emploi.",
+    "source": "https://fr.vikidia.org/wiki/Gavage_des_canards_et_des_oies"
+  },
+  {
+    "titre": "Pléiade",
+    "sub": "Un groupe de poètes français de la Renaissance",
+    "mode": "fork",
+    "nodes": [
+      [
+        "Pléiade",
+        "France, XVIe siècle"
+      ],
+      [
+        "Poètes",
+        "Dont Ronsard et Du Bellay"
+      ],
+      [
+        "Inspiration",
+        "Littératures grecque et latine"
+      ],
+      [
+        "Projet",
+        "Valoriser la langue française"
+      ]
+    ],
+    "note": "La Pléiade contribue au développement de la poésie française.",
+    "source": "https://fr.vikidia.org/wiki/Pl%C3%A9iade"
+  },
+  {
+    "titre": "Naufragés d'Ata",
+    "sub": "Une histoire de survie et d’entraide dans le Pacifique",
+    "mode": "flow",
+    "nodes": [
+      [
+        "1965",
+        "Six adolescents tongiens"
+      ],
+      [
+        "Île d’Ata",
+        "Vie collective sur une île isolée"
+      ],
+      [
+        "1966",
+        "Sauvetage et retour"
+      ]
+    ],
+    "note": "Leur histoire est connue pour la coopération du groupe.",
+    "source": "https://fr.vikidia.org/wiki/Naufrag%C3%A9s_d%27Ata"
+  },
+  {
+    "titre": "Introduction du lapin en Australie",
+    "sub": "Un exemple d’espèce introduite devenue envahissante",
+    "mode": "flow",
+    "nodes": [
+      [
+        "Introduction",
+        "Des lapins sont importés au XIXe siècle"
+      ],
+      [
+        "Expansion",
+        "Plusieurs populations se développent"
+      ],
+      [
+        "Écosystèmes",
+        "Pression sur la végétation et la faune"
+      ]
+    ],
+    "note": "L’introduction d’une espèce peut déséquilibrer un écosystème.",
+    "source": "https://fr.vikidia.org/wiki/Introduction_du_lapin_en_Australie"
+  },
+  {
+    "titre": "Limitation des naissances",
+    "sub": "Des politiques démographiques et leurs enjeux humains",
+    "mode": "compare",
+    "nodes": [
+      [
+        "Politique démographique",
+        "Mesures proposées par les États"
+      ],
+      [
+        "Droits individuels",
+        "Liberté de décision et consentement"
+      ]
+    ],
+    "note": "Les décisions de santé et de famille doivent respecter les droits de chacun.",
+    "source": "https://fr.vikidia.org/wiki/Contr%C3%B4le_des_naissances"
+  },
+  {
+    "titre": "Nouvelles méthodes de reproduction",
+    "sub": "L’assistance médicale à la procréation (AMP)",
+    "mode": "fork",
+    "nodes": [
+      [
+        "AMP",
+        "Aide médicale à la conception"
+      ],
+      [
+        "Équipe soignante",
+        "Évaluation et accompagnement"
+      ],
+      [
+        "Techniques",
+        "Insémination ou fécondation in vitro"
+      ],
+      [
+        "Consentement",
+        "Choix informés des personnes"
+      ]
+    ],
+    "note": "La prise en charge médicale dépend de chaque situation.",
+    "source": "https://www.ameli.fr/assure/remboursements/rembourse/assistance-medicale-la-procreation-amp/prise-en-charge-de-l-assistance-medicale-la-procreation-amp"
+  },
+  {
+    "titre": "Référendums de 2022 en Ukraine occupée",
+    "sub": "Des consultations non reconnues comme légitimes par l’ONU",
+    "mode": "flow",
+    "nodes": [
+      [
+        "Contexte",
+        "Occupation de territoires ukrainiens"
+      ],
+      [
+        "2022",
+        "Référendums organisés par la Russie"
+      ],
+      [
+        "ONU",
+        "Rejet des annexions illégales"
+      ]
+    ],
+    "note": "L’ONU réaffirme la souveraineté et l’intégrité territoriale de l’Ukraine.",
+    "source": "https://digitallibrary.un.org/record/3990673/files/A_RES_ES-11_4-EN.pdf#page=2",
+    "titreCourt": "Référendums en Ukraine occupée (2022)"
+  },
+  {
+    "titre": "Troisième Reich",
+    "sub": "Le régime dictatorial nazi en Allemagne",
+    "mode": "time",
+    "nodes": [
+      [
+        "1933",
+        "Dictature",
+        "Fin des libertés démocratiques"
+      ],
+      [
+        "1933–1945",
+        "Persécutions",
+        "Racisme d’État, Shoah et guerre"
+      ],
+      [
+        "1945",
+        "Fin du régime",
+        "Défaite de l’Allemagne nazie"
+      ]
+    ],
+    "note": "Mémoire des victimes et transmission des valeurs démocratiques.",
+    "source": "https://encyclopedia.ushmm.org/content/fr/article/third-reich-abridged-article"
+  }
+]
