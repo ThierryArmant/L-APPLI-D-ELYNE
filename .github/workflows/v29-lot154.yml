@@ -1,0 +1,50 @@
+name: V29 lot 154 — planches faune
+on:
+  push:
+    branches: [gpt-v29-consolidation-archives-101]
+    paths: ['.github/workflows/v29-lot154.yml']
+permissions:
+  contents: write
+concurrency:
+  group: v29-lot154
+  cancel-in-progress: false
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -m pip install pillow
+      - run: |
+          node tests-sherpa/test-v29-inventaire.cjs > avant.json
+          node - <<'JS'
+          const fs=require('fs');const src=fs.readFileSync('stitch-knowledge.js','utf8');
+          const A=new Function(src+'\nreturn liloAlbum')();
+          let m=JSON.parse(fs.readFileSync('avant.json')).missingV;
+          fs.writeFileSync('cles154.json',JSON.stringify(Object.fromEntries(m.map(t=>[t,'v-'+A.slug(t)+'.webp']))));
+          JS
+          python outils/v29-lot154-faunes.py
+          node tests-sherpa/test-v29-inventaire.cjs > apres.json
+          node tests-sherpa/test-album-images.cjs
+          node tests-sherpa/test-livret.cjs
+          python - <<'PY'
+          import json
+          a=json.load(open('avant.json')); b=json.load(open('apres.json'))
+          p='outils/v29-lot154-audit.json'; r=json.load(open(p))
+          assert b['done']==a['done']+r['ajouts'] and b['school']==1993 and b['livres']==a['livres']
+          assert set(a['missingV'])-set(b['missingV'])==set(r['acceptes'])
+          r.update(avant=a['done'],apres=b['done'],restants=b['total']-b['done'])
+          open(p,'w').write(json.dumps(r,ensure_ascii=False,indent=2)+'\n')
+          print(r)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: v29-lot154-audit
+          path: |
+            apres.json
+            outils/v29-lot154-audit.json
+      - run: |
+          git config user.name "GPT V29"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add cartes/index.json cartes/packs/v29-lot154-faunes.json outils/v29-lot154-audit.json
+          git commit -m "V29 lot 154 : planches photographiques, audit réussi"
+          git push origin HEAD:refs/heads/gpt-v29-consolidation-archives-101
