@@ -1,0 +1,86 @@
+[
+  {
+    "fichier": "v-frederiksborg.webp",
+    "titre": "Frederiksborg",
+    "source": "https://commons.wikimedia.org/wiki/File:Frederiksborghest.jpg",
+    "sha256": "fb5d2d0b5cdce174a33c2a5ecedb9d1e86a6adea7857993333c9889f25a9993e",
+    "caption": "Cheval de race Frederiksborg (Danemark)"
+  },
+  {
+    "fichier": "v-chateaux-royaux-de-louis-ii-de-baviere.webp",
+    "titre": "Châteaux royaux de Louis II de Bavière",
+    "source": "https://commons.wikimedia.org/wiki/File:Neuschwanstein_Castle_frontal_view.jpg",
+    "sha256": "bad53758768b75b38d7b2edded446748a752529a19356c0f9a2fe2d0cc8014a0",
+    "caption": "Château de Neuschwanstein, construit pour Louis II de Bavière"
+  },
+  {
+    "fichier": "v-frison-oriental.webp",
+    "titre": "Frison oriental",
+    "source": "https://commons.wikimedia.org/wiki/File:Ostfriesisches_Pferd.JPG",
+    "sha256": "cbe3d417677a1321debeeb60586c1c54682efa370f04fc10157b14537eafca2b",
+    "caption": "Cheval Frison oriental (Alt-Oldenburger)"
+  },
+  {
+    "fichier": "v-golfe-saronique.webp",
+    "titre": "Golfe Saronique",
+    "source": "https://commons.wikimedia.org/wiki/File:Saronic_Gulf_satellite_picture.jpg",
+    "sha256": "2535b3e9c55cd931dac7ad7b58087e90879c690f41bd2207fbf2fb91a5a2b068",
+    "caption": "Image satellite du golfe Saronique, Grèce"
+  },
+  {
+    "fichier": "v-depression-betique.webp",
+    "titre": "Dépression bétique",
+    "source": "https://commons.wikimedia.org/wiki/File:Sevilla_%28provincia%29_1994_02.jpg",
+    "sha256": "83bf9df8bbf36e1d0ffb65b115bbb7da6036a5b282c6a99c8f0c00b0e4b0ed57",
+    "caption": "Plaine cultivée du Guadalquivir, dépression bétique, province de Séville"
+  },
+  {
+    "fichier": "v-plateaux-departement-du-congo.webp",
+    "titre": "Plateaux (département du Congo)",
+    "source": "https://commons.wikimedia.org/wiki/File:Paysage_%28Plateaux%29.JPG",
+    "sha256": "a4fc084ffb866e87534fe328d865154633d010368f0ed341e6bc6083e82d9c21",
+    "caption": "Paysage du département des Plateaux, République du Congo"
+  },
+  {
+    "fichier": "v-plessisville.webp",
+    "titre": "Plessisville",
+    "source": "https://commons.wikimedia.org/wiki/File:Centre-ville_de_Plessisville.jpg",
+    "sha256": "5c6999a12f2289ac03dcabe10112f1f4a03bb0e787bf54d0f47ca94972231e62",
+    "caption": "Rue Saint-Calixte au centre de Plessisville, Québec"
+  },
+  {
+    "fichier": "v-bibliotheque-publique-de-los-angeles.webp",
+    "titre": "Bibliothèque publique de Los Angeles",
+    "source": "https://commons.wikimedia.org/wiki/File:Los_Angeles_Central_Library_%287512055540%29.jpg",
+    "sha256": "8a8b2f87e5b4c3e2c0f9d839f15ceb97569c2b30ae54c377e4663dc566a6d921",
+    "caption": "Bibliothèque centrale de Los Angeles"
+  },
+  {
+    "fichier": "v-mobilier-urbain-de-paris.webp",
+    "titre": "Mobilier urbain de Paris",
+    "source": "https://commons.wikimedia.org/wiki/File:Fontaine_Wallace_et_banc_Davioud_place_L%C3%A9vis_Paris.jpg",
+    "sha256": "7d4561ec079755acc1db5dbd21d04ab0b9fb13c194831b00e8227086379efb7c",
+    "caption": "Fontaine Wallace, place Lévis à Paris"
+  },
+  {
+    "fichier": "v-volgograd.webp",
+    "titre": "Volgograd",
+    "source": "https://commons.wikimedia.org/wiki/File:Volgograd_city_center_-_panoramio.jpg",
+    "sha256": "718f87bbaa4f5770f09bb8189263ecd80bf24670aade001ab81e8b946ae0f7f7",
+    "caption": "Centre-ville de Volgograd sous la neige"
+  },
+  {
+    "fichier": "v-walk-of-fame.webp",
+    "titre": "Walk of Fame",
+    "source": "https://commons.wikimedia.org/wiki/File:Hollywood_Walk_of_Fame%2C_Hollywood%2C_California.jpg",
+    "sha256": "3057e9a781bd8e6b12a9d04f91c2115e1e68521d91e6172dd3d2bc8fa6e664c4",
+    "caption": "Étoiles du Hollywood Walk of Fame dans le trottoir"
+  },
+  {
+    "fichier": "v-tresor-de-toutankhamon.webp",
+    "titre": "Trésor de Toutânkhamon",
+    "source": "https://commons.wikimedia.org/wiki/File:The_golden_mask_of_Pharaoh_Tutankhamun.jpg",
+    "sha256": "01e64ef7d060f0813f367257e5c0c637c473bd916c2d9dec52f8fe2a396fe518",
+    "caption": "Vue arrière du masque funéraire en or de Toutânkhamon, Grand Musée égyptien"
+  }
+]
