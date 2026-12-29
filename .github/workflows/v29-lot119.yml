@@ -1,0 +1,73 @@
+name: V29 lot 119 - validation documents 117 et 118
+on:
+  push:
+    branches: [gpt-v29-consolidation-archives-101]
+    paths: ['.github/workflows/v29-lot119.yml']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: gpt-v29-consolidation-archives-101
+      - uses: actions/download-artifact@v4
+        with:
+          name: v29-lot117-candidats
+          run-id: 52407131860
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: candidats117
+      - uses: actions/download-artifact@v4
+        with:
+          name: v29-lot118-candidats
+          run-id: 52407400714
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: candidats118
+      - run: python -m pip install pillow
+      - run: |
+          mkdir candidats119
+          python - <<'PY'
+          import json,shutil
+          from pathlib import Path
+          approved=json.load(open('outils/v29-lot119-approuves.json'))
+          out=Path('candidats119'); rows=[]
+          for lot in (117,118):
+              p=Path(f'candidats{lot}')
+              rs=json.load(open(p/'records.json'))
+              for r in rs:
+                  if any(a['lot']==lot and a['fichier']==r['fichier'] and a['sha256']==r['sha256'] for a in approved):
+                      shutil.copyfile(p/r['fichier'],out/r['fichier'])
+                      rows.append(r)
+          assert len(rows)==len(approved)
+          (out/'records.json').write_text(json.dumps(rows,ensure_ascii=False))
+          PY
+          node tests-sherpa/test-v29-inventaire.cjs > avant.json
+          python outils/v29-lot119-integrer.py
+          node tests-sherpa/test-v29-inventaire.cjs > apres.json
+          node tests-sherpa/test-album-images.cjs
+          node tests-sherpa/test-livret.cjs
+          python - <<'PY'
+          import json
+          a=json.load(open('avant.json'));b=json.load(open('apres.json'))
+          p='outils/v29-lot119-audit.json';r=json.load(open(p))
+          assert b['done']==a['done']+len(r['acceptes']) and b['school']==1993 and b['livres']==a['livres']
+          assert set(a['missingV'])-set(b['missingV'])=={x['titre'] for x in r['acceptes']}
+          r.update(avant=a['done'],apres=b['done'],ajouts=len(r['acceptes']),nb_remplacements=len(r['remplacements']),restants=b['total']-b['done'])
+          open(p,'w').write(json.dumps(r,ensure_ascii=False,indent=2)+'\n')
+          print('INVENTAIRE',a['done'],b['done'])
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: v29-lot119-audit
+          path: |
+            apres.json
+            outils/v29-lot119-audit.json
+      - run: |
+          git config user.name "GPT V29"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add cartes/index.json cartes/packs/v29-lot119-documents-*.json outils/v29-lot119-audit.json
+          git commit -m "V29 lot 119 : documents 117 et 118 contrôlés et intégrés"
+          git push origin HEAD:refs/heads/gpt-v29-consolidation-archives-101
