@@ -15,7 +15,7 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {nom: examen-2, mode: choix, temp: '0.25', dialogues: outils/ministral/examen-2.json}
+          - {nom: examen-5, mode: choix, temp: '0.25', dialogues: outils/ministral/examen-5.json}
           - {nom: examen-3, mode: choix, temp: '0.25', dialogues: outils/ministral/examen-3.json}
           - {nom: examen-4, mode: choix, temp: '0.25', dialogues: outils/ministral/examen-4.json}
     steps:

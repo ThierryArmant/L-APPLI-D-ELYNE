@@ -86,6 +86,8 @@ const liloConversation=(()=>{
   if(!best||!sujet||best.id===sujet.id)return best||sujet;
   if(/^(?:moi|je|j) /.test(q)&&!NOUVEAU.test(q))return sujet;
   if(NOUVEAU.test(q))return best;
+  // « Il est mort en France ? » : « il » est le sujet en cours, même si une fiche s'appelle « Mort pour la France ».
+  if(/^(?:(?:et|mais|alors|est ce qu|pourquoi|comment|quand|ou|combien) )*(?:il|elle|ils|elles) (?!y |existe|faut|pleut|neige)/.test(q)&&!/\b(?:les?|la|l|une?) [a-z0-9]+(?: [a-z0-9]+)? (?:il|elle)s? /.test(q))return sujet;
   // Avec « elle », « il » ou « ses », on parle encore du même sujet, sauf si l'enfant donne un nom complet.
   if(PRONOM.test(q)&&n<2)return sujet;
   if(mots((sujet.recit||sujet.rule)+' '+(sujet.alias||'')).includes(mots(best.title)[0])&&n<2)return sujet;
@@ -168,7 +170,9 @@ const liloConversation=(()=>{
    if(sujet&&plus&&x.card.id!==sujet.id&&!mots(x.card.title).some(w=>T.has(w)||SUPER.test(w)))return;
    const W=new Set(mots(t)),Z=new Set(x.part>=0?mots(morceaux(x.card,x.part).titre):[]);let n=0;for(const [w,p] of Q)if(W.has(w)||Z.has(w))n+=T.has(w)?p*.35:p;
    out.push({card:x.card,part:x.part,i,t,mots:n,note:n+x.score/top*.8+(x.card.id===sujet?.id?.35:0)+(x.part>=memoire.courantes(x.card)&&x.part>=0?.3:0)})})}
-  return out.sort((a,b)=>b.note-a.note).slice(0,max);
+  // La fiche du sujet répond aussi bien : pas besoin d'aller chercher ailleurs (« le sang est bleu ? » n'appelle pas la pieuvre).
+  const propre=sujet?Math.max(0,...out.filter(x=>x.card.id===sujet.id).map(x=>x.mots)):0;
+  return out.filter(x=>!propre||x.card.id===sujet.id||x.mots>propre||propre<1).sort((a,b)=>b.note-a.note).slice(0,max);
  }
  const QUESTION=/\?\s*$|^(?:(?:et|mais|alors|bon|dis|lilo|ok|ah|oh) )*(?:est ce|pourquoi|comment|combien|quand|quels?|quelles?|qui|que|quoi|ou|lequel|laquelle|lesquels|c est quoi|c est qui|c est (?:quand|ou|combien|lequel|laquelle|vrai)|qu|il y a|y a|on peut|on pourrait|tu (?:sais|connais|crois)|je me demande|ca (?:existe|sert|veut|fait|peut)|dis moi)\b|\b(?:quoi|comment|combien|pourquoi|qui|quand|non|hein)\s*$/;
  // Formules : aucune n'affirme quoi que ce soit sur le sujet.
@@ -198,7 +202,7 @@ const liloConversation=(()=>{
   return {ok:!reste.length,reste};
  }
  // « 3, 1 » → les phrases 3 et 1, chacune avec ce qu'il faut pour la comprendre.
- function numeros(texte,n){const L=String(texte||'').trim().split('\n')[0];if(!/^[\s\d,;.et)-]+$/i.test(L))return null;const N=[...new Set((L.match(/\d+/g)||[]).map(Number))];if(!N.length||N.some(x=>x>n))return null;return N.filter(x=>x>0).slice(0,3)}
+ function numeros(texte,n){const L=String(texte||'').trim().split('\n')[0];if(!/^[\s\d,;.et)-]+$/i.test(L))return null;const N=[...new Set((L.match(/\d+/g)||[]).map(Number))];if(!N.length||N.every(x=>x>n))return null;return N.filter(x=>x>0&&x<=n).slice(0,3)}
  function compose(k,choisies,{dits=[],sujet=null}={}){
   // Jamais deux fiches différentes dans une même réponse : juxtaposées, deux phrases vraies peuvent tromper.
   const nomme=c=>sujet&&(c.card.id===sujet.id||mots(c.card.title).length&&mots(c.card.title).every(w=>mots(sujet.title).includes(w)));
@@ -215,7 +219,7 @@ const liloConversation=(()=>{
  }
  function pisteDe(sujet,dits){if(!sujet)return null;const dit=plat(dits.join(' ')),L=memoire.longs(sujet);for(let n=0;n<memoire.courantes(sujet);n++){const p=plat(L[n][1]).slice(0,50);if(!dit.includes(p)&&!dit.includes(plat(L[n][0])+' '))return {card:sujet,part:n,titre:L[n][0]}}return null}
  // Choix sans modèle : seulement si la phrase reprend vraiment les mots de la question.
- function choixDirect(C0,text,sujet,refus=false){const n=mots(text).length,T=sujet?themeDe(sujet).filter(w=>!VAGUES.has(w)):[],C=C0.filter(x=>x.card.id===sujet?.id||couvre(x.card,mots(text))||T.length&&x.mots>=2&&T.every(w=>mots(x.card.title).includes(w)));if(!C.length||!n)return [];const b=C.reduce((a,x)=>!a||x.mots>a.mots?x:a,null);return b&&b.mots>=(refus?Math.max(1,.75*n):Math.min(1.5,.55*n+.35))?[b]:[]}
+ function choixDirect(C0,text,sujet,refus=false,souple=false){const n=mots(text).length,T=sujet?themeDe(sujet).filter(w=>!VAGUES.has(w)):[],C=C0.filter(x=>x.card.id===sujet?.id||couvre(x.card,mots(text))||T.length&&x.mots>=2&&T.every(w=>mots(x.card.title).includes(w)));if(!C.length||!n)return [];const b=C.reduce((a,x)=>!a||x.mots>a.mots?x:a,null);return b&&b.mots>=(souple?Math.max(.55,.55*n):refus?Math.max(1,.75*n):Math.min(1.5,.55*n+.35))?[b]:[]}
 
  /* QUESTIONS SANS RÉPONSE : gardées sur la tablette seulement, visibles dans l'espace parents, effacées après 30 jours.
     Jamais dans la sauvegarde, l'export, le pont natif, la messagerie familiale ni le réseau. */
@@ -432,7 +436,7 @@ const liloConversation=(()=>{
    // Le modèle choisit ; il ne parle pas.
    const liste=C.map((x,i)=>(i+1)+') '+(x.card.id!==sujet?.id?'['+clean(x.card.title,60)+'] ':'')+ensemble(x.card,x.part,x.i).texte.slice(-330)).join('\n'),dit=history.slice(-2).map(h=>(h.role==='user'?'Elle':'Lilo')+' : '+wordClip(h.text,140)).join('\n');
    const envoi=[{id:'phrases',title:'Phrases'+(sujet?' sur '+clean(sujet.title,60):''),g:'',s:'',rule:'',ex:'',recit:liste,src:''}];
-   return demander(o,question,envoi,{context:{grade:clean(o.grade,20),subject:'',topic:clean(sujet?.title||'',80),mode:'choix'},history:dit?history.slice(-2):[],maxTokens:12},{choisir:null,debutChoix:true,C,preparer(r){r.choisir=t=>{const N=numeros(t,C.length),P=N&&N.length?N.map(i=>C[i-1]).filter(x=>!sujet||x.card.id===sujet.id||x.mots>0).sort((a,b)=>Math.floor(b.mots)-Math.floor(a.mots)):[],fort=P.length&&P.every(x=>!x.mots)?choixDirect(C,cherche,sujet,true):[],L=fort.length?fort:P.length?P:choixDirect(C,cherche,sujet,!!N);r.choix=N;L.length?rendre(r,L,libre&&!sobre&&estQ&&tour%3===1?formule('accroche'):''):avouer(r)}}});
+   return demander(o,question,envoi,{context:{grade:clean(o.grade,20),subject:'',topic:clean(sujet?.title||'',80),mode:'choix'},history:dit?history.slice(-2):[],maxTokens:12},{choisir:null,debutChoix:true,C,preparer(r){r.choisir=t=>{const N=numeros(t,C.length),P=N&&N.length?N.map(i=>C[i-1]).filter(x=>!sujet||x.card.id===sujet.id||x.mots>0).sort((a,b)=>Math.floor(b.mots)-Math.floor(a.mots)):[],fort=P.length&&P.every(x=>!x.mots)?choixDirect(C,cherche,sujet,true,true):[],L=fort.length?fort:P.length?P:choixDirect(C,cherche,sujet,!!N);r.choix=N;L.length?rendre(r,L,libre&&!sobre&&estQ&&tour%3===1?formule('accroche'):''):avouer(r)}}});
   }
   return {run,accept,cancel,reset,rememberDirect,hasHistory,sujet:()=>sujet,busy:()=>!!active};
  }

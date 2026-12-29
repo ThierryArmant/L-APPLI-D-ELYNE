@@ -7381,6 +7381,31 @@ Pourquoi il a perdu à Waterloo|À Waterloo, Napoléon affronte les Anglais et l
 Sa mort|Napoléon est mort le 5 mai 1821 à Sainte-Hélène, une île perdue dans l’océan Atlantique. Il avait 51 ans.
 # Le cœur
 À quoi il sert|Le cœur est un muscle qui pompe le sang pour l’envoyer dans tout le corps.
+# Le dauphin
+Comment ils communiquent|Les dauphins communiquent entre eux par des sifflements et des clics. Chacun a même son propre sifflement, un peu comme un nom.
+# Les fourmis
+Combien de temps elles vivent|Une ouvrière vit souvent quelques mois, parfois un à trois ans. Une reine peut vivre bien plus longtemps, parfois plus de dix ans.
+# L’arc-en-ciel
+Peut-on le toucher|On ne peut pas toucher un arc-en-ciel : c’est de la lumière, pas un objet. Si tu avances vers lui, il semble reculer.
+# Les chevaliers et les châteaux forts
+Les toilettes|Dans les châteaux forts, il y avait des latrines : un siège percé dans le mur, qui se vidait souvent dehors ou dans une fosse.
+Comment on les attaquait|Pour prendre un château, on l’encerclait et on attendait que les vivres manquent : c’est un siège. On utilisait aussi des échelles, des béliers et des machines qui lançaient des pierres.
+Qui y habitait|Dans un château fort vivaient le seigneur, sa famille, des serviteurs et des soldats.
+# Le Brésil
+Ses animaux|Au Brésil vivent des jaguars, des toucans, des perroquets, des singes, des paresseux et des capybaras.
+# Louis XIV
+Ses perruques|Louis XIV portait de grandes perruques. Il les a mises à la mode à la cour.
+# Les gladiateurs
+Où ils combattaient|Les gladiateurs combattaient dans des amphithéâtres. Le plus célèbre est le Colisée, à Rome. Il y en avait aussi en Gaule, comme à Nîmes et à Arles.
+# Le cerveau
+Comment il marche|Le cerveau contient des milliards de cellules, les neurones, qui s’envoient des messages électriques et chimiques. Il reçoit les informations de ton corps et lui donne des ordres.
+# Le Soleil
+Sa température|La surface du Soleil est à environ 5 500 degrés. En son centre, il fait environ quinze millions de degrés.
+# Marie-Antoinette
+Sa mort|Marie-Antoinette est morte guillotinée à Paris, le 16 octobre 1793, pendant la Révolution.
+Ses enfants|Marie-Antoinette a eu quatre enfants. Une seule, Marie-Thérèse, est devenue adulte.
+# Léonard de Vinci
+Sa mort|Léonard de Vinci est mort en France, à Amboise, en 1519. Il avait 67 ans.
 `.split(/\n# /).slice(1)){const [t,...L]=b.trim().split('\n');R.set(nn(t),[...(R.get(nn(t))||[]),...L.map(l=>{const i=l.indexOf('|');return [l.slice(0,i),l.slice(i+1)]})])}
  const reponses=c=>c&&R.get(nn(c.title))||[];
  const DEMANDE=/^(?:(?:oui|ok|lilo|et|alors|s il te plait|stp|allez)\s+)*(?:(?:dis|raconte|explique|donne|parle)(?:\s+(?:moi|m|nous))?\s+(?:en\s+)?(?:plus|encore|davantage|la suite)(?:\s+(?:de choses|encore|sur (?:ca|lui|elle|ce sujet)))?|(?:je (?:veux|voudrais) |j aimerais )?(?:en )?savoir plus(?:\s+(?:sur (?:ca|ce sujet)))?|(?:et )?(?:la suite|quoi d autre|quoi encore)|tu (?:en )?sais (?:plus|autre chose))(?:\s+(?:lilo|s il te plait|stp))?$/;
