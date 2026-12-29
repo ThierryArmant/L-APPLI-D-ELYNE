@@ -41424,6 +41424,116 @@
       "credit": "Pic Simón Bolívar à droite et pic Cristóbal Colón à gauche, vus du sud — Sylvain Perret (published under CC BY-SA-3.0) — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Pico_Cristobal_Colon.jpg — source originelle : http://www.camptocamp.org/images/227243/fr/pico-colon ; adaptation WebP, licence conservée.",
       "sha256": "ba7943b5eff5792da3e3927af1290059124a45c0a37d41d399ef27a83b35a515",
       "pack": "v29-lot158-documents-02.json"
+    },
+    {
+      "fichier": "v-demetrius-paleologue-cantacuzene.webp",
+      "titre": "Démétrius Paléologue Cantacuzène",
+      "type": "schema",
+      "source": "https://fr.vikidia.org/wiki/D%C3%A9m%C3%A9trius_Pal%C3%A9ologue_Cantacuz%C3%A8ne",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Mon Carnet Élyne — schéma original",
+      "credit": "Repère historique ; aucun portrait d’époque identifié. — Schéma pédagogique original, non photographique. Source documentaire : https://fr.vikidia.org/wiki/D%C3%A9m%C3%A9trius_Pal%C3%A9ologue_Cantacuz%C3%A8ne ; CC BY-SA 3.0.",
+      "sha256": "2eb36596eb9a4dbef3d4aeabadeb34a81eca2ea5e4b8b61a1ac3f153a9dd7076",
+      "pack": "v29-lot159-schemas.json"
+    },
+    {
+      "fichier": "v-guillaume-de-la-marck.webp",
+      "titre": "Guillaume de La Marck",
+      "type": "schema",
+      "source": "https://fr.vikidia.org/wiki/Guillaume_de_La_Marck",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Mon Carnet Élyne — schéma original",
+      "credit": "Repère historique ; aucun portrait authentifié. — Schéma pédagogique original, non photographique. Source documentaire : https://fr.vikidia.org/wiki/Guillaume_de_La_Marck ; CC BY-SA 3.0.",
+      "sha256": "cc8f6e346d308efb505c92436d15e706533073fbe018f6699e25fd77a82ad743",
+      "pack": "v29-lot159-schemas.json"
+    },
+    {
+      "fichier": "v-kateb-yacine.webp",
+      "titre": "Kateb Yacine",
+      "type": "schema",
+      "source": "https://www.larousse.fr/encyclopedie/litterature/Yacine_Kateb/174408",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Mon Carnet Élyne — schéma original",
+      "credit": "Repère biographique et littéraire ; pas un portrait. — Schéma pédagogique original, non photographique. Source documentaire : https://www.larousse.fr/encyclopedie/litterature/Yacine_Kateb/174408 ; CC BY-SA 3.0.",
+      "sha256": "48cf41406cdba8618a767afca700ed70ee73ea29906e6ca2d5984002b4e1afaf",
+      "pack": "v29-lot159-schemas.json"
+    },
+    {
+      "fichier": "v-luis-bunuel.webp",
+      "titre": "Luis Buñuel",
+      "type": "schema",
+      "source": "https://fr.vikidia.org/wiki/Luis_Bu%C3%B1uel",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Mon Carnet Élyne — schéma original",
+      "credit": "Repère biographique ; aucun extrait de film ni portrait inventé. — Schéma pédagogique original, non photographique. Source documentaire : https://fr.vikidia.org/wiki/Luis_Bu%C3%B1uel ; CC BY-SA 3.0.",
+      "sha256": "0af6dd614b75a611df593d203465d2d69caf238fe4a0d6c33247a68b066454de",
+      "pack": "v29-lot159-schemas.json"
+    },
+    {
+      "fichier": "v-marie-christine-helgerson.webp",
+      "titre": "Marie-Christine Helgerson",
+      "type": "schema",
+      "source": "https://fr.vikidia.org/wiki/Marie-Christine_Helgerson",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Mon Carnet Élyne — schéma original",
+      "credit": "Repère littéraire ; pas un portrait ni une couverture reproduite. — Schéma pédagogique original, non photographique. Source documentaire : https://fr.vikidia.org/wiki/Marie-Christine_Helgerson ; CC BY-SA 3.0.",
+      "sha256": "0ab1106f856ab2badc103a8b9bfd84348f2ad63f6e534dcb1914ed3c599beee6",
+      "pack": "v29-lot159-schemas.json"
+    },
+    {
+      "fichier": "v-peyo.webp",
+      "titre": "Peyo",
+      "type": "schema",
+      "source": "https://fr.vikidia.org/wiki/Peyo",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Mon Carnet Élyne — schéma original",
+      "credit": "Repère biographique ; aucun personnage ou dessin de BD reproduit. — Schéma pédagogique original, non photographique. Source documentaire : https://fr.vikidia.org/wiki/Peyo ; CC BY-SA 3.0.",
+      "sha256": "b1ea84354305d0cbc1c1bb4858df1b8569561f1f49dc205503b81532981d1f35",
+      "pack": "v29-lot159-schemas.json"
+    },
+    {
+      "fichier": "v-rutebeuf.webp",
+      "titre": "Rutebeuf",
+      "type": "schema",
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb11923150t",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Mon Carnet Élyne — schéma original",
+      "credit": "Repère littéraire ; les dates sont approximatives. — Schéma pédagogique original, non photographique. Source documentaire : https://catalogue.bnf.fr/ark:/12148/cb11923150t ; CC BY-SA 3.0.",
+      "sha256": "d9d7bba570f908e07cd67d184ee7d70f3507808a41a92f4baa411c288846bb87",
+      "pack": "v29-lot159-schemas.json"
+    },
+    {
+      "fichier": "v-seydou-badian.webp",
+      "titre": "Seydou Badian",
+      "type": "schema",
+      "source": "https://fr.vikidia.org/wiki/Seydou_Badian",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Mon Carnet Élyne — schéma original",
+      "credit": "Repère biographique ; aucun portrait inventé. — Schéma pédagogique original, non photographique. Source documentaire : https://fr.vikidia.org/wiki/Seydou_Badian ; CC BY-SA 3.0.",
+      "sha256": "4c6b658b0900ab457c51cbc9726e5f609f16b233d8e67ab6fa2eb9f1f575090b",
+      "pack": "v29-lot159-schemas.json"
+    },
+    {
+      "fichier": "v-theophile-paleologue.webp",
+      "titre": "Théophile Paléologue",
+      "type": "schema",
+      "source": "https://fr.vikidia.org/wiki/Th%C3%A9ophile_Pal%C3%A9ologue",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Mon Carnet Élyne — schéma original",
+      "credit": "Repère historique ; aucun portrait d’époque authentifié. — Schéma pédagogique original, non photographique. Source documentaire : https://fr.vikidia.org/wiki/Th%C3%A9ophile_Pal%C3%A9ologue ; CC BY-SA 3.0.",
+      "sha256": "9745bafb6fc341793fc94f23df537a605669294fab8421d30ecad9822c380cfe",
+      "pack": "v29-lot159-schemas.json"
+    },
+    {
+      "fichier": "v-thierry-ier.webp",
+      "titre": "Thierry Ier",
+      "type": "schema",
+      "source": "https://fr.vikidia.org/wiki/Thierry_Ier",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Mon Carnet Élyne — schéma original",
+      "credit": "Repère historique ; aucun portrait d’époque identifié. — Schéma pédagogique original, non photographique. Source documentaire : https://fr.vikidia.org/wiki/Thierry_Ier ; CC BY-SA 3.0.",
+      "sha256": "3bef616393aff6771b8be528cb2c26e50b22a1a5dda440d6ce0f291424d59fd4",
+      "pack": "v29-lot159-schemas.json"
     }
   ],
   "comparaisons": [
