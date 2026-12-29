@@ -39021,6 +39021,127 @@
       "credit": "Photographie du vidéaste Michou en 2023 — ZACK — CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Michou_2023.jpg — source originelle : YouTube – View/save archived versions on archive.org ; adaptation WebP, licence conservée.",
       "sha256": "4d0c9a21e818609ebc245fbe26d37943bdda67f56e4a8c6163c219a6481be2a2",
       "pack": "v29-lot140-documents-01.json"
+    },
+    {
+      "fichier": "v-broncho-pneumopathie-chronique-obstructive.webp",
+      "titre": "Broncho-pneumopathie chronique obstructive",
+      "type": "schema",
+      "source": "https://www.ameli.fr/assure/sante/themes/bpco-bronchite-chronique/comprendre-bpco",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Mon Carnet Élyne — schéma original",
+      "credit": "Schéma simplifié : la BPCO est une maladie respiratoire chronique. — Schéma pédagogique original, non photographique. Source documentaire : https://www.ameli.fr/assure/sante/themes/bpco-bronchite-chronique/comprendre-bpco ; CC BY-SA 3.0.",
+      "sha256": "6b1578a956cf39712df75213d1d14b7ce7d04aa620dea0aaa66ce6cac50b7556",
+      "pack": "v29-lot139-schemas.json"
+    },
+    {
+      "fichier": "v-constipation.webp",
+      "titre": "Constipation",
+      "type": "schema",
+      "source": "https://www.ameli.fr/assure/sante/themes/constipation-enfant/savoir-identifier-enfant-constipe",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Mon Carnet Élyne — schéma original",
+      "credit": "Les causes sont variées. En cas de gêne persistante, en parler à un professionnel. — Schéma pédagogique original, non photographique. Source documentaire : https://www.ameli.fr/assure/sante/themes/constipation-enfant/savoir-identifier-enfant-constipe ; CC BY-SA 3.0.",
+      "sha256": "b605cc03489896858f45cd81bb764066f154ac5de256aa3c4a469ca445f92e3a",
+      "pack": "v29-lot139-schemas.json"
+    },
+    {
+      "fichier": "v-dengue.webp",
+      "titre": "Dengue",
+      "type": "schema",
+      "source": "https://www.who.int/fr/news-room/fact-sheets/detail/dengue-and-severe-dengue",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Mon Carnet Élyne — schéma original",
+      "credit": "Protection contre les piqûres et lutte contre les moustiques contribuent à la prévention. — Schéma pédagogique original, non photographique. Source documentaire : https://www.who.int/fr/news-room/fact-sheets/detail/dengue-and-severe-dengue ; CC BY-SA 3.0.",
+      "sha256": "bc60229752940fbf17a898d04598ce6401de324e7845bc40621003edf351e833",
+      "pack": "v29-lot139-schemas.json"
+    },
+    {
+      "fichier": "v-insuffisance-renale.webp",
+      "titre": "Insuffisance rénale",
+      "type": "schema",
+      "source": "https://www.ameli.fr/assure/sante/themes/maladie-renale-chronique/comprendre-maladie-renale-chronique",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Mon Carnet Élyne — schéma original",
+      "credit": "Représentation simplifiée de la fonction de filtration, non un outil diagnostique. — Schéma pédagogique original, non photographique. Source documentaire : https://www.ameli.fr/assure/sante/themes/maladie-renale-chronique/comprendre-maladie-renale-chronique ; CC BY-SA 3.0.",
+      "sha256": "cc69b16f78e26de6ca67b4f65b1d9c68fda68fd98b1a1cf4ff5dafb129306d60",
+      "pack": "v29-lot139-schemas.json"
+    },
+    {
+      "fichier": "v-hypnose.webp",
+      "titre": "Hypnose",
+      "type": "schema",
+      "source": "https://presse.inserm.fr/comment-evaluer-lefficacite-de-lhypnose/20504/",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Mon Carnet Élyne — schéma original",
+      "credit": "Elle est étudiée pour certaines indications, sans remplacer toutes les autres prises en charge. — Schéma pédagogique original, non photographique. Source documentaire : https://presse.inserm.fr/comment-evaluer-lefficacite-de-lhypnose/20504/ ; CC BY-SA 3.0.",
+      "sha256": "9244339f61d51b559fc268cb6305b4b7ac0be5da4cc6b58e00ff001ee66815be",
+      "pack": "v29-lot139-schemas.json"
+    },
+    {
+      "fichier": "v-neuropsychologie.webp",
+      "titre": "Neuropsychologie",
+      "type": "schema",
+      "source": "https://www.chu-lyon.fr/service-neuropsychologie",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Mon Carnet Élyne — schéma original",
+      "credit": "Des bilans peuvent aider à comprendre les difficultés d’une personne. — Schéma pédagogique original, non photographique. Source documentaire : https://www.chu-lyon.fr/service-neuropsychologie ; CC BY-SA 3.0.",
+      "sha256": "47b79341f4c98dd202e8ed68683145b43a44713ea214be8da220c02fb3e7e467",
+      "pack": "v29-lot139-schemas.json"
+    },
+    {
+      "fichier": "v-placebo.webp",
+      "titre": "Placebo",
+      "type": "schema",
+      "source": "https://www.inserm.fr/c-est-quoi/sans-brian-molko-cest-quoi-un-placebo/",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Mon Carnet Élyne — schéma original",
+      "credit": "Un placebo ne remplace pas un traitement nécessaire ; le contexte peut influencer le ressenti. — Schéma pédagogique original, non photographique. Source documentaire : https://www.inserm.fr/c-est-quoi/sans-brian-molko-cest-quoi-un-placebo/ ; CC BY-SA 3.0.",
+      "sha256": "313ae4e942db57e390ac71ba637cb1e1c0513ca7e4e43fdfbe585a5cc07e10b7",
+      "pack": "v29-lot139-schemas.json"
+    },
+    {
+      "fichier": "v-virus-de-l-immunodeficience-humaine.webp",
+      "titre": "Virus de l'immunodéficience humaine",
+      "type": "schema",
+      "source": "https://www.who.int/fr/news-room/fact-sheets/detail/hiv-aids",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Mon Carnet Élyne — schéma original",
+      "credit": "Les traitements permettent de vivre longtemps et en bonne santé. — Schéma pédagogique original, non photographique. Source documentaire : https://www.who.int/fr/news-room/fact-sheets/detail/hiv-aids ; CC BY-SA 3.0.",
+      "sha256": "c6a69ac1099f609a860b41489a54c656a377290bbd9e8f28547e2b7c80ce4a2f",
+      "pack": "v29-lot139-schemas.json"
+    },
+    {
+      "fichier": "v-test-d-ishihara.webp",
+      "titre": "Test d'Ishihara",
+      "type": "schema",
+      "source": "https://www.msdmanuals.com/fr/accueil/troubles-oculaires/diagnostic-des-maladies-des-yeux/examens-ophtalmologiques",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Mon Carnet Élyne — schéma original",
+      "credit": "Exemple graphique original, NON diagnostique ; ce n’est pas une vraie planche d’Ishihara. — Schéma pédagogique original, non photographique. Source documentaire : https://www.msdmanuals.com/fr/accueil/troubles-oculaires/diagnostic-des-maladies-des-yeux/examens-ophtalmologiques ; CC BY-SA 3.0.",
+      "sha256": "b0b7173a94588b64de441e8e30049b9867abff8c89a611a185bd832e7be7a48b",
+      "pack": "v29-lot139-schemas.json"
+    },
+    {
+      "fichier": "v-peste-de-l-ecrevisse.webp",
+      "titre": "Peste de l'écrevisse",
+      "type": "schema",
+      "source": "https://ofb.gouv.fr/sites/ofb-gouv-fr/files/pdf/EEE-Vol2-Faune.pdf#page=15",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Mon Carnet Élyne — schéma original",
+      "credit": "Une menace pour les populations d’écrevisses européennes. — Schéma pédagogique original, non photographique. Source documentaire : https://ofb.gouv.fr/sites/ofb-gouv-fr/files/pdf/EEE-Vol2-Faune.pdf#page=15 ; CC BY-SA 3.0.",
+      "sha256": "7341aa0fb163b0424c1add032027d761940aed755893fc2fbd25dfdbfcd26fd0",
+      "pack": "v29-lot139-schemas.json"
+    },
+    {
+      "fichier": "v-massage-cardiaque.webp",
+      "titre": "Massage cardiaque",
+      "type": "schema",
+      "source": "https://www.croix-rouge.fr/les-gestes-de-premiers-secours/arret-cardiaque",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Mon Carnet Élyne — schéma original",
+      "credit": "Ne pas attendre le défibrillateur pour débuter les compressions guidées par les secours. — Schéma pédagogique original, non photographique. Source documentaire : https://www.croix-rouge.fr/les-gestes-de-premiers-secours/arret-cardiaque ; CC BY-SA 3.0.",
+      "sha256": "1b874c6a49f2ed7e7dcb8e462dd96aa553fb54ef4e4dff8320ba0d4db0e46d19",
+      "pack": "v29-lot139-schemas.json"
     }
   ],
   "comparaisons": [
