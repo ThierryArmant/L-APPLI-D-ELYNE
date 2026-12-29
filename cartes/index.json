@@ -40779,6 +40779,30 @@
       "credit": "Repères littéraires, sans reproduction de l’apparence du héros. — Repère culturel original, pictogramme générique, non photographique. Aucune reproduction des personnages ni des éléments de l’œuvre. Source documentaire : https://fr.vikidia.org/wiki/Zorro ; CC BY-SA 3.0.",
       "sha256": "7cf3cf42788935e9510288679ddf549fea0ec72319b425cef181400d59401e6b",
       "pack": "v29-lot153-schemas.json"
+    },
+    {
+      "fichier": "v-faune-d-afrique.webp",
+      "titre": "Faune d'Afrique",
+      "type": "document",
+      "source": "https://fr.vikidia.org/wiki/Faune_d%27Afrique",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "auteur": "Collectif des photographes cités ; montage original Élyne",
+      "credit": "Planche documentaire de quatre vraies photographies, redimensionnées sans nouveau recadrage. Chaque cliché conserve sa licence individuelle ; composition CC BY-SA 4.0. Lion : Sujet photographié : Lion — Giles Laurent — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:011_The_lion_king_Tryggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg — Image redimensionnée / recadrée | Girafe : Sujet photographié : Girafe — Hans Hillewaert — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Giraffa_camelopardalis_angolensis.jpg — Image redimensionnée / recadrée | Éléphant d’Afrique : Sujet photographié : Éléphant d'Afrique — Gary M. Stolz/U.S. Fish and Wildlife Service — Public domain — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:African_elephant.jpg — Image redimensionnée / recadrée | Fennec : Sujet : Fennec — Drew Avery — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Fennec_Fox_Vulpes_zerda.jpg — Image redimensionnée / recadrée",
+      "sha256": "42bc501048f559abf535a8dea26079fa50275425625205dc33f3df493fe9ad0a",
+      "pack": "v29-lot154-faunes.json"
+    },
+    {
+      "fichier": "v-faune-d-amerique-du-sud.webp",
+      "titre": "Faune d'Amérique du Sud",
+      "type": "document",
+      "source": "https://fr.vikidia.org/wiki/Faune_d%27Am%C3%A9rique_du_Sud",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "auteur": "Collectif des photographes cités ; montage original Élyne",
+      "credit": "Planche documentaire de quatre vraies photographies, redimensionnées sans nouveau recadrage. Chaque cliché conserve sa licence individuelle ; composition CC BY-SA 4.0. Jaguar (zoo) : Sujet : Jaguar (Panthera onca) au zoo de Dehiwala. — Hafiz Issadeen from Dharga Town, Sri Lanka — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Jaguar_full.jpg — Image redimensionnée, sans recadrage | Capybara (zoo) : Sujet : Hydrochoerus hydrochaeris — Paul Hermans — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Familiepark_Harry_Malter_-_Capibara_-_13-07-2010_11-15-57.JPG — Image redimensionnée / recadrée | Ara hyacinthe (volière) : Sujet : Ara hyacinthe — Derek Jensen — CC BY 2.0 — https://creativecommons.org/licenses/by/2.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Anodorhynchus_hyacinthinus_-two_in_aviary-8a.jpg — Image redimensionnée / recadrée | Flamant du Chili : Flamant du Chili — photographie documentaire — Manuel Ramos Inostroza — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0 — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Chilean_Flamingo_at_Los_Flamencos_National_Reserve,_Chile.jpg — Image redimensionnée, sans recadrage",
+      "sha256": "8be675dba48feea19fe7684904cbb0e47b830c6cbe3e322a753d1e1419e4cad0",
+      "pack": "v29-lot154-faunes.json"
     }
   ],
   "comparaisons": [
