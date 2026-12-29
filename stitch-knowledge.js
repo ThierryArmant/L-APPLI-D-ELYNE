@@ -7275,6 +7275,86 @@ Sa nationalité|Marie Curie est née polonaise, à Varsovie. Elle est devenue fr
 # Beethoven
 Composer sans entendre|Beethoven entendait la musique dans sa tête. Il notait ses idées dans des carnets, et il connaissait si bien les notes qu’il pouvait composer sans les entendre.
 Son morceau le plus célèbre|Les morceaux les plus célèbres de Beethoven sont la Lettre à Élise, le début de la Cinquième Symphonie et l’Ode à la joie.
+# Le feu
+Que faire s’il y a le feu|S’il y a le feu, sors tout de suite sans rien emporter, préviens tout le monde et appelle les pompiers au 18 ou au 112. S’il y a de la fumée, baisse-toi. Ne te cache jamais.
+# Que faire en cas d’incendie
+Que faire s’il y a le feu|S’il y a le feu, sors tout de suite sans rien emporter, préviens tout le monde et appelle les pompiers au 18 ou au 112. S’il y a de la fumée, baisse-toi. Ne te cache jamais.
+# Les numéros d’urgence
+Que faire s’il y a le feu|S’il y a le feu, sors tout de suite sans rien emporter, préviens tout le monde et appelle les pompiers au 18 ou au 112. S’il y a de la fumée, baisse-toi. Ne te cache jamais.
+# La tortue
+Peut-elle sortir de sa carapace|Une tortue ne peut pas sortir de sa carapace : elle est soudée à son squelette.
+Son repas|Les tortues de terre mangent surtout des plantes. Les tortues d’eau et de mer mangent aussi des petits animaux, selon les espèces.
+# Pingouin et manchot
+Où vit le pingouin|Le pingouin vit sur les côtes froides de l’Atlantique Nord. Il n’y a pas de manchots au pôle Nord, seulement dans l’hémisphère Sud.
+# Les vikings
+Les casques à cornes|Les Vikings ne portaient pas de casques à cornes au combat. Cette image a été inventée bien plus tard, au XIXe siècle.
+# L’éléphant
+Peur des souris|On raconte que les éléphants ont peur des souris, mais c’est surtout une légende. Un petit animal qui surgit peut simplement les surprendre.
+Sa durée de vie|Un éléphant sauvage peut vivre 60 ou 70 ans.
+Est-il en danger|Les éléphants sont menacés, surtout par le braconnage pour leurs défenses en ivoire et par la perte de leur territoire.
+# Molière
+Sa mort|Molière est mort le 17 février 1673. Il a eu un malaise en jouant Le Malade imaginaire, mais il est mort chez lui, quelques heures plus tard.
+Ses pièces les plus connues|Les pièces les plus connues de Molière sont L’Avare, Le Malade imaginaire, Le Bourgeois gentilhomme et Tartuffe.
+# Les plus hauts sommets
+Les premiers sur l’Everest|Les premiers à avoir atteint le sommet de l’Everest, et à en être revenus, sont Edmund Hillary et Tensing Norgay, le 29 mai 1953.
+Les premiers sur le mont Blanc|Les premiers au sommet du mont Blanc sont Jacques Balmat et Michel Paccard, le 8 août 1786.
+# Les déserts
+Le Sahara|Le Sahara est un immense désert du nord de l’Afrique. C’est le plus grand désert chaud du monde.
+Des habitants|Des gens vivent au Sahara, surtout près des oasis, où il y a de l’eau. Les Touaregs y vivent depuis très longtemps.
+La nuit dans le désert|La nuit, il peut faire froid dans le désert. L’air est sec et il y a peu de nuages, alors la chaleur du jour s’échappe vite.
+# Les premiers pas sur la Lune
+La phrase d’Armstrong|En posant le pied sur la Lune, Neil Armstrong a dit que c’était un petit pas pour l’homme et un bond de géant pour l’humanité.
+La durée du voyage|Les astronautes d’Apollo 11 ont mis environ quatre jours pour aller de la Terre à la surface de la Lune.
+# Les chauves-souris
+Sont-elles aveugles|Les chauves-souris ne sont pas aveugles : elles ont des yeux et elles voient. Dans le noir, la plupart se repèrent surtout avec des ultrasons.
+Boivent-elles du sang|Seules trois espèces de chauves-souris boivent du sang, en Amérique. Celles de France mangent des insectes.
+# Albert Einstein
+À l’école|Albert Einstein n’était pas nul à l’école : il était très bon en mathématiques. C’est une légende.
+# Le château de Versailles
+Ses pièces|Le château de Versailles compte environ 2 300 pièces.
+Ses jardins|Les jardins de Versailles ont été dessinés par André Le Nôtre, pour Louis XIV.
+# La licorne
+Existe-t-elle|La licorne n’existe pas : c’est un animal imaginaire.
+# Les cyclones et les tornades
+Des tornades en France|Il y a des tornades en France, mais la plupart sont faibles.
+Les prénoms des cyclones|On donne un prénom aux cyclones pour en parler plus facilement et éviter de les confondre.
+# Ulysse
+Le cyclope|Le cyclope Polyphème est un géant avec un seul œil. Dans l’Odyssée, il enferme Ulysse et ses compagnons dans sa grotte, et Ulysse réussit à s’échapper grâce à une ruse.
+# La forêt amazonienne
+Pourquoi on coupe les arbres|En Amazonie, on coupe des arbres surtout pour faire de la place aux élevages de vaches et aux cultures, comme le soja.
+Ses animaux|En Amazonie vivent des jaguars, des singes, des paresseux, des perroquets, des anacondas et des milliers d’espèces d’insectes.
+# Vivre dans la Station spatiale
+Les repas|Dans la Station spatiale, les astronautes mangent des plats en sachet ou en boîte. Certains sont secs, et on leur ajoute de l’eau. On évite les miettes, car elles flotteraient partout.
+# L’euro
+Pourquoi l’euro|L’euro permet à plusieurs pays d’Europe d’avoir la même monnaie. On peut voyager et acheter d’un pays à l’autre sans changer son argent.
+# Clovis
+Quand a-t-il régné|Clovis est devenu roi des Francs vers 481. Il est mort en 511.
+# Clovis et le vase de Soissons
+Quand a-t-il régné|Clovis est devenu roi des Francs vers 481. Il est mort en 511.
+# Les dents
+Pourquoi les dents de lait tombent|Les dents de lait tombent pour laisser la place aux dents définitives, plus grandes. Ta mâchoire grandit, et il lui faut des dents plus grandes et plus nombreuses.
+# Le kangourou
+Ses bonds|Un grand kangourou peut faire des bonds de plusieurs mètres de long.
+La poche|Chez les kangourous, seules les femelles ont une poche. Le petit y grandit pendant plusieurs mois.
+# Le caméléon
+Son repas|Le caméléon mange surtout des insectes. Il les attrape avec sa langue, très longue et collante.
+# Le violon et sa famille
+Est-ce difficile|Le violon demande beaucoup d’entraînement, car il n’y a pas de repères pour poser les doigts. Avec de la patience, on peut commencer très jeune.
+Ses cordes|Le violon a quatre cordes.
+# Cycle de l’eau
+Boire l’eau de mer|Il ne faut pas boire l’eau de mer. Elle est trop salée : elle donne encore plus soif et peut rendre malade.
+# Photosynthèse
+Pourquoi l’herbe est verte|L’herbe et les feuilles sont vertes parce qu’elles contiennent de la chlorophylle. Cette substance capte la lumière du Soleil pour nourrir la plante.
+# Vénus
+La plus chaude|Vénus est la planète la plus chaude du système solaire, avec environ 465 degrés. Son air très épais garde la chaleur.
+# Le chocolat et le pain
+Qui a inventé le chocolat|Les peuples d’Amérique centrale, comme les Mayas et les Aztèques, préparaient déjà une boisson au cacao. Les premières tablettes de chocolat datent du XIXe siècle, en Europe.
+# Les araignées
+Comment elles tissent|L’araignée fabrique sa soie dans son ventre. Le fil sort par de petits organes, au bout de son abdomen, et elle le tend avec ses pattes pour faire sa toile.
+# Toutânkhamon
+Son âge à sa mort|Toutânkhamon est mort très jeune, vers 18 ou 19 ans.
+# Le Débarquement et la Libération
+Où a eu lieu le Débarquement|Le Débarquement du 6 juin 1944 a eu lieu sur les plages de Normandie.
 `.split(/\n# /).slice(1)){const [t,...L]=b.trim().split('\n');R.set(nn(t),L.map(l=>{const i=l.indexOf('|');return [l.slice(0,i),l.slice(i+1)]}))}
  const reponses=c=>c&&R.get(nn(c.title))||[];
  const DEMANDE=/^(?:(?:oui|ok|lilo|et|alors|s il te plait|stp|allez)\s+)*(?:(?:dis|raconte|explique|donne|parle)(?:\s+(?:moi|m|nous))?\s+(?:en\s+)?(?:plus|encore|davantage|la suite)(?:\s+(?:de choses|encore|sur (?:ca|lui|elle|ce sujet)))?|(?:je (?:veux|voudrais) |j aimerais )?(?:en )?savoir plus(?:\s+(?:sur (?:ca|ce sujet)))?|(?:et )?(?:la suite|quoi d autre|quoi encore)|tu (?:en )?sais (?:plus|autre chose))(?:\s+(?:lilo|s il te plait|stp))?$/;
