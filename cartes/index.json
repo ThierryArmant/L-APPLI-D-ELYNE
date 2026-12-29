@@ -39469,6 +39469,78 @@
       "credit": "Toute personne mérite le respect de son identité. — Schéma pédagogique original, non photographique. Source documentaire : https://fr.vikidia.org/wiki/Transsexualisme ; CC BY-SA 3.0.",
       "sha256": "ada89b84dcb55ecda867da8a913e493bb2090dd0a89e30c58ef620bd3a8d726c",
       "pack": "v29-lot143-schemas.json"
+    },
+    {
+      "fichier": "v-averroes.webp",
+      "titre": "Averroès",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Statue_of_Averroes_in_C%C3%B3rdoba%2C_Spain.jpg",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "auteur": "Saleemzohaib",
+      "credit": "Statue commémorative d’Averroès à Cordoue (Espagne), représentation postérieure — Saleemzohaib — CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Statue_of_Averroes_in_C%C3%B3rdoba%2C_Spain.jpg — source originelle : I shot this picture personally in Córdoba, Spain. Using my iPhone 5. ; adaptation WebP, licence conservée.",
+      "sha256": "e79e12bacf0ddd56a8e6e9fad58f106b164ec297b5e8269f900916f380182c6b",
+      "pack": "v29-lot145-documents-01.json"
+    },
+    {
+      "fichier": "v-emmanuel-armand-de-vignerot-du-plessis-de-richelieu.webp",
+      "titre": "Emmanuel-Armand de Vignerot du Plessis de Richelieu",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:%28Agen%29_Emmanuel-Amand_de_Vignerot_du_Plessis-Richelieu%2C_duc_d%27Aiguillon_-_Mus%C3%A9e_des_Beaux-Arts_d%27Agen.jpg",
+      "licence": "Public domain",
+      "licence_url": "",
+      "auteur": "Didier Descouens",
+      "credit": "Portrait historique du duc d’Aiguillon, musée des Beaux-Arts d’Agen — Didier Descouens — Public domain () — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:%28Agen%29_Emmanuel-Amand_de_Vignerot_du_Plessis-Richelieu%2C_duc_d%27Aiguillon_-_Mus%C3%A9e_des_Beaux-Arts_d%27Agen.jpg — source originelle : Own work ; modèle de licence Commons : PD-old-100 ; adaptation WebP, licence conservée.",
+      "sha256": "37dd105165da3386ffe0069cf35ec02fcd5215e13bff95a4aa8b14dc2b5c30f6",
+      "pack": "v29-lot145-documents-01.json"
+    },
+    {
+      "fichier": "v-irene-joliot-curie.webp",
+      "titre": "Irène Joliot-Curie",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Irena_Joliot-Curie_%281-E-3962-1%29.jpg",
+      "licence": "Public domain",
+      "licence_url": "",
+      "auteur": "Unknown photographer",
+      "credit": "Irène Joliot-Curie au laboratoire, photographie de 1927, Archives nationales numériques de Pologne — Unknown photographer — Public domain () — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Irena_Joliot-Curie_%281-E-3962-1%29.jpg — source originelle : https://audiovis.nac.gov.pl/obraz/240184/ ; modèle de licence Commons : PD-old-auto ; adaptation WebP, licence conservée.",
+      "sha256": "7a12f17357a7c1c6a59b879091f7b7f7a9e8cd1dbbc299f48cdbe2052b25ea2c",
+      "pack": "v29-lot145-documents-01.json"
+    },
+    {
+      "fichier": "v-jeanne-de-france.webp",
+      "titre": "Jeanne de France",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:St._Jeanne_de_Valois.jpg",
+      "licence": "Public domain",
+      "licence_url": "",
+      "auteur": "Jean Perréal",
+      "credit": "Portrait historique de Jeanne de Valois (1464–1505), attribué à Jean Perréal — Jean Perréal — Public domain () — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:St._Jeanne_de_Valois.jpg — source originelle : http://www.anuncjatki.pl/assets/images/mniszki/jeanne.jpg ; modèle de licence Commons : PD-Art ; adaptation WebP, licence conservée.",
+      "sha256": "be7b48657e61e49f404a01f2c8f8eec4bf8a72a29127c02f0aabf59cd3e33dbf",
+      "pack": "v29-lot145-documents-01.json"
+    },
+    {
+      "fichier": "v-marie-therese-de-france.webp",
+      "titre": "Marie-Thérèse de France",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Marie_therese_charlotte_de_france.png",
+      "licence": "CC BY-SA 2.5",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "auteur": "Alexandre-François Caminade",
+      "credit": "Marie-Thérèse Charlotte de France, duchesse d’Angoulême, tableau de Caminade (1827), photographie Loicwood, musée du Louvre — Alexandre-François Caminade — CC BY-SA 2.5 (https://creativecommons.org/licenses/by-sa/2.5) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Marie_therese_charlotte_de_france.png — source originelle : Loicwood , 2006-06-04 ; adaptation WebP, licence conservée.",
+      "sha256": "4b065cf31621ed34a5e9e58f4b4634500e7bc6928ab1f78bfd53554b9d8f0fc7",
+      "pack": "v29-lot145-documents-01.json"
+    },
+    {
+      "fichier": "v-silvio-berlusconi.webp",
+      "titre": "Silvio Berlusconi",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Silvio_Berlusconi.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "Lorenza e Vincenzo Iaconianni",
+      "credit": "Silvio Berlusconi, photographie de Lorenza et Vincenzo Iaconianni — Lorenza e Vincenzo Iaconianni — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Silvio_Berlusconi.jpg — source originelle : Fotoguru.it ; adaptation WebP, licence conservée.",
+      "sha256": "4a29dcf022e932283baa53561aa7bad9f2206c8069f7c480b3cafa0bb6d3500e",
+      "pack": "v29-lot145-documents-01.json"
     }
   ],
   "comparaisons": [
