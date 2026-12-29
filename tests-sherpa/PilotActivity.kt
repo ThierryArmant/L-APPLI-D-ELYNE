@@ -70,6 +70,7 @@ class MainActivity : AppCompatActivity() {
     private var pending: Session? = null
     private var current: Session? = null
     @Volatile private var foreground = false
+    private var pianoMicUntil = 0L // UI thread; the piano workshop asks just before getUserMedia
     private var familyOpening = false // Lilo family-calls
     private var familyReturnPending = false
     private var familyReturnAuthorized = false
@@ -177,7 +178,19 @@ class MainActivity : AppCompatActivity() {
             }
         }
         web.webChromeClient = object : WebChromeClient() {
-            override fun onPermissionRequest(request: PermissionRequest) { request.deny() }
+            // Real piano: microphone only, for our own page, right after an explicit request.
+            override fun onPermissionRequest(request: PermissionRequest) {
+                val asked = SystemClock.elapsedRealtime() < pianoMicUntil
+                pianoMicUntil = 0L
+                val audioOnly = request.resources.size == 1 &&
+                    request.resources[0] == PermissionRequest.RESOURCE_AUDIO_CAPTURE
+                if (asked && audioOnly && foreground && !familyOpening && carnetPage() && !deviceLocked() &&
+                    request.origin.scheme == "https" && request.origin.host == HOST &&
+                    ActivityCompat.checkSelfPermission(this@MainActivity, Manifest.permission.RECORD_AUDIO) == PackageManager.PERMISSION_GRANTED) {
+                    cancelAll()
+                    request.grant(arrayOf(PermissionRequest.RESOURCE_AUDIO_CAPTURE))
+                } else request.deny()
+            }
             override fun onShowFileChooser(view: WebView, callback: ValueCallback<Array<Uri>>,
                 params: WebChromeClient.FileChooserParams): Boolean {
                 picker?.onReceiveValue(null)
@@ -215,6 +228,7 @@ class MainActivity : AppCompatActivity() {
                             val event = obj.optString("event")
                             if (event in setOf("candidate-partial", "candidate-short", "candidate-command", "no-match-final", "accepted", "gate-blocked", "restart-heartbeat", "restart-end", "restart-capture")) Log.d("StitchWake", event)
                         }
+                        "piano" -> if (id == "vrai-piano" && foreground && carnetPage() && !deviceLocked() && !familyOpening) pianoMicUntil = SystemClock.elapsedRealtime() + 5000L
                         "stop" -> if (current?.id == id) halt(current, false)
                         "abort" -> {
                             if (pending?.id == id) pending = null
@@ -571,6 +585,14 @@ class MainActivity : AppCompatActivity() {
         web.postDelayed({open(false)}, 400)
     }
 
+    // Keep the existing WebView and authenticated profile through a physical rotation.
+    override fun onConfigurationChanged(newConfig: android.content.res.Configuration) {
+        super.onConfigurationChanged(newConfig)
+        if (::web.isInitialized) {
+            ViewCompat.requestApplyInsets(window.decorView)
+        }
+    }
+
     override fun onResume() {
         super.onResume()
         foreground = true
@@ -595,6 +617,7 @@ class MainActivity : AppCompatActivity() {
     }
     override fun onPause() {
         foreground = false
+        pianoMicUntil = 0L
         closeJournal()
         if(::web.isInitialized&&Uri.parse(web.url ?: "").path=="/assets/carnet/journal.html")web.evaluateJavascript("window.journalLock?.()",null)
         aiCancelled=true; resident.cancel(); aiProcess?.destroyForcibly()

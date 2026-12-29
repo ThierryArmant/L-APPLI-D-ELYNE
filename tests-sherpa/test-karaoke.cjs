@@ -2,7 +2,7 @@ const assert=require('node:assert/strict');
 const path=require('node:path');
 const root=process.argv[2]||path.resolve(__dirname,'..');
 const C=require(path.join(root,'karaoke-core.js')),catalog=require(path.join(root,'karaoke-catalog.js'));
-assert.equal(catalog.length,282);
+assert.equal(catalog.length,370);
 assert(catalog.some(x=>x.section==='enfant'&&x.artist==='Nathan Evans'&&x.title==='Wellerman'));
 assert(catalog.filter(x=>x.artist==='Jean-Jacques Goldman').length>=20);
 assert(catalog.filter(x=>x.artist==='Daniel Balavoine').length>=13);

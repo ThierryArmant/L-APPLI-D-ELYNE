@@ -36,7 +36,7 @@ function silentWav(){
   {name:'incomplet.wav',mimeType:'audio/wav',buffer:silentWav()}
  ]);
  page.once('dialog',d=>d.accept());await page.locator('#kBulkSave').click();
- await page.locator('#kBulkStatus').getByText('1 installé(s) · 1 doublon(s) ignoré(s) · 0 erreur(s).',{exact:true}).waitFor();
+ await page.waitForFunction(()=>document.querySelector('#kBulkStatus').textContent==='1 installé(s) · 1 doublon(s) ignoré(s) · 0 erreur(s).');
  await page.locator('#kManageList').getByText('Exercice groupé',{exact:true}).waitFor();
  await page.locator('#kAdminClose').click();await page.locator('#kSearch').fill('Exercice local');let row=page.locator('.ksong').filter({hasText:'Exercice local'});
  await row.getByRole('button',{name:'Ajouter aux favoris : Exercice local'}).click();await page.getByRole('button',{name:'♥ Favoris'}).click();assert.equal(await row.count(),1);

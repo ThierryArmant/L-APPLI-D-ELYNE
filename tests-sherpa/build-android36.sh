@@ -145,7 +145,7 @@ p.write_text(s)
 # Le code HTML conserve ses ressources et contrôles locaux.
 # Interdiction réseau au niveau du manifeste et de la WebView.
 p=Path('app/build.gradle');s=p.read_text().replace('fr.carnet.test.sherpa','fr.carnet.elyne')
-s=s.replace('versionCode 20261209','versionCode 20261249').replace('versionName "2.0.4"','versionName "2.0.9-natif29-famille"')
+s=s.replace('versionCode 20261209','versionCode 20261250').replace('versionName "2.0.4"','versionName "2.1.0-natif30-famille"')
 s=s.replace('dependencies {',"dependencies {\n    implementation 'androidx.webkit:webkit:1.12.1'")
 s=s.replace('android {', "android {\n    packagingOptions { jniLibs { useLegacyPackaging = true; keepDebugSymbols += ['**/libstitch_llama_cli.so'] } }\n",1)
 p.write_text(s)
@@ -168,6 +168,9 @@ assert 'android.permission.CALL_PHONE' not in s
 if 'android.permission.ACCESS_NETWORK_STATE' not in s:
     assert s.count('<application')==1
     s=s.replace('<application','<uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />\n    <application',1)
+# WebView demande aussi ce droit (sans fenêtre d'autorisation) pour ouvrir le micro : atelier « Mon vrai piano ».
+if 'android.permission.MODIFY_AUDIO_SETTINGS' not in s:
+    s=s.replace('<application','<uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />\n    <application',1)
 if 'fr.carnet.famille' not in s:
     if '<queries>' in s:
         s=s.replace('<queries>','<queries>\n        <package android:name="fr.carnet.famille" />',1)
@@ -178,6 +181,7 @@ assert s.count('</application>')==1
 s=s.replace('</application>','    <activity android:name="com.k2fsa.sherpa.onnx.LiloFamilyActivity" android:exported="false" android:taskAffinity="fr.carnet.elyne.family" />\n    <activity-alias android:name="com.k2fsa.sherpa.onnx.LiloFamilyLauncher" android:targetActivity="com.k2fsa.sherpa.onnx.LiloFamilyActivity" android:label="Lilo - Famille" android:icon="@drawable/lilo_family_icon" android:exported="true"><intent-filter><action android:name="android.intent.action.MAIN" /><category android:name="android.intent.category.LAUNCHER" /></intent-filter></activity-alias>\n    </application>',1)
 p.write_text(s)
 PY
+python3 "$ROOT/tests-sherpa/configure-rotation.py" app/src/main/AndroidManifest.xml
 python3 "$ROOT/famille/integration/test-handoff.py" "$ROOT"
 # Voix pédagogiques intégrées : modèles Piper publics, version stable et fiches de licence.
 VOICE_ROOT=app/src/main/assets/carnet/language-voices
@@ -253,6 +257,9 @@ with zipfile.ZipFile(sys.argv[1]) as apk:
     assert apk.getinfo('assets/carnet/vikidia-fiches.json').file_size > 500000
     assert apk.getinfo('assets/carnet/vikidia-LICENCE.txt').file_size > 0
     assert apk.getinfo('assets/carnet/lilo-saisie.js').file_size > 0
+    for name in ('karaoke.js','karaoke-core.js','karaoke-catalog.js','lilo-univers-v30.webp'):
+        assert apk.getinfo('assets/carnet/'+name).file_size > 0
+    assert b'liloPianoPartie' in apk.read('assets/carnet/stitch-knowledge.js')
     assert apk.getinfo('assets/carnet/audio/piano/LICENCE.txt').file_size > 0
     assert all(apk.getinfo(f'assets/carnet/audio/piano/p{m}.mp3').file_size > 8000 for m in range(36,97,3))
     assert b'globalThis.StitchVoice' not in apk.read('assets/carnet/tess-sound.js')
@@ -263,11 +270,12 @@ AAPT="$ANDROID_HOME/build-tools/35.0.0/aapt"
 if grep -q 'android.permission.INTERNET' "$ROOT/out/permissions.txt"; then echo 'Permission Internet interdite'; exit 1; fi
 if grep -q 'android.permission.CALL_PHONE' "$ROOT/out/permissions.txt"; then echo 'Permission CALL_PHONE interdite'; exit 1; fi
 grep -q 'android.permission.ACCESS_NETWORK_STATE' "$ROOT/out/permissions.txt"
+grep -q 'android.permission.MODIFY_AUDIO_SETTINGS' "$ROOT/out/permissions.txt"
 
 grep -q "targetSdkVersion:'36'" "$ROOT/out/manifest.txt"
 grep -Fq "application-label:'Lilo - Mon carnet'" "$ROOT/out/manifest.txt"
 grep -Fq "name='fr.carnet.elyne'" "$ROOT/out/manifest.txt"
-grep -Fq "versionCode='20261249'" "$ROOT/out/manifest.txt"
+grep -Fq "versionCode='20261250'" "$ROOT/out/manifest.txt"
 "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --verbose "$APK"
 cd "$ROOT/out"
 sha256sum Mon-Carnet-Elyne-Natif.apk > SHA256.txt

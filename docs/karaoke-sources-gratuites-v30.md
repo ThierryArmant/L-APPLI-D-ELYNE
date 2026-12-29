@@ -1,6 +1,6 @@
 # Karaoké V30 — recherche d'une bibliothèque à 0 € (29/12/2026)
 
-Le catalogue de 282 entrées est maintenu intact. Il s'agit de demandes, pas de 282 fichiers installés. Aucune dépense, aucun abonnement et aucun accès réseau dans l'application. Aucun fichier musical externe ni parole protégée n'a été récupéré ou publié. Les correspondances ci-dessous sont des **pistes de provenance** à utiliser avec des fichiers légalement obtenus par la famille.
+Le catalogue initial de 282 entrées est maintenu intact ; le pack fourni ajoute 88 références, soit 370 souhaits. Il s'agit de demandes, pas de 282 fichiers installés. Aucune dépense, aucun abonnement et aucun accès réseau dans l'application. Aucun fichier musical externe ni parole protégée n'a été récupéré ou publié. Les correspondances ci-dessous sont des **pistes de provenance** à utiliser avec des fichiers légalement obtenus par la famille.
 
 ## Correspondances utiles dans le catalogue
 | Entrée prévue | Version libre ou piste documentaire | État, limites |
@@ -12,7 +12,7 @@ Le catalogue de 282 entrées est maintenu intact. Il s'agit de demandes, pas de 
 | Nana Mouskouri — Je chante avec toi liberté | [Verdi — Nabucco, édition historique 1842, NYPL](https://archives.nypl.org/admin/components/543752), [histoire de l'adaptation](https://www.nanamouskouri.qc.ca/presse/jcatl/jcatl_fra.html) | Piste pour rendre l'air original « Va, pensiero » à partir d'une édition historique vérifiée, pas la version commerciale de Nana ni les paroles françaises. Aucun rendu effectué. |
 | Dalida — Darla dirladada | Chant traditionnel grec « Dirlada », origine identifiée dans les métadonnées de Dalida Official | Piste à documenter : pas de fichier instrumental libre complet vérifié. |
 
-Résultat de cette première passe : **0/282 versions commerciales exactes gratuites vérifiées**, 2 arrangements alternatifs explicitement gratuits (un complet MP3+LRC, un instrumental seul), 1 mélodie libre partielle, 2 pistes de partitions historiques, 1 origine traditionnelle sans fichier vérifié. 276 autres entrées restent sans source gratuite confirmée. L'inventaire CSV trace le statut initial de chacune ; cela ne signifie pas que les 276 titres ont individuellement été examinés exhaustivement ni qu'une source gratuite n'existe pas.
+Résultat de cette première passe : **0/370 versions commerciales exactes gratuites vérifiées**, 2 arrangements alternatifs explicitement gratuits (un complet MP3+LRC, un instrumental seul), 1 mélodie libre partielle, 2 pistes de partitions historiques, 1 origine traditionnelle sans fichier vérifié. 364 autres entrées restent sans source gratuite confirmée. L'inventaire CSV trace le statut initial de chacune ; cela ne signifie pas que les 364 titres ont individuellement été examinés exhaustivement ni qu'une source gratuite n'existe pas.
 
 ## Catalogues examinés
 - [Rocket Karaoke](https://rocketkaraoke.com/songs/) : arrangements de chansons traditionnelles, MP3 et LRC, CC BY 4.0 avec attribution. Bella ciao, Amazing Grace, Drunken Sailor, chants festifs, etc. Les ajouts de nouvelles chansons ne remplacent pas le catalogue de souhaits.
@@ -24,3 +24,6 @@ Résultat de cette première passe : **0/282 versions commerciales exactes gratu
 La V30 accepte désormais la sélection multiple de fichiers locaux sous code parent. Détection MP4 ou association strictement par nom identique d'un audio + LRC/CDG ; titres et artistes éditables avant confirmation ; une collection par lot, crédit commun affiché pendant la lecture. Les doublons sont ignorés (jamais écrasés par le lot), les fichiers incomplets ou ambigus signalés. Aucun lien réseau accessible à l'enfant. L'import unitaire reste possible, avec crédit individuel. Conserver les originaux et la provenance/licence.
 
 Contrôles `test-karaoke.cjs` et `test-v30-univers.cjs` réussis ; scénario Chromium d'import groupé écrit mais non exécuté (binaire navigateur absent). Ni APK ni essai sur tablette. Aucun son n'est fourni par ce commit.
+
+## Pack privé transmis par Thierry
+Le ZIP contient 5 couples MP3/LRC en Tous en famille (Ah vous dirai-je maman, Au clair de la lune, Frère Jacques, Joyeux anniversaire, Sur le pont d’Avignon). Validation locale : CRC correct, MP3 décodables, LRC reconnus et dernière ligne dans la durée des pistes. La provenance est indiquée dans le pack fourni ; les fichiers audio ne sont pas publiés dans le dépôt. Les cinq chansons sont importables en lot après décompression ; aucune des 370 références de souhaits n’est livrée comme un fichier commercial.
