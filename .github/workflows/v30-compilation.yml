@@ -1,5 +1,5 @@
 name: V30 - Intégration et compilation Android
-# Recette karaoké validée ; fixture de piano mise à jour pour les fonctions de Claude.
+# Accueil V30 : contrôler aussi les anciens tests avant de télécharger les ressources Android.
 on:
   push:
     branches: [gpt-v30-karaoke-familial]
@@ -50,6 +50,11 @@ jobs:
           node tests-sherpa/test-karaoke.cjs
           node tests-sherpa/test-v30-univers.cjs
           node tests-sherpa/test-lilo-home-v20.cjs
+          node tests-sherpa/test-lilo-v19.cjs "$PWD"
+          node tests-sherpa/test-journal-static.cjs "$PWD"
+          for test in test-outils test-dialogue test-lilo-guided test-music-multi-import test-music-wake-v25 test-music-volume-v25 test-lilo-persistence test-lilo-films test-lilo-learning test-lilo-classroom test-lilo-math-catalog test-lilo-series test-lilo-conversation; do
+            node "tests-sherpa/$test.cjs" "$PWD"
+          done
           git add stitch-knowledge.js index.html
           if ! git diff --cached --quiet; then git commit -m "V30 : partition agrandie et conservation de la note active"; fi
           git push origin HEAD:refs/heads/gpt-v30-karaoke-familial
