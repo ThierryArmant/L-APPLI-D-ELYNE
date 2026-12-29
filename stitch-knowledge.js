@@ -208,7 +208,7 @@ const stitchKnowledge=(()=>{
   {"id":"savoir-culture-generale-les-vikings","g":"CM,6e,5e,4e,3e","s":"Culture générale","title":"Les vikings","rule":"Marins, marchands et guerriers venus de Scandinavie, entre le VIIIe et le XIe siècle. Ils ont atteint l’Amérique vers l’an 1000 et ont donné leur nom à la Normandie. Leurs casques n’avaient pas de cornes.","ex":"","qa":[["Les casques vikings avaient-ils des cornes ?","non"]],"src":"Savoirs Lilo V16","alias":"viking|casque viking"},
   {"id":"savoir-culture-generale-les-chevaliers-et-les-chateaux-forts","g":"CM,6e,5e,4e,3e","s":"Culture générale","title":"Les chevaliers et les châteaux forts","rule":"Le chevalier est un guerrier à cheval au service d’un seigneur. Il reçoit ses armes lors de l’adoubement. Le château fort protège avec ses remparts, ses fossés, son pont-levis et son donjon.","ex":"","qa":[["Comment s’appelle la cérémonie qui fait un chevalier ?","l’adoubement"]],"src":"Savoirs Lilo V16","alias":"chevalier|chateau fort|donjon|adoubement|tournoi"},
   {"id":"savoir-culture-generale-les-pirates-et-les-corsaires","g":"CM,6e,5e,4e,3e","s":"Culture générale","title":"Les pirates et les corsaires","rule":"Un pirate attaque les navires pour lui-même : il est hors la loi. Un corsaire a une lettre du roi qui l’autorise à attaquer les navires ennemis en temps de guerre, comme Surcouf, de Saint-Malo.","ex":"","qa":[["Qui avait l’autorisation du roi ?","le corsaire"]],"src":"Savoirs Lilo V16","alias":"pirate|corsaire|surcouf|difference pirate corsaire"},
-  {"id":"savoir-culture-generale-le-titanic","g":"CM,6e,5e,4e,3e","s":"Culture générale","title":"Le Titanic","rule":"Ce paquebot britannique heurte un iceberg dans la nuit du 14 au 15 avril 1912, pendant son premier voyage. Plus de 1 500 personnes meurent, notamment parce qu’il manquait des canots.","ex":"","qa":[["Qu’a heurté le Titanic ?","un iceberg"]],"src":"Savoirs Lilo V16","alias":"titanic|naufrage"},
+  {"id":"savoir-culture-generale-le-titanic","g":"CM,6e,5e,4e,3e","s":"Culture générale","title":"Le Titanic","rule":"Ce paquebot britannique heurte un iceberg dans la nuit du 14 au 15 avril 1912, pendant son premier voyage. Environ 1 500 personnes meurent, notamment parce qu’il manquait des canots.","ex":"","qa":[["Qu’a heurté le Titanic ?","un iceberg"]],"src":"Savoirs Lilo V16","alias":"titanic|naufrage"},
   {"id":"savoir-culture-generale-le-chocolat-et-le-pain","g":"CM,6e,5e,4e,3e","s":"Culture générale","title":"Le chocolat et le pain","rule":"Le chocolat vient des graines du cacaoyer, un arbre d’Amérique ; on les fermente, les torréfie et les broie. Le pain est fait de farine, d’eau, de sel et de levure : la levure produit un gaz qui gonfle la pâte.","ex":"","qa":[["De quel arbre vient le chocolat ?","le cacaoyer"]],"src":"Savoirs Lilo V16","alias":"chocolat|d ou vient le chocolat|cacao|comment on fait le pain|levure"},
   {"id":"savoir-culture-generale-la-tomate-est-un-fruit","g":"CM,6e,5e,4e,3e","s":"Culture générale","title":"La tomate est un fruit","rule":"Pour le botaniste, un fruit vient de la fleur et contient les graines : la tomate, la courgette et le concombre sont donc des fruits. En cuisine, on les appelle légumes.","ex":"","qa":[["Pour le botaniste, la tomate est-elle un fruit ?","oui"]],"src":"Savoirs Lilo V16","alias":"tomate fruit|tomate legume|fruit ou legume|difference fruit legume"},
   {"id":"savoir-culture-generale-pourquoi-les-feuilles-tombent-en-automne","g":"CM,6e,5e,4e,3e","s":"Culture générale","title":"Pourquoi les feuilles tombent en automne","rule":"En automne, l’arbre cesse de fabriquer la chlorophylle, verte. On voit alors le jaune et l’orange. Puis il laisse tomber ses feuilles, ce qui évite de perdre de l’eau quand le sol est froid.","ex":"Le sapin garde ses aiguilles en hiver. Le mélèze est un conifère, lui aussi, mais il les perd.","qa":[["Quelle substance rend les feuilles vertes ?","la chlorophylle"]],"src":"Savoirs Lilo V16","alias":"feuille tombe|feuilles automne|feuilles jaunes|arbre perd ses feuilles"},
@@ -6357,7 +6357,7 @@ Son père|Otto Frank, seul survivant, fait publier le journal en 1947. Il est tr
 # Le Titanic;Titanic
 Un géant|Long de 269 mètres, il part de Southampton le 10 avril 1912 vers New York.
 La nuit du 14 avril|Il heurte un iceberg peu avant minuit et coule en moins de trois heures.
-Trop peu de canots|Il n’y avait de la place que pour la moitié des passagers environ. Plus de 1 400 personnes meurent.
+Trop peu de canots|Il n’y avait de la place que pour la moitié des passagers environ. Environ 1 500 personnes meurent.
 Ce qui a changé|On impose ensuite assez de canots pour tous, et une surveillance des glaces.
 L’épave|Elle est retrouvée en 1985, à environ 3 800 mètres de profondeur.
 # Zeus
@@ -7160,6 +7160,275 @@ Des voyageurs|Algèbre, sucre et chiffre viennent de l’arabe, piano de l’ita
 `;const nn=t=>String(t||'').toLowerCase().replace(/œ/g,'oe').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim(),M=new Map,N=[];
  for(const b of B.split(/\n# /).slice(1)){const [t,...L]=b.trim().split('\n'),n=t.split(';').map(s=>s.trim()),P=L.map(l=>{const i=l.indexOf('|');return [l.slice(0,i),l.slice(i+1)]});N.push(n);for(const k of n)M.set(nn(k),P)}
  const pour=c=>c&&M.get(nn(c.title))||[];
+ // Réponses courtes aux questions d'enfants : utilisées par la conversation, pas affichées dans « Dis-m'en plus ».
+ const R=new Map;for(const b of `
+# Cléopâtre
+Sa mort|Après sa défaite contre Octave, Cléopâtre meurt à Alexandrie, en 30 avant Jésus-Christ. On ne sait pas exactement comment. Une légende célèbre parle d’une morsure de serpent.
+Ses enfants|Cléopâtre a eu quatre enfants. L’aîné, Césarion, fils de Jules César, est tué sur l’ordre d’Octave. Les trois autres, fils et fille de Marc Antoine, sont emmenés à Rome et élevés par Octavie, la sœur d’Octave. Sa fille, Cléopâtre Séléné, devient plus tard reine de Maurétanie, en Afrique du Nord.
+Ses amours|Cléopâtre a eu une histoire d’amour avec Jules César, puis avec Marc Antoine. C’étaient aussi des alliances pour protéger son royaume. Ce qu’elle ressentait vraiment, personne ne peut le savoir.
+# Le loup
+Combien de loups en France|Il y avait environ 1 360 loups en France pendant l’hiver 2025-2026, selon l’Office français de la biodiversité. C’est une estimation, refaite chaque année.
+Le loup et l’homme|Le loup se méfie des humains et les évite. Les attaques sur des personnes sont extrêmement rares. Le méchant loup des contes est un personnage inventé.
+Les loups célèbres|Les loups les plus célèbres viennent des histoires : le grand méchant loup du Petit Chaperon rouge, ou la louve qui nourrit Romulus et Rémus dans la légende de Rome.
+# Les abeilles et le miel
+La piqûre|Quand une abeille à miel pique un humain, son dard a de petits crochets et reste planté dans la peau. Il s’arrache de son corps, et elle meurt peu après. La plupart des autres espèces d’abeilles gardent leur dard.
+Les guêpes|Une guêpe peut piquer plusieurs fois, car son dard ne reste généralement pas planté. Les guêpes ne font pas de miel.
+La reine|La reine des abeilles pond les œufs, parfois plus de mille par jour au printemps. Elle ne commande pas la ruche comme une reine de conte.
+# Le Japon
+Ce qu’on mange au Japon|Au Japon, on mange beaucoup de riz, de poisson, de nouilles et de soupe miso. Les sushis sont faits de riz vinaigré, souvent avec du poisson cru. On mange avec des baguettes.
+Les volcans du Japon|Le Japon a plus de cent volcans actifs. Le plus célèbre est le mont Fuji, qui est aussi la plus haute montagne du pays, avec 3 776 mètres.
+# Les chevaliers et les châteaux forts
+Le poids d’une armure|Une armure complète de chevalier, à la fin du Moyen Âge, pesait environ 20 à 25 kilos. Le poids était réparti sur tout le corps : le chevalier pouvait marcher, courir et monter à cheval.
+Les filles et la chevalerie|Au Moyen Âge, presque tous les chevaliers étaient des hommes. Quelques femmes nobles ont pourtant défendu leur château ou commandé des troupes.
+# Les gladiateurs
+Des femmes dans l’arène|Des femmes gladiateurs ont existé, mais elles étaient rares. Vers l’an 200, l’empereur Septime Sévère interdit leurs combats.
+Le public|Les femmes pouvaient assister aux combats de gladiateurs. À partir de l’empereur Auguste, la plupart devaient s’asseoir tout en haut des gradins.
+Le plus célèbre|Le gladiateur le plus célèbre est Spartacus. En 73 avant Jésus-Christ, il s’échappe et mène une grande révolte d’esclaves contre Rome.
+La mort au combat|Les gladiateurs ne mouraient pas à chaque combat. Le perdant pouvait être épargné, et beaucoup de combats finissaient sans mort.
+# Napoléon Bonaparte
+Sa taille|Napoléon n’était pas petit : il mesurait environ 1 mètre 69, une taille normale pour un homme de son époque. La légende vient des caricatures anglaises et d’une confusion entre les pouces français et les pouces anglais.
+Ses enfants|Napoléon a eu un fils avec l’impératrice Marie-Louise, né en 1811. On l’appelait le roi de Rome. Il est mort jeune, à 21 ans.
+Waterloo|Napoléon a perdu la bataille de Waterloo, le 18 juin 1815, contre les Anglais, les Prussiens et leurs alliés. Il est ensuite envoyé en exil sur l’île de Sainte-Hélène, où il meurt en 1821.
+Qui était-il|Napoléon Bonaparte est un général français né en Corse en 1769. Il prend le pouvoir en 1799 et devient empereur des Français en 1804.
+# Le chat
+Sa durée de vie|Un chat domestique vit souvent entre 12 et 18 ans. Quelques-uns dépassent 20 ans.
+# L’orage, l’éclair et le tonnerre
+Qu’est-ce que la foudre|La foudre est une énorme décharge électrique entre un nuage d’orage et le sol. L’éclair est la lumière qu’elle produit, et le tonnerre est son bruit.
+Se protéger de la foudre|La foudre est dangereuse. Pendant un orage, mets-toi à l’abri dans une maison ou une voiture fermée. Ne reste pas sous un arbre isolé, ni dans l’eau.
+# Les séismes
+Les séismes en France|Il y a des séismes en France, mais la plupart sont trop faibles pour être ressentis. Les régions les plus concernées sont les Antilles, les Pyrénées, les Alpes, la Provence et l’Alsace.
+Peut-on les prévoir|On ne sait pas prévoir le jour ni l’heure d’un séisme. On sait seulement dans quelles régions il risque de s’en produire.
+# Mars
+Vivre sur Mars|Aujourd’hui, on ne peut pas vivre sur Mars sans équipement. L’air y est très fin, presque sans oxygène, et il y fait très froid. Il faudrait une combinaison et une base bien fermée.
+# Les pirates et les corsaires
+Les pirates ont-ils existé|Les pirates ont vraiment existé, et il en existe encore aujourd’hui sur certaines mers.
+Le plus célèbre pirate|L’un des pirates les plus célèbres est l’Anglais Edward Teach, surnommé Barbe-Noire. Il attaquait les navires dans les Caraïbes et sur les côtes d’Amérique, et il est mort en 1718.
+Le trésor des pirates|Les pirates volaient surtout des marchandises : du sucre, du tissu, des armes, parfois de l’or et de l’argent. Ils se partageaient le butin et le dépensaient vite. Les trésors enterrés viennent surtout des romans.
+# Le dauphin
+Son intelligence|Les dauphins font partie des animaux les plus intelligents. Ils apprennent vite, coopèrent pour chasser et peuvent se reconnaître dans un miroir.
+Un mammifère, pas un poisson|Le dauphin n’est pas un poisson, c’est un mammifère : il respire de l’air et allaite son petit.
+# La baleine est un mammifère
+Sa respiration|La baleine respire de l’air avec des poumons, comme nous. Elle remonte à la surface et souffle par un évent, un trou situé sur le dessus de sa tête.
+Son repas|La baleine bleue mange surtout du krill, de toutes petites crevettes. Elle peut en avaler plusieurs tonnes par jour. D’autres baleines mangent aussi des petits poissons.
+La plus grosse|La baleine bleue est la plus grosse des baleines, et même le plus gros animal connu.
+# Les requins
+Mangent-ils les humains|Les requins ne chassent pas les humains pour se nourrir. Les attaques sont très rares. Quand elles arrivent, c’est souvent une erreur ou de la curiosité.
+Le sommeil des requins|Les requins se reposent, mais on connaît encore mal leur sommeil. Certaines espèces restent posées au fond, d’autres doivent continuer à nager pour respirer.
+Le plus gros requin|Le plus gros requin est le requin-baleine, qui peut dépasser 12 mètres. Il ne mange que du plancton et de petits animaux.
+# Louis XIV
+Se lavait-il|Louis XIV se lavait, mais pas comme nous. À son époque, on se méfiait de l’eau. On se frottait avec un linge propre, on changeait souvent de chemise et on se parfumait. Dire qu’il n’a pris qu’un seul bain dans sa vie est faux.
+Le Roi-Soleil|On appelle Louis XIV le Roi-Soleil parce qu’il avait choisi le Soleil comme emblème. Il voulait montrer que tout tournait autour de lui.
+Son palais|Louis XIV a d’abord habité dans plusieurs châteaux, dont le Louvre et Saint-Germain-en-Laye. En 1682, il s’installe avec sa cour à Versailles.
+Son règne|Louis XIV a régné 72 ans, de 1643 à 1715. C’est le plus long règne de l’histoire de France.
+# Les serpents
+Sont-ils tous venimeux|Tous les serpents ne sont pas venimeux : la plupart ne le sont pas. En France, les vipères sont venimeuses, alors que la plupart des couleuvres sont inoffensives.
+Le plus long|Le plus long serpent est le python réticulé, qui vit en Asie. Il peut dépasser 6 mètres. Le plus lourd est l’anaconda vert, en Amérique du Sud.
+L’ouïe des serpents|Les serpents n’ont pas d’oreilles visibles, mais ils entendent. Ils sentent surtout les vibrations, qui passent par les os de leur mâchoire.
+# Les vaccins
+Comment marche un vaccin|Un vaccin montre au corps un microbe affaibli, tué, ou seulement un petit morceau. Le corps apprend à le reconnaître et à se défendre. S’il rencontre un jour le vrai microbe, il réagit plus vite.
+# Louis Pasteur
+Virus et bactéries|Un virus et une bactérie ne sont pas la même chose. Une bactérie est une cellule vivante, qui peut se multiplier seule. Un virus est bien plus petit, et il a besoin d’entrer dans une cellule pour se multiplier.
+Ce qu’il a fait|Louis Pasteur a montré le rôle des microbes dans certaines maladies. Il a aussi mis au point le vaccin contre la rage en 1885 et la pasteurisation.
+# Les trous noirs
+Le Soleil deviendra-t-il un trou noir|Le Soleil ne deviendra pas un trou noir : il n’est pas assez lourd pour cela. Dans environ 5 milliards d’années, il gonflera, puis il finira en une petite étoile appelée naine blanche.
+# Le tyrannosaure
+Avait-il des plumes|Le tyrannosaure adulte avait sans doute surtout des écailles : on a retrouvé des traces de sa peau. Certains de ses cousins plus anciens avaient des plumes.
+# Le cœur
+Pourquoi il accélère|Quand tu cours, tes muscles ont besoin de plus d’oxygène. Ton cœur bat plus vite pour leur envoyer plus de sang. Quand tu te reposes, il ralentit.
+Le cœur pendant le sommeil|Quand tu dors, ton cœur bat plus lentement, mais il ne s’arrête pas.
+S’il s’arrête|Le cœur bat sans pause pendant toute la vie. À cause d’une maladie ou d’un accident, il peut s’arrêter : c’est une urgence, il faut appeler le 15 ou le 112. C’est très rare chez les enfants en bonne santé.
+# Les pyramides d’Égypte
+La durée du chantier|La construction de la grande pyramide de Khéops a duré une vingtaine d’années, selon les estimations.
+À l’intérieur|Dans la grande pyramide, il y a des couloirs, une grande galerie et plusieurs chambres. Dans la chambre du roi, on voit encore un sarcophage de pierre, vide.
+# Pourquoi la mer est salée
+La profondeur de la mer|Les océans ont en moyenne environ 3 700 mètres de profondeur. L’endroit le plus profond est la fosse des Mariannes, dans le Pacifique, avec presque 11 000 mètres.
+Le fond de la mer|Au fond de la mer, il fait noir et froid. On y trouve des montagnes, des volcans et des animaux étranges, dont certains fabriquent leur propre lumière.
+# La tour Eiffel
+Le vent|Quand le vent souffle fort, le sommet de la tour Eiffel bouge un peu, de quelques centimètres. C’est normal et sans danger.
+Pourquoi on l’a construite|La tour Eiffel a été construite pour l’Exposition universelle de 1889, à Paris. Elle devait montrer ce qu’on savait faire avec le fer.
+# Mozart
+Son argent|Mozart a gagné beaucoup d’argent certaines années, mais il en dépensait beaucoup aussi. À la fin de sa vie, il a dû emprunter à des amis.
+Ses débuts|Mozart commence le clavier vers 3 ou 4 ans, et il compose ses premiers petits morceaux à 5 ans.
+# Vincent van Gogh
+Sa maladie|Vincent van Gogh a souffert de graves crises et il a été soigné dans un hôpital. Il était malade, et les médecins discutent encore de quelle maladie. Entre les crises, il peignait énormément.
+L’argent|Vincent van Gogh a vendu très peu de tableaux de son vivant. Son frère Théo l’aidait à vivre. Aujourd’hui, ses tableaux valent des millions.
+Son tableau le plus connu|Les tableaux les plus connus de Vincent van Gogh sont La Nuit étoilée et Les Tournesols.
+# La Joconde
+Pourquoi elle est si célèbre|La Joconde est célèbre pour son sourire mystérieux et pour l’art de Léonard de Vinci. Elle l’est devenue encore plus en 1911, quand elle a été volée au Louvre. On l’a retrouvée deux ans plus tard.
+# Jeanne d’Arc
+Savait-elle se battre|Jeanne d’Arc portait une armure et accompagnait les soldats au combat, où elle a été blessée. À son procès, elle a dit qu’elle préférait porter son étendard et qu’elle n’avait jamais tué personne.
+Pourquoi elle est condamnée|Jeanne d’Arc est jugée par un tribunal d’Église favorable aux Anglais. Il l’accuse d’hérésie, c’est-à-dire de croyances interdites, et elle est brûlée à Rouen en 1431. En 1456, un nouveau procès reconnaît que le premier était injuste.
+# Le cheval
+Le plus grand|Le shire, un cheval de trait anglais, est l’une des plus grandes races de chevaux. Il peut dépasser 1 mètre 80 au garrot, c’est-à-dire en haut des épaules.
+Le plus petit|Le falabella est l’une des plus petites races de chevaux : il mesure moins de 1 mètre au garrot.
+Pourquoi il dort debout|Dans la nature, le cheval est une proie. En dormant debout, il peut s’enfuir plus vite en cas de danger.
+# Les os
+Le plus grand os|Le plus grand os du corps est le fémur, l’os de la cuisse. Le plus petit est l’étrier, au fond de l’oreille.
+Combien d’os|Un adulte a 206 os. Un bébé en a davantage, car certains se soudent en grandissant.
+# Les premiers pas sur la Lune
+Combien de personnes|Douze hommes ont marché sur la Lune, entre 1969 et 1972. Le premier est l’Américain Neil Armstrong.
+# La Lune
+Des humains sur la Lune|Douze hommes ont marché sur la Lune, entre 1969 et 1972. Ils n’y ont rencontré aucun être vivant.
+Habiter sur la Lune|Personne n’habite sur la Lune. Il n’y a pas d’air à respirer, il faudrait donc vivre dans une base bien fermée.
+# Marie Curie
+Sa nationalité|Marie Curie est née polonaise, à Varsovie. Elle est devenue française en épousant Pierre Curie, en 1895.
+# Beethoven
+Composer sans entendre|Beethoven entendait la musique dans sa tête. Il notait ses idées dans des carnets, et il connaissait si bien les notes qu’il pouvait composer sans les entendre.
+Son morceau le plus célèbre|Les morceaux les plus célèbres de Beethoven sont la Lettre à Élise, le début de la Cinquième Symphonie et l’Ode à la joie.
+# Le feu
+Que faire s’il y a le feu|S’il y a le feu, sors tout de suite sans rien emporter, préviens tout le monde et appelle les pompiers au 18 ou au 112. S’il y a de la fumée, baisse-toi. Ne te cache jamais.
+# Que faire en cas d’incendie
+Que faire s’il y a le feu|S’il y a le feu, sors tout de suite sans rien emporter, préviens tout le monde et appelle les pompiers au 18 ou au 112. S’il y a de la fumée, baisse-toi. Ne te cache jamais.
+# Les numéros d’urgence
+Que faire s’il y a le feu|S’il y a le feu, sors tout de suite sans rien emporter, préviens tout le monde et appelle les pompiers au 18 ou au 112. S’il y a de la fumée, baisse-toi. Ne te cache jamais.
+# La tortue
+Peut-elle sortir de sa carapace|Une tortue ne peut pas sortir de sa carapace : elle est soudée à son squelette.
+Son repas|Les tortues de terre mangent surtout des plantes. Les tortues d’eau et de mer mangent aussi des petits animaux, selon les espèces.
+# Pingouin et manchot
+Où vit le pingouin|Le pingouin vit sur les côtes froides de l’Atlantique Nord. Il n’y a pas de manchots au pôle Nord : presque tous vivent dans l’hémisphère Sud.
+# Les vikings
+Les casques à cornes|Les Vikings ne portaient pas de casques à cornes au combat. Cette image a été inventée bien plus tard, au XIXe siècle.
+# L’éléphant
+Peur des souris|On raconte que les éléphants ont peur des souris, mais c’est surtout une légende. Un petit animal qui surgit peut simplement les surprendre.
+Sa durée de vie|Un éléphant sauvage peut vivre 60 ou 70 ans.
+Est-il en danger|Les éléphants sont menacés, surtout par le braconnage pour leurs défenses en ivoire et par la perte de leur territoire.
+# Molière
+Sa mort|Molière est mort le 17 février 1673. Il a eu un malaise en jouant Le Malade imaginaire, mais il est mort chez lui, quelques heures plus tard.
+Ses pièces les plus connues|Les pièces les plus connues de Molière sont L’Avare, Le Malade imaginaire, Le Bourgeois gentilhomme et Tartuffe.
+# Les plus hauts sommets
+Les premiers sur l’Everest|Les premiers à avoir atteint le sommet de l’Everest, et à en être revenus, sont Edmund Hillary et Tensing Norgay, le 29 mai 1953.
+Les premiers sur le mont Blanc|Les premiers au sommet du mont Blanc sont Jacques Balmat et Michel Paccard, le 8 août 1786.
+# Les déserts
+Le Sahara|Le Sahara est un immense désert du nord de l’Afrique. C’est le plus grand désert chaud du monde.
+Des habitants|Des gens vivent au Sahara, surtout près des oasis, où il y a de l’eau. Les Touaregs y vivent depuis très longtemps.
+La nuit dans le désert|La nuit, il peut faire froid dans le désert. L’air est sec et il y a peu de nuages, alors la chaleur du jour s’échappe vite.
+# Les premiers pas sur la Lune
+La phrase d’Armstrong|En posant le pied sur la Lune, Neil Armstrong a dit que c’était un petit pas pour l’homme et un bond de géant pour l’humanité.
+La durée du voyage|Les astronautes d’Apollo 11 ont mis environ quatre jours pour aller de la Terre à la surface de la Lune.
+# Les chauves-souris
+Sont-elles aveugles|Les chauves-souris ne sont pas aveugles : elles ont des yeux et elles voient. Dans le noir, la plupart se repèrent surtout avec des ultrasons.
+Boivent-elles du sang|Seules trois espèces de chauves-souris boivent du sang, en Amérique. Celles de France mangent surtout des insectes.
+# Albert Einstein
+À l’école|Albert Einstein n’était pas nul à l’école : il était très bon en mathématiques. C’est une légende.
+# Le château de Versailles
+Ses pièces|Le château de Versailles compte environ 2 300 pièces.
+Ses jardins|Les jardins de Versailles ont été dessinés par André Le Nôtre, pour Louis XIV.
+# La licorne
+Existe-t-elle|La licorne n’existe pas : c’est un animal imaginaire.
+# Les cyclones et les tornades
+Des tornades en France|Il y a des tornades en France, mais la plupart sont faibles.
+Les prénoms des cyclones|On donne un prénom aux cyclones pour en parler plus facilement et éviter de les confondre.
+# Ulysse
+Le cyclope|Le cyclope Polyphème est un géant avec un seul œil. Dans l’Odyssée, il enferme Ulysse et ses compagnons dans sa grotte, et Ulysse réussit à s’échapper grâce à une ruse.
+# La forêt amazonienne
+Pourquoi on coupe les arbres|En Amazonie, on coupe des arbres surtout pour faire de la place aux élevages de vaches et aux cultures, comme le soja.
+Ses animaux|En Amazonie vivent des jaguars, des singes, des paresseux, des perroquets, des anacondas et des milliers d’espèces d’insectes.
+# Vivre dans la Station spatiale
+Les repas|Dans la Station spatiale, les astronautes mangent des plats en sachet ou en boîte. Certains sont secs, et on leur ajoute de l’eau. On évite les miettes, car elles flotteraient partout.
+# L’euro
+Pourquoi l’euro|L’euro permet à plusieurs pays d’Europe d’avoir la même monnaie. On peut voyager et acheter d’un pays à l’autre sans changer son argent.
+# Clovis
+Quand a-t-il régné|Clovis est devenu roi des Francs vers 481. Il est mort en 511.
+# Clovis et le vase de Soissons
+Quand a-t-il régné|Clovis est devenu roi des Francs vers 481. Il est mort en 511.
+# Les dents
+Pourquoi les dents de lait tombent|Les dents de lait tombent pour laisser la place aux dents définitives, plus grandes. Ta mâchoire grandit, et il lui faut des dents plus grandes et plus nombreuses.
+# Le kangourou
+Ses bonds|Un grand kangourou peut faire des bonds de plusieurs mètres de long.
+La poche|Chez les kangourous, seules les femelles ont une poche. Le petit y grandit pendant plusieurs mois.
+# Le caméléon
+Son repas|Le caméléon mange surtout des insectes. Il les attrape avec sa langue, très longue et collante.
+# Le violon et sa famille
+Est-ce difficile|Le violon demande beaucoup d’entraînement, car il n’y a pas de repères pour poser les doigts. Avec de la patience, on peut commencer très jeune.
+Ses cordes|Le violon a quatre cordes.
+# Cycle de l’eau
+Boire l’eau de mer|Il ne faut pas boire l’eau de mer. Elle est trop salée : elle donne encore plus soif et peut rendre malade.
+# Photosynthèse
+Pourquoi l’herbe est verte|L’herbe et les feuilles sont vertes parce qu’elles contiennent de la chlorophylle. Cette substance capte la lumière du Soleil pour nourrir la plante.
+# Vénus
+La plus chaude|Vénus est la planète la plus chaude du système solaire, avec environ 465 degrés. Son air très épais garde la chaleur.
+# Le chocolat et le pain
+Qui a inventé le chocolat|Les peuples du Mexique et d’Amérique centrale, comme les Aztèques et les Mayas, préparaient déjà une boisson au cacao. Les premières tablettes de chocolat datent du XIXe siècle, en Europe.
+# Les araignées
+Comment elles tissent|L’araignée fabrique sa soie dans son ventre. Le fil sort par de petits organes, au bout de son abdomen, et elle le tend avec ses pattes pour faire sa toile.
+# Toutânkhamon
+Son âge à sa mort|Toutânkhamon est mort très jeune, vers 18 ou 19 ans.
+# Le Débarquement et la Libération
+Où a eu lieu le Débarquement|Le Débarquement du 6 juin 1944 a eu lieu sur les plages de Normandie.
+# La Lune
+Pourquoi elle change de forme|La Lune est toujours ronde. Elle semble changer de forme parce qu’on ne voit que la partie éclairée par le Soleil, et cette partie change pendant que la Lune tourne autour de nous.
+Est-elle loin|La Lune est à environ 384 000 kilomètres de la Terre.
+# Les abeilles et le miel
+Comment elles font le miel|Les abeilles récoltent le nectar des fleurs, se le passent de bouche en bouche, puis le font sécher dans la ruche : il devient du miel.
+# Le cœur
+Où est-il|Le cœur est dans la poitrine, entre les deux poumons, un peu vers la gauche.
+Le sang est-il bleu|Notre sang est toujours rouge : ce sont les veines qui paraissent bleues à travers la peau, à cause de la lumière.
+# Le sang
+Le sang est-il bleu|Notre sang est toujours rouge : ce sont les veines qui paraissent bleues à travers la peau, à cause de la lumière.
+# Les volcans
+La lave est-elle chaude|La lave est très chaude : souvent autour de 1 000 degrés.
+# La baleine est un mammifère
+Leur chant|Certaines baleines chantent, surtout les mâles des baleines à bosse. Leurs chants peuvent s’entendre très loin sous l’eau.
+Mangent-elles des gens|Les baleines ne mangent pas les gens. Les plus grandes avalent surtout du krill et des petits poissons.
+# Jeanne d’Arc
+Savait-elle lire|Jeanne d’Arc ne savait sans doute ni lire ni écrire, mais elle a appris à signer son nom.
+# Beethoven
+A-t-il eu des enfants|Beethoven ne s’est jamais marié et on ne lui connaît pas d’enfant. Il s’est occupé de son neveu Karl.
+# Napoléon Bonaparte
+Ses femmes|Napoléon s’est marié deux fois : avec Joséphine, puis avec Marie-Louise d’Autriche.
+Pourquoi il a perdu à Waterloo|À Waterloo, Napoléon affronte les Anglais et leurs alliés. L’arrivée des Prussiens, en renfort, le fait perdre.
+# Napoléon Bonaparte
+Sa mort|Napoléon est mort le 5 mai 1821 à Sainte-Hélène, une île perdue dans l’océan Atlantique. Il avait 51 ans.
+# Le cœur
+À quoi il sert|Le cœur est un muscle qui pompe le sang pour l’envoyer dans tout le corps.
+# Le dauphin
+Comment ils communiquent|Les dauphins communiquent entre eux par des sifflements et des clics. Chacun a même son propre sifflement, un peu comme un nom.
+# Les fourmis
+Combien de temps elles vivent|Une ouvrière vit souvent quelques mois, parfois un à trois ans. Une reine peut vivre bien plus longtemps, parfois plus de dix ans.
+# L’arc-en-ciel
+Peut-on le toucher|On ne peut pas toucher un arc-en-ciel : c’est de la lumière, pas un objet. Si tu avances vers lui, il semble reculer.
+# Les chevaliers et les châteaux forts
+Les toilettes|Dans les châteaux forts, il y avait des latrines : un siège percé dans le mur, qui se vidait souvent dehors ou dans une fosse.
+Comment on les attaquait|Pour prendre un château, on l’encerclait et on attendait que les vivres manquent : c’est un siège. On utilisait aussi des échelles, des béliers et des machines qui lançaient des pierres.
+Qui y habitait|Dans un château fort vivaient le seigneur, sa famille, des serviteurs et des soldats.
+# Le Brésil
+Ses animaux|Au Brésil vivent des jaguars, des toucans, des perroquets, des singes, des paresseux et des capybaras.
+# Louis XIV
+Ses perruques|Louis XIV portait de grandes perruques, et les nobles de la cour l’imitaient.
+# Les gladiateurs
+Où ils combattaient|Les gladiateurs combattaient dans des amphithéâtres. Le plus célèbre est le Colisée, à Rome. Il y en avait aussi en Gaule, comme à Nîmes et à Arles.
+# Le cerveau
+Comment il marche|Le cerveau contient des milliards de cellules, les neurones, qui s’envoient des messages électriques et chimiques. Il reçoit les informations de ton corps et lui donne des ordres.
+# Le Soleil
+Sa température|La surface du Soleil est à environ 5 500 degrés. En son centre, il fait environ quinze millions de degrés.
+# Marie-Antoinette
+Sa mort|Marie-Antoinette est morte guillotinée à Paris, le 16 octobre 1793, pendant la Révolution.
+Ses enfants|Marie-Antoinette a eu quatre enfants. Une seule, Marie-Thérèse, est devenue adulte.
+# Léonard de Vinci
+Sa mort|Léonard de Vinci est mort en France, à Amboise, en 1519. Il avait 67 ans.
+# Révolution
+Quand|La Révolution française commence en 1789.
+Pourquoi les gens étaient en colère|En 1789, le pain est très cher, et le peuple paie beaucoup d’impôts alors que les nobles et l’Église en paient peu. Cette injustice met les gens en colère.
+La mort du roi|Le roi Louis XVI est guillotiné le 21 janvier 1793, à Paris.
+# Révolution française et République
+Quand|La Révolution française commence en 1789.
+Pourquoi les gens étaient en colère|En 1789, le pain est très cher, et le peuple paie beaucoup d’impôts alors que les nobles et l’Église en paient peu. Cette injustice met les gens en colère.
+La mort du roi|Le roi Louis XVI est guillotiné le 21 janvier 1793, à Paris.
+# Le chien
+Comprend-il quand on parle|Un chien peut apprendre des mots, comme « assis » ou son nom. Il est aussi très attentif à ta voix et à tes gestes, mais il ne comprend pas tout ce que tu dis.
+Voit-il les couleurs|Le chien voit des couleurs, surtout le bleu et le jaune. Il distingue mal le rouge et le vert.
+# Les pirates et les corsaires
+La jambe de bois|Certains marins blessés portaient une jambe de bois, car être blessé en mer était fréquent. Mais l’image du pirate à jambe de bois vient surtout des histoires, comme L’Île au trésor.
+# De la chenille au papillon
+Combien de temps ils vivent|Beaucoup de papillons adultes vivent seulement quelques semaines. Certains vivent plusieurs mois.
+Leur repas|La plupart des papillons boivent le nectar des fleurs, avec une longue trompe. Les chenilles, elles, mangent surtout des feuilles.
+# Les étoiles
+Combien y en a-t-il|Il y a au moins cent milliards d’étoiles rien que dans notre galaxie. Personne ne connaît le nombre exact.
+Pourquoi elles brillent|Une étoile brille parce qu’elle est très chaude. En son centre, l’hydrogène se transforme en hélium, et cela produit énormément d’énergie.
+# Victor Hugo
+Ses enfants|Victor Hugo a eu cinq enfants avec sa femme, Adèle. Sa fille Léopoldine est morte jeune, et il a écrit de très beaux poèmes pour elle.
+`.split(/\n# /).slice(1)){const [t,...L]=b.trim().split('\n');R.set(nn(t),[...(R.get(nn(t))||[]),...L.map(l=>{const i=l.indexOf('|');return [l.slice(0,i),l.slice(i+1)]})])}
+ const reponses=c=>c&&R.get(nn(c.title))||[];
  const DEMANDE=/^(?:(?:oui|ok|lilo|et|alors|s il te plait|stp|allez)\s+)*(?:(?:dis|raconte|explique|donne|parle)(?:\s+(?:moi|m|nous))?\s+(?:en\s+)?(?:plus|encore|davantage|la suite)(?:\s+(?:de choses|encore|sur (?:ca|lui|elle|ce sujet)))?|(?:je (?:veux|voudrais) |j aimerais )?(?:en )?savoir plus(?:\s+(?:sur (?:ca|ce sujet)))?|(?:et )?(?:la suite|quoi d autre|quoi encore)|tu (?:en )?sais (?:plus|autre chose))(?:\s+(?:lilo|s il te plait|stp))?$/;
  const demande=q=>DEMANDE.test(nn(q));
  // Affichage : un bouton, puis toutes les parties, chacune avec sa lecture à voix haute.
@@ -7167,7 +7436,7 @@ Des voyageurs|Algèbre, sucre et chiffre viennent de l’arabe, piano de l’ita
  function bloc(c,{ouvert=false,coul='#235a91'}={}){const P=pour(c);if(!P.length)return null;const el=(t,css,x)=>{const n=document.createElement(t);n.style.cssText=css||'';if(x!==undefined)n.textContent=x;return n},d=el('div','max-width:640px;margin:12px auto;text-align:left;font-family:system-ui,-apple-system,sans-serif'),b=el('button',`display:block;margin:0 auto;min-height:52px;padding:8px 24px;border:0;border-radius:26px;background:${coul};color:#fff;font:800 19px system-ui,sans-serif;cursor:pointer`,'📖 Dis-m’en plus');b.type='button';d.dataset.longs=c.title;
   const ouvre=()=>{b.remove();for(const [h,x] of P){const s=el('section','background:#fff;color:#1d2145;border-radius:16px;padding:12px 16px;margin:10px 0;box-shadow:0 2px 9px rgba(20,30,60,.12)'),l=el('div','display:flex;align-items:center;gap:10px'),t=el('h4','flex:1;margin:0;font-size:20px;font-weight:800;line-height:1.25',h),v=el('button','min-width:48px;min-height:48px;border:0;border-radius:24px;background:#ffe27a;font-size:20px;cursor:pointer','🔊');v.type='button';v.setAttribute('aria-label','Lis-moi : '+h);v.onclick=()=>lis(h+'. '+x);l.append(t,v);s.append(l,el('p','margin:6px 0 0;font-size:19px;line-height:1.5;font-weight:500',x));d.append(s)}};
   b.onclick=ouvre;d.append(b);if(ouvert)ouvre();return d}
- return {pour,demande,bloc,noms:()=>N,taille:()=>N.length}})();
+ return {pour,reponses,sujetsReponses:()=>[...R.keys()],demande,bloc,noms:()=>N,taille:()=>N.length}})();
 
 /* ========== ALBUM : feuilleter toutes les cartes de Lilo ==========
    liloAlbum.ouvrir()                    → toutes les collections
@@ -7337,9 +7606,11 @@ const liloAlbum=(()=>{
   const W='(?:montrer?|montre|fais voir|faire voir|voir|regarder|regarde)(?: moi| nous)?',ECOLE=/^(?:Mathématiques|Français|Géographie|Sciences|Physique-chimie|Langues|Tout sur l’histoire|Vivre ensemble|Méthodes|Musique et instruments|Sport|Curiosités)$/;
   m=v.match(new RegExp(`^${W} (?:tous |toutes |tout )?(?:les |des |tes )(.+)$`))||v.match(/^(?:tous|toutes) (?:les |tes )(.+)$/);if(m){const n=theme(m[1]);if(n&&!ECOLE.test(n))return n}return null}
  // La vraie photo remplace le dessin, sauf quand le dessin est un schéma utile (sciences, corps humain, cartes de pays…).
+ // Dit si une photo existe, sans la télécharger.
+ const aPhoto=c=>{const k=(c.s==='Vikidia'?'v-':'')+slug(c.title);return !!(PH?.has(k)||(typeof CG!=='undefined'&&CG?.has(k)))};
  const photoSuffit=c=>c.s==='Vikidia'||/Animaux|Personnages|Monuments|Musique|Arts|Sport|Histoire/i.test(pourFiche(c)||'');
  const pourFiche=c=>{if(!c||c.s==='Vikidia')return null;for(const n of indexe().keys())if(n!=='Curiosités'&&indexe().get(n).includes(c))return n;return null};
- return {ouvrir,fermer,demande,surprise,liens:(n,t)=>{const c=cartes(n).find(c=>c.title===t);return c?liens(c).map(x=>x.title):[]},trouve:q=>trouve(q).map(c=>c.title),slug,photo,photoSuffit,charge,images:()=>PH?.size||0,pourFiche,collections:()=>noms().map(n=>({nom:n,ic:infos(n).ic,nombre:cartes(n).length})),cartes:n=>cartes(n).map(c=>c.title),ouvert:()=>!!dlg};
+ return {ouvrir,fermer,demande,surprise,liens:(n,t)=>{const c=cartes(n).find(c=>c.title===t);return c?liens(c).map(x=>x.title):[]},trouve:q=>trouve(q).map(c=>c.title),slug,photo,aPhoto,photoSuffit,charge,images:()=>PH?.size||0,pourFiche,collections:()=>noms().map(n=>({nom:n,ic:infos(n).ic,nombre:cartes(n).length})),cartes:n=>cartes(n).map(c=>c.title),ouvert:()=>!!dlg};
 })();
 
 /* ========== LIVRETS D'IMAGES : un thème, des vignettes légendées, comme les livrets documentaires d'école ==========
@@ -7366,7 +7637,7 @@ Le harpon|harpon|Taillé dans un bois de renne, il porte des pointes qui retienn
 @L’art
 Lascaux|lascaux|Taureaux, chevaux et cerfs ont été peints il y a environ 20 000 ans, en Dordogne. Des adolescents ont découvert la grotte en 1940. Ici, c’est une copie.|cmp-lascaux
 La grotte Chauvet|chauvet|En Ardèche, ces lions ont environ 36 000 ans. La grotte est fermée pour la protéger : on visite une copie. Cette image vient de la copie.|prehistoire-peindre-une-grotte
-La grotte Cosquer|cosquer|Près de Marseille, son entrée se trouve à 37 mètres sous la mer. À l’époque, le rivage était à plusieurs kilomètres. On y voit même des pingouins.
+La grotte Cosquer|cosquer|Près de Marseille, son entrée se trouve à 37 mètres sous la mer. À l’époque, le rivage était à plusieurs kilomètres. On y a peint des chevaux, et même des pingouins.
 La main négative|main|L’artiste pose sa main sur la roche et souffle de la peinture autour. C’est comme une signature vieille de milliers d’années.
 La Dame de Brassempouy|dame|Ce visage d’ivoire tient dans la main : il mesure moins de 4 centimètres. Il a environ 25 000 ans. Musée de Saint-Germain-en-Laye.
 La flûte|flute|Taillée dans un os de vautour, elle a environ 40 000 ans. On faisait donc déjà de la musique !
@@ -7380,7 +7651,7 @@ La hache polie|hache-polie|On frottait la pierre pendant des heures pour la rend
 La meule|meule|En écrasant le blé entre deux pierres, on obtenait de la farine. C’était un travail long et fatigant.
 La poterie|poterie|Grâce à l’argile cuite, on pouvait garder le grain, porter l’eau et faire mijoter les repas.
 Les menhirs de Carnac|carnac|Environ 3 000 pierres dressées sont alignées en Bretagne. Personne ne sait exactement pourquoi.|menhirs-et-dolmens
-Le dolmen|dolmen|Ces grandes dalles formaient une tombe pour plusieurs personnes. Souvent, une colline de terre ou de pierres les recouvrait.
+Le dolmen|dolmen|Ces grandes dalles formaient une tombe pour plusieurs personnes. Souvent, une colline de terre ou de pierres les recouvrait. Celui-ci est au pays de Galles.
 Stonehenge|stonehenge|En Angleterre, ce cercle de pierres est aligné sur le lever du Soleil au début de l’été. Certaines pierres viennent de plus de 200 kilomètres.
 @Vers l’Histoire
 La hache d’Ötzi|otzi|Ötzi vivait dans les Alpes il y a environ 5 300 ans. On l’a retrouvé dans la glace en 1991, avec une hache en cuivre. Ici, c’est une copie.|otzi-et-les-ages-des-metaux
@@ -7602,7 +7873,7 @@ L’affiche de mobilisation|mobilisation|Le 1er août 1914, elle est collée dan
 Les taxis de la Marne|taxis|En septembre 1914, environ 600 taxis parisiens emmènent des soldats vers le front. Leur rôle militaire est modeste, mais leur image est restée.
 Le général Joffre|joffre|Il commande l’armée française au début de la guerre. Il arrête l’armée allemande sur la Marne.|v-joseph-joffre
 @Dans les tranchées
-La tranchée|tranchee|Les soldats vivent dans ces fossés, dans la boue, le froid et le bruit. Entre les deux camps s’étend le no man’s land.
+La tranchée|tranchee|Au début, chacun creuse un trou pour s’abriter, comme ici. Reliés, les trous deviennent de longs fossés, dans la boue et le froid.
 Le casque Adrian|casque|Au début, les soldats français n’avaient qu’un képi en tissu. Ce casque d’acier arrive en 1915 et sauve des vies.
 Le masque à gaz|masque|Des gaz de combat sont utilisés à grande échelle à partir d’avril 1915. Chacun doit garder un masque près de lui.
 Le canon de 75|canon|Rapide et précis, il est célèbre dans l’armée française. L’artillerie cause la plupart des pertes de cette guerre.
@@ -7702,13 +7973,13 @@ Le Kilimandjaro|kilimandjaro|Ce géant de Tanzanie est le plus haut sommet d’A
 Le Krakatoa|krakatoa|En 1883, son explosion s’entend à des milliers de kilomètres. Elle provoque un terrible tsunami en Indonésie.
 Santorin|santorin|Cette île grecque en forme de croissant est le bord d’un immense cratère envahi par la mer. L’éruption date d’environ 3 600 ans.|v-santorin
 Le Yasur|yasur|Au Vanuatu, dans le Pacifique, ce volcan lance des gerbes de lave plusieurs fois par heure.|vanuatu
-Le mont Saint Helens|saint-helens|Le 18 mai 1980, aux États-Unis, tout un flanc de la montagne s’effondre. Le volcan perd environ 400 mètres de hauteur.
+Le mont Saint Helens|saint-helens|Le 18 mai 1980, aux États-Unis, tout un flanc de la montagne s’effondre. Le volcan perd environ 400 mètres de hauteur. Sur cette image satellite, la végétation est en rouge.
 @Autour des volcans
 Les geysers|geyser|L’eau chauffée sous terre jaillit d’un coup. À Yellowstone, Old Faithful le fait environ toutes les heures et demie.|geysers
 Une île qui naît|surtsey|En 1963, l’île de Surtsey sort de la mer, près de l’Islande. Les scientifiques y observent l’arrivée de la vie.
 Les fumeurs noirs|fumeurs-noirs|Au fond des océans, une eau brûlante et chargée de minéraux jaillit de cheminées. Des vers géants vivent autour, sans lumière.
 La lave en coussins|laves-en-coussins|Quand la lave sort sous l’eau, elle refroidit d’un coup et forme des boules, comme des oreillers. Photo prise au fond du Pacifique.|volcans-sous-marins
-Le volcanologue|volcanologue|Il mesure la chaleur, les gaz, les séismes et la forme du volcan. Une combinaison argentée le protège de la chaleur.
+Le volcanologue|volcanologue|Il mesure la chaleur, les gaz, les séismes et la forme du volcan. Ici, il prélève un peu de lave encore brûlante.
 Olympus Mons|olympus-mons|Le plus haut volcan connu n’est pas sur Terre, mais sur Mars. Il dépasse 20 kilomètres de haut.
 !corps|Le corps humain|#b23a5b|Le corps et la reproduction;Le cœur;Le sang;Le cerveau;Les os;Les muscles et les courbatures;Les dents;La peau;Digestion;Respiration;Les organes de la digestion;Poumons et respiration;L’oreille et l’audition;La circulation du sang
 @Se tenir et bouger
@@ -8112,7 +8383,8 @@ Albert Einstein|albert-einstein|Il a changé notre idée du temps et de l’espa
  const FOND=['#c8402f','#2f8fb8','#d9a21b','#7b4a78','#4b7f52','#b8682a'];
  const el=(t,css,x)=>{const n=document.createElement(t);if(css)n.style.cssText=css;if(x!==undefined)n.textContent=x;return n};
  const bt=(x,f,css)=>{const b=el('button','min-height:52px;min-width:52px;border:0;border-radius:26px;padding:0 20px;background:#fff;color:#1d2145;font:800 18px system-ui,sans-serif;cursor:pointer;'+(css||''),x);b.type='button';b.onclick=f;return b};
- const ph=v=>liloAlbum.photo({s:'',title:v.a&&v.a[0]!=='~'?v.a:'livret-'+v.id+'-'+v.n},true);
+ const clef=v=>({s:'',title:v.a&&v.a[0]!=='~'?v.a:'livret-'+v.id+'-'+v.n});
+ const aPh=v=>liloAlbum.aPhoto(clef(v)),ph=(v,grand)=>liloAlbum.photo(clef(v),!!grand);
  const lis=t=>{try{document.dispatchEvent(new CustomEvent('lilo-jeu-parole',{cancelable:true,detail:{texte:t}}))}catch{}};
  // « ~Titre » : en attendant la photo, le schéma de cette fiche de Lilo.
  const schema=v=>{if(!v.a||v.a[0]!=='~'||typeof liloDessins==='undefined')return null;const c=stitchKnowledge.fiches().find(c=>c.title===v.a.slice(1)),d=c&&liloDessins.draw(c);if(!d)return null;const e=el('div');e.innerHTML=d;const g=e.querySelector('svg');if(!g)return null;g.style.cssText='display:block;width:100%;height:auto';return e};
@@ -8126,24 +8398,28 @@ Albert Einstein|albert-einstein|Il a changé notre idée du temps et de l’espa
  const RECON='Images reconstituées d’après les fossiles. Personne ne connaît les vraies couleurs des dinosaures.';
  const SANS=['rois','volcans','espace','dinos','animaux','monde','france','artistes','compagnons'];
  // Page de garde : le schéma du volcan, sinon la première photo disponible.
- const couverture=T=>{const d=el('div');if(T===TH.volcans){const f=stitchKnowledge.fiches().find(c=>c.title==='Les volcans');if(f&&typeof liloDessins!=='undefined'){liloDessins.render(d,f);if(d.firstChild)return d}}const v=T.V.find(v=>ph(v));return v?(d.append(image(v,0,'width:100%;aspect-ratio:4/3')),d):null};
+ const couverture=T=>{const d=el('div');if(T===TH.volcans){const f=stitchKnowledge.fiches().find(c=>c.title==='Les volcans');if(f&&typeof liloDessins!=='undefined'){liloDessins.render(d,f);if(d.firstChild)return d}}const v=T.V.find(aPh);return v?(d.append(image(v,0,'width:100%;aspect-ratio:4/3')),d):null};
  let D=null;const ferme=()=>{lis('');D?.close()};
  const cadre=T=>{if(!D){D=el('dialog','position:fixed;inset:0;width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#e9eef2;color:#1d2145;font-family:system-ui,sans-serif');D.className='liloLivret';D.addEventListener('close',()=>{D.remove();D=null});document.body.append(D);D.showModal()}
   const h=el('div',`display:flex;align-items:center;gap:12px;padding:8px 12px;box-sizing:border-box;height:68px;background:${T.coul};color:#fff`),z=el('div','height:calc(100dvh - 68px);overflow:auto;box-sizing:border-box;padding:16px');D.replaceChildren(h,z);return {h,z}};
  const titreBarre=t=>el('strong','flex:1;text-align:center;font-size:23px;line-height:1.15',t);
  function ouvrir(id='',n){const T=TH[id];if(!T){liloAlbum.charge().then(etagere);return true}liloAlbum.charge().then(()=>{const k=n?T.V.findIndex(v=>v.n===n):-1;k>=0?vue(T,k):pages(T)});return true}
- function etagere(){const {h,z}=cadre({coul:'#1d2145'}),x=bt('✕',ferme);x.setAttribute('aria-label','Fermer les livrets');h.append(el('span','width:52px'),titreBarre('Les livrets d’images'),x);const g=el('div','max-width:1120px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:20px');for(const id of Object.keys(TH)){const T=TH[id],k=Math.max(0,T.V.findIndex(v=>ph(v))),b=el('button','display:block;align-self:start;border:2px solid '+T.coul+';padding:0;background:#fff;color:#1d2145;text-align:left;cursor:pointer;font:800 21px/1.2 system-ui,sans-serif');b.type='button';b.dataset.theme=id;b.onclick=()=>pages(T);b.append(image(T.V[k],k,'width:100%;aspect-ratio:8/5'),el('span','display:block;padding:12px 14px 2px',T.titre),el('span','display:block;padding:0 14px 12px;font-size:16px;font-weight:500',T.V.length+' vignettes'));g.append(b)}z.append(g)}
+ function etagere(){const {h,z}=cadre({coul:'#1d2145'}),x=bt('✕',ferme);x.setAttribute('aria-label','Fermer les livrets');h.append(el('span','width:52px'),titreBarre('Les livrets d’images'),x);const g=el('div','max-width:1120px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:20px');for(const id of Object.keys(TH)){const T=TH[id],k=Math.max(0,T.V.findIndex(aPh)),b=el('button','display:block;align-self:start;border:2px solid '+T.coul+';padding:0;background:#fff;color:#1d2145;text-align:left;cursor:pointer;font:800 21px/1.2 system-ui,sans-serif');b.type='button';b.dataset.theme=id;b.onclick=()=>pages(T);b.append(image(T.V[k],k,'width:100%;aspect-ratio:8/5'),el('span','display:block;padding:12px 14px 2px',T.titre),el('span','display:block;padding:0 14px 12px;font-size:16px;font-weight:500',T.V.length+' vignettes'));g.append(b)}z.append(g)}
  function pages(T,k0){const {h,z}=cadre(T),x=bt('✕',ferme);x.setAttribute('aria-label','Fermer le livret');h.append(bt('‹ Livrets',etagere),titreBarre(T.titre),x);
   const p=el('div','max-width:1120px;margin:0 auto;background:#fff;border:2px solid '+T.coul+';padding:18px;box-sizing:border-box'),c=el('div','display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:22px;margin-bottom:22px'),liste=el('div','columns:2 170px;column-gap:18px');
   T.V.forEach((v,k)=>{const b=bt(v.t,()=>vue(T,k),'display:block;width:100%;min-height:44px;padding:4px 6px;border-radius:8px;background:none;text-align:left;font-size:16px;font-weight:600;line-height:1.2;break-inside:avoid');liste.append(b)});const im=T===TH.egypte?carte():couverture(T);im?c.append(im,liste):(c.style.gridTemplateColumns='1fr',liste.style.columns='4 200px',c.append(liste));p.append(c);const jq=bt('🎯 Jouer au quiz : 10 questions',()=>quiz(T),'display:block;margin:0 auto 12px;font-size:20px;min-height:58px;background:'+T.coul+';color:#fff');jq.dataset.quiz='1';p.append(jq);if(T===TH.dinos)p.append(el('p','margin:0;font-size:16px;color:#4d5468',RECON));
   let g='',G;T.V.forEach((v,k)=>{if(v.g!==g){g=v.g;p.append(el('h3','margin:22px 0 10px;font-size:24px;color:'+T.coul,g));G=el('div','display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,235px),1fr));gap:18px');p.append(G)}
    const b=el('button','display:block;align-self:start;width:100%;border:0;padding:0;background:none;color:inherit;text-align:left;cursor:pointer;font:inherit');b.type='button';b.dataset.vignette=v.n;b.onclick=()=>vue(T,k);b.append(image(v,k,'width:100%;aspect-ratio:1/1'),el('strong','display:block;margin:8px 0 3px;font-size:17px;line-height:1.2',v.t),el('span','display:block;font-size:16px;line-height:1.4',v.x));G.append(b)});
   z.append(p);if(k0>=0)p.querySelectorAll('[data-vignette]')[k0]?.scrollIntoView({block:'center'})}
+ // Fiche de Lilo qui prolonge une vignette : même titre, sinon la fiche dont vient la photo.
+ let FI=null;const fiche=v=>{if(!FI){FI=new Map;const V=typeof liloVikidia!=='undefined'?liloVikidia.liste?.()||[]:[];for(const c of V)FI.set('v-'+liloAlbum.slug(c.title),c);for(const c of stitchKnowledge.fiches())FI.set(liloAlbum.slug(c.title),c)}const n=liloAlbum.slug(v.t);return FI.get(n)||FI.get('v-'+n)||(v.a&&v.a[0]!=='~'?FI.get(v.a):FI.get(liloAlbum.slug((v.a||'').slice(1))))||null};
+ function savoir(T,v){const c=fiche(v);if(!c)return null;const x=c.recit||c.rule;if(!x)return null;const P=typeof liloLongs!=='undefined'?liloLongs.pour(c):[],m=liloAlbum.slug(c.title)===liloAlbum.slug(v.t),nom=c.title.replace(/^Département : /,''),d=el('div','max-width:1120px;margin:22px auto 0');d.dataset.savoir=c.title;
+  const b=bt('📖 En savoir plus'+(m?'':' : '+nom),()=>{b.remove();const g=el('div','display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:16px;align-items:start');for(const [h,y] of [[nom,x],...P]){const q=el('section','background:#fff;border:2px solid '+T.coul+';padding:14px 18px'),l=el('div','display:flex;align-items:center;gap:10px'),e=bt('🔊',()=>lis(h+'. '+y),'background:#ffe27a;padding:0;min-width:48px;min-height:48px;border-radius:24px');e.setAttribute('aria-label','Lis-moi : '+h);l.append(el('h4','flex:1;margin:0;font-size:21px;line-height:1.25',h),e);q.append(l,el('p','margin:6px 0 0;font-size:19px;line-height:1.5',y));g.append(q)}d.append(g);g.firstChild.scrollIntoView({block:'nearest'})},'display:block;margin:0 auto;max-width:100%;white-space:normal;background:'+T.coul+';color:#fff');d.append(b);return d}
  function vue(T,k){const v=T.V[k],{h,z}=cadre(T),x=bt('✕',ferme);x.setAttribute('aria-label','Fermer le livret');h.append(bt('‹ Livret',()=>pages(T,k)),titreBarre(`${v.g}   ${k+1} / ${T.V.length}`),x);
-  const d=el('div','max-width:1120px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:22px;align-items:start'),t=el('div','background:#fff;padding:18px 22px;border:2px solid '+T.coul),g=el('div',''),i=ph(v);
+  const d=el('div','max-width:1120px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:22px;align-items:start'),t=el('div','background:#fff;padding:18px 22px;border:2px solid '+T.coul),g=el('div',''),i=ph(v,true);
   if(i){i.style.cssText='display:block;width:100%;max-height:calc(100dvh - 190px);object-fit:contain;background:#20242f';g.append(i);const lg=[i.legende,T===TH.dinos?RECON:''].filter(Boolean).join(' ');if(lg)g.append(el('small','display:block;margin-top:6px;color:#4d5468;font-size:13px;overflow-wrap:anywhere',lg))}else{const f=schema(v);g.append(f||image(v,k,'width:100%;aspect-ratio:8/6'))}
   const s=bt('🔊 Lis-moi',()=>lis(v.t+'. '+v.x),'background:#ffe27a'),r=el('div','display:flex;gap:10px;flex-wrap:wrap;margin-top:18px'),a=bt('◀',()=>vue(T,(k+T.V.length-1)%T.V.length),'background:#e9eef2'),b=bt('▶',()=>vue(T,(k+1)%T.V.length),'background:'+T.coul+';color:#fff');a.setAttribute('aria-label','Image précédente');b.setAttribute('aria-label','Image suivante');r.append(a,s,b);
-  t.append(el('h3','margin:0 0 10px;font-size:28px;line-height:1.15',v.t),el('p','margin:0;font-size:21px;line-height:1.5',v.x),r);d.append(g,t);z.append(d)}
+  t.append(el('h3','margin:0 0 10px;font-size:28px;line-height:1.15',v.t),el('p','margin:0;font-size:21px;line-height:1.5',v.x),r);d.append(g,t);z.append(d);const sp=savoir(T,v);if(sp)z.append(sp)}
  // Quiz : dix vignettes, quatre réponses, sans chronomètre. Une question ratée revient une fois à la fin.
  const nu=t=>String(t).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
  const VIDES=new Set(['les','des','une','dans','avec','pour','plus','deux','leur','vers','sur','qui']);
@@ -8151,12 +8427,12 @@ Albert Einstein|albert-einstein|Il a changé notre idée du temps et de l’espa
  const indice=v=>{const M=nu(v.t).split(/[^a-z0-9]+/).filter(m=>m.length>3&&!VIDES.has(m)).map(m=>m.replace(/(?:es|s|x|e)$/,''));return v.x.split(/([\p{L}\p{N}]+)/u).map(m=>{const z=nu(m);return z.length>3&&M.some(r=>r.length>2&&z.startsWith(r)&&z.length<=r.length+3)?'…':m}).join('')};
  const mele=A=>{A=[...A];for(let i=A.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[A[i],A[j]]=[A[j],A[i]]}return A};
  const choix=(T,v)=>{const A=mele(T.V.filter(w=>w!==v&&w.g===v.g)),B=mele(T.V.filter(w=>w!==v&&w.g!==v.g));return mele([v,...[...A,...B].slice(0,3)])};
- function quiz(T){const A=mele(T.V.filter(v=>ph(v))),B=mele(T.V.filter(v=>!ph(v)));partie(T,[...A,...B].slice(0,10).map(v=>({v})),0,0,[])}
+ function quiz(T){const A=mele(T.V.filter(aPh)),B=mele(T.V.filter(v=>!aPh(v)));partie(T,[...A,...B].slice(0,10).map(v=>({v})),0,0,[])}
  function partie(T,Q,i,bon,rate){const {h,z}=cadre(T),x=bt('✕',ferme);x.setAttribute('aria-label','Fermer le quiz');h.append(bt('‹ Livret',()=>pages(T)),titreBarre(i<Q.length?`Quiz   ${i+1} / ${Q.length}`:'Quiz terminé'),x);
   if(i>=Q.length){const n=Q.filter(q=>!q.bis).length,p=el('div','max-width:760px;margin:0 auto;background:#fff;border:2px solid '+T.coul+';padding:26px;text-align:center'),m=bon===n?'Bravo, tout est juste du premier coup !':bon>=n*.7?'Très bien ! Tu connais déjà beaucoup de choses.':'C’est un bon début. Relis le livret, puis rejoue : tu verras la différence.';p.dataset.fin=bon+'/'+n;p.append(el('p','font-size:44px;font-weight:800;margin:0;color:'+T.coul,bon+' / '+n),el('p','font-size:22px;line-height:1.4;margin:10px 0 18px',m));
    if(rate.length){p.append(el('p','font-size:18px;font-weight:700;margin:0 0 8px','À revoir :'));const l=el('div','display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:20px');for(const v of rate)l.append(bt(v.t,()=>vue(T,T.V.indexOf(v)),'background:#e9eef2'));p.append(l)}
    const r=el('div','display:flex;flex-wrap:wrap;gap:12px;justify-content:center');r.append(bt('🔁 Rejouer',()=>quiz(T),'background:'+T.coul+';color:#fff'),bt('📚 Revoir le livret',()=>pages(T),'background:#e9eef2'));p.append(r);z.append(p);lis(m);return}
-  const q=Q[i],v=q.v,i0=ph(v),d=el('div','max-width:1120px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:22px;align-items:start'),g=el('div'),t=el('div','background:#fff;padding:18px 22px;border:2px solid '+T.coul),info=el('div','margin-top:14px;font-size:19px;line-height:1.5'),question=i0?'Regarde bien l’image. Que vois-tu ?':'Lis l’indice. Quelle est la bonne réponse ?';info.setAttribute('aria-live','polite');
+  const q=Q[i],v=q.v,i0=ph(v,true),d=el('div','max-width:1120px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:22px;align-items:start'),g=el('div'),t=el('div','background:#fff;padding:18px 22px;border:2px solid '+T.coul),info=el('div','margin-top:14px;font-size:19px;line-height:1.5'),question=i0?'Regarde bien l’image. Que vois-tu ?':'Lis l’indice. Quelle est la bonne réponse ?';info.setAttribute('aria-live','polite');
   const aide=el('p','margin:0;background:#fff;border:2px solid '+T.coul+';padding:22px;font-size:22px;line-height:1.5',indice(v));
   if(i0){i0.removeAttribute('style');i0.style.cssText='display:block;width:100%;max-height:calc(100dvh - 130px);object-fit:contain;background:#20242f';i0.alt='Image à reconnaître';const o=i0.onerror;i0.onerror=()=>{o?.();if(!i0.isConnected)g.replaceChildren(aide)};g.append(i0)}else g.append(aide);
   t.append(el('h3','margin:0 0 12px;font-size:23px;line-height:1.25',question));const L=el('div','display:grid;gap:10px');let fini=false;
@@ -8167,11 +8443,11 @@ Albert Einstein|albert-einstein|Il a changé notre idée du temps et de l’espa
  // Sous une réponse ou une carte : six vignettes, puis le livret entier. « principal » : elles remplacent le dessin.
  function vitrine(c){const id=pour(c);if(!id)return null;const T=TH[id],d=el('div','max-width:640px;margin:0 auto 12px;background:#fff;color:#1d2145;border:2px solid '+T.coul+';padding:12px;box-sizing:border-box;font-family:system-ui,sans-serif'),g=el('div','display:grid;grid-template-columns:repeat(3,1fr);gap:10px');d.dataset.livret=id;d.principal=c.title===T.sujets[0]&&!SANS.includes(id);
   const b=bt('📚 '+T.titre+' : '+T.V.length+' vignettes',()=>ouvrir(id),'display:block;width:100%;margin-top:12px;white-space:normal;background:'+T.coul+';color:#fff');if(!d.principal){d.style.cssText='max-width:640px;margin:12px auto;box-sizing:border-box';b.style.marginTop='0';d.append(b);return d}d.append(g,b);
-  liloAlbum.charge().then(()=>{const avec=T.V.filter(v=>ph(v)),S=avec.slice(0,6);if(!S.length){g.remove();b.style.marginTop='0';return}g.style.gridTemplateColumns=`repeat(${Math.min(S.length,3)},1fr)`;for(const v of S){const k=T.V.indexOf(v),q=el('button','display:block;align-self:start;width:100%;min-width:0;border:0;padding:0;background:none;color:inherit;text-align:left;cursor:pointer;font:700 15px/1.2 system-ui,sans-serif');q.type='button';q.onclick=()=>ouvrir(id,v.n);q.append(image(v,k,'width:100%;margin-bottom:5px;aspect-ratio:'+(S.length===1?'8/5':'1/1')),v.t);g.append(q)}if(d.principal)d.dispatchEvent(new CustomEvent('photos'))});return d}
+  liloAlbum.charge().then(()=>{const avec=T.V.filter(aPh),S=avec.slice(0,6);if(!S.length){g.remove();b.style.marginTop='0';return}g.style.gridTemplateColumns=`repeat(${Math.min(S.length,3)},1fr)`;for(const v of S){const k=T.V.indexOf(v),q=el('button','display:block;align-self:start;width:100%;min-width:0;border:0;padding:0;background:none;color:inherit;text-align:left;cursor:pointer;font:700 15px/1.2 system-ui,sans-serif');q.type='button';q.onclick=()=>ouvrir(id,v.n);q.append(image(v,k,'width:100%;margin-bottom:5px;aspect-ratio:'+(S.length===1?'8/5':'1/1')),v.t);g.append(q)}if(d.principal)d.dispatchEvent(new CustomEvent('photos'))});return d}
  // « ouvre le livret des Gaulois », « les livrets ».
  const MOTS={egypte:/egypt|pharaon/,gaulois:/gaul/,rome:/rom[ae]/,grece:/gre(?:ce|c)/,moyenage:/moyen age|chevalier|chateau/,volcans:/volcan/,prehistoire:/prehist|grotte/,revolution:/revolution/,guerre14:/grande guerre|premiere guerre|quatorze|tranchee/,corps:/corps/,rois:/\brois?\b|empereur|louis/,espace:/espace|planete|etoile/,dinos:/dinosaure/,compagnons:/cheva(?:l|ux)|chiens?\b|chats?\b/,animaux:/animaux|animal/,france:/france\b|departement|region/,artistes:/artiste|savant|musicien|peintre|ecrivain/,monde:/monde|voyage|monument/};
  const demande=q=>{const t=String(q).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z]+/g,' ').trim();if(!/\blivrets?\b/.test(t)||/piano|musique|note/.test(t))return null;const k=Object.keys(MOTS).find(k=>MOTS[k].test(t.replace(/^.*?livrets?/,'')));return k||(/^(?:lilo )?(?:(?:ouvre|montre|voir|donne)(?: moi)? )?(?:les |mes |le |des )?livrets?(?: d images)?$/.test(t)?'':null)};
- return {ouvrir,demande,indice,quiz:id=>TH[id]?(liloAlbum.charge().then(()=>quiz(TH[id])),true):false,ferme,pour,vitrine,themes:()=>TH}})();
+ return {ouvrir,demande,indice,fiche,quiz:id=>TH[id]?(liloAlbum.charge().then(()=>quiz(TH[id])),true):false,ferme,pour,vitrine,themes:()=>TH}})();
 
 /* ========== ATELIER DE PIANO ==========
    liloPiano.ouvrir(ecran='')   ecran : libre | notes | seance | exo:<id> | carte | lecons | morceaux | morceau:<id> | composer | creations
