@@ -1,0 +1,34 @@
+{
+  "ajouts": 0,
+  "remplacements": [
+    {
+      "old": {
+        "fichier": "v-telescope-spatial-james-webb.webp",
+        "titre": "Télescope spatial James-Webb",
+        "type": "schema",
+        "source": "https://fr.vikidia.org/wiki/T%C3%A9lescope_spatial_James-Webb",
+        "licence": "CC BY-SA 3.0",
+        "auteur": "Mon Carnet Élyne — schéma original",
+        "credit": "Miroir de 18 segments hexagonaux et pare-soleil multicouche représentés schématiquement. — Schéma pédagogique original, non photographique, d’après la fiche Vikidia « Télescope spatial James-Webb » intégrée à l’application (https://fr.vikidia.org/), CC BY-SA 3.0.",
+        "sha256": "534750c677a98e703b6be52f532a147650483e5b958203d3819a26c5cfe078ad",
+        "pack": "v29-lot115-schemas.json"
+      },
+      "new": {
+        "fichier": "v-telescope-spatial-james-webb.webp",
+        "titre": "Télescope spatial James-Webb",
+        "type": "document",
+        "source": "https://commons.wikimedia.org/wiki/File:NASA%E2%80%99s_James_Webb_Space_Telescope_Has_Been_Assembled_for_the_First_Time_(48636487468).jpg",
+        "licence": "CC BY 2.0",
+        "auteur": "NASA / Chris Gunn",
+        "credit": "Photographie authentique du télescope James Webb assemblé pour la première fois, 23 août 2019 — NASA / Chris Gunn, Flickr 48636487468, CC BY 2.0, adaptation WebP. https://commons.wikimedia.org/wiki/File:NASA%E2%80%99s_James_Webb_Space_Telescope_Has_Been_Assembled_for_the_First_Time_(48636487468).jpg",
+        "sha256": "cae373c83b5e5d59589a3874c83bcb8cd3430276c1b45c898fa2f1baac071f5b",
+        "pack": "v29-lot142-webb.json",
+        "licence_url": "https://creativecommons.org/licenses/by/2.0/"
+      }
+    }
+  ],
+  "ancien_pack": "cartes/packs/v29-lot115-schemas.json",
+  "avant": 4670,
+  "apres": 4670,
+  "restants": 158
+}
