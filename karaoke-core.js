@@ -2,7 +2,7 @@
 (function(root){
   'use strict';
   const sections=['enfant','maman','mamie','famille'];
-  const normalize=s=>String(s??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
+  const normalize=s=>String(s??'').normalize('NFD').replace(/\p{M}+/gu,'').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();
   const key=(a,t)=>normalize(a)+'|'+normalize(t);
   const stamp=/\[(\d{1,3}):(\d{2})(?:[.:](\d{1,3}))?\]/g;
   const wordStamp=/<(\d{1,3}):(\d{2})(?:[.:](\d{1,3}))?>/g;
@@ -56,6 +56,32 @@
     const suffix=kind==='video'?/\.mp4$/i:/\.(mp3|m4a|wav|ogg|opus|aac|flac|webm)$/i;
     return suffix.test(file.name||'')&&file.size<=(kind==='video'?1024:300)*1024*1024;
   }
+  // Match explicitly selected local files by identical base name. Never infer a different recording.
+  function planBatch(files){
+    const groups=new Map(),errors=[];
+    if(files.length>600)throw Error('Sélectionnez 600 fichiers au maximum par lot.');
+    for(const file of files){
+      const name=String(file.name||''),match=/^(.*)\.([^.]+)$/.exec(name);
+      if(!match){errors.push(name+': extension absente');continue}
+      const stem=match[1].trim(),ext=match[2].toLowerCase();
+      if(!stem){errors.push(name+': nom vide');continue}
+      let kind=validMedia(file,'video')?'video':validMedia(file,'audio')?'instrumental':ext==='lrc'&&file.size>0&&file.size<=1024*1024?'lrc':ext==='cdg'&&file.size>0&&file.size<=20*1024*1024&&file.size%24===0?'cdg':'';
+      if(!kind){errors.push(name+': format ou taille non accepté');continue}
+      const k=stem.normalize('NFKC').toLowerCase(),group=groups.get(k)||{stem,files:{},conflict:false};
+      if(group.files[kind])group.conflict=true;else group.files[kind]=file;
+      groups.set(k,group);
+    }
+    const tracks=[];
+    for(const {stem,files:f,conflict} of groups.values()){
+      let format='';
+      if(!conflict&&f.video&&!f.instrumental&&!f.lrc&&!f.cdg)format='video';
+      else if(!conflict&&!f.video&&f.instrumental&&!!f.lrc!==!!f.cdg)format=f.lrc?'lrc':'cdg';
+      if(!format){errors.push(stem+': fichiers incomplets ou ambigus (MP4 seul ou audio + LRC/CDG de même nom)');continue}
+      const split=stem.match(/^(.+?)\s+[-–—]\s+(.+)$/);
+      tracks.push({stem,artist:split?split[1].trim():'',title:split?split[2].trim():stem,format,...f});
+    }
+    return {tracks,errors};
+  }
   class CDG {
     constructor(bytes){
       this.bytes=bytes;this.pixels=new Uint8Array(300*216);this.palette=new Uint8Array(16*3);this.cursor=0;this.xoff=0;this.yoff=0;
@@ -94,6 +120,6 @@
       }
     }
   }
-  const api={sections,normalize,key,parseLrc,activeLine,validMedia,CDG};
+  const api={sections,normalize,key,parseLrc,activeLine,validMedia,planBatch,CDG};
   if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.karaokeCore=api;
 })(globalThis);

@@ -1,0 +1,26 @@
+# Karaoké V30 — recherche d'une bibliothèque à 0 € (29/12/2026)
+
+Le catalogue de 282 entrées est maintenu intact. Il s'agit de demandes, pas de 282 fichiers installés. Aucune dépense, aucun abonnement et aucun accès réseau dans l'application. Aucun fichier musical externe ni parole protégée n'a été récupéré ou publié. Les correspondances ci-dessous sont des **pistes de provenance** à utiliser avec des fichiers légalement obtenus par la famille.
+
+## Correspondances utiles dans le catalogue
+| Entrée prévue | Version libre ou piste documentaire | État, limites |
+|---|---|---|
+| Nathan Evans — Wellerman | [Alexander Nakarada — The Wellerman (Karaoke/Instrumental)](https://creatorchords.com/music/the-wellerman-karaokeinsrumental/) | Téléchargement gratuit sous CC BY 4.0, crédit requis. Arrangement distinct de Nathan Evans, 1:56, 100 BPM ; paroles synchronisées non fournies. |
+| Dalida — Kalinka | [RocketKaraoke — Калинка](https://rocketkaraoke.com/songs/) | Version russe d'origine (I. P. Larionov, 1860), MP3 + LRC, CC BY 4.0 ; ni interprétation ni paroles françaises de Dalida. Crédit RocketKaraoke. |
+| Renaud — La ballade nord-irlandaise | [The Water is Wide](https://commons.wikimedia.org/wiki/File:The_Water_is_Wide.ogg), [lien entre les chants](https://www.orfees.fr/node/792) | Enregistrement de la mélodie par CambridgeBayWeather sous CC BY-SA 3.0, 1:04 ; pas un playback complet et pas les paroles françaises. |
+| Dalida — Le temps des fleurs | [Boris Fomin — By the Long Road / Dorogoi dlinnoyu, IMSLP 455603](https://imslp.org/wiki/By_the_Long_Road_(Fomin,_Boris)) | Partition russe d'origine (composition 1924, édition vers les années 1920, domaine public signalé), à examiner pour rendre la musique d'origine, pas l'arrangement ni le texte français de Dalida. Aucun rendu effectué. |
+| Nana Mouskouri — Je chante avec toi liberté | [Verdi — Nabucco, édition historique 1842, NYPL](https://archives.nypl.org/admin/components/543752), [histoire de l'adaptation](https://www.nanamouskouri.qc.ca/presse/jcatl/jcatl_fra.html) | Piste pour rendre l'air original « Va, pensiero » à partir d'une édition historique vérifiée, pas la version commerciale de Nana ni les paroles françaises. Aucun rendu effectué. |
+| Dalida — Darla dirladada | Chant traditionnel grec « Dirlada », origine identifiée dans les métadonnées de Dalida Official | Piste à documenter : pas de fichier instrumental libre complet vérifié. |
+
+Résultat de cette première passe : **0/282 versions commerciales exactes gratuites vérifiées**, 2 arrangements alternatifs explicitement gratuits (un complet MP3+LRC, un instrumental seul), 1 mélodie libre partielle, 2 pistes de partitions historiques, 1 origine traditionnelle sans fichier vérifié. 276 autres entrées restent sans source gratuite confirmée. L'inventaire CSV trace le statut initial de chacune ; cela ne signifie pas que les 276 titres ont individuellement été examinés exhaustivement ni qu'une source gratuite n'existe pas.
+
+## Catalogues examinés
+- [Rocket Karaoke](https://rocketkaraoke.com/songs/) : arrangements de chansons traditionnelles, MP3 et LRC, CC BY 4.0 avec attribution. Bella ciao, Amazing Grace, Drunken Sailor, chants festifs, etc. Les ajouts de nouvelles chansons ne remplacent pas le catalogue de souhaits.
+- [Version Karaoké, MP3 gratuits](https://www.version-karaoke.fr/free/karaoke.html) : 180 références annoncées, surtout traditionnelles ; [vidéos gratuites](https://www.version-karaoke.fr/karaoke_free/karaoke.html) : 144 annoncées. Les [5 titres de la rubrique vidéo Pop](https://www.version-karaoke.fr/karaoke_free/karaoke_pop.html) sont des tests audio, pas des chansons populaires. [Rubrique MP3 variété française](https://www.version-karaoke.fr/free/karaoke_varietefrancaise.html) : trois titres traditionnels, aucun des principaux artistes recherchés. Les pages affichant les succès commerciaux proposent majoritairement des achats (hors budget).
+- Recherches ciblées Wellerman, Santa, Louane, Dalida, Goldman, Balavoine, Ricchi e Poveri, Toto Cutugno, Joe Dassin, Piaf : pas d'autre version exacte gratuite et autorisée confirmée à ce stade. Une mention Creative Commons apposée par un tiers sur un remix, une partition ou un fichier MIDI ne suffit pas à vérifier les autorisations relatives à la composition protégée, aux paroles et à l'enregistrement. Les sources ambiguës ne sont pas retenues.
+- Les chansons traditionnelles supplémentaires ne sont pas comptées comme des correspondances du catalogue initial.
+
+## Import groupé local et attribution
+La V30 accepte désormais la sélection multiple de fichiers locaux sous code parent. Détection MP4 ou association strictement par nom identique d'un audio + LRC/CDG ; titres et artistes éditables avant confirmation ; une collection par lot, crédit commun affiché pendant la lecture. Les doublons sont ignorés (jamais écrasés par le lot), les fichiers incomplets ou ambigus signalés. Aucun lien réseau accessible à l'enfant. L'import unitaire reste possible, avec crédit individuel. Conserver les originaux et la provenance/licence.
+
+Contrôles `test-karaoke.cjs` et `test-v30-univers.cjs` réussis ; scénario Chromium d'import groupé écrit mais non exécuté (binaire navigateur absent). Ni APK ni essai sur tablette. Aucun son n'est fourni par ce commit.

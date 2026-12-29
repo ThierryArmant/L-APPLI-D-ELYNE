@@ -24,6 +24,20 @@ function silentWav(){
  await page.locator('#kGuideFile').setInputFiles({name:'guide-silencieux.wav',mimeType:'audio/wav',buffer:silentWav()});
  await page.locator('#kTextFile').setInputFiles({name:'test.lrc',mimeType:'text/plain',buffer:Buffer.from('[00:01.00][A] <00:01.00>Bonjour <00:01.40>famille\n[00:03.00][B] Ligne deux\n[00:05.00][AB] Ensemble')});
  await page.locator('#kSave').click();await page.getByText('Chanson ajoutée : Exercice local').waitFor();
+ // Import a local pair in a batch, do not overwrite a duplicate, and preserve credit.
+ await page.locator('#kBulkPanel summary').click();await page.locator('#kBulkSection').selectOption('maman');
+ await page.locator('#kBulkCredit').fill('Test synthétique · attribution fictive');
+ const lyric=Buffer.from('[00:01.00] Ligne synthétique');
+ await page.locator('#kBulkFile').setInputFiles([
+  {name:'Test synthétique - Exercice groupé.wav',mimeType:'audio/wav',buffer:silentWav()},
+  {name:'Test synthétique - Exercice groupé.lrc',mimeType:'text/plain',buffer:lyric},
+  {name:'Test synthétique - Exercice local.wav',mimeType:'audio/wav',buffer:silentWav()},
+  {name:'Test synthétique - Exercice local.lrc',mimeType:'text/plain',buffer:lyric},
+  {name:'incomplet.wav',mimeType:'audio/wav',buffer:silentWav()}
+ ]);
+ page.once('dialog',d=>d.accept());await page.locator('#kBulkSave').click();
+ await page.locator('#kBulkStatus').getByText('1 installé(s) · 1 doublon(s) ignoré(s) · 0 erreur(s).',{exact:true}).waitFor();
+ await page.locator('#kManageList').getByText('Exercice groupé',{exact:true}).waitFor();
  await page.locator('#kAdminClose').click();await page.locator('#kSearch').fill('Exercice local');let row=page.locator('.ksong').filter({hasText:'Exercice local'});
  await row.getByRole('button',{name:'Ajouter aux favoris : Exercice local'}).click();await page.getByRole('button',{name:'♥ Favoris'}).click();assert.equal(await row.count(),1);
  await row.getByRole('button',{name:'＋'}).click();assert.equal(await page.locator('#kQueue').getByText('Exercice local',{exact:false}).count(),1);
@@ -34,6 +48,9 @@ function silentWav(){
  await page.locator('#kFull').click();await page.setViewportSize({width:1100,height:800});assert.equal(await page.locator('#kTitle').textContent(),'Exercice local');
  await page.locator('#kFull').click();await page.locator('#kSources').getByRole('button',{name:'Avec voix'}).click();await page.waitForFunction(()=>document.querySelector('#kDuration').textContent==='0:08');
  await page.locator('#kSkip').click();await page.waitForFunction(()=>document.querySelector('#kQueue').textContent.includes('Aucun titre'));
+ await page.getByRole('button',{name:'Disponibles',exact:true}).click();await page.locator('#kSearch').fill('Exercice groupé');
+ await page.locator('.ksong').filter({hasText:'Exercice groupé'}).getByRole('button',{name:'▶',exact:true}).click();
+ assert.equal(await page.locator('#kCredit').textContent(),'Crédit : Test synthétique · attribution fictive');
  await page.locator('#kClose').click();await page.evaluate(()=>start(0));await page.locator('.ktabs').getByRole('button',{name:'Maman',exact:true}).click();await page.locator('#kResults').getByText('Exercice local',{exact:true}).waitFor();
  // Favorites are private to the collection; family shares the song but not the star.
  await page.locator('.ktabs').getByRole('button',{name:'Tous en famille',exact:true}).click();await page.getByRole('button',{name:'♥ Favoris'}).click();await page.getByText('Aucun favori dans cette collection.').waitFor();

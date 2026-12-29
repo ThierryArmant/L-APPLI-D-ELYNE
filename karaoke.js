@@ -3,7 +3,7 @@ const karaoke=(()=>{
 'use strict';
 const C=karaokeCore, catalogue=karaokeCatalogue;
 const labels={enfant:'Mon karaoké',maman:'Maman',mamie:'Mamie',famille:'Tous en famille'};
-let dialog,ui,db,owner=null,permitted=()=>false,onClose=()=>{},localSongs=async()=>[],epoch=0,section='enfant',filter='ready',items=[],favorites={},queue=[],selected=null,source='',objectURL='',rows=[],cdg=null,cdgImage=null,raf=0,lineIndex=-2,full=false,authorized=false,working=false,existing=[],pickerPending=false,draftSuspended=false,session=0,lyricDelay=0;
+let dialog,ui,db,owner=null,permitted=()=>false,onClose=()=>{},localSongs=async()=>[],epoch=0,section='enfant',filter='ready',items=[],favorites={},queue=[],selected=null,source='',objectURL='',rows=[],cdg=null,cdgImage=null,raf=0,lineIndex=-2,full=false,authorized=false,working=false,existing=[],pickerPending=false,draftSuspended=false,session=0,lyricDelay=0,batch=[];
 const el=(tag,text,cls)=>{const n=document.createElement(tag);if(text!=null)n.textContent=text;if(cls)n.className=cls;return n};
 const button=(text,action,cls)=>{const n=el('button',text,cls);n.type='button';n.onclick=action;return n};
 const allowed=()=>owner!==null&&dialog?.open&&permitted(owner)&&!document.hidden;
@@ -71,7 +71,7 @@ function mount(){
  <nav class="ktabs" aria-label="Collections"></nav>
  <div class="kbody"><aside class="kbrowse"><label>Rechercher un titre ou un artiste<input id="kSearch" type="search" placeholder="Dalida, italien…" autocomplete="off"></label>
  <div class="krow" id="kFilters"></div><small id="kCount"></small><div class="kresults" id="kResults"></div><h3>Prochains titres</h3><div class="kqueue" id="kQueue"></div></aside>
- <section class="kstage" aria-label="Scène"><div class="kstageTop"><div><h3 id="kTitle">Choisis une chanson</h3><small id="kArtist">Prête pour chanter ensemble ?</small></div><button id="kFull" type="button">Plein écran</button></div>
+ <section class="kstage" aria-label="Scène"><div class="kstageTop"><div><h3 id="kTitle">Choisis une chanson</h3><small id="kArtist">Prête pour chanter ensemble ?</small><small id="kCredit" hidden></small></div><button id="kFull" type="button">Plein écran</button></div>
  <div class="klyrics" id="kLyrics"><div id="kCurrent" class="kcurrent">🎙</div><div id="kNext" class="knext">Les chansons importées apparaîtront ici.</div></div>
  <video id="kVideo" playsinline preload="metadata" hidden></video><canvas id="kCDG" width="288" height="192" hidden></canvas>
  <div class="kcontrols"><div class="krow" id="kSources"></div><input id="kSeek" type="range" min="0" max="1" value="0" step=".1" aria-label="Position dans la chanson" disabled><div class="ktime"><span id="kElapsed">0:00</span><span id="kDuration">0:00</span></div>
@@ -79,10 +79,10 @@ function mount(){
  <div class="krow"><label style="flex:1">Volume <output id="kVolumeText">50 %</output><input id="kVolume" type="range" min="0" max=".7" step=".05" value=".5" aria-label="Volume (maximum 70 %)"></label><label>Vitesse<select id="kRate"><option value=".75">0,75 ×</option><option value=".9">0,9 ×</option><option value="1" selected>Normale</option><option value="1.1">1,1 ×</option></select></label></div><details><summary>Synchronisation Bluetooth</summary><label>Décalage des paroles <output id="kOffsetText">0 ms</output><input id="kOffset" type="range" min="-1500" max="1500" step="50" value="0" aria-label="Décalage des paroles en millisecondes"></label><small>Valeur positive : les paroles s’affichent plus tard.</small></details></div>
  <p class="knotice" id="kStatus" role="status"></p></section></div></div>
  <section class="kadmin" hidden><div class="krow"><button id="kAdminClose" type="button">← Retour au karaoké</button><h2>Ajouter une chanson locale</h2></div>
- <form id="kForm"><p>Choisissez vos fichiers karaoké obtenus légalement. Rien n'est téléchargé ni transmis. Conservez les fichiers originaux.</p><div class="kfields">
+ <form id="kForm"><p>Choisissez vos fichiers karaoké obtenus légalement. Rien n'est téléchargé ni transmis. Conservez les fichiers originaux.</p><details id="kBulkPanel"><summary>Importer plusieurs chansons à la fois</summary><p>Sélectionnez les fichiers MP4, ou les couples MP3 + LRC/CDG de même nom. Vérifiez les titres et les artistes avant de les installer.</p><label>Fichiers du lot<input id="kBulkFile" type="file" multiple accept=".mp4,.mp3,.m4a,.wav,.ogg,.opus,.aac,.flac,.webm,.lrc,.cdg"></label><label>Collection du lot<select id="kBulkSection"><option value="enfant">Mon karaoké</option><option value="maman">Maman</option><option value="mamie">Mamie</option><option value="famille">Tous en famille</option></select></label><label>Artiste si absent du nom de fichier (facultatif)<input id="kBulkArtist" maxlength="160" placeholder="Traditionnel, par exemple"></label><label>Crédit commun au lot (facultatif)<input id="kBulkCredit" maxlength="500" placeholder="Source et licence, ex. RocketKaraoke • CC BY 4.0"></label><label><span><input id="kBulkShare" type="checkbox" checked> Disponible aussi dans « Tous en famille »</span></label><div id="kBulkPreview"></div><p class="knotice" id="kBulkStatus" role="status"></p><button class="primary" type="button" id="kBulkSave" disabled>Installer le lot</button></details><div class="kfields">
  <label>Artiste<input id="kImportArtist" required maxlength="160"></label><label>Titre<input id="kImportTitle" required maxlength="160"></label>
  <label>Collection<select id="kImportSection"><option value="enfant">Mon karaoké</option><option value="maman">Maman</option><option value="mamie">Mamie</option><option value="famille">Tous en famille</option></select></label>
- <label>Rayon (facultatif)<input id="kImportCollection" maxlength="80" placeholder="Dalida, Italie…"></label></div>
+ <label>Rayon (facultatif)<input id="kImportCollection" maxlength="80" placeholder="Dalida, Italie…"></label></div><label>Crédit / licence (facultatif)<input id="kImportCredit" maxlength="500" placeholder="Nom de l’arrangeur, source, licence"></label>
  <label>Format<select id="kFormat"><option value="lrc">Audio + paroles LRC</option><option value="cdg">Audio + CDG</option><option value="video">Vidéo karaoke MP4</option></select></label>
  <label id="kAudioLabel">Piste instrumentale (audio)<input id="kAudioFile" type="file" accept=".mp3,.m4a,.wav,.ogg,.opus,.aac,.flac,.webm"></label>
  <label id="kGuideLabel">Piste chantée facultative (audio de la même durée)<input id="kGuideFile" type="file" accept=".mp3,.m4a,.wav,.ogg,.opus,.aac,.flac,.webm"></label>
@@ -107,7 +107,7 @@ function mount(){
  ui.volume.oninput=()=>{const v=Math.min(volumeLimit,Math.max(0,+ui.volume.value));for(const m of [ui.audio,ui.video])m.volume=v;ui.volumeText.textContent=Math.round(v*100)+' %'};
  ui.rate.onchange=()=>{for(const m of [ui.audio,ui.video]){m.playbackRate=+ui.rate.value;m.preservesPitch=true}};
  ui.offset.oninput=()=>{lyricDelay=Math.max(-1500,Math.min(1500,+ui.offset.value));ui.offsetText.textContent=(lyricDelay>0?'+':'')+lyricDelay+' ms';try{if(owner!==null)localStorage.setItem('karaoke-v30-offset:'+owner,String(lyricDelay))}catch{}paint(true)};
- ui.format.onchange=updateFormat;ui.form.onsubmit=importTrack;ui.existing.onchange=()=>{const x=existing[+ui.existing.value];if(ui.existing.value!==''&&x){if(!ui.importArtist.value)ui.importArtist.value=x.artist||'';if(!ui.importTitle.value)ui.importTitle.value=x.title||x.file.name.replace(/\.[^.]+$/,'')}};
+ ui.format.onchange=updateFormat;ui.form.onsubmit=importTrack;ui.bulkFile.onchange=prepareBatch;ui.bulkSave.onclick=importBatch;ui.existing.onchange=()=>{const x=existing[+ui.existing.value];if(ui.existing.value!==''&&x){if(!ui.importArtist.value)ui.importArtist.value=x.artist||'';if(!ui.importTitle.value)ui.importTitle.value=x.title||x.file.name.replace(/\.[^.]+$/,'')}};
  // Android's document picker may trigger the ordinary profile lock.
  // Keep only an invisible, unsaved draft; the parent must reauthorize after return.
  for(const input of ui.form.querySelectorAll('input[type=file]')){
@@ -124,11 +124,11 @@ function clearPlayer(){
  ++epoch;cancelAnimationFrame(raf);
  for(const m of [ui.audio,ui.video]){m.pause();m.removeAttribute('src');m.load()}
  if(objectURL)URL.revokeObjectURL(objectURL);objectURL='';selected=null;source='';rows=[];cdg=null;cdgImage=null;lineIndex=-2;
- ui.video.hidden=ui.cDG.hidden=true;ui.lyrics.hidden=false;ui.current.textContent='🎙';ui.next.textContent='Choisissez un titre disponible.';ui.title.textContent='Choisis une chanson';ui.artist.textContent='';ui.sources.replaceChildren();updateClock();
+ ui.video.hidden=ui.cDG.hidden=true;ui.lyrics.hidden=false;ui.current.textContent='🎙';ui.next.textContent='Choisissez un titre disponible.';ui.title.textContent='Choisis une chanson';ui.artist.textContent='';ui.credit.textContent='';ui.credit.hidden=true;ui.sources.replaceChildren();updateClock();
 }
 function cleanup(){
  if(owner===null)return;
- clearPlayer();++session;owner=null;items=[];queue=[];favorites={};authorized=false;working=false;existing=[];pickerPending=false;draftSuspended=false;ui.form.reset();ui.admin.hidden=true;ui.top.hidden=false;setFull(false);onClose();
+ clearPlayer();++session;owner=null;items=[];queue=[];favorites={};authorized=false;working=false;existing=[];batch=[];pickerPending=false;draftSuspended=false;ui.form.reset();ui.bulkPreview.replaceChildren();ui.bulkSave.disabled=true;ui.bulkStatus.textContent='';ui.admin.hidden=true;ui.top.hidden=false;setFull(false);onClose();
 }
 function close(){if(dialog?.open){dialog.close();cleanup()}}
 function suspend(){
@@ -202,7 +202,7 @@ function paint(force=false){
 function loop(){cancelAnimationFrame(raf);const tick=()=>{if(!allowed()||!selected||player().paused)return;paint();updateClock();raf=requestAnimationFrame(tick)};raf=requestAnimationFrame(tick)}
 async function select(item,autoplay=false){
  if(!allowed())return;
- clearPlayer();selected=item;ui.title.textContent=item.title;ui.artist.textContent=item.artist;message('');
+ clearPlayer();selected=item;ui.title.textContent=item.title;ui.artist.textContent=item.artist;ui.credit.textContent=item.credit?'Crédit : '+item.credit:'';ui.credit.hidden=!item.credit;message('');
  ui.lyrics.hidden=item.format!=='lrc';ui.cDG.hidden=item.format!=='cdg';ui.video.hidden=item.format!=='video';
  if(item.format==='lrc'){rows=item.rows||[];paint(true)}
  if(item.format==='cdg'){
@@ -231,16 +231,72 @@ async function admin(suggestion){
  player().pause();const id=owner,turn=session;
  try{if(!await localFilms.authorize('Karaoké · Espace parents')||!allowed()||owner!==id||turn!==session)return}catch{message('Vérification parentale impossible.');return}
  authorized=true;pickerPending=false;
- if(!draftSuspended||suggestion){ui.form.reset();ui.importSection.value=suggestion?.section||section;ui.importArtist.value=suggestion?.artist||'';ui.importTitle.value=suggestion?.title||'';ui.importCollection.value=suggestion?.collection||'';}
+ if(!draftSuspended||suggestion){ui.form.reset();ui.importSection.value=suggestion?.section||section;ui.importArtist.value=suggestion?.artist||'';ui.importTitle.value=suggestion?.title||'';ui.importCollection.value=suggestion?.collection||'';ui.bulkSection.value=suggestion?.section||section;batch=[];ui.bulkPreview.replaceChildren();ui.bulkSave.disabled=true;ui.bulkStatus.textContent='';}
  ui.importStatus.textContent='';const keepExisting=draftSuspended&&!suggestion;draftSuspended=false;updateFormat();
  ui.top.hidden=true;ui.admin.hidden=false;renderManage();
  if(keepExisting)return;
  try{const list=await localSongs(id);if(!allowed()||!authorized||owner!==id||turn!==session)return;existing=list.filter(x=>C.validMedia(x.file,'audio'));ui.existing.replaceChildren(new Option('Aucune',''),...existing.map((x,i)=>new Option((x.artist?x.artist+' · ':'')+(x.title||x.file.name),String(i))))}catch{existing=[];ui.existing.replaceChildren(new Option('Indisponible',''))}
 }
-function leaveAdmin(){if(working)return;authorized=false;pickerPending=false;draftSuspended=false;existing=[];ui.existing.replaceChildren(new Option('Aucune',''));ui.form.reset();ui.admin.hidden=true;ui.top.hidden=false;render()}
+function leaveAdmin(){if(working)return;authorized=false;pickerPending=false;draftSuspended=false;existing=[];ui.existing.replaceChildren(new Option('Aucune',''));ui.form.reset();batch=[];ui.bulkPreview.replaceChildren();ui.bulkSave.disabled=true;ui.bulkStatus.textContent='';ui.admin.hidden=true;ui.top.hidden=false;render()}
 function renderManage(){
  ui.manageList.replaceChildren();
  for(const item of items){const row=el('div',null,'ksong'),info=el('div',null,'ktext');info.append(el('strong',item.title),el('small',item.artist+' · '+labels[item.section]));row.append(info,button('Retirer',async()=>{if(!allowed()||!authorized||working||!confirm('Retirer ce titre du karaoké ? La bibliothèque musicale reste inchangée.'))return;working=true;const id=owner;try{await deleteTrack(item);if(allowed()&&id===owner){if(selected?.id===item.id)clearPlayer();items=items.filter(x=>x.id!==item.id);queue=queue.filter(x=>x!==item.id);for(const s of C.sections)favorites[s]=favorites[s].filter(x=>x!==item.id);saveFav();renderManage()}}catch{ui.importStatus.textContent='Suppression impossible.'}finally{working=false}}));ui.manageList.append(row)}
+}
+function prepareBatch(){
+ if(working||(!authorized&&!draftSuspended))return;
+ batch=[];ui.bulkPreview.replaceChildren();ui.bulkSave.disabled=true;
+ try{
+  const plan=C.planBatch([...ui.bulkFile.files]);
+  for(const entry of plan.tracks){
+   const row=el('div',null,'ksong'),info=el('div',null,'ktext'),fields=el('div',null,'kfields');
+   info.append(el('strong',entry.stem),el('small',entry.format==='video'?'Vidéo MP4':entry.format==='lrc'?'Audio + paroles LRC':'Audio + CDG'));
+   const artist=el('input'),title=el('input'),a=el('label','Artiste'),t=el('label','Titre');
+   artist.type=title.type='text';artist.maxLength=title.maxLength=160;artist.value=entry.artist.slice(0,160);title.value=entry.title.slice(0,160);
+   artist.placeholder='Artiste du lot si vide';a.append(artist);t.append(title);fields.append(a,t);info.append(fields);row.append(info);ui.bulkPreview.append(row);
+   batch.push({entry,artist,title});
+  }
+  ui.bulkStatus.textContent=plan.tracks.length+' chanson(s) reconnue(s) · '+plan.errors.length+' groupe(s) ou fichier(s) écarté(s).'+(plan.errors.length?' '+plan.errors.slice(0,12).join(' ; '):'');
+  ui.bulkSave.disabled=!batch.length;
+ }catch(err){ui.bulkStatus.textContent=err.message||'Sélection impossible.'}
+}
+async function importBatch(){
+ if(!allowed()||!authorized||working||!batch.length)return;
+ const id=owner,turn=session,category=ui.bulkSection.value,credit=ui.bulkCredit.value.trim().slice(0,500),share=ui.bulkShare.checked,fallback=ui.bulkArtist.value.trim();
+ if(!C.sections.includes(category))return;
+ const jobs=batch.map(({entry,artist,title})=>({entry,artist:(artist.value.trim()||fallback).slice(0,160),title:title.value.trim().slice(0,160)}));
+ if(jobs.some(j=>!j.artist||!j.title)){ui.bulkStatus.textContent='Renseignez le titre et l’artiste de chaque chanson, ou un artiste commun.';return}
+ if(!confirm('Installer '+jobs.length+' chanson(s) dans « '+labels[category]+' » ? Les doublons seront ignorés.'))return;
+ working=true;ui.bulkSave.disabled=ui.save.disabled=true;
+ let added=0,skipped=0,errors=[];
+ const live=()=>allowed()&&authorized&&owner===id&&session===turn;
+ try{
+  for(const {entry,artist,title} of jobs){
+   if(!live())return;
+   if(items.some(x=>x.section===category&&C.key(x.artist,x.title)===C.key(artist,title))){skipped++;continue}
+   try{
+    const item={owner:id,id:crypto.randomUUID(),title,artist,section:category,format:entry.format,collection:'',share,credit};
+    item.key=id+'|'+item.id;
+    if(entry.format==='video')item.video=entry.video;
+    else{
+     item.instrumental=entry.instrumental;
+     if(entry.format==='cdg')item.cdg=entry.cdg;
+     else{item.rows=C.parseLrc(await entry.lrc.text());if(!item.rows.some(r=>r.text))throw Error('Paroles horodatées absentes.')}
+    }
+    if(!live())return;
+    await putTrack(item);
+    if(!live())return;
+    items.push(item);added++;
+    ui.bulkStatus.textContent=added+' installé(s) · '+skipped+' doublon(s) · '+errors.length+' erreur(s)…';
+   }catch(err){
+    errors.push(title+' : '+(err?.name==='QuotaExceededError'?'stockage plein':err?.message||'import impossible'));
+    if(err?.name==='QuotaExceededError')break;
+   }
+  }
+  if(live()){
+   renderManage();ui.bulkFile.value='';batch=[];ui.bulkPreview.replaceChildren();
+   ui.bulkStatus.textContent=added+' installé(s) · '+skipped+' doublon(s) ignoré(s) · '+errors.length+' erreur(s).'+(errors.length?' '+errors.slice(0,12).join(' ; ')+' — les originaux sont conservés.':'');
+  }
+ }finally{if(session===turn){working=false;ui.save.disabled=false;ui.bulkSave.disabled=!batch.length}}
 }
 async function importTrack(e){
  e.preventDefault();if(!allowed()||!authorized||working)return;
@@ -249,7 +305,7 @@ async function importTrack(e){
  working=true;ui.save.disabled=true;ui.importStatus.textContent='Vérification des fichiers…';
  try{
   const collection=ui.importCollection.value.trim(),share=ui.familyShare.checked;
-  const item={owner:id,title,artist,section:category,format,collection,share};
+  const item={owner:id,title,artist,section:category,format,collection,share,credit:ui.importCredit.value.trim().slice(0,500)};
   if(format==='video'){
    item.video=ui.videoFile.files[0];if(!C.validMedia(item.video,'video'))throw Error('Choisissez une vidéo MP4 de moins de 1 Go.');
   }else{
@@ -270,7 +326,7 @@ async function importTrack(e){
   item.id=previous?.id||crypto.randomUUID();item.key=id+'|'+item.id;
   ui.importStatus.textContent='Enregistrement local…';await putTrack(item);
   if(!allowed()||id!==owner||!authorized||turn!==session)return;
-  items=[...items.filter(x=>x.id!==item.id),item];if(selected?.id===item.id)clearPlayer();ui.importStatus.textContent='Chanson ajoutée : '+title;renderManage();ui.form.reset();ui.importSection.value=category;updateFormat();
+  items=[...items.filter(x=>x.id!==item.id),item];if(selected?.id===item.id)clearPlayer();ui.importStatus.textContent='Chanson ajoutée : '+title;renderManage();ui.form.reset();batch=[];ui.bulkPreview.replaceChildren();ui.bulkSave.disabled=true;ui.bulkStatus.textContent='';ui.importSection.value=category;ui.bulkSection.value=category;updateFormat();
  }catch(err){if(allowed()&&owner===id)ui.importStatus.textContent=err?.name==='QuotaExceededError'?'Stockage plein. Libérez de la place sans effacer les données du Carnet.':err?.message||'Import impossible.'}
  finally{if(turn===session){working=false;ui.save.disabled=false}}
 }
