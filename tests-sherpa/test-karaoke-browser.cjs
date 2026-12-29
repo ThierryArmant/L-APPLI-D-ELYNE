@@ -43,8 +43,13 @@ function silentWav(){
  await row.getByRole('button',{name:'＋'}).click();assert.equal(await page.locator('#kQueue').getByText('Exercice local',{exact:false}).count(),1);
  await row.getByRole('button',{name:'▶',exact:true}).click();
  await page.waitForFunction(()=>document.querySelector('#kDuration').textContent==='0:08');
- await page.locator('#kToggle').click(); // pause, since selecting autoplays
- await page.locator('#kSeek').fill('3.2');await page.locator('#kCurrent').getByText('Ligne deux',{exact:true}).waitFor();
+ await page.waitForFunction(()=>document.querySelector('#kToggle').textContent==='Ⅱ Pause');
+ await page.locator('#kToggle').click();
+ await page.waitForFunction(()=>document.querySelector('#kToggle').textContent==='▶ Chanter');
+ await page.locator('#kSeek').fill('3.2');
+ await page.waitForFunction(()=>document.querySelector('#kElapsed').textContent==='0:03');
+ await page.waitForFunction(()=>document.querySelector('#kCurrent [data-voice=\"B\"]')?.textContent.endsWith('Ligne deux'));
+ assert.match(await page.locator('#kCurrent').textContent(),/Voix 2.*Ligne deux/);
  await page.locator('#kFull').click();await page.setViewportSize({width:1100,height:800});assert.equal(await page.locator('#kTitle').textContent(),'Exercice local');
  await page.locator('#kFull').click();await page.locator('#kSources').getByRole('button',{name:'Avec voix'}).click();await page.waitForFunction(()=>document.querySelector('#kDuration').textContent==='0:08');
  await page.locator('#kSkip').click();await page.waitForFunction(()=>document.querySelector('#kQueue').textContent.includes('Aucun titre'));

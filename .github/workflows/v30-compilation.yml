@@ -1,5 +1,5 @@
 name: V30 - Intégration et compilation Android
-# Recette relancée après correction du sélecteur de la liste de chansons.
+# Recette : vérifier la position audio et les paroles synchronisées avec leur indication de voix.
 on:
   push:
     branches: [gpt-v30-karaoke-familial]
