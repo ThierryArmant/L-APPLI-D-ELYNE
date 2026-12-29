@@ -11,7 +11,7 @@
 7) Terre ou mer ? La tortue terrestre a de grosses pattes ; la tortue marine a des nageoires et passe presque toute sa vie dans l’eau.
 8) « Très vieilles ». Certaines tortues géantes dépassent cent ans.
 9) Une tortue ne peut donc jamais en sortir.
-10) « Des œufs dans le sable ». La tortue marine revient pondre sur une plage.
+10) La tortue marine revient pondre sur une plage.
 11) La tortue est un reptile. Sa carapace fait partie de son squelette : elle ne peut pas en sortir.
 12) Les sacs plastiques les tuent, car elles les prennent pour des méduses.
 13) « Sa carapace ». Elle est soudée à sa colonne vertébrale et à ses côtes.
@@ -37,13 +37,13 @@ _(choix de Ministral : 1, 8 sur 14)_
 10) Les sacs plastiques les tuent, car elles les prennent pour des méduses.
 11) « Très vieilles ». Certaines tortues géantes dépassent cent ans.
 12) Terre ou mer ? La tortue terrestre a de grosses pattes ; la tortue marine a des nageoires et passe presque toute sa vie dans l’eau.
-13) « Des œufs dans le sable ». La tortue marine revient pondre sur une plage.
+13) La tortue marine revient pondre sur une plage.
 14) Chez beaucoup d’espèces, la chaleur du nid décide si les petits seront mâles ou femelles.
 </details>
 
 **Elle :** elles peuvent sortir de leur carapace ?
 
-**Lilo :** La tortue est un reptile. Sa carapace fait partie de son squelette : elle ne peut pas en sortir. Et si on continuait avec : « Terre ou mer ? » ?
+**Lilo :** La tortue est un reptile. Sa carapace fait partie de son squelette : elle ne peut pas en sortir. Je peux aussi te parler de : « Terre ou mer ? ». Ça te dit ?
 
 _(choix de Ministral : 2, 3 sur 14)_
 
@@ -60,7 +60,7 @@ _(choix de Ministral : 2, 3 sur 14)_
 10) « Très vieilles ». Certaines tortues géantes dépassent cent ans.
 11) « Sa carapace ». Elle est soudée à sa colonne vertébrale et à ses côtes.
 12) Une tortue ne peut donc jamais en sortir.
-13) « Des œufs dans le sable ». La tortue marine revient pondre sur une plage.
+13) La tortue marine revient pondre sur une plage.
 14) Chez beaucoup d’espèces, la chaleur du nid décide si les petits seront mâles ou femelles.
 </details>
 
@@ -79,20 +79,20 @@ _(choix de Ministral : 2, 6 sur 14)_
 _(réponse immédiate, sans modèle)_
 
 <details>
-1) Le cheval est un mammifère herbivore. La femelle est la jument, le petit le poulain. Il peut dormir debout. Il a trois allures principales : le pas, le trot et le galop.
+1) La femelle est la jument, le petit le poulain. Il peut dormir debout. Il a trois allures principales : le pas, le trot et le galop.
 2) [L’Odyssée et la guerre de Troie] Selon la légende, les Grecs entrent dans Troie cachés dans un cheval de bois.
 3) [Ulysse] Ulysse a l’idée du cheval de bois où se cachent des soldats grecs.
 4) Le shire, un cheval de trait anglais, est l’une des plus grandes races de chevaux.
-5) Le falabella est l’une des plus petites races de chevaux : il mesure moins de 1 mètre au garrot.
-6) Dans la nature, le cheval est une proie.
-7) Le cheval est un mammifère herbivore.
-8) « Ses robes ». La couleur du cheval s’appelle la robe.
-9) L’alezan est roux partout, le bai est brun avec la crinière et la queue noires, et le cheval gris naît souvent foncé avant de blanchir.
-10) Le cheval a été domestiqué il y a plus de 4 000 ans dans les steppes d’Asie et d’Europe de l’Est.
-11) Le cheval marche sur un seul doigt, protégé par le sabot.
-12) Cheval ou poney ? En France, un équidé adulte de 1,48 mètre au garrot ou moins est classé parmi les poneys.
-13) Le garrot est la bosse entre l’encolure et le dos.
-14) Le shire, un cheval de trait anglais, est l’une des plus grandes races de chevaux. Il peut dépasser 1 mètre 80 au garrot, c’est-à-dire en haut des épaules.
+5) Dans la nature, le cheval est une proie.
+6) Le cheval est un mammifère herbivore.
+7) La couleur du cheval s’appelle la robe.
+8) L’alezan est roux partout, le bai est brun avec la crinière et la queue noires, et le cheval gris naît souvent foncé avant de blanchir.
+9) Le cheval a été domestiqué il y a plus de 4 000 ans dans les steppes d’Asie et d’Europe de l’Est.
+10) Le cheval marche sur un seul doigt, protégé par le sabot.
+11) Cheval ou poney ? En France, un équidé adulte de 1,48 mètre au garrot ou moins est classé parmi les poneys.
+12) Le garrot est la bosse entre l’encolure et le dos.
+13) Le shire, un cheval de trait anglais, est l’une des plus grandes races de chevaux. Il peut dépasser 1 mètre 80 au garrot, c’est-à-dire en haut des épaules.
+14) En dormant debout, il peut s’enfuir plus vite en cas de danger.
 </details>
 
 **Elle :** c'est quoi le cheval de Troie ?
@@ -106,16 +106,16 @@ _(choix de Ministral : 2, 3 sur 14)_
 2) [Ulysse] L’Odyssée raconte son retour vers Ithaque, avec le Cyclope, Circé, les sirènes et Calypso.
 3) Le shire, un cheval de trait anglais, est l’une des plus grandes races de chevaux.
 4) Le shire, un cheval de trait anglais, est l’une des plus grandes races de chevaux. Il peut dépasser 1 mètre 80 au garrot, c’est-à-dire en haut des épaules.
-5) Le falabella est l’une des plus petites races de chevaux : il mesure moins de 1 mètre au garrot.
-6) Dans la nature, le cheval est une proie.
-7) En dormant debout, il peut s’enfuir plus vite en cas de danger.
-8) Le cheval a été domestiqué il y a plus de 4 000 ans dans les steppes d’Asie et d’Europe de l’Est.
-9) Le cheval a été domestiqué il y a plus de 4 000 ans dans les steppes d’Asie et d’Europe de l’Est. Il a changé les voyages, les champs et les guerres.
-10) Le cheval est un mammifère herbivore.
-11) Le cheval est un mammifère herbivore. La femelle est la jument, le petit le poulain.
-12) Le cheval est un mammifère herbivore. La femelle est la jument, le petit le poulain. Il peut dormir debout.
-13) Le cheval est un mammifère herbivore. La femelle est la jument, le petit le poulain. Il peut dormir debout. Il a trois allures principales : le pas, le trot et le galop.
-14) La femelle est la jument, le petit le poulain. Il peut dormir debout. Il a trois allures principales : le pas, le trot et le galop. Il a longtemps servi à voyager, à labourer et à combattre.
+5) Dans la nature, le cheval est une proie.
+6) En dormant debout, il peut s’enfuir plus vite en cas de danger.
+7) Le cheval a été domestiqué il y a plus de 4 000 ans dans les steppes d’Asie et d’Europe de l’Est.
+8) Le cheval a été domestiqué il y a plus de 4 000 ans dans les steppes d’Asie et d’Europe de l’Est. Il a changé les voyages, les champs et les guerres.
+9) Le cheval est un mammifère herbivore.
+10) La femelle est la jument, le petit le poulain.
+11) La femelle est la jument, le petit le poulain. Il peut dormir debout.
+12) La femelle est la jument, le petit le poulain. Il peut dormir debout. Il a trois allures principales : le pas, le trot et le galop.
+13) La femelle est la jument, le petit le poulain. Il peut dormir debout. Il a trois allures principales : le pas, le trot et le galop. Il a longtemps servi à voyager, à labourer et à combattre.
+14) La couleur du cheval s’appelle la robe.
 </details>
 
 **Elle :** et le cyclope ?
@@ -245,21 +245,16 @@ _(fiche)_
 7) [Les Mayas] Les Mayas vivent au Mexique et en Amérique centrale.
 8) [Les Mayas] Des millions de Mayas vivent encore aujourd’hui.
 9) [Les animaux de la ferme] Dans la basse-cour vivent les poules, les canards, les oies et les dindes.
-10) [Le corail] Des algues minuscules vivent dans ses tissus.
-11) [Les Mayas] Les Mayas vivent au Mexique et en Amérique centrale. Leurs grandes cités, avec des pyramides, brillent surtout entre 250 et 900.
-12) [Les Mayas] Les Mayas vivent au Mexique et en Amérique centrale. Leurs grandes cités, avec des pyramides, brillent surtout entre 250 et 900. Ils ont une écriture, un calendrier précis et utilisent le zéro.
-13) [Les animaux de la ferme] Dans la basse-cour vivent les poules, les canards, les oies et les dindes. Ces animaux donnent du lait, des œufs, de la viande ou de la laine.
-14) [Le corail] Des algues minuscules vivent dans ses tissus. Elles lui donnent de la nourriture et ses couleurs.
 </details>
 
 **Elle :** il y a des gens qui vivent là-bas ?
 
-**Lilo :** Bonne question ! Des gens vivent au Sahara, surtout près des oasis, où il y a de l’eau. Les Touaregs y vivent depuis très longtemps.
+**Lilo :** Alors, voilà. Des gens vivent au Sahara, surtout près des oasis, où il y a de l’eau. Les Touaregs y vivent depuis très longtemps.
 
-_(choix de Ministral : 1, 2 sur 14)_
+_(choix de Ministral : 1, 2 sur 9)_
 
 <details>
-1) « La nuit dans le désert ». La nuit, il peut faire froid dans le désert.
+1) La nuit, il peut faire froid dans le désert.
 2) Sans nuages pour garder la chaleur, la température chute dès le coucher du soleil.
 3) L’air est sec et il y a peu de nuages, alors la chaleur du jour s’échappe vite.
 4) Des gens vivent au Sahara, surtout près des oasis, où il y a de l’eau.
@@ -277,7 +272,7 @@ _(choix de Ministral : 1, 2 sur 14)_
 
 **Elle :** il fait froid la nuit ?
 
-**Lilo :** Sans nuages pour garder la chaleur, la température chute dès le coucher du soleil. L’air est sec et il y a peu de nuages, alors la chaleur du jour s’échappe vite. Je peux aussi te parler de : « Un manque d’eau ». Ça te dit ?
+**Lilo :** Sans nuages pour garder la chaleur, la température chute dès le coucher du soleil. Tu veux que je te raconte : « Un manque d’eau » ?
 
 _(choix de Ministral : 2, 3 sur 14)_
 
@@ -302,7 +297,7 @@ _(choix de Ministral : 2, 3 sur 14)_
 
 **Elle :** c'est quoi le numéro des pompiers ?
 
-**Lilo :** Alors, voilà. Le 18 : pompiers.
+**Lilo :** Je te raconte. Le 18 : pompiers.
 
 _(choix de Ministral : 2, 7 sur 14)_
 
@@ -318,9 +313,9 @@ _(choix de Ministral : 2, 7 sur 14)_
 9) Le 112 : toutes les urgences, partout en Europe.
 10) Le 114 : par SMS, si on ne peut pas parler.
 11) Dis où tu es, ce qui se passe, et ne raccroche pas le premier.
-12) [Le feu] Un feu a besoin de trois choses : un combustible, comme le bois, de l’oxygène et de la chaleur. La réaction libère chaleur et lumière.
+12) [Le feu] La réaction libère chaleur et lumière.
 13) [Département : Guyane] La Guyane porte le numéro 973.
-14) [Département : Guyane] La Guyane porte le numéro 973. C’est à la fois un département et une région d’outre-mer.
+14) [Département : Mayotte] Mayotte porte le numéro 976.
 </details>
 
 **Elle :** on fait quoi si il y a le feu ?
@@ -452,7 +447,7 @@ _(choix de Ministral : 1, 14 sur 14)_
 
 **Elle :** il a fait quoi Bach ?
 
-**Lilo :** Je te raconte. Organiste et maître de musique, il a eu 20 enfants. Plusieurs sont devenus compositeurs.
+**Lilo :** Ah, ça m’intéresse aussi ! Organiste et maître de musique, il a eu 20 enfants. Plusieurs sont devenus compositeurs.
 
 _(choix de Ministral : 1, 2, 11 sur 14)_
 
@@ -471,16 +466,16 @@ _(choix de Ministral : 1, 2, 11 sur 14)_
 
 **Elle :** il avait des enfants ?
 
-**Lilo :** Organiste et maître de musique, il a eu 20 enfants. Et si on continuait avec : « Un trésor retrouvé » ?
+**Lilo :** Organiste et maître de musique, il a eu 20 enfants. Tu veux que je te raconte : « Un trésor retrouvé » ?
 
-_(choix de Ministral : 1 sur 10)_
+_(choix de Ministral : 1, 2 sur 10)_
 
 ## Le squelette
 
 <details>
 1) [Le panda géant] Un os de son poignet s’est allongé : il lui sert de pouce pour tenir les tiges.
 2) Le plus grand os du corps est le fémur, l’os de la cuisse.
-3) Le plus petit est l’étrier, au fond de l’oreille.
+3) Le plus grand os du corps est le fémur, l’os de la cuisse. Le plus petit est l’étrier, au fond de l’oreille.
 4) Un adulte a 206 os.
 5) Un bébé en a davantage, car certains se soudent en grandissant.
 6) Un adulte a environ 206 os.
@@ -489,14 +484,14 @@ _(choix de Ministral : 1 sur 10)_
 9) « 206 os ». C’est le nombre chez l’adulte.
 10) Un bébé en a beaucoup plus, car certains se soudent en grandissant.
 11) Un os cassé se répare en quelques semaines ou quelques mois.
-12) Le plus long est le fémur, dans la cuisse.
+12) Un bébé en a davantage, car certains se soudent en grandissant. Le plus long est le fémur, dans la cuisse.
 13) Le corps le renouvelle sans cesse.
-14) Le plus petit est l’étrier, dans l’oreille : environ 3 millimètres.
+14) « Records ». Le plus long est le fémur, dans la cuisse.
 </details>
 
 **Elle :** ça sert à quoi les os ?
 
-**Lilo :** Écoute ça. Un os est vivant : il se répare. À l’intérieur de certains os, elle fabrique les globules du sang.
+**Lilo :** Bonne question ! Un os est vivant : il se répare. À l’intérieur de certains os, elle fabrique les globules du sang.
 
 _(choix de Ministral : 1, 7, 8 sur 14)_
 
@@ -504,7 +499,7 @@ _(choix de Ministral : 1, 7, 8 sur 14)_
 1) Un os cassé se répare en quelques semaines ou quelques mois.
 2) Un os est vivant : il se répare.
 3) Le plus grand os du corps est le fémur, l’os de la cuisse.
-4) Le plus petit est l’étrier, au fond de l’oreille.
+4) Le plus grand os du corps est le fémur, l’os de la cuisse. Le plus petit est l’étrier, au fond de l’oreille.
 5) Un adulte a 206 os.
 6) Un adulte a environ 206 os.
 7) Le corps le renouvelle sans cesse.
@@ -512,9 +507,9 @@ _(choix de Ministral : 1, 7, 8 sur 14)_
 9) « 206 os ». C’est le nombre chez l’adulte.
 10) Un bébé en a beaucoup plus, car certains se soudent en grandissant.
 11) Un bébé en a davantage, car certains se soudent en grandissant.
-12) Le plus long est le fémur, dans la cuisse.
-13) Le plus petit est l’étrier, dans l’oreille : environ 3 millimètres.
-14) [Les articulations] Une articulation relie deux os et permet de bouger : genou, coude, épaule.
+12) Un bébé en a davantage, car certains se soudent en grandissant. Le plus long est le fémur, dans la cuisse.
+13) « Records ». Le plus long est le fémur, dans la cuisse.
+14) « Records ». Le plus long est le fémur, dans la cuisse. Le plus petit est l’étrier, dans l’oreille : environ 3 millimètres.
 </details>
 
 **Elle :** ça se répare un os cassé ?
@@ -536,7 +531,7 @@ _(choix de Ministral : 1, 2 sur 14)_
 8) Louis XIII y possédait un petit château de chasse.
 9) Louis XIV le transforme et s’y installe avec la cour en 1682.
 10) Les femmes de Paris y viennent réclamer du pain en octobre 1789.
-11) Les femmes de Paris y viennent réclamer du pain en octobre 1789. La paix de la Première Guerre mondiale y est signée en 1919.
+11) La paix de la Première Guerre mondiale y est signée en 1919.
 12) [Louis XIV] Les guerres et Versailles coûtent très cher.
 13) [Le traité de Versailles et l’entre-deux-guerres] En 1919, le traité de Versailles rend l’Alsace-Lorraine à la France et punit l’Allemagne.
 14) [Vivre à la cour de Versailles] Vivre à Versailles, c’est participer à un grand spectacle.
@@ -544,7 +539,7 @@ _(choix de Ministral : 1, 2 sur 14)_
 
 **Elle :** il y a combien de pièces à Versailles ?
 
-**Lilo :** Alors, voilà. Le château de Versailles compte environ 2 300 pièces.
+**Lilo :** Voilà ce que je sais. Le château de Versailles compte environ 2 300 pièces.
 
 _(choix de Ministral : 1 sur 14)_
 
@@ -560,14 +555,14 @@ _(choix de Ministral : 1 sur 14)_
 9) Louis XIII y possédait un petit château de chasse.
 10) Louis XIV le transforme et s’y installe avec la cour en 1682.
 11) Les femmes de Paris y viennent réclamer du pain en octobre 1789.
-12) Les femmes de Paris y viennent réclamer du pain en octobre 1789. La paix de la Première Guerre mondiale y est signée en 1919.
+12) La paix de la Première Guerre mondiale y est signée en 1919.
 13) [1682 – La cour à Versailles] Louis XIV installe durablement la cour et le gouvernement à Versailles.
 14) [1682 – La cour à Versailles] Dans la monarchie absolue, le roi concentre les pouvoirs.
 </details>
 
 **Elle :** qui a fait les jardins ?
 
-**Lilo :** Les jardins de Versailles ont été dessinés par André Le Nôtre, pour Louis XIV. Et si on continuait avec : « D’un pavillon à un palais » ?
+**Lilo :** Les jardins de Versailles ont été dessinés par André Le Nôtre, pour Louis XIV. Tu veux que je te raconte : « D’un pavillon à un palais » ?
 
 _(choix de Ministral : 1, 5 sur 14)_
 
@@ -581,7 +576,7 @@ _(choix de Ministral : 1, 5 sur 14)_
 7) Louis XIII y possédait un petit château de chasse.
 8) Louis XIV le transforme et s’y installe avec la cour en 1682.
 9) Les femmes de Paris y viennent réclamer du pain en octobre 1789.
-10) Les femmes de Paris y viennent réclamer du pain en octobre 1789. La paix de la Première Guerre mondiale y est signée en 1919.
+10) La paix de la Première Guerre mondiale y est signée en 1919.
 11) [Vivre à la cour de Versailles] Vivre à Versailles, c’est participer à un grand spectacle.
 12) [Vivre à la cour de Versailles] Le matin, des nobles assistent au lever du roi, et l’un d’eux a l’honneur de lui tendre sa chemise.
 13) [Vivre à la cour de Versailles] Le matin, des nobles assistent au lever du roi, et l’un d’eux a l’honneur de lui tendre sa chemise. Il y a des règles pour tout : qui peut s’asseoir, qui marche devant.
@@ -592,31 +587,30 @@ _(choix de Ministral : 1, 5 sur 14)_
 
 **Lilo :** Longue de 73 mètres, elle compte 357 miroirs, un luxe immense à l’époque.
 
-_(choix de Ministral : 11 sur 14)_
+_(choix de Ministral : 12 sur 14)_
 
 ## Les licornes
 
 <details>
-1) « Existe-t-elle ». La licorne n’existe pas : c’est un animal imaginaire.
-2) La licorne est un animal imaginaire qui ressemble à un cheval blanc, avec une longue corne torsadée sur le front.
-3) « L’animal de l’Écosse ». La licorne est l’emblème de ce pays.
-4) On vendait très cher des « cornes de licorne » : c’étaient des dents de narval, une baleine de l’Arctique.
-5) « Au musée ». La Dame à la licorne est une série de six tapisseries, exposée au musée de Cluny, à Paris.
-6) Au Moyen Âge, on y croyait vraiment.
-7) Au Moyen Âge, on y croyait vraiment. On disait que seule une jeune fille pouvait l’approcher.
-8) [Les créatures légendaires] Les dragons, les licornes, les sirènes et le phénix n’existent pas : ce sont des légendes.
+1) La licorne n’existe pas : c’est un animal imaginaire.
+2) [Les créatures légendaires] Les dragons, les licornes, les sirènes et le phénix n’existent pas : ce sont des légendes.
+3) La licorne est un animal imaginaire qui ressemble à un cheval blanc, avec une longue corne torsadée sur le front.
+4) La licorne est l’emblème de ce pays.
+5) On vendait très cher des « cornes de licorne » : c’étaient des dents de narval, une baleine de l’Arctique.
+6) La Dame à la licorne est une série de six tapisseries, exposée au musée de Cluny, à Paris.
+7) Au Moyen Âge, on y croyait vraiment.
+8) Au Moyen Âge, on y croyait vraiment. On disait que seule une jeune fille pouvait l’approcher.
 9) [La Dame à la licorne] La Dame à la licorne est une série de tapisseries qui se trouvent au musée de Cluny.
 10) [Narval] Le narval, ou licorne de mer, est un mammifère marin qui fait partie du groupe des Cétacés.
 11) [La Dame à la licorne] La Dame à la licorne est une série de tapisseries qui se trouvent au musée de Cluny. Elles datent des alentours de l’an 1500 et sont au nombre de six.
 12) [La Dame à la licorne] Cinq d’entre elles représentent clairement les cinq sens.
-13) [Narval] Le narval, ou licorne de mer, est un mammifère marin qui fait partie du groupe des Cétacés. C'est un proche cousin du béluga.
 </details>
 
 **Elle :** ça existe les licornes ?
 
-**Lilo :** Bonne question ! « Existe-t-elle ». La licorne n’existe pas : c’est un animal imaginaire.
+**Lilo :** Bonne question ! On vendait très cher des « cornes de licorne » : c’étaient des dents de narval, une baleine de l’Arctique.
 
-_(choix de Ministral : 1, 8 sur 13)_
+_(choix de Ministral : 2, 5 sur 12)_
 
 **Elle :** et les dragons ?
 
@@ -626,7 +620,7 @@ _(réponse immédiate, sans modèle)_
 
 **Elle :** c'est nul
 
-**Lilo :** D’accord, on change ! Tu préfères les chevaliers, Cléopâtre ou les trous noirs ? Ou bien un jeu ?
+**Lilo :** D’accord, on change ! Tu préfères les loups, les pyramides ou la Lune ? Ou bien un jeu ?
 
 _(réponse immédiate, sans modèle)_
 
@@ -634,83 +628,83 @@ _(réponse immédiate, sans modèle)_
 
 <details>
 1) En posant le pied sur la Lune, Neil Armstrong a dit que c’était un petit pas pour l’homme et un bond de géant pour l’humanité.
-2) « Neil Armstrong ». Il pose le pied sur la Lune le 21 juillet, à l’heure française.
-3) Buzz Aldrin le rejoint.
-4) Le 16 juillet 1969, une fusée géante quitte la Floride avec trois astronautes : Neil Armstrong, Buzz Aldrin et Michael Collins.
-5) Le 21 juillet, heure française, Armstrong descend l’échelle et pose le pied sur le sol.
-6) Les astronautes d’Apollo 11 ont mis environ quatre jours pour aller de la Terre à la surface de la Lune.
-7) Michael Collins reste seul en orbite pour ramener tout le monde.
-8) Des miroirs posés là-haut renvoient encore des lasers tirés depuis la Terre.
-9) Margaret Hamilton dirigeait l’équipe qui a écrit le programme de l’ordinateur de bord.
-10) « Apollo 11 ». La fusée Saturn V décolle le 16 juillet 1969.
-11) « Apollo 11 ». La fusée Saturn V décolle le 16 juillet 1969. Elle mesurait 110 mètres.
-12) Quatre jours plus tard, un petit module se pose sur la Lune.
-13) Collins reste seul en orbite.
-14) Le 21 juillet, heure française, Armstrong descend l’échelle et pose le pied sur le sol. Il dit que c’est un petit pas pour un homme, mais un bond de géant pour l’humanité.
+2) Douze hommes ont marché sur la Lune, entre 1969 et 1972. Le premier est l’Américain Neil Armstrong.
+3) « Neil Armstrong ». Il pose le pied sur la Lune le 21 juillet, à l’heure française.
+4) Buzz Aldrin le rejoint.
+5) Le 16 juillet 1969, une fusée géante quitte la Floride avec trois astronautes : Neil Armstrong, Buzz Aldrin et Michael Collins.
+6) Douze hommes ont marché sur la Lune, entre 1969 et 1972.
+7) Le 21 juillet, heure française, Armstrong descend l’échelle et pose le pied sur le sol.
+8) Les astronautes d’Apollo 11 ont mis environ quatre jours pour aller de la Terre à la surface de la Lune.
+9) Michael Collins reste seul en orbite pour ramener tout le monde.
+10) Des miroirs posés là-haut renvoient encore des lasers tirés depuis la Terre.
+11) La fusée Saturn V décolle le 16 juillet 1969.
+12) La fusée Saturn V décolle le 16 juillet 1969. Elle mesurait 110 mètres.
+13) Quatre jours plus tard, un petit module se pose sur la Lune.
+14) Collins reste seul en orbite.
 </details>
 
 **Elle :** il a dit quoi Neil Armstrong ?
 
-**Lilo :** Écoute ça. En posant le pied sur la Lune, Neil Armstrong a dit que c’était un petit pas pour l’homme et un bond de géant pour l’humanité.
+**Lilo :** Alors, voilà. En posant le pied sur la Lune, Neil Armstrong a dit que c’était un petit pas pour l’homme et un bond de géant pour l’humanité.
 
-_(choix de Ministral : 1, 14 sur 14)_
+_(choix de Ministral : 1, 7 sur 14)_
 
 <details>
 1) En posant le pied sur la Lune, Neil Armstrong a dit que c’était un petit pas pour l’homme et un bond de géant pour l’humanité.
-2) Les astronautes d’Apollo 11 ont mis environ quatre jours pour aller de la Terre à la surface de la Lune.
-3) Le 16 juillet 1969, une fusée géante quitte la Floride avec trois astronautes : Neil Armstrong, Buzz Aldrin et Michael Collins.
-4) Quatre jours plus tard, un petit module se pose sur la Lune.
-5) Collins reste seul en orbite.
-6) Le 21 juillet, heure française, Armstrong descend l’échelle et pose le pied sur le sol.
-7) Le 21 juillet, heure française, Armstrong descend l’échelle et pose le pied sur le sol. Il dit que c’est un petit pas pour un homme, mais un bond de géant pour l’humanité.
-8) Des centaines de millions de personnes regardent à la télévision.
-9) Comme il n’y a pas de vent là-haut, leurs traces y sont encore.
-10) « Neil Armstrong ». Il pose le pied sur la Lune le 21 juillet, à l’heure française.
-11) Buzz Aldrin le rejoint.
-12) Michael Collins reste seul en orbite pour ramener tout le monde.
-13) Des miroirs posés là-haut renvoient encore des lasers tirés depuis la Terre.
-14) Margaret Hamilton dirigeait l’équipe qui a écrit le programme de l’ordinateur de bord.
+2) Douze hommes ont marché sur la Lune, entre 1969 et 1972.
+3) Douze hommes ont marché sur la Lune, entre 1969 et 1972. Le premier est l’Américain Neil Armstrong.
+4) Les astronautes d’Apollo 11 ont mis environ quatre jours pour aller de la Terre à la surface de la Lune.
+5) Le 16 juillet 1969, une fusée géante quitte la Floride avec trois astronautes : Neil Armstrong, Buzz Aldrin et Michael Collins.
+6) Quatre jours plus tard, un petit module se pose sur la Lune.
+7) Collins reste seul en orbite.
+8) Le 21 juillet, heure française, Armstrong descend l’échelle et pose le pied sur le sol.
+9) Le 21 juillet, heure française, Armstrong descend l’échelle et pose le pied sur le sol. Il dit que c’est un petit pas pour un homme, mais un bond de géant pour l’humanité.
+10) Des centaines de millions de personnes regardent à la télévision.
+11) Comme il n’y a pas de vent là-haut, leurs traces y sont encore.
+12) « Neil Armstrong ». Il pose le pied sur la Lune le 21 juillet, à l’heure française.
+13) Buzz Aldrin le rejoint.
+14) Michael Collins reste seul en orbite pour ramener tout le monde.
 </details>
 
 **Elle :** c'était en quelle année ?
 
-**Lilo :** Le 16 juillet 1969, une fusée géante quitte la Floride avec trois astronautes : Neil Armstrong, Buzz Aldrin et Michael Collins. Tu veux que je te raconte : « Apollo 11 » ?
+**Lilo :** Le 16 juillet 1969, une fusée géante quitte la Floride avec trois astronautes : Neil Armstrong, Buzz Aldrin et Michael Collins. Je peux aussi te parler de : « Apollo 11 ». Ça te dit ?
 
-_(choix de Ministral : 3, 6, 7 sur 14)_
+_(choix de Ministral : 5, 8, 9 sur 14)_
 
 <details>
 1) Les astronautes d’Apollo 11 ont mis environ quatre jours pour aller de la Terre à la surface de la Lune.
 2) En posant le pied sur la Lune, Neil Armstrong a dit que c’était un petit pas pour l’homme et un bond de géant pour l’humanité.
-3) « Neil Armstrong ». Il pose le pied sur la Lune le 21 juillet, à l’heure française.
-4) Le 21 juillet, heure française, Armstrong descend l’échelle et pose le pied sur le sol.
-5) Buzz Aldrin le rejoint.
-6) Le 16 juillet 1969, une fusée géante quitte la Floride avec trois astronautes : Neil Armstrong, Buzz Aldrin et Michael Collins.
-7) Quatre jours plus tard, un petit module se pose sur la Lune.
-8) Collins reste seul en orbite.
-9) Le 21 juillet, heure française, Armstrong descend l’échelle et pose le pied sur le sol. Il dit que c’est un petit pas pour un homme, mais un bond de géant pour l’humanité.
-10) Des centaines de millions de personnes regardent à la télévision.
-11) Comme il n’y a pas de vent là-haut, leurs traces y sont encore.
-12) Michael Collins reste seul en orbite pour ramener tout le monde.
-13) Des miroirs posés là-haut renvoient encore des lasers tirés depuis la Terre.
-14) Margaret Hamilton dirigeait l’équipe qui a écrit le programme de l’ordinateur de bord.
+3) Douze hommes ont marché sur la Lune, entre 1969 et 1972.
+4) « Neil Armstrong ». Il pose le pied sur la Lune le 21 juillet, à l’heure française.
+5) Le 21 juillet, heure française, Armstrong descend l’échelle et pose le pied sur le sol.
+6) Douze hommes ont marché sur la Lune, entre 1969 et 1972. Le premier est l’Américain Neil Armstrong.
+7) Buzz Aldrin le rejoint.
+8) Le 16 juillet 1969, une fusée géante quitte la Floride avec trois astronautes : Neil Armstrong, Buzz Aldrin et Michael Collins.
+9) Quatre jours plus tard, un petit module se pose sur la Lune.
+10) Collins reste seul en orbite.
+11) Le 21 juillet, heure française, Armstrong descend l’échelle et pose le pied sur le sol. Il dit que c’est un petit pas pour un homme, mais un bond de géant pour l’humanité.
+12) Des centaines de millions de personnes regardent à la télévision.
+13) Comme il n’y a pas de vent là-haut, leurs traces y sont encore.
+14) Michael Collins reste seul en orbite pour ramener tout le monde.
 </details>
 
 **Elle :** ils ont mis combien de temps pour y aller ?
 
 **Lilo :** Les astronautes d’Apollo 11 ont mis environ quatre jours pour aller de la Terre à la surface de la Lune.
 
-_(choix de Ministral : 1, 7 sur 14)_
+_(choix de Ministral : 1,9 sur 14)_
 
 ## Les ours
 
 <details>
-1) L’ours brun mange de tout : fruits, herbes, insectes, poissons et parfois de la viande.
-2) En hiver, il dort dans une tanière : on parle d’hivernation, car il peut se réveiller.
+1) En hiver, il dort dans une tanière : on parle d’hivernation, car il peut se réveiller.
+2) L’ours brun mange de tout : fruits, herbes, insectes, poissons et parfois de la viande.
 3) Une centaine d’ours environ vivent dans les Pyrénées, entre la France et l’Espagne.
 4) [L’hibernation] En hiver, la nourriture manque.
 5) [L’hibernation] L’ours, lui, somnole : son corps se refroidit peu, on parle d’hivernation.
 6) [La Grande Ourse et la Petite Ourse] La Grande Ourse contient sept étoiles brillantes en forme de casserole, visibles toute l’année en France.
-7) [La Grande Ourse et la Petite Ourse] La Grande Ourse contient sept étoiles brillantes en forme de casserole, visibles toute l’année en France. La Petite Ourse lui ressemble en plus petit ; au bout de son manche se trouve l’étoile Polaire.
+7) [La Grande Ourse et la Petite Ourse] La Petite Ourse lui ressemble en plus petit ; au bout de son manche se trouve l’étoile Polaire.
 8) [L’ours polaire] L’ours polaire vit dans l’Arctique, autour du pôle Nord.
 9) [Les poupées et les peluches] L’ours en peluche est né au début du XXe siècle.
 10) [Les poupées et les peluches] Aux États-Unis, on l’a appelé « teddy bear », d’après le président Theodore « Teddy » Roosevelt, qui avait refusé de tuer un ours.
@@ -724,37 +718,36 @@ _(choix de Ministral : 1, 7 sur 14)_
 
 **Lilo :** Voilà ce que je sais. En hiver, il dort dans une tanière : on parle d’hivernation, car il peut se réveiller.
 
-_(choix de Ministral : 2,5 sur 14)_
+_(choix de Ministral : 1, 5 sur 14)_
 
 <details>
 1) [Le loup] « Combien de loups en France ». Il y avait environ 1 360 loups en France pendant l’hiver 2025-2026, selon l’Office français de la biodiversité.
 2) Une centaine d’ours environ vivent dans les Pyrénées, entre la France et l’Espagne.
-3) [Le loup] « Combien de loups en France ». Il y avait environ 1 360 loups en France pendant l’hiver 2025-2026, selon l’Office français de la biodiversité. C’est une estimation, refaite chaque année.
-4) [La Grande Ourse et la Petite Ourse] La Grande Ourse contient sept étoiles brillantes en forme de casserole, visibles toute l’année en France.
-5) [Le ski et les sports d’hiver] En France, les pistes de ski vont de la plus facile à la plus difficile : verte, bleue, rouge, noire.
-6) L’ours brun mange de tout : fruits, herbes, insectes, poissons et parfois de la viande.
-7) En hiver, il dort dans une tanière : on parle d’hivernation, car il peut se réveiller.
-8) [L’hibernation] En hiver, la nourriture manque.
-9) [L’hibernation] En hiver, la nourriture manque. La marmotte et le hérisson hibernent : leur température et leur cœur ralentissent énormément.
-10) [L’hibernation] L’ours, lui, somnole : son corps se refroidit peu, on parle d’hivernation.
-11) [La Grande Ourse et la Petite Ourse] La Grande Ourse contient sept étoiles brillantes en forme de casserole, visibles toute l’année en France. La Petite Ourse lui ressemble en plus petit ; au bout de son manche se trouve l’étoile Polaire.
-12) [Le ski et les sports d’hiver] En France, les pistes de ski vont de la plus facile à la plus difficile : verte, bleue, rouge, noire. On porte un casque et on reste sur les pistes ouvertes, à cause des avalanches.
-13) [Le ski et les sports d’hiver] Le skieur en aval, plus bas, est prioritaire.
-14) [Le chêne et les arbres de France] Les feuillus, comme le chêne ou le hêtre, perdent en général leurs feuilles en hiver.
+3) [La Grande Ourse et la Petite Ourse] La Grande Ourse contient sept étoiles brillantes en forme de casserole, visibles toute l’année en France.
+4) [Le ski et les sports d’hiver] En France, les pistes de ski vont de la plus facile à la plus difficile : verte, bleue, rouge, noire.
+5) L’ours brun mange de tout : fruits, herbes, insectes, poissons et parfois de la viande.
+6) En hiver, il dort dans une tanière : on parle d’hivernation, car il peut se réveiller.
+7) [L’hibernation] En hiver, la nourriture manque.
+8) [L’hibernation] La marmotte et le hérisson hibernent : leur température et leur cœur ralentissent énormément.
+9) [L’hibernation] L’ours, lui, somnole : son corps se refroidit peu, on parle d’hivernation.
+10) [La Grande Ourse et la Petite Ourse] La Petite Ourse lui ressemble en plus petit ; au bout de son manche se trouve l’étoile Polaire.
+11) [Le ski et les sports d’hiver] En France, les pistes de ski vont de la plus facile à la plus difficile : verte, bleue, rouge, noire. On porte un casque et on reste sur les pistes ouvertes, à cause des avalanches.
+12) [Le ski et les sports d’hiver] Le skieur en aval, plus bas, est prioritaire.
+13) [Le chêne et les arbres de France] Les feuillus, comme le chêne ou le hêtre, perdent en général leurs feuilles en hiver.
 </details>
 
 **Elle :** il y en a en France ?
 
-**Lilo :** Une centaine d’ours environ vivent dans les Pyrénées, entre la France et l’Espagne.
+**Lilo :** « Combien de loups en France ». Il y avait environ 1 360 loups en France pendant l’hiver 2025-2026, selon l’Office français de la biodiversité.
 
-_(choix de Ministral : 0 sur 14)_
+_(choix de Ministral : 1,9 sur 13)_
 
 <details>
 1) « Pas si blanc ». Ses poils sont transparents et sa peau est noire.
 2) « Pas si blanc ». Ses poils sont transparents et sa peau est noire. C’est la lumière qui le fait paraître blanc.
 3) L’ours polaire vit dans l’Arctique, autour du pôle Nord.
-4) « Le climat ». La banquise d’été rétrécit à cause du réchauffement.
-5) « Le climat ». La banquise d’été rétrécit à cause du réchauffement. C’est la principale menace pour lui.
+4) La banquise d’été rétrécit à cause du réchauffement.
+5) La banquise d’été rétrécit à cause du réchauffement. C’est la principale menace pour lui.
 6) « Un grand nageur ». Il peut nager pendant des dizaines de kilomètres, avec ses larges pattes avant.
 7) « Chasser sur la glace ». Il attend un phoque près de son trou de respiration.
 8) Sans banquise, il a du mal à se nourrir.
@@ -762,7 +755,7 @@ _(choix de Ministral : 0 sur 14)_
 10) Sous son poil, sa peau est noire.
 11) Sous son poil, sa peau est noire. Il est menacé par le réchauffement, car la glace fond.
 12) Sous son poil, sa peau est noire. Il est menacé par le réchauffement, car la glace fond. Il ne croise jamais de manchots : eux vivent dans l’hémisphère Sud.
-13) [La Grande Ourse et la Petite Ourse] La Grande Ourse contient sept étoiles brillantes en forme de casserole, visibles toute l’année en France. La Petite Ourse lui ressemble en plus petit ; au bout de son manche se trouve l’étoile Polaire.
+13) [La Grande Ourse et la Petite Ourse] La Petite Ourse lui ressemble en plus petit ; au bout de son manche se trouve l’étoile Polaire.
 14) [La Grande Ourse et la Petite Ourse] La Grande Ourse contient sept étoiles brillantes en forme de casserole, visibles toute l’année en France.
 </details>
 
@@ -789,7 +782,7 @@ _(choix de Ministral : 1, 2, 10 sur 14)_
 
 **Elle :** pourquoi on a des euros ?
 
-**Lilo :** Bonne question ! L’euro permet à plusieurs pays d’Europe d’avoir la même monnaie.
+**Lilo :** Voilà ce que je sais. L’euro permet à plusieurs pays d’Europe d’avoir la même monnaie.
 
 _(choix de Ministral : 1, 7 sur 10)_
 
@@ -841,7 +834,7 @@ _(choix de Ministral : 1, 3 sur 9)_
 
 **Elle :** pourquoi on rit ?
 
-**Lilo :** Je ne sais pas encore te répondre. Tu as une autre question ?
+**Lilo :** Je ne sais pas encore te répondre. On continue ?
 
 _(réponse immédiate, sans modèle)_
 
@@ -862,7 +855,7 @@ _(réponse toute faite)_
 <details>
 1) [Les plus hauts sommets] Les premiers au sommet du mont Blanc sont Jacques Balmat et Michel Paccard, le 8 août 1786.
 2) Le mont Elbrouz ou mont Elbrous, en russe, est un stratovolcan endormi situé dans le Grand Caucase, dans l'Ouest de la Russie.
-3) [La plus haute montagne] La plus haute du monde est l’Everest, dans l’Himalaya : 8 849 mètres. La plus haute des Alpes est le mont Blanc : environ 4 806 mètres, une hauteur qui varie un peu avec la glace.
+3) [La plus haute montagne] La plus haute des Alpes est le mont Blanc : environ 4 806 mètres, une hauteur qui varie un peu avec la glace.
 4) [Les plus hauts sommets] Le mont Blanc, dans les Alpes, atteint environ 4 806 mètres, et sa hauteur change un peu avec la neige.
 5) [Les plus hauts sommets] En Afrique, le Kilimandjaro monte à 5 895 mètres.
 6) [Les marées] Comme la Terre tourne, la mer monte et descend, en général deux fois par jour sur nos côtes atlantiques.
@@ -878,10 +871,10 @@ _(réponse toute faite)_
 
 **Elle :** l'Everest qui y est monté en premier ?
 
-**Lilo :** Bonne question… mais je ne connais pas la réponse. On continue ?
+**Lilo :** Ça, je ne sais pas, et je préfère ne pas inventer. On continue ?
 
 _(choix de Ministral : 0 sur 14)_
 
 ---
-Réponses de Ministral : 36. Moyennes : 736 jetons lus (dont 389 non réutilisés), 5 écrits, 9327 ms sur la machine d'essai. Maximum lu : 951. Réponses coupées par la limite : 2.VmRSS:	 3887168 kB
-RssAnon:	 1792752 kB
+Réponses de Ministral : 36. Moyennes : 722 jetons lus (dont 374 non réutilisés), 6 écrits, 9482 ms sur la machine d'essai. Maximum lu : 951. Réponses coupées par la limite : 2.VmRSS:	 3886856 kB
+RssAnon:	 1792732 kB
