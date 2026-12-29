@@ -1,0 +1,142 @@
+[
+  {
+    "fichier": "v-adonis.webp",
+    "titre": "Adonis",
+    "source": "https://commons.wikimedia.org/wiki/File:Birth_of_Adonis_by_Nicolas_Andre_Monsiau.jpg",
+    "sha256": "ffa85d6348e9edc76c943b5813198f20f0b243a16f4a4d8504c20743a8cfe76c",
+    "caption": "Gravure historique de la naissance mythologique d’Adonis, Nicolas-André Monsiau"
+  },
+  {
+    "fichier": "v-andromaque-mythologie.webp",
+    "titre": "Andromaque (mythologie)",
+    "source": "https://commons.wikimedia.org/wiki/File:Hector_Taking_Leave_of_Andromache.jpg",
+    "sha256": "e26849428163520d414c82d48c210b7befb53da92e24a89d6a57197d08779524",
+    "caption": "Les adieux d’Hector à Andromaque, peinture historique"
+  },
+  {
+    "fichier": "v-chiron.webp",
+    "titre": "Chiron",
+    "source": "https://commons.wikimedia.org/wiki/File:Achilles_and_Chiron_fresco_from_the_Basilica_%28Herculaneum%29.jpg",
+    "sha256": "0f28c545a2873821faa1052e299eef65104fb728b49279b607a0fc7df2137028",
+    "caption": "Fresque antique d’Herculanum : le centaure Chiron enseigne à Achille, musée archéologique de Naples"
+  },
+  {
+    "fichier": "v-divinites-de-l-olympe.webp",
+    "titre": "Divinités de l'Olympe",
+    "source": "https://commons.wikimedia.org/wiki/File:Calyx-krater_olympian_assembly_MAN.jpg",
+    "sha256": "8b6168972cfd3da9bf69a3415cc37fbcf85d80be379616c739d23eaa97fa1880",
+    "caption": "Assemblée de divinités : Apollon, Zeus et Héra, cratère étrusque antique"
+  },
+  {
+    "fichier": "v-djinn.webp",
+    "titre": "Djinn",
+    "source": "https://commons.wikimedia.org/wiki/File:Berlin%2C_Pertsch_Persisch_1016_fol_167v_Sulayman%27s_court.jpg",
+    "sha256": "a8544da507a58e45db168a52cd959ee357ec2dc054f2a0a7cda19f99fed4534d",
+    "caption": "Djinns à la cour de Sulayman, miniature persane ancienne"
+  },
+  {
+    "fichier": "v-galatee-nymphe.webp",
+    "titre": "Galatée (nymphe)",
+    "source": "https://commons.wikimedia.org/wiki/File:Galatea_Raphael.jpg",
+    "sha256": "10c128137237a4e01dfb6d64f19ddb948c624328e5a0807d69f90d11a81ff97a",
+    "caption": "Le Triomphe de Galatée, fresque historique de Raphaël"
+  },
+  {
+    "fichier": "v-hapy.webp",
+    "titre": "Hâpy",
+    "source": "https://commons.wikimedia.org/wiki/File:Limestone_relief_of_Hapi%2C_New_Kingdom%2C_1550-1070_BCE%2C_Fitzwilliam_Museum%2C_Cambridge.jpg",
+    "sha256": "229cb437f045a3805cbb04214e74d3ecaee816b0947c4d220db5c3528bd18399",
+    "caption": "Relief égyptien ancien du dieu Hâpy, Fitzwilliam Museum"
+  },
+  {
+    "fichier": "v-psyche.webp",
+    "titre": "Psyché",
+    "source": "https://commons.wikimedia.org/wiki/File:Fragonard_psyche.jpg",
+    "sha256": "2bcda399a3c71ff37c51f8494d90cc24bc9b6eebef8dc36dfde1772bd38e15a3",
+    "caption": "Psyché dans une scène mythologique peinte par Fragonard"
+  },
+  {
+    "fichier": "v-ulysse-chez-circe.webp",
+    "titre": "Ulysse chez Circé",
+    "source": "https://commons.wikimedia.org/wiki/File:Circe_detail.png",
+    "sha256": "92e3683becb7ac307669182200f8af004797687756faeadff826751dc66d22dd",
+    "caption": "Circé et Ulysse sur un lécythe attique antique, musée archéologique d’Athènes"
+  },
+  {
+    "fichier": "v-ulysse-chez-eole.webp",
+    "titre": "Ulysse chez Éole",
+    "source": "https://commons.wikimedia.org/wiki/File:Odysseus_ontvangt_van_Aeolus_de_zak_met_tegenwinden_Les_Travaux_d%27Ulysse_%28serietitel%29_De_werken_van_Odysseus_%28serietitel%29%2C_BI-1883-1235-16.jpg",
+    "sha256": "62f9125a43da7cb0a611ab836c20968b5c1b3cf5a24687c65ea6baa2fd8db031",
+    "caption": "Ulysse reçoit d’Éole le sac des vents, estampe ancienne du Rijksmuseum"
+  },
+  {
+    "fichier": "v-ulysse-chez-la-nymphe-calypso.webp",
+    "titre": "Ulysse chez la nymphe Calypso",
+    "source": "https://commons.wikimedia.org/wiki/File:Odysseus_and_Calypso.jpg",
+    "sha256": "5b66a1373fbcd83be7752596eb31e834ea7477f8ed0a15992bdd2a4c1c8e76ea",
+    "caption": "Ulysse et Calypso dans une grotte fantastique, peinture historique"
+  },
+  {
+    "fichier": "v-ulysse-et-les-pretendants.webp",
+    "titre": "Ulysse et les prétendants",
+    "source": "https://commons.wikimedia.org/wiki/File:OdysseySuitors.png",
+    "sha256": "81c1cb010e0b8fc7e65e85daab446381c635e12647a245b217eef7e4b9d59d1e",
+    "caption": "Pénélope et les prétendants, gravure historique illustrant l’Odyssée"
+  },
+  {
+    "fichier": "v-valkyries.webp",
+    "titre": "Valkyries",
+    "source": "https://commons.wikimedia.org/wiki/File:Valkyrie_by_Arbo.jpg",
+    "sha256": "d055c8f7a6494aa51d8b38d17322e8f2348f63fbdcafcd6d17eb2c43ed185f4c",
+    "caption": "La Valkyrie, peinture de Peter Nicolai Arbo"
+  },
+  {
+    "fichier": "v-venus-mythologie.webp",
+    "titre": "Vénus (mythologie)",
+    "source": "https://commons.wikimedia.org/wiki/File:Statuette_of_Venus.jpg",
+    "sha256": "11af95e323ea8dab23a071f1b031cca2fe20fce18ca6cca11e3cc7155214386c",
+    "caption": "Statue antique de Vénus, musée archéologique de Naples"
+  },
+  {
+    "fichier": "v-creation-du-monde-selon-les-egyptiens-de-l-antiquite.webp",
+    "titre": "Création du monde selon les Égyptiens de l'Antiquité",
+    "source": "https://commons.wikimedia.org/wiki/File:Nun_Raises_the_Sun.jpg",
+    "sha256": "09177cdd864c122ad2771153c0aca7e3112275ae79774efebe539731d7e85d9d",
+    "caption": "Le dieu Noun soulève la barque solaire, représentation égyptienne ancienne de la création"
+  },
+  {
+    "fichier": "v-apocalypse-livre-biblique.webp",
+    "titre": "Apocalypse (livre biblique)",
+    "source": "https://commons.wikimedia.org/wiki/File:Apocalypse_de_1313_-_f1v.jpg",
+    "sha256": "683a6beec876c065fe9a71085c325044b8922ca45524d599aa5f0a67578d2e7a",
+    "caption": "Enluminure du manuscrit de l’Apocalypse de 1313"
+  },
+  {
+    "fichier": "v-crucifix.webp",
+    "titre": "Crucifix",
+    "source": "https://commons.wikimedia.org/wiki/File:WLA_metmuseum_Crucifix_ca_1180-1230.jpg",
+    "sha256": "84475c8db7ec7337b960cca5309971b9f7c457b786cfe5ad99891004acaa843f",
+    "caption": "Crucifix médiéval en bois polychrome, Metropolitan Museum of Art"
+  },
+  {
+    "fichier": "v-marie-madeleine.webp",
+    "titre": "Marie-Madeleine",
+    "source": "https://commons.wikimedia.org/wiki/File:Mary_Magdalene_-_Google_Art_Project.jpg",
+    "sha256": "972448e95dc46c1e235fa6acdd4f32631d9e22286e8f140720f8e5c5e64c6abd",
+    "caption": "Représentation picturale historique de Marie-Madeleine"
+  },
+  {
+    "fichier": "v-madeleine-penitente-blanchard.webp",
+    "titre": "La Madeleine pénitente (Blanchard)",
+    "source": "https://commons.wikimedia.org/wiki/File:Blanchard-Madeleine.JPG",
+    "sha256": "b981c28c34e8e2903b62566072ab1fbc79f1ad22f4397d55f5cd8c4fce650215",
+    "caption": "La Madeleine pénitente, peinture de Jacques Blanchard"
+  },
+  {
+    "fichier": "v-sept-vaches-grasses-et-les-sept-vaches-maigres.webp",
+    "titre": "Les Sept Vaches grasses et les sept vaches maigres",
+    "source": "https://commons.wikimedia.org/wiki/File:Miniature_du_songe_de_Pharaon_%28f._49v%29%2C_manuscrit_de_%22L%27Histoire_ancienne_jusqu%27%C3%A0_C%C3%A9sar%22_de_Saint-Jean-d%27Acre_%28Ms_562%29%2C_1260-1270%2C_conserv%C3%A9_%C3%A0_la_Biblioth%C3%A8que_municipale_de_Dijon.jpg",
+    "sha256": "54767a66e43b462268a8736a42d51e3b3b1fbac1c7cf93086c45b1cf22f070fd",
+    "caption": "Rêve de Pharaon, enluminure de L’Histoire ancienne jusqu’à César, vers 1260–1270, bibliothèque de Dijon"
+  }
+]
