@@ -1,0 +1,72 @@
+[
+  {
+    "titre": "Georges Perec",
+    "fichier": "v-georges-perec.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Georges_Perec_tombe_2024.jpg",
+    "sha256": "b6540dd9b9788b6dbc5530db3da6abae694873ae50e9745e9833434fcc802cfa",
+    "caption": "Tombe de l’écrivain Georges Perec au cimetière du Père-Lachaise (document commémoratif, pas un portrait)"
+  },
+  {
+    "titre": "Jacques Prévert",
+    "fichier": "v-jacques-prevert.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Jacques_Pr%C3%A9vert_%C3%A9cole_primaire_1907-1908.jpg",
+    "sha256": "1f7f4c1b1408f036edc04c5c84b32dd8e1832c4a17a297439ea35e1996dd274d",
+    "caption": "Jacques Prévert à huit ans, photographie scolaire vers 1908 : élève au centre derrière le prêtre, indiqué par une flèche"
+  },
+  {
+    "titre": "Kees van Dongen",
+    "fichier": "v-kees-van-dongen.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Kees_van_Dongen_1923.jpg",
+    "sha256": "496d2e5f3284ed7498b6b83e2243d9c7821b4e76d513da8dd10952cc20abb444",
+    "caption": "Kees van Dongen en 1923, photographie de l’agence Meurisse"
+  },
+  {
+    "titre": "Louise Bourgeois",
+    "fichier": "v-louise-bourgeois.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Louise_Bourgeois%2C_c._2000.jpg",
+    "sha256": "e0085107489797888e3ba9326c2cdff0cf4850d8b28b989224b09f6dc6985322",
+    "caption": "Louise Bourgeois à New York en 1994, photographie de Tetsuo Harada"
+  },
+  {
+    "titre": "Bilal ibn Rabah",
+    "fichier": "v-bilal-ibn-rabah.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Bilal-bin-Rebah.JPG",
+    "sha256": "bef14dda772d28cc291688f08c36ce49c79abe38ff1c95877d4c5b9fb13fbc39",
+    "caption": "Entrée du tombeau attribué à Bilal ibn Rabah, à Damas (lieu commémoratif, pas un portrait)"
+  },
+  {
+    "titre": "Bataille de Fleurus",
+    "fichier": "v-bataille-de-fleurus.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Bataille_de_Fleurus_1794._G.18237.jpg",
+    "sha256": "d48ba0bdf657003a792a18ddd2a9d8f87380aaa6102aeb620a7810e96915562c",
+    "caption": "Gravure historique de la bataille de Fleurus de 1794, dessin d’Auguste Raffet, musée Carnavalet"
+  },
+  {
+    "titre": "Jeux olympiques d'été de 2020",
+    "fichier": "v-jeux-olympiques-d-ete-de-2020.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Olympic_Stadium_Tokyo_aerial_2020_%28cropped%29.jpg",
+    "sha256": "33e8fa2909a04e025b856824d2d836c23527f5fc0285108ee9cf1ed91cdcff60",
+    "caption": "Vue aérienne du Stade national du Japon à Tokyo, site des Jeux olympiques de Tokyo 2020"
+  },
+  {
+    "titre": "Jeux olympiques de la jeunesse d'hiver de 2016",
+    "fichier": "v-jeux-olympiques-de-la-jeunesse-d-hiver-de-2016.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Youth_Olympic_Games_medal_ceremony_-_Lillehammer_2016.jpg",
+    "sha256": "36197387b924cd79b8415d0ebba1c7e0b5c9c1fd71c7ab9d58f13440c9ddfd46",
+    "caption": "Athlètes Vsevolod Kasjkin et Konstantin Korshunov à la cérémonie des médailles de Lillehammer 2016"
+  },
+  {
+    "titre": "Jeux paralympiques d'été de 2016",
+    "fichier": "v-jeux-paralympiques-d-ete-de-2016.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:DW_Rio_2016_%281%29.jpg",
+    "sha256": "a62975534e223de95c2f68b534a8be89bbc87bd0f536d2dc856c35f362c5b98c",
+    "caption": "David Wagner en compétition de tennis fauteuil aux Jeux paralympiques de Rio en 2016"
+  },
+  {
+    "titre": "Système pénibétique",
+    "fichier": "v-systeme-penibetique.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Sierra_Nevada_%28Spain%29.jpg",
+    "sha256": "106d96b4f0b3e81d9670f530097d7727c7f787a2f2ab423c89e942bc6592c4e0",
+    "caption": "Sierra Nevada, chaîne du système pénibétique, vue depuis l’Andalousie"
+  }
+]
