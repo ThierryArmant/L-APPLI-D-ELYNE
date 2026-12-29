@@ -39728,6 +39728,78 @@
       "credit": "La politique fasciste participe à l’aggravation des tensions. — Schéma pédagogique original, non photographique. Source documentaire : https://fr.vikidia.org/wiki/Politique_ext%C3%A9rieure_de_l%27Italie_fasciste ; CC BY-SA 3.0.",
       "sha256": "f0657f44a4963fae936fd9f46ad3624c4debcfa4f2a0936a6e5ff031e4b4b193",
       "pack": "v29-lot146-schemas.json"
+    },
+    {
+      "fichier": "v-gateau-de-riz-gluant.webp",
+      "titre": "Gâteau de riz gluant",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Banh_chung_1.JPG",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "TRMC",
+      "credit": "Bánh chưng, gâteau vietnamien carré de riz gluant enveloppé de feuilles de dong — TRMC — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Banh_chung_1.JPG — source originelle : Own work ; adaptation WebP, licence conservée.",
+      "sha256": "107904e4c6cef8350ca86dffe2bcdab6f227f4a7d97cb44a036193a5cd7cdb77",
+      "pack": "v29-lot147-documents-01.json"
+    },
+    {
+      "fichier": "v-depression-de-l-ebre.webp",
+      "titre": "Dépression de l'Èbre",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Ebro_en_Escatr%C3%B3n.JPG",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "auteur": "Fran Ara",
+      "credit": "Le fleuve Èbre et son paysage de vallée près d’Escatrón, Aragon — Fran Ara — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Ebro_en_Escatr%C3%B3n.JPG — source originelle : Self-photographed ; adaptation WebP, licence conservée.",
+      "sha256": "50db907cc1b8d5f62ef7f75122576bc092f77b8252aab6f1741960cc0eefd459",
+      "pack": "v29-lot147-documents-01.json"
+    },
+    {
+      "fichier": "v-country.webp",
+      "titre": "Country",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Dolly_Parton_Tour_2011.jpg",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "auteur": "lacafferata",
+      "credit": "Dolly Parton en concert en 2011, chanteuse de musique country — lacafferata — CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Dolly_Parton_Tour_2011.jpg — source originelle : Dolly Parton ; adaptation WebP, licence conservée.",
+      "sha256": "d32e53daf4b9ba5692163a87c0ca142117a4e99076f172cbe284ded81cd722a5",
+      "pack": "v29-lot147-documents-01.json"
+    },
+    {
+      "fichier": "v-ballets-russes.webp",
+      "titre": "Ballets russes",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Comoedia_Illustre_by_L._Bakst_01.jpg",
+      "licence": "Public domain",
+      "licence_url": "",
+      "auteur": "Léon Bakst (1866-1924)",
+      "credit": "Programme historique des Ballets russes, costume dessiné par Léon Bakst pour Shéhérazade, 1910 — Léon Bakst (1866-1924) — Public domain () — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Comoedia_Illustre_by_L._Bakst_01.jpg — source originelle : [1] ; modèle de licence Commons : PD-old ; adaptation WebP, licence conservée.",
+      "sha256": "a43c4a68537ec7fed2ff6f9ac55d1dc4235d64fad405586b45d398dc6292a015",
+      "pack": "v29-lot147-documents-01.json"
+    },
+    {
+      "fichier": "v-armee-byzantine.webp",
+      "titre": "Armée byzantine",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Byzantine_Greek_Soldiers_Alexander_Manuscript.JPG",
+      "licence": "Public domain",
+      "licence_url": "",
+      "auteur": "Unknown author Unknown author",
+      "credit": "Miniature byzantine du XIVe siècle du Roman d’Alexandre, représentation médiévale de soldats — Unknown author Unknown author — Public domain () — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Byzantine_Greek_Soldiers_Alexander_Manuscript.JPG — source originelle : image: Miniature of the Alexander Romance, a fourteenth-century book Website: Hellenic Institute of Byzantine and Post-Byzantine Studies in Venice ; modèle de licence Commons : PD-Art ; adaptation WebP, licence conservée.",
+      "sha256": "1c755f81df71b06a82fa841844dbb8320eb107a27d5547448358a9cc07111d55",
+      "pack": "v29-lot147-documents-01.json"
+    },
+    {
+      "fichier": "v-charybde-et-scylla.webp",
+      "titre": "Charybde et Scylla",
+      "type": "document",
+      "source": "https://commons.wikimedia.org/wiki/File:Scylla_Louvre_CA1341.jpg",
+      "licence": "Public domain",
+      "licence_url": "",
+      "auteur": "Unknown artist Unknown artist",
+      "credit": "Scylla, détail d’un cratère béotien à figures rouges, vers 450–425 avant notre ère — Unknown artist Unknown artist — Public domain () — Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Scylla_Louvre_CA1341.jpg — source originelle : Jastrow (2006) ; modèle de licence Commons : PD-old-100, PD-self ; adaptation WebP, licence conservée.",
+      "sha256": "e0fb39c0931830ed202a430a6f7d5a84e8d95b669ee37339fd30de7ca0f100bd",
+      "pack": "v29-lot147-documents-01.json"
     }
   ],
   "comparaisons": [
