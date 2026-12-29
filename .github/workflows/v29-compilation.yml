@@ -54,13 +54,19 @@ jobs:
           assert '20261249' in Path('tests-sherpa/build-android36.sh').read_text()
           assert '2.0.9-natif29-famille' in Path('tests-sherpa/build-android36.sh').read_text()
           PY
+          python3 outils/v29-recette-reconcilier-packs.py
+          # Vérification du déploiement physique avant de lancer les téléchargements Android.
+          tmp=$(mktemp -d)
+          cp -a cartes "$tmp/cartes"
+          python3 outils/deployer-packs-album.py "$tmp/cartes"
+          rm -rf "$tmp"
           node tests-sherpa/test-v29-inventaire.cjs --complet
           node tests-sherpa/test-album-images.cjs
           node tests-sherpa/test-livret.cjs
           node tests-sherpa/test-native-update.cjs "$PWD"
           node tests-sherpa/test-causerie.cjs
-          git add tests-sherpa/PilotActivity.kt index.html sw.js tests-sherpa/native-start-v14.html tests-sherpa/test-native-update.cjs
-          if ! git diff --cached --quiet; then git commit -m "V29 : correctif Android mode choix et migration du cache natif"; fi
+          git add tests-sherpa/PilotActivity.kt index.html sw.js tests-sherpa/native-start-v14.html tests-sherpa/test-native-update.cjs cartes/packs outils/v29-recette-packs-audit.json
+          if ! git diff --cached --quiet; then git commit -m "V29 : contrôle physique et réconciliation des packs de livraison"; fi
           git push origin HEAD:refs/heads/integration-lilo-v29-recette
           echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
   pin-ui:
