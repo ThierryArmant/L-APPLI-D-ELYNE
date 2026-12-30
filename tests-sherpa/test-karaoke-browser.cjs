@@ -19,13 +19,15 @@ function silentWav(){
  await page.locator('#kSearch').fill('dalida');await page.getByText('Gigi l’amoroso',{exact:true}).waitFor();
  await page.locator('#kManage').click();assert.equal(await page.locator('.kadmin').isVisible(),false);
  await page.evaluate(()=>auth=true);await page.locator('#kManage').click();await page.locator('.kadmin').waitFor();
+ assert.equal(await page.locator('#kBulkPanel').evaluate(e=>e.open),true);assert.equal(await page.locator('#kSinglePanel').evaluate(e=>e.open),false);
+ await page.locator('#kSinglePanel summary').click();await page.waitForFunction(()=>!document.querySelector('#kBulkPanel').open);
  await page.locator('#kImportArtist').fill('Test synthétique');await page.locator('#kImportTitle').fill('Exercice local');await page.locator('#kImportSection').selectOption('maman');
  await page.locator('#kAudioFile').setInputFiles({name:'silence.wav',mimeType:'audio/wav',buffer:silentWav()});
  await page.locator('#kGuideFile').setInputFiles({name:'guide-silencieux.wav',mimeType:'audio/wav',buffer:silentWav()});
- await page.locator('#kTextFile').setInputFiles({name:'test.lrc',mimeType:'text/plain',buffer:Buffer.from('[00:01.00][A] <00:01.00>Bonjour <00:01.40>famille\n[00:03.00][B] Ligne deux\n[00:05.00][AB] Ensemble')});
+ await page.locator('#kTextFile').setInputFiles({name:'test.lrc',mimeType:'text/plain',buffer:Buffer.from('[00:01.00][A] <00:01.00>Bonjour <00:01.40>famille\n[00:03.00][B] Ligne deux\n[00:05.00][AB] Cette phrase synthétique volontairement très longue permet de vérifier que la taille des caractères s’ajuste automatiquement sans couper le début ni la fin.\n[00:06.70] La ligne suivante reste entièrement lisible pour préparer la suite, même lorsque la tablette est utilisée en orientation paysage.')});
  await page.locator('#kSave').click();await page.getByText('Chanson ajoutée : Exercice local').waitFor();
  // Import a local pair in a batch, do not overwrite a duplicate, and preserve credit.
- await page.locator('#kBulkPanel summary').click();await page.locator('#kBulkSection').selectOption('maman');
+ await page.locator('#kBulkPanel summary').click();await page.waitForFunction(()=>!document.querySelector('#kSinglePanel').open);await page.locator('#kBulkSection').selectOption('maman');
  await page.locator('#kBulkCredit').fill('Test synthétique · attribution fictive');
  const lyric=Buffer.from('[00:01.00] Ligne synthétique');
  await page.locator('#kBulkFile').setInputFiles([
@@ -51,7 +53,20 @@ function silentWav(){
  await page.waitForFunction(()=>document.querySelector('#kCurrent [data-voice=\"B\"]')?.textContent.endsWith('Ligne deux'));
  assert.match(await page.locator('#kCurrent').textContent(),/Voix 2.*Ligne deux/);
  await page.locator('#kFull').click();await page.setViewportSize({width:1100,height:800});assert.equal(await page.locator('#kTitle').textContent(),'Exercice local');
- await page.locator('#kFull').click();await page.locator('#kSources').getByRole('button',{name:'Avec voix'}).click();await page.waitForFunction(()=>document.querySelector('#kDuration').textContent==='0:08');
+ assert(await page.locator('#kSizeGroup').isVisible());assert.equal(await page.locator('#kSoundSettings').evaluate(e=>e.open),false);
+ await page.locator('#kSeek').fill('1.5');await page.waitForFunction(()=>document.querySelector('#kCurrent').textContent.includes('Bonjour'));
+ await page.waitForFunction(()=>parseFloat(getComputedStyle(document.querySelector('#kCurrent')).fontSize)>65);
+ const sizeBefore=await page.locator('#kCurrent').evaluate(e=>parseFloat(getComputedStyle(e).fontSize));
+ await page.locator('#kSizeDown').click();await page.waitForFunction(()=>document.querySelector('#kSizeValue').textContent==='90 %');
+ await page.waitForFunction(before=>parseFloat(getComputedStyle(document.querySelector('#kCurrent')).fontSize)<before,sizeBefore);
+ assert.equal(await page.evaluate(()=>localStorage.getItem('karaoke-v31-lyric-size:0')),'90');
+ await page.locator('#kSizeUp').click();await page.waitForFunction(()=>document.querySelector('#kSizeValue').textContent==='100 %');
+ await page.locator('#kSeek').fill('5.3');await page.waitForFunction(()=>document.querySelector('#kCurrent').textContent.includes('volontairement très longue'));
+ const checkFit=async()=>{await page.waitForFunction(()=>{const box=document.querySelector('#kLyrics'),c=document.querySelector('#kCurrent').getBoundingClientRect(),n=document.querySelector('#kNext').getBoundingClientRect(),b=box.getBoundingClientRect();return c.top>=b.top-1&&n.bottom<=b.bottom+1&&box.scrollHeight<=box.clientHeight+1});};
+ for(const viewport of [{width:1280,height:720},{width:960,height:500},{width:800,height:420},{width:390,height:700}]){await page.setViewportSize(viewport);await checkFit();}
+ await page.setViewportSize({width:1100,height:800});await checkFit();
+ await page.locator('#kFull').click();assert.equal(await page.locator('#kSizeGroup').isVisible(),false);
+ await page.locator('#kSources').getByRole('button',{name:'Avec voix'}).click();await page.waitForFunction(()=>document.querySelector('#kDuration').textContent==='0:08');
  await page.locator('#kSkip').click();await page.waitForFunction(()=>document.querySelector('#kQueue').textContent.includes('Aucun titre'));
  await page.getByRole('button',{name:'Disponibles',exact:true}).click();await page.locator('#kSearch').fill('Exercice groupé');
  await page.locator('#kResults .ksong').filter({hasText:'Exercice groupé'}).getByRole('button',{name:'▶',exact:true}).click();
