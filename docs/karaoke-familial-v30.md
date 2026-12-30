@@ -16,3 +16,8 @@ Le module est indépendant du lecteur musical. Accès depuis l'accueil CM2 / col
 `node tests-sherpa/test-karaoke-browser.cjs` : scénario prêt ; non exécuté dans cet environnement (Chromium système absent, lanceur seul). Ne pas assimiler à une validation sur appareil. Le manuel complet sur tablette inclut import successif avec verrouillage et code parent, MP4, CDG, retour de la veille Lilo, Bluetooth/volume et rotation. Les graphismes CDG sont opaques ; l'instruction de transparence n'est pas utilisée. Aucun APK produit par les tests locaux ; recette V30 par GitHub Actions.
 
 Fusion : base V29 compilée 4e46028, fichiers karaoké indépendants de stitch-knowledge.js ; le commit de Claude 93b0c89 est un ancêtre du candidat. Restent à appliquer et valider le patch Android piano, la partition/rotation et le numéro de version avant compilation V30 coordonnée.
+
+## Correctif du 30 décembre 2026 — import sur tablette Lenovo
+- Essai réel : le sélecteur Android laisse choisir les MP3, mais grise les LRC lors de l'import groupé. Les couples MP3/LRC sont intacts et transférés dans Téléchargements.
+- Suppression du filtre MIME des champs import groupé, LRC et CDG. Le sélecteur système ne connaît pas ces extensions ; la validation de taille, extension, appariement et syntaxe reste effectuée dans le module. Invalidation du cache. Test de non-régression : paire MP3/LRC de type application/octet-stream acceptée, format invalide rejeté.
+- Correctif intégré à la branche V30 ; recette et recompilation demandées. Reste à tester la sélection native sur la tablette. Ne pas désinstaller l'application ni effacer ses données.
