@@ -36,4 +36,5 @@ for(const id of ['kBulkFile','kTextFile','kCDGFile']){const field=karaoke.match(
 assert.equal(C.planBatch([{name:'Exemple.mp3',size:24,type:'audio/mpeg'},{name:'Exemple.lrc',size:24,type:'application/octet-stream'}]).tracks.length,1);
 assert.equal(C.planBatch([{name:'malware.exe',size:24,type:'application/octet-stream'}]).tracks.length,0);
 assert(karaoke.includes('if(!live())return'));assert(karaoke.includes('item.credit'));assert(karaoke.includes('doublon(s) ignoré(s)'));
+assert(karaoke.includes('id="kSizeDown"')&&karaoke.includes('id="kSizeUp"'));assert(karaoke.includes('karaoke-v31-lyric-size:'));assert(karaoke.includes('function fitLyrics()'));assert(karaoke.includes('id="kSinglePanel"'));
 console.log('Karaoké : catalogue, LRC, synchronisation, CDG, import groupé local, attribution et intégration OK.');
