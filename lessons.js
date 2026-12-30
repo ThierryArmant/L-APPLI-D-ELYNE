@@ -134,13 +134,10 @@ function smallSteps(){
   tasks[0]=['Deux groupes de '+t+'. Combien en tout ?',String(2*t),String(2*t+1),t+' + '+t+' = '+(2*t)+'.']
   tasks[1]=['Ajoute un troisième groupe de '+t+'. Combien maintenant ?',String(3*t),String(2*t),2*t+' + '+t+' = '+3*t+'.']
  }
- if(key==='Imparfait'){
-  const endings=['ais','ais','ait','ions','iez','aient'],j=endings.findIndex(e=>cur[1].endsWith(e))
-  if(j>=0){
-   const pronoun=cur[0].includes('« tu »')?'tu':['je','tu','il','nous','vous','elles'][j]
-   const end=endings[j],foil=j===3?'iez':j===4?'ions':j===2?'aient':'ait'
-   tasks.splice(0,3,['Dans « '+pronoun+' '+('chant'+end)+' », quel est le sujet ?',pronoun,'chant'+end,'Le sujet est le pronom '+pronoun+'.'],['Avec « '+pronoun+' », quelle terminaison choisis-tu à l’imparfait ?',end,foil,'Regarde le sujet. Avec '+pronoun+', on écrit chant'+end+'.'],['À toi. Avant, '+pronoun+' … souvent. (danser à l’imparfait)','dans'+end,null,'Le radical est dans-. Ajoute -'+end+' avec '+pronoun+'.'])
-  }
+ const reflexion=tessTutor.conjugationPlan(cur[6]?.conjugaison);
+ if(reflexion){
+  const steps=reflexion.steps.map((e,j)=>[e.question,e.answer,e.foil,e.explanation+(j===reflexion.steps.length-1?' '+reflexion.final:'')]);
+  tasks.splice(0,tasks.length,...steps);
  }
  const vocab=workshops[key]
  if(vocab){
@@ -180,7 +177,7 @@ function notebook(i){
  if(document.querySelector('main .exercise #answers')&&!done)return browseLessons(i)
  show('<section>'+catalogue(i,false)+(i==null?'':special(i))+'<p><small>Cycle 3 · CM1 et CM2 · 2026–2027</small></p><details><summary>Pour les adultes · Ressources</summary>Fiches originales inspirées des ressources Éduscol du cycle 3, des guides sur la résolution de problèmes et la grammaire, des fiches de La main à la pâte et du guide IES sur la mémorisation. Sélection de notions à réviser, à compléter avec les cours de la classe.</details></section>')
 }
-function special(i){return '<p>'+({1:btn('⏱ Ma fluence · lecture à voix haute',"fluencePage('CM2')")+' '+btn('✎ Dictées au stylet','dictations()')+' '+btn('Les trois groupes · 48 verbes','lex()','go')+' '+btn('Dictée mémoire',"levelsFor(1,0,0,'memory')")+' '+btn('Dictées à trous','levelsFor(1,'+skills[1].indexOf('Dictées à trous')+')'),2:btn('Frise illustrée','historyTimeline()','go'),4:btn('Expériences commentées','lab()','go')}[i]||'')+'</p>'}
+function special(i){return '<p>'+({1:btn('⏱ Ma fluence · lecture à voix haute',"fluencePage('CM2')")+' '+btn('✎ Dictées · stylet ou clavier','dictations()')+' '+btn('Les trois groupes · 48 verbes','lex()','go')+' '+btn('Dictée mémoire',"levelsFor(1,0,0,'memory')")+' '+btn('Dictées à trous','levelsFor(1,'+skills[1].indexOf('Dictées à trous')+')'),2:btn('Frise illustrée','historyTimeline()','go'),4:btn('Expériences commentées','lab()','go')}[i]||'')+'</p>'}
 rows(3,'Se nourrir','D’où vient la farine de blé ?|des céréales|du lait|de la viande|Le blé est une plante cultivée.;Pourquoi irriguer une culture ?|apporter de l’eau|accélérer le transport|récolter le grain|Les racines absorbent de l’eau.;Quel est le circuit le plus direct ?|vente à la ferme|vente après trois grossistes|vente après deux centrales|Compte les intermédiaires.;Que fait le meunier ?|il moud les grains|il pêche|il trait les vaches|Son outil est le moulin.')
 rows(3,'Inégalités dans le monde','Qui passe le plus de temps en chemin ?|Lina, 50 minutes|Sam, 15 minutes|Noé, 25 minutes|Compare les durées.;Quel équipement facilite l’accès aux soins ?|dispensaire|stade|cinéma|On y consulte un soignant.;Que rend possible une conduite d’eau potable ?|un accès à l’eau chez soi|un train plus rapide|un meilleur signal mobile|Elle transporte de l’eau.;Quel indice mesure un accès difficile à l’école ?|deux heures de trajet|la couleur des murs|la taille du tableau|Observe la durée.')
 rows(4,'Objets et signaux','Un réveil sonne. Quel signal reçoit-on ?|sonore|lumineux|thermique|Quel sens utilises-tu ?;Quel dispositif détecte une présence ?|un capteur|une roue|un levier|Détecter est sa fonction.;Quel besoin satisfait un vélo ?|se déplacer|réfrigérer|mesurer la pluie|Pense à son usage principal.;Une porte automatique détecte une personne. Quelle action suit ?|elle s’ouvre|elle mesure le vent|elle chauffe|Cherche le mouvement.')
