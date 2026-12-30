@@ -1,0 +1,132 @@
+name: V31 - Dialogue Lilo et compilation Android
+# Accueil V30 : contrôler aussi les anciens tests avant de télécharger les ressources Android.
+on:
+  push:
+    branches: [gpt-v31-lilo-dialogue]
+    # Recompiler aussi après une correction du lecteur ou des formats locaux.
+    paths: ['.github/workflows/v31-lilo-dialogue.yml', 'lilo-conversation.js', 'music-voice.js', 'index.html', 'college.html', 'sw.js', 'tests-sherpa/test-v31-dialogue.cjs']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: v31-lilo-dialogue-compilation
+  cancel-in-progress: false
+jobs:
+  assemble:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    outputs:
+      sha: ${{ steps.integration.outputs.sha }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - id: integration
+        name: Intégrer la partition sans écraser les connaissances ni Claude
+        run: |
+          set -euo pipefail
+          git config user.name "GPT intégration V31"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git merge-base --is-ancestor 4e460281ef111701855f262c6535ebc976309c77 HEAD
+          git merge-base --is-ancestor 93b0c897a45fedb939950ac359483bb4d1548718 HEAD
+          python3 outils/v30-partition.py
+          python3 - <<'PY'
+          from pathlib import Path
+          p=Path('index.html')
+          s=p.read_text()
+          if 'native=31' not in s:
+              assert s.count('native=30')==1
+              p.write_text(s.replace('native=30','native=31'))
+          PY
+          node --check stitch-knowledge.js
+          node --check lilo-v19.js
+          node tests-sherpa/test-piano.cjs
+          python3 tests-sherpa/test-rotation-manifest.py
+          node tests-sherpa/test-native-update.cjs "$PWD"
+          node tests-sherpa/test-karaoke.cjs
+          node tests-sherpa/test-v30-univers.cjs
+          node tests-sherpa/test-lilo-home-v20.cjs
+          node tests-sherpa/test-lilo-v19.cjs "$PWD"
+          node tests-sherpa/test-journal-static.cjs "$PWD"
+          for test in test-outils test-dialogue test-lilo-guided test-music-multi-import test-music-wake-v25 test-music-volume-v25 test-lilo-persistence test-lilo-films test-lilo-learning test-lilo-classroom test-lilo-math-catalog test-lilo-series test-lilo-conversation test-v31-dialogue; do
+            node "tests-sherpa/$test.cjs" "$PWD"
+          done
+          git add stitch-knowledge.js index.html
+          # Ne pas pousser une branche inchangée : une mise à jour concurrente du journal peut la faire avancer.
+          if ! git diff --cached --quiet; then
+            git commit -m "V30 : partition agrandie et conservation de la note active"
+            git push origin HEAD:refs/heads/gpt-v31-lilo-dialogue
+          fi
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+  recette:
+    needs: assemble
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.assemble.outputs.sha }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Préflight album, livrets et migration V31
+        run: |
+          node tests-sherpa/test-v29-inventaire.cjs --complet
+          node tests-sherpa/test-causerie.cjs
+          node tests-sherpa/test-album-images.cjs
+          node tests-sherpa/test-livret.cjs
+          node tests-sherpa/test-suite.cjs
+          node tests-sherpa/test-plan-album.cjs
+          node tests-sherpa/test-native-update.cjs "$PWD"
+      - name: Vérifier les écrans, import local, rotation et codes
+        run: |
+          cd tests-sherpa
+          npm install --no-save playwright@1.62.1
+          npx playwright install --with-deps chromium
+          export CHROMIUM="$(node -e "console.log(require('playwright').chromium.executablePath())")"
+          node test-journal-recovery.cjs
+          node test-profile-pin-viewport.mjs
+          node test-journal-recovery-browser.mjs
+          node test-journal-ui.cjs
+          node test-karaoke-browser.cjs
+          node test-piano-rotation.cjs
+  build:
+    needs: [assemble, recette]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.assemble.outputs.sha }}
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: android-actions/setup-android@v3
+        with:
+          packages: 'platform-tools'
+          log-accepted-android-sdk-licenses: 'false'
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "8.11.1"
+      - name: Préparer le SDK et compiler
+        run: |
+          sdkmanager "platforms;android-36" "build-tools;35.0.0" "ndk;27.2.12479018"
+          bash tests-sherpa/build-android36.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: V31-Lilo-Dialogue-CANDIDAT
+          path: out/*
+          if-no-files-found: error
+          retention-days: 7
