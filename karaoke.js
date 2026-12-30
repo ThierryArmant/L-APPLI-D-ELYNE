@@ -3,7 +3,7 @@ const karaoke=(()=>{
 'use strict';
 const C=karaokeCore, catalogue=karaokeCatalogue;
 const labels={enfant:'Mon karaoké',maman:'Maman',mamie:'Mamie',famille:'Tous en famille'};
-let dialog,ui,db,owner=null,permitted=()=>false,onClose=()=>{},localSongs=async()=>[],epoch=0,section='enfant',filter='ready',items=[],favorites={},queue=[],selected=null,source='',objectURL='',rows=[],cdg=null,cdgImage=null,raf=0,lineIndex=-2,full=false,authorized=false,working=false,existing=[],pickerPending=false,draftSuspended=false,session=0,lyricDelay=0,batch=[];
+let dialog,ui,db,owner=null,permitted=()=>false,onClose=()=>{},localSongs=async()=>[],epoch=0,section='enfant',filter='ready',items=[],favorites={},queue=[],selected=null,source='',objectURL='',rows=[],cdg=null,cdgImage=null,raf=0,lineIndex=-2,full=false,authorized=false,working=false,existing=[],pickerPending=false,draftSuspended=false,session=0,lyricDelay=0,batch=[],lyricScale=100,fitFrame=0;
 const el=(tag,text,cls)=>{const n=document.createElement(tag);if(text!=null)n.textContent=text;if(cls)n.className=cls;return n};
 const button=(text,action,cls)=>{const n=el('button',text,cls);n.type='button';n.onclick=action;return n};
 const allowed=()=>owner!==null&&dialog?.open&&permitted(owner)&&!document.hidden;
@@ -47,7 +47,8 @@ function mount(){
  #karaokeDialog .kstage{display:flex;flex-direction:column;gap:14px;background:radial-gradient(ellipse at 50% 30%,#3a285b,#15162c 68%)}
  #karaokeDialog .kstageTop{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
  #karaokeDialog .kstageTop h3{font-size:clamp(20px,2.7vw,32px);overflow-wrap:anywhere}
- #karaokeDialog .klyrics{flex:1;min-height:150px;display:flex;flex-direction:column;justify-content:center;text-align:center;gap:18px;overflow:auto;padding:8px;line-height:1.2}
+ #karaokeDialog .klyrics{flex:1 1 0;min-height:110px;display:flex;flex-direction:column;justify-content:center;justify-content:safe center;text-align:center;gap:10px;overflow:auto;padding:8px;line-height:1.2}
+ #karaokeDialog .klyrics>*{flex:0 0 auto;min-width:0}#karaokeDialog .klyrics.koverflow{justify-content:flex-start}#karaokeDialog .knext:empty{display:none}
  #karaokeDialog .kcurrent{font-size:clamp(30px,5vw,68px);font-weight:850;overflow-wrap:anywhere;color:#f9cc77}
  #karaokeDialog .knext{font-size:clamp(21px,3.8vw,42px);font-weight:650;color:#d4d2ec;overflow-wrap:anywhere}
  #karaokeDialog .kcurrent [data-voice=B]{color:#a6e2ff}#karaokeDialog .kcurrent [data-voice=AB]{color:#d8b8ff}#karaokeDialog .kcurrent .pending{color:#fff}#karaokeDialog .kcurrent .sung{color:inherit}
@@ -59,28 +60,46 @@ function mount(){
  #karaokeDialog .kadmin{padding:16px;overflow:auto;height:100%;min-height:0;background:#22223b;color:#fff}
  #karaokeDialog .kadmin form{display:grid;gap:12px;max-width:760px;margin:auto}#karaokeDialog .kadmin label{display:grid;gap:4px;color:#fff}
  #karaokeDialog .kadmin .kfields{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+ #karaokeDialog .kadmin details{padding:10px;border:1px solid #67668b;border-radius:12px}#karaokeDialog .kadmin details>summary{cursor:pointer;font-weight:750;padding:8px}#karaokeDialog .kadmin details[open]>summary{margin-bottom:10px}#karaokeDialog .kadmin details>label{margin-top:8px}
  #karaokeDialog .knotice{padding:0 12px;color:#fff;min-height:22px;overflow-wrap:anywhere;margin:0}
  #karaokeDialog[data-full=true]{width:100vw;max-width:100vw;height:100dvh;max-height:100dvh;border-radius:0;border:none}
  #karaokeDialog[data-full=true] .ktabs,#karaokeDialog[data-full=true] .kbrowse{display:none!important}
- #karaokeDialog[data-full=true] .kbody{grid-template-columns:1fr}
- #karaokeDialog[data-full=true] .klyrics{min-height:0}#karaokeDialog[data-full=true] .kcurrent{font-size:clamp(37px,7vw,92px)}
- #karaokeDialog[data-full=true] .knext{font-size:clamp(25px,4.6vw,52px)}
+ #karaokeDialog[data-full=true] .ktop{grid-template-rows:auto minmax(0,1fr)}
+ #karaokeDialog[data-full=true] .kbody{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr)}
+ #karaokeDialog[data-full=true] header{padding:5px 12px}
+ #karaokeDialog[data-full=true] .kstage{gap:7px;padding:8px 12px}
+ #karaokeDialog[data-full=true] .klyrics{min-height:100px;gap:8px}
+ #karaokeDialog[data-full=true] .kcurrent{font-size:clamp(28px,6.5vw,86px);line-height:1.12}
+ #karaokeDialog[data-full=true] .knext{font-size:clamp(18px,4vw,48px);line-height:1.14}
+ #karaokeDialog .kstageTools{display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:6px;max-width:70%}
+ #karaokeDialog .ksize{display:flex;align-items:center;gap:5px;flex-shrink:0}
+ #karaokeDialog .ksize output{font-size:.85rem;min-width:47px;text-align:center;font-variant-numeric:tabular-nums}
+ #karaokeDialog .ksize button{font-size:1.12rem;min-width:44px;padding:6px 10px}
+ #karaokeDialog[data-full=true] .kcontrols{gap:5px;flex:0 0 auto}
+ #karaokeDialog[data-full=true] .kcontrols .krow{gap:5px}
+ #karaokeDialog[data-full=true] .kcontrols button{padding:5px 10px;min-height:36px}
+ #karaokeDialog[data-full=true] #kSources[data-single=true],#karaokeDialog #kSources:empty,#karaokeDialog[data-full=true] .knotice:empty{display:none}
+ #karaokeDialog .kprogress{display:flex;align-items:center;gap:10px;min-width:0}
+ #karaokeDialog .kprogress input{flex:1;min-width:0}#karaokeDialog .kprogress .ktime{gap:9px;white-space:nowrap;flex-shrink:0}
+ #karaokeDialog .kaudioSettings{display:grid;gap:7px;padding-top:6px}#karaokeDialog .kcontrols details>summary{cursor:pointer;font-size:.88rem;text-align:center;padding:4px}
+ #karaokeDialog[data-full=true] .kstageTop h3{font-size:clamp(19px,2.4vw,28px)}
+
  @media(max-width:680px){#karaokeDialog{width:100vw;max-width:100vw;height:100dvh;max-height:100dvh;border-radius:0}#karaokeDialog .kbody{grid-template-columns:1fr;grid-template-rows:minmax(160px,40%) minmax(0,1fr)}#karaokeDialog .kbrowse{border-right:0;border-bottom:1px solid #464666}#karaokeDialog .ktabs{padding:8px;gap:4px}#karaokeDialog .ktabs button{font-size:13px;padding:7px 3px}#karaokeDialog .kstage{padding:10px;gap:8px}#karaokeDialog[data-full=true] .kbody{grid-template-rows:minmax(0,1fr)}#karaokeDialog .kadmin .kfields{grid-template-columns:1fr}}
  @media(max-height:500px) and (orientation:landscape){#karaokeDialog .klyrics{min-height:60px;gap:7px}#karaokeDialog .kcurrent{font-size:clamp(24px,5vw,52px)}#karaokeDialog .knext{font-size:clamp(18px,3vw,32px)}#karaokeDialog .kstage{padding:8px;gap:5px}}
  </style><div class="ktop"><header><h2>🎤 Karaoké familial</h2><div class="krow"><button id="kManage" type="button">Espace parents</button><button id="kClose" type="button">Fermer ✕</button></div></header>
  <nav class="ktabs" aria-label="Collections"></nav>
  <div class="kbody"><aside class="kbrowse"><label>Rechercher un titre ou un artiste<input id="kSearch" type="search" placeholder="Dalida, italien…" autocomplete="off"></label>
  <div class="krow" id="kFilters"></div><small id="kCount"></small><div class="kresults" id="kResults"></div><h3>Prochains titres</h3><div class="kqueue" id="kQueue"></div></aside>
- <section class="kstage" aria-label="Scène"><div class="kstageTop"><div><h3 id="kTitle">Choisis une chanson</h3><small id="kArtist">Prête pour chanter ensemble ?</small><small id="kCredit" hidden></small></div><button id="kFull" type="button">Plein écran</button></div>
+ <section class="kstage" aria-label="Scène"><div class="kstageTop"><div><h3 id="kTitle">Choisis une chanson</h3><small id="kArtist">Prête pour chanter ensemble ?</small><small id="kCredit" hidden></small></div><div class="kstageTools"><div id="kSizeGroup" class="ksize" role="group" aria-label="Taille des paroles" hidden><button type="button" id="kSizeDown" aria-label="Réduire la taille des paroles">A−</button><output id="kSizeValue" aria-live="polite" title="Taille maximale souhaitée">100 %</output><button type="button" id="kSizeUp" aria-label="Agrandir les paroles">A+</button></div><button id="kFull" type="button">Plein écran</button></div></div>
  <div class="klyrics" id="kLyrics"><div id="kCurrent" class="kcurrent">🎙</div><div id="kNext" class="knext">Les chansons importées apparaîtront ici.</div></div>
  <video id="kVideo" playsinline preload="metadata" hidden></video><canvas id="kCDG" width="288" height="192" hidden></canvas>
- <div class="kcontrols"><div class="krow" id="kSources"></div><input id="kSeek" type="range" min="0" max="1" value="0" step=".1" aria-label="Position dans la chanson" disabled><div class="ktime"><span id="kElapsed">0:00</span><span id="kDuration">0:00</span></div>
+ <div class="kcontrols"><div class="krow" id="kSources"></div><div class="kprogress"><input id="kSeek" type="range" min="0" max="1" value="0" step=".1" aria-label="Position dans la chanson" disabled><div class="ktime"><span id="kElapsed">0:00</span><span id="kDuration">0:00</span></div></div>
  <div class="krow"><button class="primary" type="button" id="kToggle" disabled>▶ Chanter</button><button type="button" id="kStop" disabled>■ Stop</button><button type="button" id="kSkip" disabled>Suivant »</button><button type="button" id="kReplay" disabled>↺ Début</button></div>
- <div class="krow"><label style="flex:1">Volume <output id="kVolumeText">50 %</output><input id="kVolume" type="range" min="0" max=".7" step=".05" value=".5" aria-label="Volume (maximum 70 %)"></label><label>Vitesse<select id="kRate"><option value=".75">0,75 ×</option><option value=".9">0,9 ×</option><option value="1" selected>Normale</option><option value="1.1">1,1 ×</option></select></label></div><details><summary>Synchronisation Bluetooth</summary><label>Décalage des paroles <output id="kOffsetText">0 ms</output><input id="kOffset" type="range" min="-1500" max="1500" step="50" value="0" aria-label="Décalage des paroles en millisecondes"></label><small>Valeur positive : les paroles s’affichent plus tard.</small></details></div>
+ <details id="kSoundSettings" open><summary>Réglages son et Bluetooth</summary><div class="kaudioSettings"><div class="krow"><label style="flex:1">Volume <output id="kVolumeText">50 %</output><input id="kVolume" type="range" min="0" max=".7" step=".05" value=".5" aria-label="Volume (maximum 70 %)"></label><label>Vitesse<select id="kRate"><option value=".75">0,75 ×</option><option value=".9">0,9 ×</option><option value="1" selected>Normale</option><option value="1.1">1,1 ×</option></select></label></div><details><summary>Synchronisation Bluetooth</summary><label>Décalage des paroles <output id="kOffsetText">0 ms</output><input id="kOffset" type="range" min="-1500" max="1500" step="50" value="0" aria-label="Décalage des paroles en millisecondes"></label><small>Valeur positive : les paroles s’affichent plus tard.</small></details></div></details></div>
  <p class="knotice" id="kStatus" role="status"></p></section></div></div>
  <section class="kadmin" hidden><div class="krow"><button id="kAdminClose" type="button">← Retour au karaoké</button><h2>Ajouter une chanson locale</h2></div>
  <!-- Android ignores unregistered LRC/CDG MIME extensions: let the system show all files, then validate them locally. -->
- <form id="kForm"><p>Choisissez vos fichiers karaoké obtenus légalement. Rien n'est téléchargé ni transmis. Conservez les fichiers originaux.</p><details id="kBulkPanel"><summary>Importer plusieurs chansons à la fois</summary><p>Sélectionnez les fichiers MP4, ou les couples MP3 + LRC/CDG de même nom. Vérifiez les titres et les artistes avant de les installer.</p><label>Fichiers du lot<input id="kBulkFile" type="file" multiple></label><label>Collection du lot<select id="kBulkSection"><option value="enfant">Mon karaoké</option><option value="maman">Maman</option><option value="mamie">Mamie</option><option value="famille">Tous en famille</option></select></label><label>Artiste si absent du nom de fichier (facultatif)<input id="kBulkArtist" maxlength="160" placeholder="Traditionnel, par exemple"></label><label>Crédit commun au lot (facultatif)<input id="kBulkCredit" maxlength="500" placeholder="Source et licence, ex. RocketKaraoke • CC BY 4.0"></label><label><span><input id="kBulkShare" type="checkbox" checked> Disponible aussi dans « Tous en famille »</span></label><div id="kBulkPreview"></div><p class="knotice" id="kBulkStatus" role="status"></p><button class="primary" type="button" id="kBulkSave" disabled>Installer le lot</button></details><div class="kfields">
+ <form id="kForm" novalidate><p>Choisissez vos fichiers karaoké obtenus légalement. Rien n'est téléchargé ni transmis. Conservez les fichiers originaux.</p><details id="kBulkPanel" open><summary>Importer plusieurs chansons à la fois</summary><p>Sélectionnez les fichiers MP4, ou les couples MP3 + LRC/CDG de même nom. Les artistes et les titres sont détectés automatiquement d’après les noms des fichiers. Modifiez-les uniquement si nécessaire.</p><label>Fichiers du lot<input id="kBulkFile" type="file" multiple></label><label>Collection du lot<select id="kBulkSection"><option value="enfant">Mon karaoké</option><option value="maman">Maman</option><option value="mamie">Mamie</option><option value="famille">Tous en famille</option></select></label><label>Artiste si absent du nom de fichier (facultatif)<input id="kBulkArtist" maxlength="160" placeholder="Traditionnel, par exemple"></label><label>Crédit commun au lot (facultatif)<input id="kBulkCredit" maxlength="500" placeholder="Source et licence, ex. RocketKaraoke • CC BY 4.0"></label><label><span><input id="kBulkShare" type="checkbox" checked> Disponible aussi dans « Tous en famille »</span></label><div id="kBulkPreview"></div><p class="knotice" id="kBulkStatus" role="status"></p><button class="primary" type="button" id="kBulkSave" disabled>Installer le lot</button></details><details id="kSinglePanel"><summary>Ajouter une seule chanson manuellement</summary><div class="kfields">
  <label>Artiste<input id="kImportArtist" required maxlength="160"></label><label>Titre<input id="kImportTitle" required maxlength="160"></label>
  <label>Collection<select id="kImportSection"><option value="enfant">Mon karaoké</option><option value="maman">Maman</option><option value="mamie">Mamie</option><option value="famille">Tous en famille</option></select></label>
  <label>Rayon (facultatif)<input id="kImportCollection" maxlength="80" placeholder="Dalida, Italie…"></label></div><label>Crédit / licence (facultatif)<input id="kImportCredit" maxlength="500" placeholder="Nom de l’arrangeur, source, licence"></label>
@@ -92,7 +111,7 @@ function mount(){
  <label id="kCDGLabel" hidden>Graphismes CDG<input id="kCDGFile" type="file"></label>
  <label id="kVideoLabel" hidden>Vidéo MP4 avec paroles incrustées<input id="kVideoFile" type="file" accept=".mp4,video/mp4"></label>
  <label><span><input id="kFamilyShare" type="checkbox" checked> Disponible aussi dans « Tous en famille »</span></label>
- <button class="primary" type="submit" id="kSave">Enregistrer cette chanson</button><p class="knotice" id="kImportStatus" role="status"></p><h3>Chansons installées</h3><div id="kManageList"></div></form></section>`;
+ <button class="primary" type="submit" id="kSave">Enregistrer cette chanson</button><p class="knotice" id="kImportStatus" role="status"></p></details><h3>Chansons installées</h3><div id="kManageList"></div></form></section>`;
  document.body.append(dialog);ui=Object.fromEntries([...dialog.querySelectorAll('[id]')].map(n=>[n.id.slice(1).replace(/^./,s=>s.toLowerCase()),n]));
  ui.tab=dialog.querySelector('.ktabs');ui.browse=dialog.querySelector('.kbrowse');ui.body=dialog.querySelector('.kbody');ui.top=dialog.querySelector('.ktop');ui.admin=dialog.querySelector('.kadmin');
  ui.audio=new Audio();ui.audio.preload='metadata';ui.audio.volume=.5;ui.video.volume=.5;
@@ -102,13 +121,14 @@ function mount(){
   media.addEventListener('error',()=>{if(media===player()&&selected&&objectURL)message('Lecture impossible : vérifiez le format ou réimportez le fichier.')});
  }
  ui.close.onclick=close;ui.manage.onclick=()=>admin();ui.adminClose.onclick=leaveAdmin;
- ui.search.oninput=render;ui.full.onclick=()=>setFull(!full);ui.toggle.onclick=toggle;ui.stop.onclick=()=>{if(selected){player().pause();player().currentTime=0;paint(true)}};
+ ui.search.oninput=render;ui.full.onclick=()=>setFull(!full);ui.sizeDown.onclick=()=>setLyricScale(lyricScale-10);ui.sizeUp.onclick=()=>setLyricScale(lyricScale+10);ui.toggle.onclick=toggle;ui.stop.onclick=()=>{if(selected){player().pause();player().currentTime=0;paint(true)}};
  ui.replay.onclick=()=>{if(selected){player().currentTime=0;play()}};
  ui.skip.onclick=next;ui.seek.oninput=()=>{if(selected&&Number.isFinite(player().duration)){player().currentTime=+ui.seek.value;paint(true)}};
  ui.volume.oninput=()=>{const v=Math.min(volumeLimit,Math.max(0,+ui.volume.value));for(const m of [ui.audio,ui.video])m.volume=v;ui.volumeText.textContent=Math.round(v*100)+' %'};
  ui.rate.onchange=()=>{for(const m of [ui.audio,ui.video]){m.playbackRate=+ui.rate.value;m.preservesPitch=true}};
  ui.offset.oninput=()=>{lyricDelay=Math.max(-1500,Math.min(1500,+ui.offset.value));ui.offsetText.textContent=(lyricDelay>0?'+':'')+lyricDelay+' ms';try{if(owner!==null)localStorage.setItem('karaoke-v30-offset:'+owner,String(lyricDelay))}catch{}paint(true)};
- ui.format.onchange=updateFormat;ui.form.onsubmit=importTrack;ui.bulkFile.onchange=prepareBatch;ui.bulkSave.onclick=importBatch;ui.existing.onchange=()=>{const x=existing[+ui.existing.value];if(ui.existing.value!==''&&x){if(!ui.importArtist.value)ui.importArtist.value=x.artist||'';if(!ui.importTitle.value)ui.importTitle.value=x.title||x.file.name.replace(/\.[^.]+$/,'')}};
+ if(typeof ResizeObserver!=='undefined')new ResizeObserver(scheduleFit).observe(ui.lyrics);window.addEventListener('resize',scheduleFit);ui.soundSettings.addEventListener('toggle',scheduleFit);
+ ui.format.onchange=updateFormat;ui.form.onsubmit=importTrack;ui.bulkPanel.addEventListener('toggle',()=>{if(ui.bulkPanel.open)ui.singlePanel.open=false});ui.singlePanel.addEventListener('toggle',()=>{if(ui.singlePanel.open)ui.bulkPanel.open=false});ui.bulkFile.onchange=prepareBatch;ui.bulkSave.onclick=importBatch;ui.existing.onchange=()=>{const x=existing[+ui.existing.value];if(ui.existing.value!==''&&x){if(!ui.importArtist.value)ui.importArtist.value=x.artist||'';if(!ui.importTitle.value)ui.importTitle.value=x.title||x.file.name.replace(/\.[^.]+$/,'')}};
  // Android's document picker may trigger the ordinary profile lock.
  // Keep only an invisible, unsaved draft; the parent must reauthorize after return.
  for(const input of ui.form.querySelectorAll('input[type=file]')){
@@ -120,12 +140,30 @@ function mount(){
  new MutationObserver(()=>{if(dialog.open&&(!permitted(owner)||document.querySelector('#pinPanel')||document.querySelector('header')?.inert)&&!draftSuspended)suspend()}).observe(document.body,{subtree:true,childList:true,attributes:true,attributeFilter:['inert','style']});
 }
 function player(){return selected?.format==='video'?ui.video:ui.audio}
-function setFull(value){full=value;dialog.dataset.full=String(full);ui.full.textContent=full?'Quitter le plein écran':'Plein écran'}
+function setLyricScale(value,persist=true){
+ lyricScale=Number.isFinite(value)?Math.max(50,Math.min(150,Math.round(value/10)*10)):100;
+ ui.sizeValue.textContent=lyricScale+' %';ui.sizeDown.disabled=lyricScale<=50;ui.sizeUp.disabled=lyricScale>=150;
+ if(persist&&owner!==null){try{localStorage.setItem('karaoke-v31-lyric-size:'+owner,String(lyricScale))}catch{}}
+ scheduleFit();
+}
+function scheduleFit(){if(fitFrame)return;fitFrame=requestAnimationFrame(()=>{fitFrame=0;fitLyrics()})}
+function fitLyrics(){
+ if(!dialog?.open||ui.lyrics.hidden||ui.lyrics.clientWidth<10||ui.lyrics.clientHeight<10)return;
+ const box=ui.lyrics,style=getComputedStyle(box),padding=parseFloat(style.paddingTop)+parseFloat(style.paddingBottom),available=box.clientHeight-padding;
+ const gap=parseFloat(style.rowGap)||0,hasNext=!!ui.next.textContent.trim();
+ const max=full?Math.min(86,Math.max(30,box.clientWidth*.069))*lyricScale/100:Math.min(68,Math.max(26,box.clientWidth*.09));
+ // Fit the complete current AND next phrases; if an unusually long line cannot fit at 14 px, scroll from the beginning instead of centering clipped text.
+ const fits=size=>{ui.current.style.fontSize=size+'px';ui.next.style.fontSize=Math.max(12,size*.63)+'px';const needed=ui.current.getBoundingClientRect().height+(hasNext?ui.next.getBoundingClientRect().height+gap:0);return needed<=available+1&&ui.current.scrollWidth<=ui.current.clientWidth+1&&(!hasNext||ui.next.scrollWidth<=ui.next.clientWidth+1)};
+ const minimum=14;let low=minimum,high=Math.max(minimum,max),ok=fits(high);
+ if(!ok){if(!fits(low)){box.classList.add('koverflow');box.scrollTop=0;return}for(let i=0;i<8;i++){const mid=(low+high)/2;if(fits(mid))low=mid;else high=mid}fits(Math.floor(low*10)/10)}
+ box.classList.remove('koverflow');box.scrollTop=0;
+}
+function setFull(value){full=value;dialog.dataset.full=String(full);ui.full.textContent=full?'Quitter le plein écran':'Plein écran';ui.sizeGroup.hidden=!full||selected?.format==='video'||selected?.format==='cdg';ui.soundSettings.open=!full;scheduleFit()}
 function clearPlayer(){
  ++epoch;cancelAnimationFrame(raf);
  for(const m of [ui.audio,ui.video]){m.pause();m.removeAttribute('src');m.load()}
  if(objectURL)URL.revokeObjectURL(objectURL);objectURL='';selected=null;source='';rows=[];cdg=null;cdgImage=null;lineIndex=-2;
- ui.video.hidden=ui.cDG.hidden=true;ui.lyrics.hidden=false;ui.current.textContent='🎙';ui.next.textContent='Choisissez un titre disponible.';ui.title.textContent='Choisis une chanson';ui.artist.textContent='';ui.credit.textContent='';ui.credit.hidden=true;ui.sources.replaceChildren();updateClock();
+ ui.video.hidden=ui.cDG.hidden=true;ui.lyrics.hidden=false;ui.current.textContent='🎙';ui.next.textContent='Choisissez un titre disponible.';ui.title.textContent='Choisis une chanson';ui.artist.textContent='';ui.credit.textContent='';ui.credit.hidden=true;ui.sources.replaceChildren();updateClock();scheduleFit();
 }
 function cleanup(){
  if(owner===null)return;
@@ -143,7 +181,7 @@ async function open(id,options={}){
  mount();if(dialog.open)return;
  owner=id;++session;permitted=options.permitted||(()=>false);onClose=options.onClose||(()=>{});localSongs=options.localSongs||asyncEmpty;
  if(!permitted(id)||document.hidden){owner=null;return}
- section='enfant';filter='ready';items=[];queue=[];favorites=readFav();lyricDelay=0;try{lyricDelay=Math.max(-1500,Math.min(1500,+localStorage.getItem('karaoke-v30-offset:'+id)||0))}catch{}ui.offset.value=lyricDelay;ui.offsetText.textContent=(lyricDelay>0?'+':'')+lyricDelay+' ms';ui.search.value='';ui.status.textContent='';ui.top.hidden=false;ui.admin.hidden=true;setFull(false);dialog.showModal();
+ section='enfant';filter='ready';items=[];queue=[];favorites=readFav();let savedSize=100;try{savedSize=+(localStorage.getItem('karaoke-v31-lyric-size:'+id)||100)}catch{}setLyricScale(savedSize,false);lyricDelay=0;try{lyricDelay=Math.max(-1500,Math.min(1500,+localStorage.getItem('karaoke-v30-offset:'+id)||0))}catch{}ui.offset.value=lyricDelay;ui.offsetText.textContent=(lyricDelay>0?'+':'')+lyricDelay+' ms';ui.search.value='';ui.status.textContent='';ui.top.hidden=false;ui.admin.hidden=true;setFull(false);dialog.showModal();scheduleFit();
  const gate=++epoch;
  try{const tracks=await getTracks(id);if(allowed()&&owner===id&&epoch===gate){items=tracks;if(!items.length)filter='all';render();message(items.length?'':'Catalogue de suggestions : ajoutez vos fichiers avec le code parent.')}}catch{if(allowed())message('Le stockage local est indisponible.')}
  render();
@@ -195,16 +233,16 @@ function paint(force=false){
   lineIndex=ix;let end=ix+1;while(ix>=0&&end<rows.length&&rows[end].at===rows[ix].at)end++;
   let nextEnd=end+1;while(nextEnd<rows.length&&rows[nextEnd].at===rows[end]?.at)nextEnd++;
   if(ix<0)ui.current.textContent='Prêts ?';else renderLine(ui.current,rows.slice(ix,end),true,t);
-  renderLine(ui.next,rows.slice(Math.max(0,end),nextEnd),false,t);
+  renderLine(ui.next,rows.slice(Math.max(0,end),nextEnd),false,t);scheduleFit();
  }
- if(ix<0&&rows.length)ui.current.textContent='Départ dans '+Math.max(1,Math.ceil(rows[0].at-t))+'…';
+ if(ix<0&&rows.length){const count='Départ dans '+Math.max(1,Math.ceil(rows[0].at-t))+'…';if(ui.current.textContent!==count){ui.current.textContent=count;scheduleFit()}}
  for(const word of ui.current.querySelectorAll('[data-at]'))word.className=+word.dataset.at<=t?'sung':'pending';
 }
 function loop(){cancelAnimationFrame(raf);const tick=()=>{if(!allowed()||!selected||player().paused)return;paint();updateClock();raf=requestAnimationFrame(tick)};raf=requestAnimationFrame(tick)}
 async function select(item,autoplay=false){
  if(!allowed())return;
  clearPlayer();selected=item;ui.title.textContent=item.title;ui.artist.textContent=item.artist;ui.credit.textContent=item.credit?'Crédit : '+item.credit:'';ui.credit.hidden=!item.credit;message('');
- ui.lyrics.hidden=item.format!=='lrc';ui.cDG.hidden=item.format!=='cdg';ui.video.hidden=item.format!=='video';
+ ui.lyrics.hidden=item.format!=='lrc';ui.sizeGroup.hidden=!full||item.format!=='lrc';ui.cDG.hidden=item.format!=='cdg';ui.video.hidden=item.format!=='video';
  if(item.format==='lrc'){rows=item.rows||[];paint(true)}
  if(item.format==='cdg'){
   const gate=epoch;try{const decoder=new C.CDG(new Uint8Array(await item.cdg.arrayBuffer()));if(!allowed()||epoch!==gate||selected!==item)return;cdg=decoder;cdgImage=ui.cDG.getContext('2d').createImageData(288,192);paint(true)}catch{message('Fichier CDG illisible.');return}
@@ -219,7 +257,7 @@ function setSource(name,time=0,autoplay=false){
  if(time>0){const url=objectURL;m.addEventListener('loadedmetadata',()=>{if(m.src===url)m.currentTime=Math.min(time,m.duration||time)},{once:true})}
  ui.sources.replaceChildren();
  for(const [k,l] of [['instrumental','Instrumental'],['guide','Avec voix'],['video','Vidéo']])if(selected[k]){const b=button(l,()=>{if(source!==k)setSource(k,m.currentTime,!m.paused)});b.setAttribute('aria-pressed',String(k===source));ui.sources.append(b)}
- updateClock();if(autoplay)play();
+ ui.sources.dataset.single=String(ui.sources.children.length<=1);updateClock();scheduleFit();if(autoplay)play();
 }
 async function play(){if(!allowed()||!selected||!source)return;const m=player();try{await m.play();if(!allowed())m.pause();else loop()}catch{if(allowed())message('Touchez ▶ Chanter pour lancer la lecture. Si le problème persiste, vérifiez le fichier.')}}
 function toggle(){if(!selected||!allowed())return;if(player().paused)play();else player().pause()}
@@ -232,7 +270,7 @@ async function admin(suggestion){
  player().pause();const id=owner,turn=session;
  try{if(!await localFilms.authorize('Karaoké · Espace parents')||!allowed()||owner!==id||turn!==session)return}catch{message('Vérification parentale impossible.');return}
  authorized=true;pickerPending=false;
- if(!draftSuspended||suggestion){ui.form.reset();ui.importSection.value=suggestion?.section||section;ui.importArtist.value=suggestion?.artist||'';ui.importTitle.value=suggestion?.title||'';ui.importCollection.value=suggestion?.collection||'';ui.bulkSection.value=suggestion?.section||section;batch=[];ui.bulkPreview.replaceChildren();ui.bulkSave.disabled=true;ui.bulkStatus.textContent='';}
+ if(!draftSuspended||suggestion){ui.form.reset();ui.bulkPanel.open=!suggestion;ui.singlePanel.open=!!suggestion;ui.importSection.value=suggestion?.section||section;ui.importArtist.value=suggestion?.artist||'';ui.importTitle.value=suggestion?.title||'';ui.importCollection.value=suggestion?.collection||'';ui.bulkSection.value=suggestion?.section||section;batch=[];ui.bulkPreview.replaceChildren();ui.bulkSave.disabled=true;ui.bulkStatus.textContent='';}
  ui.importStatus.textContent='';const keepExisting=draftSuspended&&!suggestion;draftSuspended=false;updateFormat();
  ui.top.hidden=true;ui.admin.hidden=false;renderManage();
  if(keepExisting)return;
@@ -300,9 +338,9 @@ async function importBatch(){
  }finally{if(session===turn){working=false;ui.save.disabled=false;ui.bulkSave.disabled=!batch.length}}
 }
 async function importTrack(e){
- e.preventDefault();if(!allowed()||!authorized||working)return;
+ e.preventDefault();if(!allowed()||!authorized||working||!ui.singlePanel.open)return;
  const id=owner,turn=session,title=ui.importTitle.value.trim(),artist=ui.importArtist.value.trim(),category=ui.importSection.value,format=ui.format.value;
- if(!title||!artist||!C.sections.includes(category))return;
+ if(!title||!artist||!C.sections.includes(category)){ui.importStatus.textContent='Renseignez l’artiste et le titre.';return;}
  working=true;ui.save.disabled=true;ui.importStatus.textContent='Vérification des fichiers…';
  try{
   const collection=ui.importCollection.value.trim(),share=ui.familyShare.checked;
