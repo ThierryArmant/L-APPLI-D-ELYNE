@@ -100,6 +100,54 @@ const tessTutor=(()=>{
   const value=q.replace(/^(?:(?:ma |la )?reponse est|je pense que|je choisis|je dirais|je reponds|c est)\s+/,'');
   const matches=choices.filter(x=>norm(x)===value);return matches.length===1?String(matches[0]):null;
  }
+
+ // Réflexion sur le sujet réel de la question, puis sur la formation du temps.
+ // Les réponses intermédiaires ne contiennent jamais le verbe conjugué demandé.
+ const choicesEnd=['ais','ais','ait','ions','iez','aient'],futureEnd=['ai','as','a','ons','ez','ont'];
+ function conjugationPlan(m){
+  if(!m||typeof m.subject!=='string'||!Number.isInteger(m.person)||m.person<0||m.person>5)return null;
+  const {subject,person,verb,tense,presentNous}=m,p=m.pronoun||['je','tu','il','nous','vous','ils'][person];
+  const foil=['tu','je','ils','vous','nous','il'][person];
+  const clue=person===3&&/\bet moi\b/i.test(subject)?'« Moi » désigne la personne qui parle. Elle est avec Paul.':
+    person===4&&/\bet toi\b/i.test(subject)?'La maîtresse parle à Jade et à Léo : « toi » désigne la personne à qui elle parle, pas la maîtresse.':
+    person===2?'Repère la personne ou la chose qui fait l’action, même si d’autres noms figurent dans le groupe.':
+    person===5?'Il y a plusieurs personnes qui font l’action. Regarde aussi leur genre.':'Repère la personne qui fait l’action.';
+  const steps=[{question:'Dans la phrase, quel pronom remplace le sujet « '+subject+' » : '+(person%2?p+' ou '+foil:foil+' ou '+p)+' ?',answer:p,foil,clue,explanation:clue+' Le pronom est « '+p+' ».'}];
+  const n=norm(tense);
+  if(n==='imparfait'||n==='futur'){
+   const ends=n==='imparfait'?choicesEnd:futureEnd,end=ends[person],other=ends[person===3?4:person===4?3:person===5?2:person===2?5:3];
+   steps.push({question:'Avec « '+p+' », quelle terminaison choisis-tu '+(n==='imparfait'?'à l’imparfait':'au futur')+' : -'+end+' ou -'+other+' ?',answer:'-'+end,foil:'-'+other,clue:'Récite les terminaisons dans l’ordre des pronoms : '+ends.map(x=>'-'+x).join(', ')+'.',explanation:'Avec « '+p+' », on choisit -'+end+'.'});
+  }else{
+   const other=n==='present'?'imparfait':'présent';
+   steps.push({question:'Quel temps est demandé : '+tense.toLowerCase()+' ou '+other+' ?',answer:tense.toLowerCase(),foil:other,clue:'Relis le début de la question : il indique le temps.',explanation:'Tu dois utiliser le '+tense.toLowerCase()+'.'});
+  }
+  let final='Tu connais le sujet et le temps. Retrouve la forme du verbe « '+verb+' » dans ta tête, puis écris-la dans la case Ta réponse.';
+  if(n==='imparfait'){
+   if(verb==='être'){
+    steps.push({question:'Être est une exception. Quel radical utilise-t-on à l’imparfait : ét- ou êtr- ?',answer:'ét-',foil:'êtr-',clue:'On ne part pas de « nous sommes ».',explanation:'Être utilise le radical ét-.'});
+   }else if(presentNous){
+    steps.push({question:'Au présent, on dit « nous '+presentNous+' ». Pour former le radical de l’imparfait, quelle terminaison enlèves-tu : -ons ou -ez ?',answer:'-ons',foil:'-ez',clue:'Observe les trois dernières lettres de la forme au présent.',explanation:'Enlève -ons pour retrouver le radical.'});
+   }
+   final='Assemble le radical de « '+verb+' » et la terminaison que tu viens de trouver.'+(/ger$/.test(verb)?' Garde le e devant a, enlève-le devant i.':/cer$/.test(verb)?' Écris ç devant a et c devant i.':'')+' Écris le verbe dans la case Ta réponse.';
+  }else if(n==='futur')final='Retrouve le radical du futur qui se termine par r, puis ajoute la terminaison choisie. Écris le verbe.';
+  else if(/passe compose|plus que parfait/.test(n))final='Choisis le bon auxiliaire, conjugue-le au temps demandé et ajoute le participe passé. Vérifie les accords.';
+  return {steps,final};
+ }
+ function conjugationRetry(m,actual){
+  const plan=conjugationPlan(m);if(!plan)return '';
+  if(norm(m.tense)==='imparfait'){
+   const e=choicesEnd[m.person],a=String(actual||'').trim().toLowerCase();
+   if(m.person===4&&a.endsWith('ions'))return 'Tu as choisi la terminaison de « nous ». Observe qui parle et à qui : « '+m.subject+' ». Quel pronom convient dans cette phrase ?';
+   if(m.person===3&&a.endsWith('iez'))return 'Tu as choisi la terminaison de « vous ». Repère la personne qui parle : « '+m.subject+' ». Quel pronom convient ?';
+   if(a.endsWith(e))return 'Tu as choisi la bonne terminaison. Vérifie maintenant le radical du verbe.';
+  }
+  return plan.steps[0].clue+' '+plan.steps[0].question;
+ }
+ function reflectionAnswer(raw,step){
+  const q=norm(raw).replace(/^(?:lilo|lilou) +/,'').replace(/^(?:(?:je pense que|je dirais|je choisis|c est|la reponse est|avec|je reponds) +)/,'');
+  const cmp=v=>norm(v).replace(/ /g,'');
+  return cmp(q)===cmp(step.answer)?true:cmp(q)===cmp(step.foil)?false:null;
+ }
  function remediationHint(st,n,raw=''){const r=typeof stitchRemediation!=='undefined'&&stitchRemediation.find(st.topic,st.subject);return r?stitchRemediation.response(st.topic,st.subject,raw,n,{practice:false}):nextHint(st.kind,n)}
  function nextHint(kind,n){const list=methods[kind]||generic;return list[Math.min(n,list.length-1)]}
  function guard(answer){
@@ -133,13 +181,13 @@ const tessTutor=(()=>{
   tessSound.speak(text,error=>{if(state===st&&epoch===token){st.speaking=false;notify();if(error)st.b3Info.textContent=error;follow(st)}},message=>{if(state===st&&epoch===token)st.b3Info.textContent=message},options);
  }
  function unmount(){stopSpeech();if(state){clearTimeout(state.followTimer);state.auto=false;state.micro.dispose();state=null;notify()}}
- function mount({host,topic,subject,grade='CM2',question,markHelp,isDone,safe,beforeSpeak=()=>{},soundAllowed=()=>true,daily=()=>null,guide=null,onExit=null,oralAnswer=null,questionHint=()=>'',correction=()=>'',onNext=null,profileScope=null,languageMeta=null}){
+ function mount({host,topic,subject,grade='CM2',question,markHelp,isDone,safe,beforeSpeak=()=>{},soundAllowed=()=>true,daily=()=>null,guide=null,onExit=null,oralAnswer=null,questionHint=()=>'',correction=()=>'',onNext=null,profileScope=null,languageMeta=null,conjugation=null}){
   const guided=pendingGuide;pendingGuide=false;unmount();if(!host)return;
   const section=document.createElement('section');section.className='tessTutor';section.setAttribute('aria-label','Lilo, aide pédagogique');
   section.innerHTML='<div class="tessTutorHead"><strong>🎧 Lilo</strong><small>Je t’aide à trouver par toi-même.</small></div><div class="tessActions"><button type="button" class="tessListen" aria-pressed="false">🎙 Parler à Lilo</button><button type="button" class="tessRead">🔊 Relire</button><button type="button" class="tessHint">💡 Un indice</button><button type="button" class="tessExit">■ Quitter l’exercice</button></div><p class="tessStatus" role="status" aria-live="polite">Dis-moi où tu bloques.</p><div class="tessSideVisual" hidden></div><form class="tessForm"><input maxlength="180" aria-label="Écris à Lilo" placeholder="Je ne comprends pas…"><button type="submit">Envoyer</button></form><div class="tessFoot"><label><input class="tessSpeak" type="checkbox" checked> Réponse vocale</label><button class="tessSetup" type="button" hidden>Installer le français hors connexion</button></div><button type="button" class="tessVoiceInstall">Installer la voix B3</button><small class="tessB3Info"></small><small class="tessVoiceInfo" role="status" aria-live="polite"></small><small class="tessDailyInfo"></small>';
   host.insertAdjacentElement('afterend',section);
   const el=x=>section.querySelector(x),status=el('.tessStatus'),listen=el('.tessListen'),setup=el('.tessSetup');
-  const st={section,status,speak:el('.tessSpeak'),voiceInfo:el('.tessVoiceInfo'),safe,markHelp,isDone,beforeSpeak,soundAllowed,kind:category(topic,subject,question()),topic,subject,grade,question,questionHint,correction,onNext,guided,profileScope,languageMeta,hint:0,engaged:guided,phase:'start',confirmHelp:false};
+  const st={section,status,speak:el('.tessSpeak'),voiceInfo:el('.tessVoiceInfo'),safe,markHelp,isDone,beforeSpeak,soundAllowed,kind:category(topic,subject,question()),topic,subject,grade,question,questionHint,correction,onNext,guided,profileScope,languageMeta,hint:0,engaged:guided,phase:'start',confirmHelp:false,reflection:conjugationPlan(conjugation?.()),reflectionStep:null,reflectionTries:0};
   st.b3Info=el('.tessB3Info');state=st;st.listening=false;st.speaking=false;st.auto=guided;st.followTimer=null;
   function refreshDaily(){const info=daily();if(info)el('.tessDailyInfo').textContent=tessDay.summary(info)}
   function trySideChat(text,side){
@@ -162,6 +210,27 @@ const tessTutor=(()=>{
    })().catch(()=>{if(valid()){st.chatting=false;st.speaking=false;notify();say(side.text+' Reprenons notre exercice. '+question(),true)}});
    return true;
   }
+  function startReflection(prefix=''){
+   if(!st.reflection)return false;
+   markHelp();st.reflectionStep=0;st.reflectionTries=0;st.engaged=true;
+   say((prefix?prefix.replace(/ Quel pronom (?:convient.*?\?|peut.*?\?)$/,'')+' ':'')+st.reflection.steps[0].question);return true;
+  }
+  function continueReflection(text,type){
+   if(!st.reflection||st.reflectionStep===null)return false;
+   const step=st.reflection.steps[st.reflectionStep];if(!step)return false;
+   const result=reflectionAnswer(text,step);
+   if(result===null&&!['hint','method','try','attempt','other'].includes(type))return false;
+   markHelp();
+   if(result===true){st.reflectionStep++;st.reflectionTries=0;
+    const next=st.reflection.steps[st.reflectionStep];if(!next){st.reflectionStep=null;say('Très bien ! '+step.explanation+' '+st.reflection.final);return true}
+    say('Très bien ! '+step.explanation+' '+next.question);return true;
+   }
+   if(result===false||type==='hint'||type==='method'){st.reflectionTries++;
+    say((st.reflectionTries>1?step.explanation:step.clue)+' '+step.question);return true;
+   }
+   say('Choisis entre les deux propositions. '+step.question);return true;
+  }
+  st.startReflection=startReflection;
   function command(text){
    if(state!==st)return;
    const support=typeof liloConversation!=='undefined'?liloConversation.supportReply(text,typeof stitchKnowledge!=='undefined'?stitchKnowledge:null,grade):null;if(support){st.auto=false;clearTimeout(st.followTimer);st.micro.cancel();if(typeof stitchAI!=='undefined')stitchAI?.resetChat();say(support,true);return}
@@ -175,6 +244,10 @@ const tessTutor=(()=>{
    if(st.confirmHelp){st.confirmHelp=false;if(/^(?:oui|ouais|ok|d accord)$/.test(clean)){text='aide moi'}else if(/^non$/.test(clean)){say('D’accord. Reprenons la question.',true);return}}
    if(/^(?:edmond|edmon|ed moi|edemois|edemoiss|edemoi|edemoi s)$/.test(clean)){st.confirmHelp=true;say('Tu veux que je t’aide ?',true);return}
    if(isDone()&&/^(?:suivant|question suivante|prochaine question|continue|on continue|continuer|oui|vas y)$/.test(clean)){onNext?.();return}
+   if(!isDone()&&st.reflection){const type=intent(text);
+    if(st.reflectionStep!==null&&continueReflection(text,type))return;
+    if(['hint','method','refuse'].includes(type)&&startReflection(type==='refuse'?'On va chercher ensemble.':''))return;
+   }
    if(!isDone()&&typeof oralAnswer==='function'){const was=st.engaged;st.engaged=true;if(oralAnswer(text))return;st.engaged=was}
    if(!document.dispatchEvent(new CustomEvent('tessGlobalCommand',{detail:text,cancelable:true}))){st.auto=false;clearTimeout(st.followTimer);return}
    st.engaged=true;refreshDaily();const dailyIntent=typeof tessDay!=='undefined'?tessDay.intent(text):null;if(dailyIntent?.type==='why'){say(tessDay.why);return}if(dailyIntent?.type==='homework'||dailyIntent?.type==='done'){const info=daily();say((info?tessDay.summary(info):'Consulte ton agenda.')+' Nous pouvons terminer cette question, puis regarder ton agenda.');return}if(dailyIntent?.type==='reading'||dailyIntent?.type==='mood'){say('On pourra choisir une lecture ou une musique dans l’espace Lilo après cet exercice.');return}const type=intent(text);
@@ -217,10 +290,11 @@ const tessTutor=(()=>{
   if(typeof tessSound!=='undefined')tessSound.setup(el('.tessVoiceInstall'),el('.tessB3Info'));refreshDaily();st.micro.check();
   if(guided)setTimeout(()=>{if(state===st&&st.auto&&!document.hidden)say('On travaille ensemble. '+question(),true)},120);
  }
- function feedback(ok,finished){
+ function feedback(ok,finished,contextHint=''){
   if(!state)return false;
   const engaged=state.engaged;state.micro.cancel();const visual=state.section.querySelector('.tessSideVisual');if(visual?.replaceChildren&&typeof stitchKnowledge!=='undefined')stitchKnowledge.show(visual,null);
   if(finished&&!state.guided){for(const b of state.section.querySelectorAll('button,input'))b.disabled=true;}
+  if(!ok&&!finished&&contextHint){state.engaged=true;if(state.reflection&&!/accent|cédille/i.test(contextHint)){state.startReflection(contextHint);return true}say(contextHint);return true}
   if(!engaged)return false;
   if(ok){say('Bravo, tu as réussi ! '+(state.guided?'Dis « question suivante » quand tu es prête.':'Tu peux expliquer comment tu as trouvé.'),true)}
   else if(finished){const correction=String(state.correction()||'').trim();say('Tu as essayé, c’est important. '+(correction||'Regarde la correction de ton carnet et essaie de retenir la méthode.'),true)}
@@ -231,5 +305,5 @@ const tessTutor=(()=>{
  function available(){return !!(state&&state.section.isConnected&&canListen(state))}
  function startVoice(tail=''){if(!available())return false;const st=state;if(st.listening&&!String(tail).trim()){st.micro.start();return true}if(busy()&&!(typeof tessWake!=='undefined'&&['home','exit','pause'].includes(tessWake.exerciseControl(tail))))return false;st.auto=true;st.section.scrollIntoView({block:'nearest'});if(String(tail).trim()){st.command(tail);return true}st.micro.start();return true}
  if(typeof document!=='undefined'){document.addEventListener('visibilitychange',()=>{if(document.hidden)cancel()});document.addEventListener('pointerdown',e=>{if(state&&!state.section.contains(e.target)&&!e.target.closest?.('.focusedExercise,.focusedQuiz'))cancel()})}
- return {readQuestion:()=>{if(state&&state.section.isConnected){state.micro.cancel();say(state.question(),true)}},armGuide,isGuided,sideQuestion,mount,unmount,cancel,feedback,delayForSubject,category,intent,nextHint,guard,available,busy,startVoice,oralCandidate};
+ return {readQuestion:()=>{if(state&&state.section.isConnected){state.micro.cancel();say(state.question(),true)}},armGuide,isGuided,sideQuestion,mount,unmount,cancel,feedback,delayForSubject,category,intent,nextHint,guard,conjugationPlan,conjugationRetry,reflectionAnswer,available,busy,startVoice,oralCandidate};
 })();
