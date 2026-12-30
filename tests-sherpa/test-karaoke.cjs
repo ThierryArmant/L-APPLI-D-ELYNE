@@ -30,5 +30,10 @@ const fs=require('node:fs');const html=fs.readFileSync(path.join(root,'index.htm
 for(const f of ['karaoke.js','karaoke-core.js','karaoke-catalog.js']){assert(html.includes(f));assert(sw.includes(f))}
 assert(home.includes("primaryAction('karaoke')"));assert(home.includes('openKaraoke()'));assert(html.includes('!karaoke.active()&&!languagePracticeBusy()'));
 const karaoke=fs.readFileSync(path.join(root,'karaoke.js'),'utf8');
-assert(karaoke.includes('id="kBulkFile" type="file" multiple'));assert(karaoke.includes('if(!live())return'));assert(karaoke.includes('item.credit'));assert(karaoke.includes('doublon(s) ignoré(s)'));
+assert(karaoke.includes('id="kBulkFile" type="file" multiple'));
+// Android's document picker must not filter unregistered LRC/CDG MIME types.
+for(const id of ['kBulkFile','kTextFile','kCDGFile']){const field=karaoke.match(new RegExp('<input[^>]*id="'+id+'"[^>]*>'))?.[0];assert(field&&!/\baccept=/.test(field),id+' : pas de filtre MIME Android');}
+assert.equal(C.planBatch([{name:'Exemple.mp3',size:24,type:'audio/mpeg'},{name:'Exemple.lrc',size:24,type:'application/octet-stream'}]).tracks.length,1);
+assert.equal(C.planBatch([{name:'malware.exe',size:24,type:'application/octet-stream'}]).tracks.length,0);
+assert(karaoke.includes('if(!live())return'));assert(karaoke.includes('item.credit'));assert(karaoke.includes('doublon(s) ignoré(s)'));
 console.log('Karaoké : catalogue, LRC, synchronisation, CDG, import groupé local, attribution et intégration OK.');
