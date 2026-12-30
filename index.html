@@ -805,7 +805,7 @@ function promptBlocks(q,i,s,free){
  if(cur?.[6]?.personal&&i===1&&times.includes(s))action=free?'Écris uniquement le verbe conjugué, avec son auxiliaire si nécessaire.':'Choisis la forme du verbe qui convient.'
  if(cur?.[6]?.op)action='Commence à droite, dans la colonne des unités. Écris un chiffre par case. Laisse vides les cases inutiles à gauche.'
  // Séparer la consigne de la question, sans modifier la réponse attendue.
- let detail='',context='',exchange=''
+ let detail='',context=cur?.[6]?.conjugaison?.context||'',exchange=''
  const transfer='Trouve la réponse dans ta tête, puis choisis son sens ou le repère associé. '
  const complete='Complète la question pour obtenir cette réponse. '
  const isTransfer=text.startsWith(transfer)
@@ -974,7 +974,8 @@ let num=i===0&&!cur[6]?.choice,free=!!cur[6]?.op||!num&&!w.length||!support&&(nu
 if(cur[6]?.choice&&w.length)free=false;let z=Number(x.replace(',','.'));options=free?[]:shuffle([x,...shuffle(num?[(z+1).toFixed(kDecimal(x)).replace('.',','),(z+2).toFixed(kDecimal(x)).replace('.',','),Math.abs(z-1).toFixed(kDecimal(x)).replace('.',',')]:w).filter(a=>a!==x).slice(0,level===0||support?1:2)])
 const shortChoices=!free&&options.every(v=>String(v).length<=25)
 show('<section class="exercise focusedExercise"><div class="exerciseTop"><b>'+(s==='English'?'Anglais':s)+(baseReview?' · Reprise CM1':'')+'</b><small>Question '+(total-queue.length)+' / '+total+'</small>'+(adaptiveSeries&&adaptiveSeries.max>2?'<div class="difficultyMini"><strong>Palier '+(adaptiveSeries.stage+1)+' / '+(adaptiveSeries.max+1)+'</strong></div>':difficultyMini(level))+'</div><progress aria-label="Progression de la série" value="'+(total-queue.length-1)+'" max="'+total+'"></progress>'+difficultyNotice(prior?.s===s&&!baseReview&&task.manual==null?level-prior.level:0)+(cur[6]?.repeat?'<p><b>Essaie la même méthode avec un nouvel exemple.</b></p>':'')+'<div class="liloExerciseGrid"><div class="liloExerciseWork">'+promptBlocks(q,i,s,free)+fractionGraphic(cur[6]?.visual)+enQuizAudio(cur[6],'primary')+(s==='Dictée mémoire'?'<p id=reread>'+btn('Revoir le texte','revisitText()')+'</p>':'')+'<div class="answerCard"><div class="answerLabel" id="answerLabel">'+(free?'Ta réponse':'Réponses possibles')+'</div><div id=answers role=group aria-labelledby="answerLabel" class="'+(shortChoices?'short':'')+'">'+(cur[6]?.op?board(cur):free?'<form onsubmit="checkAnswer(this.elements[0].value);return false">'+(s==='Dictée mémoire'?'<textarea rows=3 required aria-label="Ta réponse" autocomplete=off autocorrect=off spellcheck=false></textarea>':'<input required aria-label="Ta réponse" autocomplete=off '+(num?'inputmode=decimal':'')+'>')+' <button class=go>Vérifier</button></form>':options.map((a,j)=>btn(a,'checkAnswer(options['+j+'],this)','answerChoice')).join(' '))+'</div></div><div id=feed aria-live=polite></div><div id=hint></div>'+(i===5?'<details><summary>Relire le texte</summary><article>'+stories[bookId][1]+'</article></details>':'')+scratchPaper(i)+'</div><div class="liloExerciseSidebar"><div class="practiceHelp"><p class="helpTitle">Besoin d’aide ?</p><div class="quickHelp">'+btn('📖 Ma leçon',cur[6]?.op?'columnLesson()':'lesson()')+' '+btn('💡 Indice écrit','hint()')+' '+(i===6&&enPrimary(s)?btn('🔊 Écouter la leçon','lesson()')+' '+videoHelp(s,i,q,true).replace('💡 Aide et vidéo locale','▶ Vidéo'):videoHelp(s,i,q,true,cur[6]?.op).replace('💡 Aide et vidéo locale','▶ Vidéo'))+'</div><details class="moreHelp"><summary>Autres aides</summary><div class=tools>'+replayButton(openingClip||exerciseIntro(i,s),i===1)+' '+btn('Pas à pas','smallSteps()')+' '+spaceControl()+' '+btn(i===1?'Conseil de français':'Conseil de Mémo','tip()')+'</div></details></div><details class="exerciseExit"><summary>Changer d’atelier ou de matière</summary>'+choiceLinks(i)+'</details></div></div></section>');
- tessTutor.mount({host:main.querySelector('.quickHelp'),topic:s,grade:baseReview?'CM1':'CM2',subject:['Mathématiques','Français','Histoire','Géographie','Sciences','Lecture','Anglais','Citoyenneté','Arts et EPS'][i]||'',question:()=>cur[6]?.lang?q:[...main.querySelectorAll('.exerciseInstruction strong,.exerciseContext p,.questionCard h2,.questionCard .questionContext')].map(e=>e.textContent).join('. '),languageMeta:()=>cur[6],markHelp:()=>{if(!done)used=true},guide:()=>smallSteps(),questionHint:()=>cur[2],correction:()=>done?(cur[6]?.lang?'Écoute le modèle dans la correction, puis réessaie.':'La réponse est '+cur[1]+'. '+cur[2]):'',oralAnswer:raw=>{if(done||choosing||cur[6]?.op)return false;const semantic=i!==1&&i!==6||i===1&&/^(?:Sujet|Verbe|Compléments|Nature des mots|Groupes)$/.test(s);const v=tessTutor.oralCandidate(raw,{numeric:num,choices:options,semantic});if(v===null)return false;checkAnswer(v);return true},profileScope:active,onNext:next,isDone:()=>done,safe:tessTutor.guard(x),beforeSpeak:()=>{silence();leisure.pauseMusic()},soundAllowed:()=>!muted,onExit:action=>returnChoices(action==='home'?undefined:i),daily:()=>tessLocalDay('CM2')});}
+ if(i===1&&free&&!cur[6]?.op){const field=main.querySelector('#answers form input,#answers form textarea');if(field){field.spellcheck=false;field.setAttribute('autocapitalize','off');field.setAttribute('autocorrect','off');liloClavier.mount(field)}}
+ tessTutor.mount({host:main.querySelector('.quickHelp'),topic:s,grade:baseReview?'CM1':'CM2',subject:['Mathématiques','Français','Histoire','Géographie','Sciences','Lecture','Anglais','Citoyenneté','Arts et EPS'][i]||'',question:()=>cur[6]?.lang?q:[...main.querySelectorAll('.exerciseInstruction strong,.exerciseContext p,.questionCard h2,.questionCard .questionContext')].map(e=>e.textContent).join('. '),languageMeta:()=>cur[6],markHelp:()=>{if(!done)used=true},guide:()=>smallSteps(),questionHint:()=>cur[2],conjugation:()=>cur[6]?.conjugaison,correction:()=>done?(cur[6]?.lang?'Écoute le modèle dans la correction, puis réessaie.':'La réponse est '+cur[1]+'. '+cur[2]):'',oralAnswer:raw=>{if(done||choosing||cur[6]?.op)return false;const semantic=i!==1&&i!==6||i===1&&/^(?:Sujet|Verbe|Compléments|Nature des mots|Groupes)$/.test(s);const v=tessTutor.oralCandidate(raw,{numeric:num,choices:options,semantic});if(v===null)return false;checkAnswer(v);return true},profileScope:active,onNext:next,isDone:()=>done,safe:tessTutor.guard(x),beforeSpeak:()=>{silence();leisure.pauseMusic()},soundAllowed:()=>!muted,onExit:action=>returnChoices(action==='home'?undefined:i),daily:()=>tessLocalDay('CM2')});}
 
 function hint(){
  if(done)return
@@ -1005,11 +1006,12 @@ if(done||choosing||!v.trim())return
 $('#hint').innerHTML=''
 let [q,x,h,w,i,s]=cur,stat=record(s),ok=i===0&&!cur[6]?.choice?/^\d+([.,]\d+)?$/.test(v.trim())&&Number(v.replace(',','.'))===Number(x.replace(',','.')):(i===6&&enPrimary(s)?enNormalize(v)===enNormalize(x):norm(v)===norm(x))
 if(!ok){
+ const frHint=i===1?(liloClavier.accentHint(v,x)||tessTutor.conjugationRetry(cur[6]?.conjugaison,v)):'';
  tries++
  if(tries>=2){silence();correctionChoice();smallSteps();tessTutor.feedback(false,false);return}
- $('#feed').innerHTML='<aside class="answerRetry"><b>↻ Essaie encore.</b>  '+(i===0?'Vérifie ton calcul et l’unité.':i===1?'Relis la phrase et cherche les accords.':'Relis la question et cherche les mots importants.')+'</aside>'
+ $('#feed').innerHTML='<aside class="answerRetry"><b>↻ Essaie encore.</b>  '+(i===0?'Vérifie ton calcul et l’unité.':i===1?(frHint||'Relis la phrase et cherche les accords.'):'Relis la question et cherche les mots importants.')+'</aside>'
  $('#feed').insertAdjacentHTML('beforeend',btn('Un essai guidé','smallSteps()','go')+' '+btn('Voir le corrigé','seeCorrection()'))
- if(!tessTutor.feedback(false,false))playClip(varied(13,15,16));return
+ if(!tessTutor.feedback(false,false,frHint))playClip(varied(13,15,16));return
 }
 finishAnswer(true)}
 function finishAnswer(ok){
@@ -1018,7 +1020,7 @@ choosing=false
 $('#hint').innerHTML=''
 let [q,x,h,w,i,s]=cur,stat=record(s)
 if(s==='Dictée mémoire')$('#reread').hidden=true
-done=true;$('#answers').querySelectorAll('input,textarea,button').forEach(e=>e.disabled=true)
+done=true;liloClavier.close($('#answers').querySelector('form input,form textarea'));$('#answers').querySelectorAll('input,textarea,button').forEach(e=>e.disabled=true)
 const previousLevel=stat.l;
 roundAnswers.push({i,s,q,x,columns:!!cur[6]?.op,help:cur[6]?.op?steps(cur):workedCorrection(cur),ok,solo:ok&&!tries&&!used,before:previousLevel,actual:level,foundationStep:cur[6]?.foundationStep})
 let old=count();stat.n++;logFamilyAttempt(stat,ok,tries,used);stitchKnowledge.progress.record(active,baseReview?'CM1':'CM2',names[i]||'',s,ok,ok&&!tries&&!used);d.seen[q]=Date.now();d.retry=d.retry.filter(a=>a[0]!==q)
@@ -1238,7 +1240,7 @@ async function initCarnet(){
 
 }
 </script>
-<script src="safety.js?v=45"></script><script src="lilo-home-v20.js?v=30"></script><script src="lilo-saisie.js?v=1"></script><script src="lilo-v19.js?v=29-album"></script><script src="profile-lock.js?v=30-profile"></script><script src="dictation.js?v=43"></script><script src="english-voices.js?v=18"></script><script src="homework.js?v=75"></script><script src="family.js?v=16"></script><script src="videos.js?v=44"></script><script src="french.js?v=16"></script><script src="history.js?v=21"></script><script src="lessons.js?v=57"></script><script src="lab.js?v=16"></script><script src="adapt.js?v=43"></script><script src="levels.js?v=75"></script><script src="english-course.js?v=83"></script><script src="foundation-math.js?v=43"></script><script src="fluence.js?v=43"></script><script>
+<script src="safety.js?v=45"></script><script src="lilo-home-v20.js?v=30"></script><script src="lilo-saisie.js?v=31-clavier"></script><script src="lilo-v19.js?v=29-album"></script><script src="profile-lock.js?v=30-profile"></script><script src="dictation.js?v=31-clavier"></script><script src="english-voices.js?v=18"></script><script src="homework.js?v=75"></script><script src="family.js?v=16"></script><script src="videos.js?v=44"></script><script src="french.js?v=16"></script><script src="history.js?v=21"></script><script src="lessons.js?v=31-reflexion"></script><script src="lab.js?v=16"></script><script src="adapt.js?v=43"></script><script src="levels.js?v=31-reflexion"></script><script src="english-course.js?v=83"></script><script src="foundation-math.js?v=43"></script><script src="fluence.js?v=43"></script><script>
 
 for(const t of EN_COURSE.filter(t=>t.g==='CM')){
  if(!skills[6].includes(t.title))skills[6].push(t.title)
@@ -1336,7 +1338,7 @@ const originalSmallSteps=smallSteps;smallSteps=function(){if(cur[5]==='Fractions
 <div id=songs></div>
 <p><small>Choisis des fichiers audio de cet appareil. Ils restent sur cet appareil, pour ton profil. Garde les originaux. Ne désinstalle pas le carnet et n’efface pas ses données.</small></p></div>
 </dialog>
-<script src="karaoke-core.js?v=1"></script><script src="karaoke-catalog.js?v=1"></script><script src="karaoke.js?v=1"></script><script src="music-library.js?v=43"></script><script src="music-volume.js?v=1"></script><script src="tess-indicator.js?v=75"></script><script src="tess-local-asr.js?v=84"></script><script src="lilo-conversation.js?v=31-dialogue"></script><script src="music-voice.js?v=31-dialogue"></script><script src="tess-study.js?v=67"></script><script src="lilo-visuals.js?v=2"></script><script src="lilo-game-design.js?v=1"></script><script src="stitch-knowledge.js?v=29-album"></script><script src="lilo-learning.js?v=1"></script><script src="lilo-classroom.js?v=1"></script><script src="lilo-math-catalog.js?v=1"></script><script src="lilo-series.js?v=1"></script><script src="tess-wake.js?v=83"></script><script src="tess-day.js?v=70"></script><script src="tess-sound.js?v=81"></script><script src="stitch-remediation.js?v=90"></script><script src="stitch-dialogue.js?v=1"></script><script src="tess-tutor.js?v=80"></script><script>
+<script src="karaoke-core.js?v=1"></script><script src="karaoke-catalog.js?v=1"></script><script src="karaoke.js?v=1"></script><script src="music-library.js?v=43"></script><script src="music-volume.js?v=1"></script><script src="tess-indicator.js?v=75"></script><script src="tess-local-asr.js?v=84"></script><script src="lilo-conversation.js?v=31-dialogue"></script><script src="music-voice.js?v=31-dialogue"></script><script src="tess-study.js?v=67"></script><script src="lilo-visuals.js?v=2"></script><script src="lilo-game-design.js?v=1"></script><script src="stitch-knowledge.js?v=29-album"></script><script src="lilo-learning.js?v=1"></script><script src="lilo-classroom.js?v=1"></script><script src="lilo-math-catalog.js?v=1"></script><script src="lilo-series.js?v=1"></script><script src="tess-wake.js?v=83"></script><script src="tess-day.js?v=70"></script><script src="tess-sound.js?v=81"></script><script src="stitch-remediation.js?v=90"></script><script src="stitch-dialogue.js?v=1"></script><script src="tess-tutor.js?v=31-reflexion"></script><script>
 const leisure=(()=>{
  const ui=id=>document.getElementById(id),box=ui('fun'),audio=new Audio();
  const songLevel=musicVolume.create(audio,ui('songVolume'),ui('songVolumeValue'));
@@ -1698,7 +1700,7 @@ const leisure=(()=>{
    for(let k=0;k<stories.length;k++)out.push({g,s:'Lecture',title:stories[k][0],id:'book:'+k});
    for(let t=1;t<=12;t++)out.push({g,s:'Mathématiques',title:'Table de '+t,id:'table:'+t});
    for(let k=0;k<3;k++)out.push({g,s:'Mathématiques',title:math[k]+' posée',id:'columns:'+k});
-   out.push({g,s:'Français',title:'Dictée au stylet',id:'dictation'},{g,s:'Français',title:'Dictée mémoire',id:'memory'},{g,s:'Français',title:'Fluence',id:'fluence'});
+   out.push({g,s:'Français',title:'Dictée au stylet ou au clavier',id:'dictation'},{g,s:'Français',title:'Dictée mémoire',id:'memory'},{g,s:'Français',title:'Fluence',id:'fluence'});
   }return primaryStudyCatalogCache=out;
  }
  function studySpoken(text){
