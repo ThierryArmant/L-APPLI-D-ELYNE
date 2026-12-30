@@ -3,7 +3,8 @@ name: V30 - Intégration et compilation Android
 on:
   push:
     branches: [gpt-v30-karaoke-familial]
-    paths: ['.github/workflows/v30-compilation.yml']
+    # Recompiler aussi après une correction du lecteur ou des formats locaux.
+    paths: ['.github/workflows/v30-compilation.yml', 'karaoke.js', 'karaoke-core.js', 'sw.js', 'tests-sherpa/test-karaoke.cjs']
   workflow_dispatch:
 permissions:
   contents: read
