@@ -62,11 +62,13 @@ function launchLevel(i,k,t,mode,v,n){
 }
 function tenseItem(v,k,j,l){
  const a=verbTask(v,k,j),o=verbs[v]
- a[6]=null
+ const subject=l===2?['je','tu','le frère des jumelles','Paul et moi','Léo et toi','les amies de Paul'][j]:persons[j];
+ const context=l===2&&j===3?'Lina parle à la maîtresse : elle dit « Paul et moi… ». Le sujet est dans les paroles de Lina.':l===2&&j===4?'La maîtresse parle à Jade, qui est avec Léo : elle dit « Léo et toi… ». Le sujet est dans les paroles de la maîtresse.':'';
+ a[6]={conjugaison:{verb:v,tense:times[k],subject,person:j,pronoun:['je','tu','il','nous','vous',l===2?'elles':'ils'][j],presentNous:o.forms[0][3],context}};
  if(l===2){
  const sub=['je','tu','le frère des jumelles','Paul et moi','Léo et toi','les amies de Paul'][j]
  const label=o.aux&&k>=4&&[0,1,3,4].includes(j)?(j<2?' (un garçon)':' (deux garçons)'):''
- a[0]=times[k]+' • '+v+' avec « '+sub+' »'+label+'. Écris seulement le verbe conjugué.'
+ a[0]=times[k]+' • '+v+' — sujet : « '+sub+' »'+label+'. Écris seulement le verbe conjugué.'
  }
  if(k===1){
  const end=['ais','ais','ait','ions','iez','aient'][j]
