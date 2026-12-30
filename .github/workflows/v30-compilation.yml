@@ -57,8 +57,11 @@ jobs:
             node "tests-sherpa/$test.cjs" "$PWD"
           done
           git add stitch-knowledge.js index.html
-          if ! git diff --cached --quiet; then git commit -m "V30 : partition agrandie et conservation de la note active"; fi
-          git push origin HEAD:refs/heads/gpt-v30-karaoke-familial
+          # Ne pas pousser une branche inchangée : une mise à jour concurrente du journal peut la faire avancer.
+          if ! git diff --cached --quiet; then
+            git commit -m "V30 : partition agrandie et conservation de la note active"
+            git push origin HEAD:refs/heads/gpt-v30-karaoke-familial
+          fi
           echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
   recette:
     needs: assemble
