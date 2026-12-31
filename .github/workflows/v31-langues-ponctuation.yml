@@ -1,4 +1,4 @@
-name: V31 - Langues : ponctuation
+name: V31 - Langues et ponctuation
 # Accueil V30 : contrôler aussi les anciens tests avant de télécharger les ressources Android.
 on:
   push:
