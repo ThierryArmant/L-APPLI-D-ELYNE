@@ -1004,7 +1004,7 @@ function workedCorrection(item){
 function checkAnswer(v,el){
 if(done||choosing||!v.trim())return
 $('#hint').innerHTML=''
-let [q,x,h,w,i,s]=cur,stat=record(s),ok=i===0&&!cur[6]?.choice?/^\d+([.,]\d+)?$/.test(v.trim())&&Number(v.replace(',','.'))===Number(x.replace(',','.')):(i===6&&enPrimary(s)?enNormalize(v)===enNormalize(x):norm(v)===norm(x))
+let [q,x,h,w,i,s]=cur,stat=record(s),ok=i===0&&!cur[6]?.choice?/^\d+([.,]\d+)?$/.test(v.trim())&&Number(v.replace(',','.'))===Number(x.replace(',','.')):(i===6?languageEqual(v,x,cur[6]?.answerLang||cur[6]?.lang||'en'):norm(v)===norm(x))
 if(!ok){
  const frHint=i===1?(liloClavier.accentHint(v,x)||tessTutor.conjugationRetry(cur[6]?.conjugaison,v)):'';
  tries++
@@ -1240,7 +1240,7 @@ async function initCarnet(){
 
 }
 </script>
-<script src="safety.js?v=45"></script><script src="lilo-home-v20.js?v=30"></script><script src="lilo-saisie.js?v=31-clavier"></script><script src="lilo-v19.js?v=29-album"></script><script src="profile-lock.js?v=30-profile"></script><script src="dictation.js?v=31-clavier"></script><script src="english-voices.js?v=18"></script><script src="homework.js?v=75"></script><script src="family.js?v=16"></script><script src="videos.js?v=44"></script><script src="french.js?v=16"></script><script src="history.js?v=21"></script><script src="lessons.js?v=31-reflexion"></script><script src="lab.js?v=16"></script><script src="adapt.js?v=43"></script><script src="levels.js?v=31-reflexion"></script><script src="english-course.js?v=83"></script><script src="foundation-math.js?v=43"></script><script src="fluence.js?v=43"></script><script>
+<script src="safety.js?v=45"></script><script src="lilo-home-v20.js?v=30"></script><script src="lilo-saisie.js?v=31-clavier"></script><script src="lilo-v19.js?v=29-album"></script><script src="profile-lock.js?v=30-profile"></script><script src="dictation.js?v=31-clavier"></script><script src="english-voices.js?v=18"></script><script src="homework.js?v=75"></script><script src="family.js?v=16"></script><script src="videos.js?v=44"></script><script src="french.js?v=16"></script><script src="history.js?v=21"></script><script src="lessons.js?v=31-reflexion"></script><script src="lab.js?v=16"></script><script src="adapt.js?v=43"></script><script src="levels.js?v=31-reflexion"></script><script src="english-course.js?v=31-ponctuation"></script><script src="foundation-math.js?v=43"></script><script src="fluence.js?v=43"></script><script>
 
 for(const t of EN_COURSE.filter(t=>t.g==='CM')){
  if(!skills[6].includes(t.title))skills[6].push(t.title)
