@@ -206,6 +206,7 @@ python3 -m venv /tmp/lilo-game-voice
 /tmp/lilo-game-voice/bin/python -m pip install --disable-pip-version-check --only-binary=:all: piper-tts==1.6.1
 /tmp/lilo-game-voice/bin/python "$ROOT/tests-sherpa/make-game-audio.py" "$(pwd)/app/src/main/assets/carnet"
 node "$ROOT/tests-sherpa/test-game-audio.cjs" "$(pwd)/app/src/main/assets/carnet"
+node "$ROOT/tests-sherpa/test-fluence-bilan.cjs" "$(pwd)/app/src/main/assets/carnet"
 for file in app/src/main/assets/carnet/*.js; do node --check "$file"; done
 node "$ROOT/tests-sherpa/test-remediation.cjs" "$(pwd)/app/src/main/assets/carnet"
 node "$ROOT/tests-sherpa/test-lilo-visuals.cjs" "$(pwd)/app/src/main/assets/carnet"
