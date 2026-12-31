@@ -8,7 +8,7 @@ const enLegacyPhrases=["Hello!", "How are you?", "I am fine, thank you.", "How o
 let enSpeechTicket=0,enPrivateAudio=null,enPrivateURL=null;
 let enRecognition=null,enRecorder=null,enStream=null,enRecordTimer=null,enPlaybackURL=null,enRecordAudio=null;
 let enLocalSpeaking=false,enPracticeBusy=false,enPracticeHost=null;
-function languagePracticeBusy(){return enPracticeBusy}
+function languagePracticeBusy(){return enPracticeBusy||(typeof flIsListening==='function'&&flIsListening())}
 function enSetBusy(value){if(enPracticeBusy===value)return;enPracticeBusy=value;document.dispatchEvent?.(new Event('elyneLanguagePractice'))}
 const bundledLanguageVoice=locale=>['fr-FR','en-GB','en-US','es-ES','es-MX'].includes(locale);
 function enStop(){
