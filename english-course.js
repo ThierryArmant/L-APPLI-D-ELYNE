@@ -23,7 +23,33 @@ function enStop(){
  if(window.speechSynthesis)speechSynthesis.cancel();enSetBusy(false)
 }
 const LANG_ACCENTS={en:[['en-GB','Royaume-Uni'],['en-US','États-Unis']],es:[['es-ES','Espagne'],['es-MX','Mexique'],['es-AR','Argentine'],['es-CO','Colombie']]};
-function languageNormalize(value,lang){return lang==='es'?String(value).normalize('NFC').toLowerCase().replace(/[¡!¿?.,;:]/g,'').trim().replace(/\s+/g,' '):enNormalize(value)}
+// Évaluation linguistique : la ponctuation, la casse et les espaces ne donnent pas de faute.
+ // Les lettres (dont les accents) et l’ordre des mots restent significatifs.
+ // En langues, ne pas noter la ponctuation. Garder les mots, leur ordre et les accents.
+function languageSurface(value){
+ return String(value??'').normalize('NFC').toLowerCase()
+  .replace(/[’‘ʼ＇]/g,"'").replace(/[\u2010\u2011]/gu,'-')
+  .replace(/[^\p{L}\p{M}\p{N}'-]+/gu,' ').trim().replace(/\s+/g,' ');
+}
+function languageForms(value,lang){
+ const surface=languageSurface(value),forms=new Set();
+ // Maintenir les équivalences des contractions anglaises déjà reconnues.
+ for(const v of [lang==='en'?enNormalize(surface):surface,surface]){
+  // Tolérer une apostrophe ou un trait d'union manquant ou remplacé par un espace.
+  // Les signes extérieurs aux mots restent de simples séparateurs.
+  const inside=v.replace(/(?<![\p{L}\p{M}\p{N}])['-]|['-](?![\p{L}\p{M}\p{N}])/gu,' ');
+  for(const a of [' ',''])for(const h of [' ','']){
+   const f=inside.replace(/'/g,a).replace(/-/g,h).replace(/\s+/g,' ').trim();
+   if(f)forms.add(f);
+  }
+ }
+ return [...forms];
+}
+function languageNormalize(value,lang){return languageForms(value,lang)[0]||''}
+function languageEqual(value,expected,lang='en'){
+ const actual=new Set(languageForms(value,lang));
+ return languageForms(expected,lang).some(form=>actual.has(form));
+}
 // Explicit, bundled languages only. Unknown tags must never fall back to French.
 function languageVoiceOptions(locale,slow=false){
  if(!['en-GB','en-US','es-ES','es-MX'].includes(locale))return null;
@@ -89,13 +115,14 @@ function enTeach(host){
 function enReveal(host){if(!host.dataset.noVoice){if(typeof used!=='undefined')used=true;if(typeof useHelp==='function')useHelp();}host.querySelector('.enResult').textContent=host.dataset.en}
 // Comparaison lexicale prudente : le texte reconnu n'est pas une note d'accent.
 function languageCompare(heard,model,lang){
+ if(languageEqual(heard,model,lang))return {ok:true,missed:[]};
  const a=languageNormalize(heard,lang).split(/\s+/).filter(Boolean),b=languageNormalize(model,lang).split(/\s+/).filter(Boolean);
  const dp=Array.from({length:a.length+1},(_,i)=>Array(b.length+1).fill(0));
  for(let i=0;i<=a.length;i++)dp[i][0]=i;for(let j=0;j<=b.length;j++)dp[0][j]=j;
  for(let i=1;i<=a.length;i++)for(let j=1;j<=b.length;j++)dp[i][j]=Math.min(dp[i-1][j]+1,dp[i][j-1]+1,dp[i-1][j-1]+(a[i-1]===b[j-1]?0:1));
  const missed=[];let i=a.length,j=b.length;
  while(i||j){if(i&&j&&a[i-1]===b[j-1]){i--;j--}else if(i&&j&&dp[i][j]===dp[i-1][j-1]+1){missed.unshift(b[j-1]);i--;j--}else if(j&&dp[i][j]===dp[i][j-1]+1){missed.unshift(b[j-1]);j--}else i--}
- return {ok:dp[a.length][b.length]===0,missed:missed.slice(0,4)};
+ return {ok:b.length>0&&dp[a.length][b.length]===0,missed:missed.slice(0,4)};
 }
 function enFinishPractice(host,heard,lang){
  const status=host.querySelector('.enStatus'),out=host.querySelector('.enResult'),quiz=host.dataset.quiz||'';
@@ -108,7 +135,7 @@ function enFinishPractice(host,heard,lang){
   out.querySelector('.enConfirm').onclick=()=>{if(host.isConnected&&submit){enStop();submit(heard)}};
   enSay('Je n’ai pas reconnu la réponse attendue. Si j’ai mal compris, essaie encore. Sinon, valide ta réponse.',false,host,'fr');return
  }
- out.innerHTML='<strong>'+(cmp.ok?'✓ Tous les mots sont reconnus !':'↻ On essaie encore ensemble.')+'</strong><p>J’ai entendu : '+enEscape(heard)+'</p><p>Modèle : '+enEscape(host.dataset.en)+'</p>'+(cmp.missed.length?'<p>À réécouter : '+enEscape(cmp.missed.join(', '))+'</p>':'')+'<small>La reconnaissance peut se tromper ; elle ne mesure pas ton accent.</small>';
+ out.innerHTML='<strong>'+(cmp.ok?'✓ Tous les mots sont reconnus !':'↻ On essaie encore ensemble.')+'</strong><p>J’ai entendu : '+enEscape(heard)+'</p><p>Modèle : '+enEscape(host.dataset.en)+'</p>'+(cmp.missed.length?'<p>À réécouter : '+enEscape(cmp.missed.join(', '))+'</p>':'')+'<small>La ponctuation ne compte pas. La reconnaissance peut se tromper ; elle ne mesure pas ton accent.</small>';
  enSay(cmp.ok?'Bravo ! J’ai reconnu tous les mots. Continue comme ça.':'Presque ! Je n’ai pas reconnu tous les mots. Réécoute le modèle et réessaie tranquillement.',false,host,'fr')
 }
 async function enRepeat(host){
@@ -148,7 +175,7 @@ async function enRecord(host){
 }
 function enLesson(t){
  const lang=t.lang||'en';
- return '<div class="enLesson"><h3>Je retiens</h3><div class="enRule">'+enEscape(t.rule)+enAudioBox(t.rule,false,false,'fr')+'</div><h3>J’écoute, je lis et je répète</h3>'+languageAccentSelect(lang)+'<p>Écoute la phrase, puis répète-la. Tu peux t’enregistrer ou essayer la reconnaissance locale si elle est disponible.</p>'+t.rows.map(([en,fr])=>'<section class="enPhrase"><strong lang="'+lang+'">'+enEscape(en)+'</strong><p>'+enEscape(fr)+'</p>'+enAudioBox(en,true,false,lang,fr)+'</section>').join('')+'<details><summary>Pour les parents</summary><p>Activités originales pour pratiquer la compréhension, la lecture, l’expression et l’échange. La reconnaissance de mots ne mesure pas l’accent ni la fluidité. Rien n’est envoyé à un service vocal en ligne. L’enregistrement est temporaire.</p><p><a target="_blank" rel="noopener noreferrer" href="'+(lang==='es'?'https://eduscol.education.fr/2326/langues-vivantes':t.g==='CM'?enRef:'https://eduscol.education.gouv.fr/media/127310/download')+'">Repères Éduscol ↗</a></p></details></div>'
+ return '<div class="enLesson"><h3>Je retiens</h3><div class="enRule">'+enEscape(t.rule)+enAudioBox(t.rule,false,false,'fr')+'</div><h3>J’écoute, je lis et je répète</h3>'+languageAccentSelect(lang)+'<p>Écoute la phrase, puis répète-la. Tu peux t’enregistrer ou essayer la reconnaissance locale si elle est disponible.</p>'+t.rows.map(([en,fr])=>'<section class="enPhrase"><strong lang="'+lang+'">'+enEscape(en)+'</strong><p>'+enEscape(fr)+'</p>'+enAudioBox(en,true,false,lang,fr)+'</section>').join('')+'<details><summary>Pour les parents</summary><p>Activités originales pour pratiquer la compréhension, la lecture, l’expression et l’échange. La ponctuation ne compte pas dans les réponses. La reconnaissance de mots ne mesure pas l’accent ni la fluidité. Rien n’est envoyé à un service vocal en ligne. L’enregistrement est temporaire.</p><p><a target="_blank" rel="noopener noreferrer" href="'+(lang==='es'?'https://eduscol.education.fr/2326/langues-vivantes':t.g==='CM'?enRef:'https://eduscol.education.gouv.fr/media/127310/download')+'">Repères Éduscol ↗</a></p></details></div>'
 }
 function enPool(t,l){
  const lang=t.lang||'en',language=lang==='es'?'espagnol':'anglais',pairs=t.rows, result=[];
@@ -165,7 +192,7 @@ function enPool(t,l){
 function enQuizAudio(meta,quiz=''){
  const sample=meta?.audio?enAudioBox(meta.audio,false,!!meta.listen,meta.lang||'en'):'';
  if(!quiz||!meta?.target||meta.answerLang!==meta.lang)return sample;
- return sample+'<div class="enAudio" data-lang="'+meta.lang+'" data-en="'+enEscape(meta.target)+'" data-quiz="'+quiz+'"><button type="button" onclick="enRepeat(this.closest(\'.enAudio\'))">🎙 Répondre à l’oral</button><p class="enStatus" role="status"></p><div class="enResult"></div></div>';
+ return sample+'<div class="enAudio" data-lang="'+meta.lang+'" data-en="'+enEscape(meta.target)+'" data-quiz="'+quiz+'"><button type="button" onclick="enRepeat(this.closest(\'.enAudio\'))">🎙 Répondre à l’oral</button><small>La ponctuation ne compte pas.</small><p class="enStatus" role="status"></p><div class="enResult"></div></div>';
 }
 
 document.addEventListener('close',()=>enStop(),true);window.addEventListener('pagehide',enStop);
