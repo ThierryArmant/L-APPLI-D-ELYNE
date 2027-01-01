@@ -184,7 +184,7 @@ const tessTutor=(()=>{
  function mount({host,topic,subject,grade='CM2',question,markHelp,isDone,safe,beforeSpeak=()=>{},soundAllowed=()=>true,daily=()=>null,guide=null,onExit=null,oralAnswer=null,questionHint=()=>'',correction=()=>'',onNext=null,profileScope=null,languageMeta=null,conjugation=null}){
   const guided=pendingGuide;pendingGuide=false;unmount();if(!host)return;
   const section=document.createElement('section');section.className='tessTutor';section.setAttribute('aria-label','Lilo, aide pédagogique');
-  section.innerHTML='<div class="tessTutorHead"><strong>🎧 Lilo</strong><small>Je t’aide à trouver par toi-même.</small></div><div class="tessActions"><button type="button" class="tessListen" aria-pressed="false">🎙 Parler à Lilo</button><button type="button" class="tessRead">🔊 Relire</button><button type="button" class="tessHint">💡 Un indice</button><button type="button" class="tessExit">■ Quitter l’exercice</button></div><p class="tessStatus" role="status" aria-live="polite">Dis-moi où tu bloques.</p><div class="tessSideVisual" hidden></div><form class="tessForm"><input maxlength="180" aria-label="Écris à Lilo" placeholder="Je ne comprends pas…"><button type="submit">Envoyer</button></form><div class="tessFoot"><label><input class="tessSpeak" type="checkbox" checked> Réponse vocale</label><button class="tessSetup" type="button" hidden>Installer le français hors connexion</button></div><button type="button" class="tessVoiceInstall">Installer la voix B3</button><small class="tessB3Info"></small><small class="tessVoiceInfo" role="status" aria-live="polite"></small><small class="tessDailyInfo"></small>';
+  section.innerHTML='<div class="tessTutorHead"><strong>🎧 Lilo</strong><small>Je t’aide à trouver par toi-même.</small></div><div class="tessActions"><button type="button" class="tessListen" aria-pressed="false">🎙 Parler à Lilo</button><button type="button" class="tessRead">🔊 Relire</button><button type="button" class="tessUnderstand">🧩 Comprendre l’énoncé</button><button type="button" class="tessHint">💡 Un indice</button><button type="button" class="tessExit">■ Quitter l’exercice</button></div><p class="tessStatus" role="status" aria-live="polite">Dis-moi où tu bloques.</p><div class="tessSideVisual" hidden></div><form class="tessForm"><input maxlength="180" aria-label="Écris à Lilo" placeholder="Je ne comprends pas…"><button type="submit">Envoyer</button></form><div class="tessFoot"><label><input class="tessSpeak" type="checkbox" checked> Réponse vocale</label><button class="tessSetup" type="button" hidden>Installer le français hors connexion</button></div><button type="button" class="tessVoiceInstall">Installer la voix B3</button><small class="tessB3Info"></small><small class="tessVoiceInfo" role="status" aria-live="polite"></small><small class="tessDailyInfo"></small>';
   host.insertAdjacentElement('afterend',section);
   const el=x=>section.querySelector(x),status=el('.tessStatus'),listen=el('.tessListen'),setup=el('.tessSetup');
   const st={section,status,speak:el('.tessSpeak'),voiceInfo:el('.tessVoiceInfo'),safe,markHelp,isDone,beforeSpeak,soundAllowed,kind:category(topic,subject,question()),topic,subject,grade,question,questionHint,correction,onNext,guided,profileScope,languageMeta,hint:0,engaged:guided,phase:'start',confirmHelp:false,reflection:conjugationPlan(conjugation?.()),reflectionStep:null,reflectionTries:0};
@@ -231,6 +231,25 @@ const tessTutor=(()=>{
    say('Choisis entre les deux propositions. '+step.question);return true;
   }
   st.startReflection=startReflection;
+
+  function understandStatement(raw='Je ne comprends pas l’énoncé'){
+   if(isDone())return;markHelp();st.engaged=true;
+   const source=String(question()||'').trim().slice(0,800),math=norm(subject)==='mathematiques',fr=norm(subject)==='francais';
+   if(fr&&st.reflection){startReflection('On va comprendre la consigne ensemble.');return}
+   const specific=String(questionHint()||'').trim(),options=[
+    {label:'Identifier ce qui est demandé',text:math?'Dis-moi ce qu’il faut trouver, sans calculer pour le moment.':fr?'Repère d’abord ce que la consigne te demande de faire : identifier, compléter, transformer ou écrire.':'Relis la consigne et dis ce que tu dois trouver.'},
+    {label:'Repérer les informations',text:math?'Repère les quantités utiles et ce que chacune représente. Tu peux faire un dessin.':fr?'Relis la phrase. Repère les mots qui sont concernés par la consigne, puis explique ton choix.':'Repère les mots importants de la question.'},
+    {label:'Expliquer une première étape',text:specific&&st.safe(specific)?specific:nextHint(st.kind,0)}
+   ].filter(o=>st.safe(o.text));
+   const fallback=options[0]?.text||'Relis la consigne. Dis-moi quel mot te pose problème.';
+   const delivery=value=>{if(state!==st||isDone()||!st.section.isConnected)return;say('On ne cherche pas encore la réponse. '+value,true)};
+   if(typeof stitchAI!=='undefined'&&typeof stitchAI.chooseRemediation==='function'&&options.length){
+    const token=++epoch;st.speaking=true;notify();status.textContent='Je cherche comment t’expliquer cette consigne…';
+    Promise.resolve(stitchAI.chooseRemediation(raw,grade+' · '+subject+' · '+topic+' · Énoncé exact : '+source,options,1800)).then(v=>{if(state!==st||token!==epoch)return;st.speaking=false;notify();delivery(options.some(o=>o.text===v)?v:fallback)},()=>{if(state===st&&token===epoch){st.speaking=false;notify();delivery(fallback)}});return;
+   }
+   delivery(fallback);
+  }
+
   function command(text){
    if(state!==st)return;
    const support=typeof liloConversation!=='undefined'?liloConversation.supportReply(text,typeof stitchKnowledge!=='undefined'?stitchKnowledge:null,grade):null;if(support){st.auto=false;clearTimeout(st.followTimer);st.micro.cancel();if(typeof stitchAI!=='undefined')stitchAI?.resetChat();say(support,true);return}
@@ -241,6 +260,7 @@ const tessTutor=(()=>{
    if(exerciseAction==='call'||exerciseAction==='resume'){st.auto=true;status.textContent='Je t’écoute. Tu peux demander de l’aide ou dire « arrête l’exercice ».';setTimeout(()=>{if(state===st&&!isDone()&&!st.listening&&!st.speaking)st.micro.start()},80);return}
    const control=typeof tessWake!=='undefined'&&tessWake.control(text);if(control){st.auto=false;clearTimeout(st.followTimer);document.dispatchEvent(new CustomEvent('tessWakeControl',{detail:control}));status.textContent=control==='sleep'?'Bonne nuit ! Le micro est coupé.':'Je reste en veille.';return}
    const clean=norm(text).replace(/^(?:lilo|lilou|stitch|tess)\b\s*/,'');
+   if(!isDone()&&/\b(?:enonce|consigne|question)\b/.test(clean)&&/\b(?:comprends|compris|comprendre|explique|reformule|veut dire|signifie|aide)\b/.test(clean)){understandStatement(text);return}
    if(st.confirmHelp){st.confirmHelp=false;if(/^(?:oui|ouais|ok|d accord)$/.test(clean)){text='aide moi'}else if(/^non$/.test(clean)){say('D’accord. Reprenons la question.',true);return}}
    if(/^(?:edmond|edmon|ed moi|edemois|edemoiss|edemoi|edemoi s)$/.test(clean)){st.confirmHelp=true;say('Tu veux que je t’aide ?',true);return}
    if(isDone()&&/^(?:suivant|question suivante|prochaine question|continue|on continue|continuer|oui|vas y)$/.test(clean)){onNext?.();return}
@@ -276,13 +296,14 @@ const tessTutor=(()=>{
    if(typeof stitchAI!=='undefined'&&stitchAI?.chooseRemediation&&/\b(?:comment|pourquoi|explique|aide|comprendre|comprends|montre|bloque|difficile)\b/.test(norm(text))){
     const token=++epoch;st.speaking=true;notify();status.textContent='Je cherche comment t’aider…';
     const options=typeof stitchRemediation!=='undefined'?stitchRemediation.options(topic,subject,text,st.hint).filter(x=>st.safe(x.text)):[];
-    stitchAI.chooseRemediation(text,grade+' · '+subject+' · '+topic,options,1800).then(action=>{if(state!==st||epoch!==token||isDone())return;st.speaking=false;notify();markHelp();st.hint++;say(action||remediationHint(st,st.hint-1,text))});return;
+    stitchAI.chooseRemediation(text,grade+' · '+subject+' · '+topic+' · Énoncé : '+String(question()||'').slice(0,600),options,1800).then(action=>{if(state!==st||epoch!==token||isDone())return;st.speaking=false;notify();markHelp();st.hint++;say(action||remediationHint(st,st.hint-1,text))});return;
    }
    say('Je n’ai pas compris avec certitude. Répète ta réponse, épelle les lettres ou dis le numéro de ton choix.',true);
   }
   st.command=command;
   st.micro=musicVoice.create({silenceMs:delayForSubject(subject),button:listen,setup,status:st.voiceInfo,onCommand:command,allowed:()=>state===st&&canListen(st)&&section.isConnected&&!document.hidden,onListening:v=>{st.listening=v;notify();if(v){st.auto=true;clearTimeout(st.followTimer);stopSpeech();beforeSpeak();st.engaged=true;refreshDaily();status.textContent='Préparation du micro…'}else if(status.textContent==='Préparation du micro…')status.textContent='Écoute terminée.'}});
   el('.tessRead').onclick=()=>{st.micro.cancel();say(question(),true)};
+  el('.tessUnderstand').onclick=()=>{st.micro.cancel();understandStatement()};
   el('.tessHint').onclick=()=>command('un indice');
   el('.tessExit').onclick=()=>command('quitte cet exercice');
   el('.tessForm').onsubmit=e=>{e.preventDefault();st.micro.cancel();const input=e.target.querySelector('input'),value=input.value;input.value='';if(value.trim())command(value)};
