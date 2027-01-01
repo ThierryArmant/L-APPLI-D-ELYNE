@@ -1651,7 +1651,7 @@ const leisure=(()=>{
  function stopTess(){replyToken++;replyActive=false;stitchAI?.cancelChat?.();tessSound.stop();songLevel.restore()}
  function tryResidentReply(text,school=null,fallback='Je n’ai pas trouvé une fiche suffisamment précise. Précise la notion.'){
   if(!stitchAI?.dialogue&&liloConversation.directRecit(text,school)){stitchAI?.rememberDirect({scope:'primary:'+active+':'+dailyGrade,text,school,grade:dailyGrade,knowledge:stitchKnowledge});schoolSession.noteReply(school.text);tessReply(school.text);return true}
-  if(typeof liloConversation==='undefined'||!stitchAI?.dialogue||!liloConversation.eligible(text,{school,activeQuiz:schoolSession.activeQuiz(active),hasHistory:stitchAI.chatHistory('primary:'+active+':'+dailyGrade)}))return false;
+  if(typeof liloConversation==='undefined'||!stitchAI?.dialogue||!liloConversation.eligible(text,{school,activeQuiz:schoolSession.activeQuiz(active),hasHistory:stitchAI.chatHistory('primary:'+active+':'+dailyGrade),freeMath:true}))return false;
   const token=++replyToken,id=owner,scope='primary:'+active+':'+dailyGrade,grade=dailyGrade,follow=conversationSpoken;
   const valid=()=>token===replyToken&&box.open&&owner===id&&id===active&&!busy&&!document.hidden&&profileLock.canEdit(active);
   commandActive=true;replyActive=true;suspendWake();
@@ -1662,13 +1662,15 @@ const leisure=(()=>{
     if(ui('voiceSpoken').checked)songLevel.duck();
     result=await stitchAI.dialogue({text,scope,grade,subject:school?.card?.s,topic:school?.card?.title,card:school?.card,school,knowledge:stitchKnowledge,valid,
      onText:value=>{if(valid())ui('voiceStatus').textContent=value},
+     onProgress:phase=>{if(valid())ui('voiceStatus').textContent=phase==='loading'?'Je prépare Ministral…':'Ministral prépare sa réponse…'},
      onSpeak:part=>new Promise(resolve=>{if(!valid()||!ui('voiceSpoken').checked){resolve();return}tessSound.speak(part,resolve,message=>{if(valid())ui('tessVoiceInfo').textContent=message})}),
      stopAudio:()=>tessSound.stop()});
    }
    if(!valid())return;
    replyActive=false;commandActive=false;songLevel.restore()
    if(!result.text){tessReply(liloConversation.repli(text,school,fallback,{knowledge:stitchKnowledge,grade,sujet:stitchAI.chatSujet?.()}));return}
-   schoolSession.noteReply(result.text);
+   ui('tessVoiceInfo').textContent=result.origin==='ministral'?'Réponse : Ministral local':result.origin==='ministral-partial'?'Réponse partielle : Ministral local':result.origin==='fallback'?'Réponse : contenu local de secours':'Réponse : contenu local';
+    schoolSession.noteReply(result.text);
    if(result.status!=='ok')ui('voiceStatus').textContent=result.text+' Je n’ai pas terminé ma réponse.';
    if(follow&&!songIsPlaying()&&box.open&&!busy)voice.start('',{followup:true});else scheduleWake();
   })().catch(()=>{if(valid()){replyActive=false;commandActive=false;tessReply(fallback)}});
@@ -1881,7 +1883,7 @@ const leisure=(()=>{
   if(cmd.type==='libraryView'){selectKind('library');nav('artists');suggested=null;reply(files.length?'Voici ta bibliothèque musicale. Choisis un artiste ou demande-moi une chanson.':'Ta bibliothèque musicale est vide. Demande à un adulte d’ajouter des chansons.');return}
   const proposalAnswer=cmd.type==='answer'&&suggested?.owner===owner&&!schoolSession.activeQuiz(active);
   if(proposalAnswer){stitchAI?.resetChat?.();schoolSession.reset()}
-  if(!proposalAnswer&&!schoolSession.activeQuiz(active)&&(liloConversation.priority(text)||stitchAI?.chatSocial('primary:'+active+':'+dailyGrade,text))&&tryResidentReply(text)){suggested=null;return}
+  if(!proposalAnswer&&!schoolSession.activeQuiz(active)&&(liloConversation.priority(text,stitchAI?.chatHistory('primary:'+active+':'+dailyGrade))||stitchAI?.chatSocial('primary:'+active+':'+dailyGrade,text))&&tryResidentReply(text)){suggested=null;return}
   const school=!proposalAnswer&&(stitchKnowledge.isRequest(text)||schoolSession.accepts(text,dailyGrade,active)||schoolSession.activeQuiz(active))?schoolSession.answer(text,dailyGrade,active):null;
   // Pendant une conversation, une relance (« et le plus petit ? ») continue le sujet au lieu de repartir de zéro.
   if(liloConversation.prefere(text,school,stitchAI?.chatHistory('primary:'+active+':'+dailyGrade))&&tryResidentReply(text,null,school.text))return;
@@ -2095,7 +2097,7 @@ async function openKaraoke(){
   if(!('serviceWorker' in navigator)){state.textContent='Ce navigateur ne permet pas la préparation hors connexion.';bar.hidden=true;return}
   verify.disabled=true;ready=false;controls()
   const sw=navigator.serviceWorker
-  const swScript=typeof globalThis.StitchNative!=='undefined'?'./sw.js?native=31r4':'./sw.js';
+  const swScript=typeof globalThis.StitchNative!=='undefined'?'./sw.js?native=31r5':'./sw.js';
   let timer,port,closed=false,phase='Démarrage du mode hors connexion',last='',installing=true
   function display(){state.textContent=phase+'… '+last}
   bar.removeAttribute('value');details.hidden=true;details.textContent=''
