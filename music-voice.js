@@ -49,17 +49,55 @@ const stitchAI=(()=>{
  function shortlist(raw,choices,known){const q=normalize(raw);if(!q||q.length>200)return [];const ranked=[...new Set(choices.filter(x=>typeof x==='string'&&x.length<=100&&!/\b(?:dodo|bonne nuit|verrou|efface|supprime|reset|code|parent|micro)\b/i.test(x)))].map(x=>{const n=normalize(x);return {x,score:distance(q,n)/Math.max(q.length,n.length,1)}}).filter(x=>x.score<=.72).sort((a,b)=>a.score-b.score);const result=[];for(const item of ranked){if(known(item.x))result.push(item.x);if(result.length>=12)break}return result}
  async function correct(raw,choices,known){if(!native||privateRequest(raw)||working||chatCapable||chatController?.busy())return null;working=true;try{if(!ready){observeStatus(await ask('status'))}if(!ready||chatCapable)return null;const shortlistChoices=shortlist(raw,choices,known);if(!shortlistChoices.length)return null;const m=await ask('choose',{text:String(raw).slice(0,200),choices:shortlistChoices,budgetMs:3500},4000);const result=m.status==='ok'?shortlistChoices[m.choice]:null;return result&&known(result)?result:null}finally{working=false}}
  async function pedagogicalIntent(raw,context){if(!native||privateRequest(raw)||working||chatCapable||chatController?.busy())return null;working=true;try{if(!ready){observeStatus(await ask('status'))}if(!ready||chatCapable)return null;const choices=['relis la question','un indice','explique la methode pas a pas'];const msg=await ask('choose',{text:('Exercice : '+context+' ; demande : '+raw).slice(0,200),choices},48000);return msg.status==='ok'?choices[msg.choice]||null:null}catch{return null}finally{working=false}}
- async function chooseRemediation(raw,context,options,deadline=4800){
-  if(!native||privateRequest(raw)||working||chatController?.busy()||!Array.isArray(options)||!options.length)return null;working=true;
-  try{if(!ready){observeStatus(await ask('status',{},Math.min(800,deadline)))}if(!ready)return null;
-   const choices=options.slice(0,8).map(x=>String(x.label).slice(0,100));
-   if(chatCapable===true){const recit=choices.map((x,i)=>(i+1)+') '+x).join('\n');const msg=await ask('chat',{text:('Exercice : '+context+' ; difficulté : '+raw).slice(0,400),sources:[{title:'Aides possibles',recit}],context:{mode:'remediation'},history:[],maxTokens:8},Math.max(1000,deadline));const n=/^\s*([1-8])\s*[.)]?\s*$/.exec(msg.text||'');return msg.status==='ok'&&n?options[Number(n[1])-1]?.text||null:null;}
-   const msg=await ask('choose',{mode:'pedagogy',text:('Niveau et notion : '+context+' ; difficulté exprimée : '+raw).slice(0,200),choices,budgetMs:Math.max(1000,Math.min(4500,deadline-200))},Math.max(1000,deadline));
-   return msg.status==='ok'&&Number.isInteger(msg.choice)&&msg.choice>=0&&msg.choice<choices.length?options[msg.choice].text:null;
+ // L'IA choisit une action autorisée. La transcription originale est indépendante
+ // de l'énoncé et n'est jamais réécrite en réponse scolaire.
+ async function pilotDecision(raw,context,options,deadline=6500){
+  if(!native||privateRequest(raw)||working||chatController?.busy()||!Array.isArray(options)||!options.length)return null;
+  const list=options.slice(0,8).filter(o=>o&&typeof o.id==='string'&&typeof o.label==='string');
+  if(!list.length)return null;
+  const c=typeof context==='string'?{exercise:context}:context||{};
+  working=true;
+  try{
+   if(!ready)observeStatus(await ask('status',{},Math.min(1500,deadline)));
+   if(!ready||chatCapable!==true)return null;
+   const recit=list.map((o,i)=>(i+1)+') '+String(o.label).slice(0,160)+(o.description?' — '+String(o.description).slice(0,75):'')).join('\n');
+   const msg=await ask('chat',{text:String(raw).slice(0,250),sources:[{title:'Actions autorisées',recit}],context:{mode:'pilot',grade:String(c.grade||'').slice(0,30),subject:String(c.subject||'').slice(0,60),exercise:String(c.exercise||'').slice(0,800),last:String(c.last||'').slice(0,300),step:String(c.step||'').slice(0,150)},history:[],maxTokens:8},Math.max(1000,deadline));
+   const n=/^\s*([1-8])\s*[.)]?\s*$/.exec(msg.text||'');
+   return msg.status==='ok'&&n?list[Number(n[1])-1]?.id||null:null;
   }catch{return null}finally{working=false}
  }
+ async function chooseRemediation(raw,context,options,deadline=4800){
+  if(!Array.isArray(options)||!options.length)return null;
+  const list=options.slice(0,8).map((o,i)=>({id:String(i),label:o.label,description:o.text}));
+  const action=await pilotDecision(raw,context,list,Math.max(4800,deadline));
+  return action===null?null:options[Number(action)]?.text||null;
+ }
+ // Diagnostic réel : aucune réponse de secours n'est comptée comme succès.
+ async function runPilotDiagnostic(output){
+  if(!output||output.dataset.running==='1')return;
+  output.dataset.running='1';output.textContent='Vérification de la disponibilité de Ministral…';
+  const actions=[{id:'help',label:'Expliquer par une petite étape ou un exemple'},{id:'reread',label:'Relire l’énoncé demandé'},{id:'clarify',label:'Demander de préciser ou de répéter ce qui est ambigu'}];
+  const samples=[
+   {raw:'Je ne comprends toujours pas',context:{grade:'CM2',subject:'Mathématiques',exercise:'28 élèves en quatre équipes de même taille.',last:'Il faut partager équitablement.'},expected:'help'},
+   {raw:'Relis la question s’il te plaît',context:{grade:'CM2',subject:'Français',exercise:'Conjugue marcher à l’imparfait avec mes amies.'},expected:'reread'},
+   {raw:'Edmond',context:{grade:'CM2',subject:'Français',exercise:'Trouve le sujet de la phrase. La transcription peut être un prénom ou une demande d’aide.'},expected:'clarify'}
+  ];
+  try{
+   const available=await chatAvailable({valid:()=>output.isConnected!==false});
+   if(!available){output.textContent='Ministral indisponible ou non chargé : aucun test effectué.';return}
+   let pass=0,lines=[];
+   for(let i=0;i<samples.length;i++){
+    if(output.isConnected===false)return;
+    const sample=samples[i];output.textContent=lines.join('\n')+'\nTest '+(i+1)+' / '+samples.length+'…';
+    const id=await pilotDecision(sample.raw,sample.context,actions,12000);
+    if(id===sample.expected)pass++;
+    lines.push((id===sample.expected?'✓ ':id===null?'? ':'✗ ')+sample.raw+' : '+(actions.find(a=>a.id===id)?.label||'aucune décision valide'));
+   }
+   output.textContent=lines.join('\n')+'\n'+pass+' / '+samples.length+' décisions attendues. Test sur le modèle local, sans solution de secours.';
+  }finally{output.dataset.running='0'}
+ }
  function mount(anchor){if(!native||!anchor?.parentElement)return;const b=document.createElement('button');b.type='button';b.textContent='Installer l’IA locale';const st=document.createElement('small');anchor.parentElement.append(b,st);const update=()=>{b.hidden=ready||nativeState==='loading'||nativeState==='busy';st.textContent=ready?'Ministral · hors connexion':b.hidden?'Préparation de Lilo…':'IA locale facultative'};ask('status').then(m=>{observeStatus(m);update()});b.onclick=async()=>{b.disabled=true;st.textContent='Choisis le fichier Ministral.gguf.';const m=await ask('import',{},300000);ready=m.status==='ready';chatCapable=null;update();if(!ready)st.textContent='Installation non terminée : sélectionne le fichier officiel de 2,15 Go.';b.disabled=false}}
- return {correct,mount,shortlist,pedagogicalIntent,chooseRemediation,chatAvailable,chat,dialogue,rememberDirect,chatHistory,chatSocial,chatSujet,cancelChat,resetChat};
+ return {correct,mount,shortlist,pedagogicalIntent,chooseRemediation,pilotDecision,runPilotDiagnostic,chatAvailable,chat,dialogue,rememberDirect,chatHistory,chatSocial,chatSujet,cancelChat,resetChat};
 })();
 /* Commandes musicales locales : aucun service externe, aucun stockage vocal. */
 const musicVoice=(()=>{
