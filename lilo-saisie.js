@@ -1,7 +1,7 @@
 /* Poser une question : la barre de saisie reste visible au-dessus du clavier, et la question reste affichée avec la réponse.
    Rien n'est enregistré : la question disparaît à la fermeture de la fenêtre. */
 const liloSaisie=(()=>{
- const CHAMPS='#lh-question,#voiceText,#ctText,.liloSaisie';let form=null,cale=null,plein=0,repli=0;
+ const CHAMPS='#lh-question,#voiceText,#ctText,.liloSaisie,.tessForm input';let form=null,cale=null,plein=0,repli=0;
  const hauteur=()=>globalThis.visualViewport?.height||innerHeight;
  // Clavier ouvert : la fenêtre a perdu au moins 150 pixels depuis la dernière fois où aucun champ n'était actif.
  const ouvert=()=>plein-hauteur()>150;
@@ -95,4 +95,65 @@ const liloClavier=(()=>{
  }
  function close(field){controls.get(field)?.close()}
  return {change,accentHint,mount,modes,close};
+})();
+
+
+/* Réponse scolaire : utiliser la fenêtre réellement visible au-dessus de
+   l'IME Android plutôt que laisser le WebView déplacer tout l'exercice. */
+const liloExerciseKeyboard=(()=>{
+ const root=()=>document.documentElement,scope='.focusedExercise,.focusedQuiz,.dictation';
+ let field=null,exercise=null,full=0,compact=false,timer=0,orientationTimer=0;
+ const viewport=()=>({height:globalThis.visualViewport?.height||innerHeight,top:globalThis.visualViewport?.offsetTop||0});
+ const eligible=a=>a?.matches?.('input,textarea')&&!a.closest('.tessTutor,.tessForm,.liloSaisieFlottante')&&!a.disabled&&!a.readOnly&&a.getAttribute('inputmode')!=='none'&&!/^(checkbox|radio|range|button|submit|file|hidden|color|date|time)$/i.test(a.type||'')&&a.closest(scope);
+ function style(){
+  if(document.getElementById('liloExerciseKeyboardCss'))return;
+  const e=document.createElement('style');e.id='liloExerciseKeyboardCss';e.textContent=`
+   .liloKeyboardActive body{padding-bottom:12px!important}
+   .liloKeyboardActive .liloKeyboardExercise{padding:8px!important;margin-top:0!important;min-height:0!important}
+   .liloKeyboardActive .liloKeyboardExercise .liloExerciseGrid{display:block!important;grid-template-columns:1fr!important}
+   .liloKeyboardActive .liloKeyboardExercise .liloExerciseSidebar,.liloKeyboardActive .liloKeyboardExercise .tessTutor,.liloKeyboardActive .liloKeyboardExercise .liloKeysBar,.liloKeyboardActive .liloKeyboardExercise .exerciseTop,.liloKeyboardActive .liloKeyboardExercise .quizTop,.liloKeyboardActive .liloKeyboardExercise progress,.liloKeyboardActive .liloKeyboardExercise .practiceHelp,.liloKeyboardActive .liloKeyboardExercise .difficultyNotice,.liloKeyboardActive .liloKeyboardExercise .exerciseExit,.liloKeyboardActive .liloKeyboardExercise .levelInfo{display:none!important}
+   .liloKeyboardActive .liloKeyboardExercise .exerciseInstruction,.liloKeyboardActive .liloKeyboardExercise .exerciseContext{padding:5px 10px!important;margin:0 0 5px!important}
+   .liloKeyboardActive .liloKeyboardExercise .exerciseInstruction strong,.liloKeyboardActive .liloKeyboardExercise .exerciseContext p{font-size:15px!important;line-height:1.25!important;margin:0!important}
+   .liloKeyboardActive .liloKeyboardExercise .questionCard,.liloKeyboardActive .liloKeyboardExercise [aria-label="Question de l’étape"]{padding:7px 12px!important;margin:0 0 6px!important}
+   .liloKeyboardActive .liloKeyboardExercise .questionHeading{margin:0 0 3px!important}
+   .liloKeyboardActive .liloKeyboardExercise .questionCard h2,.liloKeyboardActive .liloKeyboardExercise [aria-label="Question de l’étape"] h2{font-size:clamp(17px,2.4vw,23px)!important;line-height:1.25!important;margin:0!important}
+   .liloKeyboardActive .liloKeyboardExercise .questionHeading .listenQuestion{min-height:28px!important;padding:3px 8px!important;font-size:13px!important}
+   .liloKeyboardActive .liloKeyboardExercise .answerCard{padding:6px 10px!important;margin:0!important}
+   .liloKeyboardActive .liloKeyboardExercise .answerLabel{margin:0 0 3px!important;font-size:14px!important}
+   .liloKeyboardActive .liloKeyboardExercise input:not([type=checkbox]):not([type=radio]),.liloKeyboardActive .liloKeyboardExercise textarea{scroll-margin:10px;font-size:17px!important}
+   .liloKeyboardActive .liloKeyboardExercise input:not([type=checkbox]):not([type=radio]){padding:7px 10px!important;min-height:36px!important}
+   .liloKeyboardActive .liloKeyboardExercise textarea{min-height:60px!important;max-height:160px!important}
+  `;document.head.append(e)
+ }
+ function reset(){root().classList.remove('liloKeyboardActive');exercise?.classList.remove('liloKeyboardExercise');compact=false;field=exercise=null}
+ function place(){
+  if(!field?.isConnected||!eligible(field)||document.activeElement!==field){reset();return}
+  const v=viewport(),question=exercise.querySelector('.questionCard,[aria-label="Question de l’étape"],#penInstruction'),a=field.getBoundingClientRect(),q=question?.getBoundingClientRect();
+  // Si les deux zones tiennent, garder l'énoncé et la saisie ensemble.
+  const top=q&&a.bottom-q.top<=v.height-18?q.top:a.top;
+  if(top<v.top+6||a.bottom>v.top+v.height-8){
+   const delta=top-v.top-8;
+   if(Math.abs(delta)>2)window.scrollBy({top:delta,left:0,behavior:'instant'});
+  }
+ }
+ function update(){
+  const a=document.activeElement,zone=eligible(a),v=viewport();
+  if(!zone){reset();full=Math.max(v.height,innerHeight);return}
+  if(field!==a){reset();field=a;exercise=zone}
+  if(!full)full=Math.max(v.height,innerHeight);
+  const open=full-v.height>90||innerHeight-v.height>90;
+  if(open&&!compact){style();root().classList.add('liloKeyboardActive');exercise.classList.add('liloKeyboardExercise');compact=true;requestAnimationFrame(()=>requestAnimationFrame(place))}
+  else if(open){requestAnimationFrame(place)}
+  else if(compact){root().classList.remove('liloKeyboardActive');exercise.classList.remove('liloKeyboardExercise');compact=false}
+ }
+ function schedule(){clearTimeout(timer);timer=setTimeout(update,100)}
+ if(typeof document!=='undefined'&&typeof window!=='undefined'){
+  full=Math.max(viewport().height,innerHeight);
+  document.addEventListener('focusin',()=>{schedule()});
+  document.addEventListener('focusout',schedule);
+  globalThis.visualViewport?.addEventListener('resize',schedule);window.addEventListener('resize',schedule);
+  window.addEventListener('orientationchange',()=>{reset();full=0;clearTimeout(orientationTimer);orientationTimer=setTimeout(()=>{if(!eligible(document.activeElement))full=Math.max(viewport().height,innerHeight);schedule()},350)});
+  document.addEventListener('submit',e=>{const a=document.activeElement;if(eligible(a)&&e.target.contains(a)){a.blur();reset()}},true);
+ }
+ return {active:()=>compact};
 })();
