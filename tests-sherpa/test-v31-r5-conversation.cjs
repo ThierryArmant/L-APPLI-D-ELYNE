@@ -23,7 +23,7 @@ const knowledge={fiches:()=>[moon,addition],search:()=>[moon],besoin:()=>false};
  const o={scope:'synthetic',grade:'CM2',knowledge,natural:true,onProgress:(...x)=>progress.push(x),onText:x=>text.push(x)};
  const p=ctrl.run({...o,text:'Combien font 17 fois 12 ?'});
  const req=posts.at(-1);assert.equal(req.action,'chat');assert.equal(req.context.mode,'culture');assert.equal([...timers.values()][0].ms,90000);
- now=25000;ctrl.accept({id:req.id,type:'delta',text:'17 fois 12 font 204. '});assert.deepEqual(progress[0],['generation',25000]);assert.equal([...timers.values()][0].ms,30000);assert.equal(text.length,0,'le texte enfant doit être vérifié avant lecture');
+ now=25000;ctrl.accept({id:req.id,type:'delta',text:'17 fois 12 font 204. '});assert.deepEqual(progress[0],['generation',25000]);assert.equal([...timers.values()][0].ms,30000);assert.equal(text.length,1,'la première phrase complète vérifiée est disponible');
  ctrl.accept({id:req.id,type:'done',status:'ok'});const a=await p;assert.match(a.text,/204/);assert.equal(a.origin,'ministral');assert.equal(a.metrics.firstTokenMs,25000);
  const p2=ctrl.run({...o,text:'Combien font 17 × 12 ?'});const req2=posts.at(-1);ctrl.accept({id:req2.id,type:'delta',text:'204'});ctrl.accept({id:req2.id,type:'done',status:'ok'});assert.match((await p2).text,/204/);
  const p3=ctrl.run({...o,text:'Combien font 18 fois 12 ?'});const req3=posts.at(-1);ctrl.accept({id:req3.id,type:'error',status:'unavailable'});const b=await p3;assert.equal(b.origin,'fallback');assert.match(b.text,/216/);
