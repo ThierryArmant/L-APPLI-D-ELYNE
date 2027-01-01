@@ -107,7 +107,9 @@ Java_com_k2fsa_sherpa_onnx_LiloResident_nativeGenerate(JNIEnv *env, jobject, jlo
         int maxout = std::clamp(static_cast<int>(requested), 1, 260);
         if (nt <= 0) return 5;
         maxout = std::min(maxout, static_cast<int>(llama_n_ctx(r->ctx)) - nt - 8);
-        if (maxout < 32) return 5;
+        // Les choix structurés demandent volontairement 8 ou 12 tokens.
+        // L'ancien minimum fixe de 32 rejetait toutes ces demandes avant le calcul.
+        if (maxout < std::min(std::clamp(static_cast<int>(requested), 1, 260), 32)) return 5;
         tokens.resize(nt);
         if (cancelled.load()) return 1;
         // Exact token-prefix reuse only; invalidate on a failed/aborted decode.
@@ -115,6 +117,8 @@ Java_com_k2fsa_sherpa_onnx_LiloResident_nativeGenerate(JNIEnv *env, jobject, jlo
         while (prefix < r->cached.size() && prefix + 1 < tokens.size() && r->cached[prefix] == tokens[prefix]) ++prefix;
         if (!prefix || !llama_memory_seq_rm(llama_get_memory(r->ctx), 0, prefix, -1)) { clear(); prefix = 0; }
         r->cached.resize(prefix);
+        const auto prefill_start = std::chrono::steady_clock::now();
+        __android_log_print(ANDROID_LOG_INFO, "StitchAI", "resident prefill tokens=%d reused=%zu maxout=%d", nt, prefix, maxout);
         for (size_t i = prefix; i < tokens.size();) {
             if (cancelled.load()) { clear(); return 1; }
             int count = std::min<size_t>(128, tokens.size() - i);
@@ -122,6 +126,8 @@ Java_com_k2fsa_sherpa_onnx_LiloResident_nativeGenerate(JNIEnv *env, jobject, jlo
             r->cached.insert(r->cached.end(), tokens.begin() + i, tokens.begin() + i + count);
             i += count;
         }
+        const auto prefill_ms = std::chrono::duration_cast<std::chrono::milliseconds>(std::chrono::steady_clock::now()-prefill_start).count();
+        __android_log_print(ANDROID_LOG_INFO, "StitchAI", "resident prefill_done ms=%lld", static_cast<long long>(prefill_ms));
         jclass cls = env->GetObjectClass(callback);
         jmethodID method = env->GetMethodID(cls, "onBytes", "([B)V");
         env->DeleteLocalRef(cls);
