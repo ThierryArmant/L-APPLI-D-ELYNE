@@ -252,6 +252,10 @@ const tessTutor=(()=>{
 
   function command(text){
    if(state!==st)return;
+   // Dans un exercice de maths/français, un homophone isolé n'est une demande
+   // d'aide que si le mot ne peut pas être la réponse attendue.
+   const aliasHelp=!isDone()&&/^(?:mathematiques|francais)$/.test(norm(st.subject))&&/^(?:(?:lilo|lilou) )?(?:edmond|edmon|ed moi|edemois|edemoiss|edemoi|edemoi s)$/.test(norm(text))&&st.safe('Edmond')&&st.safe(text);
+   if(aliasHelp){text='aide-moi';st.voiceInfo.textContent='J’ai compris : « aide-moi »';}
    const support=typeof liloConversation!=='undefined'?liloConversation.supportReply(text,typeof stitchKnowledge!=='undefined'?stitchKnowledge:null,grade):null;if(support){st.auto=false;clearTimeout(st.followTimer);st.micro.cancel();if(typeof stitchAI!=='undefined')stitchAI?.resetChat();say(support,true);return}
    const exerciseAction=typeof tessWake!=='undefined'&&tessWake.exerciseControl(text);
    if(exerciseAction==='home'||exerciseAction==='exit'){st.auto=false;clearTimeout(st.followTimer);st.micro.cancel();stopSpeech();if(typeof stitchAI!=='undefined')stitchAI?.resetChat();document.dispatchEvent(new Event('stitchDialogueIdle'));if(onExit)onExit(exerciseAction);else status.textContent='Exercice arrêté. Tu peux revenir aux matières.';return}
@@ -262,13 +266,13 @@ const tessTutor=(()=>{
    const clean=norm(text).replace(/^(?:lilo|lilou|stitch|tess)\b\s*/,'');
    if(!isDone()&&/\b(?:enonce|consigne|question)\b/.test(clean)&&/\b(?:comprends|compris|comprendre|explique|reformule|veut dire|signifie|aide)\b/.test(clean)){understandStatement(text);return}
    if(st.confirmHelp){st.confirmHelp=false;if(/^(?:oui|ouais|ok|d accord)$/.test(clean)){text='aide moi'}else if(/^non$/.test(clean)){say('D’accord. Reprenons la question.',true);return}}
-   if(/^(?:edmond|edmon|ed moi|edemois|edemoiss|edemoi|edemoi s)$/.test(clean)){st.confirmHelp=true;say('Tu veux que je t’aide ?',true);return}
+   if(/^(?:edmond|edmon|ed moi|edemois|edemoiss|edemoi|edemoi s)$/.test(clean)&&st.safe(text)&&st.safe('Edmond')){st.confirmHelp=true;say('Tu veux que je t’aide ?',true);return}
    if(isDone()&&/^(?:suivant|question suivante|prochaine question|continue|on continue|continuer|oui|vas y)$/.test(clean)){onNext?.();return}
    if(!isDone()&&st.reflection){const type=intent(text);
     if(st.reflectionStep!==null&&continueReflection(text,type))return;
     if(['hint','method','refuse'].includes(type)&&startReflection(type==='refuse'?'On va chercher ensemble.':''))return;
    }
-   if(!isDone()&&typeof oralAnswer==='function'){const was=st.engaged;st.engaged=true;if(oralAnswer(text))return;st.engaged=was}
+   if(!aliasHelp&&!isDone()&&typeof oralAnswer==='function'){const was=st.engaged;st.engaged=true;if(oralAnswer(text))return;st.engaged=was}
    if(!document.dispatchEvent(new CustomEvent('tessGlobalCommand',{detail:text,cancelable:true}))){st.auto=false;clearTimeout(st.followTimer);return}
    st.engaged=true;refreshDaily();const dailyIntent=typeof tessDay!=='undefined'?tessDay.intent(text):null;if(dailyIntent?.type==='why'){say(tessDay.why);return}if(dailyIntent?.type==='homework'||dailyIntent?.type==='done'){const info=daily();say((info?tessDay.summary(info):'Consulte ton agenda.')+' Nous pouvons terminer cette question, puis regarder ton agenda.');return}if(dailyIntent?.type==='reading'||dailyIntent?.type==='mood'){say('On pourra choisir une lecture ou une musique dans l’espace Lilo après cet exercice.');return}const type=intent(text);
    if(isDone()){const side=sideQuestion(text,grade);if(side){say(side.text+' Dis « question suivante » quand tu es prête.',true);return}say('Tu peux dire « question suivante » ou me poser une question.',true);return}
