@@ -20,7 +20,15 @@ assert.match(s.answer('je suis dyscalculique','CM2',1).text,/jetons/);
 assert.match(s.answer('interroge-moi sur les heures minutes secondes','CM2',1).text,/Combien de minutes/);
 const hint=s.answer('je ne comprends pas','CM2',1).text;assert.ok(!/\b60\b/.test(hint));
 assert.match(s.answer('60','CM2',1).text,/Bravo/);
-const native={postMessage(json){const m=JSON.parse(json);queueMicrotask(()=>native.onmessage({data:JSON.stringify({id:m.id,status:m.action==='status'?'ready':'ok',choice:2})}));if(m.action==='choose'){assert.equal(m.mode,'pedagogy');assert.equal(m.choices.length,5)}}};
+const native={postMessage(json){
+ const m=JSON.parse(json),event=x=>native.onmessage({data:JSON.stringify({id:m.id,...x})});
+ if(m.action==='status')queueMicrotask(()=>event({status:'ready',capabilities:['chat'],modelInstalled:true}));
+ else if(m.action==='chat'){
+  assert.equal(m.context.mode,'pilot');assert.equal(m.context.exercise,'CM2 fractions');assert.equal(m.text,'je bloque');
+  assert.equal(m.sources[0].recit.split('\n').length,5);
+  queueMicrotask(()=>{event({type:'delta',text:'3'});event({type:'done',status:'ok'})});
+ }else assert.fail('L’ancien moteur choose ne doit plus être sollicité');
+}};
 const ai=vm.createContext({StitchAI:native,setTimeout,clearTimeout,Date,JSON});
 vm.runInContext(read('music-voice.js')+'\nglobalThis.ai=stitchAI;',ai);
 (async()=>{const options=r.options('fractions','Mathématiques','je bloque',1);assert.equal(await ai.ai.chooseRemediation('je bloque','CM2 fractions',options),options[2].text);console.log('V11 : remédiations, aides ciblées, continuité, profil, quiz sans divulgation et choix Ministral : OK')})().catch(e=>{console.error(e);process.exitCode=1});
