@@ -1,0 +1,72 @@
+name: V31 R6 - Ministral Dot Product et voix fluide
+on:
+  push:
+    branches: [gpt-v31-r6-ministral]
+    paths:
+      - '.github/workflows/v31-r6-ministral.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: v31-r6-ministral
+  cancel-in-progress: false
+jobs:
+  preflight:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Contrôler les nouvelles fonctions et la conservation des données
+        run: |
+          set -euo pipefail
+          for script in music-voice.js tess-tutor.js lilo-saisie.js lilo-math-catalog.js fluence.js dictation.js; do
+            node --check "$script"
+          done
+          bash -n tests-sherpa/build-android36.sh
+          node tests-sherpa/test-pilot-decision.cjs "$PWD"
+          node tests-sherpa/test-remediation.cjs "$PWD"
+          node tests-sherpa/test-lilo-guided.cjs "$PWD"
+          node tests-sherpa/test-lilo-math-catalog.cjs "$PWD"
+          node tests-sherpa/test-lilo-conversation.cjs "$PWD"
+          node tests-sherpa/test-v31-r5-conversation.cjs "$PWD"
+          node tests-sherpa/test-v31-r6-voice.cjs "$PWD"
+          node tests-sherpa/test-native-update.cjs "$PWD"
+          python3 tests-sherpa/test-rotation-manifest.py
+  android:
+    needs: preflight
+    runs-on: ubuntu-24.04
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: android-actions/setup-android@v3
+        with:
+          packages: 'platform-tools'
+          log-accepted-android-sdk-licenses: 'false'
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.11.1'
+      - name: Installer SDK et compiler le moteur CPU résident
+        run: |
+          sdkmanager "platforms;android-36" "build-tools;35.0.0" "ndk;27.2.12479018"
+          cmake --version
+          ninja --version
+          bash tests-sherpa/build-android36.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Elyne-V31-R6
+          path: out/*
+          if-no-files-found: error
+          retention-days: 7
