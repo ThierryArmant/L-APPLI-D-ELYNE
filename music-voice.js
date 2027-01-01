@@ -6,7 +6,7 @@ const stitchAI=(()=>{
  function observeStatus(m){nativeState=m.status;if(typeof m.modelInstalled==='boolean')modelInstalled=m.modelInstalled;if(m.status==='missing')modelInstalled=false;nativeReason=m.reason||'';ready=m.status==='ready'&&(m.chat===true||m.residentChat===true||Array.isArray(m.capabilities)&&m.capabilities.includes('chat'));if(m.status==='timeout'||m.status==='error'){chatCapable=null;return false}if(m.status==='loading'||m.status==='busy'){chatCapable=true;return false}chatCapable=m.chat===true||m.residentChat===true||Array.isArray(m.capabilities)&&m.capabilities.includes('chat');return ready}
  async function chatAvailable({valid=()=>true,onWait=()=>{}}={}){
   if(!native||!chatController||working)return false;
-  const until=Date.now()+20000;
+  const until=Date.now()+45000;
   do{
    if(!valid())return false;
    try{observeStatus(await ask('status',{},1500))}catch{return false}
@@ -24,14 +24,13 @@ const stitchAI=(()=>{
  let checking=null,lastCheck=0;
  async function dialogue(o){
   if(!chatController)return {status:'fallback',text:''};
-  if(native&&!ready&&!checking&&Date.now()-lastCheck>5000){
-   lastCheck=Date.now();checking=chatAvailable({valid:o.valid||(()=>true)}).catch(()=>false).finally(()=>{checking=null});
+  const social=liloConversation.social(o.text);
+  // Vérifier le moteur à chaque vraie question, y compris si un tour précédent
+  // vient d'être annulé. Ne jamais confondre « chargé » et « disponible ».
+  if(native&&!checking&&(!social||!ready&&Date.now()-lastCheck>5000)){
+   lastCheck=Date.now();checking=chatAvailable({valid:o.valid||(()=>true),onWait:()=>o.onProgress?.('loading')}).catch(()=>false).finally(()=>{checking=null});
   }
-  // Salutations immédiates. Pour une vraie question, laisser une chance au modèle
-  // déjà chargé ou en préparation plutôt que de répondre trop vite « je ne sais pas ».
-  if(checking&&!ready&&!liloConversation.social(o.text)){
-   let timer;await Promise.race([checking,new Promise(r=>{timer=setTimeout(r,10000)})]);clearTimeout(timer);
-  }
+  if(checking&&!social)await checking;
   if(o.valid&&!o.valid())return {status:'cancelled',text:''};
   return chatController.run({...o,natural:true,localOnly:!(native&&ready&&chatCapable===true&&!working)});
  }
@@ -51,7 +50,7 @@ const stitchAI=(()=>{
  async function pedagogicalIntent(raw,context){if(!native||privateRequest(raw)||working||chatCapable||chatController?.busy())return null;working=true;try{if(!ready){observeStatus(await ask('status'))}if(!ready||chatCapable)return null;const choices=['relis la question','un indice','explique la methode pas a pas'];const msg=await ask('choose',{text:('Exercice : '+context+' ; demande : '+raw).slice(0,200),choices},48000);return msg.status==='ok'?choices[msg.choice]||null:null}catch{return null}finally{working=false}}
  // L'IA choisit une action autorisée. La transcription originale est indépendante
  // de l'énoncé et n'est jamais réécrite en réponse scolaire.
- async function pilotDecision(raw,context,options,deadline=6500){
+ async function pilotDecision(raw,context,options,deadline=30000){
   if(!native||privateRequest(raw)||working||chatController?.busy()||!Array.isArray(options)||!options.length)return null;
   const list=options.slice(0,8).filter(o=>o&&typeof o.id==='string'&&typeof o.label==='string');
   if(!list.length)return null;
@@ -61,7 +60,7 @@ const stitchAI=(()=>{
    if(!ready)observeStatus(await ask('status',{},Math.min(1500,deadline)));
    if(!ready||chatCapable!==true)return null;
    const recit=list.map((o,i)=>(i+1)+') '+String(o.label).slice(0,160)+(o.description?' — '+String(o.description).slice(0,75):'')).join('\n');
-   const msg=await ask('chat',{text:String(raw).slice(0,250),sources:[{title:'Actions autorisées',recit}],context:{mode:'pilot',grade:String(c.grade||'').slice(0,30),subject:String(c.subject||'').slice(0,60),exercise:String(c.exercise||'').slice(0,800),last:String(c.last||'').slice(0,300),step:String(c.step||'').slice(0,150)},history:[],maxTokens:8},Math.max(1000,deadline));
+   const msg=await ask('chat',{text:String(raw).slice(0,250),sources:[{title:'Actions autorisées',recit}],context:{mode:'pilot',grade:String(c.grade||'').slice(0,30),subject:String(c.subject||'').slice(0,60),exercise:String(c.exercise||'').slice(0,800),last:String(c.last||'').slice(0,300),step:String(c.step||'').slice(0,150)},history:[],maxTokens:8},Math.max(30000,deadline));
    const n=/^\s*([1-8])\s*[.)]?\s*$/.exec(msg.text||'');
    return msg.status==='ok'&&n?list[Number(n[1])-1]?.id||null:null;
   }catch{return null}finally{working=false}
