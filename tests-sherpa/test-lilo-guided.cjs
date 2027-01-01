@@ -29,3 +29,21 @@ assert.ok(read('index.html').includes('tessTutor.armGuide()'));
 assert.ok(read('college.html').includes('tessTutor.armGuide()'));
 assert.ok(read('index.html').includes('tableQuiz(i,true)'));
 console.log('V15 : demandes naturelles, clarification, question interdisciplinaire, épellation, aide mal transcrite et poursuite orale : OK');
+
+vm.runInContext(read('lilo-math-catalog.js')+'\nglobalThis.M=liloMathCatalog;',ctx);
+const M=ctx.M,mission=M.missions[2],q=mission.steps[1],steps=M.coachPlans[2][1];
+for(const [i,m] of M.missions.entries())for(const [j,question] of m.steps.entries()){
+ const answer=Array.isArray(question[1])?question[1][question[2]]:String(question[1]);
+ assert.ok(M.coachPlans[i][j].length);
+ for(const step of M.coachPlans[i][j])for(const field of ['question','clue','explanation','returnTo'])if(step[field])assert.ok(T.guard(answer)(step[field]),'Aide non divulguante '+i+'/'+j+'/'+field);
+}
+let attempts=[];
+T.mount({host:{insertAdjacentElement(){}},topic:'Problèmes',subject:'Mathématiques',question:()=>mission.story+' '+q[0],markHelp(){},isDone:()=>false,safe:T.guard('7'),coachSteps:steps,oralAnswer(raw){attempts.push(raw);return true}});
+T.startVoice('je ne comprends pas');assert.match(spoken.at(-1),/un élève dans chaque équipe/);
+T.startVoice('je comprends toujours pas');assert.match(spoken.at(-1),/un, deux, trois, quatre/);
+T.startVoice('quatre élèves');assert.match(spoken.at(-1),/deux tours/);
+T.startVoice('huit');assert.match(spoken.at(-1),/jusqu’à 28/);
+assert.deepEqual(attempts,[]);
+T.startVoice('sept');assert.deepEqual(attempts,['sept']);
+T.unmount();
+console.log('Tutorat progressif : six missions, incompréhension répétée, réponses intermédiaires non notées : OK');
