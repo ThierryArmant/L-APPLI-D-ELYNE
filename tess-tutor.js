@@ -160,10 +160,18 @@ const tessTutor=(()=>{
  function armGuide(){pendingGuide=true}
  function isGuided(){return !!state?.guided}
  function canListen(st){return !st.isDone()||st.guided&&typeof st.onNext==='function'}
+ const calculationRequest=raw=>{const q=norm(raw);return /\d\s*[×x*+−–÷/-]\s*\d/.test(String(raw))||/^(?:(?:lilo|lilou) )?(?:combien (?:font|fait)|calcule|multiplie|divise|additionne|soustrais)\b/.test(q)&&/\b(?:fois|plus|moins|par|multiplie|divise|additionne|soustrais)\b/.test(q)};
  function sideQuestion(raw,grade){
   const q=norm(raw).replace(/^(?:lilo|lilou|stitch|tess)\b\s*/,'');
   if(!/^(?:c est quoi|qu est ce|que signifie|que veut dire|explique|pourquoi|comment|qui est|combien)\b/.test(q)||typeof stitchKnowledge==='undefined')return null;
+  if(calculationRequest(raw))return null;
   const c=stitchKnowledge.find(q,grade);
+  // Une correspondance approximative sans mot de sujet commun n'est pas
+  // une preuve de pertinence (ex. calcul -> Charente-Maritime).
+  const ignored=new Set('pourquoi comment combien explique signifie veut dire quoi est une un des les le la du de et dans par avec font fait moi quel quelle sont qui'.split(' '));
+  const terms=q.split(' ').filter(w=>w.length>=3&&!ignored.has(w)&&!/^\d+$/.test(w));
+  const title=norm((c?.title||'')+' '+(c?.alias||'')).split(' ');
+  if(!terms.some(w=>title.some(t=>t===w||w.length>=5&&t.length>=5&&t.replace(/s$/,'')===w.replace(/s$/,''))))return null;
   return c?.rule?{text:c.rule,subject:c.s,title:c.title,card:c}:null;
  }
  const notify=()=>document.dispatchEvent(new Event("tessTutorState"));
@@ -370,6 +378,11 @@ const tessTutor=(()=>{
    if(!isDone()&&typeof stitchRemediation!=='undefined'&&stitchRemediation.isSupportRequest(text)){markHelp();say(stitchRemediation.response(st.topic,st.subject,text,st.hint++,{practice:false}));return}
    if(!isDone()&&['hint','method','refuse'].includes(helpIntent)){coachHelp(text);return}
    if(!isDone()&&coachReply(text))return;
+   if(calculationRequest(text)){
+    if(!isDone()&&norm(st.subject)==='mathematiques'){markHelp();say('On va raisonner ensemble. '+remediationHint(st,st.hint++,text));}
+    else say('C’est un calcul. Tu peux me le demander dans l’espace Lilo après cet exercice.',true);
+    return;
+   }
    if(!aliasHelp&&!isDone()&&typeof oralAnswer==='function'){const was=st.engaged;st.engaged=true;if(oralAnswer(text))return;st.engaged=was}
    if(!document.dispatchEvent(new CustomEvent('tessGlobalCommand',{detail:text,cancelable:true}))){st.auto=false;clearTimeout(st.followTimer);return}
    st.engaged=true;refreshDaily();const dailyIntent=typeof tessDay!=='undefined'?tessDay.intent(text):null;if(dailyIntent?.type==='why'){say(tessDay.why);return}if(dailyIntent?.type==='homework'||dailyIntent?.type==='done'){const info=daily();say((info?tessDay.summary(info):'Consulte ton agenda.')+' Nous pouvons terminer cette question, puis regarder ton agenda.');return}if(dailyIntent?.type==='reading'||dailyIntent?.type==='mood'){say('On pourra choisir une lecture ou une musique dans l’espace Lilo après cet exercice.');return}const type=intent(text);
