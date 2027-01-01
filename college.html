@@ -251,7 +251,7 @@ function question(t,l){const improved=c4Question(t,l,session.results.length);if(
 function next(){
  stopVoice();let s=session;if(s.results.length>=s.count){end();return}
  if(tessTutor.isGuided())tessTutor.armGuide();
- let t=s.t,r=stat(t);let former=s.level;s.level=s.manual??s.initial;s.delta=s.level-former;s.shift=s.delta<0?'↘ On reprend plus doucement':s.delta>0?'↗ Bravo, tu progresses !':s.forceEase?'↻ On reprend la méthode':levelNames[s.level];s.forceEase=false;
+ let t=s.t,r=stat(t);let former=s.level;s.level=s.manual??s.adaptedLevel??s.initial;s.delta=s.level-former;s.shift=s.delta<0?'↘ On reprend plus doucement':s.delta>0?'↗ Bravo, tu progresses !':s.forceEase?'↻ On reprend la méthode':levelNames[s.level];s.forceEase=false;
  let q=question(t,s.level);if(t.kind){for(let i=0;i<60&&s.prompts.has(q.p);i++)q=question(t,s.level);s.used.add(q.p)}s.prompts.add(q.p);s.q=q;s.tries=0;s.help=false;s.done=false;drawQuiz()
 }
 const difficultyNames=['Je découvre','Je m’entraîne','Je relève un défi'],difficultyWords=['Facile','Intermédiaire','Difficile'];
@@ -296,7 +296,7 @@ function collegeWorked(q){const steps=[q.h,...String(q.e||'').split(/(?<=\.)\s+|
 function finish(ok){let s=session;if(s.done)return;s.done=true;liloClavier.close(document.getElementById('ans'));let solo=ok&&!s.help&&!s.tries,r=stat(s.t);let result={p:s.q.p,x:s.q.x,e:s.q.e,ok,solo,level:s.level,at:new Date().toISOString()};s.results.push(result);r.attempts++;r.correct+=Number(ok);r.solo+=Number(solo);r.history.push(result);r.history=r.history.slice(-30);stitchKnowledge.progress.record(profileNumber,grade+'e',s.t.s,s.t.title,ok,solo);
  if(s.manual===null){
   if(s.t.kind==='fraction'&&s.level===0&&solo&&s.q.foundationStep!=null){r.fractionBasics??=[];if(!r.fractionBasics.includes(s.q.foundationStep))r.fractionBasics.push(s.q.foundationStep)}
-  if(s.results.length===5){const eligible=s.t.kind!=='fraction'||s.level!==0||r.fractionBasics?.length===5;const decision=liloSeries.decide(s.results,s.level,2,eligible);r.level=decision.next;r.evidence=[];r.evidenceLevel=r.level}
+  if(!solo&&s.level>0){s.adaptedLevel=s.level-1;r.level=s.adaptedLevel;r.evidence=[];r.evidenceLevel=r.level;}else if(s.results.length===5&&s.adaptedLevel==null){const eligible=s.t.kind!=='fraction'||s.level!==0||r.fractionBasics?.length===5;const decision=liloSeries.decide(s.results,s.level,2,eligible);r.level=decision.next;r.evidence=[];r.evidenceLevel=r.level}
  }else if(s.manual===r.level){
   if(r.evidenceLevel!==s.level){r.evidence=[];r.evidenceLevel=s.level}
   r.evidence=[...(r.evidence||[]),{p:s.q.p,solo}].slice(-5);if(s.t.kind==='fraction'&&s.level===0&&solo&&s.q.foundationStep!=null){r.fractionBasics??=[];if(!r.fractionBasics.includes(s.q.foundationStep))r.fractionBasics.push(s.q.foundationStep)}
