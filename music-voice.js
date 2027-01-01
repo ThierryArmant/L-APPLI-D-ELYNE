@@ -24,10 +24,10 @@ const stitchAI=(()=>{
  let checking=false,lastCheck=0;
  function dialogue(o){
   if(!chatController)return Promise.resolve({status:'fallback',text:''});
-  if(native&&!ready&&!checking&&Date.now()-lastCheck>5000&&!liloConversation.social(o.text)){
+  if(native&&!ready&&!checking&&Date.now()-lastCheck>5000){
    checking=true;lastCheck=Date.now();chatAvailable().catch(()=>false).finally(()=>{checking=false});
   }
-  return chatController.run({...o,localOnly:!(native&&ready&&chatCapable===true)});
+  return chatController.run({...o,natural:true,localOnly:!(native&&ready&&chatCapable===true)});
  }
  function rememberDirect(o){chatController?.rememberDirect(o)}
  function chatSocial(scope,text){return !!chatController?.socialContinuation(scope,text)}
