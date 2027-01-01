@@ -167,7 +167,7 @@ p.write_text(s)
 # Le code HTML conserve ses ressources et contrôles locaux.
 # Interdiction réseau au niveau du manifeste et de la WebView.
 p=Path('app/build.gradle');s=p.read_text().replace('fr.carnet.test.sherpa','fr.carnet.elyne')
-s=s.replace('versionCode 20261209','versionCode 20261254').replace('versionName "2.0.4"','versionName "2.1.4-natif31-famille"')
+s=s.replace('versionCode 20261209','versionCode 20261255').replace('versionName "2.0.4"','versionName "2.1.5-natif31-famille"')
 s=s.replace('dependencies {',"dependencies {\n    implementation 'androidx.webkit:webkit:1.12.1'")
 s=s.replace('android {', "android {\n    packagingOptions { jniLibs { useLegacyPackaging = true } }\n",1)
 p.write_text(s)
@@ -298,7 +298,7 @@ grep -q 'android.permission.MODIFY_AUDIO_SETTINGS' "$ROOT/out/permissions.txt"
 grep -q "targetSdkVersion:'36'" "$ROOT/out/manifest.txt"
 grep -Fq "application-label:'Lilo - Mon carnet'" "$ROOT/out/manifest.txt"
 grep -Fq "name='fr.carnet.elyne'" "$ROOT/out/manifest.txt"
-grep -Fq "versionCode='20261254'" "$ROOT/out/manifest.txt"
+grep -Fq "versionCode='20261255'" "$ROOT/out/manifest.txt"
 "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --verbose "$APK"
 cd "$ROOT/out"
 sha256sum Mon-Carnet-Elyne-Natif.apk > SHA256.txt
