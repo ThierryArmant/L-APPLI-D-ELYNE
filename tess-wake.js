@@ -18,6 +18,7 @@ const tessWake=(()=>{
   const tail=rest.slice(hit[0].length).replace(/^[\s\p{P}]+|[\s\p{P}]+$/gu,'').trim();
   if(!tail)return strong||greet?'':null;
   const t=normalizeTail(tail);
+  if(/^(?:edmond|edmon|ed moi|edemois|edemoiss|edemoi|edemoi s)$/.test(t))return 'aide-moi';
   // Une demande explicite, pas une phrase qui parle de Lilo à la troisième personne.
   const addressed=/^(?:joue|mets|met|lance|ouvre|aide|explique|m expliquer|reste|fais|faire|donne|interroge|questionne|apprends|relis|lis|raconte|parle moi|baisse|baisser|diminue|diminuer|monte|monter|augmente|augmenter|moins fort|plus fort|arrete|arreter|stop|stoppe|pause|coupe|reprends|continue|suivant|precedent|peux tu|tu peux|tu sais|pourrais tu|est ce que|c est quoi|c est qui|qu est ce|que veut dire|que signifie|qui est|qui etait|qui a|pourquoi|comment|quel|quelle|quels|quelles|combien|ou est|ou sont|quand|retour|quitte|quitter|reviens|revenir|accueil|montre|affiche|je t aime|je t adore|tu m aimes|j ai joue|j ai passe|je veux|je voudrais|j aimerais|je ne veux|je ne comprends|j ai pas compris|je n ai pas compris|j ai une question|je suis|j ai fini|je sais pas|je ne sais pas|j en ai marre|on arrete|on reprend|on continue|on passe|on peut|autre chose|ca suffit|bonne nuit|dodo)\b/.test(t);
   return addressed||control(tail)||dialogueControl(tail)?tail:null;
