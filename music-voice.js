@@ -20,7 +20,7 @@ const stitchAI=(()=>{
  const privateRequest=raw=>typeof liloConversation!=='undefined'&&liloConversation.needsSupport(raw);
  function chat(o){return chatController&&ready&&chatCapable===true?chatController.run(o):Promise.resolve({status:'fallback',text:''})}
  // V31 : la conversation ne dépend plus du démarrage du modèle. En arrière-plan,
- // on actualise son état ; les échanges sociaux ne sont jamais envoyés au moteur.
+ // on actualise son état ; les salutations sûres ont toujours un repli immédiat.
  let checking=false,lastCheck=0;
  function dialogue(o){
   if(!chatController)return Promise.resolve({status:'fallback',text:''});
@@ -36,17 +36,18 @@ const stitchAI=(()=>{
  function cancelChat(){chatController?.cancel()}
  function resetChat(){chatController?.reset()}
  const pending=new Map();
- if(native)native.onmessage=e=>{try{const m=JSON.parse(e.data);if(chatController?.accept(m))return;const p=pending.get(m.id);if(!p)return;pending.delete(m.id);clearTimeout(p.timer);p.resolve(m)}catch{}};
- const ask=(action,extra={},timeout=15000)=>new Promise(resolve=>{const id=Date.now().toString(36)+'-'+(++serial);let timer=setTimeout(()=>{pending.delete(id);if(action==='choose')try{native.postMessage(JSON.stringify({id,action:'cancel'}))}catch{}resolve({status:'timeout'})},timeout);pending.set(id,{resolve,timer});try{native.postMessage(JSON.stringify({id,action,...extra}))}catch{clearTimeout(timer);pending.delete(id);resolve({status:'error'})}});
+ if(native)native.onmessage=e=>{try{const m=JSON.parse(e.data);if(chatController?.accept(m))return;const p=pending.get(m.id);if(!p)return;if(p.stream){if(m.type==='start')return;if(m.type==='delta'){p.buffer+=String(m.text||'').slice(0,100);return}m.status=m.type==='done'&&m.status==='ok'?'ok':'error';m.text=p.buffer}pending.delete(m.id);clearTimeout(p.timer);p.resolve(m)}catch{}};
+ const ask=(action,extra={},timeout=15000)=>new Promise(resolve=>{const id=Date.now().toString(36)+'-'+(++serial);let timer=setTimeout(()=>{pending.delete(id);if(action==='choose'||action==='chat')try{native.postMessage(JSON.stringify({id,action:'cancel'}))}catch{}resolve({status:'timeout'})},timeout);pending.set(id,{resolve,timer,stream:action==='chat',buffer:''});try{native.postMessage(JSON.stringify({id,action,...extra}))}catch{clearTimeout(timer);pending.delete(id);resolve({status:'error'})}});
  const normalize=v=>String(v||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
  function distance(a,b){let row=Array.from({length:b.length+1},(_,i)=>i);for(let i=1;i<=a.length;i++){let next=[i];for(let j=1;j<=b.length;j++)next[j]=Math.min(next[j-1]+1,row[j]+1,row[j-1]+(a[i-1]===b[j-1]?0:1));row=next}return row[b.length]}
  function shortlist(raw,choices,known){const q=normalize(raw);if(!q||q.length>200)return [];const ranked=[...new Set(choices.filter(x=>typeof x==='string'&&x.length<=100&&!/\b(?:dodo|bonne nuit|verrou|efface|supprime|reset|code|parent|micro)\b/i.test(x)))].map(x=>{const n=normalize(x);return {x,score:distance(q,n)/Math.max(q.length,n.length,1)}}).filter(x=>x.score<=.72).sort((a,b)=>a.score-b.score);const result=[];for(const item of ranked){if(known(item.x))result.push(item.x);if(result.length>=12)break}return result}
  async function correct(raw,choices,known){if(!native||privateRequest(raw)||working||chatCapable||chatController?.busy())return null;working=true;try{if(!ready){observeStatus(await ask('status'))}if(!ready||chatCapable)return null;const shortlistChoices=shortlist(raw,choices,known);if(!shortlistChoices.length)return null;const m=await ask('choose',{text:String(raw).slice(0,200),choices:shortlistChoices,budgetMs:3500},4000);const result=m.status==='ok'?shortlistChoices[m.choice]:null;return result&&known(result)?result:null}finally{working=false}}
  async function pedagogicalIntent(raw,context){if(!native||privateRequest(raw)||working||chatCapable||chatController?.busy())return null;working=true;try{if(!ready){observeStatus(await ask('status'))}if(!ready||chatCapable)return null;const choices=['relis la question','un indice','explique la methode pas a pas'];const msg=await ask('choose',{text:('Exercice : '+context+' ; demande : '+raw).slice(0,200),choices},48000);return msg.status==='ok'?choices[msg.choice]||null:null}catch{return null}finally{working=false}}
  async function chooseRemediation(raw,context,options,deadline=4800){
-  if(!native||privateRequest(raw)||working||chatCapable||chatController?.busy()||!Array.isArray(options)||!options.length)return null;working=true;
-  try{if(!ready){observeStatus(await ask('status',{},Math.min(800,deadline)))}if(!ready||chatCapable)return null;
+  if(!native||privateRequest(raw)||working||chatController?.busy()||!Array.isArray(options)||!options.length)return null;working=true;
+  try{if(!ready){observeStatus(await ask('status',{},Math.min(800,deadline)))}if(!ready)return null;
    const choices=options.slice(0,8).map(x=>String(x.label).slice(0,100));
+   if(chatCapable===true){const recit=choices.map((x,i)=>(i+1)+') '+x).join('\n');const msg=await ask('chat',{text:('Exercice : '+context+' ; difficulté : '+raw).slice(0,400),sources:[{title:'Aides possibles',recit}],context:{mode:'remediation'},history:[],maxTokens:8},Math.max(1000,deadline));const n=/^\s*([1-8])\s*[.)]?\s*$/.exec(msg.text||'');return msg.status==='ok'&&n?options[Number(n[1])-1]?.text||null:null;}
    const msg=await ask('choose',{mode:'pedagogy',text:('Niveau et notion : '+context+' ; difficulté exprimée : '+raw).slice(0,200),choices,budgetMs:Math.max(1000,Math.min(4500,deadline-200))},Math.max(1000,deadline));
    return msg.status==='ok'&&Number.isInteger(msg.choice)&&msg.choice>=0&&msg.choice<choices.length?options[msg.choice].text:null;
   }catch{return null}finally{working=false}
