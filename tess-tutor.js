@@ -249,7 +249,7 @@ const tessTutor=(()=>{
      const alternatives=[{label:'Commencer par une question simple',text:'On va le faire ensemble. '+step.question},{label:'Montrer un exemple avant de poser la question',text:step.clue+' '+step.question}].filter(o=>st.safe(o.text));
      const initial=alternatives[0]?.text||step.question;
      if(typeof stitchAI!=='undefined'&&typeof stitchAI.chooseRemediation==='function'&&alternatives.length>1){
-      const token=++epoch,context=grade+' · '+subject+' · '+topic+' · Énoncé complet : '+question()+' · Dernière intervention de Lilo : '+(st.lastSpoken||'aucune')+' · Sous-étape '+(st.coachIndex+1)+' : '+step.question;
+      const token=++epoch,context={grade,subject,exercise:question(),last:st.lastSpoken||'',step:'Sous-étape '+(st.coachIndex+1)+' : '+step.question};
       st.speaking=true;notify();status.textContent='Je réfléchis à la meilleure façon de t’aider…';
       Promise.resolve(stitchAI.chooseRemediation(raw,context,alternatives,1800)).then(v=>{if(state!==st||epoch!==token||isDone())return;st.speaking=false;notify();say(alternatives.some(o=>o.text===v)?v:initial)},()=>{if(state===st&&epoch===token){st.speaking=false;notify();say(initial)}});return true;
      }
@@ -320,6 +320,29 @@ const tessTutor=(()=>{
    delivery(fallback);
   }
 
+  // Seules des intentions autorisées peuvent être exécutées par Ministral.
+  // Une transcription ambiguë ne devient jamais une réponse notée.
+  function pilotInterpret(raw,fallback){
+   if(typeof stitchAI==='undefined'||typeof stitchAI.pilotDecision!=='function'||isDone()||!String(raw||'').trim())return false;
+   const options=[
+    {id:'help',label:'L’élève est bloquée : proposer une petite étape concrète'},
+    {id:'reread',label:'L’élève demande à réécouter la consigne ou la question'},
+    {id:'clarify',label:'Transcription ambiguë ou demande incomplète : demander une précision et réécouter'},
+    {id:'example',label:'L’élève demande un nouvel exemple ou une autre méthode'}
+   ];
+   const token=++epoch;
+   const context={grade,subject,exercise:String(question()||''),last:st.lastSpoken||'',step:st.coachPending?'Question intermédiaire '+(st.coachIndex+1):st.reflectionStep!==null?'Étape de réflexion '+(st.reflectionStep+1):'Question principale · '+st.hint+' aides'};
+   st.speaking=true;notify();status.textContent='Je réfléchis à ce que tu veux dire…';
+   Promise.resolve(stitchAI.pilotDecision(raw,context,options,6500)).then(action=>{
+    if(state!==st||epoch!==token||isDone())return;
+    st.speaking=false;notify();
+    if(action==='help'||action==='example'){if(st.reflection&&startReflection('On reprend ensemble.'))return;coachHelp(raw);return}
+    if(action==='reread'){say(question(),true);return}
+    if(action==='clarify'){say('Je ne suis pas certaine d’avoir bien entendu. Tu veux que je t’explique, ou tu voulais donner ta réponse ?',true);return}
+    fallback();
+   },()=>{if(state===st&&epoch===token){st.speaking=false;notify();fallback()}});
+   return true;
+  }
   function command(text){
    if(state!==st)return;
    // Dans un exercice de maths/français, un homophone isolé n'est une demande
@@ -361,7 +384,7 @@ const tessTutor=(()=>{
    if(type==='thanks'){say('Avec plaisir. Tu peux essayer à ton rythme.');return}
    if(type==='support'){say('Tu as le droit de te tromper. Fais une petite pause si tu en as besoin. Tu peux aussi demander de l’aide à un adulte.');return}
    if(type==='try'){st.phase='attempt';say('Très bien ! Tu peux dire ta réponse, choisir une option à l’écran ou l’écrire.');return}
-   if(type==='attempt'){st.phase='attempt';say('Je n’ai pas identifié ta réponse avec certitude. Répète le résultat ou dis le numéro de ton choix. Pour vérifier l’orthographe, écris la réponse.');return}
+   if(type==='attempt'){st.phase='attempt';const retry=()=>say('Je n’ai pas identifié ta réponse avec certitude. Répète le résultat ou dis le numéro de ton choix. Pour vérifier l’orthographe, écris la réponse.');if(!pilotInterpret(text,retry))retry();return}
    if(type==='refuse'){markHelp();say('Je ne te donnerai pas la réponse. On va chercher ensemble. '+nextHint(st.kind,st.hint++));return}
    if(typeof stitchRemediation!=='undefined'&&stitchRemediation.isSupportRequest(text)){markHelp();say(stitchRemediation.response(st.topic,st.subject,text,0,{practice:false}));return}
    if(type==='hint'||type==='method'){markHelp();const n=st.hint++;st.phase='guided';
@@ -377,7 +400,8 @@ const tessTutor=(()=>{
     const options=typeof stitchRemediation!=='undefined'?stitchRemediation.options(topic,subject,text,st.hint).filter(x=>st.safe(x.text)):[];
     stitchAI.chooseRemediation(text,grade+' · '+subject+' · '+topic+' · Énoncé : '+String(question()||'').slice(0,600),options,1800).then(action=>{if(state!==st||epoch!==token||isDone())return;st.speaking=false;notify();markHelp();st.hint++;say(action||remediationHint(st,st.hint-1,text))});return;
    }
-   say('Je n’ai pas compris avec certitude. Répète ta réponse, épelle les lettres ou dis le numéro de ton choix.',true);
+   const retry=()=>say('Je n’ai pas compris avec certitude. Répète ta réponse, épelle les lettres ou dis le numéro de ton choix.',true);
+   if(!pilotInterpret(text,retry))retry();
   }
   st.command=command;
   st.micro=musicVoice.create({silenceMs:delayForSubject(subject),button:listen,setup,status:st.voiceInfo,onCommand:command,allowed:()=>state===st&&canListen(st)&&section.isConnected&&!document.hidden,onListening:v=>{st.listening=v;notify();if(v){st.auto=true;clearTimeout(st.followTimer);stopSpeech();beforeSpeak();st.engaged=true;refreshDaily();status.textContent='Préparation du micro…'}else if(status.textContent==='Préparation du micro…')status.textContent='Écoute terminée.'}});
