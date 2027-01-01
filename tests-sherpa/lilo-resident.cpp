@@ -1,5 +1,7 @@
 // JNI bridge for llama.cpp b13709. No network, no transcript logging.
 #include <jni.h>
+#include <android/log.h>
+#include <memory>
 #include <atomic>
 #include <algorithm>
 #include <chrono>
@@ -19,6 +21,7 @@ struct Resident {
 std::atomic<bool> cancelled{false};
 bool backend_ready = false;  // all load/generate/free operations on one Java worker
 void quiet_log(ggml_log_level, const char *, void *) {}
+void load_stage(const char *msg) { __android_log_print(ANDROID_LOG_INFO, "StitchAI", "%s", msg); }
 bool abort_decode(void *) { return cancelled.load(); }
 std::string bytes(JNIEnv *env, jbyteArray arr) {
     if (!arr) return {};
@@ -51,24 +54,30 @@ Java_com_k2fsa_sherpa_onnx_LiloResident_nativeLoad(JNIEnv *env, jobject, jbyteAr
     try {
         if (!backend_ready) {
             llama_log_set(quiet_log, nullptr);
-            ggml_backend_load_all_from_path(bytes(env, libdir).c_str());
+            // The CPU backend is statically linked: no plugin search in Android's filesystem.
+            (void)libdir;
             llama_backend_init();
+            if (ggml_backend_dev_count() == 0) { load_stage("resident backend missing"); return 0; }
             backend_ready = true;
+            load_stage("resident CPU backend ready");
         }
-        auto *r = new Resident();
+        auto r = std::make_unique<Resident>();
+        load_stage("resident model loading");
         auto mp = llama_model_default_params();
         mp.n_gpu_layers = 0;
         mp.load_mode = LLAMA_LOAD_MODE_MMAP;
         r->model = llama_model_load_from_file(bytes(env, model_path).c_str(), mp);
-        if (!r->model) { delete r; return 0; }
+        if (!r->model) { load_stage("resident model load failed"); return 0; }
+        load_stage("resident model loaded; creating context");
         auto cp = llama_context_default_params();
         cp.n_ctx = 2048; cp.n_batch = 128; cp.n_ubatch = 128;
         cp.n_threads = 4; cp.n_threads_batch = 4;
         r->ctx = llama_init_from_model(r->model, cp);
-        if (!r->ctx) { delete r; return 0; }
+        if (!r->ctx) { load_stage("resident context creation failed"); return 0; }
         llama_set_abort_callback(r->ctx, abort_decode, nullptr);
-        return reinterpret_cast<jlong>(r);
-    } catch (...) { return 0; }
+        load_stage("resident context ready");
+        return reinterpret_cast<jlong>(r.release());
+    } catch (...) { load_stage("resident native load exception"); return 0; }
 }
 extern "C" JNIEXPORT void JNICALL
 Java_com_k2fsa_sherpa_onnx_LiloResident_nativeCancel(JNIEnv *, jobject) { cancelled.store(true); }
