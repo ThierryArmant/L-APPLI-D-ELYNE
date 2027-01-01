@@ -27,6 +27,7 @@ jobs:
           done
           bash -n tests-sherpa/build-android36.sh
           node tests-sherpa/test-pilot-decision.cjs "$PWD"
+          node tests-sherpa/test-remediation.cjs "$PWD"
           node tests-sherpa/test-lilo-guided.cjs "$PWD"
           node tests-sherpa/test-lilo-math-catalog.cjs "$PWD"
           node tests-sherpa/test-lilo-conversation.cjs "$PWD"
