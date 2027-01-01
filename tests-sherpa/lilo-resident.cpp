@@ -6,6 +6,7 @@
 #include <algorithm>
 #include <chrono>
 #include <cstdint>
+#include <sys/auxv.h>
 #include <string>
 #include <vector>
 #include "llama.h"
@@ -52,6 +53,12 @@ size_t utf8_complete(const std::string &s) {
 extern "C" JNIEXPORT jlong JNICALL
 Java_com_k2fsa_sherpa_onnx_LiloResident_nativeLoad(JNIEnv *env, jobject, jbyteArray model_path, jbyteArray libdir) {
     try {
+        // Linux AArch64 HWCAP_ASIMDDP is bit 20. This build targets the
+        // verified Lenovo CPU; refuse to enter the optimized backend on
+        // other devices without Dot Product rather than execute it blindly.
+        #if defined(__aarch64__)
+        if ((getauxval(AT_HWCAP) & (1UL << 20)) == 0) { load_stage("resident CPU dotprod unavailable"); return 0; }
+        #endif
         if (!backend_ready) {
             llama_log_set(quiet_log, nullptr);
             // The CPU backend is statically linked: no plugin search in Android's filesystem.
@@ -59,7 +66,7 @@ Java_com_k2fsa_sherpa_onnx_LiloResident_nativeLoad(JNIEnv *env, jobject, jbyteAr
             llama_backend_init();
             if (ggml_backend_dev_count() == 0) { load_stage("resident backend missing"); return 0; }
             backend_ready = true;
-            load_stage("resident CPU backend ready");
+            load_stage("resident CPU backend ready (dotprod)");
         }
         auto r = std::make_unique<Resident>();
         load_stage("resident model loading");
