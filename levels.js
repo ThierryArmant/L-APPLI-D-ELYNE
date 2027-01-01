@@ -91,6 +91,38 @@ for(const [subject,verb,rest] of [['Le gardien des jardins','ferme','la grille']
  const sentence='Ce matin, '+(subject.startsWith("Paul")?subject:subject[0].toLowerCase()+subject.slice(1))+' '+verb+' '+rest+'. '
  for(const s of ['Sujet','Verbe'])(grammarPlus[s]??=[]).push([sentence+'Recopie '+(s==='Sujet'?'tout le groupe sujet.':'le verbe conjugué.'),s==='Sujet'?subject:verb,s==='Sujet'?'Qui fait l’action ? Garde les précisions sur cette personne.':'Change le temps de la phrase.',[rest,'Ce matin'],1,s])
 }
+
+const ppProgression=[
+ [
+ ['Hier, j’ai … une chanson. (chanter)','chanté','Avec avoir, cherche le participe passé du verbe chanter.','chanter','chantée'],
+ ['Nous avons … notre travail. (finir)','fini','Le participe passé de finir se termine par i.','finir','finis'],
+ ['Tu as … une couleur. (choisir)','choisi','Pense à la forme après « tu as ».','choisir','choisis'],
+ ['Il a … son dessin. (terminer)','terminé','Après a, on utilise le participe passé.','terminer','terminés'],
+ ['Vous avez … une pomme. (manger)','mangé','Remplace manger par finir pour tester la forme.','manger','mangée'],
+ ['Elle a … le ballon. (lancer)','lancé','Le participe passé du verbe du premier groupe finit en -é.','lancer','lance']
+ ],
+ [
+ ['Les filles sont … à l’heure. (arriver)','arrivées','Avec être, cherche le genre et le nombre du sujet.','arrivé','arrivés'],
+ ['Les garçons sont … en vacances. (partir)','partis','Le sujet masculin pluriel commande un s.','parti','parties'],
+ ['Julie est … dans la cour. (entrer)','entrée','Julie est féminin singulier et l’auxiliaire est être.','entré','entrées'],
+ ['Ils ont … les clés. (prendre)','pris','Avec avoir, le COD est après le verbe.','prises','prendre'],
+ ['Nous avons … une lettre. (écrire)','écrit','Trouve la forme irrégulière après avoir.','écrite','écrire'],
+ ['Les enfants ont … des images. (voir)','vu','Le COD est après ; le participe ne s’accorde pas avec le sujet.','vus','vues'],
+ ['Elles ont … leurs livres. (lire)','lu','Le COD suit le participe.','lues','lire'],
+ ['La porte est … depuis ce matin. (ouvrir)','ouverte','Avec être, le participe se rapporte à la porte.','ouvert','ouvrir']
+ ],
+ [
+ ['Les lettres que tu as … sont sur la table. (écrire)','écrites','Le COD que reprend les lettres et précède le participe.','écrit','écrits'],
+ ['Les pommes que j’ai … étaient mûres. (cueillir)','cueillies','Le COD féminin pluriel précède le verbe.','cueilli','cueillis'],
+ ['Ces deux histoires, elle les a … hier. (raconter)','racontées','Les reprend histoires, féminin pluriel, avant avoir.','raconté','racontés'],
+ ['Les dessins qu’ils ont … sont affichés. (faire)','faits','Le COD masculin pluriel est placé avant.','fait','faites'],
+ ['Les élèves ont … les consignes avant de commencer. (comprendre)','compris','Le COD suit le verbe : pas d’accord avec les élèves.','comprises','comprisées'],
+ ['La veste que tu avais … est encore humide. (mettre)','mise','Que remplace la veste, féminin singulier.','mis','mises'],
+ ['Les deux amies étaient … avant midi. (revenir)','revenues','Avec être, accorde avec les deux amies.','revenu','revenus'],
+ ['Les photos qu’elle nous a … sont magnifiques. (montrer)','montrées','Le COD que reprend les photos et se place avant avoir.','montré','montrés']
+ ]
+];
+
 function gradedPool(i,s,l){
  if(workshops[s]){
  const tasks=workshops[s].filter((a,j)=>j%3===l).map(([q,x,h,w])=>[q,x,h,w,i,s,{choice:true},x+' — '+h])
@@ -115,7 +147,8 @@ function gradedPool(i,s,l){
  if(s==='Accord avec être'&&l===2)return p.map(([q,x,h,w])=>[q.replace('Lina','La sœur de mes amis').replace('Les garçons','Les cousins de Zoé').replace('Les filles','Les voisines de Tom'),x,h,w,1,s])
  if(s==='Accord avec avoir'&&l===2)return p.filter(a=>a[0].startsWith('Les ')).map(([q,x,h,w])=>[q.replace(' que Léa a',', Léa les a').replace(' sont ici.', ' hier.'),x,h.replace('« que »','« les »'),w,1,s])
  if(s==='É ou ER'&&l===2)return p.map(a=>[a[0].replace('Il va','Il vient de').replace('Il a','Il a déjà'),a[1],a[0].includes('va')?'Après de, essaie de dire finir.':a[2],...a.slice(3)])
- if(['Participes passés','Groupes'].includes(s))return p.filter(a=>{const v=s==='Groupes'?a[0].split(' • ')[0]:a[0].split('« ')[1].split(' »')[0];return l===1||(l===0?verbs[v].g===1||verbs[v].g===2:verbs[v].g===3||verbs[v].g===0)})
+ if(s==='Participes passés'){const context=ppProgression[l].map(([q,x,h,...w])=>[q,x,h,w,1,s]);const forms=p.filter(a=>{const v=a[0].split('« ')[1]?.split(' »')[0];return verbs[v]&&(l===1||(l===0?verbs[v].g===1||verbs[v].g===2:verbs[v].g===3||verbs[v].g===0))});return l===2?context:forms.concat(context)}
+ if(s==='Groupes')return p.filter(a=>{const v=a[0].split(' • ')[0];return l===1||(l===0?verbs[v].g===1||verbs[v].g===2:verbs[v].g===3||verbs[v].g===0)})
  if(l===0&&p.length>=10)return p.slice(0,Math.ceil(p.length/2))
  return p
 }
