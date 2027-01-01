@@ -4,7 +4,7 @@
 const liloConversation=(()=>{
  const clean=(v,n=240)=>String(v??'').replace(/[\u0000-\u001f\u007f]+/g,' ').replace(/\s+/g,' ').trim().slice(0,n);
  const norm=v=>clean(v,500).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
- const request=v=>/^(?:(?:lilo|lilou) )?(?:(?:tu peux|peux tu|est ce que tu peux) )?(?:explique|m expliquer|expliquer|c est quoi|c est qui|qu est ce|qui est|qui etait|comment|pourquoi|quel|quelle|combien|que signifie|que veut dire|je voudrais comprendre|je veux comprendre|je ne comprends pas|j ai pas compris|apprends moi|raconte moi|parle moi)\b/.test(norm(v));
+ const request=v=>/^(?:(?:lilo|lilou) )?(?:(?:tu peux|peux tu|est ce que tu peux) )?(?:explique|m expliquer|expliquer|c est quoi|c est qui|qu est ce|qui est|qui etait|comment|pourquoi|quand|ou|d ou|a quoi|est ce|quel|quelle|combien|que signifie|que veut dire|je voudrais comprendre|je veux comprendre|je ne comprends pas|j ai pas compris|apprends moi|raconte moi|parle moi)\b/.test(norm(v));
  // V31 : corrections phonétiques prudentes, uniquement sur les mots reconnus et leur contexte.
  function normalizeQuestion(v){
   let t=String(v??'');
@@ -431,8 +431,8 @@ const liloConversation=(()=>{
    // limités aux passages locaux. En cas d'échec, la réponse relue reste disponible.
    const naturel=(sources,fallback,mode='conversation')=>{
     if(!o.natural||o.localOnly||o.exercice)return ouvrir(o,question,sources,{debut:r=>dire(r,fallback)});
-    const refs=sources.length?sources:[CAUSERIE];
-    return demander(o,question,refs,{context:{grade:clean(o.grade,20),subject:clean(o.subject,40),topic:clean(sujet?.title||'',80),mode},history:history.slice(-6),maxTokens:110},{preparer(r){r.naturel=raw=>{
+    const refs=sources.length?sources:mode==='culture'?[{...CAUSERIE,id:'culture-generale',title:'Culture générale',recit:'Pas de fiche pertinente. Réponds avec tes connaissances générales si tu es sûr, sinon dis ce que tu ne sais pas.'}]:[CAUSERIE];
+    return demander(o,question,refs,{context:{grade:clean(o.grade,20),subject:clean(o.subject,40),topic:mode==='culture'?'':clean(sujet?.title||'',80),mode},history:history.slice(-6),maxTokens:110},{preparer(r){r.naturel=raw=>{
      const answer=clean(raw,1000),n=plat(answer),complete=/[.!?…»]$/.test(answer),repeat=dits.slice(-2).some(x=>plat(x)===n);
      // Ni lien, ni demande personnelle, ni promesse affective/exclusive, ni ordre d'appareil.
      const invalid=unsafe(answer)||needsSupport(answer,k)||/^(?:assistant|system|user|instruction)\b/i.test(answer)||/\b(?:je t aime|je t adore|notre secret|ne dis pas|ne le dis a personne|tu n as besoin que de moi|je suis ta (?:meilleure|seule) amie|donne moi ton (?:adresse|numero|nom|telephone|code)|ou habites tu|quel est ton nom|je suis une vraie personne)\b/.test(n);
@@ -481,7 +481,8 @@ const liloConversation=(()=>{
    const rendre=(r,choisies,intro='')=>{const m=compose(k,choisies,{dits,sujet});r.sources=[...src(m.faits),...sources].slice(0,4);const dernierTexte=m.texte;const p=fin(false,dernierTexte);dire(r,(intro?intro+' ':'')+dernierTexte+p)};
    const avouer=r=>{const note=libre&&estQ&&carnet.noter(question,sujet?.title||'');r.sources=sources;dire(r,formule('aveu')+(note?' Je note ta question.':'')+(fin(true)||' '+formule('autre')))};
    dernier={question};
-   const estQ=QUESTION.test(q)||/\?\s*$/.test(question);
+   const estQ=QUESTION.test(q)||request(question)||/\?\s*$/.test(question);
+   const general=libre&&estQ&&!o.localOnly&&o.natural&&!GRAVE.test(q)&&!/\b(?:medicament|posologie|dose|diagnostic|symptome|suicide|arme|bombe|violence|drogue|alcool|sexualite|porno|argent|investir|legal|juridique|mot de passe|adresse|telephone)\b/.test(q);
    if(libre&&/^(?:tu preferes|tu aimes|t aimes|tu trouves|a ton avis tu|c est quoi (?:ton|ta) (?:prefere|preferee|animal|couleur))/.test(q)&&!/^a ton avis (?!tu)/.test(q))return ouvrir(o,question,sources,{debut:r=>dire(r,formule('gout'))});
    if(libre&&!estQ&&sujet){
     if(/\b(?:peur|flippant|effrayant|angoiss\w+|inquiete?)\b/.test(q))return ouvrir(o,question,sources,{debut:r=>{const x=C.find(y=>/\b(?:rassure|aucun danger|pas un danger|inoffensi\w+|ne nous menace|tres rares?)\b/.test(plat(y.t))&&y.card.id===sujet.id);x?rendre(r,[x],'Je comprends.'):dire(r,formule('peur'))}});
@@ -491,8 +492,9 @@ const liloConversation=(()=>{
     if(/^(?:moi(?: aussi)?|je|j|on)\b/.test(q)&&!/^je (?:veux|voudrais) savoir/.test(q))return naturel([],formule('moi'),'causerie');
    }
    // « Parle-moi de X », « et X ? » : le début de la fiche, sans détour.
-   if(sujet&&(NOUVEAU.test(q)||mots(question).length&&q.split(' ').length<=4&&!estQ)&&mots(question).every(w=>mots(sujet.title+' '+(sujet.alias||'')).includes(w))||sujet&&/^et (?:l |le |la |les )?[a-z ]{3,30}$/.test(q)&&neuf&&!lastSources.length)return ouvrir(o,question,sources,{debut:r=>{const m=morceaux(sujet,-1),t=m.P.slice(0,sujet.recit?9:4).join(' ');r.sources=src([{card:sujet,part:-1,texte:t}]);const p=pisteDe(sujet,[...dits,t]);if(p&&libre)attente=p;dire(r,t+(p&&libre?' '+formule('suite',p.titre):''))}});
+   if(sujet&&(NOUVEAU.test(q)||mots(question).length&&q.split(' ').length<=4&&!estQ)&&mots(question).every(w=>mots(sujet.title+' '+(sujet.alias||'')).includes(w))||sujet&&/^et (?:l |le |la |les )?[a-z ]{3,30}$/.test(q)&&neuf&&!lastSources.length){const m=morceaux(sujet,-1),t=m.P.slice(0,sujet.recit?9:4).join(' '),refs=src([{card:sujet,part:-1,texte:t}]);if(o.natural&&!o.localOnly&&libre)return naturel(refs,t);return ouvrir(o,question,refs,{debut:r=>{const p=pisteDe(sujet,[...dits,t]);if(p&&libre)attente=p;dire(r,t+(p&&libre?' '+formule('suite',p.titre):''))}});}
    if(!C.length){
+    if(general)return naturel([],ecrit('Je ne suis pas sûre de la réponse. On peut en parler avec un adulte ou chercher ensemble une autre question.'),'culture');
     if(libre&&fil&&!estQ&&!o.localOnly&&o.natural)return naturel([],ecrit('Je t’écoute. Qu’est-ce que tu veux dire exactement ?'),'causerie');
     return libre||fil||!demande(question)?ouvrir(o,question,sources,{debut:avouer}):Promise.resolve({status:'fallback',text:''});
    }
@@ -504,6 +506,7 @@ const liloConversation=(()=>{
     const L=choixDirect(C,cherche,sujet,false),m=L.length?compose(k,L,{dits,sujet}):null;
     const refs=(m?.faits?.length?[...src(m.faits),...sources]:sources).filter((x,i,a)=>a.findIndex(y=>y.id===x.id)===i).slice(0,3);
     if(m?.texte&&refs.length)return naturel(refs,m.texte);
+    if(general)return naturel([],ecrit('Je ne suis pas sûre de la réponse. Peux-tu préciser ta question ?'),'culture');
     if(refs.length)return naturel(refs,ecrit('Je n’ai pas assez d’informations pour être sûre. Peux-tu préciser ta question ?'));
    }
    // Ancien mode contrôlé : le modèle choisit les passages.
