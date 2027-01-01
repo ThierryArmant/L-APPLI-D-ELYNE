@@ -426,7 +426,7 @@ const collegeTess=(()=>{
  function tryResidentReply(text,school=null,fallback='Je n’ai pas trouvé une fiche suffisamment précise. Précise la notion.'){
   if(!stitchAI?.dialogue&&liloConversation.directRecit(text,school)){stitchAI?.rememberDirect({scope:'college:'+profileNumber+':'+grade+'e',text,school,grade:grade+'e',knowledge:stitchKnowledge});schoolSession.noteReply(school.text);reply(school.text);return true}
   const scope='college:'+profileNumber+':'+grade+'e';
-  if(typeof liloConversation==='undefined'||!stitchAI?.dialogue||!liloConversation.eligible(text,{school,activeQuiz:schoolSession.activeQuiz(profileNumber),hasHistory:stitchAI.chatHistory(scope)}))return false;
+  if(typeof liloConversation==='undefined'||!stitchAI?.dialogue||!liloConversation.eligible(text,{school,activeQuiz:schoolSession.activeQuiz(profileNumber),hasHistory:stitchAI.chatHistory(scope),freeMath:true}))return false;
   stopSpeech();const token=++talkToken,id=profileNumber,level=grade+'e',follow=conversationSpoken;
   const valid=()=>token===talkToken&&id===profileNumber&&dialog.open&&permitted();
   handoff=true;speaking=true;suspend();$('ctReply').textContent='Je réfléchis…';
@@ -435,13 +435,15 @@ const collegeTess=(()=>{
    if(valid()){
     result=await stitchAI.dialogue({text,scope,grade:level,subject:school?.card?.s,topic:school?.card?.title,card:school?.card,school,knowledge:stitchKnowledge,valid,
      onText:value=>{if(valid())$('ctReply').textContent=value},
+     onProgress:phase=>{if(valid())$('ctReply').textContent=phase==='loading'?'Je prépare Ministral…':'Ministral prépare sa réponse…'},
      onSpeak:part=>new Promise(resolve=>{if(!valid()||!$('ctSpoken').checked){resolve();return}tessSound.speak(part,resolve,message=>{if(valid())$('ctVoiceInfo').textContent=message})}),
      stopAudio:()=>tessSound.stop()});
    }
    if(!valid())return;
    speaking=false;handoff=false;
    if(!result.text){reply(liloConversation.repli(text,school,fallback,{knowledge:stitchKnowledge,grade:level,sujet:stitchAI.chatSujet?.()}));return}
-   schoolSession.noteReply(result.text);
+   $('ctVoiceInfo').textContent=result.origin==='ministral'?'Réponse : Ministral local':result.origin==='ministral-partial'?'Réponse partielle : Ministral local':result.origin==='fallback'?'Réponse : contenu local de secours':'Réponse : contenu local';
+    schoolSession.noteReply(result.text);
    if(result.status!=='ok')$('ctReply').textContent=result.text+' Je n’ai pas terminé ma réponse.';
    if(follow&&permitted()&&dialog.open)voice.start('',{followup:true});else schedule();
   })().catch(()=>{if(valid()){speaking=false;handoff=false;reply(fallback)}});
@@ -492,7 +494,7 @@ const collegeTess=(()=>{
   const support=liloConversation.supportReply(text,stitchKnowledge,grade+'e');if(support){stitchAI?.resetChat();schoolSession.reset();conversationSpoken=false;reply(support);return}
   if(navigateLocal(text)||readingLocal(text))return;
   const control=tessWake.control(text);if(control){applyControl(control);return}
-  if(musicVoice.parse(text,[]).type==='libraryView'){primary('musique');return}if(tessDay.reading(text)){primary('lectures');return}if(!schoolSession.activeQuiz(profileNumber)&&(liloConversation.priority(text)||stitchAI?.chatSocial('college:'+profileNumber+':'+grade+'e',text))&&tryResidentReply(text))return;const school=stitchKnowledge.isRequest(text)||schoolSession.accepts(text,grade+'e',profileNumber)||schoolSession.activeQuiz(profileNumber)?schoolSession.answer(text,grade+'e',profileNumber):null;
+  if(musicVoice.parse(text,[]).type==='libraryView'){primary('musique');return}if(tessDay.reading(text)){primary('lectures');return}if(!schoolSession.activeQuiz(profileNumber)&&(liloConversation.priority(text,stitchAI?.chatHistory('college:'+profileNumber+':'+grade+'e'))||stitchAI?.chatSocial('college:'+profileNumber+':'+grade+'e',text))&&tryResidentReply(text))return;const school=stitchKnowledge.isRequest(text)||schoolSession.accepts(text,grade+'e',profileNumber)||schoolSession.activeQuiz(profileNumber)?schoolSession.answer(text,grade+'e',profileNumber):null;
   if(liloConversation.prefere(text,school,stitchAI?.chatHistory('college:'+profileNumber+':'+grade+'e'))&&tryResidentReply(text,null,school.text))return;
   if(school){if(school.jeu){openGame(text,school.jeu);return}if(languageVoiceOptions(school.langue)){liloHomeV20.showKnowledge($('ctSchoolVisual'),school);reply(school.text,languageVoiceOptions(school.langue));return}if(school.vikidia&&tryResidentReply(text,school,school.text))return;if(school.vikidia)stitchAI?.rememberDirect({scope:'college:'+profileNumber+':'+grade+'e',text,school,grade:grade+'e',knowledge:stitchKnowledge});if(school.reserve||school.calcul||school.precision||school.vikidia||school.suite||school.sansFiche||school.outil||school.geo!==undefined){liloHomeV20.showKnowledge($('ctSchoolVisual'),school);reply(school.text);return}if(school.studyText){const route=tessStudy.resolve(school.studyText,grade+'e',[]);if(route&&(route.id||route.s)){openStudy(route);return}}liloHomeV20.showKnowledge($('ctSchoolVisual'),school);if(!school.studyText&&tryResidentReply(text,school,school.text))return;if(school.plan&&typeof stitchAI!=='undefined'&&stitchAI){const token=++talkToken,id=profileNumber;handoff=true;suspend();$('ctReply').textContent='Je réfléchis à une autre manière de t’aider…';stitchAI.chooseRemediation(text,school.plan.context,school.plan.options,1800).then(out=>{if(token===talkToken&&id===profileNumber&&dialog.open&&permitted()){handoff=false;schoolSession.noteReply(out||school.text);reply(out||school.text)}else{handoff=false;schedule()}});return}reply(school.studyText?'Je n’ai pas identifié cet atelier. Choisis la matière dans ton carnet.':school.text);return}
   stitchKnowledge.show($('ctSchoolVisual'),null);
