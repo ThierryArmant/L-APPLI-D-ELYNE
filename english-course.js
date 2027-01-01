@@ -75,27 +75,27 @@ function languageAccent(lang){if(lang==='fr')return 'fr-FR';const choices=LANG_A
 function languageVoice(voices,locale){const code=locale.toLowerCase();return voices.filter(v=>v.localService===true&&v.lang.replace('_','-').toLowerCase()===code).sort((a,b)=>Number(/female|woman|femme|mujer/i.test(b.name||''))-Number(/female|woman|femme|mujer/i.test(a.name||'')))[0]}
 function languageSetAccent(lang,value){if(!LANG_ACCENTS[lang]?.some(v=>v[0]===value))return;enStop();try{localStorage.setItem('elyne-accent-'+lang,value)}catch{}}
 function languageAccentSelect(lang){return '<label>Accent <select onchange="languageSetAccent(\''+lang+'\',this.value)">'+LANG_ACCENTS[lang].map(([value,label])=>'<option value="'+value+'"'+(languageAccent(lang)===value?' selected':'')+'>'+label+'</option>').join('')+'</select></label>'}
-async function enSay(txt,slow=false,host,overrideLang){
+async function enSay(txt,slow=false,host,overrideLang,done=null){
  const status=host?.querySelector('.enStatus');
  enStop();try{if(typeof player!=='undefined')player.pause()}catch{}
  const lang=overrideLang||host?.dataset.lang||'en',locale=languageAccent(lang),ticket=enSpeechTicket;
  if(globalThis.StitchNative&&typeof tessSound!=='undefined'&&bundledLanguageVoice(locale)){
   if(!host?.isConnected)return;
   enLocalSpeaking=true;enSetBusy(true);if(typeof tessTutor!=='undefined')tessTutor.cancel();delete host.dataset.noVoice;
-  tessSound.speak(txt,error=>{if(ticket!==enSpeechTicket)return;enLocalSpeaking=false;enSetBusy(false);if(error)host.dataset.noVoice='1';if(status)status.textContent=error||'À toi !'},message=>{if(ticket===enSpeechTicket&&status)status.textContent=message},{locale,slow});return;
+  tessSound.speak(txt,error=>{if(ticket!==enSpeechTicket)return;enLocalSpeaking=false;enSetBusy(false);if(error)host.dataset.noVoice='1';if(status)status.textContent=error||'À toi !';if(!error&&host?.isConnected)done?.()},message=>{if(ticket===enSpeechTicket&&status)status.textContent=message},{locale,slow});return;
  }
  const idx=lang==='en'&&locale==='en-GB'?enLegacyPhrases.findIndex(v=>enNormalize(v)===enNormalize(txt)):-1;
  if(idx>=0&&!languageVoice(window.speechSynthesis?.getVoices()||[],locale)){try{
  const pack=await new Promise((ok,no)=>{const r=indexedDB.open('elyne-audio-v1',1);r.onupgradeneeded=()=>r.result.createObjectStore('packs');r.onerror=()=>no(r.error);r.onsuccess=()=>{const db=r.result,tx=db.transaction('packs','readonly'),get=tx.objectStore('packs').get('voiceB');get.onsuccess=()=>ok(get.result);get.onerror=()=>no(get.error);tx.oncomplete=()=>db.close()}})
  if(ticket!==enSpeechTicket||!host?.isConnected)return;
- const data=pack?.english?.[String(idx)];if(data){enPrivateURL=URL.createObjectURL(new Blob([Uint8Array.from(atob(data),c=>c.charCodeAt(0))],{type:'audio/mpeg'}));enPrivateAudio=new Audio(enPrivateURL);enPrivateAudio.playbackRate=slow?.8:1;await enPrivateAudio.play();if(status)status.textContent='Écoute l’enregistrement installé (accent fixe).';return}
+ const data=pack?.english?.[String(idx)];if(data){enPrivateURL=URL.createObjectURL(new Blob([Uint8Array.from(atob(data),c=>c.charCodeAt(0))],{type:'audio/mpeg'}));enPrivateAudio=new Audio(enPrivateURL);enPrivateAudio.playbackRate=slow?.8:1;enPrivateAudio.onended=()=>{if(ticket===enSpeechTicket&&host?.isConnected)done?.()};await enPrivateAudio.play();if(status)status.textContent='Écoute l’enregistrement installé (accent fixe).';return}
  }catch{}}
  if(ticket!==enSpeechTicket||!host?.isConnected)return;
 
  if(!window.speechSynthesis){if(status)status.textContent='Lecture vocale indisponible sur cet appareil.';return}
  const voice=languageVoice(speechSynthesis.getVoices(),locale);
  if(!voice){host.dataset.noVoice='1';if(status)status.textContent='Aucune voix locale pour '+locale+'. Demande à un parent de télécharger cet accent dans les réglages de synthèse vocale Android, puis sélectionne une voix féminine si disponible.';return}
- delete host.dataset.noVoice;const u=new SpeechSynthesisUtterance(txt);u.voice=voice;u.lang=voice.lang;u.rate=slow?.73:.92;u.onstart=()=>{if(status)status.textContent='Écoute…'};u.onend=()=>{if(status)status.textContent='À toi !'};u.onerror=()=>{if(status)status.textContent='La lecture a été interrompue.'};speechSynthesis.speak(u)
+ delete host.dataset.noVoice;const u=new SpeechSynthesisUtterance(txt);u.voice=voice;u.lang=voice.lang;u.rate=slow?.73:.92;u.onstart=()=>{if(status)status.textContent='Écoute…'};u.onend=()=>{if(status)status.textContent='À toi !';if(ticket===enSpeechTicket&&host?.isConnected)done?.()};u.onerror=()=>{if(status)status.textContent='La lecture a été interrompue.'};speechSynthesis.speak(u)
 }
 function enAudioBox(txt,oral=false,hidden=false,lang='en',translation=''){
  return '<div class="enAudio" data-en="'+enEscape(txt)+'" data-lang="'+lang+'" data-fr="'+enEscape(translation)+'"><div class="enControls"><button type="button" onclick="enSay(this.closest(\'.enAudio\').dataset.en,false,this.closest(\'.enAudio\'))">🔊 '+(lang==='fr'?'Écouter l’explication':'Écouter')+'</button><button type="button" onclick="enSay(this.closest(\'.enAudio\').dataset.en,true,this.closest(\'.enAudio\'))">🐢 Lentement</button>'+(translation?'<button type="button" onclick="enTeach(this.closest(\'.enAudio\'))">Comprendre et répéter</button>':'')+(oral?'<button type="button" onclick="enRepeat(this.closest(\'.enAudio\'))">🎙 Je répète</button><button type="button" onclick="enRecord(this.closest(\'.enAudio\'))">M’enregistrer</button>':'')+(hidden?'<button type="button" onclick="enReveal(this.closest(\'.enAudio\'))">Voir le texte (aide)</button>':'')+'</div><p class="enStatus" role="status"></p><div class="enResult"></div></div>'
@@ -136,7 +136,7 @@ function enFinishPractice(host,heard,lang){
   enSay('Je n’ai pas reconnu la réponse attendue. Si j’ai mal compris, essaie encore. Sinon, valide ta réponse.',false,host,'fr');return
  }
  out.innerHTML='<strong>'+(cmp.ok?'✓ Tous les mots sont reconnus !':'↻ On essaie encore ensemble.')+'</strong><p>J’ai entendu : '+enEscape(heard)+'</p><p>Modèle : '+enEscape(host.dataset.en)+'</p>'+(cmp.missed.length?'<p>À réécouter : '+enEscape(cmp.missed.join(', '))+'</p>':'')+'<small>La ponctuation ne compte pas. La reconnaissance peut se tromper ; elle ne mesure pas ton accent.</small>';
- enSay(cmp.ok?'Bravo ! J’ai reconnu tous les mots. Continue comme ça.':'Presque ! Je n’ai pas reconnu tous les mots. Réécoute le modèle et réessaie tranquillement.',false,host,'fr')
+ enSay(cmp.ok?(host.dataset.guided?'Bravo ! J’ai reconnu tous les mots. Tu peux passer au suivant.':'Bravo ! J’ai reconnu tous les mots. Continue comme ça.'):'Je n’ai pas reconnu tous les mots. Réécoute le modèle et réessaie tranquillement.',false,host,'fr')
 }
 async function enRepeat(host){
  if(enRecognition&&enPracticeHost===host){enRecognition.stop();return}
@@ -173,9 +173,39 @@ async function enRecord(host){
  recorder.start();status.textContent='Parle maintenant. Appuie à nouveau pour arrêter (12 secondes maximum).';enRecordTimer=setTimeout(()=>{if(recorder.state==='recording')recorder.stop()},12000)
  }catch{if(enStream)enStream.getTracks().forEach(t=>t.stop());enStream=null;status.textContent='Le microphone est indisponible ou son accès a été refusé.'}
 }
+
+const EN_ORAL_STEPS={
+ en:{CM:[['to read','lire'],['to play','jouer'],['I like books.','J’aime les livres.'],['I can swim.','Je sais nager.']],6:[['to choose','choisir'],['to answer','répondre'],['She goes to school by bus.','Elle va à l’école en bus.'],['Can you help me, please?','Peux-tu m’aider, s’il te plaît ?']],5:[['to travel','voyager'],['to explain','expliquer'],['Yesterday I visited a museum.','Hier, j’ai visité un musée.'],['I am going to meet my friends tomorrow.','Je vais retrouver mes amis demain.']],4:[['to compare','comparer'],['to improve','améliorer'],['I have never been to London.','Je ne suis jamais allé à Londres.'],['Although it was raining, we went for a walk.','Même s’il pleuvait, nous sommes allés nous promener.']],3:[['to argue','argumenter'],['to suggest','suggérer'],['If I had more time, I would learn another language.','Si j’avais plus de temps, j’apprendrais une autre langue.'],['In my opinion, protecting the environment is essential because it affects everyone.','À mon avis, protéger l’environnement est essentiel car cela concerne tout le monde.']]},
+ es:{CM:[['leer','lire'],['jugar','jouer'],['Me gusta el pan.','J’aime le pain.'],['Puedo nadar.','Je sais nager.']],6:[['elegir','choisir'],['responder','répondre'],['Voy al colegio en autobús.','Je vais à l’école en bus.'],['¿Puedes ayudarme, por favor?','Peux-tu m’aider, s’il te plaît ?']],5:[['viajar','voyager'],['explicar','expliquer'],['Ayer visité un museo.','Hier, j’ai visité un musée.'],['Mañana voy a ver a mis amigos.','Demain, je vais voir mes amis.']],4:[['comparar','comparer'],['mejorar','améliorer'],['Nunca he estado en Madrid.','Je ne suis jamais allé à Madrid.'],['Aunque llovía, salimos a pasear.','Même s’il pleuvait, nous sommes allés nous promener.']],3:[['argumentar','argumenter'],['sugerir','suggérer'],['Si tuviera más tiempo, aprendería otro idioma.','Si j’avais plus de temps, j’apprendrais une autre langue.'],['En mi opinión, proteger el medio ambiente es fundamental porque nos afecta a todos.','À mon avis, protéger l’environnement est essentiel car cela nous concerne tous.']]}
+};
+function enOralItems(t){
+ const lang=t.lang||'en',g=String(t.g).replace(/e$/,'').replace(/^CM[12]$/,'CM'),base=EN_ORAL_STEPS[lang]?.[g]||EN_ORAL_STEPS[lang]?.CM||[];
+ const mix=[...t.rows].sort((a,b)=>a[0].split(/\s+/).length-b[0].split(/\s+/).length);
+ const short=mix.filter(r=>r[0].split(/\s+/).length<=3),long=mix.filter(r=>r[0].split(/\s+/).length>3);
+ const pick=arr=>arr.length?arr[Math.floor(Math.random()*arr.length)]:null;
+ const rows=[pick(short)||mix[0],...base.slice(0,2),pick(long)||mix.at(-1),...base.slice(2)].filter(Boolean);
+ return rows.filter((r,i)=>rows.findIndex(x=>x[0]===r[0])===i);
+}
+function enOralBox(t){
+ const lang=t.lang||'en';if(!EN_ORAL_STEPS[lang])return '';
+ return '<section class="enPhrase enOralGuide" style="border:2px solid #167d77;border-radius:16px;padding:16px;background:#effaf7;color:#19364a" data-lang="'+lang+'" data-items="'+enEscape(JSON.stringify(enOralItems(t)))+'"><h3>🎧 Mon défi oral avec Lilo</h3><p>Je te fais écouter un mot, un verbe ou une phrase. Répète à voix haute : je t’écoute et je t’aide à recommencer.</p><div class="enOralStage"><button type="button" onclick="enOralStep(this.closest(\'.enOralGuide\'),0)">Commencer avec Lilo</button></div><small>Micro local uniquement, pendant l’exercice.</small></section>';
+}
+function enOralStep(root,i){
+ if(!root?.isConnected)return;enStop();const rows=JSON.parse(root.dataset.items),stage=root.querySelector('.enOralStage');
+ if(i>=rows.length){stage.innerHTML='<h4>Bravo, tu as terminé ton entraînement oral !</h4><p>Recommence pour consolider les mots et les phrases.</p><button type="button" onclick="enOralStep(this.closest(\'.enOralGuide\'),0)">Recommencer</button>';return}
+ const [word,translation]=rows[i],lang=root.dataset.lang;
+ stage.innerHTML='<p><b>'+ (i+1)+' / '+rows.length+'</b></p><div class="enAudio" data-en="'+enEscape(word)+'" data-fr="'+enEscape(translation)+'" data-lang="'+lang+'" data-guided="1" data-step="'+i+'"><p><strong lang="'+lang+'">'+enEscape(word)+'</strong></p><p>'+enEscape(translation)+'</p><p class="enStatus" role="status">Écoute, puis répète à voix haute.</p><div class="enResult"></div><div class="enControls"><button type="button" onclick="enOralPrompt(this.closest(\'.enAudio\'),true)">🐢 Réécouter et répéter</button><button type="button" onclick="enRepeat(this.closest(\'.enAudio\'))">🎙 Répéter</button><button type="button" onclick="enOralStep(this.closest(\'.enOralGuide\'),'+(i+1)+')">Suivant</button></div></div>';
+ enOralPrompt(stage.querySelector('.enAudio'),false);
+}
+function enOralPrompt(host,slow){
+ if(!host?.isConnected)return;
+ const model=()=>enSay(host.dataset.en,slow,host,host.dataset.lang,()=>enRepeat(host));
+ enSay('Écoute bien et répète après moi.',false,host,'fr',model);
+}
+
 function enLesson(t){
  const lang=t.lang||'en';
- return '<div class="enLesson"><h3>Je retiens</h3><div class="enRule">'+enEscape(t.rule)+enAudioBox(t.rule,false,false,'fr')+'</div><h3>J’écoute, je lis et je répète</h3>'+languageAccentSelect(lang)+'<p>Écoute la phrase, puis répète-la. Tu peux t’enregistrer ou essayer la reconnaissance locale si elle est disponible.</p>'+t.rows.map(([en,fr])=>'<section class="enPhrase"><strong lang="'+lang+'">'+enEscape(en)+'</strong><p>'+enEscape(fr)+'</p>'+enAudioBox(en,true,false,lang,fr)+'</section>').join('')+'<details><summary>Pour les parents</summary><p>Activités originales pour pratiquer la compréhension, la lecture, l’expression et l’échange. La ponctuation ne compte pas dans les réponses. La reconnaissance de mots ne mesure pas l’accent ni la fluidité. Rien n’est envoyé à un service vocal en ligne. L’enregistrement est temporaire.</p><p><a target="_blank" rel="noopener noreferrer" href="'+(lang==='es'?'https://eduscol.education.fr/2326/langues-vivantes':t.g==='CM'?enRef:'https://eduscol.education.gouv.fr/media/127310/download')+'">Repères Éduscol ↗</a></p></details></div>'
+ return '<div class="enLesson"><h3>Je retiens</h3><div class="enRule">'+enEscape(t.rule)+enAudioBox(t.rule,false,false,'fr')+'</div><h3>J’écoute, je lis et je répète</h3>'+languageAccentSelect(lang)+enOralBox(t)+'<p>Écoute la phrase, puis répète-la. Tu peux t’enregistrer ou essayer la reconnaissance locale si elle est disponible.</p>'+t.rows.map(([en,fr])=>'<section class="enPhrase"><strong lang="'+lang+'">'+enEscape(en)+'</strong><p>'+enEscape(fr)+'</p>'+enAudioBox(en,true,false,lang,fr)+'</section>').join('')+'<details><summary>Pour les parents</summary><p>Activités originales pour pratiquer la compréhension, la lecture, l’expression et l’échange. La ponctuation ne compte pas dans les réponses. La reconnaissance de mots ne mesure pas l’accent ni la fluidité. Rien n’est envoyé à un service vocal en ligne. L’enregistrement est temporaire.</p><p><a target="_blank" rel="noopener noreferrer" href="'+(lang==='es'?'https://eduscol.education.fr/2326/langues-vivantes':t.g==='CM'?enRef:'https://eduscol.education.gouv.fr/media/127310/download')+'">Repères Éduscol ↗</a></p></details></div>'
 }
 function enPool(t,l){
  const lang=t.lang||'en',language=lang==='es'?'espagnol':'anglais',pairs=t.rows, result=[];
