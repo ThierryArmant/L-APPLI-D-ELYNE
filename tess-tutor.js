@@ -182,7 +182,7 @@ const tessTutor=(()=>{
   tessSound.speak(text,error=>{if(state===st&&epoch===token){st.speaking=false;notify();if(error)st.b3Info.textContent=error;follow(st)}},message=>{if(state===st&&epoch===token)st.b3Info.textContent=message},options);
  }
  function unmount(){stopSpeech();if(state){clearTimeout(state.followTimer);state.auto=false;state.micro.dispose();state=null;notify()}}
- function mount({host,topic,subject,grade='CM2',question,markHelp,isDone,safe,beforeSpeak=()=>{},soundAllowed=()=>true,daily=()=>null,guide=null,onExit=null,oralAnswer=null,questionHint=()=>'',correction=()=>'',onNext=null,profileScope=null,languageMeta=null,conjugation=null,coachSteps=null}){
+ function mount({host,topic,subject,grade='CM2',question,markHelp,isDone,safe,beforeSpeak=()=>{},soundAllowed=()=>true,daily=()=>null,guide=null,onExit=null,oralAnswer=null,questionHint=()=>'',correction=()=>'',onNext=null,profileScope=null,languageMeta=null,conjugation=null,coachSteps=null,introSpeech=null}){
   const guided=pendingGuide;pendingGuide=false;unmount();if(!host)return;
   const section=document.createElement('section');section.className='tessTutor';section.setAttribute('aria-label','Lilo, aide pédagogique');
   section.innerHTML='<div class="tessTutorHead"><strong>🎧 Lilo</strong><small>Je t’aide à trouver par toi-même.</small></div><div class="tessActions"><button type="button" class="tessListen" aria-pressed="false">🎙 Parler à Lilo</button><button type="button" class="tessRead">🔊 Relire</button><button type="button" class="tessUnderstand">🧩 Comprendre l’énoncé</button><button type="button" class="tessHint">💡 Un indice</button><button type="button" class="tessExit">■ Quitter l’exercice</button></div><p class="tessStatus" role="status" aria-live="polite">Dis-moi où tu bloques.</p><div class="tessSideVisual" hidden></div><form class="tessForm"><input maxlength="180" aria-label="Écris à Lilo" placeholder="Je ne comprends pas…"><button type="submit">Envoyer</button></form><div class="tessFoot"><label><input class="tessSpeak" type="checkbox" checked> Réponse vocale</label><button class="tessSetup" type="button" hidden>Installer le français hors connexion</button></div><button type="button" class="tessVoiceInstall">Installer la voix B3</button><small class="tessB3Info"></small><small class="tessVoiceInfo" role="status" aria-live="polite"></small><small class="tessDailyInfo"></small>';
@@ -388,7 +388,7 @@ const tessTutor=(()=>{
   el('.tessForm').onsubmit=e=>{e.preventDefault();st.micro.cancel();const input=e.target.querySelector('input'),value=input.value;input.value='';if(value.trim())command(value)};
   st.speak.onchange=()=>{if(!st.speak.checked)stopSpeech()};
   if(typeof tessSound!=='undefined')tessSound.setup(el('.tessVoiceInstall'),el('.tessB3Info'));refreshDaily();st.micro.check();
-  if(guided)setTimeout(()=>{if(state===st&&st.auto&&!document.hidden)say('On travaille ensemble. '+question(),true)},120);
+  if(guided)setTimeout(()=>{if(state===st&&st.auto&&!document.hidden)say(typeof introSpeech==='function'?introSpeech():'On travaille ensemble. '+question(),true)},120);
  }
  function feedback(ok,finished,contextHint=''){
   if(!state)return false;
