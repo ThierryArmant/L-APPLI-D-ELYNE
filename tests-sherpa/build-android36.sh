@@ -85,12 +85,13 @@ cmake_minimum_required(VERSION 3.18)
 project(lilo_resident LANGUAGES C CXX)
 set(CMAKE_POSITION_INDEPENDENT_CODE ON)
 set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 set(BUILD_SHARED_LIBS OFF CACHE BOOL "" FORCE)
 set(GGML_BACKEND_DL OFF CACHE BOOL "" FORCE)
 set(GGML_CPU ON CACHE BOOL "" FORCE)
 set(GGML_NATIVE OFF CACHE BOOL "" FORCE)
 set(GGML_CPU_ALL_VARIANTS OFF CACHE BOOL "" FORCE)
-set(GGML_CPU_ARM_ARCH "armv8-a" CACHE STRING "" FORCE)
+set(GGML_CPU_ARM_ARCH "armv8-a+dotprod" CACHE STRING "" FORCE)
 set(GGML_OPENMP OFF CACHE BOOL "" FORCE)
 set(GGML_BLAS OFF CACHE BOOL "" FORCE)
 set(GGML_RPC OFF CACHE BOOL "" FORCE)
@@ -112,6 +113,8 @@ cmake -S /tmp/lilo-resident-cmake -B /tmp/lilo-resident-build -G Ninja \
   -DCMAKE_TOOLCHAIN_FILE="$NDK/build/cmake/android.toolchain.cmake" \
   -DANDROID_ABI=arm64-v8a -DANDROID_PLATFORM=android-28 -DANDROID_STL=c++_static \
   -DCMAKE_BUILD_TYPE=Release
+# Verify the actual CPU target is present in the compiled GGML sources.
+grep -Fq -- '-march=armv8-a+dotprod' /tmp/lilo-resident-build/compile_commands.json
 cmake --build /tmp/lilo-resident-build --target lilo_resident --parallel 2
 cp /tmp/lilo-resident-build/native/liblilo_resident.so "$LIBDIR/"
 READELF="$NDK/toolchains/llvm/prebuilt/linux-x86_64/bin/llvm-readelf"
@@ -167,7 +170,7 @@ p.write_text(s)
 # Le code HTML conserve ses ressources et contrôles locaux.
 # Interdiction réseau au niveau du manifeste et de la WebView.
 p=Path('app/build.gradle');s=p.read_text().replace('fr.carnet.test.sherpa','fr.carnet.elyne')
-s=s.replace('versionCode 20261209','versionCode 20261255').replace('versionName "2.0.4"','versionName "2.1.5-natif31-famille"')
+s=s.replace('versionCode 20261209','versionCode 20261256').replace('versionName "2.0.4"','versionName "2.1.6-natif31-famille"')
 s=s.replace('dependencies {',"dependencies {\n    implementation 'androidx.webkit:webkit:1.12.1'")
 s=s.replace('android {', "android {\n    packagingOptions { jniLibs { useLegacyPackaging = true } }\n",1)
 p.write_text(s)
@@ -298,7 +301,7 @@ grep -q 'android.permission.MODIFY_AUDIO_SETTINGS' "$ROOT/out/permissions.txt"
 grep -q "targetSdkVersion:'36'" "$ROOT/out/manifest.txt"
 grep -Fq "application-label:'Lilo - Mon carnet'" "$ROOT/out/manifest.txt"
 grep -Fq "name='fr.carnet.elyne'" "$ROOT/out/manifest.txt"
-grep -Fq "versionCode='20261255'" "$ROOT/out/manifest.txt"
+grep -Fq "versionCode='20261256'" "$ROOT/out/manifest.txt"
 "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --verbose "$APK"
 cd "$ROOT/out"
 sha256sum Mon-Carnet-Elyne-Natif.apk > SHA256.txt
