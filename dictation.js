@@ -36,7 +36,8 @@ async function voiceImport(file){if(!file)return;const e=$('#voiceInstallStatus'
 }
 function voiceImportPanel(){return '<details><summary>Installer la voix B (parents)</summary><p>Le fichier reste sur cette tablette. Les résultats et les profils ne sont pas modifiés.</p><label><input type="file" accept=".json,application/json" onchange="voiceImport(this.files[0])"></label><p id=voiceInstallStatus role=status>Vérification…</p></details>'}
 const penCache=new Map();
-function stopPen(){penTicket++;if(penAudio){penAudio.pause();penAudio=null}if(penURL){URL.revokeObjectURL(penURL);penURL=null}if(window.speechSynthesis)speechSynthesis.cancel();window.stopEnglish?.()}
+let penNativeVoice=false;
+function stopPen(){penTicket++;if(penNativeVoice&&typeof tessSound!=='undefined'){penNativeVoice=false;tessSound.stop()}if(penAudio){penAudio.pause();penAudio=null}if(penURL){URL.revokeObjectURL(penURL);penURL=null}if(window.speechSynthesis)speechSynthesis.cancel();window.stopEnglish?.()}
 window.addEventListener?.('pagehide',stopPen)
 function dictations(g=penGrade){
  penGrade=g;
@@ -48,7 +49,7 @@ function dictations(g=penGrade){
 }
 function penStart(j){
  const [title,line]=penTexts[j]
- show('<section class=dictation>'+btn('← Dictées','dictations()')+'<h1>'+title+'</h1>'+(j>=18?difficultyMini(penSchool[j-18].l):'')+'<div class=row>'+btn('▶ Toute la phrase','penSpeak(true)','go')+btn('◀ Avant','penSpeak(false,-1)')+btn('Écouter le groupe','penSpeak(false)')+btn('Suite ▶','penSpeak(false,1)')+btn('Stop','stopPen()')+'<label><input id=slowPen type=checkbox checked> Lentement</label></div><p role=status id=penStatus>Commence par écouter toute la phrase.</p><h2>Mon cahier</h2><div id="penModes" class="liloInkMode" role="group" aria-label="Choisir une manière d’écrire"><button type="button" data-mode="stylet" aria-pressed="true">✎ Au stylet</button><button type="button" data-mode="clavier" aria-pressed="false">⌨ Au clavier</button></div><div id="penInkPanel" class="liloInputPanel"><p>Écris sur les lignes et compare avec le modèle. Ton tracé reste ici tant que tu ne quittes pas la dictée.</p>'+scratchPaper(1).replace('<details ','<details open ').replace('Mon cahier de brouillon','Mon écriture libre').replace(/<small>.*?<\/small>/,'')+btn('Comparer mon tracé au modèle','penModel()')+'<div id=inkModel></div></div><div id="penTextPanel" class="liloInputPanel" hidden><label for="penInput">Ma phrase</label><p>Utilise le clavier AZERTY ou celui d’Android. Les accents comptent ; relis aussi les majuscules et la ponctuation.</p><textarea id=penInput rows=4 style="width:100%;font:inherit" aria-label="Ma phrase" spellcheck=false autocapitalize=off autocomplete=off autocorrect=off></textarea>'+btn('Corriger mon texte','penCheck()','go')+'<div id=penFeedback role=status></div></div><div id=penEnd role=status></div>'+videoHelp('Dictée mémoire',1)+'</section>')
+ show('<section class=dictation>'+btn('← Dictées','dictations()')+'<h1>'+title+'</h1>'+(j>=18?difficultyMini(penSchool[j-18].l):'')+'<div class=row>'+btn('▶ Toute la phrase','penSpeak(true)','go')+btn('◀ Avant','penSpeak(false,-1)')+btn('Écouter le groupe','penSpeak(false)')+btn('Suite ▶','penSpeak(false,1)')+btn('Stop','stopPen()')+'<label><input id=slowPen type=checkbox checked> Lentement</label></div><p role=status id=penStatus>Commence par écouter toute la phrase.</p><h2>Mon cahier</h2><div id="penModes" class="liloInkMode" role="group" aria-label="Choisir une manière d’écrire"><button type="button" data-mode="stylet" aria-pressed="true">✎ Au stylet</button><button type="button" data-mode="clavier" aria-pressed="false">✎ Stylet reconnu / clavier</button></div><div id="penInkPanel" class="liloInputPanel"><p>Écris librement sur les lignes pour t’entraîner. Pour une correction automatique, utilise le stylet avec la saisie manuscrite Android dans l’onglet suivant.</p>'+scratchPaper(1).replace('<details ','<details open ').replace('Mon cahier de brouillon','Mon écriture libre').replace(/<small>.*?<\/small>/,'')+btn('Comparer mon tracé au modèle','penModel()')+'<div id=inkModel></div></div><div id="penTextPanel" class="liloInputPanel" hidden><label for="penInput">Ma phrase</label><p>Écris sur les lignes avec la saisie manuscrite de ton clavier Android (si disponible), ou utilise le clavier. Appuie sur Corriger pour voir les erreurs en couleurs.</p><textarea id=penInput rows=6 style="width:100%;font:inherit;line-height:2.1em;background:repeating-linear-gradient(to bottom,#fff 0,#fff calc(2.1em - 1px),#b7d2e7 calc(2.1em - 1px),#b7d2e7 2.1em);color:#18364b;resize:vertical" aria-label="Ma phrase" spellcheck=false autocapitalize=off autocomplete=off autocorrect=off></textarea>'+btn('Corriger mon texte','penCheck()','go')+'<div id=penFeedback role=status></div></div><div id=penEnd role=status></div>'+videoHelp('Dictée mémoire',1)+'</section>')
  liloClavier.mount($('#penInput'),{open:true});
  liloClavier.modes($('#penModes'),{stylet:$('#penInkPanel'),clavier:$('#penTextPanel')});
  penSession={title,audioId:j<18?'t'+j:'d'+(j-18),parts:line.split('|'),k:0,tries:0,done:false}
@@ -61,7 +62,7 @@ async function penSpeak(all,step=0){
  const key=all?'full':String(p.k),caption=all?'Texte complet':'Groupe '+(p.k+1)+' sur '+p.parts.length;
  label.textContent=caption+' · chargement…';
  try{
-  let local=await voiceLoad(),pack=local?.dictations?.[p.audioId];if(!pack){if(ticket!==penTicket||p!==penSession)return;const voice=window.speechSynthesis?.getVoices().find(v=>v.localService&&/^fr/i.test(v.lang));if(!voice)throw Error('audio');const u=new SpeechSynthesisUtterance(all?p.parts.join(' '):p.parts[p.k]);u.lang='fr-FR';u.voice=voice;u.rate=$('#slowPen').checked?.75:1;label.textContent=caption+' · voix de secours (importe la voix B)';speechSynthesis.speak(u);return;}
+  let local=await voiceLoad(),pack=local?.dictations?.[p.audioId];if(!pack){if(ticket!==penTicket||p!==penSession)return;if(globalThis.StitchNative&&typeof tessSound!=='undefined'){penNativeVoice=true;tessSound.speak(all?p.parts.join(' '):p.parts[p.k],error=>{if(ticket===penTicket){penNativeVoice=false;label.textContent=error||caption+' · à toi d’écrire'}},message=>{if(ticket===penTicket)label.textContent=message},{locale:'fr-FR',slow:$('#slowPen').checked});return}const voice=window.speechSynthesis?.getVoices().find(v=>v.localService&&/^fr/i.test(v.lang));if(!voice)throw Error('audio');const u=new SpeechSynthesisUtterance(all?p.parts.join(' '):p.parts[p.k]);u.lang='fr-FR';u.voice=voice;u.rate=$('#slowPen').checked?.75:1;label.textContent=caption+' · voix de secours (importe la voix B)';speechSynthesis.speak(u);return;}
   if(ticket!==penTicket||p!==penSession)return;
   if(!pack[key])throw Error('audio');
   const bytes=Uint8Array.from(atob(pack[key]),c=>c.charCodeAt(0));
@@ -85,14 +86,23 @@ function penModel(){
  $('#inkModel').innerHTML='<h3>Modèle</h3><p>'+p.parts.join(' ')+'</p>'+(p.done?'':btn('J’ai réussi','penFinish(\'Autoévaluation réussie\')')+btn('À retravailler','penFinish(\'Autoévaluation à reprendre\')'))
 }
 function penWords(t){return t.normalize('NFC').toLowerCase().match(/[\p{L}\d]+/gu)||[]}
-function penCheck(){
- const p=penSession,out=$('#penFeedback'),model=p.parts.join(' '),expected=penWords(model),actual=penWords($('#penInput').value)
- if(!actual.length){out.textContent='Écris d’abord ta phrase.';return}
- const first=expected.findIndex((w,i)=>w!==actual[i])
- const good=first<0&&expected.length===actual.length
- if(!good&&!p.tries++&&!p.revealed){out.textContent=first<0?'Il reste des mots en trop.':'Relis à partir du mot numéro '+(first+1)+'. Réécoute et essaie encore.';return}
- out.innerHTML='<p>'+(good?'Bravo pour les mots !':'Vérifie les mots, les accords et les accents.')+'</p><b>Modèle</b><p>'+model+'</p>'
- penFinish(p.revealed?'Avec modèle':good?p.tries?'Réussie au second essai':'Réussie au premier essai':'À reprendre')
+
+function penTokens(t){return String(t).normalize('NFC').match(/[\p{L}\p{M}\d]+(?:[’'-][\p{L}\p{M}\d]+)*/gu)||[]}
+function penCorrections(model,value){
+ const a=penTokens(model),b=penTokens(value),norm=w=>w.toLowerCase().replace(/’/g,"'"),bare=w=>norm(w).normalize('NFD').replace(/[\u0300-\u036f]/g,''),dp=Array.from({length:a.length+1},()=>new Uint16Array(b.length+1));
+ for(let i=0;i<=a.length;i++)dp[i][0]=i;for(let j=0;j<=b.length;j++)dp[0][j]=j;
+ for(let i=1;i<=a.length;i++)for(let j=1;j<=b.length;j++)dp[i][j]=Math.min(dp[i-1][j]+1,dp[i][j-1]+1,dp[i-1][j-1]+(norm(a[i-1])===norm(b[j-1])?0:1));
+ let i=a.length,j=b.length,out=[];while(i||j){
+ if(i&&j&&norm(a[i-1])===norm(b[j-1])){if(a[i-1]!==b[j-1])out.push({kind:'majuscule',expected:a[i-1],actual:b[j-1]});i--;j--;continue}
+ if(i&&j&&dp[i][j]===dp[i-1][j-1]+1){const x=a[--i],y=b[--j],k=bare(x)===bare(y)?'accent':/^(?:a|à|ont|on|son|sont|et|est|ce|se|ces|ses|ou|où)$/.test(norm(x))&&/^(?:a|à|ont|on|son|sont|et|est|ce|se|ces|ses|ou|où)$/.test(norm(y))?'homophone':norm(x).replace(/(?:es|s|e|ent)$/,'')===norm(y).replace(/(?:es|s|e|ent)$/,'')?'accord possible':'orthographe';out.push({kind:k,expected:x,actual:y})}
+ else if(i&&dp[i][j]===dp[i-1][j]+1)out.push({kind:'mot oublié',expected:a[--i],actual:''});else out.push({kind:'mot en trop',expected:'',actual:b[--j]});
+ }return out.reverse()
 }
-
-
+function penCheck(){
+ const p=penSession,out=$('#penFeedback'),model=p.parts.join(' '),value=$('#penInput').value;
+ if(!penTokens(value).length){out.textContent='Écris d’abord ta phrase.';return}
+ const issues=penCorrections(model,value),esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),palette={'accent':'#875400','majuscule':'#596024','homophone':'#6d28a3','accord possible':'#126493','orthographe':'#b42318','mot oublié':'#9a3412','mot en trop':'#586779'};
+ p.tries++;
+ out.innerHTML='<h3>'+(issues.length?'Mes points à retravailler : '+issues.length:'Bravo, tous les mots correspondent au modèle !')+'</h3>'+issues.map(x=>'<p style="border-left:5px solid '+palette[x.kind]+';padding:6px 10px;background:#fff;color:#15293e"><b style="color:'+palette[x.kind]+'">'+esc(x.kind)+'</b> · '+esc(x.actual||'mot absent')+' → <b>'+esc(x.expected||'à retirer')+'</b></p>').join('')+'<h3>Modèle</h3><p>'+esc(model)+'</p><small>Les catégories sont des pistes à vérifier ; la ponctuation est à relire séparément.</small>';
+ penFinish(p.revealed?'Avec modèle':issues.length?'À reprendre':p.tries>1?'Réussie après correction':'Réussie au premier essai')
+}
