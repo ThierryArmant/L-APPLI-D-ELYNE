@@ -8,6 +8,12 @@ const liloConversation=(()=>{
  // V31 : corrections phonétiques prudentes, uniquement sur les mots reconnus et leur contexte.
  function normalizeQuestion(v){
   let t=String(v??'');
+  // Variante du prénom uniquement dans une adresse à l'assistante.
+  // Une phrase de géographie contenant « l'îlot » reste inchangée.
+  const addressed=/^[\s,!.?]*(?:je t[’' ](?:aime|adore)|tu |peux tu|pourrais tu|explique|aide|pourquoi|comment|quand|qui |quel|quelle|raconte|parle|ouvre|joue|mets|arrête|stop|merci|j[’' ]ai |je suis|je veux|je voudrais|donne|est.ce que|c[’' ]est quoi)(?:\b|$)/iu;
+  t=t.replace(/^(\s*(?:(?:coucou|salut|bonjour|hey|écoute|dis)[\s,!.?]+)?)(?:lilo|lilou|li\s+lo(?:u)?|l[’'\s]+[iî]lot|lilot|lhloo)(?=$|[\s\p{P}])/iu,(m,g,offset,full)=>{const rest=full.slice(m.length);return g.trim()||/^[\s,!.?]*$/.test(rest)||addressed.test(rest)?g+'Lilo':m});
+  t=t.replace(/^((?:je t[’' ](?:aime|adore)(?: beaucoup| très fort)?|merci|coucou|bonjour|salut)[\s,]+)(?:lilo|lilou|li\s+lo(?:u)?|l[’'\s]+[iî]lot|lilot|lhloo)([\s.!?]*)$/iu,'$1Lilo$2');
+
   t=t.replace(/\b(?:dinausores?|dinosores?|dinozores?|dinozaures?)\b/gi,m=>/s$/i.test(m)?'dinosaures':'dinosaure');
   if(/\bdinosaures?\b/i.test(t))t=t.replace(/\b(?:qu['’]elle|qu['’]il)\s+est\b/i,'Quel est').replace(/\b(le|la)\s+plus\s+d[\s'’]+ang(?:ere|er|ers|ereux|ereuse)\b/gi,'le plus dangereux');
   return t;

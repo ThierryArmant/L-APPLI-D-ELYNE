@@ -6,20 +6,20 @@ const tessWake=(()=>{
  // Le moteur natif a déjà reconnu « l’îlot » à la place du prénom.
  // Un homophone isolé ET final peut ouvrir l'écoute locale, sans exécuter de commande.
  // Jamais de déclenchement provisoire, ni au milieu d'une phrase.
- const nativeFinalAlias=v=>/^(?:l ilot|lilot|li lo|li lou)$/.test(normalizeTail(v));
+ const nativeFinalAlias=v=>/^(?:l ilot|lilot|li lo|li lou|lhloo)$/.test(normalizeTail(v));
  const match=value=>{
   const q=folded(value).replace(/^[\s\p{P}]+/u,'');
   const greet=/^(?:coucou|coco|salut|bonjour|hey)\b[\s\p{P}]+/iu.exec(q);
   const rest=greet?q.slice(greet[0].length):q;
   // « îlot » est un nom commun : seul, il ne suffit pas sans salutation.
   const strong=/^(?:lilou|lilo|stitch|stich|stitche|stiche|stitu|stitue|stch|stitchh|tess|tesse)(?=$|[\s\p{P}])/iu.exec(rest);
-  const ambiguous=/^(?:l[’']?\s*ilot|stick|stik)(?=$|[\s\p{P}])/iu.exec(rest);
+  const ambiguous=/^(?:l[’']?\s*ilot|li\s+lo(?:u)?|lhloo|stick|stik)(?=$|[\s\p{P}])/iu.exec(rest);
   const hit=strong||ambiguous;if(!hit)return null;
   const tail=rest.slice(hit[0].length).replace(/^[\s\p{P}]+|[\s\p{P}]+$/gu,'').trim();
   if(!tail)return strong||greet?'':null;
   const t=normalizeTail(tail);
   // Une demande explicite, pas une phrase qui parle de Lilo à la troisième personne.
-  const addressed=/^(?:joue|mets|met|lance|ouvre|aide|explique|m expliquer|reste|fais|faire|donne|interroge|questionne|apprends|relis|lis|raconte|parle moi|baisse|baisser|diminue|diminuer|monte|monter|augmente|augmenter|moins fort|plus fort|arrete|arreter|stop|stoppe|pause|coupe|reprends|continue|suivant|precedent|peux tu|tu peux|tu sais|pourrais tu|est ce que|c est quoi|c est qui|qu est ce|que veut dire|que signifie|qui est|qui etait|qui a|pourquoi|comment|quel|quelle|quels|quelles|combien|ou est|ou sont|quand|retour|quitte|quitter|reviens|revenir|accueil|montre|affiche|je veux|je voudrais|j aimerais|je ne veux|je ne comprends|j ai pas compris|je n ai pas compris|j ai une question|je suis|j ai fini|je sais pas|je ne sais pas|j en ai marre|on arrete|on reprend|on continue|on passe|on peut|autre chose|ca suffit|bonne nuit|dodo)\b/.test(t);
+  const addressed=/^(?:joue|mets|met|lance|ouvre|aide|explique|m expliquer|reste|fais|faire|donne|interroge|questionne|apprends|relis|lis|raconte|parle moi|baisse|baisser|diminue|diminuer|monte|monter|augmente|augmenter|moins fort|plus fort|arrete|arreter|stop|stoppe|pause|coupe|reprends|continue|suivant|precedent|peux tu|tu peux|tu sais|pourrais tu|est ce que|c est quoi|c est qui|qu est ce|que veut dire|que signifie|qui est|qui etait|qui a|pourquoi|comment|quel|quelle|quels|quelles|combien|ou est|ou sont|quand|retour|quitte|quitter|reviens|revenir|accueil|montre|affiche|je t aime|je t adore|tu m aimes|j ai joue|j ai passe|je veux|je voudrais|j aimerais|je ne veux|je ne comprends|j ai pas compris|je n ai pas compris|j ai une question|je suis|j ai fini|je sais pas|je ne sais pas|j en ai marre|on arrete|on reprend|on continue|on passe|on peut|autre chose|ca suffit|bonne nuit|dodo)\b/.test(t);
   return addressed||control(tail)||dialogueControl(tail)?tail:null;
  };
  // V26_MUSIC_WAKE — Musical mode: explicit address only. A partial can open a bounded probe,
@@ -38,7 +38,7 @@ const tessWake=(()=>{
  const matchMusicAddress=value=>{
   const exact=matchMusic(value);if(exact!==null)return exact;
   const q=normalizeTail(value);
-  const a=/^(?:(coucou|salut|bonjour|ecoute) )?(?:lilou|li lo|l ilot|lilot)(?: (.*))?$/.exec(q);
+  const a=/^(?:(coucou|salut|bonjour|ecoute) )?(?:lilou|li lo|li lou|l ilot|lilot|lhloo)(?: (.*))?$/.exec(q);
   if(!a)return null;
   const tail=a[2]||'';
   if(!tail)return a[1]?'':null;
@@ -47,17 +47,17 @@ const tessWake=(()=>{
  // During continuous music the result can include a prefix of ambient
  // lyrics. A salutation + name at the end can only open a fresh capture,
  // never dispatch an ambient sentence as a command.
- const musicCueSuffix=value=>/(?:^| )(?:ecoute|coucou|salut|bonjour) (?:lilo|lilou|li lo|l ilot|lilot)$/.test(normalizeTail(value));
+ const musicCueSuffix=value=>/(?:^| )(?:ecoute|coucou|salut|bonjour) (?:lilo|lilou|li lo|li lou|l ilot|lilot|lhloo)$/.test(normalizeTail(value));
  // Les commandes de veille sont volontairement précises : une chanson
  // « pour dormir » ne doit jamais couper le microphone.
  function control(value){
-  const q=String(value||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim().replace(/^(?:coucou )?(?:lilou|lilo|l ilot|lilot|stitch|stich|stitche|stiche|stick|stik|tess|tesse)\b\s*/,'').replace(/\s+(?:s il te plait|merci)$/,'');
+  const q=String(value||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim().replace(/^(?:coucou )?(?:lilou|lilo|li lo|li lou|l ilot|lilot|lhloo|stitch|stich|stitche|stiche|stick|stik|tess|tesse)\b\s*/,'').replace(/\s+(?:s il te plait|merci)$/,'');
   if(/^(?:dodo|fais dodo|va dormir|endors toi|bonne nuit|coupe (?:la veille|le micro)|arrete (?:la veille|le micro))$/.test(q))return 'sleep';
   if(/^(?:veille|reste en veille|mets toi en veille|active la veille|reste a l ecoute|reste eveillee|reveille toi|ecoute moi)$/.test(q))return 'standby';
   return null;
  }
  function dialogueControl(value){
-  const q=folded(value).toLowerCase().replace(/[^a-z0-9]+/g,' ').trim().replace(/^(?:coucou )?(?:lilou|lilo|l ilot|lilot|stitch|stich|tess|tesse) +/,'').replace(/ (?:s il te plait|merci|stp)$/,'');
+  const q=folded(value).toLowerCase().replace(/[^a-z0-9]+/g,' ').trim().replace(/^(?:coucou )?(?:lilou|lilo|li lo|li lou|l ilot|lilot|lhloo|stitch|stich|tess|tesse) +/,'').replace(/ (?:s il te plait|merci|stp)$/,'');
   if(/^(?:stop|stoppe|arrete|arreter|on arrete|on s arrete|c est bon|ca suffit|j ai fini|on a fini|merci c est bon|arrete de parler|ne parle plus|tais toi|(?:je veux|j aimerais|on peut|est ce qu on peut) (?:arreter|terminer)(?: (?:la conversation|le dialogue|de parler))?|arrete (?:la conversation|le dialogue)|fin (?:du dialogue|de la conversation)|je ne veux plus parler|je veux faire autre chose|on passe a autre chose|autre chose|laisse moi tranquille)$/.test(q))return 'stop';
   return null;
  }
@@ -65,7 +65,7 @@ const tessWake=(()=>{
  // ou la musique en dehors du contexte auquel l'enfant s'adresse.
  function exerciseControl(value){
   if(match(value)==='')return 'call';
-  const q=folded(value).toLowerCase().replace(/[^a-z0-9]+/g,' ').trim().replace(/^(?:coucou )?(?:lilou|lilo|l ilot|lilot|stitch|stich|stitche|stiche|stick|stik|tess|tesse|test|tests|teste|tes|these|theses|t es) +/,'').replace(/ (?:s il te plait|merci|stp)$/,'');
+  const q=folded(value).toLowerCase().replace(/[^a-z0-9]+/g,' ').trim().replace(/^(?:coucou )?(?:lilou|lilo|li lo|li lou|l ilot|lilot|lhloo|stitch|stich|stitche|stiche|stick|stik|tess|tesse|test|tests|teste|tes|these|theses|t es) +/,'').replace(/ (?:s il te plait|merci|stp)$/,'');
   if(/^(?:accueil|retour|retour (?:a l |a |au )?accueil|(?:reviens|revenir|retourne|retourner|va|aller) (?:a l |a |au )?accueil|(?:reviens|retourne|va) (?:au |a la )?(?:menu|page principale)|(?:je veux )?(?:sortir|quitter|revenir a l accueil)|toutes les matieres|je veux faire autre chose|on passe a autre chose|passons a autre chose|je veux changer de matiere|change de matiere|une autre matiere|autre chose)$/.test(q))return 'home';
   if(/^(?:pause|une pause|fais (?:une )?pause|faire une pause|(?:je veux|j aimerais|on peut|est ce qu on peut) (?:faire|prendre) une pause|je suis fatiguee?)$/.test(q))return 'pause';
   if(dialogueControl(value)==='stop')return 'exit';

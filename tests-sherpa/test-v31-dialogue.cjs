@@ -38,3 +38,13 @@ const K={fiches:()=>[
  }
  console.log('V31 dialogue : échanges successifs hors modèle, correction ASR, sujet, commandes et protections OK');
 })().catch(e=>{console.error(e);process.exitCode=1});
+
+vm.runInContext(read('tess-wake.js')+'\nglobalThis.W=tessWake',env);
+assert.equal(L.normalizeQuestion("l'îlot je t'aime"),"Lilo je t'aime");
+assert.equal(L.normalizeQuestion("lhloo je t’aime"),"Lilo je t’aime");
+assert.equal(L.normalizeQuestion("Je t'aime l’îlot"),"Je t'aime Lilo");
+assert.equal(L.normalizeQuestion("L’îlot est entouré d’eau."),"L’îlot est entouré d’eau.");
+assert.equal(env.W.match("coucou lhloo"),"");
+assert.equal(env.W.match("l'îlot je t'aime"),"je t'aime");
+assert.equal(env.W.match("L’îlot est entouré d’eau."),null);
+console.log('Variantes du prénom : correction contextuelle et protection du nom commun OK');
