@@ -338,7 +338,7 @@ const tessTutor=(()=>{
     st.speaking=false;notify();
     if(action==='help'||action==='example'){if(st.reflection&&startReflection('On reprend ensemble.'))return;coachHelp(raw);return}
     if(action==='reread'){say(question(),true);return}
-    if(action==='clarify'){say('Je ne suis pas certaine d’avoir bien entendu. Tu veux que je t’explique, ou tu voulais donner ta réponse ?',true);return}
+    if(action==='clarify'){st.confirmHelp=true;say('Je ne suis pas certaine d’avoir bien entendu. Tu veux que je t’aide ?',true);return}
     fallback();
    },()=>{if(state===st&&epoch===token){st.speaking=false;notify();fallback()}});
    return true;
@@ -348,7 +348,7 @@ const tessTutor=(()=>{
    // Dans un exercice de maths/français, un homophone isolé n'est une demande
    // d'aide que si le mot ne peut pas être la réponse attendue.
    const aliasHelp=!isDone()&&/^(?:mathematiques|francais)$/.test(norm(st.subject))&&/^(?:(?:lilo|lilou) )?(?:edmond|edmon|ed moi|edemois|edemoiss|edemoi|edemoi s)$/.test(norm(text))&&st.safe('Edmond')&&st.safe(text);
-   if(aliasHelp){text='aide-moi';st.voiceInfo.textContent='J’ai compris : « aide-moi »';}
+   if(aliasHelp){const fallback=()=>{st.voiceInfo.textContent='J’ai compris : « aide-moi »';command('aide-moi')};if(pilotInterpret(text,fallback))return;text='aide-moi';st.voiceInfo.textContent='J’ai compris : « aide-moi »';}
    const support=typeof liloConversation!=='undefined'?liloConversation.supportReply(text,typeof stitchKnowledge!=='undefined'?stitchKnowledge:null,grade):null;if(support){st.auto=false;clearTimeout(st.followTimer);st.micro.cancel();if(typeof stitchAI!=='undefined')stitchAI?.resetChat();say(support,true);return}
    const exerciseAction=typeof tessWake!=='undefined'&&tessWake.exerciseControl(text);
    if(exerciseAction==='home'||exerciseAction==='exit'){st.auto=false;clearTimeout(st.followTimer);st.micro.cancel();stopSpeech();if(typeof stitchAI!=='undefined')stitchAI?.resetChat();document.dispatchEvent(new Event('stitchDialogueIdle'));if(onExit)onExit(exerciseAction);else status.textContent='Exercice arrêté. Tu peux revenir aux matières.';return}
