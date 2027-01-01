@@ -5,7 +5,6 @@ git clone --depth 1 --branch v2.0.4 https://github.com/k2-fsa/sherpa-onnx.git /t
 cd /tmp/tess-sherpa-source/android/SherpaOnnx
 curl --fail --location --retry 3 https://github.com/k2-fsa/sherpa-onnx/releases/download/v2.0.4/sherpa-onnx-2.0.4.aar -o /tmp/sherpa.aar
 curl --fail --location --retry 3 https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-streaming-zipformer-fr-2023-04-14.tar.bz2 -o /tmp/sherpa-fr.tar.bz2
-curl --fail --location --retry 3 https://github.com/ggml-org/llama.cpp/releases/download/b13709/llama-b13709-bin-android-arm64.tar.gz -o /tmp/stitch-llama.tar.gz
 curl --fail --location --retry 3 https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-nemo-canary-180m-flash-en-es-de-fr-int8.tar.bz2 -o /tmp/canary.tar.bz2
 python3 - <<'PY'
 from pathlib import Path
@@ -17,21 +16,6 @@ with zipfile.ZipFile('/tmp/sherpa.aar') as z:
         if name.startswith('jni/arm64-v8a/') and name.endswith('.so'):
             (libdir/Path(name).name).write_bytes(z.read(name))
 assert any(libdir.glob('*sherpa*')), list(libdir.iterdir())
-with tarfile.open('/tmp/stitch-llama.tar.gz') as t:
-    for m in t:
-        if not m.isfile(): continue
-        name=Path(m.name).name
-        if name=='llama-cli':
-            with t.extractfile(m) as src, open(libdir/'libstitch_llama_cli.so','wb') as dest: shutil.copyfileobj(src,dest)
-        elif name.startswith('lib') and name.endswith('.so'):
-            target=libdir/name
-            if target.exists():
-                # Sherpa's C++ runtime remains authoritative.
-                if name!='libc++_shared.so': raise RuntimeError('Native library collision: '+name)
-                continue
-            with t.extractfile(m) as src, open(target,'wb') as dest: shutil.copyfileobj(src,dest)
-assert (libdir/'libstitch_llama_cli.so').is_file(), list(libdir.iterdir())
-assert (libdir/'libllama.so').is_file(), list(libdir.iterdir())
 model='sherpa-onnx-streaming-zipformer-fr-2023-04-14'
 assets=Path('app/src/main/assets')/model
 assets.mkdir(parents=True,exist_ok=True)
@@ -88,16 +72,54 @@ FR_ASSETS="app/src/main/assets/sherpa-onnx-streaming-zipformer-fr-2023-04-14"
   --output "$FR_ASSETS/lilo-wake-hotwords.txt"
 # The APK contains only the three static tokenized phrases (not the tokenizer).
 
-# JNI wrapper compiled against the exact release used by the bundled libraries.
+# Build a single JNI resident engine with the CPU backend statically linked.
+# No external native executable and no dynamic backend search on Android.
 git clone --depth 1 --branch b13709 https://github.com/ggml-org/llama.cpp.git /tmp/lilo-llama-source
 NDK="${ANDROID_HOME}/ndk/27.2.12479018"
-CXX="$NDK/toolchains/llvm/prebuilt/linux-x86_64/bin/aarch64-linux-android28-clang++"
-test -x "$CXX"
+test -f "$NDK/build/cmake/android.toolchain.cmake"
 LIBDIR="$(pwd)/app/src/main/jniLibs/arm64-v8a"
-"$CXX" -std=c++17 -O2 -fPIC -shared \
-  -I/tmp/lilo-llama-source/include -I/tmp/lilo-llama-source/ggml/include \
-  "$ROOT/tests-sherpa/lilo-resident.cpp" -L"$LIBDIR" -lllama -lggml -lggml-base \
-  -Wl,--no-undefined -Wl,-z,max-page-size=16384 -o "$LIBDIR/liblilo_resident.so"
+mkdir -p /tmp/lilo-resident-cmake
+cp "$ROOT/tests-sherpa/lilo-resident.cpp" /tmp/lilo-resident-cmake/
+cat > /tmp/lilo-resident-cmake/CMakeLists.txt <<'CMAKE'
+cmake_minimum_required(VERSION 3.18)
+project(lilo_resident LANGUAGES C CXX)
+set(CMAKE_POSITION_INDEPENDENT_CODE ON)
+set(CMAKE_CXX_STANDARD 17)
+set(BUILD_SHARED_LIBS OFF CACHE BOOL "" FORCE)
+set(GGML_BACKEND_DL OFF CACHE BOOL "" FORCE)
+set(GGML_CPU ON CACHE BOOL "" FORCE)
+set(GGML_NATIVE OFF CACHE BOOL "" FORCE)
+set(GGML_CPU_ALL_VARIANTS OFF CACHE BOOL "" FORCE)
+set(GGML_CPU_ARM_ARCH "armv8-a" CACHE STRING "" FORCE)
+set(GGML_OPENMP OFF CACHE BOOL "" FORCE)
+set(GGML_BLAS OFF CACHE BOOL "" FORCE)
+set(GGML_RPC OFF CACHE BOOL "" FORCE)
+set(GGML_VULKAN OFF CACHE BOOL "" FORCE)
+set(GGML_OPENCL OFF CACHE BOOL "" FORCE)
+set(LLAMA_BUILD_COMMON OFF CACHE BOOL "" FORCE)
+set(LLAMA_BUILD_TESTS OFF CACHE BOOL "" FORCE)
+set(LLAMA_BUILD_TOOLS OFF CACHE BOOL "" FORCE)
+set(LLAMA_BUILD_EXAMPLES OFF CACHE BOOL "" FORCE)
+set(LLAMA_BUILD_SERVER OFF CACHE BOOL "" FORCE)
+set(LLAMA_CURL OFF CACHE BOOL "" FORCE)
+add_subdirectory(/tmp/lilo-llama-source llama-build EXCLUDE_FROM_ALL)
+add_library(lilo_resident SHARED lilo-resident.cpp)
+target_link_libraries(lilo_resident PRIVATE llama log android)
+target_link_options(lilo_resident PRIVATE "-Wl,--no-undefined" "-Wl,--exclude-libs,ALL" "-Wl,-z,max-page-size=16384")
+set_target_properties(lilo_resident PROPERTIES CXX_VISIBILITY_PRESET hidden VISIBILITY_INLINES_HIDDEN YES LIBRARY_OUTPUT_DIRECTORY "${CMAKE_BINARY_DIR}/native")
+CMAKE
+cmake -S /tmp/lilo-resident-cmake -B /tmp/lilo-resident-build -G Ninja \
+  -DCMAKE_TOOLCHAIN_FILE="$NDK/build/cmake/android.toolchain.cmake" \
+  -DANDROID_ABI=arm64-v8a -DANDROID_PLATFORM=android-28 -DANDROID_STL=c++_static \
+  -DCMAKE_BUILD_TYPE=Release
+cmake --build /tmp/lilo-resident-build --target lilo_resident --parallel 2
+cp /tmp/lilo-resident-build/native/liblilo_resident.so "$LIBDIR/"
+READELF="$NDK/toolchains/llvm/prebuilt/linux-x86_64/bin/llvm-readelf"
+"$READELF" -d "$LIBDIR/liblilo_resident.so"
+if "$READELF" -d "$LIBDIR/liblilo_resident.so" | grep -E 'NEEDED.*lib(llama|ggml|c\+\+_shared)'; then
+  echo "Unexpected dynamic dependency in resident engine" >&2
+  exit 1
+fi
 cp "$ROOT/tests-sherpa/LiloPcmFrame.java" app/src/main/java/com/k2fsa/sherpa/onnx/
 cp "$ROOT/tests-sherpa/LiloAudioLab.kt" app/src/main/java/com/k2fsa/sherpa/onnx/
 cp "$ROOT/tests-sherpa/LiloJournal.kt" app/src/main/java/com/k2fsa/sherpa/onnx/
@@ -147,7 +169,7 @@ p.write_text(s)
 p=Path('app/build.gradle');s=p.read_text().replace('fr.carnet.test.sherpa','fr.carnet.elyne')
 s=s.replace('versionCode 20261209','versionCode 20261253').replace('versionName "2.0.4"','versionName "2.1.3-natif31-famille"')
 s=s.replace('dependencies {',"dependencies {\n    implementation 'androidx.webkit:webkit:1.12.1'")
-s=s.replace('android {', "android {\n    packagingOptions { jniLibs { useLegacyPackaging = true; keepDebugSymbols += ['**/libstitch_llama_cli.so'] } }\n",1)
+s=s.replace('android {', "android {\n    packagingOptions { jniLibs { useLegacyPackaging = true } }\n",1)
 p.write_text(s)
 p=Path('app/src/main/AndroidManifest.xml');s=p.read_text().replace('Tess - Essai Sherpa','Lilo - Mon carnet').replace('@mipmap/ic_launcher_round','@drawable/carnet_icon').replace('@mipmap/ic_launcher','@drawable/carnet_icon')
 p.write_text(s)
