@@ -420,7 +420,7 @@ const liloConversation=(()=>{
    });
   }
   // Aucun identifiant de profil, réponse attendue ou donnée de progression dans le pont.
-  function demander(o,question,sources,extra,plus={}){return ouvrir(o,question,sources,{...plus,debut:r=>{armTimeout(r,60000);try{send({action:'chat',id:r.id,text:question,sources,...extra})}catch{r.naturel?r.naturel(''):r.choisir?r.choisir(''):finish(r,'fallback')}}})}
+  function demander(o,question,sources,extra,plus={}){return ouvrir(o,question,sources,{...plus,debut:r=>{armTimeout(r,r.naturel?20000:60000);try{send({action:'chat',id:r.id,text:question,sources,...extra})}catch{r.naturel?r.naturel(''):r.choisir?r.choisir(''):finish(r,'fallback')}}})}
   // Texte entièrement écrit ou relu : prononcé phrase par phrase.
   function dire(r,texte){if(active!==r)return;clearTimer(r.timer);r.timer=null;r.buffer='';r.choisir=null;r.naturel=null;r.status='ok';r.ended=true;for(const x of phrasesDe(texte))if(!approve(r,x))break;if(active===r)drain(r)}
   function converser(o,question){
