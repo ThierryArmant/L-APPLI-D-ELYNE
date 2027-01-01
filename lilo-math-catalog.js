@@ -45,6 +45,47 @@ const liloMathCatalog=(()=>{
  {title:'Une réserve pour les animaux',icon:'🐾',story:'Un refuge dispose de 36 kg de croquettes. Il utilise 4 kg par jour. Combien de jours peut-il nourrir les animaux ?',steps:[['Que dois-tu trouver ?', ['Un nombre de jours','Un poids d’animal','Un prix'],0,'Repère l’unité demandée.'],['Quelle opération convient ?', ['36 × 4','36 + 4','36 ÷ 4'],2,'Cherche combien de groupes de même poids entrent dans la réserve.'],['Pour combien de jours y a-t-il des croquettes ?',9,'Cherche un nombre qui, multiplié par quatre, donne trente-six.']],explain:'36 ÷ 4 = 9 jours.'},
  {title:'Une recette à partager',icon:'🥞',story:'Pour 4 personnes, il faut 200 g de farine. On prépare la même recette pour 8 personnes. Combien de farine faut-il ?',steps:[['Comment change le nombre de personnes ?', ['Il est divisé par deux','Il double','Il ne change pas'],1,'Compare huit à quatre.'],['Quel calcul faut-il faire pour la farine ?', ['200 ÷ 2','200 + 8','200 × 2'],2,'Les quantités doivent changer dans la même proportion.'],['Combien de grammes de farine faut-il ?',400,'Ajoute une seconde quantité identique à la première.']],explain:'200 × 2 = 400 g de farine.'}
  ];
+
+ // Les mini-questions ne sont pas notées comme réponses à la mission.
+ const mini=(question,answers,clue,explanation,returnTo)=>({question,answers,clue,explanation,returnTo});
+ const coachPlans=[
+ [
+  [mini('À la fin du goûter, les gâteaux mangés sont-ils encore là ?', ['non'],'Imagine que tu manges un gâteau : il disparaît de la boîte.','Les gâteaux mangés ne sont plus disponibles.','Que dois-tu chercher dans la liste ?')],
+  [mini('Si tu ouvres deux boîtes identiques, avec six gâteaux dans chacune, combien vois-tu de gâteaux ?', ['12','douze'],'Compte six, puis encore six.','Deux boîtes contiennent douze gâteaux.','Pour quatre boîtes, quel calcul choisir ?')],
+  [mini('Combien de gâteaux contiennent deux boîtes ?', ['12','douze'],'Six plus six.','Deux boîtes contiennent douze gâteaux.','Ajoute encore deux boîtes identiques.')],
+  [mini('Avec dix gâteaux, si tu en manges deux, combien en reste-t-il ?', ['8','huit'],'Retire deux à dix.','Il reste huit gâteaux.','Applique la même méthode aux quantités du goûter.')]
+ ],
+ [
+  [mini('A-t-on atteint les 25 kilomètres prévus ?', ['non'],'La famille fait seulement une partie du trajet le matin et l’après-midi.','Il faut compléter le trajet jusqu’à son objectif.','Que cherche-t-on exactement ?')],
+  [mini('Si tu roules trois kilomètres puis deux kilomètres, combien en as-tu roulé ?', ['5','cinq'],'On rassemble les deux trajets.','Tu as roulé cinq kilomètres.','Choisis le calcul qui réunit les distances de la journée.')],
+  [mini('Si tu ajoutes huit à dix, combien trouves-tu ?', ['18','dix huit'],'Compte huit après dix.','Dix plus huit donne dix-huit.','Il manque encore deux kilomètres du trajet du matin : ajoute-les.')],
+  [mini('Si tu veux parcourir dix kilomètres et que tu en as fait sept, combien te manque-t-il ?', ['3','trois'],'Compte de sept à dix.','Il manque trois kilomètres.','Reprends la distance de cette famille et son objectif.')]
+ ],
+ [
+  [mini('Imagine huit enfants et deux équipes identiques. Est-ce qu’on doit partager les enfants ou en ajouter ?', ['partager','les partager','on partage','partage','distribuer','repartir'],'On ne change pas le nombre d’enfants, on les répartit dans les équipes.','On cherche à partager une quantité en groupes égaux.','Quelle opération permet de partager un total ?')],
+  [mini('Imagine quatre équipes. Tu places un élève dans chaque équipe. Combien d’élèves as-tu distribués ?', ['4','quatre'],'Compte un enfant par équipe : un, deux, trois, quatre.','Tu as distribué quatre élèves.'),
+   mini('Si tu fais deux tours de distribution, combien d’élèves as-tu distribués ?', ['8','huit'],'Chaque tour distribue quatre élèves. Quatre plus quatre ?','Deux tours distribuent huit élèves.','Continue à distribuer par groupes de quatre jusqu’à 28. Combien de tours as-tu faits ?')],
+  [mini('Combien d’équipes reçoivent des ballons ?', ['4','quatre'],'Relis la première phrase : il y a quatre équipes.','Il y a quatre équipes.'),
+   mini('Combien de ballons reçoit une seule équipe ?', ['3','trois'],'Chaque équipe reçoit trois ballons.','Chaque équipe reçoit trois ballons.','Quel calcul répète cette quantité une fois pour chaque équipe ?')],
+  [mini('Pour deux équipes qui reçoivent trois ballons chacune, combien faut-il de ballons ?', ['6','six'],'Trois pour la première, trois pour la seconde. Trois plus trois ?','Deux équipes reçoivent six ballons.','Il reste encore deux équipes : ajoute la même quantité.')]
+ ],
+ [
+  [mini('Avant de rendre la monnaie, faut-il connaître le prix payé ou le nombre d’invités ?', ['le prix','prix','prix paye','prix payé','le prix paye'],'Imagine que tu es à la caisse.','Il faut savoir combien on dépense.','Quelle proposition correspond à cette dépense ?')],
+  [mini('Si deux objets coûtent trois euros chacun, combien coûtent-ils ensemble ?', ['6','six'],'Trois euros plus trois euros.','Ils coûtent six euros.','Choisis le calcul qui répète le prix de chaque guirlande.')],
+  [mini('Combien font deux guirlandes à trois euros cinquante chacune ?', ['7','sept'],'Trois plus trois, puis cinquante centimes plus cinquante centimes.','Deux guirlandes coûtent sept euros.','Ajoute le prix de deux autres guirlandes.')],
+  [mini('Si tu paies sept euros avec dix euros, combien récupères-tu ?', ['3','trois'],'Compte de sept à dix.','Tu récupères trois euros.','Applique cette méthode au billet et au prix total de la fête.')]
+ ],
+ [
+  [mini('Les croquettes sont utilisées chaque jour. Cherchons-nous pendant combien de temps ou le prix ?', ['le temps','temps','combien de temps','duree','la duree'],'Cherche combien de temps la réserve pourra durer.','On cherche une durée.','Quelle unité représente cette durée ?')],
+  [mini('Avec huit kilos, si on utilise quatre kilos chaque jour, combien de jours tient la réserve ?', ['2','deux'],'Retire quatre kilos, puis encore quatre.','La réserve dure deux jours.','Quelle opération permet de trouver le nombre de groupes de quatre ?')],
+  [mini('Combien de kilos utilise-t-on en cinq jours ?', ['20','vingt'],'Ajoute cinq fois quatre kilos.','En cinq jours, vingt kilos sont utilisés.','Continue par groupes de quatre jusqu’à la réserve totale.')]
+ ],
+ [
+  [mini('Si quatre personnes arrivent en plus de quatre autres, combien sont-elles ?', ['8','huit'],'Quatre plus quatre.','Il y a huit personnes.','Compare maintenant le nombre de départ et celui d’arrivée.')],
+  [mini('Si une recette demande deux œufs pour quatre personnes, combien pour huit personnes ?', ['4','quatre'],'Deux groupes de quatre personnes ont besoin chacun de deux œufs.','Il faut quatre œufs.','Applique la même relation à la farine.')],
+  [mini('Combien de groupes de quatre personnes y a-t-il parmi huit personnes ?', ['2','deux'],'Quatre et encore quatre.','Il y a deux groupes.','Chaque groupe a besoin de 200 grammes : additionne les deux quantités.')]
+ ]
+ ];
  let missionState=null;
  function missionMenu(){tessTutor.unmount();missionState=null;show('<section class="focusedExercise"><button onclick="openTopic(0)">← Mathématiques</button><h1>🧩 Mes missions avec Lilo</h1><p>Choisis une aventure. Lilo te guide dans ton raisonnement, une question à la fois.</p><div class="grid">'+missions.map((m,i)=>tile(m.title,'Mission en '+m.steps.length+' étapes','liloMathCatalog.missionStart('+i+')',m.icon)).join('')+'</div></section>')}
  function missionStart(i){if(!missions[i])return;missionState={i,step:0,help:0};missionRender()}
@@ -52,9 +93,9 @@ const liloMathCatalog=(()=>{
  if(!q){show('<section class="focusedExercise"><h1>⭐ Mission accomplie !</h1><h2>'+esc(m.title)+'</h2><p>'+esc(m.explain)+'</p><p>Tu as compris la situation, choisi les opérations et vérifié ton résultat.</p><button onclick="liloMathCatalog.missionMenu()">Choisir une autre mission</button></section>');return}
  const options=Array.isArray(q[1])?q[1]:[],hint=options.length?q[3]:q[2],answer=options.length?options[q[2]]:String(q[1]);
  show('<section class="focusedExercise"><button onclick="liloMathCatalog.missionMenu()">← Missions</button><h1>'+m.icon+' '+esc(m.title)+'</h1><p style="font-size:1.2em;line-height:1.5">'+esc(m.story)+'</p><progress value="'+st.step+'" max="'+m.steps.length+'" style="width:100%"></progress><p>Étape '+(st.step+1)+' / '+m.steps.length+'</p><h2>'+esc(q[0])+'</h2><div class="grid">'+(options.length?options.map((v,k)=>tile(v,'','liloMathCatalog.missionAnswer('+JSON.stringify(v)+')')).join(''):'<form onsubmit="event.preventDefault();liloMathCatalog.missionAnswer(this.elements.reponse.value)"><input name="reponse" inputmode="decimal" aria-label="Ton résultat" required><button>Vérifier</button></form>')+'</div><p id="missionFeedback" role="status"></p><div id="missionTutor"></div></section>');
- tessTutor.armGuide();tessTutor.mount({host:document.getElementById('missionTutor'),topic:'Problèmes',subject:'Mathématiques',grade:'CM2',question:()=>q[0]+(options.length?' Choisis : '+options.join(' ; '):''),markHelp:()=>st.help++,isDone:()=>false,safe:tessTutor.guard(answer),questionHint:()=>hint,oralAnswer:raw=>{const v=tessTutor.oralCandidate(raw,{numeric:!options.length,choices:options,semantic:!!options.length});if(v===null)return false;missionAnswer(v);return true},onExit:missionMenu,profileScope:typeof active!=='undefined'?active:null,beforeSpeak:()=>{try{silence();leisure.pauseMusic()}catch{}}});
+ tessTutor.armGuide();tessTutor.mount({host:document.getElementById('missionTutor'),topic:'Problèmes',subject:'Mathématiques',grade:'CM2',question:()=>m.story+' '+q[0]+(options.length?' Choisis : '+options.join(' ; '):''),markHelp:()=>st.help++,isDone:()=>false,safe:tessTutor.guard(answer),questionHint:()=>hint,coachSteps:coachPlans[st.i]?.[st.step],oralAnswer:raw=>{const v=tessTutor.oralCandidate(raw,{numeric:!options.length,choices:options,semantic:!!options.length});if(v===null)return false;missionAnswer(v);return true},onExit:missionMenu,profileScope:typeof active!=='undefined'?active:null,beforeSpeak:()=>{try{silence();leisure.pauseMusic()}catch{}}});
  }
- function missionAnswer(value){const st=missionState;if(!st)return;const m=missions[st.i],q=m.steps[st.step];if(!q)return;const opts=Array.isArray(q[1]),correct=opts?value===q[1][q[2]]:String(value).trim()!==''&&Number(String(value).replace(',','.'))===q[1];if(correct){st.step++;missionRender();return}const hint=opts?q[3]:q[2],feedback=document.getElementById('missionFeedback');if(feedback)feedback.textContent='On cherche ensemble. '+hint;const step=st.step,deliver=text=>{if(missionState!==st||st.step!==step||!feedback?.isConnected)return;feedback.textContent='On cherche ensemble. '+text;tessTutor.feedback(false,false,text)};const choices=[{label:'Indice adapté à cette étape',text:hint},{label:'Représenter la situation',text:'Fais un petit dessin avec les quantités utiles, puis relis la question.'},{label:'Vérifier le sens du résultat',text:'Imagine ce que représente ta réponse dans cette histoire. Est-ce cohérent ?'}];if(typeof stitchAI!=='undefined'&&typeof stitchAI.chooseRemediation==='function'){Promise.resolve(stitchAI.chooseRemediation(String(value).slice(0,100),'CM2 · Mathématiques · '+m.story+' · '+q[0],choices,1800)).then(v=>deliver(choices.some(c=>c.text===v)?v:hint),()=>deliver(hint))}else deliver(hint)}
+ function missionAnswer(value){const st=missionState;if(!st)return;const m=missions[st.i],q=m.steps[st.step];if(!q)return;const opts=Array.isArray(q[1]),correct=opts?value===q[1][q[2]]:String(value).trim()!==''&&Number(String(value).replace(',','.'))===q[1];if(correct){st.step++;missionRender();return}const hint=opts?q[3]:q[2],feedback=document.getElementById('missionFeedback');if(feedback)feedback.textContent='On cherche ensemble. '+hint;tessTutor.feedback(false,false,hint)}
 
- return {fundamentals,domain,groups,foundations,catalog,missionMenu,missionStart,missionAnswer,missions};
+ return {fundamentals,domain,groups,foundations,catalog,missionMenu,missionStart,missionAnswer,missions,coachPlans};
 })();
