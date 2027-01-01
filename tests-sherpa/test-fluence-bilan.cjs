@@ -14,3 +14,22 @@ check("flAnalyze(['Le','chat','mange','un','poisson'],'le chat un poisson').issu
 check("flAnalyze(['Le','chat','mange','un','poisson'],'bonjour').reliable===false");
 check("flAnalyze(['Le','chat'],'')===null");
 console.log('Bilan fluence et alignement : OK');
+
+const nodes={flAntReveal:{innerHTML:''},flAntFeedback:{innerHTML:''}};
+ctx.document.getElementById=id=>nodes[id];ctx.document.querySelectorAll=()=>[];
+vm.runInContext("let antScreen='';flView=html=>antScreen=html;fluenceCancel=()=>{}",ctx);
+check("FL_ANT_BANK.every(x=>x.length===6)");
+check("flAntMask('Les enfants ont préparé une surprise.',2)==='Ls nfnts nt prpr n srprs.'");
+check("flAntMask('À vélo.',2)==='□ vl.'");
+vm.runInContext("flAntStart('CM2',0);flAntReveal();flAntAnswer(flAntState.item[4])",ctx);
+assert.match(nodes.flAntReveal.innerHTML,/Je relis par groupes/);
+assert.match(nodes.flAntFeedback.innerHTML,/Bravo/);
+check("flAntState.correct===1");
+vm.runInContext('flAntNext(1)',ctx);check("flAntState.level===1");
+const screens=[],dict=vm.createContext({window:{addEventListener(){}},show:x=>screens.push(x),btn:(a,b)=>a+' '+b,scratchPaper:()=>'<details><summary>Mon cahier de brouillon</summary></details>',videoHelp:()=>'',liloClavier:{mount(){},modes(){}},$:()=>({})});
+vm.runInContext(fs.readFileSync(path.join(process.argv[2]||'.','dictation.js'),'utf8'),dict);
+assert(vm.runInContext('PEN_MEMORY_BANK.every(x=>x.length===4)',dict));
+vm.runInContext('penMemoryPage();penMemoryStart(2,0)',dict);
+assert(vm.runInContext('penSession.parts.length===2&&penSession.audioId===null&&penSession.memory.level===2',dict));
+assert(!screens.at(-1).includes(vm.runInContext('penSession.parts[0]',dict)));
+console.log('Anticipation : masquage, révélation, lecture groupée, compréhension et dictée de mémoire par paliers : OK');
