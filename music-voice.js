@@ -1,9 +1,9 @@
 /* Interprétation locale facultative : aucune commande n'est exécutée directement par le modèle. */
 const stitchAI=(()=>{
  const native=globalThis.StitchAI;
- let serial=0,ready=false,working=false,chatCapable=null,nativeState=null;
+ let serial=0,ready=false,working=false,chatCapable=null,nativeState=null,modelInstalled=false,nativeReason='';
  const chatController=typeof liloConversation!=='undefined'?liloConversation.create({post:m=>native?.postMessage(JSON.stringify(m))}):null;
- function observeStatus(m){nativeState=m.status;ready=m.status==='ready';if(m.status==='timeout'||m.status==='error'){chatCapable=null;return false}if(m.status==='loading'||m.status==='busy'){chatCapable=true;return false}chatCapable=m.chat===true||m.residentChat===true||Array.isArray(m.capabilities)&&m.capabilities.includes('chat');return ready}
+ function observeStatus(m){nativeState=m.status;if(typeof m.modelInstalled==='boolean')modelInstalled=m.modelInstalled;if(m.status==='missing')modelInstalled=false;nativeReason=m.reason||'';ready=m.status==='ready'&&(m.chat===true||m.residentChat===true||Array.isArray(m.capabilities)&&m.capabilities.includes('chat'));if(m.status==='timeout'||m.status==='error'){chatCapable=null;return false}if(m.status==='loading'||m.status==='busy'){chatCapable=true;return false}chatCapable=m.chat===true||m.residentChat===true||Array.isArray(m.capabilities)&&m.capabilities.includes('chat');return ready}
  async function chatAvailable({valid=()=>true,onWait=()=>{}}={}){
   if(!native||!chatController||working)return false;
   const until=Date.now()+20000;
@@ -96,7 +96,23 @@ const stitchAI=(()=>{
    output.textContent=lines.join('\n')+'\n'+pass+' / '+samples.length+' décisions attendues. Test sur le modèle local, sans solution de secours.';
   }finally{output.dataset.running='0'}
  }
- function mount(anchor){if(!native||!anchor?.parentElement)return;const b=document.createElement('button');b.type='button';b.textContent='Installer l’IA locale';const st=document.createElement('small');anchor.parentElement.append(b,st);const update=()=>{b.hidden=ready||nativeState==='loading'||nativeState==='busy';st.textContent=ready?'Ministral · hors connexion':b.hidden?'Préparation de Lilo…':'IA locale facultative'};ask('status').then(m=>{observeStatus(m);update()});b.onclick=async()=>{b.disabled=true;st.textContent='Choisis le fichier Ministral.gguf.';const m=await ask('import',{},300000);ready=m.status==='ready';chatCapable=null;update();if(!ready)st.textContent='Installation non terminée : sélectionne le fichier officiel de 2,15 Go.';b.disabled=false}}
+ function mount(anchor){
+  if(!native||!anchor?.parentElement)return;
+  const b=document.createElement('button');b.type='button';b.textContent='Installer l’IA locale';
+  const st=document.createElement('small');anchor.parentElement.append(b,st);
+  const update=()=>{
+   b.hidden=modelInstalled||ready||nativeState==='loading'||nativeState==='busy';
+   st.textContent=ready?'Ministral · moteur local prêt':nativeState==='error'&&modelInstalled?'Ministral · modèle présent, moteur indisponible ('+(nativeReason||'erreur native')+')':nativeState==='loading'||nativeState==='busy'?'Préparation de Ministral…':modelInstalled?'Ministral · modèle présent, non validé':'IA locale facultative';
+  };
+  ask('status',{},3000).then(async m=>{observeStatus(m);update();if(nativeState==='loading'){await chatAvailable();update()}});
+  b.onclick=async()=>{
+   b.disabled=true;st.textContent='Choisis le fichier Ministral.gguf.';
+   const m=await ask('import',{},300000);
+   if(m.status==='installed'||m.status==='ready'){modelInstalled=true;await chatAvailable();update()}
+   else {st.textContent='Installation non terminée : sélectionne le fichier officiel de 2,15 Go.'}
+   b.disabled=false;
+  }
+ }
  return {correct,mount,shortlist,pedagogicalIntent,chooseRemediation,pilotDecision,runPilotDiagnostic,chatAvailable,chat,dialogue,rememberDirect,chatHistory,chatSocial,chatSujet,cancelChat,resetChat};
 })();
 /* Commandes musicales locales : aucun service externe, aucun stockage vocal. */
