@@ -21,13 +21,19 @@ const stitchAI=(()=>{
  function chat(o){return chatController&&ready&&chatCapable===true?chatController.run(o):Promise.resolve({status:'fallback',text:''})}
  // V31 : la conversation ne dépend plus du démarrage du modèle. En arrière-plan,
  // on actualise son état ; les salutations sûres ont toujours un repli immédiat.
- let checking=false,lastCheck=0;
- function dialogue(o){
-  if(!chatController)return Promise.resolve({status:'fallback',text:''});
+ let checking=null,lastCheck=0;
+ async function dialogue(o){
+  if(!chatController)return {status:'fallback',text:''};
   if(native&&!ready&&!checking&&Date.now()-lastCheck>5000){
-   checking=true;lastCheck=Date.now();chatAvailable().catch(()=>false).finally(()=>{checking=false});
+   lastCheck=Date.now();checking=chatAvailable({valid:o.valid||(()=>true)}).catch(()=>false).finally(()=>{checking=null});
   }
-  return chatController.run({...o,natural:true,localOnly:!(native&&ready&&chatCapable===true)});
+  // Salutations immédiates. Pour une vraie question, laisser une chance au modèle
+  // déjà chargé ou en préparation plutôt que de répondre trop vite « je ne sais pas ».
+  if(checking&&!ready&&!liloConversation.social(o.text)){
+   let timer;await Promise.race([checking,new Promise(r=>{timer=setTimeout(r,10000)})]);clearTimeout(timer);
+  }
+  if(o.valid&&!o.valid())return {status:'cancelled',text:''};
+  return chatController.run({...o,natural:true,localOnly:!(native&&ready&&chatCapable===true&&!working)});
  }
  function rememberDirect(o){chatController?.rememberDirect(o)}
  function chatSocial(scope,text){return !!chatController?.socialContinuation(scope,text)}
