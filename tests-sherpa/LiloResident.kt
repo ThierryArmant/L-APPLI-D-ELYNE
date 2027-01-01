@@ -3,7 +3,7 @@ package com.k2fsa.sherpa.onnx
 // Native operations run on the activity's AI worker, never on the main thread.
 internal class LiloResident {
     companion object {
-        val supported: Boolean = try { System.loadLibrary("lilo_resident"); true } catch (_: Throwable) { false }
+        val supported: Boolean = try { System.loadLibrary("lilo_resident"); true } catch (e: Throwable) { android.util.Log.e("StitchAI", "resident JNI load failed: "+e.javaClass.simpleName+" "+(e.message ?: "")); false }
         private val nativeLock = Any()
         @Volatile private var generating: LiloResident? = null
     }
